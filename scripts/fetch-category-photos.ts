@@ -3,12 +3,14 @@
 // record shows the same Matheria still): one photograph of a real collection from the brand's own site, at the direct image
 // address chosen by eye (round 12, task 3), resized to at most 1600px wide (never enlarged) into public/categories/<id>-<collection>.jpg,
 // with components/prototype/category-credits.json recording the brand, the collection, the collection's page, the image address and
-// rights "review" of every one. They are supplier imagery, review material until the publication rights are confirmed
-// (CLAUDE.md 3). Run with `npm run fetch:category-photos`; a download that fails is reported and left without an entry, so the
-// category shows the system's pending frame.
+// the rights of every one: "cleared", naming its source, for a pick the owner has cleared (the six of round 12, on his
+// statement of 2026-11-23, round 17, wave 9), else "review", which the production stage does not show (CLAUDE.md 3). Run
+// with `npm run fetch:category-photos`; a download that fails is reported and left without an entry, so the category shows
+// the system's pending frame.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import sharp from "sharp";
+import { OWNER_CATEGORY_PHOTOS_STATEMENT, photoRights } from "./lib/rights.ts";
 
 const OUT = join(import.meta.dirname, "..", "public", "categories");
 /** The credits beside their reader, components/prototype/categories.ts: data, never served from public/ (RD-23). */
@@ -27,22 +29,24 @@ interface Pick {
   readonly sourceUrl: string;
   /** The direct address of the image. */
   readonly imageUrl: string;
+  /** Who cleared its rights; a pick the owner has not cleared leaves it out and is listed under review. */
+  readonly rightsSource?: string;
 }
 
 const PICKS: readonly Pick[] = [
-  { id: "mirrors", brand: "Antonio Lupi", collection: "Circus", sourceUrl: "https://www.antoniolupi.it/en/products/mirrors-lamps/circus", imageUrl: "https://www.antoniolupi.it/resources/fullhd/5e6f46da66d10a004db448c8/uploads/2022/4/5/al_showroom_2020_02_13_circus_200_04_1649152683372.jpg" },
-  { id: "enclosures", brand: "Inda", collection: "Indissima Walk In", sourceUrl: "https://www.inda.net/en/products/shower-enclosures/indissima-walk-in", imageUrl: "https://admin.inda.net//media/1723212678.png" },
-  { id: "radiators", brand: "Tubes", collection: "Terre", sourceUrl: "https://www.tubesradiatori.com/en/products/terre/", imageUrl: "https://www.tubesradiatori.com/contrib/uploads/TUBES_TERRE_Ph_Omar-Sartor_Terracotta-smaltata-trasparente_LR_02-1.jpg" },
-  { id: "shading", brand: "Ceràmica Ferrés", collection: "Medes", sourceUrl: "https://ceramicaferres.com/productos/medes/", imageUrl: "https://ceramicaferres.com/wp-content/uploads/2025/11/Medes-Ceramica-Ferres-02.jpg" },
-  { id: "wellness", brand: "Effe", collection: "Yoku SH", sourceUrl: "https://www.effe.it/en-us/product/yoku-sh/", imageUrl: "https://static.effe.it/website/2021/07/Slider-Yoku-SH-1.jpg" },
-  { id: "parquet", brand: "Original Parquet", collection: "Foyles", sourceUrl: "https://originalparquet.com/ambientazioni/", imageUrl: "https://originalparquet.com/wp-content/uploads/2025/10/Foyles-natural-oil-1.jpg" },
+  { id: "mirrors", brand: "Antonio Lupi", collection: "Circus", sourceUrl: "https://www.antoniolupi.it/en/products/mirrors-lamps/circus", imageUrl: "https://www.antoniolupi.it/resources/fullhd/5e6f46da66d10a004db448c8/uploads/2022/4/5/al_showroom_2020_02_13_circus_200_04_1649152683372.jpg", rightsSource: OWNER_CATEGORY_PHOTOS_STATEMENT },
+  { id: "enclosures", brand: "Inda", collection: "Indissima Walk In", sourceUrl: "https://www.inda.net/en/products/shower-enclosures/indissima-walk-in", imageUrl: "https://admin.inda.net//media/1723212678.png", rightsSource: OWNER_CATEGORY_PHOTOS_STATEMENT },
+  { id: "radiators", brand: "Tubes", collection: "Terre", sourceUrl: "https://www.tubesradiatori.com/en/products/terre/", imageUrl: "https://www.tubesradiatori.com/contrib/uploads/TUBES_TERRE_Ph_Omar-Sartor_Terracotta-smaltata-trasparente_LR_02-1.jpg", rightsSource: OWNER_CATEGORY_PHOTOS_STATEMENT },
+  { id: "shading", brand: "Ceràmica Ferrés", collection: "Medes", sourceUrl: "https://ceramicaferres.com/productos/medes/", imageUrl: "https://ceramicaferres.com/wp-content/uploads/2025/11/Medes-Ceramica-Ferres-02.jpg", rightsSource: OWNER_CATEGORY_PHOTOS_STATEMENT },
+  { id: "wellness", brand: "Effe", collection: "Yoku SH", sourceUrl: "https://www.effe.it/en-us/product/yoku-sh/", imageUrl: "https://static.effe.it/website/2021/07/Slider-Yoku-SH-1.jpg", rightsSource: OWNER_CATEGORY_PHOTOS_STATEMENT },
+  { id: "parquet", brand: "Original Parquet", collection: "Foyles", sourceUrl: "https://originalparquet.com/ambientazioni/", imageUrl: "https://originalparquet.com/wp-content/uploads/2025/10/Foyles-natural-oil-1.jpg", rightsSource: OWNER_CATEGORY_PHOTOS_STATEMENT },
 ];
 
 interface Credit extends Pick {
   readonly file: string;
   readonly width: number;
   readonly height: number;
-  readonly rights: "review";
+  readonly rights: "review" | "cleared";
   /** The date of the run, YYYY-MM-DD. */
   readonly retrieved: string;
 }
@@ -61,7 +65,7 @@ async function fetchOne(pick: Pick, retrieved: string): Promise<Credit> {
   const file = `${pick.id}-${pick.collection.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}.jpg`;
   await sharp(await download(pick.imageUrl)).resize({ width: WIDTH, withoutEnlargement: true }).jpeg({ quality: QUALITY, mozjpeg: true }).toFile(join(OUT, file));
   const { width = 0, height = 0 } = await sharp(join(OUT, file)).metadata();
-  return { id: pick.id, file, width, height, brand: pick.brand, collection: pick.collection, sourceUrl: pick.sourceUrl, imageUrl: pick.imageUrl, rights: "review", retrieved };
+  return { id: pick.id, file, width, height, brand: pick.brand, collection: pick.collection, sourceUrl: pick.sourceUrl, imageUrl: pick.imageUrl, ...photoRights(pick.rightsSource), retrieved };
 }
 
 async function main(): Promise<void> {

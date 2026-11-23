@@ -15,6 +15,7 @@ import type { ContentSource } from "./source.ts";
 import { createJsonSource } from "./sources/json.ts";
 import type {
   BrandCard,
+  BrandMark,
   BrandView,
   CollectionCard,
   CollectionView,
@@ -149,4 +150,13 @@ export async function getErrorContact(locale: Locale): Promise<ErrorContact | nu
 /** Every content route with its el, en and x-default addresses, for the sitemap; never the preview route. */
 export async function listRoutes(): Promise<readonly RouteEntry[]> {
   return content().listRoutes();
+}
+
+/**
+ * What each brand record says of its maker's mark (round 17, wave 9; the owner's «Move it into the brand's record»):
+ * whether it can stand in paper on Home's ink band. Every brand record at every stage, since the logo files are drawn at
+ * every stage; nothing else of a record the stage hides is read.
+ */
+export async function listBrandMarks(): Promise<readonly BrandMark[]> {
+  return content().listBrandMarks();
 }

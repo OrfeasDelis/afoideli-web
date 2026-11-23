@@ -18,6 +18,7 @@ import type { PageRecords } from "./schemas/index.ts";
 import type { ContentSource } from "./source.ts";
 import type {
   BrandCard,
+  BrandMark,
   BrandView,
   CollectionCard,
   CollectionView,
@@ -50,6 +51,7 @@ export interface ContentApi {
   getSearchIndex(locale: Locale): Promise<readonly SearchEntry[]>;
   listSlugs(type: RoutedType): Promise<readonly string[]>;
   listRoutes(): Promise<readonly RouteEntry[]>;
+  listBrandMarks(): Promise<readonly BrandMark[]>;
 }
 
 export interface ContentApiOptions {
@@ -88,6 +90,7 @@ function shownAt(stage: Stage, api: ContentApi): ContentApi {
     getSearchIndex: shown(api.getSearchIndex),
     listSlugs: api.listSlugs,
     listRoutes: api.listRoutes,
+    listBrandMarks: api.listBrandMarks,
   };
 }
 
@@ -236,6 +239,12 @@ function createStageApi(source: ContentSource, options: ContentApiOptions): Cont
     },
     async listRoutes() {
       return routeList((await context("el")).catalog);
+    },
+    async listBrandMarks() {
+      // Every brand record, whatever its status (round 17, wave 9): the logo files in public/brands/ are drawn at every
+      // stage, a brand the publish gate holds back included (the owner's brands stand in Home's band from code), so what
+      // its record says of its mark is read at every stage. Nothing else of a held-back record is read.
+      return (await source.all("brand")).map((brand) => ({ slug: brand.slug, onInk: brand.logo?.onInk ?? true }));
     },
   };
 }

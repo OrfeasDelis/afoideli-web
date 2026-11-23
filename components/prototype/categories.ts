@@ -1,15 +1,17 @@
-// The product categories as the menu and the Home page show them: each with its address, the brands of the collections it
-// lists (brands.ts, BR-04), and a photograph. A category that holds records at this stage shows its own first record's photograph (round 17,
+// The product categories as the menu and the Home page show them: each with its address, the brands of the collections and
+// of the products of no collection it lists (brands.ts, BR-04; wave 9), and a photograph. A category that holds records at
+// this stage shows its own first record's photograph (round 17,
 // wave 8, CN-04, the owner's answer of 2026-11-22), with the alternative text the record gives: the card photograph of its
 // first collection, else of its first product, whose rights the record states as cleared, in the listings' order read in
 // Greek (lib/content's getCategoryPhotograph). That order is each record's own `order`, then its name, then its id, so a
 // new collection takes a tile only by coming first on its category's page, never with a photograph that has no file or
 // uncleared rights, and the owner can pin a tile by giving a collection the first `order`. A category that holds nothing
 // shows a photograph from the brand's own site in public/categories/ (round 12), fetched by
-// scripts/fetch-category-photos.ts, each with its brand, collection and source page in category-credits.json. These are supplier
-// photographs whose rights category-credits.json records as under review: the review stage shows them, as it shows everything under
-// review, and the production stage shows one only once category-credits.json records its rights as cleared (until then the tile is
-// the design's dark ground with the category's name). Terrazzo was an entry of its own until the owner moved it under
+// scripts/fetch-category-photos.ts, each with its brand, collection, source page and rights in category-credits.json. The
+// review stage shows each, as it shows everything under review; the production stage shows one only once
+// category-credits.json records its rights as cleared (until then the tile is the design's dark ground with the category's
+// name), as it records the six since round 17, wave 9, on the owner's statement of 2026-11-23 («Clear them on my statement
+// that the brands permit it, as for the makers' photographs»). Terrazzo was an entry of its own until the owner moved it under
 // Natural materials (round 17, wave 6), so its brand photograph is gone. The alternative text and the crop position of the
 // six brand photographs are kept here, in one place, beside the file each names, the alternative text in Greek and in
 // English (round 17: a photograph's description, which names the product it shows, is content, not interface; no record
@@ -27,7 +29,7 @@ export interface CategoryEntry {
   readonly id: string;
   readonly label: string;
   readonly href: string;
-  /** The brands of the collections the category lists at this stage, in the brand list's order; "" when none (BR-04). */
+  /** The brands of the collections and the products of no collection the category lists at this stage, in the brand list's order; "" when none (BR-04; wave 9). */
   readonly line: string;
   /** What the category shows, or null for the system's missing-image placeholder. */
   readonly image: ImageView;

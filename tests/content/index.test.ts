@@ -38,6 +38,8 @@ const FUNCTIONS = [
   "getSearchIndex",
   "listSlugs",
   "listRoutes",
+  // Round 17, wave 9 (the owner's «Move it into the brand's record»): what each brand record says of its maker's mark.
+  "listBrandMarks",
   "getStage",
   "getErrorContact",
 ];

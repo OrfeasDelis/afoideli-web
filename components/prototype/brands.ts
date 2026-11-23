@@ -9,7 +9,7 @@ import { listBrands, listCollections, listProducts } from "@/lib/content";
 import type { Locale } from "@/lib/content/constants";
 import { pathFor } from "@/lib/content/routes";
 import { brandPageSlugs } from "./brand-pages";
-import { categoryCollections } from "./catalogue-records";
+import { categoryCollections, recordProducts } from "./catalogue-records";
 import { CATEGORY_BRAND_LINES } from "./category-brands";
 import { categoryIds, navCategories, navCategoryIds, type NavCategoryId } from "./nav";
 
@@ -96,12 +96,18 @@ export async function brandEntry(id: string): Promise<BrandEntry | undefined> {
 
 /**
  * The brands of a category, as its tiles name them (round 17, wave 8, BR-04; the owner's answer of 2026-11-22: only brands
- * with published collections): the brands of the collections its page lists at this stage, in the list's order, «Kronos ·
- * Florim · Mutina»; "" when it lists none. Read from the records alone, so a brand is named with its first collection; the
- * brands the client named per category (category-brands.ts) file a brand in the Brands index only.
+ * with published collections; wave 9, his «Name those brands too»: and those with products of no collection there, which
+ * the category's page lists after its collections): the brands of the collections and of the product records of no
+ * collection its page lists at this stage, in the list's order, «Kronos · Florim · Mutina»; "" when it lists none. Read
+ * from the records alone, never the demo's samples, so a brand is named with its first collection or its first product of
+ * no collection; the brands the client named per category (category-brands.ts) file a brand in the Brands index only.
  */
 export async function categoryBrandLine(category: NavCategoryId): Promise<string> {
-  const listed = new Set((await categoryCollections(category, "el")).map(({ view }) => view.brand.slug));
+  const [collections, products] = await Promise.all([categoryCollections(category, "el"), recordProducts(category, "el")]);
+  const listed = new Set([
+    ...collections.map(({ view }) => view.brand.slug),
+    ...products.filter((product) => product.collection === null).map((product) => product.brand.slug),
+  ]);
   return (await linkedBrands())
     .filter((brand) => listed.has(brand.id))
     .map((brand) => brand.name)

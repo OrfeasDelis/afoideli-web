@@ -37,6 +37,13 @@ export const BrandSchema = z.strictObject({
   body: z.array(Localized).optional(),
   editorial: EditorialBlock.optional(),
   media: z.strictObject({ card: ImageRef.optional(), hero: ImageRef.optional() }).optional(),
+  /**
+   * The maker's mark as its file in public/brands/ draws it (round 17, wave 9; the owner's «Move it into the brand's
+   * record»): `onInk` false where the mark cannot stand in paper on an ink ground, its lettering cut out of a ground of its
+   * own (white letters in a red square, which drawn in one colour is a solid block); Home's ink band then writes the
+   * brand's name. Left out where the mark can.
+   */
+  logo: z.strictObject({ onInk: z.boolean() }).optional(),
 });
 
 /**
