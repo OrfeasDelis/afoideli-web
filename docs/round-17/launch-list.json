@@ -465,7 +465,7 @@
     "group": "build",
     "status": "open",
     "blocksLaunch": true,
-    "evidence": "Never run: Firefox, WebKit, iOS Safari, a screen reader, 400% zoom (every wave's Not verified; not installed on the work machine).",
+    "evidence": "Never run: Firefox, WebKit, iOS Safari, a screen reader, 400% zoom (every wave's Not verified; not installed on the work machine). Wave 9 (2026-11-23): the owner's \"Chrome only is enough\" settles the automated gate (R-50); the manual pass in other browsers and with a screen reader remains.",
     "from": [
       "R-37"
     ],
@@ -514,7 +514,7 @@
     "group": "build",
     "status": "open",
     "blocksLaunch": false,
-    "evidence": "Not built: no rotation in lib/agent-api; one acceptPdfActions covers every PDF of a changeset (lib/agent-api/publish.ts:84). Wave 8 (2026-11-23): the audit log is renamed at 16 MB and the newest 32 kept (CD-17, w8-publish.md). Per-file PDF consent is not built.",
+    "evidence": "Not built: no rotation in lib/agent-api; one acceptPdfActions covers every PDF of a changeset (lib/agent-api/publish.ts:84). Wave 8 (2026-11-23): the audit log is renamed at 16 MB and the newest 32 kept (CD-17, w8-publish.md). Per-file PDF consent is not built. Wave 9 (2026-11-23): the audit log writes past its size when the full log cannot be renamed and tries again at the next line, and the put-back note names a file the backup lost (w9-server.md). Per-file PDF consent is not built.",
     "from": [
       "R-41"
     ],
@@ -626,13 +626,13 @@
     "id": "R-50",
     "title": "npm run check passes",
     "group": "build",
-    "status": "open",
+    "status": "done",
     "blocksLaunch": true,
-    "evidence": "The three stale e2e failures are fixed (f7e6eae; Chrome suite 417 passed, 2 skipped on 495ae08). npm run check as one command has never passed anywhere: its e2e step runs Playwright's Chromium, Firefox and WebKit (playwright.config.ts), and Firefox and WebKit exist on no machine that ran it. Wave 8 (2026-11-23): the gate now measures coverage of the server-side code (CN-29), and every step passed on the merged tree with Chromium alone (DECISIONS.md, wave 8). Firefox and WebKit still exist on no machine that ran it.",
+    "evidence": "The three stale e2e failures are fixed (f7e6eae; Chrome suite 417 passed, 2 skipped on 495ae08). npm run check as one command has never passed anywhere: its e2e step runs Playwright's Chromium, Firefox and WebKit (playwright.config.ts), and Firefox and WebKit exist on no machine that ran it. Wave 8 (2026-11-23): the gate now measures coverage of the server-side code (CN-29), and every step passed on the merged tree with Chromium alone (DECISIONS.md, wave 8). Firefox and WebKit still exist on no machine that ran it. Wave 9 (2026-11-23): the owner answered \"Chrome only is enough\": npm run e2e, and so npm run check, runs the Chromium projects, and npm run e2e:all adds Firefox and WebKit outside the gate (w9-server.md). Every step of npm run check, in its order, exits 0 on the merged tree (DECISIONS.md, wave 9). A manual pass in other browsers stays under R-37.",
     "from": [
       "R-50"
     ],
-    "next": "Run it once on a machine with the three browsers, or give the release script a Chrome-only gate the owner accepts."
+    "next": ""
   },
   {
     "id": "R-51",
@@ -1057,7 +1057,7 @@
     "group": "build",
     "status": "open",
     "blocksLaunch": true,
-    "evidence": "Every record marked published in a scratch copy, then content:check --stage=production: 33 problems in 14 files (prod-sim/result.txt): the site record (12 placeholders) and the two showrooms (22 each), the nine flagged records (R-09), Florim SensiTerre's technical table with 16 null cells and Glam Luxe's with 2 null cells and 3 unread norms. SensiTerre's 16 nulls are on no wave's Open list (wave 6 names only Glam Luxe's three norms). Wave 8 (2026-11-23): 26 problems now stop publication, down from 33: 15 Florim technical cells, 8 flagged records, and the site and showroom texts (CN-02, w8-records.md).",
+    "evidence": "Every record marked published in a scratch copy, then content:check --stage=production: 33 problems in 14 files (prod-sim/result.txt): the site record (12 placeholders) and the two showrooms (22 each), the nine flagged records (R-09), Florim SensiTerre's technical table with 16 null cells and Glam Luxe's with 2 null cells and 3 unread norms. SensiTerre's 16 nulls are on no wave's Open list (wave 6 names only Glam Luxe's three norms). Wave 8 (2026-11-23): 26 problems now stop publication, down from 33: 15 Florim technical cells, 8 flagged records, and the site and showroom texts (CN-02, w8-records.md). Wave 9 (2026-11-23): 13 problems now stop publication, down from 26: Florim's 20 mm cell on SensiTerre, Glam Luxe's 6 mm staining cell (the owner's decision), the eight flagged records, and the site and showroom texts (w9-records.md).",
     "from": [
       "wave 6 Open (Glam Luxe's norms)",
       "R-17"
@@ -1081,14 +1081,14 @@
     "id": "N-03",
     "title": "Photographs outside the records: category photographs",
     "group": "decisions",
-    "status": "open",
+    "status": "done",
     "blocksLaunch": true,
-    "evidence": "public/categories/credits.json marks all six «review». Home shows them for Καθρέπτες, Wellness, Καλοριφέρ, Παρκέ, Σκίαστρα and Καμπίνες, though five of those categories now hold records with cleared photographs (components/prototype/categories.ts photographOf: the web photograph wins in the default branch). The same six stand on /credits and /categories/enclosures. Wave 8 (2026-11-23): a category with records shows its own first cleared photograph and the round 12 photograph stands only where a category is empty (CN-04, w8-catalogue.md). Whether the round 12 photographs are cleared on the owner's statement is before him.",
+    "evidence": "public/categories/credits.json marks all six «review». Home shows them for Καθρέπτες, Wellness, Καλοριφέρ, Παρκέ, Σκίαστρα and Καμπίνες, though five of those categories now hold records with cleared photographs (components/prototype/categories.ts photographOf: the web photograph wins in the default branch). The same six stand on /credits and /categories/enclosures. Wave 8 (2026-11-23): a category with records shows its own first cleared photograph and the round 12 photograph stands only where a category is empty (CN-04, w8-catalogue.md). Whether the round 12 photographs are cleared on the owner's statement is before him. Wave 9 (2026-11-23): the owner answered \"Clear them on my statement that the brands permit it, as for the makers' photographs\": the six round 12 photographs are cleared in components/prototype/category-credits.json, and at the production stage a category with no collection shows its photograph and credit (w9-catalogue.md).",
     "from": [
       "R-01 remainder",
       "round 12"
     ],
-    "next": "CN-04: the records' own photographs where a category holds records, the round 12 photograph only for Καμπίνες."
+    "next": ""
   },
   {
     "id": "N-04",
@@ -1181,7 +1181,7 @@
     "group": "inputs",
     "status": "open",
     "blocksLaunch": false,
-    "evidence": "Kronos: PV042 and PV057, Kover Bathroom and Flow data, Crush and Giant photographs; Florim: the SensiTerre brick; Treemme: Aurelia's photographs, a vector logo, ten or twelve finishes; Scavolini: a captioned opener of 2,400px (wave 4); Antonio Lupi: Street's and Collage's photographs (wave 5). The owner, 2026-11-22: \"No emails to the makers for now\".",
+    "evidence": "Kronos: PV042 and PV057, Kover Bathroom and Flow data, Crush and Giant photographs; Florim: the SensiTerre brick; Treemme: Aurelia's photographs, a vector logo, ten or twelve finishes; Scavolini: a captioned opener of 2,400px (wave 4); Antonio Lupi: Street's and Collage's photographs (wave 5). The owner, 2026-11-22: \"No emails to the makers for now\". Wave 9 (2026-11-23): the questions as they stand, none sent, are listed in DECISIONS.md, wave 9, and w9-records.md; Florim's «140 N/mm3» on SensiTerre's 20 mm page is added.",
     "from": [
       "wave 1 Open",
       "wave 2 Open",
@@ -1222,7 +1222,7 @@
     "group": "inputs",
     "status": "open",
     "blocksLaunch": false,
-    "evidence": "Beat's sixteen files (refused by the downloader), Flaminia's two seats' nine files (manifest-w6-structure.jsonl), Antonio Lupi's held-back photographs (wave 6 Open). Wave 8 (2026-11-23): Flaminia's two seats' files are saved and on their pages (w8b-leftovers.md). Beat's sixteen files and Antonio Lupi's photographs remain.",
+    "evidence": "Beat's sixteen files (refused by the downloader), Flaminia's two seats' nine files (manifest-w6-structure.jsonl), Antonio Lupi's held-back photographs (wave 6 Open). Wave 8 (2026-11-23): Flaminia's two seats' files are saved and on their pages (w8b-leftovers.md). Beat's sixteen files and Antonio Lupi's photographs remain. Wave 9 (2026-11-23): Zucchetti's logo is placed from its own page (w9-catalogue.md). Treemme's file comes from the owner, and he asks Nicolazzi and Original Parquet for dark versions.",
     "from": [
       "wave 5 Open",
       "wave 6 Open"
@@ -1397,7 +1397,7 @@
     "group": "build",
     "status": "open",
     "blocksLaunch": false,
-    "evidence": "Not launch items for 34 collections (16:25). Measured here: content/ 3.4 MB of JSON; the largest record (Poetica) sits far inside the agent API's caps (155 of 2,000 list items, 26 of 200 keys, 7 of 16 levels, 1,338 of 25,000 values). Wave 8 (2026-11-23): the search list left the pages and is fetched on first use (CD-01, w8-search.md). Pictures out of git, paging and the search on the server remain.",
+    "evidence": "Not launch items for 34 collections (16:25). Measured here: content/ 3.4 MB of JSON; the largest record (Poetica) sits far inside the agent API's caps (155 of 2,000 list items, 26 of 200 keys, 7 of 16 levels, 1,338 of 25,000 values). Wave 8 (2026-11-23): the search list left the pages and is fetched on first use (CD-01, w8-search.md). Pictures out of git, paging and the search on the server remain. Wave 9 (2026-11-23): the owner answered that paging of long results is decided before the catalogue passes about 100 collections.",
     "from": [
       "16:25 scale"
     ],
