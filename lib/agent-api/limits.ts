@@ -67,7 +67,8 @@ export const HEAVY_REQUESTS_PER_KEY: WindowLimit = { limit: 30, windowMs: MINUTE
  * The audit log (lib/agent-api/audit.ts): when the next line would take audit.jsonl past MAX_AUDIT_BYTES it is renamed
  * audit-<time>-<random>.jsonl and a new one begins; the newest MAX_AUDIT_FILES renamed logs are kept, so that the log
  * holds at most about 528 MB however long a key runs at its limits (measured: an upload's line is 293 bytes, and 600
- * requests a minute for a day come to 253 MB). A line of normal use is written a few hundred times a day.
+ * requests a minute for a day come to 253 MB), save while the full log cannot be renamed: its lines are then written past
+ * MAX_AUDIT_BYTES until a later line's rename is made. A line of normal use is written a few hundred times a day.
  */
 export const MAX_AUDIT_BYTES = 16 * MB;
 export const MAX_AUDIT_FILES = 32;

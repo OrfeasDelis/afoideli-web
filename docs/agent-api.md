@@ -384,7 +384,7 @@ photograph of the site's image folders, before it reads or logs it.
 | Requests that check the whole site (`GET /content`, validate, submit, publish, revert) | 30 a minute per key |
 | Wrong API keys and wrong site passwords (two guards, one policy) | 10 wrong in 15 minutes from one address: its wrong attempts are answered `429` for 1 minute, doubling each time to a day (forgotten after a quiet day); 100 wrong across all addresses in 15 minutes: for 15 minutes the wrong attempts of addresses that did not authenticate in the last day are answered `429` and not counted; an IPv6 address counts by its /64. A right key or password always passes |
 | A change waiting for another to finish | 15 seconds, then `503 busy` |
-| The audit log | 16 MB a file, then renamed; the newest 32 renamed files kept (about 528 MB in all) |
+| The audit log | 16 MB a file, then renamed (past 16 MB only while the rename is refused); the newest 32 renamed files kept (about 528 MB in all) |
 | A page of `GET /changesets` or `GET /publishes` | 50 |
 
 The two guards, one for the site password (in `proxy.ts`) and one for the API (in its handler), are separate, with the
@@ -471,7 +471,11 @@ which no guard limits anyway.
   time) and the line begins a new `audit.jsonl`; the newest 32 renamed logs are kept and older ones are removed, so the
   log holds at most about 528 MB however long a key runs at its limits. Normal use writes a few hundred lines a day, of
   about 300 bytes each, so a renamed log is years of it, and the daily backup of the deployment outline (step 9) keeps
-  each before it goes. No line is lost when two processes write at the moment of a rename.
+  each before it goes. No line is lost when two processes write at the moment of a rename. Nor is one lost while the
+  full log cannot be renamed (on Windows, while another program, a backup or a virus scanner, holds it open): the line is
+  written past 16 MB, the server's log says "the audit log could not be kept to its size", and the next line tries the
+  rename again, so the log passes its size only while the rename is refused. A renamed log that cannot be removed goes at
+  the next rename.
 
 ## What is not covered
 

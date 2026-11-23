@@ -1,11 +1,12 @@
 // What the data folder's lock and the store do when the disk itself fails a step, which no folder on Linux can be made to
 // do on demand: the test's node:fs/promises is the real one, except for the faults a test asks for, each at the call the
 // code makes (a full disk as the lock file is written; a rename refused while another program holds the file, as Windows
-// does when a reader or a virus scanner has it open).
+// does when a reader, a backup or a virus scanner has it open).
 import { existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { basename, join } from "node:path";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+import { appendAudit, auditText, type AuditLine } from "@/lib/agent-api/audit";
 import { createFsStore } from "@/lib/agent-api/store/fs-store";
 import { withLock } from "@/lib/agent-api/store/lock";
 import { withoutWaits } from "./waits";
@@ -13,8 +14,9 @@ import { withoutWaits } from "./waits";
 const faults = vi.hoisted(() => ({
   /** The error code the next writes into a file named "lock" fail with; null: no fault. */
   lockWrite: null as string | null,
-  /** The file name the refused renames lead to, and the codes of the next renames into it, one each. */
+  /** The file name the refused renames lead to, or the one they start from, and the codes of the next such renames, one each. */
   renameInto: "",
+  renameFrom: "",
   renames: [] as string[],
 }));
 
@@ -30,7 +32,8 @@ vi.mock("node:fs/promises", async (importOriginal) => {
       return { writeFile: async () => Promise.reject(failing(code)), close: () => handle.close() };
     },
     rename: async (from: string, to: string) => {
-      const code = basename(to) === faults.renameInto ? faults.renames.shift() : undefined;
+      const held = basename(to) === faults.renameInto || basename(from) === faults.renameFrom;
+      const code = held ? faults.renames.shift() : undefined;
       return code === undefined ? real.rename(from, to) : Promise.reject(failing(code));
     },
   };
@@ -45,6 +48,7 @@ beforeEach(() => {
 afterEach(() => {
   faults.lockWrite = null;
   faults.renameInto = "";
+  faults.renameFrom = "";
   faults.renames = [];
   rmSync(dir, { recursive: true, force: true });
 });
@@ -100,5 +104,40 @@ describe("the store on a system that holds a file open for a moment", () => {
     await expect(store.content.write("brands/a.json", bytes("after\n"))).rejects.toMatchObject({ code: "EXDEV" });
     expect(faults.renames).toEqual(["EBUSY"]);
     expect(readFileSync(join(dir, "content/brands/a.json"), "utf8")).toBe("before\n");
+  });
+
+  it("writes an audit line past the log's size while a program holds the full log through the rename's five tries, and renames the log at the next line", async () => {
+    const store = await storeOf();
+    const lineAt = (second: number): AuditLine => ({
+      at: new Date(Date.UTC(2026, 10, 23, 9, 0, second)).toISOString(),
+      role: "owner",
+      key: "cli",
+      address: "local",
+      method: "CLI",
+      path: "agent:publish cs-0123456789abcdef01234567",
+      changeset: "cs-0123456789abcdef01234567",
+      publish: null,
+      outcome: "ok",
+      status: 200,
+    });
+    const rotation = { maxBytes: Buffer.byteLength(auditText(lineAt(0))), maxFiles: 5 };
+    const logs = (): string[] => readdirSync(join(dir, "data")).filter((name) => name.startsWith("audit")).sort();
+    const linesIn = (name: string): number => readFileSync(join(dir, "data", name), "utf8").split("\n").filter((text) => text !== "").length;
+    await appendAudit(store.data, lineAt(0), rotation);
+    faults.renameFrom = "audit.jsonl";
+    faults.renames = ["EBUSY", "EPERM", "EACCES", "EBUSY", "EBUSY"];
+    const logged = vi.spyOn(console, "error").mockImplementation(() => undefined);
+    try {
+      await withoutWaits(() => appendAudit(store.data, lineAt(1), rotation));
+      expect(faults.renames).toEqual([]);
+      expect(logs()).toEqual(["audit.jsonl"]);
+      expect(linesIn("audit.jsonl")).toBe(2);
+      expect(logged).toHaveBeenCalledWith(expect.stringMatching(/^agent API: the audit log could not be kept to its size/u), expect.objectContaining({ code: "EBUSY" }));
+      await appendAudit(store.data, lineAt(2), rotation);
+    } finally {
+      logged.mockRestore();
+    }
+    expect(logs()).toEqual([expect.stringMatching(/^audit-20261123T090002000Z-[0-9a-f]{8}\.jsonl$/u), "audit.jsonl"]);
+    expect(logs().map(linesIn)).toEqual([2, 1]);
   });
 });
