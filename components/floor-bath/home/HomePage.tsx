@@ -12,8 +12,8 @@ import { categoryEntries, type CategoryEntry } from "@/components/prototype/cate
 import { siteTranslator } from "@/components/prototype/messages";
 import { pageHref, showroomHref, spaceHref } from "@/components/prototype/nav";
 import { SPACES, spaceLabel } from "@/components/prototype/spaces";
-import { brandLogos } from "@/lib/brand-logos";
-import { getSite, listShowrooms } from "@/lib/content";
+import { brandLogos, inkLogos } from "@/lib/brand-logos";
+import { getSite, listBrandMarks, listShowrooms } from "@/lib/content";
 import type { Locale } from "@/lib/content/constants";
 import { showroomPhoto } from "@/lib/showroom-photos";
 import { CategoriesSection, type CategoryTile } from "./CategoriesSection";
@@ -44,16 +44,15 @@ function heroWorlds(entries: readonly CategoryEntry[], t: Translate): readonly H
   });
 }
 
-/** Logo files the band's filter (paper on ink, home.css) cannot draw: Scavolini's is a red square with white lettering, which the
- * filter turns into a solid block, so the band writes the name. */
-const NOT_DRAWABLE_ON_INK: ReadonlySet<string> = new Set(["scavolini"]);
-
-/** Every brand, in the list's order: with its logo where the band can draw one, otherwise to be written by name. */
-function bandBrands(brands: readonly BrandEntry[], locale: Locale): readonly BandBrand[] {
-  const logos = brandLogos();
+/**
+ * Every brand, in the list's order: with its logo where the band can draw one, otherwise to be written by name. The band's
+ * filter (paper on ink, home.css) cannot draw a mark whose brand record says it cannot stand on ink (round 17, wave 9: the
+ * owner's «Move it into the brand's record»), such as lettering cut out of a red square, which it turns into a solid block.
+ */
+function bandBrands(brands: readonly BrandEntry[], logos: Readonly<Record<string, string>>, locale: Locale): readonly BandBrand[] {
   return brands.map((brand) => {
     const href = brandPageHref(brand, locale);
-    const logo = NOT_DRAWABLE_ON_INK.has(brand.id) ? undefined : logos[brand.id];
+    const logo = logos[brand.id];
     return { id: brand.id, name: brand.name, ...(href === undefined ? {} : { href }), ...(logo === undefined ? {} : { logo }) };
   });
 }
@@ -79,7 +78,7 @@ function spaceTiles(entries: readonly CategoryEntry[], locale: Locale): readonly
 }
 
 export async function HomePage({ locale }: { readonly locale: Locale }): Promise<ReactElement> {
-  const [entries, site, showrooms, brands] = await Promise.all([categoryEntries(locale), getSite(locale), listShowrooms(locale), linkedBrands()]);
+  const [entries, site, showrooms, brands, marks] = await Promise.all([categoryEntries(locale), getSite(locale), listShowrooms(locale), linkedBrands(), listBrandMarks()]);
   const t = siteTranslator(locale, "site.home");
   return (
     <SiteMain>
@@ -96,7 +95,7 @@ export async function HomePage({ locale }: { readonly locale: Locale }): Promise
         showroomCount={showrooms.items.length}
         categoryCount={entries.length}
         brandCount={brands.length}
-        brands={bandBrands(brands, locale)}
+        brands={bandBrands(brands, inkLogos(brandLogos(), marks), locale)}
         partnersHref={pageHref("brands", locale)}
       />
       <ServicesSection />

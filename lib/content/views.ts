@@ -202,6 +202,15 @@ export interface BrandCard {
   readonly image: ImageView | null;
 }
 
+/**
+ * What a brand record says of its maker's mark (round 17, wave 9): whether the mark can stand in paper on an ink ground,
+ * true where the record says nothing. Its slug is the one the brand's logo file and page go by.
+ */
+export interface BrandMark {
+  readonly slug: string;
+  readonly onInk: boolean;
+}
+
 export interface CollectionCard {
   readonly id: string;
   readonly slug: string;

@@ -14,6 +14,10 @@
       "file": "scraping/SCAVOLINI/POETICA/raw/pages/gr-main.html",
       "url": "https://www.scavolini.com/gr/kouzines/kouzina-poetica",
       "retrieved": "2026-10-08"
+    },
+    {
+      "label": "Scavolini's logo file, as the Floor + Bath design gives it: white lettering in a red square (the mark's logo property)",
+      "file": "public/brands/scavolini.svg"
     }
   ],
   "unknown": [
@@ -26,5 +30,8 @@
   "summary": {
     "el": "Κουζίνες της Scavolini S.p.A., Montelabbate (PU), Ιταλία.",
     "en": "Kitchens by Scavolini S.p.A., Montelabbate (PU), Italy."
+  },
+  "logo": {
+    "onInk": false
   }
 }
