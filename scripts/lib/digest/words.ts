@@ -7,7 +7,10 @@
 // is kept, so figures, units, classes, codes, norms, names and punctuation stay as printed; the English page shows the
 // printed text. A word whose meaning a source does not make certain is not listed, and stays as printed: Mutina's «Sp»,
 // the abbreviation «min», the pendulum's «slider 96». The technical tables apply it to every heading and value the
-// sidecar's glossary does not give whole (technical.ts); the sizes, where a sidecar opts in (sizeWords, size-words.ts).
+// sidecar's glossary does not give whole (technical.ts); the sizes, where a sidecar opts in (sizeWords, size-words.ts);
+// a key fact written as printed, a product's spec and a configurations column, where the sidecar marks it `words: true`
+// (round 17, waves 8 and 9). A form is added to the list only with its proof, and a phrase is listed whole where its words
+// alone would reach the tables of other records.
 import { escapeRegExp } from "./text.ts";
 
 export interface SiteWord {
@@ -89,6 +92,61 @@ export const SITE_WORDS: readonly SiteWord[] = [
     printed: ["prof."],
     el: "βάθος",
     where: "Antonio Lupi Street's technical sheet (street_st_web), on every configuration page, in the Italian «Articolo:» and the English «Article:» line alike: «STREET240 prof. 40 + STREET4045/STREET4054 prof. 40», the Italian «profondità» shortened; the plan drawn on the same page is 40 deep on page 1 («prof. 40») and 47 deep on page 2 («prof. 47»), and the tap holes' pages 45 and 46 head their columns the same way (round 17, wave 8: the owner's answer «Yes, the same rule» for Street's «prof.»).",
+  },
+  {
+    printed: ["STANDARD MDF"],
+    el: "Απλό MDF",
+    where: "4Design's seven line pages, under «Available substrates»: «STANDARD MDF», the plain MDF panel the Geometric cover sheet prints «Pannello MDF standard / Standard MDF panel» (4Design_GEOMETRIC_COVER.pdf, page 1) (round 17, wave 9: the owner's answer «Greek words here too» for 4Design's substrates and finish types).",
+  },
+  {
+    printed: ["FIRE-RETARDANT MDF"],
+    el: "Βραδύκαυστο MDF",
+    where: "4Design's seven line pages, under «Available substrates»: «FIRE-RETARDANT MDF», the panel the technical sheets print «Pannello MDF Ignifugo / MDF panel Fireproof» (ARCH_8SET.pdf, page 39, «Materiali e finiture / Material and finishes»).",
+  },
+  {
+    printed: ["MOISTURE-RESISTANT MDF"],
+    el: "Ανθυγρό MDF",
+    where: "4Design's seven line pages, under «Available substrates»: «MOISTURE-RESISTANT MDF», the panel the technical sheets print «Pannello MDF … Idrofugo / MDF panel … Waterproof» (ARCH_8SET.pdf, page 39).",
+  },
+  {
+    printed: ["BLACK-CORE MDF"],
+    el: "MDF με μαύρο πυρήνα",
+    where: "4Design's seven line pages, under «Available substrates»: «BLACK-CORE MDF», the panel the technical sheets print «Pannello MDF pasta nera / Black MDF panel», MDF black through its mass (ARCH_8SET.pdf, page 39; 4Design_GEOMETRIC_COVER.pdf, page 1).",
+  },
+  {
+    printed: ["PLYWOOD"],
+    el: "Κόντρα πλακέ",
+    where: "4Design's Arch, Wave and Milled pages, under «Available substrates»: «PLYWOOD», the panel the technical sheets print «Pannello multistrato di betulla / Birch plywood panel» (ARCH_8SET.pdf, page 39).",
+  },
+  {
+    printed: ["NON-WOVEN FABRIC"],
+    el: "Μη υφασμένο ύφασμα",
+    where: "4Design's Arch, Wave, Milled, Deco laser, Quadra and Bark pages, under «Available substrates»: «NON-WOVEN FABRIC (NWF)», the support the technical sheets print «TNT tessuto non tessuto precollato / Pre-glued non-woven fabric TNT» (ARCH_8SET.pdf, page 39; BARK_4DESIGN.pdf, page 7); the abbreviation stays as printed.",
+  },
+  {
+    printed: ["RECONSTITUTED WOOD VENEER"],
+    el: "Ανασυνθεμένος καπλαμάς ξύλου",
+    where: "4Design's seven line pages, under «Finishes»: «RECONSTITUTED WOOD VENEER», which the technical sheets print «finiture di precomposto di legno / reconstituted veneer finishes» (ARCH_8SET.pdf, page 40; BARK_4DESIGN.pdf, page 7).",
+  },
+  {
+    printed: ["NATURAL WOOD VENEER"],
+    el: "Φυσικός καπλαμάς ξύλου",
+    where: "4Design's Geometric cover page, under «Finishes»: «NATURAL WOOD VENEER», the finish its sheets print «Tranciato di legno / Wood veneers» (4Design_GEOMETRIC_COVER.pdf, page 1).",
+  },
+  {
+    printed: ["BAMBOO"],
+    el: "Μπαμπού",
+    where: "4Design's Arch, Wave and Milled pages, under «Finishes»: «BAMBOO», which the technical sheets print «bamboo ecrù / ecrù bamboo» (ARCH_8SET.pdf, page 40).",
+  },
+  {
+    printed: ["RAW MDF"],
+    el: "Ακατέργαστο MDF",
+    where: "4Design's Arch, Wave and Milled pages, under «Finishes»: «RAW MDF», the bare panel the technical sheets describe as «forniti grezzi e levigati, pronti per la verniciatura / supplied unfinished and sanded, ready for painting» (ARCH_8SET.pdf, page 40).",
+  },
+  {
+    printed: ["MELAMINE FINISH"],
+    el: "Φινίρισμα μελαμίνης",
+    where: "4Design's Geometric cover page, under «Finishes»: «MELAMINE FINISH», the finish its sheets print «Melamminico / Melamine paper» (4Design_GEOMETRIC_COVER.pdf, page 3).",
   },
   {
     printed: ["width"],

@@ -9,8 +9,11 @@ import { technicalNote } from "../../../scripts/lib/digest/technical.ts";
 import { greekWords, SITE_WORDS } from "../../../scripts/lib/digest/words.ts";
 
 
-/** What is left of a text once the glossary's forms (printed) or their Greek are taken out: it must not change. */
-const rest = (text: string, forms: readonly string[]): string => forms.reduce((left, form) => left.split(form).join("§"), text);
+/**
+ * What is left of a text once the glossary's forms (printed) or their Greek are taken out: it must not change. The longest
+ * form goes first, as the list matches them, so that a short one inside a longer («υγρό» in «Ανθυγρό MDF») is not cut.
+ */
+const rest = (text: string, forms: readonly string[]): string => [...forms].sort((a, b) => b.length - a.length).reduce((left, form) => left.split(form).join("§"), text);
 
 describe("the site's word list", () => {
   it("lists each printed form once, each with its Greek and where it is printed", () => {
@@ -46,6 +49,15 @@ describe("the site's word list", () => {
     ["18 mm (3 vuoto + 15 pieno) / (3 empty + 15 full)", "18 mm (3 κενό + 15 πλήρες) / (3 κενό + 15 πλήρες)", ["vuoto", "pieno", "empty", "full"]],
     // Round 17, wave 8: the owner's «Yes, the same rule» for Street's «prof.», the depth its article lines print.
     ["STREET2040/STREET1040 prof. 40 + STREET4045/STREET4054/STREET4072 prof. 40", "STREET2040/STREET1040 βάθος 40 + STREET4045/STREET4054/STREET4072 βάθος 40", ["prof."]],
+    // Round 17, wave 9: the owner's «Greek words here too» for 4Design's substrates and finish types; the classes NAF and
+    // CARB2 and the abbreviation (NWF) as printed.
+    [
+      "STANDARD MDF · FIRE-RETARDANT MDF · MOISTURE-RESISTANT MDF · NAF MDF · CARB2 MDF · BLACK-CORE MDF · PLYWOOD · NON-WOVEN FABRIC (NWF)",
+      "Απλό MDF · Βραδύκαυστο MDF · Ανθυγρό MDF · NAF MDF · CARB2 MDF · MDF με μαύρο πυρήνα · Κόντρα πλακέ · Μη υφασμένο ύφασμα (NWF)",
+      ["STANDARD MDF", "FIRE-RETARDANT MDF", "MOISTURE-RESISTANT MDF", "BLACK-CORE MDF", "PLYWOOD", "NON-WOVEN FABRIC"],
+    ],
+    ["RECONSTITUTED WOOD VENEER · BAMBOO · RAW MDF", "Ανασυνθεμένος καπλαμάς ξύλου · Μπαμπού · Ακατέργαστο MDF", ["RECONSTITUTED WOOD VENEER", "BAMBOO", "RAW MDF"]],
+    ["NATURAL WOOD VENEER · RECONSTITUTED WOOD VENEER · MELAMINE FINISH", "Φυσικός καπλαμάς ξύλου · Ανασυνθεμένος καπλαμάς ξύλου · Φινίρισμα μελαμίνης", ["NATURAL WOOD VENEER", "RECONSTITUTED WOOD VENEER", "MELAMINE FINISH"]],
   ])("gives «%s» the Greek of its words only: «%s»", (printed, greek, words) => {
     const result = greekWords(printed);
 
@@ -66,6 +78,7 @@ describe("the site's word list", () => {
     ["a norm", "METODO BCRA"],
     ["a maker's article codes", "STREET2040/STREET1040 + STREET4045/STREET4054/STREET4072"],
     ["«prof.» in other capitals than printed, or inside another word (Street's assembly manual's «PROF. 47», «professional»)", "ART. STREET24754 PROF. 47, professional"],
+    ["a material's class, a name: MDF, NAF, CARB2, NWF", "NAF MDF · CARB2 MDF · MDF (NWF)"],
   ])("leaves %s as printed", (_, printed) => {
     expect(greekWords(printed)).toEqual({ el: printed, words: [] });
   });

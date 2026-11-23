@@ -32,7 +32,8 @@
         "el": "Υποστρώματα",
         "en": "Substrates"
       },
-      "value": "STANDARD MDF · FIRE-RETARDANT MDF · MOISTURE-RESISTANT MDF · NAF MDF · CARB2 MDF · BLACK-CORE MDF · PLYWOOD · NON-WOVEN FABRIC (NWF)"
+      "value": "STANDARD MDF · FIRE-RETARDANT MDF · MOISTURE-RESISTANT MDF · NAF MDF · CARB2 MDF · BLACK-CORE MDF · PLYWOOD · NON-WOVEN FABRIC (NWF)",
+      "words": true
     },
     {
       "label": {
@@ -54,7 +55,8 @@
         "el": "Τύποι φινιρίσματος",
         "en": "Finish types"
       },
-      "value": "RECONSTITUTED WOOD VENEER · BAMBOO · RAW MDF"
+      "value": "RECONSTITUTED WOOD VENEER · BAMBOO · RAW MDF",
+      "words": true
     },
     {
       "label": {

@@ -27,7 +27,8 @@
     "Bark's sizes differ between its page (sheets 3130 × 600, rigid panels 3000 × 600 and 3000 × 1200 mm) and its sheet (BARK_4DESIGN.pdf, pages 5 and 7, seen rendered: wooden sheets 3130 x 1220 and 3130 x 600 mm, no rigid panels): no size is shown until 4Design confirms them.",
     "The sheet prints one build-up for all seven textures (BARK_4DESIGN.pdf, page 5, seen rendered: a 1,5 mm finish thickness on a 0,3 mm TNT support, 1,8 mm finished); no texture prints a value of its own, and the build-up is in the sheet offered with each texture.",
     "The finishes are withheld: the product pages' carousel shows 13; the Techno Veneers sheets list 16 (with Oak, Rosewood, Thermo Oak and «Bamboo ecrù*») and say «15 reconstituted veneer finishes and … ecrù bamboo»; the Techno Veneers catalogue shows the same 16 but says «14 reconstituted veneer finishes and in ecrù bamboo» (4D_Cat_TV_2026_WEB_8set.pdf, page 64); the Bark sheet lists 14 (with «DOVE-GREY OAK», without Makassar, Taupe or bamboo). None is shown until 4Design confirms which apply to this line.",
-    "The source prints no Greek: the Greek copy of this record translates its English text (4Design, Bark page (en): its description, shortened, without prestige wording) and awaits the owner's review."
+    "The source prints no Greek: the Greek copy of this record translates its English text (4Design, Bark page (en): its description, shortened, without prestige wording) and awaits the owner's review.",
+    "The source prints no Greek: on the Greek page the key facts give the printed words «STANDARD MDF» as «Απλό MDF», «FIRE-RETARDANT MDF» as «Βραδύκαυστο MDF», «MOISTURE-RESISTANT MDF» as «Ανθυγρό MDF», «BLACK-CORE MDF» as «MDF με μαύρο πυρήνα», «NON-WOVEN FABRIC» as «Μη υφασμένο ύφασμα» and «RECONSTITUTED WOOD VENEER» as «Ανασυνθεμένος καπλαμάς ξύλου», through the site's word list (scripts/lib/digest/words.ts); figures, units, codes and names stay as printed, and the English page shows them as printed. The Greek awaits the owner's review."
   ],
   "name": "Bark",
   "brand": "4design",
@@ -48,7 +49,10 @@
         "el": "Υποστρώματα",
         "en": "Substrates"
       },
-      "value": "STANDARD MDF · FIRE-RETARDANT MDF · MOISTURE-RESISTANT MDF · NAF MDF · CARB2 MDF · BLACK-CORE MDF · NON-WOVEN FABRIC (NWF)"
+      "value": {
+        "el": "Απλό MDF · Βραδύκαυστο MDF · Ανθυγρό MDF · NAF MDF · CARB2 MDF · MDF με μαύρο πυρήνα · Μη υφασμένο ύφασμα (NWF)",
+        "en": "STANDARD MDF · FIRE-RETARDANT MDF · MOISTURE-RESISTANT MDF · NAF MDF · CARB2 MDF · BLACK-CORE MDF · NON-WOVEN FABRIC (NWF)"
+      }
     },
     {
       "label": {
@@ -62,7 +66,10 @@
         "el": "Τύποι φινιρίσματος",
         "en": "Finish types"
       },
-      "value": "RECONSTITUTED WOOD VENEER"
+      "value": {
+        "el": "Ανασυνθεμένος καπλαμάς ξύλου",
+        "en": "RECONSTITUTED WOOD VENEER"
+      }
     },
     {
       "label": {
