@@ -3,9 +3,11 @@
 // (round 17, wave 3; BR-07 in wave 8: the owner's «Fetch the five logos from the makers' sites with the downloader»). Every
 // file there is named for a brand the site lists, so that none is drawn for no brand, and the Brands page draws each listed
 // brand's file in that brand's cell, in both languages. A file's address carries no escape (proxy.ts answers one 400), so
-// its name, like the id, leaves a name's accents off (Ceràmica Ferrés: ceramica-ferres).
+// its name, like the id, leaves a name's accents off (Ceràmica Ferrés: ceramica-ferres). An SVG logo, a maker's file or the
+// mark its own page draws inline taken whole (Ceramica Cielo, Tubes; Zucchetti in wave 9), is one svg element in the SVG
+// namespace with a viewBox, so a browser draws it as a picture, and carries no script, event attribute or outside reference.
 import "@testing-library/jest-dom/vitest";
-import { readdirSync } from "node:fs";
+import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { cleanup } from "@testing-library/react";
 import type { ReactElement } from "react";
@@ -44,6 +46,20 @@ describe("the brand logos", () => {
         expect(decodeURIComponent(source), `${locale} ${file}`).toContain(`/brands/${file}`);
       }
       cleanup();
+    }
+  });
+
+  it("are, where SVG, one svg element in the SVG namespace with a viewBox, with no script, event attribute or outside reference", () => {
+    const svgs = FILES.filter((file) => file.toLowerCase().endsWith(".svg"));
+    expect(svgs.length).toBeGreaterThan(0);
+    for (const file of svgs) {
+      const text = readFileSync(join(import.meta.dirname, "..", "..", "public", "brands", file), "utf8");
+      const root = /^(?:<\?xml[^>]*\?>\s*)?(<svg\b[^>]*>)/u.exec(text.trimStart())?.[1] ?? "";
+      expect(root, file).toContain('xmlns="http://www.w3.org/2000/svg"');
+      expect(root, file).toMatch(/\sviewBox="[^"]+"/u);
+      expect(text.match(/<svg\b/gu), file).toHaveLength(1);
+      expect(text.trimEnd().endsWith("</svg>"), file).toBe(true);
+      expect(text, file).not.toMatch(/<script\b|<foreignObject\b|\son[a-z]+\s*=|href\s*=\s*["'](?:https?:)?\/\//iu);
     }
   });
 });
