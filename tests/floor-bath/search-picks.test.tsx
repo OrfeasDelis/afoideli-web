@@ -8,8 +8,10 @@ import { cleanup, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { useState, type ReactElement } from "react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { SearchPicks, enterHref, findPicks, nextActive, pickOptions, resultsAddress } from "@/components/floor-bath/SearchPicks";
+import { SearchPicks, enterHref, findPicks, nextActive, pickLine, pickOptions, resultsAddress } from "@/components/floor-bath/SearchPicks";
 import { searchDocument } from "@/lib/search/document";
+import el from "@/messages/el.json";
+import en from "@/messages/en.json";
 import { prepareSearch } from "@/lib/search/match";
 import { renderClient } from "../behaviour/render-client.tsx";
 import { INDEX, stubSearchDocument } from "./fixtures.ts";
@@ -36,6 +38,13 @@ function Field({ onOpen, onEscape, indexHref = HREF }: { readonly onOpen: (href:
 
 /** Twelve products that a query of «νιπ» finds, more than the picks show. */
 const MANY = Array.from({ length: 12 }, (_, index) => ({ kind: "product" as const, name: `N-${index}`, meta: "Νιπτήρας", href: `/products/n-${index}`, extra: "" }));
+
+/** A brand whose line is its summary, as the records' brands give it, with a collection and a product of it. */
+const SUMMARISED = [
+  { kind: "brand" as const, name: "Άλφα", meta: "Νιπτήρες, μπαταρίες και αξεσουάρ μπάνιου της Άλφα S.p.A., Ιταλία.", href: "/brands/alfa", extra: "" },
+  { kind: "collection" as const, name: "Πρώτη", meta: "Άλφα", href: "/collections/proti", extra: "" },
+  { kind: "product" as const, name: "Π-1", meta: "Άλφα · Νιπτήρας", href: "/products/p-1", extra: "" },
+];
 
 const field = (): HTMLElement => screen.getByRole("combobox", { name: LABEL });
 
@@ -133,6 +142,30 @@ describe("the field", () => {
     expect(field()).toHaveAttribute("aria-expanded", "true");
     expect(field()).toHaveAttribute("aria-controls", screen.getByRole("listbox").id);
     expect(screen.getByRole("status")).toHaveTextContent("2 αποτελέσματα");
+  });
+
+  it("shows a brand's line as the interface's word for a brand alone, not the brand's summary, in each language (wave 9)", async () => {
+    const user = userEvent.setup();
+    for (const [locale, messages] of [["el", el], ["en", en]] as const) {
+      const href = `/search/index/brand-line-${locale}`;
+      stubSearchDocument(href, SUMMARISED);
+      renderClient(<Field onOpen={vi.fn()} indexHref={href} />, { locale });
+      await user.type(field(), "αλφα");
+      const options = await screen.findAllByRole("option");
+      expect(options.map((option) => option.querySelector("small")?.textContent)).toEqual([
+        messages.site.shell.kindBrand,
+        `${messages.site.shell.kindCollection} · Άλφα`,
+        `${messages.site.shell.kindProduct} · Άλφα · Νιπτήρας`,
+      ]);
+      cleanup();
+    }
+  });
+
+  it("writes each kind's line: a brand's word alone; a collection's and a product's kind before their own line, which a line that only repeats the kind leaves out", () => {
+    const [brand, collection, product] = SUMMARISED;
+    expect([brand, collection, product].map((entry) => (entry === undefined ? "" : pickLine("Κ", entry)))).toEqual(["Κ", "Κ · Άλφα", "Κ · Άλφα · Νιπτήρας"]);
+    expect(pickLine("Κ", { kind: "collection", meta: "" })).toBe("Κ");
+    expect(pickLine("Κ", { kind: "product", meta: "Κ" })).toBe("Κ");
   });
 
   it("says when nothing is found, on screen as well as to assistive technology (BR-02)", async () => {

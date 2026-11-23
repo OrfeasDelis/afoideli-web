@@ -52,6 +52,16 @@ export function pickOptions(state: PickState, query: string, results: string): r
 export const optionHref = (option: PickOption): string => (option.kind === "pick" ? option.entry.href : option.href);
 
 /**
+ * The line under a pick's name, after the word for its kind (`kind`, in the page's language): a brand's is that word alone
+ * (wave 9, the owner's answer of 2026-11-23, «Show the word «Brand» alone»; the brand's summary still finds it, unseen); a
+ * collection's and a product's go on with their own line (the brand; the brand and the type), which is left out where it
+ * only repeats the word.
+ */
+export function pickLine(kind: string, entry: Pick<SearchEntry, "kind" | "meta">): string {
+  return entry.kind === "brand" || entry.meta === "" || entry.meta === kind ? kind : `${kind} · ${entry.meta}`;
+}
+
+/**
  * Where Enter leads: the option the arrows made active; with none active, the results page with the query, once the query is
  * long enough to be matched; nowhere for a shorter one, which the field does not search for.
  */

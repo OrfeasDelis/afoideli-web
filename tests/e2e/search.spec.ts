@@ -64,10 +64,12 @@ test.describe("the search list leaves the pages", () => {
 });
 
 /** The site's words in a language, from messages/<lang>.json. */
-async function words(lang: "el" | "en"): Promise<{ readonly none: string; readonly all: string }> {
+async function words(lang: "el" | "en"): Promise<{ readonly none: string; readonly all: string; readonly brand: string }> {
   const { readFileSync } = await import("node:fs");
-  const messages = JSON.parse(readFileSync(new URL(`../../messages/${lang}.json`, import.meta.url), "utf8")) as { site: { shell: { searchNone: string; searchAll: string } } };
-  return { none: messages.site.shell.searchNone, all: messages.site.shell.searchAll };
+  const messages = JSON.parse(readFileSync(new URL(`../../messages/${lang}.json`, import.meta.url), "utf8")) as {
+    site: { shell: { searchNone: string; searchAll: string; kindBrand: string } };
+  };
+  return { none: messages.site.shell.searchNone, all: messages.site.shell.searchAll, brand: messages.site.shell.kindBrand };
 }
 
 /** A word of the products' lines that finds more products than the picks show, read from the loaded list. */
@@ -208,6 +210,25 @@ test.describe("the menu's picks below 1050px (wave 9)", () => {
       const after = await box(page, "#panel-search");
       expect(none.top).toBeGreaterThanOrEqual(after.bottom);
       expect([none.left, none.right]).toEqual([after.left, after.right]);
+    });
+  }
+});
+
+// Wave 9 (the owner's answer of 2026-11-23, «Show the word «Brand» alone»): a brand among the picks shows the interface's
+// word for a brand as its line, not the brand's summary. The brand is one of the list's whose line holds more than that word.
+test.describe("a brand among the picks (wave 9)", () => {
+  test.use({ viewport: DESKTOP });
+
+  for (const [prefix, lang] of [["", "el"], ["/en", "en"]] as const) {
+    test(`shows the word for a brand alone as its line (${prefix || "/"})`, async ({ page }) => {
+      const word = (await words(lang)).brand;
+      await openHydrated(page, `${prefix}/contact`);
+      const brand = (await openSearch(page)).find((entry) => entry.kind === "brand" && entry.meta.length > word.length);
+      expect(brand).toBeDefined();
+      await page.locator("#header-search").pressSequentially(brand?.name ?? "", { delay: 20 });
+      const option = page.locator(`.header-picks [role=option][href="${brand?.href ?? ""}"]`);
+      await expect(option).toBeVisible();
+      await expect(option.locator("small")).toHaveText(word);
     });
   }
 });

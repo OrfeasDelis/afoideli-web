@@ -11,11 +11,13 @@
 // document cannot be loaded, that option is the only one. Wave 9 (the owner's answer of 2026-11-23, «Open the results
 // page»): Enter with no option chosen opens the results page with what was typed, in the page's language (the address the
 // frame gives), which matches on the server whether or not the document has reached the field (search-picks.ts, enterHref).
+// Wave 9 («Show the word «Brand» alone»): under a brand's name stands the interface's word for a brand, not its summary
+// (pickLine).
 import { useTranslations } from "next-intl";
 import { useId, useMemo, useState, type KeyboardEvent, type MouseEvent, type ReactElement, type Ref } from "react";
 import type { SearchKind } from "@/lib/search/document";
 import { prepareSearch } from "@/lib/search/match";
-import { enterHref, findPicks, isAsking, nextActive, optionHref, pickOptions, type PickState, type SearchAddresses } from "./search-picks";
+import { enterHref, findPicks, isAsking, nextActive, optionHref, pickLine, pickOptions, type PickState, type SearchAddresses } from "./search-picks";
 import { useSearchDocument } from "./use-search-document";
 
 export interface SearchPicksProps {
@@ -38,9 +40,6 @@ export interface SearchPicksProps {
 }
 
 const KIND_KEYS = { brand: "kindBrand", collection: "kindCollection", product: "kindProduct" } as const satisfies Record<SearchKind, string>;
-
-/** The line under a pick: its kind, then its own line, which a brand's repeats the kind («Brand · Brand») and is then left out. */
-const kindLine = (kind: string, meta: string): string => (meta === "" || meta === kind ? kind : `${kind} · ${meta}`);
 
 const isPlainClick = (event: MouseEvent): boolean => event.button === 0 && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey;
 
@@ -128,7 +127,7 @@ export function SearchPicks({ id, value, onChange, onOpen, onEscape, addresses, 
               {option.kind === "pick" ? (
                 <>
                   <span>{option.entry.name}</span>
-                  <small>{kindLine(t(KIND_KEYS[option.entry.kind]), option.entry.meta)}</small>
+                  <small>{pickLine(t(KIND_KEYS[option.entry.kind]), option.entry)}</small>
                 </>
               ) : (
                 <>
