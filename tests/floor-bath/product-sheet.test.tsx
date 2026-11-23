@@ -3,7 +3,7 @@
 // in options and files, one with grouped finishes, one with a single photograph and few facts, and a minimal record. The
 // blocks always come in the one order and an absent one is simply missing; there is one h1 and one primary action; the
 // stage's gallery steps with the keyboard and its caption follows; the finishes keep the three states; the technical data
-// stays in one closed disclosure beside the files; a configurator, given in the sheet's slot, follows the sheet.
+// stays in one closed disclosure beside the files; the sheet has no configurator slot (round 17, wave 9).
 import "@testing-library/jest-dom/vitest";
 import { cleanup, fireEvent, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
@@ -110,23 +110,17 @@ describe("the sheet, one order for every product", () => {
   });
 });
 
-describe("the configurator slot", () => {
-  const configurator = { title: "Επιλέξτε δοκιμή", content: <p data-testid="configurator">Διαμόρφωση δοκιμής</p> };
-
-  it("places the configurator after the sheet and before the technical data, under its own heading", () => {
+// Round 17, wave 9 (the owner, 23 November: "Remove it; a future configurator brings its own"): the sheet takes the
+// product's view alone. A page that hands it a configurator has nowhere to put it, and the sheet draws no such section.
+describe("no configurator slot", () => {
+  it("draws the sheet from the product alone: a configurator handed to it is no prop of the sheet and is not drawn", () => {
+    const configurator = { title: "Επιλέξτε δοκιμή", content: <p data-testid="configurator">Διαμόρφωση δοκιμής</p> };
+    // @ts-expect-error The sheet's only prop is the product's view.
     const { container } = renderClient(<ProductSheet product={RICH} configurator={configurator} />);
-    const section = container.querySelector("#configurator") as HTMLElement;
 
-    expect(blocks(container)).toEqual(["title", "sheet", "configurator", "documents", "related", "enquiry"]);
-    expect(within(section).getByRole("heading", { level: 2, name: "Επιλέξτε δοκιμή" })).toBeInTheDocument();
-    expect(within(section).getByTestId("configurator")).toBeInTheDocument();
-    expect(screen.getAllByRole("heading", { level: 1 })).toHaveLength(1);
-  });
-
-  it("gives a product without a configurator no such section", () => {
-    const { container } = render(MINIMAL);
-
+    expect(blocks(container)).toEqual(["title", "sheet", "documents", "related", "enquiry"]);
     expect(container.querySelector("#configurator")).toBeNull();
+    expect(screen.queryByTestId("configurator")).toBeNull();
   });
 });
 
