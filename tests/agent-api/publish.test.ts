@@ -2,7 +2,7 @@
 // checked; a failure at any step puts every file back. A replayed publish is refused, and a second changeset that touches
 // a file a first one changed is refused rather than applied over it. Failures are made by wrapping the store, or the
 // services the publish is given (its records, its checks, its changesets).
-import { existsSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import type { ApiServices } from "@/lib/agent-api/actions/context";
@@ -253,5 +253,99 @@ describe("publishChangeset, when a file moves or the disk fails under it", { tim
     expect(record).toMatchObject({ state: "failed", note: expect.stringMatching(/the backup in the data folder holds them/u) });
     expect(text("data", "backups", record?.id ?? "", "files", "content", "moodboard", "story-2.json")).toBe(storyBefore);
     expect(await readMarker(store.data)).toBeNull();
+  });
+});
+
+/**
+ * The backup itself loses a file (round 17, wave 9: "name the missing file"): putting back stops at that file, as it
+ * always did, and the note names it, says what is left as the publish wrote it, and where each file can still come from.
+ * Each test also checks that what the note says is so.
+ */
+describe("publishChangeset, when its backup has lost a file it must put back", { timeout: 20_000 }, () => {
+  const ONE = "moodboard/story-1.json";
+  const TWO = "moodboard/story-2.json";
+
+  /** A submitted changeset that replaces two stories, then adds brand-z and brand-y: the order of its writes. */
+  async function storiesThenBrands(): Promise<string> {
+    const id = await newChangesetIn(harness, "Replace two stories, add two brands");
+    const changed = (path: string) => inReview(setIn(contentFiles("review"), path, ["title", "en"], `[PLACEHOLDER] ${path} changed`)[path]);
+    const puts: readonly [string, unknown][] = [[ONE, changed(ONE)], [TWO, changed(TWO)], ["brands/brand-z.json", placeholderBrand("brand-z")], ["brands/brand-y.json", placeholderBrand("brand-y")]];
+    for (const [path, json] of puts) {
+      const put = await harness.call("PUT", `${API}/changesets/${id}/content/${path}`, { json });
+      if (put.status !== 200) throw new Error(`put ${path} failed: ${put.text}`);
+    }
+    const submitted = await harness.call("POST", `${API}/changesets/${id}/submit`);
+    if (submitted.status !== 200) throw new Error(`submit failed: ${submitted.text}`);
+    return id;
+  }
+
+  /** The backup of the one publish there is loses story-2's copy. */
+  async function loseStoryTwo(): Promise<void> {
+    const [summary] = await harness.deps.services.publishes.summaries();
+    rmSync(fileOf("data", "backups", summary?.id ?? "", "files", "content", TWO));
+  }
+
+  async function theRecord(): Promise<PublishRecord | null> {
+    const [summary] = await harness.deps.services.publishes.summaries();
+    return harness.deps.services.publishes.get(summary?.id ?? "");
+  }
+
+  /** What the note says, checked on disk: the brands, after story-2, are gone again; story-2 and story-1 before it are as the publish wrote them. */
+  function expectLeftAsTheNoteSays(record: PublishRecord | null, storyOne: string): void {
+    expect([existsSync(fileOf("content", "brands", "brand-z.json")), existsSync(fileOf("content", "brands", "brand-y.json"))]).toEqual([false, false]);
+    expect(text("content", TWO)).toContain(`${TWO} changed`);
+    expect(text("content", ONE)).toContain(`${ONE} changed`);
+    expect(text("data", "backups", record?.id ?? "", "files", "content", ONE)).toBe(storyOne);
+  }
+
+  it("names the file when a write fails and putting back stops at it, says what is left, and where each file can come from", async () => {
+    const id = await storiesThenBrands();
+    const storyOne = text("content", ONE);
+    const store = harness.deps.services.store;
+    let writes = 0;
+    // The fourth write fails, the disk full, and by then the backup has lost story-2's copy.
+    const losing = withArea(store, "content", {
+      write: async (path, bytes) => {
+        writes += 1;
+        if (writes < 4) return store.content.write(path, bytes);
+        await loseStoryTwo();
+        return Promise.reject(full());
+      },
+    });
+    const refusal = await publishChangeset(publishServices(services(losing)), id, OWNER).catch((error: unknown) => error);
+    expect(refusal).toMatchObject({ code: "publish_failed" });
+    expect(writes).toBe(4);
+    const record = await theRecord();
+    const note = record?.note ?? "";
+    expect(record?.state).toBe("failed");
+    expect(note).toMatch(/^writing its files failed, and putting its files back failed too: the backup in the data folder misses content\/moodboard\/story-2\.json, so putting back stopped there/u);
+    expect(note).toMatch(/that file and those listed before it in this record as the publish wrote them/u);
+    expect(note).toMatch(/content\/moodboard\/story-2\.json can be put back from the site's last backup, the others from the backup in the data folder/u);
+    expect(note).not.toMatch(/holds them/u);
+    expect((refusal as AgentApiError).message).toContain(note);
+    expectLeftAsTheNoteSays(record, storyOne);
+    expect((await harness.deps.services.changesets.get(id))?.state).toBe("submitted");
+  });
+
+  it("names the file when the site's check fails and putting back stops at it, with the check's problems", async () => {
+    const id = await storiesThenBrands();
+    const storyOne = text("content", ONE);
+    const checks = {
+      ...harness.deps.services.checks,
+      site: async () => {
+        await loseStoryTwo();
+        return { problems: [problem("brands/brand-z.json", [], "schema", "a problem the check found")], count: 1 };
+      },
+    };
+    const refusal = await publishChangeset(publishServices({ ...services(), checks }), id, OWNER).catch((error: unknown) => error);
+    expect(refusal).toMatchObject({
+      code: "publish_failed",
+      problemCount: 1,
+      message: expect.stringMatching(/content check failed with it applied, and putting its files back failed too: the backup in the data folder misses content\/moodboard\/story-2\.json/u),
+    });
+    const record = await theRecord();
+    expect(record).toMatchObject({ state: "failed", note: expect.not.stringMatching(/holds them/u) });
+    expectLeftAsTheNoteSays(record, storyOne);
+    expect(await readMarker(harness.deps.services.store.data)).toBeNull();
   });
 });

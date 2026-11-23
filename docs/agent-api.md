@@ -240,8 +240,12 @@ curl -X POST -H "Authorization: Bearer $OWNER_KEY" $API/publishes/pub-89abcdef01
 
 The agent key on any of these answers `403 forbidden`. A **publish** validates once more against the site as it is now,
 copies every file it will replace or delete into a backup, writes each file whole (a temporary file renamed into place),
-runs the content check on the result and, if anything fails, puts every file back and records the publish as failed. A
-changeset is published once; a second publish answers `409 not_submitted`. A **revert** puts a publish's files back from
+runs the content check on the result and, if anything fails, puts every file back and records the publish as failed. If
+putting back fails too, the record's note says so (`GET /publishes` shows it). Putting back stops at the file it cannot
+put back; where that is a file the backup itself has lost, the note of a publish, a revert or a roll back names it, says
+that it and the files listed before it in the record are left as written, and that it can be put back from the site's
+last backup, the others from the backup in the data folder. A changeset is published once; a second publish answers
+`409 not_submitted`. A **revert** puts a publish's files back from
 its backup, only when none of them changed since and the site would still pass its checks; it is a publish of its own
 and can be reverted in turn. `GET /publishes` gives the 50 newest publishes and reverts, newest first, each record whole,
 and `next`, the address of the 50 before them (`/publishes/before/<id>`), or `null`. Once a changeset is published, its
@@ -445,7 +449,7 @@ which no guard limits anyway.
 | `pdf_actions` | 422 | the changeset holds a PDF with blocking action tokens: publish with `--accept-pdf-actions` or `{"acceptPdfActions": true}` |
 | `rate_limited` | 429 | too many requests or failed attempts (see `Retry-After`) |
 | `internal_error` | 500 | something failed inside; the message names nothing of the server, its log has the details |
-| `publish_failed` | 500 | a publish or revert failed and its files were put back |
+| `publish_failed` | 500 | a publish or revert failed and its files were put back, or the message says which could not be |
 | `busy` | 503 | another change holds the data folder, or the process takes as many uploads or whole-site checks as it can at once (see `Retry-After`) |
 
 ## What each key can do, and what is kept where

@@ -10,7 +10,8 @@
 //     backups, without asking whether anything changed since; their changesets are rejected with the reason.
 // Each first puts back a publish an ended process left half applied (lib/agent-api/recover.ts).
 import type { Stage } from "../content/constants.ts";
-import { applyPlanned, restore } from "./apply.ts";
+import { applyPlanned, putBack } from "./apply.ts";
+import type { PutBack } from "./apply.ts";
 import { assertPublishable, published, rolledBack, SUPERVISOR, withValidation } from "./changeset-model.ts";
 import type { Actor, Changeset } from "./changeset-model.ts";
 import type { ChangesetRepo } from "./changeset-repo.ts";
@@ -35,10 +36,18 @@ export interface PublishServices {
   readonly now: () => Date;
 }
 
-function failedNote(restored: boolean, what: string): string {
-  return restored
-    ? `${what}; every file it had changed was put back`
-    : `${what}, and putting its files back failed too: the backup in the data folder holds them (npm run agent:review shows this publish)`;
+/**
+ * Putting back stopped at a file the backup has lost (lib/agent-api/apply.ts): which files are left as the publish or
+ * revert wrote them, and where each can still come from.
+ */
+function stoppedAt(missing: string, kind: PublishRecord["kind"]): string {
+  return `the backup in the data folder misses ${missing}, so putting back stopped there, leaving that file and those listed before it in this record as the ${kind} wrote them; ${missing} can be put back from the site's last backup, the others from the backup in the data folder`;
+}
+
+function failedNote(back: PutBack, what: string, kind: PublishRecord["kind"]): string {
+  if (back.restored) return `${what}; every file it had changed was put back`;
+  const where = back.missing === null ? "the backup in the data folder holds them" : stoppedAt(back.missing, kind);
+  return `${what}, and putting its files back failed too: ${where} (npm run agent:review shows this publish)`;
 }
 
 /** Applies a planned publish or revert: records it, applies it, checks the site, and puts everything back on failure. */
@@ -47,15 +56,15 @@ async function carryOut(services: PublishServices, record: PublishRecord, planne
   await publishes.save(record);
   const failure = await applyPlanned(store, publishes, record.id, planned);
   if (failure !== null) {
-    await publishes.save({ ...record, state: "failed", note: failedNote(failure.restored, "writing its files failed") });
+    await publishes.save({ ...record, state: "failed", note: failedNote(failure, "writing its files failed", record.kind) });
     if (isAgentApiError(failure.error)) throw failure.error;
-    throw new AgentApiError("publish_failed", `${record.kind} ${record.id} failed: ${failedNote(failure.restored, "writing its files failed")}`);
+    throw new AgentApiError("publish_failed", `${record.kind} ${record.id} failed: ${failedNote(failure, "writing its files failed", record.kind)}`);
   }
   const site = await checks.site();
   if (site.count > 0) {
-    const restored = await restore(store, publishes, record.id, planned).then(() => true, () => false);
-    await publishes.save({ ...record, state: "failed", note: failedNote(restored, "the site's content check failed with it applied") });
-    throw new AgentApiError("publish_failed", `${record.kind} ${record.id} failed: ${failedNote(restored, "the site's content check failed with it applied")}`, {
+    const back = await putBack(store, publishes, record.id, planned);
+    await publishes.save({ ...record, state: "failed", note: failedNote(back, "the site's content check failed with it applied", record.kind) });
+    throw new AgentApiError("publish_failed", `${record.kind} ${record.id} failed: ${failedNote(back, "the site's content check failed with it applied", record.kind)}`, {
       problems: site.problems,
       problemCount: site.count,
     });
@@ -167,10 +176,15 @@ export async function revertPublish(services: PublishServices, publishId: string
   });
 }
 
-/** Undoes one applied record from its backup, whatever changed since; true when every file was put back. */
-async function undo(services: PublishServices, record: PublishRecord): Promise<boolean> {
+/** Undoes one applied record from its backup, whatever changed since; how that went. */
+async function undo(services: PublishServices, record: PublishRecord): Promise<PutBack> {
   const planned = record.files.map((file) => ({ ...file, bytes: null }));
-  return restore(services.store, services.publishes, record.id, planned).then(() => true, () => false);
+  return putBack(services.store, services.publishes, record.id, planned);
+}
+
+function rolledBackNote(reason: string, back: PutBack, kind: PublishRecord["kind"]): string {
+  if (back.restored) return reason;
+  return `${reason}; putting its files back failed: ${back.missing === null ? "the backup holds them" : stoppedAt(back.missing, kind)}`;
 }
 
 /**
@@ -187,8 +201,7 @@ export async function rollBackAfter(services: PublishServices, sequence: number,
     for (const summary of newer) {
       const record = await publishes.get(summary.id);
       if (record === null || record.state !== "applied") continue;
-      const restored = await undo(services, record);
-      const rolled: PublishRecord = { ...record, state: "rolled-back", note: restored ? reason : `${reason}; putting its files back failed: the backup holds them` };
+      const rolled: PublishRecord = { ...record, state: "rolled-back", note: rolledBackNote(reason, await undo(services, record), record.kind) };
       await publishes.save(rolled);
       done.push(rolled);
       const at = services.now().toISOString();
