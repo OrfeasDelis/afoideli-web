@@ -1,20 +1,21 @@
 "use client";
 // The search field with its picks (SearchPicks in the system's _ds_nav.js), used in the header and, below 1050px, at the top
 // of the menu panel. It is a combobox (CLAUDE.md section 6): Arrow Down and Up move through the options (aria-activedescendant,
-// focus stays in the field), Enter opens the active option or the first, Escape clears the query and, with the field already
-// empty, calls onEscape (the header closes its field; the panel leaves it, so Escape bubbles and closes the panel). The
-// number of matches is announced politely.
+// focus stays in the field), Enter opens the active option, Escape clears the query and, with the field already empty, calls
+// onEscape (the header closes its field; the panel leaves it, so Escape bubbles and closes the panel). The number of matches
+// is announced politely.
 // Wave 8 (RD-02, CD-02, BR-09): the field is given the search document's address, not the list itself, and loads it the
 // first time it is focused or typed in (use-search-document.ts). Wave 8 (BR-02): the count announced is the true count of
 // matches; a query that finds nothing says so on screen, in the line that announces it; when there are more matches than
-// picks, a last option, «Δείτε όλα τα αποτελέσματα» with the count, opens the results page with every match. While the
-// document is on its way Enter opens the results page, which searches on the server; if it cannot be loaded, that option
-// is the only one.
+// picks, a last option, «Δείτε όλα τα αποτελέσματα» with the count, opens the results page with every match; if the
+// document cannot be loaded, that option is the only one. Wave 9 (the owner's answer of 2026-11-23, «Open the results
+// page»): Enter with no option chosen opens the results page with what was typed, in the page's language (the address the
+// frame gives), which matches on the server whether or not the document has reached the field (search-picks.ts, enterHref).
 import { useTranslations } from "next-intl";
 import { useId, useMemo, useState, type KeyboardEvent, type MouseEvent, type ReactElement, type Ref } from "react";
 import type { SearchKind } from "@/lib/search/document";
 import { prepareSearch } from "@/lib/search/match";
-import { findPicks, isAsking, nextActive, optionHref, pickOptions, resultsAddress, type PickState, type SearchAddresses } from "./search-picks";
+import { enterHref, findPicks, isAsking, nextActive, optionHref, pickOptions, type PickState, type SearchAddresses } from "./search-picks";
 import { useSearchDocument } from "./use-search-document";
 
 export interface SearchPicksProps {
@@ -72,9 +73,8 @@ export function SearchPicks({ id, value, onChange, onOpen, onEscape, addresses, 
       setActive((current) => nextActive(current, event.key as "ArrowDown" | "ArrowUp", options.length));
     } else if (event.key === "Enter") {
       event.preventDefault();
-      const option = options[active >= 0 ? active : 0];
-      if (option !== undefined) onOpen(optionHref(option));
-      else if (asking && state.status !== "ready") onOpen(resultsAddress(addresses.results, value));
+      const href = enterHref(options, active, value, addresses.results);
+      if (href !== null) onOpen(href);
     } else if (event.key === "Escape") {
       if (value !== "") {
         event.preventDefault();

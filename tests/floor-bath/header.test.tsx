@@ -1,7 +1,8 @@
 // @vitest-environment jsdom
 // Round 13, task 1: the Floor + Bath header (components/floor-bath/Header). The paper sticky variant and the transparent one over
 // the opener photograph, the three text buttons with their aria-expanded, the search field that opens in place (Escape closes it
-// and focus returns to the button; Enter opens the first pick), and the saved-list button with its count.
+// and focus returns to the button; Enter opens the pick the arrows chose, or, with none chosen, the results page: wave 9), and
+// the saved-list button with its count.
 import "@testing-library/jest-dom/vitest";
 import { act, cleanup, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
@@ -91,14 +92,26 @@ describe("the search button", () => {
     expect(screen.getByRole("button", { name: "Αναζήτηση" })).toHaveAttribute("aria-expanded", "false");
   });
 
-  it("opens the first pick on Enter and closes the field", async () => {
+  it("opens the results page with what was typed on Enter when no pick is chosen, in the page's language, and closes the field (wave 9)", async () => {
+    const user = userEvent.setup();
+    renderClient(<Header {...BASE} search={{ index: INDEX_HREF, results: "/en/search" }} />, { locale: "en" });
+    await user.click(screen.getByRole("button", { name: "Search" }));
+    await user.keyboard("pierre");
+    expect(await screen.findAllByRole("option")).toHaveLength(1);
+    await user.keyboard("{Enter}");
+    expect(router.push).toHaveBeenCalledExactlyOnceWith("/en/search?q=pierre");
+    expect(screen.queryByRole("combobox")).toBeNull();
+    expect(screen.getByRole("button", { name: "Search" })).toHaveFocus();
+  });
+
+  it("opens the pick the arrows chose on Enter and closes the field", async () => {
     const user = userEvent.setup();
     renderClient(<Header {...BASE} />);
     await user.click(screen.getByRole("button", { name: "Αναζήτηση" }));
     await user.keyboard("pierre");
     expect(await screen.findAllByRole("option")).toHaveLength(1);
-    await user.keyboard("{Enter}");
-    expect(router.push).toHaveBeenCalledWith("/collections/pierre-vive");
+    await user.keyboard("{ArrowDown}{Enter}");
+    expect(router.push).toHaveBeenCalledExactlyOnceWith("/collections/pierre-vive");
     expect(screen.queryByRole("combobox")).toBeNull();
   });
 });

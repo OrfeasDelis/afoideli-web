@@ -1,13 +1,14 @@
 // @vitest-environment jsdom
 // Round 13, task 1: the search field with its picks (components/floor-bath/SearchPicks). It matches as the whole site matches
 // (Greek folding, every token of the query), offers nothing for one character, announces the number of picks politely, and is a
-// combobox: arrows move the active option, Enter opens the active or the first, Escape clears and then calls onEscape.
+// combobox: arrows move the active option, Enter opens the active option, Escape clears and then calls onEscape. Wave 9 (the
+// owner's answer of 2026-11-23, «Open the results page»): Enter with no option chosen opens the results page with the query.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { useState, type ReactElement } from "react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { SearchPicks, findPicks, nextActive, pickOptions, resultsAddress } from "@/components/floor-bath/SearchPicks";
+import { SearchPicks, enterHref, findPicks, nextActive, pickOptions, resultsAddress } from "@/components/floor-bath/SearchPicks";
 import { searchDocument } from "@/lib/search/document";
 import { prepareSearch } from "@/lib/search/match";
 import { renderClient } from "../behaviour/render-client.tsx";
@@ -68,6 +69,17 @@ describe("matching", () => {
     expect(nextActive(0, "ArrowUp", 2)).toBe(-1);
     expect(nextActive(-1, "ArrowUp", 2)).toBe(-1);
     expect(nextActive(-1, "ArrowDown", 0)).toBe(-1);
+  });
+
+  it("leads Enter to the option the arrows chose, else to the results page with the query, and nowhere for a query too short to match (wave 9)", () => {
+    const options = pickOptions({ status: "ready", answer: { total: 12, entries: MANY.slice(0, 8) } }, "νιπ", "/en/search");
+    expect(enterHref(options, 1, "νιπ", "/en/search")).toBe(MANY[1]?.href);
+    expect(enterHref(options, 8, "νιπ", "/en/search")).toBe("/en/search?q=%CE%BD%CE%B9%CF%80");
+    expect(enterHref(options, -1, " νιπ ", "/en/search")).toBe("/en/search?q=%CE%BD%CE%B9%CF%80");
+    expect(enterHref([], -1, "zzzz", "/search")).toBe("/search?q=zzzz");
+    expect(enterHref([], -1, "z", "/search")).toBeNull();
+    expect(enterHref([], -1, "   ", "/search")).toBeNull();
+    expect(enterHref(options, 9, "νιπ", "/search")).toBe("/search?q=%CE%BD%CE%B9%CF%80");
   });
 });
 
@@ -195,22 +207,38 @@ describe("the field", () => {
     expect(field()).toHaveFocus();
   });
 
-  it("opens the active pick on Enter, and the first when none is active", async () => {
+  it("opens the results page with the query on Enter when no pick is chosen, and the pick the arrows chose (wave 9)", async () => {
     const user = userEvent.setup();
     const onOpen = vi.fn();
     renderClient(<Field onOpen={onOpen} />);
     await user.type(field(), "fl");
+    expect(await screen.findAllByRole("option")).toHaveLength(2);
     await user.keyboard("{Enter}");
-    expect(onOpen).toHaveBeenLastCalledWith("/collections/pierre-vive");
+    expect(onOpen).toHaveBeenLastCalledWith("/search?q=fl");
     await user.keyboard("{ArrowDown}{ArrowDown}{Enter}");
     expect(onOpen).toHaveBeenLastCalledWith("/products/flow");
+    await user.keyboard("{ArrowUp}{ArrowUp}{Enter}");
+    expect(onOpen).toHaveBeenLastCalledWith("/search?q=fl");
+    expect(onOpen).toHaveBeenCalledTimes(3);
   });
 
-  it("does nothing on Enter when there is no pick", async () => {
+  it("opens the results page on Enter when nothing is found too, where the page says so and how to look again", async () => {
     const user = userEvent.setup();
     const onOpen = vi.fn();
     renderClient(<Field onOpen={onOpen} />);
-    await user.type(field(), "zzzz{Enter}");
+    await user.type(field(), "zzzz");
+    expect(await screen.findByText("Δεν βρέθηκαν αποτελέσματα")).toBeVisible();
+    await user.keyboard("{Enter}");
+    expect(onOpen).toHaveBeenCalledExactlyOnceWith("/search?q=zzzz");
+  });
+
+  it("does nothing on Enter in an empty field or with one character, which the field does not search for", async () => {
+    const user = userEvent.setup();
+    const onOpen = vi.fn();
+    renderClient(<Field onOpen={onOpen} />);
+    await user.click(field());
+    await user.keyboard("{Enter}");
+    await user.type(field(), "f{Enter}");
     expect(onOpen).not.toHaveBeenCalled();
   });
 

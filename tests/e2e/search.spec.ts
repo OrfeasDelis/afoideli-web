@@ -125,3 +125,57 @@ test.describe("the search's answers (BR-02)", () => {
     });
   }
 });
+
+// Wave 9 (the owner's answer of 2026-11-23, «Open the results page»): Enter in a search field with no pick chosen opens the
+// results page with what was typed, in the page's language; a pick the arrows chose is still what Enter opens.
+test.describe("Enter in the header's field (wave 9)", () => {
+  test.use({ viewport: DESKTOP });
+
+  for (const prefix of ["", "/en"]) {
+    test(`with no pick chosen opens the results page with what was typed (${prefix || "/"})`, async ({ page }) => {
+      await openHydrated(page, `${prefix}/contact`);
+      const query = manyWord(await openSearch(page));
+      await page.locator("#header-search").pressSequentially(query, { delay: 20 });
+      await expect(page.locator(".header-picks [role=option]").first()).toBeVisible();
+      await page.keyboard.press("Enter");
+      await page.waitForURL((url) => url.pathname === `${prefix}/search` && url.searchParams.get("q") === query);
+      await expect(page.locator("#search-page-query")).toHaveValue(query);
+      await expect(page.getByRole("heading", { level: 1 })).toHaveCount(1);
+    });
+  }
+});
+
+/** Opens the menu panel, whose field takes focus and loads the list; the list's entries. */
+async function openMenuSearch(page: Page): Promise<readonly Entry[]> {
+  const loaded = page.waitForResponse(isIndex);
+  await page.locator("#menu-toggle").click();
+  await page.locator("#panel-search").focus();
+  return ((await (await loaded).json()) as { readonly entries: readonly Entry[] }).entries;
+}
+
+test.describe("Enter in the menu's field below 1050px (wave 9)", () => {
+  test.use({ viewport: { width: 390, height: 844 } });
+
+  for (const prefix of ["", "/en"]) {
+    test(`opens the pick the arrows chose, and with none chosen the results page with what was typed (${prefix || "/"})`, async ({ page }) => {
+      await openHydrated(page, `${prefix}/contact`);
+      const query = manyWord(await openMenuSearch(page));
+      const first = page.locator(".menu-search .header-picks [role=option]").first();
+      await page.locator("#panel-search").pressSequentially(query, { delay: 20 });
+      await expect(first).toBeVisible();
+      const chosen = await first.getAttribute("href");
+      await page.keyboard.press("ArrowDown");
+      await page.keyboard.press("Enter");
+      await page.waitForURL((url) => url.pathname === chosen);
+      await expect(page.locator(".menu-panel")).toHaveCount(0);
+      // The browser keeps the list it loaded (its address names its version), so the second page reads it from its cache.
+      await openHydrated(page, `${prefix}/contact`);
+      await page.locator("#menu-toggle").click();
+      await page.locator("#panel-search").pressSequentially(query, { delay: 20 });
+      await expect(first).toBeVisible();
+      await page.keyboard.press("Enter");
+      await page.waitForURL((url) => url.pathname === `${prefix}/search` && url.searchParams.get("q") === query);
+      await expect(page.locator("#search-page-query")).toHaveValue(query);
+    });
+  }
+});

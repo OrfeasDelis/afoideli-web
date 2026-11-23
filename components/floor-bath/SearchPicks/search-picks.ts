@@ -3,7 +3,9 @@
 // search document the field loaded. A query of one character offers nothing, as the system's SearchPicks does
 // (value.trim().length > 1). Wave 8 (BR-02): the field shows the first eight picks and knows how many there are in all; when
 // there are more, a last option leads to the results page with every match, and so does the only option when the document
-// could not be loaded, since the results page searches on the server.
+// could not be loaded, since the results page searches on the server. Wave 9 (the owner's answer of 2026-11-23, «Open the
+// results page»): Enter opens the option the arrows chose, and with none chosen the results page with the query, as the
+// design's own header submits its field (_ds_nav.js), whether the document has loaded, is on its way or failed.
 import type { SearchEntry } from "@/lib/search/document";
 import { searchAnswer, type PreparedSearch, type SearchAnswer } from "@/lib/search/match";
 
@@ -48,6 +50,16 @@ export function pickOptions(state: PickState, query: string, results: string): r
 
 /** The address an option opens. */
 export const optionHref = (option: PickOption): string => (option.kind === "pick" ? option.entry.href : option.href);
+
+/**
+ * Where Enter leads: the option the arrows made active; with none active, the results page with the query, once the query is
+ * long enough to be matched; nowhere for a shorter one, which the field does not search for.
+ */
+export function enterHref(options: readonly PickOption[], active: number, query: string, results: string): string | null {
+  const chosen = active >= 0 ? options[active] : undefined;
+  if (chosen !== undefined) return optionHref(chosen);
+  return isAsking(query) ? resultsAddress(results, query) : null;
+}
 
 /** The option the arrow keys leave active: down moves on to the next pick, up back to none (the field), neither beyond the list. */
 export function nextActive(active: number, key: "ArrowDown" | "ArrowUp", count: number): number {
