@@ -74,7 +74,8 @@ function configurationsView(ctx: Context, table: NonNullable<Collection["configu
     complete: table.complete,
     note: table.note?.[ctx.locale] ?? null,
     columns: table.columns.map((column) => ({ key: column.key, label: column.label[ctx.locale] })),
-    rows: table.rows.map((row) => ({ cells: { ...row.cells } })),
+    // A cell in both languages (round 17, wave 8) reads in the page's language; one printed string reads the same in both.
+    rows: table.rows.map((row) => ({ cells: Object.fromEntries(Object.entries(row.cells).map(([key, cell]) => [key, cell === null ? null : text(ctx, cell)])) })),
   };
 }
 

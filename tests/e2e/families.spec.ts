@@ -2,8 +2,9 @@
 // category, has one h1 and does not scroll sideways on a phone, in Greek and in English; the parts that act once the page
 // has hydrated act (the finishes past twelve, the choice of a finish named as a pair); a radiator's accessories without a
 // photograph are listed by name. No colour literal appears in this file (npm run verify scans it).
-import { expect, test } from "@playwright/test";
+import { expect, test, type APIRequestContext } from "@playwright/test";
 import { openHydrated } from "./hydration.ts";
+import { collectionRecords } from "./records.ts";
 
 /** Each family's collections, with the class of the layout its category gives it. */
 const COLLECTIONS: readonly (readonly [string, string])[] = [
@@ -187,10 +188,40 @@ test("a white product keeps its own white ground on its own page too; tap and sa
   }
 });
 
-test("small groups stand side by side in one row, in the page's order (q-small-groups)", async ({ page }) => {
+/** A product group as a collection page's markup gives it: its id, and the columns it takes (0: the whole row). */
+interface GroupMark {
+  readonly id: string;
+  readonly span: number;
+}
+
+/**
+ * The first collection page, in the records' order, whose products stand in two groups of one column each, one after the
+ * other, the first at the start of a row (the first group, or after a group that takes the whole row): two such groups fit
+ * one row at every width. Found in each page's own markup, so that the test follows the records (round 17, wave 8: App's
+ * bidet and its «Άλλα είδη» shared a row until App's seats had pictures and the group held three).
+ */
+async function smallPair(request: APIRequestContext): Promise<{ path: string; first: string; second: string } | undefined> {
+  for (const record of collectionRecords()) {
+    const path = `/collections/${record.slug}`;
+    const html = await (await request.get(path)).text();
+    const groups: readonly GroupMark[] = [...html.matchAll(/<section class="fb-fit-group((?: [^"]*)?)" id="([^"]+)"/gu)].map((match) => ({
+      id: match[2] ?? "",
+      span: Number(/\bfb-fit-group--span-(\d)\b/u.exec(match[1] ?? "")?.[1] ?? 0),
+    }));
+    const at = groups.findIndex((group, index) => group.span === 1 && groups[index + 1]?.span === 1 && (index === 0 || groups[index - 1]?.span === 0));
+    const [first, second] = [groups[at], groups[at + 1]];
+    if (first !== undefined && second !== undefined) return { path, first: first.id, second: second.id };
+  }
+  return undefined;
+}
+
+test("small groups stand side by side in one row, in the page's order (q-small-groups)", async ({ page, request }) => {
+  test.setTimeout(120_000);
+  const pair = await smallPair(request);
+  test.skip(pair === undefined, "no collection page holds two groups of one column one after the other");
   for (const width of [1440, 1024, 390]) {
     await page.setViewportSize({ width, height: 900 });
-    await openHydrated(page, "/collections/ceramica-flaminia-app");
+    await openHydrated(page, pair?.path ?? "/");
     const boxes = await page.locator("#products .fb-fit-group").evaluateAll((groups) =>
       groups.map((group) => {
         const box = group.getBoundingClientRect();
@@ -202,10 +233,12 @@ test("small groups stand side by side in one row, in the page's order (q-small-g
       const [before, after] = [boxes[index - 1], boxes[index]];
       expect(after.top > before.top || (after.top === before.top && after.left > before.left)).toBe(true);
     }
-    // The bidet and the other piece, one product each, share a row.
-    const bidet = boxes.find((box) => box.id === "products-bidet");
-    const other = boxes.find((box) => box.id === "products-other");
-    expect(bidet?.top).toBe(other?.top);
+    // The two small groups, one column each, share a row.
+    const first = boxes.find((box) => box.id === pair?.first);
+    const second = boxes.find((box) => box.id === pair?.second);
+    expect(first, `${width}px`).toBeDefined();
+    expect(second?.top, `${width}px`).toBe(first?.top);
+    expect(second?.left ?? 0, `${width}px`).toBeGreaterThan(first?.left ?? 0);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth)).toBe(true);
   }
 });

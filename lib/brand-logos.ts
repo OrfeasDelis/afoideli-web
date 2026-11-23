@@ -1,5 +1,6 @@
 // The brand logos the client supplies, found in public/brands/: a file named <slug>.svg, .png or .webp (the slug is the
-// brand's name in lower case, with hyphens: ceramica-cielo.svg). The Home page's brand line draws each one in paper on its ink
+// brand's name in lower case, accents left off, with hyphens: ceramica-cielo.svg, ceramica-ferres.svg; a file's address
+// carries no escape, which proxy.ts refuses). The Home page's brand line draws each one in paper on its ink
 // band through a filter, so a logo in one dark colour on a transparent ground works best; a brand with no file, or with a file
 // the filter cannot draw (HomePage.tsx), is written by name. Read at build time, on the server.
 import { existsSync, readdirSync } from "node:fs";

@@ -171,6 +171,14 @@ curl -X PUT -H "Authorization: Bearer $AGENT_KEY" -H "Content-Type: application/
 {"success":true,"data":{"operation":{"kind":"put-content","path":"collections/zz-demo-alba.json","sha256":"…","bytes":2104,"base":null,"at":"2026-11-19T15:00:00.000Z"},"changeset":{…}}}
 ```
 
+A content path is one of the forms `GET /schema` gives (`contentPaths.forms`): `site/settings.json`,
+`site/navigation.json`, `site/redirects.json`, `site/synonyms.json`, `taxonomy/categories.json`, `pages/<page key>.json`
+or `<brands|collections|products|showrooms|moodboard>/<id>.json`; `contentPaths.recordOf` names what each holds, and
+`records` its schema. `site/synonyms.json` is the search's list of synonyms, which the owner edits (round 17, wave 8,
+BR-03): for each language, groups of two to twelve words in lower case that find one another in the search. The file is
+optional; the validation, as `npm run content:check`, refuses a group none of whose words the records or the categories
+write in that language, and a word in two groups.
+
 The record is checked with the site's schema for its place before it is kept (`422 invalid_record` with every problem
 otherwise). `base` is the digest of the published file the operation was made against (`null` for a new file): if
 another publish changes that file first, this changeset can no longer be published, rather than overwrite it.

@@ -11,8 +11,8 @@
     }
   ],
   "unknown": [
-    "No picture of the seat is on file: its page's product picture (LK-QKCW07_imm-prod-2.png, 2667×2667 px as the page states) and the room photographs its page shows are listed for download in scraping/_fetch/manifest-w6-structure.jsonl; until they arrive the seat has no picture and stands as a line of its name.",
-    "Its sizes are printed only on its data sheet's drawings (documents/App_en.pdf, page 36), in mm; they are not read into the record, as for the collection's other products.",
+    "Its sizes are printed only on the drawings of its data sheet (documents/QKCW07_en.pdf, pages 1 and 2; App's catalogue, documents/App_en.pdf, page 36, prints page 1 again), in mm, each drawn on the WC it fits; they are not read into the record, as for the collection's other products.",
+    "Its room photographs also show pieces the site does not hold, which their file names print by code alone (AP219, NK3210, NKPR, NK30, QK116, QK39, QK217, HPR, HPSG): the captions name by role only the seat and the App WCs the site holds, their roles' Greek translating words of the pieces' printed type lines.",
     "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
   ],
   "name": "QUICK / APP soft-closing wrapping seat & cover",
@@ -100,17 +100,75 @@
       "info"
     ]
   },
-  "gallery": [],
-  "media": {
-    "card": {
-      "src": null,
-      "width": null,
-      "height": null,
+  "gallery": [
+    {
+      "src": "/media/ceramica-flaminia/ceramica-flaminia-app-qkcw07/lk-qkcw07-imm-prod-2.webp",
+      "width": 1600,
+      "height": 1600,
       "alt": {
         "el": "QUICK / APP soft-closing wrapping seat & cover, κάθισμα με καπάκι που καλύπτει περιμετρικά, με απαλό κλείσιμο",
         "en": "QUICK / APP soft-closing wrapping seat & cover, soft-closing wrapping seat & cover"
       },
-      "rights": "review"
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/ceramica-flaminia/ceramica-flaminia-app-qkcw07/ap119g-qkcw07-ap219-nk3210-nkpr-nk30-ph.webp",
+      "width": 1200,
+      "height": 1438,
+      "alt": {
+        "el": "Το κάθισμα QUICK / APP soft-closing wrapping seat & cover, κλειστό, στην κρεμαστή λεκάνη MINI APP goclean wall-hung wc, δίπλα σε κρεμαστό μπιντέ, σε μπάνιο με λευκούς τοίχους",
+        "en": "The QUICK / APP soft-closing wrapping seat & cover, closed, on the MINI APP goclean wall-hung wc, beside a wall-hung bidet, in a bathroom with white walls"
+      },
+      "caption": {
+        "el": "Κάθισμα: QUICK / APP soft-closing wrapping seat & cover · Λεκάνη: MINI APP goclean wall-hung wc",
+        "en": "Seat: QUICK / APP soft-closing wrapping seat & cover · WC: MINI APP goclean wall-hung wc"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/ceramica-flaminia/ceramica-flaminia-app-qkcw07/qk116-qk39-qk217-qkcw07-nk3210-hpr-hpsg-ph.webp",
+      "width": 1200,
+      "height": 1144,
+      "alt": {
+        "el": "Το κάθισμα QUICK / APP soft-closing wrapping seat & cover, κλειστό, σε επιδαπέδια λεκάνη με καζανάκι, δίπλα σε επιδαπέδιο μπιντέ, μπροστά σε τοίχο με γκρίζες φλεβωτές πλάκες",
+        "en": "The QUICK / APP soft-closing wrapping seat & cover, closed, on a floor-standing WC with its cistern, beside a floor-standing bidet, against a wall of grey veined slabs"
+      },
+      "caption": {
+        "el": "Κάθισμα: QUICK / APP soft-closing wrapping seat & cover",
+        "en": "Seat: QUICK / APP soft-closing wrapping seat & cover"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/ceramica-flaminia/ceramica-flaminia-app-qkcw07/ap118-qkcw07-ph.webp",
+      "width": 1200,
+      "height": 1600,
+      "alt": {
+        "el": "Το κάθισμα QUICK / APP soft-closing wrapping seat & cover, κλειστό, στην κρεμαστή λεκάνη APP wall hung wc, σε γκρίζο τοίχο",
+        "en": "The QUICK / APP soft-closing wrapping seat & cover, closed, on the APP wall hung wc, on a grey wall"
+      },
+      "caption": {
+        "el": "Κάθισμα: QUICK / APP soft-closing wrapping seat & cover · Λεκάνη: APP wall hung wc",
+        "en": "Seat: QUICK / APP soft-closing wrapping seat & cover · WC: APP wall hung wc"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/ceramica-flaminia/ceramica-flaminia-app-qkcw07/lk-qkcw07-imm-prod-2.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "QUICK / APP soft-closing wrapping seat & cover, κάθισμα με καπάκι που καλύπτει περιμετρικά, με απαλό κλείσιμο",
+        "en": "QUICK / APP soft-closing wrapping seat & cover, soft-closing wrapping seat & cover"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     }
   },
   "imageMode": "isolated",

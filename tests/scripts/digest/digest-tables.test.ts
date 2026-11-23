@@ -92,6 +92,36 @@ describe("a misprinted cell of a table of configurations", () => {
   });
 });
 
+// Round 17, wave 8 (the owner's «Yes, the same rule» for Street's «prof.»): a column the sidecar marks `words: true` gives
+// its cells the Greek of the site's word list on Greek pages (prof. as βάθος), figures and codes as printed, the English
+// page the printed text; every other column stays as printed, and the record's unknown names the words translated.
+describe("a column of a table of configurations whose printed words read in Greek", () => {
+  const worded = (at: number) =>
+    configured({ columns: CONFIGURATIONS.columns.map((column, index) => (index === at ? { ...column, words: true } : column)) });
+
+  it("gives each cell of the marked column the word list's Greek, the printed text in English, and leaves the others as printed", () => {
+    const { collection } = digestCollection(input(withRows, worded(1)));
+    expect(collection.configurations?.rows.map((row) => row.cells.article)).toEqual([
+      { el: "RIVA240 βάθος 40 + RIVA4045 βάθος 40", en: "RIVA240 prof. 40 + RIVA4045 prof. 40" },
+      { el: "RIVA247 βάθος 47", en: "RIVA247 prof. 47" },
+    ]);
+    expect(collection.configurations?.rows.map((row) => row.cells.materialEn)).toEqual(["Marble as per our samples.", "Marble as per our samples."]);
+    expect(collection.unknown).toContain(
+      "The source prints no Greek: on the Greek page the configurations table gives the printed words «prof.» as «βάθος», through the site's word list (scripts/lib/digest/words.ts); figures, units, codes and names stay as printed, and the English page shows them as printed. The Greek awaits the owner's review.",
+    );
+    expect(() => CollectionSchema.parse(collection)).not.toThrow();
+  });
+
+  it("writes nothing in Greek and no sentence where no column is marked", () => {
+    const { collection } = digestCollection(input(withRows, configured()));
+    expect(collection.unknown?.some((line) => line.includes("configurations table gives"))).toBe(false);
+  });
+
+  it("refuses the mark on a column none of whose cells prints a word of the list", () => {
+    expect(() => digestCollection(input(withRows, worded(2)))).toThrow(/site\.json: configurations\.columns\[2\]\.words: no configuration prints a word of the site's word list under "materialEn"/);
+  });
+});
+
 const MODELS = [
   { code: "RIVA353W", images: ["images/r-p10-1.jpeg"] },
   { code: "riva225", images: [] },

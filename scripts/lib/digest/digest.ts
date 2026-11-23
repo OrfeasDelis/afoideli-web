@@ -346,6 +346,7 @@ export function digestCollection(input: DigestInput): Digest {
     ...(charts.charts === undefined ? [] : [CHART_CAPTIONS_NOTE]),
     ...copyNote(ctx),
     ...technicalNote(technical?.words ?? []),
+    ...wordsNote("the configurations table gives", configurations?.words ?? []),
     ...wordsNote("the key facts give", [...new Set(keyFacts.flatMap((fact) => fact.words))]),
   ];
   const designer = collected.collection.designer ?? null;
@@ -378,7 +379,7 @@ export function digestCollection(input: DigestInput): Digest {
     formatGroups: [...site.formatGroups],
     media: media.media,
     ...(technical === undefined ? {} : { technical: technical.table }),
-    ...(configurations === undefined ? {} : { configurations }),
+    ...(configurations === undefined ? {} : { configurations: configurations.table }),
     ...(codes === undefined ? {} : { codes }),
     ...(charts.charts === undefined ? {} : { charts: [...charts.charts] }),
     downloads: downloads(ctx),

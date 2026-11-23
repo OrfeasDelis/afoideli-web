@@ -14,7 +14,7 @@ import { CATEGORY_BRAND_LINES } from "./category-brands";
 import { categoryIds, navCategories, navCategoryIds, type NavCategoryId } from "./nav";
 
 export interface BrandEntry {
-  /** The brand's slug: its name in lower case, with hyphens. */
+  /** The brand's slug: its name in lower case, accents left off, with hyphens. */
   readonly id: string;
   /** The brand's name as the business writes it. */
   readonly name: string;
@@ -29,7 +29,17 @@ const NAMES = [
   "Effe", "Scavolini", "Original Parquet", "Euval", "Inda", "Tubes", "Ceràmica Ferrés",
 ] as const;
 
-const slug = (name: string): string => name.toLowerCase().replace(/\s+/g, "-");
+/**
+ * A brand's id: its name in lower case, accents left off, words joined by hyphens (Ceràmica Ferrés: ceramica-ferres), as a
+ * record's slug is written (SLUG_PATTERN), so that a listed maker's brand record joins its entry; and as its logo file is
+ * named (lib/brand-logos.ts), since a file's address carries no escape (proxy.ts answers one 400).
+ */
+const slug = (name: string): string =>
+  name
+    .normalize("NFD")
+    .replace(/\p{M}/gu, "")
+    .toLowerCase()
+    .replace(/\s+/g, "-");
 
 function categoriesOf(name: string): readonly NavCategoryId[] {
   return (Object.entries(CATEGORY_BRAND_LINES) as readonly [NavCategoryId, string][])

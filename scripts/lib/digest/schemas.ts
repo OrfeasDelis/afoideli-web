@@ -215,6 +215,15 @@ const ProductItem = z.strictObject({
   finishParts: z.strictObject({ names: z.array(Copy).min(1, { error: "names a part" }), proof: NonEmpty }).optional(),
   /** The alt text of a picture it shows, by file, written once the picture was seen (the generic line names only the product). */
   alts: z.record(z.string(), Copy).default({}),
+  /**
+   * Round 17, wave 8 (the owner's answer on Flaminia App's seats: room photographs in a seat's own gallery, «captioned by
+   * role»): a picture's caption, by file, written once the picture was seen: the products it shows, each by its role in
+   * both languages and by its printed code, with the proof that ties the picture to them. Each code is a product of
+   * collected.json that the picture's file name prints; each role's English is words of that product's printed type line.
+   */
+  captions: z
+    .record(z.string(), z.strictObject({ shows: z.array(z.strictObject({ role: Copy, product: NonEmpty })).min(1, { error: "names at least one product" }), proof: NonEmpty }))
+    .default({}),
   /** A finish tied to its own picture, with the proof (the picture's page names the finish). */
   finishImages: z.array(z.strictObject({ finish: NonEmpty, image: NonEmpty, proof: NonEmpty })).default([]),
   /**
@@ -326,13 +335,17 @@ export const SiteSidecarSchema = z.strictObject({
   media: z.strictObject({ card: Picture, hero: Picture.optional(), portraits: z.tuple([Picture, Picture]).optional(), wide: Picture.optional() }),
   downloads: z.array(z.strictObject({ document: NonEmpty, label: Copy })).default([]),
   technical: TechnicalMap.optional(),
-  /** The configurations collected.json prints (Street's sheet): the columns shown, by the row key holding each value, and whether every row has been read. */
+  /**
+   * The configurations collected.json prints (Street's sheet): the columns shown, by the row key holding each value, and
+   * whether every row has been read. A column marked `words: true` (round 17, wave 8: the owner's «Yes, the same rule» for
+   * Street's «prof.») gives its cells the site's word list's Greek on Greek pages, figures and codes as printed.
+   */
   configurations: z
     .strictObject({
       source: Copy,
       complete: z.boolean(),
       note: Copy.optional(),
-      columns: z.array(z.strictObject({ value: NonEmpty, label: Copy })).min(1, { error: "names at least one column" }),
+      columns: z.array(z.strictObject({ value: NonEmpty, label: Copy, words: z.literal(true).optional() })).min(1, { error: "names at least one column" }),
       /**
        * A cell the maker misprinted («WHITINN WALLS»), shown as the maker's own words printed under the same column on
        * another row («WITHIN WALLS»); the note, saying which pages print what, goes to the record's unknown.

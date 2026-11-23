@@ -42,7 +42,9 @@ export const BrandSchema = z.strictObject({
 /**
  * Round 17, wave 5 (Antonio Lupi Street): configurations as a sheet prints them, one row per configuration, each cell the
  * printed value (null where the row prints none), in the columns named; `complete` false says rows are still unread, and
- * the note says which.
+ * the note says which. Round 17, wave 8 (the owner's «Yes, the same rule» for Street's «prof.»): a cell is text, as
+ * printed in one string, or in both languages where the Greek page gives the printed words in Greek, figures and codes as
+ * printed, the English the printed text.
  */
 export const ConfigurationTable = z
   .strictObject({
@@ -50,7 +52,7 @@ export const ConfigurationTable = z
     complete: z.boolean(),
     note: Localized.optional(),
     columns: z.array(z.strictObject({ key: NonEmpty, label: Localized })).min(1),
-    rows: z.array(z.strictObject({ cells: z.record(z.string(), NonEmpty.nullable()) })),
+    rows: z.array(z.strictObject({ cells: z.record(z.string(), z.union([NonEmpty, z.strictObject({ el: NonEmpty, en: NonEmpty })]).nullable()) })),
   })
   .superRefine((table, ctx) => {
     if (!table.complete && table.note === undefined) ctx.addIssue({ code: "custom", path: ["note"], message: "a table that is not complete says why" });
