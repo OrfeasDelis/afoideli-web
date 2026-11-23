@@ -385,7 +385,7 @@ for (const [lang, words] of [
     await open(page, `${prefix}/contact`);
     const chips = page.locator("#enquiry .ad-chiprow").getByRole("button");
     await expect(chips).toHaveCount(2);
-    await expect(chips.first()).toContainText("Kaolin · GROOVE · 5x30 cm - 2”x12” · 8\u00a0mm · KO007");
+    await expect(chips.first()).toContainText("Kaolin · GROOVE · 5x30\u00a0cm - 2”x12” · 8\u00a0mm · KO007");
     await fill(page, words, { name: "Tile Visitor", email: "tiles@example.com", message: "Kore" });
     const before = mail.received.length;
     await page.locator("#enquiry form").getByRole("button", { name: words.tpl.enquiryForm.submit }).click();
@@ -394,7 +394,7 @@ for (const [lang, words] of [
     // Each selection at its Greek address, whichever language's page saved it (BR-26).
     const at = `http://localhost:${PORT}/collections/kronos-kore`;
     expect(lastMail().body).toContain(
-      `Από τη λίστα επιλογών:\r\n- Kronos Kore · Kaolin · GROOVE · 5x30 cm - 2”x12” · 8\u00a0mm · KO007 (${at}?col=kaolin&sur=groove)\r\n- Kronos Kore · Forest · GROOVE · 5x30 cm - 2”x12” · 8\u00a0mm · KO012 (${at}?col=forest&sur=groove)\r\nShowroom:`,
+      `Από τη λίστα επιλογών:\r\n- Kronos Kore · Kaolin · GROOVE · 5x30\u00a0cm - 2”x12” · 8\u00a0mm · KO007 (${at}?col=kaolin&sur=groove)\r\n- Kronos Kore · Forest · GROOVE · 5x30\u00a0cm - 2”x12” · 8\u00a0mm · KO012 (${at}?col=forest&sur=groove)\r\nShowroom:`,
     );
     await page.context().close();
   });
@@ -434,7 +434,7 @@ for (const [lang, words] of [
     const form = page.locator("#enquiry form");
     await expect(form.locator("input[name='type'][value='samples']")).toBeChecked();
     await expect(form.locator(".ad-chiprow").getByRole("button")).toHaveCount(2);
-    await expect(form.locator(".ad-chiprow")).toContainText("Kronos Kore · Forest · GROOVE · 5x30 cm - 2”x12” · 8\u00a0mm · KO012");
+    await expect(form.locator(".ad-chiprow")).toContainText("Kronos Kore · Forest · GROOVE · 5x30\u00a0cm - 2”x12” · 8\u00a0mm · KO012");
     await fill(page, words, { name: "Samples Visitor", email: "samples@example.com", message: "Kore" });
     const before = mail.received.length;
     await form.getByRole("button", { name: words.tpl.enquiryForm.submit }).click();
@@ -442,7 +442,7 @@ for (const [lang, words] of [
     expect(mail.received).toHaveLength(before + 1);
     const body = lastMail().body;
     expect(body).toContain("Αίτημα: Δείγματα\r\nΣχετικά με: Kronos Kore\r\n");
-    expect(body).toContain(`Επιλογές:\r\n- Kronos Kore · Forest · GROOVE · 5x30 cm - 2”x12” · 8\u00a0mm · KO012 (http://localhost:${PORT}/collections/kronos-kore?col=forest&sur=groove)\r\n`);
+    expect(body).toContain(`Επιλογές:\r\n- Kronos Kore · Forest · GROOVE · 5x30\u00a0cm - 2”x12” · 8\u00a0mm · KO012 (http://localhost:${PORT}/collections/kronos-kore?col=forest&sur=groove)\r\n`);
     await page.context().close();
   });
 
