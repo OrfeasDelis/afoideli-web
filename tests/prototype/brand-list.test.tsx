@@ -96,12 +96,13 @@ describe("an added brand's page", () => {
 });
 
 describe("Home's category tiles", () => {
-  it("name the brands of the collections a category lists, in the brand list's order (BR-04)", async () => {
+  it("name the brands of the collections a category lists and of its products of no collection, in the brand list's order (BR-04)", async () => {
     const entries = await categoryEntries("el");
     const list = await linkedBrands();
     for (const entry of entries) {
-      // A tile's line counts collections only: a brand whose products there belong to no collection is not named (wave 8).
-      const makers = new Set((await listCollections("el", { category: entry.id })).items.map((card) => card.brand.slug));
+      // Wave 9 (the owner's «Name those brands too»): a brand whose products there belong to no collection is named too.
+      const [collections, products] = await Promise.all([listCollections("el", { category: entry.id }), listProducts("el", { category: entry.id })]);
+      const makers = new Set([...collections.items.map((card) => card.brand.slug), ...products.items.filter((card) => card.collection === null).map((card) => card.brand.slug)]);
       const listed = list.filter((brand) => makers.has(brand.id)).map((brand) => brand.name);
       expect(entry.line, entry.id).toBe(listed.join(" · "));
     }

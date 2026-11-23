@@ -1,5 +1,6 @@
-// The product categories as the menu and the Home page show them: each with its address, the brands of the collections it
-// lists (brands.ts, BR-04), and a photograph. A category that holds records at this stage shows its own first record's photograph (round 17,
+// The product categories as the menu and the Home page show them: each with its address, the brands of the collections and
+// of the products of no collection it lists (brands.ts, BR-04; wave 9), and a photograph. A category that holds records at
+// this stage shows its own first record's photograph (round 17,
 // wave 8, CN-04, the owner's answer of 2026-11-22), with the alternative text the record gives: the card photograph of its
 // first collection, else of its first product, whose rights the record states as cleared, in the listings' order read in
 // Greek (lib/content's getCategoryPhotograph). That order is each record's own `order`, then its name, then its id, so a
@@ -27,7 +28,7 @@ export interface CategoryEntry {
   readonly id: string;
   readonly label: string;
   readonly href: string;
-  /** The brands of the collections the category lists at this stage, in the brand list's order; "" when none (BR-04). */
+  /** The brands of the collections and the products of no collection the category lists at this stage, in the brand list's order; "" when none (BR-04; wave 9). */
   readonly line: string;
   /** What the category shows, or null for the system's missing-image placeholder. */
   readonly image: ImageView;
