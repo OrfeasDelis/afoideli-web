@@ -110,7 +110,7 @@
     "group": "inputs",
     "status": "open",
     "blocksLaunch": false,
-    "evidence": "I-09: \"He has it (the answers were not typed)\". Now nine flagged records, not two: Cielo 347, Decor Walther BROWNIE AWB, Inda Creta, Kona, Panarea 45 and 50, Treemme RWIT 2C03 CC 50, Zebis SMILE 120, Zucchetti ZOX379 (simulated production gate refuses each: prod-sim/result.txt).",
+    "evidence": "I-09: \"He has it (the answers were not typed)\". Now nine flagged records, not two: Cielo 347, Decor Walther BROWNIE AWB, Inda Creta, Kona, Panarea 45 and 50, Treemme RWIT 2C03 CC 50, Zebis SMILE 120, Zucchetti ZOX379 (simulated production gate refuses each: prod-sim/result.txt). Wave 8 (2026-11-23): eight flagged records now; SMILE 120 is no longer flagged, its lacquer code left off the page until Zebis answers (CN-08, awaiting the owner's confirmation).",
     "from": [
       "R-09",
       "I-09",
@@ -477,7 +477,7 @@
     "group": "build",
     "status": "open",
     "blocksLaunch": false,
-    "evidence": "The wordmark is still requested at w=1920 for a ~130px logo (HTML of /products/zucchetti-zox5515 on :3412). The demo chunk and the fonts were not re-measured here.",
+    "evidence": "The wordmark is still requested at w=1920 for a ~130px logo (HTML of /products/zucchetti-zox5515 on :3412). The demo chunk and the fonts were not re-measured here. Wave 8 (2026-11-23): Home's logos and the header wordmark are fetched at their size (BR-17, w8-pages.md). The demo chunk and the fonts were not measured again.",
     "from": [
       "R-38"
     ],
@@ -514,7 +514,7 @@
     "group": "build",
     "status": "open",
     "blocksLaunch": false,
-    "evidence": "Not built: no rotation in lib/agent-api; one acceptPdfActions covers every PDF of a changeset (lib/agent-api/publish.ts:84).",
+    "evidence": "Not built: no rotation in lib/agent-api; one acceptPdfActions covers every PDF of a changeset (lib/agent-api/publish.ts:84). Wave 8 (2026-11-23): the audit log is renamed at 16 MB and the newest 32 kept (CD-17, w8-publish.md). Per-file PDF consent is not built.",
     "from": [
       "R-41"
     ],
@@ -628,7 +628,7 @@
     "group": "build",
     "status": "open",
     "blocksLaunch": true,
-    "evidence": "The three stale e2e failures are fixed (f7e6eae; Chrome suite 417 passed, 2 skipped on 495ae08). npm run check as one command has never passed anywhere: its e2e step runs Playwright's Chromium, Firefox and WebKit (playwright.config.ts), and Firefox and WebKit exist on no machine that ran it.",
+    "evidence": "The three stale e2e failures are fixed (f7e6eae; Chrome suite 417 passed, 2 skipped on 495ae08). npm run check as one command has never passed anywhere: its e2e step runs Playwright's Chromium, Firefox and WebKit (playwright.config.ts), and Firefox and WebKit exist on no machine that ran it. Wave 8 (2026-11-23): the gate now measures coverage of the server-side code (CN-29), and every step passed on the merged tree with Chromium alone (DECISIONS.md, wave 8). Firefox and WebKit still exist on no machine that ran it.",
     "from": [
       "R-50"
     ],
@@ -662,9 +662,9 @@
     "id": "R-53",
     "title": "Which documents describe the site",
     "group": "decisions",
-    "status": "open",
+    "status": "done",
     "blocksLaunch": false,
-    "evidence": "D-13: one rewrite of CLAUDE.md, then freeze. Not done; CLAUDE.md is GitHub's text of 2026-11-20 and is untrue in the places this audit lists (CN-01). A corrected text is drafted as CLAUDE.proposed.md.",
+    "evidence": "D-13: one rewrite of CLAUDE.md, then freeze. Not done; CLAUDE.md is GitHub's text of 2026-11-20 and is untrue in the places this audit lists (CN-01). A corrected text is drafted as CLAUDE.proposed.md. Wave 8 (2026-11-23): CLAUDE.md is the corrected copy he adopted (c7015f2), corrected a last time after the cleanup and frozen by his word (DECISIONS.md, wave 8).",
     "from": [
       "R-53",
       "D-13",
@@ -1057,7 +1057,7 @@
     "group": "build",
     "status": "open",
     "blocksLaunch": true,
-    "evidence": "Every record marked published in a scratch copy, then content:check --stage=production: 33 problems in 14 files (prod-sim/result.txt): the site record (12 placeholders) and the two showrooms (22 each), the nine flagged records (R-09), Florim SensiTerre's technical table with 16 null cells and Glam Luxe's with 2 null cells and 3 unread norms. SensiTerre's 16 nulls are on no wave's Open list (wave 6 names only Glam Luxe's three norms).",
+    "evidence": "Every record marked published in a scratch copy, then content:check --stage=production: 33 problems in 14 files (prod-sim/result.txt): the site record (12 placeholders) and the two showrooms (22 each), the nine flagged records (R-09), Florim SensiTerre's technical table with 16 null cells and Glam Luxe's with 2 null cells and 3 unread norms. SensiTerre's 16 nulls are on no wave's Open list (wave 6 names only Glam Luxe's three norms). Wave 8 (2026-11-23): 26 problems now stop publication, down from 33: 15 Florim technical cells, 8 flagged records, and the site and showroom texts (CN-02, w8-records.md).",
     "from": [
       "wave 6 Open (Glam Luxe's norms)",
       "R-17"
@@ -1083,7 +1083,7 @@
     "group": "decisions",
     "status": "open",
     "blocksLaunch": true,
-    "evidence": "public/categories/credits.json marks all six «review». Home shows them for Καθρέπτες, Wellness, Καλοριφέρ, Παρκέ, Σκίαστρα and Καμπίνες, though five of those categories now hold records with cleared photographs (components/prototype/categories.ts photographOf: the web photograph wins in the default branch). The same six stand on /credits and /categories/enclosures.",
+    "evidence": "public/categories/credits.json marks all six «review». Home shows them for Καθρέπτες, Wellness, Καλοριφέρ, Παρκέ, Σκίαστρα and Καμπίνες, though five of those categories now hold records with cleared photographs (components/prototype/categories.ts photographOf: the web photograph wins in the default branch). The same six stand on /credits and /categories/enclosures. Wave 8 (2026-11-23): a category with records shows its own first cleared photograph and the round 12 photograph stands only where a category is empty (CN-04, w8-catalogue.md). Whether the round 12 photographs are cleared on the owner's statement is before him.",
     "from": [
       "R-01 remainder",
       "round 12"
@@ -1094,13 +1094,13 @@
     "id": "N-04",
     "title": "The decimal mark inside printed values",
     "group": "decisions",
-    "status": "open",
+    "status": "done",
     "blocksLaunch": false,
-    "evidence": "Wave 1 Open, never answered. English pages show «Specific gravity 2.600 kg/m³» (Euval Matheria) and 229 decimal commas; Greek pages show 12 decimal points («Πλάτος 11.5 cm», Decor Walther); Nostromo's English tables mix «0,5» headers with «2.34» cells (crawl of :3412).",
+    "evidence": "Wave 1 Open, never answered. English pages show «Specific gravity 2.600 kg/m³» (Euval Matheria) and 229 decimal commas; Greek pages show 12 decimal points («Πλάτος 11.5 cm», Decor Walther); Nostromo's English tables mix «0,5» headers with «2.34» cells (crawl of :3412). Wave 8 (2026-11-23): the owner answered \"Figures exactly as printed, in both languages\"; Nostromo's flow tables follow it and CLAUDE.md's Units rule says so (CN-05, docs/round-17/w8-records.md).",
     "from": [
       "wave 1 Open (decimal mark)"
     ],
-    "next": "CN-05."
+    "next": ""
   },
   {
     "id": "N-05",
@@ -1119,25 +1119,25 @@
     "id": "N-06",
     "title": "Nostromo and Octo X still come from the old importer",
     "group": "build",
-    "status": "open",
+    "status": "replaced",
     "blocksLaunch": false,
-    "evidence": "Wave 2 Open, unchanged: their use lists (40 of 42 Nostromo records) were set by hand, and scripts/lib/scraped/ has no notion of use, so npm run import:scraped would drop them; the same importer converts decimal points (translate.ts decimalComma).",
+    "evidence": "Wave 2 Open, unchanged: their use lists (40 of 42 Nostromo records) were set by hand, and scripts/lib/scraped/ has no notion of use, so npm run import:scraped would drop them; the same importer converts decimal points (translate.ts decimalComma). Wave 8 (2026-11-23): the owner chose \"Keep all four by hand and delete the old importer\": the importers and their tests are deleted, and Nostromo, Poetica, Octo X and Itaca are kept by hand until they are collected again (RD-04, CN-18, w8-records.md).",
     "from": [
       "wave 2 Open (records)"
     ],
-    "next": "Move them to the digest."
+    "next": ""
   },
   {
     "id": "N-07",
     "title": "What the owner reviews is not what launches",
     "group": "decisions",
-    "status": "open",
+    "status": "done",
     "blocksLaunch": false,
-    "evidence": "In review the demo draws /brands/kronos and /brands/florim (BrandView, app/[locale]/(site)/brands/[brand]/page.tsx:40) and Home's Tiles and Bathroom furniture tiles (st-configurations, highline-5); at production the record pages and first-record photographs replace them (demo-catalogue.ts).",
+    "evidence": "In review the demo draws /brands/kronos and /brands/florim (BrandView, app/[locale]/(site)/brands/[brand]/page.tsx:40) and Home's Tiles and Bathroom furniture tiles (st-configurations, highline-5); at production the record pages and first-record photographs replace them (demo-catalogue.ts). Wave 8 (2026-11-23): in review as at launch, the Kronos and Florim brand pages and Home's tiles come from the records; Highline, Backwall and Flow stay until launch by his word (RD-06, CN-07, w8-catalogue.md).",
     "from": [
       "D-03"
     ],
-    "next": "CN-07."
+    "next": ""
   },
   {
     "id": "N-08",
@@ -1155,9 +1155,9 @@
     "id": "N-09",
     "title": "A 404 under /_next/static/ without a Content-Security-Policy",
     "group": "build",
-    "status": "open",
+    "status": "done",
     "blocksLaunch": false,
-    "evidence": "Wave 2 Open, unchanged: curl -I :3412/_next/static/chunks/nothing-here.js answers 404 with no content-security-policy header; a missing page's 404 carries one.",
+    "evidence": "Wave 2 Open, unchanged: curl -I :3412/_next/static/chunks/nothing-here.js answers 404 with no content-security-policy header; a missing page's 404 carries one. Wave 8 (2026-11-23): a missing file under /_next/static/ answers 404 with a Content-Security-Policy (BR-21, w8-edge.md; curl on the merged build, 2026-11-23).",
     "from": [
       "wave 2 Open (catalogue)"
     ],
@@ -1194,9 +1194,9 @@
     "id": "N-12",
     "title": "«Σκίαστρα» or celosías, and its English name",
     "group": "decisions",
-    "status": "open",
+    "status": "done",
     "blocksLaunch": false,
-    "evidence": "Round 12 Open and R-20's sub-question, never answered. The English site says «Celosias» (content/taxonomy/categories.json:260); the owner's own list and the approval page say «Sunbreaks».",
+    "evidence": "Round 12 Open and R-20's sub-question, never answered. The English site says «Celosias» (content/taxonomy/categories.json:260); the owner's own list and the approval page say «Sunbreaks». Wave 8 (2026-11-23): the owner answered \"Sunbreaks\"; the English pages say so (CN-31, w8-records.md).",
     "from": [
       "round 12 Open",
       "R-20"
@@ -1222,7 +1222,7 @@
     "group": "inputs",
     "status": "open",
     "blocksLaunch": false,
-    "evidence": "Beat's sixteen files (refused by the downloader), Flaminia's two seats' nine files (manifest-w6-structure.jsonl), Antonio Lupi's held-back photographs (wave 6 Open).",
+    "evidence": "Beat's sixteen files (refused by the downloader), Flaminia's two seats' nine files (manifest-w6-structure.jsonl), Antonio Lupi's held-back photographs (wave 6 Open). Wave 8 (2026-11-23): Flaminia's two seats' files are saved and on their pages (w8b-leftovers.md). Beat's sixteen files and Antonio Lupi's photographs remain.",
     "from": [
       "wave 5 Open",
       "wave 6 Open"
@@ -1261,7 +1261,7 @@
     "group": "decisions",
     "status": "open",
     "blocksLaunch": false,
-    "evidence": "Whether his rule for Greek words covers 4Design's size lines and mill spacing, Street's «prof.» and Testadura's type lines in capitals; whether a colour chart opens at full size; whether collection listings stand two across on a phone; whether a seat's page shows the room photographs it appears in; whether Kronos Crush is filed under «Όψη terrazzo»; the order of the taps row (DECISIONS wave 6 Open).",
+    "evidence": "Whether his rule for Greek words covers 4Design's size lines and mill spacing, Street's «prof.» and Testadura's type lines in capitals; whether a colour chart opens at full size; whether collection listings stand two across on a phone; whether a seat's page shows the room photographs it appears in; whether Kronos Crush is filed under «Όψη terrazzo»; the order of the taps row (DECISIONS wave 6 Open). Wave 8 (2026-11-23): answered on 2026-11-22 and built: the Greek-words rule, the colour charts, listings two across on phones, the seats' room photographs, each tile collection under the look its maker prints. Left: the order of the taps row.",
     "from": [
       "wave 6 Open"
     ],
@@ -1271,9 +1271,9 @@
     "id": "N-18",
     "title": "Known defects named in wave 6",
     "group": "build",
-    "status": "open",
+    "status": "done",
     "blocksLaunch": false,
-    "evidence": "Opening a technical table at 390px widens the page; tests/agent-api/media.test.ts can time out at 5 s under load (wave 6 Known).",
+    "evidence": "Opening a technical table at 390px widens the page; tests/agent-api/media.test.ts can time out at 5 s under load (wave 6 Known). Wave 8 (2026-11-23): a collection page's open technical table scrolls inside its own region at every width (BR-05, w8-pages.md), and the media test runs in 0.1 s (CD-13, w8-gate.md).",
     "from": [
       "wave 6 Open (Known)"
     ],
@@ -1397,7 +1397,7 @@
     "group": "build",
     "status": "open",
     "blocksLaunch": false,
-    "evidence": "Not launch items for 34 collections (16:25). Measured here: content/ 3.4 MB of JSON; the largest record (Poetica) sits far inside the agent API's caps (155 of 2,000 list items, 26 of 200 keys, 7 of 16 levels, 1,338 of 25,000 values).",
+    "evidence": "Not launch items for 34 collections (16:25). Measured here: content/ 3.4 MB of JSON; the largest record (Poetica) sits far inside the agent API's caps (155 of 2,000 list items, 26 of 200 keys, 7 of 16 levels, 1,338 of 25,000 values). Wave 8 (2026-11-23): the search list left the pages and is fetched on first use (CD-01, w8-search.md). Pictures out of git, paging and the search on the server remain.",
     "from": [
       "16:25 scale"
     ],
