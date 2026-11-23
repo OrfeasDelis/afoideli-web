@@ -3,12 +3,15 @@
 // χαρακτηριστικά» on a phone leaves the page as wide as the window, and the table scrolls sideways inside its own labelled
 // region, its first column pinned, as CLAUDE.md 6 asks and as the product sheet already does. The pages are derived from
 // the records, in Greek and in English, at 390px and 320px. From the first breakpoint up the open table never widens the
-// page either. No colour literal appears in this file (npm run verify scans it).
+// page either. Wave 9 (the owner's answer of 23 November: "Fix it the same way"): every product sheet whose record holds a
+// technical table, whose pinned column covered every value on a phone, at the five widths of the owner's question. No
+// colour literal appears in this file (npm run verify scans it).
 import { expect, test, type Page } from "@playwright/test";
 import { openHydrated } from "./hydration.ts";
-import { collectionsWithTechnical } from "./records.ts";
+import { collectionsWithTechnical, productsWithTechnical } from "./records.ts";
 
 const PAGES = collectionsWithTechnical();
+const SHEETS = productsWithTechnical();
 
 /** The page's sideways scroll, and each technical region's box against what it holds. */
 async function measure(page: Page): Promise<{ readonly over: number; readonly regions: readonly { label: string | null; right: number; client: number; scroll: number; overflowX: string; pinned: string | null }[] }> {
@@ -112,4 +115,59 @@ for (const width of [761, 1024, 1051, 1100, 1200, 1440]) {
       for (const region of regions) expect(region.right, `${path} at ${width}px`).toBeLessThanOrEqual(width);
     }
   });
+}
+
+/** Each region's first value, with the region scrolled to its start: its cell's width and how much of it shows beside the pinned column. */
+async function firstValues(page: Page): Promise<readonly { readonly cell: number; readonly shown: number }[]> {
+  return page.evaluate(() =>
+    [...document.querySelectorAll("main .fb-collection-disclosure .ad-tablewrap")].map((region) => {
+      region.scrollLeft = 0;
+      const box = region.getBoundingClientRect();
+      const column = region.querySelector("tbody th")?.getBoundingClientRect().width ?? 0;
+      const cell = region.querySelector("tbody tr td")?.getBoundingClientRect();
+      if (cell === undefined) return { cell: 0, shown: 0 };
+      return { cell: cell.width, shown: Math.min(cell.right, box.left + region.clientWidth) - Math.max(cell.left, box.left + column) };
+    }),
+  );
+}
+
+test("the records hold product sheets with technical tables to test", () => {
+  expect(SHEETS.length).toBeGreaterThan(0);
+});
+
+// Wave 9: a product sheet's technical table as a collection page's. Below 1051px the pinned column takes the same bounds
+// and its labels wrap, so at every width the page stays as wide as the window, the table scrolls in its labelled region
+// with its first column pinned, and the first value shows whole beside that column.
+for (const [width, room] of [
+  [320, 120],
+  [390, 180],
+  [761, 450],
+  [1024, 700],
+  [1440, 0],
+] as const) {
+  for (const lang of ["el", "en"] as const) {
+    test(`at ${width}px every product sheet's open technical table (${lang}) scrolls in its region and shows its first value beside the pinned column`, async ({ page }) => {
+      test.setTimeout(180_000);
+      await page.setViewportSize({ width, height: 900 });
+      for (const path of SHEETS) {
+        const address = lang === "el" ? path : `/en${path}`;
+        await openHydrated(page, address);
+        await openTechnical(page);
+        const { over, regions } = await measure(page);
+        expect(regions.length, address).toBeGreaterThan(0);
+        expect(over, `${address} at ${width}px`).toBeLessThanOrEqual(0);
+        for (const region of regions) {
+          expect(region.label, address).not.toBeNull();
+          expect(region.right, address).toBeLessThanOrEqual(width);
+          expect(region.overflowX, address).toBe("auto");
+          expect(region.pinned, address).toBe("sticky");
+        }
+        for (const { cell, shown } of await firstValues(page)) {
+          expect(cell, address).toBeGreaterThan(0);
+          expect(shown, `${address} at ${width}px: the first value beside the pinned column`).toBeGreaterThanOrEqual(cell - 1);
+        }
+        for (const { box, column } of await pinned(page)) expect(box - column, `${address} at ${width}px`).toBeGreaterThanOrEqual(room);
+      }
+    });
+  }
 }

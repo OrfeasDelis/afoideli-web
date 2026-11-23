@@ -47,6 +47,16 @@ export function collectionsWithCharts(): readonly string[] {
     .map((record) => `/collections/${record.slug}`);
 }
 
+/** What a test reads of a product record. */
+const Product = z.object({ slug: z.string(), technical: z.unknown().optional() });
+
+/** The product pages whose record holds a technical table (round 17, wave 9: shown in the sheet's closed disclosure). */
+export function productsWithTechnical(): readonly string[] {
+  return recordsOf("products", Product)
+    .filter((record) => record.technical !== undefined && record.technical !== null)
+    .map((record) => `/products/${record.slug}`);
+}
+
 /** Every showroom's page. */
 export function showroomPages(): readonly string[] {
   return recordsOf("showrooms", Slugged).map((record) => `/showrooms/${record.slug}`);
