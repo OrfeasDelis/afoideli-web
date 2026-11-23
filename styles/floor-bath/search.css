@@ -8,3 +8,15 @@
   font-size: 14px;
   font-weight: var(--weight-medium);
 }
+
+/* Wave 9 (the owner's answer of 2026-11-23, «Put them under the field»): below 1050px the menu panel's field has a line of
+   its own, and its picks, or the line that says nothing was found, stand under it across its width. The design's field is
+   a flex row (.header-search-field), which suits the header, where the picks' box lies over the page (absolute); in the
+   menu the box is in the flow (.menu-search .header-picks: static, 8px under the field), so the row set it beside the
+   field, in a narrow column. The row turned into a column keeps the design's own gap and margin. */
+@media (max-width: 1050px) {
+  .menu-search .header-search-field {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}

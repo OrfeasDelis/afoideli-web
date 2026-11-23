@@ -179,3 +179,35 @@ test.describe("Enter in the menu's field below 1050px (wave 9)", () => {
     });
   }
 });
+
+/** Where an element stands in the window, in whole pixels. */
+async function box(page: Page, selector: string): Promise<{ readonly left: number; readonly top: number; readonly right: number; readonly bottom: number }> {
+  const found = await page.locator(selector).first().boundingBox();
+  if (found === null) throw new Error(`${selector} is not drawn`);
+  return { left: Math.round(found.x), top: Math.round(found.y), right: Math.round(found.x + found.width), bottom: Math.round(found.y + found.height) };
+}
+
+// Wave 9 (the owner's answer of 2026-11-23, «Put them under the field»): below 1050px the menu's picks and its no-results
+// line stand under its field, across the field's width, where the design's flex row put them beside it in a narrow column.
+test.describe("the menu's picks below 1050px (wave 9)", () => {
+  for (const width of [390, 1024]) {
+    test(`stand under the field at ${width}px, as does the line that says nothing was found`, async ({ page }) => {
+      await page.setViewportSize({ width, height: 900 });
+      await openHydrated(page, "/contact");
+      const query = manyWord(await openMenuSearch(page));
+      await page.locator("#panel-search").pressSequentially(query, { delay: 20 });
+      await expect(page.locator(".menu-search .header-picks [role=option]").first()).toBeVisible();
+      const field = await box(page, "#panel-search");
+      const picks = await box(page, ".menu-search .header-picks");
+      expect(picks.top).toBeGreaterThanOrEqual(field.bottom);
+      expect([picks.left, picks.right]).toEqual([field.left, field.right]);
+      await page.locator("#panel-search").fill("");
+      await page.locator("#panel-search").pressSequentially("zqxjw", { delay: 20 });
+      await expect(page.locator(".menu-search .fb-search-none")).toBeVisible();
+      const none = await box(page, ".menu-search .fb-search-none");
+      const after = await box(page, "#panel-search");
+      expect(none.top).toBeGreaterThanOrEqual(after.bottom);
+      expect([none.left, none.right]).toEqual([after.left, after.right]);
+    });
+  }
+});
