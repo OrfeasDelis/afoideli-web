@@ -11,7 +11,7 @@ describe("exactTileSelection", () => {
     const kore = await getCollection("el", "kronos-kore");
     if (kore === null) throw new Error("no Kore record");
     const marked = { ...kore, colours: kore.colours.map((colour) => (colour.id === "kaolin" ? { ...colour, status: "unknown" as const } : colour.id === "shell" ? { ...colour, status: "unavailable" as const } : colour)) };
-    expect(exactTileSelection(marked, { col: "kaolin", sur: "natural" })).toMatchObject({ question: true, detail: ["5x30 cm - 2”x12”", "8 mm", "KO001"] });
+    expect(exactTileSelection(marked, { col: "kaolin", sur: "natural" })).toMatchObject({ question: true, detail: ["5x30 cm - 2”x12”", "8 mm", "KO001"] });
     expect(exactTileSelection(marked, { col: "shell", sur: "natural" })).toBeNull();
     expect(exactTileSelection(marked, { col: "desert", sur: "natural" })).toMatchObject({ question: false });
   });

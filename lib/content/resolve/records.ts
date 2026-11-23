@@ -1,6 +1,8 @@
 // The record pages' views: brand, collection, product, showroom, and the Moodboard stories (SITE_PLAN.md 2.3 to 2.6,
 // 2.11). Each routed view carries its own href, its alternates and its metadata; references become cards or RefViews.
+// Every text is drawn with its figures joined to their units (common.ts; round 17, wave 9); codes stay as printed.
 import type { EnquiryType, RoutedType } from "../constants.ts";
+import { joinUnits } from "../../format.ts";
 import { ENQUIRY_ANCHOR, alternatesFor, contactPath, pagePath, pathFor } from "../routes.ts";
 import type { Brand, Collection, Localized, MoodboardStory, Product, Showroom } from "../schemas/index.ts";
 import type { BrandView, ChartView, CodeListView, CollectionView, ConfigurationTableView, EnquiryView, PageCommon, ProductView, ShowroomView, StoryView } from "../views.ts";
@@ -12,6 +14,7 @@ import {
   imagePair,
   imageView,
   legendView,
+  localized,
   materialView,
   optionView,
   optionalImage,
@@ -51,11 +54,11 @@ function enquiry(types: readonly EnquiryType[]): EnquiryView {
 export function brandView(ctx: Context, brand: Brand): BrandView {
   const card = brandCard(ctx, brand);
   return {
-    ...pageCommon(ctx, "brand", brand.slug, brand, brand.name, card.summary),
+    ...pageCommon(ctx, "brand", brand.slug, brand, card.name, card.summary),
     id: brand.id,
     slug: brand.slug,
-    name: brand.name,
-    legal: brand.legal,
+    name: card.name,
+    legal: brand.legal === undefined ? undefined : joinUnits(brand.legal),
     website: brand.website,
     summary: card.summary,
     body: texts(ctx, brand.body),
@@ -70,10 +73,10 @@ export function brandView(ctx: Context, brand: Brand): BrandView {
 
 function configurationsView(ctx: Context, table: NonNullable<Collection["configurations"]>): ConfigurationTableView {
   return {
-    source: table.source[ctx.locale],
+    source: localized(ctx, table.source),
     complete: table.complete,
-    note: table.note?.[ctx.locale] ?? null,
-    columns: table.columns.map((column) => ({ key: column.key, label: column.label[ctx.locale] })),
+    note: optionalLocalized(ctx, table.note) ?? null,
+    columns: table.columns.map((column) => ({ key: column.key, label: localized(ctx, column.label) })),
     // A cell in both languages (round 17, wave 8) reads in the page's language; one printed string reads the same in both.
     rows: table.rows.map((row) => ({ cells: Object.fromEntries(Object.entries(row.cells).map(([key, cell]) => [key, cell === null ? null : text(ctx, cell)])) })),
   };
@@ -81,18 +84,18 @@ function configurationsView(ctx: Context, table: NonNullable<Collection["configu
 
 function codesView(ctx: Context, list: NonNullable<Collection["codes"]>): CodeListView {
   return {
-    source: list.source[ctx.locale],
-    note: list.note?.[ctx.locale] ?? null,
+    source: localized(ctx, list.source),
+    note: optionalLocalized(ctx, list.note) ?? null,
     codes: list.codes.map((entry) => {
       const images = entry.photos.map((photo) => imageView(ctx, photo));
       return {
         code: entry.code,
         images: images.filter((image): image is NonNullable<typeof image> => image !== null),
         pending: images.filter((image) => image === null).length,
-        captions: entry.photos.flatMap((photo) => (photo.caption === undefined ? [] : [photo.caption[ctx.locale]])),
+        captions: entry.photos.flatMap((photo) => (photo.caption === undefined ? [] : [localized(ctx, photo.caption)])),
       };
     }),
-    builds: list.builds.map((build) => ({ name: build.name[ctx.locale], facts: build.facts.map((fact) => fact[ctx.locale]) })),
+    builds: list.builds.map((build) => ({ name: localized(ctx, build.name), facts: texts(ctx, build.facts) })),
   };
 }
 
@@ -110,16 +113,16 @@ export function collectionView(ctx: Context, collection: Collection): Collection
   const card = collectionCard(ctx, collection);
   const formats = Object.fromEntries(Object.entries(collection.formats).map(([key, rows]) => [key, rows.map((row) => formatRowView(ctx, row))]));
   return {
-    ...pageCommon(ctx, "collection", collection.slug, collection, collection.name, card.summary),
+    ...pageCommon(ctx, "collection", collection.slug, collection, card.name, card.summary),
     id: collection.id,
     slug: collection.slug,
-    name: collection.name,
+    name: card.name,
     brand: card.brand,
     back: { label: card.brand.name, href: card.brand.href, external: false },
     category: collection.category ?? null,
     sub: collection.sub ?? null,
     summary: card.summary,
-    intro: collection.intro[ctx.locale],
+    intro: localized(ctx, collection.intro),
     facts: card.facts,
     keyFacts: specRows(ctx, collection.keyFacts),
     colours: card.colours,
@@ -151,21 +154,21 @@ export function productView(ctx: Context, product: Product): ProductView {
   const card = productCard(ctx, product);
   const parent = card.collection ?? card.brand;
   return {
-    ...pageCommon(ctx, "product", product.slug, product, product.name, product.summary?.[ctx.locale] ?? product.type[ctx.locale]),
+    ...pageCommon(ctx, "product", product.slug, product, card.name, product.summary === null ? card.type : card.summary),
     id: product.id,
     slug: product.slug,
-    name: product.name,
+    name: card.name,
     brand: card.brand,
     collection: card.collection,
     back: { label: parent.name, href: parent.href, external: false },
     category: product.category ?? null,
     type: card.type,
-    summary: product.summary?.[ctx.locale] ?? "",
+    summary: card.summary,
     features: texts(ctx, product.features),
     formats: product.formats.map((row) => formatRowView(ctx, row)),
     formatLegend: legendView(ctx, product.formatLegend),
     finishes: product.finishes.map((finish) => optionView(ctx, finish)),
-    ...(product.finishParts === undefined ? {} : { finishParts: product.finishParts.map((part) => part[ctx.locale]) }),
+    ...(product.finishParts === undefined ? {} : { finishParts: texts(ctx, product.finishParts) }),
     keyFacts: specRows(ctx, product.keyFacts),
     technical: techTableView(ctx, product.technical),
     scope: scopeView(ctx, product.scope),
@@ -174,7 +177,7 @@ export function productView(ctx: Context, product: Product): ProductView {
     gallery: product.gallery.map((image) => imageView(ctx, image)),
     media: { card: card.image, pair: imagePair(ctx, product.media.pair), wide: optionalImage(ctx, product.media.wide) },
     detail: product.detail
-      ? { statement: product.detail.statement[ctx.locale], body: product.detail.body[ctx.locale], image: imageView(ctx, product.detail.image) }
+      ? { statement: localized(ctx, product.detail.statement), body: localized(ctx, product.detail.body), image: imageView(ctx, product.detail.image) }
       : undefined,
     statement: optionalLocalized(ctx, product.statement),
     imageMode: product.imageMode,
@@ -183,17 +186,17 @@ export function productView(ctx: Context, product: Product): ProductView {
 }
 
 export function showroomView(ctx: Context, showroom: Showroom): ShowroomView {
-  const name = showroom.name[ctx.locale];
+  const name = localized(ctx, showroom.name);
   const intro = optionalLocalized(ctx, showroom.intro);
   return {
-    ...pageCommon(ctx, "showroom", showroom.slug, showroom, name, intro ?? ctx.catalog.site.seo.description[ctx.locale]),
+    ...pageCommon(ctx, "showroom", showroom.slug, showroom, name, intro ?? localized(ctx, ctx.catalog.site.seo.description)),
     id: showroom.id,
     slug: showroom.slug,
     name,
-    address: [...showroom.address[ctx.locale]],
+    address: showroom.address[ctx.locale].map((line) => joinUnits(line)),
     phones: [...showroom.phones],
     email: showroom.email,
-    hours: showroom.hours.map((row) => ({ days: row.days[ctx.locale], daysShort: optionalLocalized(ctx, row.daysShort), time: row.time[ctx.locale] })),
+    hours: showroom.hours.map((row) => ({ days: localized(ctx, row.days), daysShort: optionalLocalized(ctx, row.daysShort), time: localized(ctx, row.time) })),
     maps: showroom.maps,
     intro,
     description: texts(ctx, showroom.description),
@@ -214,11 +217,11 @@ export function storyView(ctx: Context, story: MoodboardStory): StoryView {
     id: story.id,
     anchor: story.id,
     eyebrow: optionalLocalized(ctx, story.eyebrow),
-    title: story.title[ctx.locale],
-    body: story.body[ctx.locale],
+    title: localized(ctx, story.title),
+    body: localized(ctx, story.body),
     image: imageView(ctx, story.image),
     wide: optionalImage(ctx, story.wide),
     related: story.related.map((ref) => refView(ctx, ref.type, ref.id)),
-    credits: (story.credits ?? []).map((credit) => ({ role: credit.role[ctx.locale], name: credit.name })),
+    credits: (story.credits ?? []).map((credit) => ({ role: localized(ctx, credit.role), name: joinUnits(credit.name) })),
   };
 }

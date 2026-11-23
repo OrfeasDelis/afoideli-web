@@ -1,7 +1,12 @@
 // The resolvers of the shared stored types (SITE_PLAN.md 2.2) into their views: copy into the page's language, numbers
-// formatted by lib/format.ts, links into final hrefs, and a null inside a declared row into "[PLACEHOLDER]".
+// formatted by lib/format.ts, links into final hrefs, and a null inside a declared row into "[PLACEHOLDER]". Round 17,
+// wave 9 (the owner, 23 November: "Join them when the page is drawn, for every record"): every text a record gives a page,
+// its copy, names and printed values, is drawn with each figure joined to the unit printed after it (lib/format.ts,
+// joinUnits, the digest's own rule), through localized, text and texts or joinUnits itself; the stored value never changes.
+// A code and a norm are left as printed, since a visitor copies them as they are, and so are addresses, ids and contact
+// details, which are no text.
 import { PLACEHOLDER } from "../constants.ts";
-import { formatFileSize, formatMeasure } from "../../format.ts";
+import { formatFileSize, formatMeasure, joinUnits } from "../../format.ts";
 import { contactPath, pagePath } from "../routes.ts";
 import type {
   Action,
@@ -47,12 +52,18 @@ const NONE = "—";
 /** The system's separator in meta lines: "IT · EN", "Kronos · Washbasin". */
 export const LIST_SEPARATOR = " · ";
 
-export function optionalLocalized(ctx: Context, value: Localized | undefined): string | undefined {
-  return value === undefined ? undefined : value[ctx.locale];
+/** A localized text in the page's language, each figure joined to the unit printed after it. */
+export function localized(ctx: Context, value: Localized): string {
+  return joinUnits(value[ctx.locale]);
 }
 
+export function optionalLocalized(ctx: Context, value: Localized | undefined): string | undefined {
+  return value === undefined ? undefined : localized(ctx, value);
+}
+
+/** A text printed once for both languages, or written in each, as localized draws it. */
 export function text(ctx: Context, value: Text): string {
-  return typeof value === "string" ? value : value[ctx.locale];
+  return joinUnits(typeof value === "string" ? value : value[ctx.locale]);
 }
 
 /** A value in a declared row: null is unknown and reads [PLACEHOLDER]; published records hold none (2.8). */
@@ -61,11 +72,16 @@ export function rowValue(ctx: Context, value: Text | null): string {
 }
 
 export function texts(ctx: Context, values: readonly Localized[] | undefined): string[] {
-  return (values ?? []).map((value) => value[ctx.locale]);
+  return (values ?? []).map((value) => localized(ctx, value));
 }
 
 function shownView(ctx: Context, row: ShownRow): ShownView {
-  return { role: row.role, product: row.product, size: row.size, href: row.ref ? hrefOf(ctx, row.ref.type, row.ref.id) : undefined };
+  return {
+    role: joinUnits(row.role),
+    product: joinUnits(row.product),
+    size: row.size === null ? null : joinUnits(row.size),
+    href: row.ref ? hrefOf(ctx, row.ref.type, row.ref.id) : undefined,
+  };
 }
 
 /** An image with its file, or null: the template shows the system's placeholder in its place. */
@@ -75,7 +91,7 @@ export function imageView(ctx: Context, image: ImageRef): ImageView | null {
     src: image.src,
     width: image.width,
     height: image.height,
-    alt: image.alt[ctx.locale],
+    alt: localized(ctx, image.alt),
     caption: optionalLocalized(ctx, image.caption),
     position: image.position,
     shown: image.shown?.map((row) => shownView(ctx, row)),
@@ -101,14 +117,14 @@ export function targetHref(ctx: Context, target: LinkTarget): string {
 export function actionView(ctx: Context, action: Action): LinkView {
   const toContact = "page" in action.target && action.target.page === "contact" && (action.enquiry !== undefined || action.showroom !== undefined);
   return {
-    label: action.label[ctx.locale],
+    label: localized(ctx, action.label),
     href: toContact ? contactPath(ctx.locale, { type: action.enquiry, showroom: action.showroom }) : targetHref(ctx, action.target),
     external: "external" in action.target,
   };
 }
 
 export function navItemView(ctx: Context, item: NavItem): NavItemView {
-  return { id: item.id, label: item.label[ctx.locale], href: targetHref(ctx, item.target), external: "external" in item.target };
+  return { id: item.id, label: localized(ctx, item.label), href: targetHref(ctx, item.target), external: "external" in item.target };
 }
 
 export function optionView(ctx: Context, option: Option | ProductOption): OptionView {
@@ -125,9 +141,9 @@ export function optionView(ctx: Context, option: Option | ProductOption): Option
   return "image" in option && option.image !== undefined ? { ...view, image: option.image } : view;
 }
 
-/** A stored thickness in the page's language: a number of millimetres with its unit, or the text the supplier printed, unchanged. */
+/** A stored thickness in the page's language: a number of millimetres with its unit, or the text the supplier printed, its figures joined to their units. */
 export function thicknessText(ctx: Context, value: number | string): string {
-  return typeof value === "string" ? value : formatMeasure(value, "mm", ctx.locale);
+  return typeof value === "string" ? joinUnits(value) : formatMeasure(value, "mm", ctx.locale);
 }
 
 export function thicknessList(ctx: Context, values: readonly (number | string)[]): string[] {
@@ -135,7 +151,7 @@ export function thicknessList(ctx: Context, values: readonly (number | string)[]
 }
 
 export function surfaceView(ctx: Context, surface: Surface): SurfaceView {
-  return { id: surface.id, name: surface.name, desc: optionalLocalized(ctx, surface.desc), thickness: thicknessList(ctx, surface.thickness) };
+  return { id: surface.id, name: joinUnits(surface.name), desc: optionalLocalized(ctx, surface.desc), thickness: thicknessList(ctx, surface.thickness) };
 }
 
 export function formatRowView(ctx: Context, row: FormatRow): FormatRowView {
@@ -144,13 +160,13 @@ export function formatRowView(ctx: Context, row: FormatRow): FormatRowView {
     thickness: row.thickness === null ? PLACEHOLDER : thicknessText(ctx, row.thickness),
     codes: Object.fromEntries(Object.entries(row.codes).map(([option, code]) => [option, code ?? PLACEHOLDER])),
     grip: row.grip,
-    label: row.label,
+    label: row.label === undefined ? undefined : joinUnits(row.label),
     note: optionalLocalized(ctx, row.note),
   };
 }
 
 export function legendView(ctx: Context, legend: readonly FormatLegend[]): FormatLegendView[] {
-  return legend.map((entry) => ({ badge: entry.badge, meaning: entry.meaning[ctx.locale] }));
+  return legend.map((entry) => ({ badge: joinUnits(entry.badge), meaning: localized(ctx, entry.meaning) }));
 }
 
 export function materialView(material: Readonly<Record<string, Readonly<Record<string, MaterialImage>>>>): Record<string, Record<string, MaterialView>> {
@@ -163,7 +179,7 @@ export function materialView(material: Readonly<Record<string, Readonly<Record<s
 }
 
 export function specRows(ctx: Context, rows: readonly SpecRow[]): SpecRowView[] {
-  return rows.map((row) => ({ label: row.label[ctx.locale], value: rowValue(ctx, row.value) }));
+  return rows.map((row) => ({ label: localized(ctx, row.label), value: rowValue(ctx, row.value) }));
 }
 
 /**
@@ -178,12 +194,12 @@ export function techTableView(ctx: Context, table: TechTable | undefined): TechT
   return {
     columns: table.columns.map((column) => text(ctx, column)),
     rows: table.rows.map((row) => ({
-      label: row.label[ctx.locale],
+      label: localized(ctx, row.label),
       norm: row.norm ?? PLACEHOLDER,
       values: row.values.map((value) => rowValue(ctx, value)),
       span: row.span,
     })),
-    source: table.source[ctx.locale],
+    source: localized(ctx, table.source),
   };
 }
 
@@ -194,7 +210,7 @@ export function downloadView(ctx: Context, download: Download): DownloadView {
     type: download.type,
     size: download.sizeBytes === null ? NONE : formatFileSize(download.sizeBytes, ctx.locale),
     lang: download.languages.length ? download.languages.join(LIST_SEPARATOR) : NONE,
-    source: download.source,
+    source: joinUnits(download.source),
     status: download.status,
     url: download.file ?? "",
   };
@@ -208,8 +224,8 @@ export function scopeView(ctx: Context, scope: SetScope | undefined): SetScopeVi
 export function editorialView(ctx: Context, block: EditorialBlock): EditorialView {
   return {
     eyebrow: optionalLocalized(ctx, block.eyebrow),
-    title: block.title[ctx.locale],
-    body: block.body[ctx.locale],
+    title: localized(ctx, block.title),
+    body: localized(ctx, block.body),
     image: imageView(ctx, block.image),
     link: block.link ? actionView(ctx, block.link) : undefined,
   };

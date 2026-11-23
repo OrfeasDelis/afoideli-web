@@ -230,7 +230,8 @@ describe("collections", () => {
     expect(greek?.formats["surface-2"]?.[0]?.note).toBe("Κείμενο: Row note");
     expect(greek?.surfaces[0]).toEqual({ id: "surface-1", name: "Surface 1", desc: "Κείμενο: Surface 1 description", thickness: [`6${NB}mm`, `9${NB}mm`] });
     expect(greek?.thickness).toEqual([`6${NB}mm`, `9${NB}mm`]);
-    expect(greek?.technical?.rows[0]?.values).toEqual(["0,08 %", "0,08 %"]);
+    // Round 17, wave 9: drawn with the figure joined to its unit, as every value of a record is.
+    expect(greek?.technical?.rows[0]?.values).toEqual([`0,08${NB}%`, `0,08${NB}%`]);
     expect(greek?.formatLegend).toEqual([{ badge: "Badge 1", meaning: "Κείμενο: What badge 1 means" }]);
     const files = setIn(contentFiles("production"), "collections/brand-b-collection-1.json", ["status"], "published");
     expect((await production(files).getCollection("en", "brand-b-collection-1"))?.formats._?.[0]?.thickness).toBe(`8.5${NB}mm`);
@@ -238,16 +239,18 @@ describe("collections", () => {
   });
 
   // Wave 5: a thickness the maker prints in another unit or order is stored as the printed text and shown unchanged in
-  // both languages: no unit is added, no comma turned into a point.
+  // both languages: no unit is added, no comma turned into a point. Wave 9: only the space between a figure and the unit
+  // printed after it is drawn non-breaking, as in every value of a record.
   it("shows a thickness stored as printed text unchanged in both languages, in the row, the surface and the collection", async () => {
-    const printed = "mm. 15 (nobile 4 mm.)*";
+    const stored = "mm. 15 (nobile 4 mm.)*";
+    const printed = `mm. 15 (nobile 4${NB}mm.)*`;
     let files = setIn(contentFiles("production"), "collections/brand-b-collection-1.json", ["status"], "published");
-    files = setIn(files, "collections/brand-b-collection-1.json", ["formats", "_", 0, "thickness"], printed);
-    files = setIn(files, "collections/brand-b-collection-1.json", ["thickness"], [printed, "10 cm"]);
+    files = setIn(files, "collections/brand-b-collection-1.json", ["formats", "_", 0, "thickness"], stored);
+    files = setIn(files, "collections/brand-b-collection-1.json", ["thickness"], [stored, "10 cm"]);
     for (const locale of ["el", "en"] as const) {
       const collection = await production(files).getCollection(locale, "brand-b-collection-1");
       expect(collection?.formats._?.[0]?.thickness).toBe(printed);
-      expect(collection?.thickness).toEqual([printed, "10 cm"]);
+      expect(collection?.thickness).toEqual([printed, `10${NB}cm`]);
     }
   });
 
@@ -280,7 +283,7 @@ describe("collections", () => {
       source: "Κείμενο: Captions",
       note: null,
       codes: [{ code: "riva225", images: [], pending: 1, captions: ["Κείμενο: riva225 + riva227"] }],
-      builds: [{ name: "Κείμενο: 3 layers", facts: ["Κείμενο: Frame 5.4 cm"] }],
+      builds: [{ name: "Κείμενο: 3 layers", facts: [`Κείμενο: Frame 5.4${NB}cm`] }],
     });
   });
 
