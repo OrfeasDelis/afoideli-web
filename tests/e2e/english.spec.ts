@@ -136,6 +136,9 @@ test("the header's search finds an English category word and opens the English p
   const field = page.getByRole("combobox", { name: EN.ds.searchLabel });
   await field.fill("tiles");
   await expect(page.getByRole("option").first()).toBeVisible();
+  // Wave 9 (the owner's "Open the results page"): Enter with no pick chosen opens the results page, so the first pick is
+  // chosen with the arrow before Enter opens it.
+  await field.press("ArrowDown");
   await field.press("Enter");
   await expect(page).toHaveURL(/\/en\/collections\/[a-z-]+$/u);
   await expect(page.locator("html")).toHaveAttribute("lang", "en");
@@ -147,6 +150,7 @@ test("the header's search finds an imported record by an English word of its tex
   const field = page.getByRole("combobox", { name: EN.ds.searchLabel });
   await field.fill("sauna");
   await expect(page.getByRole("option").first()).toBeVisible();
+  await field.press("ArrowDown");
   await field.press("Enter");
   // The first pick is Effe's brand page, whose text names the sauna; its collection and products follow it.
   await expect(page).toHaveURL(/\/en\/(?:brands\/effe|collections\/effe-yoku|products\/effe-yoku-[a-z-]+)$/u);
