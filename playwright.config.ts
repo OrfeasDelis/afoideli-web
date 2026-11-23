@@ -1,6 +1,8 @@
-// End-to-end tests (SITE_PLAN.md 4.1, Tests): tests/e2e on Chromium, Firefox and WebKit, against the production
-// build. Run `npm run build` first, then `npm run e2e`. Playwright starts `next start` on port 3100 for the run and
-// stops it afterwards; a server already listening there is never reused, so a pass always describes this build.
+// End-to-end tests (SITE_PLAN.md 4.1, Tests): tests/e2e against the production build. Run `npm run build` first, then
+// `npm run e2e`, which runs the Chromium projects, chromium and controls, as npm run check does (the owner, 2026-11-23:
+// "Chrome only is enough"); `npm run e2e:all` runs every project, Firefox and WebKit too, on a machine that has them
+// (`npx playwright install`). Playwright starts `next start` on port 3100 for the run and stops it afterwards; a server
+// already listening there is never reused, so a pass always describes this build.
 import { defineConfig, devices } from "@playwright/test";
 
 const PORT = 3100;

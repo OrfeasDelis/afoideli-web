@@ -1,10 +1,13 @@
 // npm run check, the gate before a merge (CLAUDE.md 8), and the coverage step the owner asked for on 2026-11-22 (wave 8,
 // CN-29: "Make coverage of the server-side code a step of the gate"). The gate runs the suite once, with coverage of the
 // server-side code; each server-side folder has a threshold on all four figures; and every server-side file lies under
-// one of them, so that a new folder of server code is noticed, measured and given its threshold.
+// one of them, so that a new folder of server code is noticed, measured and given its threshold. Its end-to-end step runs
+// the Chromium projects only (the owner, 2026-11-23: "Chrome only is enough"); Firefox and WebKit stay in the
+// configuration, for npm run e2e:all on a machine that has them.
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { join, relative, sep } from "node:path";
 import { describe, expect, it } from "vitest";
+import playwright from "../../playwright.config.ts";
 import config from "../../vitest.config.ts";
 
 const ROOT = join(import.meta.dirname, "..", "..");
@@ -49,6 +52,30 @@ describe("npm run check", () => {
     ]);
     expect(scripts["test:coverage"]).toBe("vitest run --coverage");
     expect(scripts.test).toBe("vitest run");
+  });
+});
+
+describe("the end-to-end step", () => {
+  const projects = playwright.projects ?? [];
+  const named = (script: string | undefined): string[] => [...(script ?? "").matchAll(/--project=(\S+)/gu)].map((match) => match[1] ?? "");
+
+  it("runs the Chromium projects only, chromium and controls", () => {
+    expect(scripts.e2e).toBe("playwright test --project=chromium --project=controls");
+    for (const name of named(scripts.e2e)) {
+      expect(projects.find((project) => project.name === name)?.use?.defaultBrowserType, name).toBe("chromium");
+    }
+  });
+
+  it("keeps Firefox and WebKit in the configuration, for npm run e2e:all, which runs every project and is no step of the gate", () => {
+    expect(projects.map((project) => [project.name, project.use?.defaultBrowserType])).toEqual([
+      ["chromium", "chromium"],
+      ["firefox", "firefox"],
+      ["webkit", "webkit"],
+      ["controls", "chromium"],
+    ]);
+    expect(scripts["e2e:all"]).toBe("playwright test");
+    expect(named(scripts["e2e:all"])).toEqual([]);
+    expect(scripts.check?.split(" && ")).not.toContain("npm run e2e:all");
   });
 });
 
