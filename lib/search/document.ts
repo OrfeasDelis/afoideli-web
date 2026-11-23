@@ -20,7 +20,10 @@ export interface SearchEntry {
   readonly meta: string;
   /** The record's page on this site. */
   readonly href: string;
-  /** Words that find the entry without being shown: a summary, a product's collection, the places it is filed under. */
+  /**
+   * Words that find the entry without being shown: a summary, a product's collection, the places it is filed under, and
+   * since wave 9 a product's category and the names of the finishes its record documents (words.ts).
+   */
   readonly extra: string;
 }
 

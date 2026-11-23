@@ -7,20 +7,40 @@
 // The document holds what the stage serves and nothing of a visitor's request, so its address can be kept by any browser.
 // Wave 8 (BR-03): it carries the owner's synonyms of its language (content/site/synonyms.json), which both the fields and
 // the results page read through lib/search/match.ts.
+// Wave 9 (the owner's answer of 2026-11-23, «Yes: the finish names the makers print, and each product's category»): a
+// product record is also found by its category's label and by the names of the finishes it documents, in the page's
+// language, as the data layer gives them; never by a finish its record does not document.
 import type { SearchEntry as SystemSearchEntry } from "@/components/ds/Search";
-import { getSearchIndex } from "@/lib/content";
+import { getSearchIndex, listProducts } from "@/lib/content";
 import type { Locale } from "@/lib/content/constants";
 import { searchSynonyms } from "@/lib/content/synonyms";
+import { category as taxonomyCategory } from "@/lib/content/taxonomy";
 import { searchDocument, type SearchDocument } from "@/lib/search/document";
 import { collectionPlaces } from "./catalogue-records";
 import { demoSearchEntries } from "./demo-catalogue";
-import { searchIndexHref } from "./nav";
-import { mergeSearchIndex, withPlaces } from "./search-index";
+import { categoryIds, searchIndexHref } from "./nav";
+import { mergeSearchIndex, withPlaces, withProductWords } from "./search-index";
+
+/**
+ * The words each product record is also found by, by its page's address (wave 9): its category's label, then the names of
+ * the finishes its record documents, which the data layer's cards with finishes carry (those of status «documented» alone).
+ * A product filed under no category has its finishes only; one that documents no finish, its label only.
+ */
+async function productWords(locale: Locale): Promise<ReadonlyMap<string, readonly string[]>> {
+  const [all, filed] = await Promise.all([
+    listProducts(locale, { finishes: true }),
+    Promise.all(categoryIds().map(async (id) => ({ label: taxonomyCategory(id, locale)?.label, cards: (await listProducts(locale, { category: id, finishes: true })).items }))),
+  ]);
+  const labels = new Map(filed.flatMap(({ label, cards }) => (label === undefined ? [] : cards.map((card) => [card.href, label] as const))));
+  return new Map(
+    all.items.map((card) => [card.href, [labels.get(card.href), ...(card.finishes ?? []).map((finish) => finish.name)].filter((word): word is string => word !== undefined)]),
+  );
+}
 
 /** The site's search index in the page's language. */
 export async function siteSearchIndex(locale: Locale): Promise<readonly SystemSearchEntry[]> {
-  const [records, places] = await Promise.all([getSearchIndex(locale), collectionPlaces(locale)]);
-  return withPlaces(mergeSearchIndex(demoSearchEntries(locale), records), places);
+  const [records, places, words] = await Promise.all([getSearchIndex(locale), collectionPlaces(locale), productWords(locale)]);
+  return withProductWords(withPlaces(mergeSearchIndex(demoSearchEntries(locale), records), places), words);
 }
 
 /** A language's document, once made, with its JSON as the route sends it. */
