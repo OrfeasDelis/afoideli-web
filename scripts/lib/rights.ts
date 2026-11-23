@@ -26,6 +26,15 @@ export const OWNER_RIGHTS_CONFIRMATION =
 export const OWNER_DRAWINGS_STATEMENT =
   "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01), as he extended it on 2026-11-22 (round 17, wave 6; asked whether it covers the drawings cut from the makers' data sheets, he answered that they are covered by it): every maker has given permission to publish its photographs and logos, and the drawings cut from the makers' data sheets.";
 
+/**
+ * The source the round 12 category photographs name (components/prototype/category-credits.json, written by
+ * scripts/fetch-category-photos.ts; round 17, wave 9). Asked whether the photographs from the brands' own sites that stand
+ * for the categories holding no collection are cleared on his statement, the owner answered on 2026-11-23, on the page
+ * "Afoi Deli: after the cleanup", «Clear them on my statement that the brands permit it, as for the makers' photographs».
+ */
+export const OWNER_CATEGORY_PHOTOS_STATEMENT =
+  "The owner's statement of 2026-11-23 (round 17, wave 9; asked whether the round 12 category photographs are cleared on his statement, he answered «Clear them on my statement that the brands permit it, as for the makers' photographs»): the brands permit the publication of these photographs of their collections.";
+
 type Json = null | boolean | number | string | readonly Json[] | { readonly [key: string]: Json };
 
 const isImage = (value: { readonly [key: string]: Json }): boolean => "src" in value && "rights" in value && "alt" in value;

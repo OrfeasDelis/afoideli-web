@@ -7,10 +7,11 @@
 // new collection takes a tile only by coming first on its category's page, never with a photograph that has no file or
 // uncleared rights, and the owner can pin a tile by giving a collection the first `order`. A category that holds nothing
 // shows a photograph from the brand's own site in public/categories/ (round 12), fetched by
-// scripts/fetch-category-photos.ts, each with its brand, collection and source page in category-credits.json. These are supplier
-// photographs whose rights category-credits.json records as under review: the review stage shows them, as it shows everything under
-// review, and the production stage shows one only once category-credits.json records its rights as cleared (until then the tile is
-// the design's dark ground with the category's name). Terrazzo was an entry of its own until the owner moved it under
+// scripts/fetch-category-photos.ts, each with its brand, collection, source page and rights in category-credits.json. The
+// review stage shows each, as it shows everything under review; the production stage shows one only once
+// category-credits.json records its rights as cleared (until then the tile is the design's dark ground with the category's
+// name), as it records the six since round 17, wave 9, on the owner's statement of 2026-11-23 («Clear them on my statement
+// that the brands permit it, as for the makers' photographs»). Terrazzo was an entry of its own until the owner moved it under
 // Natural materials (round 17, wave 6), so its brand photograph is gone. The alternative text and the crop position of the
 // six brand photographs are kept here, in one place, beside the file each names, the alternative text in Greek and in
 // English (round 17: a photograph's description, which names the product it shows, is content, not interface; no record

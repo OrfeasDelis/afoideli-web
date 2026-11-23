@@ -1,7 +1,8 @@
 // @vitest-environment jsdom
 // Round 12, task 3: every category's photograph comes from a real collection. A category without records shows a
 // photograph from the brand's own site (components/prototype/category-credits.json: brand, collection, page, image address, rights
-// "review", a file that exists at its recorded size); since round 17, wave 8 (CN-04), a category with records shows its own
+// cleared on the owner's statement of 2026-11-23 since round 17, wave 9, a file that exists at its recorded size); since
+// round 17, wave 8 (CN-04), a category with records shows its own
 // first record's photograph, with the alternative text the record gives; the brand list carries the brands the user named
 // on 2026-11-14; the empty category page credits the brand and the collection and links the source.
 import "@testing-library/jest-dom/vitest";
@@ -20,6 +21,7 @@ import { categoryEntries, photoCredit } from "@/components/prototype/categories"
 import { EmptyCategoryView } from "@/components/prototype/CategoryViews";
 import { getCollection, listCollections, listProducts } from "@/lib/content";
 import credits from "@/components/prototype/category-credits.json";
+import { OWNER_CATEGORY_PHOTOS_STATEMENT } from "../../scripts/lib/rights.ts";
 import { renderClient } from "../behaviour/render-client.tsx";
 
 afterEach(cleanup);
@@ -46,14 +48,19 @@ const ALT_EN = {
 const POSITION = { mirrors: "50% 50%", enclosures: "60% 50%", radiators: "60% 42%", shading: "45% 50%", wellness: "55% 60%", parquet: "35% 35%" } as const;
 
 describe("credits.json", () => {
-  it("has the six categories, each from a brand's collection, with rights under review", () => {
+  // Round 17, wave 9: the owner's «Clear them on my statement that the brands permit it, as for the makers' photographs»
+  // (2026-11-23). Recorded as a record's cleared image names its source: the rights, then the source right after them.
+  it("has the six categories, each from a brand's collection, with rights cleared on the owner's statement of 2026-11-23", () => {
     expect(credits.map((entry) => entry.id).sort()).toEqual([...WEB_IDS].sort());
     for (const entry of credits) {
       expect(entry.brand).not.toBe("");
       expect(entry.collection).not.toBe("");
       expect(entry.sourceUrl).toMatch(/^https:\/\//);
       expect(entry.imageUrl).toMatch(/^https:\/\//);
-      expect(entry.rights).toBe("review");
+      expect(entry.rights, entry.id).toBe("cleared");
+      expect((entry as { readonly rightsSource?: string }).rightsSource, entry.id).toBe(OWNER_CATEGORY_PHOTOS_STATEMENT);
+      const keys = Object.keys(entry);
+      expect(keys[keys.indexOf("rights") + 1], entry.id).toBe("rightsSource");
       expect(entry.retrieved).toMatch(/^\d{4}-\d{2}-\d{2}$/);
       expect(entry).not.toHaveProperty("license");
       expect(entry).not.toHaveProperty("creator");

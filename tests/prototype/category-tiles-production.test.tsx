@@ -2,7 +2,9 @@
 // Home's category tiles at the production stage (round 17, wave 8), over a copy of content/ in which a handful of records
 // are published (tests/fixtures/production-content.ts). CN-04: a category with published records shows its own first
 // record's photograph; a category with none shows its round 12 photograph only once credits.json records its rights as
-// cleared, and its page credits no photograph it does not show. BR-04: a tile names only the brands of the published
+// cleared, which it does since round 17, wave 9 (the owner's «Clear them on my statement that the brands permit it, as for
+// the makers' photographs»), and its page credits the photograph it shows and none it does not
+// (tests/prototype/category-photos-gate.test.tsx holds a photograph under review back). BR-04: a tile names only the brands of the published
 // collections its category lists, and (wave 9, the owner's «Name those brands too») of its published products that belong
 // to no collection. Every expectation is read from the published records and from credits.json. No record of the real
 // content/ is published by this test.
@@ -77,21 +79,34 @@ describe("Home's category tiles at the production stage (CN-04)", () => {
     }
   }, 30_000);
 
-  it("shows no round 12 photograph whose rights credits.json does not record as cleared, and credits none", async () => {
+  it("shows a category that holds nothing with its round 12 photograph, its rights cleared, and credits it on its page, in both languages", async () => {
     const held = await heldCategories();
-    const entries = await categoryEntries("el");
-    const empty = entries.filter((entry) => !held.has(entry.id));
-    expect(empty.length).toBeGreaterThan(0);
-    for (const entry of empty) {
-      const credit = credits.find((item) => item.id === entry.id);
-      if (credit === undefined || credit.rights === "cleared") continue;
-      expect(entry.image, entry.id).toBeNull();
-      cleanup();
-      const element = (await EmptyCategoryView({ id: entry.id, locale: "el" })) as ReactElement<Record<string, unknown>>;
-      const frame = element.type as (props: Record<string, unknown>) => Promise<ReactElement>;
-      const { container } = renderClient(await frame(element.props), { locale: "el" });
-      expect(container.querySelector("figcaption"), entry.id).toBeNull();
-      expect(container.querySelector(`img[src*="/categories/"]`), entry.id).toBeNull();
+    let shown = 0;
+    for (const locale of ["el", "en"] as const) {
+      for (const entry of await categoryEntries(locale)) {
+        const credit = credits.find((item) => item.id === entry.id);
+        if (held.has(entry.id) || credit === undefined) continue;
+        expect(credit.rights, entry.id).toBe("cleared");
+        expect(entry.image?.src, `${entry.id} ${locale}`).toBe(`/categories/${credit.file}`);
+        cleanup();
+        const element = (await EmptyCategoryView({ id: entry.id, locale })) as ReactElement<Record<string, unknown>>;
+        const frame = element.type as (props: Record<string, unknown>) => Promise<ReactElement>;
+        const { container } = renderClient(await frame(element.props), { locale });
+        expect(container.querySelector("figcaption"), `${entry.id} ${locale}`).toHaveTextContent(`${credit.brand}, ${credit.collection}`);
+        expect(container.querySelector(`img[src*="${credit.file}"]`), `${entry.id} ${locale}`).not.toBeNull();
+        shown += 1;
+      }
+    }
+    expect(shown, "a category that holds nothing at this stage has a round 12 photograph").toBeGreaterThan(0);
+  }, 30_000);
+
+  it("shows a category that holds published records with its own record's photograph, never its round 12 one", async () => {
+    const held = await heldCategories();
+    const credited = credits.filter((credit) => held.has(credit.id));
+    expect(credited.length, "a category with a round 12 photograph holds published records").toBeGreaterThan(0);
+    for (const credit of credited) {
+      const entry = (await categoryEntries("el")).find((candidate) => candidate.id === credit.id);
+      expect(entry?.image?.src, credit.id).not.toBe(`/categories/${credit.file}`);
     }
   }, 30_000);
 });

@@ -3,7 +3,7 @@
 // statement; an empty frame, an image already decided and every other value stay as they are. No record changes status.
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import { clearImageRights, OWNER_DRAWINGS_STATEMENT, OWNER_RIGHTS_CONFIRMATION, OWNER_RIGHTS_STATEMENT } from "../../scripts/lib/rights.ts";
+import { clearImageRights, OWNER_CATEGORY_PHOTOS_STATEMENT, OWNER_DRAWINGS_STATEMENT, OWNER_RIGHTS_CONFIRMATION, OWNER_RIGHTS_STATEMENT } from "../../scripts/lib/rights.ts";
 
 const image = (src: string | null, rights = "review") => ({ src, width: src === null ? null : 800, height: src === null ? null : 600, alt: { el: "α", en: "a" }, rights });
 
@@ -44,6 +44,12 @@ describe("clearImageRights", () => {
     expect(OWNER_DRAWINGS_STATEMENT).toMatch(/2026-11-22/);
     expect(OWNER_DRAWINGS_STATEMENT).toContain("drawings cut from the makers' data sheets");
     expect(OWNER_DRAWINGS_STATEMENT).toContain("photographs and logos");
+  });
+
+  it("states the owner's answer of 2026-11-23 for the round 12 category photographs, in his words", () => {
+    expect(OWNER_CATEGORY_PHOTOS_STATEMENT).toMatch(/2026-11-23/);
+    expect(OWNER_CATEGORY_PHOTOS_STATEMENT).toContain("round 12 category photographs");
+    expect(OWNER_CATEGORY_PHOTOS_STATEMENT).toContain("«Clear them on my statement that the brands permit it, as for the makers' photographs»");
   });
 });
 

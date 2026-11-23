@@ -1,7 +1,9 @@
 // @vitest-environment jsdom
 // The photograph credits page (round 11 task 4, round 12 task 3): one entry for each photograph of credits.json, in the
 // category list's order, each value a field of the record (the category as a link, «brand · collection», and «Πηγή» linking
-// the source page); no creator, licence or crop line, since the photographs are the manufacturers' own, under review.
+// the source page); no creator, licence or crop line, since the photographs are the manufacturers' own. Since round 17,
+// wave 9 (the owner's «Clear them on my statement that the brands permit it, as for the makers' photographs») the page
+// says that the makers' photographs are shown with their permission, no longer that their rights are unconfirmed.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, screen, within } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
@@ -48,7 +50,9 @@ describe("CreditsView", () => {
     expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent("Πηγές φωτογραφιών");
     expect(container).toHaveTextContent("Φωτογραφίες συλλογών από τους ιστότοπους των κατασκευαστών, για τις κατηγορίες χωρίς καταχωρισμένα προϊόντα.");
     expect(screen.getByRole("heading", { level: 2, name: "Φωτογραφίες προϊόντων" })).toBeInTheDocument();
-    expect(container).toHaveTextContent("τα δικαιώματα δημοσίευσης δεν έχουν επιβεβαιωθεί");
+    expect(container).toHaveTextContent("Οι φωτογραφίες των προϊόντων και των συλλογών είναι των κατασκευαστών τους και εμφανίζονται με την άδειά τους.");
+    expect(container).not.toHaveTextContent("δεν έχουν επιβεβαιωθεί");
+    expect(container).not.toHaveTextContent("για αξιολόγηση");
   });
 
   it("has six entries, each with «brand · collection» and a source link, opening outside the site", () => {
@@ -104,5 +108,7 @@ describe("CreditsView in English (round 17)", () => {
     expect(within(container.querySelector("figure#shading") as HTMLElement).getByRole("link", { name: "Source" })).toHaveAttribute("target", "_blank");
     expect(container.querySelector('figure#shading a[href="/en/categories/shading"]')).not.toBeNull();
     expect(container.querySelector("main")?.textContent ?? "").not.toMatch(/\p{Script=Greek}/u);
+    expect(container).toHaveTextContent("The photographs of products and collections are their manufacturers' and are shown with their permission.");
+    expect(container).not.toHaveTextContent("have not been confirmed");
   });
 });
