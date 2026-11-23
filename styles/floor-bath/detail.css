@@ -62,7 +62,7 @@
 /* The summary's identity and lists step down to the card size: the page's own h1 is the largest type on it. */
 .site-frame .fb-lab-config .site-config__id .type-h2 {
   font-size: var(--t-card);
-  font-weight: 500;
+  font-weight: var(--weight-medium);
   letter-spacing: -0.03em;
   line-height: 1.1;
   overflow-wrap: anywhere;
@@ -70,6 +70,6 @@
 .site-frame .fb-lab-config .site-config__summary .type-h3,
 .site-frame .fb-lab-config .site-config__documents .type-h3 {
   font-size: var(--t-lead);
-  font-weight: 500;
+  font-weight: var(--weight-medium);
   line-height: 1.3;
 }

@@ -384,7 +384,7 @@
   line-height: 1.25;
 }
 .site-frame .ad-swatch__note {
-  font-size: 11px;
+  font-size: var(--label-size);
 }
 .site-frame .ad-swatch[aria-checked="true"] .ad-swatch__chip {
   outline: 2px solid var(--ink);
@@ -398,7 +398,6 @@
 .site-frame .ad-badge {
   padding: 4px 7px;
   border: 1px solid var(--line);
-  font-size: 9px;
   line-height: 1.2;
   font-weight: var(--weight-medium);
   letter-spacing: 0.07em;
@@ -447,7 +446,7 @@
   font-weight: var(--weight-medium);
 }
 .site-frame .ad-table__norm {
-  font-size: 11px;
+  font-size: var(--label-size);
 }
 .site-frame .ad-legend {
   font-size: 12px;
