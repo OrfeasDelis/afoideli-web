@@ -94,6 +94,71 @@ export const SITE_WORDS: readonly SiteWord[] = [
     where: "Antonio Lupi Street's technical sheet (street_st_web), on every configuration page, in the Italian «Articolo:» and the English «Article:» line alike: «STREET240 prof. 40 + STREET4045/STREET4054 prof. 40», the Italian «profondità» shortened; the plan drawn on the same page is 40 deep on page 1 («prof. 40») and 47 deep on page 2 («prof. 47»), and the tap holes' pages 45 and 46 head their columns the same way (round 17, wave 8: the owner's answer «Yes, the same rule» for Street's «prof.»).",
   },
   {
+    printed: ["OFF CENTER SINK"],
+    el: "Νιπτήρας εκτός κέντρου",
+    where: "Antonio Lupi Street's technical sheet (street_st_web), the type line of pages 1 to 8 and 17 to 20: «LAVABO DECENTRATO / OFF CENTER SINK», the basin set off the top's centre, as each page's plan draws it (round 17, wave 9: the owner's answer «Greek words through the same list, as in the technical tables» for Street's configurations).",
+  },
+  {
+    printed: ["CENTERED SINK"],
+    el: "Νιπτήρας στο κέντρο",
+    where: "Antonio Lupi Street's technical sheet, the type line of pages 9 to 16 and 21 to 24: «LAVABO CENTRATO / CENTERED SINK», the basin at the top's centre.",
+  },
+  {
+    printed: ["DOUBLE SINK"],
+    el: "Διπλός νιπτήρας",
+    where: "Antonio Lupi Street's technical sheet, the type line of pages 25 to 36: «LAVABO DOPPIO / DOUBLE SINK», a top with two basins («Top with double integrated sink»).",
+  },
+  {
+    printed: ["WITH CANAL"],
+    el: "με κανάλι",
+    where: "Antonio Lupi Street's technical sheet, the type line of pages 17 to 24 and 33 to 36: «… CON CANALE / … WITH CANAL», the back channel the same pages' description prints («con canale posteriore / with back canal»).",
+  },
+  {
+    printed: ["TOP WITH BACKSPLASH"],
+    el: "Επιφάνεια με ποδιά",
+    where: "Antonio Lupi Street's technical sheet, the type line of pages 37 to 44: «TOP CON ALZATA / TOP WITH BACKSPLASH», the top with an upstand against the wall.",
+  },
+  {
+    printed: ["WITH CLOSED SIDES"],
+    el: "Με κλειστά πλαϊνά",
+    where: "Antonio Lupi Street's technical sheet, the fitting line of pages 5 to 8, 13 to 16, 19, 20, 23, 24, 29, 31, 32, 35, 36 and 41 to 44: «CON FIANCHI DI CHIUSURA / WITH CLOSED SIDES», the top closed by side panels, as the pages' pictograms draw it.",
+  },
+  {
+    printed: ["TOP WITH CLOSED SIDES"],
+    el: "Επιφάνεια με κλειστά πλαϊνά",
+    where: "Antonio Lupi Street's technical sheet, the fitting line of page 30: «TOP CON FIANCHI DI CHIUSURA / TOP WITH CLOSED SIDES».",
+  },
+  {
+    printed: ["WITHIN WALLS"],
+    el: "Μεταξύ τοίχων",
+    where: "Antonio Lupi Street's technical sheet, the fitting line of pages 1 to 4, 9 to 12, 17, 18, 21, 22, 33, 34 and 37 to 40 (25 to 28 misprint it, and the table shows it): «IN NICCHIA / WITHIN WALLS», the top fitted in a niche between two walls, as the pages' pictograms draw it.",
+  },
+  {
+    printed: ["Left version"],
+    el: "Αριστερή εκδοχή",
+    where: "Antonio Lupi Street's technical sheet, pages 1 to 8 and 17 to 20: «Versione sinistra - Left version».",
+  },
+  {
+    printed: ["Power supply"],
+    el: "Ηλεκτρική τροφοδοσία",
+    where: "Antonio Lupi Street's technical sheet, pages 17 to 24 and 33 to 36: «Alimentazione elettrica DC 12V / Power supply DC 12V»; the current and voltage stay as printed.",
+  },
+  {
+    printed: ["Marble as per our samples or Moodlight"],
+    el: "Μάρμαρο σύμφωνα με τα δείγματα του κατασκευαστή ή Moodlight",
+    where: "Antonio Lupi Street's technical sheet, every configuration page but 23: «Materiale: Marmo come da nostro campionario o Moodlight. / Material: Marble as per our samples or Moodlight.»; «our» is the maker's own, so the Greek says «του κατασκευαστή»; Moodlight, the maker's name for its material, stays as printed.",
+  },
+  {
+    printed: ["Marble or Moodlight"],
+    el: "Μάρμαρο ή Moodlight",
+    where: "Antonio Lupi Street's technical sheet, page 23: «Marmo o Moodlight / Marble or Moodlight»; Moodlight stays as printed.",
+  },
+  {
+    printed: ["NO"],
+    el: "Όχι",
+    where: "Antonio Lupi Street's technical sheet, every configuration page: «Troppopieno: NO / Overflow: NO», a whole cell. The one short form of the list: every table that prints it inside a longer value (Kronos Pierre Vive's «NO DAMAGE») gives that value whole in its glossary, which comes first.",
+  },
+  {
     printed: ["STANDARD MDF"],
     el: "Απλό MDF",
     where: "4Design's seven line pages, under «Available substrates»: «STANDARD MDF», the plain MDF panel the Geometric cover sheet prints «Pannello MDF standard / Standard MDF panel» (4Design_GEOMETRIC_COVER.pdf, page 1) (round 17, wave 9: the owner's answer «Greek words here too» for 4Design's substrates and finish types).",

@@ -58,6 +58,20 @@ describe("the site's word list", () => {
     ],
     ["RECONSTITUTED WOOD VENEER · BAMBOO · RAW MDF", "Ανασυνθεμένος καπλαμάς ξύλου · Μπαμπού · Ακατέργαστο MDF", ["RECONSTITUTED WOOD VENEER", "BAMBOO", "RAW MDF"]],
     ["NATURAL WOOD VENEER · RECONSTITUTED WOOD VENEER · MELAMINE FINISH", "Φυσικός καπλαμάς ξύλου · Ανασυνθεμένος καπλαμάς ξύλου · Φινίρισμα μελαμίνης", ["NATURAL WOOD VENEER", "RECONSTITUTED WOOD VENEER", "MELAMINE FINISH"]],
+    // Round 17, wave 9: the owner's «Greek words through the same list, as in the technical tables» for Street's
+    // configurations; codes, figures and the material's name as printed.
+    ["OFF CENTER SINK WITH CANAL", "Νιπτήρας εκτός κέντρου με κανάλι", ["OFF CENTER SINK", "WITH CANAL"]],
+    ["CENTERED SINK", "Νιπτήρας στο κέντρο", ["CENTERED SINK"]],
+    ["DOUBLE SINK WITH CANAL", "Διπλός νιπτήρας με κανάλι", ["DOUBLE SINK", "WITH CANAL"]],
+    ["TOP WITH BACKSPLASH", "Επιφάνεια με ποδιά", ["TOP WITH BACKSPLASH"]],
+    ["WITH CLOSED SIDES", "Με κλειστά πλαϊνά", ["WITH CLOSED SIDES"]],
+    ["TOP WITH CLOSED SIDES", "Επιφάνεια με κλειστά πλαϊνά", ["TOP WITH CLOSED SIDES"]],
+    ["WITHIN WALLS", "Μεταξύ τοίχων", ["WITHIN WALLS"]],
+    ["Left version", "Αριστερή εκδοχή", ["Left version"]],
+    ["Power supply DC 12V", "Ηλεκτρική τροφοδοσία DC 12V", ["Power supply"]],
+    ["Marble as per our samples or Moodlight.", "Μάρμαρο σύμφωνα με τα δείγματα του κατασκευαστή ή Moodlight.", ["Marble as per our samples or Moodlight"]],
+    ["Marble or Moodlight", "Μάρμαρο ή Moodlight", ["Marble or Moodlight"]],
+    ["NO", "Όχι", ["NO"]],
   ])("gives «%s» the Greek of its words only: «%s»", (printed, greek, words) => {
     const result = greekWords(printed);
 
@@ -79,6 +93,7 @@ describe("the site's word list", () => {
     ["a maker's article codes", "STREET2040/STREET1040 + STREET4045/STREET4054/STREET4072"],
     ["«prof.» in other capitals than printed, or inside another word (Street's assembly manual's «PROF. 47», «professional»)", "ART. STREET24754 PROF. 47, professional"],
     ["a material's class, a name: MDF, NAF, CARB2, NWF", "NAF MDF · CARB2 MDF · MDF (NWF)"],
+    ["«NO» inside a word or in other capitals, and a material's name alone", "NON-STOP · No · NOT · NOs · Moodlight"],
   ])("leaves %s as printed", (_, printed) => {
     expect(greekWords(printed)).toEqual({ el: printed, words: [] });
   });
