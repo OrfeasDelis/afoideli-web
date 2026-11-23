@@ -3,7 +3,9 @@
 // written as content/'s files are written: two-space indentation, LF line ends, a final newline. The record is kept as
 // the caller sent it, key order included; the schema only decides whether it may be kept. A record whose status is
 // "placeholder" is refused besides: content/ holds none since round 17 (R-14), the placeholder seed being a test fixture
-// (tests/fixtures/seed), and the repository's own test fails on one (tests/content/seed-fixtures.test.ts; CN-09).
+// (tests/fixtures/seed; CN-09). The rule is the site's own, which npm run content:check also reports and the seed test
+// reads (lib/content/integrity/placeholder-records.ts, round 17, wave 9).
+import { placeholderStatusProblem } from "../content/integrity/placeholder-records.ts";
 import { problem } from "../content/problems.ts";
 import type { Problem } from "../content/problems.ts";
 import { validateFile } from "../content/schemas/index.ts";
@@ -11,16 +13,6 @@ import type { ContentPath } from "./paths.ts";
 import { structureProblem } from "./structure.ts";
 
 export type RecordCheck = { readonly ok: true; readonly bytes: Uint8Array } | { readonly ok: false; readonly problems: readonly Problem[] };
-
-const NO_PLACEHOLDER =
-  'content/ holds no placeholder record: write it with status "review", the sources it was made from, copy not yet ' +
-  'written beginning with "[PLACEHOLDER] ", and null for each value no source gives, with a sentence in unknown';
-
-/** The problem of a record whose status is "placeholder", which content/ never holds; null for any other value. */
-export function placeholderStatusProblem(file: string, value: unknown): Problem | null {
-  const status = typeof value === "object" && value !== null && !Array.isArray(value) ? (value as Record<string, unknown>).status : undefined;
-  return status === "placeholder" ? problem(file, ["status"], "gate-placeholder", NO_PLACEHOLDER) : null;
-}
 
 export type JsonParse = { readonly ok: true; readonly value: unknown } | { readonly ok: false; readonly message: string };
 

@@ -3,7 +3,10 @@
 // production adds the publish gates. Through npm the flag goes after `--`: `npm run content:check -- --stage=production`.
 // Written before `--`, npm keeps it as its own config and hands it over only as npm_config_stage, which is read as the
 // flag, so the gates are never skipped silently. --dir checks another content folder; public/ is its sibling unless
-// --public names one. content/ arrives with checklist step 4: until then the check says so and fails.
+// --public names one. content/ arrives with checklist step 4: until then the check says so and fails. A content folder
+// holds no placeholder record, at either stage (round 17, wave 9, the owner's «Yes»): the check adds that rule
+// (lib/content/integrity/placeholder-records.ts), the one the agent API refuses a placeholder record by, to the pipeline
+// every adapter shares, whose fixtures may be placeholders.
 //
 // Usage: node scripts/content-check.ts [--stage=review|production] [--dir=<content folder>] [--public=<public folder>]
 //        npm run content:check -- [the same arguments]
@@ -11,7 +14,8 @@ import { dirname, join, resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 import { STAGES } from "../lib/content/constants.ts";
 import type { Stage } from "../lib/content/constants.ts";
-import { formatProblems, summarize } from "../lib/content/problems.ts";
+import { placeholderRecordProblems } from "../lib/content/integrity/placeholder-records.ts";
+import { formatProblems, sortProblems, summarize } from "../lib/content/problems.ts";
 import { ContentFolderMissing, diskPublicFiles, readContentDir } from "../lib/content/sources/files.ts";
 import { checkContent } from "../lib/content/sources/load.ts";
 
@@ -52,7 +56,9 @@ export function parseArgs(argv: readonly string[], env: Readonly<Record<string, 
 
 async function check(options: Options): Promise<number> {
   const files = await readContentDir(options.dir);
-  const { problems, fileCount } = checkContent(files, { stage: options.stage, publicFiles: diskPublicFiles(options.publicDir) });
+  const checked = checkContent(files, { stage: options.stage, publicFiles: diskPublicFiles(options.publicDir) });
+  const problems = sortProblems([...checked.problems, ...placeholderRecordProblems(files)]);
+  const { fileCount } = checked;
   if (problems.length === 0) {
     console.log(`content:check: ${fileCount} files, no problems (stage: ${options.stage})`);
     return 0;

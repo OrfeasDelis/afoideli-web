@@ -1,6 +1,8 @@
 // npm run content:check (SITE_PLAN.md 2.8): the schemas and the integrity pass without a build, problems printed by
 // file, exit 1 when there are any; --stage=production adds the publish gates; --dir checks another content folder.
-// content/ arrives with step 4, so a missing folder is reported and fails.
+// content/ arrives with step 4, so a missing folder is reported and fails. A content folder holds no placeholder record
+// (round 17, wave 9, the owner's «Yes»): the check refuses one at both stages, by the rule the agent API refuses one with
+// (lib/content/integrity/placeholder-records.ts); a valid folder here is the fixtures' records in review.
 import { execFileSync } from "node:child_process";
 import { mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
@@ -8,6 +10,14 @@ import { join } from "node:path";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { ROOT, main, parseArgs } from "../../scripts/content-check.ts";
 import { contentFiles, setIn, writeContent } from "../content/fixtures";
+import type { Files } from "../content/fixtures";
+
+/** The fixtures' records with status placeholder, put in review: a folder content:check passes. */
+function inReview(files: Files): Files {
+  return Object.fromEntries(
+    Object.entries(files).map(([file, value]) => [file, typeof value === "object" && value !== null && (value as { status?: unknown }).status === "placeholder" ? { ...value, status: "review" } : value]),
+  );
+}
 
 const made: string[] = [];
 function tempDir(): string {
@@ -57,7 +67,7 @@ describe("parseArgs", () => {
 
 describe("main", () => {
   it("passes a valid content folder", async () => {
-    const dir = writeContent(tempDir(), contentFiles());
+    const dir = writeContent(tempDir(), inReview(contentFiles()));
     const { code, output } = await run([`--dir=${dir}`]);
     expect(code).toBe(0);
     expect(output).toContain("no problems");
@@ -65,7 +75,7 @@ describe("main", () => {
   });
 
   it("prints every problem under its file with the field path, and fails", async () => {
-    let files = setIn(contentFiles(), "brands/brand-a.json", ["slug"], "Brand A");
+    let files = setIn(inReview(contentFiles()), "brands/brand-a.json", ["slug"], "Brand A");
     files = setIn(files, "collections/brand-a-collection-1.json", ["formats", "surface-1", 0, "codes", "colour-9"], null);
     const dir = writeContent(tempDir(), files);
     const { code, output } = await run([`--dir=${dir}`]);
@@ -73,6 +83,22 @@ describe("main", () => {
     expect(output).toContain("2 problems in 2 files");
     expect(output).toMatch(/brands\/brand-a\.json\n {2}- slug: "Brand A" must be lowercase/);
     expect(output).toMatch(/collections\/brand-a-collection-1\.json\n {2}- formats\.surface-1\[0\]\.codes\.colour-9: "colour-9" is not a colour/);
+  });
+
+  it("refuses a placeholder record, naming its file and status, in the review stage and at the production stage", async () => {
+    const review = writeContent(tempDir(), setIn(inReview(contentFiles()), "brands/brand-a.json", ["status"], "placeholder"));
+    const line = /brands\/brand-a\.json\n {2}- status: content\/ holds no placeholder record: write it with status "review", .* \(gate-placeholder\)/u;
+
+    const inReviewStage = await run([`--dir=${review}`]);
+    expect(inReviewStage.code).toBe(1);
+    expect(inReviewStage.output).toContain("1 problem in 1 file (stage: review)");
+    expect(inReviewStage.output).toMatch(line);
+
+    const published = writeContent(tempDir(), setIn(contentFiles("production"), "brands/brand-a.json", ["status"], "placeholder"));
+    const atProduction = await run([`--dir=${published}`, "--stage=production"]);
+    expect(atProduction.code).toBe(1);
+    expect(atProduction.output).toContain("(stage: production)");
+    expect(atProduction.output).toMatch(line);
   });
 
   it("adds the publish gates with --stage=production", async () => {
@@ -100,7 +126,7 @@ describe("main", () => {
 
 describe("the command", () => {
   it("runs under Node's type stripping, as npm run content:check does", () => {
-    const dir = writeContent(tempDir(), contentFiles());
+    const dir = writeContent(tempDir(), inReview(contentFiles()));
     const script = join(ROOT, "scripts", "content-check.ts");
     // The stage is the default one whatever the caller's shell or npm set: Node leaves an undefined value out.
     const env = { ...process.env, SITE_STAGE: "", npm_config_stage: undefined };
