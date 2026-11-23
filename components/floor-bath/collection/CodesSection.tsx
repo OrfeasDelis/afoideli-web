@@ -11,12 +11,13 @@ import { Notice } from "@/components/ds/Feedback";
 import { Media } from "@/components/ds/Media";
 import { countLabel } from "@/components/site/count-label";
 import { unitOf } from "@/components/site/i18n";
+import { minWidth, PAGE_MAX, PHONE_UP, sizes, WIDE_UP } from "@/components/site/widths";
 import type { CodeListView } from "@/lib/content";
 import { CollectionSection } from "./CollectionSection";
 import { RecordSource } from "./shared/RecordSource";
 
 /** A code card's photograph slot: the collection grid's cell, two across, three from 761px, four from 1051px. */
-const CODE_CARD_SIZES = "(min-width: 1560px) 366px, (min-width: 1051px) 24vw, (min-width: 761px) 32vw, calc(50vw - 19px)";
+const CODE_CARD_SIZES = sizes([[minWidth(PAGE_MAX), "366px"], [minWidth(WIDE_UP), "24vw"], [minWidth(PHONE_UP), "32vw"]], "calc(50vw - 19px)");
 
 type Code = CodeListView["codes"][number];
 

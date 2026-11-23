@@ -2,6 +2,7 @@
 // (tests/floor-bath/collection-tile-model.test.ts): whether a hero opens the page across the window, where the row of
 // photographs stands while it scrolls, and which other collections a page offers at its foot. Nothing branches on a slug
 // or a brand.
+import { minWidth, PAGE_MAX, PHONE_UP, sizes, WIDE_UP } from "@/components/site/widths";
 import type { CollectionView, ImageView } from "@/lib/content";
 
 // ---------------------------------------------------------------- the opener's shape
@@ -77,13 +78,13 @@ export const SIMILAR_LIMIT = 4;
  * too (collection-tile.css; round 17, wave 6), in the page's column (the margins 3vw, the gaps 1.4vw) and at most 351px
  * in the widest column. On a phone the margins are 18px and the gap 10px, so a card is (100vw - 36px - 10px) / 2 wide.
  */
-export const SIMILAR_SIZES = "(min-width: 1560px) 351px, (min-width: 1051px) 23vw, (min-width: 761px) 47vw, calc(50vw - 23px)";
+export const SIMILAR_SIZES = sizes([[minWidth(PAGE_MAX), "351px"], [minWidth(WIDE_UP), "23vw"], [minWidth(PHONE_UP), "47vw"]], "calc(50vw - 23px)");
 
 /**
  * One or two similar collections' card image: A-21's horizontal card from 761px, its photograph 160px wide beside its
  * words; on a phone half the column, as every similar card there (a card alone in its row keeps that width beside them).
  */
-export const SIMILAR_FEW_SIZES = "(min-width: 761px) 160px, calc(50vw - 23px)";
+export const SIMILAR_FEW_SIZES = sizes([[minWidth(PHONE_UP), "160px"]], "calc(50vw - 23px)");
 
 /** Up to `limit` other collections of the record's category, those of its own sub-category first, each in the given order. */
 export function similarCollections(view: CollectionView, candidates: readonly CollectionView[], limit: number = SIMILAR_LIMIT): readonly CollectionView[] {

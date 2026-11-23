@@ -9,6 +9,10 @@ import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { showroomNumber } from "@/components/prototype/ShowroomEntry";
 import { Go } from "@/components/floor-bath/Mark";
+import { maxWidth, PHONE_MAX, sizes } from "@/components/site/widths";
+
+/** A showroom's photograph slot: the page's width on a phone, half of it from 761px. */
+const SHOWROOM_SIZES = sizes([[maxWidth(PHONE_MAX), "100vw"]], "50vw");
 
 export interface ShowroomCard {
   readonly id: string;
@@ -47,7 +51,7 @@ export function ShowroomsSection({ showrooms }: { readonly showrooms: readonly S
                     alt={common("showroomAlt", { name: room.name })}
                     width={room.photo.width}
                     height={room.photo.height}
-                    sizes="(max-width: 760px) 100vw, 50vw"
+                    sizes={SHOWROOM_SIZES}
                     loading="lazy"
                   />
                 )}

@@ -8,6 +8,7 @@ import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { ArrowLink } from "@/components/ds/Button";
 import { SIZES_THIRD } from "@/components/ds/Media";
+import { minWidth, sizes, WIDE_UP } from "@/components/site/widths";
 import type { CollectionView, ImageView, ProductCard } from "@/lib/content";
 import { FactList, NoteList } from "../HeadParts";
 import type { HeadStatements } from "../model";
@@ -15,7 +16,7 @@ import { CollectionFigure } from "../shared/CollectionFigure";
 import { aboutText } from "./model";
 
 /** Each of a pair takes half the split's photograph column: a quarter of the page from 1051px, half of it below. */
-const PAIR_SIZES = "(min-width: 1440px) 340px, (min-width: 1051px) 24vw, 50vw";
+const PAIR_SIZES = sizes([[minWidth(1440), "340px"], [minWidth(WIDE_UP), "24vw"]], "50vw");
 
 export interface TileAboutProps {
   readonly view: CollectionView;

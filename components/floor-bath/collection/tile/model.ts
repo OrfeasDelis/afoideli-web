@@ -8,6 +8,7 @@
 // page's language (TileWords, round 17).
 import type { SwatchOption } from "@/components/ds/Swatch";
 import type { Translate } from "@/components/site/i18n";
+import { maxWidth, minWidth, PAGE_MAX, PHONE_UP, sizes, WIDE_UP } from "@/components/site/widths";
 import type { CollectionView, ImageView, LinkView, ProductCard } from "@/lib/content";
 import { holdsThreeDElement } from "../fittings/model";
 import { documentsLabel, familyOf, optionsWord, rangeTitle, showsExplorer, showsSizes, type Family, type HeadStatements, type ProductGrouping } from "../model";
@@ -35,7 +36,7 @@ export function suitsBand(image: ImageView): boolean {
  */
 export const OPENER_SIZES: Readonly<Record<OpenerShape, string>> = {
   wide: "100vw",
-  split: "(min-width: 1536px) 615px, (min-width: 761px) 40vw, 100vw",
+  split: sizes([[minWidth(1536), "615px"], [minWidth(PHONE_UP), "40vw"]], "100vw"),
 };
 
 /** Where each of the record's photographs goes on the tile page; each file once. */
@@ -156,7 +157,7 @@ export function rangeHeading(view: CollectionView, family: Family, words: TileWo
 const SLAB = { width: 216, height: 270 } as const;
 
 /** A slab's slot: two to a row on a phone, at most 13.5rem (216px) anywhere else. Slabs lie far below the fold: lazy. */
-export const SLAB_SIZES = "(max-width: 480px) 50vw, 216px";
+export const SLAB_SIZES = sizes([[maxWidth(480), "50vw"]], "216px");
 
 /**
  * The colours as slabs: on a chosen surface, each colour's material image for that pair (the close-up, else the pair's
@@ -192,7 +193,7 @@ export function slabOptions(view: CollectionView, surface: string | null, notIn:
 const SLAT = { width: 504, height: 216 } as const;
 
 /** A slat's slot: two to a row below 1051px, three from it, at most a third of the page's widest column. */
-export const SLAT_SIZES = "(min-width: 1560px) 504px, (min-width: 1051px) 32vw, 48vw";
+export const SLAT_SIZES = sizes([[minWidth(PAGE_MAX), "504px"], [minWidth(WIDE_UP), "32vw"]], "48vw");
 
 /** The colours as slats: each colour's own picture, whole, with the record's states and notes (parquet). */
 export function slatOptions(view: CollectionView): readonly SwatchOption[] {

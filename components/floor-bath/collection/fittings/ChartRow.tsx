@@ -13,13 +13,14 @@ import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { countLabel } from "@/components/site/count-label";
 import { unitOf } from "@/components/site/i18n";
+import { minWidth, PAGE_MAX, PHONE_UP, sizes, WIDE_UP } from "@/components/site/widths";
 import type { ChartView } from "@/lib/content";
 import { CollectionSection } from "../CollectionSection";
 import { CollectionFigure } from "../shared/CollectionFigure";
 import { StepButtons, useScrollRow } from "../shared/row-scroll";
 
 /** A chart's slot: a quarter of the page's column from 1051px, nearly half to 760px, most of a phone's width. */
-const CHART_SIZES = "(min-width: 1560px) 366px, (min-width: 1051px) 24vw, (min-width: 761px) 46vw, 80vw";
+const CHART_SIZES = sizes([[minWidth(PAGE_MAX), "366px"], [minWidth(WIDE_UP), "24vw"], [minWidth(PHONE_UP), "46vw"]], "80vw");
 
 export function ChartRow({ charts }: { readonly charts: readonly ChartView[] }): ReactElement {
   const t = useTranslations("site.collection");
