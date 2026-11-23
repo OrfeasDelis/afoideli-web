@@ -1,9 +1,10 @@
 // lib/agent-api/audit.ts: one JSON line per entry, the path cut to its limit, read back oldest first; the log renamed
-// once it is full and the oldest renamed logs removed past their number (CD-17), with no line lost.
+// once it is full and the oldest renamed logs removed past their number (CD-17), with no line lost, even while the full
+// log cannot be renamed or an old one removed (round 17, wave 9: "write past the cap and retry").
 import { mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { afterEach, beforeEach, describe, expect, it } from "vitest";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { appendAudit, AUDIT_ROTATION, auditText, MAX_AUDIT_PATH, readAudit, type AuditLine } from "@/lib/agent-api/audit";
 import { MAX_AUDIT_BYTES, MAX_AUDIT_FILES } from "@/lib/agent-api/limits";
 import { createFsStore } from "@/lib/agent-api/store/fs-store";
@@ -106,11 +107,89 @@ describe("the audit log's rotation", () => {
     expect((await readAudit(data)).map((line) => line.at)).toEqual([lineAt(0).at, lineAt(1).at]);
   });
 
-  it("reports a full log it cannot rename for any other reason to its caller, rather than hide it", async () => {
+  /** Refusals as Windows gives them while another program (a backup, a virus scanner) holds the file open. */
+  const held = (): Error => Object.assign(new Error("EBUSY: resource busy or locked"), { code: "EBUSY" });
+  const ats = async (): Promise<string[]> => (await readAudit(data)).map((line) => line.at);
+  const seconds = (count: number): string[] => Array.from({ length: count }, (_, second) => lineAt(second).at);
+
+  it("writes the line past the log's size while the full log cannot be renamed, says so in the server's log, and renames it at a later line", async () => {
     const rotation = { maxBytes: lineBytes, maxFiles: 5 };
     await appendAudit(data, lineAt(0), rotation);
-    const refusing: FileArea = { ...data, rename: async () => Promise.reject(new Error("the disk refused the rename")) };
-    await expect(appendAudit(refusing, lineAt(1), rotation)).rejects.toThrow("the disk refused the rename");
-    expect(logs()).toEqual(["audit.jsonl"]);
+    let refusals = 2;
+    const holding: FileArea = { ...data, rename: async (from, to) => (refusals-- > 0 ? Promise.reject(held()) : data.rename(from, to)) };
+    const logged = vi.spyOn(console, "error").mockImplementation(() => undefined);
+    try {
+      await appendAudit(holding, lineAt(1), rotation);
+      await appendAudit(holding, lineAt(2), rotation);
+      // Two lines past the size, none lost, and the server's log says why the log is larger than its size.
+      expect(logs()).toEqual(["audit.jsonl"]);
+      expect(linesIn("audit.jsonl")).toHaveLength(3);
+      expect(logged).toHaveBeenCalledTimes(2);
+      expect(logged).toHaveBeenCalledWith(expect.stringMatching(/^agent API: the audit log could not be kept to its size/u), expect.objectContaining({ code: "EBUSY" }));
+      expect(String(logged.mock.calls[0]?.[0])).toMatch(/the line was written all the same/u);
+      // The program lets go: the next line renames the log, whole, and begins a new one.
+      await appendAudit(holding, lineAt(3), rotation);
+      expect(logged).toHaveBeenCalledTimes(2);
+    } finally {
+      logged.mockRestore();
+    }
+    expect(logs()).toEqual([expect.stringMatching(/^audit-20261122T190003000Z-[0-9a-f]{8}\.jsonl$/u), "audit.jsonl"]);
+    expect(linesIn(logs()[0] ?? "")).toHaveLength(3);
+    expect(linesIn("audit.jsonl")).toEqual([auditText(lineAt(3)).trimEnd()]);
+    expect(await ats()).toEqual(seconds(4));
+  });
+
+  it("keeps to its size again once the rename can be made: the log grows past it only while the rename is refused", async () => {
+    const rotation = { maxBytes: lineBytes * 2, maxFiles: 100 };
+    let refusing = true;
+    const holding: FileArea = { ...data, rename: async (from, to) => (refusing ? Promise.reject(held()) : data.rename(from, to)) };
+    const logged = vi.spyOn(console, "error").mockImplementation(() => undefined);
+    try {
+      for (let second = 0; second < 6; second += 1) await appendAudit(holding, lineAt(second), rotation);
+      expect(linesIn("audit.jsonl")).toHaveLength(6);
+      refusing = false;
+      for (let second = 6; second < 12; second += 1) await appendAudit(holding, lineAt(second), rotation);
+    } finally {
+      logged.mockRestore();
+    }
+    // The six lines of the held log in one renamed file; from then on, two lines a file, as the size gives.
+    expect(logs().map((name) => linesIn(name).length)).toEqual([6, 2, 2, 2]);
+    expect(await ats()).toEqual(seconds(12));
+  });
+
+  it("writes the line when the oldest renamed logs cannot be removed, and removes them at the next rename", async () => {
+    const rotation = { maxBytes: lineBytes, maxFiles: 1 };
+    let refusals = 1;
+    const holding: FileArea = { ...data, remove: async (path) => (refusals-- > 0 ? Promise.reject(held()) : data.remove(path)) };
+    const logged = vi.spyOn(console, "error").mockImplementation(() => undefined);
+    try {
+      for (let second = 0; second < 3; second += 1) await appendAudit(holding, lineAt(second), rotation);
+      // The rename at the third line was made; removing the oldest renamed log was refused.
+      expect(logs()).toHaveLength(3);
+      expect(logged).toHaveBeenCalledOnce();
+      await appendAudit(holding, lineAt(3), rotation);
+    } finally {
+      logged.mockRestore();
+    }
+    expect(logs()).toHaveLength(2);
+    expect((await ats()).slice(-2)).toEqual([lineAt(2).at, lineAt(3).at]);
+  });
+
+  it("reports a line it could not write to its caller, and says nothing of it as written", async () => {
+    const rotation = { maxBytes: lineBytes, maxFiles: 5 };
+    await appendAudit(data, lineAt(0), rotation);
+    const broken: FileArea = {
+      ...data,
+      rename: async () => Promise.reject(held()),
+      append: async () => Promise.reject(Object.assign(new Error("ENOSPC: no space left on device"), { code: "ENOSPC" })),
+    };
+    const logged = vi.spyOn(console, "error").mockImplementation(() => undefined);
+    try {
+      await expect(appendAudit(broken, lineAt(1), rotation)).rejects.toMatchObject({ code: "ENOSPC" });
+      expect(logged).not.toHaveBeenCalled();
+    } finally {
+      logged.mockRestore();
+    }
+    expect(await ats()).toEqual(seconds(1));
   });
 });

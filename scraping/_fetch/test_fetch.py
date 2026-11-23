@@ -2,7 +2,9 @@
 """Tests for fetch.py that need no network: urllib's HTTP and HTTPS handlers are replaced by a table of answers, and
 every file is written under a temporary folder.
 
-Run from the repository's root:  python scraping/_fetch/test_fetch.py
+Run from the repository's root:  npm run test:fetch  (or  python scraping/_fetch/test_fetch.py), whenever fetch.py
+changes. It is a command of its own and no step of npm run check, so that Python is no requirement of the gate (the
+owner's answer of 2026-11-23: "A separate command, run when the downloader changes").
 """
 import contextlib
 import hashlib
@@ -25,9 +27,24 @@ SPEC.loader.exec_module(fetch)
 MAKER = "https://maker.test"
 CDN = "https://cdn.maker.test"
 OTHER = "http://other.test"
-TARGET = "scraping/TEST/images/photo.jpg"
+# A .png, since the maker's answer is a PNG: a file is saved only as the format its target's extension names.
+TARGET = "scraping/TEST/images/photo.png"
 PNG = b"\x89PNG\r\n\x1a\n" + bytes(24)
+JPEG = b"\xff\xd8\xff\xe0\x00\x10JFIF\x00\x01" + bytes(16)
+WEBP = b"RIFF" + (24).to_bytes(4, "little") + b"WEBPVP8 " + bytes(16)
+PDF = b"%PDF-1.7\n%\xe2\xe3\xcf\xd3\n1 0 obj\n<<>>\nendobj\n%%EOF\n"
+SVG = b'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 10"><path d="M0 0h10v10H0z"/></svg>'
 SVG_WITH_SCRIPT = b'<svg xmlns="http://www.w3.org/2000/svg"><script>alert(1)</script></svg>'
+# As a drawing program exports one: a byte order mark, CRLF lines, the XML declaration, a comment and a doctype with an
+# internal subset, then the root element.
+SVG_EXPORTED = (
+    '\ufeff<?xml version="1.0" encoding="utf-8"?>\r\n'
+    "<!-- Generator: Adobe Illustrator 27.8.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->\r\n"
+    '<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd" [\r\n'
+    '\t<!ENTITY ns_svg "http://www.w3.org/2000/svg">\r\n]>\r\n'
+    '<svg version="1.1" xmlns="&ns_svg;" viewBox="0 0 10 10">\r\n</svg>\r\n'
+).encode("utf-8")
+PAGE = b"<!DOCTYPE html>\n<html><body><h1>Not found</h1></body></html>\n"
 OPEN = (200, {"Content-Type": "text/plain"}, b"User-agent: *\nAllow: /\n")
 CLOSED = (200, {"Content-Type": "text/plain"}, b"User-agent: *\nDisallow: /\n")
 CLOSED_PRIVATE = (200, {"Content-Type": "text/plain"}, b"User-agent: *\nDisallow: /private/\n")
@@ -244,6 +261,113 @@ class UnchangedBehaviour(Downloader):
             fetch.fetch(line())
         self.assertEqual(sleep.call_count, 1)
         self.assertGreater(sleep.call_args[0][0], 4)
+
+
+class FirstBytes(Downloader):
+    """The owner's answer of 2026-11-23, "Yes: refuse a file whose first bytes are another format": a file is saved only
+    where its first bytes are the format its target's extension names (PNG, JPEG, WebP, SVG or PDF). New downloads only:
+    a file already there is kept before any request, as before."""
+
+    NONE = "none of PNG, JPEG, WebP, SVG and PDF"
+
+    def answer(self, to, body, kind):
+        """What fetch() gives a line saved at `to` whose address answers `body` as `kind`."""
+        self.serve({MAKER + "/photo.jpg": image(body, kind)})
+        return fetch.fetch(line(to=to))
+
+    def test_each_format_is_saved_under_an_extension_that_names_it(self):
+        for name, body, kind in (
+            ("a.png", PNG, "image/png"),
+            ("a.jpg", JPEG, "image/jpeg"),
+            ("b.jpeg", JPEG, "image/jpeg"),
+            ("c.JPG", JPEG, "image/jpeg"),
+            ("a.webp", WEBP, "image/webp"),
+            ("a.svg", SVG, "image/svg+xml"),
+            ("exported.svg", SVG_EXPORTED, "image/svg+xml"),
+            ("a.pdf", PDF, "application/pdf"),
+        ):
+            with self.subTest(name=name):
+                to = "scraping/TEST/images/" + name
+                self.assertEqual(self.answer(to, body, kind)[0], "saved")
+                with open(self.path(to), "rb") as saved:
+                    self.assertEqual(saved.read(), body)
+
+    def test_a_file_whose_first_bytes_are_another_format_is_refused_and_nothing_is_written(self):
+        # The first is the audit's file on the maker's own address: an SVG with a script, sent as a JPEG for a .jpg.
+        for name, body, kind, found, named in (
+            ("svg.jpg", SVG_WITH_SCRIPT, "image/jpeg", "SVG", "JPEG"),
+            ("png.jpg", PNG, "image/jpeg", "PNG", "JPEG"),
+            ("jpeg.png", JPEG, "image/png", "JPEG", "PNG"),
+            ("webp.png", WEBP, "image/png", "WebP", "PNG"),
+            ("png.webp", PNG, "image/webp", "PNG", "WebP"),
+            ("png.svg", PNG, "image/svg+xml", "PNG", "SVG"),
+            ("jpeg.pdf", JPEG, "application/pdf", "JPEG", "PDF"),
+            ("pdf.jpg", PDF, "image/jpeg", "PDF", "JPEG"),
+        ):
+            with self.subTest(name=name):
+                to = "scraping/TEST/images/" + name
+                extension = os.path.splitext(name)[1]
+                refusal = f"its first bytes are {found}, not the {named} its extension ({extension}) names"
+                self.assertEqual(self.answer(to, body, kind), ("refused", refusal, MAKER + "/photo.jpg"))
+                self.assertFalse(os.path.exists(self.path(to)))
+
+    def test_bytes_of_none_of_the_formats_are_refused(self):
+        # A host's page sent with an image's type, an empty answer, text that holds an svg element but does not open with
+        # one, an XML file of another kind, an element whose name only begins with svg, and a page named .svg.
+        for name, body, named in (
+            ("page.jpg", PAGE, "JPEG"),
+            ("empty.png", b"", "PNG"),
+            ("text.svg", b"not a drawing <svg></svg>", "SVG"),
+            ("xhtml.svg", b'<?xml version="1.0"?>\n<html xmlns="http://www.w3.org/1999/xhtml"/>', "SVG"),
+            ("svgz.svg", b"<svgz/>", "SVG"),
+            ("page.svg", PAGE, "SVG"),
+        ):
+            with self.subTest(name=name):
+                to = "scraping/TEST/images/" + name
+                extension = os.path.splitext(name)[1]
+                refusal = f"its first bytes are {self.NONE}, not the {named} its extension ({extension}) names"
+                self.assertEqual(self.answer(to, body, "image/svg+xml")[:2], ("refused", refusal))
+                self.assertFalse(os.path.exists(self.path(to)))
+
+    def test_an_opening_that_runs_on_without_an_svg_element_is_refused(self):
+        # White space, a comment never closed, or a doctype that never ends, the length of a large page: refused, like
+        # any other text.
+        for name, body in (
+            ("spaces.svg", b" " * 50_000 + b"x"),
+            ("comment.svg", b"<!--" + b"-" * 50_000),
+            ("doctype.svg", b"<!DOCTYPE svg [" + b"]" * 50_000),
+        ):
+            with self.subTest(name=name):
+                self.assertEqual(self.answer("scraping/TEST/images/" + name, body, "image/svg+xml")[0], "refused")
+
+    def test_the_refusal_is_written_to_the_results_like_any_other(self):
+        self.serve({MAKER + "/photo.jpg": image(SVG_WITH_SCRIPT, "image/png")})
+        [result] = self.run_manifest(line())
+        self.assertEqual((result["status"], result["final"]), ("refused", MAKER + "/photo.jpg"))
+        self.assertEqual(result["detail"], "its first bytes are SVG, not the PNG its extension (.png) names")
+        self.assertFalse(os.path.exists(self.path()))
+
+    def test_a_target_whose_extension_names_none_of_the_formats_is_refused_before_any_request(self):
+        for name in ("a.gif", "a.avif", "a.html", "noextension"):
+            with self.subTest(name=name):
+                Web.asked.clear()
+                checked = "PNG, JPEG, WebP, SVG, PDF"
+                refusal = f"the target's extension names none of the formats the downloader checks ({checked}): {name}"
+                self.assertEqual(fetch.fetch(line(to="scraping/TEST/images/" + name)), ("refused", refusal, None))
+                self.assertEqual(Web.asked, [])
+
+    def test_a_file_already_there_is_kept_whatever_its_first_bytes(self):
+        for name in ("old.jpg", "old.gif"):
+            with self.subTest(name=name):
+                to = "scraping/TEST/images/" + name
+                os.makedirs(os.path.dirname(self.path(to)), exist_ok=True)
+                with open(self.path(to), "wb") as old:
+                    old.write(PAGE)
+                Web.asked.clear()
+                self.assertEqual(fetch.fetch(line(to=to))[0], "kept")
+                self.assertEqual(Web.asked, [])
+                with open(self.path(to), "rb") as kept:
+                    self.assertEqual(kept.read(), PAGE)
 
 
 if __name__ == "__main__":

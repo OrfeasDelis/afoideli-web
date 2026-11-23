@@ -11,12 +11,20 @@ to scraping/_fetch/results.jsonl, with `final`, the address the file was read fr
 A redirect is followed only on the line's own origin (https, the same host and port), or to an origin the line names
 in an optional `redirect_to` field (one origin or a list, such as "https://cdn.example.com"), and in both cases only
 where that origin's robots.txt allows the new address. Any other redirect refuses the line, and nothing is asked of
-the new address (CD-11). Tests, with no network: python scraping/_fetch/test_fetch.py
+the new address (CD-11). Tests, with no network: npm run test:fetch (python3 scraping/_fetch/test_fetch.py), whenever
+this file changes; they are no step of npm run check.
+
+A file is saved only where its first bytes are the format its target's extension names: PNG (.png), JPEG (.jpg,
+.jpeg), WebP (.webp), SVG (.svg) or PDF (.pdf). An SVG, a page or anything else that comes for a .jpg is refused, as
+is a target whose extension names none of them, before any request. This is for new downloads only: a file already
+there is kept, as before, whatever it holds (the owner's answer of 2026-11-23: "Yes: refuse a file whose first bytes
+are another format").
 """
 import glob
 import hashlib
 import json
 import os
+import re
 import sys
 import time
 import urllib.error
@@ -31,6 +39,23 @@ ALLOWED = ("image/", "application/pdf")
 MAX_BYTES = 40 * 1024 * 1024
 DELAY = 1.5
 _robots, _last = {}, {}
+
+# The format each extension a target may end in names, the extension in lower case.
+FORMATS = {".png": "PNG", ".jpg": "JPEG", ".jpeg": "JPEG", ".webp": "WebP", ".svg": "SVG", ".pdf": "PDF"}
+CHECKED = "PNG, JPEG, WebP, SVG, PDF"
+NONE_OF_THEM = "none of PNG, JPEG, WebP, SVG and PDF"
+# How much of a file the SVG check reads: room for a byte order mark, an XML declaration, comments and a doctype.
+SVG_HEAD = 64 * 1024
+# An SVG document's opening: a byte order mark, then white space, processing instructions (the XML declaration among
+# them), comments and a doctype naming svg, in any order, then the root element. Each part ends where it first can, so
+# that a long text that is not an SVG is read once.
+SVG_OPENING = re.compile(
+    "\ufeff?(?:[ \t\r\n]"
+    "|<\\?(?:[^?]|\\?(?!>))*\\?>"
+    "|<!--(?:[^-]|-(?!->))*-->"
+    "|<!DOCTYPE[ \t\r\n]+svg(?:[^\\[>]|\\[[^\\]]*\\])*>)*"
+    "<svg[ \t\r\n/>]"
+)
 
 
 def allowed_by_robots(url):
@@ -55,6 +80,32 @@ def target_of(entry):
     if not target.startswith(os.path.join(ROOT, "scraping") + os.sep):
         raise ValueError("the target is outside scraping/")
     return target
+
+
+def format_of(data):
+    """The format a file's first bytes are (PNG, JPEG, WebP, SVG or PDF), or None for anything else; the four binary
+    formats by their signatures, as the site's own upload check reads them (lib/agent-api/media.ts)."""
+    if data.startswith(b"\x89PNG\r\n\x1a\n"):
+        return "PNG"
+    if data.startswith(b"\xff\xd8\xff"):
+        return "JPEG"
+    if len(data) >= 12 and data[:4] == b"RIFF" and data[8:12] == b"WEBP":
+        return "WebP"
+    if data.startswith(b"%PDF-"):
+        return "PDF"
+    if SVG_OPENING.match(data[:SVG_HEAD].decode("utf-8", "replace")):
+        return "SVG"
+    return None
+
+
+def first_bytes_refusal(target, data):
+    """Why a downloaded file may not be saved at `target`, or None where its first bytes are the format the target's
+    extension names."""
+    extension = os.path.splitext(target)[1]
+    named, found = FORMATS[extension.lower()], format_of(data)
+    if found == named:
+        return None
+    return f"its first bytes are {found or NONE_OF_THEM}, not the {named} its extension ({extension}) names"
 
 
 def origin_of(url):
@@ -122,6 +173,9 @@ def fetch(entry):
     target = target_of(entry)
     if os.path.exists(target):
         return "kept", "the file is already there", None
+    if os.path.splitext(target)[1].lower() not in FORMATS:
+        name = os.path.basename(target)
+        return "refused", f"the target's extension names none of the formats the downloader checks ({CHECKED}): {name}", None
     if not allowed_by_robots(url):
         return "refused", "robots.txt disallows it", None
     host = urllib.parse.urlsplit(url).netloc
@@ -141,6 +195,9 @@ def fetch(entry):
         return "refused", str(refusal), None
     if len(data) > MAX_BYTES:
         return "refused", "larger than 40 MB", final
+    refusal = first_bytes_refusal(target, data)
+    if refusal:
+        return "refused", refusal, final
     os.makedirs(os.path.dirname(target), exist_ok=True)
     with open(target, "wb") as handle:
         handle.write(data)
