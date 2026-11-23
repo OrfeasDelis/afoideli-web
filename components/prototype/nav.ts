@@ -239,12 +239,3 @@ export function panelColumnsOf(entries: readonly NavCategory[], locale: Locale, 
 export function productsPanelColumns(locale: Locale, shown: SubShown = EVERY_SUB): readonly (readonly ProductsPanelGroup[])[] {
   return panelColumnsOf(navCategories(locale), locale, shown);
 }
-
-/**
- * Whether a collection a record names has a page of the collection template: every served collection record does (the
- * route serves them all). Since the old addresses whose page stood elsewhere moved to content/site/redirects.json (round
- * 17, wave 8, CN-25), no record's slug is one of them; the answer is kept for its callers until the cleanup's second phase.
- */
-export function hasCollectionPage(slug: string): boolean {
-  return slug !== "";
-}

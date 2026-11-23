@@ -12,7 +12,7 @@
 }
 .fb-page-hero h1 {
   margin: 0;
-  font-weight: 500;
+  font-weight: var(--weight-medium);
   letter-spacing: -0.04em;
   line-height: 1;
   overflow-wrap: break-word;
@@ -160,7 +160,7 @@
 }
 .fb-brand-hero .brand-profile-heading h1 {
   line-height: 1;
-  font-weight: 500;
+  font-weight: var(--weight-medium);
   letter-spacing: -0.04em;
   overflow-wrap: break-word;
 }
@@ -277,21 +277,6 @@
   font-size: var(--t-card);
   line-height: 1.1;
   overflow-wrap: break-word;
-}
-.fb-contact-studio .contact-location-list {
-  margin-top: var(--s-row);
-}
-.fb-contact-studio .contact-location-list a {
-  align-items: baseline;
-  text-transform: none;
-  letter-spacing: 0;
-  font-size: 13px;
-}
-.fb-contact-studio .contact-location-list b {
-  white-space: nowrap;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  font-size: 9px;
 }
 
 /* ---------- The hero on narrow screens ---------- */

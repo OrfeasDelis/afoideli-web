@@ -3,8 +3,8 @@
 // so on this draft branch /collections/zucchetti-octo-x is served from its record through the fittings layout, no longer
 // redirected to the configurator's product page. Every card that stands for the collection leads there (the Collections
 // index, the Μπαταρίες listing and the space pages share the catalogue's card, round 17; the Zucchetti brand page), and its
-// products' pages name it in their trail and title. The configurator's page, /products/zucchetti-octo-x, is served as
-// before (tests/prototype/product-routing.test.tsx). The content layer reads the real records.
+// products' pages name it in their trail and title. The configurator's old address, /products/zucchetti-octo-x, leads to
+// the configurator on this page (D-09; tests/prototype/product-routing.test.tsx). The content layer reads the real records.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, screen, within } from "@testing-library/react";
 import type { ReactElement } from "react";
@@ -27,7 +27,7 @@ vi.mock("next-intl/server", () => ({ setRequestLocale: vi.fn() }));
 import CollectionRoute from "@/app/[locale]/(site)/collections/[collection]/page";
 import { ProductSheet } from "@/components/floor-bath/product";
 import { BrandRecordView } from "@/components/prototype/BrandRecordView";
-import { collectionPageHref, hasCollectionPage } from "@/components/prototype/nav";
+import { collectionPageHref } from "@/components/prototype/nav";
 import { loadProductPage } from "@/components/prototype/product-pages";
 import { categoryCollections } from "@/components/prototype/catalogue-records";
 import { renderClient } from "../behaviour/render-client.tsx";
@@ -60,7 +60,6 @@ describe("Octo X's collection page", () => {
     expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent("Octo X");
     expect(collectionPageHref(SLUG, "el")).toBe(PAGE);
     expect(collectionPageHref(SLUG, "en")).toBe(`/en${PAGE}`);
-    expect(hasCollectionPage(SLUG)).toBe(true);
   });
 
   it("holds the configurator after the products, as Itaca's page does, in both languages (D-09)", async () => {
@@ -87,7 +86,7 @@ describe("Octo X's collection page", () => {
   it("is named, with its link, in the trail and the title of its products' pages", async () => {
     const page = await loadProductPage("zucchetti-zox564", "el");
     if (page === null) throw new Error("no ZOX564 page");
-    const { container } = renderClient(<ProductSheet product={page.view} configurator={page.slots.configurator} />);
+    const { container } = renderClient(<ProductSheet product={page.view} />);
 
     expect([...container.querySelectorAll(".crumb a")].map((link) => [link.textContent, link.getAttribute("href")])).toContainEqual(["Octo X", PAGE]);
     expect(container.querySelector(`main a[href="${PAGE}"]`)).not.toBeNull();
@@ -111,7 +110,7 @@ describe("Octo X's collection page in English (round 17)", () => {
 
     const product = await loadProductPage("zucchetti-zox564", "en");
     if (product === null) throw new Error("no ZOX564 page");
-    const sheet = renderClient(<ProductSheet product={product.view} configurator={product.slots.configurator} />, { locale: "en" });
+    const sheet = renderClient(<ProductSheet product={product.view} />, { locale: "en" });
     expect([...sheet.container.querySelectorAll(".crumb a")].map((link) => [link.textContent, link.getAttribute("href")])).toContainEqual(["Octo X", `/en${PAGE}`]);
   });
 });

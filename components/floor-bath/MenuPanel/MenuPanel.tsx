@@ -14,11 +14,12 @@ import { Plus } from "@/components/floor-bath/Plus";
 import { SearchPicks, type SearchAddresses } from "@/components/floor-bath/SearchPicks";
 import type { MenuData } from "@/components/floor-bath/types";
 import { useMediaQuery } from "@/components/floor-bath/useMediaQuery";
+import { COLLAPSE_MAX, maxWidth } from "@/components/site/widths";
 import { MenuGroupView } from "./MenuGroupView";
 import { Go, withGo } from "@/components/floor-bath/Mark";
 
 /** The design's break between the open columns and the accordions (--bp-nav-collapse). */
-const COLLAPSE_QUERY = "(max-width: 1050px)";
+const COLLAPSE_QUERY = maxWidth(COLLAPSE_MAX);
 /** The delay before the panel gets its `open` class, so that its entrance transition runs. */
 const ENTRANCE_DELAY_MS = 10;
 

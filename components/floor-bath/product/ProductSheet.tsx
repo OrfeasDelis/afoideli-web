@@ -1,6 +1,7 @@
 // The product page (round 13, task C, as a draft; every product's page since round 14, task E), a "sheet": one template
-// for every product, generated from the content layer's ProductView alone, plus one optional typed slot, the configurator
-// (the one per-product piece, given by the route's small registry, as the collection page's). The title row across the
+// for every product, generated from the content layer's ProductView alone, plus one optional typed slot, the configurator,
+// as the collection page has one (no page fills it: D-09 moved Octo X's configurator, the one that did, to its collection
+// page, and the route's registry for it, product-slots.tsx, went in round 17, wave 8, RD-07). The title row across the
 // page; then, from 761px, the photograph stage beside one column of compact blocks (facts, the one action, options), the
 // stage staying in view while the column scrolls where the window is tall enough; then, full width, the configurator, the
 // technical data in one closed disclosure beside the files, the related products as one row of cards, and the enquiry
@@ -26,7 +27,7 @@ import { SheetTitle } from "./SheetTitle";
 
 export interface ProductSheetProps {
   readonly product: ProductView;
-  /** A configurator for the product's choices (Octo X's), shown after the sheet under its own heading. */
+  /** A configurator for the product's choices, shown after the sheet under its own heading; no page gives one today. */
   readonly configurator?: ConfiguratorSlot;
 }
 

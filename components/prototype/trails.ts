@@ -4,7 +4,7 @@
 import type { Trail } from "@/components/floor-bath/PageHero";
 import type { Translate } from "@/components/site/i18n";
 import type { Locale } from "@/lib/content/constants";
-import { categoryHref, categoryLabel, hasCollectionPage, isCategory, isSoon, pageHref, subCategoryHref, subCategoryLabel } from "./nav";
+import { categoryHref, categoryLabel, isCategory, isSoon, pageHref, subCategoryHref, subCategoryLabel } from "./nav";
 
 /** The trail's words: the site.common messages (home, brands, showrooms, collections). */
 export type TrailWords = Translate;
@@ -65,13 +65,13 @@ export function collectionTrail(category: string | null, sub: string | null, loc
   return { trail: detailTrail(locale, t, parent, { href: subCategoryHref(category, sub, locale), label }), place: label };
 }
 
-/** The trail of a product page: Home, where the page leads back to, then its collection when the prototype has a page for it. */
+/** The trail of a product page: Home, where the page leads back to, then its collection (every collection record has its page). */
 export function productTrail(
   back: { readonly href: string; readonly label: string },
   collection: { readonly slug: string; readonly name: string; readonly href: string } | null,
   locale: Locale,
   t: TrailWords,
 ): Trail {
-  const between: Trail = collection !== null && hasCollectionPage(collection.slug) && collection.href !== back.href ? [{ href: collection.href, label: collection.name }] : [];
+  const between: Trail = collection !== null && collection.href !== back.href ? [{ href: collection.href, label: collection.name }] : [];
   return detailTrail(locale, t, back, ...between);
 }

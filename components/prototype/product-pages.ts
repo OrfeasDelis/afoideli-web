@@ -1,21 +1,22 @@
-// What /products/<slug> serves (round 14, task E): every product record the content layer lists, Octo X and, in the review
-// stage, every demo product (demo-catalogue.ts), each through the one product sheet, with no list of record slugs to keep. A
-// demo product goes through its adapter (demo-product-view.ts) and shadows a record of the same slug; Octo X is read from
-// its collection record and its configurator's data (octo-x-view.ts), and has a page only while that record is served. A
-// kitchen composition is a record with no page of its own (compositions.ts, the one definition, wave 8): the route leads its
-// address to its place on its collection's page. Round 17: every page in the language it is asked for.
-import { getCollection, getProduct, listProducts, listSlugs, type ProductCard, type ProductView } from "@/lib/content";
+// What /products/<slug> serves (round 14, task E): every product record the content layer lists and, in the review stage,
+// every demo product (demo-catalogue.ts), each through the one product sheet, with no list of record slugs to keep. A demo
+// product goes through its adapter (demo-product-view.ts) and shadows a record of the same slug. Octo X's address is the
+// slug of its collection record: the configurator's page until D-09, which put the configurator on the collection page, so
+// the route leads the address there while the record is served and it has no sheet of its own. A kitchen composition is a
+// record with no page of its own (compositions.ts, the one definition, wave 8): the route leads its address to its place
+// on its collection's page. Round 17: every page in the language it is asked for.
+import { getProduct, listProducts, listSlugs, type ProductCard, type ProductView } from "@/lib/content";
 import type { Locale } from "@/lib/content/constants";
 import { compositionHref, isCompositionCategory } from "./compositions";
-import { octoXData } from "./configurator/octo-x-data";
+import { OCTO_X_COLLECTION } from "./configurator/octo-x-data";
 import { demoProduct, demoProductSlugs } from "./demo-catalogue";
-import { OCTO_X_SLUG, octoXProductView } from "./octo-x-view";
 import { categoryIds } from "./nav";
-import { productSlots, type ProductSlots } from "./product-slots";
+
+/** Octo X's address segment: its collection record's slug, as the configurator's data names it (wave 8, CN-11). */
+export const OCTO_X_SLUG = OCTO_X_COLLECTION;
 
 export interface ProductPageData {
   readonly view: ProductView;
-  readonly slots: ProductSlots;
 }
 
 /** Every slug the route builds: the demo products, Octo X, then the product records (compositions too, for their redirect), each once. */
@@ -41,18 +42,8 @@ export async function compositionPlace(slug: string, locale: Locale): Promise<st
   return card?.collection == null ? null : compositionHref(card.collection.slug, card.slug, locale);
 }
 
-async function viewOf(slug: string, locale: Locale): Promise<ProductView | null> {
-  const demoView = demoProduct(slug, locale);
-  if (demoView !== null) return demoView;
-  if (slug === OCTO_X_SLUG) {
-    const record = await getCollection(locale, slug);
-    return record === null ? null : octoXProductView(record, octoXData(locale), locale);
-  }
-  return getProduct(locale, slug);
-}
-
-/** The page of a slug in a language: its view and its slots; null for a slug no product has. */
+/** The page of a slug in a language: a demo product through its adapter, else a product record; null for a slug no product has. */
 export async function loadProductPage(slug: string, locale: Locale): Promise<ProductPageData | null> {
-  const view = await viewOf(slug, locale);
-  return view === null ? null : { view, slots: productSlots(slug, locale) };
+  const view = demoProduct(slug, locale) ?? (await getProduct(locale, slug));
+  return view === null ? null : { view };
 }

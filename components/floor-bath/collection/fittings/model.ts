@@ -9,6 +9,7 @@
 // line, a key fact's label and a document's name are read in Greek and in English alike, so a product joins the same
 // group on both pages; the page's own words are messages, given in the page's language.
 import type { Translate } from "@/components/site/i18n";
+import { GUTTER_UP, minWidth, PAGE_MAX, PHONE_UP, sizes, WIDE_UP } from "@/components/site/widths";
 import type { Application, CardFinishView, CollectionView, DownloadView, EditorialView, ImageView, OptionView, ProductCard, SpecRowView } from "@/lib/content";
 import { documentsLabel, familyOf, headStatements, optionsWord, stageImages, type HeadStatements, type ProductGrouping } from "../model";
 import { openerShape } from "../shared/model";
@@ -178,7 +179,7 @@ export function groupAnchor(id: ProductGroupId): string {
  * it) shared by two cells to 760px, three from 761px and four from 1051px (collection-fittings-products.css), less the
  * grid's hairlines; at most 366px, four across in the widest column (1560px). The widths Chromium draws, rounded up.
  */
-export const CELL_SIZES = "(min-width: 1560px) 366px, (min-width: 1051px) 24vw, (min-width: 761px) 32vw, calc(50vw - 19px)";
+export const CELL_SIZES = sizes([[minWidth(PAGE_MAX), "366px"], [minWidth(WIDE_UP), "24vw"], [minWidth(PHONE_UP), "32vw"]], "calc(50vw - 19px)");
 
 // ---------------------------------------------------------------- the photographs
 
@@ -245,13 +246,13 @@ export function headFrame(image: Pick<ImageView, "width" | "height">): "3x2" | "
  * 1050px; from 1051px five of its twelve columns, less a gap, beside the words (collection-fittings.css); at most 592px,
  * in the widest column (1560px). The widths Chromium draws, rounded up.
  */
-export const HEAD_PHOTO_SIZES = "(min-width: 1560px) 592px, (min-width: 1051px) 38vw, (min-width: 600px) 94vw, calc(100vw - 36px)";
+export const HEAD_PHOTO_SIZES = sizes([[minWidth(PAGE_MAX), "592px"], [minWidth(WIDE_UP), "38vw"], [minWidth(GUTTER_UP), "94vw"]], "calc(100vw - 36px)");
 
 /**
  * Round 17: the slot of the photograph of a head that stands in two columns from 761px (a head that opens the page, or a
  * family's whose `headSplit` is 761), as the standard head does since A-03.
  */
-export const HEAD_PHOTO_SIZES_EARLY = "(min-width: 1560px) 592px, (min-width: 761px) 38vw, calc(100vw - 36px)";
+export const HEAD_PHOTO_SIZES_EARLY = sizes([[minWidth(PAGE_MAX), "592px"], [minWidth(PHONE_UP), "38vw"]], "calc(100vw - 36px)");
 
 /**
  * Whether the editorial's section shows its own photograph: not when the opener shows the same file, which keeps its
@@ -394,7 +395,7 @@ export const WIDE_RENDERS_RATIO = 3 / 2;
  * A wide frame's image slot, for next/image: twice a cell's (CELL_SIZES), since the trim may draw a render up to twice the
  * size the frame alone draws it (trim.ts, TRIM_ZOOM), and the file must stay sharp at that size.
  */
-export const WIDE_CELL_SIZES = "(min-width: 1560px) 732px, (min-width: 1051px) 48vw, (min-width: 761px) 64vw, calc(100vw - 38px)";
+export const WIDE_CELL_SIZES = sizes([[minWidth(PAGE_MAX), "732px"], [minWidth(WIDE_UP), "48vw"], [minWidth(PHONE_UP), "64vw"]], "calc(100vw - 38px)");
 
 /**
  * Whether a grid's cells stand in the wide frame: in a family that asks for it, when every pictured product of the grid is
@@ -406,8 +407,8 @@ export function widensRenders(pictured: readonly Pick<ProductCard, "imageMode">[
 
 /** A cell's image slot in such a grid: the page's column shared by two or three cells from 761px, two below. */
 export const FEW_CELL_SIZES: Readonly<Record<2 | 3, string>> = {
-  2: "(min-width: 1560px) 735px, (min-width: 761px) 47vw, calc(50vw - 19px)",
-  3: "(min-width: 1560px) 490px, (min-width: 761px) 32vw, calc(50vw - 19px)",
+  2: sizes([[minWidth(PAGE_MAX), "735px"], [minWidth(PHONE_UP), "47vw"]], "calc(50vw - 19px)"),
+  3: sizes([[minWidth(PAGE_MAX), "490px"], [minWidth(PHONE_UP), "32vw"]], "calc(50vw - 19px)"),
 };
 
 // ---------------------------------------------------------------- a cell's finishes

@@ -10,6 +10,7 @@ import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { lockupFor } from "@/components/ds/Logo/lockups";
 import { useSiteLocale } from "@/components/site/i18n";
+import { maxWidth, PHONE_MAX, sizes } from "@/components/site/widths";
 
 /** The logo files' intrinsic size; .logo img in floor-bath.css sets the displayed height. */
 const LOGO_SIZE = { width: 1600, height: 396 } as const;
@@ -18,7 +19,7 @@ const LOGO_SIZE = { width: 1600, height: 396 } as const;
  * so 154px and 114px wide at the files' ratio. Named, it lets the browser take a file of that width (or twice it on a dense
  * screen) where it took the optimizer's widest, 1,920px.
  */
-export const WORDMARK_SIZES = "(max-width: 760px) 114px, 154px";
+export const WORDMARK_SIZES = sizes([[maxWidth(PHONE_MAX), "114px"]], "154px");
 const LOGO_BLACK = "/floor-bath/logo-black.png";
 const LOGO_WHITE = "/floor-bath/logo-white.png";
 

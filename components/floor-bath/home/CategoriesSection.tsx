@@ -10,6 +10,10 @@ import type { ImageView } from "@/components/ds/types";
 import { HomeBrowse } from "./HomeBrowse";
 import { tileSpan } from "./tile-span";
 import { Go } from "@/components/floor-bath/Mark";
+import { HOME_TILES_MAX, maxWidth, sizes } from "@/components/site/widths";
+
+/** A tile's photograph slot: the page's width while the tiles stand one across (to 900px, home.css), half of it after. */
+const TILE_SIZES = sizes([[maxWidth(HOME_TILES_MAX), "100vw"]], "50vw");
 
 export interface CategoryTile {
   readonly id: string;
@@ -76,7 +80,7 @@ function Tile({ category, index, count }: { readonly category: CategoryTile; rea
           src={image.src}
           alt={image.alt}
           fill
-          sizes="(max-width: 900px) 100vw, 50vw"
+          sizes={TILE_SIZES}
           loading="lazy"
           style={image.position === undefined ? undefined : { objectPosition: image.position }}
         />

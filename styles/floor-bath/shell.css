@@ -159,7 +159,6 @@ html {
     .brand-card-link,
     .config-readout small,
     .showroom-card-meta,
-    .contact-location-list b,
     .brand-fact-rail dt
   ) {
   font-size: var(--kicker-size);

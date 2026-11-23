@@ -1,9 +1,8 @@
-// The addresses of the pages built from the design system's demo dataset (round 17, D-03: Pierre Vive, SensiTerre, the
-// Kronos and Florim brand pages, Highline, Backwall, Flow and the six Pierre Vive decors stay until their makers' records
-// replace them at the same addresses). Moved out of nav.ts, so that the site's navigation no longer reads the demo dataset:
-// only the demo adapters and the one module that hands the demo to the catalogue (demo-catalogue.ts) import this. Every
-// builder takes the page's language.
-import { demo } from "@/components/ds-preview/demo/data";
+// The addresses of the pages built from the design system's demo dataset: Highline, Backwall and Flow, which stay until
+// launch (the owner's word of 2026-11-22), and the pages the demo's own links lead to (the records that replaced its
+// collections, round 17, wave 3; the Kronos and Florim brand pages, their records' since wave 8). Moved out of nav.ts, so
+// that the site's navigation no longer reads the demo dataset: only the demo adapters and the one module that hands the
+// demo to the catalogue (demo-catalogue.ts) import this. Every builder takes the page's language.
 import type { Locale } from "@/lib/content/constants";
 import { localizeHref } from "@/lib/content/routes";
 import { pageHref } from "./nav";
@@ -28,42 +27,13 @@ const DEMO_COLLECTIONS_NOW_RECORDS: Readonly<Record<string, string>> = {
 const recordPathOf = (id: string): string | undefined => (Object.hasOwn(DEMO_COLLECTIONS_NOW_RECORDS, id) ? `/collections/${DEMO_COLLECTIONS_NOW_RECORDS[id]}` : undefined);
 
 /**
- * The collections whose page is built from the demo dataset, by their id there (the address is /collections/<id>). None
- * since round 17, wave 3: Pierre Vive and SensiTerre are their makers' records (kronos-pierre-vive, florim-sensiterre;
- * DEMO_COLLECTIONS_NOW_RECORDS above names them, and redirects.json sends the old addresses there), and so the six Pierre Vive decor pages, which this
- * list gave, are gone too (content/site/redirects.json sends their addresses to the records' decor products).
+ * A demo collection's page: the record's that replaced it, or the shared page. No collection's page is built from the demo
+ * dataset since round 17, wave 3: Pierre Vive and SensiTerre are their makers' records (kronos-pierre-vive,
+ * florim-sensiterre), and so are their decors (content/site/redirects.json sends the old addresses there).
  */
-export const COLLECTION_IDS: readonly string[] = [];
-
-/** A demo collection's page: its own, the record's that replaced it, or the shared page. */
 export function collectionHref(id: string, locale: Locale): string {
   const record = recordPathOf(id);
-  if (record !== undefined) return at(record, locale);
-  return (COLLECTION_IDS as readonly string[]).includes(id) ? at(`/collections/${id}`, locale) : pageHref("soon", locale);
-}
-
-/** A decor's page (round 11): the address names the collection and the decor, as the dataset's id writes it after its collection's prefix (pv-trace-mix). */
-export interface DecorPage {
-  readonly id: string;
-  /** The product address's last segment: `pierre-vive-trace-mix`. */
-  readonly slug: string;
-  /** The title the search lists it under: the collection's name, then the decor's. */
-  readonly searchName: string;
-}
-
-/** The decors of the collections that have a page, each with a thin product page of its own (/products/<slug>). */
-export const DECOR_PAGES: readonly DecorPage[] = demo.collections
-  .filter((collection) => (COLLECTION_IDS as readonly string[]).includes(collection.id))
-  .flatMap((collection) =>
-    (collection.decors ?? []).map((decor) => {
-      const slug = `${collection.id}-${decor.id.replace(/^[a-z]+-/, "")}`;
-      return { id: decor.id, slug, searchName: `${collection.name} ${decor.name}` };
-    }),
-  );
-
-/** The decor a product address (its last segment) names, or undefined. */
-export function decorPage(slug: string): DecorPage | undefined {
-  return DECOR_PAGES.find((page) => page.slug === slug);
+  return record === undefined ? pageHref("soon", locale) : at(record, locale);
 }
 
 /** The demo models with a page, at their Greek address (the address names the product in full). */
@@ -71,26 +41,24 @@ const MODEL_PATHS: Readonly<Record<string, string>> = {
   highline: "/products/dave-cabinet-highline",
   backwall: "/products/dave-cabinet-backwall",
   flow: "/products/flow",
-  ...Object.fromEntries(DECOR_PAGES.map((page) => [page.id, `/products/${page.slug}`])),
 };
 
-/** A demo model's or decor's page in the page's language, or the shared page when it has none. */
+/** A demo model's page in the page's language, or the shared page when it has none. */
 export function modelHref(id: string, locale: Locale): string {
   const path = Object.hasOwn(MODEL_PATHS, id) ? MODEL_PATHS[id] : undefined;
   return path === undefined ? pageHref("soon", locale) : at(path, locale);
 }
 
-/** The brands whose page is built from the demo dataset (the address is /brands/<id>). */
+/** The demo's brands, whose pages stand at /brands/<id>: their records' since wave 8 (RD-06, CN-07). */
 export const BRAND_IDS = ["kronos", "florim"] as const;
 
-/** A demo brand's page (Kronos, Florim), or the shared page for a brand the demo has no page for. */
+/** A demo brand's page (Kronos, Florim), or the shared page for a brand the demo names and the site has no page for. */
 export function brandHref(id: string, locale: Locale): string {
   return (BRAND_IDS as readonly string[]).includes(id) ? at(`/brands/${id}`, locale) : pageHref("soon", locale);
 }
 
 /** The page a demo search result leads to, by the entry's name: its Greek address. */
 const SEARCH_TARGETS: Readonly<Record<string, string>> = {
-  ...Object.fromEntries(DECOR_PAGES.map((page) => [page.searchName, `/products/${page.slug}`])),
   Kore: recordPathOf("kore") ?? "/soon",
   Giant: recordPathOf("giant") ?? "/soon",
   Crush: recordPathOf("crush") ?? "/soon",

@@ -44,8 +44,8 @@
 
 /* The new base text size and leading, carried by inheritance: .site-frame is display: contents, and .ad-page's own 16px/26px sits above it. */
 .site-frame {
-  font-size: 15px;
-  line-height: 1.55;
+  font-size: var(--text-base);
+  line-height: var(--leading-body);
 }
 
 /* Keyboard focus stays a 2px ring at 2px offset on everything (.ad-page :focus-visible), in paper on ink and over photographs. */

@@ -1,14 +1,13 @@
 // M-11, the section rhythm (SITE_PLAN.md 3.5), as the components that carry it. The page's main is .site-main: its
 // children are the page's sections, spaced by space-section-sm and, from 600px, space-section, with space-8 above the
 // first unless the Home opener comes first (styles/site.css). .ad-stack is not used on main, since its gap would be
-// inherited by every stack inside. Three patterns the proof pages space with inline styles get a site class instead:
-// the section head (SectionHead with .site-sechead), the page index (PageNav with
-// .site-pagenav, whose links are raised to size-touch, 3.9). A band carries .ad-section, its inner padding, and
-// .ad-section--subtle, its ground; .ad-section is used on bands only, since on a plain section it would double the gap.
+// inherited by every stack inside. The patterns the proof pages space with inline styles get a site class instead: the
+// section head (SectionHead with .site-sechead, here) and the page index (PageNav with .site-pagenav, whose links are raised
+// to size-touch, 3.9; the grouped listings pass it, components/ds/FilterBar/GroupedGrids.tsx). A band (the enquiry band)
+// carries .ad-section, its inner padding; .ad-section is used on bands only, since on a plain section it would double the gap.
 import type { ReactElement, ReactNode } from "react";
-import { PageNav, type PageNavProps } from "@/components/ds/PageNav";
 import { SectionHead, type SectionHeadProps } from "@/components/ds/SectionHead";
-import { PAGE_NAV_CLASS, SECTION_HEAD_CLASS } from "./classes";
+import { SECTION_HEAD_CLASS } from "./classes";
 
 export interface SiteMainProps {
   /** The page's sections, in the order of SITE_PLAN.md 3.3. */
@@ -27,27 +26,4 @@ export function SiteMain({ children }: SiteMainProps): ReactElement {
 /** The system's section head, eyebrow then h2, spaced by .site-sechead. */
 export function SiteSectionHead(props: Omit<SectionHeadProps, "className">): ReactElement {
   return <SectionHead {...props} className={SECTION_HEAD_CLASS} />;
-}
-
-/** The system's page index, spaced by .site-pagenav, its links at least size-touch. */
-export function SitePageNav(props: Omit<PageNavProps, "className">): ReactElement {
-  return <PageNav {...props} className={PAGE_NAV_CLASS} />;
-}
-
-export interface BandProps {
-  /** The band's anchor, such as the page's enquiry form's #enquiry. */
-  readonly id?: string;
-  /** The id of the heading that names the band. */
-  readonly labelledBy?: string;
-  /** What sits inside the page width. */
-  readonly children: ReactNode;
-}
-
-/** A band on the subtle ground, its content inside the page width. */
-export function Band({ id, labelledBy, children }: BandProps): ReactElement {
-  return (
-    <section className="ad-section ad-section--subtle" id={id} aria-labelledby={labelledBy}>
-      <div className="ad-wrap">{children}</div>
-    </section>
-  );
 }

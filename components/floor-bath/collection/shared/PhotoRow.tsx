@@ -12,6 +12,7 @@ import { useState, type ReactElement } from "react";
 import { useRovingRadioGroup } from "@/components/ds/behaviour";
 import { countLabel } from "@/components/site/count-label";
 import { unitOf } from "@/components/site/i18n";
+import { minWidth, PHONE_UP, sizes, WIDE_UP } from "@/components/site/widths";
 import type { ImageView } from "@/lib/content";
 import { CollectionSection } from "../CollectionSection";
 import { CollectionFigure } from "./CollectionFigure";
@@ -25,7 +26,7 @@ const VIEWS: readonly { readonly id: PhotoView; readonly key: string }[] = [
   { id: "grid", key: "grid" },
 ];
 /** A photograph's slot: about a third of the window from 1051px, nearly half to 760px, most of a phone's width. */
-const PHOTO_SIZES = "(min-width: 1051px) 34vw, (min-width: 761px) 46vw, 80vw";
+const PHOTO_SIZES = sizes([[minWidth(WIDE_UP), "34vw"], [minWidth(PHONE_UP), "46vw"]], "80vw");
 
 const isView = (value: string): value is PhotoView => VIEWS.some((view) => view.id === value);
 

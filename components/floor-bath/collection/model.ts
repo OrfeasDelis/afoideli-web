@@ -9,6 +9,7 @@ import type { FormatMatrixProps } from "@/components/ds/FormatMatrix";
 import type { SwatchOption } from "@/components/ds/Swatch";
 import { doorTypeNames } from "@/components/prototype/poetica-editorial";
 import type { CountUnit, Translate } from "@/components/site/i18n";
+import { PHONE_UP, WIDE_UP } from "@/components/site/widths";
 import type { Application, CollectionView, EnquiryType, FormatRowView, ImageView, OptionView, SpecRowView } from "@/lib/content";
 
 // ---------------------------------------------------------------- families
@@ -59,7 +60,7 @@ export interface Family {
    * the words and the action and the photograph is not drawn a column wide under them. A head that opens the page with its
    * own photograph always takes 761px.
    */
-  readonly headSplit: 761 | 1051;
+  readonly headSplit: typeof PHONE_UP | typeof WIDE_UP;
   /**
    * Round 17, wave 5: the frame of the cells of a products' grid all of whose pictures are isolated renders: the model
    * card's square (left out), or the editorial frame (bathroom furniture: Inda's washbasin tops, rendered far wider than
@@ -108,7 +109,7 @@ const DEFAULT_FAMILY: Family = {
   groups: "uses",
   opens: true,
   pictureless: "lines",
-  headSplit: 1051,
+  headSplit: WIDE_UP,
   slab: "slab",
   single: "card",
   stage: "editorial",
@@ -122,10 +123,10 @@ const FAMILIES: Readonly<Partial<Record<string, Family>>> = {
   taps: { ...DEFAULT_FAMILY, layout: "fittings" },
   // Round 17: sanitary ware takes the fittings layout (the audit's direction: the head with the designer and the finishes,
   // the products in cells with their finishes), its products grouped by the piece each is.
-  sanitary: { ...DEFAULT_FAMILY, layout: "fittings", groups: "pieces", pictureless: "lines", headSplit: 761 },
+  sanitary: { ...DEFAULT_FAMILY, layout: "fittings", groups: "pieces", pictureless: "lines", headSplit: PHONE_UP },
   // Round 17: accessories take the fittings layout too: a series of a few pieces in one grid of cells, each a packshot
   // on the cell's ground, and the series' still life in the head beside the words, never cut to a band across the window.
-  accessories: { ...DEFAULT_FAMILY, layout: "fittings", groups: "none", opens: false, pictureless: "lines", headSplit: 761 },
+  accessories: { ...DEFAULT_FAMILY, layout: "fittings", groups: "none", opens: false, pictureless: "lines", headSplit: PHONE_UP },
   // Round 17: radiators take the tile layout (the audit's direction: the opener, the about split with the designer, the
   // glazes as slabs on the band), their products grouped by piece, the radiators before their shelves, towel rails and
   // thermostats, and a group with no photograph listed by name.
@@ -156,11 +157,11 @@ const FAMILIES: Readonly<Partial<Record<string, Family>>> = {
   // designer and the finishes the series prints; the pieces stand in one grid (Inda Testadura's washbasins, Zebis Smile's
   // models), a grid of renders in the wide frame; a series the maker prints without pieces shows its sheet's
   // configurations (Antonio Lupi Street). A piece's finish photograph is a sample, so its page opens on the piece.
-  furniture: { ...DEFAULT_FAMILY, layout: "fittings", groups: "none", headSplit: 761, renders: "wide", finishPhotos: "sample", heroInHead: true },
+  furniture: { ...DEFAULT_FAMILY, layout: "fittings", groups: "none", headSplit: PHONE_UP, renders: "wide", finishPhotos: "sample", heroInHead: true },
   // Round 17, wave 5 (a draft awaiting the owner): mirrors take the fittings layout: the opening photograph across the
   // window, the head, then the codes as the maker prints them (Antonio Lupi Collage), each a card once its photograph is on
   // file and a name until then.
-  mirrors: { ...DEFAULT_FAMILY, layout: "fittings", groups: "none", headSplit: 761 },
+  mirrors: { ...DEFAULT_FAMILY, layout: "fittings", groups: "none", headSplit: PHONE_UP },
 };
 
 export function familyOf(category: string | null): Family {

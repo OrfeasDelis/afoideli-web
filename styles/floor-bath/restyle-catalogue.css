@@ -94,11 +94,6 @@
 .site-frame .ad-contactlist a {
   font-size: 14px;
 }
-.site-frame .site-showroom__tag {
-  font-size: var(--kicker-size);
-  letter-spacing: var(--kicker-tracking);
-  text-transform: uppercase;
-}
 .site-frame .ad-media--empty {
   background-color: var(--img-contain-bg);
 }
@@ -213,11 +208,6 @@
 .site-frame .ad-listhead .ad-chip:hover {
   background: var(--ink);
   color: var(--paper);
-}
-.site-frame .ad-chip--static {
-  background: var(--paper2);
-  border-color: var(--line);
-  color: var(--ink);
 }
 .site-frame .ad-chip--context {
   border-color: var(--line);
@@ -394,7 +384,7 @@
   line-height: 1.25;
 }
 .site-frame .ad-swatch__note {
-  font-size: 11px;
+  font-size: var(--label-size);
 }
 .site-frame .ad-swatch[aria-checked="true"] .ad-swatch__chip {
   outline: 2px solid var(--ink);
@@ -408,16 +398,10 @@
 .site-frame .ad-badge {
   padding: 4px 7px;
   border: 1px solid var(--line);
-  font-size: 9px;
   line-height: 1.2;
   font-weight: var(--weight-medium);
   letter-spacing: 0.07em;
   text-transform: uppercase;
-}
-.site-frame .ad-badge--ink {
-  background: var(--ink);
-  border-color: var(--ink);
-  color: var(--paper);
 }
 .site-frame .ad-explorer__media {
   background: var(--img-contain-bg);
@@ -462,7 +446,7 @@
   font-weight: var(--weight-medium);
 }
 .site-frame .ad-table__norm {
-  font-size: 11px;
+  font-size: var(--label-size);
 }
 .site-frame .ad-legend {
   font-size: 12px;
@@ -484,10 +468,6 @@
     grid-template-columns: minmax(140px, 0.42fr) minmax(0, 1.58fr);
   }
 }
-.site-frame .ad-info__programme {
-  font-size: 12px;
-}
-.site-frame .ad-features li,
 .site-frame .ad-scope__list li {
   font-size: 14px;
   border-bottom-color: var(--line);

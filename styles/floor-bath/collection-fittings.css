@@ -92,7 +92,7 @@
 .site-frame .fb-fit-head h1 {
   font-size: var(--fb-c-name);
   font-weight: var(--weight-medium);
-  letter-spacing: -0.035em;
+  letter-spacing: var(--display-tracking);
   line-height: 1.02;
   overflow-wrap: anywhere;
   hyphens: auto;

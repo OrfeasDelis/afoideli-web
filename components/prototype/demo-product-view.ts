@@ -1,16 +1,16 @@
-// The demo dataset's products that have a page of their own (Dave Cabinet Highline and Backwall, Flow, the six Pierre Vive
-// decors) as the content layer's ProductView, so that they stand on the one product sheet (round 14, task E), as
-// demo-collection-view.ts brings the demo collections onto the one collection template. The dataset's entries have their
-// own shape (the design system's Model; a decor is a Model of its collection): this adapter reads each field the entry
-// states, validated at this boundary, and carries it into the view's field for it, and nothing else. It is the one
-// transitional exception to "content through @/lib/content only", as the demo pages have been; it goes when these
-// products become content records. What the view has no field for (the entry's `unknown` list, its sources, why a flagged
-// decor shows no thickness) is left out.
+// The demo dataset's products that have a page of their own (Dave Cabinet Highline and Backwall, Flow; they stay until
+// launch, the owner's word of 2026-11-22) as the content layer's ProductView, so that they stand on the one product sheet
+// (round 14, task E). The six Pierre Vive decors had pages here too until Pierre Vive became its maker's record (round 17,
+// wave 3). The dataset's entries have their own shape (the design system's Model; a decor is a Model of its collection):
+// this adapter reads each field the entry states, validated at this boundary, and carries it into the view's field for it,
+// and nothing else. It is the one transitional exception to "content through @/lib/content only", as the demo pages have
+// been; it goes with the demo at launch. What the view has no field for (the entry's `unknown` list, its sources, why a
+// flagged decor shows no thickness) is left out.
 //
 // The facts are the entry's key facts, then its one size, thickness and codes as printed, then its programme. A finish is
 // tied to the first photograph whose «Στη φωτογραφία» rows name it as the entry names it, so the sheet's status line says
 // the truth about it. A thin model's line on where its finish is shown is its photograph's caption. Related products are
-// the ones the dataset puts beside it: the models of the same programme, and the other decors of the same collection.
+// the ones the dataset puts beside it: the models of the same programme.
 // Round 17: in the page's language, read from the entry's own English where it has it, else from its Greek.
 import * as z from "zod";
 import { demoFile, demoImage } from "@/components/ds-preview/demo/assets";
@@ -21,9 +21,8 @@ import { DOWNLOAD_STATUSES, DOWNLOAD_TYPES, IMAGE_MODES, OPTION_STATUSES, type L
 import type { ImageView, OptionView, ProductCard, ProductView, RefView, ShownView, SpecRowView } from "@/lib/content";
 import { alternatesFor, ENQUIRY_ANCHOR, pathFor } from "@/lib/content/routes";
 import { formatMeasure, withUnit } from "@/lib/format";
-import { demoCollectionPage } from "./demo-collection-view";
 import { siteTranslator } from "./messages";
-import { brandHref, collectionHref, DECOR_PAGES, modelHref } from "./demo-addresses";
+import { brandHref, modelHref } from "./demo-addresses";
 import { categoryHref, categoryLabel } from "./nav";
 import { withPageLinks } from "./shown-links";
 
@@ -76,9 +75,6 @@ const DemoModel = z.object({
   downloads: z.array(DemoDownload).optional(),
 });
 type DemoModel = z.infer<typeof DemoModel>;
-
-/** The fields of a demo collection that a decor's page reads: its address, its name and its category. */
-const DecorCollection = z.object({ id: z.string(), name: z.string(), category: z.string() });
 
 /** Where a demo product stands: its address, the page its trail leads back through, its collection, and its neighbours. */
 export interface DemoPlace {
@@ -261,26 +257,9 @@ function modelPages(): readonly DemoPage[] {
   });
 }
 
-function decorPages(): readonly DemoPage[] {
-  return DECOR_PAGES.map((page) => {
-    const found = demo.collections.find((collection) => (collection.decors ?? []).some((decor) => decor.id === page.id));
-    const decor = found?.decors?.find((candidate) => candidate.id === page.id);
-    if (found === undefined || decor === undefined) throw new Error(`The demo dataset has no decor ${page.id}`);
-    const collection = DecorCollection.parse(found);
-    return {
-      slug: page.slug,
-      view: (locale) => {
-        const ref: RefView = { slug: collection.id, name: collection.name, href: collectionHref(collection.id, locale) };
-        const related = (demoCollectionPage(collection.id, locale)?.view.products.items ?? []).filter((card) => card.id !== page.id);
-        return demoProductView(decor, { slug: page.slug, back: categoryBack(collection.category, page.id, locale), collection: ref, related }, locale);
-      },
-    };
-  });
-}
+const PAGES: readonly DemoPage[] = modelPages();
 
-const PAGES: readonly DemoPage[] = [...modelPages(), ...decorPages()];
-
-/** The demo products with a page, by their address's last segment: the three models, then the decors. */
+/** The demo products with a page, by their address's last segment: the three models. */
 export const DEMO_PRODUCT_SLUGS: readonly string[] = PAGES.map((page) => page.slug);
 
 /** A demo product's view by its slug, in a language, or null when no demo product has a page at that address. */

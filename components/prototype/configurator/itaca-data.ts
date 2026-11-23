@@ -1,7 +1,9 @@
-// The Itaca data as the configurator takes it: prototype-data/itaca.json, which scripts/import-configurators.ts writes from
-// the supplier data, reduced to the page's language (round 17: Greek or English, both of which the data holds) and to the
-// products the configurator offers (the washbasins and the fitting for the oval one). A finish is held once, by id, and each product lists the ids it offers: the source lists a colour per
-// product, and a colour a product does not list is one the configurator shows as unavailable. Nothing is added here.
+// The Itaca data as the configurator takes it: prototype-data/itaca.json, made from the supplier data by an importer
+// that round 17, wave 8 deleted, and kept by hand since (RD-04; the collection's record says how it changes), reduced
+// to the page's language (round 17: Greek or English, both of which the data holds) and to the products the
+// configurator offers (the washbasins and the fitting for the oval one). A finish is held once, by id, and each product
+// lists the ids it offers: the source lists a colour per product, and a colour a product does not list is one the
+// configurator shows as unavailable. Nothing is added here.
 import itacaJson from "@/prototype-data/itaca.json";
 import type { DownloadType, DownloadView } from "@/components/ds/Downloads";
 import type { Locale } from "@/lib/content/constants";

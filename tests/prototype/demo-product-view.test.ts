@@ -8,7 +8,7 @@ vi.mock("server-only", () => ({}));
 
 import { byId, demo } from "@/components/ds-preview/demo/data";
 import { DEMO_PRODUCT_SLUGS, demoProductPage, demoProductView, type DemoPlace } from "@/components/prototype/demo-product-view";
-import { DECOR_PAGES, modelHref } from "@/components/prototype/demo-addresses";
+import { modelHref } from "@/components/prototype/demo-addresses";
 import type { ProductView } from "@/lib/content";
 
 /** The non-breaking space between a value and its unit, as the views write it. */
@@ -217,7 +217,6 @@ describe("the dataset's products", () => {
 
   it("are the three models with a page, each at the address the listings link to; Pierre Vive's decors are its record's products since round 17, wave 3", () => {
     expect(DEMO_PRODUCT_SLUGS).toEqual(["dave-cabinet-highline", "dave-cabinet-backwall", "flow"]);
-    expect(DECOR_PAGES).toEqual([]);
     for (const id of ["highline", "backwall", "flow"]) expect(DEMO_PRODUCT_SLUGS.map((slug) => page(slug).href)).toContain(modelHref(id, "el"));
     expect(demoProductPage("pierre-vive-vestige", "el")).toBeNull();
   });

@@ -28,8 +28,6 @@ import { LooseProducts, looseProducts, ProductListing, productCount } from "./Pr
 import { SiteAssist } from "./SiteAssist";
 import { categoryTrail, countLabel, homeTrail } from "./trails";
 
-export { cardWords } from "./catalogue-records";
-
 interface PageProps {
   readonly locale: Locale;
   readonly title: string;
@@ -75,11 +73,6 @@ export function collectionOptions(view: CollectionView, locale: Locale): ItemOpt
     group: view.formatGroups.map((id) => ({ id, label: ds(`groups.${id}`) })),
     thk: view.thickness.map((value) => ({ id: thicknessId(value), label: value })),
   };
-}
-
-/** The option ids a tile collection holds, as the listing's filters read them; the same ids in both languages. */
-export function recordFacetValues(view: CollectionView, locale: Locale = "el"): ReturnType<typeof valuesFrom> {
-  return valuesFrom(collectionOptions(view, locale));
 }
 
 /** The tile listing's facets, in the system's order (facetConfig): brand, look, use, format, thickness. */
@@ -207,14 +200,6 @@ export async function TapsView({ locale }: { readonly locale: Locale }): Promise
 
 export async function FurnitureView({ locale }: { readonly locale: Locale }): Promise<ReactElement> {
   return ProductsCategoryView({ id: "furniture", locale });
-}
-
-/**
- * The kitchens are programmes sold as compositions, so the listing is one card per programme, never a product grid: the
- * kitchen records (Poetica). Kover Kitchen Outdoor, the demo's programme, is retired (round 17, A-22).
- */
-export async function KitchensView({ locale }: { readonly locale: Locale }): Promise<ReactElement> {
-  return RecordsCategoryView({ id: "kitchens", locale });
 }
 
 /**

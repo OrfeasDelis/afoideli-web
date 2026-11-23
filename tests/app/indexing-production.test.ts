@@ -19,6 +19,7 @@ import * as showroomRoute from "@/app/[locale]/(site)/showrooms/[showroom]/page"
 import robots from "@/app/robots";
 import sitemap from "@/app/sitemap";
 import { renderToStaticMarkup } from "react-dom/server";
+import { OCTO_PATH } from "@/components/prototype/configurator/octo-x-data";
 import { ShowroomStructuredData } from "@/components/prototype/ShowroomStructuredData";
 import { getCollection, getShowroom, getSite } from "@/lib/content";
 import { publishedCopy } from "../fixtures/production-content";
@@ -73,7 +74,7 @@ describe("the sitemap at the production stage", () => {
     const expected = [
       "/brands/tubes", "/brands/kronos", "/brands/zucchetti",
       "/collections/tubes-terre", "/collections/kronos-kore", "/collections/zucchetti-octo-x",
-      "/products/zucchetti-z94005", "/products/zucchetti-z94251", "/products/zucchetti-octo-x",
+      "/products/zucchetti-z94005", "/products/zucchetti-z94251",
       "/showrooms/peristeri",
       "/categories/tiles", "/categories/taps", "/categories/radiators",
       "/spaces/bathroom", "/spaces/floors-walls",
@@ -91,6 +92,8 @@ describe("the sitemap at the production stage", () => {
       "/collections/pierre-vive", "/collections/sensiterre", "/brands/florim", "/brands/mutina", "/showrooms/kolonaki",
       "/collections/kore", "/kitchens/kover-kitchen-outdoor",
       "/categories/sanitary", "/categories/kitchens", "/spaces/kitchen",
+      // Wave 8b (RD-07): Octo X's old product address leads to its configurator on its collection page (D-09): a redirect.
+      OCTO_PATH,
     ];
     for (const path of absent) {
       expect(listed, path).not.toContain(`${ORIGIN}${path}`);

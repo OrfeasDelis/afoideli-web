@@ -15,6 +15,7 @@ import { SectionNav } from "@/components/floor-bath/detail";
 import { EnquirySection } from "@/components/prototype/EnquirySection";
 import { collectionTrail } from "@/components/prototype/trails";
 import { useSiteLocale } from "@/components/site/i18n";
+import { PHONE_UP } from "@/components/site/widths";
 import { familyOf, missingNote, primaryRequest } from "../model";
 import type { CollectionPageProps } from "../props";
 import { EditorialSection, SizesSection } from "../RecordSections";
@@ -47,7 +48,7 @@ export function FittingsLayout({ collection: view, configurator, openIssues = []
         <Breadcrumb items={trail} current={view.name} />
       </div>
       {photos.opener === null ? null : <FittingsOpener image={photos.opener} />}
-      <FittingsHead view={view} place={place} request={request} statements={statements} note={missingNote(view, t, common)} photo={photos.head} first={photos.opener === null} splitEarly={family.headSplit === 761} />
+      <FittingsHead view={view} place={place} request={request} statements={statements} note={missingNote(view, t, common)} photo={photos.head} first={photos.opener === null} splitEarly={family.headSplit === PHONE_UP} />
       <SectionNav sections={sections} />
       <OpenIssues issues={openIssues} />
       {photos.row.length === 0 ? null : <PhotoRow images={photos.row} />}

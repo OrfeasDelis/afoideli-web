@@ -21,15 +21,10 @@ import { EnquirySection } from "./EnquirySection";
 import { siteTranslator } from "./messages";
 import { brandsTrail, countLabel } from "./trails";
 import { compositionHref, isCompositionCategory } from "./compositions";
-import { categoryHref, categoryIds, categoryLabel, collectionPageHref, hasCollectionPage, pageHref } from "./nav";
+import { categoryHref, categoryIds, categoryLabel, collectionPageHref, pageHref } from "./nav";
 
 /** How many products the page shows before the link to the category listing. */
 const SHOWN_PRODUCTS = 6;
-
-/** A collection's page in the page's language, or undefined when it has none of its own (its card is then left off). */
-function collectionPage(slug: string, locale: Locale): string | undefined {
-  return hasCollectionPage(slug) ? collectionPageHref(slug, locale) : undefined;
-}
 
 interface Listing {
   /** The section's id, which its heading carries. */
@@ -68,7 +63,7 @@ async function productListings(id: string, locale: Locale): Promise<readonly Lis
   const collections = new Set(products.map((product) => product.collection?.slug ?? ""));
   const [only] = [...collections];
   const [category] = held;
-  const one = collections.size === 1 && only !== undefined && only !== "" ? collectionPage(only, locale) : undefined;
+  const one = collections.size === 1 && only !== undefined && only !== "" ? collectionPageHref(only, locale) : undefined;
   const href = one ?? (held.length === 1 && category !== undefined ? categoryHref(category.category, locale) : pageHref("collections", locale));
   return products.length === 0 ? [] : [{ id: "brand-products", href, cards: shown.map(({ product, category: own }) => productCard(product, own, locale)) }];
 }
@@ -89,7 +84,7 @@ function collectionCard(card: CollectionCardView, index: number, locale: Locale)
     id: card.id,
     brand: card.brand.name,
     name: card.name,
-    href: collectionPage(card.slug, locale) ?? pageHref("soon", locale),
+    href: collectionPageHref(card.slug, locale),
     summary: card.summary,
     facts: card.facts,
     colours: [],
@@ -102,7 +97,7 @@ export async function BrandRecordView({ id, locale }: { readonly id: string; rea
   const common = siteTranslator(locale, "site.common");
   const brand = await getBrand(locale, id);
   if (brand === null) return null;
-  const collections = brand.collections.items.filter((card) => collectionPage(card.slug, locale) !== undefined);
+  const collections = brand.collections.items;
   const hero = brand.media.hero ?? collections[0]?.image ?? null;
   const [listings, entry] = await Promise.all([productListings(id, locale), brandEntry(id)]);
   const only = listings.length === 1 ? listings[0] : undefined;

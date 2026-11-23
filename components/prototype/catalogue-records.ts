@@ -1,6 +1,6 @@
 // The catalogue as the listings, the menu, the spaces and the Collections index read it (round 17, R-11): the collection and
 // product records the content layer serves at this stage, by the category and sub-category of the taxonomy their record
-// names, with the demo's pages added in the review stage (demo-catalogue.ts). A record the publish gate holds back is not
+// names, with the demo's sample products added in the review stage (demo-catalogue.ts). A record the publish gate holds back is not
 // served, so it is in no list, no count and no menu; a valid record is in every one with no code. Server code: each
 // function reads the content layer once per request (React's cache), however many parts of the page ask.
 import { cache, createElement, type ReactElement } from "react";
@@ -9,10 +9,10 @@ import { unitOf } from "@/components/site/i18n";
 import { getCollection, listCollections, listProducts, type CollectionView, type ProductCard } from "@/lib/content";
 import type { Locale } from "@/lib/content/constants";
 import { countLabel } from "@/components/site/count-label";
-import { demoCollections, demoModels } from "./demo-catalogue";
+import { demoModels } from "./demo-catalogue";
 import { siteTranslator } from "./messages";
 import { category as taxonomyCategory } from "@/lib/content/taxonomy";
-import { categoryIds, collectionPageHref, hasCollectionPage, subCategoryLabel, type SubShown } from "./nav";
+import { categoryIds, collectionPageHref, subCategoryLabel, type SubShown } from "./nav";
 import { recordCollectionCard, type CardWords } from "./record-collection-card";
 import { sanitarySubOf } from "./sanitary-kinds";
 
@@ -29,18 +29,15 @@ export interface ListedCollection {
   readonly card: (eager: boolean) => ReactElement;
 }
 
-/** Every served collection record that has a page of the collection template, in the content layer's order, with its card. */
-const recordCollections = cache(async (locale: Locale): Promise<readonly ListedCollection[]> => {
-  const cards = (await listCollections(locale)).items.filter((card) => hasCollectionPage(card.slug));
+/** Every collection the catalogue lists: each served collection record (each has its page, the collection template), in the content layer's order, with its card. */
+export const allCollections = cache(async (locale: Locale): Promise<readonly ListedCollection[]> => {
+  const cards = (await listCollections(locale)).items;
   const views = await Promise.all(cards.map((card) => getCollection(locale, card.slug)));
   const words = cardWords(locale);
   return views
     .filter((view): view is CollectionView => view !== null)
     .map((view) => ({ view, card: (eager: boolean) => recordCollectionCard(view, collectionPageHref(view.slug, locale), words, eager) }));
 });
-
-/** Every collection the catalogue lists: the demo's that keep a page (review stage only), then the records. */
-export const allCollections = cache(async (locale: Locale): Promise<readonly ListedCollection[]> => [...demoCollections(locale), ...(await recordCollections(locale))]);
 
 /** A category's collections, those of one sub-category when it is given. */
 export async function categoryCollections(category: string, locale: Locale, sub?: string): Promise<readonly ListedCollection[]> {

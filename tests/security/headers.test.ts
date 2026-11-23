@@ -137,7 +137,8 @@ describe("the page policy", () => {
   });
 
   it("admits of inline <style> elements only Next.js's own 404 stylesheet, by its hash", () => {
-    // The 404 Next.js renders itself (an address under /en, round 11) writes this one stylesheet from the client.
+    // The 404 Next.js renders itself (the preview route's, which no Not found page of the site stands above) writes this
+    // one stylesheet from the client.
     const fallback = fileURLToPath(new URL("../../node_modules/next/dist/client/components/http-access-fallback/error-fallback.js", import.meta.url));
     const css = /__html: `([^`]*)`/u.exec(readFileSync(fallback, "utf8"))?.[1];
     expect(css).toBeDefined();

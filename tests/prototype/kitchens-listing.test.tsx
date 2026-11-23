@@ -1,13 +1,15 @@
 // @vitest-environment jsdom
 // Κουζίνες (round 17, A-22): the kitchens category lists its records, one card per programme (Poetica), and no longer the
-// demo's Kover Kitchen Outdoor, retired with its sample data; nothing on the page leads to the old kitchen page.
+// demo's Kover Kitchen Outdoor, retired with its sample data; nothing on the page leads to the old kitchen page. The page is
+// the one every category without a view of its own has (CategoryView, RecordsCategoryView; wave 8b: the kitchens' own name
+// for it, KitchensView, which no page called, is gone).
 import "@testing-library/jest-dom/vitest";
 import { cleanup } from "@testing-library/react";
 import type { ReactElement } from "react";
 import { afterEach, describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 
-import { KitchensView } from "@/components/prototype/CategoryViews";
+import { CategoryView } from "@/components/prototype/CategoryViews";
 import { renderClient } from "../behaviour/render-client.tsx";
 
 afterEach(cleanup);
@@ -21,7 +23,7 @@ async function renderPage(page: Promise<ReactElement>, locale: "el" | "en"): Pro
 
 describe("the kitchens category", () => {
   it.each(["el", "en"] as const)("lists Poetica alone, at its page, and nothing of Kover (%s)", async (locale) => {
-    const { container } = await renderPage(KitchensView({ locale }), locale);
+    const { container } = await renderPage(CategoryView({ id: "kitchens", locale }), locale);
     const prefix = locale === "el" ? "" : "/en";
     const hrefs = [...container.querySelectorAll("a")].map((link) => link.getAttribute("href") ?? "");
     expect(container.querySelectorAll(".ad-grid--collections article")).toHaveLength(1);
