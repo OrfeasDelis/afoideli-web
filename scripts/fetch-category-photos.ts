@@ -10,7 +10,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import sharp from "sharp";
-import { OWNER_CATEGORY_PHOTOS_STATEMENT } from "./lib/rights.ts";
+import { OWNER_CATEGORY_PHOTOS_STATEMENT, photoRights } from "./lib/rights.ts";
 
 const OUT = join(import.meta.dirname, "..", "public", "categories");
 /** The credits beside their reader, components/prototype/categories.ts: data, never served from public/ (RD-23). */
@@ -65,9 +65,7 @@ async function fetchOne(pick: Pick, retrieved: string): Promise<Credit> {
   const file = `${pick.id}-${pick.collection.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}.jpg`;
   await sharp(await download(pick.imageUrl)).resize({ width: WIDTH, withoutEnlargement: true }).jpeg({ quality: QUALITY, mozjpeg: true }).toFile(join(OUT, file));
   const { width = 0, height = 0 } = await sharp(join(OUT, file)).metadata();
-  // The rights, then their source right after them, as a record's cleared image names it (the digest's order).
-  const rights = pick.rightsSource === undefined ? { rights: "review" as const } : { rights: "cleared" as const, rightsSource: pick.rightsSource };
-  return { id: pick.id, file, width, height, brand: pick.brand, collection: pick.collection, sourceUrl: pick.sourceUrl, imageUrl: pick.imageUrl, ...rights, retrieved };
+  return { id: pick.id, file, width, height, brand: pick.brand, collection: pick.collection, sourceUrl: pick.sourceUrl, imageUrl: pick.imageUrl, ...photoRights(pick.rightsSource), retrieved };
 }
 
 async function main(): Promise<void> {

@@ -35,6 +35,15 @@ export const OWNER_DRAWINGS_STATEMENT =
 export const OWNER_CATEGORY_PHOTOS_STATEMENT =
   "The owner's statement of 2026-11-23 (round 17, wave 9; asked whether the round 12 category photographs are cleared on his statement, he answered «Clear them on my statement that the brands permit it, as for the makers' photographs»): the brands permit the publication of these photographs of their collections.";
 
+/**
+ * A category photograph's rights as scripts/fetch-category-photos.ts writes them into category-credits.json: "cleared",
+ * naming its source right after the rights (where the digest writes a record's), for a pick the owner has cleared; else
+ * "review", which the production stage does not show.
+ */
+export function photoRights(source: string | undefined): { readonly rights: "review" } | { readonly rights: "cleared"; readonly rightsSource: string } {
+  return source === undefined ? { rights: "review" } : { rights: "cleared", rightsSource: source };
+}
+
 type Json = null | boolean | number | string | readonly Json[] | { readonly [key: string]: Json };
 
 const isImage = (value: { readonly [key: string]: Json }): boolean => "src" in value && "rights" in value && "alt" in value;
