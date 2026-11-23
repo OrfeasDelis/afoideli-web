@@ -33,8 +33,25 @@ interface Listing {
   readonly id: string;
   /** The section's title: the category's label for a group of one category, none for the page's one products section. */
   readonly title?: string;
+  /** Where all its products are, and the link's words, named for what it opens (round 17, wave 9). */
   readonly href: string;
+  readonly label: string;
   readonly cards: readonly ReactElement[];
+}
+
+/**
+ * Where a brand's products all lead, named for what it opens (round 17, wave 9; the owner's «Name the link for what it
+ * opens»): their one collection's page, by the collection's name as its maker writes it, when they all belong to one; else
+ * their category's page, by the category's name, when they are of one category; else the Collections page, by the words
+ * the menu and the footer give it.
+ */
+function productsTarget(products: readonly ListedProduct[], categories: readonly string[], locale: Locale): { readonly href: string; readonly label: string } {
+  const collections = new Set(products.map((product) => product.collection?.slug ?? ""));
+  const one = collections.size === 1 && !collections.has("") ? products[0]?.collection : undefined;
+  if (one !== undefined && one !== null) return { href: collectionPageHref(one.slug, locale), label: one.name };
+  const [category] = categories;
+  if (categories.length === 1 && category !== undefined) return { href: categoryHref(category, locale), label: categoryLabel(category, locale) };
+  return { href: pageHref("collections", locale), label: siteTranslator(locale, "site.nav")("allCollections") };
 }
 
 /** A product's card: a kitchen composition (compositions.ts) leads to its place on its collection's page, every other product to its own. */
@@ -44,10 +61,11 @@ function productCard(product: ListedProduct, category: string, locale: Locale): 
 
 /**
  * A few of the brand's products, those the catalogue lists by their category, in the taxonomy's order of their categories,
- * and where they all lead: their one collection's page when they all belong to one, else their category's page when they
- * are of one category, else the Collections index. A product that belongs to no collection is reached from no collection
- * card, and a link leads to one category's page only, so a brand whose products lie in several categories, some of them in
- * no collection, shows each category's first products with a link to that category's page (round 17, wave 8, BR-06).
+ * and where they all lead (productsTarget): their one collection's page when they all belong to one, else their category's
+ * page when they are of one category, else the Collections index. A product that belongs to no collection is reached from
+ * no collection card, and a link leads to one category's page only, so a brand whose products lie in several categories,
+ * some of them in no collection, shows each category's first products with a link to that category's page, named for it
+ * (round 17, wave 8, BR-06).
  */
 async function productListings(id: string, locale: Locale): Promise<readonly Listing[]> {
   const byCategory = await Promise.all(categoryIds().map(async (category) => ({ category, products: (await recordProducts(category, locale)).filter((product) => product.brand.slug === id) })));
@@ -59,22 +77,19 @@ async function productListings(id: string, locale: Locale): Promise<readonly Lis
       id: `brand-products-${category}`,
       title: categoryLabel(category, locale),
       href: categoryHref(category, locale),
+      label: categoryLabel(category, locale),
       cards: own.slice(0, SHOWN_PRODUCTS).map((product) => productCard(product, category, locale)),
     }));
   }
-  const collections = new Set(products.map((product) => product.collection?.slug ?? ""));
-  const [only] = [...collections];
-  const [category] = held;
-  const one = collections.size === 1 && only !== undefined && only !== "" ? collectionPageHref(only, locale) : undefined;
-  const href = one ?? (held.length === 1 && category !== undefined ? categoryHref(category.category, locale) : pageHref("collections", locale));
-  return products.length === 0 ? [] : [{ id: "brand-products", href, cards: shown.map(({ product, category: own }) => productCard(product, own, locale)) }];
+  const target = productsTarget(products, held.map((entry) => entry.category), locale);
+  return products.length === 0 ? [] : [{ id: "brand-products", ...target, cards: shown.map(({ product, category: own }) => productCard(product, own, locale)) }];
 }
 
 /** A listing's section: its heading, with the link to where all its products are, and its cards. */
 function listingSection(listing: Listing, common: Translate): ReactElement {
   return (
     <section className="shell fb-brand-section" aria-labelledby={listing.id}>
-      <SectionHeading id={listing.id} title={listing.title ?? common("products")} link={{ href: listing.href, label: common("allProducts") }} />
+      <SectionHeading id={listing.id} title={listing.title ?? common("products")} link={{ href: listing.href, label: listing.label }} />
       <div className="ad-grid ad-grid--models">{listing.cards}</div>
     </section>
   );
