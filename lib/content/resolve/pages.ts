@@ -1,11 +1,13 @@
 // The site and the page records (SITE_PLAN.md 2.6) as views: navigation targets resolved to hrefs, Home's chosen
 // collections as cards, its feature's lead and facts read from the subject record, and every page's alternates and seo.
+// Every text is drawn with its figures joined to their units (common.ts; round 17, wave 9).
 import type { PageKey } from "../constants.ts";
 import { alternatesFor, pagePath } from "../routes.ts";
 import type { AboutPage, ContactPage, HomePage, PageBase, PageRecords, PrivacyPage } from "../schemas/index.ts";
 import type { FeatureView, HomePageView, PageView, PageViewBase, SiteView } from "../views.ts";
 import { collectionCard } from "./cards.ts";
-import { actionView, editorialView, imageView, navItemView, optionalImage, optionalLocalized, specRows } from "./common.ts";
+import { joinUnits } from "../../format.ts";
+import { actionView, editorialView, imageView, localized, navItemView, optionalImage, optionalLocalized, specRows, texts } from "./common.ts";
 import { hrefOf, record } from "./context.ts";
 import type { Context } from "./context.ts";
 
@@ -13,7 +15,7 @@ export function siteView(ctx: Context): SiteView {
   const site = ctx.catalog.site;
   return {
     company: {
-      name: site.company.name[ctx.locale],
+      name: localized(ctx, site.company.name),
       since: site.company.since,
       email: site.company.email,
       web: site.company.web,
@@ -22,14 +24,14 @@ export function siteView(ctx: Context): SiteView {
     },
     navigation: {
       header: site.navigation.header.map((item) => navItemView(ctx, item)),
-      footer: site.navigation.footer.map((group) => ({ title: group.title[ctx.locale], items: group.items.map((item) => navItemView(ctx, item)) })),
+      footer: site.navigation.footer.map((group) => ({ title: localized(ctx, group.title), items: group.items.map((item) => navItemView(ctx, item)) })),
     },
-    footer: { line: site.footer.line[ctx.locale], social: site.footer.social.map((link) => ({ label: link.label, url: link.url })) },
-    assist: { title: site.assist.title[ctx.locale], body: site.assist.body[ctx.locale] },
-    enquiry: { consent: site.enquiry.consent[ctx.locale] },
+    footer: { line: localized(ctx, site.footer.line), social: site.footer.social.map((link) => ({ label: joinUnits(link.label), url: link.url })) },
+    assist: { title: localized(ctx, site.assist.title), body: localized(ctx, site.assist.body) },
+    enquiry: { consent: localized(ctx, site.enquiry.consent) },
     seo: {
-      titleTemplate: site.seo.titleTemplate[ctx.locale],
-      description: site.seo.description[ctx.locale],
+      titleTemplate: localized(ctx, site.seo.titleTemplate),
+      description: localized(ctx, site.seo.description),
       image: site.seo.image ? imageView(ctx, site.seo.image) : null,
     },
   };
@@ -38,11 +40,11 @@ export function siteView(ctx: Context): SiteView {
 function base<K extends PageKey>(ctx: Context, page: PageBase | HomePage | AboutPage | ContactPage | PrivacyPage, key: K): PageViewBase<K> {
   return {
     key,
-    title: page.title[ctx.locale],
+    title: localized(ctx, page.title),
     intro: optionalLocalized(ctx, page.intro),
     href: pagePath(key, ctx.locale),
     alternates: alternatesFor(pagePath(key, "el")),
-    seo: { title: page.seo.title[ctx.locale], description: page.seo.description[ctx.locale] },
+    seo: { title: localized(ctx, page.seo.title), description: localized(ctx, page.seo.description) },
   };
 }
 
@@ -52,16 +54,16 @@ function featureView(ctx: Context, feature: HomePage["feature"]): FeatureView {
     type === "collection"
       ? (() => {
           const collection = record(ctx, "collection", id);
-          return { name: collection.name, lead: collection.intro[ctx.locale], facts: specRows(ctx, collection.keyFacts) };
+          return { name: joinUnits(collection.name), lead: localized(ctx, collection.intro), facts: specRows(ctx, collection.keyFacts) };
         })()
       : (() => {
           const product = record(ctx, "product", id);
-          return { name: product.name, lead: product.summary?.[ctx.locale] ?? "", facts: specRows(ctx, product.keyFacts) };
+          return { name: joinUnits(product.name), lead: product.summary === null ? "" : localized(ctx, product.summary), facts: specRows(ctx, product.keyFacts) };
         })();
   return {
-    title: feature.title[ctx.locale],
+    title: localized(ctx, feature.title),
     image: imageView(ctx, feature.image),
-    caption: feature.caption[ctx.locale],
+    caption: localized(ctx, feature.caption),
     subject: { ...subject, href: hrefOf(ctx, type, id) },
   };
 }
@@ -71,28 +73,28 @@ function homeView(ctx: Context, home: HomePage): HomePageView {
     ...base(ctx, home, "home"),
     opener: {
       image: imageView(ctx, home.opener.image),
-      caption: home.opener.caption[ctx.locale],
+      caption: localized(ctx, home.opener.caption),
       link: home.opener.link ? actionView(ctx, home.opener.link) : undefined,
     },
     lead: optionalLocalized(ctx, home.lead),
     actions: { primary: actionView(ctx, home.actions.primary), secondary: actionView(ctx, home.actions.secondary) },
     tiles: {
-      title: home.tiles.title[ctx.locale],
+      title: localized(ctx, home.tiles.title),
       link: home.tiles.link ? actionView(ctx, home.tiles.link) : undefined,
       items: home.tiles.items.map((tile) => ({
-        label: tile.label[ctx.locale],
-        caption: tile.caption[ctx.locale],
+        label: localized(ctx, tile.label),
+        caption: localized(ctx, tile.caption),
         image: imageView(ctx, tile.image),
         href: actionView(ctx, { label: tile.label, target: tile.target }).href,
       })),
     },
     collections: {
-      title: home.collections.title[ctx.locale],
+      title: localized(ctx, home.collections.title),
       items: home.collections.items.map((id) => collectionCard(ctx, record(ctx, "collection", id))),
       total: ctx.catalog.collection.size,
     },
     feature: featureView(ctx, home.feature),
-    showrooms: { title: home.showrooms.title[ctx.locale] },
+    showrooms: { title: localized(ctx, home.showrooms.title) },
   };
 }
 
@@ -114,7 +116,7 @@ export function pageView<K extends PageKey>(ctx: Context, key: K, page: PageReco
       case "privacy":
         return {
           ...base(ctx, page, "privacy"),
-          sections: page.sections.map((section) => ({ title: section.title[ctx.locale], paragraphs: section.paragraphs.map((paragraph) => paragraph[ctx.locale]) })),
+          sections: page.sections.map((section) => ({ title: localized(ctx, section.title), paragraphs: texts(ctx, section.paragraphs) })),
         };
       default:
         return base(ctx, page, page.key);

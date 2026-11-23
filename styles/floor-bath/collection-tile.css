@@ -348,15 +348,19 @@
    another, in a box of 354px on a phone) covered every value for the whole scroll. Below 1051px, where the files column is
    the page's column, the pinned column takes the configuration table's bounds (collection.css, .fb-config-table: 9rem on a
    phone, 13.5rem to 1050px) and its labels wrap, so the values pass beside it as the box scrolls. From 1051px the column is
-   as the system draws it. */
+   as the system draws it. Wave 9 (the owner, 23 November: "Fix it the same way"): the product sheet's technical table too,
+   whose one long label (356px and more in a box of 354px at 390px) covered every value on a phone; below 1051px its
+   disclosure is the page's column as well. */
 @media (max-width: 1050px) {
-  .site-frame .fb-tile-help__col .ad-table--tech tbody th {
+  .site-frame .fb-tile-help__col .ad-table--tech tbody th,
+  .site-frame .fb-product .fb-collection-docs .ad-table--tech tbody th {
     width: 13.5rem;
     white-space: normal;
   }
 }
 @media (max-width: 760px) {
-  .site-frame .fb-tile-help__col .ad-table--tech tbody th {
+  .site-frame .fb-tile-help__col .ad-table--tech tbody th,
+  .site-frame .fb-product .fb-collection-docs .ad-table--tech tbody th {
     width: 9rem;
   }
 }

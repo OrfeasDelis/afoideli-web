@@ -2,6 +2,7 @@
 // published records, SITE_PLAN.md 2.8), the language, and the lookups that resolve a reference to a name and an href.
 // The integrity pass guarantees every reference resolves (and, in production, that no published record references a
 // hidden one), so a reference that does not resolve here is a bug and throws.
+import { joinUnits } from "../../format.ts";
 import { PAGE_KEYS } from "../constants.ts";
 import type { EntityType, Locale, PageKey, Stage, Status } from "../constants.ts";
 import { pagePath, pathFor, storyPath } from "../routes.ts";
@@ -69,11 +70,14 @@ export function record<T extends EntityType>(ctx: Context, type: T, id: string):
   return found;
 }
 
-/** The name a reference shows: names as the manufacturer writes them; showrooms and stories in the page's language. */
+/**
+ * The name a reference shows: names as the manufacturer writes them; showrooms and stories in the page's language; each
+ * figure joined to its unit, as every text is drawn (common.ts; round 17, wave 9).
+ */
 function nameOf(ctx: Context, type: EntityType, id: string): string {
-  if (type === "showroom") return record(ctx, "showroom", id).name[ctx.locale];
-  if (type === "story") return record(ctx, "story", id).title[ctx.locale];
-  return record(ctx, type, id).name;
+  if (type === "showroom") return joinUnits(record(ctx, "showroom", id).name[ctx.locale]);
+  if (type === "story") return joinUnits(record(ctx, "story", id).title[ctx.locale]);
+  return joinUnits(record(ctx, type, id).name);
 }
 
 export function hrefOf(ctx: Context, type: EntityType, id: string): string {
@@ -91,9 +95,9 @@ export function pageLabel(ctx: Context, key: PageKey): string {
   const item = [...header, ...footer.flatMap((group) => group.items)].find(
     (nav) => "page" in nav.target && nav.target.page === key,
   );
-  if (item) return item.label[ctx.locale];
+  if (item) return joinUnits(item.label[ctx.locale]);
   const page = ctx.catalog.pages.get(key);
-  return page ? page.title[ctx.locale] : pagePath(key, ctx.locale);
+  return page ? joinUnits(page.title[ctx.locale]) : pagePath(key, ctx.locale);
 }
 
 interface Ordered {

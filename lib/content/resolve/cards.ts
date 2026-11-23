@@ -1,9 +1,11 @@
 // The cards: a record one level deep, as listings and other records' pages show it (SITE_PLAN.md 2.11). A card is
-// a name, one specific line and two or three facts, with its own href.
+// a name, one specific line and two or three facts, with its own href; its texts drawn as common.ts draws them, each figure
+// joined to its unit (round 17, wave 9).
+import { joinUnits } from "../../format.ts";
 import { pathFor } from "../routes.ts";
 import type { Brand, Collection, Product } from "../schemas/index.ts";
 import type { BrandCard, CardFinishView, CollectionCard, List, ProductCard } from "../views.ts";
-import { imageView, optionView, text, texts } from "./common.ts";
+import { imageView, localized, optionView, text, texts } from "./common.ts";
 import { recommended, refView } from "./context.ts";
 import type { Context } from "./context.ts";
 
@@ -11,8 +13,8 @@ export function brandCard(ctx: Context, brand: Brand): BrandCard {
   return {
     id: brand.id,
     slug: brand.slug,
-    name: brand.name,
-    summary: brand.summary[ctx.locale],
+    name: joinUnits(brand.name),
+    summary: localized(ctx, brand.summary),
     href: pathFor("brand", brand.slug, ctx.locale),
     image: brand.media?.card ? imageView(ctx, brand.media.card) : null,
   };
@@ -22,9 +24,9 @@ export function collectionCard(ctx: Context, collection: Collection): Collection
   return {
     id: collection.id,
     slug: collection.slug,
-    name: collection.name,
+    name: joinUnits(collection.name),
     brand: refView(ctx, "brand", collection.brand),
-    summary: collection.summary[ctx.locale],
+    summary: localized(ctx, collection.summary),
     facts: texts(ctx, collection.facts),
     colours: collection.colours.map((colour) => optionView(ctx, colour)),
     applications: [...collection.applications],
@@ -37,11 +39,11 @@ export function productCard(ctx: Context, product: Product): ProductCard {
   return {
     id: product.id,
     slug: product.slug,
-    name: product.name,
+    name: joinUnits(product.name),
     brand: refView(ctx, "brand", product.brand),
     collection: product.collection === null ? null : refView(ctx, "collection", product.collection),
-    type: product.type[ctx.locale],
-    summary: product.summary?.[ctx.locale] ?? "",
+    type: localized(ctx, product.type),
+    summary: product.summary === null ? "" : localized(ctx, product.summary),
     ...(product.use === undefined ? {} : { uses: [...product.use] }),
     // Round 17, wave 6: the facts its record says tell it from its collection's other products, for the card's facts line.
     ...(product.cardFacts === undefined ? {} : { facts: texts(ctx, product.cardFacts) }),

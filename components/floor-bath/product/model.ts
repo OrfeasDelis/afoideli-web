@@ -1,10 +1,11 @@
 // The product sheet's model (round 13, task C; every product's page since round 14, task E): one template for every
 // product, so these rules are its whole logic, pure and tested (tests/floor-bath/product-model.test.ts). The sheet has a
 // fixed order: the title row, the photographs beside one column of blocks (the facts, the options, the action), then the
-// configurator when the page gives one in its slot, the technical data with the files, the related products and the
-// enquiry band. A block or section appears only when the record declares data for it; the facts state only what the
-// record states, each once; nothing branches on a slug or a brand. Content arrives only through the view; the sheet's own
-// words are messages (site.product), given in the page's language by the component (round 17).
+// technical data with the files, the related products and the enquiry band. A block or section appears only when the
+// record declares data for it; the facts state only what the record states, each once; nothing branches on a slug or a
+// brand. Content arrives only through the view; the sheet's own words are messages (site.product), given in the page's
+// language by the component (round 17). The sheet has no configurator slot (round 17, wave 9, the owner: "Remove it; a
+// future configurator brings its own").
 import type { GalleryImage } from "@/components/ds/Gallery/types";
 import type { SwatchOption } from "@/components/ds/Swatch";
 import type { FinishChoice } from "@/components/site/finish-link";
@@ -21,15 +22,8 @@ export type PanelBlock = "facts" | "options" | "action";
 export const PANEL_ORDER: readonly PanelBlock[] = ["facts", "action", "options"];
 
 /** The sections under the sheet, in their one order, before the enquiry band. */
-export type SheetSection = "configurator" | "documents" | "related";
-export const SHEET_SECTION_ORDER: readonly SheetSection[] = ["configurator", "documents", "related"];
-
-/** What the page gives the sheet besides the record: whether its configurator slot is filled. */
-export interface SheetSlots {
-  readonly configurator: boolean;
-}
-
-const NO_SLOTS: SheetSlots = { configurator: false };
+export type SheetSection = "documents" | "related";
+export const SHEET_SECTION_ORDER: readonly SheetSection[] = ["documents", "related"];
 
 /** The stage: the system's placeholder, one photograph in its frame, or the gallery with its thumbnails. */
 export type StageMode = "pending" | "single" | "gallery";
@@ -334,7 +328,7 @@ function stageMode(view: ProductView): StageMode {
 
 // ---------------------------------------------------------------- the plan
 
-export function sheetPlan(view: ProductView, t: Translate, slots: SheetSlots = NO_SLOTS): SheetPlan {
+export function sheetPlan(view: ProductView, t: Translate): SheetPlan {
   const facts = sheetFacts(view, t);
   const panel: Readonly<Record<PanelBlock, boolean>> = {
     facts: facts.facts.length > 0 || facts.notes.length > 0 || facts.scope !== undefined || facts.versions !== undefined,
@@ -342,7 +336,6 @@ export function sheetPlan(view: ProductView, t: Translate, slots: SheetSlots = N
     action: true,
   };
   const sections: Readonly<Record<SheetSection, boolean>> = {
-    configurator: slots.configurator,
     documents: view.downloads.length > 0 || view.technical !== undefined,
     related: view.related.length > 0,
   };

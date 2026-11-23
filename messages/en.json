@@ -498,6 +498,7 @@
       "early": "It was sent too quickly. Wait a few seconds and press “{submit}” again.",
       "expired": "The form was open for a long time. Press “{submit}” again.",
       "unknownItem": "One of the attached items matches no page of the site, perhaps because its page is gone. Remove it and press “{submit}” again.",
+      "changed": "The page has changed since you opened it. Copy your message, reload the page and send it again.",
       "uncertainTitle": "We do not know whether your enquiry was sent.",
       "uncertain": "The mail server took the message but did not confirm that it accepted it, so it may have been sent. So that it does not reach us twice, call or write to us rather than send it again.",
       "contactUs": "You can call or write to us:",

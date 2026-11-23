@@ -1,29 +1,21 @@
 // The checks on the sidecar's hand-written words (CLAUDE.md 4): an introduction of two sentences at most, no prestige
 // wording, and no measure the collected file does not print. Copy keeps the site's typography: a non-breaking space
 // between a number and its unit.
+import { joinUnits } from "../../../lib/format.ts";
 import type { Context } from "./context.ts";
 import { refuse } from "./schemas.ts";
-
-const NBSP = " ";
-/**
- * The units the makers print after a figure with a space, in the capitals printed, the longest first (round 17, wave 8,
- * CN-20: «250 MM», «140 mm3», «52 N/mm²», «0,08 %», «2.600 kg/m³» as well as «mm», «cm», «l/min» and «bar»). A unit
- * printed against its figure («12V», «12mm») has no space to join and stays as printed.
- */
-const UNITS = ["kg/m³", "kg/m3", "N/mm²", "N/mm2", "l/min", "mm²", "mm³", "mm2", "mm3", "m²", "m³", "bar", "MM", "CM", "mm", "cm", "kg", "m", "N", "%"];
 
 /** A text as a regular expression matching it literally. */
 export function escapeRegExp(text: string): string {
   return text.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 }
 
-/** A figure, the space after it, and one of the units, standing whole (no letter, digit or degree sign after it). */
-const UNIT_AFTER_NUMBER = new RegExp(`(\\d) (?=(?:${UNITS.map(escapeRegExp).join("|")})(?![\\p{L}\\p{N}°]))`, "gu");
-
-/** A non-breaking space between a number and its unit, nowhere else; every character the reader sees stays as it was. */
-export function nbsp(text: string): string {
-  return text.replace(UNIT_AFTER_NUMBER, `$1${NBSP}`);
-}
+/**
+ * A non-breaking space between a number and its unit, nowhere else; every character the reader sees stays as it was. The
+ * site's one definition, lib/format.ts's joinUnits (CN-20's units, moved there in round 17, wave 9), which the content
+ * layer also draws every record's values with, so that a record digested and a record kept by hand read alike.
+ */
+export const nbsp: (text: string) => string = joinUnits;
 
 export interface Words {
   readonly el: string;

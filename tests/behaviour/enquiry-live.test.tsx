@@ -4,12 +4,15 @@
 // carries beside the fields (the page's language, the token, the attached items, a honeypot no person reaches); the
 // browser's checks with the server's rules; the wait for the form's minimum time before the action is called; each
 // answer: sent (the form empties), named fields (the summary, which takes focus), not sent (the notice, with the phones
-// and the email address, the visitor's words kept), a new token, no mail settings; a call that fails on the way.
+// and the email address, the visitor's words kept), a new token, no mail settings; a call that fails on the way; and a call
+// the site no longer recognises, from a page opened before the site was updated (round 17, wave 9).
 import "@testing-library/jest-dom/vitest";
 import { act, fireEvent, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import type { ReactElement } from "react";
 import { renderToString } from "react-dom/server";
+// What Next.js's client throws when the server does not recognise the action a page holds (server-action-reducer.js).
+import { UnrecognizedActionError } from "next/dist/client/components/unrecognized-action-error";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { enquiryFormProps } from "@/components/ds-preview/demo/props/enquiry-form";
 import { EnquiryForm, EnquirySiteProvider, prefillEnquiry, type EnquiryLive, type EnquirySite } from "@/components/ds/EnquiryForm";
@@ -21,7 +24,8 @@ import { TestIntlProvider } from "../parity/render-react.tsx";
 
 /** The path the router renders the page at: on the server, the one next-intl rewrote a Greek page to. */
 const router = vi.hoisted(() => ({ pathname: "/el/collections/kronos-kore" as string | null }));
-vi.mock("next/navigation", () => ({ usePathname: () => router.pathname }));
+// The router's path is the test's; everything else of next/navigation is Next.js's own (unstable_isUnrecognizedActionError).
+vi.mock("next/navigation", async (importOriginal) => ({ ...(await importOriginal<typeof import("next/navigation")>()), usePathname: () => router.pathname }));
 
 const SITE: EnquirySite = {
   contacts: {
@@ -246,6 +250,35 @@ describe("a submit", () => {
 
     expect(notice()).toHaveTextContent(MESSAGES.el.site.enquiry.failed);
     expect(named("email")).toHaveValue("eleni@example.com");
+  });
+
+  // Round 17, wave 9 (the owner's answer of 23 November: "A notice of its own, as worded"): the page was opened before the
+  // site was updated, so the server does not recognise the action it holds. The notice says so, and nothing else: not the
+  // mail server's fault, and no phones, since copying the message and reloading the page sends it.
+  it.each(["el", "en"] as const)("reads a call the site no longer recognises as a page opened before an update, in its own notice (%s)", async (lang) => {
+    const words = MESSAGES[lang].site.enquiry;
+    const stale = new UnrecognizedActionError('Server Action "ff00" was not found on the server.');
+    await renderPage(liveForm(fakeAction([stale], { data: [] }), { lang }), lang);
+    const user = userEvent.setup({ advanceTimers: vi.advanceTimersByTime });
+    await fillValid(user);
+    await user.click(submitButton());
+    await act(async () => vi.advanceTimersByTime(MIN_FILL_MS));
+
+    expect(notice()).toBeVisible();
+    expect(notice()).toHaveFocus();
+    expect(notice()).toHaveClass("ad-notice--error");
+    expect([...notice().querySelectorAll("p")].map((line) => line.textContent)).toEqual([words.notSentTitle, words.changed]);
+    expect(within(notice()).queryAllByRole("link")).toEqual([]);
+    // What the visitor wrote stays, to be copied before the reload.
+    expect(named("message")).toHaveValue("Γεια σας");
+    expect(named("email")).toHaveValue("eleni@example.com");
+  });
+
+  it("says the page has changed in the owner's words, exactly, in Greek and in English", () => {
+    expect(MESSAGES.el.site.enquiry.changed).toBe("Η σελίδα άλλαξε από τότε που την ανοίξατε. Αντιγράψτε το μήνυμά σας, ανανεώστε τη σελίδα και στείλτε το ξανά.");
+    expect(MESSAGES.en.site.enquiry.changed).toBe("The page has changed since you opened it. Copy your message, reload the page and send it again.");
+    expect(MESSAGES.el.site.enquiry.notSentTitle).toBe("Το αίτημα δεν στάλθηκε.");
+    expect(MESSAGES.en.site.enquiry.notSentTitle).toBe("Your enquiry was not sent.");
   });
 
   it("takes the new token an expired form is answered with, and waits again before it sends with it", async () => {

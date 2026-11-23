@@ -2,15 +2,17 @@
 // comes, then a status region that takes focus. It tells the truth: «sent» only once the mail server has accepted the
 // request; otherwise that nothing was sent and why, in words a visitor can act on, with each showroom's phones and the
 // email address beside it (from content, through EnquirySiteProvider) wherever sending failed or was refused. An answer
-// that names fields is shown by the error summary instead.
+// that names fields is shown by the error summary instead. A page opened before the site was updated, whose action the
+// server no longer recognises, has a notice of its own: the title of a request not sent, then the owner's sentence alone
+// (round 17, wave 9, the owner's answer of 23 November: "A notice of its own, as worded").
 import { useTranslations } from "next-intl";
 import type { ReactElement, RefObject } from "react";
 import { Notice, type NoticeTone } from "@/components/ds/Feedback";
-import type { EnquiryOutcome, EnquiryResult } from "@/lib/mail/result";
+import type { FormOutcome, FormResult } from "./form-result";
 import { useEnquirySite, type EnquiryContacts } from "./site-context";
 import { ENQUIRY_TYPE_MESSAGES } from "./types";
 
-type Shown = Exclude<EnquiryOutcome, "idle" | "invalid">;
+type Shown = Exclude<FormOutcome, "idle" | "invalid">;
 
 const TONES: Readonly<Record<Shown, NoticeTone>> = {
   sent: "success",
@@ -22,6 +24,7 @@ const TONES: Readonly<Record<Shown, NoticeTone>> = {
   limited: "error",
   busy: "error",
   unknownItem: "error",
+  changed: "error",
   uncertain: "neutral",
 };
 
@@ -62,7 +65,7 @@ function Contacts({ contacts }: { readonly contacts: EnquiryContacts }): ReactEl
 }
 
 export interface ResultNoticeProps {
-  readonly result: EnquiryResult;
+  readonly result: FormResult;
   readonly shown: boolean;
   readonly noticeRef: RefObject<HTMLDivElement | null>;
 }

@@ -7,7 +7,8 @@
 //     as the server wrote it in the markup (page-path.ts). The submit button is busy meanwhile.
 //   - The action's answer is shown as a notice that takes focus; an answer that names fields marks them and fills the
 //     summary; a sent request empties the form, which starts again as the page gave it. A call that fails on the way
-//     (the visitor's connection, a server error) reads as not sent.
+//     (the visitor's connection, a server error) reads as not sent; a call the server does not recognise, from a page
+//     opened before the site was updated, has a notice of its own (form-result.ts; round 17, wave 9).
 //   - Without scripts the form posts to the same Server Action (React's useActionState, through #enquiry so that the page
 //     that answers opens at the form), and the page rendered with the answer starts from it (startingState).
 // An enquiry action's prefill attaches what it carries as a choice made on the page and moves focus to the title. On
@@ -43,6 +44,7 @@ import {
   type EnquiryFormState,
   type FieldState,
 } from "./form-state";
+import { unanswered, type FormResult } from "./form-result";
 import { controlPart, controlProblem, liveProblems, problemMessages, useProblemWords, type ProblemWords } from "./live-checks";
 import { useEnquiryPrefill } from "./prefill";
 import { savedContextItem } from "./saved-items";
@@ -65,8 +67,8 @@ export interface LiveParts {
 
 export interface LiveController {
   readonly state: EnquiryFormState;
-  /** The last answer, or idle. */
-  readonly result: EnquiryResult;
+  /** The last answer, or idle; or what the browser could tell of a call that never reached one (form-result.ts). */
+  readonly result: FormResult;
   /** The token the next submit sends. */
   readonly token: string;
   /** The form's action, for a submit made before the page's scripts run. */
@@ -116,9 +118,6 @@ function liveFieldCheck(field: EnquiryField, state: FieldState, dispatch: Dispat
   };
 }
 
-/** What a call that never reached an answer reads as: not sent, the visitor's entries kept in the form. */
-const NOT_SENT: EnquiryResult = Object.freeze({ outcome: "failed" });
-
 export function useLiveEnquiryForm(init: EnquiryFormInit, live: EnquiryLive, formId: string, parts: LiveParts): LiveController {
   const { formRef, titleRef, summaryRef, noticeRef, contextRef } = parts;
   // The action's state is read once, for a page rendered after a submit made without scripts; with scripts the form
@@ -127,12 +126,12 @@ export function useLiveEnquiryForm(init: EnquiryFormInit, live: EnquiryLive, for
   const words = useProblemWords();
   const compact = live.compact === true;
   const [state, dispatch] = useReducer(reduceEnquiryForm, undefined, () => startingState(init, served, words, compact));
-  const [result, setResult] = useState<EnquiryResult>(served);
+  const [result, setResult] = useState<FormResult>(served);
   const [token, setToken] = useState(served.token ?? live.token);
   /** When the token the form holds was received, in the browser's time. */
   const tokenAt = useRef<number | null>(null);
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
-  const shown = useRef<EnquiryResult>(served);
+  const shown = useRef<FormResult>(served);
   const focusLater = useFocusAfterRender();
 
   useEffect(() => {
@@ -142,7 +141,7 @@ export function useLiveEnquiryForm(init: EnquiryFormInit, live: EnquiryLive, for
     };
   }, []);
 
-  const onAnswer = useEffectEvent((answer: EnquiryResult) => {
+  const onAnswer = useEffectEvent((answer: FormResult) => {
     dispatch({ kind: "send-finished" });
     if (answer.token !== undefined) {
       setToken(answer.token);
@@ -196,7 +195,7 @@ export function useLiveEnquiryForm(init: EnquiryFormInit, live: EnquiryLive, for
 
   const send = (data: FormData): void => {
     timer.current = null;
-    live.action(IDLE, data).then(setResult, () => setResult(NOT_SENT));
+    live.action(IDLE, data).then(setResult, (error: unknown) => setResult(unanswered(error)));
   };
 
   const submit = (event: FormEvent<HTMLFormElement>): void => {
