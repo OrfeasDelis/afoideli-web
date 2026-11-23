@@ -23,6 +23,7 @@
     "typecheck": "next typegen && tsc --noEmit",
     "test": "vitest run",
     "test:coverage": "vitest run --coverage",
+    "test:fetch": "python3 scraping/_fetch/test_fetch.py",
     "content:check": "node scripts/content-check.ts",
     "ds:sync": "node scripts/ds-sync.ts",
     "ds:verify": "node scripts/ds-verify.ts",

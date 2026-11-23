@@ -115,6 +115,17 @@ describe("the end-to-end step", () => {
   });
 });
 
+// The downloader's own test (scraping/_fetch/test_fetch.py) is a command of its own, run when the downloader changes, and
+// no step of the gate, so that Python is no requirement of npm run check (the owner, 2026-11-23: "A separate command, run
+// when the downloader changes").
+describe("the downloader's test", () => {
+  it("runs as npm run test:fetch, which the gate does not run", () => {
+    expect(scripts["test:fetch"]).toBe("python3 scraping/_fetch/test_fetch.py");
+    expect(existsSync(join(ROOT, "scraping", "_fetch", "test_fetch.py"))).toBe(true);
+    expect(scripts.check?.split(" && ")).not.toContain("npm run test:fetch");
+  });
+});
+
 describe("the coverage step", () => {
   it("measures the server-side code, and reports even when a test fails", () => {
     expect(coverage.include).toEqual(SERVER_SIDE);

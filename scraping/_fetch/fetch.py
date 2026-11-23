@@ -11,7 +11,8 @@ to scraping/_fetch/results.jsonl, with `final`, the address the file was read fr
 A redirect is followed only on the line's own origin (https, the same host and port), or to an origin the line names
 in an optional `redirect_to` field (one origin or a list, such as "https://cdn.example.com"), and in both cases only
 where that origin's robots.txt allows the new address. Any other redirect refuses the line, and nothing is asked of
-the new address (CD-11). Tests, with no network: python scraping/_fetch/test_fetch.py
+the new address (CD-11). Tests, with no network: npm run test:fetch (python3 scraping/_fetch/test_fetch.py), whenever
+this file changes; they are no step of npm run check.
 
 A file is saved only where its first bytes are the format its target's extension names: PNG (.png), JPEG (.jpg,
 .jpeg), WebP (.webp), SVG (.svg) or PDF (.pdf). An SVG, a page or anything else that comes for a .jpg is refused, as

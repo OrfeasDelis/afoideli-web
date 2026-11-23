@@ -2,7 +2,9 @@
 """Tests for fetch.py that need no network: urllib's HTTP and HTTPS handlers are replaced by a table of answers, and
 every file is written under a temporary folder.
 
-Run from the repository's root:  python scraping/_fetch/test_fetch.py
+Run from the repository's root:  npm run test:fetch  (or  python scraping/_fetch/test_fetch.py), whenever fetch.py
+changes. It is a command of its own and no step of npm run check, so that Python is no requirement of the gate (the
+owner's answer of 2026-11-23: "A separate command, run when the downloader changes").
 """
 import contextlib
 import hashlib
