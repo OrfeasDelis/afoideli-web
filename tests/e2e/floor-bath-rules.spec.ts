@@ -141,18 +141,19 @@ test.describe("the Floor + Bath rules the served pages use (RD-09)", () => {
     test(`are emitted in the states the pages reach later, at ${width}px`, async ({ page }) => {
       test.setTimeout(120_000);
       await page.setViewportSize({ width, height: 900 });
+      // Each state from a page of its own, so that none is left open under the next.
       await openHydrated(page, "/");
       await page.locator("#menu-toggle").click();
       await expect(page.locator(".menu-panel.open")).toBeVisible();
       if (width < 1051) await page.locator("#panel-search").pressSequentially(BRAND.slice(0, 3));
       expect(await missing(page), "the menu, open").toEqual([]);
-      await page.keyboard.press("Escape");
       if (width >= 1051) {
+        await openHydrated(page, "/");
         await page.locator(".hbtn--search").click();
         await page.locator("#header-search").pressSequentially(BRAND.slice(0, 3));
         expect(await missing(page), "the search, open").toEqual([]);
-        await page.keyboard.press("Escape");
       }
+      await openHydrated(page, "/");
       await page.locator(".hbtn[aria-haspopup=dialog]").click();
       expect(await missing(page), "the saved list, open").toEqual([]);
       for (const path of FAMILY_PAGES) {
