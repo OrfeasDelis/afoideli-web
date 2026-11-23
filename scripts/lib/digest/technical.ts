@@ -45,9 +45,20 @@ interface Row {
 
 const text = (value: unknown): string | null => (typeof value === "string" && value.trim() !== "" ? value : null);
 
-/** Whether a row is one the match names: its value under each key is one of the listed ones. */
+/**
+ * What a row prints under a key, as a match reads it: its text, or "" where it prints none; where collected.json lists
+ * several (a value printed in one cell across several columns of a page: round 17, wave 9, the owner's «a column per
+ * surface»), each of them.
+ */
+function printedUnder(row: Readonly<Record<string, unknown>>, key: string): readonly string[] {
+  const value = row[key];
+  const texts = Array.isArray(value) ? value.flatMap((item) => text(item) ?? []) : [text(value) ?? ""];
+  return texts.length === 0 ? [""] : texts;
+}
+
+/** Whether a row is one the match names: what it prints under each key is one of the listed values (any one, for a list). */
 function matches(row: Readonly<Record<string, unknown>>, match: RowMatcher | undefined): boolean {
-  return Object.entries(match ?? {}).every(([key, values]) => values.includes(text(row[key]) ?? ""));
+  return Object.entries(match ?? {}).every(([key, values]) => printedUnder(row, key).some((value) => values.includes(value)));
 }
 
 /** A row's label: its printed label, else its norm (the table names the row by it alone). */

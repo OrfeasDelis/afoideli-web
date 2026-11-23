@@ -32,7 +32,8 @@
         "el": "Υποστρώματα",
         "en": "Substrates"
       },
-      "value": "STANDARD MDF · FIRE-RETARDANT MDF · MOISTURE-RESISTANT MDF · NAF MDF · CARB2 MDF · BLACK-CORE MDF"
+      "value": "STANDARD MDF · FIRE-RETARDANT MDF · MOISTURE-RESISTANT MDF · NAF MDF · CARB2 MDF · BLACK-CORE MDF",
+      "words": true
     },
     {
       "label": {
@@ -47,7 +48,8 @@
         "el": "Τύποι φινιρίσματος",
         "en": "Finish types"
       },
-      "value": "NATURAL WOOD VENEER · RECONSTITUTED WOOD VENEER · MELAMINE FINISH"
+      "value": "NATURAL WOOD VENEER · RECONSTITUTED WOOD VENEER · MELAMINE FINISH",
+      "words": true
     }
   ],
   "glossary": {

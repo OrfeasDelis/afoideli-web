@@ -8,6 +8,7 @@ vi.mock("server-only", () => ({}));
 
 import { getCollection } from "@/lib/content";
 import { TechTable } from "@/lib/content/schemas/shared";
+import { greekWords } from "../../scripts/lib/digest/words.ts";
 
 const TABLE = {
   columns: [{ el: "Απαιτούμενη τιμή", en: "Value required" }, "6 mm"],
@@ -40,7 +41,8 @@ describe("a technical table's column headings", () => {
 
   // Round 17, wave 8: the owner's «Yes, the same rule» for Street's «prof.», the depth its article lines print: «βάθος» on
   // the Greek page, in the headings and in the configurations table alike, the codes and figures as printed; the English
-  // page as printed.
+  // page as printed. Wave 9 («Greek words through the same list, as in the technical tables»): the table's other cells
+  // give the list's words in Greek too, and nothing else.
   it("give Street's «prof.» as «βάθος» on its Greek page, in the headings and the configurations alike, and as printed in English", async () => {
     const printed = ["STREET2040/STREET1040 prof. 40 + STREET4045/STREET4054/STREET4072 prof. 40", "STREET2047/STREET1047 prof. 47 + STREET4745/STREET4754/STREET4772 prof. 47"];
     const greek = printed.map((heading) => heading.replaceAll("prof.", "βάθος"));
@@ -56,7 +58,7 @@ describe("a technical table's column headings", () => {
       expect(articles(el)[at], `row ${at}`).toBe(article.replaceAll("prof.", "βάθος"));
     }
     for (const [at, row] of (en?.configurations?.rows ?? []).entries()) {
-      for (const [key, cell] of Object.entries(row.cells)) if (key !== "article") expect(el?.configurations?.rows[at]?.cells[key], `row ${at} ${key}`).toBe(cell);
+      for (const [key, cell] of Object.entries(row.cells)) if (key !== "article") expect(el?.configurations?.rows[at]?.cells[key], `row ${at} ${key}`).toBe(cell === null ? null : greekWords(cell).el);
     }
   });
 });

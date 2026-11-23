@@ -6,15 +6,15 @@
 // see: a required file deleted, a file deleted that is not published, a file of public/ that would be replaced (a
 // published photograph is never replaced: browsers and the image optimizer keep it for hours), and a file that changed
 // since the operation was made, against the digest the operation recorded; and a record put with status "placeholder",
-// which content/ never holds (lib/agent-api/records.ts).
+// which content/ never holds (the site's rule, lib/content/integrity/placeholder-records.ts, which content:check reports).
 import type { Stage } from "../content/constants.ts";
 import type { PublicFiles } from "../content/integrity/files.ts";
+import { placeholderStatusProblem } from "../content/integrity/placeholder-records.ts";
 import { problem, sortProblems } from "../content/problems.ts";
 import type { Problem } from "../content/problems.ts";
 import { checkContent, REQUIRED_FILES } from "../content/sources/load.ts";
 import type { ContentFiles } from "../content/sources/load.ts";
 import type { Operation, PutMedia } from "./changeset-model.ts";
-import { placeholderStatusProblem } from "./records.ts";
 
 export interface OverlayInput {
   /** content/ as the site reads it now. */

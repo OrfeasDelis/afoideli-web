@@ -104,7 +104,7 @@
   ],
   "configurations": {
     "source": {
-      "el": "Antonio Lupi, τεχνικό φύλλο Street (street_st_web), σελίδες 1 έως 44, μία διάταξη ανά σελίδα· κάθε τιμή όπως την τυπώνει το φύλλο στα αγγλικά",
+      "el": "Antonio Lupi, τεχνικό φύλλο Street (street_st_web), σελίδες 1 έως 44, μία διάταξη ανά σελίδα· κάθε τιμή όπως την τυπώνει το φύλλο στα αγγλικά, οι λέξεις της στα ελληνικά",
       "en": "Antonio Lupi, Street technical data sheet (street_st_web), pages 1 to 44, one configuration per page; each value as the sheet prints it in English"
     },
     "complete": true,
@@ -122,42 +122,48 @@
         "label": {
           "el": "Τύπος",
           "en": "Type"
-        }
+        },
+        "words": true
       },
       {
         "value": "fittingEn",
         "label": {
           "el": "Τοποθέτηση",
           "en": "Installation"
-        }
+        },
+        "words": true
       },
       {
         "value": "versionEn",
         "label": {
           "el": "Εκδοχή",
           "en": "Version"
-        }
+        },
+        "words": true
       },
       {
         "value": "powerEn",
         "label": {
           "el": "Τροφοδοσία",
           "en": "Power"
-        }
+        },
+        "words": true
       },
       {
         "value": "materialEn",
         "label": {
           "el": "Υλικό",
           "en": "Material"
-        }
+        },
+        "words": true
       },
       {
         "value": "overflowEn",
         "label": {
           "el": "Υπερχείλιση",
           "en": "Overflow"
-        }
+        },
+        "words": true
       },
       {
         "value": "pdfPage",

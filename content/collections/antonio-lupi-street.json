@@ -56,7 +56,7 @@
     "Sheet pages 27 and 28 print the English fitting «WHITIN WALLS» under «IN NICCHIA»; the table shows «WITHIN WALLS», which the sheet prints under «IN NICCHIA» on the other niche pages.",
     "The source prints no Greek: the Greek copy of this record translates its English text (Antonio Lupi, Street product page (en): its first paragraph's last two sentences, shortened, without «perfect», «sophisticated and elegant aesthetic» and «material excellence») and awaits the owner's review.",
     "The source prints no Greek: on the Greek page the technical table gives the printed words «prof.» as «βάθος», through the site's word list (scripts/lib/digest/words.ts); figures, units, classes, codes, norms and names stay as printed, and the English page shows the table as printed. The Greek awaits the owner's review.",
-    "The source prints no Greek: on the Greek page the configurations table gives the printed words «prof.» as «βάθος», through the site's word list (scripts/lib/digest/words.ts); figures, units, codes and names stay as printed, and the English page shows them as printed. The Greek awaits the owner's review."
+    "The source prints no Greek: on the Greek page the configurations table gives the printed words «prof.» as «βάθος», «OFF CENTER SINK» as «Νιπτήρας εκτός κέντρου», «WITHIN WALLS» as «Μεταξύ τοίχων», «Left version» as «Αριστερή εκδοχή», «Marble as per our samples or Moodlight» as «Μάρμαρο σύμφωνα με τα δείγματα του κατασκευαστή ή Moodlight», «NO» as «Όχι», «WITH CLOSED SIDES» as «Με κλειστά πλαϊνά», «CENTERED SINK» as «Νιπτήρας στο κέντρο», «WITH CANAL» as «με κανάλι», «Power supply» as «Ηλεκτρική τροφοδοσία», «Marble or Moodlight» as «Μάρμαρο ή Moodlight», «DOUBLE SINK» as «Διπλός νιπτήρας», «TOP WITH CLOSED SIDES» as «Επιφάνεια με κλειστά πλαϊνά» and «TOP WITH BACKSPLASH» as «Επιφάνεια με ποδιά», through the site's word list (scripts/lib/digest/words.ts); figures, units, codes and names stay as printed, and the English page shows them as printed. The Greek awaits the owner's review."
   ],
   "name": "Street",
   "brand": "antonio-lupi",
@@ -257,7 +257,7 @@
   },
   "configurations": {
     "source": {
-      "el": "Antonio Lupi, τεχνικό φύλλο Street (street_st_web), σελίδες 1 έως 44, μία διάταξη ανά σελίδα· κάθε τιμή όπως την τυπώνει το φύλλο στα αγγλικά",
+      "el": "Antonio Lupi, τεχνικό φύλλο Street (street_st_web), σελίδες 1 έως 44, μία διάταξη ανά σελίδα· κάθε τιμή όπως την τυπώνει το φύλλο στα αγγλικά, οι λέξεις της στα ελληνικά",
       "en": "Antonio Lupi, Street technical data sheet (street_st_web), pages 1 to 44, one configuration per page; each value as the sheet prints it in English"
     },
     "complete": true,
@@ -326,12 +326,27 @@
             "el": "STREET240 βάθος 40 + STREET4045/STREET4054 βάθος 40",
             "en": "STREET240 prof. 40 + STREET4045/STREET4054 prof. 40"
           },
-          "typeEn": "OFF CENTER SINK",
-          "fittingEn": "WITHIN WALLS",
-          "versionEn": "Left version",
+          "typeEn": {
+            "el": "Νιπτήρας εκτός κέντρου",
+            "en": "OFF CENTER SINK"
+          },
+          "fittingEn": {
+            "el": "Μεταξύ τοίχων",
+            "en": "WITHIN WALLS"
+          },
+          "versionEn": {
+            "el": "Αριστερή εκδοχή",
+            "en": "Left version"
+          },
           "powerEn": null,
-          "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO",
+          "materialEn": {
+            "el": "Μάρμαρο σύμφωνα με τα δείγματα του κατασκευαστή ή Moodlight.",
+            "en": "Marble as per our samples or Moodlight."
+          },
+          "overflowEn": {
+            "el": "Όχι",
+            "en": "NO"
+          },
           "pdfPage": "1"
         }
       },
@@ -341,12 +356,27 @@
             "el": "STREET247 βάθος 47 + STREET4745/STREET4754 βάθος 47",
             "en": "STREET247 prof. 47 + STREET4745/STREET4754 prof. 47"
           },
-          "typeEn": "OFF CENTER SINK",
-          "fittingEn": "WITHIN WALLS",
-          "versionEn": "Left version",
+          "typeEn": {
+            "el": "Νιπτήρας εκτός κέντρου",
+            "en": "OFF CENTER SINK"
+          },
+          "fittingEn": {
+            "el": "Μεταξύ τοίχων",
+            "en": "WITHIN WALLS"
+          },
+          "versionEn": {
+            "el": "Αριστερή εκδοχή",
+            "en": "Left version"
+          },
           "powerEn": null,
-          "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO",
+          "materialEn": {
+            "el": "Μάρμαρο σύμφωνα με τα δείγματα του κατασκευαστή ή Moodlight.",
+            "en": "Marble as per our samples or Moodlight."
+          },
+          "overflowEn": {
+            "el": "Όχι",
+            "en": "NO"
+          },
           "pdfPage": "2"
         }
       },
@@ -356,12 +386,27 @@
             "el": "STREET240 βάθος 40 + STREET4072 βάθος 40",
             "en": "STREET240 prof. 40 + STREET4072 prof. 40"
           },
-          "typeEn": "OFF CENTER SINK",
-          "fittingEn": "WITHIN WALLS",
-          "versionEn": "Left version",
+          "typeEn": {
+            "el": "Νιπτήρας εκτός κέντρου",
+            "en": "OFF CENTER SINK"
+          },
+          "fittingEn": {
+            "el": "Μεταξύ τοίχων",
+            "en": "WITHIN WALLS"
+          },
+          "versionEn": {
+            "el": "Αριστερή εκδοχή",
+            "en": "Left version"
+          },
           "powerEn": null,
-          "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO",
+          "materialEn": {
+            "el": "Μάρμαρο σύμφωνα με τα δείγματα του κατασκευαστή ή Moodlight.",
+            "en": "Marble as per our samples or Moodlight."
+          },
+          "overflowEn": {
+            "el": "Όχι",
+            "en": "NO"
+          },
           "pdfPage": "3"
         }
       },
@@ -371,12 +416,27 @@
             "el": "STREET247 βάθος 47 + STREET4772 βάθος 47",
             "en": "STREET247 prof. 47 + STREET4772 prof. 47"
           },
-          "typeEn": "OFF CENTER SINK",
-          "fittingEn": "WITHIN WALLS",
-          "versionEn": "Left version",
+          "typeEn": {
+            "el": "Νιπτήρας εκτός κέντρου",
+            "en": "OFF CENTER SINK"
+          },
+          "fittingEn": {
+            "el": "Μεταξύ τοίχων",
+            "en": "WITHIN WALLS"
+          },
+          "versionEn": {
+            "el": "Αριστερή εκδοχή",
+            "en": "Left version"
+          },
           "powerEn": null,
-          "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO",
+          "materialEn": {
+            "el": "Μάρμαρο σύμφωνα με τα δείγματα του κατασκευαστή ή Moodlight.",
+            "en": "Marble as per our samples or Moodlight."
+          },
+          "overflowEn": {
+            "el": "Όχι",
+            "en": "NO"
+          },
           "pdfPage": "4"
         }
       },
@@ -386,12 +446,27 @@
             "el": "STREET140 βάθος 40 + STREET4045/STREET4054 βάθος 40",
             "en": "STREET140 prof. 40 + STREET4045/STREET4054 prof. 40"
           },
-          "typeEn": "OFF CENTER SINK",
-          "fittingEn": "WITH CLOSED SIDES",
-          "versionEn": "Left version",
+          "typeEn": {
+            "el": "Νιπτήρας εκτός κέντρου",
+            "en": "OFF CENTER SINK"
+          },
+          "fittingEn": {
+            "el": "Με κλειστά πλαϊνά",
+            "en": "WITH CLOSED SIDES"
+          },
+          "versionEn": {
+            "el": "Αριστερή εκδοχή",
+            "en": "Left version"
+          },
           "powerEn": null,
-          "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO",
+          "materialEn": {
+            "el": "Μάρμαρο σύμφωνα με τα δείγματα του κατασκευαστή ή Moodlight.",
+            "en": "Marble as per our samples or Moodlight."
+          },
+          "overflowEn": {
+            "el": "Όχι",
+            "en": "NO"
+          },
           "pdfPage": "5"
         }
       },
@@ -401,12 +476,27 @@
             "el": "STREET147 βάθος 47 + STREET4745/STREET4754 βάθος 47",
             "en": "STREET147 prof. 47 + STREET4745/STREET4754 prof. 47"
           },
-          "typeEn": "OFF CENTER SINK",
-          "fittingEn": "WITH CLOSED SIDES",
-          "versionEn": "Left version",
+          "typeEn": {
+            "el": "Νιπτήρας εκτός κέντρου",
+            "en": "OFF CENTER SINK"
+          },
+          "fittingEn": {
+            "el": "Με κλειστά πλαϊνά",
+            "en": "WITH CLOSED SIDES"
+          },
+          "versionEn": {
+            "el": "Αριστερή εκδοχή",
+            "en": "Left version"
+          },
           "powerEn": null,
-          "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO",
+          "materialEn": {
+            "el": "Μάρμαρο σύμφωνα με τα δείγματα του κατασκευαστή ή Moodlight.",
+            "en": "Marble as per our samples or Moodlight."
+          },
+          "overflowEn": {
+            "el": "Όχι",
+            "en": "NO"
+          },
           "pdfPage": "6"
         }
       },
@@ -416,12 +506,27 @@
             "el": "STREET140 βάθος 40 + STREET4072 βάθος 40",
             "en": "STREET140 prof. 40 + STREET4072 prof. 40"
           },
-          "typeEn": "OFF CENTER SINK",
-          "fittingEn": "WITH CLOSED SIDES",
-          "versionEn": "Left version",
+          "typeEn": {
+            "el": "Νιπτήρας εκτός κέντρου",
+            "en": "OFF CENTER SINK"
+          },
+          "fittingEn": {
+            "el": "Με κλειστά πλαϊνά",
+            "en": "WITH CLOSED SIDES"
+          },
+          "versionEn": {
+            "el": "Αριστερή εκδοχή",
+            "en": "Left version"
+          },
           "powerEn": null,
-          "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO",
+          "materialEn": {
+            "el": "Μάρμαρο σύμφωνα με τα δείγματα του κατασκευαστή ή Moodlight.",
+            "en": "Marble as per our samples or Moodlight."
+          },
+          "overflowEn": {
+            "el": "Όχι",
+            "en": "NO"
+          },
           "pdfPage": "7"
         }
       },
@@ -431,12 +536,27 @@
             "el": "STREET147 βάθος 47 + STREET4772 βάθος 47",
             "en": "STREET147 prof. 47 + STREET4772 prof. 47"
           },
-          "typeEn": "OFF CENTER SINK",
-          "fittingEn": "WITH CLOSED SIDES",
-          "versionEn": "Left version",
+          "typeEn": {
+            "el": "Νιπτήρας εκτός κέντρου",
+            "en": "OFF CENTER SINK"
+          },
+          "fittingEn": {
+            "el": "Με κλειστά πλαϊνά",
+            "en": "WITH CLOSED SIDES"
+          },
+          "versionEn": {
+            "el": "Αριστερή εκδοχή",
+            "en": "Left version"
+          },
           "powerEn": null,
-          "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO",
+          "materialEn": {
+            "el": "Μάρμαρο σύμφωνα με τα δείγματα του κατασκευαστή ή Moodlight.",
+            "en": "Marble as per our samples or Moodlight."
+          },
+          "overflowEn": {
+            "el": "Όχι",
+            "en": "NO"
+          },
           "pdfPage": "8"
         }
       },
@@ -446,12 +566,24 @@
             "el": "STREET240 βάθος 40 + STREET4045/STREET4054 βάθος 40",
             "en": "STREET240 prof. 40 + STREET4045/STREET4054 prof. 40"
           },
-          "typeEn": "CENTERED SINK",
-          "fittingEn": "WITHIN WALLS",
+          "typeEn": {
+            "el": "Νιπτήρας στο κέντρο",
+            "en": "CENTERED SINK"
+          },
+          "fittingEn": {
+            "el": "Μεταξύ τοίχων",
+            "en": "WITHIN WALLS"
+          },
           "versionEn": null,
           "powerEn": null,
-          "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO",
+          "materialEn": {
+            "el": "Μάρμαρο σύμφωνα με τα δείγματα του κατασκευαστή ή Moodlight.",
+            "en": "Marble as per our samples or Moodlight."
+          },
+          "overflowEn": {
+            "el": "Όχι",
+            "en": "NO"
+          },
           "pdfPage": "9"
         }
       },
@@ -461,12 +593,24 @@
             "el": "STREET247 βάθος 47 + STREET4745/STREET4754 βάθος 47",
             "en": "STREET247 prof. 47 + STREET4745/STREET4754 prof. 47"
           },
-          "typeEn": "CENTERED SINK",
-          "fittingEn": "WITHIN WALLS",
+          "typeEn": {
+            "el": "Νιπτήρας στο κέντρο",
+            "en": "CENTERED SINK"
+          },
+          "fittingEn": {
+            "el": "Μεταξύ τοίχων",
+            "en": "WITHIN WALLS"
+          },
           "versionEn": null,
           "powerEn": null,
-          "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO",
+          "materialEn": {
+            "el": "Μάρμαρο σύμφωνα με τα δείγματα του κατασκευαστή ή Moodlight.",
+            "en": "Marble as per our samples or Moodlight."
+          },
+          "overflowEn": {
+            "el": "Όχι",
+            "en": "NO"
+          },
           "pdfPage": "10"
         }
       },
@@ -476,12 +620,24 @@
             "el": "STREET240 βάθος 40 + STREET4072 βάθος 40",
             "en": "STREET240 prof. 40 + STREET4072 prof. 40"
           },
-          "typeEn": "CENTERED SINK",
-          "fittingEn": "WITHIN WALLS",
+          "typeEn": {
+            "el": "Νιπτήρας στο κέντρο",
+            "en": "CENTERED SINK"
+          },
+          "fittingEn": {
+            "el": "Μεταξύ τοίχων",
+            "en": "WITHIN WALLS"
+          },
           "versionEn": null,
           "powerEn": null,
-          "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO",
+          "materialEn": {
+            "el": "Μάρμαρο σύμφωνα με τα δείγματα του κατασκευαστή ή Moodlight.",
+            "en": "Marble as per our samples or Moodlight."
+          },
+          "overflowEn": {
+            "el": "Όχι",
+            "en": "NO"
+          },
           "pdfPage": "11"
         }
       },
@@ -491,12 +647,24 @@
             "el": "STREET247 βάθος 47 + STREET4772 βάθος 47",
             "en": "STREET247 prof. 47 + STREET4772 prof. 47"
           },
-          "typeEn": "CENTERED SINK",
-          "fittingEn": "WITHIN WALLS",
+          "typeEn": {
+            "el": "Νιπτήρας στο κέντρο",
+            "en": "CENTERED SINK"
+          },
+          "fittingEn": {
+            "el": "Μεταξύ τοίχων",
+            "en": "WITHIN WALLS"
+          },
           "versionEn": null,
           "powerEn": null,
-          "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO",
+          "materialEn": {
+            "el": "Μάρμαρο σύμφωνα με τα δείγματα του κατασκευαστή ή Moodlight.",
+            "en": "Marble as per our samples or Moodlight."
+          },
+          "overflowEn": {
+            "el": "Όχι",
+            "en": "NO"
+          },
           "pdfPage": "12"
         }
       },
@@ -506,12 +674,24 @@
             "el": "STREET140 βάθος 40 + STREET4045/STREET4054 βάθος 40",
             "en": "STREET140 prof. 40 + STREET4045/STREET4054 prof. 40"
           },
-          "typeEn": "CENTERED SINK",
-          "fittingEn": "WITH CLOSED SIDES",
+          "typeEn": {
+            "el": "Νιπτήρας στο κέντρο",
+            "en": "CENTERED SINK"
+          },
+          "fittingEn": {
+            "el": "Με κλειστά πλαϊνά",
+            "en": "WITH CLOSED SIDES"
+          },
           "versionEn": null,
           "powerEn": null,
-          "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO",
+          "materialEn": {
+            "el": "Μάρμαρο σύμφωνα με τα δείγματα του κατασκευαστή ή Moodlight.",
+            "en": "Marble as per our samples or Moodlight."
+          },
+          "overflowEn": {
+            "el": "Όχι",
+            "en": "NO"
+          },
           "pdfPage": "13"
         }
       },
@@ -521,12 +701,24 @@
             "el": "STREET147 βάθος 47 + STREET4745/STREET4754 βάθος 47",
             "en": "STREET147 prof. 47 + STREET4745/STREET4754 prof. 47"
           },
-          "typeEn": "CENTERED SINK",
-          "fittingEn": "WITH CLOSED SIDES",
+          "typeEn": {
+            "el": "Νιπτήρας στο κέντρο",
+            "en": "CENTERED SINK"
+          },
+          "fittingEn": {
+            "el": "Με κλειστά πλαϊνά",
+            "en": "WITH CLOSED SIDES"
+          },
           "versionEn": null,
           "powerEn": null,
-          "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO",
+          "materialEn": {
+            "el": "Μάρμαρο σύμφωνα με τα δείγματα του κατασκευαστή ή Moodlight.",
+            "en": "Marble as per our samples or Moodlight."
+          },
+          "overflowEn": {
+            "el": "Όχι",
+            "en": "NO"
+          },
           "pdfPage": "14"
         }
       },
@@ -536,12 +728,24 @@
             "el": "STREET140 βάθος 40 + STREET4072 βάθος 40",
             "en": "STREET140 prof. 40 + STREET4072 prof. 40"
           },
-          "typeEn": "CENTERED SINK",
-          "fittingEn": "WITH CLOSED SIDES",
+          "typeEn": {
+            "el": "Νιπτήρας στο κέντρο",
+            "en": "CENTERED SINK"
+          },
+          "fittingEn": {
+            "el": "Με κλειστά πλαϊνά",
+            "en": "WITH CLOSED SIDES"
+          },
           "versionEn": null,
           "powerEn": null,
-          "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO",
+          "materialEn": {
+            "el": "Μάρμαρο σύμφωνα με τα δείγματα του κατασκευαστή ή Moodlight.",
+            "en": "Marble as per our samples or Moodlight."
+          },
+          "overflowEn": {
+            "el": "Όχι",
+            "en": "NO"
+          },
           "pdfPage": "15"
         }
       },
@@ -551,12 +755,24 @@
             "el": "STREET147 βάθος 47 + STREET4772 βάθος 47",
             "en": "STREET147 prof. 47 + STREET4772 prof. 47"
           },
-          "typeEn": "CENTERED SINK",
-          "fittingEn": "WITH CLOSED SIDES",
+          "typeEn": {
+            "el": "Νιπτήρας στο κέντρο",
+            "en": "CENTERED SINK"
+          },
+          "fittingEn": {
+            "el": "Με κλειστά πλαϊνά",
+            "en": "WITH CLOSED SIDES"
+          },
           "versionEn": null,
           "powerEn": null,
-          "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO",
+          "materialEn": {
+            "el": "Μάρμαρο σύμφωνα με τα δείγματα του κατασκευαστή ή Moodlight.",
+            "en": "Marble as per our samples or Moodlight."
+          },
+          "overflowEn": {
+            "el": "Όχι",
+            "en": "NO"
+          },
           "pdfPage": "16"
         }
       },
@@ -566,12 +782,30 @@
             "el": "STREET447 βάθος 47 + STREET24745/STREET24754 βάθος 47",
             "en": "STREET447 prof. 47 + STREET24745/STREET24754 prof. 47"
           },
-          "typeEn": "OFF CENTER SINK WITH CANAL",
-          "fittingEn": "WITHIN WALLS",
-          "versionEn": "Left version",
-          "powerEn": "Power supply DC 12V",
-          "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO",
+          "typeEn": {
+            "el": "Νιπτήρας εκτός κέντρου με κανάλι",
+            "en": "OFF CENTER SINK WITH CANAL"
+          },
+          "fittingEn": {
+            "el": "Μεταξύ τοίχων",
+            "en": "WITHIN WALLS"
+          },
+          "versionEn": {
+            "el": "Αριστερή εκδοχή",
+            "en": "Left version"
+          },
+          "powerEn": {
+            "el": "Ηλεκτρική τροφοδοσία DC 12V",
+            "en": "Power supply DC 12V"
+          },
+          "materialEn": {
+            "el": "Μάρμαρο σύμφωνα με τα δείγματα του κατασκευαστή ή Moodlight.",
+            "en": "Marble as per our samples or Moodlight."
+          },
+          "overflowEn": {
+            "el": "Όχι",
+            "en": "NO"
+          },
           "pdfPage": "17"
         }
       },
@@ -581,12 +815,30 @@
             "el": "STREET447 βάθος 47 + STREET24772 βάθος 47",
             "en": "STREET447 prof. 47 + STREET24772 prof. 47"
           },
-          "typeEn": "OFF CENTER SINK WITH CANAL",
-          "fittingEn": "WITHIN WALLS",
-          "versionEn": "Left version",
-          "powerEn": "Power supply DC 12V",
-          "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO",
+          "typeEn": {
+            "el": "Νιπτήρας εκτός κέντρου με κανάλι",
+            "en": "OFF CENTER SINK WITH CANAL"
+          },
+          "fittingEn": {
+            "el": "Μεταξύ τοίχων",
+            "en": "WITHIN WALLS"
+          },
+          "versionEn": {
+            "el": "Αριστερή εκδοχή",
+            "en": "Left version"
+          },
+          "powerEn": {
+            "el": "Ηλεκτρική τροφοδοσία DC 12V",
+            "en": "Power supply DC 12V"
+          },
+          "materialEn": {
+            "el": "Μάρμαρο σύμφωνα με τα δείγματα του κατασκευαστή ή Moodlight.",
+            "en": "Marble as per our samples or Moodlight."
+          },
+          "overflowEn": {
+            "el": "Όχι",
+            "en": "NO"
+          },
           "pdfPage": "18"
         }
       },
@@ -596,12 +848,30 @@
             "el": "STREET347 βάθος 47 + STREET24745/STREET24754 βάθος 47",
             "en": "STREET347 prof. 47 + STREET24745/STREET24754 prof. 47"
           },
-          "typeEn": "OFF CENTER SINK WITH CANAL",
-          "fittingEn": "WITH CLOSED SIDES",
-          "versionEn": "Left version",
-          "powerEn": "Power supply DC 12V",
-          "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO",
+          "typeEn": {
+            "el": "Νιπτήρας εκτός κέντρου με κανάλι",
+            "en": "OFF CENTER SINK WITH CANAL"
+          },
+          "fittingEn": {
+            "el": "Με κλειστά πλαϊνά",
+            "en": "WITH CLOSED SIDES"
+          },
+          "versionEn": {
+            "el": "Αριστερή εκδοχή",
+            "en": "Left version"
+          },
+          "powerEn": {
+            "el": "Ηλεκτρική τροφοδοσία DC 12V",
+            "en": "Power supply DC 12V"
+          },
+          "materialEn": {
+            "el": "Μάρμαρο σύμφωνα με τα δείγματα του κατασκευαστή ή Moodlight.",
+            "en": "Marble as per our samples or Moodlight."
+          },
+          "overflowEn": {
+            "el": "Όχι",
+            "en": "NO"
+          },
           "pdfPage": "19"
         }
       },
@@ -611,12 +881,30 @@
             "el": "STREET347 βάθος 47 + STREET24772 βάθος 47",
             "en": "STREET347 prof. 47 + STREET24772 prof. 47"
           },
-          "typeEn": "OFF CENTER SINK WITH CANAL",
-          "fittingEn": "WITH CLOSED SIDES",
-          "versionEn": "Left version",
-          "powerEn": "Power supply DC 12V",
-          "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO",
+          "typeEn": {
+            "el": "Νιπτήρας εκτός κέντρου με κανάλι",
+            "en": "OFF CENTER SINK WITH CANAL"
+          },
+          "fittingEn": {
+            "el": "Με κλειστά πλαϊνά",
+            "en": "WITH CLOSED SIDES"
+          },
+          "versionEn": {
+            "el": "Αριστερή εκδοχή",
+            "en": "Left version"
+          },
+          "powerEn": {
+            "el": "Ηλεκτρική τροφοδοσία DC 12V",
+            "en": "Power supply DC 12V"
+          },
+          "materialEn": {
+            "el": "Μάρμαρο σύμφωνα με τα δείγματα του κατασκευαστή ή Moodlight.",
+            "en": "Marble as per our samples or Moodlight."
+          },
+          "overflowEn": {
+            "el": "Όχι",
+            "en": "NO"
+          },
           "pdfPage": "20"
         }
       },
@@ -626,12 +914,27 @@
             "el": "STREET447 βάθος 47 + STREET24745/STREET24754 βάθος 47",
             "en": "STREET447 prof. 47 + STREET24745/STREET24754 prof. 47"
           },
-          "typeEn": "CENTERED SINK WITH CANAL",
-          "fittingEn": "WITHIN WALLS",
+          "typeEn": {
+            "el": "Νιπτήρας στο κέντρο με κανάλι",
+            "en": "CENTERED SINK WITH CANAL"
+          },
+          "fittingEn": {
+            "el": "Μεταξύ τοίχων",
+            "en": "WITHIN WALLS"
+          },
           "versionEn": null,
-          "powerEn": "Power supply DC 12V",
-          "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO",
+          "powerEn": {
+            "el": "Ηλεκτρική τροφοδοσία DC 12V",
+            "en": "Power supply DC 12V"
+          },
+          "materialEn": {
+            "el": "Μάρμαρο σύμφωνα με τα δείγματα του κατασκευαστή ή Moodlight.",
+            "en": "Marble as per our samples or Moodlight."
+          },
+          "overflowEn": {
+            "el": "Όχι",
+            "en": "NO"
+          },
           "pdfPage": "21"
         }
       },
@@ -641,12 +944,27 @@
             "el": "STREET447 βάθος 47 + STREET24772 βάθος 47",
             "en": "STREET447 prof. 47 + STREET24772 prof. 47"
           },
-          "typeEn": "CENTERED SINK WITH CANAL",
-          "fittingEn": "WITHIN WALLS",
+          "typeEn": {
+            "el": "Νιπτήρας στο κέντρο με κανάλι",
+            "en": "CENTERED SINK WITH CANAL"
+          },
+          "fittingEn": {
+            "el": "Μεταξύ τοίχων",
+            "en": "WITHIN WALLS"
+          },
           "versionEn": null,
-          "powerEn": "Power supply DC 12V",
-          "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO",
+          "powerEn": {
+            "el": "Ηλεκτρική τροφοδοσία DC 12V",
+            "en": "Power supply DC 12V"
+          },
+          "materialEn": {
+            "el": "Μάρμαρο σύμφωνα με τα δείγματα του κατασκευαστή ή Moodlight.",
+            "en": "Marble as per our samples or Moodlight."
+          },
+          "overflowEn": {
+            "el": "Όχι",
+            "en": "NO"
+          },
           "pdfPage": "22"
         }
       },
@@ -656,12 +974,27 @@
             "el": "STREET347 βάθος 47 + STREET24745/STREET24754 βάθος 47",
             "en": "STREET347 prof. 47 + STREET24745/STREET24754 prof. 47"
           },
-          "typeEn": "CENTERED SINK WITH CANAL",
-          "fittingEn": "WITH CLOSED SIDES",
+          "typeEn": {
+            "el": "Νιπτήρας στο κέντρο με κανάλι",
+            "en": "CENTERED SINK WITH CANAL"
+          },
+          "fittingEn": {
+            "el": "Με κλειστά πλαϊνά",
+            "en": "WITH CLOSED SIDES"
+          },
           "versionEn": null,
-          "powerEn": "Power supply DC 12V",
-          "materialEn": "Marble or Moodlight",
-          "overflowEn": "NO",
+          "powerEn": {
+            "el": "Ηλεκτρική τροφοδοσία DC 12V",
+            "en": "Power supply DC 12V"
+          },
+          "materialEn": {
+            "el": "Μάρμαρο ή Moodlight",
+            "en": "Marble or Moodlight"
+          },
+          "overflowEn": {
+            "el": "Όχι",
+            "en": "NO"
+          },
           "pdfPage": "23"
         }
       },
@@ -671,12 +1004,27 @@
             "el": "STREET347 βάθος 47 + STREET24772 βάθος 47",
             "en": "STREET347 prof. 47 + STREET24772 prof. 47"
           },
-          "typeEn": "CENTERED SINK WITH CANAL",
-          "fittingEn": "WITH CLOSED SIDES",
+          "typeEn": {
+            "el": "Νιπτήρας στο κέντρο με κανάλι",
+            "en": "CENTERED SINK WITH CANAL"
+          },
+          "fittingEn": {
+            "el": "Με κλειστά πλαϊνά",
+            "en": "WITH CLOSED SIDES"
+          },
           "versionEn": null,
-          "powerEn": "Power supply DC 12V",
-          "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO",
+          "powerEn": {
+            "el": "Ηλεκτρική τροφοδοσία DC 12V",
+            "en": "Power supply DC 12V"
+          },
+          "materialEn": {
+            "el": "Μάρμαρο σύμφωνα με τα δείγματα του κατασκευαστή ή Moodlight.",
+            "en": "Marble as per our samples or Moodlight."
+          },
+          "overflowEn": {
+            "el": "Όχι",
+            "en": "NO"
+          },
           "pdfPage": "24"
         }
       },
@@ -686,12 +1034,24 @@
             "el": "STREET240 βάθος 40 + N°2 STREET4045/STREET4054 βάθος 40",
             "en": "STREET240 prof. 40 + N°2 STREET4045/STREET4054 prof. 40"
           },
-          "typeEn": "DOUBLE SINK",
-          "fittingEn": "WITHIN WALLS",
+          "typeEn": {
+            "el": "Διπλός νιπτήρας",
+            "en": "DOUBLE SINK"
+          },
+          "fittingEn": {
+            "el": "Μεταξύ τοίχων",
+            "en": "WITHIN WALLS"
+          },
           "versionEn": null,
           "powerEn": null,
-          "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO",
+          "materialEn": {
+            "el": "Μάρμαρο σύμφωνα με τα δείγματα του κατασκευαστή ή Moodlight.",
+            "en": "Marble as per our samples or Moodlight."
+          },
+          "overflowEn": {
+            "el": "Όχι",
+            "en": "NO"
+          },
           "pdfPage": "25"
         }
       },
@@ -701,12 +1061,24 @@
             "el": "STREET247 βάθος 47 + N°2 STREET4745/STREET4754 βάθος 47",
             "en": "STREET247 prof. 47 + N°2 STREET4745/STREET4754 prof. 47"
           },
-          "typeEn": "DOUBLE SINK",
-          "fittingEn": "WITHIN WALLS",
+          "typeEn": {
+            "el": "Διπλός νιπτήρας",
+            "en": "DOUBLE SINK"
+          },
+          "fittingEn": {
+            "el": "Μεταξύ τοίχων",
+            "en": "WITHIN WALLS"
+          },
           "versionEn": null,
           "powerEn": null,
-          "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO",
+          "materialEn": {
+            "el": "Μάρμαρο σύμφωνα με τα δείγματα του κατασκευαστή ή Moodlight.",
+            "en": "Marble as per our samples or Moodlight."
+          },
+          "overflowEn": {
+            "el": "Όχι",
+            "en": "NO"
+          },
           "pdfPage": "26"
         }
       },
@@ -716,12 +1088,24 @@
             "el": "STREET240 βάθος 40 + N°2 STREET4072 βάθος 40",
             "en": "STREET240 prof. 40 + N°2 STREET4072 prof. 40"
           },
-          "typeEn": "DOUBLE SINK",
-          "fittingEn": "WITHIN WALLS",
+          "typeEn": {
+            "el": "Διπλός νιπτήρας",
+            "en": "DOUBLE SINK"
+          },
+          "fittingEn": {
+            "el": "Μεταξύ τοίχων",
+            "en": "WITHIN WALLS"
+          },
           "versionEn": null,
           "powerEn": null,
-          "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO",
+          "materialEn": {
+            "el": "Μάρμαρο σύμφωνα με τα δείγματα του κατασκευαστή ή Moodlight.",
+            "en": "Marble as per our samples or Moodlight."
+          },
+          "overflowEn": {
+            "el": "Όχι",
+            "en": "NO"
+          },
           "pdfPage": "27"
         }
       },
@@ -731,12 +1115,24 @@
             "el": "STREET247 βάθος 47 + N°2 STREET4772 βάθος 47",
             "en": "STREET247 prof. 47 + N°2 STREET4772 prof. 47"
           },
-          "typeEn": "DOUBLE SINK",
-          "fittingEn": "WITHIN WALLS",
+          "typeEn": {
+            "el": "Διπλός νιπτήρας",
+            "en": "DOUBLE SINK"
+          },
+          "fittingEn": {
+            "el": "Μεταξύ τοίχων",
+            "en": "WITHIN WALLS"
+          },
           "versionEn": null,
           "powerEn": null,
-          "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO",
+          "materialEn": {
+            "el": "Μάρμαρο σύμφωνα με τα δείγματα του κατασκευαστή ή Moodlight.",
+            "en": "Marble as per our samples or Moodlight."
+          },
+          "overflowEn": {
+            "el": "Όχι",
+            "en": "NO"
+          },
           "pdfPage": "28"
         }
       },
@@ -746,12 +1142,24 @@
             "el": "STREET140 βάθος 40 + N°2 STREET4045/STREET4054 βάθος 40",
             "en": "STREET140 prof. 40 + N°2 STREET4045/STREET4054 prof. 40"
           },
-          "typeEn": "DOUBLE SINK",
-          "fittingEn": "WITH CLOSED SIDES",
+          "typeEn": {
+            "el": "Διπλός νιπτήρας",
+            "en": "DOUBLE SINK"
+          },
+          "fittingEn": {
+            "el": "Με κλειστά πλαϊνά",
+            "en": "WITH CLOSED SIDES"
+          },
           "versionEn": null,
           "powerEn": null,
-          "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO",
+          "materialEn": {
+            "el": "Μάρμαρο σύμφωνα με τα δείγματα του κατασκευαστή ή Moodlight.",
+            "en": "Marble as per our samples or Moodlight."
+          },
+          "overflowEn": {
+            "el": "Όχι",
+            "en": "NO"
+          },
           "pdfPage": "29"
         }
       },
@@ -761,12 +1169,24 @@
             "el": "STREET147 βάθος 47 + N°2 STREET4745/STREET4754 βάθος 47",
             "en": "STREET147 prof. 47 + N°2 STREET4745/STREET4754 prof. 47"
           },
-          "typeEn": "DOUBLE SINK",
-          "fittingEn": "TOP WITH CLOSED SIDES",
+          "typeEn": {
+            "el": "Διπλός νιπτήρας",
+            "en": "DOUBLE SINK"
+          },
+          "fittingEn": {
+            "el": "Επιφάνεια με κλειστά πλαϊνά",
+            "en": "TOP WITH CLOSED SIDES"
+          },
           "versionEn": null,
           "powerEn": null,
-          "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO",
+          "materialEn": {
+            "el": "Μάρμαρο σύμφωνα με τα δείγματα του κατασκευαστή ή Moodlight.",
+            "en": "Marble as per our samples or Moodlight."
+          },
+          "overflowEn": {
+            "el": "Όχι",
+            "en": "NO"
+          },
           "pdfPage": "30"
         }
       },
@@ -776,12 +1196,24 @@
             "el": "STREET140 βάθος 40 + N°2 STREET4072 βάθος 40",
             "en": "STREET140 prof. 40 + N°2 STREET4072 prof. 40"
           },
-          "typeEn": "DOUBLE SINK",
-          "fittingEn": "WITH CLOSED SIDES",
+          "typeEn": {
+            "el": "Διπλός νιπτήρας",
+            "en": "DOUBLE SINK"
+          },
+          "fittingEn": {
+            "el": "Με κλειστά πλαϊνά",
+            "en": "WITH CLOSED SIDES"
+          },
           "versionEn": null,
           "powerEn": null,
-          "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO",
+          "materialEn": {
+            "el": "Μάρμαρο σύμφωνα με τα δείγματα του κατασκευαστή ή Moodlight.",
+            "en": "Marble as per our samples or Moodlight."
+          },
+          "overflowEn": {
+            "el": "Όχι",
+            "en": "NO"
+          },
           "pdfPage": "31"
         }
       },
@@ -791,12 +1223,24 @@
             "el": "STREET147 βάθος 47 + N°2 STREET4772 βάθος 47",
             "en": "STREET147 prof. 47 + N°2 STREET4772 prof. 47"
           },
-          "typeEn": "DOUBLE SINK",
-          "fittingEn": "WITH CLOSED SIDES",
+          "typeEn": {
+            "el": "Διπλός νιπτήρας",
+            "en": "DOUBLE SINK"
+          },
+          "fittingEn": {
+            "el": "Με κλειστά πλαϊνά",
+            "en": "WITH CLOSED SIDES"
+          },
           "versionEn": null,
           "powerEn": null,
-          "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO",
+          "materialEn": {
+            "el": "Μάρμαρο σύμφωνα με τα δείγματα του κατασκευαστή ή Moodlight.",
+            "en": "Marble as per our samples or Moodlight."
+          },
+          "overflowEn": {
+            "el": "Όχι",
+            "en": "NO"
+          },
           "pdfPage": "32"
         }
       },
@@ -806,12 +1250,27 @@
             "el": "STREET447 βάθος 47 + N°2 STREET24745/STREET24754 βάθος 47",
             "en": "STREET447 prof. 47 + N°2 STREET24745/STREET24754 prof. 47"
           },
-          "typeEn": "DOUBLE SINK WITH CANAL",
-          "fittingEn": "WITHIN WALLS",
+          "typeEn": {
+            "el": "Διπλός νιπτήρας με κανάλι",
+            "en": "DOUBLE SINK WITH CANAL"
+          },
+          "fittingEn": {
+            "el": "Μεταξύ τοίχων",
+            "en": "WITHIN WALLS"
+          },
           "versionEn": null,
-          "powerEn": "Power supply DC 12V",
-          "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO",
+          "powerEn": {
+            "el": "Ηλεκτρική τροφοδοσία DC 12V",
+            "en": "Power supply DC 12V"
+          },
+          "materialEn": {
+            "el": "Μάρμαρο σύμφωνα με τα δείγματα του κατασκευαστή ή Moodlight.",
+            "en": "Marble as per our samples or Moodlight."
+          },
+          "overflowEn": {
+            "el": "Όχι",
+            "en": "NO"
+          },
           "pdfPage": "33"
         }
       },
@@ -821,12 +1280,27 @@
             "el": "STREET447 βάθος 47 + N°2 STREET24772 βάθος 47",
             "en": "STREET447 prof. 47 + N°2 STREET24772 prof. 47"
           },
-          "typeEn": "DOUBLE SINK WITH CANAL",
-          "fittingEn": "WITHIN WALLS",
+          "typeEn": {
+            "el": "Διπλός νιπτήρας με κανάλι",
+            "en": "DOUBLE SINK WITH CANAL"
+          },
+          "fittingEn": {
+            "el": "Μεταξύ τοίχων",
+            "en": "WITHIN WALLS"
+          },
           "versionEn": null,
-          "powerEn": "Power supply DC 12V",
-          "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO",
+          "powerEn": {
+            "el": "Ηλεκτρική τροφοδοσία DC 12V",
+            "en": "Power supply DC 12V"
+          },
+          "materialEn": {
+            "el": "Μάρμαρο σύμφωνα με τα δείγματα του κατασκευαστή ή Moodlight.",
+            "en": "Marble as per our samples or Moodlight."
+          },
+          "overflowEn": {
+            "el": "Όχι",
+            "en": "NO"
+          },
           "pdfPage": "34"
         }
       },
@@ -836,12 +1310,27 @@
             "el": "STREET347 βάθος 47 + N°2 STREET24745/STREET24754 βάθος 47",
             "en": "STREET347 prof. 47 + N°2 STREET24745/STREET24754 prof. 47"
           },
-          "typeEn": "DOUBLE SINK WITH CANAL",
-          "fittingEn": "WITH CLOSED SIDES",
+          "typeEn": {
+            "el": "Διπλός νιπτήρας με κανάλι",
+            "en": "DOUBLE SINK WITH CANAL"
+          },
+          "fittingEn": {
+            "el": "Με κλειστά πλαϊνά",
+            "en": "WITH CLOSED SIDES"
+          },
           "versionEn": null,
-          "powerEn": "Power supply DC 12V",
-          "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO",
+          "powerEn": {
+            "el": "Ηλεκτρική τροφοδοσία DC 12V",
+            "en": "Power supply DC 12V"
+          },
+          "materialEn": {
+            "el": "Μάρμαρο σύμφωνα με τα δείγματα του κατασκευαστή ή Moodlight.",
+            "en": "Marble as per our samples or Moodlight."
+          },
+          "overflowEn": {
+            "el": "Όχι",
+            "en": "NO"
+          },
           "pdfPage": "35"
         }
       },
@@ -851,12 +1340,27 @@
             "el": "STREET347 βάθος 47 + N°2 STREET24772 βάθος 47",
             "en": "STREET347 prof. 47 + N°2 STREET24772 prof. 47"
           },
-          "typeEn": "DOUBLE SINK WITH CANAL",
-          "fittingEn": "WITH CLOSED SIDES",
+          "typeEn": {
+            "el": "Διπλός νιπτήρας με κανάλι",
+            "en": "DOUBLE SINK WITH CANAL"
+          },
+          "fittingEn": {
+            "el": "Με κλειστά πλαϊνά",
+            "en": "WITH CLOSED SIDES"
+          },
           "versionEn": null,
-          "powerEn": "Power supply DC 12V",
-          "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO",
+          "powerEn": {
+            "el": "Ηλεκτρική τροφοδοσία DC 12V",
+            "en": "Power supply DC 12V"
+          },
+          "materialEn": {
+            "el": "Μάρμαρο σύμφωνα με τα δείγματα του κατασκευαστή ή Moodlight.",
+            "en": "Marble as per our samples or Moodlight."
+          },
+          "overflowEn": {
+            "el": "Όχι",
+            "en": "NO"
+          },
           "pdfPage": "36"
         }
       },
@@ -866,12 +1370,24 @@
             "el": "STREET2040 βάθος 40 + STREET4045/STREET4054 βάθος 40",
             "en": "STREET2040 prof. 40 + STREET4045/STREET4054 prof. 40"
           },
-          "typeEn": "TOP WITH BACKSPLASH",
-          "fittingEn": "WITHIN WALLS",
+          "typeEn": {
+            "el": "Επιφάνεια με ποδιά",
+            "en": "TOP WITH BACKSPLASH"
+          },
+          "fittingEn": {
+            "el": "Μεταξύ τοίχων",
+            "en": "WITHIN WALLS"
+          },
           "versionEn": null,
           "powerEn": null,
-          "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO",
+          "materialEn": {
+            "el": "Μάρμαρο σύμφωνα με τα δείγματα του κατασκευαστή ή Moodlight.",
+            "en": "Marble as per our samples or Moodlight."
+          },
+          "overflowEn": {
+            "el": "Όχι",
+            "en": "NO"
+          },
           "pdfPage": "37"
         }
       },
@@ -881,12 +1397,24 @@
             "el": "STREET2047 βάθος 47 + STREET4745/STREET4754 βάθος 47",
             "en": "STREET2047 prof. 47 + STREET4745/STREET4754 prof. 47"
           },
-          "typeEn": "TOP WITH BACKSPLASH",
-          "fittingEn": "WITHIN WALLS",
+          "typeEn": {
+            "el": "Επιφάνεια με ποδιά",
+            "en": "TOP WITH BACKSPLASH"
+          },
+          "fittingEn": {
+            "el": "Μεταξύ τοίχων",
+            "en": "WITHIN WALLS"
+          },
           "versionEn": null,
           "powerEn": null,
-          "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO",
+          "materialEn": {
+            "el": "Μάρμαρο σύμφωνα με τα δείγματα του κατασκευαστή ή Moodlight.",
+            "en": "Marble as per our samples or Moodlight."
+          },
+          "overflowEn": {
+            "el": "Όχι",
+            "en": "NO"
+          },
           "pdfPage": "38"
         }
       },
@@ -896,12 +1424,24 @@
             "el": "STREET2040 βάθος 40 + STREET4072 βάθος 40",
             "en": "STREET2040 prof. 40 + STREET4072 prof. 40"
           },
-          "typeEn": "TOP WITH BACKSPLASH",
-          "fittingEn": "WITHIN WALLS",
+          "typeEn": {
+            "el": "Επιφάνεια με ποδιά",
+            "en": "TOP WITH BACKSPLASH"
+          },
+          "fittingEn": {
+            "el": "Μεταξύ τοίχων",
+            "en": "WITHIN WALLS"
+          },
           "versionEn": null,
           "powerEn": null,
-          "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO",
+          "materialEn": {
+            "el": "Μάρμαρο σύμφωνα με τα δείγματα του κατασκευαστή ή Moodlight.",
+            "en": "Marble as per our samples or Moodlight."
+          },
+          "overflowEn": {
+            "el": "Όχι",
+            "en": "NO"
+          },
           "pdfPage": "39"
         }
       },
@@ -911,12 +1451,24 @@
             "el": "STREET2047 βάθος 47 + STREET4772 βάθος 47",
             "en": "STREET2047 prof. 47 + STREET4772 prof. 47"
           },
-          "typeEn": "TOP WITH BACKSPLASH",
-          "fittingEn": "WITHIN WALLS",
+          "typeEn": {
+            "el": "Επιφάνεια με ποδιά",
+            "en": "TOP WITH BACKSPLASH"
+          },
+          "fittingEn": {
+            "el": "Μεταξύ τοίχων",
+            "en": "WITHIN WALLS"
+          },
           "versionEn": null,
           "powerEn": null,
-          "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO",
+          "materialEn": {
+            "el": "Μάρμαρο σύμφωνα με τα δείγματα του κατασκευαστή ή Moodlight.",
+            "en": "Marble as per our samples or Moodlight."
+          },
+          "overflowEn": {
+            "el": "Όχι",
+            "en": "NO"
+          },
           "pdfPage": "40"
         }
       },
@@ -926,12 +1478,24 @@
             "el": "STREET1040 βάθος 40 + STREET4045/STREET4054 βάθος 40",
             "en": "STREET1040 prof. 40 + STREET4045/STREET4054 prof. 40"
           },
-          "typeEn": "TOP WITH BACKSPLASH",
-          "fittingEn": "WITH CLOSED SIDES",
+          "typeEn": {
+            "el": "Επιφάνεια με ποδιά",
+            "en": "TOP WITH BACKSPLASH"
+          },
+          "fittingEn": {
+            "el": "Με κλειστά πλαϊνά",
+            "en": "WITH CLOSED SIDES"
+          },
           "versionEn": null,
           "powerEn": null,
-          "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO",
+          "materialEn": {
+            "el": "Μάρμαρο σύμφωνα με τα δείγματα του κατασκευαστή ή Moodlight.",
+            "en": "Marble as per our samples or Moodlight."
+          },
+          "overflowEn": {
+            "el": "Όχι",
+            "en": "NO"
+          },
           "pdfPage": "41"
         }
       },
@@ -941,12 +1505,24 @@
             "el": "STREET1047 βάθος 47 + STREET4745/STREET4754 βάθος 47",
             "en": "STREET1047 prof. 47 + STREET4745/STREET4754 prof. 47"
           },
-          "typeEn": "TOP WITH BACKSPLASH",
-          "fittingEn": "WITH CLOSED SIDES",
+          "typeEn": {
+            "el": "Επιφάνεια με ποδιά",
+            "en": "TOP WITH BACKSPLASH"
+          },
+          "fittingEn": {
+            "el": "Με κλειστά πλαϊνά",
+            "en": "WITH CLOSED SIDES"
+          },
           "versionEn": null,
           "powerEn": null,
-          "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO",
+          "materialEn": {
+            "el": "Μάρμαρο σύμφωνα με τα δείγματα του κατασκευαστή ή Moodlight.",
+            "en": "Marble as per our samples or Moodlight."
+          },
+          "overflowEn": {
+            "el": "Όχι",
+            "en": "NO"
+          },
           "pdfPage": "42"
         }
       },
@@ -956,12 +1532,24 @@
             "el": "STREET1040 βάθος 40 + STREET4072 βάθος 40",
             "en": "STREET1040 prof. 40 + STREET4072 prof. 40"
           },
-          "typeEn": "TOP WITH BACKSPLASH",
-          "fittingEn": "WITH CLOSED SIDES",
+          "typeEn": {
+            "el": "Επιφάνεια με ποδιά",
+            "en": "TOP WITH BACKSPLASH"
+          },
+          "fittingEn": {
+            "el": "Με κλειστά πλαϊνά",
+            "en": "WITH CLOSED SIDES"
+          },
           "versionEn": null,
           "powerEn": null,
-          "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO",
+          "materialEn": {
+            "el": "Μάρμαρο σύμφωνα με τα δείγματα του κατασκευαστή ή Moodlight.",
+            "en": "Marble as per our samples or Moodlight."
+          },
+          "overflowEn": {
+            "el": "Όχι",
+            "en": "NO"
+          },
           "pdfPage": "43"
         }
       },
@@ -971,12 +1559,24 @@
             "el": "STREET1047 βάθος 47 + STREET4772 βάθος 47",
             "en": "STREET1047 prof. 47 + STREET4772 prof. 47"
           },
-          "typeEn": "TOP WITH BACKSPLASH",
-          "fittingEn": "WITH CLOSED SIDES",
+          "typeEn": {
+            "el": "Επιφάνεια με ποδιά",
+            "en": "TOP WITH BACKSPLASH"
+          },
+          "fittingEn": {
+            "el": "Με κλειστά πλαϊνά",
+            "en": "WITH CLOSED SIDES"
+          },
           "versionEn": null,
           "powerEn": null,
-          "materialEn": "Marble as per our samples or Moodlight.",
-          "overflowEn": "NO",
+          "materialEn": {
+            "el": "Μάρμαρο σύμφωνα με τα δείγματα του κατασκευαστή ή Moodlight.",
+            "en": "Marble as per our samples or Moodlight."
+          },
+          "overflowEn": {
+            "el": "Όχι",
+            "en": "NO"
+          },
           "pdfPage": "44"
         }
       }

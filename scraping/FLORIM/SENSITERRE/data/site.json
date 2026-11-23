@@ -361,8 +361,8 @@
   ],
   "technical": {
     "source": {
-      "el": "Florim, SENSITERRE – Technical Features: σελίδα 1, 6 mm (MATTE)· σελίδα 2, 8,5 mm (MATTE SILK)· σελίδα 3, 9 mm (MATTE, CANNETÉ, GRIP, κοινές τιμές)· σελίδα 4, 20 mm (GRIP)",
-      "en": "Florim, SENSITERRE – Technical Features: page 1, 6 mm (MATTE); page 2, 8,5 mm (MATTE SILK); page 3, 9 mm (MATTE, CANNETÉ, GRIP, values printed across the three); page 4, 20 mm (GRIP)"
+      "el": "Florim, SENSITERRE – Technical Features: σελίδα 1, 6 mm (MATTE)· σελίδα 2, 8,5 mm (MATTE SILK)· σελίδα 3, 9 mm, μία στήλη για κάθε επιφάνεια (MATTE, CANNETÉ, GRIP)· σελίδα 4, 20 mm (GRIP)",
+      "en": "Florim, SENSITERRE – Technical Features: page 1, 6 mm (MATTE); page 2, 8,5 mm (MATTE SILK); page 3, 9 mm, one column per surface (MATTE, CANNETÉ, GRIP); page 4, 20 mm (GRIP)"
     },
     "columns": [
       {
@@ -384,11 +384,41 @@
         }
       },
       {
-        "heading": "9 mm",
+        "heading": "9 mm MATTE",
         "value": "value",
         "rows": {
           "sheet": [
             "page 3"
+          ],
+          "column": [
+            "MATTE",
+            ""
+          ]
+        }
+      },
+      {
+        "heading": "9 mm CANNETÉ",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 3"
+          ],
+          "column": [
+            "CANNETÉ",
+            ""
+          ]
+        }
+      },
+      {
+        "heading": "9 mm GRIP",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 3"
+          ],
+          "column": [
+            "GRIP",
+            ""
           ]
         }
       },
@@ -449,42 +479,6 @@
         "note": "The sheet's heading line (EN 14411-ISO 13006 Appendix G group «Bla UGL» or «Bla GL», as printed) names the standard the tests follow; it is not a test result."
       },
       {
-        "label": "Dynamic coefficient of friction",
-        "rows": {
-          "sheet": [
-            "page 3"
-          ]
-        },
-        "note": "On the 9 mm page these rows print a value per surface (MATTE, CANNETÉ, GRIP), which one 9 mm column cannot hold."
-      },
-      {
-        "label": "Shod ramp slipperiness",
-        "rows": {
-          "sheet": [
-            "page 3"
-          ]
-        },
-        "note": "On the 9 mm page these rows print a value per surface (MATTE, CANNETÉ, GRIP), which one 9 mm column cannot hold."
-      },
-      {
-        "label": "Barefoot ramp slipperiness",
-        "rows": {
-          "sheet": [
-            "page 3"
-          ]
-        },
-        "note": "On the 9 mm page these rows print a value per surface (MATTE, CANNETÉ, GRIP), which one 9 mm column cannot hold."
-      },
-      {
-        "label": "Pendulum test slipperiness",
-        "rows": {
-          "sheet": [
-            "page 3"
-          ]
-        },
-        "note": "On the 9 mm page these rows print a value per surface (MATTE, CANNETÉ, GRIP), which one 9 mm column cannot hold."
-      },
-      {
         "label": "Dry-pressed ceramic tiles. Quality specifications, according to control tests of",
         "rows": {
           "sheet": [
@@ -500,7 +494,51 @@
             "page 4"
           ]
         },
-        "note": "The 20 mm page prints «Average value 140 N/mm3», a unit that does not fit an abrasion volume (the 6 mm and 9 mm pages print mm3); it waits for Florim."
+        "note": "The 20 mm page prints «Average value 140 N/mm3», a unit that does not fit an abrasion volume: its own requirement and the 6 mm and 9 mm pages print mm3. Not shown: the owner's answer of 2026-11-23 asks Florim about it, and the cell stays unknown until Florim answers."
+      }
+    ],
+    "blanks": [
+      {
+        "label": "Resistance to high concentrations of acids and alkali",
+        "column": "6 mm",
+        "note": "SENSITERRE-Technical-Features.pdf, seen rendered (2026-11-23): page 1 (6 mm, MATTE) prints no such row; pages 2, 3 and 4 do. The cell is printed blank, not unread."
+      },
+      {
+        "label": "Pendulum test slipperiness",
+        "column": "6 mm",
+        "note": "SENSITERRE-Technical-Features.pdf, seen rendered (2026-11-23): page 1 (6 mm, MATTE) prints no pendulum row; pages 3 and 4 do. The cell is printed blank, not unread."
+      },
+      {
+        "label": "Resistance to deep abrasion",
+        "column": "8,5 mm",
+        "note": "SENSITERRE-Technical-Features.pdf, seen rendered (2026-11-23): page 2 (8,5 mm, MATTE SILK) prints no deep abrasion row (it prints resistance to surface abrasion per colour instead); pages 1, 3 and 4 do. The cell is printed blank, not unread."
+      },
+      {
+        "label": "Dynamic coefficient of friction",
+        "norm": "ANSI-A326.3",
+        "column": "8,5 mm",
+        "note": "SENSITERRE-Technical-Features.pdf, seen rendered (2026-11-23): page 2 (8,5 mm, MATTE SILK) prints no such row; pages 1, 3 and 4 do. The cell is printed blank, not unread."
+      },
+      {
+        "label": "Dynamic coefficient of friction",
+        "norm": "METODO BCRA",
+        "column": "8,5 mm",
+        "note": "SENSITERRE-Technical-Features.pdf, seen rendered (2026-11-23): page 2 (8,5 mm, MATTE SILK) prints no such row; pages 1, 3 and 4 do. The cell is printed blank, not unread."
+      },
+      {
+        "label": "Shod ramp slipperiness",
+        "column": "8,5 mm",
+        "note": "SENSITERRE-Technical-Features.pdf, seen rendered (2026-11-23): page 2 (8,5 mm, MATTE SILK) prints no such row; pages 1, 3 and 4 do. The cell is printed blank, not unread."
+      },
+      {
+        "label": "Barefoot ramp slipperiness",
+        "column": "8,5 mm",
+        "note": "SENSITERRE-Technical-Features.pdf, seen rendered (2026-11-23): page 2 (8,5 mm, MATTE SILK) prints no such row; pages 1, 3 and 4 do. The cell is printed blank, not unread."
+      },
+      {
+        "label": "Pendulum test slipperiness",
+        "column": "8,5 mm",
+        "note": "SENSITERRE-Technical-Features.pdf, seen rendered (2026-11-23): page 2 (8,5 mm, MATTE SILK) prints no pendulum row; pages 3 and 4 do. The cell is printed blank, not unread."
       }
     ]
   },
@@ -601,7 +639,6 @@
     "collection.images[].codes": "The article codes an image is named by; the colour cards and decor rows tie their own.",
     "collection.images[].family": "The family a drawing belongs to; the decor products show it.",
     "collection.technical[].class": "The tile class a dimensional row is printed for; those rows are not shown.",
-    "collection.technical[].column": "The test-result column a value is printed under; the record's columns are the sheet's pages.",
     "collection.technical[].requirement": "The requirement column is not shown: the table shows the declared values only.",
     "collection.technical[].requirementMm": "The mm requirement of a dimensional row; those rows are not shown."
   },
@@ -611,12 +648,13 @@
   ],
   "unknown": [
     "A photograph names a product only where Florim's list for that photograph names it (Sabbia 120x120 cm Matte for the card and the opening photograph).",
-    "The technical table was checked on the rendered sheet (SENSITERRE-Technical-Features.pdf, pages 1 to 4): each page prints its thickness (6, 8,5, 9 and 20 mm). Its empty cells are unknown: a row a page does not print (on the 6 mm page resistance to high concentrations of acids and alkali and the pendulum test; on the 8,5 mm page deep abrasion, dynamic friction, the ramp tests and the pendulum test); the 9 mm page's friction, ramp and pendulum rows, printed per surface (MATTE, CANNETÉ, GRIP), which one 9 mm column cannot hold; and the 20 mm page's deep abrasion, printed «Average value 140 N/mm3», a unit the 6 mm and 9 mm pages print as mm3, which waits for Florim. Not shown either: the 8,5 mm page's surface abrasion, printed per colour.",
+    "The technical table was checked on the rendered sheet (SENSITERRE-Technical-Features.pdf, pages 1 to 4): each page prints its thickness (6, 8,5, 9 and 20 mm). A cell is empty where its page prints no such row: on the 6 mm page resistance to high concentrations of acids and alkali and the pendulum test; on the 8,5 mm page deep abrasion, dynamic friction, the ramp tests and the pendulum test (the owner's answer of 2026-11-23: blank cells are shown empty). The 9 mm page prints its results under three surfaces, MATTE, CANNETÉ and GRIP, so the table gives 9 mm one column per surface (the same answer): a value the page prints once across the three stands in each, and CANNETÉ's friction, ramp and pendulum cells read «-», as printed. The 20 mm page's deep abrasion, printed «Average value 140 N/mm3», a unit the 6 mm and 9 mm pages print as mm3, is not shown and stays unknown: it is a question for Florim, by the same answer, and the record is not published until it is settled. Not shown either: the 8,5 mm page's surface abrasion, printed per colour.",
     "The page prints four awards; the record does not list them.",
     "The collection sits under Florim's Creative Design line, which the page prints; the record names the brand only.",
     "No price, stock or delivery data is shown."
   ],
   "notes": [
-    "Built by /tmp/r17/build/st.py in round 17 (waves 2 and 3; the photographs and the technical sheet were seen in wave 3): option images, decor images and the technical rows checked against collected.json."
+    "Built by /tmp/r17/build/st.py in round 17 (waves 2 and 3; the photographs and the technical sheet were seen in wave 3): option images, decor images and the technical rows checked against collected.json.",
+    "Round 17, wave 9 (the owner's answer on Florim's 15 cells): the 9 mm page has one column per surface; collected.json lists the three columns a value printed across them stands under, and each 9 mm column also takes the rows of no column (the empty value «» among its rows: the joint line, printed under the table). The eight cells a page prints no row for are blanks; the 20 mm deep abrasion stays left out, a question for Florim."
   ]
 }
