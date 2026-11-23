@@ -10,7 +10,7 @@ import type { ReactElement } from "react";
 /** This page's address in each language. */
 export interface LanguageHrefs {
   readonly el: string;
-  /** Left out when the site has no English page to go to (the Greek-only prototype); the link is then not written. */
+  /** Left out when there is no English page to go to; the link is then not written. The site's frame always gives both. */
   readonly en?: string;
 }
 

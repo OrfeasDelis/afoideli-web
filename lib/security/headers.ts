@@ -32,8 +32,10 @@ export interface HeaderRule {
 export const CONTENT_SECURITY_POLICY = "Content-Security-Policy";
 
 /**
- * The one inline stylesheet the policy admits: Next.js's own 404 page (an address under /en, which the Greek-only
- * prototype leaves to Next.js, DECISIONS.md round 11) writes it from the client, where it can carry no nonce. The hash
+ * The one inline stylesheet the policy admits: Next.js's own 404 page, which answers where no Not found page of the site
+ * stands above the address (the preview route, app/[locale]/ds-preview/, in a build with DS_PREVIEW off and for a name it
+ * has no page of; every other address has the site's own, in both languages), writes it from the client, where it can
+ * carry no nonce. The hash
  * is of the stylesheet in next/dist/client/components/http-access-fallback/error-fallback.js; tests/security/headers.test.ts
  * recomputes it from the installed Next.js, so an upgrade that changes the stylesheet fails there, not in a browser.
  */

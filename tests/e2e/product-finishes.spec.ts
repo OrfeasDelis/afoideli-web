@@ -2,9 +2,9 @@
 // product's page since round 14, task E) built from a content record, a finish chosen shows its photograph, a thumbnail
 // chosen selects its finish, and a finish with no photograph says so and leaves the stage as it is. The pages are the
 // installed Zucchetti ZOX564, whose six finishes each have a photograph, and the Ceramica Cielo Itaca oval washbasin, whose
-// finishes mostly have none. The gallery steps with the arrow keys. On Octo X, whose choices are its configurator's in the
-// sheet's slot, a «Στη φωτογραφία» row sets the configurator through the address, and the address restores it. The
-// prototype is Greek only, so the pages are Greek. No page logs a console error or a page error, and none scrolls
+// finishes mostly have none. The gallery steps with the arrow keys. Octo X's product address leads to its configurator on
+// its collection page (D-09), where a choice enters the address and the address restores it. The pages are the Greek
+// ones. No page logs a console error or a page error, and none scrolls
 // sideways. The words come from the site's messages. No colour or font literal appears in this file: npm run verify scans it.
 import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
