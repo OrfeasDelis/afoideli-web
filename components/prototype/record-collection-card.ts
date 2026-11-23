@@ -2,7 +2,8 @@
 // card photograph, with how many products it holds and how many options, both counted from the record. What the options
 // are called follows the record's category, as on its page: colours, finishes, or a kitchen's door types. Round 15: the
 // tile page's similar collections take the same card with what each record counts of itself (countedFacts). Round 17: the
-// counts' words are messages, given in the page's language (CardWords).
+// counts' words are messages, given in the page's language (CardWords); since wave 9 a brand's page states the listings'
+// counts on its collection cards too (listingFacts).
 import { createElement, type ReactElement } from "react";
 import { CollectionCard } from "@/components/ds/CollectionCard";
 import { SIZES_CARD_LISTING } from "@/components/ds/Media";
@@ -69,11 +70,20 @@ export function countedCollectionCard(record: CollectionView, locale: Locale, wo
   });
 }
 
+/**
+ * A collection's short counts, as a listing's card states them (the Collections index, the category pages) and a brand's
+ * page states them too (round 17, wave 9; the owner's «The same short counts as on the Collections page»): how many products
+ * it holds, then how many options, each left out where it has none.
+ */
+export function listingFacts(record: CollectionView, words: CardWords): readonly string[] {
+  const options = optionCount(record, words);
+  const products = record.products.total > 0 ? [countLabel(record.products.total, productUnits(familyOf(record.category), words.collection, words.units))] : [];
+  return [...products, ...(options === null ? [] : [options])];
+}
+
 /** A collection record's card in a listing, at `href`, with how many products it holds and how many options. */
 export function recordCollectionCard(record: CollectionView, href: string, words: CardWords, eager = true): ReactElement {
-  const family = familyOf(record.category);
-  const options = optionCount(record, words);
-  const facts = [...(record.products.total > 0 ? [countLabel(record.products.total, productUnits(family, words.collection, words.units))] : []), ...(options === null ? [] : [options])];
+  const facts = listingFacts(record, words);
   return createElement(CollectionCard, {
     key: record.id,
     id: record.id,

@@ -1,7 +1,8 @@
 // The brand pages, one for every brand record (round 17; the Kronos and Florim pages too since wave 8, RD-06, CN-07), as
 // SITE_PLAN.md 3.3 composes Brand: the back link to Brands, the title row (the record's legal name and summary, as the
-// record writes them), the wide photograph of the brand's collection, the collections with their count, a few of the brand's
-// products with a link to their listing, and the enquiry. Cards lead to the prototype's own pages for the collection and
+// record writes them), the wide photograph of the brand's collection, the collections with their count (each card with the
+// short counts the Collections index states for it, round 17, wave 9), a few of the brand's products with a link to their
+// listing, and the enquiry. Cards lead to the prototype's own pages for the collection and
 // the products. Round 17: in the page's language, its words from messages; the products are the brand's product records the
 // catalogue lists (R-11), never a sample of the demo (wave 8), and the link leads to their one collection's page, else to
 // their category's.
@@ -12,15 +13,16 @@ import { SectionHeading } from "@/components/floor-bath/pages/SectionHeading";
 import { SiteMain } from "@/components/site/Rhythm";
 import { unitOf, type Translate } from "@/components/site/i18n";
 import { brandLogos } from "@/lib/brand-logos";
-import { getBrand, type CollectionCard as CollectionCardView } from "@/lib/content";
+import { getBrand, getCollection, type CollectionCard as CollectionCardView } from "@/lib/content";
 import type { Locale } from "@/lib/content/constants";
 import { brandEntry } from "./brands";
 import { brandFacts, brandKicker } from "./BrandViews";
-import { recordProducts, type ListedProduct } from "./catalogue-records";
+import { cardWords, recordProducts, type ListedProduct } from "./catalogue-records";
 import { EnquirySection } from "./EnquirySection";
 import { siteTranslator } from "./messages";
 import { brandsTrail, countLabel } from "./trails";
 import { compositionHref, isCompositionCategory } from "./compositions";
+import { listingFacts } from "./record-collection-card";
 import { categoryHref, categoryIds, categoryLabel, collectionPageHref, pageHref } from "./nav";
 
 /** How many products the page shows before the link to the category listing. */
@@ -78,7 +80,11 @@ function listingSection(listing: Listing, common: Translate): ReactElement {
   );
 }
 
-function collectionCard(card: CollectionCardView, index: number, locale: Locale): ReactElement {
+/**
+ * A collection's card, with the short counts the Collections index states for it (round 17, wave 9; the owner's «The same
+ * short counts as on the Collections page»): `facts` is listingFacts' line, which the listings' cards read too.
+ */
+function collectionCard(card: CollectionCardView, facts: readonly string[], index: number, locale: Locale): ReactElement {
   return createElement(CollectionCard, {
     key: card.id,
     id: card.id,
@@ -86,11 +92,18 @@ function collectionCard(card: CollectionCardView, index: number, locale: Locale)
     name: card.name,
     href: collectionPageHref(card.slug, locale),
     summary: card.summary,
-    facts: card.facts,
+    facts,
     colours: [],
     image: card.image,
     eager: index < 3,
   });
+}
+
+/** Each collection's short counts, by its slug, as the Collections index states them (listingFacts). */
+async function collectionFacts(cards: readonly CollectionCardView[], locale: Locale): Promise<ReadonlyMap<string, readonly string[]>> {
+  const words = cardWords(locale);
+  const views = await Promise.all(cards.map((card) => getCollection(locale, card.slug)));
+  return new Map(views.flatMap((view) => (view === null ? [] : [[view.slug, listingFacts(view, words)] as const])));
 }
 
 export async function BrandRecordView({ id, locale }: { readonly id: string; readonly locale: Locale }): Promise<ReactElement | null> {
@@ -99,7 +112,7 @@ export async function BrandRecordView({ id, locale }: { readonly id: string; rea
   if (brand === null) return null;
   const collections = brand.collections.items;
   const hero = brand.media.hero ?? collections[0]?.image ?? null;
-  const [listings, entry] = await Promise.all([productListings(id, locale), brandEntry(id)]);
+  const [listings, entry, facts] = await Promise.all([productListings(id, locale), brandEntry(id), collectionFacts(collections, locale)]);
   const only = listings.length === 1 ? listings[0] : undefined;
   const logo = brandLogos()[id];
   return (
@@ -127,7 +140,7 @@ export async function BrandRecordView({ id, locale }: { readonly id: string; rea
             kicker={countLabel(collections.length, unitOf(siteTranslator(locale, "site.units"), "collections"))}
             title={common("collections")}
           />
-          <div className="ad-grid ad-grid--collections">{collections.map((card, index) => collectionCard(card, index, locale))}</div>
+          <div className="ad-grid ad-grid--collections">{collections.map((card, index) => collectionCard(card, facts.get(card.slug) ?? [], index, locale))}</div>
         </section>
       )}
       {listings.length > 0 && (only === undefined ? listings.map((listing) => <Fragment key={listing.id}>{listingSection(listing, common)}</Fragment>) : listingSection(only, common))}
