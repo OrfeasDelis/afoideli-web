@@ -2361,7 +2361,11 @@
    },
    {
     "sheet": "page 3",
-    "column": "MATTE",
+    "column": [
+     "MATTE",
+     "CANNETÉ",
+     "GRIP"
+    ],
     "label": "Lenght and with: deviation of the average size for each tile from the work size",
     "class": "Squadrato ISO 13006",
     "requirement": "± 0.3%",
@@ -2372,7 +2376,11 @@
    },
    {
     "sheet": "page 3",
-    "column": "MATTE",
+    "column": [
+     "MATTE",
+     "CANNETÉ",
+     "GRIP"
+    ],
     "label": "Thickness: deviation of the average thickness of each tile from the work size thickness",
     "class": "Squadrato ISO 13006",
     "requirement": "± 5%",
@@ -2383,7 +2391,11 @@
    },
    {
     "sheet": "page 3",
-    "column": "MATTE",
+    "column": [
+     "MATTE",
+     "CANNETÉ",
+     "GRIP"
+    ],
     "label": "Straightness: maximum deviation to the corresponding work sizes",
     "class": "Squadrato ISO 13006",
     "requirement": "± 0.3%",
@@ -2394,7 +2406,11 @@
    },
    {
     "sheet": "page 3",
-    "column": "MATTE",
+    "column": [
+     "MATTE",
+     "CANNETÉ",
+     "GRIP"
+    ],
     "label": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions",
     "class": "Squadrato ISO 13006",
     "requirement": "± 0.3%",
@@ -2405,7 +2421,11 @@
    },
    {
     "sheet": "page 3",
-    "column": "MATTE",
+    "column": [
+     "MATTE",
+     "CANNETÉ",
+     "GRIP"
+    ],
     "label": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions",
     "class": "Squadrato ISO 13006",
     "requirement": "± 0.4%",
@@ -2416,7 +2436,11 @@
    },
    {
     "sheet": "page 3",
-    "column": "MATTE",
+    "column": [
+     "MATTE",
+     "CANNETÉ",
+     "GRIP"
+    ],
     "label": "Surface quality",
     "class": null,
     "requirement": "A minimum of 95% of the tiles are to be free from visible defects",
@@ -2427,7 +2451,11 @@
    },
    {
     "sheet": "page 3",
-    "column": "MATTE",
+    "column": [
+     "MATTE",
+     "CANNETÉ",
+     "GRIP"
+    ],
     "label": "Water absorption, percent mass fraction",
     "class": null,
     "requirement": "≤ 0,5%",
@@ -2438,7 +2466,11 @@
    },
    {
     "sheet": "page 3",
-    "column": "MATTE",
+    "column": [
+     "MATTE",
+     "CANNETÉ",
+     "GRIP"
+    ],
     "label": "Breaking strength in N (thickness < 7.5 mm)",
     "class": null,
     "requirement": "≥ 1300",
@@ -2449,7 +2481,11 @@
    },
    {
     "sheet": "page 3",
-    "column": "MATTE",
+    "column": [
+     "MATTE",
+     "CANNETÉ",
+     "GRIP"
+    ],
     "label": "Bending strength in N/mm2",
     "class": null,
     "requirement": "≥ 35",
@@ -2460,7 +2496,11 @@
    },
    {
     "sheet": "page 3",
-    "column": "MATTE",
+    "column": [
+     "MATTE",
+     "CANNETÉ",
+     "GRIP"
+    ],
     "label": "Resistance to deep abrasion",
     "class": null,
     "requirement": "≤ 175 mm3",
@@ -2471,7 +2511,11 @@
    },
    {
     "sheet": "page 3",
-    "column": "MATTE",
+    "column": [
+     "MATTE",
+     "CANNETÉ",
+     "GRIP"
+    ],
     "label": "Thermal shock resistance",
     "class": null,
     "requirement": "Available testing method",
@@ -2482,7 +2526,11 @@
    },
    {
     "sheet": "page 3",
-    "column": "MATTE",
+    "column": [
+     "MATTE",
+     "CANNETÉ",
+     "GRIP"
+    ],
     "label": "Resistance to staining",
     "class": null,
     "requirement": "Available testing method",
@@ -2493,7 +2541,11 @@
    },
    {
     "sheet": "page 3",
-    "column": "MATTE",
+    "column": [
+     "MATTE",
+     "CANNETÉ",
+     "GRIP"
+    ],
     "label": "Resistance to low concentrations of acids and alkali",
     "class": null,
     "requirement": "See manufacturer's declaration",
@@ -2504,7 +2556,11 @@
    },
    {
     "sheet": "page 3",
-    "column": "MATTE",
+    "column": [
+     "MATTE",
+     "CANNETÉ",
+     "GRIP"
+    ],
     "label": "Resistance to high concentrations of acids and alkali",
     "class": null,
     "requirement": "Available testing method",
@@ -2515,7 +2571,11 @@
    },
    {
     "sheet": "page 3",
-    "column": "MATTE",
+    "column": [
+     "MATTE",
+     "CANNETÉ",
+     "GRIP"
+    ],
     "label": "Resistance to household chemicals and swimming pool salts",
     "class": null,
     "requirement": "Minimum class B",
@@ -2526,7 +2586,11 @@
    },
    {
     "sheet": "page 3",
-    "column": "MATTE",
+    "column": [
+     "MATTE",
+     "CANNETÉ",
+     "GRIP"
+    ],
     "label": "Frost resistance",
     "class": null,
     "requirement": "Required",
@@ -8835,6 +8899,7 @@
   "Documents: the catalogue, the technical sheet, the two declarations of performance for SensiTerre (013 and 014, shared with SensiColore) and the three LEED sheets (6, 9 and 20 mm) are listed; Florim's general documents on the page (ceramic materials guide, Magnum manual and catalogue, Outdoor System catalogues, Creative Design organizer, company certifications) are not SensiTerre's and are not collected.",
   "The page prints four awards (ADI 2025, Archiproducts, Wallpaper 2025, Green Good Design) as logos; they are not collected, as the content rules exclude prize claims from the record. No prices, stock or delivery data are printed or collected.",
   "Text: tags stripped, entities decoded, non-breaking spaces read as spaces; wording as printed («The collection display four different surfaces»). The Italian page was not read.",
-  "Records, 2026-11-22 (wave 8, CN-02): SENSITERRE-Technical-Features.pdf rendered at 220 dpi and read page by page, with its text layer. Page 1 (6 mm, MATTE) prints «Shod ramp slipperiness … R10 (10° < α ≤ 19°) … DIN EN 16165 ANNEX B» and «Barefoot ramp slipperiness … Class B (18° ≤ α < 24°) … DIN EN 16165 ANNEX A», which were not collected; page 3 (9 mm) prints both rows per surface: MATTE «R10 (10° < α ≤ 19°)» and «Class B (18° ≤ α < 24°)», CANNETÉ «-», GRIP «R11 (19° < α ≤ 27°)» and «Class C (α > 24°)». The eight rows are added to collection.technical as printed. Page 1 prints no pendulum row and no row for high concentrations of acids and alkali; page 2 (8,5 mm, MATTE SILK) prints no deep abrasion, dynamic friction, ramp or pendulum row (it prints resistance to surface abrasion per colour instead)."
+  "Records, 2026-11-22 (wave 8, CN-02): SENSITERRE-Technical-Features.pdf rendered at 220 dpi and read page by page, with its text layer. Page 1 (6 mm, MATTE) prints «Shod ramp slipperiness … R10 (10° < α ≤ 19°) … DIN EN 16165 ANNEX B» and «Barefoot ramp slipperiness … Class B (18° ≤ α < 24°) … DIN EN 16165 ANNEX A», which were not collected; page 3 (9 mm) prints both rows per surface: MATTE «R10 (10° < α ≤ 19°)» and «Class B (18° ≤ α < 24°)», CANNETÉ «-», GRIP «R11 (19° < α ≤ 27°)» and «Class C (α > 24°)». The eight rows are added to collection.technical as printed. Page 1 prints no pendulum row and no row for high concentrations of acids and alkali; page 2 (8,5 mm, MATTE SILK) prints no deep abrasion, dynamic friction, ramp or pendulum row (it prints resistance to surface abrasion per colour instead).",
+  "Records, 2026-11-23 (round 17, wave 9; the owner's answer «Show blank cells as empty, give the 9 mm values a column per surface, and ask Florim about «140 N/mm3»»): SENSITERRE-Technical-Features.pdf rendered again at 150 dpi and read page by page. Page 3 (9 mm) prints its test results under three columns, MATTE, CANNETÉ and GRIP: its sixteen rows from «Lenght and with» to «Frost resistance» each print one value in one cell across the three, so their column is now the list of the three (it read MATTE alone, where the parser placed them); its friction, ramp and pendulum rows print a value under each column, CANNETÉ «-», as collected; its joint line is printed under the table, under no column. Page 1 (6 mm) prints no row for high concentrations of acids and alkali and no pendulum row; page 2 (8,5 mm) prints no deep abrasion, dynamic friction, ramp or pendulum row: those cells are printed blank, not unread. Page 4 (20 mm) prints deep abrasion «Average value 140 N/mm3» (a superscript 3) against its own requirement «≤ 175 mm3»: kept here as printed; the record does not show it, and it waits for Florim."
  ]
 }
