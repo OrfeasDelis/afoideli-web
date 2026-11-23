@@ -9,6 +9,17 @@ const PORT = 3100;
 const BASE_URL = `http://localhost:${PORT}`;
 
 /**
+ * The run's servers ignore the site password and the agent API's keys that .env.local may hold, as npm run verify's
+ * server does (scripts/lib/verify/site.ts; the owner, 2026-11-23: "The tests ignore the password, as the site check
+ * does"): with a password there, every page answered with the password's challenge and every spec failed. Given empty,
+ * a setting counts as unset (lib/env.ts), and Next.js leaves it so instead of taking .env.local's (@next/env sets only
+ * what the environment lacks). Set on the run's environment too, they reach every server a spec starts with that
+ * environment (tests/e2e/next-server.ts); a spec that wants a password or keys gives its own.
+ */
+const IGNORED_LOCAL_SETTINGS = { SITE_ACCESS_PASSWORD_SHA256: "", AGENT_API_KEY_SHA256: "", OWNER_API_KEY_SHA256: "" } as const;
+Object.assign(process.env, IGNORED_LOCAL_SETTINGS);
+
+/**
  * The preview route's controls check (step 1.10): it acts on every control of every preview page, loading its pages
  * hundreds of times, in one engine, since what a control does is the page's code. It runs in a Chromium project of its
  * own with at most three workers: with as many of its tests at once as the run has workers, the other specs, which
@@ -36,5 +47,6 @@ export default defineConfig({
     command: `npm run start -- -p ${PORT}`,
     url: BASE_URL,
     reuseExistingServer: false,
+    env: { ...IGNORED_LOCAL_SETTINGS },
   },
 });
