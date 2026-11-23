@@ -1,14 +1,17 @@
 // @vitest-environment jsdom
 // Round 13, task 1: the search field with its picks (components/floor-bath/SearchPicks). It matches as the whole site matches
 // (Greek folding, every token of the query), offers nothing for one character, announces the number of picks politely, and is a
-// combobox: arrows move the active option, Enter opens the active or the first, Escape clears and then calls onEscape.
+// combobox: arrows move the active option, Enter opens the active option, Escape clears and then calls onEscape. Wave 9 (the
+// owner's answer of 2026-11-23, «Open the results page»): Enter with no option chosen opens the results page with the query.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { useState, type ReactElement } from "react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { SearchPicks, findPicks, nextActive, pickOptions, resultsAddress } from "@/components/floor-bath/SearchPicks";
+import { SearchPicks, enterHref, findPicks, nextActive, pickLine, pickOptions, resultsAddress } from "@/components/floor-bath/SearchPicks";
 import { searchDocument } from "@/lib/search/document";
+import el from "@/messages/el.json";
+import en from "@/messages/en.json";
 import { prepareSearch } from "@/lib/search/match";
 import { renderClient } from "../behaviour/render-client.tsx";
 import { INDEX, stubSearchDocument } from "./fixtures.ts";
@@ -35,6 +38,13 @@ function Field({ onOpen, onEscape, indexHref = HREF }: { readonly onOpen: (href:
 
 /** Twelve products that a query of «νιπ» finds, more than the picks show. */
 const MANY = Array.from({ length: 12 }, (_, index) => ({ kind: "product" as const, name: `N-${index}`, meta: "Νιπτήρας", href: `/products/n-${index}`, extra: "" }));
+
+/** A brand whose line is its summary, as the records' brands give it, with a collection and a product of it. */
+const SUMMARISED = [
+  { kind: "brand" as const, name: "Άλφα", meta: "Νιπτήρες, μπαταρίες και αξεσουάρ μπάνιου της Άλφα S.p.A., Ιταλία.", href: "/brands/alfa", extra: "" },
+  { kind: "collection" as const, name: "Πρώτη", meta: "Άλφα", href: "/collections/proti", extra: "" },
+  { kind: "product" as const, name: "Π-1", meta: "Άλφα · Νιπτήρας", href: "/products/p-1", extra: "" },
+];
 
 const field = (): HTMLElement => screen.getByRole("combobox", { name: LABEL });
 
@@ -68,6 +78,17 @@ describe("matching", () => {
     expect(nextActive(0, "ArrowUp", 2)).toBe(-1);
     expect(nextActive(-1, "ArrowUp", 2)).toBe(-1);
     expect(nextActive(-1, "ArrowDown", 0)).toBe(-1);
+  });
+
+  it("leads Enter to the option the arrows chose, else to the results page with the query, and nowhere for a query too short to match (wave 9)", () => {
+    const options = pickOptions({ status: "ready", answer: { total: 12, entries: MANY.slice(0, 8) } }, "νιπ", "/en/search");
+    expect(enterHref(options, 1, "νιπ", "/en/search")).toBe(MANY[1]?.href);
+    expect(enterHref(options, 8, "νιπ", "/en/search")).toBe("/en/search?q=%CE%BD%CE%B9%CF%80");
+    expect(enterHref(options, -1, " νιπ ", "/en/search")).toBe("/en/search?q=%CE%BD%CE%B9%CF%80");
+    expect(enterHref([], -1, "zzzz", "/search")).toBe("/search?q=zzzz");
+    expect(enterHref([], -1, "z", "/search")).toBeNull();
+    expect(enterHref([], -1, "   ", "/search")).toBeNull();
+    expect(enterHref(options, 9, "νιπ", "/search")).toBe("/search?q=%CE%BD%CE%B9%CF%80");
   });
 });
 
@@ -121,6 +142,30 @@ describe("the field", () => {
     expect(field()).toHaveAttribute("aria-expanded", "true");
     expect(field()).toHaveAttribute("aria-controls", screen.getByRole("listbox").id);
     expect(screen.getByRole("status")).toHaveTextContent("2 αποτελέσματα");
+  });
+
+  it("shows a brand's line as the interface's word for a brand alone, not the brand's summary, in each language (wave 9)", async () => {
+    const user = userEvent.setup();
+    for (const [locale, messages] of [["el", el], ["en", en]] as const) {
+      const href = `/search/index/brand-line-${locale}`;
+      stubSearchDocument(href, SUMMARISED);
+      renderClient(<Field onOpen={vi.fn()} indexHref={href} />, { locale });
+      await user.type(field(), "αλφα");
+      const options = await screen.findAllByRole("option");
+      expect(options.map((option) => option.querySelector("small")?.textContent)).toEqual([
+        messages.site.shell.kindBrand,
+        `${messages.site.shell.kindCollection} · Άλφα`,
+        `${messages.site.shell.kindProduct} · Άλφα · Νιπτήρας`,
+      ]);
+      cleanup();
+    }
+  });
+
+  it("writes each kind's line: a brand's word alone; a collection's and a product's kind before their own line, which a line that only repeats the kind leaves out", () => {
+    const [brand, collection, product] = SUMMARISED;
+    expect([brand, collection, product].map((entry) => (entry === undefined ? "" : pickLine("Κ", entry)))).toEqual(["Κ", "Κ · Άλφα", "Κ · Άλφα · Νιπτήρας"]);
+    expect(pickLine("Κ", { kind: "collection", meta: "" })).toBe("Κ");
+    expect(pickLine("Κ", { kind: "product", meta: "Κ" })).toBe("Κ");
   });
 
   it("says when nothing is found, on screen as well as to assistive technology (BR-02)", async () => {
@@ -195,22 +240,38 @@ describe("the field", () => {
     expect(field()).toHaveFocus();
   });
 
-  it("opens the active pick on Enter, and the first when none is active", async () => {
+  it("opens the results page with the query on Enter when no pick is chosen, and the pick the arrows chose (wave 9)", async () => {
     const user = userEvent.setup();
     const onOpen = vi.fn();
     renderClient(<Field onOpen={onOpen} />);
     await user.type(field(), "fl");
+    expect(await screen.findAllByRole("option")).toHaveLength(2);
     await user.keyboard("{Enter}");
-    expect(onOpen).toHaveBeenLastCalledWith("/collections/pierre-vive");
+    expect(onOpen).toHaveBeenLastCalledWith("/search?q=fl");
     await user.keyboard("{ArrowDown}{ArrowDown}{Enter}");
     expect(onOpen).toHaveBeenLastCalledWith("/products/flow");
+    await user.keyboard("{ArrowUp}{ArrowUp}{Enter}");
+    expect(onOpen).toHaveBeenLastCalledWith("/search?q=fl");
+    expect(onOpen).toHaveBeenCalledTimes(3);
   });
 
-  it("does nothing on Enter when there is no pick", async () => {
+  it("opens the results page on Enter when nothing is found too, where the page says so and how to look again", async () => {
     const user = userEvent.setup();
     const onOpen = vi.fn();
     renderClient(<Field onOpen={onOpen} />);
-    await user.type(field(), "zzzz{Enter}");
+    await user.type(field(), "zzzz");
+    expect(await screen.findByText("Δεν βρέθηκαν αποτελέσματα")).toBeVisible();
+    await user.keyboard("{Enter}");
+    expect(onOpen).toHaveBeenCalledExactlyOnceWith("/search?q=zzzz");
+  });
+
+  it("does nothing on Enter in an empty field or with one character, which the field does not search for", async () => {
+    const user = userEvent.setup();
+    const onOpen = vi.fn();
+    renderClient(<Field onOpen={onOpen} />);
+    await user.click(field());
+    await user.keyboard("{Enter}");
+    await user.type(field(), "f{Enter}");
     expect(onOpen).not.toHaveBeenCalled();
   });
 

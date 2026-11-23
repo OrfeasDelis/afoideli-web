@@ -11,7 +11,8 @@ import { TestIntlProvider } from "../parity/render-react.tsx";
 import { renderClient } from "../behaviour/render-client.tsx";
 import { MENU, stubSearchDocument } from "./fixtures.ts";
 
-vi.mock("next/navigation", () => ({ useRouter: () => ({ push: vi.fn() }), usePathname: () => "/" }));
+const router = vi.hoisted(() => ({ push: vi.fn() }));
+vi.mock("next/navigation", () => ({ useRouter: () => router, usePathname: () => "/" }));
 
 const INDEX_HREF = "/search/index/menu-panel-test";
 
@@ -22,6 +23,7 @@ afterEach(() => {
   cleanup();
   vi.unstubAllGlobals();
   document.body.className = "";
+  router.push.mockReset();
 });
 
 function props(over: Partial<MenuPanelProps> = {}): MenuPanelProps {
@@ -150,6 +152,18 @@ describe("closing", () => {
     expect(field).toHaveValue("");
     expect(onClose).not.toHaveBeenCalled();
     await user.keyboard("{Escape}");
+    expect(onClose).toHaveBeenCalledTimes(1);
+  });
+
+  it("opens the results page with what was typed on Enter when no pick is chosen, in the page's language, and closes (wave 9)", async () => {
+    const onClose = vi.fn();
+    const user = userEvent.setup();
+    renderClient(<MenuPanel {...props({ onClose, search: { index: INDEX_HREF, results: "/en/search" } })} />, { locale: "en" });
+    const field = within(screen.getByRole("dialog")).getByRole("combobox");
+    await user.type(field, "fl");
+    expect(await within(screen.getByRole("dialog")).findAllByRole("option")).toHaveLength(2);
+    await user.keyboard("{Enter}");
+    expect(router.push).toHaveBeenCalledExactlyOnceWith("/en/search?q=fl");
     expect(onClose).toHaveBeenCalledTimes(1);
   });
 });

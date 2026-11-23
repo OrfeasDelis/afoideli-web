@@ -1,7 +1,9 @@
 // The header's search index (round 17): the demo dataset's entries that lead to a prototype page, then the content layer's
 // brands, collections and products, each page once, so a new record is found with no code. A placeholder seed is no result.
-// Since wave 6 a collection is also found by the taxonomy's words for where it is filed.
+// Since wave 6 a collection is also found by the taxonomy's words for where it is filed; since wave 9 a product by the names
+// of the finishes its record documents and by its category's label.
 import type { SearchEntry } from "@/components/ds/Search";
+import { withWords } from "@/lib/search/words";
 
 const PLACEHOLDER = "[PLACEHOLDER]";
 
@@ -21,4 +23,13 @@ export function withPlaces(entries: readonly SearchEntry[], places: ReadonlyMap<
     const words = places.get(entry.href) ?? [];
     return entry.kind !== "collection" || words.length === 0 ? entry : { ...entry, extra: [entry.extra, ...words].filter((part) => part !== "").join(" ") };
   });
+}
+
+/**
+ * The entries with the words a product's record is also found by added to what finds it, by its page's address (round 17,
+ * wave 9; the owner's answer of 2026-11-23): its category's label and the names of the finishes it documents, each word once
+ * (lib/search/words.ts). They show nowhere; a brand, a collection and a demo page are left as they are.
+ */
+export function withProductWords(entries: readonly SearchEntry[], words: ReadonlyMap<string, readonly string[]>): readonly SearchEntry[] {
+  return entries.map((entry) => (entry.kind === "product" ? withWords(entry, words.get(entry.href) ?? []) : entry));
 }

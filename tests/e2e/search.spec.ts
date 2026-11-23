@@ -64,10 +64,12 @@ test.describe("the search list leaves the pages", () => {
 });
 
 /** The site's words in a language, from messages/<lang>.json. */
-async function words(lang: "el" | "en"): Promise<{ readonly none: string; readonly all: string }> {
+async function words(lang: "el" | "en"): Promise<{ readonly none: string; readonly all: string; readonly brand: string }> {
   const { readFileSync } = await import("node:fs");
-  const messages = JSON.parse(readFileSync(new URL(`../../messages/${lang}.json`, import.meta.url), "utf8")) as { site: { shell: { searchNone: string; searchAll: string } } };
-  return { none: messages.site.shell.searchNone, all: messages.site.shell.searchAll };
+  const messages = JSON.parse(readFileSync(new URL(`../../messages/${lang}.json`, import.meta.url), "utf8")) as {
+    site: { shell: { searchNone: string; searchAll: string; kindBrand: string } };
+  };
+  return { none: messages.site.shell.searchNone, all: messages.site.shell.searchAll, brand: messages.site.shell.kindBrand };
 }
 
 /** A word of the products' lines that finds more products than the picks show, read from the loaded list. */
@@ -122,6 +124,111 @@ test.describe("the search's answers (BR-02)", () => {
         const sideways = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
         expect(sideways, path).toBeLessThanOrEqual(0);
       }
+    });
+  }
+});
+
+// Wave 9 (the owner's answer of 2026-11-23, «Open the results page»): Enter in a search field with no pick chosen opens the
+// results page with what was typed, in the page's language; a pick the arrows chose is still what Enter opens.
+test.describe("Enter in the header's field (wave 9)", () => {
+  test.use({ viewport: DESKTOP });
+
+  for (const prefix of ["", "/en"]) {
+    test(`with no pick chosen opens the results page with what was typed (${prefix || "/"})`, async ({ page }) => {
+      await openHydrated(page, `${prefix}/contact`);
+      const query = manyWord(await openSearch(page));
+      await page.locator("#header-search").pressSequentially(query, { delay: 20 });
+      await expect(page.locator(".header-picks [role=option]").first()).toBeVisible();
+      await page.keyboard.press("Enter");
+      await page.waitForURL((url) => url.pathname === `${prefix}/search` && url.searchParams.get("q") === query);
+      await expect(page.locator("#search-page-query")).toHaveValue(query);
+      await expect(page.getByRole("heading", { level: 1 })).toHaveCount(1);
+    });
+  }
+});
+
+/** Opens the menu panel, whose field takes focus and loads the list; the list's entries. */
+async function openMenuSearch(page: Page): Promise<readonly Entry[]> {
+  const loaded = page.waitForResponse(isIndex);
+  await page.locator("#menu-toggle").click();
+  await page.locator("#panel-search").focus();
+  return ((await (await loaded).json()) as { readonly entries: readonly Entry[] }).entries;
+}
+
+test.describe("Enter in the menu's field below 1050px (wave 9)", () => {
+  test.use({ viewport: { width: 390, height: 844 } });
+
+  for (const prefix of ["", "/en"]) {
+    test(`opens the pick the arrows chose, and with none chosen the results page with what was typed (${prefix || "/"})`, async ({ page }) => {
+      await openHydrated(page, `${prefix}/contact`);
+      const query = manyWord(await openMenuSearch(page));
+      const first = page.locator(".menu-search .header-picks [role=option]").first();
+      await page.locator("#panel-search").pressSequentially(query, { delay: 20 });
+      await expect(first).toBeVisible();
+      const chosen = await first.getAttribute("href");
+      await page.keyboard.press("ArrowDown");
+      await page.keyboard.press("Enter");
+      await page.waitForURL((url) => url.pathname === chosen);
+      await expect(page.locator(".menu-panel")).toHaveCount(0);
+      // The browser keeps the list it loaded (its address names its version), so the second page reads it from its cache.
+      await openHydrated(page, `${prefix}/contact`);
+      await page.locator("#menu-toggle").click();
+      await page.locator("#panel-search").pressSequentially(query, { delay: 20 });
+      await expect(first).toBeVisible();
+      await page.keyboard.press("Enter");
+      await page.waitForURL((url) => url.pathname === `${prefix}/search` && url.searchParams.get("q") === query);
+      await expect(page.locator("#search-page-query")).toHaveValue(query);
+    });
+  }
+});
+
+/** Where an element stands in the window, in whole pixels. */
+async function box(page: Page, selector: string): Promise<{ readonly left: number; readonly top: number; readonly right: number; readonly bottom: number }> {
+  const found = await page.locator(selector).first().boundingBox();
+  if (found === null) throw new Error(`${selector} is not drawn`);
+  return { left: Math.round(found.x), top: Math.round(found.y), right: Math.round(found.x + found.width), bottom: Math.round(found.y + found.height) };
+}
+
+// Wave 9 (the owner's answer of 2026-11-23, «Put them under the field»): below 1050px the menu's picks and its no-results
+// line stand under its field, across the field's width, where the design's flex row put them beside it in a narrow column.
+test.describe("the menu's picks below 1050px (wave 9)", () => {
+  for (const width of [390, 1024]) {
+    test(`stand under the field at ${width}px, as does the line that says nothing was found`, async ({ page }) => {
+      await page.setViewportSize({ width, height: 900 });
+      await openHydrated(page, "/contact");
+      const query = manyWord(await openMenuSearch(page));
+      await page.locator("#panel-search").pressSequentially(query, { delay: 20 });
+      await expect(page.locator(".menu-search .header-picks [role=option]").first()).toBeVisible();
+      const field = await box(page, "#panel-search");
+      const picks = await box(page, ".menu-search .header-picks");
+      expect(picks.top).toBeGreaterThanOrEqual(field.bottom);
+      expect([picks.left, picks.right]).toEqual([field.left, field.right]);
+      await page.locator("#panel-search").fill("");
+      await page.locator("#panel-search").pressSequentially("zqxjw", { delay: 20 });
+      await expect(page.locator(".menu-search .fb-search-none")).toBeVisible();
+      const none = await box(page, ".menu-search .fb-search-none");
+      const after = await box(page, "#panel-search");
+      expect(none.top).toBeGreaterThanOrEqual(after.bottom);
+      expect([none.left, none.right]).toEqual([after.left, after.right]);
+    });
+  }
+});
+
+// Wave 9 (the owner's answer of 2026-11-23, «Show the word «Brand» alone»): a brand among the picks shows the interface's
+// word for a brand as its line, not the brand's summary. The brand is one of the list's whose line holds more than that word.
+test.describe("a brand among the picks (wave 9)", () => {
+  test.use({ viewport: DESKTOP });
+
+  for (const [prefix, lang] of [["", "el"], ["/en", "en"]] as const) {
+    test(`shows the word for a brand alone as its line (${prefix || "/"})`, async ({ page }) => {
+      const word = (await words(lang)).brand;
+      await openHydrated(page, `${prefix}/contact`);
+      const brand = (await openSearch(page)).find((entry) => entry.kind === "brand" && entry.meta.length > word.length);
+      expect(brand).toBeDefined();
+      await page.locator("#header-search").pressSequentially(brand?.name ?? "", { delay: 20 });
+      const option = page.locator(`.header-picks [role=option][href="${brand?.href ?? ""}"]`);
+      await expect(option).toBeVisible();
+      await expect(option.locator("small")).toHaveText(word);
     });
   }
 });
