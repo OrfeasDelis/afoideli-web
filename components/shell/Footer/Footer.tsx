@@ -1,7 +1,8 @@
-// The compact sitemap footer (Footer in the system's _ds_nav.js): the ink band that closes every page. The headline, four
-// columns of links, an optional note under them and the bottom row (the year and the company, the place, the language
-// switch, round 17). Every link and the company's name come from the site's content through the Shell; no link here is the
-// design's demo data or a social profile.
+// The site's footer, the compact sitemap footer of the original layouts (Footer in
+// design-system/floor-bath/vendor/_ds_nav.js): the ink band that closes every page. The headline, four columns of
+// links, an optional note under them and the bottom row (the year and the company, the place, the language switch).
+// Every link and the company's name come from the site's content through the Shell (components/pages/Shell.tsx); no
+// link here is the original layouts' demo data or a social profile.
 import Link from "next/link";
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";

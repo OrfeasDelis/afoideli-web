@@ -1,7 +1,7 @@
 "use client";
-// The search document as a search field holds it (RD-02; wave 8): idle until the field is first used, then loading, then
-// ready or failed. A field opened again in the same visit finds the document already loaded (search-loader.ts). A new address
-// (a page of a newer process names a newer version) starts over at idle.
+// The search document as a search field holds it: idle until the field is first used, then loading, then ready or
+// failed. A field opened again in the same visit finds the document already loaded (search-loader.ts). A new address (a
+// page of a newer process names a newer version) starts over at idle.
 import { useCallback, useState } from "react";
 import type { SearchDocument } from "@/lib/search/document";
 import { loadSearchDocument, loadedSearchDocument } from "./search-loader";

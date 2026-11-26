@@ -1,9 +1,10 @@
 "use client";
-// The one menu (MenuPanel in the system's _ds_nav.js): a full-width panel under the header with the products' categories in
-// columns, the library column with the showrooms, and, below 1050px, a search field and accordions. A dialog with aria-modal:
-// focus moves to its first control that is drawn, Tab stays inside, Escape, the scrim, the «Κλείσιμο» button and a followed
-// link close it, and focus returns to the header's menu toggle (`returnFocusTo`). The page behind does not scroll while it is
-// open (body.panel-open). The panel renders only while open, so what it needs of the browser is read after a click.
+// The site's one menu (MenuPanel in the original layouts, design-system/floor-bath/vendor/_ds_nav.js): a full-width
+// panel under the header with the products' categories in columns, the library column with the showrooms, and, below
+// 1050px, a search field and accordions. A dialog with aria-modal: focus moves to its first control that is drawn, Tab
+// stays inside, Escape, the scrim, the «Κλείσιμο» button and a followed link close it, and focus returns to the
+// header's menu toggle (`returnFocusTo`). The page behind does not scroll while it is open (body.panel-open). The panel
+// renders only while open, so what it needs of the browser is read after a click.
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useTranslations } from "next-intl";
@@ -27,7 +28,10 @@ export interface MenuPanelProps {
   readonly open: boolean;
   readonly onClose: () => void;
   readonly data: MenuData;
-  /** The search document's address, which the panel's field loads when it is first used (wave 8, RD-02), and the results page's. */
+  /**
+   * The search document's address, which the panel's field loads when it is first used, so that no page carries the
+   * whole index, and the results page's.
+   */
   readonly search: SearchAddresses;
   /** The address of the page the visitor is on, to mark its link as current. */
   readonly currentHref?: string;

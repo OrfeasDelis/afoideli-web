@@ -1,8 +1,8 @@
 "use client";
-// One category of the menu panel: a details whose summary holds the category's link and a + (hidden above 1050px, where every
-// category is open and the link works as a link). Below 1050px the summary toggles the accordion and its link is inert
-// (.menu-col summary a in floor-bath.css), the category's own page is then the first row, «Άνοιγμα: … ↗». The details' open
-// state is the panel's (controlled), so the summary's native toggle is always prevented.
+// One category of the menu panel: a details whose summary holds the category's link and a + (hidden above 1050px, where
+// every category is open and the link works as a link). Below 1050px the summary toggles the accordion and its link is
+// inert (the stylesheet's .menu-col summary a); the category's own page is then the first row, «Άνοιγμα: … ↗». The
+// details' open state is the panel's (controlled), so the summary's native toggle is always prevented.
 import Link from "next/link";
 import { useTranslations } from "next-intl";
 import type { MouseEvent, ReactElement } from "react";

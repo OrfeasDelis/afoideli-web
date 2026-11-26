@@ -1,6 +1,6 @@
-// The site's one mark for "leads elsewhere" (A-23): every navigating link ends with it, and nothing else carries it. Its
-// glyph is the stylesheet's (--fb-go-mark, shell.css), so the mark is swapped in one place for the whole site; the
-// buttons' and arrow links' own marks (restyle.css) read the same property. Decorative: the link's words name it.
+// The site's one mark for "leads elsewhere", by the owner's decision: every navigating link ends with it, and nothing
+// else carries it. Its glyph is the stylesheet's custom property --fb-go-mark, so the mark is swapped in one place for
+// the whole site; the buttons' and arrow links' own marks read the same property. Decorative: the link's words name it.
 import type { ReactElement, ReactNode } from "react";
 
 export function Go(): ReactElement {

@@ -1,8 +1,8 @@
 "use client";
-// The breadcrumb (Breadcrumb in the system's _ds_nav.js): every ancestor linked, the current page as text. Below 1050px only
-// the parent and the current page show, with a «…» button that expands the full path (.crumb in floor-bath.css hides the
-// others). Detail pages keep one back link and no breadcrumb unless a page asks for it (CLAUDE.md section 3); this is the
-// component for the pages that do.
+// The breadcrumb (Breadcrumb in the original layouts, design-system/floor-bath/vendor/_ds_nav.js): every ancestor
+// linked, the current page as text. Below 1050px only the parent and the current page show, with a «…» button that
+// expands the full path (the stylesheet's .crumb hides the others). The site's page heads draw it in place of a single
+// back link.
 import Link from "next/link";
 import { useTranslations } from "next-intl";
 import { useState, type ReactElement } from "react";

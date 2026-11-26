@@ -1,18 +1,17 @@
 "use client";
-// The search field with its picks (SearchPicks in the system's _ds_nav.js), used in the header and, below 1050px, at the top
-// of the menu panel. It is a combobox (CLAUDE.md section 6): Arrow Down and Up move through the options (aria-activedescendant,
-// focus stays in the field), Enter opens the active option, Escape clears the query and, with the field already empty, calls
-// onEscape (the header closes its field; the panel leaves it, so Escape bubbles and closes the panel). The number of matches
-// is announced politely.
-// Wave 8 (RD-02, CD-02, BR-09): the field is given the search document's address, not the list itself, and loads it the
-// first time it is focused or typed in (use-search-document.ts). Wave 8 (BR-02): the count announced is the true count of
-// matches; a query that finds nothing says so on screen, in the line that announces it; when there are more matches than
-// picks, a last option, «Δείτε όλα τα αποτελέσματα» with the count, opens the results page with every match; if the
-// document cannot be loaded, that option is the only one. Wave 9 (the owner's answer of 2026-11-23, «Open the results
-// page»): Enter with no option chosen opens the results page with what was typed, in the page's language (the address the
-// frame gives), which matches on the server whether or not the document has reached the field (search-picks.ts, enterHref).
-// Wave 9 («Show the word «Brand» alone»): under a brand's name stands the interface's word for a brand, not its summary
-// (pickLine).
+// The search field with its picks (SearchPicks in the original layouts, design-system/floor-bath/vendor/_ds_nav.js), in
+// the header and, below 1050px, at the top of the menu panel. A combobox, as the accessibility rules ask: Arrow Down
+// and Up move through the options (aria-activedescendant, focus stays in the field), Enter opens the active option,
+// Escape clears the query and, with the field already empty, calls onEscape (the header closes its field; the panel
+// leaves it, so Escape bubbles and closes the panel). The true number of matches is announced politely, and a query
+// that finds nothing says so on screen, in the line that announces it.
+//
+// The field holds the search document's address, not the list itself, and loads it the first time it is focused or
+// typed in (use-search-document.ts), so that no page carries the whole index. With more matches than picks, a last
+// option, «Δείτε όλα τα αποτελέσματα» with the count, opens the results page with every match; it is the only option
+// when the document cannot be loaded. Enter with no option chosen opens the results page with what was typed, in the
+// page's language (the address the frame gives), which matches on the server whether or not the document has reached
+// the field (search-picks.ts, enterHref). Under a brand's name stands the interface's word for a brand (pickLine).
 import { useTranslations } from "next-intl";
 import { useId, useMemo, useState, type KeyboardEvent, type MouseEvent, type ReactElement, type Ref } from "react";
 import type { SearchKind } from "@/lib/search/document";
