@@ -8,7 +8,7 @@
 //   content/products/<slug>.json         one per collected product, if any
 //   public/media/<brand>/<folder>/*.webp the chosen pictures, under their own file names, each picture once: one that
 //                                        several records show, or that two collected files hold byte for byte, is
-//                                        written once and every record names that file (RD-14, scripts/lib/digest/share.ts)
+//                                        written once and every record names that file (scripts/lib/digest/share.ts)
 // A rerun writes the same files and removes the pictures and product records of this collection it no longer produces,
 // and a product's picture folder it leaves empty. Nothing else is touched. A picture's rights are the brand file's.
 //
@@ -83,7 +83,7 @@ function documentTexts(folder: string, collected: Collected): Readonly<Record<st
 
 /**
  * A picture's pixel size as it is shown: after its EXIF orientation, which writePicture applies (sharp's rotate) before it
- * resizes to the size the record states, so that a picture stored one way and shown another is never stretched (CD-10).
+ * resizes to the size the record states, so that a picture stored one way and shown another is never stretched.
  */
 export async function pixelSizeOf(path: string): Promise<{ readonly width: number; readonly height: number }> {
   const { width, height } = (await sharp(path).metadata()).autoOrient;

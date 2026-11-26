@@ -1,12 +1,12 @@
-// npm run content:check (SITE_PLAN.md 2.8): runs the schemas and the integrity pass on content/ without a build, prints
-// the problems grouped by file and exits 1 when there are any. The stage is --stage, else SITE_STAGE, else review:
-// production adds the publish gates. Through npm the flag goes after `--`: `npm run content:check -- --stage=production`.
-// Written before `--`, npm keeps it as its own config and hands it over only as npm_config_stage, which is read as the
-// flag, so the gates are never skipped silently. --dir checks another content folder; public/ is its sibling unless
-// --public names one. content/ arrives with checklist step 4: until then the check says so and fails. A content folder
-// holds no placeholder record, at either stage (round 17, wave 9, the owner's «Yes»): the check adds that rule
-// (lib/content/integrity/placeholder-records.ts), the one the agent API refuses a placeholder record by, to the pipeline
-// every adapter shares, whose fixtures may be placeholders.
+// npm run content:check: runs the schemas and the integrity pass on content/ without a build, prints the problems
+// grouped by file and exits 1 when there are any. The stage is --stage, else SITE_STAGE, else review: production adds
+// the publish gates. Through npm the flag goes after `--`: `npm run content:check -- --stage=production`. Written before
+// `--`, npm keeps it as its own config and hands it over only as npm_config_stage, which is read as the flag, so the
+// gates are never skipped silently. --dir checks another content folder; public/ is its sibling unless --public names
+// one. Without the content folder the check says so and fails. By the owner's decision a content folder holds no
+// placeholder record, at either stage: the check adds that rule (lib/content/integrity/placeholder-records.ts), the one
+// the agent API refuses a placeholder record by, to the pipeline every adapter shares, whose fixtures may be
+// placeholders.
 //
 // Usage: node scripts/content-check.ts [--stage=review|production] [--dir=<content folder>] [--public=<public folder>]
 //        npm run content:check -- [the same arguments]

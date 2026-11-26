@@ -1,7 +1,7 @@
-// Clears the image rights of the makers' records on the owner's statement of 2026-11-20 (scripts/lib/rights.ts): every
-// brand, collection and product record that is not a seed placeholder has each image with a file under review moved to
-// cleared, naming the statement. Home, showroom and other page records are not touched: the statement covers the makers'
-// photographs and logos only. No status changes. Prints the files rewritten.
+// Clears the image rights of the makers' records on the owner's statement (OWNER_RIGHTS_STATEMENT,
+// scripts/lib/rights.ts): every brand, collection and product record that is not a placeholder has each image with a
+// file under review moved to cleared, naming the statement. Home, showroom and other page records are not touched: the
+// statement covers the makers' photographs and logos only. No status changes. Prints the files rewritten.
 //
 // Usage: node scripts/clear-image-rights.ts
 import { readdirSync, readFileSync, writeFileSync } from "node:fs";

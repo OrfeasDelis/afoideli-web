@@ -1,10 +1,10 @@
-// npm run serve: the production site on this machine, as it has to run for a publish to be seen (docs/agent-api.md, "How
-// a publish reaches the site"). A front proxy holds the public port and hands every request to one `next start` on the
-// loopback address; when the publish marker moves, a second `next start` on the other port is started, checked and switched in
-// between two requests, so that visitors meet no moment without an answer. Nothing is rebuilt: pages are rendered per
-// request and a new server process reads the new content and files when it starts. A publish the new process cannot
-// serve is rolled back from its backup while the old process goes on serving. Build first (npm run build); stop with
-// Ctrl+C, which stops the server processes too.
+// npm run serve: the production site on this machine, as it has to run for a publish to be seen (docs/agent-api.md,
+// "How a publish reaches the site"). A front proxy holds the public port and hands every request to one `next start` on
+// the loopback address; when the publish marker moves, a second `next start` on the other port is started, checked and
+// switched in between two requests, so that visitors meet no moment without an answer. Nothing is rebuilt: pages are
+// rendered per request and a new server process reads the new content and files when it starts. A publish the new
+// process cannot serve is rolled back from its backup while the old process goes on serving. Build first (npm run
+// build); stop with Ctrl+C, which stops the server processes too.
 //
 // Usage: npm run serve [-- --port=3000] [--host=<address to listen on>] [--backends=3001,3002] [--poll=1000] [--tunnel]
 // --tunnel: the site is reached through a tunnel running on this machine (cloudflared, ngrok), which adds the visitor's
@@ -124,8 +124,8 @@ export async function main(argv: readonly string[] = process.argv.slice(2), env:
     return 1;
   }
   const parsed = parseEnv(env);
-  // The content check after a publish runs in a worker thread over this script's own source (CD-19): this process also
-  // holds the front proxy, which hands every visitor's request on.
+  // The content check after a publish runs in a worker thread over this script's own source: this process also holds the
+  // front proxy, which hands every visitor's request on, and a check on its thread would hold every request up.
   const services = await createServices(
     { keys: { agent: null, owner: null }, stage: parsed.SITE_STAGE, contentDir: join(root, "content"), publicDir: join(root, "public"), dataDir: dataDirOf(parsed, root) },
     undefined,
@@ -209,7 +209,7 @@ export async function main(argv: readonly string[] = process.argv.slice(2), env:
 
   // A publish that a process left half applied when it ended is put back before the site is served (lib/agent-api/recover.ts).
   await recover();
-  // Copies of uploads a published changeset still holds (from a publish made before they were dropped) go (CD-09).
+  // Copies of uploads a published changeset still holds go (lib/agent-api/history.ts).
   const swept = await dropPublishedUploads(publishServices(services));
   if (swept.length > 0) log(`dropped the copies of the uploads of ${swept.length} published changeset${swept.length === 1 ? "" : "s"}: public/media holds them`);
   await supervisor.start();
