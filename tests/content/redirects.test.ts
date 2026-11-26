@@ -114,7 +114,7 @@ describe("redirectsIn", () => {
     expect(() => redirectsIn(write("not json"))).toThrow(/site\/redirects\.json/u);
   });
 
-  it("reads the real content/: the address Decor Walther's three collections replaced (S-01), until the owner gives the current site's addresses", () => {
+  it("reads the redirects of the real content/: Decor Walther's accessories address, Pierre Vive's decors and the demo's collections", () => {
     root = mkdtempSync(join(tmpdir(), "redirects-"));
     expect(redirectsIn(join(import.meta.dirname, "..", "..", "content"))).toEqual([
       { from: "/collections/decor-walther-accessories", to: "/categories/accessories" },

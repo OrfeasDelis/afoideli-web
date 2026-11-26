@@ -127,7 +127,7 @@ describe("rule 2: references resolve", () => {
   });
 });
 
-describe("rule 2: a page target (round 17)", () => {
+describe("rule 2: a page target", () => {
   /** The fixture without its page records, as content/ holds none: a page the site serves needs no record. */
   const withoutPages = (files: Files): Files =>
     ["home", "brands", "collections", "products", "moodboard", "showrooms", "about", "contact"].reduce((all, key) => withoutFile(all, `pages/${key}.json`), files);

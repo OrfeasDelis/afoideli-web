@@ -158,7 +158,7 @@ function home(): HomePage {
 }
 
 describe("the seed's files", () => {
-  it("are those of SITE_PLAN.md 2.9, with the counts of 2.10, and the redirects of the one record split since (S-01)", () => {
+  it("are the site's own files, the placeholder records in their counts, the showrooms and the stories, with the site's redirects", () => {
     expect(Object.keys(seed.files).sort()).toEqual([...FILES].sort());
     expect(seed.files["site/redirects.json"]).toEqual([
       { from: "/collections/decor-walther-accessories", to: "/categories/accessories" },
@@ -177,7 +177,7 @@ describe("the seed's files", () => {
 });
 
 describe("the collections", () => {
-  it("each exercise the state of the collection template that 2.10 gives them", () => {
+  it("each exercise their own state of the collection template", () => {
     expect(Object.fromEntries(collections().map((item) => [item.id, collectionSections(item)]))).toEqual(COLLECTION_STATES);
   });
 
@@ -209,7 +209,7 @@ describe("the collections", () => {
 });
 
 describe("the products", () => {
-  it("are three per collection, numbered as 2.10 says, one of each profile", () => {
+  it("are three per collection, a brand's first three in its first collection, one of each profile in turn", () => {
     for (const product of products()) {
       const n = Number(/-product-(\d)$/.exec(product.id)?.[1]);
       const { collection, profile } = expectedProduct(n);
@@ -235,7 +235,7 @@ describe("the products", () => {
     }
   });
 
-  it("offer samples and a showroom visit; a Bare product asks for information in place of samples (section 5)", () => {
+  it("offer samples and a showroom visit; a Bare product asks for information in place of samples", () => {
     for (const product of products()) {
       const bare = expectedProduct(Number(product.id.slice(-1))).profile === "bare";
       expect(product.enquiry.types, product.id).toEqual(bare ? ["info", "showroom"] : ["samples", "showroom"]);
@@ -256,7 +256,7 @@ describe("every option and download of the seed", () => {
 });
 
 describe("the pages and stories", () => {
-  it("point Home's tiles at the five sections, its feature at brand-a-collection-1 and its actions where 2.10 says", () => {
+  it("point Home's tiles at the five sections, its feature at brand-a-collection-1, its first action at a showroom visit and its second at Products", () => {
     const page = home();
     expect(page.tiles.items.map((tile) => tile.target)).toEqual(["brands", "collections", "products", "moodboard", "showrooms"].map((key) => ({ page: key })));
     expect(page.feature.subject).toEqual({ type: "collection", id: "brand-a-collection-1" });
@@ -280,7 +280,7 @@ describe("the pages and stories", () => {
 });
 
 describe("through the data layer", () => {
-  it("resolves into a view of every page and record in both languages, 37 routes as SITE_PLAN.md 1.1 counts", async () => {
+  it("resolves into a view of every page and record in both languages: 37 routes", async () => {
     const api = createContentApi(createMemorySource(seed.files), { stage: "review" });
     const getters: Readonly<Record<RoutedType, (locale: Locale, slug: string) => Promise<unknown>>> = {
       brand: api.getBrand,

@@ -35,7 +35,7 @@ describe("content files", () => {
     }
   });
 
-  it("reports an unexpected file, invalid JSON and each missing required file, a page record being optional (round 17)", () => {
+  it("reports an unexpected file, invalid JSON and each missing required file, a page record being optional", () => {
     let files = withFile(contentFiles(), "brand/brand-c.json", {});
     files = withFile(files, "brands/brand-c.json", new InvalidJson("Unexpected token } in JSON at position 9"));
     files = withoutFile(withoutFile(files, "site/navigation.json"), "site/settings.json");

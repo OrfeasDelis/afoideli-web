@@ -380,7 +380,7 @@ describe("products", () => {
     expect(await api.getProduct("el", "brand-a-product-9")).toBeNull();
   });
 
-  it("gives a product whose maker prints no description an empty summary, and its type as the page's description (S-03)", async () => {
+  it("gives a product whose maker prints no description an empty summary, and its type as the page's description", async () => {
     const files = setIn(contentFiles(), "products/brand-a-product-1.json", ["summary"], null);
     const api = createContentApi(createMemorySource(files), { stage: "review" });
     const product = await api.getProduct("en", "brand-a-product-1");
@@ -390,7 +390,7 @@ describe("products", () => {
     expect(cards.items.find((card) => card.id === "brand-a-product-1")?.summary).toBe("");
   });
 
-  it("carries a product's uses into its cards, in its order, and leaves a card without them when the record lists none (S-04)", async () => {
+  it("carries a product's uses into its cards, in its order, and leaves a card without them when the record lists none", async () => {
     const files = setIn(contentFiles(), "products/brand-a-product-1.json", ["use"], ["basin", "bath"]);
     const cards = await review(files).listProducts("en", { collection: "brand-a-collection-1" });
     expect(cards.items.find((card) => card.id === "brand-a-product-1")?.uses).toEqual(["basin", "bath"]);
@@ -401,7 +401,7 @@ describe("products", () => {
     for (const card of others) expect(card).not.toHaveProperty("uses");
   });
 
-  it("refuses a use outside the fixed list, and a use listed twice (S-04)", async () => {
+  it("refuses a use outside the fixed list, and a use listed twice", async () => {
     const record = contentFiles()["products/brand-a-product-1.json"] as Record<string, unknown>;
     expect(ProductSchema.safeParse({ ...record, use: ["basin", "bath"] }).success).toBe(true);
     for (const use of [["sauna"], ["basin", "basin"], []]) {
@@ -410,7 +410,7 @@ describe("products", () => {
     }
   });
 
-  it("names the parts of a combined finish in the page's language, and none when the record names none (q-axis-names)", async () => {
+  it("names the parts of a combined finish in the page's language, and none when the record names none", async () => {
     const files = setIn(contentFiles(), "products/brand-a-product-1.json", ["finishParts"], [{ el: "Γυαλί", en: "Glass" }, { el: "Λαβή", en: "Handle" }]);
     expect((await review(files).getProduct("en", "brand-a-product-1"))?.finishParts).toEqual(["Glass", "Handle"]);
     expect((await review(files).getProduct("el", "brand-a-product-1"))?.finishParts).toEqual(["Γυαλί", "Λαβή"]);
@@ -424,7 +424,7 @@ describe("products", () => {
     expect(product?.finishes[0]).not.toHaveProperty("image");
   });
 
-  it("restores the system's download shape: size and languages written out, the file as its address", async () => {
+  it("gives a download the original design package's shape: size and languages written out, the file as its address", async () => {
     const sheet = "/downloads/brand-a/sheet.pdf";
     let files = setIn(contentFiles(), "products/brand-a-product-1.json", ["status"], "review");
     files = setIn(files, "products/brand-a-product-1.json", ["downloads", 0], {

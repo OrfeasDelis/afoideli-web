@@ -53,7 +53,7 @@ afterEach(() => {
 });
 
 describe("@/lib/content", () => {
-  it("exports exactly the functions of SITE_PLAN.md 2.11, and the stage", async () => {
+  it("exports exactly the data layer's functions, and the stage", async () => {
     const content = await import("@/lib/content");
     expect(Object.keys(content).sort()).toEqual([...FUNCTIONS].sort());
     for (const name of FUNCTIONS) expect(typeof content[name as keyof typeof content], name).toBe("function");

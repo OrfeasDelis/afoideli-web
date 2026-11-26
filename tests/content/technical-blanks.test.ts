@@ -21,7 +21,7 @@ describe("a printed blank and an unknown cell", () => {
     }
   });
 
-  it("keeps Glam Luxe's unread cell unknown: the 6 mm staining class, printed per surface (the 9 mm frost cell is read, CN-02)", async () => {
+  it("keeps Glam Luxe's unread cell unknown: the 6 mm staining class, printed per surface (the 9 mm frost cell is read)", async () => {
     expect(valuesOf("florim-glam-luxe", "Frost resistance")).toEqual([{ el: "Ανθεκτικό", en: "Resistant" }, { el: "Ανθεκτικό", en: "Resistant" }]);
     expect(valuesOf("florim-glam-luxe", "Resistance to staining")?.[0]).toBeNull();
     const view = await getCollection("en", "florim-glam-luxe");

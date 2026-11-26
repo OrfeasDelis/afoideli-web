@@ -43,7 +43,7 @@ describe("the rule that content/ holds no placeholder record", () => {
     expect(placeholderRecordProblems(files).map((item) => `${item.file} ${item.path}`)).toEqual(placeholders.map((file) => `${file} status`));
   });
 
-  it("finds none in content/ today", async () => {
+  it("finds none in content/", async () => {
     expect(placeholderRecordProblems(await readContentDir("content"))).toEqual([]);
   });
 

@@ -199,7 +199,7 @@ function placeholderRecords(): [string, unknown][] {
   return Object.entries(seed.files).filter(([file]) => PLACEHOLDER_RECORDS.test(file));
 }
 
-describe("the seed of SITE_PLAN.md 2.10", () => {
+describe("the placeholder seed", () => {
   it("passes npm run content:check: every file passes its schema and the integrity pass finds no problem", () => {
     expect(seed.problems).toEqual([]);
   });
@@ -240,12 +240,12 @@ describe("strings without [PLACEHOLDER]", () => {
     expect([...new Set(found)].sort()).toEqual([...new Set(allowed)].sort());
   });
 
-  it("in taxonomy/categories.json are the design system's eleven categories with its own labels (but the English the owner gave one), then the owner's", () => {
+  it("in taxonomy/categories.json are the original design package's eleven categories with its own labels (but the English the owner gave one), then the owner's", () => {
     expect(SYSTEM_CATEGORIES).toHaveLength(11);
     expect(seed.files["taxonomy/categories.json"]).toEqual([...SYSTEM_CATEGORIES, ...OWNER_CATEGORIES]);
   });
 
-  it("in site/navigation.json are the labels of SITE_PLAN.md 1.2, each item with its own id", () => {
+  it("in site/navigation.json are the header's and the footer's labels, each item with its own id", () => {
     const { header, footer } = seed.content.navigation.data;
     const items = [...header, ...footer.flatMap((group) => group.items)];
     expect({

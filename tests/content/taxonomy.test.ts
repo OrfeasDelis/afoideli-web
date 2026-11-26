@@ -44,7 +44,7 @@ describe("the taxonomy", () => {
   // The two families the owner added to the original eleven, their labels proposed until he confirms them. By his
   // decision real terrazzo lives under Natural materials («Φυσικό terrazzo»), and the tile look «Όψη terrazzo» stays
   // under Πλακάκια for tiles that imitate it.
-  it("holds the owner's new families, Natural materials with its two parts and Wall panels, their labels proposed", () => {
+  it("holds the owner's families Natural materials, with its two parts, and Wall panels, their labels proposed", () => {
     expect(categoryIn(CONTENT, "natural-materials", "el")).toEqual({
       id: "natural-materials",
       label: "Φυσικά υλικά",

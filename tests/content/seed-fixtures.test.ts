@@ -32,7 +32,7 @@ describe("the placeholder seed", () => {
     expect(placeholderRecordProblems(await readContentDir(SEED_DIR))).toHaveLength(files.length);
   });
 
-  it("is no longer in content/, which holds no placeholder record at all, by the rule content:check refuses one with", async () => {
+  it("is not in content/, which holds no placeholder record at all, by the rule content:check refuses one with", async () => {
     expect(jsonFiles(CONTENT_DIR).length).toBeGreaterThan(400);
     expect(placeholderRecordProblems(await readContentDir(CONTENT_DIR))).toEqual([]);
   });

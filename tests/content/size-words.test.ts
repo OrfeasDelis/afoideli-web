@@ -21,7 +21,7 @@ const collected = read("scraping/ORIGINAL-PARQUET/IMPREGNATI/data/collected.json
 const stored = read(`content/collections/${SLUG}.json`) as StoredRecord;
 
 describe("Impregnati's printed English words in its sizes", () => {
-  it("stores each shown row as the printed name and size in English, and the same with Greek words in Greek, each figure joined to its unit (CN-20)", () => {
+  it("stores each shown row as the printed name and size in English, and the same with Greek words in Greek, each figure joined to its unit", () => {
     const rows = rowsOf(stored);
     expect(rows).toHaveLength(7);
     for (const { format } of rows) {
