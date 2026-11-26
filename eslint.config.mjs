@@ -53,7 +53,7 @@ export default defineConfig([
     "playwright-report/**",
     "screenshots/**",
     "next-env.d.ts",
-    // An original design package, an unmodified copy kept for reference; generated files are script output.
+    // An original design package, an unmodified copy, there for reference; generated files are script output.
     "design-system/vendor/**",
     "design-system/generated/**",
     // The other original design package: its vendored files and its pages are unmodified copies, and what is generated
