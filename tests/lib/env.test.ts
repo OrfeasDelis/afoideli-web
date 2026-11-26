@@ -1,6 +1,6 @@
-// lib/env.ts (SITE_PLAN.md 4.3): SITE_URL, SITE_STAGE (review by default), CONTENT_SOURCE (json) and DS_PREVIEW (on in
-// review builds), validated with Zod, with one clear error that lists every invalid variable. Beside them, the agent
-// API's and the site password's settings: SHA-256 digests only, never a key or a password, and the data folder.
+// lib/env.ts: SITE_URL, SITE_STAGE (review by default), CONTENT_SOURCE (json) and DS_PREVIEW (on in review builds),
+// validated with Zod, with one clear error that lists every invalid variable. Beside them, the agent API's and the site
+// password's settings: SHA-256 digests only, never a key or a password, and the data folder.
 import { createHash } from "node:crypto";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { EnvError, getEnv, parseEnv, parseSiteAccessEnv } from "@/lib/env";

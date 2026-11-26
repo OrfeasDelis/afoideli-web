@@ -1,5 +1,5 @@
-// lib/format.ts (SITE_PLAN.md 2.11 and CLAUDE.md, Content rules): numbers formatted for the language, Greek with the
-// decimal comma and English with the point; units after a non-breaking space; supplier values never rounded.
+// lib/format.ts: numbers formatted for the language, as the content rules ask, Greek with the decimal comma and English
+// with the point; units after a non-breaking space; supplier values never rounded.
 import { describe, expect, it } from "vitest";
 import { NBSP, PRINTED_UNITS, formatDecimal, formatFileSize, formatFixed, formatMeasure, joinUnits, withUnit } from "@/lib/format";
 import { nbsp } from "../../scripts/lib/digest/text.ts";
@@ -49,9 +49,9 @@ describe("units", () => {
   });
 });
 
-// Round 17, wave 9 (the owner's answer of 23 November: "Join them when the page is drawn, for every record"): the one
-// definition of a figure and the unit printed after it, which the digest writes its records with (CN-20) and the content
-// layer draws every record's values with. Every character a reader sees stays; only that space becomes non-breaking.
+// The one definition of a figure and the unit printed after it, which the digest writes its records with and the
+// content layer draws every record's values with, so that no unit wraps away from its figure. Every character a reader
+// sees stays; only that space becomes non-breaking.
 describe("joinUnits", () => {
   it("is the digest's own rule, one function", () => {
     expect(nbsp).toBe(joinUnits);

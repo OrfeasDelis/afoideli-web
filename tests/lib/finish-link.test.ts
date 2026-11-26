@@ -1,6 +1,7 @@
-// SITE_PLAN.md 3.6, item 13: the rules that link a product's finishes to its photographs. Choosing a finish shows its
-// photograph, or says there is none and leaves the stage as it is; choosing a photograph selects the finish it shows,
-// keeping the current finish when it shows that photograph too. Pure functions, so every rule is proved without a page.
+// components/site/finish-link.ts: the rules that link a product's finishes to its photographs. Choosing a finish shows
+// its photograph, or says there is none and leaves the stage as it is; choosing a photograph selects the finish it
+// shows, keeping the current finish when it shows that photograph too. Pure functions, so every rule is proved without
+// a page.
 import { describe, expect, it } from "vitest";
 import {
   chooseFinish,

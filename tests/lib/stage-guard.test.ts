@@ -1,6 +1,7 @@
-// The build and the server running it must not disagree on the stage (round 17, R-40): a build made without SITE_STAGE and
-// run with SITE_STAGE=production kept the preview route public while the content ran at the production stage. The site
-// refuses to run when the stage or the preview switch it was built with differs from the server's, and says how to fix it.
+// lib/stage-guard.ts: the build and the server running it must not disagree on the stage. A build made without
+// SITE_STAGE and run with SITE_STAGE=production would keep the preview route public while the content ran at the
+// production stage, so the site refuses to run when the stage or the preview switch it was built with differs from the
+// server's, and says how to fix it.
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { parseEnv } from "@/lib/env";
 import { assertBuiltStage, StageMismatchError, stageMismatch } from "@/lib/stage-guard";

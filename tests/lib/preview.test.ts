@@ -1,10 +1,10 @@
-// Step 1.9: the preview route's switch (SITE_PLAN.md 4.3: DS_PREVIEW is on in development and review builds). The
-// route renders unless SITE_STAGE is production or DS_PREVIEW is off; an empty variable counts as unset, DS_PREVIEW is
-// read as lib/env.ts reads it (round 17: on, off, true, false, 1 and 0, so that the value the deployment uses never stops
-// the build), and any other value stops with the variable's name, so a mistyped switch never silently turns the route on or off. The
-// switch is the build's (step 1.10, DECISIONS.md 1.10): next.config.ts hands both variables to the build through `env`,
-// and Next.js writes their values in place of each literal process.env.NAME read, so lib/preview.ts reads them in no
-// other form.
+// lib/preview.ts: the switch of the preview route (/ds-preview, the component gallery), on in development and review
+// builds. The route renders unless SITE_STAGE is production or DS_PREVIEW is off; an empty variable counts as unset,
+// DS_PREVIEW is read as lib/env.ts reads it (on, off, true, false, 1 and 0, so that the value the deployment uses
+// never stops the build), and any other value stops with the variable's name, so a mistyped switch never silently
+// turns the route on or off. The switch is the build's, so that prerendered and on-demand pages agree whatever the
+// server's environment: next.config.ts hands both variables to the build through `env`, and Next.js writes their
+// values in place of each literal process.env.NAME read, so lib/preview.ts reads them in no other form.
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import ts from "typescript";

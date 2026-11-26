@@ -1,4 +1,4 @@
-// Whether search engines may index the site (round 17, R-29): only at the production stage, and only while the site
+// lib/indexing.ts: whether search engines may index the site: only at the production stage, and only while the site
 // password is off. The review stage, or the password on, keeps every page closed whatever else is set.
 import { describe, expect, it } from "vitest";
 import { indexableOrigin, isIndexable, type IndexingEnv } from "@/lib/indexing";

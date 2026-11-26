@@ -1,10 +1,10 @@
-// NEXT_SERVER_ACTIONS_ENCRYPTION_KEY (CD-07): Next.js derives every Server Action's id from it and encrypts the values an
+// NEXT_SERVER_ACTIONS_ENCRYPTION_KEY: Next.js derives every Server Action's id from it and encrypts the values an
 // action closes over with it (next/dist/build/index.js, server/app-render/encryption-utils.js). Unset, each build makes a
 // key of its own (kept 14 days in .next/cache, so a release in a new folder makes a new one), the enquiry form's action
-// gets a new id, and a form a visitor opened before the release can no longer be sent. Set once in the environment file,
-// for every build, the ids stay the same from release to release. lib/env.ts checks the key's form as Next.js needs it
-// (32 bytes in base64, an AES-256 key) and never repeats it: it is a secret. .env.example documents every setting
-// lib/env.ts validates, this one included, and none it does not.
+// gets a new id, and a form a visitor opened before the release cannot be sent after it. Set once in the environment
+// file, for every build, the ids stay the same from release to release. lib/env.ts checks the key's form as Next.js
+// needs it (32 bytes in base64, an AES-256 key) and never repeats it: it is a secret. .env.example documents every
+// setting lib/env.ts validates, this one included, and none it does not.
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { ENV_NAMES, EnvError, parseEnv } from "@/lib/env";
