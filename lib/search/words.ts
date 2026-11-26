@@ -1,10 +1,10 @@
-// Words that also find an entry (wave 9; the owner's answer of 2026-11-23, «Yes: the finish names the makers print, and each
-// product's category»): a product is found by the names of the finishes its record documents and by its category's label,
-// as well as by its name, line and extra words. They join its extra words, which find it and are never shown. A word the
-// entry already holds, as the search compares words (foldText: no accents, lower case, σ for ς), is not written again:
-// a word of the query is matched only against the words of the entry, one at a time (match.ts: a query's word never holds
-// white space), so the answers are those of every name written out in full, in fewer bytes for a tap whose forty finishes
-// share «PVD», «Brushed» and «Matt». Pure: nothing it is given changes.
+// Words that also find an entry: by the owner's decision a product is found by the names of the finishes its record
+// documents and by its category's label, as well as by its name, line and extra words. They join its extra words, which
+// find it and are never shown. A word the entry already holds, as the search compares words (foldText: no accents,
+// lower case, σ for ς), is not written again: a word of the query is matched only against the words of the entry, one
+// at a time (match.ts: a query's word never holds white space), so the answers are those of every name written out in
+// full, in fewer bytes for a tap whose forty finishes share «PVD», «Brushed» and «Matt». Pure: nothing it is given
+// changes.
 import type { SearchEntry } from "./document.ts";
 import { foldText } from "./text.ts";
 

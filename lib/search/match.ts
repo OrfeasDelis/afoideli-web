@@ -1,9 +1,9 @@
-// What a query finds in the search document (BR-02; wave 8): every entry whose folded name, line and extra words hold every
-// word of the query, in the document's order (brands, then collections, then products, each in the catalogue's order). The
-// header's and the menu's fields show the first few with the true count; the results page lists them all. The same function
-// runs in the browser, over the loaded document, and on the server for the results page, so both always agree. Pure.
+// What a query finds in the search document: every entry whose folded name, line and extra words hold every word of the
+// query, in the document's order (brands, then collections, then products, each in the catalogue's order). The header's
+// and the menu's fields show the first few with the true count; the results page lists them all. The same function runs
+// in the browser, over the loaded document, and on the server for the results page, so both always agree. Pure.
 //
-// BR-03 (wave 8; the owner's answer): everyday Greek. Each word of the query is read in one of two ways:
+// Everyday Greek: each word of the query is read in one of two ways:
 // - an ordinary word by its stem (forms.ts: «κουζίνα» finds «Κουζίνες», «έπιπλο μπάνιου» finds «Έπιπλα μπάνιου») and by
 //   the stems of the words the owner lists as its synonyms (content/site/synonyms.json: «βρύσες» finds «μπαταρία»). A word
 //   belongs to a group when its stem is a group word's stem, or, from three letters on, begins one (the visitor is still

@@ -1,4 +1,4 @@
-// Word forms (BR-03, wave 8; the owner's answer: «word forms»). A Greek visitor types «κουζίνα», «βρύσες», «έπιπλο μπάνιου»;
+// Word forms, so that the search reads everyday Greek. A Greek visitor types «κουζίνα», «βρύσες», «έπιπλο μπάνιου»;
 // the records write «Κουζίνες», «μπαταρία», «Έπιπλα μπάνιου». The search finds a word of the query anywhere in a result's
 // folded words, so a word is matched by its stem, the part its forms share: the longest inflectional ending is taken off,
 // as long as at least three letters stay. The endings are the nominal ones of Modern Greek (nouns and adjectives: -ος -ου

@@ -1,10 +1,10 @@
-// The search document's answer (RD-02; wave 8), for the route under /search/index/<version>. The address names the
-// document's version, so an answer at the current version never changes: the browser keeps it for a year without asking
-// again (immutable), and a page of a later process names a new address. An address of an earlier version (a page loaded
-// before a publish, a search opened after it) gets the current document, which no cache may reuse unchecked. The answer
-// holds nothing of the visitor (no cookie, no header of theirs) and only what the stage serves. Behind the site password
-// it is the visitor's own browser's to keep ("private"), so that no shared cache serves it to someone without the password;
-// open, any cache may keep it ("public"). An If-None-Match that names the current version is answered 304, with no body.
+// The search document's answer, for the route under /search/index/<version>. The address names the document's version,
+// so an answer at the current version never changes: the browser keeps it for a year without asking again (immutable),
+// and a page of a later process names a new address. An address of an earlier version (a page loaded before a publish,
+// a search opened after it) gets the current document, which no cache may reuse unchecked. The answer holds nothing of
+// the visitor (no cookie, no header of theirs) and only what the stage serves. Behind the site password it is the
+// visitor's own browser's to keep ("private"), so that no shared cache serves it to someone without the password; open,
+// any cache may keep it ("public"). An If-None-Match that names the current version is answered 304, with no body.
 
 /** A year: the longest a browser is asked to keep an answer, and the usual mark of an address that never changes. */
 export const KEEP_SECONDS = 31_536_000;

@@ -1,6 +1,6 @@
-// Look-alike letters and the wrong keyboard (BR-03, wave 8; the owner's answer). Codes are where letters trip a visitor:
-// Zebis prints «SMILE 100Ε» with a Greek capital Ε, which a Latin E does not find; a code typed while the keyboard is set to
-// Greek comes out in Greek letters (ZOX5515 as ΖΟΧ5515, R97778 as Ρ97778). Two readings help:
+// Look-alike letters and the wrong keyboard. Codes are where letters trip a visitor: Zebis prints «SMILE 100Ε» with a
+// Greek capital Ε, which a Latin E does not find; a code typed while the keyboard is set to Greek comes out in Greek
+// letters (ZOX5515 as ΖΟΧ5515, R97778 as Ρ97778). Two readings help:
 // - a code's skeleton: each Greek letter that looks like a Latin capital (Α Β Ε Ζ Η Ι Κ Μ Ν Ο Ρ Τ Υ Χ) read as that Latin
 //   letter, and the times sign × as x, on both sides, the query's code and the records' text, so «100E» finds «100Ε» and
 //   «60x120» finds «60×120»;

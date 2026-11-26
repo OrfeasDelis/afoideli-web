@@ -1,10 +1,11 @@
-// The site search's document (RD-02, CD-02, BR-09; wave 8): one per language, what the header's and the menu's search fields
-// match against and what the results page lists. It left the pages: the browser loads it once, when the search is first
-// opened, from an address that names its version, and may keep it for as long as that version stands. Its version is a hash
-// of what it holds, so a new process with other content (a publish) gives it a new address and nothing stale is read.
-// Pure, with no Node built-in, so the browser runs it too: the hash is a small FNV-1a over the JSON, enough to tell two
-// catalogues apart (it guards no secret). parseSearchDocument reads the loaded JSON at the boundary: the browser trusts
-// nothing it fetched, and an address that leads off the site is refused, since every result is a link.
+// The site search's document: one per language, what the header's and the menu's search fields match against and what
+// the results page lists. It is no part of the pages, where it would make up most of each page's weight (measured:
+// 175 KB of Contact's 232 KB): the browser loads it once, when the search is first opened, from an address that names
+// its version, and may keep it for as long as that version stands. Its version is a hash of what it holds, so a new
+// process with other content (a publish) gives it a new address and nothing stale is read. Pure, with no Node built-in,
+// so the browser runs it too: the hash is a small FNV-1a over the JSON, enough to tell two catalogues apart (it guards
+// no secret). parseSearchDocument reads the loaded JSON at the boundary: the browser trusts nothing it fetched, and an
+// address that leads off the site is refused, since every result is a link.
 
 /** The kinds of record the search finds; each is a group of the results. */
 export type SearchKind = "brand" | "collection" | "product";
@@ -21,8 +22,8 @@ export interface SearchEntry {
   /** The record's page on this site. */
   readonly href: string;
   /**
-   * Words that find the entry without being shown: a summary, a product's collection, the places it is filed under, and
-   * since wave 9 a product's category and the names of the finishes its record documents (words.ts).
+   * Words that find the entry without being shown: a summary, a product's collection, the places it is filed under, a
+   * product's category and the names of the finishes its record documents (words.ts).
    */
   readonly extra: string;
 }
