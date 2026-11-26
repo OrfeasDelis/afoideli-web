@@ -92,7 +92,7 @@ function modulesStress(lang: Lang): readonly TemplateCall[] {
 }
 
 describe("the CompositionModule preview", () => {
-  it("shows Kover Kitchen Outdoor, as the template fixture renders it (its toast is step 1.9's)", () => {
+  it("shows Kover Kitchen Outdoor, as the template fixture renders it (its toast is tested with the behaviour)", () => {
     const sections = [...JSDOM.fragment(renderPreview("CompositionModule")).querySelectorAll("section.ad-composition")];
     const fixtures = TEMPLATE_FIXTURES.composition("el");
     expect(sections).toHaveLength(fixtures.length);
@@ -106,7 +106,7 @@ describe.each(LANGS)("CompositionModule in %s", (lang) => {
     expectComponentParity(renderTemplate("composition", ...args), react, unlabelledMediaWording(lang));
   });
 
-  it("starts the project enquiry with a link to the enquiry form, in place of the system's button", () => {
+  it("starts the project enquiry with a link to the enquiry form, in place of the original design package's button", () => {
     const [{ args }] = TEMPLATE_FIXTURES.composition(lang);
     const system = withEnquiryLinks(renderTemplate("composition", ...args), "button.ad-btn--primary", "#enquiry");
     const react = renderReact(composition(args, (props) => ({ ...props, enquiryHref: "#enquiry" })), { locale: lang });

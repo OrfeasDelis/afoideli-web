@@ -47,13 +47,13 @@ describe("the inline toast of the previews (Greek, as the previews are written)"
 });
 
 describe("withToastRegion", () => {
-  it("moves the system's live region from .ad-toast onto a wrapper, and changes nothing else", () => {
+  it("moves the original design package's live region from .ad-toast onto a wrapper, and changes nothing else", () => {
     expect(withToastRegion('<div class="ad-toast" role="status" aria-live="polite" hidden data-ad-toast></div>')).toBe(
       '<div role="status" aria-live="polite"><div class="ad-toast" hidden="" data-ad-toast=""></div></div>',
     );
   });
 
-  it("refuses anything but the one toast carrying the system's live region", () => {
+  it("refuses anything but the one toast carrying the original design package's live region", () => {
     expect(() => withToastRegion('<div class="ad-toast" hidden></div>')).toThrow(/role="status"/);
     expect(() => withToastRegion('<p class="ad-toast" role="status" aria-live="polite"></p><p></p>')).toThrow(/one \.ad-toast/);
     expect(() => withToastRegion('<div class="ad-notice" role="status" aria-live="polite"></div>')).toThrow(/one \.ad-toast/);

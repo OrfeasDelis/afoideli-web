@@ -57,7 +57,7 @@ describe.each(LANGS)("PageNav in %s", (lang) => {
 });
 
 describe("the page index's spacing", () => {
-  it("is space-6, the token .site-pagenav carries in place of the template's inline margin (M-11)", () => {
+  it("is space-6, the token .site-pagenav carries in place of the template's inline margin", () => {
     const declared = declarations(PAGE_NAV_SPACING.style);
     expect(declared.map(({ property }) => property)).toEqual(Object.keys(PAGE_NAV_SPACING.tokens));
     for (const { property, value } of declared) expect(tokenValue(PAGE_NAV_SPACING.tokens[property]), property).toBe(value);

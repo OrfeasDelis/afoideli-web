@@ -38,7 +38,7 @@ describe.each(LANGS)("the demo's views in %s", (lang) => {
     }
   });
 
-  it("find what the system's index finds on the site's groups: same entries, order, words and thumbnails", () => {
+  it("find what the original design package's index finds on the site's groups: same entries, order, words and thumbnails", () => {
     const site = demoSearchIndex(lang);
     const system = siteSearchIndex(lang);
     expect(site.map(({ kind, name, meta, href }) => ({ kind, name, meta, href }))).toEqual(
@@ -48,7 +48,7 @@ describe.each(LANGS)("the demo's views in %s", (lang) => {
     expect(site.map((entry) => foldSearchText(entry.extra))).toEqual(system.map((entry) => foldSearchText(entry.extra)));
   });
 
-  it("show the system's own word for every word kept as content", () => {
+  it("show the original design package's own word for every word kept as content", () => {
     for (const key of Object.keys(CONTENT_WORDS) as (keyof typeof CONTENT_WORDS)[]) {
       expect(contentWord(lang, key)).toBe(systemWord(lang, key));
     }

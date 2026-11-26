@@ -44,7 +44,7 @@ describe.each(LANGS)("SaveButton in %s", (lang) => {
     expectTemplateParity("saveButton", args, <SaveButton {...saveButtonProps(args)} />, lang);
   });
 
-  it.each(calls)("has the system's markup once the item is saved: $label", ({ args }) => {
+  it.each(calls)("has the original design package's markup once the item is saved: $label", ({ args }) => {
     const system = systemSaved(renderTemplate("saveButton", ...args));
     expect(system).toContain('aria-pressed="true"');
     const react = renderReact(<SaveButton {...saveButtonProps(args)} saved />, { locale: lang });

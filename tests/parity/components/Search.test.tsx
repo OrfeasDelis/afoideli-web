@@ -66,7 +66,7 @@ function queryOf(html: string): string {
 }
 
 describe.each(LANGS)("SearchPanel in %s", (lang) => {
-  it.each(TEMPLATE_FIXTURES.searchPanel(lang))("has the system's markup once its search has run: $label", ({ args }) => {
+  it.each(TEMPLATE_FIXTURES.searchPanel(lang))("has the original design package's markup once its search has run: $label", ({ args }) => {
     const system = systemOnPage(lang, (render) => render("searchPanel", optionsOf(args)), "panel");
     const react = renderReact(<SearchPanel {...searchPanelProps(args)} />, { locale: lang });
     expectComponentParity(siteSearchMarkup(system, lang, { hint: !hasQuery(args) }), react, templateWording(lang));
@@ -80,7 +80,7 @@ describe.each(LANGS)("SearchPanel in %s", (lang) => {
 });
 
 describe.each(LANGS)("SearchDrawer in %s", (lang) => {
-  it.each(TEMPLATE_FIXTURES.searchDrawer(lang))("has the system's markup once its search has run: $label", ({ args }) => {
+  it.each(TEMPLATE_FIXTURES.searchDrawer(lang))("has the original design package's markup once its search has run: $label", ({ args }) => {
     const system = systemOnPage(lang, (render) => render("searchDrawer", optionsOf(args)), "html");
     const react = renderReact(<SearchDrawer {...searchDrawerProps(args)} />, { locale: lang });
     expectComponentParity(siteSearchMarkup(system, lang, { hint: !hasQuery(args) }), react, templateWording(lang));
@@ -96,7 +96,7 @@ describe("the Search preview (Greek, as the previews are written)", () => {
     expectComponentParity(siteSearchMarkup(cell.html, "el", { hint: false }), renderReact(element, { locale: "el" }), templateWording("el"));
   });
 
-  it("has the empty field, without the hint the system writes under it", () => {
+  it("has the empty field, without the hint the original design package writes under it", () => {
     const panels = [...JSDOM.fragment(renderPreview("Search")).querySelectorAll(".ad-search")];
     const empty = panels.at(-1)?.outerHTML ?? "";
     expect(queryOf(empty)).toBe("");
@@ -106,7 +106,7 @@ describe("the Search preview (Greek, as the previews are written)", () => {
 });
 
 describe("the thumbnail", () => {
-  it("is drawn 48 × 48 by bundle.css, the size SearchPanel gives next/image", () => {
+  it("is drawn 48 × 48 by the original design package's bundle.css, the size SearchPanel gives next/image", () => {
     const rule = readFileSync(BUNDLE_CSS, "utf8")
       .split("\n")
       .find((line) => line.startsWith(".ad-search__thumb {"));
@@ -118,21 +118,21 @@ describe("the search markup helpers", () => {
   const field = (placeholder: string): string =>
     `<div class="ad-search"><input class="ad-search__input" placeholder="${placeholder}"><div class="ad-search__results"></div></div>`;
 
-  it("take out exactly the system's placeholder", () => {
+  it("take out exactly the original design package's placeholder", () => {
     expect(withoutPlaceholder(field("π.χ. Pierre Vive, νιπτήρας, Kronos"), "el")).toBe(
       '<div class="ad-search"><input class="ad-search__input"><div class="ad-search__results"></div></div>',
     );
     expect(() => withoutPlaceholder(field("[test] another"), "el")).toThrow(/placeholder/);
   });
 
-  it("take out exactly the system's hint, and only when the results hold nothing else", () => {
+  it("take out exactly the original design package's hint, and only when the results hold nothing else", () => {
     const hint = `<p class="ad-search__status">Δοκιμάστε συλλογή, brand ή είδος: Pierre Vive, Kronos, νιπτήρας.</p>`;
     expect(withoutHint(`<div class="ad-search__results">${hint}</div>`, "el")).toBe('<div class="ad-search__results"></div>');
     expect(() => withoutHint('<div class="ad-search__results"><p class="ad-search__status">[test]</p></div>', "el")).toThrow(/hint/);
     expect(() => withoutHint(`<div class="ad-search__results">${hint}<p></p></div>`, "el")).toThrow(/only the system's hint/);
   });
 
-  it("announce one result in the singular, leave every other status as the system writes it, and refuse a panel without one", () => {
+  it("announce one result in the singular, leave every other status as the original design package writes it, and refuse a panel without one", () => {
     const panel = (status: string): string => `<div class="ad-search"><p class="ad-sr" role="status" aria-live="polite">${status}</p></div>`;
     expect(withSingularCount(panel("1 αποτελέσματα"), "el")).toBe(panel("1 αποτέλεσμα"));
     expect(withSingularCount(panel("1 results"), "en")).toBe(panel("1 result"));

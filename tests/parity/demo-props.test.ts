@@ -43,7 +43,7 @@ function asPlainData(value: unknown): unknown {
 const textOf = (node: Node | null | undefined): string => node?.textContent ?? "";
 
 describe("the demo dataset", () => {
-  it("is AfoiDeli.demo, the records the system's templates read", () => {
+  it("is AfoiDeli.demo, the records the original design package's templates read", () => {
     expect(demo).toEqual(asPlainData(afoiDeli.demo));
   });
 
@@ -83,7 +83,7 @@ describe("localize", () => {
 });
 
 describe("localizeList", () => {
-  it("picks a paired list's language as the system's collection card does", () => {
+  it("picks a paired list's language as the original design package's collection card does", () => {
     for (const lang of LANGS) {
       for (const collection of demo.collections) {
         const card = JSDOM.fragment(renderTemplate("collectionCard", collection, { lang }));
@@ -131,7 +131,7 @@ describe("resolveLocalized", () => {
 });
 
 describe("brandName and categoryLabel", () => {
-  it("name a brand as the system's cards do, and fall back to the id", () => {
+  it("name a brand as the original design package's cards do, and fall back to the id", () => {
     for (const collection of demo.collections) {
       const card = JSDOM.fragment(renderTemplate("collectionCard", collection, { lang: "el" }));
       expect(brandName(collection.brand)).toBe(textOf(card.querySelector(".ad-card__brand")));
@@ -139,7 +139,7 @@ describe("brandName and categoryLabel", () => {
     expect(brandName("no-such-brand")).toBe("no-such-brand");
   });
 
-  it("label a category as the system's footer does, and fall back to the id", () => {
+  it("label a category as the original design package's footer does, and fall back to the id", () => {
     for (const lang of LANGS) {
       const footer = JSDOM.fragment(renderTemplate("footer", { lang }));
       const links = [...(footer.querySelector("nav.ad-footer__col")?.querySelectorAll("a") ?? [])].map(textOf);
@@ -150,7 +150,7 @@ describe("brandName and categoryLabel", () => {
 });
 
 describe("resolveShowroom", () => {
-  it("gives what the system's showroom card shows: name, address lines, hours, phones, email and map link", () => {
+  it("gives what the original design package's showroom card shows: name, address lines, hours, phones, email and map link", () => {
     for (const lang of LANGS) {
       for (const showroom of demo.showrooms) {
         const card = JSDOM.fragment(renderTemplate("showroomCard", showroom, { lang }));

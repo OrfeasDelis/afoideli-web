@@ -135,7 +135,7 @@ describe.each(LANGS)("SpecTable in %s", (lang) => {
 describe("the SpecTable preview", () => {
   const preview = JSDOM.fragment(renderPreview("SpecTable"));
 
-  it("shows three key-fact lists, two Greek and one English, each with the port's markup", () => {
+  it("shows three key-fact lists, two Greek and one English, each with the component's markup", () => {
     const lists = [...preview.querySelectorAll("dl.ad-specs")].map((list) => list.outerHTML);
     const ports = [
       renderReact(<KeyFacts {...keyFactsProps(fixtureArgs("specs", "el", "a model's key facts"))} />, { locale: "el" }),
@@ -146,7 +146,7 @@ describe("the SpecTable preview", () => {
     lists.forEach((html, index) => expectComponentParity(html, ports[index]));
   });
 
-  it("shows Pierre Vive's table at full width and at 390px, each with the port's markup and its source line", () => {
+  it("shows Pierre Vive's table at full width and at 390px, each with the component's markup and its source line", () => {
     const tables = [...preview.querySelectorAll(".ad-tablewrap")].map(
       (wrap) => `${wrap.outerHTML}${wrap.nextElementSibling?.outerHTML ?? ""}`,
     );

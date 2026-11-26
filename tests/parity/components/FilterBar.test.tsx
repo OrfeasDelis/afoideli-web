@@ -41,7 +41,7 @@ const part =
     root.querySelector(selector)?.outerHTML ?? "";
 
 describe.each(LANGS)("FilterBar in %s", (lang) => {
-  it.each(TEMPLATE_FIXTURES.filterBar(lang))("has the system's listing as the page loads: $label", ({ args }) => {
+  it.each(TEMPLATE_FIXTURES.filterBar(lang))("has the original design package's listing as the page loads: $label", ({ args }) => {
     const { inlineSheet, sheetOpen } = filterBarConfig(args);
     const system = mountedListing(lang, { inlineSheet, sheetOpen });
     expectComponentParity(withoutUnconfirmedEmptyBody(system, lang), render(filterBarProps(args), lang), templateWording(lang));
@@ -57,7 +57,7 @@ describe.each(LANGS)("FilterBar in %s", (lang) => {
     expectComponentParity(system, react, templateWording(lang));
   });
 
-  it("offers only the facets of which the listing holds two values or more, as the system shows those alone", () => {
+  it("offers only the facets of which the listing holds two values or more, as the original design package shows those alone", () => {
     // Pierre Vive, Kore and Giant: one brand, one look, five uses, four formats, five thicknesses.
     const collections = ["pierre-vive", "kore", "giant"].map((id) => byId(demo.collections, id, "collection"));
     const offered = demoFacets(lang).filter((facet) => ["app", "group", "thk"].includes(facet.id));
@@ -83,7 +83,7 @@ describe.each(LANGS)("FilterBar in %s", (lang) => {
     expect(boxes.every((box) => box.hasAttribute("disabled") && box.closest("[hidden]:not(.ad-popover, .ad-drawer)") === null)).toBe(true);
   });
 
-  it("shows the empty state at once for a listing without items, its clear button hidden, as the system does", () => {
+  it("shows the empty state at once for a listing without items, its clear button hidden, as the original design package does", () => {
     const system = mountedListing(lang, { collections: [] }, [], part(".ad-empty"));
     const react = part(".ad-empty")(JSDOM.fragment(render(listingProps(lang, demoFacets(lang), []), lang)));
     expectComponentParity(withoutUnconfirmedEmptyBody(system, lang), react, templateWording(lang));
@@ -145,7 +145,7 @@ function previewListing(id: string): string {
   return box.innerHTML;
 }
 
-describe("the system's listing, as the tests build it", () => {
+describe("the original design package's listing, as the tests build it", () => {
   it.each(PREVIEW_LISTINGS)("is the FilterBar preview's own, in Greek: $label", ({ id, options, actions }) => {
     expectComponentParity(withoutPreviewColumns(previewListing(id)), mountedListing("el", options, actions));
   });

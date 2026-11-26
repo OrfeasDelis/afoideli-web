@@ -141,7 +141,7 @@ describe.each(LANGS)("SwatchGroup in %s", (lang) => {
     expectComponentParity(system, renderGroup(props, lang), templateWording(lang));
   });
 
-  it("puts the tab stop on the first available option when nothing is chosen, where the system writes none", () => {
+  it("puts the tab stop on the first available option when nothing is chosen, where the original design package writes none", () => {
     const args = [pierreVive.colours, { lang, checked: "" }];
     const system = renderTemplate("swatchGroup", ...args);
     expect(system).not.toContain('tabindex="0"');
@@ -294,7 +294,7 @@ describe("the Swatch preview (Greek, as the preview is written)", () => {
     expectComponentParity(siteGroup(fieldset.outerHTML), renderGroup(props, "el"), previewWording("el"));
   });
 
-  it("lists Fantini Nostromo's finishes by name, in the system's segmented control, with the legend repeating the choice", () => {
+  it("lists Fantini Nostromo's finishes by name, in the original design package's segmented control, with the legend repeating the choice", () => {
     const fieldset = previewGroups()[PREVIEW_GROUP_ARGS.length];
     const radios = [...fieldset.querySelectorAll('[role="radio"]')];
     const options = radios.map((radio, index) => ({ value: String(index), name: radio.textContent ?? "", swatch: null }));

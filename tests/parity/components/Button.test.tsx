@@ -189,7 +189,7 @@ describe.each(LANGS)("the Button family in %s", (lang) => {
   });
 });
 
-describe("a <button>'s state, which a client component gives it (step 1.9)", () => {
+describe("a <button>'s state, which a client component gives it", () => {
   const { ds, tpl } = MESSAGES.el;
   const button = (element: ReactElement): HTMLButtonElement | null =>
     JSDOM.fragment(renderReact(element, { locale: "el" })).querySelector("button");

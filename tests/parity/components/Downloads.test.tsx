@@ -88,14 +88,14 @@ describe.each(LANGS)("Downloads in %s", (lang) => {
     },
   );
 
-  it("leads each document on request to the page's enquiry form, a link in place of the system's button", () => {
+  it("leads each document on request to the page's enquiry form, a link in place of the original design package's button", () => {
     const [collection] = TEMPLATE_FIXTURES.downloads(lang);
     const system = withoutPromise(renderTemplate("downloads", ...collection.args), lang);
     const react = renderReact(<Downloads {...downloadsProps(collection.args)} enquiryHref="#enquiry" />, { locale: lang });
     expectComponentParity(withEnquiryLinks(system, "button.ad-download__action", "#enquiry"), react, templateWording(lang));
   });
 
-  it("promises no sending while the client has not confirmed the system's line", () => {
+  it("leaves out the original design package's promise of sending, which awaits the client's confirmation", () => {
     const [collection] = TEMPLATE_FIXTURES.downloads(lang);
     expect(SENT_ON_REQUEST.action).toBe("confirm");
     expect(renderTemplate("downloads", ...collection.args)).toContain(SENT_ON_REQUEST.text[lang]);

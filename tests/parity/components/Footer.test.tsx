@@ -77,7 +77,7 @@ describe.each(LANGS)("Footer in %s", (lang) => {
     expectTemplateParity("footer", args, <Footer {...footerProps(args)} />, lang);
   });
 
-  it("is the system's footer with the site's line, without what the site lacks, each showroom linked to its page", () => {
+  it("is the original design package's footer with the site's line, without what the site lacks, each showroom linked to its page", () => {
     expectComponentParity(siteMarkup(lang), renderReact(<Footer {...siteProps(lang)} />, { locale: lang }), templateWording(lang));
   });
 });

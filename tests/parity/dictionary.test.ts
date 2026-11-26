@@ -72,7 +72,7 @@ describe("messages/register.json", () => {
     expect(keysWhere(unexplained)).toEqual([]);
   });
 
-  it("classifies every key of the system's dictionary, in both languages, and nothing more", () => {
+  it("classifies every key of the original design package's dictionary, in both languages, and nothing more", () => {
     expect(Object.keys(afoiDeli.i18n.el)).toHaveLength(SYSTEM_DICTIONARY_KEYS);
     expect(Object.keys(afoiDeli.i18n.en)).toHaveLength(SYSTEM_DICTIONARY_KEYS);
     const [el, en] = LANGS.map((lang) => [...SYSTEM_DICTIONARY[lang].keys()]);
@@ -89,7 +89,7 @@ describe("messages/register.json", () => {
     expect([...NOT_SHOWN.keys()].filter((piece) => !pieces.includes(piece))).toEqual([]);
   });
 
-  it.each(LANGS)("records each template string as the system shows it in %s", (lang) => {
+  it.each(LANGS)("records each template string as the original design package shows it in %s", (lang) => {
     const shown = systemText(lang);
     const missing = templateEntries.flatMap(([key, entry]) =>
       literalParts(entry.text?.[lang] ?? "")
@@ -110,7 +110,7 @@ describe("messages/el.json and messages/en.json", () => {
     }
   });
 
-  it.each(LANGS)("hold in %s every interface string where the register puts it, with the system's text or the noted replacement", (lang) => {
+  it.each(LANGS)("hold in %s every interface string where the register puts it, with the original design package's text or the noted replacement", (lang) => {
     const messages = leaves(MESSAGES[lang]);
     const wrong = entries.flatMap(([key, entry]) => {
       const expected = expectedMessage(key, entry, lang);

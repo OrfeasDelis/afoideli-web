@@ -93,7 +93,7 @@ describe("the section head's spacing", () => {
     for (const head of spaced) expectComponentParity(head.html, systemSectionHead(head.eyebrow, head.title, head.afterHtml));
   });
 
-  it("is space-3 and space-8, the tokens .site-sechead carries in place of the recipes' inline style (M-11)", () => {
+  it("is space-3 and space-8, the tokens .site-sechead carries in place of the recipes' inline style", () => {
     const declared = declarations(SECTION_HEAD_SPACING.style);
     expect(declared.map(({ property }) => property)).toEqual(Object.keys(SECTION_HEAD_SPACING.tokens));
     for (const { property, value } of declared) expect(tokenValue(SECTION_HEAD_SPACING.tokens[property]), property).toBe(value);

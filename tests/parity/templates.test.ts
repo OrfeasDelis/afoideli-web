@@ -42,7 +42,7 @@ function renderedFixtures(name: TemplateName, lang: Lang): string {
 }
 
 describe("AfoiDeli.tpl in the vendored bundle.js", () => {
-  it("holds exactly the 37 templates that step 1.6 lists, and the harness covers each", () => {
+  it("holds exactly the 37 templates the tests list, and the harness covers each", () => {
     expect(SYSTEM_TEMPLATES).toHaveLength(37);
     expect(Object.keys(afoiDeli.tpl).sort()).toEqual([...SYSTEM_TEMPLATES].sort());
     expect([...TEMPLATE_NAMES].sort()).toEqual([...SYSTEM_TEMPLATES].sort());
@@ -91,7 +91,7 @@ describe("normalizeHtml and expectParity", () => {
     ]);
   });
 
-  it("fail on a changed class, with a diff that shows the system's line and the React line", () => {
+  it("fail on a changed class, with a diff that shows the original design package's line and the React line", () => {
     const system = '<article class="ad-card ad-card--collection"><h3 class="ad-card__name">Kore</h3></article>';
     const react = '<article class="ad-card ad-card--model"><h3 class="ad-card__name">Kore</h3></article>';
     expect(() => expectParity(system, react)).toThrow(
@@ -120,7 +120,7 @@ describe("normalizeHtml and expectParity", () => {
     expect(() => expectParity(first, second, { generatedIds: GENERATED_IDS })).not.toThrow();
   });
 
-  it("match React's useId to the system's uid() only where the links agree, and never rename a fixed id", () => {
+  it("match React's useId to the original design package's uid() only where the links agree, and never rename a fixed id", () => {
     function Group(): ReactElement {
       const id = useId();
       return createElement(
@@ -160,7 +160,7 @@ describe("renderReact", () => {
     expect(() => renderReact(createElement(MissingWord), { locale: "el" })).toThrow(/noSuchKey/);
   });
 
-  it.each(LANGS)("gives markup that expectParity compares with a system template (eyebrow, %s)", (lang) => {
+  it.each(LANGS)("gives markup that expectParity compares with a template of the original design package (eyebrow, %s)", (lang) => {
     const [call] = TEMPLATE_FIXTURES.eyebrow(lang);
     const [text] = call.args;
     expect(typeof text).toBe("string");

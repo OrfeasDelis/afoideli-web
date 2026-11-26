@@ -78,7 +78,7 @@ describe.each(LANGS)("Feedback in %s", (lang) => {
     expectComponentParity(previewCell(previewCells("Feedback"), label).html, renderReact(element, { locale: lang }), previewWording(lang));
   });
 
-  it("states availability in the brand book's words, without the system's lead-time promise", () => {
+  it("states availability in the brand book's words, without the original design package's lead-time promise", () => {
     const notice = renderReact(<AvailabilityNotice />, { locale: lang });
     expect(notice).toContain(MESSAGES[lang].ds.availability);
     expect(notice).not.toContain(systemWord(lang, "availability"));
@@ -91,7 +91,7 @@ function formParts(lang: Lang, selector: string): readonly Element[] {
   return [...JSDOM.fragment(form).querySelectorAll(selector)];
 }
 
-describe.each(LANGS)("Feedback in the enquiry form's first state, in %s (step 1.9)", (lang) => {
+describe.each(LANGS)("Feedback in the enquiry form's first state, in %s", (lang) => {
   const form = MESSAGES[lang].tpl.enquiryForm;
 
   it("is the error summary, hidden and focusable from script, before a failed submit lists its problems", () => {

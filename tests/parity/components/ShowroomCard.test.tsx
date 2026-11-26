@@ -79,7 +79,7 @@ describe.each(LANGS)("ShowroomCard in %s", (lang) => {
     expectTemplateParity("showroomCard", args, <ShowroomCard {...showroomCardProps(args)} />, lang);
   });
 
-  it("books a visit through a link to the enquiry form, in place of the system's button", () => {
+  it("books a visit through a link to the enquiry form, in place of the original design package's button", () => {
     const [{ args }] = TEMPLATE_FIXTURES.showroomCard(lang);
     const system = withEnquiryLinks(renderTemplate("showroomCard", ...args), "button.ad-btn", ENQUIRY_HREF);
     const react = renderReact(<ShowroomCard {...showroomCardProps(args)} enquiryHref={ENQUIRY_HREF} />, { locale: lang });

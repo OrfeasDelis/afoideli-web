@@ -36,7 +36,7 @@ function thumbnailRule(): string {
 describe.each(LANGS)("Shortlist in %s", (lang) => {
   const { ds } = MESSAGES[lang];
 
-  it.each(TEMPLATE_FIXTURES.shortlistDrawer(lang))("has the system's drawer first, with nothing saved: $label", ({ args }) => {
+  it.each(TEMPLATE_FIXTURES.shortlistDrawer(lang))("has the original design package's drawer first, with nothing saved: $label", ({ args }) => {
     const system = withEnquiryLinks(systemShortlist(args), SEND_LIST, ENQUIRY_HREF);
     const html = renderReact(<Shortlist {...shortlistProps(args)} />, { locale: lang });
     expectComponentParity(system, html, templateWording(lang));

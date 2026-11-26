@@ -25,7 +25,7 @@ describe("ICON_NAMES", () => {
     expect(ICON_NAMES).toHaveLength(27);
   });
 
-  it("are the 27 SVG files of the system's icon set (assets/Icons)", () => {
+  it("are the 27 SVG files of the original design package's icon set (assets/Icons)", () => {
     const files = manifest.assets.filter((asset) => asset.group === "Icons").map((asset) => asset.name);
     expect(files.map((name) => name.replace(/\.svg$/, "")).sort()).toEqual([...ICON_NAMES].sort());
   });

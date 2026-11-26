@@ -83,7 +83,7 @@ describe.each(LANGS)("RangeExplorer in %s", (lang) => {
     expect(page.querySelector(".ad-caption")).toBeNull();
   });
 
-  it("shows the system's placeholder for a missing close-up and an empty chip for a missing swatch", () => {
+  it("shows the original design package's placeholder for a missing close-up and an empty chip for a missing swatch", () => {
     const props = explorerProps(fixtureArgs("explorer", lang, "Loire on Noble"));
     const missing: RangeExplorerProps = {
       ...props,

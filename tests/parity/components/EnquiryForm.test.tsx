@@ -101,7 +101,7 @@ describe.each(LANGS)("EnquiryForm in %s", (lang) => {
     expect(html).not.toContain('class="ad-link" href="#"');
   });
 
-  it("chooses «Όποιο εξυπηρετεί» for a showroom it does not offer, where the system chooses none", () => {
+  it("chooses «Όποιο εξυπηρετεί» for a showroom it does not offer, where the original design package chooses none", () => {
     const args = [{ lang, type: "showroom", showroom: "[test] no-such-showroom" }];
     // A prefill's unknown values are ignored. The original marks no option, so a browser shows the first showroom.
     const system = changed(renderTemplate("enquiryForm", ...args), 'select[name="showroom"] option[value="any"]', (option) => {

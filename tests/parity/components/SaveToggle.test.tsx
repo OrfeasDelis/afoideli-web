@@ -70,7 +70,7 @@ describe.each(LANGS)("SaveToggle in %s", (lang) => {
     expectComponentParity(system, renderReact(element, { locale: lang }), templateWording(lang));
   });
 
-  it("renders the range selector's ghost save (M-6) as the secondary one in the ghost weight", () => {
+  it("renders the range selector's ghost save as the secondary one in the ghost weight", () => {
     const system = textSaveButton("composition", fixtureArgs("composition", lang, "Kover Kitchen Outdoor"));
     const ghost = system.replace("ad-btn--secondary", "ad-btn--ghost");
     expect(ghost).not.toBe(system);

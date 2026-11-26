@@ -65,7 +65,7 @@ describe("behaviour hooks", () => {
 describe("images", () => {
   const positioned = { objectPosition: "50% 62%" };
 
-  it("compare next/image's <img> with the system's by the vendored file it shows", () => {
+  it("compare next/image's <img> with the original design package's by the vendored file it shows", () => {
     const react = renderReact(
       <Image src={heroView.src} alt="Σαλόνι" width={heroView.width} height={heroView.height} style={positioned} />,
       { locale: "el" },
@@ -101,7 +101,7 @@ describe("images", () => {
     expect(() => expectComponentParity(`<img src="${hero.src}" alt="Σαλόνι" loading="lazy">`, built)).not.toThrow();
   });
 
-  it("read loading=eager as the default it is: the system's eager image has no loading attribute", () => {
+  it("read loading=eager as the default it is: the original design package's eager image has no loading attribute", () => {
     const react = renderReact(
       <Image src={heroView.src} alt="" width={heroView.width} height={heroView.height} loading="eager" />,
       { locale: "en" },
@@ -120,7 +120,7 @@ describe("images", () => {
 });
 
 describe("inline styles", () => {
-  it("take the system's per-instance parameters as the templates write them (components/ui/css-properties.d.ts)", () => {
+  it("take the original design package's per-instance parameters as the templates write them (components/ui/css-properties.d.ts)", () => {
     const assist = renderTemplate("assist", { lang: "el" });
     const stack = JSDOM.fragment(assist).querySelector(".ad-stack");
     expect(stack?.getAttribute("style")).toBe("--ad-stack:8px");
@@ -145,7 +145,7 @@ describe("renderReactPage", () => {
   });
 });
 
-describe("the site's wording of system strings", () => {
+describe("the site's wording of the original design package's strings", () => {
   // One action has one name, by the owner's decision: «Κλείστε ραντεβού» / "Book a visit" for every visit, «Αίτημα» /
   // "Enquiry" throughout. So the register replaces the original's visit action in both languages and its English
   // "Request", beside the availability sentence; the Greek replacements are these two, and nothing else differs from
@@ -161,7 +161,7 @@ describe("the site's wording of system strings", () => {
     ]);
   });
 
-  it("reads a preview, which the system writes in Greek only, through every registered string", () => {
+  it("reads a preview, which the original design package writes in Greek only, through every registered string", () => {
     const english = previewWording("en").map;
     expect(english.get("Ελέγξτε τα παρακάτω:")).toBe(MESSAGES.en.tpl.enquiryForm.errorSummaryTitle);
     expect(english.get("Ζητήστε δείγματα")).toBe(MESSAGES.en.ds.requestSamples);
@@ -194,7 +194,7 @@ describe("the site's wording of system strings", () => {
   });
 });
 
-describe("the documented differences from the system's markup", () => {
+describe("the documented differences from the original design package's markup", () => {
   it("write each enquiry button the selector finds as a link to the form, with its classes and content", () => {
     const system =
       '<div><button type="button" class="ad-btn ad-btn--ghost" data-ad-enquire="document">Αίτημα<span class="ad-sr">: X</span></button></div>';
@@ -208,7 +208,7 @@ describe("the documented differences from the system's markup", () => {
     expect(() => withEnquiryLinks('<a class="ad-btn" href="#">x</a>', ".ad-btn", "#enquiry")).toThrow(/not a <button>/);
   });
 
-  it("take off only the inline spacing M-11 moves, and refuse any other style or more than one element", () => {
+  it("take off only the inline spacing that the site's classes carry instead, and refuse any other style or more than one element", () => {
     const row = (style: string): string => `<nav class="ad-pagenav" style="${style}"></nav>`;
     expect(withoutPageSpacing(row(PAGE_NAV_SPACING.style), PAGE_NAV_SPACING)).toBe('<nav class="ad-pagenav"></nav>');
     expect(() => withoutPageSpacing(row("margin-top:32px"), PAGE_NAV_SPACING)).toThrow(/M-11/);
