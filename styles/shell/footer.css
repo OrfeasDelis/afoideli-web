@@ -1,0 +1,141 @@
+/* Footer (components/shell/Footer): the ink band that closes every page, with the statement beside the site map's
+   columns, and a bottom row of the copyright, the place and the language switch «EL» / «EN». Keyboard focus is a paper
+   ring on it. The gallery's first-system footer, .ad-footer, is in components/footer.css. */
+
+.footer {
+  background: var(--ink);
+  color: var(--paper);
+  padding: 65px 0 25px;
+}
+.footer :focus-visible {
+  outline-color: var(--paper);
+}
+
+/* The upper part: the statement beside the site map's columns, one column below 1050px. The statement breaks into
+   lines of even length (its 12ch measure would otherwise leave a short word alone on a line). */
+.footer-top {
+  display: grid;
+  padding-bottom: 90px;
+}
+.footer-sitemap {
+  grid-template-columns: 1fr 1.4fr;
+  gap: var(--gap);
+}
+.footer h2 {
+  margin: 0;
+  max-width: 12ch;
+  font-size: var(--t-section);
+  line-height: 0.91;
+  font-weight: 500;
+  letter-spacing: -0.032em;
+  text-wrap: balance;
+}
+.footer-cols {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--s-row) var(--gap-tight);
+}
+.footer-col .kicker {
+  margin: 0 0 10px;
+  color: var(--muted-on-ink);
+}
+.footer-col a {
+  display: block;
+  padding: 5px 0;
+  font-size: var(--text-base);
+  font-weight: var(--weight-medium);
+  text-decoration: none;
+  color: var(--paper);
+}
+.footer-col a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.footer-col a small {
+  display: block;
+  font-size: var(--label-size);
+  color: var(--muted-on-ink);
+  letter-spacing: 0.04em;
+}
+
+/* A note on the photographs, above the bottom row, when a page passes one. */
+.photo-note {
+  max-width: 76ch;
+  margin: 0 0 30px;
+  padding-top: 12px;
+  border-top: 1px solid var(--site-fb-white-a20);
+  color: var(--site-fb-note-on-ink);
+  font-size: 9px;
+  line-height: 1.55;
+}
+
+/* The bottom row, in small uppercase muted paper at the kicker size (no visible text is smaller): three places, left,
+   centre and right, stacked on phones. */
+.footer-bottom {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+  border-top: 1px solid var(--site-fb-white-a25);
+  padding-top: 14px;
+  font-size: var(--kicker-size);
+  color: var(--muted-on-ink);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+.footer-bottom span:nth-child(2) {
+  text-align: center;
+}
+.footer-bottom span:last-child {
+  text-align: right;
+}
+
+/* The language switch, in the row's third place: the page's language is underlined (aria-current). Each link is a
+   44px target that overhangs the row above and below, so the row keeps its height; its letters sit at the target's
+   outer edge, so the last code ends where the row ends, and on phones the first starts where the lines above start.
+   The gap keeps one link's focus ring off the other's letters. */
+.fb-footer-lang {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--space-2);
+}
+.fb-footer-lang a {
+  display: inline-grid;
+  place-items: center end;
+  min-width: var(--size-touch);
+  min-height: var(--size-touch);
+  margin-block: calc((1em * 1.55 - var(--size-touch)) / 2);
+  color: inherit;
+  text-decoration: none;
+}
+.fb-footer-lang a:hover,
+.fb-footer-lang a[aria-current="true"] {
+  color: var(--paper);
+}
+.fb-footer-lang a[aria-current="true"] {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+@media (max-width: 1050px) {
+  .footer-sitemap {
+    grid-template-columns: 1fr;
+  }
+  .footer-cols {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 760px) {
+  .footer-bottom {
+    grid-template-columns: 1fr;
+  }
+  .footer-bottom span:nth-child(2),
+  .footer-bottom span:last-child {
+    text-align: left;
+  }
+  .fb-footer-lang {
+    justify-content: flex-start;
+  }
+  .fb-footer-lang a {
+    place-items: center start;
+  }
+}

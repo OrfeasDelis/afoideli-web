@@ -1,0 +1,138 @@
+/* Header (components/shell/Header) and Wordmark (components/shell/Wordmark): the sticky paper header, 74px tall (66px on
+   phones), with the wordmark and the text buttons «Αναζήτηση», «Λίστα» and «Μενού». On Home it lies over the opener
+   photograph instead, transparent and in paper. The search field it opens is in search.css. */
+
+/* An in-page jump leaves its target clear of the sticky header. */
+html {
+  scroll-padding-top: var(--header-h);
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 80;
+  background: var(--site-fb-paper-a94);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--line);
+}
+.header-in {
+  height: var(--header-h);
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: var(--gap-tight);
+}
+
+/* The wordmark is the supplied logo image, 38px tall (28px on phones), and never shrinks. */
+.logo {
+  flex: none;
+  font-size: var(--t-lead);
+  font-weight: 600;
+  letter-spacing: -0.065em;
+  line-height: 0.85;
+}
+.logo img {
+  display: block;
+  height: 38px;
+  width: auto;
+  max-width: none;
+}
+/* English pages show the Latin lockup, an SVG cut to its artwork, where the Greek PNG keeps a margin of its own (38 and
+   151 of its 396 pixels' height above and below, and at each side). The same margin, as padding inside the image's
+   height, draws the two lockups' lettering at one size. */
+.logo--latin img {
+  box-sizing: border-box;
+  padding: calc(38px * 38 / 396) calc(38px * 151 / 396);
+}
+
+/* Over Home's opener photograph: transparent, out of the flow, and with no line under it (a rule there reads as a bar
+   across the picture). The border stays, transparent, so the header keeps its height. */
+.header--over {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 80;
+  background: transparent;
+  backdrop-filter: none;
+  border-bottom: 1px solid transparent;
+}
+.header--light,
+.header--light .hbtn,
+.header--light .logo {
+  color: var(--paper);
+}
+
+/* The text buttons: small uppercase tracked labels, each a 44px target; the focus ring takes the text's colour, paper
+   over the photograph. */
+.header-cluster {
+  display: flex;
+  align-items: center;
+  gap: var(--gap-tight);
+  justify-self: end;
+}
+.hbtn {
+  all: unset;
+  box-sizing: border-box;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 4px;
+  font-family: inherit;
+  font-size: var(--label-size);
+  font-weight: var(--weight-semibold);
+  letter-spacing: var(--kicker-tracking);
+  text-transform: uppercase;
+  color: inherit;
+  white-space: nowrap;
+}
+.hbtn:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+.header--light :focus-visible {
+  outline-color: var(--paper);
+}
+
+/* Phones: the site's header carries a third button, «Λίστα», where the design has two, so the buttons and the wordmark
+   are a step smaller. The search button steps aside so the wordmark shows whole beside «Λίστα» and «Μενού» (the menu
+   panel carries its own search field); an open field keeps its button, the one that closes it, and takes the whole row
+   while the wordmark steps aside. */
+@media (max-width: 760px) {
+  html {
+    scroll-padding-top: var(--header-h-mobile);
+  }
+  .header-in {
+    position: relative;
+    height: var(--header-h-mobile);
+  }
+  .header .hbtn {
+    font-size: var(--kicker-size);
+    letter-spacing: 0.08em;
+    gap: 5px;
+    padding: 0 2px;
+  }
+  .header .logo img {
+    height: 28px;
+  }
+  .header .logo--latin img {
+    padding: calc(28px * 38 / 396) calc(28px * 151 / 396);
+  }
+  .header-cluster {
+    gap: 6px;
+  }
+  .header-in:not(:has(.header-search-field)) .hbtn--search {
+    display: none;
+  }
+  .header-in:has(.header-search-field) {
+    grid-template-columns: 1fr;
+  }
+  .header-in:has(.header-search-field) .logo {
+    display: none;
+  }
+  .header-in:has(.header-search-field) .header-cluster {
+    justify-self: stretch;
+  }
+}

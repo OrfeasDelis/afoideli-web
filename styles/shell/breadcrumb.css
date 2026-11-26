@@ -1,0 +1,68 @@
+/* Breadcrumb (components/shell/Breadcrumb): the trail at the top of a page, in small uppercase muted links parted by «›»,
+   the current page in ink. It opens on the page's ground under the header's own line, with no rule of its own. Below
+   1050px it shows only the parent and the current page, behind a «…» button that shows the rest. */
+
+.crumb {
+  padding-top: 10px;
+  margin-bottom: var(--s-row);
+}
+.crumb ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 8px;
+  font-size: var(--label-size);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.crumb li {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.crumb li + li::before {
+  content: "›";
+  color: var(--muted);
+}
+.crumb a {
+  text-decoration: none;
+  color: var(--muted);
+}
+.crumb a:hover {
+  color: var(--ink);
+  text-decoration: underline;
+}
+.crumb a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+.crumb [aria-current] span {
+  color: var(--ink);
+}
+
+/* The «…» button stands only in the collapsed trail, and the item after it draws no «›» of its own then. */
+.crumb li.crumb-more {
+  display: none;
+}
+.crumb li.crumb-more + li::before {
+  content: none;
+}
+@media (max-width: 1050px) {
+  .crumb li:not(.crumb-parent):not([aria-current]):not(.crumb-more) {
+    display: none;
+  }
+  .crumb:not(.expanded) li.crumb-more {
+    display: inline-flex;
+  }
+  .crumb:not(.expanded) li.crumb-more + li::before {
+    content: "›";
+  }
+  .crumb.expanded li {
+    display: inline-flex;
+  }
+  .crumb.expanded .crumb-more {
+    display: none;
+  }
+}

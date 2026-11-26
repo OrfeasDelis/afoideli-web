@@ -1,0 +1,114 @@
+/* SearchPicks (components/shell/SearchPicks): the search field, an underlined input in the text's colour, and the box of
+   picks it opens: in the header, a paper box over the page under the field; in the menu panel below 1050px, in the flow
+   under the field and across its width. The same box holds the line that says nothing was found, which is also the polite
+   status line that announces it. */
+
+.header-search-field {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  position: relative;
+}
+.header-search-field input {
+  width: clamp(160px, 22vw, 300px);
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid currentColor;
+  padding: 8px 0;
+  font: inherit;
+  font-size: 13px;
+  color: inherit;
+  outline: none;
+  border-radius: 0;
+}
+.header-search-field input::placeholder {
+  color: currentColor;
+  opacity: 0.6;
+}
+/* The field clears with its own button, so the browser's clear mark steps aside. */
+.header-search-field input::-webkit-search-cancel-button {
+  display: none;
+}
+.header-search-field input:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+.header-picks {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  min-width: 320px;
+  background: var(--paper2);
+  color: var(--ink);
+  border: 1px solid var(--ink);
+  padding: 6px 0;
+  z-index: 90;
+}
+.header-picks a {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 12px;
+  align-items: baseline;
+  padding: 10px 16px;
+  font-size: 14px;
+  font-weight: var(--weight-medium);
+  text-decoration: none;
+  border-top: 1px solid var(--line);
+}
+.header-picks a:first-child {
+  border-top: 0;
+}
+.header-picks a:hover {
+  background: var(--site-fb-ink-a035);
+}
+.header-picks small {
+  font-size: var(--kicker-size);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+/* Phones: an open field takes the header's row, and its picks lie under the header across its width. They are absolute
+   against the header's row, not fixed, because the header's backdrop filter would make a fixed child's box the
+   header's. */
+@media (max-width: 760px) {
+  .header-search-field {
+    position: static;
+    flex: 1;
+    min-width: 0;
+  }
+  .header-search-field input {
+    width: 100%;
+  }
+  .header-picks {
+    top: 100%;
+    left: 0;
+    right: 0;
+    min-width: 0;
+  }
+}
+
+/* The menu panel's field, below 1050px: a line of its own, with its picks in the flow 8px under it, across its width. */
+@media (max-width: 1050px) {
+  .menu-search .header-search-field {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .menu-search .header-search-field input {
+    width: 100%;
+  }
+  .menu-search .header-picks {
+    position: static;
+    min-width: 0;
+    margin-top: 8px;
+  }
+}
+
+/* The line that says nothing was found, drawn as a pick is drawn (14px at the medium weight), in the picks' box. */
+.header-picks.fb-search-none {
+  margin: 0;
+  padding: 16px;
+  font-size: 14px;
+  font-weight: var(--weight-medium);
+}

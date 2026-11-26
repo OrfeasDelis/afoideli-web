@@ -1,0 +1,29 @@
+/* Go and Plus (components/shell/Mark and components/shell/Plus): the site's two marks. «↗» (--fb-go-mark, in tokens.css)
+   ends every link that leads elsewhere and steps up and to the right under the pointer; «+» ends what opens in place and
+   turns to × while it is open. */
+
+.fb-go {
+  display: inline-block;
+  font-style: normal;
+  transition: transform 0.2s;
+}
+.fb-go::before {
+  content: var(--fb-go-mark);
+}
+a:hover .fb-go {
+  transform: translate(2px, -2px);
+}
+
+.xplus {
+  font-style: normal;
+  display: inline-block;
+  line-height: 1;
+  transition: transform 0.35s var(--ease-image);
+}
+a:hover .xplus,
+button:hover .xplus,
+[aria-expanded="true"] > .xplus,
+[aria-expanded="true"] .xplus,
+details[open] > summary .xplus {
+  transform: rotate(45deg);
+}
