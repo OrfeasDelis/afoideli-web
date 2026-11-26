@@ -2,7 +2,7 @@
 // (tests/content/fixtures.ts), public/ holding one photograph, an empty data folder, and two keys generated for this run
 // (never a real key; the API sees only their digests). call() sends a real Request through handleRequest, from a
 // client address the test may choose; the clock is the test's to move. With `layout: "linked"` the project is a release
-// as the deployment outline lays it out (docs/round-17/readiness.md, step 3): content/ and public/media are links into a
+// as the deployment outline lays it out (docs/history/round-17/readiness.md, step 3): content/ and public/media are links into a
 // shared folder beside the release, which also holds the data folder; `root` is then the release.
 import { mkdirSync, mkdtempSync, rmSync, symlinkSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";

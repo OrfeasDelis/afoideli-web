@@ -3,7 +3,7 @@
 // then renamed into place, so a reader sees the old file or the new one and never a half-written one (the site's reader
 // skips hidden files). The store reads and writes public/ under public/media/ only, and sees the rest of public/ through
 // the site's own reader (publicFiles). Each folder is resolved through realpath when the store is made: on the owner's
-// server content/ and public/media are links from each release to a shared folder outside it (docs/round-17/readiness.md,
+// server content/ and public/media are links from each release to a shared folder outside it (docs/history/round-17/readiness.md,
 // step 3), and those links, at those two places only, are followed; a link anywhere below them is not. The data folder
 // must lie outside content/ and public/, and the media folder outside content/ and the data folder, holding neither of
 // them, nor public/.

@@ -1,5 +1,5 @@
 // One publish from start to finish, through the agent API and npm run serve, on the layout the deployment outline gives
-// the owner's server (docs/round-17/readiness.md, step 3; CD-04 and CD-14): a release whose content/ and public/media are
+// the owner's server (docs/history/round-17/readiness.md, step 3; CD-04 and CD-14): a release whose content/ and public/media are
 // links into a shared folder beside it, which also holds the agent's data folder. The agent uploads a photograph and a
 // collection that names it, validates and submits; the owner publishes; npm run serve checks a new server process and
 // switches to it; the collection's page shows the collection, and Next.js serves its photograph through the linked

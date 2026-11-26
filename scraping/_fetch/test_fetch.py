@@ -131,7 +131,7 @@ class RedirectsOffTheSite(Downloader):
 
     def test_the_audits_case_is_refused_and_nothing_is_written(self):
         # The maker's address sends the downloader to a plain-http site whose robots.txt closes everything and which
-        # serves an SVG with a script (docs/round-17/w7-code.md, CD-11).
+        # serves an SVG with a script (docs/history/round-17/w7-code.md, CD-11).
         self.serve({
             MAKER + "/robots.txt": OPEN,
             MAKER + "/photo.jpg": moved(OTHER + "/private/evil.svg"),

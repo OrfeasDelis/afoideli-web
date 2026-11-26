@@ -28,7 +28,7 @@ export default defineConfig({
     // Wave 8 (CN-29, the owner's answer of 2026-11-22: coverage of the server-side code is a step of the gate): npm run check
     // runs the suite as npm run test:coverage. The server-side code: the proxy, the server's start hook, lib/, the agent API's
     // route, the request's language setup, the owner's scripts and the enquiry's server action. Each folder's threshold is
-    // what it measured on 2026-11-22 (the whole suite, round-17/w8-gate), each figure rounded down, so that no folder can
+    // what it measured on 2026-11-22 (the whole suite, docs/history/round-17/w8-gate), each figure rounded down, so that no folder can
     // fall below today and none is asked for more than it has. Those under the owner's 80% (app/api, i18n, the scripts'
     // own files, scripts/lib's own files' branches, scripts/lib/verify) are raised as their tests come.
     coverage: {
@@ -41,7 +41,7 @@ export default defineConfig({
       thresholds: {
         "proxy.ts": { statements: 97, branches: 100, functions: 100, lines: 97 },
         "instrumentation.ts": { statements: 100, branches: 100, functions: 100, lines: 100 },
-        // Measured again on 2026-11-23 (the whole suite, round-17/w8b-coverage), after the Publish track's merge and the tests
+        // Measured again on 2026-11-23 (the whole suite, docs/history/round-17/w8b-coverage), after the Publish track's merge and the tests
         // it needed; check-worker.ts is measured too, its module run on the test's own thread (tests/agent-api/check-worker.test.ts).
         "lib/agent-api/**": { statements: 99, branches: 95, functions: 98, lines: 100 },
         "lib/content/**": { statements: 98, branches: 94, functions: 99, lines: 99 },

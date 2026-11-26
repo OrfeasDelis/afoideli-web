@@ -49,7 +49,7 @@ A variable that is not a 64-digit hexadecimal digest fails closed: the server st
 (pages, files and the API alike) answers `500`, while its log names the variable but never repeats its value (the usual
 mistake is pasting the key itself). Fix the setting and restart.
 
-**On the owner's server** (`docs/round-17/readiness.md`, deployment outline, step 3) each release is a folder of its own,
+**On the owner's server** (`docs/history/round-17/readiness.md`, deployment outline, step 3) each release is a folder of its own,
 and `content/` and `public/media` are links from the release to a shared folder outside it, so that a new release
 cannot overwrite a publish. The API follows exactly those two links, each resolved once when the server process starts,
 and writes photographs and documents into the folder `public/media` leads to; a link anywhere below `content/` or

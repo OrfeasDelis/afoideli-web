@@ -143,7 +143,7 @@ describe("check 3: where it does not look (round 17, R-51)", () => {
 
   it("leaves out the documentation and the brands' own logo files, and still finds a literal in a stylesheet", () => {
     const root = tempDir();
-    write(root, "docs/round-17/punch-list.json", JSON.stringify({ quoted: `${HASH}857d72` }));
+    write(root, "docs/history/round-17/punch-list.json", JSON.stringify({ quoted: `${HASH}857d72` }));
     write(root, "public/brands/maker.svg", `<svg><path fill="${HASH}c00d0d"/></svg>`);
     write(root, "styles/site.css", `.a{color:${HASH}111111}`);
     expect(checkHardcodedStyles(root).problems).toEqual([expect.stringMatching(/^styles\/site\.css:1 /u)]);

@@ -1096,7 +1096,7 @@
     "group": "decisions",
     "status": "done",
     "blocksLaunch": false,
-    "evidence": "Wave 1 Open, never answered. English pages show «Specific gravity 2.600 kg/m³» (Euval Matheria) and 229 decimal commas; Greek pages show 12 decimal points («Πλάτος 11.5 cm», Decor Walther); Nostromo's English tables mix «0,5» headers with «2.34» cells (crawl of :3412). Wave 8 (2026-11-23): the owner answered \"Figures exactly as printed, in both languages\"; Nostromo's flow tables follow it and CLAUDE.md's Units rule says so (CN-05, docs/round-17/w8-records.md).",
+    "evidence": "Wave 1 Open, never answered. English pages show «Specific gravity 2.600 kg/m³» (Euval Matheria) and 229 decimal commas; Greek pages show 12 decimal points («Πλάτος 11.5 cm», Decor Walther); Nostromo's English tables mix «0,5» headers with «2.34» cells (crawl of :3412). Wave 8 (2026-11-23): the owner answered \"Figures exactly as printed, in both languages\"; Nostromo's flow tables follow it and CLAUDE.md's Units rule says so (CN-05, docs/history/round-17/w8-records.md).",
     "from": [
       "wave 1 Open (decimal mark)"
     ],
