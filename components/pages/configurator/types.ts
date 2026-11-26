@@ -9,8 +9,9 @@ import type { ImageView } from "@/components/ui/types";
 import type { Translate } from "@/components/site/i18n";
 
 /**
- * A configurator's words in the page's language (round 17): the site.configurator messages, and the system's word for what
- * the source does not state («Κατόπιν ερωτήματος», ds.onRequest). The component reads them and hands them to the logic.
+ * A configurator's words in the page's language: the site.configurator messages, and the component library's word for
+ * what the source does not state («Κατόπιν ερωτήματος», ds.onRequest). The component reads them and hands them to the
+ * logic.
  */
 export interface ConfiguratorText {
   readonly t: Translate;
@@ -34,7 +35,7 @@ export interface StepView {
   /** The chosen option's value, or null when none is. */
   readonly value: string | null;
   readonly size?: "sm" | "lg";
-  /** list: hairline-ruled rows, for long names (OptionList); left out, the system's group (swatches, or the segmented control for names). */
+  /** list: hairline-ruled rows, for long names (OptionList); left out, the swatch group (swatches, or the segmented control for names). */
   readonly display?: "list";
 }
 

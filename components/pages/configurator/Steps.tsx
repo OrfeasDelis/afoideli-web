@@ -1,8 +1,9 @@
 "use client";
-// The steps of a configurator, each as the system's swatch group: swatches where the supplier gives a material image,
-// the segmented control where it gives names only. A group is a radio group with a roving tab stop, so the whole
-// configurator is reached and changed from the keyboard (Tab to a step, arrows to choose, skipping options the choices
-// so far rule out). The choice is held by the parent, which keeps it in the address.
+// The steps of a configurator, each as the component library's swatch group (components/ui/Swatch): swatches where the
+// supplier gives a material image, the segmented control where it gives names only, or OptionList's rows for long
+// names. A group is a radio group with a roving tab stop, so the whole configurator is reached and changed from the
+// keyboard (Tab to a step, arrows to choose, skipping options the choices so far rule out). The choice is held by the
+// parent, which keeps it in the address.
 import type { ReactElement } from "react";
 import { SwatchGroup } from "@/components/ui/Swatch";
 import { OptionList } from "./OptionList";

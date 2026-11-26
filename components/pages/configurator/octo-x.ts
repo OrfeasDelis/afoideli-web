@@ -1,8 +1,8 @@
-// The Zucchetti Octo X configurator's logic, pure: from the imported supplier data and the address's query it resolves a
-// selection that is always a real product, builds the steps (function → installation and type → model → finish) and
-// the summary. Every combination the steps offer exists in the data: a model is chosen from the group, a finish from
-// the model's own variants, and the printed code is the variant's sku, copied, never built from a model code and a
-// finish code. When a choice changes, the later ones that no longer fit are replaced by the first that does.
+// The Zucchetti Octo X configurator's logic, pure: from the supplier's data (octo-x-data.ts) and the address's query it
+// resolves a selection that is always a real product, builds the steps (function → installation and type → model →
+// finish) and the summary. Every combination the steps offer exists in the data: a model is chosen from the group, a
+// finish from the model's own variants, and the printed code is the variant's sku, copied, never built from a model
+// code and a finish code. When a choice changes, the later ones that do not fit it are replaced by the first that does.
 import type { DownloadView } from "@/components/ui/Downloads";
 import type { ImageView } from "@/components/ui/types";
 import { sameQuery, type Query } from "./query";
@@ -97,10 +97,10 @@ export function resolveOcto(data: OctoData, query: Query): OctoResolved {
 }
 
 /**
- * The selection a query names exactly, for an enquiry (follow-up 3 of the security re-check): null when resolveOcto would
- * replace a value with the first real option or fill in a key the query leaves out, or when the query holds a key the
- * configurator does not read. The address the configurator writes reads back as its product in its finish; any other
- * names no selection the visitor made, where the page itself would show its first options.
+ * The selection a query names exactly, for an enquiry, so that an email names only a selection the data holds as given:
+ * null when resolveOcto would replace a value with the first real option or fill in a key the query leaves out, or when
+ * the query holds a key the configurator does not read. The address the configurator writes reads back as its product
+ * in its finish; any other names no selection the visitor made, where the page itself would show its first options.
  */
 export function exactOcto(data: OctoData, query: Query): OctoResolved | null {
   const resolved = resolveOcto(data, query);
@@ -218,7 +218,8 @@ export function octoSummary(data: OctoData, resolved: OctoResolved, text: Config
       sel: selection,
       href: octoHref({ fn: resolved.fn, g: resolved.g, m: resolved.m, f: resolved.f }, path),
     },
-    // The selection's address goes with the request; the server names the selection from this data (finding 2).
+    // The selection's address goes with the request, and the server names the selection from this data, never from a
+    // label the browser sends, which could put a visitor's words into the email as the site's own.
     enquiry: { id, label: `${data.name} · ${model.code} · ${selection}`, href: octoHref({ fn: resolved.fn, g: resolved.g, m: resolved.m, f: resolved.f }, path) },
     sourceUrl: model.sourceUrl,
   };

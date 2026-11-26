@@ -16,7 +16,10 @@ export function parseQuery(search: string): Query {
   return Object.fromEntries(entries);
 }
 
-/** Whether two queries hold the same keys with the same values, in any order (follow-up 3 of the security re-check). */
+/**
+ * Whether two queries hold the same keys with the same values, in any order: the exact readers (exactItaca, exactOcto)
+ * use it so that an enquiry names a selection only when the data holds every value as given.
+ */
 export function sameQuery(a: Query, b: Query): boolean {
   const keys = Object.keys(a);
   return keys.length === Object.keys(b).length && keys.every((key) => Object.hasOwn(b, key) && b[key] === a[key]);

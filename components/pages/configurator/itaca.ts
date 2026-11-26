@@ -3,8 +3,8 @@
 // with a cabinet), so a choice of type, cabinet and width is a lookup of the product, and the colours and finishes are
 // those that product lists. A choice never builds a code: the supplier prints one for the oval washbasin (with or without
 // overflow) and six for the symmetrical cabinet without saying which is which, and for the rest none, so the summary
-// says «Κατόπιν ερωτήματος» (the source is silent), as the content rules say. Every word is a message (site.configurator,
-// round 17), given in the page's language by the component (ConfiguratorText).
+// says «Κατόπιν ερωτήματος» (the source is silent), as the content rules say. Every word is a message
+// (site.configurator), given in the page's language by the component (ConfiguratorText).
 //
 // Options the choices so far rule out stay in their step, unavailable, with the choice that rules them out as the reason
 // («Δεν διατίθεται με την επιλογή «Κρεμαστό»»). A step that does not apply to the product (the cabinet's finish, the
@@ -169,17 +169,17 @@ export function selectionQuery(selection: ItacaSelection): Query {
 }
 
 /**
- * The selection a query names exactly, for an enquiry (follow-up 3 of the security re-check): null when resolveItaca would
- * replace a value the data does not hold after the choices before it, put a default in for a key the query leaves out,
- * or drop a key that does not apply. The address the configurator writes for a selection reads back as that selection;
- * any other names no selection the visitor made, where the page itself would show its defaults.
+ * The selection a query names exactly, for an enquiry, so that an email names only a selection the data holds as given:
+ * null when resolveItaca would replace a value the data does not hold after the choices before it, put a default in for
+ * a key the query leaves out, or drop a key that does not apply. The address the configurator writes for a selection
+ * reads back as that selection; any other names no selection the visitor made, where the page would show its defaults.
  */
 export function exactItaca(data: ItacaData, query: Query): ItacaResolved | null {
   const resolved = resolveItaca(data, query);
   return sameQuery(selectionQuery(selectionOf(resolved)), query) ? resolved : null;
 }
 
-/** The selection after a choice: the choice is applied to the current selection and what no longer fits is replaced. */
+/** The selection after a choice: the choice is applied to the current selection, and what does not fit is replaced. */
 export function chooseItaca(data: ItacaData, query: Query, key: ItacaKey, value: string): ItacaSelection {
   const current = selectionQuery(selectionOf(resolveItaca(data, query)));
   return selectionOf(resolveItaca(data, { ...current, [key]: value }));
@@ -364,7 +364,8 @@ export function itacaSummary(data: ItacaData, resolved: ItacaResolved, text: Con
       sel: selection,
       href: itacaHref(selectionOf(resolved), path),
     },
-    // The selection's address goes with the request; the server names the selection from this data (finding 2).
+    // The selection's address goes with the request, and the server names the selection from this data, never from a
+    // label the browser sends, which could put a visitor's words into the email as the site's own.
     enquiry: { id, label: `${data.name} · ${product.name} · ${selection}${code === null ? "" : ` · ${code}`}`, href: itacaHref(selectionOf(resolved), path) },
     sourceUrl: product.sourceUrl,
   };

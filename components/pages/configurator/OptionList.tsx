@@ -3,8 +3,8 @@
 // the swatch group and the segmented control (a fieldset whose legend repeats the choice, role="radiogroup" around
 // role="radio" rows, a roving tab stop, arrows to choose, unavailable rows skipped), drawn as a menu instead of a wall of
 // boxes. The chosen row carries a check and the sunken ground, so the cue is a shape and not colour alone; an unavailable
-// row keeps its name and says why in its note. A prototype piece (DECISIONS.md, round 6), built on the system's hook, tokens
-// and icon; the system has no list form of its option group.
+// row keeps its name and says why in its note. A piece of the site's own (site-optionlist), built on the component
+// library's hook, tokens and icon, since the library's option group has no list form.
 import { useId, type ReactElement } from "react";
 import { useRovingRadioGroup } from "@/components/ui/behaviour";
 import { Icon } from "@/components/ui/Icon";

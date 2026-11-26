@@ -1,8 +1,8 @@
-// The Octo X data as the configurator takes it: configurator-data/octo-x.json, made from the supplier data by an importer
-// that round 17, wave 8 deleted, and kept by hand since (RD-04; the collection's record says how it changes), reduced
-// to the page's language (round 17: Greek or English, both of which the data holds), so that the page sends the client
-// component only what it shows. Nothing is added here: a size or a language the source does not state stays «—», as the
-// system's downloads write it.
+// The Octo X data as the configurator takes it: configurator-data/octo-x.json, made from the supplier's data and kept
+// by hand, by the owner's decision, until the collection is collected again (its collection record says so). It is
+// reduced to the page's language (the data holds Greek and English), so that the page sends the client component only
+// what it shows. Nothing is added here: a size or a language the source does not state stays «—», as the Downloads
+// component (components/ui/Downloads) writes it.
 import octoJson from "@/configurator-data/octo-x.json";
 import type { DownloadType, DownloadView } from "@/components/ui/Downloads";
 import type { Locale } from "@/lib/content/constants";
@@ -112,8 +112,11 @@ export function octoXData(locale: Locale): OctoData {
   };
 }
 
-/** The collection record the configurator stands on, as its data names it (round 17, wave 8, CN-11: no slug in code). */
+/** The collection record the configurator stands on, as its data names it, so that no slug is written in code. */
 export const OCTO_X_COLLECTION: string = (octoJson as unknown as { readonly collection: { readonly id: string } }).collection.id;
 
-/** The configurator's old product page, at its Greek address: the address of the collection's slug as a product (D-09). */
+/**
+ * Octo X's address as a product, in Greek: the collection's slug under /products/. The product route leads it to the
+ * configurator, which stands on the collection page.
+ */
 export const OCTO_PATH = `/products/${OCTO_X_COLLECTION}`;

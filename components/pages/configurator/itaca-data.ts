@@ -1,9 +1,9 @@
-// The Itaca data as the configurator takes it: configurator-data/itaca.json, made from the supplier data by an importer
-// that round 17, wave 8 deleted, and kept by hand since (RD-04; the collection's record says how it changes), reduced
-// to the page's language (round 17: Greek or English, both of which the data holds) and to the products the
-// configurator offers (the washbasins and the fitting for the oval one). A finish is held once, by id, and each product
-// lists the ids it offers: the source lists a colour per product, and a colour a product does not list is one the
-// configurator shows as unavailable. Nothing is added here.
+// The Itaca data as the configurator takes it: configurator-data/itaca.json, made from the supplier's data and kept by
+// hand, by the owner's decision, until the collection is collected again (its collection record says so). It is reduced
+// to the page's language (the data holds Greek and English) and to the products the configurator offers (the
+// washbasins and the fitting for the oval one). A finish is held once, by id, and each product lists the ids it offers:
+// the source lists a colour per product, and a colour a product does not list is one the configurator shows as
+// unavailable. Nothing is added here.
 import itacaJson from "@/configurator-data/itaca.json";
 import type { DownloadType, DownloadView } from "@/components/ui/Downloads";
 import type { Locale } from "@/lib/content/constants";
@@ -118,7 +118,7 @@ export function itacaData(locale: Locale): ItacaData {
   };
 }
 
-/** The collection record the configurator stands on, as its data names it (round 17, wave 8, CN-11: no slug in code). */
+/** The collection record the configurator stands on, as its data names it, so that no slug is written in code. */
 export const ITACA_COLLECTION: string = (itacaJson as unknown as { readonly collection: { readonly id: string } }).collection.id;
 
 /** The configurator's collection page, at its Greek address (collectionPageHref gives it in a language). */
@@ -126,8 +126,8 @@ export const ITACA_PATH = `/collections/${ITACA_COLLECTION}`;
 
 /**
  * The query that chooses each washbasin the configurator offers (its type, cabinet and width, as the configurator's address
- * writes them), by the slug of the product record the data names for it (wave 8, CN-11): a listing leads that product's
- * card to the configurator with it chosen.
+ * writes them), by the slug of the product record the data names for it, so that no slug is written in code: a listing
+ * leads that product's card to the configurator with it chosen.
  */
 export function itacaProductQueries(): ReadonlyMap<string, string> {
   const raw = itacaJson as unknown as { readonly products: Readonly<Record<string, { readonly slug?: string } | undefined>> };

@@ -2,8 +2,8 @@
 // The summary of a configuration: the image of what is chosen, the model's name, the supplier's code with its finish
 // code, the choices, what is included and what is sold separately, the documents, and the two actions: save the
 // selection to the list with every choice, and ask about it with every choice attached to the enquiry form. A polite
-// status line announces the configuration after each change. No price and no availability appear: the system's
-// availability line is the enquiry's.
+// status line announces the configuration after each change. No price and no availability appear, by the content
+// rules: availability is confirmed in answer to the enquiry.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { Button } from "@/components/ui/Button";
@@ -89,7 +89,7 @@ export function Summary({ summary }: SummaryProps): ReactElement {
 
 /**
  * The documents, a sibling of the steps and the summary in the configurator's grid, so that on a phone they follow the
- * steps and from 1024px they sit under the summary, in its column (styles/site.css).
+ * steps and from 1024px they sit under the summary, in its column (the stylesheet's grid places them).
  */
 export function Documents({ summary, enquiryHref }: DocumentsProps): ReactElement {
   const t = useTranslations("site.configurator");

@@ -2,8 +2,9 @@
 // The selection, kept in view on a phone: below 1024px the summary sits above the steps, so a visitor choosing a finish
 // at the bottom of the page sees nothing change. While the steps are on screen and the summary is not, this bar sticks to
 // the foot of the window with the photograph, the name and the printed code of the configuration as it stands, and a
-// link back up to the summary. It floats, so it carries the system's overlay shadow; it is hidden from 1024px, where the
-// summary is beside the steps, and nothing in it moves. A prototype piece (DECISIONS.md, round 6).
+// link back up to the summary. It floats, so it carries the overlay shadow; it is hidden from 1024px, where the summary
+// is beside the steps, and nothing in it moves. A piece of the site's own (site-selectionbar): the component library
+// has no such bar.
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { useEffect, useState, type ReactElement } from "react";
