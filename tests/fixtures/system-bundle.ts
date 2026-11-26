@@ -1,18 +1,18 @@
-// The design system's own templates, for tests. The site never loads bundle.js (SITE_PLAN.md 4.1, Components); tests
-// that need the system's markup evaluate design-system/vendor/components/bundle.js in a jsdom window and take its
-// window.AfoiDeli namespace, after checking it has the parts they call. It loads in plain Node and in Vitest, but
-// not inside a Playwright worker on Node 22.18, so end-to-end tests run it in a child process
-// (tests/fixtures/overlay-fixture.ts explains why).
+// The original design package's templates, for tests: design-system/vendor/components/bundle.js, run in a jsdom window,
+// gives its window.AfoiDeli namespace, once checked for the parts the tests call. The site never loads bundle.js: its
+// components render their own markup, which the parity tests (tests/parity) compare with the templates'. It loads in
+// plain Node and in Vitest, but not inside a Playwright worker on Node 22.18, so end-to-end tests run it in a child
+// process (tests/fixtures/overlay-fixture.ts explains why).
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { JSDOM } from "jsdom";
-import { VENDOR_DIR } from "../../scripts/ds-sync.ts";
+import { VENDOR_DIR } from "../../scripts/ds-verify.ts";
 
 export const BUNDLE_JS = join(VENDOR_DIR, "components", "bundle.js");
 
 export type Lang = "el" | "en";
 
-/** The options of the system's drawer templates, as components/index.d.ts types them. */
+/** The options of the original's drawer templates, as its components/index.d.ts types them. */
 export interface DrawerOptions {
   readonly lang?: Lang;
   readonly id?: string;

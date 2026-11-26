@@ -2,8 +2,7 @@ import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { afterEach, describe, expect, it } from "vitest";
-import { digest } from "../../scripts/ds-sync.ts";
-import { verifyVendor } from "../../scripts/ds-verify.ts";
+import { digest, verifyVendor } from "../../scripts/ds-verify.ts";
 
 const made: string[] = [];
 

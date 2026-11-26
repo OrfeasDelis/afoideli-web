@@ -11,7 +11,7 @@ import { join } from "node:path";
 import { JSDOM } from "jsdom";
 import { describe, expect, it } from "vitest";
 import { FilterBarPreview } from "@/components/ds-preview/pages/FilterBarPreview";
-import { VENDOR_DIR } from "../../scripts/ds-sync.ts";
+import { VENDOR_DIR } from "../../scripts/ds-verify.ts";
 import { expectComponentParity, LANGS, renderPreview, renderReact } from "../parity/component-parity.ts";
 
 interface SpacingToken {

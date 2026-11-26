@@ -16,7 +16,7 @@ import {
   MANIFEST_PATH,
   OUTPUT_PATH,
 } from "../../scripts/build-demo-assets.ts";
-import { VENDOR_DIR } from "../../scripts/ds-sync.ts";
+import { VENDOR_DIR } from "../../scripts/ds-verify.ts";
 import { measureImage } from "../vitest/image-size.ts";
 
 interface ManifestAsset {

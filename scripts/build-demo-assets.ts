@@ -15,7 +15,7 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join, relative } from "node:path";
 import { pathToFileURL } from "node:url";
-import { MANIFEST_NAME, toPosix, VENDOR_DIR } from "./ds-sync.ts";
+import { MANIFEST_NAME, toPosix, VENDOR_DIR } from "./ds-verify.ts";
 
 export const ROOT = join(import.meta.dirname, "..");
 export const MANIFEST_PATH = join(VENDOR_DIR, MANIFEST_NAME);

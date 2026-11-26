@@ -4,7 +4,7 @@
 // compare.
 import { join } from "node:path";
 import manifest from "../../design-system/vendor/MANIFEST.json";
-import { VENDOR_DIR } from "../../scripts/ds-sync.ts";
+import { VENDOR_DIR } from "../../scripts/ds-verify.ts";
 import { measureImage, type ImageSize } from "../vitest/image-size.ts";
 
 export type VendoredAsset = (typeof manifest.assets)[number];

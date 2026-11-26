@@ -1,5 +1,6 @@
-// Reads the tables of a WOFF2 font with Node built-ins only, so that the design package's sync (scripts/ds-sync.ts) can
-// confirm Greek coverage and tabular figures with Node alone, no font library.
+// Reads the tables of a WOFF2 font with Node built-ins only, no font library, to tell whether the font has a glyph for
+// every monotonic Greek letter and figure, and tabular figures: tests/scripts/woff2.test.ts holds the five Manrope files
+// that app/fonts.ts loads (design-system/vendor/fonts) to that.
 // Spec: https://www.w3.org/TR/WOFF2/ (table directory, UIntBase128, one brotli stream).
 import { brotliDecompressSync } from "node:zlib";
 

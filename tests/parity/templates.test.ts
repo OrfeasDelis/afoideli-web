@@ -20,7 +20,7 @@ import {
   type TemplateName,
 } from "./harness.ts";
 
-/** The templates of the original's bundle.js. An update of the package (npm run ds:sync) that adds one fails here. */
+/** The templates of the original's bundle.js, written out: the bundle and the harness (TEMPLATE_NAMES) list these alone. */
 const SYSTEM_TEMPLATES = [
   "eyebrow", "saveButton", "media", "swatchStrip", "collectionCard", "modelCard", "swatch", "swatchGroup", "pageNav",
   "tabs", "megaMenu", "header", "mobileNav", "searchPanel", "searchDrawer", "filterBar", "filterSheet", "formatRows",

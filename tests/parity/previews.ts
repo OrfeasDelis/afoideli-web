@@ -5,7 +5,7 @@
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { JSDOM } from "jsdom";
-import { VENDOR_DIR } from "../../scripts/ds-sync.ts";
+import { VENDOR_DIR } from "../../scripts/ds-verify.ts";
 import { BUNDLE_JS } from "../fixtures/system-bundle.ts";
 
 /** One state a preview documents: a .ad-state cell. */

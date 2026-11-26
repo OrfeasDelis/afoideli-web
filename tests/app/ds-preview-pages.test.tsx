@@ -13,7 +13,7 @@ import { JSDOM } from "jsdom";
 import { describe, expect, it } from "vitest";
 import { PREVIEWS, previewHref, previewInfo, type PreviewName } from "../../components/ds-preview/index.ts";
 import { routing, type Locale } from "../../i18n/routing.ts";
-import { VENDOR_DIR } from "../../scripts/ds-sync.ts";
+import { VENDOR_DIR } from "../../scripts/ds-verify.ts";
 import { renderReact } from "../parity/render-react.tsx";
 import { leadsSomewhere } from "./preview-links.ts";
 

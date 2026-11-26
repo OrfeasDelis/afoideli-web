@@ -7,7 +7,7 @@ import type { StaticImageData } from "next/image";
 import { describe, expect, expectTypeOf, it } from "vitest";
 import enPaper from "@/design-system/vendor/assets/Logos/afoideli-logo-en-paper.svg";
 import grInk from "@/design-system/vendor/assets/Logos/afoideli-logo-gr-ink.svg";
-import { VENDOR_DIR } from "../../scripts/ds-sync.ts";
+import { VENDOR_DIR } from "../../scripts/ds-verify.ts";
 import { measureImage } from "./image-size.ts";
 import { staticImageData, STATIC_MEDIA_PATH } from "./static-images.ts";
 

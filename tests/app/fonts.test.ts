@@ -10,7 +10,7 @@ import { describe, expect, it, vi } from "vitest";
 import LocaleLayout from "../../app/[locale]/layout.tsx";
 import { manrope } from "../../app/fonts.ts";
 import { routing } from "../../i18n/routing.ts";
-import { VENDOR_DIR } from "../../scripts/ds-sync.ts";
+import { VENDOR_DIR } from "../../scripts/ds-verify.ts";
 
 type LocalFontOptions = Parameters<typeof localFont>[0];
 type SrcEntry = Exclude<LocalFontOptions["src"], string>[number];

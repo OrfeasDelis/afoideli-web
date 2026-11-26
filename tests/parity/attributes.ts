@@ -6,7 +6,7 @@
 // written out: every attribute its selectors name keeps counting, data-count among them.
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
-import { VENDOR_DIR } from "../../scripts/ds-sync.ts";
+import { VENDOR_DIR } from "../../scripts/ds-verify.ts";
 
 export const BUNDLE_CSS = join(VENDOR_DIR, "components", "bundle.css");
 
