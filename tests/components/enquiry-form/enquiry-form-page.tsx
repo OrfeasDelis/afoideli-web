@@ -1,7 +1,8 @@
-// The enquiry form on a test page (step 1.9), for its behaviour tests. It is rendered as a page has it: the server's
-// markup, then hydration, so the form starts with the attributes the server writes (a checked request type, a selected
-// showroom), which a client-only render leaves to properties. Its parts are found by the system's classes, and each of
-// a visitor's steps is done to it as props/enquiry-form.ts's systemEnquiry does the same step to the system's form.
+// The enquiry form (components/ui/EnquiryForm) on a test page, for its behaviour tests. It is rendered as a page has
+// it: the server's markup, then hydration, so the form starts with the attributes the server writes (a checked request
+// type, a selected showroom), which a client-only render leaves to properties. Its parts are found by their ad-*
+// classes, and each of a visitor's steps is done to it as systemEnquiry (tests/parity/props/enquiry-form.ts) does the
+// same step to the original design package's form. In these names "port" is the React form and "system" the original's.
 // Callers set `// @vitest-environment jsdom` and call unmountPages after each test.
 import { act, fireEvent, within } from "@testing-library/react";
 import type { UserEvent } from "@testing-library/user-event";
@@ -17,7 +18,7 @@ import { TestIntlProvider } from "../../parity/render-react.tsx";
 export const ATTACHED = "samples, two products attached, Kolonaki chosen";
 export const NOTHING_ATTACHED = "information, nothing attached, the default title";
 
-/** A valid enquiry, as the EnquiryForm preview fills one in. */
+/** A valid enquiry, as the original's EnquiryForm preview fills one (design-system/vendor/components/EnquiryForm). */
 export const VALID: readonly SystemStep[] = [
   { fill: "name", value: "Maria Papadopoulou" },
   { fill: "email", value: "maria@example.com" },
@@ -70,14 +71,15 @@ export function focused(): string {
   return active === null || active === document.body ? "" : active.outerHTML;
 }
 
-/** The request type an enquiry action stands for, as the port's prefill takes it. */
+/** The request type an enquiry action stands for, as the React form's prefillEnquiry takes it. */
 function actionType(type: string): EnquiryType | undefined {
   return isEnquiryType(type) ? type : undefined;
 }
 
 /**
- * Does to the port what the step does to the system's form. The submit is a click that moves no focus, as the system's
- * requestSubmit, and that runs no timer of its own, so that a test may hold the demonstration's wait on fake timers.
+ * Does to the React form what the step does to the original's form. The submit is a click that moves no focus, as the
+ * original's requestSubmit, and that runs no timer of its own, so that a test may hold the demonstration's wait on fake
+ * timers.
  */
 export async function portStep(user: UserEvent, step: SystemStep): Promise<void> {
   if ("fill" in step) {

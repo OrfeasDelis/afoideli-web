@@ -1,23 +1,24 @@
-// Step 1.9: how the site's search reads text (Search README: "Greek matching ignores tonos and final sigma: «πετρα»
-// finds «πέτρας»"; the matched part of each name is underlined). foldSearchText is AfoiDeli.norm, checked on every
-// string of the system's index in both languages, with one defect fixed: the system replaces ς before it lowers the
-// case, so a capital Σ at the end of a word comes out as ς and «ΠΕΤΡΑΣ» finds nothing. matchRange gives the matched
-// part in the name's own characters, as the system's hl() does wherever folding keeps the name's length. No colour or
-// font literal appears here: npm run verify scans tests too.
+// components/ui/Search/search-text.ts: how the search reads text (the original design package's Search README: "Greek
+// matching ignores tonos and final sigma: «πετρα» finds «πέτρας»"; the matched part of each name is underlined).
+// foldSearchText is the original's AfoiDeli.norm, checked on every string of the original's index in both languages,
+// with one defect fixed: the original replaces ς before it lowers the case, so a capital Σ at the end of a word comes
+// out as ς and «ΠΕΤΡΑΣ» finds nothing. matchRange gives the matched part in the name's own characters, as the
+// original's hl() does wherever folding keeps the name's length. No colour or font literal appears here: npm run
+// verify scans tests too.
 import { describe, expect, it } from "vitest";
 import { foldSearchText, matchRange, queryTokens } from "@/components/ui/Search/search-text";
 import { LANGS } from "../../parity/component-parity.ts";
 import { systemNorm, systemSearchIndex } from "./system-search.ts";
 
-/** Every string the system's search matches: the names, lines and extra words of its index, in both languages. */
+/** Every string the original's search matches: the names, lines and extra words of its index, in both languages. */
 const SAMPLES: readonly string[] = [
   ...new Set(LANGS.flatMap((lang) => systemSearchIndex(lang).flatMap((entry) => [entry.name, entry.meta, entry.extra]))),
 ].filter((sample) => sample !== "");
 
-/** The names of the system's index, which the results show. */
+/** The names of the original's index, which the results show. */
 const NAMES: readonly string[] = [...new Set(LANGS.flatMap((lang) => systemSearchIndex(lang).map((entry) => entry.name)))];
 
-/** The system's hl(): the match of the token in the folded name, read back at the same positions of the name. */
+/** The original's hl(): the match of the token in the folded name, read back at the same positions of the name. */
 function systemRange(name: string, token: string): readonly [number, number] | null {
   const start = systemNorm(name).indexOf(token);
   return start < 0 ? null : [start, start + token.length];

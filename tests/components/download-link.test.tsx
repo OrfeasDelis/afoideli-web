@@ -1,9 +1,10 @@
 // @vitest-environment jsdom
-// Round 17, wave 8 (BR-08): a file to download is a plain link, never Next.js's Link. Next.js prefetches every Link that
-// scrolls into view, and for a document that meant the whole file in the background without a click (9,894,907 bytes of a
-// PDF on one product page, measured by the browser review). A page is still reached through Link, so it is prefetched as
-// before. Next.js's Link is replaced here by a marked one, so the test sees which of the two each button renders; the
-// markup a visitor gets is the same <a> either way (the parity tests compare it with the system's).
+// Button and Downloads (components/ui): a file to download is a plain link, never Next.js's Link. Next.js prefetches
+// every Link that scrolls into view, which for a document fetches the whole file in the background without a click
+// (9,894,907 bytes of a PDF on one product page, measured in the browser). A page is reached through Link, so it is
+// prefetched. Next.js's Link is replaced here by a marked one, so the test sees which of the two each button renders;
+// the markup a visitor gets is the same <a> either way (the parity tests compare it with the original design
+// package's).
 import "@testing-library/jest-dom/vitest";
 import { cleanup, render } from "@testing-library/react";
 import type { AnchorHTMLAttributes, ReactElement } from "react";

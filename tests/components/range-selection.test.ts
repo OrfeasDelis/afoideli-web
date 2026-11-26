@@ -1,5 +1,6 @@
-// components/ui/RangeExplorer/selection.ts (round 17, wave 4): a saved tile selection carries the colour and the surface in
-// its address, and its words name the size, thickness and code where the surface's one size row gives the colour one.
+// components/ui/RangeExplorer/selection.ts: a saved tile selection carries the colour and the surface in its address.
+// Its words name the size, thickness and code only where the surface has one size row and that row gives the colour a
+// code: with several rows the choice names no one size, and a code the source withholds is not in the row.
 import { describe, expect, it } from "vitest";
 import { selectionDetail, selectionHref, selectionItem, type ExplorerFormatRow } from "@/components/ui/RangeExplorer/selection";
 

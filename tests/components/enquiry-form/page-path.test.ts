@@ -1,7 +1,7 @@
-// The page's own address as the site's form writes it in its markup (follow-up 1 of the security re-check): the path the
-// router renders the page at, in the page's language and the site's own grammar, so that a form sent without scripts and
-// without a Referer still names its page. The router may hand the server the path next-intl rewrote a Greek page to
-// (/el/…); the form writes the address visitors use.
+// components/ui/EnquiryForm/page-path.ts: the page's own address as the site's form writes it in its markup, so that a
+// form sent without scripts and without a Referer still names its page. It is the path the router renders the page at,
+// in the page's language and the site's own grammar. The router may hand the server the path next-intl rewrote a Greek
+// page to (/el/…); the form writes the address visitors use.
 import { describe, expect, it } from "vitest";
 import { formPagePath } from "@/components/ui/EnquiryForm/page-path";
 

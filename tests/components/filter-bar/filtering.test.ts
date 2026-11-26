@@ -1,8 +1,9 @@
-// Step 1.9: the FilterBar's filtering as pure functions (SITE_PLAN.md 3.3 and 3.9; FilterBar README; bundle.js
-// bindFilters). OR inside a facet and AND across facets; an option's count reflects the other facets, not its own; a
-// facet is offered only when the listing holds at least two of its values; chips follow the facets' order, then the
-// options'; A–Z sorts by name in the page's language and keeps the recommended order among equal names. The listing is
-// made up for the test, its labels bracketed. No colour or font literal appears here: npm run verify scans tests too.
+// components/ui/FilterBar/filtering.ts: the filter bar's filtering as pure functions, as the original design package
+// describes it (design-system/vendor/components/FilterBar/README.md) and its bindFilters does (bundle.js). OR inside a
+// facet and AND across facets; an option's count reflects the other facets, not its own; a facet is offered only when
+// the listing holds at least two of its values; chips follow the facets' order, then the options'; A–Z sorts by name in
+// the page's language and keeps the recommended order among equal names. The listing is made up for the test, its
+// labels bracketed. No colour or font literal appears here: npm run verify scans tests too.
 import { describe, expect, it } from "vitest";
 import {
   checkListing,

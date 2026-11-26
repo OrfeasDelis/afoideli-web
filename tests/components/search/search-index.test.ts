@@ -1,8 +1,10 @@
-// Step 1.9: which entries a query finds, and how they are grouped (Search README; bundle.js bindSearch). Every token of
-// the folded query must appear in the folded name, line and extra words of an entry; at most twelve entries are shown,
-// in the index's order, grouped by kind in the order the kinds first appear among them. Checked against the system's
-// own search, typed into in both languages, on the same data (system-search.ts: the system's index without the groups
-// the site lacks). No colour or font literal appears here: npm run verify scans tests too.
+// components/ui/Search/search-index.ts, the search panel's index: which entries a query finds, and how they are
+// grouped, as the original design package's Search describes it (design-system/vendor/components/Search/README.md)
+// and its bindSearch does (bundle.js). Every token of the folded query must appear in the folded name, line and extra
+// words of an entry; at most twelve entries are shown, in the index's order, grouped by kind in the order the kinds
+// first appear among them. Checked against the original's own search, typed into in both languages, on the same data
+// (system-search.ts: the original's index without the groups the site lacks). The site's own search fields match
+// through lib/search (tests/search). No colour or font literal appears here: npm run verify scans tests too.
 import { JSDOM } from "jsdom";
 import { afterAll, describe, expect, it } from "vitest";
 import {
@@ -18,14 +20,15 @@ import { groupTitle, mountSystemSearch, siteSearchIndex, type SystemSearchPage }
 
 /**
  * Queries in each language: accents left out, a brand, two words, a type, capitals, nothing to find, and some that find
- * more than twelve. A capital Σ at the end of a word is left out here: the system finds nothing for it (search-text).
+ * more than twelve. A capital Σ at the end of a word is left out here: the original finds nothing for it
+ * (search-text.test.ts).
  */
 const QUERIES: Readonly<Record<Lang, readonly string[]>> = {
   el: ["πετρα", "Πέτρας", "kronos", "florim", "pierre vive", "pierre  vestige", "νιπτηρας", "ΝΙΠΤΉΡΕ", "ψηφιδωτο", "Calacatta", "e", " kore "],
   en: ["stone", "kronos", "Florim", "pierre vive", "washbasin", "mosaic", "decorative tile", "Calacatta", "a"],
 };
 
-/** What the system shows for a query: each group's title, and the name and line of each result. */
+/** What the original's search shows for a query: each group's title, and the name and line of each result. */
 interface Shown {
   readonly groups: readonly string[];
   readonly results: readonly string[];
@@ -43,7 +46,7 @@ function shownBy(html: string): Shown {
 
 const pages = new Map<Lang, SystemSearchPage>();
 
-/** The system's search in lang, mounted once per language and typed into for each query. */
+/** The original's search in lang, mounted once per language and typed into for each query. */
 function systemShows(lang: Lang, query: string): Shown {
   const page = pages.get(lang) ?? mountSystemSearch(lang, (render) => render("searchPanel", { lang }));
   pages.set(lang, page);

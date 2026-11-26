@@ -1,8 +1,9 @@
-// Step 1.9: the enquiry form's checks and state, as pure functions (components/ui/EnquiryForm: validation.ts and
-// form-state.ts). The checks are bundle.js's bindForms: a text field holds more than spaces; an email address is
-// something, @, something, a dot, something, with no spaces; the consent box is ticked. The state keeps a fixed field's
-// last message, keeps each attached product once, ignores a showroom the form does not offer and rewrites a field's
-// aria-describedby as setErr does. The whole form is compared with the system's in tests/behaviour/enquiry-form*.
+// The enquiry form's checks and state, as pure functions (components/ui/EnquiryForm: validation.ts and form-state.ts).
+// The checks are those of the original design package's bindForms (bundle.js): a text field holds more than spaces; an
+// email address is something, @, something, a dot, something, with no spaces; the consent box is ticked. The state
+// keeps a fixed field's last message, keeps each attached product once, ignores a showroom the form does not offer and
+// rewrites a field's aria-describedby as the original's setErr does. The whole form is compared with the original's in
+// tests/behaviour/enquiry-form*.
 import { describe, expect, it } from "vitest";
 import {
   describedBy,
