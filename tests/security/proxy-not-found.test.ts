@@ -47,7 +47,7 @@ describe("an address that names no page and no file", () => {
     expect(response.headers.get("content-security-policy")).toMatch(/'nonce-[A-Za-z0-9+/]+={0,2}'/u);
   });
 
-  it("passes every file path on as before", () => {
+  it("passes every file path on untouched", () => {
     for (const path of ["/robots.txt", "/sitemap.xml", "/media/kronos/kore/kore-p4-1.webp", "/brands/fantini.svg", "/_next/static/chunks/a.js"]) {
       expect(call(path).headers.get("x-middleware-next")).toBe("1");
     }

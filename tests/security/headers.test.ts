@@ -198,7 +198,7 @@ describe("the headers of every response", () => {
     }
   });
 
-  it("names no feature Chrome does not recognise, which it reports on every page (round 17, A-30)", () => {
+  it("names no feature Chrome does not recognise, which it reports on every page", () => {
     const value = commonSecurityHeaders("production").find((header) => header.key === "Permissions-Policy")?.value ?? "";
     expect(value.split(", ")).not.toContain("bluetooth=()");
   });

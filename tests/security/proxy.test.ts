@@ -132,7 +132,7 @@ describe("proxy.ts", () => {
     }
   });
 
-  it("gives every page the old matcher handled the page policy still, and a dotted path that is no file the small Not found", () => {
+  it("counts as a page, with the page policy, every path a matcher for pages alone takes, and gives a dotted path that is no file the small Not found", () => {
     for (const path of PATHS) if (ranOnBefore(path)) expect(isFilePath(path)).toBe(false);
     for (const path of ["/nope.html", "/products/a.b", "/favicon.ico", "/x.js"]) {
       const response = call(path);
@@ -208,7 +208,7 @@ describe("proxy.ts", () => {
   it.each([
     ["an escaped letter", "/collections/kr%6Fnos-kore", `${ORIGIN}/el/collections/kronos-kore`],
     ["an escaped space", "/x%20y", `${ORIGIN}/el/x%20y`],
-  ])("routes a path with %s as before", (_label, path, rewrite) => {
+  ])("routes a path with %s as any other", (_label, path, rewrite) => {
     expect(call(path).headers.get("x-middleware-rewrite")).toBe(rewrite);
   });
 });

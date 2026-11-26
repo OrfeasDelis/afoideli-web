@@ -128,7 +128,7 @@ describe("the health check of a project folder", () => {
     expect(logged).toEqual([]);
   }, 30_000);
 
-  it("reports a content folder that fails its check, as one truncated record makes every page fail (CD-06)", async () => {
+  it("reports a content folder that fails its check, as one truncated record makes every page fail", async () => {
     const root = mkdtempSync(join(tmpdir(), "health-"));
     made.push(root);
     mkdirSync(join(root, "content", "collections"), { recursive: true });

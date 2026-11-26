@@ -62,7 +62,7 @@ describe("proxy.ts and the site's redirects", () => {
     expect(call("/proionta/other.html").status).toBe(404);
   });
 
-  it("routes every other address as before", async () => {
+  it("leaves every other address to next-intl's routing", async () => {
     const call = await proxyWith();
     expect(call("/collections/kronos-kore").headers.get("x-middleware-rewrite")).toBe(`${ORIGIN}/el/collections/kronos-kore`);
     expect(call("/proionta/plakakia").headers.get("x-middleware-rewrite")).toBe(`${ORIGIN}/el/proionta/plakakia`);
