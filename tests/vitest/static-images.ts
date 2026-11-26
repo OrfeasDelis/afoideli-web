@@ -1,9 +1,9 @@
-// Static image imports under Vitest, as Next.js gives them (step 1.7). Next.js turns `import logo from "….svg"` (and
-// png, jpg, gif, webp, avif, ico and bmp files) into next/image's StaticImageData: the file's public address with its
-// intrinsic width and height. Vite would give an address string instead, so this plugin gives the same object: the
-// address under /_next/static/media/ (Next.js adds a content hash to the file name, which no test reads) and the size
-// Next.js measures. The raster files Next.js also gives blur data for; the site never asks for a blur placeholder.
-// An import with a query (?raw, ?url) keeps Vite's own handling.
+// Static image imports under Vitest, as Next.js gives them. Next.js turns `import logo from "….svg"` (and png, jpg,
+// gif, webp, avif, ico and bmp files) into next/image's StaticImageData: the file's public address with its intrinsic
+// width and height. Vite would give an address string instead, so this plugin gives the same object: the address
+// under /_next/static/media/ (Next.js adds a content hash to the file name, which no test reads) and the size Next.js
+// measures. The raster files Next.js also gives blur data for; the site never asks for a blur placeholder. An import
+// with a query (?raw, ?url) keeps Vite's own handling.
 import { basename } from "node:path";
 import type { Plugin } from "vite";
 import { measureImage, type ImageSize } from "./image-size.ts";

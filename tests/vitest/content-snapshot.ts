@@ -1,12 +1,12 @@
-// One load of content/ for a whole test run (wave 8, CD-13). Some seventy test files read the real catalogue through
-// @/lib/content, and each paid, inside whichever of its tests asked first, for reading content/, validating every
-// record, checking every picture under public/ and freezing the result: 0.4 to 0.8 s of a CPU today, several seconds on
-// a busy machine, and more with every collection, until that first test outlasted its 5-second limit. The run's global
-// setup now does it once, with the content layer's own reader and checks at the review stage, and writes the checked set
-// to a file (content-snapshot-global.ts); in each test file, the JSON source of that same content folder, public folder
-// and stage serves that set, read and frozen on its first question (content-snapshot-setup.ts). Any other folder or
-// stage, a content/ that fails its checks and a run with VITEST_CONTENT_SNAPSHOT=off read content/ for themselves, as
-// before.
+// One load of content/ for a whole test run. Some seventy test files read the real catalogue through @/lib/content,
+// and each would pay, inside whichever of its tests asked first, for reading content/, validating every record,
+// checking every picture under public/ and freezing the result: 0.4 to 0.8 s of a CPU, several seconds on a busy
+// machine, and more with every collection, enough for that first test to outlast its 5-second limit. So the run's
+// global setup does it once, with the content layer's own reader and checks at the review stage, and writes the
+// checked set to a file (content-snapshot-global.ts); in each test file, the JSON source of that same content folder,
+// public folder and stage serves that set, read and frozen on its first question (content-snapshot-setup.ts). Any
+// other folder or stage, a content/ that fails its checks and a run with VITEST_CONTENT_SNAPSHOT=off read content/ for
+// themselves.
 import { mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
@@ -40,7 +40,7 @@ const STAGE: Stage = "review";
 /**
  * Reads and checks `root`/content against `root`/public once, as the JSON source does, and writes the checked set to a
  * temporary file. Null when the switch is off, and when content/ fails its checks: every test that reads it then says
- * why, through the real reader, as before.
+ * why, through the real reader.
  */
 export async function writeContentSnapshot(root: string, env: Readonly<Record<string, string | undefined>> = process.env): Promise<ContentSnapshot | null> {
   if (env.VITEST_CONTENT_SNAPSHOT === "off") return null;

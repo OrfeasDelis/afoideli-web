@@ -1,10 +1,9 @@
-// npm run check, the gate before a merge (CLAUDE.md 8), and the coverage step the owner asked for on 2026-11-22 (wave 8,
-// CN-29: "Make coverage of the server-side code a step of the gate"). The gate runs the suite once, with coverage of the
-// server-side code; each server-side folder has a threshold on all four figures; and every server-side file lies under
-// one of them, so that a new folder of server code is noticed, measured and given its threshold. Its end-to-end step runs
-// the Chromium projects only (the owner, 2026-11-23: "Chrome only is enough"); Firefox and WebKit stay in the
-// configuration, for npm run e2e:all on a machine that has them. Its servers ignore the site password and the agent
-// API's keys that .env.local may hold, as verify's server does ("The tests ignore the password, as the site check does").
+// npm run check, the gate before a merge (package.json), whose steps include coverage of the server-side code, by the
+// owner's decision. The gate runs the suite once, with coverage of the server-side code; each server-side folder has a
+// threshold on all four figures; and every server-side file lies under one of them, so that a new folder of server
+// code is noticed, measured and given its threshold. Its end-to-end step runs the Chromium projects only, by the
+// owner's decision; Firefox and WebKit stay in the configuration, for npm run e2e:all on a machine that has them. Its
+// servers ignore the site password and the agent API's keys that .env.local may hold, as verify's server does.
 import { execFileSync } from "node:child_process";
 import { createHash, randomBytes } from "node:crypto";
 import { existsSync, mkdtempSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from "node:fs";
@@ -116,8 +115,7 @@ describe("the end-to-end step", () => {
 });
 
 // The downloader's own test (scraping/_fetch/test_fetch.py) is a command of its own, run when the downloader changes, and
-// no step of the gate, so that Python is no requirement of npm run check (the owner, 2026-11-23: "A separate command, run
-// when the downloader changes").
+// no step of the gate, so that Python is no requirement of npm run check.
 describe("the downloader's test", () => {
   it("runs as npm run test:fetch, which the gate does not run", () => {
     expect(scripts["test:fetch"]).toBe("python3 scraping/_fetch/test_fetch.py");

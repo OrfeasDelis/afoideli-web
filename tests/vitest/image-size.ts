@@ -1,7 +1,7 @@
-// Image sizes as Next.js measures them (step 1.7): with Next.js's own copy of image-size, which its static image
-// imports and its image optimizer use (next/dist/server/image-optimizer.js, getImageSize). Tests measure the vendored
-// files with it, so that a width and height in a test are the ones Next.js gives the same file. It is loaded through
-// createRequire because the compiled package ships no types; what it returns is checked here.
+// Image sizes as Next.js measures them: with Next.js's own copy of image-size, which its static image imports and its
+// image optimizer use (next/dist/server/image-optimizer.js, getImageSize). Tests measure the vendored files with it, so
+// that a width and height in a test are the ones Next.js gives the same file. It is loaded through createRequire
+// because the compiled package ships no types; what it returns is checked here.
 import { readFileSync } from "node:fs";
 import { createRequire } from "node:module";
 
@@ -22,7 +22,7 @@ function isMeasure(value: unknown): value is Measure {
 /**
  * A file's intrinsic size in pixels; throws when it has none (not an image, or an SVG without a size). The bytes are
  * copied into the global Uint8Array: image-size checks `instanceof Uint8Array`, and under Vitest's jsdom environment
- * (the behaviour tests of step 1.9) that global is jsdom's, which Node's Buffer is not an instance of.
+ * (the behaviour tests, tests/behaviour) that global is jsdom's, which Node's Buffer is not an instance of.
  */
 export function measureImage(file: string): ImageSize {
   if (!isMeasure(imageSize)) throw new Error("next/dist/compiled/image-size did not load as a function");

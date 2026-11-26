@@ -1,7 +1,7 @@
-// tests/vitest/content-snapshot.ts: the run's one checked load of content/ (wave 8, CD-13). It must answer exactly what the
-// JSON source answers when it reads content/ for itself, frozen as that is; it must serve only the run's own content
-// folder, public folder and stage, leaving every other to the real reader; and a content/ that fails its checks, or the
-// switch VITEST_CONTENT_SNAPSHOT=off, must leave every test to read content/ for itself.
+// tests/vitest/content-snapshot.ts: the run's one checked load of content/. It must answer exactly what the JSON
+// source answers when it reads content/ for itself, frozen as that is; it must serve only the run's own content folder,
+// public folder and stage, leaving every other to the real reader; and a content/ that fails its checks, or the switch
+// VITEST_CONTENT_SNAPSHOT=off, must leave every test to read content/ for itself.
 import { existsSync, mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
