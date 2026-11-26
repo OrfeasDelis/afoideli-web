@@ -4,10 +4,10 @@
 // case), so that a value the environment accepts never stops the build; any other value stops with the variable's name, so
 // that a mistyped switch never turns the route on or off unnoticed.
 //
-// The switch is the build's. next.config.ts hands both variables to the build through `env`, and
-// Next.js writes the build's values in place of each literal process.env.NAME read below, in the pages it prerenders
-// and in those it renders on demand alike: a build made with the route off answers Not found at every address of it,
-// and one made with the route on serves it, whatever environment the server runs in. Read them in no other form
+// The switch is the build's. next.config.ts hands both variables to the build through `env`, and Next.js writes the
+// build's values in place of each literal process.env.NAME read below, in the pages it prerenders and in those it
+// renders on demand alike: a build made with the route off answers Not found at every address of it, and one made with
+// the route on serves it, whatever environment the server runs in. Read them in no other form
 // (tests/lib/preview.test.ts): a read of process.env as a whole would see the server's environment. lib/stage-guard.ts
 // compares these built values with the environment the server runs in, and the site refuses to run when they differ.
 import * as z from "zod";
