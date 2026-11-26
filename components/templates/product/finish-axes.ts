@@ -1,8 +1,8 @@
-// Finishes the maker names as pairs or triples (round 17): Decor Walther's KR TAB lists 36 finishes, each a glass colour
-// and a handle («Crystal clear / Chrome»), its STONE HTE 16, each a colour, a metal and a width («Matte White / Chrome /
-// 30 cm»). The sheet then offers one choice per part instead of the list of every pair: these are its rules, pure, and
+// Finishes the maker names as pairs or triples: Decor Walther's KR TAB lists 36 finishes, each a glass colour and a
+// handle («Crystal clear / Chrome»), its STONE HTE 16, each a colour, a metal and a width («Matte White / Chrome / 30
+// cm»). The sheet then offers one choice per part instead of the list of every pair: these are its rules, pure, and
 // free of anything the browser should not load (the client component that draws the choice imports them). A pair the
-// maker does not list is not offered as a fact: it is asked for («Κατόπιν ερωτήματος»), the system's unknown state.
+// maker does not list is not offered as a fact: it is asked for («Κατόπιν ερωτήματος»), the swatch's unknown state.
 
 /** The maker's separator between a finish's parts. */
 export const PART_SEPARATOR = " / ";

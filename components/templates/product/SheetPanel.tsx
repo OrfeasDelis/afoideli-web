@@ -14,7 +14,7 @@ import { finishAxes } from "./finish-axes";
 import { SheetAxes } from "./SheetAxes";
 import { SheetOptions } from "./SheetOptions";
 
-/** A code printed as a pattern, the parts left to be completed marked, and named for assistive technology (round 17). */
+/** A code printed as a pattern, the parts left to be completed marked, and named for assistive technology. */
 function CodeValue({ parts }: { readonly parts: readonly CodePart[] }): ReactElement {
   const t = useTranslations("site.product");
   return (
@@ -33,7 +33,7 @@ function CodeValue({ parts }: { readonly parts: readonly CodePart[] }): ReactEle
   );
 }
 
-/** A fact's value, or its printed bullets each on a line of its own, or a code's pattern with its parts marked (round 17). */
+/** A fact's value, or its printed bullets each on a line of its own, or a code's pattern with its parts marked. */
 function FactValue({ label, value }: { readonly label: string; readonly value: string }): ReactElement {
   const pattern = codePattern(label, value);
   if (pattern !== null) return <CodeValue parts={pattern} />;
@@ -49,8 +49,8 @@ function FactValue({ label, value }: { readonly label: string; readonly value: s
 }
 
 /**
- * A model's versions (round 17): one row per version, the measures the record prints for each as columns, in a table that
- * scrolls inside a labelled region with its first column pinned, as the sizes' table does.
+ * A model's versions: one row per version, the measures the record prints for each as columns, in a table that scrolls
+ * inside a labelled region with its first column pinned, as the sizes' table does.
  */
 function VersionsTable({ table }: { readonly table: VersionTable }): ReactElement {
   const t = useTranslations("site.product");
@@ -122,7 +122,7 @@ function FactsBlock({ view }: { readonly view: ProductView }): ReactElement {
 function SizesTable({ rows, legend }: { readonly rows: readonly SizeRow[]; readonly legend: string | undefined }): ReactElement {
   const ds = useTranslations("ds");
   const t = useTranslations("site.product");
-  // Round 17, wave 5: «(cm)» only when no row prints its size in millimetres or metres, as the collection's matrix.
+  // «(cm)» only when no row prints its size in millimetres or metres, as the collection's matrix.
   const unit = headingUnit(rows.map((row) => row.size));
   return (
     <div className="fb-product-sizes">
@@ -161,8 +161,8 @@ function SizesTable({ rows, legend }: { readonly rows: readonly SizeRow[]; reado
 function OptionsBlock({ view }: { readonly view: ProductView }): ReactElement {
   const t = useTranslations("site.product");
   const rows = sizeRows(view);
-  // Round 17: finishes the maker names as pairs are chosen one part at a time (finish-axes.ts); any others, as a list.
-  // Wave 5: a furniture finish without a swatch shows its own sample in its chip (sampledFinishes).
+  // Finishes the maker names as pairs are chosen one part at a time (finish-axes.ts); any others, as a list. A
+  // furniture finish without a swatch shows its own sample in its chip (sampledFinishes).
   const finishes = sampledFinishes(view);
   const axes = finishAxes(finishes);
   return (
@@ -177,8 +177,9 @@ function OptionsBlock({ view }: { readonly view: ProductView }): ReactElement {
 }
 
 /**
- * The one action's words: the system's, for the request the sheet makes. The action stands beside the product's name and
- * photograph, so it does not repeat the name (CLAUDE.md 4: buttons name the product when they sit away from it).
+ * The one action's words for the request the sheet makes (the ds messages). The action stands beside the product's name
+ * and photograph, so it does not repeat the name: by the content rules a button names the product only when it sits
+ * away from it.
  */
 function useActionLabel(request: EnquiryType): string {
   const ds = useTranslations("ds");

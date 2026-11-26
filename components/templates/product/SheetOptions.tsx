@@ -1,11 +1,11 @@
 "use client";
-// The sheet's finishes: one system swatch group per option group (a radiogroup with a roving tabindex, arrow keys, the
-// legend repeating the choice, «Εμφάνιση όλων (n)» past eight), all holding the page's one shared selection, so a finish
+// The sheet's finishes: one swatch group per option group (a radiogroup with a roving tabindex, arrow keys, the legend
+// repeating the choice, «Εμφάνιση όλων (n)» past eight), all holding the page's one shared selection, so a finish
 // chosen in any group shows its photograph on the stage; several groups take the small chip and show four each
-// (groupDisplay). The three states stay the system's swatch's: unavailable is
-// struck through, dimmed, aria-disabled and reads «Μη διαθέσιμο»; unknown has a dashed outline and reads «Κατόπιν
-// ερωτήματος» unless the record gives a note. One status line under the groups says which photograph is shown, or that
-// the finish has none (the words of site.finishLink).
+// (groupDisplay). The three states stay the swatch's: unavailable is struck through, dimmed, aria-disabled and reads
+// «Μη διαθέσιμο»; unknown has a dashed outline and reads «Κατόπιν ερωτήματος» unless the record gives a note. One
+// status line under the groups says which photograph is shown, or that the finish has none (the words of
+// site.finishLink).
 import { useTranslations } from "next-intl";
 import type { MouseEvent, ReactElement } from "react";
 import { SwatchGroup } from "@/components/ui/Swatch";

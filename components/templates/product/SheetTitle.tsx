@@ -1,7 +1,7 @@
-// The sheet's title row, across the page and before the photographs (the client's decision, CLAUDE.md 7: Product opens
-// with a title row, then the images): the breadcrumb, then the brand and the collection as the kicker, the product's
-// name as the page's one h1 at a compact step, and the record's one-line summary beside it from 1050px. The record has
-// no code apart from its name (an article's name is its code); a finish's code stands under the finish.
+// The sheet's title row, across the page and before the photographs (by the owner's decision a product page opens with
+// a title row, then the images): the breadcrumb, then the brand and the collection as the kicker, the product's name as
+// the page's one h1 at a compact step, and the record's one-line summary beside it from 761px. The record has no code
+// apart from its name (an article's name is its code); a finish's code stands under the finish.
 import Link from "next/link";
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
@@ -12,15 +12,15 @@ import { useSiteLocale } from "@/components/site/i18n";
 import type { ProductView } from "@/lib/content";
 import { sheetBack } from "./sheet-back";
 
-/** The brand, linked where the prototype has its page, and the collection, linked to its page. */
+/** The brand, linked where the site has its page, and the collection, linked to its page. */
 function Kicker({ view }: { readonly view: ProductView }): ReactElement {
-  // The view's own address, in the page's language: every brand record has its page since round 17; a demo view's brand
-  // without one reads the shared «not built» page, in either language.
+  // The view's own address, in the page's language; a brand without a page of its own (a demo product's) has the shared
+  // «not built» page's address, in either language.
   const brand = view.brand.href;
   const { collection } = view;
   return (
     <p className="kicker">
-      {/* A brand the prototype has no page for is named, never linked to the shared «not built» page. */}
+      {/* A brand the site has no page for is named, never linked to the shared «not built» page. */}
       {isSoon(brand) ? view.brand.name : <Link href={brand}>{view.brand.name}</Link>}
       {collection === null ? null : (
         <>

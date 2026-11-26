@@ -1,6 +1,6 @@
-// Where the product sheet's trail leads back to. Round 17 moved it out of model.ts: the sheet's options, a client component,
-// read model.ts, and this is the one rule there that reaches the prototype's navigation, which reads the message files (a
-// category's name, site.categories) and the demo dataset; neither belongs in the browser's bundle
+// Where the product sheet's trail leads back to. It stands apart from model.ts, which the sheet's options (a client
+// component) import: this rule reaches the pages' navigation (components/pages/record-back.ts), which reads the message
+// files (a category's name, site.categories) and the demo dataset, and neither belongs in the browser's bundle
 // (tests/site/server-messages.test.ts).
 import { recordBack, type RecordBack } from "@/components/pages/record-back";
 import type { ProductView } from "@/lib/content";

@@ -1,11 +1,10 @@
-// The product sheet's model (round 13, task C; every product's page since round 14, task E): one template for every
-// product, so these rules are its whole logic, pure and tested (tests/templates/product-model.test.ts). The sheet has a
-// fixed order: the title row, the photographs beside one column of blocks (the facts, the options, the action), then the
-// technical data with the files, the related products and the enquiry band. A block or section appears only when the
-// record declares data for it; the facts state only what the record states, each once; nothing branches on a slug or a
-// brand. Content arrives only through the view; the sheet's own words are messages (site.product), given in the page's
-// language by the component (round 17). The sheet has no configurator slot (round 17, wave 9, the owner: "Remove it; a
-// future configurator brings its own").
+// The product sheet's model: one template for every product, so these rules are its whole logic, pure and tested
+// (tests/templates/product-model.test.ts). The sheet has a fixed order: the title row, the photographs beside one
+// column of blocks (the facts, the action, the options), then the technical data with the files, the related products
+// and the enquiry band. A block or section appears only when the record has data for it; the facts state only what the
+// record states, each once; nothing branches on a slug or a brand. Content arrives only through the view; the sheet's
+// own words are messages (site.product), given in the page's language by the component. The sheet has no configurator
+// slot.
 import type { GalleryImage } from "@/components/ui/Gallery/types";
 import type { SwatchOption } from "@/components/ui/Swatch";
 import type { FinishChoice } from "@/components/site/finish-link";
@@ -17,7 +16,7 @@ import { arrangeFacts, familyOf, gripName, legendLine, primaryRequest, swatchOpt
 // ---------------------------------------------------------------- which blocks and sections
 
 /** The blocks of the column beside the photographs, in their one order: the action under the facts, never held over the
- * options at the window's foot (A-05), so the first view carries it and covers nothing. */
+ * options at the window's foot, so the first view carries it and covers nothing. */
 export type PanelBlock = "facts" | "options" | "action";
 export const PANEL_ORDER: readonly PanelBlock[] = ["facts", "action", "options"];
 
@@ -25,7 +24,7 @@ export const PANEL_ORDER: readonly PanelBlock[] = ["facts", "action", "options"]
 export type SheetSection = "documents" | "related";
 export const SHEET_SECTION_ORDER: readonly SheetSection[] = ["documents", "related"];
 
-/** The stage: the system's placeholder, one photograph in its frame, or the gallery with its thumbnails. */
+/** The stage: the placeholder, one photograph in its frame, or the gallery with its thumbnails. */
 export type StageMode = "pending" | "single" | "gallery";
 
 export interface SheetPlan {
@@ -46,7 +45,7 @@ export interface SheetFacts {
   readonly notes: readonly string[];
   /** What a set includes, what is sold separately and what the photograph shows besides it. */
   readonly scope?: SetScopeView;
-  /** The model's versions and the measures the record prints for each (round 17). */
+  /** The model's versions and the measures the record prints for each. */
   readonly versions?: VersionTable;
 }
 
@@ -69,7 +68,7 @@ export function sheetFacts(view: ProductView, t: Translate): SheetFacts {
   return { facts, notes, ...(scope === undefined ? {} : { scope }), ...(versions === undefined ? {} : { versions: versions.table }) };
 }
 
-// ---------------------------------------------------------------- a model's versions (round 17)
+// ---------------------------------------------------------------- a model's versions
 
 /** A model's versions as a table: the measures it prints for each (the columns) and each version's values. */
 export interface VersionTable {
@@ -81,10 +80,10 @@ export interface VersionTable {
 const PER_VERSION = /^(.+?),\s+(.+)$/u;
 
 /**
- * Round 17: the key facts a record prints for each version of its model (Effe's Yoku S: «Διαστάσεις, Yoku S 105» to «…,
- * Yoku S 45»), as a table of versions by measure; undefined unless two facts or more name a version, a version being
- * named after the model (its name begins with the product's), so that «Ελάχιστη παροχή, δέσμη βροχής», a measure per
- * jet, stays a fact. A version the record does not print a measure for leaves its cell empty, never filled.
+ * The key facts a record prints for each version of its model (Effe's Yoku S: «Διαστάσεις, Yoku S 105» to «…, Yoku S
+ * 45»), as a table of versions by measure; undefined unless two facts or more name a version, a version being named
+ * after the model (its name begins with the product's), so that «Ελάχιστη παροχή, δέσμη βροχής», a measure per jet,
+ * stays a fact. A version the record does not print a measure for leaves its cell empty, never filled.
  */
 export function productVersions(view: Pick<ProductView, "name" | "keyFacts">): { readonly table: VersionTable; readonly facts: readonly SpecRowView[] } | undefined {
   const model = view.name.toLocaleLowerCase("el");
@@ -105,9 +104,9 @@ export function productVersions(view: Pick<ProductView, "name" | "keyFacts">): {
 }
 
 /**
- * Round 17: a fact's value printed as bullets («•με υπερχείλιση •με πρόβλεψη για δύο/έξι οπές μπαταρίας», Flaminia's data
- * sheets), each item as printed, so the sheet sets each on a line of its own; null for a value that is not two bullets or
- * more, which stays as it is.
+ * A fact's value printed as bullets («•με υπερχείλιση •με πρόβλεψη για δύο/έξι οπές μπαταρίας», Flaminia's data
+ * sheets), each item as printed, so the sheet sets each on a line of its own; null for a value that is not two bullets
+ * or more, which stays as it is.
  */
 export function bulletItems(value: string): readonly string[] | null {
   if (!value.includes("•")) return null;
@@ -130,9 +129,9 @@ const CODE_LABELS: readonly string[] = ["κωδικός", "κωδικοί", "cod
 const CODE_SLOT = /#+|([a-z])\1{2,}/gu;
 
 /**
- * Round 17: a code printed as a pattern (Tubes's «TE# 1400 tttt», «ZATEL# xxxx»: the data sheet's «how to compose and
- * complete the model code»), split into the parts it prints and those left to be completed, so the sheet can mark the
- * latter; null for a fact that is no code, or a code with nothing to complete.
+ * A code printed as a pattern (Tubes's «TE# 1400 tttt», «ZATEL# xxxx»: the data sheet's «how to compose and complete
+ * the model code»), split into the parts it prints and those left to be completed, so the sheet can mark the latter;
+ * null for a fact that is no code, or a code with nothing to complete.
  */
 export function codePattern(label: string, value: string): readonly CodePart[] | null {
   if (!CODE_LABELS.includes(label.trim().toLocaleLowerCase("el"))) return null;
@@ -181,7 +180,7 @@ function notesNameGroups(finishes: readonly OptionView[]): boolean {
 /**
  * The finishes as option groups: by the record's own group when it gives one; by their note when the notes name the
  * supplier's groups, so the group's name is said once, as the legend, and not under every option; else one group, each
- * option with its note (its code) under its name. The three states stay the system's swatch's.
+ * option with its note (its code) under its name. The three states stay the swatch's.
  */
 export function finishGroups(finishes: readonly OptionView[], t: Translate): readonly FinishGroup[] {
   if (finishes.length === 0) return [];
@@ -194,16 +193,16 @@ export function finishGroups(finishes: readonly OptionView[], t: Translate): rea
 /** How many options each of several groups shows before «Εμφάνιση όλων (n)». */
 export const GROUP_SHOWN = 4;
 
-/** A group's chips: the system's swatch size and how many show before the rest (undefined: the system's default). */
+/** A group's chips: the swatch size and how many show before the rest (undefined: the swatch group's default). */
 export interface GroupDisplay {
   readonly size?: "sm";
   readonly max?: number;
 }
 
 /**
- * One group keeps the system's swatches (eight, then «Εμφάνιση όλων»). Several groups take the small chip and show
- * their first four each, so every group and the action stay on the first screen; a group of five shows all five rather
- * than hide one behind a button.
+ * One group keeps the swatch group's defaults (eight, then «Εμφάνιση όλων»). Several groups take the small chip and
+ * show their first four each, so every group and the action stay on the first screen; a group of five shows all five
+ * rather than hide one behind a button.
  */
 export function groupDisplay(groupCount: number, optionCount: number): GroupDisplay {
   if (groupCount <= 1) return {};
@@ -220,8 +219,9 @@ export interface SizeRow {
 }
 
 /**
- * A finish's name in a code line; with its group when another finish has the same name. The content check (rule-3)
- * holds every code's key to a finish of the record, so the id stands only for a record that has not passed it.
+ * A finish's name in a code line; with its group when another finish has the same name. The content check (rule-3 in
+ * lib/content/integrity/keys.ts) holds every code's key to a finish of the record, so the id stands only for a record
+ * that has not passed it.
  */
 function finishLabel(finishes: readonly OptionView[], id: string): string {
   const finish = finishes.find((candidate) => candidate.id === id);
@@ -275,18 +275,19 @@ export function stagePictures(view: ProductView): StagePictures {
 }
 
 /**
- * Round 17, wave 5: where the stage opens. On the first finish's photograph (`finish`), where a finish's photograph shows
- * the product in that finish; on the product's own first photograph (`product`) in a family whose finish photographs are
- * samples of the material (Family.finishPhotos, bathroom furniture), so that a washbasin's page opens on the washbasin.
+ * Where the stage opens. On the first finish's photograph (`finish`), where a finish's photograph shows the product in
+ * that finish; on the product's own first photograph (`product`) in a family whose finish photographs are samples of
+ * the material (Family.finishPhotos, bathroom furniture), so that a washbasin's page opens on the washbasin.
  */
 export function stageOpening(view: Pick<ProductView, "category">): "finish" | "product" {
   return familyOf(view.category ?? null).finishPhotos === "sample" ? "product" : "finish";
 }
 
 /**
- * Round 17, wave 5: the finishes as the swatch group shows them. In a family whose finish photographs are samples of the
- * material, a finish the record gives no swatch shows its own sample, the gallery picture its record ties it to, in its
- * chip (CLAUDE.md: the manufacturer's material image, never a painted colour); every other finish stays as its record has it.
+ * The finishes as the swatch group shows them. In a family whose finish photographs are samples of the material, a
+ * finish the record gives no swatch shows its own sample, the gallery picture its record ties it to, in its chip (the
+ * design rules want the manufacturer's material image, never a painted colour); every other finish stays as its record
+ * has it.
  */
 export function sampledFinishes(view: Pick<ProductView, "category" | "finishes" | "gallery">): readonly OptionView[] {
   if (stageOpening(view) !== "product") return view.finishes;
@@ -297,9 +298,9 @@ export function sampledFinishes(view: Pick<ProductView, "category" | "finishes" 
 }
 
 /**
- * Round 17, wave 5: whether the stage reads its photographs with the trim test (TrimProbe), in a family whose renders stand
- * in the wide frame (Family.renders, bathroom furniture): a render small in a large plain ground fills the stage as far as
- * only ground is lost (Inda's washbasin tops), and a picture on a plain ground that the frame would crop is contained (a
+ * Whether the stage reads its photographs with the trim test (TrimProbe), in a family whose renders stand in the wide
+ * frame (Family.renders, bathroom furniture): a render small in a large plain ground fills the stage as far as only
+ * ground is lost (Inda's washbasin tops), and a picture on a plain ground that the frame would crop is contained (a
  * Zebis model's dimensioned drawing among its room photographs); a photograph stays as the gallery draws it.
  */
 export function probesStage(view: Pick<ProductView, "category">): boolean {
@@ -310,9 +311,9 @@ export function probesStage(view: Pick<ProductView, "category">): boolean {
 const EDITORIAL = 3 / 2;
 
 /**
- * The frame of the stage's one picture (round 17, wave 5): the editorial 3:2, or the system's square frame for a family
- * that asks for its own (wall panels, stage: "own") when the one picture is contained (a drawing, an isolated product)
- * and narrower than the editorial frame, so that an upright drawing is not drawn small in a wide frame of stone.
+ * The frame of the stage's one picture: the editorial 3:2, or the square frame for a family that asks for its own (wall
+ * panels, stage: "own") when the one picture is contained (a drawing, an isolated product) and narrower than the
+ * editorial frame, so that an upright drawing is not drawn small in a wide frame of stone.
  */
 export function stageFrame(view: Pick<ProductView, "category" | "imageMode">, pictures: readonly Pick<StagePicture, "image">[]): "3x2" | "1x1" {
   const [only] = pictures;

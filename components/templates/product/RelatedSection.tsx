@@ -1,8 +1,8 @@
-// The related products the record names, as one compact row of the system's model cards (four across from 1050px, three,
-// two on phones), each a photograph, the name as its one link, its function line and the save toggle. Where every card
-// is the product's own brand, the brand line is left to the page, which states it once in the kicker. Round 17: a related
-// product with no photograph (a radiator's shelves and thermostats, a WC's seat, which their makers show in no picture of
-// their own) is listed as a line, its name, its type and its save toggle, after the cards, never as a card's empty frame.
+// The related products the record names, as one compact row of model cards (four across from 1051px, three, two on
+// phones), each a photograph, the name as its one link, its function line and the save toggle. Where every card is the
+// product's own brand, the brand line is left to the page, which states it once in the kicker. A related product with
+// no photograph (a radiator's shelves and thermostats, a WC's seat, which their makers show in no picture of their own)
+// is listed as a line, its name, its type and its save toggle, after the cards, never as a card's empty frame.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { ModelCard } from "@/components/ui/ModelCard";

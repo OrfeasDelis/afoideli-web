@@ -1,7 +1,7 @@
 "use client";
-// The sheet's photograph stage, in the editorial frame: the system's placeholder when no photograph has a file; one
-// photograph in its frame with its caption; or the system's gallery (stage, counter, previous and next, thumbnails that
-// are buttons with aria-current, ← and → while it has focus, the polite announcement) with the record's caption of the
+// The sheet's photograph stage, in the editorial frame: the placeholder when no photograph has a file; one photograph
+// in its frame with its caption; or the Gallery component (stage, counter, previous and next, thumbnails that are
+// buttons with aria-current, ← and → while it has focus, the polite announcement) with the record's caption of the
 // photograph shown under it. The gallery's choice is the page's shared selection (FinishLinkProvider), so a finish
 // chosen in the panel shows its photograph here. An isolated product or a drawing is contained, never cropped.
 import type { ReactElement } from "react";
@@ -17,7 +17,7 @@ export interface SheetStageProps {
   readonly pictures: readonly StagePicture[];
   /** The record shows an isolated product or a drawing: contained on the ground, never cropped. */
   readonly contain: boolean;
-  /** The one picture's frame (stageFrame): the editorial 3:2, or the square frame for an upright drawing (round 17, wave 5). */
+  /** The one picture's frame (stageFrame): the editorial 3:2, or the square frame for an upright drawing. */
   readonly ratio?: "3x2" | "1x1";
 }
 

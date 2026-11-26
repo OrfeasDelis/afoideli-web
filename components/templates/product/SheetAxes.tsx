@@ -1,12 +1,12 @@
 "use client";
-// Finishes the maker names as pairs or triples, chosen one part at a time (round 17; finish-axes.ts holds the rules): one
-// system swatch group per part, its values by name (the parts have no material image of their own), its legend the part's
-// name where the record gives one for every part («Γυαλί», «Λαβή»; q-axis-names), else «Επιλογή 1», «Επιλογή 2», each a radio group
-// with a roving tabindex and its legend repeating the choice. A value the maker does not list with the other parts as
-// chosen reads «Κατόπιν ερωτήματος», with the system's dashed outline, and stays choosable. One status line under the
-// groups names the finish chosen and its note (the article number), or the pair the maker does not list as asked for. A
-// listed pair is the page's shared selection, so its photograph, where the record ties one, shows on the stage; a
-// photograph chosen in the gallery chooses its finish's parts here.
+// Finishes the maker names as pairs or triples, chosen one part at a time (finish-axes.ts holds the rules): one swatch
+// group per part, its values by name (the parts have no material image of their own), its legend the part's name where
+// the record gives one for every part («Γυαλί», «Λαβή»), else «Επιλογή 1», «Επιλογή 2», each a radio group with a
+// roving tabindex and its legend repeating the choice. A value the maker does not list with the other parts as chosen
+// reads «Κατόπιν ερωτήματος», with the swatch's dashed outline, and stays choosable. One status line under the groups
+// names the finish chosen and its note (the article number), or the pair the maker does not list as asked for. A listed
+// pair is the page's shared selection, so its photograph, where the record ties one, shows on the stage; a photograph
+// chosen in the gallery chooses its finish's parts here.
 import { useTranslations } from "next-intl";
 import { useState, type ReactElement } from "react";
 import { SwatchGroup } from "@/components/ui/Swatch";

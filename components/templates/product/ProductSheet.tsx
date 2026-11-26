@@ -1,12 +1,11 @@
-// The product page (round 13, task C, as a draft; every product's page since round 14, task E), a "sheet": one template
-// for every product, generated from the content layer's ProductView alone. Round 17, wave 9 (the owner, 23 November:
-// "Remove it; a future configurator brings its own"): the sheet has no configurator slot, which no page had filled since
-// D-09 moved Octo X's configurator to its collection page; the collection page keeps its own. The title row across the
-// page; then, from 761px, the photograph stage beside one column of compact blocks (facts, the one action, options), the
-// stage staying in view while the column scrolls where the window is tall enough; then, full width, the technical data in
-// one closed disclosure beside the files, the related products as one row of cards, and the enquiry band. On phones the
-// same order stacks. A block or section shows only when the record has data for it (model.ts); nothing branches on a slug
-// or a brand. The stage and the finishes share one selection (SITE_PLAN.md 3.6, item 13).
+// The product page, a "sheet": one template for every product, generated from the content layer's ProductView alone.
+// The title row across the page; then, from 761px, the photograph stage beside one column of compact blocks (facts, the
+// one action, options), the stage staying in view while the column scrolls where the window is tall enough; then, full
+// width, the technical data in one closed disclosure beside the files, the related products as one row of cards, and
+// the enquiry band. On phones the same order stacks. A block or section shows only when the record has data for it
+// (model.ts); nothing branches on a slug or a brand. The stage and the finishes share one selection
+// (components/site/FinishLink.tsx). The sheet has no configurator slot, by the owner's decision: a configurator stands
+// on its collection's page (Octo X's does), and a future one brings its own.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { EnquirySection } from "@/components/pages/EnquirySection";
