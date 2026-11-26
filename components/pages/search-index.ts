@@ -1,7 +1,7 @@
-// The header's search index (round 17): the demo dataset's entries that lead to a prototype page, then the content layer's
-// brands, collections and products, each page once, so a new record is found with no code. A placeholder seed is no result.
-// Since wave 6 a collection is also found by the taxonomy's words for where it is filed; since wave 9 a product by the names
-// of the finishes its record documents and by its category's label.
+// The search index's entries: the demo dataset's entries that lead to a demo page, then the content layer's brands,
+// collections and products, each page once, so a new record is found with no code. A placeholder seed is no result. A
+// collection is also found by the taxonomy's words for where it is filed, and a product by the names of the finishes
+// its record documents and by its category's label.
 import type { SearchEntry } from "@/components/ui/Search";
 import { withWords } from "@/lib/search/words";
 
@@ -15,8 +15,8 @@ export function mergeSearchIndex(demo: readonly SearchEntry[], records: readonly
 }
 
 /**
- * The entries with the words of their place added to what finds them, by their page's address (round 17, wave 6): a
- * collection is found by the names the menu files it under («Φυσικό terrazzo», «Όψη πέτρας»), and shows them nowhere.
+ * The entries with the words of their place added to what finds them, by their page's address: a collection is found
+ * by the names the menu files it under («Φυσικό terrazzo», «Όψη πέτρας»), and shows them nowhere.
  */
 export function withPlaces(entries: readonly SearchEntry[], places: ReadonlyMap<string, readonly string[]>): readonly SearchEntry[] {
   return entries.map((entry) => {
@@ -26,8 +26,8 @@ export function withPlaces(entries: readonly SearchEntry[], places: ReadonlyMap<
 }
 
 /**
- * The entries with the words a product's record is also found by added to what finds it, by its page's address (round 17,
- * wave 9; the owner's answer of 2026-11-23): its category's label and the names of the finishes it documents, each word once
+ * The entries with the words a product's record is also found by added to what finds it, by its page's address, by
+ * the owner's decision: its category's label and the names of the finishes it documents, each word once
  * (lib/search/words.ts). They show nowhere; a brand, a collection and a demo page are left as they are.
  */
 export function withProductWords(entries: readonly SearchEntry[], words: ReadonlyMap<string, readonly string[]>): readonly SearchEntry[] {

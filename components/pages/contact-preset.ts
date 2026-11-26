@@ -1,8 +1,8 @@
-// What the address Contact is opened at presets in its form (SITE_PLAN.md 1.3; lib/content/routes.ts, contactPath): the
-// request type (?type=), the showroom (?showroom=, a showroom's booking link) and the category the request is about
-// (?category=, Home's entries for the categories that hold nothing yet, D-07). Each value is taken only when it is one the
-// site offers: a request type of the form, a showroom of content, a category of the category list (enquiry-category.ts);
-// anything else, or a value given twice, is ignored, and the form starts as it does without it.
+// What the address Contact is opened at presets in its form (lib/content/routes.ts, contactPath): the request type
+// (?type=), the showroom (?showroom=, a showroom's booking link) and the category the request is about (?category=,
+// Home's entries for the categories that hold nothing yet). Each value is taken only when it is one the site offers: a
+// request type of the form, a showroom of content, a category of the category list (enquiry-category.ts); anything
+// else, or a value given twice, is ignored, and the form starts as it does without it.
 import { isEnquiryType } from "@/components/ui/EnquiryForm/types";
 import type { Locale } from "@/lib/content/constants";
 import type { ContactPreset } from "./ContactView";

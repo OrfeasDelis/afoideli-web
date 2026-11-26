@@ -1,11 +1,12 @@
-// The search's results page (BR-02, wave 8; the owner's answer: «a results page with every match»), /search?q=… and
-// /en/search?q=…, built from what the site's pages already are: the page hero with the breadcrumb, the count and the query
-// as its kicker and the page's one h1; a search form of the system's field and button in the hero's deck, which works
-// without scripts (GET, the query in q); then a section for each kind that has matches, in the document's order (brands,
-// collections, products), headed as the brand pages head theirs (the count over the h2), its cards those the listings draw:
-// the brand directory's cells, the collection cards, the model cards. A group shows its first eight, then the rest behind
-// the listings' «Εμφάνιση όλων (n)», a native disclosure that opens without scripts. A query that finds nothing says so in
-// the system's own words for its search (tpl.searchPanel), with its link to a visit. The page is never indexed.
+// The search's results page, a page with every match by the owner's decision, /search?q=… and /en/search?q=…, built
+// from what the site's pages already are: the page hero with the breadcrumb, the count and the query as its kicker and
+// the page's one h1; a search form of the component library's field and button in the hero's deck, which works without
+// scripts (GET, the query in q); then a section for each kind that has matches, in the document's order (brands,
+// collections, products), headed as the brand pages head theirs (the count over the h2), its cards those the listings
+// draw: the brand directory's cells, the collection cards, the model cards. A group shows its first eight, then the
+// rest behind the listings' «Εμφάνιση όλων (n)», a native disclosure that opens without scripts. A query that finds
+// nothing says so in the original design's words for its search (the tpl.searchPanel messages), with its link to a
+// visit. The page is never indexed.
 import Link from "next/link";
 import { useTranslations } from "next-intl";
 import type { ReactElement, ReactNode } from "react";

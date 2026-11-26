@@ -1,9 +1,10 @@
-// The category an enquiry is about (D-07): Home's entries for the categories that hold nothing yet lead to Contact with the
-// request type and the category preset, /contact?type=info&category=<id>#enquiry (lib/content/routes.ts, contactPath). The
-// form shows the category as what the request is about and sends its id; the server writes the category's label in the
-// email. Both read the label from the taxonomy (content/taxonomy/categories.json), never from the address: an id is one
-// of the category list's entries (nav.ts), each a category of the taxonomy, and any other id names nothing (round 17,
-// wave 6: Terrazzo, once a tile look listed as an entry of its own, moved under Natural materials and is no entry).
+// The category an enquiry is about: by the owner's decision, Home's entries for the categories that hold nothing yet
+// lead to Contact with the request type and the category preset, /contact?type=info&category=<id>#enquiry
+// (lib/content/routes.ts, contactPath). The form shows the category as what the request is about and sends its id; the
+// server writes the category's label in the email. Both read the label from the taxonomy
+// (content/taxonomy/categories.json), never from the address: an id is one of the category list's entries (nav.ts),
+// each a category of the taxonomy, and any other id names nothing (terrazzo among them: it is filed under Natural
+// materials, not listed as an entry of its own).
 import type { Locale } from "@/lib/content/constants";
 import { categoryLabel, isCategory, navCategoryIds } from "./nav";
 

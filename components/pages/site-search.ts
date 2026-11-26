@@ -1,15 +1,14 @@
-// The site's search index (round 17): the demo's entries in the review stage, then the brands, collections and products the
-// content layer serves, each page once (search-index.ts), each collection also found by the taxonomy's words for where it is
-// filed (wave 6: «Φυσικό terrazzo» finds Matheria, under Natural materials).
-// Wave 8 (RD-02, CD-02, BR-09): the index left the pages. It is one document per language (lib/search/document.ts), made once
-// per server process, as the content it is made of is read once per process; the frame hands the search fields only its
-// address, which names its version, and the route under /search/index serves it. The results page reads the same document.
-// The document holds what the stage serves and nothing of a visitor's request, so its address can be kept by any browser.
-// Wave 8 (BR-03): it carries the owner's synonyms of its language (content/site/synonyms.json), which both the fields and
-// the results page read through lib/search/match.ts.
-// Wave 9 (the owner's answer of 2026-11-23, «Yes: the finish names the makers print, and each product's category»): a
-// product record is also found by its category's label and by the names of the finishes it documents, in the page's
-// language, as the data layer gives them; never by a finish its record does not document.
+// The site's search index: the demo's entries in the review stage, then the brands, collections and products the
+// content layer serves, each page once (search-index.ts), each collection also found by the taxonomy's words for where
+// it is filed («Φυσικό terrazzo» finds Matheria, under Natural materials).
+// No page carries the index, which would grow every page with the catalogue: it is one document per language
+// (lib/search/document.ts), made once per server process, as the content it is made of is read once per process; the
+// frame hands the search fields only its address, which names its version, and the route under /search/index serves it
+// when a field is first used. The results page reads the same document. The document holds what the stage serves and
+// nothing of a visitor's request, so its address can be kept by any browser. It carries the owner's synonyms of its
+// language (content/site/synonyms.json), which both the fields and the results page read through lib/search/match.ts.
+// By the owner's decision a product record is also found by its category's label and by the names of the finishes it
+// documents, in the page's language, as the data layer gives them; never by a finish its record does not document.
 import type { SearchEntry as SystemSearchEntry } from "@/components/ui/Search";
 import { getSearchIndex, listProducts } from "@/lib/content";
 import type { Locale } from "@/lib/content/constants";
@@ -22,8 +21,8 @@ import { categoryIds, searchIndexHref } from "./nav";
 import { mergeSearchIndex, withPlaces, withProductWords } from "./search-index";
 
 /**
- * The words each product record is also found by, by its page's address (wave 9): its category's label, then the names of
- * the finishes its record documents, which the data layer's cards with finishes carry (those of status «documented» alone).
+ * The words each product record is also found by, by its page's address: its category's label, then the names of the
+ * finishes its record documents, which the data layer's cards with finishes carry (those of status «documented» alone).
  * A product filed under no category has its finishes only; one that documents no finish, its label only.
  */
 async function productWords(locale: Locale): Promise<ReadonlyMap<string, readonly string[]>> {

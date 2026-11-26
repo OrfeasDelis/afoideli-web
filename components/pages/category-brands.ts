@@ -1,6 +1,7 @@
 // The brands the business carries in each category: pure data, so the brand list can derive from it without the content layer.
 // It files a brand under its categories in the Brands index; Home's tiles name only the brands of what a category
-// lists, its collections and its products of no collection (brands.ts, categoryBrandLine), never a brand from this list.
+// lists, its collections and its products of no collection (brands.ts, categoryBrandLine), never a brand from this
+// list.
 import type { NavCategoryId } from "./nav";
 
 /**

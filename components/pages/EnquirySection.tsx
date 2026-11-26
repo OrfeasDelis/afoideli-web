@@ -1,9 +1,9 @@
-// The enquiry band every detail page ends with: the site's form (step 8, D-04), which sends to the owner's inbox, with the
-// page's product attached, on the clay request band, at #enquiry. A showroom's page gives its own heading and preset
-// instead (round 11, task 3): `title`, `showroom` and `showrooms`, with no product attached.
-// A band about a record (a collection, a product, a kitchen, a brand) is compact (A-06): what it is about and the four
-// request types, the fields opening once a type is chosen, about 300px tall at 1440 where the open form was 1,020px. A
-// showroom's band, whose request is the visit, and Contact keep the whole form open.
+// The enquiry band every detail page ends with: the site's form, which sends to the owner's inbox, with the page's
+// product attached, on the clay request band, at #enquiry. A showroom's page gives its own heading and preset instead:
+// `title`, `showroom` and `showrooms`, with no product attached.
+// A band about a record (a collection, a product, a kitchen, a brand) is compact, by the owner's decision: what it is
+// about and the four request types, the fields opening once a type is chosen, about 300px tall at 1440px against
+// 1,020px for the open form. A showroom's band, whose request is the visit, and Contact keep the whole form open.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { EnquiryForm } from "@/components/ui/EnquiryForm";

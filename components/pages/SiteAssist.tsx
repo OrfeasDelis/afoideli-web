@@ -1,6 +1,6 @@
-// The help block that ends the listing pages, Not found and the Showrooms index (the system's Assist), in its row. Its copy is
-// the site record's (Site.assist): at the production stage the content layer leaves out copy that is still «[PLACEHOLDER]»
-// (A-01, round 17), and a block left without its title or its body is not drawn at all, never half of it.
+// The help block that ends the listing pages, Not found and the Showrooms index (the component library's Assist), in
+// its row. Its copy is the site record's (Site.assist): at the production stage the content layer leaves out copy that
+// is a «[PLACEHOLDER]» seed, and a block left without its title or its body is not drawn at all, never half of it.
 import type { ReactElement } from "react";
 import { Assist } from "@/components/ui/Assist";
 

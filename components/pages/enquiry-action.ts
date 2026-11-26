@@ -1,12 +1,13 @@
 "use server";
-// The enquiry forms' Server Action (step 8; D-04, R-26): what every form on the site posts to, with its page's scripts or
-// without them. It hands lib/mail/enquiry.ts the request's client address (lib/security/client-address.ts, the last
-// X-Forwarded-For entry, which npm run serve's front proxy sets; no other header, since the page comes in the form's own
-// field, follow-up 1 of the security re-check), the mail settings of this
-// server's environment (lib/env.ts), the showrooms, the consent line and the categories (taxonomy) from content, the
-// lookup of the site's pages that names every attached item from content (enquiry-pages.ts), and the SMTP transport. The limits are kept per server process, on globalThis so that every copy of this module shares them. It
-// is reached only through the page's own address, so the site password (proxy.ts) and the page policy cover it as they
-// cover the page.
+// The enquiry forms' Server Action: what every form on the site posts to, with its page's scripts or without them. By
+// the owner's decision an enquiry goes by email to his inbox, and nothing is kept. It hands lib/mail/enquiry.ts the
+// request's client address (lib/security/client-address.ts, the last X-Forwarded-For entry, which npm run serve's front
+// proxy sets; no other header is read, since the form names its page in a field of its own, so a form sent without
+// scripts from a browser that sends no Referer still names it), the mail settings of this server's environment
+// (lib/env.ts), the showrooms, the consent line and the categories (taxonomy) from content, the lookup of the site's
+// pages that names every attached item from content (enquiry-pages.ts), and the SMTP transport. The limits are kept per
+// server process, on globalThis so that every copy of this module shares them. It is reached only through the page's
+// own address, so the site password (proxy.ts) and the page policy cover it as they cover the page.
 // "use server" keeps the module on the server: a page's scripts hold a reference to the action, never its code. The
 // content layer is loaded when a request comes, so that rendering a form (and the tests that render pages) does not
 // load it for the action's sake.
@@ -70,8 +71,8 @@ async function enquirySite(): Promise<EnquirySite> {
 }
 
 export async function sendEnquiry(_previous: EnquiryResult, data: FormData): Promise<EnquiryResult> {
-  // The argument's type is TypeScript's word only: a crafted request can hand the action a string, a number or an object
-  // (finding 5 of the security review). Anything but form data is not the form's, and is refused without a word more.
+  // The argument's type is TypeScript's word only: a crafted request can hand the action a string, a number or an
+  // object. Anything but form data is not the form's, and is refused without a word more.
   if (!((data as unknown) instanceof FormData)) return { outcome: "refused" };
   const request = await headers();
   const address = clientAddress(request);

@@ -1,9 +1,10 @@
-// The enquiry forms' consent line. The site's comes from content (site/settings.json, enquiry.consent; round 17, R-34): the
-// owner's sentence, in both languages, with {privacy} where the Privacy page's link goes. While no Privacy page exists
-// the marker is left out with the brackets that held it, so nothing links to a page the site lacks (SITE_PLAN.md 3.6
-// item 4); once it exists the marker becomes the link. The forms take the line from the frame (EnquirySiteProvider), the
-// email quotes it as the visitor read it. The design-system preview keeps the system's own line, with its link to "#"
-// (demo/props/enquiry-form.ts), and a form of the prototype passes the same line without the link as its props' fallback.
+// The enquiry forms' consent line. The site's comes from content (site/settings.json, enquiry.consent): the owner's
+// sentence, in both languages, with {privacy} where the Privacy page's link goes. While no Privacy page exists the
+// marker is left out with the brackets that held it, so nothing links to a page the site lacks; once it exists the
+// marker becomes the link. The forms take the line from the frame (EnquirySiteProvider), and the email quotes it as the
+// visitor read it. The component gallery (/ds-preview) keeps the original design's line, with its link to "#"
+// (components/ds-preview/demo/props/enquiry-form.ts), and a form of the site passes the same line without the link as
+// its props' fallback.
 import { enquiryFormProps } from "@/components/ds-preview/demo/props/enquiry-form";
 import type { ConsentPart, EnquiryFormProps } from "@/components/ui/EnquiryForm";
 import type { LinkView } from "@/components/ui/types";

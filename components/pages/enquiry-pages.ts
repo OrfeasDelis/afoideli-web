@@ -1,18 +1,17 @@
-// The site's pages as an enquiry names them (finding 2 of the security review): the page a request came from and each
-// item it attaches are looked up here, on the server, and the email writes only what content gives them, the record's
-// own words in Greek (lib/mail/item-label.ts) and the address the site builds for it (lib/content/routes.ts). Words a
-// request carries are never written. A path is one of:
+// The site's pages as an enquiry names them: the page a request came from and each item it attaches are looked up
+// here, on the server, and the email writes only what content gives them, the record's own words in Greek
+// (lib/mail/item-label.ts) and the address the site builds for it (lib/content/routes.ts). Words a request carries are
+// never written, so that no visitor can put lines of his own into the owner's email as the site's. A path is one of:
 //   - a record's page, /brands|collections|products|showrooms/<slug>, in either language, of a record the stage serves;
 //   - a configurator's selection, the page of the collection it stands on with its query (Itaca, Octo X): the selection is
 //     read again from the configurator's own data, exactly (exactItaca, exactOcto: a value the data does not hold, a key
-//     left out or one that does not apply names nothing, where the page would show its defaults; follow-up 3 of the
-//     security re-check), and named as its summary names it;
+//     left out or one that does not apply names nothing, where the page would show its defaults), and named as its
+//     summary names it;
 //   - a tile selection, the collection's page with the colour and surface its range band saved (tile-selection.ts), named
 //     from the record's range data, read exactly;
 //   - a page the site serves without a record (Home, the indexes, Contact), with no words.
 // Anything else names nothing: the action then refuses the request (lib/mail/enquiry.ts). Each page also says what it is
-// whatever its language, by its Greek address, so the email lists a page once (follow-up 2 of the security re-check).
-// Loaded by the action only.
+// whatever its language, by its Greek address, so the email lists a page once. Loaded by the action only.
 import { getBrand, getCollection, getProduct, getShowroom } from "@/lib/content";
 import { LOCALES, SERVED_PAGE_KEYS, type Locale, type RoutedType } from "@/lib/content/constants";
 import { pagePath, pathFor } from "@/lib/content/routes";
@@ -36,8 +35,8 @@ const RECORD_PATH = /^\/(?:(en)\/)?(brands|collections|products|showrooms)\/([a-
 type Summarize = (query: Query, text: ConfiguratorText, path: string) => SummaryView | null;
 
 /**
- * The collections a configurator stands on, by slug (as each configurator's data names it, round 17, wave 8, CN-11): the
- * keys of its query and the summary of a query it reads exactly.
+ * The collections a configurator stands on, by slug (as each configurator's data names it, so that no slug is written
+ * in code): the keys of its query and the summary of a query it reads exactly.
  */
 const CONFIGURATORS: Readonly<Record<string, { readonly keys: readonly string[]; readonly summary: Summarize }>> = {
   [ITACA_COLLECTION]: {
