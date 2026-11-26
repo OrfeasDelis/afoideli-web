@@ -1,7 +1,8 @@
-// Round 17, wave 6: 4Design prints a minimum bending radius once per line («MINIMUM BENDING RADIUS 100 MM» on Arch's page,
-// 250 MM on Wave's, Milled's, Deco laser's, Quadra's and Bark's; the sheets of Arch, Wave, Milled and Bark print the same);
-// Geometric cover's page and sheets print none. Each line states its radius as a key fact, as its page prints it, so the
-// collection's head says it once; a line that prints none states none. Each pattern keeps the radius its line prints.
+// 4Design prints a minimum bending radius once per line («MINIMUM BENDING RADIUS 100 MM» on Arch's page, 250 MM on
+// Wave's, Milled's, Deco laser's, Quadra's and Bark's; the sheets of Arch, Wave, Milled and Bark print the same);
+// Geometric cover's page and sheets print none. Each line states its radius as a key fact, as its page prints it, so
+// the collection's head says it once; a line that prints none states none. Each pattern keeps the radius its line
+// prints.
 import { describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 
@@ -39,7 +40,7 @@ describe("4Design's bending radius, a key fact of each line", () => {
 
   it.each(LINES)("$line states its printed radius once, or none", ({ slug, printed }) => {
     const facts = radiusOf(read(`content/collections/${slug}.json`).keyFacts);
-    // As printed, the figure joined to its unit by a non-breaking space (CN-20).
+    // As printed, the figure joined to its unit by a non-breaking space.
     expect(facts).toEqual(printed === null ? [] : [{ label: LABEL, value: nbsp(printed) }]);
   });
 

@@ -1,8 +1,8 @@
-// What a brand record says of its maker's mark (round 17, wave 9; the owner's «Move it into the brand's record»): `logo`
-// holds one fact, `onInk`, false where the mark cannot stand in paper on an ink ground (Home's band writes that brand's
-// name). The schema takes the property on a brand record alone, strict as every record type; listBrandMarks lists every
-// brand record's mark, at both stages, a record the publish gate holds back included, since the logo files the marks
-// describe are drawn at every stage; true where a record says nothing.
+// What a brand record says of its maker's mark: `logo` holds one fact, `onInk`, false where the mark cannot stand in
+// paper on an ink ground (Home's band then writes that brand's name). The schema takes the property on a brand record
+// alone, strict as every record type; listBrandMarks lists every brand record's mark, at both stages, a record the
+// publish gate holds back included, since the logo files the marks describe are drawn at every stage; true where a
+// record says nothing.
 import { describe, expect, it } from "vitest";
 import { createContentApi } from "@/lib/content/api";
 import { checkContent } from "@/lib/content/sources/load";

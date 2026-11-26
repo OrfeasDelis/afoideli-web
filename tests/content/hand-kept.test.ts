@@ -1,6 +1,6 @@
-// The collections no sidecar under scraping/ digests are kept by hand until they are collected again (the owner's answer
-// to RD-04, round 17, wave 8). Each says so in its unknown list, which no page shows, so that whoever opens the record
-// knows that no script rewrites it; a digested collection does not say so.
+// The collections no sidecar under scraping/ digests are kept by hand, by the owner's decision, until they are
+// collected again. Each says so in its unknown list, which no page shows, so that whoever opens the record knows that
+// no script rewrites it; a digested collection does not say so.
 import { describe, expect, it } from "vitest";
 import { collectionRecords, handKeptCollections, sidecarSlugs } from "./hand-kept.ts";
 

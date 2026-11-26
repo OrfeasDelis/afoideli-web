@@ -1,8 +1,8 @@
-// A technical table's column headings (round 17, wave 6): a heading is text, a plain string where it is written one way in
-// both languages (a thickness, a colour, a product's name, as printed) or Greek and English where the Greek page gives the
-// printed words in Greek («Value required» as «Απαιτούμενη τιμή»). Each page shows its own language; the English page
-// shows the heading as printed. A cell's words follow the same rule; figures, units, classes, codes and names are as
-// printed on both pages.
+// A technical table's column headings: a heading is text, a plain string where it is written one way in both languages
+// (a thickness, a colour, a product's name, as printed) or Greek and English where the Greek page gives the printed
+// words in Greek («Value required» as «Απαιτούμενη τιμή»). Each page shows its own language; the English page shows the
+// heading as printed. A cell's words follow the same rule; figures, units, classes, codes and names are as printed on
+// both pages.
 import { describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 
@@ -39,10 +39,9 @@ describe("a technical table's column headings", () => {
     expect(en.slice(0, english.length)).toEqual(english);
   });
 
-  // Round 17, wave 8: the owner's «Yes, the same rule» for Street's «prof.», the depth its article lines print: «βάθος» on
-  // the Greek page, in the headings and in the configurations table alike, the codes and figures as printed; the English
-  // page as printed. Wave 9 («Greek words through the same list, as in the technical tables»): the table's other cells
-  // give the list's words in Greek too, and nothing else.
+  // By the same rule, Street's «prof.», the depth its article lines print, reads «βάθος» on the Greek page, in the
+  // headings and in the configurations table alike, the codes and figures as printed; the English page is as printed.
+  // The table's other cells give the list's words in Greek too, and nothing else.
   it("give Street's «prof.» as «βάθος» on its Greek page, in the headings and the configurations alike, and as printed in English", async () => {
     const printed = ["STREET2040/STREET1040 prof. 40 + STREET4045/STREET4054/STREET4072 prof. 40", "STREET2047/STREET1047 prof. 47 + STREET4745/STREET4754/STREET4772 prof. 47"];
     const greek = printed.map((heading) => heading.replaceAll("prof.", "βάθος"));

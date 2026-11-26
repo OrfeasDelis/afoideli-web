@@ -1,7 +1,7 @@
-// lib/content/index.ts (SITE_PLAN.md 2.11): what templates import. It exports exactly the fourteen functions of 2.11 and,
-// since round 17, getStage (the stage the site serves, which the prototype's demo pages read) and getErrorContact (the
-// showrooms' phones and the email for the error page of a failed frame, wave 8, BR-14; tests/content/error-contact.test.ts),
-// binds them to the adapter CONTENT_SOURCE names (json: content/ and public/ under the working folder) at the stage
+// lib/content/index.ts: what templates import, the one way in to the content. It exports exactly the functions below:
+// the reads and lists of the records, getStage (the stage the site serves) and getErrorContact (the showrooms' phones
+// and the email for the error page shown when the site's layout fails; tests/content/error-contact.test.ts). It binds
+// them to the adapter CONTENT_SOURCE names (json: content/ and public/ under the working folder) at the stage
 // SITE_STAGE names, creates that adapter once, and answers null for a record that does not exist.
 import { join } from "node:path";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
@@ -30,7 +30,7 @@ const FUNCTIONS = [
   "getCollection",
   "listProducts",
   "getProduct",
-  // Round 17, wave 8 (CN-04): the photograph a category stands for, which reads the records' rights.
+  // The photograph a category stands for, which reads the records' rights.
   "getCategoryPhotograph",
   "listShowrooms",
   "getShowroom",
@@ -38,7 +38,7 @@ const FUNCTIONS = [
   "getSearchIndex",
   "listSlugs",
   "listRoutes",
-  // Round 17, wave 9 (the owner's «Move it into the brand's record»): what each brand record says of its maker's mark.
+  // What each brand record says of its maker's mark.
   "listBrandMarks",
   "getStage",
   "getErrorContact",

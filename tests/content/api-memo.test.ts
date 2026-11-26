@@ -1,7 +1,9 @@
-// CD-01 (wave 8): the catalogue is read once per server process and frozen, so what the listings and the frame ask of it is
-// the same for every request. The content layer keeps a list, a collection's view and the search index once computed, frozen,
-// and gives the same object again; what a visitor's address names but the catalogue does not hold is never kept, and the
-// number of answers kept is bounded. A collection's view lists its products as before.
+// lib/content/api.ts keeps its answers per server process. The catalogue is read once per process and frozen, so what
+// the listings and the shell (header, menu, footer) ask of it is the same for every request; worked out again for each
+// page, it would grow every page's work with collections times products. The layer keeps a list, a collection's view
+// and the search index once computed, frozen, and gives the same object again; what a visitor's address names but the
+// catalogue does not hold is never kept, and the number of answers kept is bounded. A collection's view lists the same
+// products, in the same order, as the list of that collection's products.
 import { describe, expect, it } from "vitest";
 import { createContentApi, MAX_REMEMBERED } from "@/lib/content/api";
 import { createMemorySource } from "@/lib/content/sources/memory";

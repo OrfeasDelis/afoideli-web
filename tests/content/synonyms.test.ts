@@ -1,8 +1,9 @@
-// BR-03 (wave 8; the owner's answer: «a short synonyms list he can edit»): content/site/synonyms.json holds groups of
-// words that find one another in the search, one list for each language. content:check reads it with its schema (single
-// words in lower case, two or more to a group) and holds it to the rule the owner was given: every group leads to something
-// the site holds, so at least one of its words, in any of its forms, is in the records or the categories of that language;
-// and a word belongs to one group. The site reads the file once per server process, as it reads the taxonomy.
+// content/site/synonyms.json, a short list the owner edits so that the search finds the words visitors type («βρύση»
+// for «μπαταρία»): groups of words that find one another, one list for each language. content:check reads it with its
+// schema (single words in lower case, two or more to a group) and holds it to the rule the owner was given: every group
+// leads to something the site holds, so at least one of its words, in any of its forms, is in the records or the
+// categories of that language; and a word belongs to one group. The site reads the file once per server process, as it
+// reads the taxonomy.
 import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";

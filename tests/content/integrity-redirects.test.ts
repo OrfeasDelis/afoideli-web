@@ -1,4 +1,4 @@
-// The redirects' integrity (round 17, R-31): content:check refuses a list the proxy could not apply as meant. An address
+// The redirects' integrity: content:check refuses a list the proxy could not apply as meant. An address
 // leads to one page; an entry never leads to itself or to another redirected address; an address never holds a #, whose
 // part after it never reaches the server; and no entry takes the address of a page the site serves (a record's page, a
 // page of the site's own or a category's, in either language), since the proxy redirects before any page answers. The

@@ -1,8 +1,9 @@
-// Figures exactly as printed, in both languages (the owner's answer to CN-05, 22 November 2026). The collections no
-// sidecar digests are kept by hand since round 17, wave 8 (RD-04; tests/content/hand-kept.ts): where their sources name
-// the collector's folder whose data they were made from (scraping/<BRAND>/<COLLECTION>/data), every decimal figure their
-// records show is printed so in that data, its mark included, and a pressure and flow-rate table is the product details
-// sheet's table, the same on the pages of both languages. The subjects are read from the files, never named.
+// A maker's figures are shown exactly as printed, decimal mark included, in both languages, by the owner's decision.
+// The collections no sidecar digests are kept by hand (tests/content/hand-kept.ts), so no digest run holds them to the
+// print: where their sources name the collector's folder whose data they were made from
+// (scraping/<BRAND>/<COLLECTION>/data), every decimal figure their records show is printed so in that data, its mark
+// included, and a pressure and flow-rate table is the product details sheet's table, the same on the pages of both
+// languages. The subjects are read from the files, never named.
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";

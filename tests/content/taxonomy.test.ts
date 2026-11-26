@@ -1,4 +1,4 @@
-// lib/content/taxonomy.ts (round 17, R-11): the categories every listing, menu, trail and title names, read from
+// lib/content/taxonomy.ts: the categories every listing, menu, trail and title names, read from
 // content/taxonomy/categories.json in the page's language. Synchronous, so that a trail or a title can name a category
 // where no await is possible, and read once per server process for each content folder, as the JSON adapter reads the rest.
 import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
@@ -41,8 +41,8 @@ describe("the taxonomy", () => {
     expect(categoryIn(CONTENT, "sanitary", "en")?.subs.map((sub) => sub.label)).toEqual(["Toilets and bidets", "Washbasins", "Bathtubs"]);
   });
 
-  // Wave 5 (2026-11-21): the owner's two new families. The labels are proposed until he confirms them. Wave 6 (his answer of
-  // 2026-11-22): real terrazzo lives under Natural materials («Φυσικό terrazzo»), and the tile look «Όψη terrazzo» stays
+  // The two families the owner added to the original eleven, their labels proposed until he confirms them. By his
+  // decision real terrazzo lives under Natural materials («Φυσικό terrazzo»), and the tile look «Όψη terrazzo» stays
   // under Πλακάκια for tiles that imitate it.
   it("holds the owner's new families, Natural materials with its two parts and Wall panels, their labels proposed", () => {
     expect(categoryIn(CONTENT, "natural-materials", "el")).toEqual({
@@ -79,8 +79,8 @@ describe("the taxonomy", () => {
     expect(Object.isFrozen(categories[0]?.subs)).toBe(true);
   });
 
-  // CD-01 (wave 8): a trail, a title and the menu ask for a category's label many times on every page; the labels of a
-  // folder in a language are mapped once per process and given again, not mapped and frozen anew on every lookup.
+  // A trail, a title and the menu ask for a category's label many times on every page, so the labels of a folder in a
+  // language are mapped once per process and given again, not mapped and frozen anew on every lookup.
   it("maps a folder's labels in a language once, and gives the same list again", () => {
     expect(taxonomyIn(CONTENT, "el")).toBe(taxonomyIn(CONTENT, "el"));
     expect(taxonomyIn(CONTENT, "en")).not.toBe(taxonomyIn(CONTENT, "el"));

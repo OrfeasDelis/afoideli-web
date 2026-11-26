@@ -1,10 +1,9 @@
-// A technical row's norm has three states (round 17, wave 6), as a value cell has: printed (kept as printed); "" where the
-// source prints none (DCOF and the declarations, named by their norm; Matheria's specific gravity; Street's tap holes; a
-// sheet's footnote; Nostromo's flow-rate table), shown as no norm on either page and accepted by the publishing gate;
-// null where the source prints one that no one has read into the record, which reads «[PLACEHOLDER]» in review and keeps
-// the record from being published; a sidecar names each such norm (technical.unreadNorms), and the expected rows are read
-// from the sidecars, never named here (round 17, wave 8: Glam Luxe's three were read from its rendered sheets, CN-02).
-// «Not read» and «prints none» never share a value.
+// A technical row's norm has three states, as a value cell has: printed (kept as printed); "" where the source prints
+// none (DCOF and the declarations, named by their norm; Matheria's specific gravity; Street's tap holes; a sheet's
+// footnote; Nostromo's flow-rate table), shown as no norm on either page and accepted by the publishing gate; null
+// where the source prints one that no one has read into the record, which reads «[PLACEHOLDER]» in review and keeps the
+// record from being published; a sidecar names each such norm (technical.unreadNorms), and the expected rows are read
+// from the sidecars, never named here. «Not read» and «prints none» never share a value.
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));

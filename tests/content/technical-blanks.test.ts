@@ -1,7 +1,7 @@
 // A technical cell the source prints blank is not an unknown one: the record keeps it blank ("") and the page shows
 // nothing there, while a cell no one has read stays null, unknown, and reads [PLACEHOLDER] in review. DIN's catalogue
-// (page 88) prints the «Value required» cells of DCOF, BS 7976-2 and the declarations empty; Glam Luxe's 9 mm frost
-// resistance and 6 mm staining were not read from the sheet, so they stay unknown.
+// (page 88) prints the «Value required» cells of DCOF, BS 7976-2 and the declarations empty; Glam Luxe's 6 mm staining
+// class, printed per surface, is not yet read from the sheet, so it stays unknown (its 9 mm frost resistance is read).
 import { describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 

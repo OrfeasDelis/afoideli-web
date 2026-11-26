@@ -1,6 +1,6 @@
-// Round 17 (R-34, R-35): the enquiry forms' consent sentence is content, in both languages, with {privacy} written once
-// where the Privacy page's link goes; the Privacy page is an optional page record that makes a page, and a route in the
-// list, only once it holds a section of the owner's notice.
+// The enquiry forms' consent sentence is content, in both languages, with {privacy} written once where the Privacy
+// page's link goes; the Privacy page is an optional page record that makes a page, and a route in the list, only once
+// it holds a section of the owner's notice.
 import { describe, expect, it } from "vitest";
 import { createContentApi } from "@/lib/content/api";
 import { checkContent } from "@/lib/content/sources/load";

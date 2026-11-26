@@ -1,11 +1,9 @@
-// The owner's rule for the words the makers print in English inside the values a page shows (round 17: «Add Greek for the
-// words; figures and names stay as printed»; wave 8, «Yes, the same rule» for 4Design's size lines and Street's «prof.»;
-// wave 9, «Greek words here too» for 4Design's substrates and finish types and «Greek words through the same list, as in
-// the technical tables» for Street's configurations): a word the site's list holds never reads in the maker's English on a
-// Greek page. Where a record shows a key fact or a configurations cell as printed, one string for both languages, that
-// string holds no word of the list: a value that holds one is stored in two languages, its English the print and its Greek
-// the list's words in Greek (configuration-cells.test.ts checks those cells). The records are read from content/, never
-// named here.
+// The owner's rule for the words the makers print in English inside the values a page shows: on a Greek page they
+// read in Greek, while figures and names stay as printed. So a word the site's list holds
+// (scripts/lib/digest/words.ts) never reads in the maker's English on a Greek page. Where a record shows a key fact or
+// a configurations cell as printed, one string for both languages, that string holds no word of the list: a value
+// that holds one is stored in two languages, its English the print and its Greek the list's words in Greek
+// (configuration-cells.test.ts checks those cells). The records are read from content/, never named here.
 import { readdirSync, readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { greekWords } from "../../scripts/lib/digest/words.ts";

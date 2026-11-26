@@ -1,8 +1,8 @@
-// The seed content of SITE_PLAN.md 2.10 as the seed tests read it: since round 17 (R-14) the placeholder records (three
-// brands, six collections, eighteen products, eight pages and four stories) are test fixtures under tests/fixtures/seed/,
-// out of the served content; the seed is they and the site's own files under content/ (the site, its navigation and
-// redirects, the taxonomy and the showrooms), read by the JSON adapter's own reader and checked as `npm run content:check`
-// checks them (review stage, public/ on disk).
+// The placeholder seed as the seed tests read it: records that exercise each state of the page templates, all of
+// status placeholder (three brands, six collections, eighteen products, eight pages and four stories), kept as test
+// fixtures under tests/fixtures/seed/, out of the served content. The seed is they and the site's own files under
+// content/ (the site, its navigation and redirects, the taxonomy and the showrooms), read by the JSON adapter's own
+// reader and checked as `npm run content:check` checks them (review stage, public/ on disk).
 import { join } from "node:path";
 import { ContentError } from "@/lib/content/problems";
 import type { Problem } from "@/lib/content/problems";
@@ -14,7 +14,7 @@ import type { ContentFiles } from "@/lib/content/sources/load";
 export const ROOT = join(import.meta.dirname, "..", "..");
 export const CONTENT_DIR = join(ROOT, "content");
 export const PUBLIC_DIR = join(ROOT, "public");
-/** The seed's placeholder records, as content/ held them until round 17 (R-14). */
+/** The seed's placeholder records, kept out of content/ so that the site serves none of them. */
 export const SEED_DIR = join(ROOT, "tests", "fixtures", "seed");
 
 export interface Seed {
@@ -26,7 +26,7 @@ export interface Seed {
   readonly content: ContentSet;
 }
 
-/** The folders whose seed records are all placeholders (SITE_PLAN.md 2.10). */
+/** The folders whose seed records are all placeholders. */
 const PLACEHOLDER_FOLDERS = /^(?:brands|collections|products|moodboard|pages)\//;
 
 /**

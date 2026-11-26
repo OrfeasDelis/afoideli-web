@@ -1,5 +1,5 @@
-// Euval Matheria after the owner's answers (round 17, wave 6): a natural material opens on its name, and Euval prints no
-// opening photograph, so the record has no hero. Its one photograph, the 83.10 KOREN colour page's still life, stays the
+// Euval Matheria's record, as the owner settled it: a natural material opens on its name, and Euval prints no opening
+// photograph, so the record has no hero. Its one photograph, the 83.10 KOREN colour page's still life, is the
 // collection's card: it stands in the page's collection section and on its listing card, captioned with its colour as
 // Euval prints it.
 import { readFileSync } from "node:fs";

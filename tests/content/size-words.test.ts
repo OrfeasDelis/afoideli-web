@@ -1,7 +1,6 @@
-// Round 17, wave 6 (the owner's answer of 22 November, "Put only the words in Greek («πλάτος», «μήκος»); the figures stay
-// as printed"): Original Parquet prints Impregnati's sizes in English words. On the Greek page the words read in Greek and
-// nothing else changes; the English page shows the printed text; collected.json keeps it; the record says so in unknown.
-// Every other record's sizes are one printed string, as before.
+// Original Parquet prints Impregnati's sizes in English words. By the owner's decision the Greek page gives only those
+// words in Greek («πλάτος», «μήκος»), the figures as printed; the English page shows the printed text; collected.json
+// keeps it; the record says so in unknown. Every other record's sizes are one printed string.
 import { describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 

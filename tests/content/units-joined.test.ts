@@ -1,9 +1,9 @@
-// Round 17, wave 9 (the owner's answer of 23 November: "Join them when the page is drawn, for every record"): wherever the
-// content layer resolves a record's value for a page, a figure and the unit printed after it are joined by a non-breaking
-// space, by the digest's own rule (lib/format.ts, joinUnits), so that a record kept by hand reads as a digested one. The
-// stored value never changes; a value already joined is left alone; a code is left as printed, since a visitor copies a
-// code as it is. First on the fixtures, one field of each kind; then on every record of content/, in both languages: no
-// text a view gives a page holds a figure apart from its unit. Every value of the first part is a test value.
+// Wherever the content layer resolves a record's value for a page, a figure and the unit printed after it are joined by
+// a non-breaking space, by the digest's own rule (lib/format.ts, joinUnits), so that no unit wraps away from its figure
+// and a record kept by hand reads as a digested one. The stored value never changes; a value already joined is left
+// alone; a code is left as printed, since a visitor copies a code as it is. First on the fixtures, one field of each
+// kind; then on every record of content/, in both languages: no text a view gives a page holds a figure apart from its
+// unit. Every value of the first part is a test value.
 import { describe, expect, it } from "vitest";
 import { createContentApi } from "@/lib/content/api";
 import { LOCALES, PAGE_KEYS, type Locale } from "@/lib/content/constants";

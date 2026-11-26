@@ -1,7 +1,7 @@
-// A product whose sources print two different codes for one thing is kept on the site without the code (round 17, wave
-// 8, CN-08, withheldCodes; wave 9, the owner's answer «Keep the product on the site without the code»): its summary shows
-// neither code in either language, and its unknown says so in plain words, once: that the code is left out, the codes its
-// sources print, and whose word keeps the product without it. The products are read from the sidecars, never named here.
+// A product whose sources print two different codes for one thing is kept on the site without the code, by the owner's
+// decision (its sidecar names it in withheldCodes): its summary shows neither code in either language, and its unknown
+// says so in plain words, once: that the code is left out, the codes its sources print, and whose word keeps the
+// product without it. The products are read from the sidecars, never named here.
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 

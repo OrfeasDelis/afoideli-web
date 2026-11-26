@@ -1,10 +1,10 @@
-// Round 17, wave 8 (BR-14; the owner's answer of 22 November, "Fix all three": the error page with the logo, the page's
-// margin, both showrooms' phones and the email): what the site-wide error page offers a visitor when the site's frame cannot
-// be served. Through the content layer when the content serves; when the content fails its check (one damaged record stops
-// every page, CD-06), the site record and the showroom records are each read and checked alone with their own schema, so
-// that a fault elsewhere leaves the shop's phones and email on the error page. A record that fails its own schema, or that
-// the stage does not serve (production: published records only), gives nothing. The records are the repository's own,
-// copied into a scratch folder for the cases that break or publish one; nothing in content/ is changed.
+// lib/content/error-contact.ts: the way to reach the shop (both showrooms' phones and the email) that the site-wide
+// error page offers when the site's layout cannot be served, since that page is then all a visitor sees. Through the
+// content layer when the content serves; when the content fails its check (one damaged record stops every page), the
+// site record and the showroom records are each read and checked alone with their own schema, so that a fault
+// elsewhere leaves the shop's phones and email on the error page. A record that fails its own schema, or that the stage
+// does not serve (production: published records only), gives nothing. The records are the repository's own, copied
+// into a scratch folder for the cases that break or publish one; nothing in content/ is changed.
 import { cpSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";

@@ -1,7 +1,8 @@
-// The owner's answer A-01 (round 17): on the live site, copy that begins with «[PLACEHOLDER]» renders nothing, and the
-// block it leaves empty is not drawn; in the review stage the markers stay, as CLAUDE.md 4 requires, so that the owner sees
-// what copy is owed. The content layer blanks such copy in every view it gives at the production stage. The publish gates
-// still refuse a published record that holds a placeholder (integrity/placeholders.ts): this is the safety under them.
+// lib/content/placeholder-copy.ts: on the live site, by the owner's decision, copy that begins with «[PLACEHOLDER]»
+// renders nothing, and the block it leaves empty is not drawn; in the review stage the markers stay, as the content
+// rules require, so that the owner sees what copy is owed. The content layer blanks such copy in every view it gives
+// at the production stage. The publish gates also refuse a published record that holds a placeholder
+// (lib/content/integrity/placeholders.ts): this is the safety under them.
 import { describe, expect, it } from "vitest";
 import { createContentApi } from "@/lib/content/api";
 import { PLACEHOLDER } from "@/lib/content/constants";

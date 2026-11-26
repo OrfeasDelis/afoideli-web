@@ -1,5 +1,5 @@
-// SITE_PLAN.md 2.11, Boundary: `import "server-only"` sits in lib/content/index.ts alone, so the schemas, the checks and
-// the adapters also run from the command line and in tests, while the layer itself never reaches a client bundle.
+// The content layer's boundary: `import "server-only"` sits in lib/content/index.ts alone, so the schemas, the checks
+// and the adapters also run from the command line and in tests, while the layer itself never reaches a client bundle.
 import { readdirSync, readFileSync } from "node:fs";
 import { join, relative, sep } from "node:path";
 import { describe, expect, it } from "vitest";

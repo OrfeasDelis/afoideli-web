@@ -1,6 +1,7 @@
-// SITE_PLAN.md 2.8: the integrity pass (rules 1 to 5), the placeholder rules and the gates of each stage. Every rule
-// has a failing fixture, written before the rule: the valid set with one field broken, and the problem that must
-// come back, named by file, field path and rule. Colour samples are built from fragments: npm run verify scans tests.
+// The integrity pass (lib/content/integrity, rules 1 to 5), the placeholder rules and the gates of each stage, through
+// checkContent. Every rule has a failing fixture: the valid set with one field broken, and the problem that must come
+// back, named by file, field path and rule. Colour samples are built from fragments, since npm run verify fails on a
+// colour literal in any tracked file, tests included.
 import { describe, expect, it } from "vitest";
 import type { PublicFiles } from "@/lib/content/integrity/files";
 import { checkContent } from "@/lib/content/sources/load";
@@ -127,13 +128,13 @@ describe("rule 2: references resolve", () => {
 });
 
 describe("rule 2: a page target (round 17)", () => {
-  /** The fixture without its page records, as content/ holds none since the seed became test fixtures (R-14). */
+  /** The fixture without its page records, as content/ holds none: a page the site serves needs no record. */
   const withoutPages = (files: Files): Files =>
     ["home", "brands", "collections", "products", "moodboard", "showrooms", "about", "contact"].reduce((all, key) => withoutFile(all, `pages/${key}.json`), files);
   /** A navigation of one header item, to the page named. */
   const navigationTo = (files: Files, page: string): Files =>
     setIn(setIn(files, "site/navigation.json", ["header"], [{ id: "item", label: { el: "Σελίδα", en: "Page" }, target: { page } }]), "site/navigation.json", ["footer"], []);
-  /** Records that point at the page records the fixture no longer has: Home's tiles, the stories' related entries. */
+  /** Drops the records that point at the pages withoutPages removes: Home's tiles, the stories' related entries. */
   const bare = (files: Files): Files => withoutFile(withoutFile(withoutFile(withoutFile(withoutFile(files, "moodboard/story-1.json"), "moodboard/story-2.json"), "moodboard/story-3.json"), "moodboard/story-4.json"), "pages/home.json");
 
   it("resolves to a page the site serves whether or not content/ holds its record: Home, Brands, Collections, Showrooms, Contact", () => {

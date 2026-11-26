@@ -1,8 +1,9 @@
-// Round 17, wave 8 (CN-04; the owner's answer of 2026-11-22): a category that holds records stands for itself with its own
-// first photograph. getCategoryPhotograph gives it: the card photograph of the category's first collection whose card has a
-// file and rights recorded as cleared, else that of its first such product, in the listings' order (the record's order,
-// then its name, then its id) read in Greek, so that both languages show the same record. A photograph whose rights are
-// not cleared is never chosen, so a new record cannot put one on Home; a record the stage does not serve is not read.
+// getCategoryPhotograph (lib/content/api.ts): a category that holds records stands for itself with its own first
+// photograph, so that Home shows no photograph whose rights are not recorded as cleared and no product the site does
+// not carry. It is the card photograph of the category's first collection whose card has a file and rights recorded as
+// cleared, else that of its first such product, in the listings' order (the record's order, then its name, then its
+// id) read in Greek, so that both languages show the same record. A photograph whose rights are not cleared is never
+// chosen, so a new record cannot put one on Home; a record the stage does not serve is not read.
 import { describe, expect, it } from "vitest";
 import { createContentApi } from "@/lib/content/api";
 import { createMemorySource } from "@/lib/content/sources/memory";

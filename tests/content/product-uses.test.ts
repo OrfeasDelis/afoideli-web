@@ -1,6 +1,7 @@
-// S-04: a fitting's record may list the uses its maker's type line names, and the fittings page puts it in each of them.
-// The real records: Aurelia's washbasin-and-bathtub mixer stands under both, Octo X's bath-shower mixers under shower and
-// bath, in Greek and in English alike.
+// A fitting's record may list the uses its maker's type line names, and the fittings page (productGroups,
+// components/templates/collection/fittings/model.ts) puts it in each of them. The real records: Aurelia's
+// washbasin-and-bathtub mixer stands under both, Octo X's bath-shower mixers under shower and bath, in Greek and in
+// English alike.
 import { describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 

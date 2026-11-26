@@ -1,5 +1,5 @@
-// The smallest headers of each image format the integrity pass reads (SITE_PLAN.md 2.8, rule 4), built byte by byte
-// for the image-size and source tests.
+// The smallest headers of each image format the integrity pass reads (rule 4, lib/content/integrity/files.ts), built
+// byte by byte for the image-size and source tests.
 
 export const ascii = (text: string): number[] => [...text].map((char) => char.charCodeAt(0));
 export const u16be = (n: number): number[] => [(n >> 8) & 0xff, n & 0xff];

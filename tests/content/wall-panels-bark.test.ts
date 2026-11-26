@@ -1,6 +1,6 @@
-// Round 17, wave 6: Bark's seven pictures are full-bleed renders of bark (1121×1400, the relief to every edge, no ground
-// and no edge of a piece), so they are context pictures and cover their cards' square frame, as a material photograph
-// does, instead of standing small and inset on the stone. Every other 4Design pattern stays an isolated drawing.
+// 4Design's Bark: its seven pictures are full-bleed renders of bark (1121×1400, the relief to every edge, no ground and
+// no edge of a piece), so they are context pictures and cover their cards' square frame, as a material photograph does,
+// instead of standing small and inset on the stone. Every other 4Design pattern is an isolated drawing.
 import { describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 

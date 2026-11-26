@@ -1,9 +1,9 @@
 // A technical value cell has three states, as a norm has (technical-norms.test.ts): the value as printed; "" where the
-// maker's sheet prints the cell blank or prints no such row for that column, shown empty on both pages and accepted by the
-// publishing gate (round 17, wave 9: the owner's answer «Show blank cells as empty»); and null, unknown, only where the
-// sidecar leaves a printed value out by name, with the reason (technical.leaveOut: «140 N/mm3», a question for the
-// maker), which reads «[PLACEHOLDER]» in review and keeps the record from being published. The tables, their columns and
-// the cells are read from the sidecars and the records, never named here.
+// maker's sheet prints the cell blank or prints no such row for that column, shown empty on both pages and accepted by
+// the publishing gate, by the owner's decision; and null, unknown, only where the sidecar leaves a printed value out by
+// name, with the reason (technical.leaveOut: «140 N/mm3», a question for the maker), which reads «[PLACEHOLDER]» in
+// review and keeps the record from being published. The tables, their columns and the cells are read from the sidecars
+// and the records, never named here.
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));

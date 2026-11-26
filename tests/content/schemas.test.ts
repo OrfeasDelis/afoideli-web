@@ -1,5 +1,5 @@
-// SITE_PLAN.md 2.8, Schemas: one strict Zod schema per stored type; unknown keys fail; a broken file is reported with
-// the file name and the field path. Every case goes through checkContent, the pipeline both adapters and
+// lib/content/schemas: one strict Zod schema per stored type; unknown keys fail; a broken file is reported with the
+// file name and the field path. Every case goes through checkContent, the pipeline both adapters and
 // `npm run content:check` share, so each assertion is what an author would read.
 import { describe, expect, it } from "vitest";
 import { classifyFile } from "@/lib/content/schemas";
@@ -128,7 +128,7 @@ describe("schemas", () => {
   });
 
   it("take a product finish's image as a whole, non-negative position, and refuse it on a collection colour", () => {
-    // SITE_PLAN.md 3.6, item 13: a finish names its photograph by its position in the product's gallery.
+    // A finish names its photograph by its position in the product's gallery.
     let files = setIn(contentFiles(), PRODUCT, ["finishes", 0, "image"], 0);
     files = setIn(files, PRODUCT, ["finishes", 1, "image"], -1);
     expect(problemsOf(files)).toEqual([{ file: PRODUCT, path: "finishes[1].image", rule: "schema" }]);

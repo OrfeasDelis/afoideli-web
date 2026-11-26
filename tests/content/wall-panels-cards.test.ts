@@ -1,8 +1,8 @@
-// Round 17, wave 6: every card of a 4Design line repeated the same type line («Techno Veneers», «Διακοσμητικές σειρές»).
-// Where the records hold facts that tell one pattern from another, the cards state them in the system's facts line, as
-// the pattern's page states them: the finish thickness and the mill spacing on Arch, Wave and Milled, the mill spacing on
-// Geometric cover. The radius is the same on every pattern of a line, so no card states it; Bark, Deco laser and Quadra
-// hold no fact that differs, so their cards state none. The values kept off the pages stay off the cards.
+// The patterns of a 4Design line share one type line («Techno Veneers», «Διακοσμητικές σειρές»), which tells no card
+// from another. Where the records hold facts that tell one pattern from another, the cards state them in their facts
+// line, as the pattern's page states them: the finish thickness and the mill spacing on Arch, Wave and Milled, the mill
+// spacing on Geometric cover. The radius is the same on every pattern of a line, so no card states it; Bark, Deco laser
+// and Quadra hold no fact that differs, so their cards state none. The values kept off the pages stay off the cards.
 import { describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 

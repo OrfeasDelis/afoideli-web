@@ -1,6 +1,7 @@
-// Round 17, wave 6 (Impregnati's head): the head no longer repeats the seven named formats in one long «Μεγέθη» line (the
-// band's sizes tab lists them), and it states the thickness once, as printed, with the asterisk whose note («*», the
-// nominal top layer) the record's legend keeps. Each format's row in the sizes tab keeps its own printed thickness.
+// The head of Original Parquet's Impregnati (headStatements, components/templates/collection/model.ts) does not repeat
+// the seven named formats in one long «Μεγέθη» line, since the band's sizes tab lists them, and it states the thickness
+// once, as printed, with the asterisk whose note («*», the nominal top layer) the record's legend keeps. Each format's
+// row in the sizes tab keeps its own printed thickness.
 import { describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 
@@ -10,7 +11,7 @@ import { getCollection, type Application } from "@/lib/content";
 import { readFileSync } from "node:fs";
 
 const SLUG = "original-parquet-impregnati";
-/** The thickness as printed, its last figure joined to its unit by a non-breaking space as every figure is (CN-20). */
+/** The thickness as printed, its last figure joined to its unit by a non-breaking space, as every figure is. */
 const THICKNESS = "mm. 15 (nobile 4\u00A0mm.)*";
 const stored = JSON.parse(readFileSync(`content/collections/${SLUG}.json`, "utf8")) as {
   keyFacts: { label: { el: string; en: string } }[];

@@ -1,8 +1,8 @@
-// A configurations table's cells (round 17, wave 8; the owner's «Yes, the same rule» for Street's «prof.»): a cell is
-// text, a plain string where the sheet's value reads one way in both languages, or Greek and English where the Greek page
-// gives the printed words in Greek through the site's word list, the English the printed text; null where the row prints
-// none. Every record's cells are checked as stored: a cell in two languages is its printed English with the list's words
-// in Greek, nothing else changed, and each page reads its own language.
+// A configurations table's cells: a cell is text, a plain string where the sheet's value reads one way in both
+// languages, or Greek and English where the Greek page gives the printed words in Greek through the site's word list
+// (scripts/lib/digest/words.ts: a sheet's «prof.» reads «βάθος»), the English the printed text; null where the row
+// prints none. Every record's cells are checked as stored: a cell in two languages is its printed English with the
+// list's words in Greek, nothing else changed, and each page reads its own language.
 import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it, vi } from "vitest";

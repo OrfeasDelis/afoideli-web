@@ -1,4 +1,4 @@
-// SITE_PLAN.md 1.1 and 1.3: every address is built by lib/content/routes.ts. Greek unprefixed, English under /en, no
+// lib/content/routes.ts builds the addresses of the pages and the records: Greek unprefixed, English under /en, no
 // trailing slash; one function switches language (query and hash dropped); enquiry links carry the type and showroom
 // as a query and end at #enquiry. routes.ts is pure, so client components may import it.
 import { readFileSync } from "node:fs";

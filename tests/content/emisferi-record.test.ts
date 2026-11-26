@@ -1,7 +1,7 @@
-// Mutina Emisferi's record after the owner's answers (round 17, wave 6): the required values Mutina's sheet prints empty
-// are blank, not unknown (page 10, seen rendered), so the table reads no «[PLACEHOLDER]»; the complementary pieces stand
-// beside the adhesive among the collection's key facts; the size row's Greek note is Greek; and no fact line repeats the
-// colour band.
+// Mutina Emisferi's record, as the owner settled it: the required values Mutina's sheet prints empty are blank, not
+// unknown (page 10, seen rendered), so the table reads no «[PLACEHOLDER]»; the complementary pieces stand beside the
+// adhesive among the collection's key facts; the size row's Greek note is Greek; and no fact line repeats the colour
+// band.
 import { readFileSync } from "node:fs";
 import { describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));

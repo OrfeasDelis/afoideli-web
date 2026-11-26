@@ -1,5 +1,5 @@
-// Which collection records are kept by hand (the owner's answer to RD-04, round 17, wave 8): those no sidecar under
-// scraping/ digests. Read from the files, never named: tests of the hand-kept records derive their subjects here.
+// Which collection records are kept by hand: those no sidecar under scraping/ digests. Read from the files, never
+// named: tests of the hand-kept records derive their subjects here.
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 

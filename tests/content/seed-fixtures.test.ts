@@ -1,8 +1,8 @@
-// The placeholder seed out of the served content (round 17, R-14): its three brands, six collections, eighteen products,
-// eight page records and four stories are test fixtures under tests/fixtures/seed/, so content/ holds no placeholder record
+// The placeholder seed is kept out of the served content: its three brands, six collections, eighteen products, eight
+// page records and four stories are test fixtures under tests/fixtures/seed/, so content/ holds no placeholder record
 // and none of their addresses has a page; the seed tests read them from the fixtures (seed-files.ts). Whether content/
-// holds one is the rule npm run content:check and the agent API refuse one by (round 17, wave 9:
-// lib/content/integrity/placeholder-records.ts), read here too.
+// holds one is judged by the rule with which npm run content:check and the agent API refuse one
+// (lib/content/integrity/placeholder-records.ts).
 import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it, vi } from "vitest";

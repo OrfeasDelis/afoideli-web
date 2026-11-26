@@ -1,4 +1,4 @@
-// SITE_PLAN.md 2.11, Source and adapters: sources/json.ts reads content/** once, validates every file, runs the
+// The content layer's sources: lib/content/sources/json.ts reads content/** once, validates every file, runs the
 // integrity pass and deep-freezes the result; sources/memory.ts serves fixtures to tests. Both answer the
 // ContentSource interface: site(), page(key), all(type), bySlug(type, slug).
 import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";

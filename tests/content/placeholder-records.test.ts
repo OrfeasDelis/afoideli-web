@@ -1,10 +1,10 @@
-// content/ holds no placeholder record (round 17: R-14 made the placeholder seed test fixtures; CN-09 had the agent API
-// refuse one; wave 9, the owner's «Yes» to «Should npm run content:check itself refuse placeholder records?»). One rule,
+// content/ holds no placeholder record: a record whose copy is not yet written is a review record that names its
+// sources, with [PLACEHOLDER] copy, and status placeholder belongs to the tests' seed (tests/fixtures/seed). One rule,
 // lib/content/integrity/placeholder-records.ts: npm run content:check reports it at both stages
 // (tests/scripts/content-check.test.ts), the agent API's refusal reads it at a put and at a validation (tests/agent-api),
 // and the seed test reads it to prove that content/ holds none (seed-fixtures.test.ts). It is a rule of the served
-// folder, not of every content set: the loader and the integrity pass still take a placeholder record, as the tests'
-// fixtures are.
+// folder, not of every content set: the loader and the integrity pass take a placeholder record all the same, as the
+// tests' fixtures are.
 import { describe, expect, it } from "vitest";
 import { NO_PLACEHOLDER_RECORD, placeholderRecordProblems, placeholderStatusProblem } from "@/lib/content/integrity/placeholder-records";
 import { readContentDir } from "@/lib/content/sources/files";

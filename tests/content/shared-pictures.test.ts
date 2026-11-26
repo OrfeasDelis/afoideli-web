@@ -1,6 +1,7 @@
-// Each picture once (RD-14, round 17, wave 8): a digested collection's records name one file for one picture, however
-// many of them show it (scripts/lib/digest/share.ts). The collections kept by hand are not digested, and keep the files
-// their records name; a picture two collections show is written by each digest, in its own folder.
+// Each picture once: a digested collection's records name one file for one picture, however many of them show it
+// (scripts/lib/digest/share.ts), since each copy takes room of its own and an entry of its own in the image optimizer's
+// cache. The collections kept by hand are not digested, and keep the files their records name; a picture two
+// collections show is written by each digest, in its own folder.
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";

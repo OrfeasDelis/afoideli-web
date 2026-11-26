@@ -1,7 +1,8 @@
-// SITE_PLAN.md 2.10, the seed's shape: the files of 2.9; six collections, each in the state of the collection template
-// 2.10 gives it; three products per collection, one of each profile (Complete, Partial, Bare); Home pointing where 2.10
-// and section 5 say; four stories whose «Στη φωτογραφία» lists name seed records. Through the data layer the whole seed
-// resolves into a view of every page and record in both languages: 37 routes, as SITE_PLAN.md 1.1 counts them.
+// The placeholder seed's shape, which lets it exercise every state of the templates: the files FILES lists; six
+// collections, each in its own state of the collection template; three products per collection, one of each profile
+// (Complete, Partial, Bare); Home's tiles at the five sections and its feature at brand-a-collection-1; four stories
+// whose «Στη φωτογραφία» lists name seed records. Through the data layer the whole seed resolves into a view of every
+// page and record in both languages: 37 routes.
 import { beforeAll, describe, expect, it } from "vitest";
 import { createContentApi } from "@/lib/content/api";
 import { LOCALES, PAGE_KEYS, PLACEHOLDER, ROUTED_TYPES } from "@/lib/content/constants";
@@ -13,10 +14,10 @@ import { createMemorySource } from "@/lib/content/sources/memory";
 import { readSeed } from "./seed-files";
 import type { Seed } from "./seed-files";
 
-/** The seed's page records: SITE_PLAN.md 2.9's eight. The Privacy page (round 17, R-35) has none until the owner's notice. */
+/** The seed's eight page records: every page key but privacy, which has no record until the owner's notice exists. */
 const SEED_PAGE_KEYS = PAGE_KEYS.filter((key) => key !== "privacy");
 
-/** The demo's six Pierre Vive decor pages, gone since the collection is its maker's record (round 17, wave 3), and where they lead now. */
+/** Where the demo dataset's six Pierre Vive decor pages lead: retired, because the collection is its maker's record. */
 const PIERRE_VIVE_DECOR_REDIRECTS = [
   ...[
     ["vestige", "kronos-pierre-vive-vestige"],
@@ -32,7 +33,7 @@ const PIERRE_VIVE_DECOR_REDIRECTS = [
   { from: "/en/products/pierre-vive-mosaico-3x3", to: "/en/collections/kronos-pierre-vive" },
 ];
 
-/** The demo collections' and the retired kitchen's old addresses, redirected from the list since round 17, wave 8 (CN-25). */
+/** The demo collections' and the retired kitchen's former addresses: the list holds every redirect, in one place. */
 const RETIRED_DEMO_REDIRECTS = [
   ...[
     ["kore", "kronos-kore"],
@@ -50,7 +51,7 @@ const RETIRED_DEMO_REDIRECTS = [
 
 const BRANDS = ["brand-a", "brand-b", "brand-c"] as const;
 
-/** SITE_PLAN.md 2.9 with the counts of 2.10. */
+/** The seed's files: the site's own, then the placeholder records in their counts, then the showrooms and stories. */
 const FILES = [
   "site/settings.json",
   "site/navigation.json",
@@ -66,7 +67,7 @@ const FILES = [
   ...[1, 2, 3, 4].map((n) => `moodboard/story-${n}.json`),
 ];
 
-/** The sections of the collection template a record declares: a non-empty list or a present object (2.8, Rendering). */
+/** The sections of the collection template a record declares, and so renders: a non-empty list or a present object. */
 function collectionSections(collection: Collection): string[] {
   const declared: Readonly<Record<string, boolean>> = {
     facts: collection.facts.length > 0,
@@ -110,8 +111,9 @@ const EVERY_COLLECTION_SECTION = [
   "facts", "keyFacts", "colours", "surfaces", "formats", "formatLegend", "material", "portraits", "wide", "editorial", "technical", "downloads",
 ];
 
-/** 2.10: a-1 every section; a-2 required fields only; b-1 colours without surfaces; b-2 technical table and downloads
- *  only; c-1 nine colours with long names; c-2 photographs and an editorial block only. */
+/** The state each seed collection exercises: a-1 every section; a-2 required fields only; b-1 colours without
+ *  surfaces; b-2 technical table and downloads only; c-1 nine colours with long names; c-2 photographs and an editorial
+ *  block only. */
 const COLLECTION_STATES: Readonly<Record<string, readonly string[]>> = {
   "brand-a-collection-1": EVERY_COLLECTION_SECTION,
   "brand-a-collection-2": [],
@@ -121,7 +123,7 @@ const COLLECTION_STATES: Readonly<Record<string, readonly string[]>> = {
   "brand-c-collection-2": ["portraits", "wide", "editorial"],
 };
 
-/** 2.10's three product profiles: Complete has every section, Partial a few, Bare the required fields only. */
+/** The seed's three product profiles: Complete has every section, Partial a few, Bare the required fields only. */
 const PROFILES = {
   complete: [
     "features", "formats", "formatLegend", "finishes", "keyFacts", "technical", "scope", "downloads", "gallery", "pair", "wide", "detail", "statement",
@@ -287,7 +289,7 @@ describe("through the data layer", () => {
       showroom: api.getShowroom,
     };
     for (const locale of LOCALES) {
-      // SITE_PLAN.md 1.2's six, but Moodboard (D-06), Products and Company, which have no page (R-17, round 17).
+      // Four header items: Moodboard and the Products index are not built, so the header leaves them out.
       expect((await api.getSite(locale)).navigation.header).toHaveLength(4);
       for (const key of SEED_PAGE_KEYS) expect(await api.getPage(locale, key), `${locale} ${key}`).not.toBeNull();
       for (const type of ROUTED_TYPES) {

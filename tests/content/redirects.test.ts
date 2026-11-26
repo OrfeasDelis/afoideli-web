@@ -1,14 +1,14 @@
-// The site's redirects (content/site/redirects.json; round 17, R-31): an address of the current site that the new one does
-// not serve, and the page it now stands at. An entry matches its path exactly as written, escaped or not; an entry whose
-// address holds a query matches that query alone, and one without matches the path whatever the query. The file is
-// optional, and an invalid one is refused, naming it.
+// The site's redirects (content/site/redirects.json): an address the site does not serve (one of the shop's present
+// website, www.afoideli.gr, or a retired address of this site) and the page that takes its place. An entry matches its
+// path exactly as written, escaped or not; an entry whose address holds a query matches that query alone, and one
+// without matches the path whatever the query. The file is optional, and an invalid one is refused, naming it.
 import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { afterEach, describe, expect, it } from "vitest";
 import { redirectTable, redirectsIn } from "@/lib/content/redirects";
 
-/** The demo's six Pierre Vive decor pages, gone since the collection is its maker's record (round 17, wave 3), and where they lead now. */
+/** Where the demo dataset's six Pierre Vive decor pages lead: retired, because the collection is its maker's record. */
 const PIERRE_VIVE_DECOR_REDIRECTS = [
   ...[
     ["vestige", "kronos-pierre-vive-vestige"],
@@ -24,7 +24,7 @@ const PIERRE_VIVE_DECOR_REDIRECTS = [
   { from: "/en/products/pierre-vive-mosaico-3x3", to: "/en/collections/kronos-pierre-vive" },
 ];
 
-/** The demo collections' and the retired kitchen's old addresses, redirected from this list since round 17, wave 8 (CN-25). */
+/** The demo collections' and the retired kitchen's former addresses: this list holds every redirect, in one place. */
 const RETIRED_DEMO_REDIRECTS = [
   ...[
     ["kore", "kronos-kore"],

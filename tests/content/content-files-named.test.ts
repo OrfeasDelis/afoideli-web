@@ -1,8 +1,8 @@
-// Every fixed content file the content layer reads (lib/content/schemas/index.ts, CONTENT_FILE_FORMS: the site's settings,
-// navigation, redirects and synonyms, the taxonomy) is one an agent can learn of: the agent API's schema document
-// (GET /schema, lib/agent-api/schema-doc.ts) names what it holds and gives its schema, and the API's manual
-// (docs/agent-api.md) names it. Round 17, wave 8, phase two: content/site/synonyms.json, added for the search (BR-03), was
-// accepted and validated by the API but named by neither.
+// Every fixed content file the content layer reads (lib/content/schemas/index.ts, CONTENT_FILE_FORMS: the site's
+// settings, navigation, redirects and synonyms, the taxonomy) is one an agent can learn of: the agent API's schema
+// document (GET /schema, lib/agent-api/schema-doc.ts) names what it holds and gives its schema, and the API's manual
+// (docs/agent-api.md) names it. Without this, a fixed file added for a feature (the search's
+// content/site/synonyms.json, say) is accepted and validated by the API, yet named to an agent by neither.
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";

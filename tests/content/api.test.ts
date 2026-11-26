@@ -1,7 +1,8 @@
-// SITE_PLAN.md 2.11: the async, language-first API. Views carry the design system's names with every Localized already a
-// string, numbers formatted for the language, references resolved one level deep to cards and final hrefs; page views
-// add alternates and seo. A record that does not exist (or is hidden by the stage) comes back as null. In the review
-// stage a null inside a declared row reads [PLACEHOLDER] (2.8, Rendering).
+// lib/content/api.ts: the content layer's async, language-first API, through which every page reads its records. Views
+// carry the components' prop names, with every Localized already a string, numbers formatted for the language and
+// references resolved one level deep to cards and final hrefs; page views add alternates and seo. A record that does
+// not exist (or is hidden by the stage) comes back as null. In the review stage a null inside a declared row reads
+// [PLACEHOLDER], so that the reviewer sees the gap; a published record holds none.
 import { describe, expect, it, vi } from "vitest";
 import { createContentApi } from "@/lib/content/api";
 import { ProductSchema } from "@/lib/content/schemas/records";
@@ -197,8 +198,8 @@ describe("collections", () => {
     const collection = await review().getCollection("el", "brand-a-collection-1");
     expect(collection?.formats["surface-1"]?.[0]).toEqual({ format: `${P} 120×280`, thickness: P, codes: { "colour-1": P, "colour-2": P } });
     expect(collection?.keyFacts).toEqual([{ label: `${P} Key fact`, value: P }]);
-    // Round 17, wave 6: a technical row's null norm is a norm no one has read, as a null value is; a norm the source does
-    // not print is stored "" and shows none (tests/content/technical-norms.test.ts).
+    // A technical row's null norm is a norm no one has read, as a null value is; a norm the source does not print is
+    // stored "" and shows none (tests/content/technical-norms.test.ts).
     expect(collection?.technical?.rows[0]).toEqual({ label: `${P} Property`, norm: P, values: [P, P], span: true });
     expect(collection?.downloads[0]).toEqual({
       label: `${P} Collection A1 catalogue`,
@@ -230,7 +231,7 @@ describe("collections", () => {
     expect(greek?.formats["surface-2"]?.[0]?.note).toBe("Κείμενο: Row note");
     expect(greek?.surfaces[0]).toEqual({ id: "surface-1", name: "Surface 1", desc: "Κείμενο: Surface 1 description", thickness: [`6${NB}mm`, `9${NB}mm`] });
     expect(greek?.thickness).toEqual([`6${NB}mm`, `9${NB}mm`]);
-    // Round 17, wave 9: drawn with the figure joined to its unit, as every value of a record is.
+    // Drawn with the figure joined to its unit by a non-breaking space, as every value of a record is.
     expect(greek?.technical?.rows[0]?.values).toEqual([`0,08${NB}%`, `0,08${NB}%`]);
     expect(greek?.formatLegend).toEqual([{ badge: "Badge 1", meaning: "Κείμενο: What badge 1 means" }]);
     const files = setIn(contentFiles("production"), "collections/brand-b-collection-1.json", ["status"], "published");
@@ -238,9 +239,10 @@ describe("collections", () => {
     expect((await production(files).getCollection("el", "brand-b-collection-1"))?.formats._?.[0]?.thickness).toBe(`8,5${NB}mm`);
   });
 
-  // Wave 5: a thickness the maker prints in another unit or order is stored as the printed text and shown unchanged in
-  // both languages: no unit is added, no comma turned into a point. Wave 9: only the space between a figure and the unit
-  // printed after it is drawn non-breaking, as in every value of a record.
+  // A thickness the maker prints in another unit or order is stored as the printed text and shown unchanged in both
+  // languages, since the content rules show a maker's figures exactly as printed: no unit is added, no comma turned
+  // into a point. Only the space between a figure and the unit printed after it is drawn non-breaking, as in every
+  // value of a record.
   it("shows a thickness stored as printed text unchanged in both languages, in the row, the surface and the collection", async () => {
     const stored = "mm. 15 (nobile 4 mm.)*";
     const printed = `mm. 15 (nobile 4${NB}mm.)*`;
@@ -254,8 +256,8 @@ describe("collections", () => {
     }
   });
 
-  // Wave 5 (Antonio Lupi): the configuration table and the code list reach the page in its language, cells as printed,
-  // a photograph not on file left out of the code's pictures and counted as pending.
+  // A configuration table and a code list, as a maker's sheet prints them, reach the page in its language: cells as
+  // printed, a photograph not on file left out of the code's pictures and counted as pending.
   it("gives the page a configuration table and a code list in its language", async () => {
     const copy = (text: string) => ({ el: `Κείμενο: ${text}`, en: text });
     let files = setIn(contentFiles("production"), "collections/brand-b-collection-1.json", ["status"], "published");
@@ -287,8 +289,8 @@ describe("collections", () => {
     });
   });
 
-  // Round 17, wave 8 (the owner's «Yes, the same rule» for Street's «prof.»): a cell may be written in both languages, where
-  // the Greek page gives the printed words in Greek; each page reads its own, the English page the printed text.
+  // A cell may be written in both languages, where the Greek page gives the printed words in Greek through the site's
+  // word list (a sheet's «prof.» reads «βάθος» there); each page reads its own, the English page the printed text.
   it("gives each page a configuration cell written in both languages in its own language", async () => {
     let files = setIn(contentFiles("production"), "collections/brand-b-collection-1.json", ["status"], "published");
     files = setIn(files, "collections/brand-b-collection-1.json", ["configurations"], {

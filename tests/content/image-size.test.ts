@@ -1,5 +1,6 @@
-// Integrity rule 4 compares an ImageRef's width and height with the file (SITE_PLAN.md 2.8). The header reader uses
-// Node built-ins only; the fixtures are the smallest headers of each format it reads.
+// lib/content/sources/image-size.ts, the header reader with which integrity rule 4 (lib/content/integrity/files.ts)
+// compares an ImageRef's width and height with the file. It uses Node built-ins only; the fixtures are the smallest
+// headers of each format it reads.
 import { describe, expect, it } from "vitest";
 import { imageSize } from "@/lib/content/sources/image-size";
 import { ascii, avif, box, bytes, jpeg, png, riff, u16le, u24le, u32be } from "./image-bytes";

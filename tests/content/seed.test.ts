@@ -1,8 +1,9 @@
-// SITE_PLAN.md 4.4, step 4, Done when: `npm run content:check` passes on the seed of 2.10; every copy string in the
-// brand, collection, product, story and page records carries [PLACEHOLDER], and no measured field in them holds a
-// value; the only strings without it are the category labels of taxonomy/categories.json, the navigation labels of
-// 1.2, and the showroom and company values of section 5, the last two each in a record with status review and a named
-// source. A string is copy or a value unless its field holds an id, a reference, a closed-list value or a file path.
+// The placeholder seed (seed-files.ts) states no fact, as the content rules require of placeholders:
+// `npm run content:check` passes on it; every copy string in the brand, collection, product, story and page records
+// carries [PLACEHOLDER], and no measured field in them holds a value; the only strings without it are the category
+// labels of taxonomy/categories.json, the site's navigation labels, and the showroom and company values recorded from
+// afoideli.gr, the last two each in a record with status review and a named source. A string is copy or a value unless
+// its field holds an id, a reference, a closed-list value or a file path.
 import { existsSync } from "node:fs";
 import { join } from "node:path";
 import { beforeAll, describe, expect, it } from "vitest";
@@ -18,20 +19,20 @@ import type { Seed } from "./seed-files";
 
 const MARK = `${PLACEHOLDER} `;
 
-/** Where the design system recorded the showroom and company values from afoideli.gr, and when (2.10, section 5). */
+/** Where the original design package recorded the showroom and company values from afoideli.gr, and when. */
 const DEMO_FILE = "design-system/vendor/data/catalogue-demo.json";
 const RECORDED = "2026-10-03";
 
-/** Fields whose strings are ids, references, closed-list values or file paths (SITE_PLAN.md 2.2 to 2.6): never copy. */
+/** Fields whose strings are ids, references, closed-list values or file paths: never copy. */
 const STRUCTURAL = new Set([
   "id", "slug", "status", "key", "brand", "collection", "category", "sub", "type", "page", "external",
   "enquiry", "showroom", "defaultType", "types", "items", "imageMode", "rights", "src", "swatch", "file", "position",
 ]);
 
-/** The records whose every copy string is a placeholder: brands, collections, products, stories and pages (2.10). */
+/** The records whose every copy string is a placeholder: brands, collections, products, stories and pages. */
 const PLACEHOLDER_RECORDS = /^(?:brands|collections|products|moodboard|pages)\//;
 
-/** The fields that may hold a string without [PLACEHOLDER], by file (SITE_PLAN.md 2.10, 1.2 and section 5). */
+/** The fields that may hold a string without [PLACEHOLDER], by file. */
 const PLAIN_FIELDS: readonly { readonly files: RegExp; readonly fields: readonly string[] }[] = [
   { files: /^taxonomy\/categories\.json$/, fields: ["[].label.el", "[].label.en", "[].subs[].label.el", "[].subs[].label.en"] },
   {
@@ -39,9 +40,10 @@ const PLAIN_FIELDS: readonly { readonly files: RegExp; readonly fields: readonly
     fields: ["header[].label.el", "header[].label.en", "footer[].title.el", "footer[].title.en", "footer[].items[].label.el", "footer[].items[].label.en"],
   },
   { files: /^site\/settings\.json$/, fields: ["company.name.el", "company.name.en", "company.email", "company.web"] },
-  // Round 17, wave 2 (S-01): the one Decor Walther collection became three; its old address leads to their category.
+  // The redirects' addresses: Decor Walther's former collection address, say, leads to the category of its three
+  // collections.
   { files: /^site\/redirects\.json$/, fields: ["[].from", "[].to"] },
-  // Wave 8 (BR-03): the search's synonyms, words the owner lists and a line for whoever edits them; never shown as copy.
+  // The search's synonyms, words the owner lists and a line for whoever edits them; never shown as copy.
   { files: /^site\/synonyms\.json$/, fields: ["note", "el[][]", "en[][]"] },
   {
     files: /^showrooms\//,
@@ -57,13 +59,10 @@ function nav(el: string, en: string, page: string) {
 }
 
 /**
- * SITE_PLAN.md 1.2: the six header items in the client's order; the footer's catalogue column, titled with the system's
- * word «Προϊόντα», and its company column, titled «Εταιρεία», whose first item is the About page. English is the
- * system's dictionary (Products, Company, Contact) and «Συλλογές» / Collections.
- */
-/**
- * SITE_PLAN.md 1.2's navigation, trimmed to the pages the site serves (round 17): Moodboard is built later (D-06), and the
- * Products and Company (About) pages do not exist (R-17).
+ * The site's navigation, trimmed to the pages the site serves (Moodboard, the Products index and the About page are not
+ * built): four header items in the owner's order; the footer's catalogue column, titled with the design package's word
+ * «Προϊόντα», and its company column, titled «Εταιρεία». English is the design package's dictionary (Products,
+ * Company, Contact) and «Συλλογές» / Collections.
  */
 const NAVIGATION = {
   header: [nav("Brands", "Brands", "brands"), nav("Συλλογές", "Collections", "collections"), nav("Επικοινωνία", "Contact", "contact"), nav("Showrooms", "Showrooms", "showrooms")],
@@ -73,7 +72,10 @@ const NAVIGATION = {
   ],
 };
 
-/** The system marks a proposed label with a final asterisk, which its templates strip (bundle.js, clean()). */
+/**
+ * The original design package marks a proposed label with a final asterisk, which its templates strip (clean() in
+ * design-system/vendor/components/bundle.js).
+ */
 const PROPOSED = /\*$/;
 
 function systemLabel(el: string, en: string) {
@@ -81,10 +83,10 @@ function systemLabel(el: string, en: string) {
   return { label: { el: el.replace(PROPOSED, ""), en: en.replace(PROPOSED, "") }, ...(proposed ? { proposed: true } : {}) };
 }
 
-/** The English names the owner gave a category of the design system's (round 17, wave 8: «Σκίαστρα» is «Sunbreaks», CN-31). */
+/** The English names the owner gave a category of the original design package's: «Σκίαστρα» is «Sunbreaks». */
 const OWNER_ENGLISH: Readonly<Record<string, string>> = { shading: "Sunbreaks" };
 
-/** The design system's eleven categories with its own labels, in the stored shape (SITE_PLAN.md 2.7, item 15), but the owner's English. */
+/** The original design package's eleven categories with their labels, in the stored shape, but the owner's English. */
 const SYSTEM_CATEGORIES = demoData.categories.map((category) => ({
   id: category.id,
   ...systemLabel(category.el, OWNER_ENGLISH[category.id] ?? category.en),
@@ -92,8 +94,8 @@ const SYSTEM_CATEGORIES = demoData.categories.map((category) => ({
 }));
 
 /**
- * The families the owner added after the design system's eleven (round 17: accessories, from the Decor Walther material;
- * wave 5: natural materials and wall panels, their labels proposed until he confirms them).
+ * The families the owner added to the original design package's eleven: accessories (for the Decor Walther material),
+ * natural materials and wall panels, whose labels are proposed until he confirms them.
  */
 const OWNER_CATEGORIES = [
   { id: "accessories", label: { el: "Αξεσουάρ", en: "Accessories" }, subs: [] },
@@ -109,13 +111,13 @@ const OWNER_CATEGORIES = [
   { id: "wall-panels", label: { el: "Πάνελ τοίχου", en: "Wall panels" }, proposed: true, subs: [] },
 ];
 
-/** The footer template's short day names, which step 1.6 moved into content with each showroom (register.json). */
+/** The footer template's short day names (messages/register.json), which each showroom record holds with its hours. */
 const SHORT_DAYS: Readonly<Record<string, { readonly el: string; readonly en: string }>> = {
   "Δευτέρα – Παρασκευή": registerJson["template:footer:weekdaysShort"].text,
   Σάββατο: registerJson["template:footer:saturdayShort"].text,
 };
 
-/** A showroom's values as the design system recorded them, in the stored shape (SITE_PLAN.md 2.6, 2.7 item 8). */
+/** A showroom's values as the original design package recorded them, in the stored shape. */
 function recordedShowroom(id: string) {
   const room = demoData.showrooms.find((item) => item.id === id);
   if (!room) throw new Error(`the design system's demo data has no showroom "${id}"`);

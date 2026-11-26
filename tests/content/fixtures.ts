@@ -1,8 +1,9 @@
-// Content fixtures for the data-layer tests (SITE_PLAN.md step 3). contentFiles("review") is shaped like step 4's seed
-// (2.10): records with status placeholder, [PLACEHOLDER] copy, null in every measured field and in every image, the
-// site and the showrooms in review with a named source. contentFiles("production") is the same set published: plain
-// test copy, measured values and a source on every record, so the publish gates pass. A test copies a set and changes
-// one field with setIn or removeIn, so it names exactly what it breaks. Nothing here is real copy or a real fact.
+// Content fixtures for the data-layer tests. contentFiles("review") is shaped like the placeholder seed
+// (tests/fixtures/seed): records with status placeholder, [PLACEHOLDER] copy, null in every measured field and in every
+// image, the site and the showrooms in review with a named source. contentFiles("production") is the same set
+// published: plain test copy, measured values and a source on every record, so the publish gates pass. A test copies a
+// set and changes one field with setIn or removeIn, so it names exactly what it breaks. Nothing here is real copy or a
+// real fact.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import type { PublicFiles } from "@/lib/content/integrity/files";
@@ -20,7 +21,7 @@ export const SOURCE = {
   retrieved: "2026-10-03",
 } as const;
 
-/** The eight page keys of SITE_PLAN.md 2.2, in the order of 1.1. */
+/** The eight page keys the fixtures hold a page record for: lib/content/constants.ts's, in its order, but privacy. */
 export const PAGE_KEYS = ["home", "brands", "collections", "products", "moodboard", "showrooms", "about", "contact"] as const;
 
 export function contentFiles(mode: Mode = "review"): Files {
@@ -233,7 +234,7 @@ export function contentFiles(mode: Mode = "review"): Files {
       },
       footer: { line: copy("Footer line"), social: [] },
       assist: { title: copy("Assist title"), body: copy("Assist text") },
-      // The enquiry forms' consent sentence (round 17): {privacy} marks where the Privacy page's link goes.
+      // The enquiry forms' consent sentence: {privacy} marks where the Privacy page's link goes.
       enquiry: { consent: { el: `${copy("Consent").el} ({privacy})`, en: `${copy("Consent").en} ({privacy})` } },
       seo: { titleTemplate: { el: "%s · Δοκιμή", en: "%s · Test" }, description: copy("Site description"), image: null },
     },

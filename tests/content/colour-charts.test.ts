@@ -1,8 +1,8 @@
-// Round 17, wave 6 (Zebis Smile; the owner's answer of 22 November, «Show them as a captioned row of pictures»): colour
-// charts a maker prints as pictures. A collection record may hold them, each a picture captioned with the chart's printed
-// heading; an option printed on a chart names it. The integrity pass checks that each named chart is one of the record's,
-// and the view gives the page each chart with the codes it prints, in the page's language. A record without charts is
-// unchanged. Every value here is a test value.
+// Colour charts a maker prints as pictures (Zebis's Smile has four), shown as a captioned row of pictures by the
+// owner's decision. A collection record may hold them, each a picture captioned with the chart's printed heading; an
+// option printed on a chart names it. The integrity pass checks that each named chart is one of the record's, and the
+// view gives the page each chart with the codes it prints, in the page's language. A record without charts has none in
+// its view, and its options name none. Every value here is a test value.
 import { describe, expect, it } from "vitest";
 import { createContentApi } from "@/lib/content/api";
 import { CollectionSchema } from "@/lib/content/schemas/records";
