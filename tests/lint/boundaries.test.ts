@@ -1,7 +1,8 @@
-// SITE_PLAN.md 2.11, Boundary, and step 3's Done-when: a lint rule forbids app/** and components/** to import
-// content/**, the adapters (lib/content/sources), the schemas, the integrity pass, or node:fs; templates import
-// @/lib/content and the pure @/lib/content/routes only. The first part runs ESLint's Node API on small fixtures with the
-// project's configuration; the second repeats the check over the files themselves, without trusting the rule.
+// The content boundary (eslint.config.mjs): app/** and components/** may not import content/**, the adapters
+// (lib/content/sources), the schemas, the integrity pass or node:fs; they read content through @/lib/content and the
+// pure @/lib/content/routes only, so that a page sees the data layer's views, never how content is stored. The first
+// part runs ESLint's Node API on small fixtures with the project's configuration; the second repeats the check over the
+// files themselves, without trusting the rule.
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join, relative, sep } from "node:path";
 import { ESLint } from "eslint";

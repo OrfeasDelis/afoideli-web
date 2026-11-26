@@ -1,7 +1,7 @@
 // The type literals of the sheets of styles/ (the token file left out), for type-literals.test.ts. A value of a type
 // property (font, font-size, font-weight, line-height, letter-spacing, word-spacing) is a literal when a number, or a word
 // that is neither a reset nor a math function, stands outside var(), a fallback inside var() included; so is the value of
-// a custom property that a hand-written sheet defines and a type property reads, through any chain of them.
+// a custom property that one of those sheets defines and a type property reads, through any chain of them.
 import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 

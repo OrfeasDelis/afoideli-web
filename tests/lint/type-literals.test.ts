@@ -1,11 +1,10 @@
-// No new type value enters the stylesheets. CLAUDE.md section 3 sets text with the systems' classes and tokens; the
-// component library and Floor + Bath came with literal sizes, leadings and trackings of their own, which now stand in
-// the sheets of styles/ and which type-literals.json lists by sheet, property and value with their count (what counts as
-// a literal is said in type-literals.ts; styles/tokens.css, where every value is named once, is left out). The check
-// fails when a sheet holds a literal the list does not count, or more of one than it counts: write a class or a token of
-// styles/tokens.css instead (--text-base, --leading-body, --label-size, --kicker-size, --display-tracking, --weight-*
-// and the rest), or add the token there. It fails too when the list counts one the sheets no longer hold, so that the
-// list only shrinks.
+// No new type value enters the stylesheets: text is set with the type classes and the tokens of styles/tokens.css. The
+// sheets of styles/ hold literal sizes, leadings and trackings that came with the original design packages;
+// type-literals.json lists them by sheet, property and value with their count (what counts as a literal is said in
+// type-literals.ts; styles/tokens.css, where every value is named once, is left out). The check fails when a sheet holds
+// a literal the list does not count, or more of one than it counts: write a class or a token of styles/tokens.css
+// instead (--text-base, --leading-body, --label-size, --kicker-size, --display-tracking, --weight-* and the rest), or add
+// the token there. It fails too when the list counts one the sheets do not hold, so that the list only shrinks.
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
