@@ -157,8 +157,8 @@ export async function handleEnquiry(data: FormData, facts: RequestFacts, deps: E
   const full = deps.limits.full(facts.address);
   if (full === "network") return { outcome: "limited", values };
   if (full === "site") return { outcome: "busy", values, token: issueFormToken(now, deps.tokenKey) };
-  // One message per token, so a page's token cannot be replayed in a burst: a token that already sent one is answered as an
-  // old form is.
+  // One message per token, so a page's token cannot be replayed in a burst: a token that already sent one is answered
+  // as an old form is.
   if (!deps.spent.take(read.token, now)) return { outcome: "expired", values, token: issueFormToken(now, deps.tokenKey) };
   deps.limits.sending(facts.address);
 
