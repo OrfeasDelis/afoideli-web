@@ -62,7 +62,8 @@ Nothing else is needed. Without a `.env.local`:
 
 `package.json` has a few more: `serve` and `proto` (production servers, `docs/architecture.md`), `digest`
 (`scraping/README.md`), the owner's `agent:*` commands (`docs/agent-api.md`), `e2e:all` (Firefox and WebKit too),
-`test:coverage`, `test:fetch`, `audit`, a photo fetcher and the design packages' own tools.
+`test:coverage`, `test:fetch`, `audit`, a photo fetcher, and `ds:verify` and `demo-assets:build` for the original
+design package (`design-system/README.md`).
 
 ## Map of the repository
 
@@ -174,7 +175,7 @@ Follow `/collections/kronos-kore`, a tile collection (`/en/collections/kronos-ko
   The shell and some templates also use Floor + Bath's own unprefixed classes (`shell`, `kicker`, `hbtn`). <!-- STYLING: confirm -->
 - **A large test suite, of several kinds.** Unit tests; behaviour tests (`tests/behaviour/`: components in jsdom, driven
   by user events); parity tests (`tests/parity/`: each ported component's markup against the original design package's
-  own templates, run from its `bundle.js`); browser tests (`tests/e2e/`, 26 Playwright specs on the production build);
+  own templates, run from its `bundle.js`); browser tests (`tests/e2e/`, 25 Playwright specs on the production build);
   and the site check, `npm run verify`, which crawls a running build. `docs/architecture.md` maps the folders.
 - **Scripts are TypeScript run by Node itself**, `node scripts/<name>.ts` with no build step: Node strips the types from
   22.18 on. Hence the `engines` range, and the `.ts` extension on the relative imports of `lib/` and `scripts/`.
