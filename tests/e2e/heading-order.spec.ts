@@ -1,10 +1,11 @@
-// Round 17, wave 8 (BR-19), in the browser: on the listing pages a card's name no longer follows the page's h1 two levels
-// down. A screen-reader user moves by heading level, and a missing level reads as a missing section (axe-core's
-// heading-order, which the browser review found on six page types). Each listing of cards that stood directly under the h1
-// is named by an h2 that the site already writes for the same cards elsewhere: «Συλλογές» over a grid of collection cards,
-// as the taps, sanitary-ware, brand and space pages title theirs, and «Στοιχεία επικοινωνίας» over the showrooms' cards, as
-// Contact titles the same cards. It is visually hidden, so nothing a visitor sees changes. The pages are derived from the
-// taxonomy and the showroom records, in Greek and in English. No colour literal appears in this file (npm run verify scans it).
+// In the browser: on the listing pages no heading follows the one before it more than one level down, so a card's name
+// never follows the page's h1 two levels down. A screen-reader user moves by heading level, and a missing level reads
+// as a missing section (axe-core's heading-order rule). Each listing of cards directly under the h1 is named by an h2
+// that the site writes for the same cards elsewhere: «Συλλογές» over a grid of collection cards, as the taps,
+// sanitary-ware, brand and space pages title theirs, and «Στοιχεία επικοινωνίας» over the showrooms' cards, as Contact
+// titles the same cards. It is visually hidden, so nothing a visitor sees changes. The pages are derived from the
+// taxonomy and the showroom records, in Greek and in English. No colour literal appears in this file (npm run verify
+// scans it).
 import { expect, test, type Page } from "@playwright/test";
 import { openHydrated } from "./hydration.ts";
 import { categoryIds, showroomPages } from "./records.ts";

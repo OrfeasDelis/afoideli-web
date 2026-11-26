@@ -1,8 +1,8 @@
-// Round 17, wave 8 (BR-07, the owner's answer of 22 November: "The same ring as everywhere else"), in the browser: on the
-// Brands page, a brand card reached by the keyboard draws the site's focus ring, a 2px solid ring in the focus colour at a
-// 2px offset (CLAUDE.md 3 and 6), where the design's own rule for a brand card gives only a 1.09:1 tint and no outline
-// (.brand-card:focus-visible in styles/pages/brands.css); a later rule of the same sheet draws the ring. Every linked
-// card, at 1440px and 390px, in Greek and in English. No colour literal appears in this file (npm run verify scans it).
+// In the browser, on the Brands page: a brand card reached by the keyboard draws the same focus ring as every other
+// control of the site, a 2px solid ring in the focus colour at a 2px offset, by the owner's decision. The original
+// layouts' rule for the card (.brand-card:focus-visible { outline: none }) draws only a background tint, 1.09:1 against
+// the page; styles/pages/brands.css draws the ring over it on a linked card. Every linked card, at 1440px and 390px, in
+// Greek and in English. No colour literal appears in this file (npm run verify scans it).
 import { expect, test, type Page } from "@playwright/test";
 import { openHydrated } from "./hydration.ts";
 

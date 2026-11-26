@@ -1,9 +1,9 @@
-// Step 1.5, Global styles (SITE_PLAN.md 4.4), in Chromium, Firefox and WebKit against the production build: the
-// .ad-page shell, the container rules, the next/font Manrope face at every weight, and the system's fixed drawers
-// and toast on a scrolled page (3.9). Expected values are read at run time from the page itself (custom
-// properties, the next/font variable, document.fonts), and the drawer and toast markup comes from the system's own
-// templates (tests/fixtures/overlay-fixture.ts), so nothing the design system defines is repeated here.
-// No colour or font literal appears in this file: npm run verify scans it.
+// The global styles, against the production build (in Chromium; in Firefox and WebKit too under npm run e2e:all): the
+// .ad-page shell, the container rules, the next/font Manrope face at every weight, and the component library's fixed
+// drawers and toast on a scrolled page. Expected values are read at run time from the page itself (custom properties,
+// the next/font variable, document.fonts), and the drawer and toast markup comes from the original design package's
+// own templates (tests/fixtures/overlay-fixture.ts), so nothing the design defines is repeated here. No colour or font
+// literal appears in this file: npm run verify scans it.
 import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import { expect, test } from "@playwright/test";
@@ -21,14 +21,14 @@ const PAGES = [
   { lang: "el", path: "/" },
   { lang: "en", path: "/en" },
 ] as const;
-// Round 18: the tests that read the system's stylesheets alone on the preview route skip on a build without it.
+// The tests that measure on the preview route, a page without the site's frame, skip on a build without the route.
 const SHELL_NEEDS_PREVIEW = "The design system's shell is read on the preview route: a build made with DS_PREVIEW off has none";
 
 // Next.js places its own elements in <body> beside the layout's .ad-page: scripts and an empty <div hidden> (its
 // metadata boundary), neither displayed, and its route announcer (ROUTE_ANNOUNCER, hydration.ts). Nothing else may be
 // displayed outside .ad-page.
 
-// The system's two container breakpoints; tokens.json names them --layout-bp-md and --layout-bp-lg.
+// The component library's two container breakpoints, --layout-bp-md and --layout-bp-lg in styles/tokens.css.
 const MD = 600;
 const LG = 1024;
 /** .ad-wrap's side padding in each band of the page container's width (styles/base.css, Layout): the layout margin
@@ -47,7 +47,7 @@ const SAMPLES = [
 
 const SPACER_HEIGHT = 4000;
 const SCROLL_TO = 2000;
-/** The fixture's fixed overlays and their panels, found by the hooks the system's own markup carries. */
+/** The fixture's fixed overlays and their panels, found by the hooks the original markup carries. */
 const OVERLAYS = {
   "mobile navigation": "[data-ad-drawer]:has(.ad-navlist)",
   "mobile navigation panel": "[data-ad-drawer]:has(.ad-navlist) > .ad-drawer__panel",
@@ -80,7 +80,7 @@ function covers(unicodeRange: string, text: string): boolean {
   });
 }
 
-/** The system's open mobile navigation and saved list, and its toast as shown, rendered by bundle.js in jsdom. */
+/** The original open mobile navigation and saved list, and the toast as shown, rendered by bundle.js in jsdom. */
 function overlayFixture(): string {
   return execFileSync(process.execPath, [OVERLAY_FIXTURE], { encoding: "utf8" });
 }
@@ -222,8 +222,8 @@ test("Greek and Latin text in .ad-page renders in the next/font Manrope face at 
   }
 });
 
-// Round 17 (R-50): on the preview route's index too, which carries the system's stylesheets alone; Home has the Floor +
-// Bath layer's own header and menu.
+// Measured on the preview route's index too: it has no site frame, so the component library's drawers and toast are
+// the only overlays on it, where Home has the site's own header and menu panel (components/shell).
 test("the system's drawers and toast stay fixed to the window when the page scrolls", async ({ page }) => {
   test.skip(previewRouteBuilt() !== "on", SHELL_NEEDS_PREVIEW);
   await openHydrated(page, SYSTEM_PAGE);
@@ -238,8 +238,9 @@ test("the system's drawers and toast stay fixed to the window when the page scro
     },
     { html: overlayFixture(), spacerHeight: SPACER_HEIGHT },
   );
-  // The system's slide-in and rise animations move the panels while they run: measure once they have ended. Only the
-  // overlays' own, so that an animation that never ends elsewhere on a page (Home's line of brands) cannot hold the test.
+  // The drawers' slide-in and the toast's rise animations move the panels while they run: measure once they have
+  // ended. Only the overlays' own, so that an animation that never ends elsewhere on a page (Home's line of brands)
+  // cannot hold the test.
   await page.evaluate(async (selectors) => {
     const overlays = Object.values(selectors).flatMap((selector) => Array.from(document.querySelectorAll(selector)));
     const own = document.getAnimations().filter((animation) => {

@@ -1,6 +1,6 @@
-// Wave 8, the search (RD-02, CD-02, BR-09), in the browser against the production build. No page carries the search list:
-// the header's field loads it from its own address the first time it is opened, once for the visit, and the browser may
-// keep the answer, which names its version. The queries come from the list itself, so no record is named here, and the
+// The search, in the browser against the production build. No page carries the search list: the header's field loads
+// it from its own address the first time it is opened, once for the visit, and the browser may keep the answer, which
+// names its version. The queries come from the list itself, so no record is named here, and the
 // words a visitor reads come from the site's messages. No colour or font literal appears in this file (npm run verify).
 import { expect, test, type Page, type Response } from "@playwright/test";
 import { openHydrated } from "./hydration.ts";
@@ -128,8 +128,8 @@ test.describe("the search's answers (BR-02)", () => {
   }
 });
 
-// Wave 9 (the owner's answer of 2026-11-23, «Open the results page»): Enter in a search field with no pick chosen opens the
-// results page with what was typed, in the page's language; a pick the arrows chose is still what Enter opens.
+// Enter in a search field with no pick chosen opens the results page with what was typed, in the page's language; a
+// pick the arrows chose is what Enter opens.
 test.describe("Enter in the header's field (wave 9)", () => {
   test.use({ viewport: DESKTOP });
 
@@ -189,8 +189,8 @@ async function box(page: Page, selector: string): Promise<{ readonly left: numbe
   return { left: Math.round(found.x), top: Math.round(found.y), right: Math.round(found.x + found.width), bottom: Math.round(found.y + found.height) };
 }
 
-// Wave 9 (the owner's answer of 2026-11-23, «Put them under the field»): below 1050px the menu's picks and its no-results
-// line stand under its field, across the field's width, where the design's flex row put them beside it in a narrow column.
+// By the owner's decision, below 1050px the menu's picks and its no-results line stand under its field, across the
+// field's width, where the original layout's flex row would put them beside it in a narrow column.
 test.describe("the menu's picks below 1050px (wave 9)", () => {
   for (const width of [390, 1024]) {
     test(`stand under the field at ${width}px, as does the line that says nothing was found`, async ({ page }) => {
@@ -214,8 +214,8 @@ test.describe("the menu's picks below 1050px (wave 9)", () => {
   }
 });
 
-// Wave 9 (the owner's answer of 2026-11-23, «Show the word «Brand» alone»): a brand among the picks shows the interface's
-// word for a brand as its line, not the brand's summary. The brand is one of the list's whose line holds more than that word.
+// By the owner's decision a brand among the picks shows the interface's word for a brand as its line, not the brand's
+// summary. The brand tested is one of the list's whose line holds more than that word.
 test.describe("a brand among the picks (wave 9)", () => {
   test.use({ viewport: DESKTOP });
 

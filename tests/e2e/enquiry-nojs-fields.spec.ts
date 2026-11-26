@@ -1,10 +1,9 @@
-// Round 17, wave 8 (BR-16; the owner's answer of 22 November: "fields first, then the time"), in the browser without
-// scripts: a form sent empty at once is answered with what is missing, where the answer was only «Στάλθηκε πολύ γρήγορα…»,
-// below the fold with no field marked. The page lands on the form, the error summary stands in view at its top with a link
-// to each field, and each field is marked. The answer comes before the mail settings are read, so this runs against any
-// server. Each visitor comes from a network of its own (an X-Forwarded-For address, as the enquiry spec sends), so the
-// per-address limit, which the unit tests cover, stops no test. Greek and English. No colour literal appears in this file
-// (npm run verify scans it).
+// In the browser without scripts: the form's fields are checked before its minimum time, by the owner's decision, so a
+// form sent empty at once is told what its fields lack rather than only «Στάλθηκε πολύ γρήγορα…». The page lands on the
+// form, the error summary stands in view at its top with a link to each field, and each field is marked. The answer
+// comes before the mail settings are read, so this runs against any server. Each visitor comes from a network of its
+// own (an X-Forwarded-For address, as the enquiry spec sends), so the per-address limit, which the unit tests cover,
+// stops no test. Greek and English. No colour literal appears in this file (npm run verify scans it).
 import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { expect, test, type Browser, type Page } from "@playwright/test";

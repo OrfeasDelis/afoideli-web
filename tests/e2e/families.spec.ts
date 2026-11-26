@@ -1,7 +1,8 @@
-// The five families locked in round 17, in the browser: each record's collection page takes its family's layout by its
-// category, has one h1 and does not scroll sideways on a phone, in Greek and in English; the parts that act once the page
-// has hydrated act (the finishes past twelve, the choice of a finish named as a pair); a radiator's accessories without a
-// photograph are listed by name. No colour literal appears in this file (npm run verify scans it).
+// The layouts of five families (sanitary ware, accessories, radiators, wellness, kitchens), in the browser: each
+// record's collection page takes its family's layout by its category, has one h1 and does not scroll sideways on a
+// phone, in Greek and in English; the parts that act once the page has hydrated act (the finishes past twelve, the
+// choice of a finish named as a pair); a radiator's accessories without a photograph are listed by name. No colour
+// literal appears in this file (npm run verify scans it).
 import { expect, test, type APIRequestContext } from "@playwright/test";
 import { openHydrated } from "./hydration.ts";
 import { collectionRecords } from "./records.ts";
@@ -54,7 +55,7 @@ test("a finish named as a pair is chosen one part at a time, and a pair the make
   await expect(readout).toHaveText("Crystal clear / Matte Black · 0942756");
   await glass.getByRole("radio", { name: /^Pink/u }).click();
   await expect(readout).toHaveText("Pink / Matte Black · Κατόπιν ερωτήματος");
-  // The arrow keys move the choice within a part, as the system's radio groups do.
+  // The arrow keys move the choice within a part, as the component library's radio groups do.
   await glass.getByRole("radio", { checked: true }).press("ArrowRight");
   await expect(glass.getByRole("radio", { checked: true })).toHaveText(/^Purple/u);
 });
@@ -197,8 +198,8 @@ interface GroupMark {
 /**
  * The first collection page, in the records' order, whose products stand in two groups of one column each, one after the
  * other, the first at the start of a row (the first group, or after a group that takes the whole row): two such groups fit
- * one row at every width. Found in each page's own markup, so that the test follows the records (round 17, wave 8: App's
- * bidet and its «Άλλα είδη» shared a row until App's seats had pictures and the group held three).
+ * one row at every width. Found in each page's own markup, so that the test follows the records: a group's width
+ * changes as its products gain photographs.
  */
 async function smallPair(request: APIRequestContext): Promise<{ path: string; first: string; second: string } | undefined> {
   for (const record of collectionRecords()) {

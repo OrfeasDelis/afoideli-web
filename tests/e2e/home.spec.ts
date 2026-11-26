@@ -1,8 +1,9 @@
-// Home in Chromium, Firefox and WebKit against the production build (the review of round 13). The opener starts at the very
-// top of the window and the header lies over it with no ground, blur or line of its own, at a desktop and a phone width: the
-// main's top padding once pushed the opener down under a paper band that carried the header's paper words. The line of brands
-// on the ink band slides, stops under the pointer and from its button, and stands still under reduced motion. No colour literal
-// appears in this file (npm run verify scans it): a computed colour is judged by its alpha channel only.
+// Home against the production build (in Chromium; in Firefox and WebKit too under npm run e2e:all). The opener starts
+// at the very top of the window and the header lies over it with no ground, blur or line of its own, at a desktop and a
+// phone width: a padding at the main's top would push the opener down and leave the header's paper-coloured words on a
+// paper band. The line of brands on the ink band slides, stops under the pointer and from its button, and stands still
+// under reduced motion. No colour literal appears in this file (npm run verify scans it): a computed colour is judged
+// by its alpha channel only.
 import { expect, test, type Locator } from "@playwright/test";
 import { openHydrated } from "./hydration.ts";
 

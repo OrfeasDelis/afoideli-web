@@ -1,9 +1,10 @@
-// The whole path of an enquiry (step 8; D-04, R-26), in the browser: the site's form on a production server of the
-// spec's own, whose mail settings point at the fake mail server of tests/fixtures/fake-smtp.ts on this machine (no TLS,
-// which the settings allow for a relay on this machine only). Greek and English, with the page's scripts and without
-// them, a mail server that refuses, and the email the fake server received, read as the owner would. Each test comes
-// from a network of its own (an X-Forwarded-For address in a /24 of its own, which the server reads as the front proxy
-// would set it), so neither the per-address limit nor the per-network one, which the unit tests cover, stops the next test.
+// The whole path of an enquiry, in the browser. The site keeps no enquiry: each one is an email to the owner's address
+// (lib/mail), by the owner's decision. Here the site's form runs on a production server of the spec's own, whose mail
+// settings point at the fake mail server of tests/fixtures/fake-smtp.ts on this machine (no TLS, which the settings
+// allow for a relay on this machine only). Greek and English, with the page's scripts and without them, a mail server
+// that refuses, and the email the fake server received, read as the owner would. Each test comes from a network of its
+// own (an X-Forwarded-For address in a /24 of its own, which the server reads as the front proxy would set it), so
+// neither the per-address limit nor the per-network one, which the unit tests cover, stops the next test.
 import { expect, test, type Browser, type Page } from "@playwright/test";
 import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
@@ -83,7 +84,7 @@ async function open(page: Page, path: string, scripts = true): Promise<void> {
 
 async function fill(page: Page, words: Messages, fields: { readonly name: string; readonly email: string; readonly message: string }): Promise<void> {
   const form = page.locator("#enquiry form");
-  // A record's compact band (A-06) shows its fields once a request type is chosen.
+  // A record's compact band shows its fields once a request type is chosen.
   if ((await form.locator(".site-enquiry__fields").isHidden()) === true) await form.locator(".ad-choice").first().click();
   await form.getByLabel(words.tpl.enquiryForm.name ?? "", { exact: true }).fill(fields.name);
   await form.getByLabel(words.tpl.enquiryForm.email ?? "", { exact: true }).fill(fields.email);
@@ -113,7 +114,8 @@ test("a Greek collection page's form sends one email to the owner's address, in 
   expect(sent.to).toEqual(["owner@afoideli.test"]);
   expect(sent.replyTo).toBe("<eleni@example.com>");
   expect(sent.subject).toMatch(/^Αίτημα από τον ιστότοπο: /u);
-  // The record's own words from content, its brand before its name (finding 2 of the security review).
+  // The record's own words from content, its brand before its name: the server writes what a request is about from the
+  // site's records, never from words the visitor's post carries.
   expect(sent.body).toContain("Σχετικά με: Kronos Kore\r\n");
   expect(sent.body).toContain(`Σελίδα: http://localhost:${PORT}/collections/kronos-kore\r\n`);
   expect(sent.body).toContain("Ονοματεπώνυμο: Ελένη Δοκιμή\r\n");
@@ -168,7 +170,8 @@ test("without the page's scripts the form still sends, and the page that answers
   expect(mail.received).toHaveLength(before + 1);
   const sent = lastMail();
   expect(sent.replyTo).toBe("<noscript@example.com>");
-  // Without scripts the form sends the page's address from its own markup, which the server wrote (follow-up 1).
+  // Without scripts the form sends the page's address from its own markup, which the server wrote, so that the email
+  // does not depend on the browser's Referer.
   expect(sent.body).toContain(`Σελίδα: http://localhost:${PORT}/contact\r\n`);
   await page.context().close();
 });
@@ -248,8 +251,8 @@ test("without the page's scripts Contact keeps the category its address names, a
   await expect(page.locator("#enquiry .ad-notice[role='status']")).toContainText(EL.site.enquiry.sentTitle ?? "");
   expect(mail.received).toHaveLength(before + 1);
   expect(lastMail().body).toContain(`Κατηγορία: ${greekCategory("enclosures")}\r\n`);
-  // An id the category list does not hold presets nothing: the form has no category to send. Terrazzo, once an entry of
-  // its own, moved under Natural materials (round 17, wave 6) and is no entry.
+  // An id the category list does not hold presets nothing: the form has no category to send. Terrazzo is no entry: it
+  // stands under Natural materials.
   for (const id of ["Καθρέπτες", "terrazzo"]) {
     await open(page, `/contact?type=info&category=${encodeURIComponent(id)}`, false);
     await expect(page.locator("#enquiry input[name='category']")).toHaveCount(0);
@@ -312,7 +315,7 @@ for (const [lang, words, contact, href] of [
     await page.locator("#enquiry form").getByRole("button", { name: words.tpl.enquiryForm.submit }).click();
     await expect(page.locator("#enquiry .ad-notice[role='status']")).toContainText(words.site.enquiry.sentTitle ?? "", ANSWER);
     expect(mail.received).toHaveLength(before + 1);
-    // The email gives an item's Greek address, whichever language's page it was saved on (BR-26).
+    // The email, written in Greek for the owner, gives an item's Greek address, whichever language's page saved it.
     expect(lastMail().body).toContain(`Από τη λίστα επιλογών:\r\n- Kronos Kore (http://localhost:${PORT}/collections/kronos-kore)\r\nShowroom:`);
     await page.context().close();
   });
@@ -342,7 +345,7 @@ for (const [lang, words] of [
     await form.getByRole("button", { name: words.tpl.enquiryForm.submit }).click();
     await expect(form.locator(".ad-notice[role='status']")).toContainText(words.site.enquiry.sentTitle ?? "", ANSWER);
     expect(mail.received).toHaveLength(before + 1);
-    // The selection at its Greek address, whichever language's page it was made on (BR-26).
+    // The selection at its Greek address, as the Greek email writes every page, whichever language's page it was made on.
     expect(lastMail().body).toMatch(new RegExp(`\\r\\nΕπιλογές:\\r\\n- Itaca · [^\\r]*Με υπερχείλιση[^\\r]* \\(http://localhost:${PORT}${ITACA}\\${chosen.search}\\)\\r\\n`, "u"));
     await page.context().close();
   });
@@ -391,7 +394,7 @@ for (const [lang, words] of [
     await page.locator("#enquiry form").getByRole("button", { name: words.tpl.enquiryForm.submit }).click();
     await expect(page.locator("#enquiry .ad-notice[role='status']")).toContainText(words.site.enquiry.sentTitle ?? "", ANSWER);
     expect(mail.received).toHaveLength(before + 1);
-    // Each selection at its Greek address, whichever language's page saved it (BR-26).
+    // Each selection at its Greek address, as the Greek email writes every page, whichever language's page saved it.
     const at = `http://localhost:${PORT}/collections/kronos-kore`;
     expect(lastMail().body).toContain(
       `Από τη λίστα επιλογών:\r\n- Kronos Kore · Kaolin · GROOVE · 5x30\u00a0cm - 2”x12” · 8\u00a0mm · KO007 (${at}?col=kaolin&sur=groove)\r\n- Kronos Kore · Forest · GROOVE · 5x30\u00a0cm - 2”x12” · 8\u00a0mm · KO012 (${at}?col=forest&sur=groove)\r\nShowroom:`,

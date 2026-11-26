@@ -1,14 +1,13 @@
-// Round 17, wave 9 (the owner's answer of 23 November to w8-edge question 1: "A notice of its own, as worded"), in the
-// browser: a form whose page was opened before the site was updated. A new build names its Server Action anew (Next.js
-// salts each action's id with the build's key), so the page still open in the browser posts an id the running server does
-// not know; the server answers with Next.js's marker for an action it does not recognise, and Next.js's client turns that
-// answer into an UnrecognizedActionError. The test makes the action unrecognised that way: the page posts as it would,
-// and only the action id its post carries is changed to one of the same form that this build does not know, as a page of
-// the previous build carries. The visitor then reads the title of a request not sent, then the owner's sentence, and
-// nothing else: not the mail server's fault, which was the notice until now and is untrue here. The message stays in its
-// field, to be copied. Greek on Contact, English on a record's compact band (the first collection of the records). Each
-// visitor comes from a network of its own (an X-Forwarded-For address, as the enquiry spec sends). No colour literal
-// appears in this file (npm run verify scans it).
+// In the browser: a form whose page was opened before the site was updated. A new build names its Server Action anew
+// (Next.js salts each action's id with the build's key), so the page still open in the browser posts an id the running
+// server does not know; the server answers with Next.js's marker for an action it does not recognise, and Next.js's
+// client turns that answer into an UnrecognizedActionError. The test makes the action unrecognised that way: the page
+// posts as it would, and only the action id its post carries is changed to one of the same form that this build does
+// not know, as a page of the previous build carries. The visitor then reads the title of a request not sent, then a
+// notice of its own, as the owner worded it (site.enquiry.changed), and nothing else: not the mail server's fault,
+// which would be untrue here. The message stays in its field, to be copied. Greek on Contact, English on a record's
+// compact band (the first collection of the records). Each visitor comes from a network of its own (an X-Forwarded-For
+// address, as the enquiry spec sends). No colour literal appears in this file (npm run verify scans it).
 import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { expect, test, type Browser, type Page } from "@playwright/test";
@@ -76,7 +75,7 @@ for (const { lang, path } of PAGES) {
     await page.goto(path);
     await page.locator(ROUTE_ANNOUNCER).waitFor({ state: "attached" });
     const form = page.locator("#enquiry form");
-    // A record's compact band (A-06) shows its fields once a request type is chosen.
+    // A record's compact band shows its fields once a request type is chosen.
     if (await form.locator(".site-enquiry__fields").isHidden()) await form.locator(".ad-choice").first().click();
     await form.getByLabel(words.tpl.enquiryForm.name ?? "", { exact: true }).fill("Ελένη Δοκιμή");
     await form.getByLabel(words.tpl.enquiryForm.email ?? "", { exact: true }).fill("eleni@example.com");

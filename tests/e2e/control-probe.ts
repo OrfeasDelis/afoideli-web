@@ -1,8 +1,8 @@
-// What the end-to-end test of the preview route's controls runs in the page (tests/e2e/ds-preview-controls.spec.ts,
-// step 1.10). Playwright serialises each function into the page, so each holds everything it uses. A control is what a
-// visitor clicks to act (CONTROLS): a button, a native checkbox or radio, a summary, or an element of a clickable ARIA
-// role. Links are left out: where each leads is checked by tests/app/preview-links.ts. No colour or font literal
-// appears here: npm run verify scans this file too.
+// What the end-to-end test of the preview route's controls runs in the page (tests/e2e/ds-preview-controls.spec.ts).
+// Playwright serialises each function into the page, so each holds everything it uses. A control is what a visitor
+// clicks to act (CONTROLS): a button, a native checkbox or radio, a summary, or an element of a clickable ARIA role.
+// Links are left out: where each leads is checked by tests/app/preview-links.ts. No colour or font literal appears
+// here: npm run verify scans this file too.
 
 /** The elements a visitor clicks to act, in document order: the test finds a control again by its place among them. */
 export const CONTROLS = [
@@ -56,7 +56,8 @@ export function listControls(selector: string): ControlView[] {
 /**
  * Whether a click at the control's centre reaches it or its label, once it is scrolled to the middle of the window. A
  * control that something else covers, such as a phone's header under its open inline drawer in the MobileNav preview,
- * is out of the mouse's reach but not of the keyboard's: an inline drawer is not modal (DECISIONS.md 1.8).
+ * is out of the mouse's reach but not of the keyboard's: the gallery draws that drawer inline, and an inline drawer is
+ * not modal.
  */
 export function receivesClick(control: Element): boolean {
   control.scrollIntoView({ block: "center", inline: "center" });

@@ -1,12 +1,12 @@
-// Step 1.10 (CLAUDE.md, section 4: every control works or states its limitation next to it; SITE_PLAN.md 4.7), in
-// Chromium against the production build, in Greek and in English: on every page of the preview route, each control a
-// visitor can act on (tests/e2e/control-probe.ts: a button, a native checkbox or radio, or an element of a clickable
-// ARIA role, drawn, enabled, and not an option already chosen) is clicked as a visitor clicks it, or, where something
-// covers it, pressed with Enter, as the keyboard reaches it. That must change something: the page (an attribute, a
-// node or a text; an image's own attributes do not count), the address, a field's value or check, or where focus is.
-// A control that changes nothing must be stated: a sentence in its part of the page or the next quotes one of its names
-// and says that here it does nothing (tests/app/control-statement.ts). Links are not clicked: where each leads is
-// checked by tests/app/preview-links.ts.
+// Every control of the site works or states its limitation next to it. In Chromium against the production build, in
+// Greek and in English: on every page of the preview route, each control a visitor can act on
+// (tests/e2e/control-probe.ts: a button, a native checkbox or radio, or an element of a clickable ARIA role, drawn,
+// enabled, and not an option already chosen) is clicked as a visitor clicks it, or, where something covers it, pressed
+// with Enter, as the keyboard reaches it. That must change something: the page (an attribute, a node or a text; an
+// image's own attributes do not count), the address, a field's value or check, or where focus is. A control that
+// changes nothing must be stated: a sentence in its part of the page or the next quotes one of its names and says that
+// here it does nothing (tests/app/control-statement.ts). Links are not clicked: where each leads is checked by
+// tests/app/preview-links.ts.
 //
 // Each control is acted on at the first of two widths that draws it, 390 and 1440px: the header's menu button shows
 // only below 1024px and its navigation only from 1024px, and no component reads the window's width. A popover that the
@@ -14,11 +14,11 @@
 // anywhere outside it, which would pass for the effect of any control. So while a control is expanded as the page
 // opens, the controls inside the popover are acted on as the page opens, and every other control after a click on the
 // page's h1 has closed it. After an action that changed something, the next control is acted on in the page loaded
-// anew. One engine is enough: what a control does is the page's code, and ds-preview.spec.ts renders every page in all
-// three. So playwright.config.ts runs this file in a Chromium project of its own, "controls", which the three browser
-// projects leave out, with at most three workers: it loads its pages hundreds of times, and with more of its tests at
-// once, the other specs, which share the machine and the server, ran past their timeouts. No colour or font literal
-// appears in this file: npm run verify scans it.
+// anew. One engine is enough: what a control does is the page's code, and ds-preview.spec.ts renders every page in
+// every browser project. So playwright.config.ts runs this file in a Chromium project of its own, "controls", which the
+// browser projects leave out, with at most three workers: it loads its pages hundreds of times, and with more of its
+// tests at once, the other specs, which share the machine and the server, run past their timeouts. No colour or font
+// literal appears in this file: npm run verify scans it.
 import { expect, test, type Page } from "@playwright/test";
 import { PREVIEW_CATALOGUE } from "../../components/ds-preview/catalogue.ts";
 import { controlStatement } from "../app/control-statement.ts";

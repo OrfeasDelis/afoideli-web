@@ -1,8 +1,8 @@
-// Step 1.9 (SITE_PLAN.md 3.9 and 4.4), in Chromium, Firefox and WebKit against the production build: the ported
+// Against the production build (in Chromium; in Firefox and WebKit too under npm run e2e:all): the component library's
 // overlays on the preview route's overlays page (components/ds-preview/OverlaysPreview.tsx) stay fixed to the window on
-// a scrolled page, as step 1.5 proved for the system's own markup (global-styles.spec.ts). Each drawer is opened from
-// its real button at a phone's width, where the header shows its menu button and the listing its «Φίλτρα» button: the
-// mobile navigation, the search drawer, the saved list and the filter sheet. Each is a modal dialog over the whole
+// a scrolled page, as global-styles.spec.ts proves for the original design package's own markup. Each drawer is opened
+// from its real button at a phone's width, where the header shows its menu button and the listing its «Φίλτρα» button:
+// the mobile navigation, the search drawer, the saved list and the filter sheet. Each is a modal dialog over the whole
 // window with the page behind inert; the drawer and its panel keep their boxes when the window scrolls 2000px; Escape
 // closes it and focus returns to its button. The toast, raised by a card's save toggle, keeps its box too. The route is
 // never indexed and answers Not found for a page it does not have. The expected words come from the site's messages. No
@@ -41,7 +41,7 @@ function words(lang: "el" | "en"): Words {
   return Messages.parse(JSON.parse(readFileSync(file, "utf8"))).ds;
 }
 
-/** A ported drawer: its button and the dialog it opens share one name, in the page's language. */
+/** A drawer of the component library: its button and the dialog it opens share one name, in the page's language. */
 const DRAWERS = [
   { drawer: "mobile navigation", name: (ds: Words): string => ds.menu },
   { drawer: "search drawer", name: (ds: Words): string => ds.search },
@@ -84,8 +84,8 @@ async function toastBox(page: Page): Promise<Box | null> {
 }
 
 /**
- * Waits until the system's slide-in and rise animations, and a card's hover zoom, have ended: they move what they
- * animate. An animation cancelled on the way, such as a hover transition under the pointer when the page behind turns
+ * Waits until the drawers' slide-in and the toast's rise animations, and a card's hover zoom, have ended: they move
+ * what they animate. An animation cancelled on the way, such as a hover transition under the pointer when the page behind turns
  * inert (WebKit rejects its `finished` with an AbortError), moves nothing any more and counts as ended.
  */
 async function settle(page: Page): Promise<void> {
@@ -117,7 +117,8 @@ for (const { lang, path } of PAGES) {
       await expect(dialog).toBeVisible();
       await expect(dialog).toHaveAttribute("aria-modal", "true");
       // The page behind is inert: the header among it. The main is entered instead of marked, since it holds the
-      // listing's polite result count, a live region the page lock leaves out (DECISIONS.md 1.8).
+      // listing's polite result count, a live region the page lock leaves out so that it is still announced
+      // (components/ui/behaviour/page-lock.ts).
       await expect(page.locator("header.ad-header"), "the page behind is inert while the drawer is open").toHaveAttribute("inert", "");
       await settle(page);
 

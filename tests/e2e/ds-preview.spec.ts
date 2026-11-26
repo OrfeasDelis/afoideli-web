@@ -1,19 +1,19 @@
-// Step 1.10 (SITE_PLAN.md 4.4), in Chromium, Firefox and WebKit against the production build: every page of the preview
-// route, the index and the 24 component previews (and the overlays fixture of step 1.9), shows no console error and no
-// page error, and overflows sideways nowhere, at 390, 768 and 1440px, in Greek and in English: the document does not
-// scroll sideways (document.documentElement.scrollWidth > clientWidth), and no box in it cuts off or scrolls sideways
-// content wider than itself (tests/e2e/overflow-probe.ts), outside the containers built to scroll sideways and a card
-// image's hover zoom. A frame clips what runs past it, so a panel that scrolls sideways inside a frame never widens the
-// document: the FilterBar preview's phone did so at 390px until its frame kept its width (SITE_PLAN.md 4.7).
+// Against the production build (in Chromium; in Firefox and WebKit too under npm run e2e:all): every page of the preview
+// route, the index and the 24 component previews (and the overlays fixture), shows no console error and no page error,
+// and overflows sideways nowhere, at 390, 768 and 1440px, in Greek and in English: the document does not scroll
+// sideways (document.documentElement.scrollWidth > clientWidth), and no box in it cuts off or scrolls sideways content
+// wider than itself (tests/e2e/overflow-probe.ts), outside the containers built to scroll sideways and a card image's
+// hover zoom. A frame clips what runs past it, so a panel that scrolls sideways inside a frame never widens the
+// document and only the probe finds it: narrowed to its column at 390px, the FilterBar preview's phone frame would make
+// its sheet scroll so, which is why the frame keeps its 390px.
 // Each width is a fresh load: every test has a page of its own, opened at its width, hydrated, then scrolled to its end
 // so that what loads below the fold loads too, and the network has settled. A page resized from one width to the next
 // would carry its first load into the second: the navigation cuts short the link prefetches the resize starts, and
 // WebKit reports each one as a page error. Every page carries robots noindex, nofollow, and none sends the asset
-// store's /_blob/<id> address, neither in its markup nor in the props it gives its client components (SITE_PLAN.md
-// 4.7: images are the vendored files at their served addresses). The route is on in this build, and stays on when a
-// server whose environment turns it off serves the build: the switch is the build's (DECISIONS.md 1.10;
-// ds-preview-off.spec.ts proves the other way). The pages are listed from the route's own catalogue, so a page added
-// there is checked here. No colour or font literal appears in this file: npm run verify scans it.
+// store's /_blob/<id> address, neither in its markup nor in the props it gives its client components: images are the
+// vendored files at their served addresses. The route is on in this build, and a server whose environment turns it
+// off refuses to serve the build, since the switch is the build's (ds-preview-off.spec.ts proves the other way). The
+// pages are listed from the route's own catalogue, so a page added there is checked here. No colour or font literal appears in this file: npm run verify scans it.
 import { expect, test, type Page } from "@playwright/test";
 import { PREVIEW_CATALOGUE } from "../../components/ds-preview/catalogue.ts";
 import { openHydrated } from "./hydration.ts";
@@ -23,7 +23,7 @@ import { previewRouteBuilt } from "./preview-build.ts";
 
 test.describe.configure({ mode: "parallel" });
 
-/** The three widths of SITE_PLAN.md 4.4, step 1.10: a phone, a tablet, a desktop. */
+/** The three widths every preview page is checked at: a phone, a tablet, a desktop. */
 const WIDTHS = [390, 768, 1440] as const;
 const HEIGHT = 900;
 
@@ -146,9 +146,9 @@ test("sends no address of the asset store with any page, in its markup or in wha
 /** The port of the server whose environment turns the route off. */
 const MISMATCHED_PORT = sidePort(3102);
 
-// Round 17 (R-40): the switch is the build's, and a server whose environment says otherwise no longer serves the build as
-// it was made: it refuses to run (lib/stage-guard.ts, instrumentation.ts). Every address answers 500, none with a page,
-// and the server's error output names the difference.
+// The switch is the build's, so a server whose environment says otherwise refuses to run rather than serve the build in
+// another stage (lib/stage-guard.ts, instrumentation.ts). Every address answers 500, none with a page, and the server's
+// error output names the difference.
 test("refuses to serve the build from a server whose environment turns the route off and names another stage", async ({
   browserName,
   playwright,

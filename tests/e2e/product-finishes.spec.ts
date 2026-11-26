@@ -1,11 +1,11 @@
-// SITE_PLAN.md 3.6, item 13, in Chromium, Firefox and WebKit against the production build: on the product sheet (every
-// product's page since round 14, task E) built from a content record, a finish chosen shows its photograph, a thumbnail
-// chosen selects its finish, and a finish with no photograph says so and leaves the stage as it is. The pages are the
-// installed Zucchetti ZOX564, whose six finishes each have a photograph, and the Ceramica Cielo Itaca oval washbasin, whose
-// finishes mostly have none. The gallery steps with the arrow keys. Octo X's product address leads to its configurator on
-// its collection page (D-09), where a choice enters the address and the address restores it. The pages are the Greek
-// ones. No page logs a console error or a page error, and none scrolls
-// sideways. The words come from the site's messages. No colour or font literal appears in this file: npm run verify scans it.
+// Against the production build (in Chromium; in Firefox and WebKit too under npm run e2e:all): on the product sheet, the
+// page of every product, built from its content record, a finish chosen shows its photograph, a thumbnail chosen selects
+// its finish, and a finish with no photograph says so and leaves the stage as it is. The pages are the installed
+// Zucchetti ZOX564, whose six finishes each have a photograph, and the Ceramica Cielo Itaca oval washbasin, whose
+// finishes mostly have none. The gallery steps with the arrow keys. Octo X's product address leads to its configurator
+// on its collection page, by the owner's decision, where a choice enters the address and the address restores it. The
+// pages are the Greek ones. No page logs a console error or a page error, and none scrolls sideways. The words come
+// from the site's messages. No colour or font literal appears in this file: npm run verify scans it.
 import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { expect, test, type Page } from "@playwright/test";
@@ -21,7 +21,7 @@ const none = (finish: string): string => words.none.replace("{finish}", finish);
 
 const ZUCCHETTI = "/products/zucchetti-zox564";
 const CIELO = "/products/ceramica-cielo-itaca-oval-washbasin";
-/** Octo X's configurator stands on its collection page (D-09); the product address leads there. */
+/** Octo X's configurator stands on its collection page, by the owner's decision; the product address leads there. */
 const OCTO_X = "/collections/zucchetti-octo-x";
 
 /** The page's console errors and page errors from now on. */

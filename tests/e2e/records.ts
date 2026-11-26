@@ -1,7 +1,7 @@
-// The records the end-to-end tests of round 17, wave 8 derive their pages from (the brief: no collection, brand or product is
-// named in a test's expectations; the catalogue grows to hundreds of collections). Read from content/ as the site stores
-// them, with only the fields a test needs, so that a new record joins every test that concerns it. No colour or font
-// literal appears in this file: npm run verify scans it.
+// The records from which the end-to-end tests derive their pages, so that a test names no collection, brand or product
+// in its expectations as the catalogue grows to hundreds of collections. Read from content/ as the site stores them, with
+// only the fields a test needs, so that a new record joins every test that concerns it. No colour or font literal
+// appears in this file: npm run verify scans it.
 import { readdirSync, readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import * as z from "zod";
@@ -50,7 +50,7 @@ export function collectionsWithCharts(): readonly string[] {
 /** What a test reads of a product record. */
 const Product = z.object({ slug: z.string(), technical: z.unknown().optional() });
 
-/** The product pages whose record holds a technical table (round 17, wave 9: shown in the sheet's closed disclosure). */
+/** The product pages whose record holds a technical table (shown in the sheet's closed disclosure). */
 export function productsWithTechnical(): readonly string[] {
   return recordsOf("products", Product)
     .filter((record) => record.technical !== undefined && record.technical !== null)

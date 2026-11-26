@@ -1,14 +1,14 @@
-// Step 1.10 (SITE_PLAN.md 4.3 and 4.4): a build made with DS_PREVIEW off answers Not found at every address of the
-// preview route, in both languages: the index, each of the catalogue's pages, and a name the route has none of; the
-// site's own pages still answer. The switch is the build's (DECISIONS.md 1.10): next.config.ts hands DS_PREVIEW and
-// SITE_STAGE to the build, which writes their values into the pages, so the server's environment never turns the
-// route back on. The proof is a build with the route off:
+// A build made with DS_PREVIEW off answers Not found at every address of the preview route, in both languages: the
+// index, each of the catalogue's pages, and a name the route has none of; the site's own pages answer as usual. The
+// switch is the build's (lib/preview.ts): next.config.ts hands DS_PREVIEW and SITE_STAGE to the build, which writes
+// their values into the pages, so the server's environment never turns the route back on. The proof is a build with
+// the route off:
 //   DS_PREVIEW=false npm run build
 //   npx playwright test tests/e2e/ds-preview-off.spec.ts
 // Playwright's web server runs in the run's environment, whatever it holds, and one test starts a server of its own
-// whose environment turns the route on, which refuses to run since round 17 (R-40); each address is asked twice, since a page rendered on demand answers the
-// second request from what the first rendered. This file runs only against a build with the route off, read from the
-// build itself (preview-build.ts); the other specs assume the route on. No colour or font literal appears in this
+// whose environment turns the route on, which refuses to run (lib/stage-guard.ts); each address is asked twice, so that
+// an answer kept from the first request would show in the second. This file runs only against a build with the route
+// off, read from the build itself (preview-build.ts); the other specs assume the route on. No colour or font literal appears in this
 // file: npm run verify scans it.
 import { expect, test, type APIRequestContext } from "@playwright/test";
 import { PREVIEW_CATALOGUE } from "../../components/ds-preview/catalogue.ts";
@@ -43,8 +43,8 @@ test(`answers Not found at all ${ADDRESSES.length} preview addresses, and the si
   await expectRouteOff(request);
 });
 
-// Round 17 (R-40): a server whose environment turns the route on, against a build made with it off, refuses to run
-// (lib/stage-guard.ts): every address answers 500, none with a preview, and its error output names the difference.
+// A server whose environment turns the route on, against a build made with it off, refuses to run (lib/stage-guard.ts):
+// every address answers 500, none with a preview, and its error output names the difference.
 test("refuses to serve the build from a server whose environment turns the route on: the switch is the build's", async ({
   browserName,
   playwright,

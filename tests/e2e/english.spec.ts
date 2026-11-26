@@ -1,10 +1,10 @@
-// The English site (round 17), against the production build: every page type answers under /en in English, with
-// lang="en", one h1, its canonical address and both language versions; its links stay in English (the import of round 17
-// included: its collections, products, brands and families); the footer's switch
-// leads to the same page in the other language and back; the header's search finds an English label and opens its
-// English page; the saved list and the enquiry form work in English; and no English page scrolls sideways at a desktop
-// or a phone width. The words are read from messages/en.json. The two demo collection pages, Pierre Vive and SensiTerre,
-// are left out of the no-Greek check: their technical values and source notes exist in Greek only (the round's report).
+// The English site, against the production build: every page type answers under /en in English, with lang="en", one
+// h1, its canonical address and both language versions; its links stay in English (the digested records included:
+// their collections, products, brands and families); the footer's switch leads to the same page in the other language
+// and back; the header's search finds an English label and opens its English page; the saved list and the enquiry form
+// work in English; and no English page scrolls sideways at a desktop or a phone width. The words are read from
+// messages/en.json. The collection pages of Pierre Vive and SensiTerre are not in the list the no-Greek check reads
+// (SensiTerre's technical table prints its slip classes with the Greek letter α, as the maker writes them).
 // No colour or font literal appears in this file: npm run verify scans it.
 import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
@@ -46,7 +46,7 @@ const PAGES = [
   "/en/showrooms/kolonaki",
   "/en/contact",
   "/en/credits",
-  // The import of round 17: the eight collections, a product of each that has products, the new brands and families.
+  // Eight collections that came through the digest, a product of each that has products, and their brands and families.
   "/en/collections/effe-yoku",
   "/en/collections/tubes-terre",
   "/en/collections/decor-walther-brownie",
@@ -136,8 +136,7 @@ test("the header's search finds an English category word and opens the English p
   const field = page.getByRole("combobox", { name: EN.ds.searchLabel });
   await field.fill("tiles");
   await expect(page.getByRole("option").first()).toBeVisible();
-  // Wave 9 (the owner's "Open the results page"): Enter with no pick chosen opens the results page, so the first pick is
-  // chosen with the arrow before Enter opens it.
+  // Enter with no pick chosen opens the results page, so the first pick is chosen with the arrow before Enter opens it.
   await field.press("ArrowDown");
   await field.press("Enter");
   await expect(page).toHaveURL(/\/en\/collections\/[a-z-]+$/u);

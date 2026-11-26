@@ -1,6 +1,6 @@
-// The designer's punch list of round 17, guarded where an item fixed a defect that could come back. Each test names its
-// item. No colour literal appears in this file (npm run verify scans it): blends are read as computed keywords, and
-// positions as boxes.
+// Guards for layout defects a designer's review found and that could come back. The id in a test's title names the
+// review's item (docs/history/round-17/punch-list.json) or the owner's decision (docs/DECISIONS.md). No colour literal
+// appears in this file (npm run verify scans it): blends are read as computed keywords, and positions as boxes.
 import { expect, test } from "@playwright/test";
 import { openHydrated } from "./hydration.ts";
 
@@ -15,7 +15,7 @@ test("a packshot on a white ground is multiplied onto the sheet's stage, never d
 
 test("the sheet's action stands under the facts, in the first view, and covers none of the finishes (A-05)", async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 900 });
-  // The longest column of the Nostromo records: its held action once cut its finish chips in half.
+  // The longest column of the Nostromo records, where an action held in place would cut its finish chips in half.
   await openHydrated(page, "/products/fantini-nostromo-8702z692b-4400z692a");
   const action = page.locator(".fb-product-action");
   await expect(action).toHaveCSS("position", "static");

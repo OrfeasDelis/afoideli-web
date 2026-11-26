@@ -1,10 +1,11 @@
-// A production server of a test's own (step 1.10): `next start` against the build in .next, on a port the test names,
-// with an environment the test sets, so that a test can serve the build from a server whose environment says the
-// opposite of the build's (DECISIONS.md 1.10: the preview route's switch is the build's). Playwright's own web server
+// A production server of a test's own: `next start` against the build in .next, on a port the test names, with an
+// environment the test sets, so that a test can serve the build from a server whose environment says the opposite of
+// the build's (the preview route's switch and the stage are the build's, lib/preview.ts and lib/stage-guard.ts), or
+// give it settings of its own, such as the enquiry spec's mail server. Playwright's own web server
 // (playwright.config.ts) inherits the run's environment instead. The server is one Node process, the Next.js CLI run
 // directly rather than through npm, so stop() ends it whole; a test stops it in a finally block, and no process
-// outlives the run. Ports 3101 to 3149 are free for this; Playwright's server uses 3100. Round 17: E2E_OWN_PORT names
-// another port for a run that may use only some (sidePort), and errors() gives what the server wrote to its error output.
+// outlives the run. Ports 3101 to 3149 are free for this; Playwright's server uses 3100. E2E_OWN_PORT names another
+// port for a run that may use only some (sidePort), and errors() gives what the server wrote to its error output.
 import { spawn } from "node:child_process";
 import { fileURLToPath } from "node:url";
 

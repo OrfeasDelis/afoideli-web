@@ -1,14 +1,15 @@
-// Step 1.10 (SITE_PLAN.md 4.7, Throughout; 3.9), in Chromium, Firefox and WebKit against the production build, in
-// Greek and in English: what a visitor saves on one preview breaks no other. The InfoPanel and RangeExplorer previews'
-// save toggles save their items in the route's form, as the cards' toggles and the previews' load-time saves do: they
-// link to "#" and show their image at the address its vendored file is served at, never the asset store's /_blob/<id>,
-// which the image optimizer answers with a 400. The saved list keeps such an item for the page's lifetime only
-// (DECISIONS.md 1.8, saved list), so the Shortlist preview, loaded next, lists its own three items, the first reading
-// «Loire · Noble · 120×280 cm · 6 mm», and the overlays page's saved list is empty; no page logs a console error or a
-// page error. A visit that moves between previews by their links keeps its list in memory, and the Shortlist preview's
-// own items take the place of those saved under the same ids. The network settles before each new page, so that no
-// link prefetch is cut short (WebKit reports one as a page error; ds-preview.spec.ts). The words come from the site's
-// messages. No colour or font literal appears in this file: npm run verify scans it.
+// Against the production build, in Greek and in English (in Chromium; in Firefox and WebKit too under npm run e2e:all):
+// what a visitor saves on one preview breaks no other. The InfoPanel and RangeExplorer previews' save toggles save their
+// items in the route's form, as the cards' toggles and the previews' load-time saves do: they link to "#" and show their
+// image at the address its vendored file is served at, never the asset store's /_blob/<id>, which the image optimizer
+// answers with a 400. The saved list keeps across pages only items that name a path of the site
+// (components/ui/behaviour/saved-list.ts), so it keeps such an item for the page's lifetime only, and the Shortlist
+// preview, loaded next, lists its own three items, the first reading «Loire · Noble · 120×280 cm · 6 mm», and the
+// overlays page's saved list is empty; no page logs a console error or a page error. A visit that moves between
+// previews by their links keeps its list in memory, and the Shortlist preview's own items take the place of those
+// saved under the same ids. The network settles before each new page, so that no link prefetch is cut short (WebKit
+// reports one as a page error; ds-preview.spec.ts). The words come from the site's messages. No colour or font literal
+// appears in this file: npm run verify scans it.
 import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { expect, test, type Page } from "@playwright/test";
@@ -36,9 +37,9 @@ const OWN_FIRST_SELECTION = /^Loire · Noble · 120×280\scm · 6\smm$/;
 const SERVED_IMAGE = /^\/_next\/static\/media\//;
 
 /**
- * The browser asks every site for /favicon.ico, and the site has none yet: the owner supplies it (SITE_PLAN.md section 7).
+ * The browser asks every site for /favicon.ico, and the site has none: the owner is to supply it (docs/launch-list.md).
  * It goes at app/favicon.ico, with "/favicon.ico" added to ROUTE_FILES in lib/security/paths.ts (tests/security/proxy.test.ts
- * asks for both); then the browser's 404 for it ends, and so can this exception (round 17, R-50).
+ * asks for both); then the browser's 404 for it ends, and so can this exception.
  */
 const FAVICON = "/favicon.ico";
 

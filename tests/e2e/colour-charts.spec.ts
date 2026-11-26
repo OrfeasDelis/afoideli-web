@@ -1,8 +1,8 @@
-// Round 17, wave 8 (the owner's answer of 22 November: "A chart opens at full size when clicked"), in the browser: on every
-// collection page whose record holds colour charts, each chart's picture is a link to the chart's own file; pressed, by the
-// pointer or by the keyboard, it opens the file in the same tab at the file's size, and the browser's back button returns
-// to the page. The link draws the system's focus ring, and the ring shows whole in the window's pixels on all four sides: on a
-// phone the row scrolls, and a box that scrolls cuts off what stands past its edge; the frame inside the link is drawn over
+// In the browser, on every collection page whose record holds colour charts: each chart's picture is a link to the
+// chart's own file, by the owner's decision, so that a chart can be read at full size; pressed, by the pointer or by the
+// keyboard, it opens the file in the same tab at the file's size, and the browser's back button returns to the page.
+// The link draws the site's focus ring, and the ring shows whole in the window's pixels on all four sides: on a phone
+// the row scrolls, and a box that scrolls cuts off what stands past its edge; the frame inside the link is drawn over
 // whatever stands inside its edge. The pages are derived from the records, in Greek and in English.
 // No colour literal appears in this file (npm run verify scans it): the ring's colour is read from the page.
 import { expect, test, type Locator, type Page } from "@playwright/test";
@@ -42,7 +42,7 @@ for (const path of PAGES) {
 
 type Side = "top" | "right" | "bottom" | "left";
 
-/** How far past or inside a box's edge a ring may stand and still be found: the system's ring reaches 4px (2px at 2px). */
+/** How far past or inside a box's edge a ring may stand and still be found: the site's ring reaches 4px (2px at 2px). */
 const REACH = 6;
 
 /**

@@ -1,6 +1,6 @@
-// Opening a page in the end-to-end tests (DECISIONS.md 1.5): React removes the nodes it did not render from the
-// elements it hydrates, so a test that adds to the page, or clicks a client component, waits for hydration first.
-// Next.js mounts its route announcer in an effect, which runs only once hydration has committed.
+// Opening a page in the end-to-end tests: React removes the nodes it did not render from the elements it hydrates, so a
+// test that adds to the page, or clicks a client component, waits for hydration first. Next.js mounts its route
+// announcer in an effect, which runs only once hydration has committed.
 import type { Page } from "@playwright/test";
 
 /**

@@ -1,13 +1,14 @@
-// Round 17, wave 6: the similar collections at a collection page's foot stand two across on a phone (the owner, 22
-// November 2026: "Two across, on every collection page"), in the browser. At 390px and 320px, on a tile collection, a
-// wall-panel line, a taps and a furniture collection, in Greek and in English: the cards stand in two equal columns, row by
-// row; each name shows whole; each card has one link, on its name; each save toggle keeps the system's touch size; the
-// line under the name is left to the collection's page; nothing scrolls sideways. A card alone in its row (one similar
-// collection, or the last of three) spans the row with its words beside its photograph: no collection has one or three
-// similar collections today, so the test removes cards from a page's foot, which is what the server's page for fewer
-// collections differs by (the same cards, the same grid; its class changes only at two, collection-similar-phones.test).
-// Keyboard focus rings the card where nothing cuts the ring off. From the first breakpoint up the foot is as it was: two
-// across at 761px and 1024px with the line, four at 1440px, one or two as horizontal cards. No colour literal appears in
+// In the browser, by the owner's decision: the similar collections at a collection page's foot stand two across on a
+// phone, on every collection page. At 390px and 320px, on a tile collection, a wall-panel line, a taps and a furniture
+// collection, in Greek and in English: the cards stand in two equal columns, row by row; each name shows whole; each
+// card has one link, on its name; each save toggle keeps the site's touch size; the line under the name is left to the
+// collection's page; nothing scrolls sideways. A card alone in its row (one similar collection, or the last of three)
+// spans the row with its words beside its photograph: since the content need not hold a collection with one or three
+// similar collections, the test removes cards from a page's foot, which is what the server's page for fewer collections
+// differs by (the same cards, the same grid; its class changes only at two,
+// tests/templates/collection-similar-phones.test.tsx). Keyboard focus rings the card where nothing cuts the ring off.
+// From the first breakpoint up the foot keeps its wider layout: two across at 761px and 1024px with the line, four at
+// 1440px, one or two as horizontal cards. No colour literal appears in
 // this file (npm run verify scans it).
 import { expect, test, type Page } from "@playwright/test";
 import { openHydrated } from "./hydration.ts";
@@ -103,7 +104,7 @@ for (const width of [390, 320]) {
         // The photograph over the words, both the card's width.
         expect(near(card.media.width, column)).toBe(true);
         expect(card.body.top).toBeGreaterThanOrEqual(card.media.top + card.media.height - 1);
-        // The name whole, inside its card; the one link on it; the toggle at the system's touch size, on the photograph.
+        // The name whole, inside its card; the one link on it; the toggle at the site's touch size, on the photograph.
         expect(card.name.text.trim().length).toBeGreaterThan(0);
         expect(card.name.sideways).toBe(false);
         expect(card.name.clipped).toBe(false);
@@ -202,7 +203,7 @@ for (const width of [761, 1024]) {
     await openHydrated(page, "/collections/fantini-nostromo");
     const two = await measure(page);
     for (const card of two.cards) {
-      // A-21's horizontal card: its photograph 160px wide beside its words, which keep their line.
+      // Two similar collections stand as horizontal cards: the photograph 160px wide beside the words, which keep their line.
       expect(near(card.media.width, 160)).toBe(true);
       expect(card.body.left).toBeGreaterThan(card.media.left + card.media.width);
       expect(card.lineShown).toBe(true);

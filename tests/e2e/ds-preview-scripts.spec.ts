@@ -1,5 +1,5 @@
-// Step 1.10 (SITE_PLAN.md 4.7, Throughout), in Chromium, Firefox and WebKit against the production build, in Greek and
-// in English: what the system's previews do by script as they load, the route does once the page has hydrated
+// Against the production build, in Greek and in English (in Chromium; in Firefox and WebKit too under npm run e2e:all):
+// what the original design package's previews do by script as they load, the route does once the page has hydrated
 // (components/ds-preview/PreviewScripts.tsx). The SiteHeader preview's second header has «Προϊόντα» clicked open and
 // shows its products panel; the FilterBar preview's second listing has «Χρήση» clicked open and shows its popover; each
 // is the one control of its page left expanded. The CollectionCard preview saves SensiTerre, so both of its SensiTerre

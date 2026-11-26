@@ -1,11 +1,10 @@
-// Round 17, wave 5 (drafts awaiting the owner): bathroom furniture and mirrors in the browser. Each collection takes the
-// fittings layout by its category, has one h1 and does not scroll sideways on a phone, in Greek and in English; Inda
-// Testadura's washbasin renders stand in the wide frame, each trimmed of its own white ground; a washbasin's page opens on
-// the washbasin, its finishes' samples in their chips; Zebis Smile's models say no shared type line, and a model's drawing
-// is contained on its page's stage; Antonio Lupi Street's columns that tell no configuration apart are said once above its
-// table, which scrolls in its own region on a phone;
-// Antonio Lupi Collage's codes stand as a list of names while their photographs wait. No colour literal appears in this
-// file (npm run verify scans it).
+// Bathroom furniture and mirrors in the browser. Each collection takes the fittings layout by its category, has one h1
+// and does not scroll sideways on a phone, in Greek and in English; Inda Testadura's washbasin renders stand in the
+// wide frame, each trimmed of its own white ground; a washbasin's page opens on the washbasin, its finishes' samples in
+// their chips; Zebis Smile's models say no shared type line, and a model's drawing is contained on its page's stage;
+// Antonio Lupi Street's columns that tell no configuration apart are said once above its table, which scrolls in its
+// own region on a phone; Antonio Lupi Collage's codes stand as a list of names while their photographs wait. No colour
+// literal appears in this file (npm run verify scans it).
 import { expect, test } from "@playwright/test";
 import { openHydrated } from "./hydration.ts";
 
@@ -41,8 +40,8 @@ test("Testadura's washbasin renders stand in the wide frame, each trimmed of its
   expect((frame?.width ?? 0) / (frame?.height ?? 1)).toBeCloseTo(1.5, 1);
 });
 
-// Round 17, wave 6 (w5-layouts-fittings.md 6.1): each Testadura finish's swatch is its own 512×512 sample, so a cell shows the
-// finishes as dots with their samples; a washbasin whose finishes have no sample still names how many it comes in.
+// Each Testadura finish's swatch is its own 512×512 sample, so a cell shows the finishes as dots with their samples; a
+// washbasin whose finishes have no sample names how many it comes in.
 test("Testadura's cells show each washbasin's finishes as dots with their samples, and a count where none has one", async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 900 });
   await openHydrated(page, "/collections/inda-testadura");
@@ -72,8 +71,8 @@ test("Smile's head holds its room photograph, and no model's cell repeats the ty
   await expect(page.locator("#products")).not.toContainText("Έπιπλα μπάνιου");
 });
 
-// Round 17, wave 6 (the owner's answer of 22 November): Zebis prints the descriptions and the type line in capitals; the
-// page reads them in sentence case, Greek accents restored, the codes and names as printed (a melamine code keeps the
+// Zebis prints the descriptions and the type line in capitals; by the owner's decision the page reads them in sentence
+// case, as the site sets all its text, Greek accents restored, the codes and names as printed (a melamine code keeps the
 // Greek capital Mu the page prints).
 test("a Smile model's description and type line read in sentence case, codes and names as printed, in Greek and English", async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 900 });
@@ -86,9 +85,9 @@ test("a Smile model's description and type line read in sentence case, codes and
   await expect(page.locator("main")).toContainText("Bathroom furniture");
 });
 
-// Round 17, wave 6 (the owner's answer of 22 November, «Show them as a captioned row of pictures»): Smile's four colour
-// charts stand after the page index, each whole in a contained 4:5 frame on its own white, its printed heading under it;
-// four across at 1440, a row that scrolls with its buttons on a phone.
+// By the owner's decision Smile's four colour charts stand as a captioned row of pictures after the page index, each
+// whole in a contained 4:5 frame on its own white, its printed heading under it; four across at 1440, a row that scrolls
+// with its buttons on a phone.
 test("Smile's colour charts stand as a captioned row, contained, four across at 1440 and a scrolling row on a phone", async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 900 });
   await openHydrated(page, "/collections/zebis-smile");
@@ -132,8 +131,8 @@ test("Street's columns that tell no configuration apart are said once above the 
   const region = page.locator("#configurations .fb-config-table");
   await expect(region).toHaveAttribute("role", "region");
   await expect(region.locator("thead th")).toHaveCount(6);
-  // Round 17, wave 6 (w5-layouts-fittings.md 6.5): the sheet's page is a reference, not a property, so it stands last, and
-  // on a phone the type stands beside the articles the region pins.
+  // The sheet's page is a reference, not a property, so it stands last, and on a phone the type stands beside the
+  // articles the region pins.
   await expect(region.locator("thead th")).toHaveText(["Κωδικοί", "Τύπος", "Τοποθέτηση", "Εκδοχή", "Τροφοδοσία", "Σελίδα φύλλου"]);
   await expect(region.locator("tbody tr").first().locator("td").last()).toHaveText("1");
   await expect(region.locator("tbody tr")).toHaveCount(44);

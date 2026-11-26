@@ -1,11 +1,10 @@
-// Round 17, wave 8 (BR-22, the owner's answer of 22 November: "Two across on phones, like the similar collections"), in the
-// browser: below 761px every listing of collection cards (the Collections index, the category, brand and space pages) stands
-// two across, as the similar collections at a collection page's foot have since wave 6. Each card keeps its photograph, its
-// maker, its name and its counts; its line is left to the collection's page; a card alone in its last row spans the row with
-// its words beside its photograph; each card keeps one link, on its name, and its save toggle at the touch size; nothing
-// scrolls sideways. From 761px the listings are as they were: their line shown, two across to 1023px, three from 1024px.
-// The pages are derived from the site (the taxonomy, the brands index, Home's spaces), never named. No colour literal
-// appears in this file (npm run verify scans it).
+// In the browser, by the owner's decision: below 761px every listing of collection cards (the Collections index, the
+// category, brand and space pages) stands two across, as the similar collections at a collection page's foot do. Each
+// card keeps its photograph, its maker, its name and its counts; its line is left to the collection's page; a card
+// alone in its last row spans the row with its words beside its photograph; each card keeps one link, on its name, and
+// its save toggle at the touch size; nothing scrolls sideways. From 761px the listings keep their wider layout: their
+// line shown, two across to 1023px, three from 1024px. The pages are derived from the site (the taxonomy, the brands
+// index, Home's spaces), never named. No colour literal appears in this file (npm run verify scans it).
 import { expect, test, type Page } from "@playwright/test";
 import { openHydrated } from "./hydration.ts";
 import { categoryIds } from "./records.ts";

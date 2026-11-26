@@ -1,11 +1,9 @@
-// Round 17, wave 8 (BR-05, the owner's answer of 22 November: "The table scrolls inside its own box, as on product
-// pages"), in the browser: on every collection page whose record holds a technical table, opening «Τεχνικά
-// χαρακτηριστικά» on a phone leaves the page as wide as the window, and the table scrolls sideways inside its own labelled
-// region, its first column pinned, as CLAUDE.md 6 asks and as the product sheet already does. The pages are derived from
-// the records, in Greek and in English, at 390px and 320px. From the first breakpoint up the open table never widens the
-// page either. Wave 9 (the owner's answer of 23 November: "Fix it the same way"): every product sheet whose record holds a
-// technical table, whose pinned column covered every value on a phone, at the five widths of the owner's question. No
-// colour literal appears in this file (npm run verify scans it).
+// In the browser: on every collection page whose record holds a technical table, opening «Τεχνικά χαρακτηριστικά» on a
+// phone leaves the page as wide as the window, and the table scrolls sideways inside its own labelled region, its first
+// column pinned, as the accessibility rules ask of a technical table on a narrow screen. The pages are derived from the
+// records, in Greek and in English, at 390px and 320px. From the first breakpoint up the open table never widens the
+// page either. Every product sheet whose record holds a technical table is held to the same at five widths, its pinned
+// column leaving the values in view. No colour literal appears in this file (npm run verify scans it).
 import { expect, test, type Page } from "@playwright/test";
 import { openHydrated } from "./hydration.ts";
 import { collectionsWithTechnical, productsWithTechnical } from "./records.ts";
@@ -83,8 +81,9 @@ async function pinned(page: Page): Promise<readonly { readonly box: number; read
   );
 }
 
-// The system pins the first column at its longest label's width: a label wider than the box hid every value for the whole
-// scroll. Below 1051px the column is bounded and its labels wrap, so the values always pass beside it.
+// The original table pins the first column at its longest label's width, so a label wider than the box would hide every
+// value for the whole scroll. Below 1051px the column is bounded and its labels wrap, so the values always pass beside
+// it.
 for (const [width, room] of [
   [320, 120],
   [390, 180],
@@ -102,7 +101,7 @@ for (const [width, room] of [
   });
 }
 
-// 1051 to 1200px: a table wider than the files column slid the page sideways there too (a table of 1,174px).
+// 1051 to 1200px too: a table wider than the files column (one of 1,174px) would slide the page sideways there.
 for (const width of [761, 1024, 1051, 1100, 1200, 1440]) {
   test(`at ${width}px the open table never widens the page either`, async ({ page }) => {
     test.setTimeout(90_000);
@@ -135,7 +134,7 @@ test("the records hold product sheets with technical tables to test", () => {
   expect(SHEETS.length).toBeGreaterThan(0);
 });
 
-// Wave 9: a product sheet's technical table as a collection page's. Below 1051px the pinned column takes the same bounds
+// A product sheet's technical table behaves as a collection page's. Below 1051px the pinned column takes the same bounds
 // and its labels wrap, so at every width the page stays as wide as the window, the table scrolls in its labelled region
 // with its first column pinned, and the first value shows whole beside that column.
 for (const [width, room] of [
