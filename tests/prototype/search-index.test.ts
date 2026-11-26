@@ -8,7 +8,7 @@
 import { describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 
-import type { SearchEntry } from "@/components/ds/Search/search-index";
+import type { SearchEntry } from "@/components/ui/Search/search-index";
 import { demoSearchEntries } from "@/components/prototype/demo-catalogue";
 import { mergeSearchIndex } from "@/components/prototype/search-index";
 import { getSearchIndex } from "@/lib/content";

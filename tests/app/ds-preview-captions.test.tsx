@@ -14,7 +14,7 @@
 import { JSDOM } from "jsdom";
 import type { ReactElement, ReactNode } from "react";
 import { describe, expect, it, vi } from "vitest";
-import type { EnquiryActionProps } from "@/components/ds/Button";
+import type { EnquiryActionProps } from "@/components/ui/Button";
 import { findPreview, PREVIEWS, type PreviewName } from "../../components/ds-preview/index.ts";
 import { routing, type Locale } from "../../i18n/routing.ts";
 import { MESSAGES, renderReact } from "../parity/render-react.tsx";
@@ -29,8 +29,8 @@ interface RecordedEnquiry {
 const recorded = vi.hoisted((): { readonly enquiries: RecordedEnquiry[] } => ({ enquiries: [] }));
 
 // The port's buttons as they are, except that each enquiry action reports what it was given as it renders.
-vi.mock("@/components/ds/Button", async (importOriginal) => {
-  const original = await importOriginal<typeof import("@/components/ds/Button")>();
+vi.mock("@/components/ui/Button", async (importOriginal) => {
+  const original = await importOriginal<typeof import("@/components/ui/Button")>();
   return {
     ...original,
     EnquiryAction: (props: EnquiryActionProps): ReactElement => {

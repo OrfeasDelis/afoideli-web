@@ -15,7 +15,7 @@ import { renderToString } from "react-dom/server";
 import { UnrecognizedActionError } from "next/dist/client/components/unrecognized-action-error";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { enquiryFormProps } from "@/components/ds-preview/demo/props/enquiry-form";
-import { EnquiryForm, EnquirySiteProvider, prefillEnquiry, type EnquiryLive, type EnquirySite } from "@/components/ds/EnquiryForm";
+import { EnquiryForm, EnquirySiteProvider, prefillEnquiry, type EnquiryLive, type EnquirySite } from "@/components/ui/EnquiryForm";
 import type { EnquiryResult } from "@/lib/mail/result";
 import { MIN_FILL_MS } from "@/lib/mail/rules";
 import { named, part, renderPage, submitButton, theForm, unmountPages } from "../components/enquiry-form/enquiry-form-page.tsx";

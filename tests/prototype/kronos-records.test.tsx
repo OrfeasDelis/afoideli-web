@@ -13,7 +13,7 @@ vi.mock("server-only", () => ({}));
 import { CollectionPage } from "@/components/floor-bath/collection";
 import { BrandRecordView } from "@/components/prototype/BrandRecordView";
 import { tileItems } from "@/components/prototype/CategoryViews";
-import type { FilterItem } from "@/components/ds/FilterBar";
+import type { FilterItem } from "@/components/ui/FilterBar";
 import { getCollection, type CollectionView } from "@/lib/content";
 import { renderClient } from "../behaviour/render-client.tsx";
 import { recordPages } from "./record-listing";

@@ -7,7 +7,7 @@
 import { JSDOM } from "jsdom";
 import { describe, expect, it } from "vitest";
 import type * as z from "zod";
-import { Shown, type ShownItem } from "@/components/ds/Shown";
+import { Shown, type ShownItem } from "@/components/ui/Shown";
 import {
   demo,
   editMarkup,

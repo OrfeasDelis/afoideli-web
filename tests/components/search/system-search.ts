@@ -6,7 +6,7 @@
 // otherwise. A page of the system's search is mounted with its behaviour (the shared mountSystemPage), typed into and
 // keyed through as a visitor would, and read back as markup; close() ends its window and the timers in it.
 import * as z from "zod";
-import type { SearchEntry, SearchKind } from "@/components/ds/Search";
+import type { SearchEntry, SearchKind } from "@/components/ui/Search";
 import {
   afoiDeli,
   mountSystemPage,

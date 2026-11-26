@@ -4,7 +4,7 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import * as z from "zod";
-import { Icon, ICON_NAMES } from "@/components/ds/Icon";
+import { Icon, ICON_NAMES } from "@/components/ui/Icon";
 import manifest from "../../../design-system/vendor/MANIFEST.json";
 import { BUNDLE_JS } from "../../fixtures/system-bundle.ts";
 import { afoiDeli, expectComponentParity, LANGS, renderReact } from "../component-parity.ts";

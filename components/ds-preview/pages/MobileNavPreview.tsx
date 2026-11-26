@@ -9,9 +9,9 @@
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
-import { BackLink } from "@/components/ds/BackLink";
-import { MobileNav } from "@/components/ds/MobileNav";
-import { SiteHeader } from "@/components/ds/SiteHeader";
+import { BackLink } from "@/components/ui/BackLink";
+import { MobileNav } from "@/components/ui/MobileNav";
+import { SiteHeader } from "@/components/ui/SiteHeader";
 import { demoImage } from "../demo/assets";
 import { categoryLabel, required, type Lang } from "../demo/data";
 import { backLinkProps } from "../demo/props/back-link";

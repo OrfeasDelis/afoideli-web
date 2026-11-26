@@ -6,8 +6,8 @@
 // system's own. The saved count and the open panel are not props: the count is the saved list's, read after the page
 // loads, and the panel opens on a click (headerState gives the test what the template set them to).
 import * as z from "zod";
-import type { HeaderSection, ProductsPanelView, SiteHeaderProps } from "@/components/ds/SiteHeader";
-import type { LinkView } from "@/components/ds/types";
+import type { HeaderSection, ProductsPanelView, SiteHeaderProps } from "@/components/ui/SiteHeader";
+import type { LinkView } from "@/components/ui/types";
 import { byId, demo } from "../data";
 import { interfaceWord } from "../words";
 import { Lang } from "../schemas";

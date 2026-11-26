@@ -16,7 +16,7 @@ import { JSDOM } from "jsdom";
 import { hydrateRoot, type Root } from "react-dom/client";
 import { renderToString } from "react-dom/server";
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { DEMO_SEND_DELAY_MS, EnquiryForm } from "@/components/ds/EnquiryForm";
+import { DEMO_SEND_DELAY_MS, EnquiryForm } from "@/components/ui/EnquiryForm";
 import {
   expectComponentParity,
   fixtureArgs,

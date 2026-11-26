@@ -1,4 +1,4 @@
-// Step 1.9: the enquiry form's checks and state, as pure functions (components/ds/EnquiryForm: validation.ts and
+// Step 1.9: the enquiry form's checks and state, as pure functions (components/ui/EnquiryForm: validation.ts and
 // form-state.ts). The checks are bundle.js's bindForms: a text field holds more than spaces; an email address is
 // something, @, something, a dot, something, with no spaces; the consent box is ticked. The state keeps a fixed field's
 // last message, keeps each attached product once, ignores a showroom the form does not offer and rewrites a field's
@@ -9,8 +9,8 @@ import {
   initialEnquiryFormState,
   reduceEnquiryForm,
   type EnquiryFormState,
-} from "@/components/ds/EnquiryForm/form-state";
-import { problemOf } from "@/components/ds/EnquiryForm/validation";
+} from "@/components/ui/EnquiryForm/form-state";
+import { problemOf } from "@/components/ui/EnquiryForm/validation";
 
 const SHOWROOMS = [
   { id: "peristeri", name: "Περιστέρι" },

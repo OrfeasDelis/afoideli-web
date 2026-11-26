@@ -5,7 +5,7 @@
 // to "#", as the previews link, so the saved list drops them on the next load (DECISIONS.md 1.8, saved list): they last
 // for the page's lifetime, as on the overlays page.
 import { useEffect, useRef, type CSSProperties, type ReactElement, type ReactNode } from "react";
-import { savedList, type SavedItem } from "@/components/ds/behaviour";
+import { savedList, type SavedItem } from "@/components/ui/behaviour";
 
 /**
  * Saves the items once the page has loaded, as the preview's A.store.add calls do; renders nothing. The system's page

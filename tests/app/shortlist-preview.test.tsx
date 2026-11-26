@@ -10,7 +10,7 @@ import "@testing-library/jest-dom/vitest";
 import { act, cleanup, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
-import { savedList, toastStore } from "@/components/ds/behaviour";
+import { savedList, toastStore } from "@/components/ui/behaviour";
 import { ShortlistPreview } from "@/components/ds-preview/pages/ShortlistPreview";
 import { renderClient } from "../behaviour/render-client.tsx";
 import { LANGS, MESSAGES, type Lang } from "../parity/component-parity.ts";

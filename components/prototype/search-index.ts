@@ -2,7 +2,7 @@
 // brands, collections and products, each page once, so a new record is found with no code. A placeholder seed is no result.
 // Since wave 6 a collection is also found by the taxonomy's words for where it is filed; since wave 9 a product by the names
 // of the finishes its record documents and by its category's label.
-import type { SearchEntry } from "@/components/ds/Search";
+import type { SearchEntry } from "@/components/ui/Search";
 import { withWords } from "@/lib/search/words";
 
 const PLACEHOLDER = "[PLACEHOLDER]";

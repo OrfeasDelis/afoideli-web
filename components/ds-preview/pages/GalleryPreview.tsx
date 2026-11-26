@@ -2,7 +2,7 @@
 // on the 4:5 stage with thumbnails, counter and captions, live, then the same gallery in a 358px page, with the
 // preview's note on what the captions name.
 import type { ReactElement } from "react";
-import { Gallery } from "@/components/ds/Gallery";
+import { Gallery } from "@/components/ui/Gallery";
 import { galleryProps } from "../demo/props/gallery";
 import { highlineGallery } from "../demo/records";
 import { Column, DemoTitle, gap, NarrowPage, PreviewMain } from "../parts";

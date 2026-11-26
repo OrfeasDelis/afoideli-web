@@ -5,8 +5,8 @@
 // a delivery time, a promise that awaits the client's confirmation (DECISIONS.md 1.6).
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
-import { AvailabilityNotice, ErrorSummary, FieldError, Notice } from "@/components/ds/Feedback";
-import { InlineToast } from "@/components/ds/Toast";
+import { AvailabilityNotice, ErrorSummary, FieldError, Notice } from "@/components/ui/Feedback";
+import { InlineToast } from "@/components/ui/Toast";
 import { Across, PreviewMain, StateCell } from "../parts";
 import type { PreviewPageProps } from "../types";
 

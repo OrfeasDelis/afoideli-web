@@ -10,7 +10,7 @@ import Link from "next/link";
 import userEvent from "@testing-library/user-event";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { enquiryFormProps } from "@/components/ds-preview/demo/props/enquiry-form";
-import { EnquiryForm, prefillEnquiry, type EnquiryLive } from "@/components/ds/EnquiryForm";
+import { EnquiryForm, prefillEnquiry, type EnquiryLive } from "@/components/ui/EnquiryForm";
 import { MIN_FILL_MS } from "@/lib/mail/rules";
 import { named, part, renderPage, submitButton, theForm, unmountPages } from "../components/enquiry-form/enquiry-form-page.tsx";
 

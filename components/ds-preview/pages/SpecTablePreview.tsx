@@ -3,7 +3,7 @@
 // where it scrolls with its labels pinned, and Highline's facts compact again in the page's language (the preview's
 // English cell).
 import type { ReactElement } from "react";
-import { KeyFacts, TechTable } from "@/components/ds/SpecTable";
+import { KeyFacts, TechTable } from "@/components/ui/SpecTable";
 import { required } from "../demo/data";
 import { keyFactsProps, techTableProps } from "../demo/props/spec-table";
 import { highline, kitchen, pierreVive } from "../demo/records";

@@ -6,11 +6,11 @@
 // for it (CLAUDE.md 4). Where nothing is listed the page says so instead of showing anything. Every page in the language it
 // is asked for, its words from messages (site.listing, site.common, site.units) and its addresses from nav.ts.
 import type { ReactElement } from "react";
-import { ArrowLink, Button } from "@/components/ds/Button";
-import { CategoryTabs } from "@/components/ds/CategoryTabs";
-import { Notice } from "@/components/ds/Feedback";
-import { FilterBar, type FilterItem } from "@/components/ds/FilterBar";
-import { Media, SIZES_HALF } from "@/components/ds/Media";
+import { ArrowLink, Button } from "@/components/ui/Button";
+import { CategoryTabs } from "@/components/ui/CategoryTabs";
+import { Notice } from "@/components/ui/Feedback";
+import { FilterBar, type FilterItem } from "@/components/ui/FilterBar";
+import { Media, SIZES_HALF } from "@/components/ui/Media";
 import { CategoryTiles } from "@/components/floor-bath/home/CategoriesSection";
 import { PageHero, type Trail } from "@/components/floor-bath/PageHero";
 import { SectionHeading } from "@/components/floor-bath/pages/SectionHeading";

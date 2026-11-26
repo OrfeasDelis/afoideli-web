@@ -3,7 +3,7 @@
 // The component takes each tab's final address and its label as the site stores it, without the marker (a category's
 // `proposed` flag, SITE_PLAN.md 2.7 item 15). Options are read with z.strictObject.
 import * as z from "zod";
-import type { CategoryTab, CategoryTabsProps } from "@/components/ds/CategoryTabs";
+import type { CategoryTab, CategoryTabsProps } from "@/components/ui/CategoryTabs";
 
 const TabsArgs = z.tuple([
   z.array(z.object({ id: z.string(), label: z.string() })),

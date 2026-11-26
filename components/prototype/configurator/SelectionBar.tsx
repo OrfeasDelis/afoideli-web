@@ -7,7 +7,7 @@
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { useEffect, useState, type ReactElement } from "react";
-import { Button } from "@/components/ds/Button";
+import { Button } from "@/components/ui/Button";
 import { SUMMARY_ID, type SummaryView } from "./types";
 
 export interface SelectionBarProps {

@@ -6,7 +6,7 @@
 import { JSDOM } from "jsdom";
 import type { ReactElement } from "react";
 import { describe, expect, it } from "vitest";
-import { AvailabilityNotice, ErrorSummary, FieldError, Notice } from "@/components/ds/Feedback";
+import { AvailabilityNotice, ErrorSummary, FieldError, Notice } from "@/components/ui/Feedback";
 import {
   expectComponentParity,
   fixtureArgs,

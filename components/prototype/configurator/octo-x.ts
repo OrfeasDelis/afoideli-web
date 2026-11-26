@@ -3,8 +3,8 @@
 // the summary. Every combination the steps offer exists in the data: a model is chosen from the group, a finish from
 // the model's own variants, and the printed code is the variant's sku, copied, never built from a model code and a
 // finish code. When a choice changes, the later ones that no longer fit are replaced by the first that does.
-import type { DownloadView } from "@/components/ds/Downloads";
-import type { ImageView } from "@/components/ds/types";
+import type { DownloadView } from "@/components/ui/Downloads";
+import type { ImageView } from "@/components/ui/types";
 import { sameQuery, type Query } from "./query";
 import type { ConfiguratorText, StepView, SummaryList, SummaryView } from "./types";
 

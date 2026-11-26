@@ -13,11 +13,11 @@ import { act, cleanup, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { JSDOM } from "jsdom";
 import { afterEach, describe, expect, it } from "vitest";
-import { savedList, toastStore, type SavedItem } from "@/components/ds/behaviour";
-import { MobileNav } from "@/components/ds/MobileNav";
-import { SearchDrawer } from "@/components/ds/Search";
-import { Shortlist } from "@/components/ds/Shortlist";
-import { SiteHeader, type SiteHeaderProps } from "@/components/ds/SiteHeader";
+import { savedList, toastStore, type SavedItem } from "@/components/ui/behaviour";
+import { MobileNav } from "@/components/ui/MobileNav";
+import { SearchDrawer } from "@/components/ui/Search";
+import { Shortlist } from "@/components/ui/Shortlist";
+import { SiteHeader, type SiteHeaderProps } from "@/components/ui/SiteHeader";
 import { siteSearchIndex } from "../components/search/system-search.ts";
 import {
   expectComponentParity,

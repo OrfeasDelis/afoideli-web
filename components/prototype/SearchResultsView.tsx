@@ -9,7 +9,7 @@
 import Link from "next/link";
 import { useTranslations } from "next-intl";
 import type { ReactElement, ReactNode } from "react";
-import { Button } from "@/components/ds/Button";
+import { Button } from "@/components/ui/Button";
 import { firstOf, ShowAllRest } from "@/components/floor-bath/collection/shared/ShowAllRest";
 import { BrandDirectory } from "@/components/floor-bath/pages/BrandDirectory";
 import { SectionHeading } from "@/components/floor-bath/pages/SectionHeading";

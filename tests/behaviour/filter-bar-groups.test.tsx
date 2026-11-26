@@ -7,7 +7,7 @@ import { cleanup, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import type { ReactElement } from "react";
 import { afterEach, describe, expect, it } from "vitest";
-import { FilterBar, type FilterFacet, type FilterItem } from "@/components/ds/FilterBar";
+import { FilterBar, type FilterFacet, type FilterItem } from "@/components/ui/FilterBar";
 import { renderClient } from "./render-client.tsx";
 
 const FACETS: readonly FilterFacet[] = [

@@ -5,7 +5,7 @@
 // their own) is listed as a line, its name, its type and its save toggle, after the cards, never as a card's empty frame.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
-import { ModelCard } from "@/components/ds/ModelCard";
+import { ModelCard } from "@/components/ui/ModelCard";
 import { countLabel } from "@/components/site/count-label";
 import { unitOf } from "@/components/site/i18n";
 import type { ProductView } from "@/lib/content";

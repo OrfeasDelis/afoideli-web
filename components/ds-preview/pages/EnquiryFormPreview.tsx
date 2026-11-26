@@ -6,8 +6,8 @@
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
-import { EnquiryForm } from "@/components/ds/EnquiryForm";
-import { Notice } from "@/components/ds/Feedback";
+import { EnquiryForm } from "@/components/ui/EnquiryForm";
+import { Notice } from "@/components/ui/Feedback";
 import { demoImage } from "../demo/assets";
 import { enquiryFormProps } from "../demo/props/enquiry-form";
 import { highlineGallery, pierreViveMaterial } from "../demo/records";

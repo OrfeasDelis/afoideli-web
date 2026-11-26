@@ -6,12 +6,12 @@
 // availability line is the enquiry's.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
-import { Button } from "@/components/ds/Button";
-import { Downloads } from "@/components/ds/Downloads";
-import { prefillEnquiry } from "@/components/ds/EnquiryForm";
-import { Icon } from "@/components/ds/Icon";
-import { Media, SIZES_THIRD } from "@/components/ds/Media";
-import { SaveToggle } from "@/components/ds/SaveButton";
+import { Button } from "@/components/ui/Button";
+import { Downloads } from "@/components/ui/Downloads";
+import { prefillEnquiry } from "@/components/ui/EnquiryForm";
+import { Icon } from "@/components/ui/Icon";
+import { Media, SIZES_THIRD } from "@/components/ui/Media";
+import { SaveToggle } from "@/components/ui/SaveButton";
 import { ConfigReadout } from "@/components/floor-bath/detail";
 import { SUMMARY_ID, type SummaryView } from "./types";
 

@@ -5,7 +5,7 @@
 // read: facets (data-facets) and rank (data-sort-rec). The template's swatches: false is a card without the strip, and
 // noImage a missing image.
 import * as z from "zod";
-import type { CollectionCardProps } from "@/components/ds/CollectionCard";
+import type { CollectionCardProps } from "@/components/ui/CollectionCard";
 import { brandName, localize, localizeList } from "../data";
 import { demoImage } from "../assets";
 import { Lang, Localized, LocalizedList, PreviewState, SystemImage } from "../schemas";

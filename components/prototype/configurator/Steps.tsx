@@ -4,7 +4,7 @@
 // configurator is reached and changed from the keyboard (Tab to a step, arrows to choose, skipping options the choices
 // so far rule out). The choice is held by the parent, which keeps it in the address.
 import type { ReactElement } from "react";
-import { SwatchGroup } from "@/components/ds/Swatch";
+import { SwatchGroup } from "@/components/ui/Swatch";
 import { OptionList } from "./OptionList";
 import type { StepView } from "./types";
 

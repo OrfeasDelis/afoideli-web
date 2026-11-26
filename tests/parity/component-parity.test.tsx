@@ -120,7 +120,7 @@ describe("images", () => {
 });
 
 describe("inline styles", () => {
-  it("take the system's per-instance parameters as the templates write them (components/ds/css-properties.d.ts)", () => {
+  it("take the system's per-instance parameters as the templates write them (components/ui/css-properties.d.ts)", () => {
     const assist = renderTemplate("assist", { lang: "el" });
     const stack = JSDOM.fragment(assist).querySelector(".ad-stack");
     expect(stack?.getAttribute("style")).toBe("--ad-stack:8px");

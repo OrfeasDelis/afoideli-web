@@ -6,7 +6,7 @@
 import "@testing-library/jest-dom/vitest";
 import { cleanup } from "@testing-library/react";
 import { afterEach, describe, expect, it } from "vitest";
-import { FormatMatrix, type FormatMatrixProps } from "@/components/ds/FormatMatrix";
+import { FormatMatrix, type FormatMatrixProps } from "@/components/ui/FormatMatrix";
 import { renderClient } from "../behaviour/render-client.tsx";
 
 afterEach(cleanup);

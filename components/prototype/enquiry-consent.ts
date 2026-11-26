@@ -5,8 +5,8 @@
 // email quotes it as the visitor read it. The design-system preview keeps the system's own line, with its link to "#"
 // (demo/props/enquiry-form.ts), and a form of the prototype passes the same line without the link as its props' fallback.
 import { enquiryFormProps } from "@/components/ds-preview/demo/props/enquiry-form";
-import type { ConsentPart, EnquiryFormProps } from "@/components/ds/EnquiryForm";
-import type { LinkView } from "@/components/ds/types";
+import type { ConsentPart, EnquiryFormProps } from "@/components/ui/EnquiryForm";
+import type { LinkView } from "@/components/ui/types";
 import type { PrivacyPageView } from "@/lib/content";
 import { PRIVACY_MARKER } from "@/lib/content/constants";
 

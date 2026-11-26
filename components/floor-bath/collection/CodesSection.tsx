@@ -7,8 +7,8 @@
 // photograph shows, and the page shows none of that code yet (Antonio Lupi Collage's 21 codes, their photographs held back).
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
-import { Notice } from "@/components/ds/Feedback";
-import { Media } from "@/components/ds/Media";
+import { Notice } from "@/components/ui/Feedback";
+import { Media } from "@/components/ui/Media";
 import { countLabel } from "@/components/site/count-label";
 import { unitOf } from "@/components/site/i18n";
 import { minWidth, PAGE_MAX, PHONE_UP, sizes, WIDE_UP } from "@/components/site/widths";

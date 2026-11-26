@@ -1,6 +1,6 @@
 // @vitest-environment jsdom
 // Step 1.9: the ported views take the behaviour a client component attaches to their <button> (ButtonBehaviour in
-// components/ds/types.ts): what a 1.8 hook returns for the button, its ref, its click handler and the aria-* state it
+// components/ui/types.ts): what a 1.8 hook returns for the button, its ref, its click handler and the aria-* state it
 // manages, spread after the view's own attributes, so the hook's state wins. Without it the views render as in step 1.7
 // (their parity tests). No colour or font literal appears here: npm run verify scans tests too.
 import "@testing-library/jest-dom/vitest";
@@ -8,9 +8,9 @@ import { cleanup, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { createRef, type ReactElement } from "react";
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { useDisclosure } from "@/components/ds/behaviour";
-import { Button, IconButton } from "@/components/ds/Button";
-import { SaveButton } from "@/components/ds/SaveButton";
+import { useDisclosure } from "@/components/ui/behaviour";
+import { Button, IconButton } from "@/components/ui/Button";
+import { SaveButton } from "@/components/ui/SaveButton";
 import { renderClient } from "./render-client.tsx";
 
 /** A ghost button that discloses a panel, as the filter sheet's facets and the technical data do (M-8). */

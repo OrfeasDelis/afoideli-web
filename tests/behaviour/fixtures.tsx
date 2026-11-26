@@ -2,7 +2,7 @@
 // and labels around the props each hook returns. They hold test copy only, labelled as such; npm run verify scans this
 // file too, so it has no colour or font literal.
 import { useId, useRef, useState, type ReactElement, type ReactNode, type RefObject } from "react";
-import { useDrawer, useEscapeLayer, usePopoverGroup } from "@/components/ds/behaviour";
+import { useDrawer, useEscapeLayer, usePopoverGroup } from "@/components/ui/behaviour";
 
 export interface MenuPageProps {
   /** The preview form of a drawer (the system's `inline` option), which is not modal. */

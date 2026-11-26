@@ -4,7 +4,7 @@
 // canonical page per collection), so it links to its collection's page when the prototype has one, in the page's language;
 // any other row has no link.
 import { demo } from "@/components/ds-preview/demo/data";
-import type { ShownItem } from "@/components/ds/Shown";
+import type { ShownItem } from "@/components/ui/Shown";
 import type { Locale } from "@/lib/content/constants";
 import { collectionHref } from "./demo-addresses";
 import { isSoon } from "./nav";

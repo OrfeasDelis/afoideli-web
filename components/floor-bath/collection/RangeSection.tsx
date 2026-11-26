@@ -5,8 +5,8 @@
 // documented, unavailable (struck through) and unknown («Κατόπιν ερωτήματος»).
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
-import { RangeExplorer } from "@/components/ds/RangeExplorer";
-import { SwatchGroup } from "@/components/ds/Swatch";
+import { RangeExplorer } from "@/components/ui/RangeExplorer";
+import { SwatchGroup } from "@/components/ui/Swatch";
 import { materialsText } from "@/components/prototype/poetica-editorial";
 import type { CollectionView, SurfaceView } from "@/lib/content";
 import { CollectionSection } from "./CollectionSection";

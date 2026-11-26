@@ -2,7 +2,7 @@
 // alone when the record has only one of the two. A collection's, and the product sheet's (round 13, task C).
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
-import { Downloads } from "@/components/ds/Downloads";
+import { Downloads } from "@/components/ui/Downloads";
 import { CollectionSection } from "./CollectionSection";
 import { documentsTitle, type DocumentsView } from "./model";
 import { TechDisclosure } from "./TechDisclosure";

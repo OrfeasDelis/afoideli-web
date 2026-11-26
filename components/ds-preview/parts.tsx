@@ -10,7 +10,7 @@
 //   1024px, one cell a row below (Across), since an inline column count cannot follow the container.
 // Each page opens with a link back to the index, its component's name and the subtitle of the system's preview card.
 import type { CSSProperties, ReactElement, ReactNode } from "react";
-import { BackLink } from "@/components/ds/BackLink";
+import { BackLink } from "@/components/ui/BackLink";
 import type { Locale } from "@/i18n/routing";
 import { previewHref, previewInfo, type PreviewName } from "./catalogue";
 

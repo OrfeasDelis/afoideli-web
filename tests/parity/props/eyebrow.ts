@@ -1,6 +1,6 @@
 // tpl.eyebrow's argument as Eyebrow's props (step 1.7): the section tag, already in the page's language.
 import * as z from "zod";
-import type { EyebrowProps } from "@/components/ds/Eyebrow";
+import type { EyebrowProps } from "@/components/ui/Eyebrow";
 
 const EyebrowArgs = z.tuple([z.string()]);
 

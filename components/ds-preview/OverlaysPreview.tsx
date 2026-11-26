@@ -8,13 +8,13 @@
 // the showrooms' phones and the search index are the preview route's (components/ds-preview/demo).
 import { useTranslations } from "next-intl";
 import type { CSSProperties, ReactElement } from "react";
-import { CollectionCard } from "@/components/ds/CollectionCard";
-import { FilterBar, type FilterItem } from "@/components/ds/FilterBar";
-import { MobileNav } from "@/components/ds/MobileNav";
-import { ModelCard } from "@/components/ds/ModelCard";
-import { SearchDrawer } from "@/components/ds/Search";
-import { Shortlist } from "@/components/ds/Shortlist";
-import { SiteHeader } from "@/components/ds/SiteHeader";
+import { CollectionCard } from "@/components/ui/CollectionCard";
+import { FilterBar, type FilterItem } from "@/components/ui/FilterBar";
+import { MobileNav } from "@/components/ui/MobileNav";
+import { ModelCard } from "@/components/ui/ModelCard";
+import { SearchDrawer } from "@/components/ui/Search";
+import { Shortlist } from "@/components/ui/Shortlist";
+import { SiteHeader } from "@/components/ui/SiteHeader";
 import { mobileNavShowrooms } from "./demo/props/mobile-nav";
 import { demoSearchIndex } from "./demo/search";
 import { brandFacet, listedCollections, listedModel, OVERLAY_IDS, PREVIEW_HREF, PREVIEW_LANGUAGES, sectionLinks } from "./overlays-data";

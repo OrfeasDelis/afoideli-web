@@ -2,7 +2,7 @@
 // Download), its title in the page's language as L() reads it. The site's data layer gives its stored downloads this
 // same shape, with the size and the languages formatted and the file's final address (SITE_PLAN.md 2.7, item 7).
 import * as z from "zod";
-import type { DownloadsProps } from "@/components/ds/Downloads";
+import type { DownloadsProps } from "@/components/ui/Downloads";
 import { localize } from "../data";
 import { LangOption, Localized } from "../schemas";
 

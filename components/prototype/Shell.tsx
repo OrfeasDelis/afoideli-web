@@ -5,12 +5,12 @@
 // stage the demo's pages before them (round 17, R-12); since wave 8 the page carries only its address, and the search
 // fields load it when first used (RD-02). Everything is in the page's language: its words from messages, its
 // addresses from nav.ts. The old header, footer, mobile navigation and search drawer
-// stay in components/ds for the design-system preview.
+// stay in components/ui for the design-system preview.
 import { getTranslations } from "next-intl/server";
 import type { ReactElement, ReactNode } from "react";
-import { EnquirySiteProvider } from "@/components/ds/EnquiryForm";
-import { SaveMarkProvider } from "@/components/ds/SaveButton";
-import { Shortlist } from "@/components/ds/Shortlist";
+import { EnquirySiteProvider } from "@/components/ui/EnquiryForm";
+import { SaveMarkProvider } from "@/components/ui/SaveButton";
+import { Shortlist } from "@/components/ui/Shortlist";
 import { Footer } from "@/components/floor-bath/Footer";
 import { getPage, getSite, listShowrooms } from "@/lib/content";
 import type { Locale } from "@/lib/content/constants";

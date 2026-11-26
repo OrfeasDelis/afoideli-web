@@ -12,7 +12,7 @@ import userEvent from "@testing-library/user-event";
 import { hydrateRoot, type Root } from "react-dom/client";
 import { renderToString } from "react-dom/server";
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { Gallery } from "@/components/ds/Gallery";
+import { Gallery } from "@/components/ui/Gallery";
 import {
   expectComponentParity,
   fixtureArgs,

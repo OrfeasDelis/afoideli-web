@@ -10,7 +10,7 @@
 // this file too.
 import { JSDOM } from "jsdom";
 import { describe, expect, it } from "vitest";
-import { Swatch, SwatchGroup, type SwatchGroupFields } from "@/components/ds/Swatch";
+import { Swatch, SwatchGroup, type SwatchGroupFields } from "@/components/ui/Swatch";
 import {
   byId,
   declarations,

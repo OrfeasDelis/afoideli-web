@@ -2,7 +2,7 @@
 // component takes the image as a view gives it. The empty label is not a prop: Media reads it from messages
 // (ds.imagePending), and the comparison shows it is the system's.
 import * as z from "zod";
-import type { MediaProps, MediaRatio } from "@/components/ds/Media";
+import type { MediaProps, MediaRatio } from "@/components/ui/Media";
 import { demoImage } from "@/components/ds-preview/demo/assets";
 
 const RATIOS = {

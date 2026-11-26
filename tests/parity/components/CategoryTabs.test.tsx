@@ -5,7 +5,7 @@
 // addresses, as the site would link them. No colour or font literal appears here: npm run verify scans this file too.
 import { JSDOM } from "jsdom";
 import { describe, expect, it } from "vitest";
-import { CategoryTabs } from "@/components/ds/CategoryTabs";
+import { CategoryTabs } from "@/components/ui/CategoryTabs";
 import {
   demo,
   editMarkup,

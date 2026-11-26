@@ -17,7 +17,7 @@ import {
   type SavedItem,
   type SavedListStorage,
   type SavedListStore,
-} from "@/components/ds/behaviour";
+} from "@/components/ui/behaviour";
 
 const PIERRE_VIVE: SavedItem = {
   id: "kronos-pierre-vive",

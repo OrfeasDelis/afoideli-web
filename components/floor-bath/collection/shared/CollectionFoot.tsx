@@ -7,8 +7,8 @@
 // enquiry once. Then up to four similar collections, each the collection card with what its own record counts.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
-import { ArrowLink } from "@/components/ds/Button";
-import { Downloads } from "@/components/ds/Downloads";
+import { ArrowLink } from "@/components/ui/Button";
+import { Downloads } from "@/components/ui/Downloads";
 import { pageHref } from "@/components/prototype/nav";
 import { countedCollectionCard } from "@/components/prototype/record-collection-card";
 import { useSiteLocale } from "@/components/site/i18n";

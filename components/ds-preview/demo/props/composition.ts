@@ -7,7 +7,7 @@
 // And «Στη φωτογραφία» links every product to "#", as tpl.shown does (shown.ts). Records are read with z.object, which
 // keeps the fields a template reads; options with z.strictObject.
 import * as z from "zod";
-import type { CompositionModuleProps, CompositionUnit, ModulesDrawingProps } from "@/components/ds/CompositionModule";
+import type { CompositionModuleProps, CompositionUnit, ModulesDrawingProps } from "@/components/ui/CompositionModule";
 import { brandName, localize, localizeList } from "../data";
 import { registeredText } from "../words";
 import { demoImage } from "../assets";

@@ -2,7 +2,7 @@
 // technical table, with every label in the page's language and every value as the supplier prints it. The system's
 // TechTable.source is optional; the site's is required (SITE_PLAN.md 2.7, item 9), so a table without one fails here.
 import * as z from "zod";
-import type { KeyFactsProps, TechTableProps } from "@/components/ds/SpecTable";
+import type { KeyFactsProps, TechTableProps } from "@/components/ui/SpecTable";
 import { localize } from "../data";
 import { Lang, Localized } from "../schemas";
 

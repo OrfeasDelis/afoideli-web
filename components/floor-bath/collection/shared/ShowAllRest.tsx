@@ -5,7 +5,7 @@
 // A-23). Kept in the page's order: the first cells, the summary, the rest.
 import { useTranslations } from "next-intl";
 import type { ReactElement, ReactNode } from "react";
-import { GROUP_FIRST } from "@/components/ds/FilterBar/group-first";
+import { GROUP_FIRST } from "@/components/ui/FilterBar/group-first";
 
 /** The first GROUP_FIRST items, and the rest that «Εμφάνιση όλων» holds. */
 export function firstOf<T>(items: readonly T[]): { readonly first: readonly T[]; readonly rest: readonly T[] } {

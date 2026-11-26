@@ -8,7 +8,7 @@
 // only, as the overlays and Shortlist pages' items.
 //
 // The props are read as React creates each element: the JSX runtime the tests' transform calls is wrapped to record
-// each element's type and props. An element counts when its type is a ported component (an export of a components/ds
+// each element's type and props. An element counts when its type is a ported component (an export of a components/ui
 // folder), one of the route's client scripts (PreviewScripts.tsx), next/image or next/link, or an element of the markup
 // itself. The route's own helpers take the demo's records as the system's templates take them, /_blob/ addresses and
 // all, and their props never leave the server, so they do not count. No colour or font literal appears here: npm run
@@ -21,7 +21,7 @@ import Link from "next/link";
 import { isValidElement } from "react";
 import { describe, expect, it, vi } from "vitest";
 import * as z from "zod";
-import { SaveToggle } from "@/components/ds/SaveButton";
+import { SaveToggle } from "@/components/ui/SaveButton";
 import { PreviewClick, PreviewSaved } from "@/components/ds-preview/PreviewScripts";
 import { findPreview, PREVIEWS, type PreviewName } from "../../components/ds-preview/index.ts";
 import { routing, type Locale } from "../../i18n/routing.ts";
@@ -49,7 +49,7 @@ vi.mock("react/jsx-dev-runtime", async (importOriginal) => {
   };
 });
 
-const DS_DIR = join(import.meta.dirname, "..", "..", "components", "ds");
+const DS_DIR = join(import.meta.dirname, "..", "..", "components", "ui");
 
 /** The folders of the React port, each exporting its components from index.ts. */
 const PORT_FOLDERS = readdirSync(DS_DIR, { withFileTypes: true })
@@ -57,7 +57,7 @@ const PORT_FOLDERS = readdirSync(DS_DIR, { withFileTypes: true })
   .map((entry) => entry.name);
 
 const PORT_MODULES: readonly Readonly<Record<string, unknown>>[] = await Promise.all(
-  PORT_FOLDERS.map((folder) => import(`../../components/ds/${folder}/index.ts`)),
+  PORT_FOLDERS.map((folder) => import(`../../components/ui/${folder}/index.ts`)),
 );
 
 /** The component types whose props count: the port's exports, the route's client scripts, next/image and next/link. */

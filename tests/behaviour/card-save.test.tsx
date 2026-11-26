@@ -10,9 +10,9 @@ import "@testing-library/jest-dom/vitest";
 import { act, cleanup, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
-import { createSavedListStore, savedList, toastStore } from "@/components/ds/behaviour";
-import { CollectionCard } from "@/components/ds/CollectionCard";
-import { ModelCard } from "@/components/ds/ModelCard";
+import { createSavedListStore, savedList, toastStore } from "@/components/ui/behaviour";
+import { CollectionCard } from "@/components/ui/CollectionCard";
+import { ModelCard } from "@/components/ui/ModelCard";
 import {
   demo,
   expectComponentParity,

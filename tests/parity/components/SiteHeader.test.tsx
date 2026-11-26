@@ -10,7 +10,7 @@
 // The site's header has no products panel (SITE_PLAN.md 1.2): «Προϊόντα» is then a link like the others. No colour or
 // font literal appears here: npm run verify scans this file too.
 import { describe, expect, it } from "vitest";
-import { ProductsPanel, SiteHeader } from "@/components/ds/SiteHeader";
+import { ProductsPanel, SiteHeader } from "@/components/ui/SiteHeader";
 import {
   expectComponentParity,
   expectTemplateParity,

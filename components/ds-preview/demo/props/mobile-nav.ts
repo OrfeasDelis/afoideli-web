@@ -5,8 +5,8 @@
 // link as a view gives them (SITE_PLAN.md 1.2): here they are the system's own, the phone links built as the system
 // builds them (components/site/contact-links.ts).
 import * as z from "zod";
-import type { MobileNavProducts, MobileNavProps, MobileNavShowroom } from "@/components/ds/MobileNav";
-import type { LinkView } from "@/components/ds/types";
+import type { MobileNavProducts, MobileNavProps, MobileNavShowroom } from "@/components/ui/MobileNav";
+import type { LinkView } from "@/components/ui/types";
 import { phoneLink } from "@/components/site/contact-links";
 import { demo, localize, required } from "../data";
 import { interfaceWord } from "../words";

@@ -5,7 +5,7 @@
 // npm run verify scans tests too.
 import "@testing-library/jest-dom/vitest";
 import { afterEach, describe, expect, it } from "vitest";
-import { inertOutside, lockScroll } from "@/components/ds/behaviour/page-lock";
+import { inertOutside, lockScroll } from "@/components/ui/behaviour/page-lock";
 
 const PAGE = `
   <div class="ad-page" id="page">

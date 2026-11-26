@@ -7,8 +7,8 @@
 // tests/behaviour/mobile-nav.test.tsx. No colour or font literal appears here: npm run verify scans this file too.
 import { JSDOM } from "jsdom";
 import { describe, expect, it } from "vitest";
-import { LOGO_MIN_WIDTH } from "@/components/ds/Logo";
-import { MobileNav } from "@/components/ds/MobileNav";
+import { LOGO_MIN_WIDTH } from "@/components/ui/Logo";
+import { MobileNav } from "@/components/ui/MobileNav";
 import {
   expectComponentParity,
   LANGS,

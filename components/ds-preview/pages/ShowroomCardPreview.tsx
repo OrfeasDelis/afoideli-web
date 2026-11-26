@@ -4,7 +4,7 @@
 // under the cards says so, naming it as the cards label it.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
-import { ShowroomCard } from "@/components/ds/ShowroomCard";
+import { ShowroomCard } from "@/components/ui/ShowroomCard";
 import { demo } from "../demo/data";
 import { showroomCardProps } from "../demo/props/showroom-card";
 import { DemoTitle, gap, PreviewMain } from "../parts";

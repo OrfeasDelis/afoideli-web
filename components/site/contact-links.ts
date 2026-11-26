@@ -2,7 +2,7 @@
 // page shown without the frame (round 17, wave 8b). Written as the first design system's templates write them (a phone as
 // printed, called at +30 and its digits; an address as its own label), and moved here from the system's demo adapters
 // (components/ds-preview/demo/props/showroom-card.ts), which take them from here too, since the demo goes at launch.
-import type { LinkView } from "@/components/ds/types";
+import type { LinkView } from "@/components/ui/types";
 
 /** A phone as written, with the tel: address the system's templates give it: +30 and the number's digits. */
 export function phoneLink(phone: string): LinkView {

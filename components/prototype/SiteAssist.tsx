@@ -2,7 +2,7 @@
 // the site record's (Site.assist): at the production stage the content layer leaves out copy that is still «[PLACEHOLDER]»
 // (A-01, round 17), and a block left without its title or its body is not drawn at all, never half of it.
 import type { ReactElement } from "react";
-import { Assist } from "@/components/ds/Assist";
+import { Assist } from "@/components/ui/Assist";
 
 export interface SiteAssistProps {
   readonly assist: { readonly title: string; readonly body: string };

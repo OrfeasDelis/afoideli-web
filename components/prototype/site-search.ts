@@ -10,7 +10,7 @@
 // Wave 9 (the owner's answer of 2026-11-23, «Yes: the finish names the makers print, and each product's category»): a
 // product record is also found by its category's label and by the names of the finishes it documents, in the page's
 // language, as the data layer gives them; never by a finish its record does not document.
-import type { SearchEntry as SystemSearchEntry } from "@/components/ds/Search";
+import type { SearchEntry as SystemSearchEntry } from "@/components/ui/Search";
 import { getSearchIndex, listProducts } from "@/lib/content";
 import type { Locale } from "@/lib/content/constants";
 import { searchSynonyms } from "@/lib/content/synonyms";

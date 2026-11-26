@@ -3,7 +3,7 @@
 // (app/[locale]/(site)/not-found.tsx gives it the assist copy of the site record), in the language of the address asked for.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
-import { Button } from "@/components/ds/Button";
+import { Button } from "@/components/ui/Button";
 import { PageHero } from "@/components/floor-bath/PageHero";
 import { SiteMain } from "@/components/site/Rhythm";
 import { useSiteLocale } from "@/components/site/i18n";

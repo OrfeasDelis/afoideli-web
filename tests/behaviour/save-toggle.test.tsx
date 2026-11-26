@@ -11,9 +11,9 @@ import { act, cleanup, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { JSDOM } from "jsdom";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
-import { SAVED_LIST_KEY, savedList, toastStore, type SavedItem } from "@/components/ds/behaviour";
-import { SavedCount } from "@/components/ds/SavedCount";
-import { SaveToggle } from "@/components/ds/SaveButton";
+import { SAVED_LIST_KEY, savedList, toastStore, type SavedItem } from "@/components/ui/behaviour";
+import { SavedCount } from "@/components/ui/SavedCount";
+import { SaveToggle } from "@/components/ui/SaveButton";
 import {
   expectComponentParity,
   fixtureArgs,

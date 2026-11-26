@@ -1,7 +1,7 @@
-// components/ds/RangeExplorer/selection.ts (round 17, wave 4): a saved tile selection carries the colour and the surface in
+// components/ui/RangeExplorer/selection.ts (round 17, wave 4): a saved tile selection carries the colour and the surface in
 // its address, and its words name the size, thickness and code where the surface's one size row gives the colour one.
 import { describe, expect, it } from "vitest";
-import { selectionDetail, selectionHref, selectionItem, type ExplorerFormatRow } from "@/components/ds/RangeExplorer/selection";
+import { selectionDetail, selectionHref, selectionItem, type ExplorerFormatRow } from "@/components/ui/RangeExplorer/selection";
 
 const RANGE = { id: "kronos-kore", name: "Kore", brand: "Kronos", href: "/en/collections/kronos-kore" };
 const ONE: readonly ExplorerFormatRow[] = [{ format: "5x30 cm - 2”x12”", thickness: "8 mm", codes: { kaolin: "KO001" } }];
@@ -40,7 +40,7 @@ describe("the band's samples request (round 17, wave 5)", () => {
   const choice = { colour: { id: "kaolin", name: "Kaolin" }, surface: { id: "natural", name: "Natural finish", description: "" } };
 
   it("attaches the chosen colour and surface at the address a saved selection has, with the same words", async () => {
-    const { selectionEnquiry } = await import("@/components/ds/RangeExplorer/selection");
+    const { selectionEnquiry } = await import("@/components/ui/RangeExplorer/selection");
     expect(selectionEnquiry({ ...RANGE, href: "/collections/kronos-kore" }, choice, ONE)).toEqual({
       id: "choice:kronos-kore-kaolin-natural",
       kind: "choice",

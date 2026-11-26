@@ -1,14 +1,14 @@
 // The Logo preview (design-system/vendor/components/Logo/preview.html): the supplied lockups on paper and on ink, the
 // clear space, the minimum sizes and two grounds. LogoZone shows the page's own lockup (Greek on Greek pages, Latin on
-// English pages, components/ds/Logo/lockups.ts), so each page shows two of the preview's four lockup cells, and the
+// English pages, components/ui/Logo/lockups.ts), so each page shows two of the preview's four lockup cells, and the
 // clear space is measured on that lockup's own proportions. The guide lines take the error role's red, the base red the
 // preview names directly. The preview's two misuse cells that stretch and recolour the logo are left out: CLAUDE.md
 // forbids stretching or recolouring it, even to show what not to do.
 import type { StaticImageData } from "next/image";
 import Image from "next/image";
 import type { ReactElement } from "react";
-import { Icon } from "@/components/ds/Icon";
-import { LogoZone, lockupFor, type LogoGround } from "@/components/ds/Logo";
+import { Icon } from "@/components/ui/Icon";
+import { LogoZone, lockupFor, type LogoGround } from "@/components/ui/Logo";
 import type { Locale } from "@/i18n/routing";
 import { demoImage } from "../demo/assets";
 import { required } from "../demo/data";

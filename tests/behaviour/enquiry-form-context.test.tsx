@@ -12,7 +12,7 @@ import "@testing-library/jest-dom/vitest";
 import { act, cleanup, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { afterEach, describe, expect, it } from "vitest";
-import { EnquiryForm, isEnquiryType, prefillEnquiry } from "@/components/ds/EnquiryForm";
+import { EnquiryForm, isEnquiryType, prefillEnquiry } from "@/components/ui/EnquiryForm";
 import { expectComponentParity, fixtureArgs, LANGS, MESSAGES, templateWording } from "../parity/component-parity.ts";
 import { enquiryFormProps } from "@/components/ds-preview/demo/props/enquiry-form";
 import { systemEnquiry, type SystemStep } from "../parity/props/enquiry-form.ts";

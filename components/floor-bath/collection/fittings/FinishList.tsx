@@ -10,9 +10,9 @@
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
-import type { SwatchOption } from "@/components/ds/Swatch";
-import { listsNamesOnly } from "@/components/ds/Swatch/options";
-import { useOptionNote } from "@/components/ds/Swatch/useOptionNote";
+import type { SwatchOption } from "@/components/ui/Swatch";
+import { listsNamesOnly } from "@/components/ui/Swatch/options";
+import { useOptionNote } from "@/components/ui/Swatch/useOptionNote";
 import type { CollectionView } from "@/lib/content";
 import { familyOf, optionsWord, SWATCH_PIXELS, swatchOption } from "../model";
 import { FinishRest } from "./FinishRest";

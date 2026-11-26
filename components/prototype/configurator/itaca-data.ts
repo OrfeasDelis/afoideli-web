@@ -5,7 +5,7 @@
 // lists the ids it offers: the source lists a colour per product, and a colour a product does not list is one the
 // configurator shows as unavailable. Nothing is added here.
 import itacaJson from "@/prototype-data/itaca.json";
-import type { DownloadType, DownloadView } from "@/components/ds/Downloads";
+import type { DownloadType, DownloadView } from "@/components/ui/Downloads";
 import type { Locale } from "@/lib/content/constants";
 import { formatFixed, withUnit } from "@/lib/format";
 import { CABINETS, TYPES, type ItacaData, type ItacaFinish, type ItacaImage, type ItacaProduct, type ItacaSwatch } from "./itaca";

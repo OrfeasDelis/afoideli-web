@@ -27,8 +27,8 @@ vi.mock("next-intl/server", () => ({ setRequestLocale: vi.fn(), getTranslations:
 
 import NaturalMaterialsSubPage, { generateMetadata, generateStaticParams } from "@/app/[locale]/(site)/categories/natural-materials/[sub]/page";
 import TileSubPage from "@/app/[locale]/(site)/categories/tiles/[sub]/page";
-import { findEntries, prepareSearchIndex } from "@/components/ds/Search/search-index";
-import { queryTokens } from "@/components/ds/Search/search-text";
+import { findEntries, prepareSearchIndex } from "@/components/ui/Search/search-index";
+import { queryTokens } from "@/components/ui/Search/search-text";
 import { categoryCollections } from "@/components/prototype/catalogue-records";
 import { categoryEntries } from "@/components/prototype/categories";
 import { CategoryView, tileItems } from "@/components/prototype/CategoryViews";

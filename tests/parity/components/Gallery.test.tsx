@@ -7,7 +7,7 @@
 // npm run verify scans this file too.
 import { JSDOM } from "jsdom";
 import { describe, expect, it } from "vitest";
-import { Gallery } from "@/components/ds/Gallery";
+import { Gallery } from "@/components/ui/Gallery";
 import {
   byId,
   demo,

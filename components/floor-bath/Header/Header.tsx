@@ -1,15 +1,15 @@
 "use client";
 // The Floor + Bath header (Header in the system's _ds_nav.js): the wordmark and three text buttons, «Αναζήτηση +», «Λίστα +» and
 // «Μενού +». A + rotates to × while its button is expanded (aria-expanded). «Αναζήτηση» opens the field with its picks in
-// place; «Λίστα» opens the site's saved-list drawer (components/ds/Shortlist, named by `listId`) and carries the saved count;
+// place; «Λίστα» opens the site's saved-list drawer (components/ui/Shortlist, named by `listId`) and carries the saved count;
 // «Μενού» only reports the click: the page holds whether the menu panel is open (MenuPanel; the toggle's id is "menu-toggle",
 // where focus returns on close). `variant="over-image"` is the transparent header over the opener photograph: absolute, with
 // the white wordmark and paper-coloured text; `sticky` is the paper header that stays at the top of the window.
 import { useRouter } from "next/navigation";
 import { useTranslations } from "next-intl";
 import { useEffect, useRef, useState, type ReactElement } from "react";
-import { useSavedList } from "@/components/ds/behaviour";
-import { useDrawerOpener } from "@/components/ds/Drawer";
+import { useSavedList } from "@/components/ui/behaviour";
+import { useDrawerOpener } from "@/components/ui/Drawer";
 import { Plus } from "@/components/floor-bath/Plus";
 import { SearchPicks, type SearchAddresses } from "@/components/floor-bath/SearchPicks";
 import { Wordmark } from "@/components/floor-bath/Wordmark";

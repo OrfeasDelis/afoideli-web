@@ -8,7 +8,7 @@
 // verify scans this file too.
 import { JSDOM } from "jsdom";
 import { describe, expect, it } from "vitest";
-import { Downloads } from "@/components/ds/Downloads";
+import { Downloads } from "@/components/ui/Downloads";
 import register from "../../../messages/register.json";
 import {
   demo,

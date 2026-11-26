@@ -5,7 +5,7 @@
 // The caption names both buttons as the lists label them, in the page's language.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
-import { Downloads } from "@/components/ds/Downloads";
+import { Downloads } from "@/components/ui/Downloads";
 import { demoFile } from "../demo/assets";
 import { required } from "../demo/data";
 import { downloadsProps } from "../demo/props/downloads";

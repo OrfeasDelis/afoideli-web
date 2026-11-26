@@ -8,7 +8,7 @@
 // tests/parity/props/enquiry-form.ts). Behaviour is compared in tests/behaviour/enquiry-form.test.tsx. No colour or font
 // literal appears here: npm run verify scans this file too.
 import { describe, expect, it } from "vitest";
-import { EnquiryForm } from "@/components/ds/EnquiryForm";
+import { EnquiryForm } from "@/components/ui/EnquiryForm";
 import {
   editMarkup,
   expectComponentParity,

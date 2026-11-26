@@ -2,7 +2,7 @@
 // moved out of CollectionPage): the open issues of a source, as a notice, and the configurator slot with its heading.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
-import { Notice } from "@/components/ds/Feedback";
+import { Notice } from "@/components/ui/Feedback";
 import { CollectionSection } from "./CollectionSection";
 import type { ConfiguratorSlot } from "./props";
 

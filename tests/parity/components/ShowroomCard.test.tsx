@@ -5,7 +5,7 @@
 // verify scans this file too.
 import { JSDOM } from "jsdom";
 import { describe, expect, it } from "vitest";
-import { ShowroomCard } from "@/components/ds/ShowroomCard";
+import { ShowroomCard } from "@/components/ui/ShowroomCard";
 import {
   demo,
   expectComponentParity,

@@ -8,7 +8,7 @@ import type { UserEvent } from "@testing-library/user-event";
 import type { ReactElement } from "react";
 import { hydrateRoot, type Root } from "react-dom/client";
 import { renderToString } from "react-dom/server";
-import { isEnquiryType, prefillEnquiry, type EnquiryType } from "@/components/ds/EnquiryForm";
+import { isEnquiryType, prefillEnquiry, type EnquiryType } from "@/components/ui/EnquiryForm";
 import type { Lang } from "../../parity/component-parity.ts";
 import type { SystemStep } from "../../parity/props/enquiry-form.ts";
 import { TestIntlProvider } from "../../parity/render-react.tsx";

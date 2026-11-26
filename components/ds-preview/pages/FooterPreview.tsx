@@ -2,7 +2,7 @@
 // a 390px page, both in the page's language, with the system's own demo content (its footer line, categories, social
 // links and showrooms; SITE_PLAN.md 1.2 decides what the site's footer keeps).
 import type { ReactElement } from "react";
-import { Footer } from "@/components/ds/Footer";
+import { Footer } from "@/components/ui/Footer";
 import { footerProps } from "../demo/props/footer";
 import { DemoTitle, gap, languageName, NarrowPage, PreviewMain } from "../parts";
 import type { PreviewPageProps } from "../types";

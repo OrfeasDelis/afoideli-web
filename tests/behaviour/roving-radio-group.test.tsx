@@ -10,7 +10,7 @@ import { cleanup, fireEvent, render, screen, waitFor } from "@testing-library/re
 import userEvent, { type UserEvent } from "@testing-library/user-event";
 import { useState, type ReactElement } from "react";
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { useRovingRadioGroup, type RadioOption } from "@/components/ds/behaviour";
+import { useRovingRadioGroup, type RadioOption } from "@/components/ui/behaviour";
 
 const COLOURS: readonly RadioOption[] = [
   { value: "loire" },

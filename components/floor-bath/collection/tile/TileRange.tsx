@@ -7,10 +7,10 @@
 // Every size and code the record states stays on the page. The three option states stay the system's.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
-import { FormatMatrix } from "@/components/ds/FormatMatrix";
-import { Media } from "@/components/ds/Media";
-import type { SwatchOption } from "@/components/ds/Swatch";
-import { useOptionNote } from "@/components/ds/Swatch/useOptionNote";
+import { FormatMatrix } from "@/components/ui/FormatMatrix";
+import { Media } from "@/components/ui/Media";
+import type { SwatchOption } from "@/components/ui/Swatch";
+import { useOptionNote } from "@/components/ui/Swatch/useOptionNote";
 import type { CollectionView } from "@/lib/content";
 import { CollectionSection } from "../CollectionSection";
 import { explorerProps, familyWord, matrixProps, optionsWord, showsExplorer, type Family } from "../model";

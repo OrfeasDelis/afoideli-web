@@ -5,7 +5,7 @@
 // nothing, and the caption under the explorer says so, naming it as the explorer labels it.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
-import { RangeExplorer } from "@/components/ds/RangeExplorer";
+import { RangeExplorer } from "@/components/ui/RangeExplorer";
 import { explorerProps } from "../demo/props/range-explorer";
 import { pierreVive } from "../demo/records";
 import { DemoTitle, gap, PreviewMain } from "../parts";

@@ -6,7 +6,7 @@
 // scans this file too.
 import { JSDOM } from "jsdom";
 import { describe, expect, it } from "vitest";
-import { SetScope } from "@/components/ds/SetScope";
+import { SetScope } from "@/components/ui/SetScope";
 import {
   expectComponentParity,
   expectTemplateParity,

@@ -9,7 +9,7 @@ import { demo } from "@/components/ds-preview/demo/data";
 import { demoFacetConfig, demoFacetValues } from "@/components/ds-preview/demo/facets";
 import { demoSearchIndex } from "@/components/ds-preview/demo/search";
 import { CONTENT_WORDS, contentWord, interfaceWord, registeredText } from "@/components/ds-preview/demo/words";
-import { foldSearchText } from "@/components/ds/Search/search-text";
+import { foldSearchText } from "@/components/ui/Search/search-text";
 import { siteSearchIndex } from "../components/search/system-search.ts";
 import { assetForUrl } from "./assets.ts";
 import { afoiDeli, LANGS, systemWord } from "./component-parity.ts";

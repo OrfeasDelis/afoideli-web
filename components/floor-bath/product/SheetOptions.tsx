@@ -8,7 +8,7 @@
 // the finish has none (the words of site.finishLink).
 import { useTranslations } from "next-intl";
 import type { MouseEvent, ReactElement } from "react";
-import { SwatchGroup } from "@/components/ds/Swatch";
+import { SwatchGroup } from "@/components/ui/Swatch";
 import { useFinishLink } from "@/components/site/FinishLink";
 import { groupDisplay, type FinishGroup } from "./model";
 

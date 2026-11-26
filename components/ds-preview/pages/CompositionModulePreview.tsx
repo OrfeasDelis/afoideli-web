@@ -5,7 +5,7 @@
 // (DECISIONS.md 1.9, RangeExplorer). The caption under the module says so, naming both as the module labels them.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
-import { CompositionModule } from "@/components/ds/CompositionModule";
+import { CompositionModule } from "@/components/ui/CompositionModule";
 import { compositionProps } from "../demo/props/composition";
 import { kitchen } from "../demo/records";
 import { gap, PreviewMain } from "../parts";

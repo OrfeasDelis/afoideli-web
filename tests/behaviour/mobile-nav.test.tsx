@@ -10,9 +10,9 @@ import "@testing-library/jest-dom/vitest";
 import { cleanup, fireEvent, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { afterEach, describe, expect, it } from "vitest";
-import { MobileNav, type MobileNavProps } from "@/components/ds/MobileNav";
-import { SiteHeader } from "@/components/ds/SiteHeader";
-import type { LinkView } from "@/components/ds/types";
+import { MobileNav, type MobileNavProps } from "@/components/ui/MobileNav";
+import { SiteHeader } from "@/components/ui/SiteHeader";
+import type { LinkView } from "@/components/ui/types";
 import {
   expectComponentParity,
   LANGS,

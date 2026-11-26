@@ -12,9 +12,9 @@
 // holds them beside the photograph, as the standard head does; the about split then keeps only what it still has.
 import Image from "next/image";
 import type { ReactElement } from "react";
-import { EnquiryAction } from "@/components/ds/Button";
-import { SaveToggle } from "@/components/ds/SaveButton";
-import { Shown } from "@/components/ds/Shown";
+import { EnquiryAction } from "@/components/ui/Button";
+import { SaveToggle } from "@/components/ui/SaveButton";
+import { Shown } from "@/components/ui/Shown";
 import type { CollectionView, EnquiryType, ImageView, ProductCard } from "@/lib/content";
 import { BrandKicker, FactList, NoteList, useActionLabel } from "../HeadParts";
 import type { HeadStatements } from "../model";

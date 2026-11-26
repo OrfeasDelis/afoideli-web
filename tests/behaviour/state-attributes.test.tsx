@@ -12,7 +12,7 @@ import {
   usePopoverGroup,
   useRovingRadioGroup,
   useToast,
-} from "@/components/ds/behaviour";
+} from "@/components/ui/behaviour";
 
 const ALLOWED = /^(?:aria-[a-z]+|hidden|role|id|tabIndex|ref|on[A-Z][A-Za-z]*)$/;
 

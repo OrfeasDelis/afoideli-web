@@ -8,7 +8,7 @@
 // 2.4 and 3.3); it is not ported. No colour or font literal appears here: npm run verify scans this file too.
 import { JSDOM } from "jsdom";
 import { describe, expect, it } from "vitest";
-import { FormatMatrix, type FormatLegendItem } from "@/components/ds/FormatMatrix";
+import { FormatMatrix, type FormatLegendItem } from "@/components/ui/FormatMatrix";
 import {
   expectComponentParity,
   expectTemplateParity,

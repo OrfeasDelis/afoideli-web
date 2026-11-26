@@ -3,8 +3,8 @@
 // the fittings layout's head take it (its styles are collection-tile.css's .fb-tile-figure). A photograph covers its
 // frame from the position the record gives; no motion, no fixed background.
 import type { ReactElement } from "react";
-import { Media, type MediaRatio } from "@/components/ds/Media";
-import { Shown } from "@/components/ds/Shown";
+import { Media, type MediaRatio } from "@/components/ui/Media";
+import { Shown } from "@/components/ui/Shown";
 import type { ImageView } from "@/lib/content";
 
 export interface CollectionFigureProps {

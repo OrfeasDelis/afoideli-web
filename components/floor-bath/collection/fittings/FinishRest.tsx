@@ -5,8 +5,8 @@
 // aria-controls, ending with «+» (restyle.css). The list's items are the server's; this holds only the open state.
 import { useTranslations } from "next-intl";
 import type { ReactElement, ReactNode } from "react";
-import { useDisclosure } from "@/components/ds/behaviour";
-import { Button } from "@/components/ds/Button";
+import { useDisclosure } from "@/components/ui/behaviour";
+import { Button } from "@/components/ui/Button";
 
 export interface FinishRestProps {
   /** How many finishes the whole list has, for the button's words. */

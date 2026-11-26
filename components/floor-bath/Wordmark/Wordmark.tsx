@@ -8,7 +8,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
-import { lockupFor } from "@/components/ds/Logo/lockups";
+import { lockupFor } from "@/components/ui/Logo/lockups";
 import { useSiteLocale } from "@/components/site/i18n";
 import { maxWidth, PHONE_MAX, sizes } from "@/components/site/widths";
 

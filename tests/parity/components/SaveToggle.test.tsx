@@ -7,7 +7,7 @@
 // this file too.
 import { JSDOM } from "jsdom";
 import { describe, expect, it } from "vitest";
-import { SaveToggle } from "@/components/ds/SaveButton";
+import { SaveToggle } from "@/components/ui/SaveButton";
 import {
   expectComponentParity,
   fixtureArgs,

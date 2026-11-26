@@ -13,7 +13,7 @@ import { isHomePath } from "./SiteFrame";
 
 export interface FrameNavProps {
   readonly homeHref: string;
-  /** The saved-list drawer's id (components/ds/Shortlist). */
+  /** The saved-list drawer's id (components/ui/Shortlist). */
   readonly listId: string;
   readonly menu: MenuData;
   /**

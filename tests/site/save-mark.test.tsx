@@ -7,8 +7,8 @@ import "@testing-library/jest-dom/vitest";
 import { cleanup, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
-import { SaveMarkProvider, SaveToggle } from "@/components/ds/SaveButton";
-import type { SavedItem } from "@/components/ds/behaviour";
+import { SaveMarkProvider, SaveToggle } from "@/components/ui/SaveButton";
+import type { SavedItem } from "@/components/ui/behaviour";
 import { renderClient } from "../behaviour/render-client.tsx";
 
 const KORE: SavedItem = { id: "kore", kind: "collection", name: "Kore", brand: "Kronos", href: "/collections/kore" };

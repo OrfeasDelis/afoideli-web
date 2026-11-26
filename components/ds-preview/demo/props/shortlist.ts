@@ -4,7 +4,7 @@
 // 3.9), so its props are the drawer's id, which the header's saved-list button names (listId), where the list leads,
 // whether the drawer starts open, and its preview form.
 import * as z from "zod";
-import type { ShortlistProps } from "@/components/ds/Shortlist";
+import type { ShortlistProps } from "@/components/ui/Shortlist";
 import { Lang } from "../schemas";
 
 const ShortlistOptions = z.strictObject({

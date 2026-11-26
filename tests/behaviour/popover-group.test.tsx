@@ -8,7 +8,7 @@ import { act, cleanup, fireEvent, render, screen } from "@testing-library/react"
 import userEvent from "@testing-library/user-event";
 import type { ReactElement } from "react";
 import { afterEach, describe, expect, it } from "vitest";
-import { usePopoverGroup } from "@/components/ds/behaviour";
+import { usePopoverGroup } from "@/components/ui/behaviour";
 
 const FACETS = [
   { id: "brand", label: "Brand", options: ["Kronos", "Florim"] },

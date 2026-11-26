@@ -3,7 +3,7 @@
 // caption, which the template leaves out, and characters the template escapes. No colour or font literal appears
 // here: npm run verify scans this file too.
 import { describe, it } from "vitest";
-import { BackLink } from "@/components/ds/BackLink";
+import { BackLink } from "@/components/ui/BackLink";
 import { expectTemplateParity, LANGS, TEMPLATE_FIXTURES, type TemplateCall } from "../component-parity.ts";
 import { backLinkProps } from "@/components/ds-preview/demo/props/back-link";
 

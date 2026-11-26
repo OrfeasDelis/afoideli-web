@@ -14,8 +14,8 @@ import userEvent from "@testing-library/user-event";
 import { createTranslator } from "next-intl";
 import type { ReactElement } from "react";
 import { afterEach, describe, expect, it } from "vitest";
-import { SearchDrawer, SearchPanel, type SearchEntry } from "@/components/ds/Search";
-import { useDrawerOpener } from "@/components/ds/Drawer";
+import { SearchDrawer, SearchPanel, type SearchEntry } from "@/components/ui/Search";
+import { useDrawerOpener } from "@/components/ui/Drawer";
 import {
   markupWithFieldValues,
   mountSystemSearch,

@@ -2,8 +2,8 @@
 // may hold a photograph the record declares without a file (null); the system's gallery takes only images, so such a
 // photograph has no frame, and the positions that finishes name are moved up to match. A finish whose own photograph
 // has no file shows none. Pure, so each rule is proved without a page.
-import type { GalleryImage } from "@/components/ds/Gallery/types";
-import type { SwatchOption } from "@/components/ds/Swatch";
+import type { GalleryImage } from "@/components/ui/Gallery/types";
+import type { SwatchOption } from "@/components/ui/Swatch";
 import type { ImageView, OptionView } from "@/lib/content";
 import type { FinishChoice } from "./finish-link";
 

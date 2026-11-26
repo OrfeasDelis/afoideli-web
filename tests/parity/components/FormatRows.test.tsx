@@ -5,7 +5,7 @@
 // names it, here the system's «Grip» (FormatMatrix's adapter). No colour or font literal appears here: npm run verify
 // scans this file too.
 import { describe, it } from "vitest";
-import { FormatRows } from "@/components/ds/RangeExplorer";
+import { FormatRows } from "@/components/ui/RangeExplorer";
 import { expectTemplateParity, LANGS, TEMPLATE_FIXTURES, type Lang, type TemplateCall } from "../component-parity.ts";
 import { formatRowsProps } from "@/components/ds-preview/demo/props/range-explorer";
 

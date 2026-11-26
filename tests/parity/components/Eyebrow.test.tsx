@@ -1,7 +1,7 @@
 // Step 1.7: Eyebrow against tpl.eyebrow, in both languages: the editorial eyebrow of the demo, then a long Greek line
 // with characters the template escapes. No colour or font literal appears here: npm run verify scans this file too.
 import { describe, it } from "vitest";
-import { Eyebrow } from "@/components/ds/Eyebrow";
+import { Eyebrow } from "@/components/ui/Eyebrow";
 import { expectTemplateParity, LANGS, TEMPLATE_FIXTURES, type TemplateCall } from "../component-parity.ts";
 import { eyebrowProps } from "../props/eyebrow.ts";
 

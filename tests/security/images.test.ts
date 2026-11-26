@@ -10,8 +10,8 @@ import { basename, join, relative, sep } from "node:path";
 import { fileURLToPath } from "node:url";
 import { hasLocalMatch } from "next/dist/shared/lib/match-local-pattern";
 import { describe, expect, it } from "vitest";
-import { SEARCH_THUMBNAIL_SIZE } from "@/components/ds/Search/SearchResults";
-import { SHORTLIST_THUMBNAIL_SIZE } from "@/components/ds/Shortlist/SavedItems";
+import { SEARCH_THUMBNAIL_SIZE } from "@/components/ui/Search/SearchResults";
+import { SHORTLIST_THUMBNAIL_SIZE } from "@/components/ui/Shortlist/SavedItems";
 import { SWATCH_PIXELS } from "@/components/site/product-pictures";
 import { IMAGE_DEVICE_SIZES, IMAGE_FOLDERS, IMAGE_SIZES, imageLocalPatterns, isOptimizableImagePath } from "@/lib/security/images";
 

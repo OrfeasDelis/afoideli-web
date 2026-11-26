@@ -8,7 +8,7 @@
 // but Home.
 import Image from "next/image";
 import type { ReactElement } from "react";
-import { Shown } from "@/components/ds/Shown";
+import { Shown } from "@/components/ui/Shown";
 import type { ImageView } from "@/lib/content";
 import { heroRatio, heroWidth } from "../shared/hero-ratio";
 import { heroKeepsShape } from "./model";

@@ -4,8 +4,8 @@
 // carry the system's own text and the demo showroom's phone, with its tel: address written as the system's showroom
 // card writes it (phoneLink). Only the visit action's label is the component's own (ds.visit).
 import * as z from "zod";
-import type { AssistProps } from "@/components/ds/Assist";
-import type { LinkView } from "@/components/ds/types";
+import type { AssistProps } from "@/components/ui/Assist";
+import type { LinkView } from "@/components/ui/types";
 import { phoneLink } from "@/components/site/contact-links";
 import { byId, demo, systemWord } from "../component-parity.ts";
 import { LangOption } from "@/components/ds-preview/demo/schemas";

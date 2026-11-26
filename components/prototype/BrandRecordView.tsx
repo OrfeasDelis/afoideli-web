@@ -7,7 +7,7 @@
 // catalogue lists (R-11), never a sample of the demo (wave 8), and the link leads to their one collection's page, else to
 // their category's.
 import { createElement, Fragment, type ReactElement } from "react";
-import { CollectionCard } from "@/components/ds/CollectionCard";
+import { CollectionCard } from "@/components/ui/CollectionCard";
 import { BrandProfileHero } from "@/components/floor-bath/pages/BrandProfileHero";
 import { SectionHeading } from "@/components/floor-bath/pages/SectionHeading";
 import { SiteMain } from "@/components/site/Rhythm";

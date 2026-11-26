@@ -6,10 +6,10 @@
 // row keeps its name and says why in its note. A prototype piece (DECISIONS.md, round 6), built on the system's hook, tokens
 // and icon; the system has no list form of its option group.
 import { useId, type ReactElement } from "react";
-import { useRovingRadioGroup } from "@/components/ds/behaviour";
-import { Icon } from "@/components/ds/Icon";
-import type { SwatchOption } from "@/components/ds/Swatch";
-import { OptionGroup } from "@/components/ds/Swatch/OptionGroup";
+import { useRovingRadioGroup } from "@/components/ui/behaviour";
+import { Icon } from "@/components/ui/Icon";
+import type { SwatchOption } from "@/components/ui/Swatch";
+import { OptionGroup } from "@/components/ui/Swatch/OptionGroup";
 
 export interface OptionListProps {
   readonly legend: string;

@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { setRequestLocale } from "next-intl/server";
 import { manrope } from "@/app/fonts";
-import { Toast } from "@/components/ds/Toast";
+import { Toast } from "@/components/ui/Toast";
 import { ErrorContactProvider } from "@/components/site/ErrorContact";
 import { routing } from "@/i18n/routing";
 import { getErrorContact } from "@/lib/content";
@@ -54,7 +54,7 @@ export default async function LocaleLayout({
   // only around it and makes it the `page` container that every component's container rules query.
   // NextIntlClientProvider renders no element; it gives client components the page's language and messages (step 1.9).
   // The page's one toast closes .ad-page, as the system's pages end with tpl.toast; any client component raises it with
-  // showToast (components/ds/behaviour).
+  // showToast (components/ui/behaviour).
   return (
     <html lang={locale} className={manrope.variable}>
       <body>

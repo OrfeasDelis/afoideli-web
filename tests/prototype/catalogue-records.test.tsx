@@ -10,9 +10,9 @@ import type { ReactElement } from "react";
 import { afterEach, describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 
-import { findEntries, prepareSearchIndex } from "@/components/ds/Search/search-index";
+import { findEntries, prepareSearchIndex } from "@/components/ui/Search/search-index";
 import { ProductSheet } from "@/components/floor-bath/product";
-import { queryTokens } from "@/components/ds/Search/search-text";
+import { queryTokens } from "@/components/ui/Search/search-text";
 import { categoryCollections, categoryProducts, cataloguePresence, holds } from "@/components/prototype/catalogue-records";
 import { tileItems, TilesView } from "@/components/prototype/CategoryViews";
 import { demoSearchEntries } from "@/components/prototype/demo-catalogue";

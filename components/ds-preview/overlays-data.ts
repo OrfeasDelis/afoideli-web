@@ -4,9 +4,9 @@
 // saved list keeps what its cards save for the page's lifetime only. The demo's helpers are the preview route's
 // (components/ds-preview/demo): brand names, images at the addresses their vendored files are served at, the showrooms'
 // phones and the search index.
-import type { FilterFacet } from "@/components/ds/FilterBar";
-import type { HeaderLink } from "@/components/ds/SiteHeader";
-import type { ImageView } from "@/components/ds/types";
+import type { FilterFacet } from "@/components/ui/FilterBar";
+import type { HeaderLink } from "@/components/ui/SiteHeader";
+import type { ImageView } from "@/components/ui/types";
 import type { Locale } from "@/i18n/routing";
 import { demoImage } from "./demo/assets";
 import { brandName, byId, demo, localize, required } from "./demo/data";

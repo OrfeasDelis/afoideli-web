@@ -5,8 +5,8 @@
 // search is local and has none; the empty field shows no hint, which awaits the client's confirmation (DECISIONS.md 1.9).
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
-import { Icon } from "@/components/ds/Icon";
-import { SearchPanel } from "@/components/ds/Search";
+import { Icon } from "@/components/ui/Icon";
+import { SearchPanel } from "@/components/ui/Search";
 import { searchPanelProps } from "../demo/props/search";
 import { Across, DemoTitle, PreviewMain, StateCell } from "../parts";
 import type { PreviewPageProps } from "../types";

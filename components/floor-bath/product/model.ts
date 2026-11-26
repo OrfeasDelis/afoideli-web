@@ -6,8 +6,8 @@
 // brand. Content arrives only through the view; the sheet's own words are messages (site.product), given in the page's
 // language by the component (round 17). The sheet has no configurator slot (round 17, wave 9, the owner: "Remove it; a
 // future configurator brings its own").
-import type { GalleryImage } from "@/components/ds/Gallery/types";
-import type { SwatchOption } from "@/components/ds/Swatch";
+import type { GalleryImage } from "@/components/ui/Gallery/types";
+import type { SwatchOption } from "@/components/ui/Swatch";
 import type { FinishChoice } from "@/components/site/finish-link";
 import type { Translate } from "@/components/site/i18n";
 import { productPictures } from "@/components/site/product-pictures";

@@ -6,7 +6,7 @@
 // end for a negative one. No colour or font literal appears here: npm run verify scans this file too.
 import { JSDOM } from "jsdom";
 import { describe, expect, it } from "vitest";
-import { SwatchStrip } from "@/components/ds/SwatchStrip";
+import { SwatchStrip } from "@/components/ui/SwatchStrip";
 import {
   byId,
   demo,

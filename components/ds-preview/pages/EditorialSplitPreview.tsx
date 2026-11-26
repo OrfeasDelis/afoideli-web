@@ -5,7 +5,7 @@
 // page's language. Its eyebrow, title and body are the preview's own copy, written in English only, so they read in
 // English on both pages (the system's L(): the page's language, else Greek, else English).
 import type { ReactElement } from "react";
-import { EditorialSplit } from "@/components/ds/EditorialSplit";
+import { EditorialSplit } from "@/components/ui/EditorialSplit";
 import { required } from "../demo/data";
 import { editorialProps } from "../demo/props/editorial";
 import { kore, pierreVive } from "../demo/records";

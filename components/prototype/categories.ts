@@ -16,7 +16,7 @@
 // six brand photographs are kept here, in one place, beside the file each names, the alternative text in Greek and in
 // English (round 17: a photograph's description, which names the product it shows, is content, not interface; no record
 // holds it yet, and category-credits.json is written whole by the fetch script).
-import type { ImageView } from "@/components/ds/types";
+import type { ImageView } from "@/components/ui/types";
 import { getCategoryPhotograph, getStage } from "@/lib/content";
 import type { Locale } from "@/lib/content/constants";
 import { contactPath } from "@/lib/content/routes";

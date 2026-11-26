@@ -8,7 +8,7 @@
 import { JSDOM } from "jsdom";
 import type { ReactElement } from "react";
 import { describe, expect, it } from "vitest";
-import { ArrowLink, Button, EnquiryAction, IconButton, InlineLink } from "@/components/ds/Button";
+import { ArrowLink, Button, EnquiryAction, IconButton, InlineLink } from "@/components/ui/Button";
 import {
   demo,
   expectComponentParity,

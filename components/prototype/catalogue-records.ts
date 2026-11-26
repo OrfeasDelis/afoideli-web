@@ -4,7 +4,7 @@
 // served, so it is in no list, no count and no menu; a valid record is in every one with no code. Server code: each
 // function reads the content layer once per request (React's cache), however many parts of the page ask.
 import { cache, createElement, type ReactElement } from "react";
-import { ModelCard } from "@/components/ds/ModelCard";
+import { ModelCard } from "@/components/ui/ModelCard";
 import { unitOf } from "@/components/site/i18n";
 import { getCollection, listCollections, listProducts, type CollectionView, type ProductCard } from "@/lib/content";
 import type { Locale } from "@/lib/content/constants";

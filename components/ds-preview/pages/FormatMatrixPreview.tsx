@@ -4,7 +4,7 @@
 // take a non-breaking space before mm (CLAUDE.md), where the preview's table writes a plain one; a decor the demo flags
 // for checking keeps the preview's «έλεγχος» badge.
 import type { ReactElement } from "react";
-import { FormatMatrix } from "@/components/ds/FormatMatrix";
+import { FormatMatrix } from "@/components/ui/FormatMatrix";
 import { required, type Lang } from "../demo/data";
 import { formatMatrixProps, millimetres } from "../demo/props/format-matrix";
 import { pierreVive } from "../demo/records";

@@ -2,7 +2,7 @@
 // label. The template's language argument chooses its own label; the port reads that label from messages
 // (tpl.pageNav.label) in the page's language, so the argument is checked and not passed on.
 import * as z from "zod";
-import type { PageNavProps } from "@/components/ds/PageNav";
+import type { PageNavProps } from "@/components/ui/PageNav";
 import { Lang } from "@/components/ds-preview/demo/schemas";
 
 const PageNavArgs = z.tuple([z.array(z.tuple([z.templateLiteral(["#", z.string()]), z.string()])), Lang]);

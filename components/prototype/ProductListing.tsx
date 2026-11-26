@@ -6,7 +6,7 @@
 // category without a listing of its own lists the products that belong to no collection the same way (LooseProducts,
 // round 17, wave 8, BR-06), since no collection page lists them.
 import type { ReactElement } from "react";
-import { FilterBar, type FilterItem } from "@/components/ds/FilterBar";
+import { FilterBar, type FilterItem } from "@/components/ui/FilterBar";
 // The fittings layout's rule, under a name of this module's: a tap's use, read from its type line.
 import { useGroupOf as tapUseOf, type UseGroupId } from "@/components/floor-bath/collection/fittings/model";
 import { SectionHeading } from "@/components/floor-bath/pages/SectionHeading";

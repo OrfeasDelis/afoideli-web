@@ -17,7 +17,7 @@ import { getBrand, getCollection, getProduct, getShowroom } from "@/lib/content"
 import { LOCALES, SERVED_PAGE_KEYS, type Locale, type RoutedType } from "@/lib/content/constants";
 import { pagePath, pathFor } from "@/lib/content/routes";
 import type { SitePage } from "@/lib/mail/enquiry";
-import { selectionHref } from "@/components/ds/RangeExplorer/selection";
+import { selectionHref } from "@/components/ui/RangeExplorer/selection";
 import { productLabel, recordLabel } from "@/lib/mail/item-label";
 import { isItemPath, isSitePath } from "@/lib/mail/rules";
 import { exactItaca, ITACA_KEYS, itacaSummary } from "./configurator/itaca";

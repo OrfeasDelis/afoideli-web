@@ -5,7 +5,7 @@
 // this file too.
 import { JSDOM } from "jsdom";
 import { describe, expect, it } from "vitest";
-import { Footer, type FooterProps } from "@/components/ds/Footer";
+import { Footer, type FooterProps } from "@/components/ui/Footer";
 import {
   demo,
   expectComponentParity,

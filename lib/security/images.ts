@@ -2,7 +2,7 @@
 // and the build's own media (static imports: the logo lockups, the preview route's demo images). next.config.ts builds
 // images.localPatterns from them, so the optimizer refuses every other local path (a page, a future API, a script) and,
 // with no remote pattern, every other site; the saved list checks an image read back from the browser's storage against
-// the same rule before it shows it (components/ds/behaviour/saved-list.ts). Pure data and one predicate, no import: the
+// the same rule before it shows it (components/ui/behaviour/saved-list.ts). Pure data and one predicate, no import: the
 // saved list runs in the browser.
 
 /** Each folder as a path prefix. A new folder of photographs in public/ is added here, or its images answer 400. */

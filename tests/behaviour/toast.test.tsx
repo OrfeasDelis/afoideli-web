@@ -14,7 +14,7 @@ import {
   TOAST_DURATION_MS,
   useToast,
   type ToastStore,
-} from "@/components/ds/behaviour";
+} from "@/components/ui/behaviour";
 
 /** The toast as step 1.9 renders it: the region, then the system's .ad-toast, then the message. */
 function Toast({ store }: { readonly store?: ToastStore }): ReactElement {

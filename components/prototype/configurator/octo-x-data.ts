@@ -4,7 +4,7 @@
 // component only what it shows. Nothing is added here: a size or a language the source does not state stays «—», as the
 // system's downloads write it.
 import octoJson from "@/prototype-data/octo-x.json";
-import type { DownloadType, DownloadView } from "@/components/ds/Downloads";
+import type { DownloadType, DownloadView } from "@/components/ui/Downloads";
 import type { Locale } from "@/lib/content/constants";
 import { formatFixed, withUnit } from "@/lib/format";
 import type { OctoData, OctoFinish, OctoGroup, OctoImage, OctoModel, OctoSwatch, OctoVariant } from "./octo-x";

@@ -7,7 +7,7 @@
 import "@testing-library/jest-dom/vitest";
 import { cleanup, screen, within } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { SIZES_CARD_MODEL } from "@/components/ds/Media";
+import { SIZES_CARD_MODEL } from "@/components/ui/Media";
 import { CollectionPage } from "@/components/floor-bath/collection";
 import { CELL_SIZES, HEAD_PHOTO_SIZES } from "@/components/floor-bath/collection/fittings/model";
 import type { CardFinishView, CollectionView, DownloadView } from "@/lib/content";

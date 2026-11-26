@@ -1,11 +1,11 @@
 // What a configurator hands its two shared pieces, the steps and the summary: view data only, in the page's language,
 // built by each configurator's own logic (octo-x.ts, itaca.ts) from the supplier data, so that nothing shown here is
 // made up in the component.
-import type { SavedItem } from "@/components/ds/behaviour";
-import type { DownloadView } from "@/components/ds/Downloads";
-import type { EnquiryContextItem } from "@/components/ds/EnquiryForm";
-import type { SwatchOption } from "@/components/ds/Swatch";
-import type { ImageView } from "@/components/ds/types";
+import type { SavedItem } from "@/components/ui/behaviour";
+import type { DownloadView } from "@/components/ui/Downloads";
+import type { EnquiryContextItem } from "@/components/ui/EnquiryForm";
+import type { SwatchOption } from "@/components/ui/Swatch";
+import type { ImageView } from "@/components/ui/types";
 import type { Translate } from "@/components/site/i18n";
 
 /**

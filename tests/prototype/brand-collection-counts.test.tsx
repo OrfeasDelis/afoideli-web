@@ -13,7 +13,7 @@ vi.mock("server-only", () => ({}));
 vi.mock("next/navigation", () => ({ notFound: vi.fn(), permanentRedirect: vi.fn(), redirect: vi.fn(), usePathname: (): string | null => null }));
 vi.mock("next-intl/server", () => ({ setRequestLocale: vi.fn(), getTranslations: vi.fn() }));
 
-import type { CollectionCardProps } from "@/components/ds/CollectionCard";
+import type { CollectionCardProps } from "@/components/ui/CollectionCard";
 import { BrandRecordView } from "@/components/prototype/BrandRecordView";
 import { allCollections, cardWords } from "@/components/prototype/catalogue-records";
 import { loadCollectionEntries } from "@/components/prototype/CollectionsView";

@@ -5,8 +5,8 @@
 // and the company's email address from content, for a visitor whose request was not sent, and the consent line from
 // content, linking the Privacy page once that page has the owner's notice (R-34, R-35). Server code: it reads the
 // environment and signs with node:crypto, which no page's scripts can load.
-import type { EnquiryLive, EnquirySite } from "@/components/ds/EnquiryForm";
-import type { LinkView } from "@/components/ds/types";
+import type { EnquiryLive, EnquirySite } from "@/components/ui/EnquiryForm";
+import type { LinkView } from "@/components/ui/types";
 import { emailLink, phoneLink } from "@/components/site/contact-links";
 import type { ShowroomView, SiteView } from "@/lib/content";
 import type { Locale } from "@/lib/content/constants";

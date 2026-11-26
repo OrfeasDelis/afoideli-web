@@ -4,7 +4,7 @@
 // literal appears here: npm run verify scans this file too.
 import { JSDOM } from "jsdom";
 import { describe, expect, it } from "vitest";
-import { Media } from "@/components/ds/Media";
+import { Media } from "@/components/ui/Media";
 import {
   demo,
   expectTemplateParity,

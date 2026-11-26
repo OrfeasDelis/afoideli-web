@@ -1,6 +1,6 @@
 // The size list adds «cm» only to a size that prints no unit of its own: never «60x120 cm cm».
 import { describe, expect, it } from "vitest";
-import { headingUnit, sizeWithUnit } from "@/components/ds/RangeExplorer/size-unit";
+import { headingUnit, sizeWithUnit } from "@/components/ui/RangeExplorer/size-unit";
 
 describe("sizeWithUnit", () => {
   it("adds cm to a bare size", () => {

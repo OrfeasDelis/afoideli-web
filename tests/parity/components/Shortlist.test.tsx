@@ -7,7 +7,7 @@
 // tests/behaviour/shortlist.test.tsx. No colour or font literal appears here: npm run verify scans this file too.
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import { SHORTLIST_THUMBNAIL_SIZE, Shortlist } from "@/components/ds/Shortlist";
+import { SHORTLIST_THUMBNAIL_SIZE, Shortlist } from "@/components/ui/Shortlist";
 import { BUNDLE_CSS } from "../attributes.ts";
 import {
   expectComponentParity,

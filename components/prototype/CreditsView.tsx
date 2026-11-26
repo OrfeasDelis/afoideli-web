@@ -6,7 +6,7 @@
 // three-across collection grid.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
-import { Media, SIZES_CARD_THREE } from "@/components/ds/Media";
+import { Media, SIZES_CARD_THREE } from "@/components/ui/Media";
 import { PageHero } from "@/components/floor-bath/PageHero";
 import { SiteMain, SiteSectionHead } from "@/components/site/Rhythm";
 import { unitOf, useSiteLocale } from "@/components/site/i18n";

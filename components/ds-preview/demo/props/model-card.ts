@@ -4,7 +4,7 @@
 // page's language, the image as a view with its mode, and a final address. The template's sel option only feeds the
 // save button's data-ad-save hook, and no fixture gives it, so it is not read.
 import * as z from "zod";
-import type { ModelCardProps } from "@/components/ds/ModelCard";
+import type { ModelCardProps } from "@/components/ui/ModelCard";
 import { brandName, demo, localize } from "../data";
 import { demoImage } from "../assets";
 import { Lang, Localized, PreviewState } from "../schemas";

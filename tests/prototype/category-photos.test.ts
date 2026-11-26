@@ -13,7 +13,7 @@ import type { ReactElement } from "react";
 import { afterEach, describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 
-import type { ImageView } from "@/components/ds/types";
+import type { ImageView } from "@/components/ui/types";
 import { BRANDS } from "@/components/prototype/brands";
 import { CATEGORY_BRAND_LINES } from "@/components/prototype/category-brands";
 import { cataloguePresence, holds } from "@/components/prototype/catalogue-records";

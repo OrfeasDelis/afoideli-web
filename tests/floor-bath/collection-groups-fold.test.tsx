@@ -6,7 +6,7 @@
 import "@testing-library/jest-dom/vitest";
 import { cleanup } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { GROUP_FIRST } from "@/components/ds/FilterBar/group-first";
+import { GROUP_FIRST } from "@/components/ui/FilterBar/group-first";
 import { CollectionPage } from "@/components/floor-bath/collection";
 import type { CollectionView, ProductCard } from "@/lib/content";
 import type { Lang } from "../fixtures/system-bundle.ts";

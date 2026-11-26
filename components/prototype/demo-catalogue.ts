@@ -13,8 +13,8 @@
 import { createElement, type ReactElement } from "react";
 import { demo, localize } from "@/components/ds-preview/demo/data";
 import { demoSearchIndex } from "@/components/ds-preview/demo/search";
-import { ModelCard } from "@/components/ds/ModelCard";
-import type { SearchEntry } from "@/components/ds/Search";
+import { ModelCard } from "@/components/ui/ModelCard";
+import type { SearchEntry } from "@/components/ui/Search";
 import { getStage, type ProductView } from "@/lib/content";
 import type { Locale } from "@/lib/content/constants";
 import { modelCardFor } from "./cards";

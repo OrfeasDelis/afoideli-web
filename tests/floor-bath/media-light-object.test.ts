@@ -3,7 +3,7 @@
 // WHITE) would take the stone's colour and lose its edge, so it keeps its own white ground (round 17, wave 3): its
 // corners are white, the object covers much of the picture, and even its darker tenth stays light.
 import { describe, expect, it } from "vitest";
-import { containedMarks, isLightObject } from "@/components/ds/Media/light-object";
+import { containedMarks, isLightObject } from "@/components/ui/Media/light-object";
 
 const SIZE = 48;
 type Paint = (x: number, y: number) => readonly [number, number, number, number];

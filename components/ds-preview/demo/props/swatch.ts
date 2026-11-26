@@ -6,7 +6,7 @@
 // data-ad-swatches hook and is not read. The site's documented differences from the group's markup are in
 // site-markup.ts (withRestAsContents, withTabStopOnFirstAvailable).
 import * as z from "zod";
-import type { SwatchGroupFields, SwatchOption, SwatchProps } from "@/components/ds/Swatch";
+import type { SwatchGroupFields, SwatchOption, SwatchProps } from "@/components/ui/Swatch";
 import { localize } from "../data";
 import { demoImage } from "../assets";
 import { Lang, Localized, PreviewState } from "../schemas";

@@ -3,7 +3,7 @@
 // without a Referer still names its page. The router may hand the server the path next-intl rewrote a Greek page to
 // (/el/…); the form writes the address visitors use.
 import { describe, expect, it } from "vitest";
-import { formPagePath } from "@/components/ds/EnquiryForm/page-path";
+import { formPagePath } from "@/components/ui/EnquiryForm/page-path";
 
 describe("formPagePath", () => {
   it("writes a Greek page's address without a language prefix, whether the router names the rewrite or not", () => {

@@ -5,8 +5,8 @@
 // the site has them, the showrooms with their short day names (Showroom.hours[].daysShort), the year, and the page's
 // address in each language. Here every value is the system's own, from its demo data, dictionary and the register.
 import * as z from "zod";
-import type { FooterProps, FooterShowroom } from "@/components/ds/Footer";
-import type { LinkView } from "@/components/ds/types";
+import type { FooterProps, FooterShowroom } from "@/components/ui/Footer";
+import type { LinkView } from "@/components/ui/types";
 import { phoneLink } from "@/components/site/contact-links";
 import { categoryLabel, demo, resolveShowroom, type DemoShowroom } from "../data";
 import { interfaceWord, registeredText } from "../words";

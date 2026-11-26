@@ -80,7 +80,7 @@ describe("the lint rule", () => {
       'export const fs = require("fs");',
       "export type B = Brand;",
     ].join("\n");
-    expect(await boundaryMessages(code, "components/ds/boundary-fixture.tsx")).toHaveLength(5);
+    expect(await boundaryMessages(code, "components/ui/boundary-fixture.tsx")).toHaveLength(5);
   });
 
   it.each(FORBIDDEN_FORMS)("forbids %s", async (code) => {

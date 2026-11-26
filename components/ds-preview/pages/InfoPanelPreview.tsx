@@ -9,7 +9,7 @@
 // option `heading`), where the model page's panel writes its h1, so that the page keeps one h1, its own.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
-import { InfoPanel } from "@/components/ds/InfoPanel";
+import { InfoPanel } from "@/components/ui/InfoPanel";
 import { infoPanelProps } from "../demo/props/info-panel";
 import { highline } from "../demo/records";
 import { Column, DemoTitle, gap, languageName, PreviewMain } from "../parts";

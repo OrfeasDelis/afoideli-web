@@ -18,7 +18,7 @@ import {
   withoutFacet,
   type FilterEntry,
   type FilterFacet,
-} from "@/components/ds/FilterBar/filtering";
+} from "@/components/ui/FilterBar/filtering";
 
 const BRAND: FilterFacet = {
   id: "brand",

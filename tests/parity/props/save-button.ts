@@ -5,7 +5,7 @@
 // is components/ds-preview/demo/props/save-button.ts.
 import { JSDOM } from "jsdom";
 import * as z from "zod";
-import type { SavedItem as SiteSavedItem } from "@/components/ds/behaviour";
+import type { SavedItem as SiteSavedItem } from "@/components/ui/behaviour";
 import { afoiDeli } from "../component-parity.ts";
 
 /** The page a test gives a system item: a path on this site, as the saved list keeps across loads (SITE_PLAN.md 3.9). */

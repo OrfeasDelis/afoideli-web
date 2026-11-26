@@ -2,7 +2,7 @@
 // template writes the list empty, and AfoiDeli.init fills it from the system's store (renderShortlist): the empty
 // state, or one row per saved item. The props adapter is components/ds-preview/demo/props/shortlist.ts.
 import * as z from "zod";
-import type { SavedItem } from "@/components/ds/behaviour";
+import type { SavedItem } from "@/components/ui/behaviour";
 import { ShortlistArgs } from "@/components/ds-preview/demo/props/shortlist";
 import { mountSystemPage, type SystemSavedItem } from "../component-parity.ts";
 import { itemPage } from "./save-button.ts";

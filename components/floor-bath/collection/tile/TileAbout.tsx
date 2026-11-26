@@ -6,8 +6,8 @@
 // 17, wave 5: a collection that is one element leads from here to the element's own page (ElementLink).
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
-import { ArrowLink } from "@/components/ds/Button";
-import { SIZES_THIRD } from "@/components/ds/Media";
+import { ArrowLink } from "@/components/ui/Button";
+import { SIZES_THIRD } from "@/components/ui/Media";
 import { minWidth, sizes, WIDE_UP } from "@/components/site/widths";
 import type { CollectionView, ImageView, ProductCard } from "@/lib/content";
 import { FactList, NoteList } from "../HeadParts";

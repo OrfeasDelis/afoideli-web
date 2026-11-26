@@ -11,8 +11,8 @@ import {
   MAX_RESULTS,
   prepareSearchIndex,
   type SearchEntry,
-} from "@/components/ds/Search/search-index";
-import { queryTokens } from "@/components/ds/Search/search-text";
+} from "@/components/ui/Search/search-index";
+import { queryTokens } from "@/components/ui/Search/search-text";
 import { LANGS, type Lang } from "../../parity/component-parity.ts";
 import { groupTitle, mountSystemSearch, siteSearchIndex, type SystemSearchPage } from "./system-search.ts";
 

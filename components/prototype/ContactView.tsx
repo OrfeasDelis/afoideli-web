@@ -7,10 +7,10 @@
 import Link from "next/link";
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
-import { EnquiryForm } from "@/components/ds/EnquiryForm";
-import type { EnquiryType } from "@/components/ds/EnquiryForm/types";
-import { Icon } from "@/components/ds/Icon";
-import { AddressLines } from "@/components/ds/ShowroomCard";
+import { EnquiryForm } from "@/components/ui/EnquiryForm";
+import type { EnquiryType } from "@/components/ui/EnquiryForm/types";
+import { Icon } from "@/components/ui/Icon";
+import { AddressLines } from "@/components/ui/ShowroomCard";
 import { Go } from "@/components/floor-bath/Mark";
 import { PageHero } from "@/components/floor-bath/PageHero";
 import { emailLink, phoneLink } from "@/components/site/contact-links";

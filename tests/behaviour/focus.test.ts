@@ -1,10 +1,10 @@
 // @vitest-environment jsdom
-// Step 1.8: which controls a modal layer's focus trap counts (components/ds/behaviour/focus.ts). Tab reaches a
+// Step 1.8: which controls a modal layer's focus trap counts (components/ui/behaviour/focus.ts). Tab reaches a
 // control that can take focus, has no negative tabindex and is drawn: not disabled, not under [hidden] or [inert], and
 // not visibility: hidden or collapse, set on it or inherited. A control that sets visibility: visible inside a hidden
 // part is drawn, as in CSS. No colour or font literal appears here: npm run verify scans tests too.
 import { afterEach, describe, expect, it } from "vitest";
-import { isRendered, tabbables } from "@/components/ds/behaviour/focus";
+import { isRendered, tabbables } from "@/components/ui/behaviour/focus";
 
 const LAYER = `
   <div id="layer">

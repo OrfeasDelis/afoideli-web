@@ -3,7 +3,7 @@
 // and the ratio by name. The «Στη φωτογραφία» rows, the call's own or else the image's, become Shown's items (shown.ts).
 // The arrow link's label is in the page's language and its address is the template's "#".
 import * as z from "zod";
-import type { EditorialRatio, EditorialSplitProps } from "@/components/ds/EditorialSplit";
+import type { EditorialRatio, EditorialSplitProps } from "@/components/ui/EditorialSplit";
 import { localize } from "../data";
 import { demoImage } from "../assets";
 import { Lang, Localized, SystemImage } from "../schemas";

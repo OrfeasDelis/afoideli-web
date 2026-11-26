@@ -8,8 +8,8 @@
 // open, so its «Φίλτρα» has nothing to open until the sheet is closed; a caption under the phone says so.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
-import { Button } from "@/components/ds/Button";
-import { FilterBar, type FilterSelection } from "@/components/ds/FilterBar";
+import { Button } from "@/components/ui/Button";
+import { FilterBar, type FilterSelection } from "@/components/ui/FilterBar";
 import type { Lang } from "../demo/data";
 import { demoFacets, filterBarProps } from "../demo/props/filter-bar";
 import { Column, DemoTitle, Frame, gap, PreviewMain } from "../parts";

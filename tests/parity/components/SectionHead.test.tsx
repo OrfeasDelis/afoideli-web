@@ -6,7 +6,7 @@
 // (site-markup.ts). No colour or font literal appears here: npm run verify scans this file too.
 import { JSDOM } from "jsdom";
 import { describe, expect, it } from "vitest";
-import { SectionHead } from "@/components/ds/SectionHead";
+import { SectionHead } from "@/components/ui/SectionHead";
 import {
   afoiDeli,
   declarations,

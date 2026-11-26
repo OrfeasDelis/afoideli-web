@@ -6,7 +6,7 @@
 // matched. Removing an item updates the list, the count and storage, and keeps focus in the drawer, where the system's
 // list drops it; the last removal leaves the system's empty state. «Αίτημα για τις επιλογές» leads to the enquiry form
 // and closes a modal drawer on the way. The drawer opens from a button that names its id, as the header's saved-list
-// button does (components/ds/Drawer). The site's differences are named where they are made: the thumbnail at its drawn
+// button does (components/ui/Drawer). The site's differences are named where they are made: the thumbnail at its drawn
 // size through next/image (withSizedThumbnails), the enquiry link (withEnquiryLinks). Only hidden, aria-*, data-count and
 // the page's inert change. No colour or font literal appears here: npm run verify scans tests too.
 import "@testing-library/jest-dom/vitest";
@@ -15,10 +15,10 @@ import userEvent from "@testing-library/user-event";
 import { JSDOM } from "jsdom";
 import type { ReactElement } from "react";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
-import { SAVED_LIST_KEY, savedList, toastStore } from "@/components/ds/behaviour";
-import { IconButton } from "@/components/ds/Button";
-import { useDrawerOpener } from "@/components/ds/Drawer";
-import { SHORTLIST_THUMBNAIL_SIZE, Shortlist } from "@/components/ds/Shortlist";
+import { SAVED_LIST_KEY, savedList, toastStore } from "@/components/ui/behaviour";
+import { IconButton } from "@/components/ui/Button";
+import { useDrawerOpener } from "@/components/ui/Drawer";
+import { SHORTLIST_THUMBNAIL_SIZE, Shortlist } from "@/components/ui/Shortlist";
 import {
   byId,
   demo,

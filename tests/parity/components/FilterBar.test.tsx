@@ -11,7 +11,7 @@
 // scans this file too.
 import { JSDOM } from "jsdom";
 import { describe, expect, it } from "vitest";
-import { FilterBar, type FilterBarProps, type FilterFacet } from "@/components/ds/FilterBar";
+import { FilterBar, type FilterBarProps, type FilterFacet } from "@/components/ui/FilterBar";
 import {
   byId,
   demo,

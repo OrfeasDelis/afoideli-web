@@ -5,7 +5,7 @@
 // click away in the menu. The words are messages (site.home), in the page's language.
 import { useTranslations } from "next-intl";
 import { useId, type ReactElement } from "react";
-import { useRovingRadioGroup } from "@/components/ds/behaviour";
+import { useRovingRadioGroup } from "@/components/ui/behaviour";
 import { CategoryTiles, type CategoryTile } from "./CategoriesSection";
 
 const WAYS = ["type", "space"] as const;

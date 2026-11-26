@@ -7,7 +7,7 @@ import "@testing-library/jest-dom/vitest";
 import { act, cleanup, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { savedList } from "@/components/ds/behaviour";
+import { savedList } from "@/components/ui/behaviour";
 import { Header, type HeaderProps } from "@/components/floor-bath/Header";
 import { renderClient } from "../behaviour/render-client.tsx";
 import { TestIntlProvider } from "../parity/render-react.tsx";

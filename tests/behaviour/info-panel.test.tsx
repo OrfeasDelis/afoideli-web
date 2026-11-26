@@ -9,8 +9,8 @@ import "@testing-library/jest-dom/vitest";
 import { act, cleanup, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { afterEach, describe, expect, it } from "vitest";
-import { savedList, toastStore, type SavedItem } from "@/components/ds/behaviour";
-import { InfoPanel } from "@/components/ds/InfoPanel";
+import { savedList, toastStore, type SavedItem } from "@/components/ui/behaviour";
+import { InfoPanel } from "@/components/ui/InfoPanel";
 import {
   byId,
   canonicalImage,

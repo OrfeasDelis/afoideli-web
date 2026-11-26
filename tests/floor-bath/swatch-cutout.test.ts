@@ -2,7 +2,7 @@
 // is not white: only then does the chip lay it on the page's ground by a multiply blend. A full-bleed material picture,
 // a white one included, is never a cut-out, so its colours are never tinted.
 import { describe, expect, it } from "vitest";
-import { hasGroundCorners, isCutout } from "@/components/ds/Swatch/cutout";
+import { hasGroundCorners, isCutout } from "@/components/ui/Swatch/cutout";
 
 const SIZE = 24;
 type Paint = (x: number, y: number) => readonly [number, number, number, number];

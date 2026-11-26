@@ -5,7 +5,7 @@
 // and the consent line, which is content: the client has supplied no wording (SITE_PLAN.md 3.6 item 3), so the demo
 // passes the system's own, as the register records it, with its privacy link to "#".
 import * as z from "zod";
-import type { ConsentPart, EnquiryFormProps } from "@/components/ds/EnquiryForm";
+import type { ConsentPart, EnquiryFormProps } from "@/components/ui/EnquiryForm";
 import { demo, localize, type Lang } from "../data";
 import { Lang as LangOption } from "../schemas";
 import { interfaceWord, registeredText } from "../words";

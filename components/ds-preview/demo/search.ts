@@ -5,7 +5,7 @@
 // its results, and each thumbnail at the address its vendored file is served at. The words are the site's raw text:
 // the search folds them as it matches (search-text.ts). tests/parity/demo-views.test.ts proves the index equal to the
 // system's on the site's groups, in both languages.
-import type { SearchEntry } from "@/components/ds/Search";
+import type { SearchEntry } from "@/components/ui/Search";
 import { demoImage } from "./assets";
 import { brandName, demo, localize, type Lang } from "./data";
 import { interfaceWord, registeredText } from "./words";

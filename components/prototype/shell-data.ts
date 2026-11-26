@@ -4,7 +4,7 @@
 // arrangement is tested without a page. Nothing here is the design system's demo data, and no count is shown, because the
 // site holds no real number for a category's rows. Every address is in the page's language (round 17). The owner's answer
 // D-06 (round 17): Moodboard is built later, so neither the menu nor the footer links it.
-import type { ProductsPanelGroup } from "@/components/ds/SiteHeader";
+import type { ProductsPanelGroup } from "@/components/ui/SiteHeader";
 import type { FooterColumn, MenuData, NavLink } from "@/components/floor-bath/types";
 import type { Locale } from "@/lib/content/constants";
 import { pageHref, showroomHref } from "./nav";

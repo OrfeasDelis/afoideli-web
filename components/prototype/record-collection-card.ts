@@ -5,8 +5,8 @@
 // counts' words are messages, given in the page's language (CardWords); since wave 9 a brand's page states the listings'
 // counts on its collection cards too (listingFacts).
 import { createElement, type ReactElement } from "react";
-import { CollectionCard } from "@/components/ds/CollectionCard";
-import { SIZES_CARD_LISTING } from "@/components/ds/Media";
+import { CollectionCard } from "@/components/ui/CollectionCard";
+import { SIZES_CARD_LISTING } from "@/components/ui/Media";
 import { doorTypes, familyOf, familyWord, optionsWord, productUnits } from "@/components/floor-bath/collection/model";
 import { unitOf, type Translate } from "@/components/site/i18n";
 import type { CollectionView } from "@/lib/content";

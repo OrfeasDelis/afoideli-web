@@ -4,7 +4,7 @@
 // Shown words it from messages (ds.roles), as the template words it from its dictionary. The editorial split's and
 // the composition's adapters read their rows the same way.
 import * as z from "zod";
-import type { ShownItem, ShownProps } from "@/components/ds/Shown";
+import type { ShownItem, ShownProps } from "@/components/ui/Shown";
 import { LangOption } from "../schemas";
 
 /** The system's «Στη φωτογραφία» rows (components/index.d.ts, Image.shown): [role, product, size], "" for no size. */

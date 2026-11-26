@@ -9,7 +9,7 @@
 // photograph chosen in the gallery chooses its finish's parts here.
 import { useTranslations } from "next-intl";
 import { useState, type ReactElement } from "react";
-import { SwatchGroup } from "@/components/ds/Swatch";
+import { SwatchGroup } from "@/components/ui/Swatch";
 import { useFinishLink } from "@/components/site/FinishLink";
 import { axisChoice, axisStates, type FinishAxes } from "./finish-axes";
 

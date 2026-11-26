@@ -7,7 +7,7 @@
 // file too.
 import { JSDOM } from "jsdom";
 import { describe, expect, it } from "vitest";
-import { KeyFacts, TechTable } from "@/components/ds/SpecTable";
+import { KeyFacts, TechTable } from "@/components/ui/SpecTable";
 import {
   expectComponentParity,
   expectTemplateParity,

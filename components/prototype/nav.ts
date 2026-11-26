@@ -7,8 +7,8 @@
 // are content/taxonomy/categories.json's (lib/content/taxonomy.ts), not the design system's demo dataset, so a category the
 // taxonomy adds has its page and its place in the lists with no code; the addresses of the pages built from the demo
 // dataset are demo-addresses.ts's.
-import type { ProductsPanelGroup } from "@/components/ds/SiteHeader";
-import type { LinkView } from "@/components/ds/types";
+import type { ProductsPanelGroup } from "@/components/ui/SiteHeader";
+import type { LinkView } from "@/components/ui/types";
 import { LOCALES, type Locale } from "@/lib/content/constants";
 import { localizeHref } from "@/lib/content/routes";
 import { category as taxonomyCategory, taxonomy } from "@/lib/content/taxonomy";

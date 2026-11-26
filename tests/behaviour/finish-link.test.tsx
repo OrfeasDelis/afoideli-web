@@ -12,7 +12,7 @@ import { SheetStage } from "@/components/floor-bath/product/SheetStage";
 import { FinishLinkProvider } from "@/components/site/FinishLink";
 import { galleryProps } from "@/components/ds-preview/demo/props/gallery";
 import type { FinishChoice } from "@/components/site/finish-link";
-import type { SwatchOption } from "@/components/ds/Swatch";
+import type { SwatchOption } from "@/components/ui/Swatch";
 import { fixtureArgs, MESSAGES } from "../parity/component-parity.ts";
 import { renderClient } from "./render-client.tsx";
 

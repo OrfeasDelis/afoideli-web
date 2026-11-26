@@ -5,7 +5,7 @@
 // component writes the record's formatLegend (DECISIONS.md 1.6), so every call gets Pierre Vive's legend as its record
 // would hold it.
 import * as z from "zod";
-import type { FormatLegendItem, FormatMatrixProps, FormatMatrixRow } from "@/components/ds/FormatMatrix";
+import type { FormatLegendItem, FormatMatrixProps, FormatMatrixRow } from "@/components/ui/FormatMatrix";
 import { contentWord } from "../words";
 import { LangOption, type Lang } from "../schemas";
 

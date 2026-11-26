@@ -3,10 +3,10 @@
 // first unless the Home opener comes first (styles/site.css). .ad-stack is not used on main, since its gap would be
 // inherited by every stack inside. The patterns the proof pages space with inline styles get a site class instead: the
 // section head (SectionHead with .site-sechead, here) and the page index (PageNav with .site-pagenav, whose links are raised
-// to size-touch, 3.9; the grouped listings pass it, components/ds/FilterBar/GroupedGrids.tsx). A band (the enquiry band)
+// to size-touch, 3.9; the grouped listings pass it, components/ui/FilterBar/GroupedGrids.tsx). A band (the enquiry band)
 // carries .ad-section, its inner padding; .ad-section is used on bands only, since on a plain section it would double the gap.
 import type { ReactElement, ReactNode } from "react";
-import { SectionHead, type SectionHeadProps } from "@/components/ds/SectionHead";
+import { SectionHead, type SectionHeadProps } from "@/components/ui/SectionHead";
 import { SECTION_HEAD_CLASS } from "./classes";
 
 export interface SiteMainProps {

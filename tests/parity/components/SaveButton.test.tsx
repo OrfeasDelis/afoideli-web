@@ -6,7 +6,7 @@
 import { JSDOM } from "jsdom";
 import type { ReactElement } from "react";
 import { describe, expect, it } from "vitest";
-import { SaveButton } from "@/components/ds/SaveButton";
+import { SaveButton } from "@/components/ui/SaveButton";
 import {
   expectComponentParity,
   expectTemplateParity,

@@ -9,7 +9,7 @@
 // null only outside the app router (a test without its context), and the switch then names Home.
 import { usePathname } from "next/navigation";
 import type { ReactElement } from "react";
-import { LanguageLinks } from "@/components/ds/Footer/LanguageLinks";
+import { LanguageLinks } from "@/components/ui/Footer/LanguageLinks";
 import { languageHrefs } from "@/lib/content/routes";
 
 export function FooterLanguages(): ReactElement {

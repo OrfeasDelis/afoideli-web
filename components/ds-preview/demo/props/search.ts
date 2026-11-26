@@ -6,7 +6,7 @@
 // opening (data-ad-autofocus), which the drawer port does through useDrawer's initialFocus instead, so it changes no
 // prop.
 import * as z from "zod";
-import type { SearchDrawerProps, SearchPanelProps } from "@/components/ds/Search";
+import type { SearchDrawerProps, SearchPanelProps } from "@/components/ui/Search";
 import { Lang } from "../schemas";
 import { demoSearchIndex } from "../search";
 

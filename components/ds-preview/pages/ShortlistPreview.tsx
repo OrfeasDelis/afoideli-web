@@ -9,10 +9,10 @@
 // that here it does nothing, where the preview's promises a prefilled enquiry.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
-import type { SavedItem } from "@/components/ds/behaviour";
-import { SaveToggle } from "@/components/ds/SaveButton";
-import { Shortlist } from "@/components/ds/Shortlist";
-import { InlineToast } from "@/components/ds/Toast";
+import type { SavedItem } from "@/components/ui/behaviour";
+import { SaveToggle } from "@/components/ui/SaveButton";
+import { Shortlist } from "@/components/ui/Shortlist";
+import { InlineToast } from "@/components/ui/Toast";
 import { demoImage } from "../demo/assets";
 import { brandName, localize, required, type Lang } from "../demo/data";
 import { millimetres } from "../demo/props/format-matrix";

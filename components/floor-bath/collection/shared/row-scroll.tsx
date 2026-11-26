@@ -4,7 +4,7 @@
 // a step by most of its visible width, so the picture cut at the edge stays in sight, smooth only without reduced motion;
 // and the two buttons that take it, which stay focusable at either end and say they are unavailable there (aria-disabled).
 import { useEffect, useRef, useState, type ReactElement, type RefObject, type UIEvent } from "react";
-import { IconButton } from "@/components/ds/Button";
+import { IconButton } from "@/components/ui/Button";
 import { useMediaQuery } from "@/components/floor-bath/useMediaQuery";
 import { rowEdges, type RowEdges } from "./model";
 

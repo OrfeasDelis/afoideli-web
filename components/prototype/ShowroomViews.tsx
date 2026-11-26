@@ -5,10 +5,10 @@
 // taken from the record's media: it has no file, and a real photograph from public/showrooms/ takes the scene alt.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
-import { ArrowLink } from "@/components/ds/Button";
-import { Media } from "@/components/ds/Media";
-import { ShowroomCard } from "@/components/ds/ShowroomCard";
-import type { ImageView } from "@/components/ds/types";
+import { ArrowLink } from "@/components/ui/Button";
+import { Media } from "@/components/ui/Media";
+import { ShowroomCard } from "@/components/ui/ShowroomCard";
+import type { ImageView } from "@/components/ui/types";
 import { PageHero } from "@/components/floor-bath/PageHero";
 import { SectionHeading } from "@/components/floor-bath/pages/SectionHeading";
 import { emailLink, phoneLink } from "@/components/site/contact-links";

@@ -11,7 +11,7 @@ const pathname = vi.hoisted(() => ({ value: "/" }));
 vi.mock("next/navigation", () => ({ usePathname: () => pathname.value }));
 
 import { SiteFrame, isHomePath } from "@/components/prototype/SiteFrame";
-import { SiteHeader } from "@/components/ds/SiteHeader";
+import { SiteHeader } from "@/components/ui/SiteHeader";
 import { renderClient } from "../behaviour/render-client.tsx";
 
 afterEach(cleanup);

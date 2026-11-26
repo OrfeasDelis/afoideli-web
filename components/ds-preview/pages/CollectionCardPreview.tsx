@@ -3,8 +3,8 @@
 // then two cards again in the page's language. As the preview does with A.store.add, the grid's second card, SensiTerre,
 // is saved once the page has loaded, so every SensiTerre card shows the saved toggle.
 import type { ReactElement } from "react";
-import { CollectionCard } from "@/components/ds/CollectionCard";
-import { cardItem } from "@/components/ds/SaveButton";
+import { CollectionCard } from "@/components/ui/CollectionCard";
+import { cardItem } from "@/components/ui/SaveButton";
 import type { Lang } from "../demo/data";
 import { collectionCardProps } from "../demo/props/collection-card";
 import { giant, kore, pierreVive, sensiTerre } from "../demo/records";

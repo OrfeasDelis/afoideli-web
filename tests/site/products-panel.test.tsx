@@ -5,7 +5,7 @@
 import "@testing-library/jest-dom/vitest";
 import { cleanup, fireEvent, screen, within } from "@testing-library/react";
 import { afterEach, describe, expect, it } from "vitest";
-import { ProductsPanel } from "@/components/ds/SiteHeader";
+import { ProductsPanel } from "@/components/ui/SiteHeader";
 import { renderClient } from "../behaviour/render-client.tsx";
 
 const COLUMNS = [

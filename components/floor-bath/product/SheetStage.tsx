@@ -5,10 +5,10 @@
 // photograph shown under it. The gallery's choice is the page's shared selection (FinishLinkProvider), so a finish
 // chosen in the panel shows its photograph here. An isolated product or a drawing is contained, never cropped.
 import type { ReactElement } from "react";
-import { Gallery } from "@/components/ds/Gallery";
-import { cx } from "@/components/ds/html";
-import { Media, SIZES_HALF } from "@/components/ds/Media";
-import { Shown } from "@/components/ds/Shown";
+import { Gallery } from "@/components/ui/Gallery";
+import { cx } from "@/components/ui/html";
+import { Media, SIZES_HALF } from "@/components/ui/Media";
+import { Shown } from "@/components/ui/Shown";
 import { useFinishLink } from "@/components/site/FinishLink";
 import type { StagePicture } from "./model";
 

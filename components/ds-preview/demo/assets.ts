@@ -4,7 +4,7 @@
 // size, a document's served address. Nothing is copied into public/. Every adapter that passes a demo image or a
 // document link uses this.
 import type { StaticImageData } from "next/image";
-import type { ImageView } from "@/components/ds/types";
+import type { ImageView } from "@/components/ui/types";
 import { DEMO_FILES, DEMO_IMAGES } from "@/design-system/generated/demo-assets";
 
 const BLOB_ADDRESS = /^\/_blob\/([0-9a-f]{32})$/;

@@ -14,7 +14,7 @@ import "@testing-library/jest-dom/vitest";
 import { act, cleanup, render, screen } from "@testing-library/react";
 import { StrictMode, type ReactElement } from "react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { SAVED_LIST_KEY, savedList, useDisclosure, type SavedItem } from "@/components/ds/behaviour";
+import { SAVED_LIST_KEY, savedList, useDisclosure, type SavedItem } from "@/components/ui/behaviour";
 import { PreviewClick, PreviewSaved } from "@/components/ds-preview/PreviewScripts";
 import { Boundary } from "../behaviour/error-boundary.tsx";
 

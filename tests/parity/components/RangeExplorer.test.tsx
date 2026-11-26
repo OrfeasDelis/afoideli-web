@@ -10,7 +10,7 @@
 // npm run verify scans this file too.
 import { JSDOM } from "jsdom";
 import { describe, expect, it } from "vitest";
-import { RangeExplorer, type RangeExplorerProps } from "@/components/ds/RangeExplorer";
+import { RangeExplorer, type RangeExplorerProps } from "@/components/ui/RangeExplorer";
 import {
   byId,
   demo,

@@ -6,8 +6,8 @@
 // Round 17: in the page's language, its words from messages; every collection record served at this stage (R-11).
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
-import type { CollectionCardProps } from "@/components/ds/CollectionCard";
-import { FilterBar, type FilterFacet, type FilterItem } from "@/components/ds/FilterBar";
+import type { CollectionCardProps } from "@/components/ui/CollectionCard";
+import { FilterBar, type FilterFacet, type FilterItem } from "@/components/ui/FilterBar";
 import { PageHero } from "@/components/floor-bath/PageHero";
 import { SiteMain } from "@/components/site/Rhythm";
 import { unitOf, useSiteLocale } from "@/components/site/i18n";

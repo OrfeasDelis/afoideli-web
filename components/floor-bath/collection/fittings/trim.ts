@@ -8,7 +8,7 @@
 // most 1.6 times the size the frame alone draws it: a top a third of its render's width wide then stands well over half
 // the frame's width, clear of the save toggle over its corner. The test reads the picture's pixels once, small, as the cut-out and light-object tests do. Pure, so the rule
 // is tested apart from the browser.
-import type { PixelSquare } from "@/components/ds/Swatch/cutout";
+import type { PixelSquare } from "@/components/ui/Swatch/cutout";
 
 /** The system's inset of a contained picture: 8% of the frame's width on every side (bundle.css .ad-media--contain). */
 export const TRIM_INSET = 0.08;

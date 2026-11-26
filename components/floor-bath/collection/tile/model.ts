@@ -6,7 +6,7 @@
 // row of photographs' edges and the similar collections are the shared parts' rules, ../shared/model.ts). A part renders
 // only when the record has data for it; nothing branches on a slug or a brand. The page's words are messages, given in the
 // page's language (TileWords, round 17).
-import type { SwatchOption } from "@/components/ds/Swatch";
+import type { SwatchOption } from "@/components/ui/Swatch";
 import type { Translate } from "@/components/site/i18n";
 import { maxWidth, minWidth, PAGE_MAX, PHONE_UP, sizes, WIDE_UP } from "@/components/site/widths";
 import type { CollectionView, ImageView, LinkView, ProductCard } from "@/lib/content";

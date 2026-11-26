@@ -4,9 +4,9 @@
 // record has. Family differences come from the record's category through FAMILIES, never from a slug or a brand. The page's
 // own words are messages (site.collection), passed in as a translator (`t`) in the page's language (round 17); what the
 // rules read of a record's own wording (a count's noun, a key fact's label) they read in Greek and in English alike.
-import type { ExplorerFormatRow, RangeExplorerProps } from "@/components/ds/RangeExplorer";
-import type { FormatMatrixProps } from "@/components/ds/FormatMatrix";
-import type { SwatchOption } from "@/components/ds/Swatch";
+import type { ExplorerFormatRow, RangeExplorerProps } from "@/components/ui/RangeExplorer";
+import type { FormatMatrixProps } from "@/components/ui/FormatMatrix";
+import type { SwatchOption } from "@/components/ui/Swatch";
 import { doorTypeNames } from "@/components/prototype/poetica-editorial";
 import type { CountUnit, Translate } from "@/components/site/i18n";
 import { PHONE_UP, WIDE_UP } from "@/components/site/widths";

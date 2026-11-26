@@ -9,7 +9,7 @@
 // and no zoom: the site has no lightbox. (components/site/Rail, which Home used in round 12, was removed in round 13.)
 import { useTranslations } from "next-intl";
 import { useState, type ReactElement } from "react";
-import { useRovingRadioGroup } from "@/components/ds/behaviour";
+import { useRovingRadioGroup } from "@/components/ui/behaviour";
 import { countLabel } from "@/components/site/count-label";
 import { unitOf } from "@/components/site/i18n";
 import { minWidth, PHONE_UP, sizes, WIDE_UP } from "@/components/site/widths";

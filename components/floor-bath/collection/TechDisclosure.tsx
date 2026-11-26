@@ -4,9 +4,9 @@
 // aria-controls, then the panel, hidden until opened, holding the system's technical table with its source line. Closed
 // by default, as M-8 says.
 import type { ReactElement } from "react";
-import { useDisclosure } from "@/components/ds/behaviour";
-import { Icon } from "@/components/ds/Icon";
-import { TechTable, type TechTableProps } from "@/components/ds/SpecTable";
+import { useDisclosure } from "@/components/ui/behaviour";
+import { Icon } from "@/components/ui/Icon";
+import { TechTable, type TechTableProps } from "@/components/ui/SpecTable";
 
 export interface TechDisclosureProps {
   readonly title: string;

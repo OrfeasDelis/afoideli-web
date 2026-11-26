@@ -8,7 +8,7 @@
 // - one result is announced in the singular, «1 αποτέλεσμα», where the system writes «1 αποτελέσματα» (register
 //   template:searchPanel:statusCount, the plural messages hold in its place).
 import { createTranslator } from "next-intl";
-import { SEARCH_THUMBNAIL_SIZE } from "@/components/ds/Search";
+import { SEARCH_THUMBNAIL_SIZE } from "@/components/ui/Search";
 import type { Lang } from "../harness.ts";
 import { editMarkup } from "../markup.ts";
 import { registeredText } from "@/components/ds-preview/demo/words";

@@ -9,7 +9,7 @@
 // colour or font literal appears here: npm run verify scans this file too.
 import { describe, expect, it } from "vitest";
 import * as z from "zod";
-import { ModelCard } from "@/components/ds/ModelCard";
+import { ModelCard } from "@/components/ui/ModelCard";
 import {
   byId,
   demo,

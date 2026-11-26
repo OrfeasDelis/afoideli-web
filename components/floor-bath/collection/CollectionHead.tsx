@@ -5,10 +5,10 @@
 // system's gallery with its thumbnails), or the one photograph with its caption, or the system's placeholder.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
-import { EnquiryAction } from "@/components/ds/Button";
-import { Media, SIZES_HALF } from "@/components/ds/Media";
-import { SaveToggle } from "@/components/ds/SaveButton";
-import { Shown } from "@/components/ds/Shown";
+import { EnquiryAction } from "@/components/ui/Button";
+import { Media, SIZES_HALF } from "@/components/ui/Media";
+import { SaveToggle } from "@/components/ui/SaveButton";
+import { Shown } from "@/components/ui/Shown";
 import { Breadcrumb } from "@/components/floor-bath/Breadcrumb";
 import type { Trail } from "@/components/floor-bath/PageHero";
 import type { CollectionView, EnquiryType, ImageView } from "@/lib/content";

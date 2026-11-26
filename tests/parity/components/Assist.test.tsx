@@ -5,7 +5,7 @@
 // same text. A block given no phone compares with the template's block without its phone button. The visit action's
 // label is the component's own (ds.visit). No colour or font literal appears here: npm run verify scans this file too.
 import { describe, it } from "vitest";
-import { Assist, type AssistProps } from "@/components/ds/Assist";
+import { Assist, type AssistProps } from "@/components/ui/Assist";
 import {
   editMarkup,
   expectComponentParity,

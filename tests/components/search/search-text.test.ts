@@ -5,7 +5,7 @@
 // part in the name's own characters, as the system's hl() does wherever folding keeps the name's length. No colour or
 // font literal appears here: npm run verify scans tests too.
 import { describe, expect, it } from "vitest";
-import { foldSearchText, matchRange, queryTokens } from "@/components/ds/Search/search-text";
+import { foldSearchText, matchRange, queryTokens } from "@/components/ui/Search/search-text";
 import { LANGS } from "../../parity/component-parity.ts";
 import { systemNorm, systemSearchIndex } from "./system-search.ts";
 

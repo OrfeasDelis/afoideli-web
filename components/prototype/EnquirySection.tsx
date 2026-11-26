@@ -6,8 +6,8 @@
 // showroom's band, whose request is the visit, and Contact keep the whole form open.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
-import { EnquiryForm } from "@/components/ds/EnquiryForm";
-import { SectionHead } from "@/components/ds/SectionHead";
+import { EnquiryForm } from "@/components/ui/EnquiryForm";
+import { SectionHead } from "@/components/ui/SectionHead";
 import { useSiteLocale } from "@/components/site/i18n";
 import { prototypeEnquiryFormProps } from "./enquiry-consent";
 import { liveEnquiry } from "./enquiry-live";

@@ -2,7 +2,7 @@
 // actually hold, in the order they first appear, and a facet is offered only when the listing holds at least two values
 // for it (CLAUDE.md 4, Filters). Pure: the listings name the facets and give each item's options with their labels in the
 // page's language, so the same records give the same filters in Greek and in English.
-import type { FacetValues, FilterFacet, FilterOption } from "@/components/ds/FilterBar";
+import type { FacetValues, FilterFacet, FilterOption } from "@/components/ui/FilterBar";
 
 /** What one item of a listing holds for each facet, by facet id: its options, each with its label in the page's language. */
 export type ItemOptions = Readonly<Record<string, readonly FilterOption[]>>;

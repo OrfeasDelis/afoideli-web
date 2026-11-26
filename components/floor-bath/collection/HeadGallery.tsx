@@ -3,8 +3,8 @@
 // φωτογραφία» rows, the polite announcement; ← and → step while it has focus), held here so that the caption the record
 // gives the photograph shown follows the choice.
 import { useState, type ReactElement } from "react";
-import { Gallery } from "@/components/ds/Gallery";
-import type { GalleryImage } from "@/components/ds/Gallery/types";
+import { Gallery } from "@/components/ui/Gallery";
+import type { GalleryImage } from "@/components/ui/Gallery/types";
 
 export interface StageImage extends GalleryImage {
   /** The record's caption of the photograph, when it gives one. */

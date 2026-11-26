@@ -6,8 +6,8 @@
 // eagerly and without its colour strip, as here.
 import { createElement } from "react";
 import * as z from "zod";
-import { CollectionCard } from "@/components/ds/CollectionCard";
-import type { FilterBarProps, FilterFacet, FilterItem } from "@/components/ds/FilterBar";
+import { CollectionCard } from "@/components/ui/CollectionCard";
+import type { FilterBarProps, FilterFacet, FilterItem } from "@/components/ui/FilterBar";
 import { demo, type Lang } from "../data";
 import { demoFacetConfig, demoFacetValues, type DemoCollection } from "../facets";
 import { Lang as LangOption } from "../schemas";

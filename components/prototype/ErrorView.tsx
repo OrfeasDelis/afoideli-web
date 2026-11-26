@@ -4,7 +4,7 @@
 // secondary one leads to Home. No detail of the error is shown: in production Next.js gives the browser none.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
-import { Button } from "@/components/ds/Button";
+import { Button } from "@/components/ui/Button";
 import { PageHero } from "@/components/floor-bath/PageHero";
 import { SiteMain } from "@/components/site/Rhythm";
 import { useSiteLocale } from "@/components/site/i18n";

@@ -2,7 +2,7 @@
 // page's language as L() reads it (an item written in Greek only reads in Greek on English pages, as the preview's
 // labelled faucet template does).
 import * as z from "zod";
-import type { SetScopeProps } from "@/components/ds/SetScope";
+import type { SetScopeProps } from "@/components/ui/SetScope";
 import { localize } from "../data";
 import { LangOption } from "../schemas";
 

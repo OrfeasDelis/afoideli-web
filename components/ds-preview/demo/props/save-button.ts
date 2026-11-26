@@ -4,7 +4,7 @@
 // save leads to "#", as the previews link (SITE_PLAN.md 4.7); the parity and behaviour tests give the system's items a
 // page of the site instead (tests/parity/props/save-button.ts, itemPage), since only such an item outlives a reload.
 import * as z from "zod";
-import type { SaveButtonProps } from "@/components/ds/SaveButton";
+import type { SaveButtonProps } from "@/components/ui/SaveButton";
 import { Lang } from "../schemas";
 
 const SaveButtonArgs = z.tuple([z.object({ name: z.string() }), Lang]);

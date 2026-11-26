@@ -15,8 +15,8 @@ import userEvent, { type UserEvent } from "@testing-library/user-event";
 import { hydrateRoot, type Root } from "react-dom/client";
 import { renderToString } from "react-dom/server";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { savedList, toastStore } from "@/components/ds/behaviour";
-import { FilterBar, type FilterBarProps, type FilterItem } from "@/components/ds/FilterBar";
+import { savedList, toastStore } from "@/components/ui/behaviour";
+import { FilterBar, type FilterBarProps, type FilterItem } from "@/components/ui/FilterBar";
 import {
   expectComponentParity,
   LANGS,

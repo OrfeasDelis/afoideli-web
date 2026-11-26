@@ -12,7 +12,7 @@ vi.mock("next/font/local", () => ({ default: () => ({ className: "font-under-tes
 vi.mock("next-intl/server", () => ({ setRequestLocale: vi.fn() }));
 
 import LocaleLayout from "../../app/[locale]/layout.tsx";
-import { Toast } from "../../components/ds/Toast/index.ts";
+import { Toast } from "../../components/ui/Toast/index.ts";
 import { ErrorContactProvider } from "../../components/site/ErrorContact.tsx";
 import { routing } from "../../i18n/routing.ts";
 import { getErrorContact } from "../../lib/content/index.ts";

@@ -2,7 +2,7 @@
 // count of the rest, and the language. Each colour's material image becomes the image a view gives (image.ts); a
 // colour without one keeps an empty chip. The collection card's adapter reads its colours the same way.
 import * as z from "zod";
-import type { SwatchStripColour, SwatchStripProps } from "@/components/ds/SwatchStrip";
+import type { SwatchStripColour, SwatchStripProps } from "@/components/ui/SwatchStrip";
 import { demoImage } from "../assets";
 import { Lang } from "../schemas";
 

@@ -9,14 +9,14 @@
 // row draws no size list (round 17, wave 5).
 import { useTranslations } from "next-intl";
 import { useState, type ReactElement } from "react";
-import { useRovingRadioGroup } from "@/components/ds/behaviour";
-import { EnquiryAction } from "@/components/ds/Button";
-import { prefillEnquiry } from "@/components/ds/EnquiryForm";
-import { rowsFor, selectionItem, SizeList, SurfaceControl, type RangeExplorerProps } from "@/components/ds/RangeExplorer";
-import { choiceOf, selectionEnquiry } from "@/components/ds/RangeExplorer/selection";
-import { SaveToggle } from "@/components/ds/SaveButton";
-import { SwatchGroup, type SwatchOption } from "@/components/ds/Swatch";
-import { firstChoice } from "@/components/ds/Swatch/options";
+import { useRovingRadioGroup } from "@/components/ui/behaviour";
+import { EnquiryAction } from "@/components/ui/Button";
+import { prefillEnquiry } from "@/components/ui/EnquiryForm";
+import { rowsFor, selectionItem, SizeList, SurfaceControl, type RangeExplorerProps } from "@/components/ui/RangeExplorer";
+import { choiceOf, selectionEnquiry } from "@/components/ui/RangeExplorer/selection";
+import { SaveToggle } from "@/components/ui/SaveButton";
+import { SwatchGroup, type SwatchOption } from "@/components/ui/Swatch";
+import { firstChoice } from "@/components/ui/Swatch/options";
 import { SLAB_SIZES } from "./model";
 
 export interface TileColoursProps {

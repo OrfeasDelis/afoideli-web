@@ -9,7 +9,7 @@
 // here: npm run verify scans this file too.
 import { JSDOM } from "jsdom";
 import { describe, expect, it } from "vitest";
-import { InfoPanel } from "@/components/ds/InfoPanel";
+import { InfoPanel } from "@/components/ui/InfoPanel";
 import {
   byId,
   demo,

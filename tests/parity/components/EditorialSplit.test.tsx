@@ -8,7 +8,7 @@
 // (unlabelledMediaWording). No colour or font literal appears here: npm run verify scans this file too.
 import { JSDOM } from "jsdom";
 import { describe, expect, it } from "vitest";
-import { EditorialSplit } from "@/components/ds/EditorialSplit";
+import { EditorialSplit } from "@/components/ui/EditorialSplit";
 import {
   demo,
   expectComponentParity,

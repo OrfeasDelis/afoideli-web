@@ -13,8 +13,8 @@
 // The visit link's address is the template's "#"; the primary action is the system's button unless a test gives the
 // enquiry form's address.
 import * as z from "zod";
-import type { SavedItem } from "@/components/ds/behaviour";
-import type { InfoPanelProps } from "@/components/ds/InfoPanel";
+import type { SavedItem } from "@/components/ui/behaviour";
+import type { InfoPanelProps } from "@/components/ui/InfoPanel";
 import { demoImage } from "../assets";
 import { brandName, localize } from "../data";
 import { registeredText } from "../words";

@@ -2,7 +2,7 @@
 // gallery instead, so its card takes the gallery's first photograph, as the system's ModelCard preview does.
 import { modelCardProps } from "@/components/ds-preview/demo/props/model-card";
 import { demo, localize } from "@/components/ds-preview/demo/data";
-import type { ModelCardProps } from "@/components/ds/ModelCard";
+import type { ModelCardProps } from "@/components/ui/ModelCard";
 import type { Locale } from "@/lib/content/constants";
 
 type DemoModel = (typeof demo.models)[number];

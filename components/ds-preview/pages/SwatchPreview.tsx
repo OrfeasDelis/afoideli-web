@@ -9,7 +9,7 @@
 // section 4).
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
-import { Swatch, SwatchGroup } from "@/components/ds/Swatch";
+import { Swatch, SwatchGroup } from "@/components/ui/Swatch";
 import { swatchGroupProps, swatchProps } from "../demo/props/swatch";
 import { giant, kore, pierreVive, pierreViveMaterial, sensiTerre } from "../demo/records";
 import { Column, DemoRow, DemoTitle, gap, PreviewMain, StateCell } from "../parts";

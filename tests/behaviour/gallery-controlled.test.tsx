@@ -7,7 +7,7 @@ import { cleanup, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { useState, type ReactElement } from "react";
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { Gallery } from "@/components/ds/Gallery";
+import { Gallery } from "@/components/ui/Gallery";
 import { galleryProps } from "@/components/ds-preview/demo/props/gallery";
 import { fixtureArgs, MESSAGES, TestIntlProvider } from "../parity/component-parity.ts";
 import { renderClient } from "./render-client.tsx";

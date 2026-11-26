@@ -9,9 +9,9 @@ import { act } from "@testing-library/react";
 import { hydrateRoot, type Root } from "react-dom/client";
 import { renderToString } from "react-dom/server";
 import { describe, expect, it, vi } from "vitest";
-import { SAVED_LIST_KEY, type SavedItem } from "@/components/ds/behaviour";
-import { SavedCount } from "@/components/ds/SavedCount";
-import { SaveToggle } from "@/components/ds/SaveButton";
+import { SAVED_LIST_KEY, type SavedItem } from "@/components/ui/behaviour";
+import { SavedCount } from "@/components/ui/SavedCount";
+import { SaveToggle } from "@/components/ui/SaveButton";
 import { MESSAGES, TestIntlProvider } from "../parity/render-react.tsx";
 
 const KORE: SavedItem = { id: "kore", kind: "collection", name: "Kore", brand: "Kronos", href: "/collections/kore" };

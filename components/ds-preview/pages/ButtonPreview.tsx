@@ -6,7 +6,7 @@
 // them as the row labels them and says that here they do nothing (CLAUDE.md, section 4).
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
-import { ArrowLink, Button, IconButton, InlineLink } from "@/components/ds/Button";
+import { ArrowLink, Button, IconButton, InlineLink } from "@/components/ui/Button";
 import { demo } from "../demo/data";
 import { DemoRow, DemoTitle, gap, PreviewMain, StateCell } from "../parts";
 import type { PreviewPageProps } from "../types";

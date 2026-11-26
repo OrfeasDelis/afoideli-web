@@ -5,7 +5,7 @@
 // tests/behaviour/save-toggle.test.tsx. No colour or font literal appears here: npm run verify scans this file too.
 import { JSDOM } from "jsdom";
 import { describe, expect, it } from "vitest";
-import { SavedCount } from "@/components/ds/SavedCount";
+import { SavedCount } from "@/components/ui/SavedCount";
 import {
   expectComponentParity,
   fixtureArgs,

@@ -12,7 +12,7 @@ export type Lang = z.infer<typeof Lang>;
 /** A template's options that hold the language alone: { lang }. */
 export const LangOption = z.strictObject({ lang: Lang });
 
-/** The preview-only state classes a template's state option writes (components/ds/types.ts, PreviewState). */
+/** The preview-only state classes a template's state option writes (components/ui/types.ts, PreviewState). */
 export const PreviewState = z.enum(["is-hover", "is-focus"]);
 
 /** The system's Localized (components/index.d.ts): one string for both languages, or Greek and English. */

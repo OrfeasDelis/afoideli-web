@@ -16,8 +16,8 @@
 // the page shares is said by no cell.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
-import { cx } from "@/components/ds/html";
-import { ModelCard } from "@/components/ds/ModelCard";
+import { cx } from "@/components/ui/html";
+import { ModelCard } from "@/components/ui/ModelCard";
 import { countLabel } from "@/components/site/count-label";
 import type { CollectionView, ProductCard } from "@/lib/content";
 import { CollectionSection } from "../CollectionSection";

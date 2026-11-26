@@ -2,7 +2,7 @@
 // src, a Localized alt, and the «Στη φωτογραφία» rows) and the language; the gallery takes each image as a view gives
 // it (image.ts), with its alt text in the page's language and its rows as Shown's items (shown.ts).
 import * as z from "zod";
-import type { GalleryImage, GalleryProps } from "@/components/ds/Gallery";
+import type { GalleryImage, GalleryProps } from "@/components/ui/Gallery";
 import { localize } from "../data";
 import { demoImage } from "../assets";
 import { LangOption, SystemImage, type Lang } from "../schemas";

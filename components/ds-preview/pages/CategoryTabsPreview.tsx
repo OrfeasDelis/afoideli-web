@@ -2,7 +2,7 @@
 // «Όλα» current, the washbasin types the preview lists itself, and the tiles again in a 390px page, scrolling on one
 // line. The demo's sub-categories are named in the page's language; the preview's own labels stay in its Greek.
 import type { ReactElement } from "react";
-import { CategoryTabs } from "@/components/ds/CategoryTabs";
+import { CategoryTabs } from "@/components/ui/CategoryTabs";
 import { byId, demo, type Lang } from "../demo/data";
 import { categoryTabsProps } from "../demo/props/category-tabs";
 import { DemoTitle, NarrowPage, PreviewMain } from "../parts";

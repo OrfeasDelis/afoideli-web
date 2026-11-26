@@ -2,8 +2,8 @@
 // needs separately and only shows in its photograph, from the Kronos journal, beside the preview's labelled template for
 // a faucet, which states no product fact, and its note.
 import type { ReactElement } from "react";
-import { Notice } from "@/components/ds/Feedback";
-import { SetScope } from "@/components/ds/SetScope";
+import { Notice } from "@/components/ui/Feedback";
+import { SetScope } from "@/components/ui/SetScope";
 import { required } from "../demo/data";
 import { scopeProps } from "../demo/props/scope";
 import { highline } from "../demo/records";

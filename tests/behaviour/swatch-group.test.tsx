@@ -14,7 +14,7 @@ import { useState, type ReactElement } from "react";
 import { hydrateRoot, type Root } from "react-dom/client";
 import { renderToString } from "react-dom/server";
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { SwatchGroup, type SwatchOption } from "@/components/ds/Swatch";
+import { SwatchGroup, type SwatchOption } from "@/components/ui/Swatch";
 import {
   byId,
   demo,

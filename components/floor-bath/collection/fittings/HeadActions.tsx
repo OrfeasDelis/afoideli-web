@@ -5,8 +5,8 @@
 // own title completes its name for assistive technology.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
-import { Button, EnquiryAction } from "@/components/ds/Button";
-import { SaveToggle } from "@/components/ds/SaveButton";
+import { Button, EnquiryAction } from "@/components/ui/Button";
+import { SaveToggle } from "@/components/ui/SaveButton";
 import type { CollectionView, DownloadView, EnquiryType } from "@/lib/content";
 import { useActionLabel } from "../HeadParts";
 import { headCatalogue } from "./model";

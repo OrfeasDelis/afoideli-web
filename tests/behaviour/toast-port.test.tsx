@@ -1,5 +1,5 @@
 // @vitest-environment jsdom
-// Step 1.9: the page's toast (components/ds/Toast) and the save toggle that raises it. Once a message arrives, the toast
+// Step 1.9: the page's toast (components/ui/Toast) and the save toggle that raises it. Once a message arrives, the toast
 // has the system's markup after the same click on the same item: tpl.toast filled by bundle.js's toast() with the check
 // icon and «Προστέθηκε στη λίστα επιλογών: <name>» or «Αφαιρέθηκε…», inside the live region the site keeps on a wrapper
 // (withToastRegion; DECISIONS.md 1.8, Toast). It shows for 2.6 s, the region stays, and only `hidden` changes on the
@@ -8,9 +8,9 @@ import "@testing-library/jest-dom/vitest";
 import { act, cleanup, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { savedList, showToast, TOAST_DURATION_MS, toastStore, type SavedItem } from "@/components/ds/behaviour";
-import { SaveToggle } from "@/components/ds/SaveButton";
-import { Toast } from "@/components/ds/Toast";
+import { savedList, showToast, TOAST_DURATION_MS, toastStore, type SavedItem } from "@/components/ui/behaviour";
+import { SaveToggle } from "@/components/ui/SaveButton";
+import { Toast } from "@/components/ui/Toast";
 import { expectComponentParity, LANGS, MESSAGES, systemSaveClick, withToastRegion } from "../parity/component-parity.ts";
 import { renderClient } from "./render-client.tsx";
 import { watchAttributes } from "./state-changes.ts";

@@ -4,7 +4,7 @@
 // build them, +30 and the number's digits, by the site's own helpers (components/site/contact-links.ts), because on the
 // site the view builds them, not the component. The footer's and the mobile navigation's adapters take them from there too.
 import * as z from "zod";
-import type { ShowroomCardProps } from "@/components/ds/ShowroomCard";
+import type { ShowroomCardProps } from "@/components/ui/ShowroomCard";
 import { emailLink, phoneLink } from "@/components/site/contact-links";
 import { resolveShowroom } from "../data";
 import { LangOption, Localized, LocalizedList } from "../schemas";

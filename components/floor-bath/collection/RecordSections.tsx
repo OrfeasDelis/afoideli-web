@@ -2,9 +2,9 @@
 // fittings layout): the sizes and thicknesses as the system's format matrix, and the editorial split, named by its title.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
-import { ArrowLink } from "@/components/ds/Button";
-import { EditorialSplit } from "@/components/ds/EditorialSplit";
-import { FormatMatrix } from "@/components/ds/FormatMatrix";
+import { ArrowLink } from "@/components/ui/Button";
+import { EditorialSplit } from "@/components/ui/EditorialSplit";
+import { FormatMatrix } from "@/components/ui/FormatMatrix";
 import type { CollectionView, EditorialView } from "@/lib/content";
 import { CollectionSection } from "./CollectionSection";
 import { matrixProps } from "./model";

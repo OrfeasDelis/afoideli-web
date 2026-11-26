@@ -1,4 +1,4 @@
-// Step 1.7: static imports of the vendored files, as the Logo port makes them (components/ds/vendored-assets.d.ts),
+// Step 1.7: static imports of the vendored files, as the Logo port makes them (components/ui/vendored-assets.d.ts),
 // give next/image's StaticImageData under Vitest as they do in Next.js: typed exactly, with the address Next.js serves
 // them under and the intrinsic size it measures. No colour or font literal appears here: npm run verify scans this
 // file too.

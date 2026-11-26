@@ -8,7 +8,7 @@
 // (CLAUDE.md, section 4).
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
-import { SiteHeader } from "@/components/ds/SiteHeader";
+import { SiteHeader } from "@/components/ui/SiteHeader";
 import { siteHeaderProps } from "../demo/props/site-header";
 import { DemoTitle, gap, languageName, NarrowPage, PreviewMain } from "../parts";
 import { PreviewClick } from "../PreviewScripts";

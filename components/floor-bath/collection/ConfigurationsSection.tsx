@@ -9,8 +9,8 @@
 // row that prints otherwise named (configuration-layout.ts); every other column stands in the table as printed.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
-import { EnquiryAction } from "@/components/ds/Button";
-import { Notice } from "@/components/ds/Feedback";
+import { EnquiryAction } from "@/components/ui/Button";
+import { Notice } from "@/components/ui/Feedback";
 import { countLabel } from "@/components/site/count-label";
 import { unitOf } from "@/components/site/i18n";
 import type { CollectionView, ConfigurationTableView } from "@/lib/content";

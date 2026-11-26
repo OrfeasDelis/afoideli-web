@@ -6,7 +6,7 @@
 // against every head the recipes do render.
 import { JSDOM } from "jsdom";
 import { createElement } from "react";
-import type { SectionHeadProps } from "@/components/ds/SectionHead";
+import type { SectionHeadProps } from "@/components/ui/SectionHead";
 import { afoiDeli, renderTemplate, type Lang } from "../component-parity.ts";
 
 /** The page recipes that hold section heads; the category recipe holds none. */

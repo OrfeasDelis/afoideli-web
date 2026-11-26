@@ -8,8 +8,8 @@
 // the site's messages'.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
-import { Button } from "@/components/ds/Button";
-import { Logo } from "@/components/ds/Logo";
+import { Button } from "@/components/ui/Button";
+import { Logo } from "@/components/ui/Logo";
 import { useSiteLocale } from "@/components/site/i18n";
 import type { ErrorContact } from "@/lib/content";
 import { pagePath } from "@/lib/content/routes";

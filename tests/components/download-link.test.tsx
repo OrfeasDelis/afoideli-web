@@ -17,8 +17,8 @@ vi.mock("next/link", () => ({
   ),
 }));
 
-import { Button } from "@/components/ds/Button";
-import { Downloads, type DownloadView } from "@/components/ds/Downloads";
+import { Button } from "@/components/ui/Button";
+import { Downloads, type DownloadView } from "@/components/ui/Downloads";
 import { renderClient } from "../behaviour/render-client.tsx";
 
 afterEach(cleanup);

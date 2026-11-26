@@ -8,7 +8,7 @@
 // the preview's saved cell, are compared after a click in tests/behaviour/card-save.test.tsx. No colour or font literal
 // appears here: npm run verify scans this file too.
 import { describe, expect, it } from "vitest";
-import { CollectionCard } from "@/components/ds/CollectionCard";
+import { CollectionCard } from "@/components/ui/CollectionCard";
 import {
   byId,
   demo,

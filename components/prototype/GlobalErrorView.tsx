@@ -5,7 +5,7 @@
 // here because the messages files would load with every page (tests/app/global-error.test.tsx keeps the two equal). Its
 // one button tries again; no link leads elsewhere, since every page shares the layout that failed.
 import type { ReactElement } from "react";
-import { Button } from "@/components/ds/Button";
+import { Button } from "@/components/ui/Button";
 
 export const GLOBAL_ERROR_COPY = {
   el: {

@@ -9,9 +9,9 @@
 // Options the choices so far rule out stay in their step, unavailable, with the choice that rules them out as the reason
 // («Δεν διατίθεται με την επιλογή «Κρεμαστό»»). A step that does not apply to the product (the cabinet's finish, the
 // overflow) is left out. The fittings are documented for the oval washbasin only; for the others the option is unknown.
-import type { DownloadView } from "@/components/ds/Downloads";
-import type { SwatchOption } from "@/components/ds/Swatch";
-import type { ImageView } from "@/components/ds/types";
+import type { DownloadView } from "@/components/ui/Downloads";
+import type { SwatchOption } from "@/components/ui/Swatch";
+import type { ImageView } from "@/components/ui/types";
 import { sameQuery, type Query } from "./query";
 import type { ConfiguratorText, StepView, SummaryView } from "./types";
 

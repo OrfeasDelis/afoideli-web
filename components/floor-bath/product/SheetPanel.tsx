@@ -4,10 +4,10 @@
 // with its first column pinned; then the one primary action and the save toggle.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
-import { EnquiryAction } from "@/components/ds/Button";
-import { SaveToggle } from "@/components/ds/SaveButton";
-import { headingUnit } from "@/components/ds/RangeExplorer/size-unit";
-import { SetScope } from "@/components/ds/SetScope";
+import { EnquiryAction } from "@/components/ui/Button";
+import { SaveToggle } from "@/components/ui/SaveButton";
+import { headingUnit } from "@/components/ui/RangeExplorer/size-unit";
+import { SetScope } from "@/components/ui/SetScope";
 import type { EnquiryType, ProductView } from "@/lib/content";
 import { bulletItems, codePattern, finishGroups, sampledFinishes, sheetFacts, sizeLegend, sizeRows, type CodePart, type PanelBlock, type SizeRow, type VersionTable } from "./model";
 import { finishAxes } from "./finish-axes";

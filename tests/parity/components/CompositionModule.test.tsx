@@ -7,7 +7,7 @@
 import { JSDOM } from "jsdom";
 import type { ReactElement } from "react";
 import { describe, expect, it } from "vitest";
-import { CompositionModule, ModulesDrawing, type CompositionModuleProps } from "@/components/ds/CompositionModule";
+import { CompositionModule, ModulesDrawing, type CompositionModuleProps } from "@/components/ui/CompositionModule";
 import {
   demo,
   editMarkup,

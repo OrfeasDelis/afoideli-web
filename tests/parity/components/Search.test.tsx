@@ -11,7 +11,7 @@ import { readFileSync } from "node:fs";
 import { JSDOM } from "jsdom";
 import { describe, expect, it } from "vitest";
 import * as z from "zod";
-import { SEARCH_THUMBNAIL_SIZE, SearchDrawer, SearchPanel } from "@/components/ds/Search";
+import { SEARCH_THUMBNAIL_SIZE, SearchDrawer, SearchPanel } from "@/components/ui/Search";
 import { mountSystemSearch, siteSearchIndex } from "../../components/search/system-search.ts";
 import { BUNDLE_CSS } from "../attributes.ts";
 import {

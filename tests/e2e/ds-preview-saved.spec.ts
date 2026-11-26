@@ -13,7 +13,7 @@ import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { expect, test, type Page } from "@playwright/test";
 import * as z from "zod";
-import { SAVED_LIST_KEY } from "../../components/ds/behaviour/saved-list.ts";
+import { SAVED_LIST_KEY } from "../../components/ui/behaviour/saved-list.ts";
 import { openHydrated } from "./hydration.ts";
 
 const LANGUAGES = [

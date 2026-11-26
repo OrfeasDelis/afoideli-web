@@ -3,7 +3,7 @@
 // (?category=, Home's entries for the categories that hold nothing yet, D-07). Each value is taken only when it is one the
 // site offers: a request type of the form, a showroom of content, a category of the category list (enquiry-category.ts);
 // anything else, or a value given twice, is ignored, and the form starts as it does without it.
-import { isEnquiryType } from "@/components/ds/EnquiryForm/types";
+import { isEnquiryType } from "@/components/ui/EnquiryForm/types";
 import type { Locale } from "@/lib/content/constants";
 import type { ContactPreset } from "./ContactView";
 import { enquiryCategory } from "./enquiry-category";

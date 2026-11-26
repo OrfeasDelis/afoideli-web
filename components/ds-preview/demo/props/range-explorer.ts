@@ -10,7 +10,7 @@
 // drops an item that leads to "#" when the next page loads (DECISIONS.md 1.8, saved list), so a selection saved here
 // never reaches the Shortlist preview loaded after it.
 import * as z from "zod";
-import type { ExplorerFormatRow, ExplorerMaterial, FormatRowView, RangeExplorerProps } from "@/components/ds/RangeExplorer";
+import type { ExplorerFormatRow, ExplorerMaterial, FormatRowView, RangeExplorerProps } from "@/components/ui/RangeExplorer";
 import { demoImage } from "../assets";
 import { brandName, localize, type Lang } from "../data";
 import { Lang as LangOption, Localized } from "../schemas";

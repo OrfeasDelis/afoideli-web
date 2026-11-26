@@ -7,7 +7,7 @@ import { cleanup, render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import type { ReactElement } from "react";
 import { afterEach, describe, expect, it } from "vitest";
-import { useDisclosure } from "@/components/ds/behaviour";
+import { useDisclosure } from "@/components/ui/behaviour";
 
 function TechnicalData({ label, defaultOpen }: { readonly label: string; readonly defaultOpen?: boolean }): ReactElement {
   const { buttonProps, panelProps } = useDisclosure({ defaultOpen });

@@ -6,7 +6,7 @@
 // placeholder is for a frame, and a list of empty frames says nothing a name does not.
 import Link from "next/link";
 import type { ReactElement } from "react";
-import { cardItem, SaveToggle } from "@/components/ds/SaveButton";
+import { cardItem, SaveToggle } from "@/components/ui/SaveButton";
 import type { ProductCard } from "@/lib/content";
 
 export interface ProductLinesProps {
