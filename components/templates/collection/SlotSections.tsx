@@ -1,5 +1,5 @@
-// The two sections a collection page receives besides its record (round 13, task B), the same in every layout (round 15,
-// moved out of CollectionPage): the open issues of a source, as a notice, and the configurator slot with its heading.
+// The two sections a collection page receives besides its record, the same in every layout: the open issues of a
+// source, as a notice, and the configurator slot with its heading.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { Notice } from "@/components/ui/Feedback";

@@ -1,12 +1,12 @@
-// The head's finishes (round 15), after the reference's «Finishings»: every finish the record names, once, in columns,
-// each a round swatch of the manufacturer's material image beside its name. The list replaces the range section on this
-// layout. It chooses nothing, so it is a plain list, not a radio group: what each product comes in is on its cell and
-// its page. A finish without an image takes the system's placeholder, never a tinted circle; when none has one, the
-// names stand alone. The three option states keep a cue that is not colour: an unavailable finish is dimmed and struck
-// through with «Μη διαθέσιμο», an unknown one is ringed with a dashed line and reads «Κατόπιν ερωτήματος». Round 17: a
-// list of more than twelve (sanitary ware's ceramic colours, 18 to 27) shows its first twelve, and the rest wait behind the
-// system's «Εμφάνιση όλων (n)» (FinishRest), so the head stays short; a list of twelve or fewer is drawn as before. A note
-// every finish shares and that is no code names the list (Itaca's «Φινιρίσματα κεραμικού νιπτήρα»): it is the title, once.
+// The head's finishes: every finish the record names, once, in columns, each a round swatch of the manufacturer's
+// material image beside its name. The list replaces the range section on this layout. It chooses nothing, so it is a
+// plain list, not a radio group: what each product comes in is on its cell and its page. A finish without an image
+// takes the placeholder, never a tinted circle; when none has one, the names stand alone. The three option states keep
+// a cue that is not colour: an unavailable finish is dimmed and struck through with «Μη διαθέσιμο», an unknown one is
+// ringed with a dashed line and reads «Κατόπιν ερωτήματος». A list of more than twelve (sanitary ware's ceramic
+// colours, 18 to 27) shows its first twelve, and the rest wait behind «Εμφάνιση όλων (n)» (FinishRest), so that the
+// head stays short. A note every finish shares and that is no code names the list (Itaca's «Φινιρίσματα κεραμικού
+// νιπτήρα»): it is the title, once.
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
@@ -18,7 +18,7 @@ import { familyOf, optionsWord, SWATCH_PIXELS, swatchOption } from "../model";
 import { FinishRest } from "./FinishRest";
 import { FINISHES_SHOWN, finishesShown, sharedNote } from "./model";
 
-/** The finish's material image as a round chip, decorative (the name names it), or the system's placeholder. */
+/** The finish's material image as a round chip, decorative (the name names it), or the placeholder. */
 function FinishChip({ src }: { readonly src: string | null }): ReactElement {
   if (src === null) return <span className="fb-fit-finish__chip ad-media--empty" aria-hidden="true" />;
   return (

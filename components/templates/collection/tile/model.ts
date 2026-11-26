@@ -1,11 +1,8 @@
-// The tile layout's rules (round 15), pure and tested (tests/templates/collection-tile-model.test.ts). The tile page
-// follows the order of the reference collection page the user chose (product-pages-drafts/tile-schema.html), drawn in this
-// site's own design: an opener on the hero photograph, the about split, a wide band, a row of photographs, the range band,
-// files and showrooms, similar collections. These rules decide which photograph goes where (each file once), what the
-// about split says, which tabs the range band has and what its slabs show, and the page index (the opener's shape, the
-// row of photographs' edges and the similar collections are the shared parts' rules, ../shared/model.ts). A part renders
-// only when the record has data for it; nothing branches on a slug or a brand. The page's words are messages, given in the
-// page's language (TileWords, round 17).
+// The tile layout's rules, pure and tested (tests/templates/collection-tile-model.test.ts): which photograph goes where
+// (each file once), what the about split says, which tabs the range band has and what its slabs show, how the products
+// are grouped, and the page index. The opener's shape, the row of photographs' edges and the similar collections are
+// the shared parts' rules (../shared/model.ts). A part renders only when the record has data for it; nothing branches
+// on a slug or a brand. The page's words are messages, given in the page's language (TileWords).
 import type { SwatchOption } from "@/components/ui/Swatch";
 import type { Translate } from "@/components/site/i18n";
 import { maxWidth, minWidth, PAGE_MAX, PHONE_UP, sizes, WIDE_UP } from "@/components/site/widths";
@@ -30,9 +27,9 @@ export function suitsBand(image: ImageView): boolean {
 }
 
 /**
- * The hero's slot, for next/image, by the opener's shape (openerShape, ../shared/model.ts): the window's width across it,
- * in the photograph's own shape; in the split, the 4:5 frame beside the panel, at most 40vw and 38.4rem wide from 761px,
- * the window's width on a phone (collection-tile-opener.css).
+ * The hero's slot, for next/image, by the opener's shape (openerShape, ../shared/model.ts): the window's width across
+ * it, in the photograph's own shape; in the split, the 4:5 frame beside the panel, at most 40vw and 38.4rem wide from
+ * 761px, the window's width on a phone.
  */
 export const OPENER_SIZES: Readonly<Record<OpenerShape, string>> = {
   wide: "100vw",
@@ -62,8 +59,8 @@ const without = (images: readonly ImageView[], ...taken: readonly (ImageView | n
  * the first portrait-shaped photograph; the band takes the wide photograph, else another, only when it is landscape
  * (suitsBand); the rest form the row. One photograph left over joins the about split as a pair rather than stand alone.
  * Where the editorial's file also fills another slot, the editorial's view of it is kept: its caption and its rows name
- * what that photograph shows beside the editorial's words. Round 17, wave 5: a family that opens on no photograph
- * (`opens` false, natural materials) gives its hero to the other photographs, first among them, and opens on its name.
+ * what that photograph shows beside the editorial's words. A family that opens on no photograph (`opens` false, natural
+ * materials) gives its hero to the other photographs, first among them, and opens on its name.
  */
 export function tilePhotos(view: CollectionView, opens = true): TilePhotos {
   const opener = opens ? view.media.hero : null;
@@ -118,8 +115,8 @@ export interface RangeTab {
 const SIZE_LABELS: readonly string[] = ["μέγεθος", "μεγέθη", "size", "sizes"];
 
 /**
- * Round 17, wave 5: whether the sizes tab would only repeat the head: a collection of one element (single: "fold") whose
- * one size row the head states as its «Μέγεθος» key fact. A record that states its size nowhere else keeps the tab.
+ * Whether the sizes tab would only repeat the head: a collection of one element (single: "fold") whose one size row the
+ * head states as its «Μέγεθος» key fact. A record that states its size nowhere else keeps the tab.
  */
 function sizeInHead(view: CollectionView, family: Family): boolean {
   const rows = Object.values(view.formats).flat();
@@ -151,8 +148,8 @@ export function rangeHeading(view: CollectionView, family: Family, words: TileWo
 }
 
 /**
- * A slab's frame for next/image: the largest a slab is drawn, 13.5rem at 4:5 (collection-tile-range.css). The record
- * gives no pixel size for a material image, and the frame covers it, so the frame's own size is the honest one.
+ * A slab's frame for next/image: the largest a slab is drawn, 13.5rem at 4:5. The record gives no pixel size for a
+ * material image, and the frame covers it, so the frame's own size is the honest one.
  */
 const SLAB = { width: 216, height: 270 } as const;
 
@@ -161,11 +158,11 @@ export const SLAB_SIZES = sizes([[maxWidth(480), "50vw"]], "216px");
 
 /**
  * The colours as slabs: on a chosen surface, each colour's material image for that pair (the close-up, else the pair's
- * swatch), else the colour's own picture (round 17, wave 3: a colour that has a picture shows it, never an empty frame);
- * with no surface to choose, each colour's own swatch. The record's three option states and notes stay with each colour.
- * Round 17, wave 3: where the surface's sizes carry codes, a colour none of them names is not offered on that surface (the
- * code table lists the combinations, CLAUDE.md), so its slab reads unavailable, with `notIn` naming the surface: the
- * system's stroke and words, a cue that is not colour alone. A colour the record already marks keeps its own state.
+ * swatch), else the colour's own picture (a colour that has a picture shows it, never an empty frame); with no surface
+ * to choose, each colour's own swatch. The record's three option states and notes stay with each colour. Where the
+ * surface's sizes carry codes, a colour none of them names is not offered on that surface (the content rules show
+ * combinations only from code tables), so its slab reads unavailable, with `notIn` naming the surface: the swatch's
+ * stroke and words, a cue that is not colour alone. A colour the record already marks keeps its own state.
  */
 export function slabOptions(view: CollectionView, surface: string | null, notIn: (surface: string) => string = (name) => name): readonly SwatchOption[] {
   const rows = surface === null ? [] : (view.formats[surface] ?? []);
@@ -187,8 +184,8 @@ export function slabOptions(view: CollectionView, surface: string | null, notIn:
 }
 
 /**
- * A slat's frame for next/image (round 17, wave 5): the system's widest frame, 21:9, at the largest a slat is drawn, a
- * third of the page's widest column; the picture is contained in it whole (collection-tile-range.css, .fb-tile-slats).
+ * A slat's frame for next/image: the widest frame, 21:9, at the largest a slat is drawn, a third of the page's widest
+ * column; the picture is contained in it whole (.fb-tile-slats).
  */
 const SLAT = { width: 504, height: 216 } as const;
 
@@ -212,8 +209,8 @@ export function tabKeyTarget(key: string, index: number, count: number): number 
 // ---------------------------------------------------------------- the products
 
 /**
- * Round 17, wave 5: the one product a family folds into the head (single: "fold", «Σκίαστρα»), when the collection holds
- * exactly one: a grid of one card would repeat the page, since the element is the collection. Null otherwise.
+ * The one product a family folds into the head (single: "fold", «Σκίαστρα»), when the collection holds exactly one: a
+ * grid of one card would repeat the page, since the element is the collection. Null otherwise.
  */
 export function foldedProduct(view: Pick<CollectionView, "products">, family: Family): ProductCard | null {
   const [only] = view.products.items;
@@ -227,10 +224,10 @@ export function foldedStatements(statements: HeadStatements, t: Translate): Head
 }
 
 /**
- * How the tile page groups its products, or null for one grid of cards: by piece for a family grouped so (radiators); by
- * the kind each type line names when the products hold a 3D element (round 17, wave 5: Faces & Figures' Body brick beside
- * its shaped tile, its relief elements and their composition), so that pieces of different kinds do not stand in one
- * alphabetical grid; a collection of tile pieces alone keeps its one grid.
+ * How the tile page groups its products, or null for one grid of cards: by piece for a family grouped so (radiators);
+ * by the kind each type line names when the products hold a 3D element (Faces & Figures' Body brick beside its shaped
+ * tiles, its relief elements and their composition), so that pieces of different kinds do not stand in one alphabetical
+ * grid; a collection of tile pieces alone keeps its one grid.
  */
 export function tileGrouping(view: Pick<CollectionView, "products">, family: Family): ProductGrouping | null {
   if (family.groups === "pieces") return "pieces";

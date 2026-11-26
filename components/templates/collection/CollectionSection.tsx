@@ -1,5 +1,5 @@
 // A section of the collection page, compact: its kicker and its heading on one hairline row at the card step, then the
-// body, with the page's one rhythm (styles/floor-bath/collection.css). A section whose body brings its own heading (an
+// body, with the page's one rhythm (the collection page's stylesheet). A section whose body brings its own heading (an
 // editorial split) is named by a label instead. The h2's id names the section.
 import type { ReactElement, ReactNode } from "react";
 
@@ -13,7 +13,7 @@ export interface CollectionSectionProps {
   readonly note?: string;
   /** The body draws its own columns to the window's edges (the compositions' sequence): only the head sits in the shell. */
   readonly bleed?: boolean;
-  /** A class of the layout the section belongs to (round 15: the tile layout's bands), after the section's own. */
+  /** A class of the layout the section belongs to (the tile layout's bands), after the section's own. */
   readonly className?: string;
   readonly children: ReactNode;
 }

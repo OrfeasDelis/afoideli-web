@@ -1,12 +1,12 @@
 "use client";
-// The trim test's place in the page (round 17, wave 5; Family.renders "wide", bathroom furniture): around a grid of
-// isolated renders standing in the editorial frame, or a piece's photograph stage, it reads each contained picture once it
-// has loaded (those folded behind «Εμφάνιση όλων» when they load, and each photograph the stage moves to) and marks the
-// picture data-trim when only its own ground would be trimmed (trim.ts), with the zoom it may take (--fb-trim-zoom); the
-// stylesheet then lets it cover its frame, that much larger about its centre. A picture on a plain ground that a covering
-// frame would crop (a model's dimensioned drawing in a stage of room photographs, Zebis Smile's) is marked data-contain, and
-// contained. A photograph, a picture it cannot read, or one that fails the test, stays as its frame draws it. It adds no box
-// of its own to the layout (display: contents) and nothing to what assistive technology reads.
+// The trim test's place in the page (Family.renders "wide": bathroom furniture): around a grid of isolated renders
+// standing in the editorial frame, or a piece's photograph stage, it reads each contained picture once it has loaded
+// (those folded behind «Εμφάνιση όλων» when they load, and each photograph the stage moves to) and marks the picture
+// data-trim when only its own ground would be trimmed (trim.ts), with the zoom it may take (--fb-trim-zoom); the
+// stylesheet then lets it cover its frame, that much larger about its centre. A picture on a plain ground that a
+// covering frame would crop (a model's dimensioned drawing in a stage of room photographs, Zebis Smile's) is marked
+// data-contain, and contained. A photograph, a picture it cannot read, or one that fails the test, stays as its frame
+// draws it. It adds no box of its own to the layout (display: contents) and nothing to what assistive technology reads.
 import { useEffect, useRef, type ReactElement, type ReactNode } from "react";
 import { onPlainGround, trimZoom } from "./trim";
 
@@ -27,8 +27,9 @@ function mark(img: HTMLImageElement, ratio: number): void {
     const { data } = context.getImageData(0, 0, PROBE, PROBE);
     const square = { data, size: PROBE };
     const zoom = trimZoom(square, { width: img.naturalWidth, height: img.naturalHeight }, ratio);
-    // The trim takes its place at once: a card's picture eases its transform for the hover zoom, and a picture growing by
-    // itself as it loads would be motion that confirms nothing (CLAUDE.md, motion). The hover keeps its easing after.
+    // The trim takes its place at once: a card's picture eases its transform for the hover zoom, and a picture growing
+    // by itself as it loads would be motion that confirms no state, which the design rules forbid. The hover keeps its
+    // easing after.
     img.style.transition = "none";
     img.toggleAttribute("data-trim", zoom !== null);
     img.toggleAttribute("data-contain", zoom === null && onPlainGround(square));

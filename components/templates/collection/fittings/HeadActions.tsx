@@ -1,8 +1,8 @@
-// The head's actions (round 15): the page's one primary action, the request the page makes; the save toggle; and, after
-// the reference's «Catalogue», the record's catalogue when it is a file to open (headCatalogue). A catalogue the source
-// sends on request is asked for through the same enquiry form as the primary action, so the head does not offer it
-// twice: the files list beside the showrooms carries its «Αίτημα». Each says what it does with a verb; the catalogue's
-// own title completes its name for assistive technology.
+// The head's actions: the page's one primary action, the request the page makes; the save toggle; and the record's
+// catalogue when it is a file to open (headCatalogue). A catalogue the source sends on request is asked for through the
+// same enquiry form as the primary action, so the head does not offer it twice: the files list beside the showrooms
+// carries its «Αίτημα». Each says what it does with a verb; the catalogue's own title completes its name for assistive
+// technology.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { Button, EnquiryAction } from "@/components/ui/Button";

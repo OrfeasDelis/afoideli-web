@@ -1,11 +1,10 @@
-// The tile layout (round 15): a tiles record's collection page in the order of the reference collection page the user
-// chose (product-pages-drafts/tile-schema.html), drawn in this site's own Floor + Bath design and fed by the content
-// layer's CollectionView alone, as the standard template is. Order: the trail; the opener on the hero photograph; the page
-// index; the open issues; the about split; a landscape band; the row of photographs; the range band; the products; the
+// The tile layout, for the families whose material leads (FAMILIES in ../model.ts), in the order of the reference page
+// the owner chose for tiles (Ceramica Sant'Agostino's Lunaris), drawn in the site's own design and fed by the content
+// layer's CollectionView alone. Order: the trail; the opener; the page index; the open issues; the about split; a
+// landscape band; the row of photographs; the range band; the products; a sheet's configurations and codes; the
 // configurator slot; files and showrooms; similar collections; the enquiry. Each part shows only when the record has
-// data for it (tile/model.ts); nothing branches on a slug or a brand. Round 17: a family grouped by piece (radiators) shows
-// its products grouped as the fittings layout does, a radiator's accessories apart from it, by name when unpictured. Wave
-// 5: so does a tile collection that also sells a 3D element, by the kind each type line names (tileGrouping); a family
+// data for it (model.ts); nothing branches on a slug or a brand. The products are grouped as the fittings layout groups
+// them when the family groups by piece (radiators) or the collection also sells a 3D element (tileGrouping); a family
 // that opens on no photograph opens on its name (natural materials); a collection that is its one element folds it into
 // the head, with a link to its page, and draws no grid of one card (single: "fold", «Σκίαστρα»).
 import { useTranslations } from "next-intl";
@@ -39,14 +38,15 @@ export function TileLayout({ collection: view, configurator, openIssues = [], si
   const family = familyOf(view.category);
   const { trail, place } = collectionTrail(view.category, view.sub, locale, common);
   const request = primaryRequest(view.enquiry.types, family);
-  // Round 17, wave 5: a collection that is its one element (single: "fold") names it in the head, with no count of products.
+  // A collection that is its one element (single: "fold") names it in the head, with no count of products.
   const element = foldedProduct(view, family);
   const stated = headStatements(view, (application) => ds(`apps.${application}`), t);
   const statements = element === null ? stated : foldedStatements(stated, t);
   const note = missingNote(view, t, common);
   const photos = tilePhotos(view, family.opens);
   const tabs = rangeTabs(view, family, { t, common });
-  // A split opener carries the statements (A-09): the about split then shows only for a photograph or the editorial.
+  // A split opener carries the statements, so that the facts are in the first view beside the photograph: the about
+  // split then shows only for a photograph or the editorial.
   const inOpener = splitStatements(photos.opener);
   const aboutStatements = inOpener ? { notes: [], facts: [] } : statements;
   const aboutNote = inOpener ? undefined : note;

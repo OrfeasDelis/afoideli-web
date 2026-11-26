@@ -1,10 +1,9 @@
-// The range band (round 15), after the reference's band of tabs: what the record offers to choose from, on the system's
-// light ground (the client's decision of 2026-10-03 keeps technical data on a light ground, and no new ink band is added
-// without approval). A tab for each kind the record has (rangeTabs): the colours as large slabs, which choose the colour
-// whose surfaces, sizes and codes show when material images tie colours to surfaces (TileColours), else each colour's own
-// swatch, the system's placeholder for one without an image, or the names alone when none has one; the surfaces with
-// their descriptions and thicknesses as recorded; the sizes and thicknesses by surface (the system's format matrix).
-// Every size and code the record states stays on the page. The three option states stay the system's.
+// The range band: what the record offers to choose from, on a light ground, by the owner's decision (no ink band behind
+// the range). A tab for each kind the record has (rangeTabs): the colours as large slabs, which choose the colour whose
+// surfaces, sizes and codes show when material images tie colours to surfaces (TileColours), else each colour's own
+// swatch, the placeholder for one without an image, or the names alone when none has one; the surfaces with their
+// descriptions and thicknesses as recorded; the sizes and thicknesses by surface (the format matrix). Every size and
+// code the record states stays on the page. The three option states stay the swatch's.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { FormatMatrix } from "@/components/ui/FormatMatrix";
@@ -20,9 +19,9 @@ import { TileColours } from "./TileColours";
 import { TileTabs } from "./TileTabs";
 
 /**
- * The colours shown, not chosen: a slab each, or their names when no colour has an image. Round 17, wave 5: a family whose
- * colour pictures are a plank's slats (`slat`, parquet) shows each whole, contained in the system's widest frame, its own
- * colours kept (collection-tile-range.css), as a material's picture is never tinted.
+ * The colours shown, not chosen: a slab each, or their names when no colour has an image. A family whose colour
+ * pictures are a plank's slats (Family.slab `slat`, parquet) shows each whole, contained in the widest frame (21:9),
+ * its own colours kept: a material's picture is never tinted.
  */
 function SlabList({ options, slat = false }: { readonly options: readonly SwatchOption[]; readonly slat?: boolean }): ReactElement {
   const noteOf = useOptionNote();
@@ -87,7 +86,7 @@ export function TileRange({ view, family, tabs }: TileRangeProps): ReactElement 
   const ds = useTranslations("ds");
   const t = useTranslations("site.collection");
   const common = useTranslations("site.common");
-  // The source's own word for its options when the record gives one (Giant's «Υφές»), else the system's «Χρώμα».
+  // The source's own word for its options when the record gives one (Giant's «Υφές»), else «Χρώμα».
   const own = optionsWord(view, family, t);
   const legend = own === familyWord(family, t) ? ds("colour") : own;
   return (

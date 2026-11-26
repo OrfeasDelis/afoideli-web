@@ -1,6 +1,6 @@
-// The pieces of a collection page's head that every layout states the same way (round 15, moved out of CollectionHead):
-// the brand and the place in the catalogue as a kicker, the one action's words for the request the page makes, the
-// record's fact sentences and its facts as a label-and-value list.
+// The pieces of a collection page's head that every layout states the same way: the brand and the place in the
+// catalogue as a kicker, the one action's words for the request the page makes, the record's fact sentences and its
+// facts as a label-and-value list.
 import Link from "next/link";
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
@@ -15,19 +15,19 @@ export interface BrandKickerProps {
 }
 
 export function BrandKicker({ brand, place }: BrandKickerProps): ReactElement {
-  // The view's own address, in the page's language: every brand record has its page since round 17; a demo view's brand
-  // without one reads the shared «not built» page, in either language.
+  // The view's own address, in the page's language; a brand without a page of its own has the shared «not built» page's
+  // address, in either language.
   const href = brand.href;
   return (
     <p className="kicker">
-      {/* A brand the prototype has no page for is named, never linked to the shared «not built» page. */}
+      {/* A brand the site has no page for is named, never linked to the shared «not built» page. */}
       {isSoon(href) ? brand.name : <Link href={href}>{brand.name}</Link>}
       {place === undefined ? null : <span>{` · ${place}`}</span>}
     </p>
   );
 }
 
-/** The one action's words: the system's, for the request the page makes. */
+/** The one action's words for the request the page makes: the components' own labels (ds and tpl.infoPanel). */
 export function useActionLabel(request: EnquiryType, name: string): string {
   const ds = useTranslations("ds");
   const panel = useTranslations("tpl.infoPanel");

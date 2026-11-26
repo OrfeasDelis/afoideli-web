@@ -1,9 +1,9 @@
-// Products without a photograph, listed as lines rather than as cards of empty frames (round 17): a radiator's shelves,
-// towel rails and thermostats (Tubes TERRE), which the source shows in no picture of their own, and on a product page the
+// Products without a photograph, listed as lines rather than as cards of empty frames: a radiator's shelves, towel
+// rails and thermostats (Tubes TERRE), which the source shows in no picture of their own, and on a product page the
 // related products its record names that have none. Each line is the product's name as its one link, stretched over the
 // line, its type line in the muted ink, and the save toggle over the line's end, as a card has it; hairlines part the
-// lines, two columns of them from 761px (collection.css, .fb-lines). Nothing is drawn for a picture: the system's
-// placeholder is for a frame, and a list of empty frames says nothing a name does not.
+// lines, two columns of them from 761px (.fb-lines). Nothing is drawn for a picture: the placeholder is for a frame,
+// and a list of empty frames says nothing a name does not.
 import Link from "next/link";
 import type { ReactElement } from "react";
 import { cardItem, SaveToggle } from "@/components/ui/SaveButton";

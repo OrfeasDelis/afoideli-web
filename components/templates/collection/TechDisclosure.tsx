@@ -1,8 +1,8 @@
 "use client";
-// The technical table inside one disclosure (SITE_PLAN.md M-8; the client's decision of 2026-10-03: technical data in one
-// disclosure beside the downloads, on a light ground): an h3 holding the system's accordion button with aria-expanded and
-// aria-controls, then the panel, hidden until opened, holding the system's technical table with its source line. Closed
-// by default, as M-8 says.
+// The technical table inside one disclosure, closed by default: by the owner's decision technical data sits in one
+// disclosure beside the downloads, on a light ground. An h3 holds the accordion's button (aria-expanded,
+// aria-controls), so that the disclosure has a heading; the panel, hidden until opened, holds the technical table with
+// its source line.
 import type { ReactElement } from "react";
 import { useDisclosure } from "@/components/ui/behaviour";
 import { Icon } from "@/components/ui/Icon";

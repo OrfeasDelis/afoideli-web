@@ -1,5 +1,5 @@
-// The source line under a section drawn from a sheet (round 17, wave 5): «Πηγή: …», as the system's technical table
-// writes it (tpl.techTable.source), the document as the record names it.
+// The source line under a section drawn from a sheet: «Πηγή: …», as the technical table writes it
+// (tpl.techTable.source), the document as the record names it.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 

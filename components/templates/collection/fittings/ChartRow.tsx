@@ -1,14 +1,13 @@
 "use client";
-// The colour charts a maker prints as pictures (round 17, wave 6: Zebis Smile; the owner's answer of 22 November, «Show them
-// as a captioned row of pictures»), in the form of the photograph row (shared/PhotoRow.tsx) with its frames contained: each
-// chart whole in the system's 4:5 frame with its inset, never cut, its printed heading under it as the caption, and its own
-// white ground kept, since a chart's whites are colours (collection-fittings.css). Below 1051px the row scrolls sideways in a
-// labelled region the keyboard can scroll, with the photograph row's two step buttons, always drawn so that nothing moves
-// when the row is measured; from 1051px the charts stand across the page's column and the buttons are left out. No grid
-// choice: from 1051px the row is its own grid. It follows the page index and comes before the products, beside the head's
-// list of the codes the charts print. Round 17, wave 8 (the owner's answer of 22 November: "A chart opens at full size when
-// clicked"): each chart's picture is a plain link to the chart's own file, which the browser opens at the file's size, in
-// the same tab; its name says what it opens, its caption stays outside it. The systems have no lightbox, so none is made.
+// The colour charts a maker prints as pictures (Zebis Smile), shown by the owner's decision as a captioned row of
+// pictures, in the form of the photograph row (shared/PhotoRow.tsx) with its frames contained: each chart whole in a
+// 4:5 frame with its inset, never cut, its printed heading under it as the caption, and its own white ground kept,
+// since a chart's whites are colours. Below 1051px the row scrolls sideways in a labelled region the keyboard can
+// scroll, with the photograph row's two step buttons, always drawn so that nothing moves when the row is measured; from
+// 1051px the charts stand across the page's column and the buttons are left out. It comes before the products, beside
+// the head's list of the codes the charts print. Each chart's picture is a plain link to the chart's own file, which
+// the browser opens at full size in the same tab, since its printed codes are too small to read in the row; its name
+// says what it opens, its caption stays outside it. The design has no lightbox, so none is made.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { countLabel } from "@/components/site/count-label";

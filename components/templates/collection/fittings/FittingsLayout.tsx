@@ -1,13 +1,12 @@
-// The fittings layout (round 15): a taps record's collection page in the order of the reference collection page the
-// user chose (product-pages-drafts/faucets-schema.html), drawn in this site's own Floor + Bath design and fed by the
-// content layer's CollectionView alone, as the other layouts are. Order: the trail; the hero across the window, when that
-// frame suits it; the head (the name and the designer beside the lead, the facts, the actions and the finishes); the page
-// index; the open issues; the row of photographs; the row of colour charts (round 17, wave 6, ChartRow.tsx); the products
-// grouped by use; the sizes; the configurator slot; the
-// editorial; files beside the showrooms; similar collections; the enquiry. Each part shows only when the record has data
-// for it (fittings/model.ts), and each photograph once; nothing branches on a slug or a brand. The trail, the row of
-// photographs and the foot are the parts it shares with the tile layout (../shared), so that the two layouts read as one
-// site.
+// The fittings layout, for the families whose products lead (FAMILIES in ../model.ts), in the order of the reference
+// page the owner chose for taps (Zucchetti's Octo X), drawn in the site's own design and fed by the content layer's
+// CollectionView alone. Order: the trail; the hero across the window, when that frame suits it; the head (the name and
+// the designer beside the lead, the facts, the actions and the finishes); the page index; the open issues; the row of
+// photographs; the row of colour charts (ChartRow.tsx); the products in their groups; a sheet's configurations and
+// codes; the sizes; the configurator slot; the editorial; files beside the showrooms; similar collections; the enquiry.
+// Each part shows only when the record has data for it (model.ts), and each photograph once; nothing branches on a slug
+// or a brand. The trail, the row of photographs and the foot are shared with the tile layout (../shared), so that the
+// two layouts read as one site.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { Breadcrumb } from "@/components/shell/Breadcrumb";

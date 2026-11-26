@@ -1,10 +1,10 @@
-// The fittings page's head (round 15), after the reference's two columns under the photograph. On the left the brand and
-// the place in the catalogue, the collection's name as the page's one h1, and the designer under it when the record
-// states one (stated here once: the fact list leaves it out). On the right the lead (the introduction, else the summary),
-// the record's fact sentences, the other facts as a label-and-value list, the actions, the line on what the source does
-// not give, and the finishes. One photograph the rest of the page does not hold stands under the name from 1051px and
-// after the finishes below it (collection-fittings.css), so that no photograph the record holds is lost: in the head's
-// 3:2 frame, or in the system's 4:5 when it is square or portrait (headFrame).
+// The fittings page's head, in two columns under the opener. On the left the brand and the place in the catalogue, the
+// collection's name as the page's one h1, and the designer under it when the record states one (stated here once: the
+// fact list leaves it out). On the right the lead (the introduction, else the summary), the record's fact sentences,
+// the other facts as a label-and-value list, the actions, the line on what the source does not give, and the finishes.
+// One photograph the rest of the page does not hold stands under the name once the head is two columns (from 1051px, or
+// from 761px: Family.headSplit) and, in one column, after the finishes, so that no photograph the record holds is lost:
+// in the head's 3:2 frame, or in 4:5 when it is square or portrait (headFrame).
 import type { ReactElement } from "react";
 import type { CollectionView, EnquiryType, ImageView } from "@/lib/content";
 import { BrandKicker, FactList, NoteList } from "../HeadParts";
@@ -34,10 +34,10 @@ const TITLE_ID = "collection-title";
 export function FittingsHead({ view, place, request, statements, note, photo, first = false, splitEarly = false }: FittingsHeadProps): ReactElement {
   const lead = view.intro === "" ? view.summary : view.intro;
   const designer = statements.designer;
-  // Round 17: a head with a photograph stands in two columns from 761px (A-03's step) where it opens the page or its family
-  // asks (`splitEarly`), so that a 1024px window holds the photograph, the words and the action; a head that opens the
-  // page, with no photograph above it, keeps its photograph under the name on a phone too, so that the first view holds
-  // one (Flaminia App). The grid's areas place it whatever its order. Taps keep round 15's 1051px.
+  // A head with a photograph stands in two columns from 761px where it opens the page or its family asks
+  // (`splitEarly`), so that a 1024px window holds the photograph, the words and the action; a head that opens the page,
+  // with no photograph above it, keeps its photograph under the name on a phone too, so that the first view holds one
+  // (Flaminia App). The grid's areas place it whatever its order. Any other head splits from 1051px (taps).
   const early = first && photo !== null;
   const splits = photo !== null && (first || splitEarly);
   const figure =

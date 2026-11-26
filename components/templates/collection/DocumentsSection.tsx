@@ -1,5 +1,5 @@
-// Technical data and files: the downloads beside the one technical disclosure (SITE_PLAN.md 3.3 item 10 and M-8), either
-// alone when the record has only one of the two. A collection's, and the product sheet's (round 13, task C).
+// Technical data and files: the downloads beside the one technical disclosure (TechDisclosure.tsx), either alone when
+// the record has only one of the two. The standard collection layout and the product sheet use it.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { Downloads } from "@/components/ui/Downloads";

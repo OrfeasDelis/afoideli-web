@@ -1,9 +1,9 @@
-// The collection's products: the system's model cards in a compact grid (four across, three, two on phones), each a
-// photograph, the name as its one link, one line and the facts its source states, with the save toggle; the brand line
-// is left to the page, which states it once. A made-to-measure family's products are compositions: the same section
-// shows them as the editorial sequence (DECISIONS.md 2026-10-08), each photograph with its caption and door line, its
-// id the composition's slug, which the old composition addresses lead to. From 761px two across, the first composition
-// across both columns (A-08, collection.css), so each photograph is drawn at half the page from the second on.
+// The collection's products: model cards in a compact grid (four across, three, two on phones), each a photograph, the
+// name as its one link, one line and the facts its source states, with the save toggle; the brand line is left to the
+// page, which states it once. A made-to-measure family's products are compositions: the same section shows them as an
+// editorial sequence, each photograph with its caption and door line, its id the composition's slug. A composition has
+// no page of its own: its product address leads here (components/pages/product-pages.ts). From 761px two across, the
+// first composition across both columns, so each photograph is drawn at half the page from the second on.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { Media, SIZES_FULL, SIZES_HALF } from "@/components/ui/Media";
@@ -68,10 +68,11 @@ export function ProductsSection({ view, family }: { readonly view: CollectionVie
       </CollectionSection>
     );
   }
-  // Round 17, wave 4: a product without a picture is a line of its name under the cards, never an empty frame
-  // (Pierre Vive's skirting), in the families that list such products by name (Family.pictureless).
+  // A product without a picture is a line of its name under the cards, never an empty frame, in the families that list
+  // such products by name (Family.pictureless).
   const { pictured, unpictured } = family.pictureless === "lines" ? byPicture(view.products.items) : { pictured: view.products.items, unpictured: [] };
-  // Round 17, wave 4 (q-tall): the first eight cards, then the rest behind «Εμφάνιση όλων (n)».
+  // The first eight cards, then the rest behind «Εμφάνιση όλων (n)»: a long grid would push the sections after it far
+  // down the page.
   const { first, rest } = firstOf(pictured);
   return (
     <CollectionSection id="products" kicker={kicker} title={units.title}>

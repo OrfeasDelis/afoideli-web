@@ -1,10 +1,10 @@
 "use client";
-// The range band's tabs (round 15), after the reference's tab row inside its band: the WAI-ARIA tabs pattern. A tablist
-// named by the band's heading; each tab a button with aria-selected and aria-controls; one tab stop, on the chosen tab;
-// the arrow keys move and choose, wrapping, and Home and End go to the ends (tabKeyTarget); with Alt, Ctrl or Meta they
-// are the browser's (history, page ends), as in the system's radio groups. Each panel a tabpanel named by its tab, the
-// others hidden. The chosen tab is set in ink on a 2px rule and a heavier weight: a cue of shape and weight, not of
-// colour alone (collection-tile.css). One tab is no choice: a band with one panel shows it alone.
+// The range band's tabs: the WAI-ARIA tabs pattern. A tablist named by the band's heading; each tab a button with
+// aria-selected and aria-controls; one tab stop, on the chosen tab; the arrow keys move and choose, wrapping, and Home
+// and End go to the ends (tabKeyTarget); with Alt, Ctrl or Meta they are the browser's (history, page ends), as in the
+// radio groups (useRovingRadioGroup). Each panel a tabpanel named by its tab, the others hidden. The chosen tab is set
+// in ink on a 2px rule and a heavier weight: a cue of shape and weight, not of colour alone. One tab is no choice: a
+// band with one panel shows it alone.
 import { useId, useRef, useState, type KeyboardEvent, type ReactElement, type ReactNode } from "react";
 import { tabKeyTarget } from "./model";
 

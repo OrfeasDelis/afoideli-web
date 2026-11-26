@@ -1,19 +1,14 @@
-// The fittings page's products (round 15), after the reference's product list: every product of the record, none held
-// back, grouped by the use its own type line names (productGroups), with a jump to each group when there are two or
-// more. Each group has a quiet band on the system's subtle surface with its name and count, then a dense grid of cells
-// sharing hairlines, four across from 1051px, three from 761px, two below (collection-fittings-products.css), each image
-// fetched for that slot (CELL_SIZES). A cell is the
-// system's model card (the product's image contained on the card ground with the system's inset, its code as the one
-// link stretched over the cell, its type line, its save toggle) with the finishes its record documents over its corner.
-// The page states the brand once, so the cells leave it out. Headings: the section's h2, each group's h3, each product's
-// h4 under its group. Round 17: a family may group its products by the piece each is (sanitary ware: «Νιπτήρας»,
-// «Λεκάνη»…), the jumps then named «Προϊόντα ανά είδος», or not at all (a series of a few accessories): one grid with no
-// band over it, its products at h3 under the section's heading. A product without a photograph is listed by name
-// (ProductLines) under its group's cells in the families that ask for it (`pictureless`), never as an empty frame (round
-// 17, wave 3: a group may have some photographs and lack others). The tile layout draws its products here too for a
-// family grouped by piece (radiators). Round 17, wave 5: a family whose renders stand in the wide frame (bathroom furniture)
-// draws a grid of isolated renders in the editorial frame inside the trim test (TrimProbe); a type line every product of
-// the page shares is said by no cell.
+// The fittings page's products, none held back, in the groups productGroups makes (by use, by piece, or none:
+// Family.groups), with a jump to each group when there are two or more («Προϊόντα ανά είδος» for pieces). A group is a
+// quiet band with its name and count over a dense grid of cells sharing hairlines, four across from 1051px, three from
+// 761px, two below, each image fetched for that slot (CELL_SIZES); a family with no groups draws one grid with no band.
+// A cell is a model card (the product's image contained on the card ground, its code as the one link stretched over the
+// cell, its type line, its save toggle) with the finishes its record documents over its corner; the page states the
+// brand once, so the cells leave it out. Headings: the section's h2, each group's h3, each product's h4 (h3 in one
+// grid). A product without a photograph is listed by name (ProductLines) under its group's cells in the families that
+// ask for it (Family.pictureless), never as an empty frame. A family whose renders stand in the wide frame
+// (Family.renders) draws a grid of isolated renders inside the trim test (TrimProbe); a type line every product shares
+// is said by no cell. The tile layout draws its grouped products here too.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { cx } from "@/components/ui/html";
@@ -30,7 +25,7 @@ import { TrimProbe } from "./TrimProbe";
 
 type Units = ReturnType<typeof productUnits>;
 
-/** The jump links' own name, by what the groups are: uses (taps), or pieces, or the kinds a maker names (round 17, wave 5). */
+/** The jump links' own name, by what the groups are: uses (taps), or pieces, or the kinds a maker names. */
 const INDEX_LABELS: Readonly<Record<Family["groups"], string>> = { uses: "productsByUse", pieces: "productsByPiece", none: "productsByUse", types: "productsByPiece" };
 
 function GroupIndex({ groups, units, grouping }: { readonly groups: readonly ProductGroup[]; readonly units: Units; readonly grouping: Family["groups"] }): ReactElement {
@@ -56,7 +51,7 @@ function GroupIndex({ groups, units, grouping }: { readonly groups: readonly Pro
 }
 
 function Cell({ card, headingLevel, sizes }: { readonly card: ProductCard; readonly headingLevel: 3 | 4; readonly sizes: string }): ReactElement {
-  // Round 17, wave 4: the product's slug for an id, so that a link reaches its cell, a folded one included.
+  // The product's slug for an id, so that a link reaches its cell, a folded one included.
   return (
     <li className="fb-fit-cell" id={card.slug}>
       <ModelCard
@@ -81,7 +76,7 @@ interface GridProps {
   readonly headingLevel: 3 | 4;
   /** Two or three across for a series of as many products (fewAcross); the grid's own columns otherwise. */
   readonly across?: 2 | 3 | null;
-  /** Round 17, wave 5: the cells stand in the wide frame (widensRenders). */
+  /** The cells stand in the wide frame (widensRenders). */
   readonly wide?: boolean;
 }
 
@@ -96,9 +91,9 @@ function Grid({ items, headingLevel, across = null, wide = false }: GridProps): 
 }
 
 /**
- * A group's products (round 17, wave 3): in a family that lists products without a photograph by name (`pictureless`),
- * those with one as cells and those without as lines of names under them, each in the record's order, so that no frame
- * stands empty whether a group has every photograph, some or none; elsewhere every product as a cell, as round 15 drew it.
+ * A group's products: in a family that lists products without a photograph by name (`pictureless`), those with one as
+ * cells and those without as lines of names under them, each in the record's order, so that no frame stands empty
+ * whether a group has every photograph, some or none; elsewhere every product as a cell.
  */
 interface ProductsProps {
   readonly items: readonly ProductCard[];
@@ -109,10 +104,11 @@ interface ProductsProps {
 
 function Products({ items, family, headingLevel, few = false }: ProductsProps): ReactElement {
   const { pictured, unpictured } = family.pictureless === "lines" ? byPicture(items) : { pictured: items, unpictured: [] };
-  // Round 17, wave 4 (q-tall): the first eight cells, then the rest behind «Εμφάνιση όλων (n)», n every product of the group.
+  // The first eight cells, then the rest behind «Εμφάνιση όλων (n)», n every product of the group: a long group would
+  // push the next one out of sight.
   const { first, rest } = firstOf(pictured);
   const across = few ? fewAcross(pictured.length) : null;
-  // Round 17, wave 5: renders far wider than tall stand in the wide frame, each trimmed of its own ground where it may be.
+  // Renders far wider than tall stand in the wide frame, each trimmed of its own ground where it may be.
   const wide = widensRenders(pictured, family.renders);
   const products = (
     <>
@@ -128,7 +124,7 @@ function Products({ items, family, headingLevel, few = false }: ProductsProps): 
   return wide ? <TrimProbe ratio={WIDE_RENDERS_RATIO}>{products}</TrimProbe> : products;
 }
 
-/** Round 17, wave 5: the products as the cells say them: without the type line every one of them shares (sharedType). */
+/** The products as the cells say them: without the type line every one of them shares (sharedType). */
 function unsaid(items: readonly ProductCard[], shared: string | undefined): readonly ProductCard[] {
   return shared === undefined ? items : items.map((item) => ({ ...item, type: "" }));
 }
@@ -137,8 +133,8 @@ function unsaid(items: readonly ProductCard[], shared: string | undefined): read
 const listed = (items: readonly ProductCard[], family: Family): boolean => family.pictureless === "lines" && items.every((item) => item.image === null);
 
 /**
- * A kind's products (round 17, wave 5): a card whose type line is the kind's title leaves it out, since the band above it
- * says it; any other card keeps its own.
+ * A kind's products: a card whose type line is the kind's title leaves it out, since the band above it says it; any
+ * other card keeps its own.
  */
 const withoutTitle = (items: readonly ProductCard[], title: string): readonly ProductCard[] =>
   items.map((item) => (item.type.trim().toLocaleLowerCase("el") === title.trim().toLocaleLowerCase("el") ? { ...item, type: "" } : item));
@@ -173,9 +169,9 @@ function Group({ group, units, family, groups, kinds, shared }: GroupProps): Rea
 export interface FittingsProductsProps {
   readonly view: CollectionView;
   readonly family: Family;
-  /** How the groups were made, when not by the family's own rule (round 17, wave 5: a tile collection's kinds). */
+  /** How the groups were made, when not by the family's own rule (a tile collection's kinds). */
   readonly grouping?: ProductGrouping;
-  /** The products by use (productGroups): at least one group. */
+  /** The products in their groups (productGroups): at least one group. */
   readonly groups: readonly ProductGroup[];
 }
 

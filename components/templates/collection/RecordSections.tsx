@@ -1,5 +1,5 @@
-// Two sections of a record that more than one layout states the same way (round 15, moved out of StandardLayout for the
-// fittings layout): the sizes and thicknesses as the system's format matrix, and the editorial split, named by its title.
+// Two sections of a record that the standard and fittings layouts state the same way: the sizes and thicknesses as the
+// format matrix, and the editorial split, named by its title.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { ArrowLink } from "@/components/ui/Button";

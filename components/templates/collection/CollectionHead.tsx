@@ -1,8 +1,9 @@
-// The collection page's head, compact: the breadcrumb, then two columns from 1050px (one below, the photographs after the
-// name). On the left the brand and the place in the catalogue, the collection's name as the page's one h1 at the section
-// step, the record's introduction in ink at the body size, its fact sentences, the facts it states as a label-and-value
-// list, the one primary action and the save toggle; on the right the photographs the record has as one stage (the
-// system's gallery with its thumbnails), or the one photograph with its caption, or the system's placeholder.
+// The standard layout's head, compact: the breadcrumb, then two columns from 761px (one below, the photographs after
+// the name), so that a 1024px window holds the name, the facts and the action beside the photographs. On the left the
+// brand and the place in the catalogue, the collection's name as the page's one h1 at the section step, the record's
+// introduction in ink at the body size, its fact sentences, the facts it states as a label-and-value list, the one
+// primary action and the save toggle; on the right the photographs the record has as one stage (the gallery with its
+// thumbnails), or the one photograph with its caption, or the placeholder.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { EnquiryAction } from "@/components/ui/Button";

@@ -1,9 +1,9 @@
-// A product cell's finishes (round 15), after the reference's row of swatches over each product: the finishes the
-// product's own record documents, up to four as round chips of the manufacturer's material images, then «+N» for the
-// rest. The list is named «Φινιρίσματα»; each chip carries its finish's name and «+N» its words («και 7 ακόμη») for
-// assistive technology, so the list says what the eye sees. A finish without an image keeps the system's placeholder,
-// never a tinted circle. It chooses nothing: the cell's one link is the product's code, and the product's page lists
-// every finish with its code. Round 17: a product none of whose finishes has an image states their count in words.
+// A product cell's finishes: the finishes the product's own record documents, up to four as round chips of the
+// manufacturer's material images, then «+N» for the rest. The list is named «Φινιρίσματα»; each chip carries its
+// finish's name and «+N» its words («και 7 ακόμη») for assistive technology, so the list says what the eye sees. A
+// finish without an image keeps the placeholder, never a tinted circle. It chooses nothing: the cell's one link is the
+// product's code, and the product's page lists every finish with its code. A product none of whose finishes has an
+// image states their count in words.
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
@@ -17,8 +17,8 @@ export function FinishDots({ finishes }: { readonly finishes: readonly CardFinis
   const t = useTranslations("site.collection");
   const units = useTranslations("site.units");
   if (finishes.length === 0) return null;
-  // Round 17: when no finish has an image (Decor Walther's), a row of empty placeholders would say nothing; the cell
-  // names how many finishes the product comes in, and its page lists them.
+  // When no finish has an image (Decor Walther's), a row of empty placeholders would say nothing; the cell names how
+  // many finishes the product comes in, and its page lists them.
   if (finishes.every((finish) => finish.swatch === null)) return <p className="fb-fit-dots fb-fit-dots--count">{countLabel(finishes.length, unitOf(units, "finishes"))}</p>;
   const { shown, rest } = finishDots(finishes);
   return (

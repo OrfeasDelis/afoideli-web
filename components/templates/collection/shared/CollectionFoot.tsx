@@ -1,10 +1,9 @@
-// A collection page's foot (round 15), after the tile reference's three columns and its «Similar collections», shared by
-// the tile and fittings layouts (its styles are collection-tile.css's .fb-tile-help and .fb-tile-similar). The files: the
-// record's downloads with its technical data in the one closed disclosure beside them, on the page's light ground (the
-// client's decision of 2026-10-03), when the record has either. The showrooms: the Home visit band's own words and a link
-// to the showrooms' index, promising nothing (no response time, no stock, no price). The reference's third column, the
-// enquiry, is the form that closes the page (EnquirySection), which the opener's action leads to: the page states the
-// enquiry once. Then up to four similar collections, each the collection card with what its own record counts.
+// A collection page's foot, shared by the tile, fittings and kitchen layouts (.fb-tile-help, .fb-tile-similar). The
+// files: the record's downloads with its technical data in the one closed disclosure beside them, on the page's light
+// ground by the owner's decision, when the record has either. The showrooms: the Home visit band's own words and a link
+// to the showrooms' index, promising nothing (no response time, no stock, no price). The enquiry is the form that
+// closes the page (EnquirySection), which the head's action leads to: the page states the enquiry once. Then up to four
+// similar collections, each the collection card with what its own record counts.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { ArrowLink } from "@/components/ui/Button";
@@ -48,9 +47,9 @@ function Showrooms(): ReactElement {
 }
 
 /**
- * The files (when the record has them) beside the showrooms. Round 17, wave 5: beside a technical table of many columns
- * (wideTechnical, a value per colour), the files take the page's width and the showrooms follow under them, so that the
- * table's columns show at once.
+ * The files (when the record has them) beside the showrooms. With a technical table of many columns (wideTechnical, a
+ * value per colour), the files take the page's width and the showrooms follow under them, so that the table's columns
+ * show at once.
  */
 export function FilesAndShowrooms({ view }: { readonly view: CollectionView }): ReactElement {
   const files = hasFiles(view);
@@ -65,12 +64,12 @@ export function FilesAndShowrooms({ view }: { readonly view: CollectionView }): 
   );
 }
 
-/** One or two similar collections stand as horizontal cards from 761px, two across (A-21), not alone in a row of four. */
+/** One or two similar collections stand as horizontal cards from 761px, two across, not alone in a row of four. */
 const FEW = 2;
 
 /**
- * Up to four other collections of the record's category (the route chooses them): two across on a phone (round 17, wave
- * 6), two from 761px, four from 1051px, and one or two as A-21's horizontal cards from 761px (collection-tile.css).
+ * Up to four other collections of the record's category (the route chooses them): two across on a phone, two from
+ * 761px, four from 1051px, and one or two as horizontal cards from 761px.
  */
 export function SimilarSection({ collections }: { readonly collections: readonly CollectionView[] }): ReactElement {
   const t = useTranslations("site.collection");

@@ -1,6 +1,7 @@
-// The kitchen layout's page index (round 17), pure and tested (tests/templates/collection-families-model.test.ts): the
-// compositions, the door types, the collection's own words, its other photographs, the files, similar kitchens; each only
-// when the record and the page have it, in that one order. Nothing branches on a slug or a brand.
+// The kitchen layout's page index, pure and tested (tests/templates/collection-families-model.test.ts): the
+// compositions, a sheet's configurations and codes, the door types, the collection's own words, its other photographs,
+// the files, similar kitchens; each only when the record and the page have it, in that one order. Nothing branches on a
+// slug or a brand.
 import type { Translate } from "@/components/site/i18n";
 import type { CollectionView } from "@/lib/content";
 import { documentsLabel, familyOf, optionsWord, showsRange } from "../model";

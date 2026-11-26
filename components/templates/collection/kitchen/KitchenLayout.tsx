@@ -1,10 +1,10 @@
-// The kitchen layout (round 17): a kitchens record's collection page, after the audit's direction for the family and the
-// user's decision of 2026-10-08 (an editorial sequence, no material picking, the door types named, a design appointment as
-// the action). It is the tile layout's opener and parts in a kitchen's own order: the trail; the opener on the hero, its
-// panel holding the name, the lead and «Κλείστε ραντεβού»; the page index; the compositions, the first across both
-// columns and the rest two across (A-08, unchanged); the door types in one paragraph; the collection's own words beside
-// its photographs, with the facts; the files beside the showrooms; similar kitchens; the enquiry, preset to an
-// appointment. Each part shows only when the record has data for it; nothing branches on a slug or a brand.
+// The kitchen layout: a kitchens record's collection page. Kitchens are made to measure, so by the owner's decision the
+// page is an editorial sequence with no material to pick, the door types named and a design appointment as the action.
+// It is the tile layout's opener and parts in a kitchen's own order: the trail; the opener on the hero, its panel
+// holding the name, the lead and «Κλείστε ραντεβού»; the page index; the compositions, the first across both columns
+// and the rest two across; a sheet's configurations and codes; the door types in one paragraph; the collection's own
+// words beside its photographs, with the facts; the files beside the showrooms; similar kitchens; the enquiry, preset
+// to an appointment. Each part shows only when the record has data for it; nothing branches on a slug or a brand.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { Breadcrumb } from "@/components/shell/Breadcrumb";
@@ -38,7 +38,8 @@ export function KitchenLayout({ collection: view, openIssues = [], similar = [] 
   const statements = headStatements(view, (application) => ds(`apps.${application}`), t);
   const note = missingNote(view, t, common);
   const photos = tilePhotos(view);
-  // A split opener carries the statements, as on the tile layout (A-09); a wide one leaves them to the about split.
+  // A split opener carries the statements, as on the tile layout, so that the facts are in the first view; a wide one
+  // leaves them to the about split.
   const inOpener = splitStatements(photos.opener);
   const aboutStatements = inOpener ? { notes: [], facts: [] } : statements;
   const aboutNote = inOpener ? undefined : note;

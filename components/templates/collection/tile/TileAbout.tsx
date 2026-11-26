@@ -1,9 +1,9 @@
-// The tile page's about split (round 15), after the reference's «Concept»: the record's photograph (or the last two as a
-// pair, so that none is left alone) on one side; on the other its editorial (kicker, title, text, link) when it has one,
-// else the collection's own heading; then its fact sentences, the facts the head states as label and value, and the line
-// on what the source does not give. The lead stays in the opener, so the split never repeats it. No tabs: a record has
-// one text at most besides its fact sentences, and both show, so nothing the record states waits behind a control. Round
-// 17, wave 5: a collection that is one element leads from here to the element's own page (ElementLink).
+// The tile page's about split: the record's photograph (or the last two as a pair, so that none is left alone) on one
+// side; on the other its editorial (kicker, title, text, link) when it has one, else the collection's own heading; then
+// its fact sentences, the facts the head states as label and value, and the line on what the source does not give. The
+// lead stays in the opener, so the split never repeats it. No tabs: a record has one text at most besides its fact
+// sentences, and both show, so nothing the record states waits behind a control. A collection that is one element leads
+// from here to the element's own page (ElementLink).
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { ArrowLink } from "@/components/ui/Button";
@@ -25,7 +25,7 @@ export interface TileAboutProps {
   readonly statements: HeadStatements;
   /** What the source does not give (missingNote). */
   readonly note?: string;
-  /** The one element a collection is (single: "fold", round 17, wave 5), whose own page the split leads to. */
+  /** The one element a collection is (single: "fold"), whose own page the split leads to. */
   readonly element?: ProductCard;
 }
 

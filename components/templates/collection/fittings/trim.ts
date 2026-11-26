@@ -1,16 +1,16 @@
-// Whether a contained render may stand trimmed of its own ground in a wider frame (round 17, wave 5; bathroom furniture:
-// Inda's washbasin tops, rendered far wider than tall in the middle of a large plain ground, so that contained in the model
-// card's square they sit small). Drawn covering the frame, the picture loses a band on two of its sides; it may be when
-// those bands, and a margin inside the frame as wide as the system's inset (8% of the frame's width, on every side, as the
-// system pads a contained picture), are all the picture's plain ground: the product then stays whole and clear of the
-// frame's edges, and only ground is trimmed. Any other picture stays contained (CLAUDE.md: never crop the product). The
-// picture may then be drawn larger still, about its centre, as long as what it loses is still its ground (trimZoom), at
-// most 1.6 times the size the frame alone draws it: a top a third of its render's width wide then stands well over half
-// the frame's width, clear of the save toggle over its corner. The test reads the picture's pixels once, small, as the cut-out and light-object tests do. Pure, so the rule
-// is tested apart from the browser.
+// Whether a contained render may stand trimmed of its own ground in a wider frame (bathroom furniture: Inda's washbasin
+// tops, rendered far wider than tall in the middle of a large plain ground, so that contained in the model card's
+// square they sit small). Drawn covering the frame, the picture loses a band on two of its sides; it may be when those
+// bands, and a margin inside the frame as wide as the inset of a contained picture (8% of the frame's width, on every
+// side), are all the picture's plain ground: the product then stays whole and clear of the frame's edges, and only
+// ground is trimmed. Any other picture stays contained: the design rules never crop the product. The picture may then
+// be drawn larger still, about its centre, as long as what it loses is still its ground (trimZoom), at most 1.6 times
+// the size the frame alone draws it: a top a third of its render's width wide then stands well over half the frame's
+// width, clear of the save toggle over its corner. The test reads the picture's pixels once, small, as the cut-out and
+// light-object tests do. Pure, so the rule is tested apart from the browser.
 import type { PixelSquare } from "@/components/ui/Swatch/cutout";
 
-/** The system's inset of a contained picture: 8% of the frame's width on every side (bundle.css .ad-media--contain). */
+/** The inset of a contained picture: 8% of the frame's width on every side (.ad-media--contain). */
 export const TRIM_INSET = 0.08;
 /**
  * At most 1.6 times the size the frame alone draws the picture: the product then stays clear of the save toggle over the

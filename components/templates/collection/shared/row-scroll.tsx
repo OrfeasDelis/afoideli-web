@@ -1,8 +1,9 @@
 "use client";
-// A row that scrolls sideways (round 15's row of photographs, PhotoRow.tsx; round 17, wave 6: the row of colour charts,
-// fittings/ChartRow.tsx): its edges, read when the row is resized (the observer reports once on start) and when it scrolls;
-// a step by most of its visible width, so the picture cut at the edge stays in sight, smooth only without reduced motion;
-// and the two buttons that take it, which stay focusable at either end and say they are unavailable there (aria-disabled).
+// A row that scrolls sideways (the row of photographs, PhotoRow.tsx, and the row of colour charts,
+// fittings/ChartRow.tsx): its edges, read when the row is resized (the observer reports once on start) and when it
+// scrolls; a step by most of its visible width, so the picture cut at the edge stays in sight, smooth only without
+// reduced motion; and the two buttons that take it, which stay focusable at either end and say they are unavailable
+// there (aria-disabled).
 import { useEffect, useRef, useState, type ReactElement, type RefObject, type UIEvent } from "react";
 import { IconButton } from "@/components/ui/Button";
 import { useMediaQuery } from "@/components/site/useMediaQuery";

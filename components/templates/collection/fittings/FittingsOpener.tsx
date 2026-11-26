@@ -1,11 +1,9 @@
-// The fittings page's opener (round 15), after the reference's first view: the record's hero photograph across the
-// window, edge to edge, with no word and no control on it; only a hero that frame suits, landscape and wide enough
-// (fittingsPhotos, openerShape), opens the page. The name and the actions follow it, in the head on the page's
-// own ground, so nothing needs a band over the photograph (CLAUDE.md, Imagery). The frame is the system's editorial
-// ratio, and its wide ratio from 1051px (collection-fittings.css), so a landscape hero keeps the products it shows; a hero
-// wider than 3:2 keeps its own shape below 1051px (heroKeepsShape), so the 3:2 frame cuts nothing at its sides. What the
-// hero shows, by role, is named under it in the page's column. The header stays the site's sticky one, as on every page
-// but Home.
+// The fittings page's opener: the record's hero photograph across the window, edge to edge, with no word and no control
+// on it; only a hero that frame suits, landscape and wide enough (fittingsPhotos, openerShape), opens the page. The
+// name and the actions follow it, in the head on the page's own ground, so nothing needs a band over the photograph.
+// The frame is 3:2, and 21:9 from 1051px, so a landscape hero keeps the products it shows; a hero wider than 3:2 keeps
+// its own shape below 1051px (heroKeepsShape), so the 3:2 frame cuts nothing at its sides. What the hero shows, by
+// role, is named under it in the page's column. The header stays the site's sticky one, as on every page but Home.
 import Image from "next/image";
 import type { ReactElement } from "react";
 import { Shown } from "@/components/ui/Shown";

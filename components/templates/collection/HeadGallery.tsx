@@ -1,5 +1,5 @@
 "use client";
-// The head's photographs as one stage: the system's gallery (stage, counter, previous and next, thumbnails, the «Στη
+// The head's photographs as one stage: the Gallery component (stage, counter, previous and next, thumbnails, the «Στη
 // φωτογραφία» rows, the polite announcement; ← and → step while it has focus), held here so that the caption the record
 // gives the photograph shown follows the choice.
 import { useState, type ReactElement } from "react";

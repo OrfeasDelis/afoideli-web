@@ -1,7 +1,7 @@
-// The rules of the parts the tile and fittings layouts share (round 15), pure and tested
+// The rules of the parts the tile and fittings layouts share, pure and tested
 // (tests/templates/collection-tile-model.test.ts): whether a hero opens the page across the window, where the row of
-// photographs stands while it scrolls, and which other collections a page offers at its foot. Nothing branches on a slug
-// or a brand.
+// photographs stands while it scrolls, and which other collections a page offers at its foot. Nothing branches on a
+// slug or a brand.
 import { minWidth, PAGE_MAX, PHONE_UP, sizes, WIDE_UP } from "@/components/site/widths";
 import type { CollectionView, ImageView } from "@/lib/content";
 
@@ -11,12 +11,10 @@ import type { CollectionView, ImageView } from "@/lib/content";
 export const OPENER_MIN_RATIO = 4 / 3;
 
 /**
- * A hero at least this many pixels wide can run to the window's edges (round 15, review). The window-wide frame draws
- * the file at the window's width, whatever its own: a 1200px file is drawn at its own size or less on any window up to
- * 1200px, and at 1.3 times on a 1560px window, the page's widest column (--max), more on a wider one. 1200px is the
- * narrowest hero the two layouts drew across the window when this rule came, both taps records' (1200 × 600), which keep
- * their opener; Kore's (1600px) keeps its too. A narrower file stands in the page's column instead: in the tile layout's
- * split, beside the panel and at most 38.4rem by 48rem from 761px; in the fittings layout's head or row.
+ * A hero at least this many pixels wide can run to the window's edges; a window-wide opener is drawn no wider than its
+ * file, centred on the page's ground (hero-ratio.ts, heroWidth). A narrower file stands in the page's column instead:
+ * in the tile layout's split, beside the panel and at most 38.4rem by 48rem from 761px; in the fittings layout's head
+ * or row.
  */
 export const OPENER_MIN_WIDTH = 1200;
 
@@ -59,7 +57,7 @@ export function rowEdges({ scrollLeft, clientWidth, scrollWidth }: RowMeasure): 
 
 /**
  * A technical table of this many columns or more (a value per colour, Matheria's nine) takes the page's width under the
- * files, instead of the files column's two thirds, so that its columns show at once from 1051px (round 17, wave 5).
+ * files, instead of the files column's two thirds, so that its columns show at once from 1051px.
  */
 export const WIDE_TECHNICAL = 6;
 
@@ -75,14 +73,15 @@ export const SIMILAR_LIMIT = 4;
 
 /**
  * A similar collection's card image, for next/image: four across from 1051px, two from 761px, and two across on a phone
- * too (collection-tile.css; round 17, wave 6), in the page's column (the margins 3vw, the gaps 1.4vw) and at most 351px
- * in the widest column. On a phone the margins are 18px and the gap 10px, so a card is (100vw - 36px - 10px) / 2 wide.
+ * too, in the page's column (the margins 3vw, the gaps 1.4vw) and at most 351px in the widest column. On a phone the
+ * margins are 18px and the gap 10px, so a card is (100vw - 36px - 10px) / 2 wide.
  */
 export const SIMILAR_SIZES = sizes([[minWidth(PAGE_MAX), "351px"], [minWidth(WIDE_UP), "23vw"], [minWidth(PHONE_UP), "47vw"]], "calc(50vw - 23px)");
 
 /**
- * One or two similar collections' card image: A-21's horizontal card from 761px, its photograph 160px wide beside its
- * words; on a phone half the column, as every similar card there (a card alone in its row keeps that width beside them).
+ * One or two similar collections' card image: the horizontal card from 761px, its photograph 160px wide beside its
+ * words; on a phone half the column, as every similar card there (a card alone in its row keeps that width beside
+ * them).
  */
 export const SIMILAR_FEW_SIZES = sizes([[minWidth(PHONE_UP), "160px"]], "calc(50vw - 23px)");
 

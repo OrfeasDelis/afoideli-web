@@ -1,15 +1,12 @@
-// The tile page's opener (round 15), after the reference's first view: the record's hero photograph and a panel on the
-// page's own ground holding the brand and the place, the collection's name as the page's one h1, the lead (the
-// introduction, else the summary), and the one primary action with the save toggle. The hero's shape and size decide the
-// layout (openerShape, ../shared/model.ts): a landscape hero wide enough runs to the window's edges in a frame of its own
-// shape and the panel straddles its foot; a portrait, square or small one stands beside the panel in the system's 4:5
-// frame, so that no narrow slice or small file of it is stretched across the window (collection-tile-opener.css). No
-// word lies on the photograph: the panel is the page's paper, so it reads at the page's own contrast (CLAUDE.md,
-// Imagery: text over a photograph sits on a solid band). Below 761px the photograph comes first. A record without a
-// hero opens on the page's ground with the panel alone: the system's placeholder is for a frame, not for a window. What
-// the hero shows, by role, is named under it. Round 17 (A-09): a split opener's panel also carries the head's statements
-// (the fact sentences, the facts as label and value, the line on what the source does not give), so the first view
-// holds them beside the photograph, as the standard head does; the about split then keeps only what it still has.
+// The tile page's opener: the hero photograph and a panel on the page's own ground (the brand and the place, the name
+// as the page's one h1, the lead, the primary action and the save toggle). The hero's shape decides the layout
+// (openerShape, ../shared/model.ts): a landscape hero wide enough runs to the window's edges in its own shape and the
+// panel straddles its foot; a portrait, square or small one stands beside the panel in a 4:5 frame, so that no narrow
+// slice or small file is stretched across the window. No word lies on the photograph: the panel is the page's paper and
+// reads at the page's own contrast. Below 761px the photograph comes first. Without a hero the panel opens the page
+// alone: the placeholder is for a frame, not for a window. A split opener's panel also carries the head's statements
+// (the fact sentences, the facts, the line on what the source does not give), so that the first view holds them beside
+// the photograph; the about split then keeps only what it still has.
 import Image from "next/image";
 import type { ReactElement } from "react";
 import { EnquiryAction } from "@/components/ui/Button";
@@ -34,13 +31,13 @@ export interface TileOpenerProps {
   readonly statements?: HeadStatements;
   /** The line on what the source does not give, with the statements. */
   readonly note?: string;
-  /** The one element a collection is (round 17, wave 5), named with the statements when the panel carries them. */
+  /** The one element a collection is (single: "fold"), named with the statements when the panel carries them. */
   readonly element?: ProductCard;
 }
 
 const TITLE_ID = "collection-title";
 
-/** The hero in its frame: its own shape across the window, or the system's 4:5 beside the panel. */
+/** The hero in its frame: its own shape across the window, or 4:5 beside the panel. */
 function OpenerMedia({ image, shape }: { readonly image: ImageView; readonly shape: OpenerShape }): ReactElement {
   return (
     <div className="fb-tile-opener__media" style={shape === "wide" ? { ...heroRatio(image), ...heroWidth(image) } : undefined}>

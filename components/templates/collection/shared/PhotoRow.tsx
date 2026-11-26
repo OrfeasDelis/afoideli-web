@@ -1,12 +1,11 @@
 "use client";
-// A collection page's photographs (round 15), after the tile reference's «Gallery»: the photographs no other part of the
-// page holds (the tile layout's tilePhotos, the fittings layout's fittingsPhotos), as one sideways row or as a grid, at
-// the visitor's choice; its styles are collection-tile.css's .fb-tile-photos. The choice is the system's segmented
-// control, a radio group with a roving tabindex (the arrow keys move and choose); the chosen view is filled in ink, a cue
-// of shape, not of colour alone. The row is a labelled region the keyboard can scroll (tabindex 0), with scroll snapping
-// and two buttons that step by most of its visible width, marked unavailable at either end and left out while nothing
-// overflows; scrolling is smooth only without reduced motion. Each photograph names what it shows. No autoplay, no drag
-// and no zoom: the site has no lightbox. (components/site/Rail, which Home used in round 12, was removed in round 13.)
+// A collection page's photographs: those no other part of the page holds (the tile layout's tilePhotos, the fittings
+// layout's fittingsPhotos), as one sideways row or as a grid, at the visitor's choice (.fb-tile-photos). The choice is
+// the segmented control (.ad-segmented), a radio group with a roving tabindex (the arrow keys move and choose); the
+// chosen view is filled in ink, a cue of shape, not of colour alone. The row is a labelled region the keyboard can
+// scroll (tabindex 0), with scroll snapping and two buttons that step by most of its visible width, marked unavailable
+// at either end and left out while nothing overflows; scrolling is smooth only without reduced motion. Each photograph
+// names what it shows. No autoplay, no drag and no zoom: the site has no lightbox.
 import { useTranslations } from "next-intl";
 import { useState, type ReactElement } from "react";
 import { useRovingRadioGroup } from "@/components/ui/behaviour";

@@ -1,10 +1,10 @@
-// Which of a sheet's configuration columns stand in the table, and which are said once above it (round 17, wave 5; a draft
-// awaiting the owner). Antonio Lupi Street prints its material alike on 43 of its 44 pages and «NO» for overflow on all 44:
-// two columns that tell no configuration apart, as long again as the rest, that make the table scroll on every window and
-// repeat what the head already states. A column every row prints alike is said once, above the table; so is a column that
-// a single row prints otherwise, that row named by its first cell and its own value given as printed. A column a row
-// leaves empty, or that two rows or more print otherwise, stays a column; so does the rows' own header. Values as printed;
-// nothing is merged or reworded. Pure.
+// Which of a sheet's configuration columns stand in the table, and which are said once above it. Antonio Lupi Street
+// prints its material alike on 43 of its 44 pages and «NO» for overflow on all 44: two columns that tell no
+// configuration apart, as long again as the rest, that make the table scroll on every window and repeat what the head
+// already states. A column every row prints alike is said once, above the table; so is a column that a single row
+// prints otherwise, that row named by its first cell and its own value given as printed. A column a row leaves empty,
+// or that two rows or more print otherwise, stays a column; so does the rows' own header. Values as printed; nothing is
+// merged or reworded. Pure.
 import type { ConfigurationTableView } from "@/lib/content";
 
 type Column = ConfigurationTableView["columns"][number];

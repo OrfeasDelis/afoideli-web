@@ -1,10 +1,9 @@
-// Model codes as a maker prints them (round 17, wave 5; CodeListView, Antonio Lupi Collage), for a collection the maker
-// prints without products: the builds its sheet prints, each with its facts; then each code as printed, in the record's
-// order, a code with a photograph on file as a card with its first photograph, one without as a line of its name, never an
-// empty frame; under each, the captions of the photographs that show it, each once. When a code's photographs arrive, it
-// becomes a card with no change to the section. Round 17, wave 5 (mirrors, a draft awaiting the owner): a code without a
-// photograph is its name in one list of names under their own heading, in columns, with no caption: a caption names what a
-// photograph shows, and the page shows none of that code yet (Antonio Lupi Collage's 21 codes, their photographs held back).
+// Model codes as a maker prints them (CodeListView), for a collection the maker prints without products (Antonio Lupi
+// Collage): the builds its sheet prints, each with its facts; then the codes, in the record's order. A code with a
+// photograph on file is a card with its first photograph and, under it, the captions of the photographs that show it,
+// each once. A code without one is its name in one list of names under its own heading, in columns, with no caption and
+// never an empty frame: a caption names what a photograph shows, and the page shows none of that code. When a code's
+// photographs arrive it becomes a card, with no change to the section.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { Notice } from "@/components/ui/Feedback";

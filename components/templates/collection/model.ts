@@ -1,9 +1,9 @@
-// The collection page's model (round 13, task B): one template for every product family, so these rules are its whole
-// logic, pure and tested (tests/templates/collection-page.test.tsx). A section renders only when the record declares
-// data for it, in one fixed order; the head states only what the record states; the stage shows the photographs the
-// record has. Family differences come from the record's category through FAMILIES, never from a slug or a brand. The page's
-// own words are messages (site.collection), passed in as a translator (`t`) in the page's language (round 17); what the
-// rules read of a record's own wording (a count's noun, a key fact's label) they read in Greek and in English alike.
+// The collection page's rules, shared by every layout, pure and tested (tests/templates/collection-model.test.ts,
+// collection-families-model.test.ts). A section renders only when the record has data for it, in one fixed order; the
+// head states only what the record states. How a family's pages differ comes from the record's category through
+// FAMILIES, never from a slug or a brand. The page's own words are messages (site.collection), passed in as a
+// translator (`t`) in the page's language; what the rules read of a record's own wording (a count's noun, a key fact's
+// label) they read in Greek and in English alike.
 import type { ExplorerFormatRow, RangeExplorerProps } from "@/components/ui/RangeExplorer";
 import type { FormatMatrixProps } from "@/components/ui/FormatMatrix";
 import type { SwatchOption } from "@/components/ui/Swatch";
@@ -15,87 +15,118 @@ import type { Application, CollectionView, EnquiryType, FormatRowView, ImageView
 // ---------------------------------------------------------------- families
 
 /**
- * Which page a family's collections take (round 15): the one template, or a family's own layout (CollectionPage.tsx
- * holds the registry). A new layout is a new member here, a family naming it in FAMILIES, and its entry in the registry.
+ * Which layout a family's collection pages take: the standard template, or a layout of the family's own
+ * (CollectionPage.tsx holds the registry). A new layout is a new member here, a family naming it in FAMILIES, and its
+ * entry in the registry.
  */
 export type CollectionLayout = "standard" | "tile" | "fittings" | "kitchen";
 
 /**
- * How a family's products are grouped where its layout groups them (the fittings cells, round 15; round 17): by the use a
- * tap's type line names, by the piece a product is (a washbasin, a WC, a bidet, a radiator: sanitary ware and radiators),
- * or in one grid with no group (a series of a few accessories). Round 17, wave 5: or by the kind each type line names
- * (a tile collection that also sells a 3D element, tile/model.ts tileGrouping). fittings/model.ts, productGroups, holds
- * the rules.
+ * How a family's products are grouped where its layout groups them: by the use a tap's type line names (a basin, a
+ * shower), by the piece a product is (a washbasin, a WC, a bidet, a radiator), or in one grid with no group (a series
+ * of a few pieces). `types`, by the kind each type line names, is set by no family: the tile layout chooses it for a
+ * tile collection that also sells a 3D element (tile/model.ts, tileGrouping). The rules are fittings/model.ts,
+ * productGroups.
  */
 export type ProductGrouping = "uses" | "pieces" | "none" | "types";
 
-/** How a family shows what the record holds: everything else is the same for every family. */
+/**
+ * How a family's collection pages show what the record holds; everything else is the same for every family. A family
+ * that differs from DEFAULT_FAMILY has an entry in FAMILIES, under the record's category.
+ */
 export interface Family {
-  /** The page the family's collections take. */
+  /**
+   * The layout its collection pages take (the registry in CollectionPage.tsx), by what leads the family's pages: `tile`
+   * where material photographs lead (tiles, radiators, wellness, natural materials, parquet, «Σκίαστρα», wall panels),
+   * `fittings` where product photographs lead (taps, sanitary ware, accessories, bathroom furniture, mirrors),
+   * `kitchen` for kitchens, and `standard` for a category FAMILIES does not list.
+   */
   readonly layout: CollectionLayout;
-  /** The products as cards, or as the compositions' photographs in sequence (kitchens are made to measure). */
+  /**
+   * The products as cards, or as the compositions' photographs in an editorial sequence (kitchens: they are made to
+   * measure, so by the owner's decision the page shows what can be built and offers nothing to pick).
+   */
   readonly products: "cards" | "compositions";
-  /** What the record's options are on the page: a tile's colours, a fitting's finishes, a kitchen's door types (no picking). */
+  /**
+   * What the record's options are, which names them on the page (familyWord) and decides how the range shows them:
+   * colours (tiles, natural materials, parquet, «Σκίαστρα»), finishes (every other family), or door types (kitchens:
+   * one paragraph names them, with no swatch to pick, since a kitchen's materials are chosen with the showroom's
+   * designers).
+   */
   readonly options: "colours" | "finishes" | "door-types";
-  /** The request the one action prefers among those the record offers; samples win wherever the record offers them. */
+  /**
+   * The request the page's one action prefers among those the record offers (primaryRequest). Samples win wherever the
+   * record offers them, so the material families' `samples` restates that rule; kitchens prefer a design appointment
+   * (`showroom`), every other family information.
+   */
   readonly prefers: EnquiryType;
-  /** Whether the record's fact sentences show under the introduction (a kitchen's are door descriptions: no). */
+  /** Whether the head shows the record's fact sentences (not for kitchens: theirs describe the maker's doors). */
   readonly sentences: boolean;
-  /** How the products are grouped where the layout groups them. */
+  /**
+   * How the products are grouped. On the fittings layout: by use (taps, the default), by piece (sanitary ware), or in
+   * one grid (accessories, whose series hold a few pieces; bathroom furniture; mirrors). On the tile layout: by piece
+   * for radiators, so that the radiators come before their shelves, towel rails and thermostats; one grid otherwise,
+   * unless the collection also sells a 3D element (tile/model.ts, tileGrouping).
+   */
   readonly groups: ProductGrouping;
   /**
-   * Whether a hero the window-wide frame suits opens the page across the window (round 15's openers); a family whose
-   * photographs are still lifes of its pieces on a plain ground (accessories) shows it in the head instead, whole.
+   * Whether the hero opens the page across the window, when that frame suits it (shared/model.ts, openerShape). Not for
+   * accessories, whose hero is a still life of the series' pieces on a plain ground and stands whole in the head
+   * instead, nor for natural materials, whose page opens on the material's name: their makers' photographs are stills
+   * of one colour, no collection's opening photograph.
    */
   readonly opens: boolean;
   /**
-   * How a product without a photograph is drawn where the layout groups the products: as a cell with the system's empty
-   * frame, as round 15 drew it, or as a line of its name under its group's cells (shared/ProductLines.tsx): every family
-   * with grouped cells since round 17, wave 3, taps included.
+   * How a product without a photograph is drawn: as a line of its name under the cards of its group or grid
+   * (shared/ProductLines.tsx), so that a frame never stands empty; or, for kitchens, whose compositions keep it, as a
+   * cell with the placeholder.
    */
   readonly pictureless: "cells" | "lines";
   /**
-   * From which window width a fittings head with a photograph stands in two columns: 1051px, as round 15 drew taps; or
-   * 761px, as the standard head does since A-03, the families of round 17, so that a 1024px window holds the photograph,
-   * the words and the action and the photograph is not drawn a column wide under them. A head that opens the page with its
-   * own photograph always takes 761px.
+   * From which window width a fittings head with a photograph stands in two columns: 1051px (the default, kept by
+   * taps), or 761px (sanitary ware, accessories, bathroom furniture, mirrors), as the standard head does, so that a
+   * 1024px window holds the photograph beside the words and the action rather than a column wide under them. A head
+   * that opens the page with its own photograph always splits from 761px (fittings/FittingsHead.tsx).
    */
   readonly headSplit: typeof PHONE_UP | typeof WIDE_UP;
   /**
-   * Round 17, wave 5: the frame of the cells of a products' grid all of whose pictures are isolated renders: the model
-   * card's square (left out), or the editorial frame (bathroom furniture: Inda's washbasin tops, rendered far wider than
-   * tall in the middle of a large plain ground, sit small in a square), each render then trimmed of its own ground where
-   * the trim test finds only ground to trim (fittings/trim.ts), and contained otherwise. A grid of photographs keeps the
-   * square: a grid never mixes card sizes.
+   * The frame of a product grid whose every picture is an isolated render: the model card's square (left out), or the
+   * 3:2 editorial frame (bathroom furniture: washbasin tops rendered far wider than tall in the middle of a large plain
+   * ground sit small in a square). There each render is trimmed of its own ground where the trim test finds only ground
+   * to trim (fittings/trim.ts), and stays contained otherwise. A grid of photographs keeps the square: a grid never
+   * mixes card sizes.
    */
   readonly renders?: "square" | "wide";
   /**
-   * Round 17, wave 5: what a product finish's photograph shows: the product in that finish (left out: taps, sanitary ware,
-   * whose product page opens on its first finish's photograph), or a sample of the material (bathroom furniture: Inda's
-   * lacquers, woods, stones and ceramics, each a square sample), so that the page opens on the product's own first
-   * photograph, and a finish the record gives no swatch shows its sample in its chip.
+   * What a product finish's photograph shows: the product in that finish (left out: taps and sanitary ware, whose
+   * product page opens on its first finish's photograph), or a sample of the material (bathroom furniture: lacquers,
+   * woods, stones and ceramics, each a square sample). With samples the product page opens on the product's own first
+   * photograph with no finish chosen, since the first finish's sample may not be what that photograph shows, and a
+   * finish the record gives no swatch shows its sample in its chip.
    */
   readonly finishPhotos?: "product" | "sample";
   /**
-   * Round 17, wave 5: a hero too narrow to open the page across the window stands in the head beside the name, so that the
-   * first view holds the series' room photograph (Zebis Smile), even where only the record's card is left over: the card is
-   * the picture of the collection's listings, and is not set alone in a row. Left out, such a hero joins the row as before.
+   * Whether a hero too narrow to open the page across the window stands in the head beside the name, so that the first
+   * view holds the series' room photograph (bathroom furniture). A lone photograph left over that is the record's card,
+   * the picture of the collection's listings, is then not set alone in a row (fittings/model.ts, heroLeads). Left out,
+   * such a hero joins the record's other photographs.
    */
   readonly heroInHead?: boolean;
   /**
-   * Round 17, wave 5: how the tile band frames a colour's picture: the system's 4:5 slab, or a plank's slat (parquet's
-   * colour pictures are long strips of the wood, 1000×227), shown whole in the system's widest frame (21:9), contained.
+   * How the tile layout's range band frames a colour's picture: a 4:5 slab (the default), or a slat for parquet, whose
+   * colour pictures are long strips of a plank (1000×227), shown whole and contained in the widest frame (21:9).
    */
   readonly slab: "slab" | "slat";
   /**
-   * Round 17, wave 5: a collection of exactly one product: the product as a card in the grid, or folded into the head (a
-   * Σκίαστρο collection is its one element: the grid would repeat the page), with a link to its own page.
+   * A collection of exactly one product: the product as a card in the grid (the default), or folded into the head with
+   * a link to its own page («Σκίαστρα»: such a collection is its one element, so a grid of one card would repeat the
+   * page).
    */
   readonly single: "card" | "fold";
   /**
-   * Round 17, wave 5: the product sheet's one picture: in the system's editorial frame (3:2), or, for a contained picture
-   * that is a drawing (a wall panel's pattern), in the system's square frame when it is no wider than tall, so that the
-   * drawing is not drawn small in a wide stage.
+   * The frame of the product sheet's one picture: the 3:2 editorial frame (the default), or, for wall panels, the
+   * square frame when the picture is contained (a pattern's drawing) and narrower than 3:2, so that an upright drawing
+   * is not drawn small in a wide stage (product/model.ts, stageFrame).
    */
   readonly stage: "editorial" | "own";
 }
@@ -115,52 +146,51 @@ const DEFAULT_FAMILY: Family = {
   stage: "editorial",
 };
 
-/** The families that differ from the default, by the record's category. */
+/**
+ * The families that differ from the default, by the record's category; a category with no entry takes DEFAULT_FAMILY
+ * and the standard template. Each entry spreads DEFAULT_FAMILY, so that a trait added to Family reaches every family.
+ */
 const FAMILIES: Readonly<Partial<Record<string, Family>>> = {
-  // Round 15: tiles take their own layout, after the reference collection page the user chose (components/templates/collection/tile).
+  // Tiles lead with their material: the tile layout (tile/), the colours as slabs on the range band.
   tiles: { ...DEFAULT_FAMILY, layout: "tile", options: "colours", prefers: "samples" },
-  // Round 15: taps take their own layout, after the reference collection page the user chose (components/templates/collection/fittings).
+  // Taps: the fittings layout (fittings/), the products grouped by the use each type line names.
   taps: { ...DEFAULT_FAMILY, layout: "fittings" },
-  // Round 17: sanitary ware takes the fittings layout (the audit's direction: the head with the designer and the finishes,
-  // the products in cells with their finishes), its products grouped by the piece each is.
+  // Sanitary ware: the fittings layout (the head with the designer and the finishes, the products in cells with their
+  // finishes), its products grouped by the piece each is.
   sanitary: { ...DEFAULT_FAMILY, layout: "fittings", groups: "pieces", pictureless: "lines", headSplit: PHONE_UP },
-  // Round 17: accessories take the fittings layout too: a series of a few pieces in one grid of cells, each a packshot
-  // on the cell's ground, and the series' still life in the head beside the words, never cut to a band across the window.
+  // Accessories: the fittings layout, a series of a few pieces in one grid of cells, each a packshot on the cell's
+  // ground, and the series' still life in the head beside the words, never cut to a band across the window.
   accessories: { ...DEFAULT_FAMILY, layout: "fittings", groups: "none", opens: false, pictureless: "lines", headSplit: PHONE_UP },
-  // Round 17: radiators take the tile layout (the audit's direction: the opener, the about split with the designer, the
-  // glazes as slabs on the band), their products grouped by piece, the radiators before their shelves, towel rails and
-  // thermostats, and a group with no photograph listed by name.
+  // Radiators: the tile layout (the opener, the about split with the designer, the glazes as slabs on the band), their
+  // products grouped by piece, the radiators before their shelves, towel rails and thermostats, and a group with no
+  // photograph listed by name.
   radiators: { ...DEFAULT_FAMILY, layout: "tile", groups: "pieces", pictureless: "lines" },
-  // Round 17: wellness takes the tile layout (the audit's direction): the opener, the materials as slabs on the band, the
-  // models as cards of the maker's drawings; each model's versions and their measures are on its own page.
+  // Wellness: the tile layout: the opener, the materials as slabs on the band, the models as cards of the maker's
+  // drawings; each model's versions and their measures are on its own page.
   wellness: { ...DEFAULT_FAMILY, layout: "tile", pictureless: "lines" },
-  // DECISIONS.md, Editorial Poetica page (user, 2026-10-08): no material picking, no door descriptions, a design appointment.
-  // Round 17: kitchens take a layout of their own (kitchen/KitchenLayout.tsx), the tile layout's opener and parts in a
-  // kitchen's order: the compositions first, then the door types and the collection's words.
+  // Kitchens are made to measure, so by the owner's decision their page offers no material to pick and no door
+  // descriptions, and its action books a design appointment. Their own layout (kitchen/KitchenLayout.tsx) takes the
+  // tile layout's opener and parts in a kitchen's order: the compositions first, then the door types and the words.
   kitchens: { ...DEFAULT_FAMILY, layout: "kitchen", products: "compositions", options: "door-types", prefers: "showroom", sentences: false, groups: "none", pictureless: "cells" },
-  // Round 17, wave 5: natural materials take the tile layout, their colours as slabs (Euval Matheria; Opificio Ceramico
-  // Beat, its textures as the band's surfaces, once its files are on file). The material leads: the page opens on its
-  // name, never on a photograph (Matheria's maker has none, and a colour's still life is no collection's opening
-  // photograph), and a record's photographs stand in the about split and the row.
+  // Natural materials: the tile layout, their colours as slabs. The material leads: the page opens on its name, never
+  // on a photograph (Euval Matheria's maker has none, and a colour's still life is no collection's opening photograph),
+  // and a record's photographs stand in the about split and the row.
   "natural-materials": { ...DEFAULT_FAMILY, layout: "tile", options: "colours", prefers: "samples", opens: false },
-  // Round 17, wave 5: parquet takes the tile layout, its colours as slats in the widest frame, its named formats in the
-  // band's sizes tab (Original Parquet Impregnati).
+  // Parquet: the tile layout, its colours as slats in the widest frame, its named formats in the band's sizes tab.
   parquet: { ...DEFAULT_FAMILY, layout: "tile", options: "colours", prefers: "samples", slab: "slat" },
-  // Round 17, wave 5: «Σκίαστρα» take the tile layout, their colours as slabs; a collection that is one element folds it
-  // into the head (Mutina Emisferi).
+  // «Σκίαστρα»: the tile layout, their colours as slabs; a collection that is one element folds it into the head
+  // (Mutina Emisferi).
   shading: { ...DEFAULT_FAMILY, layout: "tile", options: "colours", prefers: "samples", single: "fold" },
-  // Round 17, wave 5: wall panels take the tile layout: the line's opening photograph, its facts, its patterns as cards of
-  // the maker's drawings, each pattern's page showing its drawing in a frame of its own orientation (4Design's lines).
+  // Wall panels: the tile layout: the line's opening photograph, its facts, its patterns as cards of the maker's
+  // drawings, each pattern's page showing its drawing in a frame of its own orientation.
   "wall-panels": { ...DEFAULT_FAMILY, layout: "tile", prefers: "samples", stage: "own" },
-  // Round 17, wave 5 (a draft awaiting the owner): bathroom furniture takes the fittings layout, as w5-design.md planned: the
-  // series' room photograph opens the page, or stands in the head when too narrow for the window; the head names the
-  // designer and the finishes the series prints; the pieces stand in one grid (Inda Testadura's washbasins, Zebis Smile's
-  // models), a grid of renders in the wide frame; a series the maker prints without pieces shows its sheet's
+  // Bathroom furniture: the fittings layout. The series' room photograph opens the page, or stands in the head when too
+  // narrow for the window; the head names the designer and the finishes the series prints; the pieces stand in one
+  // grid, a grid of renders in the wide frame; a series the maker prints without pieces shows its sheet's
   // configurations (Antonio Lupi Street). A piece's finish photograph is a sample, so its page opens on the piece.
   furniture: { ...DEFAULT_FAMILY, layout: "fittings", groups: "none", headSplit: PHONE_UP, renders: "wide", finishPhotos: "sample", heroInHead: true },
-  // Round 17, wave 5 (a draft awaiting the owner): mirrors take the fittings layout: the opening photograph across the
-  // window, the head, then the codes as the maker prints them (Antonio Lupi Collage), each a card once its photograph is on
-  // file and a name until then.
+  // Mirrors: the fittings layout: the opening photograph across the window, the head, then the codes as the maker
+  // prints them (Antonio Lupi Collage), each a card with its photograph, or its name while it has none.
   mirrors: { ...DEFAULT_FAMILY, layout: "fittings", groups: "none", headSplit: PHONE_UP },
 };
 
@@ -172,7 +202,10 @@ export function familyOf(category: string | null): Family {
 
 export type SectionId = "range" | "sizes" | "products" | "configurations" | "codes" | "configurator" | "editorial" | "documents";
 
-/** The one order of every collection page, after the head and the section nav and before the enquiry band. */
+/**
+ * The standard layout's one order, after the head and the section nav and before the enquiry band (the other layouts
+ * keep theirs: TILE_SECTION_ORDER, FITTINGS_SECTION_ORDER, KITCHEN_SECTION_ORDER).
+ */
 export const SECTION_ORDER: readonly SectionId[] = ["range", "sizes", "products", "configurations", "codes", "configurator", "editorial", "documents"];
 
 export interface SectionEntry {
@@ -201,15 +234,15 @@ export function showsExplorer(view: CollectionView, family: Family): boolean {
   return family.options !== "door-types" && view.colours.length > 0 && view.surfaces.length > 0 && hasMaterial(view);
 }
 
-/** How many surfaces have size rows: keyed by a surface's id, or "_" for a record without surfaces (SITE_PLAN.md 2.4). */
+/** How many surfaces have size rows: the rows are keyed by a surface's id, or by "_" in a record without surfaces. */
 function sizedSurfaces(view: CollectionView): number {
   const keys = view.surfaces.length > 0 ? view.surfaces.map((surface) => surface.id) : ["_"];
   return keys.filter((key) => (view.formats[key] ?? []).length > 0).length;
 }
 
 /**
- * The format matrix, SITE_PLAN.md 3.3: when the record has size rows for two or more surfaces; and when it has rows but
- * no range explorer lists them, so that a size the record states is never left off the page.
+ * Whether the page shows the format matrix: when the record has size rows for two or more surfaces, and when it has
+ * rows that no range explorer lists, so that a size the record states is never left off the page.
  */
 export function showsSizes(view: CollectionView, family: Family): boolean {
   const sized = sizedSurfaces(view);
@@ -231,7 +264,7 @@ export function familyWord(family: Family, t: Translate): string {
 
 /**
  * The options' word: the group every option of the record shares, when they share one (the source's own term, Giant's
- * «Υφές», round 13 task D), else the family's. A kitchen's groups name several door types, so it keeps its family's word.
+ * «Υφές»), else the family's. A kitchen's groups name several door types, so it keeps its family's word.
  */
 export function optionsWord(view: Pick<CollectionView, "colours">, family: Family, t: Translate): string {
   const groups = new Set(view.colours.map((colour) => colour.group ?? ""));
@@ -252,7 +285,7 @@ export function productUnits(family: Family, t: Translate, units: Translate): Co
     : { one: units("products.one"), other: units("products.other"), title: t("products") };
 }
 
-/** What the technical data and files section reads of a record: a collection's, or a product's (round 13, task C). */
+/** What the technical data and files section reads of a record: a collection's, or a product's on its sheet. */
 export type DocumentsView = Pick<CollectionView, "downloads" | "technical" | "enquiry">;
 
 /** «Τεχνικά στοιχεία και αρχεία», or the one of the two the record has. */
@@ -275,7 +308,7 @@ export function collectionSections(view: CollectionView, slots: PageSlots, t: Tr
     range: showsRange(view, family) ? optionsWord(view, family, t) : null,
     sizes: showsSizes(view, family) ? t("sizes") : null,
     products: view.products.items.length > 0 ? (family.products === "compositions" ? t("compositions") : t("products")) : null,
-    // Round 17, wave 5: a sheet's configurations and a list of codes as printed (ConfigurationsSection.tsx, CodesSection.tsx).
+    // A sheet's configurations and a list of codes as printed (ConfigurationsSection.tsx, CodesSection.tsx).
     configurations: view.configurations === undefined ? null : t("configurations"),
     codes: view.codes === undefined ? null : t("codes"),
     configurator: slots.configurator ? common("configuration") : null,
@@ -338,9 +371,8 @@ export function thicknessValue(values: readonly string[]): string {
 }
 
 /**
- * Facts as a fact list shows them (the collection head's, and the product sheet's, round 13, task C): each label
- * once, the first given wins; the short facts fill the cells first and the long ones, each a whole row, follow them,
- * so no cell stands alone.
+ * Facts as a fact list shows them (the collection head's, and the product sheet's): each label once, the first given
+ * wins; the short facts fill the cells first and the long ones, each a whole row, follow them, so no cell stands alone.
  */
 export function arrangeFacts(candidates: readonly SpecRowView[]): readonly HeadFact[] {
   const kept = candidates.reduce<readonly HeadFact[]>(
@@ -388,8 +420,8 @@ const CODE_LABELS: readonly string[] = ["κωδικός", "κωδικοί", "cod
 const NO_CODE = "[PLACEHOLDER]";
 
 /**
- * Whether the page shows a code: a size row's, or, round 17, wave 5, a colour's printed as its note (Matheria's «82.10»):
- * a note with a digit is a code, as the option groups read it (product/model.ts, notesNameGroups).
+ * Whether the page shows a code: a size row's, or a colour's printed as its note (Matheria's «82.10»): a note with a
+ * digit is a code, as the option groups read it (product/model.ts, notesNameGroups).
  */
 function hasCodes(view: CollectionView): boolean {
   const rowCodes = Object.values(view.formats).some((rows) => rows.some((row) => Object.values(row.codes).some((code) => code !== "" && code !== NO_CODE)));
@@ -397,14 +429,14 @@ function hasCodes(view: CollectionView): boolean {
 }
 
 /**
- * Round 17, wave 5: codes the page shows in a section of their own, a sheet's configurations (ConfigurationsSection) or a
- * list of codes as printed (CodesSection), as a record without products prints them (Antonio Lupi Street, Collage).
+ * Whether the page shows codes in a section of their own: a sheet's configurations (ConfigurationsSection) or a list of
+ * codes as printed (CodesSection), as a record without products prints them (Antonio Lupi Street, Collage).
  */
 function listsCodes(view: Pick<CollectionView, "configurations" | "codes">): boolean {
   return (view.configurations?.rows.length ?? 0) > 0 || (view.codes?.codes.length ?? 0) > 0;
 }
 
-/** Round 17, wave 5: technical data the page shows: the technical table, or the builds a list of codes prints from its sheet. */
+/** Whether the page shows technical data: the technical table, or the builds a list of codes prints from its sheet. */
 function showsTechnical(view: Pick<CollectionView, "technical" | "codes">): boolean {
   return view.technical !== undefined || (view.codes?.builds.length ?? 0) > 0;
 }
@@ -452,9 +484,9 @@ export function stageImages(view: CollectionView): readonly ImageView[] {
   );
 }
 
-// ---------------------------------------------------------------- the range and the sizes, as the system's components take them
+// ---------------------------------------------------------------- the range and the sizes, as components/ui takes them
 
-/** A swatch chip's and a close-up's image size in pixels: next/image needs one, the system's CSS sizes the frame. */
+/** A swatch chip's and a close-up's image size in pixels: next/image needs one; the stylesheet sizes the frame. */
 export const SWATCH_PIXELS = 96;
 const CLOSE_UP = { width: 960, height: 1200 } as const;
 
@@ -470,7 +502,7 @@ export function swatchOption(option: OptionView): SwatchOption {
 
 /**
  * The record's name for its anti-slip rows: the legend's badge that is a word, not a measure («Grip»). A record whose
- * legend names none is shown with the system's word, which Kronos prints too.
+ * legend names none is shown with «Grip», which Kronos prints too.
  */
 export function gripName(view: Pick<CollectionView, "formatLegend">): string {
   return view.formatLegend.find((item) => item.badge !== "" && !/\d/u.test(item.badge))?.badge ?? "Grip";

@@ -1,10 +1,10 @@
-// The standard collection page (round 13, task B; moved here from CollectionPage in round 15): one template for every
-// product family that has no layout of its own, generated from the content layer's CollectionView alone, plus two
-// optional typed slots: a configurator (the one per-collection piece, given by the route's small registry) and the open
-// issues of a source the demo dataset records. Fixed order: the head, the section nav, then the range, the sizes, the
-// products, the configurator, the editorial split, technical data and files, and the enquiry band. A section renders
-// only when the record declares data for it (model.ts); nothing branches on a slug or a brand, and a family's
-// differences come from the record's category. Content arrives only through the view.
+// The standard collection page: the template of every category that has no layout of its own (model.ts, FAMILIES),
+// generated from the content layer's CollectionView alone, plus two optional typed slots: a configurator (the one
+// per-collection piece, given by the route's small registry, components/pages/collection-slots.ts) and the open issues
+// of a source. Fixed order: the head, the section nav, then the sections of SECTION_ORDER (the range, the sizes, the
+// products, a sheet's configurations, the codes, the configurator, the editorial split, technical data and files), and
+// the enquiry band. A section renders only when the record has data for it; nothing branches on a slug or a brand.
+// Content arrives only through the view.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { SectionNav } from "@/components/templates/detail";

@@ -1,12 +1,12 @@
-// A sheet's configurations (round 17, wave 5; ConfigurationTableView, Antonio Lupi Street), for a collection the maker prints
-// without products: the rows, each cell as printed, in the system's technical table (bundle.css .ad-tablewrap, .ad-table):
-// a table at every width, scrolling inside a labelled region that takes focus, its first column the rows' headers, pinned
-// by the system's stylesheet; it never becomes cards. A cell the sheet does not print is empty, not a dash. While the
-// table is not complete, the system's neutral notice says so, in the view's words or the site's. The request names the
-// collection (the page's enquiry band): a row is not yet an item of the enquiry, which needs the server to read it back
-// from the record (the Enquiries track; report, wave 5). Round 17, wave 5 (a draft awaiting the owner): a column that
-// tells no configuration apart, every row printing it alike or all rows but one, is said once above the table, the one
-// row that prints otherwise named (configuration-layout.ts); every other column stands in the table as printed.
+// A sheet's configurations (ConfigurationTableView), for a collection the maker prints without products (Antonio Lupi
+// Street): the rows, each cell as printed, in the technical table's markup (.ad-tablewrap, .ad-table): a table at every
+// width, scrolling inside a labelled region that takes focus, its first column the rows' headers, pinned by the table's
+// stylesheet; it never becomes cards. A cell the sheet does not print is empty, not a dash. While the table is not
+// complete, a neutral notice says so, in the view's words or the site's. A column that tells no configuration apart,
+// every row printing it alike or all rows but one, is said once above the table, the one row that prints otherwise
+// named (configuration-layout.ts); every other column stands in the table as printed. The request names the collection:
+// a row has no address of its own, and the enquiry attaches only what it can look up by address in the content
+// (lib/mail/enquiry.ts).
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { EnquiryAction } from "@/components/ui/Button";

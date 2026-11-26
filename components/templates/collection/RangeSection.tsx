@@ -1,8 +1,8 @@
-// The range: what the record offers to choose from. With colours, surfaces and material images, the system's range
-// explorer (colour × surface, the close-up and the sizes with codes); with colours alone, the system's swatch group,
-// the surfaces listed beside it with their descriptions and thicknesses as recorded; for a made-to-measure family, one
-// paragraph naming the door types (no picking, DECISIONS.md 2026-10-08). The three option states stay the system's:
-// documented, unavailable (struck through) and unknown («Κατόπιν ερωτήματος»).
+// The range: what the record offers to choose from. With colours, surfaces and material images, the range explorer
+// (colour × surface, the close-up and the sizes with codes); without material images, the swatch group of the colours
+// and the surfaces listed beside it with their descriptions and thicknesses as recorded; for a made-to-measure family,
+// one paragraph naming the door types, with nothing to pick (Family.options). The three option states stay the
+// swatch's: documented, unavailable (struck through) and unknown («Κατόπιν ερωτήματος»).
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { RangeExplorer } from "@/components/ui/RangeExplorer";
@@ -12,7 +12,7 @@ import type { CollectionView, SurfaceView } from "@/lib/content";
 import { CollectionSection } from "./CollectionSection";
 import { doorTypes, explorerProps, familyWord, optionsWord, rangeTitle, showsExplorer, swatchOption, type Family } from "./model";
 
-/** The surfaces with their descriptions and thicknesses as recorded (also the tile layout's surfaces tab, round 15). */
+/** The surfaces with their descriptions and thicknesses as recorded (also the tile layout's surfaces tab). */
 export function Surfaces({ surfaces }: { readonly surfaces: readonly SurfaceView[] }): ReactElement {
   const t = useTranslations("site.collection");
   return (

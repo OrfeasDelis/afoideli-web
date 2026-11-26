@@ -1,13 +1,10 @@
-// The fittings layout's rules (round 15), pure and tested (tests/templates/collection-fittings-model.test.ts). The
-// fittings page follows the order of the reference collection page the user chose (product-pages-drafts/faucets-schema.html),
-// drawn in this site's own design: the hero to the window's edges, the head in two columns (the name and the designer
-// beside the lead, the facts, the actions and the finishes), a row of photographs, the products grouped by use, files
-// and showrooms, similar collections. These rules decide which group a product joins (read from its own type line: the
-// records hold no group), which photograph goes where (each file once) and in which frame and slot, what the head states
-// under the name and what it leaves to the fact list, the catalogue the head offers, the finishes a cell shows, and the
-// page index. A part renders only when the record has data for it; nothing branches on a slug or a brand. Round 17: a type
-// line, a key fact's label and a document's name are read in Greek and in English alike, so a product joins the same
-// group on both pages; the page's own words are messages, given in the page's language.
+// The fittings layout's rules, pure and tested (tests/templates/collection-fittings-model.test.ts): which group a
+// product joins (the uses its record lists, else what its own type line or name says), which photograph goes where
+// (each file once) and in which frame and slot, what the head states under the name and what it leaves to the fact
+// list, the catalogue the head offers, the finishes a cell shows, and the page index. A part renders only when the
+// record has data for it; nothing branches on a slug or a brand. A type line, a key fact's label and a document's name
+// are read in Greek and in English alike, so that a product joins the same group on both pages; the page's own words
+// are messages.
 import type { Translate } from "@/components/site/i18n";
 import { GUTTER_UP, minWidth, PAGE_MAX, PHONE_UP, sizes, WIDE_UP } from "@/components/site/widths";
 import type { Application, CardFinishView, CollectionView, DownloadView, EditorialView, ImageView, OptionView, ProductCard, SpecRowView } from "@/lib/content";
@@ -35,8 +32,9 @@ interface UseRule {
 }
 
 /**
- * The order of the reference page's groups. «Μπάνιου-ντους», bath-shower, is a shower; «μπάνιου» alone names no use. A use's
- * title is its key in site.collection.uses.
+ * The groups' fixed order, as the reference page the owner chose for taps (Zucchetti's Octo X) orders them.
+ * «Μπάνιου-ντους», bath-shower, is a shower; «μπάνιου» alone names no use. A use's title is its key in
+ * site.collection.uses.
  */
 const USE_RULES: readonly UseRule[] = [
   { id: "basin", word: /νιπτηρ|basin/u },
@@ -54,7 +52,7 @@ export function useGroupOf(type: string): UseGroupId {
   return USE_RULES.find((rule) => rule.word.test(text))?.id ?? OTHER.id;
 }
 
-// ---------------------------------------------------------------- the products by piece (round 17)
+// ---------------------------------------------------------------- the products by piece
 
 /** The pieces a sanitary or radiator product can be, in the page's fixed order, then the group of those that name none. */
 export type PieceId = "basin" | "wc" | "bidet" | "shower" | "bath" | "kitchen" | "radiator" | "other";
@@ -91,7 +89,7 @@ export function pieceOf(item: Pick<ProductCard, "name" | "type">): PieceId {
   return firstPiece(item.name) ?? firstPiece(item.type) ?? OTHER.id;
 }
 
-/** Every group a page can show: a use, a piece, a kind its maker names (round 17, wave 5), or the one group of a page that groups nothing. */
+/** Every group a page can show: a use, a piece, a kind its maker names, or the one group of a page with no groups. */
 export type ProductGroupId = UseGroupId | PieceId | `type-${number}` | "all";
 
 export interface ProductGroup {
@@ -108,7 +106,7 @@ function grouped(items: readonly ProductCard[], order: readonly ProductGroupId[]
   });
 }
 
-// ---------------------------------------------------------------- the products by the kind their maker names (round 17, wave 5)
+// ---------------------------------------------------------------- the products by the kind their maker names
 
 /** A 3D element as a plain type line names it, in Greek or in English: «τρισδιάστατο στοιχείο», "3D element". */
 const THREE_D = /τρισδιαστατ|\b3d\b/u;
@@ -144,11 +142,11 @@ function byType(items: readonly ProductCard[], t: Translate): readonly ProductGr
 }
 
 /**
- * The products by the use their type names, in the fixed order with the rest last; each group keeps the record's order, and
- * a use no product names has none. `t` is the site.collection messages, which title the groups. Round 17: a family may
- * group its products by the piece each is (sanitary ware, radiators: `pieceOf`), or not at all (one group, `all`). A
- * record's own list of uses (S-04) puts the product in each of them, whichever the rule. Wave 5: or by the kind each type
- * line names (`types`, byType).
+ * The products by the use their type names, in the fixed order with the rest last; each group keeps the record's order,
+ * and a use no product names has none. `t` is the site.collection messages, which title the groups. A family may group
+ * its products instead by the piece each is (`pieces`: sanitary ware, radiators; pieceOf), by the kind each type line
+ * names (`types`, byType), or not at all (`none`: one group, `all`). By use or by piece, a record's own list of uses
+ * puts the product in each of them; its type line and name are read only when it lists none.
  */
 export function productGroups(items: readonly ProductCard[], t: Translate, grouping: ProductGrouping = "uses"): readonly ProductGroup[] {
   if (grouping === "none") return items.length === 0 ? [] : [{ id: "all", title: t("products"), items }];
@@ -160,9 +158,9 @@ export function productGroups(items: readonly ProductCard[], t: Translate, group
 }
 
 /**
- * How many columns a group takes in the row of groups (round 17, wave 4, the owner's answer q-small-groups): a group of one
- * or two cells takes as many, so that small groups stand side by side in one row instead of each leaving empty cells; any
- * other group, and the one group of a page, takes the whole row (null). Lines of names stay under their group's cells.
+ * How many columns a group takes in the row of groups, by the owner's decision: a group of one or two cells takes as
+ * many, so that small groups stand side by side in one row instead of each leaving empty cells; any other group, and
+ * the one group of a page, takes the whole row (null). Lines of names stay under their group's cells.
  */
 export function groupSpan(cells: number, groups: number): 1 | 2 | null {
   if (groups < 2) return null;
@@ -176,14 +174,14 @@ export function groupAnchor(id: ProductGroupId): string {
 
 /**
  * A product cell's image slot, for next/image: the page's column (the shell's margins: 18px each below 600px, 3vw from
- * it) shared by two cells to 760px, three from 761px and four from 1051px (collection-fittings-products.css), less the
- * grid's hairlines; at most 366px, four across in the widest column (1560px). The widths Chromium draws, rounded up.
+ * it) shared by two cells to 760px, three from 761px and four from 1051px, less the grid's hairlines; at most 366px,
+ * four across in the widest column (1560px). The widths Chromium draws, rounded up.
  */
 export const CELL_SIZES = sizes([[minWidth(PAGE_MAX), "366px"], [minWidth(WIDE_UP), "24vw"], [minWidth(PHONE_UP), "32vw"]], "calc(50vw - 19px)");
 
 // ---------------------------------------------------------------- the photographs
 
-/** The system's editorial frame, 3:2, which the opener takes below 1051px. */
+/** The editorial frame, 3:2, which the opener takes below 1051px. */
 const EDITORIAL_RATIO = 3 / 2;
 
 /** Whether the hero is wider than that frame: it then keeps its own shape there, so nothing at its sides is cut. */
@@ -203,13 +201,12 @@ export interface FittingsPhotos {
 
 /**
  * The hero opens the page when the window-wide frame suits it (openerShape, the tile layout's rule too); one it does
- * not suit, a portrait, a square or a small file, opens nothing and is the first of the record's other photographs. Those,
- * each once and without the editorial's own (its section shows it): one alone stands under the name in the head, two and
- * more form the row. No photograph is lost. Round 17: when nothing opens the page and three or more are left over (Flaminia
- * App's square hero and three others), the first stands in the head, so that the first view holds a photograph, and the
- * others, two or more, form the row; two left over still form the row, so that none stands alone. Every taps record opens
- * on its hero, so its photographs go where they went. A family that does not open on its hero (`opens`, accessories) gives
- * it to the head by the same rules.
+ * not suit, a portrait, a square or a small file, opens nothing and is the first of the record's other photographs.
+ * Those, each once and without the editorial's own (its section shows it): one alone stands under the name in the head,
+ * two and more form the row. No photograph is lost. When nothing opens the page and three or more are left over
+ * (Flaminia App's square hero and three others), the first stands in the head, so that the first view holds a
+ * photograph, and the others, two or more, form the row; two left over still form the row, so that none stands alone. A
+ * family that does not open on its hero (`opens`, accessories) gives it to the head by the same rules.
  */
 export function fittingsPhotos(view: CollectionView, opens = true, heroInHead = false): FittingsPhotos {
   const hero = view.media.hero;
@@ -223,9 +220,9 @@ export function fittingsPhotos(view: CollectionView, opens = true, heroInHead = 
 }
 
 /**
- * Round 17, wave 5 (Family.heroInHead, bathroom furniture): a hero that does not open the page stands in the head, so that
- * the first view holds the series' room photograph; two photographs and more left over form the row; one left over that is
- * the record's card, the picture of the collection's listings, is not set alone in a row (Zebis Smile's card is also a
+ * Family.heroInHead (bathroom furniture): a hero that does not open the page stands in the head, so that the first view
+ * holds the series' room photograph; two photographs and more left over form the row; one left over that is the
+ * record's card, the picture of the collection's listings, is not set alone in a row (Zebis Smile's card is also a
  * model's own photograph, which the grid shows); one that is not the card keeps the row it had, with the hero.
  */
 function heroLeads(hero: ImageView, others: readonly ImageView[], card: ImageView | null): FittingsPhotos {
@@ -234,8 +231,8 @@ function heroLeads(hero: ImageView, others: readonly ImageView[], card: ImageVie
 }
 
 /**
- * The frame of the head's photograph: the head's own 3:2 for a landscape one; the system's 4:5 for a square or portrait
- * one, such as a hero that does not open the page, so that it is not cut to a strip of its middle.
+ * The frame of the head's photograph: the head's own 3:2 for a landscape one; 4:5 for a square or portrait one, such as
+ * a hero that does not open the page, so that it is not cut to a strip of its middle.
  */
 export function headFrame(image: Pick<ImageView, "width" | "height">): "3x2" | "4x5" {
   return image.width > image.height ? "3x2" : "4x5";
@@ -243,21 +240,21 @@ export function headFrame(image: Pick<ImageView, "width" | "height">): "3x2" | "
 
 /**
  * The head's photograph slot, for next/image: the page's column (as a product cell's) while the head is one column, to
- * 1050px; from 1051px five of its twelve columns, less a gap, beside the words (collection-fittings.css); at most 592px,
- * in the widest column (1560px). The widths Chromium draws, rounded up.
+ * 1050px; from 1051px five of its twelve columns, less a gap, beside the words; at most 592px, in the widest column
+ * (1560px). The widths Chromium draws, rounded up.
  */
 export const HEAD_PHOTO_SIZES = sizes([[minWidth(PAGE_MAX), "592px"], [minWidth(WIDE_UP), "38vw"], [minWidth(GUTTER_UP), "94vw"]], "calc(100vw - 36px)");
 
 /**
- * Round 17: the slot of the photograph of a head that stands in two columns from 761px (a head that opens the page, or a
- * family's whose `headSplit` is 761), as the standard head does since A-03.
+ * The slot of the photograph of a head that stands in two columns from 761px (a head that opens the page, or a family's
+ * whose `headSplit` is 761), as the standard head does.
  */
 export const HEAD_PHOTO_SIZES_EARLY = sizes([[minWidth(PAGE_MAX), "592px"], [minWidth(PHONE_UP), "38vw"]], "calc(100vw - 36px)");
 
 /**
  * Whether the editorial's section shows its own photograph: not when the opener shows the same file, which keeps its
  * place at the top (as the tile layout's opener keeps a file its about split would repeat); the editorial's words then
- * stand alone, so that the page shows each file once. An editorial without a photograph keeps its frame, as before.
+ * stand alone, so that the page shows each file once. An editorial without a photograph keeps its frame.
  */
 export function editorialShowsPhoto(editorial: Pick<EditorialView, "image">, photos: Pick<FittingsPhotos, "opener">): boolean {
   return editorial.image === null || editorial.image.src !== photos.opener?.src;
@@ -295,17 +292,17 @@ export function fittingsStatements(view: CollectionView, appLabel: (application:
 }
 
 /**
- * Round 17: a fact whose label names the finishes in more words («Κεραμικά φινιρίσματα», "Ceramic finishes") and whose
- * value is the number the finish list shows is the list's count, so the list says it; another number is the source's own
- * and stays.
+ * A fact whose label names the finishes in more words («Κεραμικά φινιρίσματα», "Ceramic finishes") and whose value is
+ * the number the finish list shows is the list's count, so the list says it; another number is the source's own and
+ * stays.
  */
 function countsTheList(fact: SpecRowView, listed: string | undefined, count: number): boolean {
   return listed !== undefined && plain(fact.label).includes(listed) && fact.value === String(count);
 }
 
 /**
- * Round 17: a fact sentence that is only the designer's credit, the name and one word («Σχέδιο Karim Rashid», "Design
- * Karim Rashid"), says what the head states under the name; a sentence that says more stays.
+ * A fact sentence that is only the designer's credit, the name and one word («Σχέδιο Karim Rashid», "Design Karim
+ * Rashid"), says what the head states under the name; a sentence that says more stays.
  */
 function creditsOnly(note: string, designer: string): boolean {
   const text = plain(note);
@@ -340,7 +337,7 @@ export function headCatalogue(downloads: readonly DownloadView[]): DownloadView 
   return catalogue !== undefined && catalogue.status === "available" && catalogue.url !== "" ? catalogue : undefined;
 }
 
-// ---------------------------------------------------------------- the head's finishes (round 17)
+// ---------------------------------------------------------------- the head's finishes
 
 /**
  * The note every finish of the record shares, when it names the list rather than a finish: the same words under each,
@@ -355,8 +352,8 @@ export function sharedNote(options: readonly Pick<OptionView, "note">[]): string
 }
 
 /**
- * How many finishes the head lists before «Εμφάνιση όλων (n)»: twelve, two columns of six. Every taps record lists twelve or
- * fewer (Nostromo 11, Aurelia 10, Octo X 6), so their heads are drawn as before; sanitary ware's ceramic colours run to 27.
+ * How many finishes the head lists before «Εμφάνιση όλων (n)»: twelve, two columns of six, so that the head stays
+ * short; sanitary ware's ceramic colours run to 27.
  */
 export const FINISHES_SHOWN = 12;
 
@@ -366,7 +363,7 @@ export function finishesShown<T>(options: readonly T[], max: number = FINISHES_S
   return options.length <= max ? { shown: options, rest: [] } : { shown: options.slice(0, max), rest: options.slice(max) };
 }
 
-// ---------------------------------------------------------------- a series of few products in one grid (round 17)
+// ---------------------------------------------------------------- a series of few products in one grid
 
 /**
  * How many cells stand across in a grid with no group (`none`, a series of a few accessories): as many as it has
@@ -378,9 +375,9 @@ export function fewAcross(count: number): 2 | 3 | null {
 }
 
 /**
- * Round 17, wave 5: the type line every product of the page shares, when it has two or more (Zebis Smile's twenty models
- * all read «ΕΠΙΠΛΑ ΜΠΑΝΙΟΥ», the head's own category): a line that tells no cell apart, so no cell says it (CLAUDE.md: a
- * card is a name and one specific line). Undefined when the lines differ, or there is one product.
+ * The type line every product of the page shares, when it has two or more (Zebis Smile's twenty models all read «ΕΠΙΠΛΑ
+ * ΜΠΑΝΙΟΥ», the head's own category): a line that tells no cell apart, so no cell says it (the design rules make a card
+ * a name and one specific line). Undefined when the lines differ, or there is one product.
  */
 export function sharedType(items: readonly Pick<ProductCard, "type">[]): string | undefined {
   const [first, ...others] = items;
@@ -388,12 +385,12 @@ export function sharedType(items: readonly Pick<ProductCard, "type">[]): string 
   return others.every((item) => item.type === first.type) ? first.type : undefined;
 }
 
-/** Round 17, wave 5 (Family.renders): the frame a grid of renders stands in, the system's editorial frame, 3:2. */
+/** The frame a grid of renders stands in (Family.renders): the editorial frame, 3:2. */
 export const WIDE_RENDERS_RATIO = 3 / 2;
 
 /**
- * A wide frame's image slot, for next/image: twice a cell's (CELL_SIZES), since the trim may draw a render up to twice the
- * size the frame alone draws it (trim.ts, TRIM_ZOOM), and the file must stay sharp at that size.
+ * A wide frame's image slot, for next/image: twice a cell's (CELL_SIZES), since the trim may draw a render up to
+ * TRIM_ZOOM (1.6) times the size the frame alone draws it (trim.ts), and the file must stay sharp at that size.
  */
 export const WIDE_CELL_SIZES = sizes([[minWidth(PAGE_MAX), "732px"], [minWidth(WIDE_UP), "48vw"], [minWidth(PHONE_UP), "64vw"]], "calc(100vw - 38px)");
 
@@ -413,7 +410,7 @@ export const FEW_CELL_SIZES: Readonly<Record<2 | 3, string>> = {
 
 // ---------------------------------------------------------------- a cell's finishes
 
-/** A cell shows four finishes, then counts the rest, as the reference does. */
+/** A cell shows four finishes, then counts the rest («+N»). */
 export const FINISH_DOTS = 4;
 
 export interface FinishDots {
@@ -438,12 +435,12 @@ export function hasSizeRows(view: Pick<CollectionView, "formats">): boolean {
 export type FittingsSectionId = "photos" | "charts" | "products" | "configurations" | "codes" | "sizes" | "configurator" | "editorial" | "documents" | "similar";
 
 /**
- * The fittings page's sections, in its one order, after the head and before the enquiry band. Round 17, wave 6: the colour
- * charts (ChartRow.tsx) after the photographs, beside the head's list of the codes they print and before the products.
+ * The fittings page's sections, in its one order, after the head and before the enquiry band: the colour charts
+ * (ChartRow.tsx) after the photographs, beside the head's list of the codes they print and before the products.
  */
 export const FITTINGS_SECTION_ORDER: readonly FittingsSectionId[] = ["photos", "charts", "products", "configurations", "codes", "sizes", "configurator", "editorial", "documents", "similar"];
 
-/** Round 17, wave 6: whether the record holds colour charts, which the page shows as a row (ChartRow.tsx). */
+/** Whether the record holds colour charts, which the page shows as a row (ChartRow.tsx). */
 export function hasCharts(view: Pick<CollectionView, "charts">): boolean {
   return (view.charts?.length ?? 0) > 0;
 }

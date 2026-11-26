@@ -1,8 +1,9 @@
 "use client";
-// The finishes past the head's first twelve (round 17, sanitary ware: Itaca's 27, Enjoy's 25, App's 18), held in a list of
-// their own that continues the first one's columns, hidden until the system's «Εμφάνιση όλων (n)» shows them, as the
-// system's swatch group holds its rest (SwatchGroup, SwatchRest): a button that opens in place, with aria-expanded and
-// aria-controls, ending with «+» (restyle.css). The list's items are the server's; this holds only the open state.
+// The finishes past the head's first twelve (sanitary ware: Itaca's 27, Enjoy's 25, App's 18), held in a list of their
+// own that continues the first one's columns, hidden until «Εμφάνιση όλων (n)» shows them, as the swatch group holds
+// its rest (SwatchGroup, SwatchRest): a button that opens in place, with aria-expanded and aria-controls, ending with
+// the «+» the stylesheet gives a button that opens in place. The list's items are the server's; this holds only the
+// open state.
 import { useTranslations } from "next-intl";
 import type { ReactElement, ReactNode } from "react";
 import { useDisclosure } from "@/components/ui/behaviour";
