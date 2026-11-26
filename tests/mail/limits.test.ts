@@ -20,7 +20,7 @@ function send(limits: ReturnType<typeof createEnquiryLimits>, address: string): 
   return true;
 }
 
-describe("the per-network window counts only messages sent (follow-up 4)", () => {
+describe("the per-network window counts only messages sent", () => {
   it("leaves the neighbours of an address free however many refused requests it makes", () => {
     const limits = createEnquiryLimits({ now: clock().now });
     const own = Array.from({ length: 30 }, () => limits.fromAddress("203.0.113.50"));
@@ -51,7 +51,7 @@ describe("the per-network window counts only messages sent (follow-up 4)", () =>
     expect(Array.from({ length: 10 }, (_, index) => send(limits, `198.51.102.${index + 2}`)).every(Boolean)).toBe(true);
   });
 
-  it("groups addresses into networks as before: an IPv4 /24, its IPv4-mapped forms, an IPv6 /48 however written", () => {
+  it("groups addresses into networks: an IPv4 /24, its IPv4-mapped forms, an IPv6 /48 however written", () => {
     expect(networkKeyOf("198.18.5.7")).toBe("198.18.5.0/24");
     const limits = createEnquiryLimits({ now: clock().now });
     for (let index = 1; index <= 10; index += 1) expect(send(limits, `2001:db8:77:${index.toString(16)}::1`)).toBe(true);
@@ -66,7 +66,7 @@ describe("the per-network window counts only messages sent (follow-up 4)", () =>
   });
 });
 
-describe("what one sender can do now, in numbers (follow-up 4)", () => {
+describe("what one sender can do, in numbers", () => {
   it("one address alone: five messages, then its own window; ten minutes later five more, and its network is closed until the hour is over", () => {
     const time = clock();
     const limits = createEnquiryLimits({ now: time.now });

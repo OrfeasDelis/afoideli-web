@@ -222,7 +222,7 @@ describe("sendMail", () => {
     }
   });
 
-  it("counts a message as sent when the server accepts it, without waiting more than QUIT_TIMEOUT_MS on QUIT (note 9 of the review)", async () => {
+  it("counts a message as sent when the server accepts it, without waiting more than QUIT_TIMEOUT_MS on QUIT", async () => {
     const mail = await serve();
     mail.silenceNext("quit");
     const started = Date.now();

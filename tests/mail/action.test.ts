@@ -93,7 +93,7 @@ describe("sendEnquiry with mail settings", () => {
     }
   });
 
-  it("names the page from the form's own page field, never from the Referer (follow-up 1 of the security re-check)", async () => {
+  it("names the page from the form's own page field, never from the Referer", async () => {
     const mail = await startFakeSmtp();
     try {
       for (const [name, value] of Object.entries({ SMTP_HOST: "127.0.0.1", SMTP_PORT: String(mail.port), SMTP_SECURITY: "none", ENQUIRY_FROM: "site@afoideli.test", ENQUIRY_TO: "owner@afoideli.test" })) {
@@ -116,7 +116,7 @@ describe("sendEnquiry with mail settings", () => {
     ["an object", { name: "Ελένη" }],
     ["null", null],
     ["a map", new Map([["name", "Ελένη"]])],
-  ])("refuses an argument that is not form data, %s, without throwing (finding 5 of the security review)", async (_label, argument) => {
+  ])("refuses an argument that is not form data, %s, without throwing", async (_label, argument) => {
     request.headers = new Headers({ "x-forwarded-for": "203.0.113.77" });
     await expect(sendEnquiry(IDLE, argument as unknown as FormData)).resolves.toEqual({ outcome: "refused" });
   });

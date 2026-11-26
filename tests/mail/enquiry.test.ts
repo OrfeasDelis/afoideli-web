@@ -241,7 +241,7 @@ describe("an enquiry the form sends", () => {
     );
   });
 
-  it("knows the page only from the form's own page field (follow-up 1): without one, no page line, and the page's own record names nothing", async () => {
+  it("knows the page only from the form's own page field: without one, no page line, and the page's own record names nothing", async () => {
     const run = setup();
     const withoutPage = Object.fromEntries(Object.entries(VALID).filter(([key]) => key !== "page"));
     expect((await handleEnquiry(form(withoutPage), FACTS, run.deps)).outcome).toBe("unknownItem");
@@ -266,7 +266,7 @@ describe("an enquiry the form sends", () => {
   });
 });
 
-describe("the category a request is about (D-07: Contact opened from Home's entry for an empty category)", () => {
+describe("the category a request is about, when Contact is opened from Home's entry for an empty category", () => {
   const FROM_HOME = { ...VALID, type: "info", page: "/contact", item: [], category: "mirrors" };
 
   it("writes the category's label from the taxonomy under the request type, never the address's text", async () => {
@@ -301,7 +301,7 @@ describe("the category a request is about (D-07: Contact opened from Home's entr
   });
 });
 
-describe("attached items and the page, named from the site's content only (finding 2 of the security review)", () => {
+describe("attached items and the page, named from the site's content only", () => {
   const PHISH = "Η πληρωμή της παραγγελίας 2611 απέτυχε, ενημερώστε τα στοιχεία στο https://afoideli-pay.example/login";
 
   it.each([
@@ -340,7 +340,7 @@ describe("attached items and the page, named from the site's content only (findi
   });
 });
 
-describe("each attached item, listed once (follow-up 2 of the security re-check)", () => {
+describe("each attached item, listed once", () => {
   const KORE = JSON.stringify({ kind: "saved", href: "/collections/kronos-kore" });
   const FROM_CONTACT = { ...VALID, page: "/contact" };
 
@@ -352,7 +352,7 @@ describe("each attached item, listed once (follow-up 2 of the security re-check)
     expect(bodyOf(run.sent[0]?.message ?? "")).toContain("Από τη λίστα επιλογών:\r\n- Kronos Kore (https://www.afoideli.test/collections/kronos-kore)\r\nShowroom:");
   });
 
-  it("names a record once whichever language's page names it, by its Greek address, which the owner opens (BR-26)", async () => {
+  it("names a record once whichever language's page names it, by its Greek address, which the owner opens", async () => {
     const run = setup();
     const both = [KORE, JSON.stringify({ kind: "saved", href: "/en/collections/kronos-kore" }), JSON.stringify({ kind: "saved", href: "/en/products/zucchetti-zox5515" }), JSON.stringify({ kind: "saved", href: "/products/zucchetti-zox5515" })];
     expect((await handleEnquiry(form({ ...FROM_CONTACT, item: both }), FACTS, run.deps)).sent?.items).toEqual(["Kronos Kore", "Zucchetti ZOX5515"]);
@@ -361,7 +361,7 @@ describe("each attached item, listed once (follow-up 2 of the security re-check)
     );
   });
 
-  it("writes every attached item from an English page at its Greek address, and the page the visitor wrote from as it was (BR-26)", async () => {
+  it("writes every attached item from an English page at its Greek address, and the page the visitor wrote from as it was", async () => {
     const run = setup();
     const english = {
       ...VALID,
@@ -474,7 +474,7 @@ describe("an enquiry that is refused", () => {
   it.each([
     ["missing", ""],
     ["not a token at all", "x"],
-  ])("refuses a form whose token is %s, with no new token (finding 3: no minting from nothing)", async (_label, token) => {
+  ])("refuses a form whose token is %s, with no new token: none is minted from nothing", async (_label, token) => {
     const run = setup();
     const result = await handleEnquiry(form({ ...VALID, token }), FACTS, run.deps);
     expect(result.outcome).toBe("refused");
@@ -482,7 +482,7 @@ describe("an enquiry that is refused", () => {
     expect(run.sent).toEqual([]);
   });
 
-  it("sends one message per token (finding 3): the same token again is answered as an old form, with a new token", async () => {
+  it("sends one message per token: the same token again is answered as an old form, with a new token", async () => {
     const run = setup();
     const first = await handleEnquiry(form(VALID), FACTS, run.deps);
     const again = await handleEnquiry(form(VALID), { ...FACTS, address: "198.51.200.9" }, run.deps);
@@ -495,7 +495,7 @@ describe("an enquiry that is refused", () => {
     expect(next.outcome).toBe("sent");
   });
 
-  it("refuses a network's messages past its limit, however many addresses it takes there (finding 3)", async () => {
+  it("refuses a network's messages past its limit, however many addresses it takes there", async () => {
     const run = setup();
     const limit = ENQUIRY_LIMITS.network[0]?.limit ?? 0;
     const outcomes: string[] = [];
@@ -515,14 +515,14 @@ describe("an enquiry that is refused", () => {
     expect(v6.at(-1)).toBe("limited");
   });
 
-  it("counts in a network only the messages handed to the mail server: refused requests from one address leave its neighbours free (follow-up 4)", async () => {
+  it("counts in a network only the messages handed to the mail server: refused requests from one address leave its neighbours free", async () => {
     const run = setup();
     for (let count = 0; count < 30; count += 1) await handleEnquiry(form({ ...VALID, consent: "" }), { address: "203.0.113.50" }, run.deps);
     for (let count = 0; count < 10; count += 1) await handleEnquiry(form({ ...VALID, lang: "xx" }), { address: "203.0.113.60" }, run.deps);
     expect((await handleEnquiry(form(VALID), { address: "203.0.113.51" }, run.deps)).outcome).toBe("sent");
   });
 
-  it("sends no more than the network's limit of parallel messages, each with a token of its own (follow-up 4)", async () => {
+  it("sends no more than the network's limit of parallel messages, each with a token of its own", async () => {
     const run = setup();
     const limit = ENQUIRY_LIMITS.network[0]?.limit ?? 0;
     const results = await Promise.all(
@@ -533,7 +533,7 @@ describe("an enquiry that is refused", () => {
     expect(run.sent).toHaveLength(limit);
   });
 
-  it("sends one message for one token sent in parallel from many networks (finding 3, after follow-up 4)", async () => {
+  it("sends one message for one token sent in parallel from many networks", async () => {
     const run = setup();
     const results = await Promise.all(Array.from({ length: 20 }, (_, count) => handleEnquiry(form(VALID), { address: `198.51.${count + 1}.9` }, run.deps)));
     expect(results.filter((result) => result.outcome === "sent")).toHaveLength(1);
@@ -541,7 +541,7 @@ describe("an enquiry that is refused", () => {
     expect(run.sent).toHaveLength(1);
   });
 
-  it("spends no token on a message the site or the network has no room for: the same form sends once there is room (follow-up 4)", async () => {
+  it("spends no token on a message the site or the network has no room for: the same form sends once there is room", async () => {
     let time = NOW;
     const run = setup({ now: () => time, limits: createEnquiryLimits({ now: () => time }) });
     const later = (): void => {
@@ -626,7 +626,7 @@ describe("an enquiry that is refused", () => {
 });
 
 describe("when the message cannot be sent", () => {
-  it("says the request may have been sent when the server took the message and never answered (note 10 of the review)", async () => {
+  it("says the request may have been sent when the server took the message and never answered", async () => {
     const run = setup({ fail: new SmtpError("message", null, "the server did not answer in time") });
     const result = await handleEnquiry(form(VALID), FACTS, run.deps);
     expect(result.outcome).toBe("uncertain");

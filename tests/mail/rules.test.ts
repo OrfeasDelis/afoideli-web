@@ -60,7 +60,7 @@ describe("isEmailAddress", () => {
   });
 });
 
-describe("isSitePath (finding 7 of the security review: the site's own address grammar)", () => {
+describe("isSitePath, the site's own address grammar", () => {
   it("takes the site's own paths", () => {
     for (const path of ["/", "/en", "/contact", "/en/collections/kronos-kore", "/products/zucchetti-zox5515"]) expect(isSitePath(path), path).toBe(true);
   });
@@ -90,7 +90,7 @@ describe("isItemPath", () => {
   });
 });
 
-describe("invisible characters (finding 11 of the security review)", () => {
+describe("invisible characters", () => {
   it("make no name: a name of zero-width or other invisible characters alone is required", () => {
     for (const name of ["\u200B", "\u200B\u200B ", "\u200E\u200F", "\uFEFF", "\u00AD", "\u200D", "\u{E0041}"]) expect(textProblem("name", name), JSON.stringify(name)).toBe("required");
   });

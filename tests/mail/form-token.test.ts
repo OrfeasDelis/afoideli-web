@@ -38,7 +38,7 @@ describe("checkFormToken", () => {
   });
 });
 
-describe("spent tokens (finding 3 of the security review)", () => {
+describe("spent tokens", () => {
   it("takes a token once, until its day is over, and keeps at most its bound", async () => {
     const { createSpentTokens, isTokenShaped } = await import("@/lib/mail/form-token");
     const spent = createSpentTokens({ max: 2, maxAgeMs: 1000 });
