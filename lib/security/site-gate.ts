@@ -1,13 +1,13 @@
 // The site-wide password (docs/agent-api.md, "The site password"): one setting, SITE_ACCESS_PASSWORD_SHA256. Unset, the
-// site is open, as before. Set, every response of the site needs the password, pages and files alike (photographs, the
-// image optimizer, scripts and styles): proxy.ts runs this for every path but /api, which has its own keys. HTTP Basic
+// site is open. Set, every response of the site needs the password, pages and files alike (photographs, the image
+// optimizer, scripts and styles): proxy.ts runs this for every path but /api, which has its own keys. HTTP Basic
 // authentication: any user name, the password's SHA-256 compared in constant time with the configured digest (and with
 // the one-time digest npm run serve sets for its own checks of a new server process, SITE_ACCESS_SUPERVISOR_SHA256); a
 // neutral realm; no login page, no cookie, no session. A right password always passes. A wrong one counts towards a
 // growing lock-out with the same policy as the API's (FAILED_AUTHENTICATION, a guard of its own), which only turns the
 // answer to a wrong password from 401 into 429: it limits no guessing, so the password must be one npm run agent:keygen
-// made. A request without credentials is always a challenge, never a failure, since a browser asks for the password that
-// way.
+// made. A request without credentials is always a challenge, never a failure, since a browser asks for the password
+// that way.
 //
 // The image optimizer fetches the photograph it optimizes through the server's own router with a request of no headers at
 // all (next/dist/server/image-optimizer.js, fetchInternalImage), which cannot carry the visitor's password. So a GET with
@@ -137,7 +137,7 @@ export function createSiteGate(options: SiteGateOptions): SiteGate {
       if (password === null) return CHALLENGE;
       // A wrong password: 429 while its address is locked out (not counted), else counted and challenged. The one that
       // starts a lock-out is challenged too, as the API answers the wrong key that starts one (lib/agent-api/handler.ts),
-      // so that both answer ten wrong attempts 401 and the ones after them 429, as docs/agent-api.md says (BR-20).
+      // so that both answer ten wrong attempts 401 and the ones after them 429, as docs/agent-api.md says.
       const locked = guard.lockedFor(address);
       if (locked > 0) return lockedOut(locked);
       guard.fail(address);

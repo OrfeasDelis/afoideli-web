@@ -1,7 +1,7 @@
-// The health address (CD-06), which proxy.ts answers before the site password, so that an uptime check needs no
-// password: 200 «ok» only when this server process can serve its pages, else 503 and one line of why. The owner's answer
-// of 2026-11-22 keeps the site failing closed: content that fails its check stops every page (lib/content/sources/json.ts
-// keeps the failed load) rather than show part of it, and this is where the server says so. A server in that state
+// The health address, which proxy.ts answers before the site password, so that an uptime check needs no password:
+// 200 «ok» only when this server process can serve its pages, else 503 and one line of why. By the owner's decision the
+// site fails closed: content that fails its check stops every page (lib/content/sources/json.ts keeps the failed load)
+// rather than show part of it, and this is where the server says so. A server in that state
 // stays up and answers every page with an error, so a check of the port alone, or of robots.txt or a photograph, which
 // do not read content, would find nothing wrong.
 //

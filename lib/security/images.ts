@@ -12,8 +12,8 @@ export const IMAGE_FOLDERS: readonly string[] = ["/media/", "/categories/", "/sh
  * The widths next/image may ask the optimizer for (images.deviceSizes and images.imageSizes); any other width answers
  * 400, so each width is one more file per photograph that anyone could make the server produce. Next.js's defaults less
  * 32 (no image is drawn that small), 750 (828 serves the same windows), and 2048 and 3840: of the site's 950 images (871
- * in public/, 79 vendored for the preview route) only two are wider than 2000px (2026-11-19), and the optimizer never
- * enlarges, so a wider file would repeat the photograph. The small widths are the thumbnails' (48, 64), the swatches'
+ * in public/, 79 vendored for the preview route) only two are wider than 2000px, and the optimizer never enlarges, so a
+ * wider file would repeat the photograph. The small widths are the thumbnails' (48, 64), the swatches'
  * (96) and their doubles for sharp screens.
  */
 export const IMAGE_DEVICE_SIZES: readonly number[] = [640, 828, 1080, 1200, 1920];

@@ -23,7 +23,7 @@ export function isApiPath(pathname: string): boolean {
   return pathname === "/api" || pathname.startsWith("/api/");
 }
 
-/** The dotted addresses a route of app/ answers, served as files are: app/robots.ts and, since round 17, app/sitemap.ts. */
+/** The dotted addresses a route of app/ answers, served as files are: app/robots.ts and app/sitemap.ts. */
 export const ROUTE_FILES: readonly string[] = ["/robots.txt", "/sitemap.xml"];
 
 /**
@@ -67,8 +67,8 @@ export function holdsRefusedEscape(mode: RuntimeMode, pathname: string): boolean
 /**
  * Whether a path holds a dot. No page's path does: a record's slug is SLUG_PATTERN's (lib/content/constants.ts) and the
  * site's own pages are plain words, so a dotted path that is no file (isFilePath) is a browser's /favicon.ico or a bot's
- * /.env.local or /wp-login.php. proxy.ts answers it a small Not found rather than render the Not found page for it (BR-11;
- * tests/security/proxy-not-found.test.ts checks every page the site serves).
+ * /.env.local or /wp-login.php. proxy.ts answers it a small Not found rather than render the Not found page, some 200 KB,
+ * for it (tests/security/proxy-not-found.test.ts checks every page the site serves).
  */
 export function isDottedPath(pathname: string): boolean {
   return pathname.includes(".");

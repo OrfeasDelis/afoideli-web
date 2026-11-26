@@ -11,7 +11,7 @@
 // the response's nonce or its hash. Next.js puts the nonce on every script it renders when the request's policy names
 // one, but only while it renders: a page prerendered at build time is sent as it was built, without it. Next's
 // experimental SRI adds integrity attributes to the <script src> tags only, so under script-src 'self' the inline payload
-// is still blocked and React never hydrates (tried on Next.js 16.4.6, 2026-11-19). Hence a nonce per request.
+// is still blocked and React never hydrates (tried on Next.js 16.4.6). Hence a nonce per request.
 
 import { IMAGE_FOLDERS } from "./images.ts";
 import { ROUTE_FILES } from "./paths.ts";
@@ -55,8 +55,8 @@ const HSTS_MAX_AGE_SECONDS = 63_072_000;
 /**
  * The powerful browser features the site never uses, each turned off for its pages and anything they could embed. Only
  * names Chromium recognises (document.featurePolicy.features() in Chromium 153), since it reports any other as an error.
- * Round 17 (A-30): "bluetooth" is left out, since the Chrome this site is checked in reports it as an unrecognised
- * feature on every page; a feature the browser does not recognise is one the policy cannot turn off there either.
+ * "bluetooth" is left out, since Chrome reports it as an unrecognised feature in the console of every page; a feature
+ * the browser does not recognise is one the policy cannot turn off there either.
  */
 const UNUSED_FEATURES: readonly string[] = [
   "accelerometer", "autoplay", "browsing-topics", "camera", "captured-surface-control", "clipboard-read",
@@ -103,7 +103,8 @@ function directives(mode: RuntimeMode, nonce: string): readonly Directive[] {
     // components set a position or a custom property. An attribute cannot carry a nonce, and a hash per attribute value
     // would need 'unsafe-hashes' and a list of every value. CSS cannot run script, so this is the one relaxation.
     ["style-src-attr", [UNSAFE_INLINE]],
-    // Images from this origin, and the data: images of the design system's check marks (bundle.css, .ad-check).
+    // Images from this origin, and the data: images of the ticks the stylesheet draws in checked boxes (.ad-check,
+    // .ad-consent).
     ["img-src", [SELF, "data:"]],
     // Manrope, self-hosted through next/font/local.
     ["font-src", [SELF]],
@@ -123,9 +124,9 @@ function directives(mode: RuntimeMode, nonce: string): readonly Directive[] {
 }
 
 /**
- * The policy of one page response, with its nonce. upgrade-insecure-requests is left out: the demo is served over plain
- * http, on localhost and on the machine's address in the local network, and on the latter Chromium upgrades every image
- * and script request to https, which nothing answers (tried 2026-11-19). It belongs to an HTTPS host, where the site's
+ * The policy of one page response, with its nonce. upgrade-insecure-requests is left out: the local review copy is served
+ * over plain http, on localhost and on the machine's address in the local network, and on the latter Chromium upgrades
+ * every image and script request to https, which nothing answers. It belongs to an HTTPS host, where the site's
  * same-origin addresses gain nothing from it.
  */
 export function contentSecurityPolicy(mode: RuntimeMode, nonce: string): string {
@@ -173,7 +174,7 @@ export const API_HEADERS: readonly HeaderEntry[] = [
 /**
  * The policy of every file in public/'s folders of photographs, logos and documents (which the agent API can add to), of
  * the build's own files under /_next/static/ (and of what Next.js answers there for a file it does not have: an HTML page
- * with inline scripts, BR-21), of the image optimizer's answers, of robots.txt and the sitemap, and of proxy.ts's own
+ * with inline scripts), of the image optimizer's answers, of robots.txt and the sitemap, and of proxy.ts's own
  * answers about files: opened on its own, such a file is a document that may load nothing and run nothing (an SVG can
  * carry script), in a sandbox. Shown as a picture in a page, or loaded by a page as its script, style or font, it is no
  * document, and the page's policy alone applies.
