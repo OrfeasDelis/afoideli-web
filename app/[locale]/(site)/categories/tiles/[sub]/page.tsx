@@ -13,7 +13,8 @@ export function generateStaticParams() {
 
 type TileSubProps = { params: Promise<{ locale: string; sub: string }> };
 
-// Round 17 (D-07): a look that holds nothing has no page until its first record.
+// A look that holds nothing has no page until its first record: by the owner's decision an empty sub-category is
+// hidden.
 const isSub = async (sub: string): Promise<boolean> => tileSubs("el").some((entry) => entry.id === sub) && (await subShown("el"))("tiles", sub);
 
 export async function generateMetadata({ params }: TileSubProps): Promise<Metadata> {

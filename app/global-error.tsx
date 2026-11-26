@@ -2,9 +2,9 @@
 import { manrope } from "@/app/fonts";
 import { GLOBAL_ERROR_COPY, GlobalErrorView } from "@/components/pages/GlobalErrorView";
 
-// When the root layout itself fails, Next.js shows this document in its place (round 17, R-22): Greek, with the English
-// beside it (components/pages/GlobalErrorView.tsx). It imports no stylesheet: one imported here could reach every
-// page after the site's own and change their order, so the page is plain text and a button, in the site's font.
+// When the root layout itself fails, Next.js shows this document in its place: Greek, with the English beside it
+// (components/pages/GlobalErrorView.tsx). It imports no stylesheet: a stylesheet import here could reach every page
+// after the site's own and change their order, so the page is plain text and a button, in the site's font.
 export default function GlobalError({ retry }: { readonly error: unknown; readonly retry: () => void; readonly reset: () => void }) {
   return (
     <html lang="el" className={manrope.variable}>

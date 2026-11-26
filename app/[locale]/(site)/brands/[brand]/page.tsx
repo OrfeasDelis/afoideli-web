@@ -8,10 +8,10 @@ import { pageMeta } from "@/components/pages/page-titles";
 import { getBrand } from "@/lib/content";
 import { pathFor } from "@/lib/content/routes";
 
-// A page for every brand record the content layer serves at this stage, so a new brand record has its page with no code.
-// Every brand page is its record's, in the review stage as at the production stage (round 17, wave 8: RD-06, CN-07, the
-// owner's answer of 2026-11-22); the design system's demo dataset draws none. Any other slug, a record the stage hides
-// among them, is Not found.
+// A page for every brand record the content layer serves at this stage, so a new brand record has its page with no
+// code. Every brand page is its record's, in the review stage as at the production stage, by the owner's decision that
+// the review shows what launches; the design package's demo dataset draws none. Any other slug, a record the stage
+// hides among them, is Not found.
 export async function generateStaticParams() {
   return (await brandPageSlugs()).map((brand) => ({ brand }));
 }

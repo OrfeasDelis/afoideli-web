@@ -9,8 +9,8 @@ import { pagePath } from "@/lib/content/routes";
 
 type PrivacyProps = { params: Promise<{ locale: string }> };
 
-// The Privacy page (round 17, R-35) is the owner's notice from its content record: Not found until the record holds a
-// section, so that nothing shows, or is linked, before the owner supplies the text.
+// The Privacy page is the owner's notice from its content record: Not found until the record holds a section, so that
+// nothing shows, or is linked, before the owner supplies the text.
 async function notice(locale: string) {
   const page = await getPage(pageLocale(locale), "privacy");
   return page !== null && page.sections.length > 0 ? page : null;

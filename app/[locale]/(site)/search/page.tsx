@@ -7,8 +7,8 @@ import { pageMeta } from "@/components/pages/page-titles";
 import { readQuery, searchResults } from "@/components/pages/search-results";
 import { SearchResultsView } from "@/components/pages/SearchResultsView";
 
-// The search's results page (BR-02, wave 8): every match of ?q=…, matched on the server from the same document the header's
-// field loads (components/pages/search-results.ts). A page of results is never indexed, whatever the stage.
+// The search's results page: every match of ?q=…, matched on the server from the same document the header's field loads
+// (components/pages/search-results.ts). A page of results is never indexed, whatever the stage.
 type SearchProps = { params: Promise<{ locale: string }>; searchParams: Promise<{ q?: string | string[] }> };
 
 export async function generateMetadata({ params }: Pick<SearchProps, "params">): Promise<Metadata> {

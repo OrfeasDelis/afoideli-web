@@ -8,15 +8,16 @@ import { pageLocale } from "@/components/pages/page-locale";
 import { naturalMaterialSubTitle, pageMeta } from "@/components/pages/page-titles";
 import { category } from "@/lib/content/taxonomy";
 
-// The natural materials' sub-categories of the taxonomy (round 17, wave 6: terrazzo moved under Natural materials, so
-// «Φυσικό terrazzo» has a page of its own, as the tile looks and the sanitary ware do).
+// The natural materials' sub-categories of the taxonomy («Φυσικό terrazzo», «Επιφάνειες»), each a page of its own, as
+// the tile looks and the sanitary ware have.
 export function generateStaticParams() {
   return (category("natural-materials", "el")?.subs ?? []).map((sub) => ({ sub: sub.id }));
 }
 
 type NaturalMaterialsSubProps = { params: Promise<{ locale: string; sub: string }> };
 
-// Round 17 (D-07): a natural material that holds nothing has no page until its first record.
+// A natural material that holds nothing has no page until its first record: by the owner's decision an empty
+// sub-category is hidden.
 const isServed = async (sub: string): Promise<boolean> => subCategoryLabel("natural-materials", sub, "el") !== undefined && (await subShown("el"))("natural-materials", sub);
 
 export async function generateMetadata({ params }: NaturalMaterialsSubProps): Promise<Metadata> {

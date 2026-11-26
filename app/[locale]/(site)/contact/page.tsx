@@ -19,7 +19,8 @@ export default async function ContactPage({ params, searchParams }: ContactProps
   const locale = pageLocale((await params).locale);
   setRequestLocale(locale);
   const [site, showrooms, query] = await Promise.all([getSite(locale), listShowrooms(locale), searchParams]);
-  // The request type, showroom and category the address presets (contactPath; D-07), each one the site offers.
+  // The request type, showroom and category the address presets (contactPath, lib/content/routes.ts: Home's tile of an
+  // empty category leads here with its category), each one the site offers.
   const preset = contactPreset(query, showrooms.items.map((room) => room.id), locale);
   return <ContactView showrooms={showrooms.items} company={site.company} preset={preset} />;
 }

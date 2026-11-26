@@ -7,10 +7,10 @@ import { collectionPageHref } from "@/components/pages/nav";
 import { pageLocale } from "@/components/pages/page-locale";
 import { pageMeta } from "@/components/pages/page-titles";
 
-// Every collection page is the one template: each served collection record and each demo collection, so adding a record
-// adds a page with no code (round 13, task B); any other slug is Not found (an old address is redirected by
-// content/site/redirects.json before any route, round 17, wave 8, CN-25). Round 15: the page also receives the other
-// collections of its category, which the tile layout offers at its foot. Round 17: every page in Greek and in English.
+// Every collection page is the one template (components/templates/collection), for each collection record the content
+// layer serves, so adding a record adds a page with no code; any other slug is Not found (an old address is redirected
+// by content/site/redirects.json before any route). The page also receives the other collections of its category, which
+// the tile, fittings and kitchen layouts offer at their foot. Every page is served in Greek and in English.
 export async function generateStaticParams() {
   return (await collectionPageSlugs()).map((collection) => ({ collection }));
 }

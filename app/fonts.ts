@@ -1,11 +1,11 @@
-// The single next/font/local definition (SITE_PLAN.md 4.1 and 4.2, step 1.4; deviation 10 in 3.8): the five
-// files of the vendored design system, each with the weight and style tokens.json gives it, in its order.
-// next/font emits and preloads the files, declares their faces with display swap (the system names none) and
-// adds its own metric-matched fallback face; no other fallback is listed, so no family name is written outside
-// design-system/. app/[locale]/layout.tsx sets `variable` on <html>, where --font-sans in
-// design-system/generated/tokens.css reads it first. next/font takes literals only, so the paths repeat
-// tokens.json and the variable repeats FONT_VARIABLE of scripts/build-tokens.ts; tests/app/fonts.test.ts keeps
-// them equal.
+// The single next/font/local definition: the five font files of the original design package
+// (design-system/vendor/fonts), each with the weight and style the package's tokens.json gives it, in its order. The
+// fonts load through next/font rather than the package's own @font-face rules, so that the files are preloaded and a
+// metric-matched fallback face is added; next/font declares the faces with display swap (the package names none) and no
+// other fallback is listed, so no family name is written outside design-system/. app/[locale]/layout.tsx sets
+// `variable` on <html>, where the tokens' --font-sans (styles/tokens.css) reads it first. next/font takes literals
+// only, so the paths repeat tokens.json and the variable repeats the name the tokens read; tests/app/fonts.test.ts
+// keeps them equal.
 import localFont from "next/font/local";
 
 export const manrope = localFont({

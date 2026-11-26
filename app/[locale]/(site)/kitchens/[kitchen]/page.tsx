@@ -6,10 +6,11 @@ import { isCompositionCategory } from "@/components/pages/compositions";
 import { compositionPlace } from "@/components/pages/product-pages";
 import { listProducts } from "@/lib/content";
 
-// Kover Kitchen Outdoor, once the one kitchen page, built from the design system's demo dataset, was retired by the owner
-// (round 17, A-22); content/site/redirects.json leads its old address to the kitchens category (wave 8, CN-25).
+// This route only redirects: a kitchen composition has no page of its own, and its address here leads to its place on
+// its collection page. The retired demo kitchen, Kover Kitchen Outdoor, is led to the kitchens category by
+// content/site/redirects.json, before any route.
 
-/** The compositions of the content records (compositions.ts): they once had pages here. */
+/** The compositions of the content records (components/pages/compositions.ts), whose addresses this route redirects. */
 async function compositionSlugs(): Promise<readonly string[]> {
   const lists = await Promise.all(categoryIds().filter(isCompositionCategory).map(async (category) => (await listProducts("el", { category })).items));
   return lists.flat().filter((card) => card.collection !== null).map((card) => card.slug);

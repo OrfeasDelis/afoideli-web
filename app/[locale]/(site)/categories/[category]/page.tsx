@@ -6,8 +6,8 @@ import { categoryHref, categoryIds, isCategory } from "@/components/pages/nav";
 import { pageLocale } from "@/components/pages/page-locale";
 import { categoryTitle, pageMeta } from "@/components/pages/page-titles";
 
-// Every category of the taxonomy (content/taxonomy/categories.json) has its page, so a category the taxonomy adds has one
-// with no code (round 17, R-11); any other address is Not found.
+// Every category of the taxonomy (content/taxonomy/categories.json) has its page, so a category the taxonomy adds has
+// one with no code; any other address is Not found.
 export function generateStaticParams() {
   return categoryIds().map((category) => ({ category }));
 }

@@ -7,7 +7,7 @@ import { sanitarySubHref, sanitarySubs, type SanitarySub } from "@/components/pa
 import { pageLocale } from "@/components/pages/page-locale";
 import { pageMeta, sanitarySubTitle } from "@/components/pages/page-titles";
 
-// The sanitary ware's sub-categories of the taxonomy (round 17, R-11).
+// The sanitary ware's sub-categories of the taxonomy.
 export function generateStaticParams() {
   return sanitarySubs().map((sub) => ({ sub }));
 }
@@ -16,7 +16,10 @@ function isSub(value: string): value is SanitarySub {
   return sanitarySubs().includes(value);
 }
 
-/** Round 17 (D-07): a sanitary ware that holds nothing has no page until its first record. */
+/**
+ * A sanitary ware that holds nothing has no page until its first record: by the owner's decision an empty sub-category
+ * is hidden.
+ */
 async function isServed(value: string): Promise<boolean> {
   return isSub(value) && (await subShown("el"))("sanitary", value);
 }

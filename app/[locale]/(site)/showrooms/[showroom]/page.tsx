@@ -29,7 +29,7 @@ export default async function ShowroomPage({ params }: ShowroomProps) {
   const [room, all] = await Promise.all([getShowroom(locale, showroom), listShowrooms(locale)]);
   if (room === null) notFound();
   const other = all.items.find((entry) => entry.id !== room.id) ?? null;
-  // Round 17 (D-11): the showroom's structured data, for a published record only (ShowroomStructuredData.tsx).
+  // The showroom's structured data (schema.org Store), for a published record only (ShowroomStructuredData.tsx).
   return (
     <>
       <ShowroomStructuredData room={room} locale={locale} />

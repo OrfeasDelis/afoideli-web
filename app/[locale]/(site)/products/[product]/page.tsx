@@ -9,10 +9,11 @@ import { compositionPlace, loadProductPage, OCTO_X_SLUG, productPageSlugs } from
 import { getCollection } from "@/lib/content";
 import { pathFor } from "@/lib/content/routes";
 
-// Every product page is the one sheet (round 14, task E): each product record the content layer lists and each demo
-// product, so adding a record adds a page with no code. A kitchen composition has no page of its own: its address leads to
-// its place on its collection's page (compositions.ts), as Octo X's address leads to its configurator on its collection
-// page (D-09). Any other slug is Not found. Round 17: every page in Greek and in English.
+// Every product page is the one sheet (components/templates/product): each product record the content layer lists and
+// each demo product of the review stage, so adding a record adds a page with no code. A kitchen composition has no page
+// of its own: its address leads to its place on its collection's page (components/pages/compositions.ts), as Octo X's
+// address leads to its configurator, which stands on its collection page by the owner's decision. Any other slug is Not
+// found. Every page is served in Greek and in English.
 export async function generateStaticParams() {
   return (await productPageSlugs()).map((product) => ({ product }));
 }
@@ -32,8 +33,8 @@ export default async function ProductPage({ params }: ProductProps) {
   setRequestLocale(locale);
   const place = await compositionPlace(product, locale);
   if (place !== null) permanentRedirect(place);
-  // Octo X's configurator stands on its collection page (D-09): the product address leads to that section, and only
-  // while the collection is served, so a held-back Octo X answers Not found here as its collection page does.
+  // Octo X's configurator stands on its collection page: the product address leads to that section, and only while the
+  // collection is served, so a held-back Octo X answers Not found here as its collection page does.
   if (product === OCTO_X_SLUG) {
     if ((await getCollection(locale, OCTO_X_SLUG)) === null) notFound();
     permanentRedirect(`${collectionPageHref(OCTO_X_SLUG, locale)}#configurator`);
