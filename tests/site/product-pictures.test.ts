@@ -1,6 +1,7 @@
-// SITE_PLAN.md 3.6, item 13 and M-13: what a product's view hands the gallery and the finish group. A photograph the
+// components/site/product-pictures.ts: what a product's view hands the gallery and the finish group. A photograph the
 // record declares without a file has no frame in the gallery, so the positions that finishes name are moved up to match;
-// a finish whose photograph is missing then shows none. Swatches are the manufacturer's images or nothing.
+// a finish whose photograph is missing then shows none. Swatches are the manufacturer's images or nothing: the content
+// rules forbid painting a flat colour in place of a maker's material image.
 import { describe, expect, it } from "vitest";
 import { productPictures, SWATCH_PIXELS } from "@/components/site/product-pictures";
 import type { ImageView, OptionView } from "@/lib/content";

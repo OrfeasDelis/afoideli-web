@@ -1,9 +1,8 @@
-// Round 17, wave 8 (CN-15; the owner's answer of 22 November: «Κλείστε ραντεβού» / "Book a visit" for every visit,
-// «Αίτημα» / "Enquiry" throughout): one action, one name in each language. Every link or button that leads a visitor to
-// book a showroom visit reads «Κλείστε ραντεβού» / "Book a visit" (the footer's and Home's «↗» kept where the design draws
-// it), where five wordings stood; and where the Greek names the enquiry («αίτημα» in any of its forms) the English names it
-// "enquiry", never "request". The system's own words that messages replace are noted in messages/register.json, which the
-// parity tests read (tests/parity/dictionary.test.ts).
+// One action, one name in each language, by the owner's decision. Every link or button that leads a visitor to book a
+// showroom visit reads «Κλείστε ραντεβού» / "Book a visit" (with a «↗» where the design draws one), and where the Greek
+// names the enquiry («αίτημα» in any of its forms) the English names it "enquiry", never "request". The original design
+// package's own words that the messages replace are noted in messages/register.json, which the parity tests read
+// (tests/parity/dictionary.test.ts).
 import { describe, expect, it } from "vitest";
 import el from "../../messages/el.json";
 import en from "../../messages/en.json";
@@ -33,8 +32,8 @@ const VISIT_ACTIONS: ReadonlyMap<string, string> = new Map([
 ]);
 
 /**
- * Strings whose Greek names the enquiry and whose English keeps "request": none on the site's pages. The design system's
- * demonstration form shows its notices only on the preview route, which stands as the system wrote it (CLAUDE.md 1).
+ * Strings whose Greek names the enquiry and whose English keeps "request": none on the site's pages. The original design
+ * package's demonstration form shows these notices on the preview route only, which keeps the original's words.
  */
 const PREVIEW_ONLY: ReadonlySet<string> = new Set(["tpl.enquiryForm.demoSummary", "tpl.enquiryForm.demoSummaryAbout"]);
 

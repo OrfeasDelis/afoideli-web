@@ -1,4 +1,4 @@
-// The interface text in both languages (round 17: the site launches in Greek and English). messages/el.json and
+// The interface text in both languages, since the site is served in Greek and in English. messages/el.json and
 // messages/en.json hold the same keys in the same order, every value a non-empty string; a message names the same
 // {arguments} and the same <tags> in both, so no value the page passes is lost in one language; and the English file
 // holds no Greek letter, but for the Greek language's own name, which the language switch reads to a visitor in Greek.

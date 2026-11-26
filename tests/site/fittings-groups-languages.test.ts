@@ -1,6 +1,6 @@
-// The fittings layout groups a collection's products by the use their type line names (round 15). The rule reads Greek
-// and English words (round 17), so an English page groups every product of the real taps records exactly as the Greek
-// page does: the same groups, in the same order, holding the same products.
+// The fittings layout (components/templates/collection/fittings/model.ts) groups a collection's products by the use their
+// type line names. The rule reads Greek and English words, so an English page groups every product of the real taps
+// records exactly as the Greek page does: the same groups, in the same order, holding the same products.
 import { describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 

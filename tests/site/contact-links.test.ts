@@ -1,6 +1,6 @@
-// Round 17, wave 8b (Weight): the phone and email links of the site's views (Contact, the showroom pages and cards, the
-// enquiry's contacts, the error page shown without the frame) have their home outside the design system's demo adapters,
-// which go at launch; the adapters take them from here, so both write a phone and an address the same way.
+// components/site/contact-links.ts: the phone and email links of the site's views (Contact, the showroom pages and cards,
+// the enquiry's contacts, the error page shown without the frame). The component gallery's adapters take them from the
+// same module, so the site and the gallery write a phone and an address the same way.
 import { describe, expect, it } from "vitest";
 import { emailLink, phoneLink } from "@/components/site/contact-links";
 

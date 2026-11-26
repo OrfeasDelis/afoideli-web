@@ -1,4 +1,4 @@
-// The page's language (round 17): Greek or English, read from the route's [locale] segment or from next-intl. Any other
+// The page's language: Greek or English, read from the route's [locale] segment or from next-intl. Any other
 // value is never taken for a language: a page and its metadata answer Not found (pageLocale), and code that is handed a
 // language it cannot name fails at once (asLocale) rather than show a page in the wrong one.
 import { describe, expect, it, vi } from "vitest";

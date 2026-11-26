@@ -1,4 +1,4 @@
-// The site's message files stay on the server (round 17): next-intl gives client components their words through the
+// The site's message files stay on the server: next-intl gives client components their words through the
 // provider, so no client component may import the message files, or the server's translator over them
 // (components/pages/messages.ts), which would put both files, every word of both languages, in the browser's bundle.
 // A client component's value imports go into the bundle with everything they import in turn; type-only imports are

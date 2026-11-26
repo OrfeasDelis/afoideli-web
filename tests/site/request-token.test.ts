@@ -1,5 +1,7 @@
-// The clay behind the request areas (DECISIONS.md round 8 approval): its value must keep the text and control contrast
-// the design system's tokens promise on a light ground.
+// The clay behind the request areas (--site-color-surface-request in styles/tokens.css): one warm tone beyond the
+// palette, by the owner's decision, used as a surface only. Its value must keep the contrast the palette gives on a light
+// ground: ink text at 7:1, secondary text at WCAG AA's 4.5:1 and a control's border at 3:1. The base colours are read
+// from the original design package's tokens (design-system/vendor/tokens.json).
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 
