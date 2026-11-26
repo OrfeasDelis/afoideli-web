@@ -1,12 +1,12 @@
 // The Swatch preview (design-system/vendor/components/Swatch/preview.html): a swatch in each state (default, hover,
 // focus, selected, confirmed unavailable, unknown) and size, then four groups of real colours and textures, and Fantini
-// Nostromo's ten finishes by name, since no manufacturer images were supplied. The groups are the ported SwatchGroup,
-// live; the names group is its plain segmented control, named by its legend, which repeats the choice (DECISIONS.md
-// 1.9), and its caption follows the group. The unknown option's note is the site's «Κατόπιν ερωτήματος» in the page's
-// language; the other labels, legends and notes are the preview's own, in its Greek. Each swatch of the states row sits
-// alone in a radio group of its own, to show one state or size, so it has nothing to choose between, as in the system's
-// preview, whose script binds only the groups; the caption under the row says that here they do nothing (CLAUDE.md,
-// section 4).
+// Nostromo's ten finishes by name, since no manufacturer images were supplied. The groups are the site's SwatchGroup,
+// live; the names group is its plain segmented control, named by its legend, which repeats the choice, and its caption
+// follows the group. The unknown option's note is the site's «Κατόπιν ερωτήματος» in the page's language; the other
+// labels, legends and notes are the preview's own, in its Greek. Each swatch of the states row sits alone in a radio
+// group of its own, to show one state or size, so it has nothing to choose between, as in the package's preview, whose
+// script binds only the groups; the caption under the row says that here they do nothing: the content rules want every
+// control to work or to state its limitation next to it.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { Swatch, SwatchGroup } from "@/components/ui/Swatch";

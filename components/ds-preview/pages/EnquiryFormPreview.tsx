@@ -1,8 +1,8 @@
 // The EnquiryForm preview (design-system/vendor/components/EnquiryForm/preview.html): the live form opened from the
 // saved list, with the preview's own panel of attached selections beside it, then the error state and the demo
-// submission. The system's preview submits those two forms by script as it loads; here they wait for the visitor, since
-// the port changes state only through a visitor's actions (or prefillEnquiry), and a scripted submit would move focus
-// as the page opens. A caption under each says what to do to see the state.
+// submission. The package's preview submits those two forms by script as it loads; here they wait for the visitor,
+// since the form changes state only through a visitor's actions (or prefillEnquiry), and a scripted submit would move
+// focus as the page opens. A caption under each says what to do to see the state.
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
@@ -14,7 +14,7 @@ import { highlineGallery, pierreViveMaterial } from "../demo/records";
 import { Column, DemoTitle, gap, PreviewMain } from "../parts";
 import type { PreviewPageProps } from "../types";
 
-/** The size bundle.css draws an attached selection's thumbnail at (.ad-context__item img). */
+/** The size the stylesheet draws an attached selection's thumbnail at (.ad-context__item img). */
 const CONTEXT_THUMBNAIL = 56;
 
 /** The preview's two attached selections: the image, the name and the selection line (its own copy). */

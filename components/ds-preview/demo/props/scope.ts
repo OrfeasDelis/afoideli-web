@@ -1,12 +1,12 @@
-// tpl.scope's arguments as SetScope's props (step 1.7): the three groups of the system's SetScope, each item in the
-// page's language as L() reads it (an item written in Greek only reads in Greek on English pages, as the preview's
-// labelled faucet template does).
+// tpl.scope's arguments as SetScope's props: the three groups of the package's SetScope, each item in the page's
+// language as L() reads it (an item written in Greek only reads in Greek on English pages, as the preview's labelled
+// faucet template does).
 import * as z from "zod";
 import type { SetScopeProps } from "@/components/ui/SetScope";
 import { localize } from "../data";
 import { LangOption } from "../schemas";
 
-/** The system's ScopeItem (components/index.d.ts): Greek, and English when given. */
+/** The package's ScopeItem (design-system/vendor/components/index.d.ts): Greek, and English when given. */
 const ScopeItem = z.strictObject({ el: z.string(), en: z.string().optional() });
 
 const ScopeArgs = z.tuple([

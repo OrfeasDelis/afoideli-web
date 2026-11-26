@@ -1,10 +1,10 @@
 // The FilterBar preview (design-system/vendor/components/FilterBar/preview.html): the demo's five collections filtered
-// four ways, each a listing of its own: live; with Kronos and outdoor use applied and the «Χρήση» popover opened, as the
-// preview's script opens it; with an empty result; and on a 390px phone with the sheet open. The preview's selections
-// are FilterBar's preview-only defaultSelection; each listing keeps the system grid's own columns, where the preview
-// widens it to five, three or one to fit its frame. Between the last two, the listing footer for long lists is the
-// preview's own markup (a static count, a progress bar and «Εμφάνιση 24 ακόμη»), since pagination is deferred
-// (SITE_PLAN.md 6) and no port draws it; its button loads nothing, so the caption says so. The phone shows its sheet
+// four ways, each a listing of its own: live; with Kronos and outdoor use applied and the «Χρήση» popover opened, as
+// the preview's script opens it; with an empty result; and on a 390px phone with the sheet open. The preview's
+// selections are FilterBar's preview-only defaultSelection; each listing keeps the grid's own columns, where the
+// preview widens it to five, three or one to fit its frame. Between the last two, the listing footer for long lists is
+// the preview's own markup (a static count, a progress bar and «Εμφάνιση 24 ακόμη»), since pagination of long listings
+// is deferred and no component draws it; its button loads nothing, so the caption says so. The phone shows its sheet
 // open, so its «Φίλτρα» has nothing to open until the sheet is closed; a caption under the phone says so.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";

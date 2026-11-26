@@ -1,7 +1,8 @@
 // The ModelCard preview (design-system/vendor/components/ModelCard/preview.html): three bathroom models with their
 // function lines, four of Pierre Vive's decors (one card per design), then the media rules and states: a drawing
 // contained on stone, hover, an availability note, and a missing image with a long Greek name. The facts, the status
-// line and the stress cases are the preview's own copy, in its Greek; units take a non-breaking space (CLAUDE.md).
+// line and the stress cases are the preview's own copy, in its Greek; units take a non-breaking space (the content
+// rules).
 import type { ReactElement } from "react";
 import { ModelCard } from "@/components/ui/ModelCard";
 import { required } from "../demo/data";

@@ -1,9 +1,8 @@
-// The overlays page's views (step 1.9), built from the vendored demo data, review material only (SITE_PLAN.md 2.10), as
-// step 3's data layer will build a page's views: every string in the page's language, every link final. Like the
-// system's previews, the page links its sections, cards and actions to "#", which is not a page of the site, so the
-// saved list keeps what its cards save for the page's lifetime only. The demo's helpers are the preview route's
-// (components/ds-preview/demo): brand names, images at the addresses their vendored files are served at, the showrooms'
-// phones and the search index.
+// The overlays page's views, built from the design package's demo data (review material only), as the content layer
+// builds a page's views: every string in the page's language, every link final. Like the package's previews, the page
+// links its sections, cards and actions to "#", which is not a page of the site, so the saved list keeps what its cards
+// save for the page's lifetime only. The demo's helpers are the preview route's (components/ds-preview/demo): brand
+// names, images at the addresses their vendored files are served at, the showrooms' phones and the search index.
 import type { FilterFacet } from "@/components/ui/FilterBar";
 import type { HeaderLink } from "@/components/ui/SiteHeader";
 import type { ImageView } from "@/components/ui/types";
@@ -11,10 +10,10 @@ import type { Locale } from "@/i18n/routing";
 import { demoImage } from "./demo/assets";
 import { brandName, byId, demo, localize, required } from "./demo/data";
 
-/** The drawers' ids, which the header's buttons name, as the layout will name them (step 5). */
+/** The drawers' ids, which the header's buttons name. */
 export const OVERLAY_IDS = { drawerId: "nav", searchId: "search", listId: "saved-list" } as const;
 
-/** Where every link of the page leads, as the system's previews link. */
+/** Where every link of the page leads, as the package's previews link. */
 export const PREVIEW_HREF = "#";
 
 /** This page in each language: the previews link the language switch to "#" too. */

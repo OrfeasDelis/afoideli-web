@@ -2,7 +2,7 @@
 // confirmation, the empty list and its note, beside the saved-list drawer open in its preview form with three saved
 // items. As the preview's A.store.add does, the three are saved once the page has loaded: an exact selection, a model
 // and a programme, each with its image at the address its vendored file is served at. The three toggles work as the
-// system's do: «Not saved» and «Focus» save Pierre Vive and Kore, under the preview's own ids, into the drawer beside
+// package's do: «Not saved» and «Focus» save Pierre Vive and Kore, under the preview's own ids, into the drawer beside
 // them; «Saved» is Highline's, pressed once the page has saved it, and lets go when Highline is removed. Everything the
 // page saves links to "#", as the previews link, so the saved list keeps it for the page's lifetime only. The drawer's
 // «Αίτημα για τις επιλογές» leads to "#" too, since the page has no enquiry form, so the note under the toggles says

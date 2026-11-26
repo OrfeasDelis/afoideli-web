@@ -1,12 +1,12 @@
-// What the preview route shows (SITE_PLAN.md 3.4 and 4.4, step 1.10): one page per component of the design system,
-// reproducing its own preview (design-system/vendor/components/<Name>/preview.html), and the overlays fixture of step
-// 1.9. Each entry carries the group and the subtitle that the system's preview card gives it (its @dsCard comment), for
-// the page's heading and the index. Cover and the five proof layouts are reference material and have no page. The
-// preview route is not a site page: listRoutes, the sitemap and the content routes never include it, so its addresses
-// are built here rather than by lib/content/routes.ts.
+// What the preview route shows: one page per component of the original design package (design-system/vendor),
+// reproducing its own preview (design-system/vendor/components/<Name>/preview.html) with the site's components, and the
+// overlays fixture (OverlaysPreview.tsx). Each entry carries the group and the subtitle that the package's preview card
+// gives it (its @dsCard comment), for the page's heading and the index. Cover and the five proof layouts are reference
+// material and have no page. The preview route is not a site page: listRoutes, the sitemap and the content routes never
+// include it, so its addresses are built here rather than by lib/content/routes.ts.
 import { routing, type Locale } from "@/i18n/routing";
 
-/** The groups of the system's preview cards, in the order the index lists them, then the route's own fixture. */
+/** The groups of the package's preview cards, in the order the index lists them, then the route's own fixture. */
 export const PREVIEW_GROUPS = ["Brand", "Layout", "Navigation", "Catalogue", "Product detail", "Editorial", "Actions", "Fixtures"] as const;
 export type PreviewGroup = (typeof PREVIEW_GROUPS)[number];
 
@@ -16,11 +16,11 @@ export interface PreviewInfo {
   /** The component's name, which titles its page. */
   readonly title: string;
   readonly group: PreviewGroup;
-  /** What the preview shows, in the system's words (its card's subtitle). */
+  /** What the preview shows, in the package's words (its card's subtitle). */
   readonly subtitle: string;
 }
 
-/** The 24 components of the design system, as its preview cards present them, then the overlays fixture. */
+/** The 24 components of the design package, as its preview cards present them, then the overlays fixture. */
 export const PREVIEW_CATALOGUE = [
   { name: "logo", title: "Logo", group: "Brand", subtitle: "Greek and Latin lockups, clear space, minimum size, backgrounds" },
   { name: "footer", title: "Footer", group: "Layout", subtitle: "Ink footer: paper logo, products, company, both showrooms, the letterhead's short rule above the URL" },

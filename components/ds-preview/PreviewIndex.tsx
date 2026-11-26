@@ -1,6 +1,7 @@
-// The preview route's index, /ds-preview (step 1.10): every preview of the catalogue by the group of the system's
-// preview cards, each linked in the page's language with the card's subtitle, and the index in the other language.
-// The route renders it only while previews are on, and never indexes it.
+// The preview route's index, /ds-preview: every preview of the catalogue, by the groups of the original design
+// package's preview cards, each linked in the page's language with the card's subtitle, and the index in the other
+// language. The route renders it only while previews are on (DS_PREVIEW, lib/env.ts, which must be off in the
+// production stage, since the gallery shows review-only supplier imagery), and never indexes it.
 import Link from "next/link";
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";

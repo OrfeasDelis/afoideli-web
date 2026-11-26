@@ -1,15 +1,15 @@
-// tpl.modelCard's arguments as ModelCard's props (step 1.7). The template takes the system's Model and its options; the
-// card takes resolved view data: the model's id (the saved list's key, step 1.9), the brand's name and, after it, what
-// the model belongs to (the template joins the model's programme and its collection's name), the function line in the
-// page's language, the image as a view with its mode, and a final address. The template's sel option only feeds the
-// save button's data-ad-save hook, and no fixture gives it, so it is not read.
+// tpl.modelCard's arguments as ModelCard's props. The template takes the package's Model and its options; the card
+// takes resolved view data: the model's id (the saved list's key), the brand's name and, after it, what the model
+// belongs to (the template joins the model's programme and its collection's name), the function line in the page's
+// language, the image as a view with its mode, and a final address. The template's sel option only feeds the save
+// button's data-ad-save hook, and no fixture gives it, so it is not read.
 import * as z from "zod";
 import type { ModelCardProps } from "@/components/ui/ModelCard";
 import { brandName, demo, localize } from "../data";
 import { demoImage } from "../assets";
 import { Lang, Localized, PreviewState } from "../schemas";
 
-/** The fields of the system's Model that tpl.modelCard reads. */
+/** The fields of the package's Model that tpl.modelCard reads. */
 const DemoModel = z.object({
   id: z.string(),
   name: z.string(),

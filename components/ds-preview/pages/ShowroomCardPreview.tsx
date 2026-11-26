@@ -1,7 +1,7 @@
-// The ShowroomCard preview (design-system/vendor/components/ShowroomCard/preview.html): both showrooms side by side, with
-// the details the system recorded from afoideli.gr. «Κλείστε ραντεβού» is the system's enquiry button, which the
-// system's preview answers with its demo toast; the page has no enquiry form, so here it does nothing, and the caption
-// under the cards says so, naming it as the cards label it.
+// The ShowroomCard preview (design-system/vendor/components/ShowroomCard/preview.html): both showrooms side by side,
+// with the details the design package recorded from afoideli.gr. «Κλείστε ραντεβού» is the enquiry button
+// (EnquiryAction), which the package's preview answers with its demo toast; the page has no enquiry form, so here it
+// does nothing, and the caption under the cards says so, naming it as the cards label it.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { ShowroomCard } from "@/components/ui/ShowroomCard";

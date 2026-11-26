@@ -1,9 +1,9 @@
-// tpl.footer's argument as Footer's props (step 1.7). The template takes the language only and reads everything else
-// from AfoiDeli.demo and its dictionary: the footer line, six product categories, the company links, two social links,
-// both showrooms, the company and its web address, every link to "#". The component takes all of it as a view gives
-// it (SITE_PLAN.md 1.2, 2.6): the line and the columns from content, the social, privacy and cookies links only where
-// the site has them, the showrooms with their short day names (Showroom.hours[].daysShort), the year, and the page's
-// address in each language. Here every value is the system's own, from its demo data, dictionary and the register.
+// tpl.footer's argument as Footer's props. The template takes the language only and reads everything else from
+// AfoiDeli.demo and its dictionary: the footer line, six product categories, the company links, two social links, both
+// showrooms, the company and its web address, every link to "#". The component takes all of it as a view gives it: the
+// line and the columns from content, the social, privacy and cookies links only where the site has them, the showrooms
+// with their short day names (Showroom.hours[].daysShort), the year, and the page's address in each language. Here
+// every value is the package's own, from its demo data, dictionary and the register.
 import * as z from "zod";
 import type { FooterProps, FooterShowroom } from "@/components/ui/Footer";
 import type { LinkView } from "@/components/ui/types";
@@ -14,9 +14,9 @@ import { LangOption, type Lang } from "../schemas";
 
 const FooterArgs = z.tuple([LangOption]);
 
-/** The product categories the system's footer lists, in its order (bundle.js, tpl.footer). */
+/** The product categories the package's footer lists, in its order (bundle.js, tpl.footer). */
 const CATEGORIES = ["tiles", "sanitary", "taps", "furniture", "parquet", "kitchens"] as const;
-/** The company column's links, as dictionary keys, in the system's order. */
+/** The company column's links, as dictionary keys, in the package's order. */
 const COMPANY_LINKS = ["company", "brands", "moodboard", "contact"] as const;
 /** How tpl.footer shortens day names in code; the site stores the short form with each showroom instead. */
 const SHORT_DAYS: readonly (readonly [string, string])[] = [
@@ -26,7 +26,7 @@ const SHORT_DAYS: readonly (readonly [string, string])[] = [
   ["Saturday", "Sat"],
 ];
 
-/** A link of the system's footer: each one points to "#". */
+/** A link of the package's footer: each one points to "#". */
 const link = (label: string): LinkView => ({ href: "#", label });
 
 function shortDays(days: string): string {
@@ -43,7 +43,7 @@ function footerShowroom(showroom: DemoShowroom, lang: Lang): FooterShowroom {
   };
 }
 
-/** Footer's props for one call of tpl.footer({ lang }): the demo's content in the system's words. */
+/** Footer's props for one call of tpl.footer({ lang }): the demo's content in the package's words. */
 export function footerProps(args: readonly unknown[]): FooterProps {
   const [{ lang }] = FooterArgs.parse(args);
   const word = (key: string): string => interfaceWord(lang, key);

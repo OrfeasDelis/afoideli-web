@@ -1,8 +1,7 @@
-// The demo's files as a view gives them (steps 1.7 and 1.10). The demo data names each image and document by the
-// design system's asset-store address, /_blob/<id>; here it becomes the vendored file it names, as a static import of
-// that file gives it (design-system/generated/demo-assets.ts): an image's /_next/static/media/ address and intrinsic
-// size, a document's served address. Nothing is copied into public/. Every adapter that passes a demo image or a
-// document link uses this.
+// The demo's files as a view gives them. The demo data names each image and document by the design package's
+// asset-store address, /_blob/<id>; here it becomes the vendored file it names, as a static import of that file gives
+// it (design-system/generated/demo-assets.ts): an image's /_next/static/media/ address and intrinsic size, a document's
+// served address. Nothing is copied into public/. Every adapter that passes a demo image or a document link uses this.
 import type { StaticImageData } from "next/image";
 import type { ImageView } from "@/components/ui/types";
 import { DEMO_FILES, DEMO_IMAGES } from "@/design-system/generated/demo-assets";

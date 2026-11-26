@@ -1,11 +1,11 @@
 // The MobileNav preview (design-system/vendor/components/MobileNav/preview.html): three 390px phones. The closed page,
-// with the header's menu button; the navigation open, «Προϊόντα» expanded; and a live page whose menu button opens
-// the navigation, in its preview form (inline, so it stays inside its frame). The header's count is the visitor's saved
+// with the header's menu button; the navigation open, «Προϊόντα» expanded; and a live page whose menu button opens the
+// navigation, in its preview form (inline, so it stays inside its frame). The header's count is the visitor's saved
 // list (none on a first visit), where the preview writes 1. The page title inside the phones is a paragraph styled as
-// the system's h1 (.ad-h1), so that the preview page keeps one h1, its own. As in the system's preview, only the live
+// the h1 style (.ad-h1), so that the preview page keeps one h1, its own. As in the package's preview, only the live
 // phone's menu button has a drawer to open: the closed phone's names one the page does not hold, the open phone's none,
 // and no phone holds a saved list. The caption under the phones names those buttons as the header labels them and says
-// that here they do nothing (CLAUDE.md, section 4).
+// that here they do nothing: the content rules want every control to work or to state its limitation next to it.
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";

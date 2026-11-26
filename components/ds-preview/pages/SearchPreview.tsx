@@ -1,8 +1,9 @@
 // The Search preview (design-system/vendor/components/Search/preview.html): four panels with a query typed in (an
 // unaccented «πετρα», a brand, the remote-search loading state, no result), then the empty field. The panels search the
-// demo's index on the site's groups (brands, collections, products). On the English page the first query is «stone»,
-// as the English index has no Greek words to find. The loading state is the preview's own markup, since the site's
-// search is local and has none; the empty field shows no hint, which awaits the client's confirmation (DECISIONS.md 1.9).
+// demo's index on the site's groups (brands, collections, products). On the English page the first query is «stone», as
+// the English index has no Greek words to find. The loading state is the preview's own markup, since the site's search
+// is local and has none; the empty field shows no hint, since the package's hint names demo products and a supplier and
+// waits for the owner's wording.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { Icon } from "@/components/ui/Icon";

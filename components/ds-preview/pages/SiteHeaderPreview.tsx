@@ -1,11 +1,12 @@
-// The SiteHeader preview (design-system/vendor/components/SiteHeader/preview.html): the system's header with «Προϊόντα»
-// current, then with its products panel open (clicked open once the page has loaded, as the preview's script opens it),
-// then with «Εταιρεία» current, then in a 768px page, where it shows the logo, search, the saved list and the menu. It
-// is the system's own header, with the products panel the site leaves out (SITE_PLAN.md 1.2). Every header is in the
-// page's language and lockup; its count is the visitor's saved list (none on a first visit), where the preview's script
-// writes 2. The headers' saved-list and menu buttons name drawers that the page does not hold, as in the system's
-// preview, so a caption under each header names them as the header labels them and says that here they do nothing
-// (CLAUDE.md, section 4).
+// The SiteHeader preview (design-system/vendor/components/SiteHeader/preview.html): the package's header with
+// «Προϊόντα» current, then with its products panel open (clicked open once the page has loaded, as the preview's script
+// opens it), then with «Εταιρεία» current, then in a 768px page, where it shows the logo, search, the saved list and
+// the menu. It is the package's own header (components/ui/SiteHeader); the site's pages draw theirs from
+// components/shell. Every header is in the page's language and lockup; its count is the visitor's saved list (none on a
+// first visit), where the preview's script writes 2. The headers' saved-list and menu buttons name drawers that the
+// page does not hold, as in the package's preview, so a caption under each header names them as the header labels them
+// and says that here they do nothing: the content rules want every control to work or to state its limitation next to
+// it.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { SiteHeader } from "@/components/ui/SiteHeader";

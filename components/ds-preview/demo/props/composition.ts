@@ -1,9 +1,9 @@
-// tpl.composition's and tpl.modulesSvg's arguments as CompositionModule's and ModulesDrawing's props (step 1.7). The
-// templates take the system's Programme (components/index.d.ts) and the language; the components take the programme
-// as a view would give it, in one language. Three readings. The system draws a barbecue's lid over the unit whose id
-// is "central" and a tap over "corner-b"; a view names the fitting each unit is drawn with instead
+// tpl.composition's and tpl.modulesSvg's arguments as CompositionModule's and ModulesDrawing's props. The templates
+// take the package's Programme (design-system/vendor/components/index.d.ts) and the language; the components take the
+// programme as a view would give it, in one language. Three readings. The package draws a barbecue's lid over the unit
+// whose id is "central" and a tap over "corner-b"; a view names the fitting each unit is drawn with instead
 // (CompositionUnit.mark). The caption under the front view and the drawing's credit are content
-// (messages/register.json: template:composition:drawingNote and drawingCredit); here they are the system's own text.
+// (messages/register.json: template:composition:drawingNote and drawingCredit); here they are the package's own text.
 // And «Στη φωτογραφία» links every product to "#", as tpl.shown does (shown.ts). Records are read with z.object, which
 // keeps the fields a template reads; options with z.strictObject.
 import * as z from "zod";
@@ -19,7 +19,7 @@ const SystemUnit = z.object({ id: z.string(), label: Localized, width: z.number(
 /** What tpl.modulesSvg reads of a programme: its units and their height. */
 const Drawable = z.object({ composition: z.array(SystemUnit), dims: z.object({ height: z.number() }) });
 
-/** The system's Programme, as far as tpl.composition reads it. */
+/** The package's Programme, as far as tpl.composition reads it. */
 const SystemProgramme = Drawable.extend({
   id: z.string(),
   name: z.string(),
@@ -34,7 +34,7 @@ const SystemProgramme = Drawable.extend({
 const CompositionArgs = z.tuple([SystemProgramme, LangOption]);
 const ModulesArgs = z.tuple([Drawable, Lang]);
 
-/** The fitting the system draws over a unit, by the unit's id (bundle.js, tpl.modulesSvg). */
+/** The fitting the package draws over a unit, by the unit's id (bundle.js, tpl.modulesSvg). */
 const MARKS: Readonly<Record<string, CompositionUnit["mark"]>> = { central: "barbecue", "corner-b": "sink" };
 
 /** Where tpl.composition anchors the photograph: a fixed object-position, which a view gives with its image. */

@@ -1,8 +1,8 @@
-// The preview route's pages (SITE_PLAN.md 4.2; steps 1.9 and 1.10): /ds-preview/<name> renders the entry of that name,
-// and generateStaticParams lists every entry while previews are on. Each entry of the catalogue (catalogue.ts) has its
-// page here; a name without a page fails to compile. To add a page: add its entry to the catalogue, write its component
-// (a function of PreviewPageProps that returns the page's <main id="main">, through PreviewMain in parts.tsx, with the
-// header before it and the drawers after it where the page shows them, as the overlays page does), then map it here.
+// The preview route's pages: /ds-preview/<name> renders the entry of that name, and generateStaticParams lists every
+// entry while previews are on. Each entry of the catalogue (catalogue.ts) has its page here; a name without a page
+// fails to compile. To add a page: add its entry to the catalogue, write its component (a function of PreviewPageProps
+// that returns the page's <main id="main">, through PreviewMain in parts.tsx, with the header before it and the drawers
+// after it where the page shows them, as the overlays page does), then map it here.
 import type { ComponentType } from "react";
 import { PREVIEW_CATALOGUE, type PreviewName } from "./catalogue";
 import { OverlaysPreview } from "./OverlaysPreview";

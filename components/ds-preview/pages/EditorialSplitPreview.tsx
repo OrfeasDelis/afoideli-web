@@ -1,9 +1,9 @@
 // The EditorialSplit preview (design-system/vendor/components/EditorialSplit/preview.html): Pierre Vive's editorial
 // split, image left and text bottom-aligned, ending in the products shown, then the reverse form about Kore outdoors.
-// The system renders the reverse split in English; here it is in the page's language, as every cell is (SITE_PLAN.md
-// 4.7), so on the Greek page its «Στη φωτογραφία» list, the roles and the image's alt are Greek, and its title names the
-// page's language. Its eyebrow, title and body are the preview's own copy, written in English only, so they read in
-// English on both pages (the system's L(): the page's language, else Greek, else English).
+// The package's preview renders the reverse split in English; here it is in the page's language, as every cell is, so
+// on the Greek page its «Στη φωτογραφία» list, the roles and the image's alt are Greek, and its title names the page's
+// language. Its eyebrow, title and body are the preview's own copy, written in English only, so they read in English on
+// both pages (the package's L(): the page's language, else Greek, else English).
 import type { ReactElement } from "react";
 import { EditorialSplit } from "@/components/ui/EditorialSplit";
 import { required } from "../demo/data";

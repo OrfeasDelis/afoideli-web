@@ -1,6 +1,6 @@
-// The scaffolding of the system's previews (bundle.css section "previews": .ad-preview, .ad-demo-title, .ad-demo-row,
-// .ad-state, .ad-frame), as each preview.html writes it around the templates it calls, for the preview pages of step
-// 1.10. Three readings, each recorded in SITE_PLAN.md 4.7:
+// The scaffolding of the design package's previews (the preview classes .ad-preview, .ad-demo-title, .ad-demo-row,
+// .ad-state, .ad-frame), as each preview.html writes it around the templates it calls, for the gallery's pages. Three
+// readings of the previews' markup:
 // - every gap a preview writes in pixels between its blocks is the spacing token of that size (56px, which has none,
 //   is two tokens); the drawings inside a cell (the logo's guides, the search skeleton) keep the preview's pixels;
 // - a fixed-width frame keeps its width up to the window's: where its column is narrower (342px at a 390px window), it
@@ -8,7 +8,7 @@
 //   (max-width: 100%); so no preview scrolls sideways at 390px, and a 390px phone is 390px wide at a 390px window;
 // - a grid the preview fixes at two, three or four columns (an inline --ad-cols) becomes the page's twelve columns from
 //   1024px, one cell a row below (Across), since an inline column count cannot follow the container.
-// Each page opens with a link back to the index, its component's name and the subtitle of the system's preview card.
+// Each page opens with a link back to the index, its component's name and the subtitle of the package's preview card.
 import type { CSSProperties, ReactElement, ReactNode } from "react";
 import { BackLink } from "@/components/ui/BackLink";
 import type { Locale } from "@/i18n/routing";
@@ -56,7 +56,7 @@ function PreviewHead({ name, locale }: Pick<PreviewMainProps, "name" | "locale">
   );
 }
 
-/** The page's main: the system's preview root (.ad-preview, or flush), opened by the preview's heading. */
+/** The page's main: the previews' root (.ad-preview, or flush), opened by the preview's heading. */
 export function PreviewMain({ name, locale, flush = false, children }: PreviewMainProps): ReactElement {
   if (flush) {
     return (
@@ -107,7 +107,8 @@ export function DemoRow({ bottom = false, children }: { readonly bottom?: boolea
 /**
  * A column of the page's twelve (.ad-cols > .ad-span-n, starting at .ad-start-n), as the preview places it. It takes
  * min-width: 0, so that a fixed-width frame or a wide table inside it narrows or scrolls inside the column instead of
- * widening the grid's one track past the window below 1024px; bundle.css leaves a column's minimum width automatic.
+ * widening the grid's one track past the window below 1024px; the grid's stylesheet leaves a column's minimum width
+ * automatic.
  */
 export function Column({ span, start, style, children }: ColumnProps): ReactElement {
   return (
@@ -150,7 +151,7 @@ const PREVIEW_MARGIN = "var(--space-6)";
  * frame moves into the preview's side margins, as much on each side, and spans at most the column and both margins,
  * which is the window; where the column is wide enough, it keeps its place at the column's start, as in the preview. In
  * a row of frames (the MobileNav phones) it does not shrink to its line either. The FilterBar phone's sheet needs 364px
- * in Greek (SITE_PLAN.md 4.7): in the 342px a 390px window leaves its column, its panel scrolled sideways in the frame.
+ * in Greek: in the 342px a 390px window leaves its column, its panel scrolled sideways in the frame.
  */
 function frameWidth(width: number): CSSProperties {
   return {

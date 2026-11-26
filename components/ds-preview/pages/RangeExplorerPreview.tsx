@@ -1,8 +1,8 @@
 // The RangeExplorer preview (design-system/vendor/components/RangeExplorer/preview.html): Pierre Vive's range live,
 // Loire on Noble chosen first; the colour and the surface follow the supplier's tables, and the exact selection is
-// saved through the page's saved list, which raises the layout's toast. «Ζητήστε δείγματα» is the system's enquiry
-// button, which the system's preview answers with its demo toast; the page has no enquiry form, so here it does
-// nothing, and the caption under the explorer says so, naming it as the explorer labels it.
+// saved through the page's saved list, which raises the layout's toast. «Ζητήστε δείγματα» is the enquiry button
+// (EnquiryAction), which the package's preview answers with its demo toast; the page has no enquiry form, so here it
+// does nothing, and the caption under the explorer says so, naming it as the explorer labels it.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { RangeExplorer } from "@/components/ui/RangeExplorer";

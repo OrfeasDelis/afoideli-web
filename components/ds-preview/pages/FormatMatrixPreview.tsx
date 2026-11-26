@@ -1,8 +1,8 @@
 // The FormatMatrix preview (design-system/vendor/components/FormatMatrix/preview.html): Pierre Vive's sizes by surface,
-// then the preview's own table of decors and trims (its markup on the system's table classes; no component draws it)
-// beside the matrix again in a 358px page, where it scrolls inside its frame with the size column pinned. Thicknesses
-// take a non-breaking space before mm (CLAUDE.md), where the preview's table writes a plain one; a decor the demo flags
-// for checking keeps the preview's «έλεγχος» badge.
+// then the preview's own table of decors and trims (its markup on the table classes; no component draws it) beside the
+// matrix again in a 358px page, where it scrolls inside its frame with the size column pinned. Thicknesses take a
+// non-breaking space before mm (the content rules), where the preview's table writes a plain one; a decor the demo
+// flags for checking keeps the preview's «έλεγχος» badge.
 import type { ReactElement } from "react";
 import { FormatMatrix } from "@/components/ui/FormatMatrix";
 import { required, type Lang } from "../demo/data";

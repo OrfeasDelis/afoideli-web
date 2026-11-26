@@ -1,9 +1,9 @@
-// tpl.mobileNav's argument as MobileNav's props (step 1.9). The template takes the language, the drawer's id and whether
-// the drawer and its products accordion start open, and its preview form; it reads the eleven categories, the sections,
-// the language names and the showrooms' first phones from AfoiDeli.demo and its dictionary, and links everything to
-// "#". MobileNav takes the sections, the optional accordion, the language addresses and each showroom's name and phone
-// link as a view gives them (SITE_PLAN.md 1.2): here they are the system's own, the phone links built as the system
-// builds them (components/site/contact-links.ts).
+// tpl.mobileNav's argument as MobileNav's props. The template takes the language, the drawer's id and whether the
+// drawer and its products accordion start open, and its preview form; it reads the eleven categories, the sections, the
+// language names and the showrooms' first phones from AfoiDeli.demo and its dictionary, and links everything to "#".
+// MobileNav takes the sections, the optional accordion, the language addresses and each showroom's name and phone link
+// as a view gives them: here they are the package's own, the phone links built as the package builds them
+// (components/site/contact-links.ts).
 import * as z from "zod";
 import type { MobileNavProducts, MobileNavProps, MobileNavShowroom } from "@/components/ui/MobileNav";
 import type { LinkView } from "@/components/ui/types";
@@ -25,7 +25,7 @@ const MobileNavArgs = z.tuple([
 /** The sections after «Προϊόντα», as dictionary keys, in tpl.mobileNav's order. */
 const SECTIONS = ["company", "brands", "moodboard", "contact"] as const;
 
-/** A link of the system's mobile navigation: each one points to "#". */
+/** A link of the package's mobile navigation: each one points to "#". */
 const link = (label: string): LinkView => ({ href: "#", label });
 
 /** The accordion as tpl.mobileNav writes it: «Προϊόντα», the eleven categories, then «Όλα τα προϊόντα». */
@@ -37,7 +37,7 @@ export function mobileNavProducts(lang: Lang): MobileNavProducts {
   };
 }
 
-/** The system's sections after the accordion, as links. */
+/** The package's sections after the accordion, as links. */
 export function mobileNavLinks(lang: Lang): readonly LinkView[] {
   return SECTIONS.map((key) => link(interfaceWord(lang, key)));
 }

@@ -1,14 +1,15 @@
 "use client";
-// What some of the system's previews do by script as they load, after AfoiDeli.init: put items in the saved list
-// (A.store.add, the CollectionCard and Shortlist previews) and click a control open (the SiteHeader preview's products
-// panel, the FilterBar preview's «Χρήση» popover). Here each runs once the page has hydrated. Items a preview saves link
-// to "#", as the previews link, so the saved list drops them on the next load (DECISIONS.md 1.8, saved list): they last
-// for the page's lifetime, as on the overlays page.
+// What some of the design package's previews do by script as they load, after AfoiDeli.init: put items in the saved
+// list (A.store.add, the CollectionCard and Shortlist previews) and click a control open (the SiteHeader preview's
+// products panel, the FilterBar preview's «Χρήση» popover). Here each runs once the page has hydrated. Items a preview
+// saves link to "#", as the previews link; the saved list keeps only items whose address is a path of the site
+// (components/ui/behaviour/saved-list.ts), so it drops them on the next load: they last for the page's lifetime, as on
+// the overlays page.
 import { useEffect, useRef, type CSSProperties, type ReactElement, type ReactNode } from "react";
 import { savedList, type SavedItem } from "@/components/ui/behaviour";
 
 /**
- * Saves the items once the page has loaded, as the preview's A.store.add calls do; renders nothing. The system's page
+ * Saves the items once the page has loaded, as the preview's A.store.add calls do; renders nothing. The package's page
  * starts with an empty list, where the site's lasts while a visit moves between previews by their links, so each item
  * takes the place of one saved under its id earlier in the visit (the explorer's «Loire · Noble» before the Shortlist
  * preview's own selection) and comes after what else was saved; the preview then shows its own items as it writes them.

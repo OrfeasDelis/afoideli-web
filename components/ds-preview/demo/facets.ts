@@ -1,7 +1,7 @@
-// The demo listing's filters (step 1.10): the facets the FilterBar preview offers over the demo's collections and the
-// option ids each collection holds, as bundle.js's facetConfig(lang) and facetsFor(collection) give them, read from the
-// demo data and the site's messages instead of bundle.js, which the site never loads. tests/parity/demo-views.test.ts
-// proves both equal the system's own, in both languages and for every demo collection.
+// The demo listing's filters: the facets the FilterBar preview offers over the demo's collections and the option ids
+// each collection holds, as bundle.js's facetConfig(lang) and facetsFor(collection) give them, read from the demo data
+// and the site's messages instead of bundle.js, which the site never loads. tests/parity/demo-views.test.ts proves both
+// equal the package's own, in both languages and for every demo collection.
 import type { FacetValues, FilterFacet, FilterOption } from "@/components/ui/FilterBar";
 import { brandName, type DemoData, type Lang } from "./data";
 import { millimetres } from "./props/format-matrix";

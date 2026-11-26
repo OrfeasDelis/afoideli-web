@@ -1,4 +1,4 @@
-// The demo records the system's previews call their templates with (C[0] to C[3], M[0] to M[2], the kitchen), named,
+// The demo records the package's previews call their templates with (C[0] to C[3], M[0] to M[2], the kitchen), named,
 // and found by id so that a change to the demo's order fails here, naming the record, rather than showing another one.
 import { byId, demo, required } from "./data";
 

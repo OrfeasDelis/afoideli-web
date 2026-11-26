@@ -1,9 +1,8 @@
-// tpl.formatMatrix's arguments as FormatMatrix's props (step 1.7). The template reads a collection's surfaces and size
-// rows and formats each thickness with its mm(); the component takes the rows as a view gives them: the thickness
-// already formatted for the language with its unit, and the anti-slip version named as the record names it, here the
-// system's own «Grip». The legend is no argument: the template writes Pierre Vive's legend literally, while the
-// component writes the record's formatLegend (DECISIONS.md 1.6), so every call gets Pierre Vive's legend as its record
-// would hold it.
+// tpl.formatMatrix's arguments as FormatMatrix's props. The template reads a collection's surfaces and size rows and
+// formats each thickness with its mm(); the component takes the rows as a view gives them: the thickness already
+// formatted for the language with its unit, and the anti-slip version named as the record names it, here the package's
+// own «Grip». The legend is no argument: the template writes Pierre Vive's legend literally, while the component writes
+// the record's formatLegend, so every call gets Pierre Vive's legend as its record would hold it.
 import * as z from "zod";
 import type { FormatLegendItem, FormatMatrixProps, FormatMatrixRow } from "@/components/ui/FormatMatrix";
 import { contentWord } from "../words";
@@ -30,7 +29,7 @@ const FormatMatrixArgs = z.tuple([
 /**
  * Pierre Vive's legend as its formatLegend would hold it: the two badges and the note tpl.formatMatrix writes. The
  * template writes the badge «9 mm» with a plain space, where its mm() writes a non-breaking one; the comparison keeps
- * the template's, and the site's content writes units with a non-breaking space (CLAUDE.md).
+ * the template's, and the site's content writes units with a non-breaking space (the content rules).
  */
 export const PIERRE_VIVE_LEGEND: Readonly<Record<Lang, readonly FormatLegendItem[]>> = {
   el: [
@@ -45,7 +44,7 @@ export const PIERRE_VIVE_LEGEND: Readonly<Record<Lang, readonly FormatLegendItem
   ],
 };
 
-/** The system's mm(n, lang): the number with the language's decimal separator, a non-breaking space, then mm. */
+/** The package's mm(n, lang): the number with the language's decimal separator, a non-breaking space, then mm. */
 export function millimetres(value: number | string, lang: Lang): string {
   return `${String(value).replace(".", lang === "en" ? "." : ",")} mm`;
 }
@@ -53,7 +52,7 @@ export function millimetres(value: number | string, lang: Lang): string {
 /** FormatMatrix's props for one call of tpl.formatMatrix(collection, { lang }), with Pierre Vive's legend. */
 export function formatMatrixProps(args: readonly unknown[]): FormatMatrixProps {
   const [{ surfaces, formats }, { lang }] = FormatMatrixArgs.parse(args);
-  // The system's name for a supplier's anti-slip rows, which the site reads from the record instead.
+  // The package's name for a supplier's anti-slip rows, which the site reads from the record instead.
   const grip = contentWord(lang, "grip");
   const view = (row: SizeRow): FormatMatrixRow => ({
     format: row.format,

@@ -1,7 +1,8 @@
-// The design system's demo dataset (design-system/vendor/data/catalogue-demo.json) as the preview route and the parity
-// tests read it (steps 1.6 and 1.10): typed from the JSON and frozen, with the bundle's own L() rules for a Localized
+// The original design package's demo dataset (design-system/vendor/data/catalogue-demo.json) as the preview route and
+// the parity tests read it: typed from the JSON and frozen, with the package bundle's own L() rules for a Localized
 // value and the helpers its templates use for brand names, category labels and showrooms. The demo is review material
-// only (SITE_PLAN.md 2.10): no page of the site reads it, only the preview route and the tests.
+// only: besides the preview route and the tests, only the review stage's demo products read it
+// (components/pages/demo-catalogue.ts), and the production stage shows none of it.
 import demoData from "@/design-system/vendor/data/catalogue-demo.json";
 import type { Locale } from "@/i18n/routing";
 
@@ -37,16 +38,16 @@ export function byId<T extends { readonly id: string }>(list: readonly T[], id: 
   );
 }
 
-/** The system's Localized (components/index.d.ts): one string for both languages, or Greek and English. */
+/** The package's Localized (design-system/vendor/components/index.d.ts): one string for both, or Greek and English. */
 export type DemoLocalized = string | { readonly el?: string; readonly en?: string };
 
-/** A list in each language, as the system pairs card facts, showroom addresses and a programme's appliances. */
+/** A list in each language, as the package pairs card facts, showroom addresses and a programme's appliances. */
 export interface DemoPairedList<T> {
   readonly el: readonly T[];
   readonly en?: readonly T[];
 }
 
-/** The system's Showroom (components/index.d.ts). */
+/** The package's Showroom (design-system/vendor/components/index.d.ts). */
 export interface DemoShowroom {
   readonly id: string;
   readonly name: DemoLocalized;
@@ -57,7 +58,7 @@ export interface DemoShowroom {
   readonly maps: string;
 }
 
-/** A showroom as SITE_PLAN.md 2.6 stores it, in one language: hours are { days, time }, not { el, en, t, tEn }. */
+/** A showroom in one language, in the site's own shape: hours are { days, time }, not { el, en, t, tEn }. */
 export interface ShowroomProps {
   readonly id: string;
   readonly name: string;
@@ -91,7 +92,7 @@ export function localize(value: DemoLocalized | null | undefined, lang: Lang): s
   return value[lang] ?? value.el ?? value.en ?? "";
 }
 
-/** A paired list in one language, as the system's templates pick it: the language's list, else the Greek one. */
+/** A paired list in one language, as the package's templates pick it: the language's list, else the Greek one. */
 export function localizeList<T>(pair: DemoPairedList<T> | null | undefined, lang: Lang): readonly T[] {
   return (pair && (pair[lang] || pair.el)) || [];
 }
@@ -128,7 +129,7 @@ export function categoryLabel(id: string, lang: Lang): string {
   return category ? category[lang] || category.el : id;
 }
 
-/** A demo showroom in one language, read as the system's showroom card reads it. */
+/** A demo showroom in one language, read as the package's showroom card reads it. */
 export function resolveShowroom(showroom: DemoShowroom, lang: Lang): ShowroomProps {
   return {
     id: showroom.id,

@@ -1,9 +1,9 @@
-// tpl.filterBar's arguments as FilterBar's props (step 1.9). The template takes the facets (the system's facetConfig:
-// the demo listing's five, facets.ts) and two preview options for the sheet; FilterBar also takes the listing it
-// filters, already rendered: each item's card, the values it holds for each facet (facetsFor) and its name for A–Z,
-// with the words of its count and of its empty state. The system has no template for a listing: its FilterBar preview
-// builds one (listing() in preview.html), a grid of the demo collections with their facets and rank, each card loaded
-// eagerly and without its colour strip, as here.
+// tpl.filterBar's arguments as FilterBar's props. The template takes the facets (the package's facetConfig: the demo
+// listing's five, facets.ts) and two preview options for the sheet; FilterBar also takes the listing it filters,
+// already rendered: each item's card, the values it holds for each facet (facetsFor) and its name for A–Z, with the
+// words of its count and of its empty state. The package has no template for a listing: its FilterBar preview builds
+// one (listing() in preview.html), a grid of the demo collections with their facets and rank, each card loaded eagerly
+// and without its colour strip, as here.
 import { createElement } from "react";
 import * as z from "zod";
 import { CollectionCard } from "@/components/ui/CollectionCard";
@@ -14,7 +14,7 @@ import { Lang as LangOption } from "../schemas";
 import { interfaceWord } from "../words";
 import { collectionCardProps } from "./collection-card";
 
-/** The system's Facet (components/index.d.ts), as facetConfig gives it and FilterBar takes it. */
+/** The package's Facet (design-system/vendor/components/index.d.ts), as facetConfig gives it and FilterBar takes it. */
 const Facets = z.array(
   z.object({ id: z.string(), label: z.string(), options: z.array(z.object({ id: z.string(), label: z.string() })) }),
 );
@@ -64,7 +64,7 @@ export function listingProps(
   };
 }
 
-/** The sheet's preview options of tpl.filterBar's arguments: the system's inlineSheet and sheetOpen. */
+/** The sheet's preview options of tpl.filterBar's arguments: the package's inlineSheet and sheetOpen. */
 export interface SheetOptions {
   readonly inlineSheet?: boolean;
   readonly sheetOpen?: boolean;

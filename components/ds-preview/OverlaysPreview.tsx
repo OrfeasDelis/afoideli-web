@@ -1,11 +1,11 @@
-// The overlays fixture page of the preview route (step 1.9; SITE_PLAN.md 3.3 and 3.9): a page composed as the layout
-// will compose one (step 5), so that the end-to-end tests open each ported overlay from its real button and prove it
-// stays fixed to the window on a scrolled page (tests/e2e/overlays.spec.ts). The header names the drawers' ids; the main
-// holds a filtered listing of two collection cards, whose «Φίλτρα» button opens the filter sheet below 1024px, a model
-// card, and a spacer that lets the page scroll; after the main come the mobile navigation, which the menu button opens
-// below 1024px, the search drawer and the saved list. Every card's save toggle raises the layout's toast, the page's
-// one. Every drawer is closed and modal, as on a page. The views come from the vendored demo data (overlays-data.ts);
-// the showrooms' phones and the search index are the preview route's (components/ds-preview/demo).
+// The overlays fixture page of the preview route: a page with its header, its main and the drawers after it, so that
+// the end-to-end tests open each overlay from its real button and prove it stays fixed to the window on a scrolled page
+// (tests/e2e/overlays.spec.ts). The header names the drawers' ids; the main holds a filtered listing of two collection
+// cards, whose «Φίλτρα» button opens the filter sheet below 1024px, a model card, and a spacer that lets the page
+// scroll; after the main come the mobile navigation, which the menu button opens below 1024px, the search drawer and
+// the saved list. Every card's save toggle raises the layout's toast, the page's one. Every drawer is closed and modal,
+// as on a page. The views come from the design package's demo data (overlays-data.ts); the showrooms' phones and the
+// search index are the preview route's (components/ds-preview/demo).
 import { useTranslations } from "next-intl";
 import type { CSSProperties, ReactElement } from "react";
 import { CollectionCard } from "@/components/ui/CollectionCard";
@@ -20,13 +20,13 @@ import { demoSearchIndex } from "./demo/search";
 import { brandFacet, listedCollections, listedModel, OVERLAY_IDS, PREVIEW_HREF, PREVIEW_LANGUAGES, sectionLinks } from "./overlays-data";
 import type { PreviewPageProps } from "./types";
 
-/** The system's header sections, by their dictionary keys (tpl.header): the site's own come from content in step 5. */
+/** The package's header sections, by their dictionary keys (tpl.header); the site's own header is components/shell's. */
 const SECTIONS = ["company", "products", "brands", "moodboard", "contact"] as const;
 
 /** Room below the content for the end-to-end tests to scroll 2000px at any window height up to 2000px. */
 const SPACER_STYLE: CSSProperties = { height: "4000px" };
 
-/** The listing: the two collection cards in the system's grid, filtered by brand. */
+/** The listing: the two collection cards in the collections grid, filtered by brand. */
 function Listing({ locale }: PreviewPageProps): ReactElement {
   const ds = useTranslations("ds");
   const collections = listedCollections(locale);

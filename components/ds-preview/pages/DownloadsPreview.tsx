@@ -1,8 +1,8 @@
 // The Downloads preview (design-system/vendor/components/Downloads/preview.html): Pierre Vive's list (one hosted file,
 // two on request) beside Highline's. The hosted file, the Kore & More journal, links to the vendored PDF where a static
-// import serves it (demoFile), so «Λήψη» downloads it. «Αίτημα» is the system's enquiry button (EnquiryAction): with no
-// form on the page it does nothing, so the caption says that instead of the preview's promise of a prefilled enquiry.
-// The caption names both buttons as the lists label them, in the page's language.
+// import serves it (demoFile), so «Λήψη» downloads it. «Αίτημα» is the enquiry button (EnquiryAction): with no form on
+// the page it does nothing, so the caption says that instead of the preview's promise of a prefilled enquiry. The
+// caption names both buttons as the lists label them, in the page's language.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { Downloads } from "@/components/ui/Downloads";

@@ -1,8 +1,8 @@
 // The Feedback preview (design-system/vendor/components/Feedback/preview.html): the error summary, a confirmation, the
-// demo status, unknown availability, an inline field error and the toast as previews draw it, two to a row. The
-// form's words come from messages in the page's language; the confirmation's and the demo status's sentences are the
-// preview's own, in its Greek. Unknown availability shows the site's sentence (ds.availability): the preview's mentions
-// a delivery time, a promise that awaits the client's confirmation (DECISIONS.md 1.6).
+// demo status, unknown availability, an inline field error and the toast as previews draw it, two to a row. The form's
+// words come from messages in the page's language; the confirmation's and the demo status's sentences are the preview's
+// own, in its Greek. Unknown availability shows the site's sentence (ds.availability): the preview's mentions a
+// delivery time, which the content rules keep off the site.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { AvailabilityNotice, ErrorSummary, FieldError, Notice } from "@/components/ui/Feedback";

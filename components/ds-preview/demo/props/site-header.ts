@@ -1,10 +1,10 @@
-// tpl.header's argument as SiteHeader's props (step 1.9), and tpl.megaMenu's as the products panel's. The template
-// takes the language, the current section, whether the products panel is open, the saved count and the ids of the
-// drawers its buttons open; it reads its five sections, its labels and the categories of the products panel from
-// AfoiDeli.demo and its dictionary, and links everything to "#". SiteHeader takes the sections, the current one, the
-// home and language addresses and the drawers' ids as a view gives them (SITE_PLAN.md 1.2): here they are the
-// system's own. The saved count and the open panel are not props: the count is the saved list's, read after the page
-// loads, and the panel opens on a click (headerState gives the test what the template set them to).
+// tpl.header's argument as SiteHeader's props, and tpl.megaMenu's as the products panel's. The template takes the
+// language, the current section, whether the products panel is open, the saved count and the ids of the drawers its
+// buttons open; it reads its five sections, its labels and the categories of the products panel from AfoiDeli.demo and
+// its dictionary, and links everything to "#". SiteHeader takes the sections, the current one, the home and language
+// addresses and the drawers' ids as a view gives them: here they are the package's own. The saved count and the open
+// panel are not props: the count is the saved list's, read after the page loads, and the panel opens on a click
+// (headerState gives the test what the template set them to).
 import * as z from "zod";
 import type { HeaderSection, ProductsPanelView, SiteHeaderProps } from "@/components/ui/SiteHeader";
 import type { LinkView } from "@/components/ui/types";
@@ -24,7 +24,7 @@ const HeaderOptions = z.strictObject({
 const HeaderArgs = z.tuple([HeaderOptions]);
 const MegaMenuArgs = z.tuple([Lang, z.string()]);
 
-/** The system's sections, in its order, as dictionary keys (bundle.js tpl.header): «Προϊόντα» opens the panel. */
+/** The package's sections, in its order, as dictionary keys (bundle.js tpl.header): «Προϊόντα» opens the panel. */
 const SECTIONS = ["company", "products", "brands", "moodboard", "contact"] as const;
 
 /** The products panel's four columns of categories, as tpl.megaMenu lays out the demo's categories. */
@@ -35,7 +35,7 @@ const PANEL_COLUMNS: readonly (readonly string[])[] = [
   ["parquet", "kitchens", "wellness", "radiators", "shading"],
 ];
 
-/** A link of the system's header: each one points to "#". */
+/** A link of the package's header: each one points to "#". */
 const link = (label: string): LinkView => ({ href: "#", label });
 
 /** tpl.megaMenu's clean(): a sub-category's label without the asterisk that marks a demo placeholder. */
@@ -63,7 +63,7 @@ export function megaMenuArgs(args: readonly unknown[]): { readonly lang: Lang; r
   return { lang, id };
 }
 
-/** The system's five sections in lang; «Προϊόντα» with its panel, or as a plain link where `panel` is false. */
+/** The package's five sections in lang; «Προϊόντα» with its panel, or as a plain link where `panel` is false. */
 export function systemSections(lang: Lang, { panel }: { readonly panel: boolean }): readonly HeaderSection[] {
   return SECTIONS.map((id): HeaderSection => {
     const label = interfaceWord(lang, id);

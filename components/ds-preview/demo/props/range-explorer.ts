@@ -1,14 +1,14 @@
-// tpl.explorer's and tpl.formatRows' arguments as RangeExplorer's and FormatRows' props (step 1.9). The templates read
-// the system's Collection: its colours; its surfaces, each naming the material image it shows (`image`); its size rows
-// by surface, with a code per colour, each thickness formatted by mm(); and its material images by colour and surface
+// tpl.explorer's and tpl.formatRows' arguments as RangeExplorer's and FormatRows' props. The templates read the
+// package's Collection: its colours; its surfaces, each naming the material image it shows (`image`); its size rows by
+// surface, with a code per colour, each thickness formatted by mm(); and its material images by colour and surface
 // image. The components take a view: names and descriptions in the page's language; the rows with their thickness
 // formatted and their anti-slip version named as the record names it (FormatMatrix's adapter, reused); the material
-// images by colour and surface id (SITE_PLAN.md 2.7 item 4: the close-up comes from material and Surface.image is
-// dropped); and the legend as the record would hold it, here the text tpl.explorer writes literally, which the
-// register keeps as content (template:explorer:legend). The range's page, which the saved selection carries, is "#",
-// as the template's links lead (SITE_PLAN.md 4.7): the preview route links no page of the site, and the saved list
-// drops an item that leads to "#" when the next page loads (DECISIONS.md 1.8, saved list), so a selection saved here
-// never reaches the Shortlist preview loaded after it.
+// images by colour and surface id (the site's records give the close-up under material and have no Surface.image); and
+// the legend as the record would hold it, here the text tpl.explorer writes literally, which the register keeps as
+// content (template:explorer:legend). The range's page, which the saved selection carries, is "#", as the template's
+// links lead: the preview route links no page of the site, and the saved list drops an item that leads to "#" when the
+// next page loads (components/ui/behaviour/saved-list.ts), so a selection saved here never reaches the Shortlist
+// preview loaded after it.
 import * as z from "zod";
 import type { ExplorerFormatRow, ExplorerMaterial, FormatRowView, RangeExplorerProps } from "@/components/ui/RangeExplorer";
 import { demoImage } from "../assets";
@@ -27,7 +27,7 @@ const SizeRow = z.object({
 
 type SizeRow = z.infer<typeof SizeRow>;
 
-/** The fields of the system's Collection that tpl.explorer reads. */
+/** The fields of the package's Collection that tpl.explorer reads. */
 const ExplorerCollection = z.object({
   id: z.string(),
   name: z.string(),

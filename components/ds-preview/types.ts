@@ -1,6 +1,5 @@
-// The pages of the preview route, /ds-preview/<name> (SITE_PLAN.md 4.2; steps 1.9 and 1.10). Each is a component the
-// route renders in the page's language, inside the layout's .ad-page (fonts, stylesheets, next-intl and the page's one
-// toast come from there).
+// The pages of the preview route, /ds-preview/<name>. Each is a component the route renders in the page's language,
+// inside the layout's .ad-page (fonts, stylesheets, next-intl and the page's one toast come from there).
 import type { ComponentType } from "react";
 import type { Locale } from "@/i18n/routing";
 import type { PreviewInfo, PreviewName } from "./catalogue";

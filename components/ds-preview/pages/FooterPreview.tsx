@@ -1,6 +1,6 @@
 // The Footer preview (design-system/vendor/components/Footer/preview.html): the ink footer at the page's width, then in
-// a 390px page, both in the page's language, with the system's own demo content (its footer line, categories, social
-// links and showrooms; SITE_PLAN.md 1.2 decides what the site's footer keeps).
+// a 390px page, both in the page's language, with the package's own demo content (its footer line, categories, social
+// links and showrooms); the site's own footer is components/shell's.
 import type { ReactElement } from "react";
 import { Footer } from "@/components/ui/Footer";
 import { footerProps } from "../demo/props/footer";

@@ -1,17 +1,17 @@
-// tpl.infoPanel's arguments as InfoPanel's props (step 1.9). The template takes the system's Model and the language; the
+// tpl.infoPanel's arguments as InfoPanel's props. The template takes the package's Model and the language; the
 // panel takes resolved view data. Three things the template writes itself become view data:
 // - the finish group's legend, «Επένδυση» / "Cladding", which names one model's options and so is content
 //   (messages/register.json, template:infoPanel:finishLegend);
 // - the name in the primary action: the template drops «Dave Cabinet » from its demo model's name, «Ζητήστε πληροφορίες
 //   για Highline», so the view gives the name the action uses;
-// - what the save button saves: the system's SavedItem as the template builds it (the model, its first gallery image,
-//   its first finish as the selection), in the preview route's form (SITE_PLAN.md 4.7): its page is "#", as the
-//   template's links and the cards' items lead, and its image is the address its vendored file is served at, never
-//   the asset store's /_blob/<id>, which the image optimizer refuses. The saved list drops an item that leads to "#"
-//   when the next page loads (DECISIONS.md 1.8, saved list), so nothing the panel saves reaches a page loaded after
-//   it; the tests compare the item with the system's by the file it shows.
-// The visit link's address is the template's "#"; the primary action is the system's button unless a test gives the
-// enquiry form's address.
+// - what the save button saves: the package's SavedItem as the template builds it (the model, its first gallery image,
+//   its first finish as the selection), in the preview route's form: its page is "#", as the template's links and the
+//   cards' items lead, and its image is the address its vendored file is served at, never the asset store's
+//   /_blob/<id>, which the image optimizer refuses. The saved list keeps only items whose address is a path of the
+//   site (components/ui/behaviour/saved-list.ts), so it drops this one when the next page loads and nothing the panel
+//   saves reaches a page loaded after it; the tests compare the item with the package's by the file it shows.
+// The visit link's address is the template's "#"; the primary action is a plain button, which does nothing, unless a
+// test gives the enquiry form's address.
 import * as z from "zod";
 import type { SavedItem } from "@/components/ui/behaviour";
 import type { InfoPanelProps } from "@/components/ui/InfoPanel";
@@ -21,7 +21,7 @@ import { registeredText } from "../words";
 import { Lang, LangOption, Localized, SystemImage } from "../schemas";
 import { DemoOption, swatchOption } from "./swatch";
 
-/** The fields of the system's Model that tpl.infoPanel reads; it reads the first finish, so a model has one. */
+/** The fields of the package's Model that tpl.infoPanel reads; it reads the first finish, so a model has one. */
 const DemoModel = z.object({
   id: z.string(),
   name: z.string(),

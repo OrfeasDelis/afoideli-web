@@ -1,15 +1,15 @@
-// tpl.showroomCard's arguments as ShowroomCard's props (step 1.7). The template takes the system's Showroom and the
-// language; the component takes the showroom as a view gives it (SITE_PLAN.md 2.6, 2.11): every line in the page's
-// language and every link with its final address. The tel: and mailto: addresses are built as the system's templates
-// build them, +30 and the number's digits, by the site's own helpers (components/site/contact-links.ts), because on the
-// site the view builds them, not the component. The footer's and the mobile navigation's adapters take them from there too.
+// tpl.showroomCard's arguments as ShowroomCard's props. The template takes the package's Showroom and the language; the
+// component takes the showroom as a view gives it: every line in the page's language and every link with its final
+// address. The tel: and mailto: addresses are built as the package's templates build them, +30 and the number's digits,
+// by the site's own helpers (components/site/contact-links.ts), because on the site the view builds them, not the
+// component. The footer's and the mobile navigation's adapters take them from there too.
 import * as z from "zod";
 import type { ShowroomCardProps } from "@/components/ui/ShowroomCard";
 import { emailLink, phoneLink } from "@/components/site/contact-links";
 import { resolveShowroom } from "../data";
 import { LangOption, Localized, LocalizedList } from "../schemas";
 
-/** The system's Showroom (components/index.d.ts). */
+/** The package's Showroom (design-system/vendor/components/index.d.ts). */
 const SystemShowroom = z.object({
   id: z.string(),
   name: Localized,

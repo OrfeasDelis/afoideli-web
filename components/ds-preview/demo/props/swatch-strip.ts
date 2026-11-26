@@ -1,12 +1,15 @@
-// tpl.swatchStrip's arguments as SwatchStrip's props (step 1.7): a collection's colours, how many to show before the
-// count of the rest, and the language. Each colour's material image becomes the image a view gives (image.ts); a
-// colour without one keeps an empty chip. The collection card's adapter reads its colours the same way.
+// tpl.swatchStrip's arguments as SwatchStrip's props: a collection's colours, how many to show before the count of the
+// rest, and the language. Each colour's material image becomes the image a view gives (assets.ts, demoImage); a colour
+// without one keeps an empty chip. The collection card's adapter reads its colours the same way.
 import * as z from "zod";
 import type { SwatchStripColour, SwatchStripProps } from "@/components/ui/SwatchStrip";
 import { demoImage } from "../assets";
 import { Lang } from "../schemas";
 
-/** The system's Colour (components/index.d.ts): its id is not shown; its swatch is a material image's address or null. */
+/**
+ * The package's Colour (design-system/vendor/components/index.d.ts): its id is not shown; its swatch is a material
+ * image's address or null.
+ */
 export const DemoColour = z.object({ name: z.string(), swatch: z.string().nullable() });
 
 const SwatchStripArgs = z.tuple([z.array(DemoColour), z.number().optional(), Lang]);

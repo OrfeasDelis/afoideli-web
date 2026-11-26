@@ -1,9 +1,8 @@
-// tpl.collectionCard's arguments as CollectionCard's props (step 1.7). The template takes the system's Collection and
-// its options; the card takes resolved view data: the collection's id (the saved list's key, step 1.9), the brand's
-// name, the copy in the page's language, the card image as a view (the template's card image, else the hero), the
-// colours for the strip and a final address. Two options only feed behaviour hooks, which the filters of step 1.9
-// read: facets (data-facets) and rank (data-sort-rec). The template's swatches: false is a card without the strip, and
-// noImage a missing image.
+// tpl.collectionCard's arguments as CollectionCard's props. The template takes the package's Collection and its
+// options; the card takes resolved view data: the collection's id (the saved list's key), the brand's name, the copy in
+// the page's language, the card image as a view (the template's card image, else the hero), the colours for the strip
+// and a final address. Two options only feed behaviour hooks, which the package's filters read: facets (data-facets)
+// and rank (data-sort-rec). The template's swatches: false is a card without the strip, and noImage a missing image.
 import * as z from "zod";
 import type { CollectionCardProps } from "@/components/ui/CollectionCard";
 import { brandName, localize, localizeList } from "../data";
@@ -11,7 +10,7 @@ import { demoImage } from "../assets";
 import { Lang, Localized, LocalizedList, PreviewState, SystemImage } from "../schemas";
 import { DemoColour, swatchColours } from "./swatch-strip";
 
-/** The fields of the system's Collection that tpl.collectionCard reads. */
+/** The fields of the package's Collection that tpl.collectionCard reads. */
 const DemoCollection = z.object({
   id: z.string(),
   name: z.string(),

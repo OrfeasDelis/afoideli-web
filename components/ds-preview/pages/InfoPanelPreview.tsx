@@ -1,12 +1,13 @@
 // The InfoPanel preview (design-system/vendor/components/InfoPanel/preview.html): Dave Cabinet Highline's panel as on
 // the model page, then again in the second half of the twelve columns, both in the page's language (the preview's
-// second panel is its English one). The primary action is the system's enquiry button and the visit link leads to "#",
-// since the page has no enquiry form: where the system's preview answers both with its demo toast, they do nothing
-// here, so a caption under each panel says so, naming them as the panel labels them. Both availability lines are the
-// site's sentence (ds.availability), without the delivery time the system's names (DECISIONS.md 1.6). The save toggle
-// saves Highline in the route's form: it leads to "#", its image served (demo/props/info-panel.ts), so nothing it saves
-// reaches a page loaded after this one. Each panel names Highline in a paragraph styled as the h1 (the panel's preview
-// option `heading`), where the model page's panel writes its h1, so that the page keeps one h1, its own.
+// second panel is its English one). The primary action is the enquiry button and the visit link leads to "#", since the
+// page has no enquiry form: where the package's preview answers both with its demo toast, they do nothing here, so a
+// caption under each panel says so, naming them as the panel labels them. Both availability lines are the site's
+// sentence (ds.availability), without the delivery time the package's names, which the content rules keep off the site.
+// The save toggle saves Highline in the route's form: it leads to "#", its image served (demo/props/info-panel.ts), so
+// nothing it saves reaches a page loaded after this one. Each panel names Highline in a paragraph styled as the h1 (the
+// panel's preview option `heading`), where the model page's panel writes its h1, so that the page keeps one h1, its
+// own.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { InfoPanel } from "@/components/ui/InfoPanel";

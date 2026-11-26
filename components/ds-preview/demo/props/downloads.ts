@@ -1,6 +1,7 @@
-// tpl.downloads's arguments as Downloads's props (step 1.7): each document in the system's shape (components/index.d.ts
-// Download), its title in the page's language as L() reads it. The site's data layer gives its stored downloads this
-// same shape, with the size and the languages formatted and the file's final address (SITE_PLAN.md 2.7, item 7).
+// tpl.downloads's arguments as Downloads's props: each document in the package's shape
+// (design-system/vendor/components/index.d.ts Download), its title in the page's language as L() reads it. The site's
+// data layer gives its stored downloads this same shape, with the size and the languages formatted and the file's final
+// address.
 import * as z from "zod";
 import type { DownloadsProps } from "@/components/ui/Downloads";
 import { localize } from "../data";

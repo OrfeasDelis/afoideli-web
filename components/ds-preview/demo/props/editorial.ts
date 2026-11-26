@@ -1,7 +1,7 @@
-// tpl.editorial's argument as EditorialSplit's props (step 1.7). The template takes the image, its object-position
-// (pos) and the ratio class apart; the component takes the image as a view gives it, positioned (ImageView.position),
-// and the ratio by name. The «Στη φωτογραφία» rows, the call's own or else the image's, become Shown's items (shown.ts).
-// The arrow link's label is in the page's language and its address is the template's "#".
+// tpl.editorial's argument as EditorialSplit's props. The template takes the image, its object-position (pos) and the
+// ratio class apart; the component takes the image as a view gives it, positioned (ImageView.position), and the ratio
+// by name. The «Στη φωτογραφία» rows, the call's own or else the image's, become Shown's items (shown.ts). The arrow
+// link's label is in the page's language and its address is the template's "#".
 import * as z from "zod";
 import type { EditorialRatio, EditorialSplitProps } from "@/components/ui/EditorialSplit";
 import { localize } from "../data";
@@ -29,7 +29,7 @@ const EditorialArgs = z.tuple([
   }),
 ]);
 
-/** EditorialSplit's props for one call of tpl.editorial(options); the system's default ratio is 3:2. */
+/** EditorialSplit's props for one call of tpl.editorial(options); the package's default ratio is 3:2. */
 export function editorialProps(args: readonly unknown[]): EditorialSplitProps {
   const [options] = EditorialArgs.parse(args);
   const { lang, image } = options;

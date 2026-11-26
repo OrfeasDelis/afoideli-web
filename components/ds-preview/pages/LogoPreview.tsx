@@ -2,8 +2,8 @@
 // clear space, the minimum sizes and two grounds. LogoZone shows the page's own lockup (Greek on Greek pages, Latin on
 // English pages, components/ui/Logo/lockups.ts), so each page shows two of the preview's four lockup cells, and the
 // clear space is measured on that lockup's own proportions. The guide lines take the error role's red, the base red the
-// preview names directly. The preview's two misuse cells that stretch and recolour the logo are left out: CLAUDE.md
-// forbids stretching or recolouring it, even to show what not to do.
+// preview names directly. The preview's two misuse cells that stretch and recolour the logo are left out: the brand
+// rules forbid stretching or recolouring it, even to show what not to do.
 import type { StaticImageData } from "next/image";
 import Image from "next/image";
 import type { ReactElement } from "react";

@@ -1,6 +1,7 @@
-// tpl.specs' and tpl.techTable's arguments as the props of SpecTable's two formats (step 1.7): the key facts and the
-// technical table, with every label in the page's language and every value as the supplier prints it. The system's
-// TechTable.source is optional; the site's is required (SITE_PLAN.md 2.7, item 9), so a table without one fails here.
+// tpl.specs' and tpl.techTable's arguments as the props of SpecTable's two formats: the key facts and the technical
+// table, with every label in the page's language and every value as the supplier prints it. The package's
+// TechTable.source is optional; the site's is required (every technical table names its source), so a table without one
+// fails here.
 import * as z from "zod";
 import type { KeyFactsProps, TechTableProps } from "@/components/ui/SpecTable";
 import { localize } from "../data";
@@ -21,7 +22,7 @@ export function keyFactsProps(args: readonly unknown[]): KeyFactsProps {
   };
 }
 
-/** The system's TechTable (components/index.d.ts), with the source line the site requires. */
+/** The package's TechTable (design-system/vendor/components/index.d.ts), with the source line the site requires. */
 const DemoTechTable = z.object({
   columns: z.array(z.string()),
   rows: z.array(

@@ -1,7 +1,7 @@
-// tpl.tabs's arguments as CategoryTabs' props (step 1.7). The template takes the tabs, the current tab's id and an
-// optional name for the list; it links every tab to "#" and drops the asterisk the demo writes after a proposed label.
-// The component takes each tab's final address and its label as the site stores it, without the marker (a category's
-// `proposed` flag, SITE_PLAN.md 2.7 item 15). Options are read with z.strictObject.
+// tpl.tabs's arguments as CategoryTabs' props. The template takes the tabs, the current tab's id and an optional name
+// for the list; it links every tab to "#" and drops the asterisk the demo writes after a proposed label. The component
+// takes each tab's final address and its label as the site stores it, without the marker (a category's `proposed` flag,
+// content/taxonomy/categories.json). Options are read with z.strictObject.
 import * as z from "zod";
 import type { CategoryTab, CategoryTabsProps } from "@/components/ui/CategoryTabs";
 

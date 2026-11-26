@@ -1,9 +1,10 @@
-// The Button preview (design-system/vendor/components/Button/preview.html), with the ported Button, IconButton,
+// The Button preview (design-system/vendor/components/Button/preview.html), with the site's Button, IconButton,
 // ArrowLink and InlineLink: three rows of every state, then the row on ink. Each label is the dictionary's word in the
-// page's language; the two the preview writes itself (a shortened save label, the sentence around the inline link)
-// stay in its Greek. On ink, the preview's own restyled links are its markup, not a component. The buttons are
-// specimens of their states, with nothing behind them, as in the system's preview, so a caption under each row names
-// them as the row labels them and says that here they do nothing (CLAUDE.md, section 4).
+// page's language; the two the preview writes itself (a shortened save label, the sentence around the inline link) stay
+// in its Greek. On ink, the preview's own links, styled for the dark ground, are its markup, not a component. The
+// buttons are specimens of their states, with nothing behind them, as in the package's preview, so a caption under each
+// row names them as the row labels them and says that here they do nothing: the content rules want every control to
+// work or to state its limitation next to it.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { ArrowLink, Button, IconButton, InlineLink } from "@/components/ui/Button";

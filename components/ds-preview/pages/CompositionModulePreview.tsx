@@ -1,8 +1,8 @@
 // The CompositionModule preview (design-system/vendor/components/CompositionModule/preview.html): the demo's kitchen
-// programme, Kover Kitchen Outdoor, in the page's width. Neither of its actions works here, where the system's preview
-// answers «Συζητήστε το έργο σας» with its demo toast and saves the programme: the first is the system's enquiry button
-// (EnquiryAction) and the page has no enquiry form; the second is server markup while kitchen pages are deferred
-// (DECISIONS.md 1.9, RangeExplorer). The caption under the module says so, naming both as the module labels them.
+// programme, Kover Kitchen Outdoor, in the page's width. Neither of its actions works here, where the package's preview
+// answers «Συζητήστε το έργο σας» with its demo toast and saves the programme: the first is the enquiry button
+// (EnquiryAction) and the page has no enquiry form; the second is a static button, not wired to the saved list, since
+// no page of the site renders the module. The caption under the module says so, naming both as the module labels them.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { CompositionModule } from "@/components/ui/CompositionModule";
