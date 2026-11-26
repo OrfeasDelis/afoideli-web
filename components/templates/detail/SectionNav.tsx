@@ -1,7 +1,7 @@
 "use client";
-// The section nav (SectionNav in the original design package, design-system/floor-bath/source/pages/_ds_nav.js): jump
-// links under the head, sticky under the header, the section in view marked with aria-current. A link is a plain
-// anchor; the sections keep their own scroll margin (the stylesheet).
+// The section nav (SectionNav in the original design package, design-system/floor-bath/vendor/_ds_nav.js): jump links
+// under the head, sticky under the header, the section in view marked with aria-current. A link is a plain anchor; the
+// sections keep their own scroll margin (the stylesheet).
 import { useTranslations } from "next-intl";
 import { useEffect, useState, type ReactElement } from "react";
 
