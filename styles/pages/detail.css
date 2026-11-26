@@ -1,0 +1,152 @@
+/* The detail pages' shared pieces (components/templates/detail): the row of actions under a head, the section nav of
+   jump links, and the design's configuration layout (.lab-config) with its readout, which the configurators stand on:
+   the steps as the selector panel, the summary and documents beside it from 1051px. */
+
+.section-nav a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+.section-nav {
+  position: sticky;
+  top: var(--header-h);
+  z-index: 39;
+  display: flex;
+  gap: var(--gap-tight) var(--gap);
+  overflow-x: auto;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  padding: 0 var(--g);
+  scrollbar-width: none;
+}
+.section-nav::-webkit-scrollbar {
+  display: none;
+}
+.section-nav a {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: var(--label-size);
+  font-weight: var(--weight-semibold);
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  text-decoration: none;
+  border-bottom: 2px solid transparent;
+  color: var(--muted);
+}
+.section-nav a[aria-current] {
+  color: var(--ink);
+  border-bottom-color: var(--ink);
+}
+@media (max-width: 760px) {
+  .section-nav {
+    top: var(--header-h-mobile);
+  }
+}
+.lab-config {
+  display: grid;
+  grid-template-columns: .82fr 1.18fr;
+  gap: var(--gap);
+  align-items: start;
+}
+.config-panel {
+  position: sticky;
+  top: 96px;
+  border-top: 1px solid var(--line);
+}
+.config-group {
+  padding: 20px 0;
+  border-bottom: 1px solid var(--line);
+}
+.config-readout {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 0;
+  border-top: 1px solid var(--line);
+  margin-top: 10px;
+}
+.config-readout div {
+  padding: 12px 10px;
+  border-bottom: 1px solid var(--line);
+}
+.config-readout div:nth-child(odd) {
+  border-right: 1px solid var(--line);
+}
+.config-readout small {
+  display: block;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  font-size: var(--kicker-size);
+}
+.config-readout b {
+  display: block;
+  margin-top: 5px;
+  font-size: 12px;
+  font-weight: 500;
+}
+@media (max-width: 1050px) {
+  .lab-config {
+    grid-template-columns: 1fr;
+  }
+  .config-panel {
+    position: static;
+  }
+}
+.fb-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--gap-tight) var(--gap);
+}
+.section-nav {
+  margin-top: var(--s-block);
+}
+.fb-lab-config > * {
+  min-width: 0;
+}
+.fb-lab-config {
+  grid-template-rows: auto auto 1fr;
+}
+.fb-lab-config .site-config__steps,
+.fb-lab-config .site-config__summary,
+.fb-lab-config .site-config__documents {
+  grid-column: 1;
+  grid-row: auto;
+}
+.fb-lab-config .config-panel {
+  position: static;
+  gap: 0;
+}
+.fb-lab-config .config-group > fieldset {
+  margin: 0;
+}
+@media (min-width: 1051px) {
+  .fb-lab-config .site-config__steps {
+    grid-column: 1;
+    grid-row: 1 / span 3;
+  }
+  .fb-lab-config .site-config__summary,
+  .fb-lab-config .site-config__documents {
+    grid-column: 2;
+  }
+  .fb-lab-config .site-config__summary {
+    grid-row: 1;
+  }
+  .fb-lab-config .site-config__documents {
+    grid-row: 2;
+  }
+}
+.fb-lab-config .site-config__id .type-h2 {
+  font-size: var(--t-card);
+  font-weight: var(--weight-medium);
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+  overflow-wrap: anywhere;
+}
+.fb-lab-config .site-config__summary .type-h3,
+.fb-lab-config .site-config__documents .type-h3 {
+  font-size: var(--t-lead);
+  font-weight: var(--weight-medium);
+  line-height: 1.3;
+}

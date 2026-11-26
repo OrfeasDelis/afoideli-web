@@ -1,0 +1,71 @@
+/* Contact (components/pages/ContactView.tsx): the studio, the form beside the column that lists each showroom once
+   (its name, the link to its page, its address and phones). Opened at #enquiry, the studio stops one block step under
+   the sticky header. */
+
+.contact-studio {
+  background: var(--paper2);
+  padding: var(--s-section) 0;
+}
+.contact-studio-grid {
+  display: grid;
+  grid-template-columns: .7fr 1.3fr;
+  gap: var(--gap);
+  align-items: start;
+}
+.contact-studio aside h2 {
+  max-width: 9ch;
+  margin: 17px 0 25px;
+  font-size: var(--t-section);
+  font-weight: 600;
+  letter-spacing: -.038em;
+  line-height: .9;
+}
+@media (max-width: 1050px) {
+  .contact-studio-grid {
+    grid-template-columns: .8fr 1.2fr;
+  }
+}
+@media (max-width: 760px) {
+  .contact-studio-grid {
+    grid-template-columns: 1fr;
+  }
+  .contact-studio aside h2 {
+    font-size: var(--t-section);
+  }
+}
+.site-contactgroup {
+  display: grid;
+}
+.site-contactgroup {
+  gap: 4px;
+}
+.site-contactgroup + .site-contactgroup {
+  margin-top: var(--gap-tight);
+}
+.fb-contact-studio {
+  padding-top: 0;
+}
+.fb-contact-studio aside h2 {
+  max-width: none;
+  font-size: var(--t-card);
+  line-height: 1.1;
+  overflow-wrap: break-word;
+}
+.fb-contact-studio {
+  scroll-margin-top: var(--s-block);
+}
+.fb-contact-studio .site-contact-showrooms {
+  display: grid;
+  gap: var(--s-row);
+  margin-top: var(--s-row);
+}
+.fb-contact-studio .site-contact-showrooms .site-contactgroup + .site-contactgroup {
+  margin-top: 0;
+}
+.fb-contact-studio .site-contactgroup address {
+  font-style: normal;
+}
+.fb-contact-studio .site-contactgroup h3 a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}

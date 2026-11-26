@@ -1,0 +1,185 @@
+/* The product page (components/templates/product): the sheet. The title row runs across the page; from 1051px the
+   photograph stage stands beside one column of compact blocks (facts, options, the one action) and stays in view while
+   the column scrolls, where the window is tall enough; then the configurator where there is one, technical data and
+   files, the related products and the enquiry band, full width. What the sheet shares with the collection page is in
+   collection.css. */
+
+.fb-product-title .kicker a {
+  display: inline-block;
+  padding-block: calc((var(--size-touch) - 18px) / 2);
+  margin-block: calc((18px - var(--size-touch)) / 2);
+}
+.fb-product {
+  --fb-p-name: calc(var(--t-section) * 0.72);
+}
+.fb-product-title {
+  padding-top: var(--fb-c-gap);
+}
+.fb-product-title .crumb {
+  margin-bottom: var(--fb-c-gap);
+}
+.fb-product-title__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 10px var(--gap);
+}
+.fb-product-title__grid > *,
+.fb-product-title__name > * {
+  min-width: 0;
+  margin: 0;
+}
+.fb-product-title__name {
+  display: grid;
+  gap: 8px;
+}
+.fb-product-title .kicker {
+  color: var(--color-text-secondary);
+}
+.fb-product-title .kicker a {
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+.fb-product-title .kicker a:hover {
+  color: var(--muted);
+}
+.fb-product-title h1 {
+  font-size: var(--fb-p-name);
+  font-weight: var(--weight-medium);
+  letter-spacing: -0.03em;
+  line-height: 1.04;
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+.fb-product-title__summary {
+  max-width: 60ch;
+  font-size: var(--fb-c-read);
+  line-height: var(--leading-body);
+  color: var(--ink);
+}
+.fb-product-sheet {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--s-row) var(--gap);
+  padding-top: var(--fb-c-gap);
+}
+.fb-product-sheet > * {
+  min-width: 0;
+}
+.fb-product-stage {
+  align-content: start;
+}
+.fb-product-panel {
+  display: grid;
+  gap: var(--fb-c-gap);
+  align-content: start;
+}
+.fb-product-block {
+  display: grid;
+  gap: 10px;
+  justify-items: start;
+}
+.fb-product-block > * {
+  min-width: 0;
+  max-width: 100%;
+  margin: 0;
+}
+.fb-product-block > :is(.fb-product-facts, .fb-product-options, .fb-product-sizes, .ad-scope) {
+  width: 100%;
+}
+.fb-product-options > * {
+  margin: 0;
+}
+.fb-product-options > * + * {
+  margin-top: 14px;
+}
+.fb-product-options > .fb-product-status:empty {
+  margin-top: 0;
+}
+.fb-product-sizes {
+  display: grid;
+  gap: 8px;
+}
+.fb-product-code {
+  display: block;
+  font-variant-numeric: tabular-nums;
+}
+.fb-product-legend {
+  margin: 0;
+  font-size: var(--fb-c-small);
+  line-height: 1.5;
+  color: var(--color-text-secondary);
+}
+.fb-product-figure .ad-media.ad-media--1x1 {
+  aspect-ratio: var(--aspect-model-card);
+}
+@media (min-width: 761px) {
+  .fb-product-title__grid,
+  .fb-product-sheet {
+    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  }
+  .fb-product-title__grid {
+    align-items: end;
+  }
+  .fb-product-sheet {
+    align-items: start;
+  }
+}
+@media (min-width: 1051px) and (min-height: 800px) {
+  .fb-product-stage {
+    position: sticky;
+    top: calc(var(--header-h) + var(--fb-c-gap));
+  }
+}
+.fb-product-related + .fb-lines {
+  margin-top: var(--s-row);
+}
+.fb-product-bullets {
+  display: grid;
+  gap: 2px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.fb-product-axes {
+  display: grid;
+  gap: var(--fb-c-gap);
+}
+.fb-product-axes__readout {
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+}
+.fb-product-code-pattern {
+  font-variant-numeric: tabular-nums;
+}
+.fb-product-code-slot {
+  display: inline-block;
+  margin-inline: 1px;
+  padding-inline: 3px;
+  border: 1px dashed var(--color-border-control);
+  border-radius: var(--radius-xs);
+}
+.fb-product-code-note {
+  margin: 0;
+  font-size: var(--fb-c-small);
+  line-height: 1.5;
+  color: var(--color-text-secondary);
+}
+.fb-product-versions {
+  display: grid;
+  gap: 8px;
+}
+.fb-product-block > .fb-product-versions {
+  width: 100%;
+}
+.fb-product-versions__title {
+  margin: 0;
+  font-size: var(--fb-c-read);
+  font-weight: var(--weight-medium);
+  letter-spacing: 0;
+  line-height: 1.3;
+}
+.fb-product-versions .ad-table {
+  font-variant-numeric: tabular-nums;
+}

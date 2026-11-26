@@ -1,0 +1,319 @@
+/* The tile layout (components/templates/collection/tile): a tiles record's collection page, on the collection page's
+   rhythm (collection.css) and breakpoints, 761px and 1051px. Its trail, row of photographs and foot are shared with the
+   fittings layout. The opener is in collection-tile-opener.css, the range band in collection-tile-range.css. */
+
+.fb-tile-crumb {
+  padding-top: var(--fb-c-gap);
+}
+.fb-tile-crumb .crumb {
+  margin-bottom: var(--fb-c-gap);
+}
+.fb-tile-figure {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+}
+.fb-tile-figure__caption {
+  display: grid;
+  gap: 8px;
+}
+.fb-tile-figure .ad-shown {
+  margin-top: 0;
+}
+.fb-tile-about {
+  padding-top: var(--fb-c-space);
+  scroll-margin-top: calc(var(--header-h) + 44px);
+}
+.fb-tile-about__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--fb-c-gap) var(--gap);
+  padding-top: 10px;
+  border-top: 1px solid var(--ink);
+}
+.fb-tile-about__media {
+  display: grid;
+  gap: var(--fb-c-gap);
+  align-content: start;
+}
+.fb-tile-about__media--pair {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.fb-tile-about__text {
+  display: grid;
+  gap: var(--fb-c-gap);
+  align-content: center;
+  justify-items: start;
+  min-width: 0;
+}
+.fb-tile-about__text > * {
+  max-width: 100%;
+  margin: 0;
+}
+.fb-tile-about__text .kicker {
+  color: var(--color-text-secondary);
+}
+.fb-tile-about h2 {
+  font-size: var(--t-card);
+  font-weight: var(--weight-medium);
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+  overflow-wrap: anywhere;
+}
+.fb-tile-about__body {
+  max-width: 60ch;
+  font-size: var(--fb-c-read);
+  line-height: var(--leading-body);
+}
+.fb-tile-about__note {
+  max-width: 60ch;
+  font-size: var(--fb-c-small);
+  line-height: 1.5;
+  color: var(--color-text-secondary);
+}
+.fb-tile-band {
+  margin-top: var(--fb-c-space);
+}
+.fb-tile-band .ad-media {
+  aspect-ratio: var(--aspect-editorial);
+}
+.fb-tile-band .fb-tile-figure__caption {
+  width: min(100%, var(--max));
+  margin-inline: auto;
+  padding-inline: var(--g);
+}
+.fb-tile-photos {
+  --fb-tile-photo: 80vw;
+  --fb-tile-inset: max(var(--g), calc((100% - var(--max)) / 2 + var(--g)));
+}
+.fb-tile-photos__tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--fb-c-gap);
+  margin-bottom: var(--fb-c-gap);
+}
+.fb-tile-photos__nav {
+  display: flex;
+  gap: 8px;
+}
+.fb-tile-photos__nav .ad-iconbtn {
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--paper);
+}
+.fb-tile-photos__nav .ad-iconbtn:hover {
+  background: var(--ink);
+  color: var(--paper);
+}
+.fb-tile-photos__nav .ad-iconbtn[aria-disabled="true"] {
+  background: var(--paper);
+  color: var(--color-text-disabled);
+  cursor: not-allowed;
+}
+.fb-tile-photos__viewport {
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: var(--fb-tile-inset);
+  scrollbar-width: thin;
+}
+.fb-tile-photos__viewport:focus-visible {
+  outline: 2px solid var(--color-focus-ring);
+  outline-offset: -2px;
+}
+.fb-tile-photos__list {
+  display: flex;
+  gap: var(--fb-c-gap);
+  width: max-content;
+  margin: 0 auto;
+  padding: 0 var(--fb-tile-inset) 10px;
+  list-style: none;
+}
+.fb-tile-photos__item {
+  flex: 0 0 var(--fb-tile-photo);
+  min-width: 0;
+  scroll-snap-align: start;
+}
+.fb-tile-photos__item:last-child {
+  scroll-snap-align: end;
+}
+.fb-tile-photos--grid .fb-tile-photos__viewport {
+  overflow: visible;
+  scroll-snap-type: none;
+}
+.fb-tile-photos--grid .fb-tile-photos__list {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--s-row) var(--fb-c-gap);
+  width: min(100%, var(--max));
+  padding: 0 var(--g);
+}
+.fb-tile-help {
+  padding-top: var(--fb-c-space);
+}
+.fb-tile-help__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--s-block) var(--gap);
+  align-items: start;
+}
+.fb-tile-help__col {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--fb-c-gap);
+  align-content: start;
+  justify-items: start;
+  min-width: 0;
+  padding-top: 10px;
+  border-top: 1px solid var(--ink);
+  scroll-margin-top: calc(var(--header-h) + 44px);
+}
+.fb-tile-help__col > * {
+  max-width: 100%;
+  margin: 0;
+}
+.fb-tile-help__col > :is(.ad-downloads, .ad-accordion) {
+  justify-self: stretch;
+}
+.fb-tile-help__col .kicker {
+  color: var(--color-text-secondary);
+}
+.fb-tile-help h2 {
+  font-size: var(--t-card);
+  font-weight: var(--weight-medium);
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+}
+.fb-tile-help .ad-downloads {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr));
+  gap: 8px;
+  background: transparent;
+  border: 0;
+}
+.fb-tile-help .ad-download {
+  min-height: 0;
+  gap: 10px;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+}
+.fb-tile-similar__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--s-row) var(--fb-c-gap);
+}
+.fb-tile-similar__grid > * {
+  min-width: 0;
+}
+@media (max-width: 760px) {
+  .fb-tile-similar .ad-card__desc {
+    display: none;
+  }
+  .fb-tile-similar__grid > .ad-card:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: var(--fb-c-gap);
+    align-items: start;
+  }
+  .fb-tile-similar__grid > .ad-card:last-child:nth-child(odd) .ad-card__body {
+    padding-top: 0;
+  }
+}
+@media (min-width: 761px) {
+  .fb-tile-similar__grid--few .ad-card {
+    display: grid;
+    grid-template-columns: 10rem minmax(0, 1fr);
+    column-gap: var(--fb-c-gap);
+    align-items: start;
+  }
+  .fb-tile-similar__grid--few .ad-card__body {
+    padding-top: 0;
+  }
+  .fb-tile-similar__grid.fb-tile-similar__grid--few {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .fb-tile-photos {
+    --fb-tile-photo: 46vw;
+  }
+  .fb-tile-about__grid,
+  .fb-tile-photos--grid .fb-tile-photos__list,
+  .fb-tile-similar__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .fb-tile-about__grid--text {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .fb-tile-help:not(.fb-tile-help--files) .fb-tile-help__col--showrooms {
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: end;
+  }
+  .fb-tile-help:not(.fb-tile-help--files) .fb-tile-help__col--showrooms .kicker {
+    grid-column: 1 / -1;
+  }
+}
+@media (min-width: 1051px) {
+  .fb-tile-photos {
+    --fb-tile-photo: min(34vw, 36rem);
+  }
+  .fb-tile-about__grid {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  }
+  .fb-tile-about__grid:has(.fb-tile-about__media--pair) {
+    grid-template-columns: minmax(0, 6fr) minmax(0, 6fr);
+  }
+  .fb-tile-about__grid--text {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .fb-tile-about__text {
+    padding-inline: var(--gap) 0;
+  }
+  .fb-tile-about__grid--text .fb-tile-about__text {
+    padding-inline: 0;
+  }
+  .fb-tile-band .ad-media {
+    aspect-ratio: var(--aspect-wide);
+  }
+  .fb-tile-photos--grid .fb-tile-photos__list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .fb-tile-help--files .fb-tile-help__grid {
+    grid-template-columns: minmax(0, 8fr) minmax(0, 4fr);
+  }
+  .fb-tile-similar__grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .fb-tile-help--wide .fb-tile-help__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 1050px) {
+  .fb-tile-help__col .ad-table--tech tbody th,
+  .fb-product .fb-collection-docs .ad-table--tech tbody th {
+    width: 13.5rem;
+    white-space: normal;
+  }
+}
+@media (max-width: 760px) {
+  .fb-tile-help__col .ad-table--tech tbody th,
+  .fb-product .fb-collection-docs .ad-table--tech tbody th {
+    width: 9rem;
+  }
+  .fb-tile-help .ad-downloads:has(> :nth-child(9)) .ad-download {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 4px var(--fb-c-gap);
+    min-height: 0;
+    padding: 12px 14px;
+  }
+  .fb-tile-help .ad-downloads:has(> :nth-child(9)) .ad-download__type {
+    display: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .fb-tile-photos__viewport {
+    scroll-behavior: auto;
+  }
+}

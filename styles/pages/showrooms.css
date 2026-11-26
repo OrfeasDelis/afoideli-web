@@ -1,0 +1,82 @@
+/* The Showrooms index and a showroom's page (components/pages/ShowroomViews.tsx): the two showrooms side by side,
+   one under the other on phones, and a showroom's own layout. */
+
+.showroom-grid {
+  display: grid;
+  grid-template-columns: 1.3fr .7fr;
+  gap: var(--gap);
+  align-items: start;
+  padding-bottom: 130px;
+}
+.showroom-grid article:nth-child(2) {
+  padding-top: 10vw;
+}
+.showroom-grid h2 {
+  margin: 13px 0 6px;
+  font-size: var(--t-section);
+  letter-spacing: -.06em;
+  font-weight: 400;
+}
+@media (max-width: 760px) {
+  .showroom-grid {
+    grid-template-columns: 1fr;
+  }
+  .showroom-grid article:nth-child(2) {
+    padding-top: 35px;
+  }
+}
+.showroom-grid-equal {
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: var(--gap);
+  padding-bottom: var(--s-section);
+}
+.showroom-grid-equal article:nth-child(2) {
+  padding-top: 0;
+}
+.showroom-card-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  border-top: 1px solid var(--line);
+  margin-top: 11px;
+  padding-top: 8px;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  font-size: var(--kicker-size);
+}
+.showroom-grid-equal h2 {
+  margin: 25px 0 12px;
+  font-weight: 600;
+  letter-spacing: -.035em;
+}
+@media (max-width: 760px) {
+  .showroom-grid-equal {
+    grid-template-columns: 1fr;
+  }
+  .showroom-grid-equal article+article {
+    margin-top: 38px;
+  }
+  .showroom-grid-equal article:nth-child(2) {
+    padding-top: 0;
+  }
+}
+@container page (min-width: 1024px) {
+  .site-showroom .ad-media--3x2 {
+    aspect-ratio: var(--aspect-wide);
+  }
+}
+.site-showroom {
+  display: grid;
+  gap: var(--space-6);
+  align-content: start;
+}
+.fb-showroom-grid {
+  padding-bottom: 0;
+}
+.fb-showroom-grid article {
+  min-width: 0;
+}
+.fb-showroom-other {
+  padding-bottom: 0;
+}

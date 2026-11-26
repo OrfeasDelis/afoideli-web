@@ -1,0 +1,74 @@
+/* SectionHeading (components/templates/SectionHeading.tsx) and the design's .compact-heading: a section's head row,
+   one hairline row under an ink rule with the kicker and the heading at the card step on its left and the note or the
+   link on its right. Home's showrooms section uses the design's larger .compact-heading on its own. */
+
+.compact-heading {
+  display: grid;
+  grid-template-columns: minmax(0,1.6fr) minmax(240px,.55fr);
+  gap: var(--gap);
+  align-items: end;
+  margin-bottom: var(--s-block);
+}
+.compact-heading h2 {
+  max-width: 11ch;
+  margin: 13px 0 0;
+  font-size: var(--t-section);
+  font-weight: 600;
+  letter-spacing: -.036em;
+  line-height: .9;
+}
+.compact-heading>p {
+  max-width: 39ch;
+  margin: 0;
+  color: var(--muted);
+  font-size: 11px;
+}
+@media (max-width: 760px) {
+  .compact-heading {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+  .compact-heading h2 {
+    font-size: var(--t-section);
+  }
+}
+.fb-section-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px var(--gap-tight);
+  margin-bottom: var(--gap-tight);
+  padding-top: 10px;
+  border-top: 1px solid var(--ink);
+}
+.fb-section-heading > div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px var(--gap-tight);
+  min-width: 0;
+}
+.fb-section-heading .kicker {
+  margin: 0;
+  color: var(--color-text-secondary);
+}
+.fb-section-heading h2 {
+  max-width: none;
+  margin: 0;
+  font-size: var(--t-card);
+  font-weight: var(--weight-medium);
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+  overflow-wrap: break-word;
+}
+.fb-section-heading > p {
+  flex: 1 1 22em;
+  max-width: 56ch;
+  margin: 0 0 0 auto;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--color-text-secondary);
+}
+.fb-section-heading__link {
+  margin-left: auto;
+}

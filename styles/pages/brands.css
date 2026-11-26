@@ -1,0 +1,396 @@
+/* The Brands index (components/templates/brand/BrandDirectory.tsx) and a brand's page
+   (BrandProfileHero.tsx): the directory of brand cards, three across, two below 1050px and on phones, each sized by its
+   content, with the site's focus ring on a linked card; the brand profile's head, photograph and fact rail. */
+
+.brand-directory {
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  padding-bottom: var(--s-section);
+}
+.brand-card {
+  display: flex;
+  min-width: 0;
+  min-height: 550px;
+  flex-direction: column;
+  border-top: 1px solid var(--line);
+  border-right: 1px solid var(--line);
+  transition: background .3s;
+}
+.brand-card:nth-child(3n+1) {
+  border-left: 1px solid var(--line);
+}
+.brand-card:nth-child(n+4) {
+  border-top: 0;
+}
+.brand-card:hover,
+.brand-card:focus-visible {
+  background: var(--paper2);
+  outline: none;
+}
+.brand-card-logo {
+  display: grid;
+  place-items: center;
+  height: 245px;
+  margin: var(--s-row);
+  background: var(--img-contain-bg);
+  overflow: hidden;
+}
+.brand-card-logo img {
+  width: 72%;
+  height: 48%;
+  object-fit: contain;
+  transition: transform .45s cubic-bezier(.2,.65,.2,1);
+}
+.brand-card:hover .brand-card-logo img {
+  transform: scale(1.045);
+}
+.brand-card-copy {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 0 var(--s-row) var(--s-row);
+}
+.brand-card-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  border-top: 1px solid var(--line);
+  padding-top: 9px;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  font-size: var(--kicker-size);
+}
+.brand-card-meta span:last-child {
+  text-align: right;
+}
+.brand-card h2 {
+  margin: var(--s-block) 0 14px;
+  font-size: var(--t-card);
+  line-height: .94;
+}
+.brand-card-link {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 18px;
+  margin-top: auto;
+  padding-top: 38px;
+  text-transform: uppercase;
+  letter-spacing: .1em;
+  font-size: var(--kicker-size);
+}
+.brand-card-link b {
+  font-size: 22px;
+  font-weight: 400;
+  transition: transform .25s;
+}
+.brand-card:hover .brand-card-link b {
+  transform: translate(4px,-4px);
+}
+.brand-profile-hero {
+  padding: var(--s-hero) 0 var(--s-section);
+}
+.brand-profile-heading {
+  display: grid;
+  grid-template-columns: .43fr 1.47fr .65fr;
+  gap: 30px;
+  align-items: end;
+}
+.brand-profile-mark {
+  display: grid;
+  place-items: center;
+  width: min(100%,220px);
+  height: 112px;
+  align-self: start;
+  background: var(--paper2);
+}
+.brand-profile-mark img {
+  width: 75%;
+  height: 54%;
+  object-fit: contain;
+}
+.brand-profile-heading .kicker {
+  margin: 0 0 14px;
+  color: var(--muted);
+}
+.brand-profile-heading h1 {
+  margin: 0;
+  max-width: 12ch;
+}
+.brand-profile-image {
+  position: relative;
+  aspect-ratio: 16/7.5;
+  min-height: 500px;
+  margin: var(--s-hero) 0 0;
+  overflow: hidden;
+  background: var(--img-placeholder);
+}
+.brand-fact-rail {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  margin: 0;
+  border-bottom: 1px solid var(--line);
+}
+.brand-fact-rail div {
+  min-height: 116px;
+  padding: 17px var(--s-row);
+  border-left: 1px solid var(--line);
+}
+.brand-fact-rail div:first-child {
+  border-left: 0;
+  padding-left: 0;
+}
+.brand-fact-rail dt {
+  margin-bottom: 17px;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: .09em;
+  font-size: var(--kicker-size);
+}
+.brand-fact-rail dd {
+  margin: 0;
+  font-size: var(--t-lead);
+  letter-spacing: -.035em;
+  line-height: 1.15;
+}
+@media (max-width: 1050px) {
+  .brand-profile-heading {
+    grid-template-columns: .4fr 1.6fr;
+  }
+  .brand-profile-heading>div:nth-child(2) {
+    grid-column: 2;
+  }
+  .brand-directory {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+  }
+  .brand-card:nth-child(n) {
+    border-top: 1px solid var(--line);
+    border-right: 1px solid var(--line);
+    border-left: 0;
+  }
+  .brand-card:nth-child(2n+1) {
+    border-left: 1px solid var(--line);
+  }
+  .brand-card:nth-child(n+3) {
+    border-top: 0;
+  }
+  .brand-card {
+    min-height: 520px;
+  }
+  .brand-fact-rail {
+    grid-template-columns: repeat(2,1fr);
+  }
+  .brand-fact-rail div:nth-child(3) {
+    border-left: 0;
+  }
+}
+@media (max-width: 760px) {
+  .brand-profile-heading {
+    grid-template-columns: 1fr;
+  }
+  .brand-profile-heading>div:nth-child(2) {
+    grid-column: 1;
+  }
+  .brand-directory {
+    display: block;
+  }
+  .brand-card,
+  .brand-card:nth-child(n) {
+    min-height: 0;
+    border: 1px solid var(--line);
+    border-bottom: 0;
+  }
+  .brand-card:last-child {
+    border-bottom: 1px solid var(--line);
+  }
+  .brand-card-logo {
+    height: 195px;
+    margin: 17px;
+  }
+  .brand-card-copy {
+    min-height: 285px;
+  }
+  .brand-card h2 {
+    margin-top: 35px;
+  }
+  .brand-profile-heading {
+    gap: 0;
+  }
+  .brand-profile-mark {
+    width: 170px;
+    height: 88px;
+    margin-bottom: 48px;
+  }
+  .brand-profile-heading h1 {
+    font-size: var(--t-section);
+  }
+  .brand-profile-image {
+    aspect-ratio: auto;
+    margin-top: 55px;
+  }
+  .brand-fact-rail {
+    grid-template-columns: 1fr;
+  }
+  .brand-fact-rail div,
+  .brand-fact-rail div:nth-child(n) {
+    min-height: auto;
+    padding: 16px 0;
+    border-left: 0;
+    border-top: 1px solid var(--line);
+  }
+  .brand-fact-rail dt {
+    margin-bottom: 6px;
+  }
+}
+.brand-profile-heading h1 {
+  font-weight: 500;
+  letter-spacing: -.035em;
+  line-height: .86;
+}
+.brand-profile-heading h1 {
+  font-size: var(--t-page);
+}
+.brand-card h2 {
+  font-weight: 500;
+  letter-spacing: -.025em;
+}
+@media (max-width: 760px) {
+  .brand-profile-hero {
+    padding-bottom: 80px;
+  }
+  .brand-profile-image {
+    min-height: 52vh;
+  }
+}
+.fb-brand-directory {
+  margin-top: var(--s-row);
+  border-top: 1px solid var(--line);
+}
+.fb-brand-directory .brand-card:nth-child(n) {
+  min-height: 0;
+  border-top: 0;
+  border-bottom: 1px solid var(--line);
+}
+.fb-brand-card h2 {
+  margin-top: var(--s-row);
+}
+.fb-brand-card .brand-card-logo {
+  height: clamp(150px, 15vw, 210px);
+}
+.fb-brand-directory .brand-card-copy {
+  min-height: 0;
+}
+.fb-brand-card h2 {
+  overflow-wrap: break-word;
+}
+.fb-brand-card .brand-card-link {
+  padding-top: var(--s-row);
+}
+.fb-brand-card--static:hover,
+.fb-brand-card--static:focus-visible {
+  background: transparent;
+}
+.fb-brand-directory a.brand-card:focus-visible {
+  outline: var(--border-strong) solid var(--color-focus-ring);
+  outline-offset: 2px;
+}
+.fb-brand-card--static:hover .brand-card-logo img {
+  transform: none;
+}
+@media (max-width: 1050px) {
+  .fb-brand-directory {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .fb-brand-directory .brand-card:nth-child(n) {
+    border-left: 0;
+  }
+  .fb-brand-directory .brand-card:nth-child(2n + 1) {
+    border-left: 1px solid var(--line);
+  }
+}
+@media (max-width: 760px) {
+  .fb-brand-directory {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .fb-brand-directory .brand-card:nth-child(n) {
+    border: 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .fb-brand-directory .brand-card:nth-child(2n + 1) {
+    border-right: 1px solid var(--line);
+  }
+  .fb-brand-card .brand-card-logo {
+    height: 96px;
+    margin: var(--gap-tight);
+  }
+  .fb-brand-directory .brand-card-copy {
+    padding: 0 var(--gap-tight) var(--gap-tight);
+  }
+  .fb-brand-card h2 {
+    margin-top: var(--gap-tight);
+    font-size: var(--t-lead);
+  }
+}
+.fb-brand-hero {
+  padding: var(--s-row) 0 var(--s-block);
+}
+.fb-brand-hero .brand-profile-heading h1 {
+  line-height: 1;
+  font-weight: var(--weight-medium);
+  letter-spacing: -0.04em;
+  overflow-wrap: break-word;
+}
+.fb-brand-hero__heading--no-mark {
+  grid-template-columns: minmax(0, 1.9fr) minmax(0, 0.65fr);
+}
+.fb-brand-hero__deck {
+  display: grid;
+  gap: var(--s-row);
+  justify-items: start;
+  max-width: 37ch;
+  color: var(--muted);
+  font-size: 12px;
+}
+.fb-brand-hero__deck p {
+  margin: 0;
+}
+.fb-brand-hero__deck .button {
+  color: var(--ink);
+}
+.fb-brand-hero__image {
+  margin-top: var(--s-block);
+}
+.fb-brand-hero__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.fb-brand-hero__facts {
+  margin-top: var(--s-block);
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+}
+.fb-brand-hero__facts dd {
+  overflow-wrap: break-word;
+}
+.fb-brand-section {
+  padding-bottom: 0;
+}
+@media (max-width: 1050px) {
+  .fb-brand-hero__heading,
+  .fb-brand-hero__heading--no-mark {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--s-row);
+  }
+  .fb-brand-hero__image {
+    min-height: 0;
+    aspect-ratio: 3 / 2;
+  }
+}
+.site-main:has(> :is(.fb-page-hero, .fb-brand-hero):first-child) {
+  padding-top: 0;
+}
+.site-main > :is(.fb-page-hero, .fb-brand-hero) + * {
+  margin-top: 0;
+}

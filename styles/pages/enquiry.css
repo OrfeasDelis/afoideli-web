@@ -1,0 +1,9 @@
+/* The request areas: the band that holds a page's enquiry form, on paper2. */
+
+.site-section--request {
+  background: var(--paper2);
+}
+:is(.site-section--request, .ad-form) .ad-h2 {
+  font-size: var(--t-card);
+  line-height: 1.1;
+}

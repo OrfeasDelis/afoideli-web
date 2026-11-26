@@ -1,0 +1,11 @@
+/* The Privacy page (components/pages/PrivacyView.tsx): its notice, section after section, within the measure. */
+
+.site-privacy {
+  display: grid;
+  gap: var(--s-block);
+  padding-block: var(--s-block) var(--s-section);
+}
+.site-privacy section {
+  display: grid;
+  gap: var(--gap-tight);
+}

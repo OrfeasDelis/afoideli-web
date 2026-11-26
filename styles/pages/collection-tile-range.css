@@ -1,0 +1,177 @@
+/* The tile layout's range band (components/templates/collection/tile: TileRange, TileTabs, TileColours), on the light
+   ground: a row of tabs, one panel at a time; the colours as large 4:5 slabs of each colour's material image; under the
+   chosen slabs the surface control beside the sizes, with the chosen pair's codes. */
+
+.fb-collection-section.fb-tile-range {
+  margin-top: var(--fb-c-space);
+  padding-block: var(--fb-c-space);
+  background: var(--color-surface-subtle);
+}
+.fb-tile-tabs__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 var(--gap);
+  margin-bottom: var(--fb-c-gap);
+  border-bottom: 1px solid var(--line);
+}
+.fb-tile-tab {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--size-touch);
+  margin-bottom: -1px;
+  padding: 0;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: none;
+  color: var(--color-text-secondary);
+  font: inherit;
+  font-size: var(--fb-c-read);
+  font-weight: var(--weight-medium);
+  cursor: pointer;
+  transition: color var(--duration-fast) var(--easing-standard),
+    border-color var(--duration-fast) var(--easing-standard);
+}
+.fb-tile-tab:hover {
+  color: var(--ink);
+}
+.fb-tile-tab[aria-selected="true"] {
+  border-bottom-color: var(--ink);
+  color: var(--ink);
+  font-weight: var(--weight-semibold);
+}
+.fb-tile-tab:focus-visible,
+.fb-tile-tabs__panel:focus-visible {
+  outline: 2px solid var(--color-focus-ring);
+  outline-offset: 2px;
+}
+.fb-tile-range .fb-collection-surfaces .fb-collection-subhead {
+  display: none;
+}
+.fb-tile-slabs .ad-swatches,
+.fb-tile-slabs--show {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-row) var(--fb-c-gap);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.fb-tile-slabs .ad-swatch,
+.fb-tile-slabs--show .fb-tile-slab {
+  flex: 1 1 9rem;
+  width: auto;
+  min-width: 0;
+  max-width: 13.5rem;
+}
+.fb-tile-slabs .ad-swatches:has(> :nth-child(7)),
+.fb-tile-slabs--show:has(> :nth-child(7)) {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr));
+}
+.fb-tile-slabs .ad-swatch {
+  gap: 10px;
+}
+.fb-tile-slabs .ad-swatch__chip {
+  width: 100%;
+  height: auto;
+  min-height: 0;
+  aspect-ratio: var(--aspect-gallery);
+}
+.fb-tile-slabs :is(.ad-swatch__name, .fb-tile-slab__name) {
+  margin: 0;
+  font-size: var(--fb-c-small);
+  font-weight: var(--weight-medium);
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+.fb-tile-slabs--show .fb-tile-slab {
+  display: grid;
+  gap: 10px;
+}
+.fb-tile-slab__note {
+  display: block;
+  font-size: var(--fb-c-least);
+  font-weight: var(--weight-regular);
+  color: var(--color-text-secondary);
+}
+.fb-tile-slab--unavailable .ad-media > img {
+  opacity: 0.55;
+}
+.fb-tile-slab--unavailable .fb-tile-slab__name {
+  text-decoration: line-through;
+}
+.fb-tile-slab--unknown .ad-media {
+  outline: 1px dashed var(--color-border-control);
+  outline-offset: 2px;
+}
+.fb-tile-names {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.fb-tile-names .fb-tile-slab {
+  padding: 9px 14px;
+  border: 1px solid var(--line);
+}
+.fb-tile-names .fb-tile-slab__name {
+  margin: 0;
+  font-size: var(--fb-c-small);
+}
+.fb-tile-colours {
+  display: grid;
+  gap: var(--s-block);
+}
+.fb-tile-colours__detail {
+  display: grid;
+  gap: var(--fb-c-gap) var(--gap);
+  align-items: start;
+  padding-top: var(--fb-c-gap);
+  border-top: 1px solid var(--line);
+}
+.fb-tile-colours__detail > *,
+.fb-tile-colours__sizes {
+  min-width: 0;
+}
+.fb-tile-colours__sizes {
+  display: grid;
+  gap: var(--fb-c-gap);
+}
+.fb-tile-slabs--show.fb-tile-slats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.fb-tile-slabs--show.fb-tile-slats .fb-tile-slab {
+  max-width: none;
+}
+.fb-tile-slats .ad-media {
+  aspect-ratio: var(--aspect-wide);
+}
+.fb-tile-slats .ad-media--contain > img {
+  padding: 0;
+  mix-blend-mode: normal;
+}
+.fb-tile-range--slats .ad-table--matrix {
+  width: auto;
+  min-width: 0;
+}
+.fb-tile-range--slats .ad-table--matrix tbody th {
+  min-width: 10rem;
+  max-width: 22rem;
+  white-space: normal;
+}
+@media (min-width: 1051px) {
+  .fb-tile-colours__detail {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  }
+  .fb-tile-slabs--show.fb-tile-slats {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .fb-tile-tab {
+    transition: none;
+  }
+}
