@@ -1,6 +1,6 @@
-// Where a record page's trail leads back through: the category page of the category its record names (round 17, R-11: read
-// from the record and the taxonomy, no longer from a list of brands in code), in the page's language. A record that names
-// no category, or one the taxonomy lacks, has none, and the page keeps its own way back (its collection, or its brand).
+// Where a record page's trail leads back through: the category page of the category its record names, read from the
+// record and the taxonomy, never from a list in code, in the page's language. A record that names no category, or one
+// the taxonomy lacks, has none, and the page keeps its own way back (its collection, or its brand).
 import type { Locale } from "@/lib/content/constants";
 import { categoryHref, categoryLabel, isCategory } from "./nav";
 

@@ -1,8 +1,8 @@
-// The site's messages for the prototype's server code that runs outside a component: the async pages, the demo dataset's
-// adapters and the page titles (round 17). The same files next-intl loads for every request (i18n/request.ts), read with
-// next-intl's own translator, for an explicit language: a component reads its words with useTranslations instead. A
-// message missing from a file is an error here, never its key shown as text (tests/site/messages-languages.test.ts keeps
-// the two files' keys equal). Server code only: no client component imports this, so neither file is sent to the browser
+// The site's messages for the server code that runs outside a component: the async pages, the demo dataset's adapters
+// and the page titles. The same files next-intl loads for every request (i18n/request.ts), read with next-intl's own
+// translator, for an explicit language: a component reads its words with useTranslations instead. A message missing
+// from a file is an error here, never its key shown as text (tests/site/messages-languages.test.ts keeps the two files'
+// keys equal). Server code only: no client component imports this, so neither file is sent to the browser
 // (tests/site/server-messages.test.ts).
 import { createTranslator, type IntlError } from "next-intl";
 import type { Translate } from "@/components/site/i18n";

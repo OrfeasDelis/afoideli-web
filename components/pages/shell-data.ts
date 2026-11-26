@@ -1,9 +1,9 @@
-// What the prototype's menu panel and footer list, arranged from the site's own lists (round 13, task 1): the product columns of
-// the old header's Products panel (nav.ts productsPanelColumns), the library items the old header carried, the two showrooms
-// from the content records, the spaces and the category list. Pure: Shell resolves the words and passes them in, so the
-// arrangement is tested without a page. Nothing here is the design system's demo data, and no count is shown, because the
-// site holds no real number for a category's rows. Every address is in the page's language (round 17). The owner's answer
-// D-06 (round 17): Moodboard is built later, so neither the menu nor the footer links it.
+// What the menu panel and the footer list, arranged from the site's own lists: the products panel's columns (nav.ts
+// productsPanelColumns), the library links, the two showrooms from the content records, the spaces and the category
+// list. Pure: Shell resolves the words and passes them in, so the arrangement is tested without a page. Nothing here is
+// the demo dataset, and no count is shown, because the site holds no real number for a category's rows. Every address
+// is in the page's language. Moodboard is to be built later, so neither the menu nor the footer links it, by the
+// owner's decision.
 import type { ProductsPanelGroup } from "@/components/ui/SiteHeader";
 import type { FooterColumn, MenuData, NavLink } from "@/components/site/types";
 import type { Locale } from "@/lib/content/constants";
@@ -36,7 +36,7 @@ export interface ShellShowroom {
 
 const link = (href: string, label: string): NavLink => ({ href, label });
 
-/** The library: the collections, the brands, the showrooms' index and the contact page, as the old header listed them, but Moodboard (D-06). */
+/** The library: the collections, the brands, the showrooms' index and the contact page; Moodboard has no link until it is built. */
 function libraryLinks(labels: ShellLabels, locale: Locale): readonly NavLink[] {
   return [
     link(pageHref("collections", locale), labels.collections),
@@ -71,7 +71,7 @@ export function menuData(
 
 /**
  * The footer's four columns: the categories, the library, the visit (the showrooms with their addresses) and the contact,
- * which ends with the Privacy page once that page exists (round 17, R-35).
+ * which ends with the Privacy page once it holds the owner's notice (privacy is null until then).
  */
 export function footerColumns(
   labels: ShellLabels,

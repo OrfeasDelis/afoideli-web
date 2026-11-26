@@ -1,10 +1,10 @@
-// Every page the site serves at this stage, by its Greek path, for the sitemap (round 17, R-29): Home, the indexes, Contact
-// and the credits; each category, tile look, sanitary ware and natural material that holds something, and each space that holds a
-// collection; each brand, collection, product and showroom page the content layer serves. An address that only redirects
-// (an old demo id, a kitchen composition, the retired kitchen page), a page that would answer Not found (Octo X's sheet
-// without its record), a category page that lists nothing and an index that lists nothing (BR-15: the Collections page
-// with no collection to list, the Showrooms page with no showroom) are left out;
-// the demo's pages only ever count in the review stage, whose sitemap is empty (lib/indexing.ts).
+// Every page the site serves at this stage, by its Greek path, for the sitemap: Home, the indexes, Contact and the
+// credits; each category, tile look, sanitary ware and natural material that holds something, and each space that
+// holds a collection; each brand, collection, product and showroom page the content layer serves. An address that only
+// redirects or answers Not found (an old demo id, a kitchen composition, a /kitchens/ address, Octo X's product
+// address), a category page that lists nothing and an index that lists nothing (the Collections page with no
+// collection to list, the Showrooms page with no showroom) are left out; the demo's pages only ever count in the
+// review stage, whose sitemap is empty (lib/indexing.ts).
 import { listShowrooms } from "@/lib/content";
 import { pathFor } from "@/lib/content/routes";
 import { taxonomy } from "@/lib/content/taxonomy";
@@ -20,9 +20,9 @@ import { SPACES, spaceCollections } from "./spaces";
 const FIXED: readonly PageName[] = ["home", "brands", "collections", "showrooms", "contact", "credits"];
 
 /**
- * The indexes that list nothing at this stage, which their pages say plainly (BR-15) and the sitemap leaves out (round 17,
- * wave 8): the Collections page, judged by the entries it lists itself (loadCollectionEntries), and the Showrooms page, by
- * the showrooms the content layer serves. The Brands page always lists the owner's brands.
+ * The indexes that list nothing at this stage, which their pages say plainly and the sitemap leaves out: the
+ * Collections page, judged by the entries it lists itself (loadCollectionEntries), and the Showrooms page, by the
+ * showrooms the content layer serves. The Brands page always lists the owner's brands.
  */
 async function emptyIndexes(showrooms: number): Promise<ReadonlySet<PageName>> {
   const collections = (await loadCollectionEntries("el")).length;
@@ -56,7 +56,7 @@ export async function servedPagePaths(): Promise<readonly string[]> {
     productPageSlugs(),
     listShowrooms("el"),
   ]);
-  // A composition only redirects, and Octo X's sheet stands only while its collection record is served.
+  // A composition only redirects, and Octo X's product address has no sheet: it redirects, or answers Not found.
   const kept = await Promise.all(products.map(async (slug) => ((await isComposition(slug)) || (await loadProductPage(slug, "el")) === null ? null : slug)));
   const empty = await emptyIndexes(showrooms.items.length);
   return [

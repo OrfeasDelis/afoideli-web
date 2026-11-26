@@ -1,13 +1,14 @@
-// The results page's matches (BR-02, wave 8): every entry of the search document that a query finds, matched on the server
-// as the header's and the menu's fields match in the browser (lib/search/match.ts, over the same document, site-search.ts),
-// so the page and the picks always agree, and the page works without scripts. Each match is drawn as the listings draw it:
-// a brand as a cell of the brand directory, a collection as its collection card, a product as its model card, each leading
-// to the page the match names. A match no listing draws (none today) still gets a model card of its name and line, so no
-// match is ever left off. The prepared document is kept per language, as the document is.
+// The results page's matches: every entry of the search document that a query finds, matched on the server as the
+// header's and the menu's fields match in the browser (lib/search/match.ts, over the same document, site-search.ts), so
+// the page and the picks always agree, and the page works without scripts. Each match is drawn as the listings draw it:
+// a brand as a cell of the brand directory, a collection as its collection card, a product as its model card, each
+// leading to the page the match names. A match no listing draws, should there be one, still gets a model card of its
+// name and line, so no match is ever left off. The prepared document is kept per language, as the document is.
 //
-// The seam for a search on the server (the owner's answer to CD-02: past about 100 collections): this function already
-// answers a query on the server from the one document; a route that answers the fields' queries would call findAll here
-// and send the first picks with the count, and the fields would ask it instead of loading the document.
+// The seam for a search on the server, which the owner wants once the catalogue passes about 100 collections: this
+// function already answers a query on the server from the one document; a route that answers the fields' queries
+// would call findAll here and send the first picks with the count, and the fields would ask it instead of loading the
+// document.
 import { createElement, type ReactElement } from "react";
 import { ModelCard } from "@/components/ui/ModelCard";
 import type { DirectoryBrand } from "@/components/templates/brand/BrandDirectory";

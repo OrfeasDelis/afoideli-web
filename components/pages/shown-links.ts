@@ -1,7 +1,8 @@
-// The «Στη φωτογραφία» rows of the prototype's pages (round 11, task 2). The preview adapters (demo/props/shown.ts) link
-// every row to "#", as the system's template does; in the prototype a row that leads nowhere is plain text. A row names a
-// colour and surface of a collection ("Pierre Vive Morvan Noble"), which is never a page of its own (CLAUDE.md: one
-// canonical page per collection), so it links to its collection's page when the prototype has one, in the page's language;
+// The «Στη φωτογραφία» rows of the demo's product pages (demo-product-view.ts), in the review stage only, and removed
+// with the demo at launch. The preview route's adapters (components/ds-preview/demo/props/shown.ts) link every row to
+// "#", as the original template does; on the site a row that leads nowhere is plain text. A row names a colour and
+// surface of a collection ("Pierre Vive Morvan Noble"), which is never a page of its own (the content rules give each
+// collection one canonical page), so it links to its collection's page when the site has one, in the page's language;
 // any other row has no link.
 import { demo } from "@/components/ds-preview/demo/data";
 import type { ShownItem } from "@/components/ui/Shown";
@@ -9,7 +10,7 @@ import type { Locale } from "@/lib/content/constants";
 import { collectionHref } from "./demo-addresses";
 import { isSoon } from "./nav";
 
-/** The collections that have a page (a demo page, or the record's that replaced it), longest name first so that the most specific name wins. */
+/** The demo collections that have a page (the page of the record that stands for each), longest name first so that the most specific name wins. */
 const COLLECTION_PAGES = demo.collections
   .map((collection) => ({ name: collection.name, id: collection.id }))
   .filter((page) => !isSoon(collectionHref(page.id, "el")))

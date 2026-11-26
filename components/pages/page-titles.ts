@@ -1,11 +1,11 @@
-// The document titles of the prototype's pages (round 11, task 1) and, since round 17, their language versions. A tab reads
-// «<page name> · <company name>», and Home reads the company name alone: the layout sets the template (siteTitle), every page
-// file gives only its name (titleMeta). A page's name is the string its h1 shows, found in the same data the view reads: the
-// taxonomy's labels for the category pages (round 17), the view (read by the page file, cleaned here) for the others. A title never
-// carries the literal [PLACEHOLDER] marker of seed copy. Every page that exists names its canonical address in its own
-// language and its Greek, English and x-default versions (pageMeta), from lib/content/routes.ts; Not found names none.
-// Round 17 (R-30): a record's page is described by the record's own text (its seo description, else its summary), and every
-// other page by the site record's description (the layout's); no description is written here, and placeholder copy is none.
+// The document titles of the site's pages and their language versions. A tab reads «<page name> · <company name>», and
+// Home reads the company name alone: the layout sets the template (siteTitle), every page file gives only its name
+// (titleMeta). A page's name is the string its h1 shows, found in the same data the view reads: the taxonomy's labels
+// for the category pages, the view (read by the page file, cleaned here) for the others. A title never carries the
+// literal [PLACEHOLDER] marker of seed copy. Every page that exists names its canonical address in its own language and
+// its Greek, English and x-default versions (pageMeta), from lib/content/routes.ts; Not found names none. A record's
+// page is described by the record's own text (its seo description, else its summary), and every other page by the site
+// record's description (the layout's); no description is written here, and placeholder copy is none.
 import type { Metadata } from "next";
 import type { Locale } from "@/lib/content/constants";
 import { alternatesFor } from "@/lib/content/routes";
@@ -21,7 +21,7 @@ function ownTemplate(template: string | null | undefined): string | undefined {
 
 /**
  * The layout's title: Home (no title of its own) reads the company name, every other page «name · company», or the site
- * record's own title template once it is written (round 17, R-30).
+ * record's own title template once it is written.
  */
 export function siteTitle(company: string, template?: string | null): { readonly default: string; readonly template: string } {
   return { default: company, template: ownTemplate(template) ?? `%s · ${company}` };
@@ -84,7 +84,7 @@ export function sanitarySubTitle(subId: string, locale: Locale): string | undefi
   return sanitarySubs().includes(subId) ? subTitle("sanitary", subId, locale) : undefined;
 }
 
-/** A natural material's page (round 17, wave 6): «Φυσικό terrazzo · Φυσικά υλικά». */
+/** A natural material's page: «Φυσικό terrazzo · Φυσικά υλικά». */
 export function naturalMaterialSubTitle(subId: string, locale: Locale): string | undefined {
   return subTitle("natural-materials", subId, locale);
 }

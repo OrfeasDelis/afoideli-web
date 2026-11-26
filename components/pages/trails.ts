@@ -1,6 +1,6 @@
-// The breadcrumb trails of the pages with a hero (round 13, task 4): every ancestor is a link, «Αρχική» first. The current page
-// is given to PageHero as text. Addresses come from nav.ts, never assembled here; every trail is in the page's language
-// (round 17), its words the site.common messages the caller passes (useTranslations("site.common"), or siteTranslator).
+// The breadcrumb trails of the pages with a hero: every ancestor is a link, «Αρχική» first. The current page is given
+// to PageHero as text. Addresses come from nav.ts, never assembled here; every trail is in the page's language, its
+// words the site.common messages the caller passes (useTranslations("site.common"), or siteTranslator).
 import type { Trail } from "@/components/templates/PageHero";
 import type { Translate } from "@/components/site/i18n";
 import type { Locale } from "@/lib/content/constants";
@@ -51,9 +51,9 @@ function subLabel(category: string, sub: string, locale: Locale): string | undef
 }
 
 /**
- * Home, the category's page, then the sub-category's page where the prototype has one: the trail of every collection
- * page, read from the record so that a new collection needs no code. A category the prototype does not list leads
- * through the Collections index instead.
+ * Home, the category's page, then the sub-category's page where the site has one: the trail of every collection page,
+ * read from the record so that a new collection needs no code. A category the taxonomy lacks leads through the
+ * Collections index instead.
  */
 export function collectionTrail(category: string | null, sub: string | null, locale: Locale, t: TrailWords): CollectionTrail {
   if (category === null || !isCategory(category)) {

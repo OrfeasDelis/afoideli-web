@@ -1,17 +1,16 @@
-// The demo dataset's products that have a page of their own (Dave Cabinet Highline and Backwall, Flow; they stay until
-// launch, the owner's word of 2026-11-22) as the content layer's ProductView, so that they stand on the one product sheet
-// (round 14, task E). The six Pierre Vive decors had pages here too until Pierre Vive became its maker's record (round 17,
-// wave 3). The dataset's entries have their own shape (the design system's Model; a decor is a Model of its collection):
-// this adapter reads each field the entry states, validated at this boundary, and carries it into the view's field for it,
-// and nothing else. It is the one transitional exception to "content through @/lib/content only", as the demo pages have
-// been; it goes with the demo at launch. What the view has no field for (the entry's `unknown` list, its sources, why a
-// flagged decor shows no thickness) is left out.
+// The demo dataset's products that have a page of their own (Dave Cabinet Highline and Backwall, Flow) as the content
+// layer's ProductView, so that they stand on the one product sheet: in the review stage only and to be removed at
+// launch, by the owner's decision; do not extend. The dataset's entries have their own shape (the original design
+// package's Model; a decor is a Model of its collection): this adapter reads each field the entry states, validated at
+// this boundary, and carries it into the view's field for it, and nothing else. It is the one exception to "content
+// through @/lib/content only", and it goes with the demo at launch. What the view has no field for (the entry's
+// `unknown` list, its sources, why a flagged decor shows no thickness) is left out.
 //
 // The facts are the entry's key facts, then its one size, thickness and codes as printed, then its programme. A finish is
 // tied to the first photograph whose «Στη φωτογραφία» rows name it as the entry names it, so the sheet's status line says
 // the truth about it. A thin model's line on where its finish is shown is its photograph's caption. Related products are
-// the ones the dataset puts beside it: the models of the same programme.
-// Round 17: in the page's language, read from the entry's own English where it has it, else from its Greek.
+// the ones the dataset puts beside it: the models of the same programme. Every page is in the page's language, read
+// from the entry's own English where it has it, else from its Greek.
 import * as z from "zod";
 import { demoFile, demoImage } from "@/components/ds-preview/demo/assets";
 import { brandName, byId, demo, localize } from "@/components/ds-preview/demo/data";
@@ -46,7 +45,10 @@ const DemoDownload = z.object({
   url: z.string(),
 });
 
-/** The fields of the system's Model (components/index.d.ts) that a product page shows, as the demo dataset holds a model or a decor. */
+/**
+ * The fields of the original Model (design-system/vendor/components/index.d.ts) that a product page shows, as the demo
+ * dataset holds a model or a decor.
+ */
 const DemoModel = z.object({
   id: z.string(),
   name: z.string(),
@@ -95,7 +97,7 @@ const textIn =
 
 const brandRef = (id: string, locale: Locale): RefView => ({ slug: id, name: brandName(id), href: brandHref(id, locale) });
 
-/** A photograph's «Στη φωτογραφία» rows, each linked to its collection's page where the prototype has one, else plain text. */
+/** A photograph's «Στη φωτογραφία» rows, each linked to its collection's page where the site has one, else plain text. */
 function shownRows(rows: z.infer<typeof ShownRows>, locale: Locale): readonly ShownView[] {
   return withPageLinks(
     rows.map(([role, product, size]) => ({ role, product, size })),
@@ -194,7 +196,8 @@ function viewOf(entry: DemoModel, place: DemoPlace, locale: Locale): ProductView
     keyFacts: keyFacts(entry, locale),
     ...(scope === undefined ? {} : { scope: { included: scope.included.map(text), separate: scope.separate.map(text), shown: scope.shown.map(text) } }),
     downloads: (entry.downloads ?? []).map((download) => ({ ...download, label: text(download.label), url: demoFile(download.url) })),
-    // The demo's product pages asked for information (their one action read «Ζητήστε πληροφορίες»); the entry states no request type.
+    // The original design's product pages ask for information (their one action reads «Ζητήστε πληροφορίες»); the
+    // entry states no request type.
     enquiry: { types: ["info"], href: ENQUIRY_ANCHOR },
     gallery,
     media: { card: gallery.find((image) => image !== null) ?? null },
@@ -210,7 +213,7 @@ export function demoProductView(entry: unknown, place: DemoPlace, locale: Locale
 
 // ---------------------------------------------------------------- the dataset's products with a page
 
-/** The demo models with a page of their own, by their id in the dataset; nav.ts holds their addresses. */
+/** The demo models with a page of their own, by their id in the dataset; demo-addresses.ts holds their addresses. */
 const MODEL_IDS = ["highline", "backwall", "flow"] as const;
 
 /** A product address's last segment. */

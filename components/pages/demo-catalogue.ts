@@ -1,15 +1,15 @@
-// The design system's demo data in the catalogue, in one place (round 17, R-11 and D-03). Highline, Backwall and Flow stay
-// until launch, by the owner's word of 2026-11-22; until then every listing, count, menu presence, search entry and route
-// reads them here and nowhere else. They are no records: no source on the page, no status, no publish gate (SITE_PLAN.md
-// 2.10), so they are served in the review stage only, and the production stage, which serves published records alone,
-// never shows them (R-17). They are the demo's only pages: its collections and decors are their makers' records (round 17,
-// wave 3), and since wave 8 (RD-06, CN-07, CN-04; his answer: review shows what launches) the Kronos and Florim brand
-// pages are their records' and Home's tiles show their records' photographs in the review stage too.
+// The original design package's demo data in the catalogue, in one place: the demonstration products Highline,
+// Backwall and Flow, in the review stage only and to be removed at launch, by the owner's decision; do not extend.
+// Every listing, count, menu presence, search entry and route reads them here and nowhere else. They are not records:
+// no source on the page, no status, no publish gate, so they are served in the review stage only, and the production
+// stage, which serves published records alone, never shows them. They are the demo's only pages: its collections and
+// decors are their makers' records, and the Kronos and Florim brand pages and Home's tiles read those records in the
+// review stage as they will at launch, since the owner wants the review to show what launches.
 //
 // Removing the demo is one change: delete this module, demo-addresses.ts, demo-product-view.ts, cards.ts and
 // shown-links.ts, and the calls of this module's functions in the files that import it (catalogue-records.ts,
-// product-pages.ts, search-results.ts, site-search.ts); each call adds the demo to what the records give, so the records
-// alone are left. Or, before that, make demoShown() answer false.
+// product-pages.ts, search-results.ts, with its import of demo-addresses.ts, and site-search.ts); each call adds the
+// demo to what the records give, so the records alone are left. Or, before that, make demoShown() answer false.
 import { createElement, type ReactElement } from "react";
 import { demo, localize } from "@/components/ds-preview/demo/data";
 import { demoSearchIndex } from "@/components/ds-preview/demo/search";
@@ -67,7 +67,7 @@ export function demoProduct(slug: string, locale: Locale): ProductView | null {
 
 // ---------------------------------------------------------------- the search
 
-/** The demo's entries that lead to a demo page, in the page's language; none leads to the shared page. */
+/** The demo's entries that lead to a demo page, in the page's language; none leads to /soon. */
 export function demoSearchEntries(locale: Locale): readonly SearchEntry[] {
   return shown(() =>
     demoSearchIndex(locale).flatMap((entry) => {
