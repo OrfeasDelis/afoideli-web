@@ -1,8 +1,8 @@
 "use client";
-// The mobile navigation's «Προϊόντα» row (tpl.mobileNav; MobileNav README): an accordion holding the categories, then
-// «Όλα τα προϊόντα» in bold. It is the 1.8 useDisclosure, as bundle.js's [data-ad-toggle]: aria-expanded and
-// aria-controls on the row's button, whose chevron bundle.css turns, `hidden` on the list. The site has no such row
-// (SITE_PLAN.md 1.2: no category pages); the port keeps it for the system's previews and the deferred categories.
+// The mobile navigation's «Προϊόντα» row (the original tpl.mobileNav): an accordion holding the categories, then
+// «Όλα τα προϊόντα» in bold. It is a useDisclosure, as the original bundle.js's [data-ad-toggle]: aria-expanded and
+// aria-controls on the row's button, whose chevron the stylesheet turns, `hidden` on the list. Like MobileNav, only
+// the component gallery draws it.
 import Link from "next/link";
 import type { ReactElement } from "react";
 import { useDisclosure } from "@/components/ui/behaviour";
@@ -15,7 +15,7 @@ export interface MobileNavProducts {
   readonly label: string;
   /** The categories. */
   readonly links: readonly LinkView[];
-  /** The last link, in bold: «Όλα τα προϊόντα». None for a group that has no page of its own (the spaces, round 9). */
+  /** The last link, in bold: «Όλα τα προϊόντα». None for a group that has no page of its own (the spaces). */
   readonly all?: LinkView;
 }
 

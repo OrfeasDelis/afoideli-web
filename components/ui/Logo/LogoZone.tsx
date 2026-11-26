@@ -1,7 +1,7 @@
-// The system's logo block (Logo preview; bundle.css .ad-logo-zone and .ad-logo): the lockup at a given width, inside
-// its clear space, on its own ground. The preview draws every lockup and size this way; the site's preview route shows
-// it (step 1.10) and no page does. The width is never below size-logo-min, where the light top line breaks up on 1×
-// screens (Logo README). Its decorative image takes alt="", as the preview writes it.
+// The logo block of the original Logo preview (.ad-logo-zone and .ad-logo): the lockup at a given width, inside its
+// clear space, on its own ground. The preview draws every lockup and size this way; the component gallery shows it and
+// no page does. The width is never below size-logo-min, where the light top line breaks up on 1× screens (the original
+// Logo README). Its decorative image takes alt="", as the preview writes it.
 import Image from "next/image";
 import { useLocale } from "next-intl";
 import type { ReactElement } from "react";
@@ -10,7 +10,7 @@ import { lockupFor, type LogoGround } from "./lockups";
 
 /** size-logo-min: the logo's smallest digital width, in pixels. */
 export const LOGO_MIN_WIDTH = 128;
-/** The clear space X at the header's size, in pixels: 0.35 of the logo's height (Logo README). */
+/** The clear space X at the header's size, in pixels: 0.35 of the logo's height (the original Logo README). */
 const HEADER_CLEAR_SPACE = 14;
 
 export interface LogoZoneProps {

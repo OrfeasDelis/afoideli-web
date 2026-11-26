@@ -1,13 +1,14 @@
 "use client";
-// The mobile navigation, tpl.mobileNav in bundle.js (MobileNav README; bundle.css .ad-drawer and .ad-navlist): below
-// 1024px the header's menu button opens it by its id (SiteHeader's drawerId). A full-height panel: the logo and the
-// close button, then the sections as rows at least 56px tall, EL / EN, and one phone link per showroom (SITE_PLAN.md
-// 1.2: the six links as flat rows; the system's «Προϊόντα» accordion only where the view gives one). It is the 1.8
-// useDrawer: a dialog with aria-modal; focus moves to its first control, stays inside and returns to the menu button;
-// Escape, the scrim and the close button close it; the page behind is inert and does not scroll. A link followed
-// inside it closes it (DrawerFrame), since the layout keeps it across client-side navigation.
+// MobileNav: the original design package's mobile navigation (tpl.mobileNav in
+// design-system/vendor/components/bundle.js). Only the component gallery (/ds-preview) draws it: the site's menu is
+// components/shell/MenuPanel. Below 1024px the original header's menu button opens it by its id (SiteHeader's
+// drawerId). A full-height panel: the logo and the close button, then the sections as rows at least 56px tall, EL /
+// EN, and one phone link per showroom; the «Προϊόντα» accordion only where the view gives one. It is a useDrawer
+// dialog with aria-modal: focus moves to its first control, stays inside and returns to the menu button; Escape, the
+// scrim and the close button close it; the page behind is inert and does not scroll. A link followed inside it closes
+// it (DrawerFrame).
 //
-// The language links keep the template's inline display: bundle.css hides .ad-lang below 1024px, where only this
+// The language links keep the template's inline display: the stylesheet hides .ad-lang below 1024px, where only this
 // drawer shows them. The rows mark no current section, as the template marks none.
 import Link from "next/link";
 import { useTranslations } from "next-intl";
@@ -20,10 +21,10 @@ import type { LinkView } from "@/components/ui/types";
 import { DrawerLogo } from "./DrawerLogo";
 import { ProductsAccordion, type MobileNavProducts } from "./ProductsAccordion";
 
-/** tpl.mobileNav's inline styles: the language links shown inside the drawer, and the space above the phones. */
+/** The original tpl.mobileNav's inline styles: the language links shown in the drawer, and the space above the phones. */
 const LANGUAGES_STYLE: CSSProperties = { display: "inline-flex", margin: "16px 0 8px" };
 const PHONES_STYLE: CSSProperties = { marginTop: "8px" };
-/** The separator between a showroom's name and its phone, as the system writes it. */
+/** The separator between a showroom's name and its phone, as the original writes it. */
 const SEPARATOR = " · ";
 
 /** A showroom's one-tap phone link: its name, and its first phone as written, with the tel: address. */
@@ -37,9 +38,9 @@ export interface MobileNavProps {
   readonly id: string;
   /** The sections, as rows (Site.navigation.header). */
   readonly links: readonly LinkView[];
-  /** The system's «Προϊόντα» accordion, first; the site gives none. */
+  /** The original's «Προϊόντα» accordion, first. */
   readonly products?: MobileNavProducts;
-  /** A second accordion after it, in the same markup (a prototype extension, round 9: «Χώροι»). */
+  /** A second accordion after it, in the same markup («Χώροι»), an addition to the original. */
   readonly spaces?: MobileNavProducts;
   /** This page's address in each language. */
   readonly languages: LanguageHrefs;

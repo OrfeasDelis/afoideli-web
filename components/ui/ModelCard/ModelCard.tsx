@@ -1,10 +1,10 @@
-// The system's model card, tpl.modelCard in bundle.js (ModelCard README; bundle.css section 11): one model, decor or
-// piece in a listing, in a square frame with the save toggle over its corner. An isolated product or a drawing is
-// contained on stone and never cropped; a context photograph covers the frame. Below it come the brand and what the
-// model belongs to («Kronos · Kover Bathroom»), the model's name as the card's one link, its function line, the
-// distinguishing facts and, when the source does not give availability, a neutral status line with the info icon. The
-// card is a server component; its save toggle is the client SaveToggle (step 1.9), which saves the model with its page
-// and image and renders unsaved until the saved list is read after the page loads.
+// Model card: one model, decor or piece in a listing, after the original template (tpl.modelCard in
+// design-system/vendor/components/bundle.js), in a square frame with the save toggle over its corner. An isolated
+// product or a drawing is contained on stone and never cropped; a context photograph covers the frame. Below it come
+// the brand and what the model belongs to («Kronos · Kover Bathroom»), the model's name as the card's one link, its
+// function line, the distinguishing facts and, when the source does not give availability, a neutral status line with
+// the info icon. The card is a server component; its save toggle is the client SaveToggle, which saves the model with
+// its page and image and renders unsaved until the saved list is read after the page loads.
 import Link from "next/link";
 import type { ReactElement } from "react";
 import { Facts } from "@/components/ui/Facts";
@@ -15,11 +15,11 @@ import { cardItem, SaveToggle } from "@/components/ui/SaveButton";
 import type { ImageMode, ImageView, PreviewState } from "@/components/ui/types";
 
 export interface ModelCardProps {
-  /** The model's id: the saved list's key (SITE_PLAN.md 1.3, Ids). */
+  /** The model's id, its record's immutable id: the saved list's key. */
   readonly id: string;
   /** The manufacturer's name, as it writes it. */
   readonly brand: string;
-  /** What the model belongs to, by name: its collection, or the system's programme. It follows the brand. */
+  /** What the model belongs to, by name: its collection, or the original's programme. It follows the brand. */
   readonly collection?: string;
   /** The model's name, exactly as the manufacturer writes it: the card's one link, and the save label's item. */
   readonly name: string;
@@ -36,11 +36,11 @@ export interface ModelCardProps {
   readonly imageMode: ImageMode;
   readonly state?: PreviewState;
   /**
-   * A prototype addition (round 15): the level of the name's heading, where the cards stand under a heading of their own
-   * (the fittings page's groups, h3, put their products at h4). The system's h3 by default.
+   * The site's addition: the level of the name's heading, where the cards stand under a heading of their own (the
+   * fittings page's groups, h3, put their products at h4). The original's h3 by default.
    */
   readonly headingLevel?: 3 | 4;
-  /** A prototype addition (round 15, review): next/image's `sizes` for a grid that is not the system's; the model card's slot by default. */
+  /** The site's addition: next/image's `sizes` for a grid other than the original's; the model card's slot by default. */
   readonly sizes?: string;
 }
 

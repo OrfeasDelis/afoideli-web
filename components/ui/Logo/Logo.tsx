@@ -1,9 +1,9 @@
-// The supplied logo (Logo README; tpl.header and tpl.footer in bundle.js), placed unchanged: the lockup follows the
-// page's language and the ground under it, and is never redrawn, recoloured or typeset. In the header it is the link
-// home, named by the link (tpl.header.logoLabel), so its image is decorative (alt=""); where it links nowhere, as in
-// the footer, it is an image named by the lockup's text (tpl.footer.logoAlt). Both forms write the display size the
-// templates write; the component that places the logo sizes it with CSS (.ad-header__logo, .ad-footer__brand img).
-// The templates load it at once (no loading attribute), so it is eager here too.
+// The supplied logo, placed unchanged, as the original Logo README and its header and footer templates place it: the
+// lockup follows the page's language and the ground under it, and is never redrawn, recoloured or typeset. In a header
+// it is the link home, named by the link (tpl.header.logoLabel), so its image is decorative (alt=""); where it links
+// nowhere, as in a footer, it is an image named by the lockup's text (tpl.footer.logoAlt). Both forms write the display
+// size the original templates write; the component that places the logo sizes it with CSS (.ad-header__logo,
+// .ad-footer__brand img). The original templates load it at once (no loading attribute), so it is eager here too.
 import Image from "next/image";
 import Link from "next/link";
 import { useLocale, useTranslations } from "next-intl";

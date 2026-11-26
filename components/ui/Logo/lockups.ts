@@ -1,6 +1,7 @@
-// The four supplied lockups (design-system/vendor/assets/Logos and the Logo README): Greek and Latin, each in ink for
-// light grounds and in paper for ink. They are imported where they are, never copied (components/ui/vendored-assets.d.ts),
-// and chosen by the page's language, so a page cannot show the other language's lockup.
+// The four supplied lockups (design-system/vendor/assets/Logos and the original Logo README): Greek and Latin, each in
+// ink for light grounds and in paper for ink. They are imported where they are, never copied
+// (components/ui/vendored-assets.d.ts), and chosen by the page's language, so a page cannot show the other language's
+// lockup.
 import type { StaticImageData } from "next/image";
 import { hasLocale } from "next-intl";
 import enInk from "@/design-system/vendor/assets/Logos/afoideli-logo-en-ink.svg";
