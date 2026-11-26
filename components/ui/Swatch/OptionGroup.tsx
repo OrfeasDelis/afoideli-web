@@ -1,6 +1,6 @@
-// The system's option group, as tpl.swatchGroup writes it (bundle.css .ad-optiongroup): a fieldset whose legend names
-// the group and repeats the chosen option's name in an <output> (Swatch README: «the legend repeats the selected name»),
-// which also announces a new choice politely, as an output's status role does. The legend's id names the radiogroup.
+// The option group, as the original tpl.swatchGroup writes it (.ad-optiongroup): a fieldset whose legend names the
+// group and repeats the chosen option's name in an <output>, as the original Swatch README asks, which also announces a
+// new choice politely, as an output's status role does. The legend's id names the radiogroup.
 import type { ReactElement, ReactNode } from "react";
 
 export interface OptionGroupProps {

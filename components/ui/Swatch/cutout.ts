@@ -1,7 +1,7 @@
-// Whether a swatch's picture is a cut-out on a plain ground (D-14, A-18): the maker photographed the object (a slab, a
-// finish chip, a ceramic ball) on white or on nothing, so the chip may lay it on the page's own ground by a multiply
-// blend, with no white box. A full-bleed material picture is never a cut-out, and keeps its colours: a blend would tint
-// a white tile towards the paper. The test reads the picture's pixels once, small: its four corners are white or
+// Whether a swatch's picture is a cut-out on a plain ground: the maker photographed the object (a slab, a finish chip,
+// a ceramic ball) on white or on nothing, so the chip may lay it on the page's own ground by a multiply blend, with no
+// white box, as the owner asked. A full-bleed material picture is never a cut-out, and keeps its colours: a blend would
+// tint a white tile towards the paper. The test reads the picture's pixels once, small: its four corners are white or
 // transparent while its centre is not white. A white or chrome object on white fails the second test alone; the
 // stylesheet takes it for a cut-out when another chip of its group is one for certain (data-ground beside
 // data-cutout). Pure, so the rule is tested apart from the browser.

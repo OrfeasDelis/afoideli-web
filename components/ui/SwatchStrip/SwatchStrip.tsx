@@ -1,15 +1,15 @@
-// The system's swatch strip, tpl.swatchStrip in bundle.js (CollectionCard README; bundle.css .ad-swatchstrip): a
+// Swatch strip, after the original template (tpl.swatchStrip in design-system/vendor/components/bundle.js): a
 // collection card's colours as up to six chips of the manufacturer's own material images at size-swatch-sm, then «+n»
 // for the rest. It is not interactive. The list is named by every colour, each chip carries its colour's name as a
 // tooltip, and so the images are decorative. A colour without a material image keeps an empty chip: never a painted
-// one. The images are next/image, which bundle.css sizes to fill their chip. It is server markup with no behaviour; the
-// «+n» counts the colours past the maximum, which must be a positive whole number (step 1.9).
+// one. The images are next/image, which the stylesheet sizes to fill their chip. It is server markup with no
+// behaviour; the «+n» counts the colours past the maximum, which must be a positive whole number.
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import type { ImageView } from "@/components/ui/types";
 
-/** The system shows six chips, then the count of the rest. */
+/** The original shows six chips, then the count of the rest. */
 const MAX_SWATCHES = 6;
 
 export interface SwatchStripColour {

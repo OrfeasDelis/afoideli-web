@@ -1,10 +1,11 @@
-// The system's swatch, tpl.swatch in bundle.js (Swatch README; bundle.css .ad-swatch): one option of a radio group, a
-// square chip with the manufacturer's material image and the name below it, with an optional note. Its states differ
-// without relying on colour (30-accessibility.md): chosen, a 2px ink outline, a check badge and a bold name; unavailable,
-// a diagonal stroke over the dimmed image, the note and aria-disabled; unknown, a dashed outline, a plus icon and the
-// note. A chip without an image stays empty: never a tinted square, which would invent a colour. This is the view: the
-// swatch group (SwatchGroup) gives each swatch its radio behaviour, a preview cell gives it a fixed state. Round 17: a
-// picture that is a cut-out on a plain ground lies on the page's ground with no box (ChipImage, D-14 and A-18).
+// Swatch, after the original template (tpl.swatch in design-system/vendor/components/bundle.js): one option of a radio
+// group, a square chip with the manufacturer's material image and the name below it, with an optional note. Its
+// states differ without relying on colour (design-system/vendor/30-accessibility.md): chosen, a 2px ink outline, a
+// check badge and a bold name; unavailable, a diagonal stroke over the dimmed image, the note and aria-disabled;
+// unknown, a dashed outline, a plus icon and the note. A chip without an image stays empty: never a tinted square,
+// which would invent a colour. This is the view: the swatch group (SwatchGroup) gives each swatch its radio behaviour,
+// a preview cell gives it a fixed state. A picture that is a cut-out on a plain ground lies on the page's ground with
+// no box (ChipImage).
 import type { ReactElement } from "react";
 import type { RadioProps } from "@/components/ui/behaviour";
 import { ariaFlag, cx } from "@/components/ui/html";
@@ -22,13 +23,13 @@ export interface SwatchProps {
   readonly size?: SwatchSize;
   /** Shown as chosen, holding the group's tab stop, as tpl.swatch writes a checked option; a group passes `radio`. */
   readonly checked?: boolean;
-  /** What the group's radio hook gives the option (step 1.8): its state, tab stop, ref and click, spread last. */
+  /** What the group's radio hook gives the option: its state, tab stop, ref and click, spread last. */
   readonly radio?: RadioProps;
   readonly state?: PreviewState;
   /**
-   * A prototype addition (round 15): next/image's `sizes` for a chip drawn larger than the system's, far below the fold
-   * (the tile page's slabs). Given, the image loads lazily at that slot's width; left out, it loads at once at its own
-   * width, as tpl.swatch's chips do.
+   * The site's addition: next/image's `sizes` for a chip drawn larger than the original's, far below the fold (the tile
+   * page's slabs). Given, the image loads lazily at that slot's width; left out, it loads at once at its own width, as
+   * the original tpl.swatch's chips do.
    */
   readonly imageSizes?: string;
 }

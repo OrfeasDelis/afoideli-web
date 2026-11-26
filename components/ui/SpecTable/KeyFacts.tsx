@@ -1,4 +1,4 @@
-// SpecTable's key facts, tpl.specs in bundle.js (SpecTable README, "Key facts"; bundle.css .ad-specs): a definition list
+// Key facts, after the original SpecTable's tpl.specs (design-system/vendor/components/SpecTable): a definition list
 // of labels and values, the values in tabular figures, two columns from 600px and stacked below; the compact variant
 // sits in side panels. Values arrive exactly as the supplier prints them, never rounded or converted. A fact that no
 // source gives is not a row: it stays in the record's unknown list.

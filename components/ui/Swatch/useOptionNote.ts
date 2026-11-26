@@ -1,4 +1,5 @@
-// The line under an option's name (tpl.swatch; 30-accessibility.md, non-colour cues): the view's note, else the words
+// The line under an option's name (the original tpl.swatch, and the non-colour cues of
+// design-system/vendor/30-accessibility.md): the view's note, else the words
 // of the option's state. An unavailable option reads «Μη διαθέσιμο», as the template writes it, beside its diagonal
 // stroke; an unknown one reads «Κατόπιν ερωτήματος» (ds.onRequest), beside its dashed outline and plus icon, which the
 // accessibility document lists as its cue and the template leaves to the data.

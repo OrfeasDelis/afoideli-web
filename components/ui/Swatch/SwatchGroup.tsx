@@ -1,16 +1,16 @@
 "use client";
-// The system's swatch group, tpl.swatchGroup in bundle.js (Swatch README; 30-accessibility.md, keyboard table;
-// bundle.css .ad-optiongroup, .ad-swatches): an option group whose legend repeats the choice, around a radiogroup of
-// swatches with a roving tabindex (the 1.8 hook): Tab enters at the chosen option, arrow keys move and choose, skipping
-// unavailable options and those not shown, Home and End reach the ends. Past the maximum, options wait in the hidden
-// rest until «Εμφάνιση όλων (n)» shows them; with no maximum given, a group of more than eight shows eight (README). A
-// group whose options have no material image lists them by name in the system's segmented control (NameOption).
+// Swatch group, after the original template (tpl.swatchGroup in design-system/vendor/components/bundle.js): an option
+// group whose legend repeats the choice, around a radiogroup of swatches with a roving tabindex (useRovingRadioGroup):
+// Tab enters at the chosen option, arrow keys move and choose, skipping unavailable options and those not shown, Home
+// and End reach the ends. Past the maximum, options wait in the hidden rest until «Εμφάνιση όλων (n)» shows them; with
+// no maximum given, a group of more than eight shows eight, as the original Swatch README says. A group whose options
+// have no material image lists them by name in the segmented control (NameOption).
 //
-// Two departures, recorded in DECISIONS.md 1.9. The rest carries display: contents from the first render, the value
-// bundle.js sets when it shows it, so that `hidden` alone carries its state (bundle.css hides [hidden] inside .ad-page
-// with !important). «Εμφάνιση όλων» sits inside the radiogroup, as the template puts it, and only keys from a radio
-// move the choice there: bundle.js's keys act from any element of the group, so an arrow key on that button chose an
-// option.
+// Two departures from the original. The rest carries display: contents from the first render, the value the original
+// bundle.js sets when it shows it, so that `hidden` alone carries its state (the stylesheet hides [hidden] inside
+// .ad-page with !important). «Εμφάνιση όλων» sits inside the radiogroup, as the template puts it, and only keys from a
+// radio move the choice there: the original's keys act from any element of the group, so an arrow key on that button
+// would choose an option.
 import { useTranslations } from "next-intl";
 import { useId, type KeyboardEvent, type ReactElement, type ReactNode } from "react";
 import { useDisclosure, useRovingRadioGroup } from "@/components/ui/behaviour";
@@ -30,22 +30,22 @@ export interface SwatchGroupFields {
   readonly size?: SwatchSize;
   /**
    * How many swatches show before «Εμφάνιση όλων (n)»: a positive whole number. Left out, all of up to eight, else
-   * eight. A group of names shows every name, as the preview shows Fantini Nostromo's ten.
+   * eight. A group of names shows every name, as the original preview shows Fantini Nostromo's ten.
    */
   readonly max?: number;
   /** The option chosen first, or null for none; left out, the first option that can be chosen. */
   readonly defaultValue?: string | null;
-  /** A prototype addition (round 15): the chips' slot for next/image, which then loads them lazily (Swatch). */
+  /** The site's addition: the chips' slot for next/image, which then loads them lazily (Swatch). */
   readonly imageSizes?: string;
 }
 
 export interface SwatchGroupProps extends SwatchGroupFields {
-  /** The chosen option when a client parent holds the choice (the range selector, M-6); null for none. */
+  /** The chosen option when a client parent holds the choice, as the range explorer does; null for none. */
   readonly value?: string | null;
   readonly onValueChange?: (value: string) => void;
 }
 
-/** The value bundle.js gives the rest when it shows it: its options then flow in the group's row. */
+/** The value the original bundle.js gives the rest when it shows it: its options then flow in the group's row. */
 const REST_STYLE = { display: "contents" } as const;
 
 /** The group's keys, taken from its radios only: «Εμφάνιση όλων» sits in the group too. */
@@ -62,7 +62,7 @@ interface SwatchRestProps {
   readonly children: ReactNode;
 }
 
-/** tpl.swatchGroup's rest and its «Εμφάνιση όλων (n)» button, which shows and hides it (bundle.js, data-ad-showrest). */
+/** The original tpl.swatchGroup's rest and its «Εμφάνιση όλων (n)» button (data-ad-showrest), which toggles it. */
 function SwatchRest({ count, children }: SwatchRestProps): ReactElement {
   const t = useTranslations("tpl.swatchGroup");
   const rest = useDisclosure();

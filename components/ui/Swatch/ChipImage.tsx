@@ -1,8 +1,9 @@
 "use client";
-// The swatch chip's picture (D-14, A-18): the material image, decorative, which marks its chip data-cutout once it has
-// loaded when it is a cut-out on a plain ground (cutout.ts), so that the stylesheet lays it on the page's ground by a
-// multiply blend with no frame. It judges only the part of the picture the chip shows. A full-bleed material picture leaves the chip as the system draws it. A picture the
-// browser cannot read (an error, a foreign origin) leaves it so too.
+// The swatch chip's picture: the material image, decorative, which marks its chip data-cutout once it has loaded when
+// it is a cut-out on a plain ground (cutout.ts), so that the stylesheet lays it on the page's ground by a multiply
+// blend with no frame, as the owner asked for slab cut-outs. It judges only the part of the picture the chip shows. A
+// full-bleed material picture leaves the chip unmarked, in its frame, and so does a picture the browser cannot read
+// (an error, a foreign origin).
 import Image from "next/image";
 import { useCallback, useEffect, useRef, type ReactElement } from "react";
 import type { ImageView } from "@/components/ui/types";
@@ -40,7 +41,7 @@ function mark(img: HTMLImageElement): void {
     chip.toggleAttribute("data-ground", hasGroundCorners(square));
     chip.toggleAttribute("data-cutout", isCutout(square));
   } catch {
-    // A tainted canvas or no 2D context: the chip stays as the system draws it.
+    // A tainted canvas or no 2D context: the chip stays unmarked.
   }
 }
 

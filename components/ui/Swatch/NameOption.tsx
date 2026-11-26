@@ -1,10 +1,11 @@
-// An option listed by its name only, as one radio of the system's segmented control (bundle.css .ad-segmented, as
-// tpl.explorer writes its surfaces; the Swatch preview's Fantini Nostromo finishes): a swatch group's form when the
-// supplier gives no material images (Swatch README, content rules). Its note follows the name after a middle dot, as the
-// InfoPanel README writes «Άλλη επιφάνεια Kronos · Κατόπιν ερωτήματος», so that unavailable and unknown options keep
-// their words; the chosen option is filled in ink, and an unavailable one is aria-disabled. Round 17 (A-14): an unavailable
-// option shows its name only, its reason kept in its accessible name (aria-label, which begins with the visible name); the group states each reason once under
-// the control (UnavailableNotes), so six options no longer repeat one sentence six times.
+// An option listed by its name only, as one radio of the segmented control (.ad-segmented, as the original
+// tpl.explorer writes its surfaces and the original Swatch preview lists Fantini Nostromo's finishes): a swatch group's
+// form when the supplier gives no material images, since the content rules forbid a painted chip in their place. Its
+// note follows the name after a middle dot, as the original InfoPanel README writes «Άλλη επιφάνεια Kronos · Κατόπιν
+// ερωτήματος», so that unknown options keep their words; the chosen option is filled in ink, and an unavailable one is
+// aria-disabled. An unavailable option shows its name only, its reason kept in its accessible name (aria-label, which
+// begins with the visible name); the group states each reason once under the control (UnavailableNotes), so that a
+// group with many unavailable options does not repeat one sentence for each.
 import type { ReactElement } from "react";
 import type { RadioProps } from "@/components/ui/behaviour";
 import type { SwatchOption } from "./options";
@@ -12,7 +13,7 @@ import { useOptionNote } from "./useOptionNote";
 
 export interface NameOptionProps {
   readonly option: SwatchOption;
-  /** What the group's radio hook gives the option (step 1.8): its state, tab stop, ref and click. */
+  /** What the group's radio hook gives the option: its state, tab stop, ref and click. */
   readonly radio: RadioProps;
 }
 

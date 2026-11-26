@@ -1,5 +1,5 @@
-// The toast as the previews draw it (Feedback and Shortlist previews: .ad-toast--inline): in the flow, always shown,
-// and not a live region. Only the preview route shows it; a page's toast is Toast.
+// The toast as the original Feedback and Shortlist previews draw it (.ad-toast--inline): in the flow, always shown,
+// and not a live region. Only the component gallery shows it; a page's toast is Toast.
 import type { ReactElement } from "react";
 import { ToastContent } from "./ToastContent";
 

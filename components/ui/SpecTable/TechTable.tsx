@@ -1,8 +1,8 @@
-// SpecTable's technical table, tpl.techTable in bundle.js (SpecTable README, "Technical table"; bundle.css section 14):
+// The technical table, after the original SpecTable's tpl.techTable (design-system/vendor/components/SpecTable):
 // performance data with its norms, one column per product variant. It scrolls inside a labelled region that takes
-// focus, with its first column pinned by bundle.css, and keeps its structure on narrow screens: it never becomes cards.
-// A row whose values are equal in every column is one merged cell. The source line follows the table; the site
-// requires it (SITE_PLAN.md 2.7, item 9).
+// focus, with its first column pinned by the stylesheet, and keeps its structure on narrow screens: it never becomes
+// cards. A row whose values are equal in every column is one merged cell. The source line follows the table, whose
+// source the content schema requires.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 
@@ -25,7 +25,7 @@ export interface TechTableProps {
   readonly source: string;
 }
 
-/** The inline style the template gives the source line. */
+/** The inline style the original template gives the source line. */
 const SOURCE_LINE_STYLE = { marginTop: "8px" } as const;
 
 function cells(row: TechTableRow, columns: number): ReactElement | ReactElement[] {

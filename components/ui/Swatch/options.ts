@@ -1,13 +1,13 @@
-// A swatch group's options as a view gives them (step 1.9; SITE_PLAN.md 2.2, Option; components/index.d.ts, Option), and
-// the rules tpl.swatchGroup and the Swatch README apply to them: which option is chosen first, which wait behind
-// «Εμφάνιση όλων (n)», and when the group lists names only.
+// A swatch group's options as a view gives them (the original package's Option, in
+// design-system/vendor/components/index.d.ts), and the rules the original tpl.swatchGroup and Swatch README apply to
+// them: which option is chosen first, which wait behind «Εμφάνιση όλων (n)», and when the group lists names only.
 import type { RadioOption } from "@/components/ui/behaviour";
 import type { ImageView } from "@/components/ui/types";
 
 /**
- * What the source says of an option (CLAUDE.md, content rules): documented, it lists this exact option; unavailable,
- * it says the option does not exist; unknown, it is silent, so the option reads «Κατόπιν ερωτήματος» and can be
- * chosen, to become a question in the enquiry.
+ * What the source says of an option, the content rules' three states: documented, it lists this exact option;
+ * unavailable, it says the option does not exist; unknown, it is silent, so the option reads «Κατόπιν ερωτήματος» and
+ * can be chosen, to become a question in the enquiry.
  */
 export type SwatchStatus = "documented" | "unavailable" | "unknown";
 
@@ -28,7 +28,7 @@ export interface SwatchOption {
   readonly note?: string;
 }
 
-/** The Swatch README: a group of more than eight options shows the first eight, then «Εμφάνιση όλων (n)». */
+/** The original Swatch README: a group of more than eight options shows the first eight, then «Εμφάνιση όλων (n)». */
 const SHOW_ALL_ABOVE = 8;
 
 /** The options as the radio group hook takes them: an unavailable option is never chosen. */
@@ -37,16 +37,16 @@ export function radioOptions(options: readonly SwatchOption[]): readonly RadioOp
 }
 
 /**
- * The option chosen when the view chooses none: tpl.swatchGroup chooses the first option, and the port the first one
- * that can be chosen, so that the legend never names an unavailable option as the choice.
+ * The option chosen when the view chooses none: the original tpl.swatchGroup chooses the first option, and this the
+ * first one that can be chosen, so that the legend never names an unavailable option as the choice.
  */
 export function firstChoice(options: readonly SwatchOption[]): string | null {
   return options.find((option) => option.status !== "unavailable")?.value ?? null;
 }
 
 /**
- * True when no option has a material image: the group then lists names only (Swatch README, content rules: «if none
- * exist, list names only»), as the system's preview lists Fantini Nostromo's finishes, since an empty chip for every
+ * True when no option has a material image: the group then lists names only (the original Swatch README: «if none
+ * exist, list names only»), as the original preview lists Fantini Nostromo's finishes, since an empty chip for every
  * option would read as a colour.
  */
 export function listsNamesOnly(options: readonly SwatchOption[]): boolean {
