@@ -1,5 +1,5 @@
-// Integrity rule 1 (SITE_PLAN.md 2.8): the file name equals `id` (and a page file's name its `key`); ids and slugs
-// are in slug form (1.3); slugs are unique per type; collection and product slugs begin with their brand's slug.
+// Integrity rule 1: the file name equals `id` (and a page file's name its `key`); ids and slugs are in slug form; slugs
+// are unique per type; collection and product slugs begin with their brand's slug, so the brand shows in the address.
 import { ENTITY_TYPES, SLUG_MAX_LENGTH, SLUG_PATTERN } from "../constants.ts";
 import { problem } from "../problems.ts";
 import type { Problem } from "../problems.ts";

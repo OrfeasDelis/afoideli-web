@@ -1,5 +1,5 @@
 // What the resolvers share: the catalogue of records served at this stage (review serves everything, production only
-// published records, SITE_PLAN.md 2.8), the language, and the lookups that resolve a reference to a name and an href.
+// published records), the language, and the lookups that resolve a reference to a name and an href.
 // The integrity pass guarantees every reference resolves (and, in production, that no published record references a
 // hidden one), so a reference that does not resolve here is a bug and throws.
 import { joinUnits } from "../../format.ts";
@@ -19,7 +19,7 @@ export interface Catalog {
   readonly product: ReadonlyMap<string, Product>;
   readonly showroom: ReadonlyMap<string, Showroom>;
   readonly story: ReadonlyMap<string, MoodboardStory>;
-  /** The served products of each collection, by the collection's id, in file order (CD-01: one pass, not one per collection). */
+  /** The served products of each collection, by the collection's id, in file order: one pass, not one per collection. */
   readonly productsByCollection: ReadonlyMap<string, readonly Product[]>;
 }
 
@@ -72,7 +72,7 @@ export function record<T extends EntityType>(ctx: Context, type: T, id: string):
 
 /**
  * The name a reference shows: names as the manufacturer writes them; showrooms and stories in the page's language; each
- * figure joined to its unit, as every text is drawn (common.ts; round 17, wave 9).
+ * figure joined to its unit, as every text is drawn (common.ts).
  */
 function nameOf(ctx: Context, type: EntityType, id: string): string {
   if (type === "showroom") return joinUnits(record(ctx, "showroom", id).name[ctx.locale]);

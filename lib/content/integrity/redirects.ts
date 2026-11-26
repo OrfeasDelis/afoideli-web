@@ -1,10 +1,10 @@
-// The redirects' integrity (round 17, R-31): content:check refuses a list that proxy.ts could not apply as meant
+// The redirects' integrity: content:check refuses a list that proxy.ts could not apply as meant
 // (lib/content/redirects.ts). An address leads to one page; an entry never leads to itself, nor to another redirected
 // address (one hop, never a chain); an address never holds a #, whose part after it never reaches the server; the agent
 // API's and Next.js's own addresses are never redirected, since the proxy does not see the one and must not move the
 // other; and no entry takes the address of a page the site serves (a page of the site's own, a record's page or a
-// category's, in either language), since the proxy redirects before any page answers. A space's page is the
-// prototype's, not the content's, and is not checked here.
+// category's, in either language), since the proxy redirects before any page answers. A space's page is built from
+// code (components/pages/spaces.ts), not from content, and is not checked here.
 import { LOCALES, PAGE_KEYS, ROUTED_TYPES } from "../constants.ts";
 import { problem } from "../problems.ts";
 import type { Problem } from "../problems.ts";

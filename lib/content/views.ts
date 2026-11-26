@@ -1,16 +1,16 @@
-// The view models of SITE_PLAN.md 2.11: what templates receive from @/lib/content. Every Localized is a string in the
-// page's language, numbers are formatted for it, references are resolved one level deep to cards and every address
-// is a final href: a template never sees a stored record, another record's id, a file path or a language branch.
-// Field names follow the design system's components/index.d.ts where the system has a type (Collection, Model as the
-// product, Option, FormatRow, TechTable, Download in its {size, lang, url} shape, SetScope, Showroom). A record's
-// sources are in no view: 2.3 to 2.5 give them to addresses, references and the stage gate, and no template renders
-// them, so a source document's file name never reaches a page.
+// The view models: what templates receive from @/lib/content. Every Localized is a string in the page's language,
+// numbers are formatted for it, references are resolved one level deep to cards and every address is a final href: a
+// template never sees a stored record, another record's id, a file path or a language branch. Field names follow the
+// original design package's types (design-system/vendor/components/index.d.ts) where it has one (Collection, Model as
+// the product, Option, FormatRow, TechTable, Download in its {size, lang, url} shape, SetScope, Showroom). A record's
+// sources are in no view: the content check reads them (a published record names one) and no template renders them, so
+// a source document's file name never reaches a page.
 //
 // Conventions:
-//   - An image is an ImageView, or null when its record declares it without a file (the template shows the system's
+//   - An image is an ImageView, or null when its record declares it without a file (the template shows the dot-grid
 //     placeholder and its label). An optional image the record does not declare is undefined: the section is absent.
 //   - In the review stage a null inside a declared row (format rows, technical rows, key facts) reads "[PLACEHOLDER]";
-//     the production gates keep such nulls out of published records (2.8, Rendering).
+//     the production gates keep such nulls out of published records.
 //   - Optional copy the record leaves out is undefined; optional lists are empty.
 import type {
   Application,
@@ -33,13 +33,13 @@ export interface List<T> {
   readonly total: number;
 }
 
-/** Filters and order for the listings; `brand` and `collection` are record ids (SITE_PLAN.md 2.11). */
+/** Filters and order for the listings; `brand` and `collection` are record ids. */
 export interface ListQuery {
   readonly brand?: string;
   readonly collection?: string;
   readonly category?: string;
   readonly sort?: "recommended" | "az";
-  /** Products only: each card with the finishes its record documents, as its collection's page lists them (round 17). */
+  /** Products only: each card with the finishes its record documents, as its collection's page lists them. */
   readonly finishes?: boolean;
 }
 
@@ -88,7 +88,10 @@ export interface ImageView {
   readonly shown?: readonly ShownView[];
 }
 
-/** The system's Option: a colour or a finish. `swatch` is the manufacturer's material image, never a colour. */
+/**
+ * A colour or a finish (the original design package's Option). `swatch` is the manufacturer's material image, never a
+ * colour.
+ */
 export interface OptionView {
   readonly id: string;
   readonly name: string;
@@ -99,7 +102,7 @@ export interface OptionView {
   readonly group?: string;
   /** A product finish's photograph, as its position in the product's `gallery`; left out when the finish shows none. */
   readonly image?: number;
-  /** Round 17, wave 6: the colour chart that prints the option, by its id in the collection's `charts`; left out when none does. */
+  /** The colour chart that prints the option, by its id in the collection's `charts`; left out when none does. */
   readonly chart?: string;
 }
 
@@ -117,8 +120,9 @@ export interface MaterialView {
 }
 
 /**
- * The system's FormatRow: `format` as the supplier prints it (no unit), in the page's language where the record gives its
- * printed English words in Greek (round 17, wave 6), `thickness` with its unit, codes by option id.
+ * A row of the formats (the original design package's FormatRow): `format` as the supplier prints it (no unit), in the
+ * page's language where the record gives its printed English words in Greek, `thickness` with its unit, codes by option
+ * id.
  */
 export interface FormatRowView {
   readonly format: string;
@@ -134,7 +138,7 @@ export interface FormatLegendView {
   readonly meaning: string;
 }
 
-/** A key fact (the system's specs row). */
+/** A key fact: a label and its value. */
 export interface SpecRowView {
   readonly label: string;
   readonly value: string;
@@ -153,7 +157,10 @@ export interface TechTableView {
   readonly source: string;
 }
 
-/** The system's Download: `size` "9,4 MB" or "—", `lang` "IT · EN" or "—", `url` empty when sent on request. */
+/**
+ * A download as the downloads list shows it: `size` "9,4 MB" or "—", `lang` "IT · EN" or "—", `url` empty when sent on
+ * request.
+ */
 export interface DownloadView {
   readonly label: string;
   readonly type: DownloadType;
@@ -203,8 +210,8 @@ export interface BrandCard {
 }
 
 /**
- * What a brand record says of its maker's mark (round 17, wave 9): whether the mark can stand in paper on an ink ground,
- * true where the record says nothing. Its slug is the one the brand's logo file and page go by.
+ * What a brand record says of its maker's mark: whether the mark can stand in paper on an ink ground, true where the
+ * record says nothing. Its slug is the one the brand's logo file and page go by.
  */
 export interface BrandMark {
   readonly slug: string;
@@ -224,13 +231,16 @@ export interface CollectionCard {
   readonly href: string;
 }
 
-/** A product's finish as its card shows it on its collection's page (round 15): its name, and the manufacturer's material image or null. */
+/** A product's finish as its card shows it: its name, and the manufacturer's material image or null. */
 export interface CardFinishView {
   readonly name: string;
   readonly swatch: string | null;
 }
 
-/** The system's ModelCard data. `imageMode` is the system's Model.media: isolated images are contained, never cropped. */
+/**
+ * What a ModelCard shows. `imageMode` is the original design package's Model.media: isolated images are contained,
+ * never cropped.
+ */
 export interface ProductCard {
   readonly id: string;
   readonly slug: string;
@@ -241,15 +251,16 @@ export interface ProductCard {
   /** The product's one-sentence summary, as the record gives it (a composition's door line is read from it). */
   readonly summary: string;
   /**
-   * The facts that tell the product apart, as a source states them: its record's card facts (round 17, wave 6: a wall
-   * panel's finish thickness and mill spacing); left out where the record gives none.
+   * The facts that tell the product apart, as a source states them: its record's card facts (a wall panel's finish
+   * thickness and mill spacing); left out where the record gives none.
    */
   readonly facts?: readonly string[];
-  /** The uses the product's record lists (S-04), in its order; left out when it lists none. */
+  /** The uses the product's record lists, in its order; left out when it lists none. */
   readonly uses?: readonly ProductUse[];
   /**
-   * On its collection's page only (round 15, the fittings layout's cells): the finishes the product's own record
-   * documents, in its order; left out when it documents none, and on every other card.
+   * On the cards of its collection's page (the fittings layout's cells) and of lists that ask for them
+   * (ListQuery.finishes): the finishes the product's own record documents, in its order; left out when it documents
+   * none, and on every other card.
    */
   readonly finishes?: readonly CardFinishView[];
   readonly image: ImageView | null;
@@ -276,7 +287,7 @@ export interface BrandView extends PageCommon {
 }
 
 /**
- * Configurations as a sheet prints them (round 17, wave 5: Antonio Lupi Street): the columns in the page's language, each
+ * Configurations as a sheet prints them (Antonio Lupi's Street, for one): the columns in the page's language, each
  * row's cells by column key, as printed (null where the row prints none). `complete` false: rows are still unread, and
  * `note` says which.
  */
@@ -289,7 +300,7 @@ export interface ConfigurationTableView {
 }
 
 /**
- * Model codes printed in photograph captions (round 17, wave 5: Antonio Lupi Collage): each code as printed, the photographs
+ * Model codes printed in photograph captions (Antonio Lupi's Collage, for one): each code as printed, the photographs
  * on file that show it, how many are not on file yet, and the printed captions of all of them; the builds of the sheet.
  */
 export interface CodeListView {
@@ -300,7 +311,7 @@ export interface CodeListView {
 }
 
 /**
- * A colour chart the maker prints as a picture (round 17, wave 6: Zebis Smile): the picture, captioned with the chart's
+ * A colour chart the maker prints as a picture (Zebis's Smile, for one): the picture, captioned with the chart's
  * printed heading, and the codes it prints, as the collection's options name them, in their order.
  */
 export interface ChartView {
@@ -343,7 +354,7 @@ export interface CollectionView extends PageCommon {
   readonly technical?: TechTableView;
   readonly configurations?: ConfigurationTableView;
   readonly codes?: CodeListView;
-  /** Round 17, wave 6: the colour charts the maker prints as pictures; left out when the record holds none. */
+  /** The colour charts the maker prints as pictures; left out when the record holds none. */
   readonly charts?: readonly ChartView[];
   readonly downloads: readonly DownloadView[];
   readonly enquiry: EnquiryView;
@@ -358,7 +369,7 @@ export interface ProductView extends PageCommon {
   readonly collection: RefView | null;
   /** To the collection, or to the brand when the product has none. */
   readonly back: LinkView;
-  /** The taxonomy category the record names, or null (round 17: the sheet's trail leads through its page). */
+  /** The taxonomy category the record names, or null: the sheet's trail leads through its page. */
   readonly category?: string | null;
   readonly type: string;
   readonly summary: string;
@@ -366,7 +377,7 @@ export interface ProductView extends PageCommon {
   readonly formats: readonly FormatRowView[];
   readonly formatLegend: readonly FormatLegendView[];
   readonly finishes: readonly OptionView[];
-  /** The name of each part of a combined finish, in the page's language (q-axis-names); left out when the record names none. */
+  /** The name of each part of a combined finish, in the page's language; left out when the record names none. */
   readonly finishParts?: readonly string[];
   readonly keyFacts: readonly SpecRowView[];
   readonly technical?: TechTableView;
@@ -391,7 +402,10 @@ export interface HoursView {
   readonly time: string;
 }
 
-/** The system's Showroom, resolved: `address` is the lines of the page's language; `bookHref` presets Contact. */
+/**
+ * A showroom, resolved (the original design package's Showroom): `address` is the lines of the page's language;
+ * `bookHref` presets Contact.
+ */
 export interface ShowroomView extends PageCommon {
   readonly id: string;
   readonly slug: string;
@@ -445,14 +459,14 @@ export interface SiteView {
   };
   readonly footer: { readonly line: string; readonly social: readonly { readonly label: string; readonly url: string }[] };
   readonly assist: { readonly title: string; readonly body: string };
-  /** The enquiry forms' consent sentence, with its {privacy} marker where the Privacy page's link goes (round 17). */
+  /** The enquiry forms' consent sentence, with its {privacy} marker where the Privacy page's link goes. */
   readonly enquiry: { readonly consent: string };
   readonly seo: { readonly titleTemplate: string; readonly description: string; readonly image: ImageView | null };
 }
 
 export interface PageViewBase<K extends PageKey> extends PageCommon {
   readonly key: K;
-  /** On Home, the centred statement. */
+  /** On Home, the page's statement. */
   readonly title: string;
   readonly intro?: string;
 }
@@ -493,7 +507,7 @@ export interface ContactPageView extends PageViewBase<"contact"> {
   readonly enquiry: { readonly defaultType: EnquiryType };
 }
 
-/** The privacy notice, by section; none until the owner supplies it, and the page shows only once it has one. */
+/** The privacy notice, by section; the page shows only once it has one. */
 export interface PrivacyPageView extends PageViewBase<"privacy"> {
   readonly sections: readonly { readonly title: string; readonly paragraphs: readonly string[] }[];
 }
@@ -514,7 +528,7 @@ export type PageView<K extends PageKey> = PageViews[K];
 
 // ---------------------------------------------------------------- search and routes
 
-/** One search result: name, meta line, address and thumbnail (SITE_PLAN.md 2.11); `extra` is more text to match. */
+/** One search result: name, meta line, address and thumbnail; `extra` is more text to match. */
 export interface SearchEntry {
   readonly kind: "brand" | "collection" | "product";
   readonly name: string;

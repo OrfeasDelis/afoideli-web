@@ -1,7 +1,7 @@
-// Integrity rule 2 (SITE_PLAN.md 2.8): every brand, collection, category, EntityRef, navigation target, related entry
-// and action showroom resolves, and a product's brand equals its collection's. referencesOf is shared with the
-// production gate that fails a published record referencing a hidden one. Round 17: a page target resolves to its page
-// record, or, with none, to a page the site serves without one (SERVED_PAGE_KEYS), which no stage hides.
+// Integrity rule 2: every brand, collection, category, EntityRef, navigation target, related entry and action showroom
+// resolves, and a product's brand equals its collection's. referencesOf is shared with the production gate that fails a
+// published record referencing a hidden one. A page target resolves to its page record, or, with none, to a page the
+// site serves without one (SERVED_PAGE_KEYS), which no stage hides.
 import { ENTITY_FOLDERS, SERVED_PAGE_KEYS } from "../constants.ts";
 import type { EntityType, PageKey } from "../constants.ts";
 import { problem } from "../problems.ts";

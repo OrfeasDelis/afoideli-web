@@ -1,4 +1,4 @@
-// Integrity rule 3 (SITE_PLAN.md 2.8): the keys inside a record name the record's own options and surfaces.
+// Integrity rule 3: the keys inside a record name the record's own options and surfaces.
 // `FormatRow.codes` keys are option ids (colours on a collection, finishes on a product); `formats` keys and the
 // inner keys of `material` are surface ids, or the single key "_" without surfaces; `material`'s outer keys are colour
 // ids; every row label is a badge of the record's legend; a technical row has one value per column. Option and
@@ -63,7 +63,7 @@ function surfaceKeyProblem(file: string, path: readonly PathSegment[], key: stri
   return [problem(file, path, "rule-3", message)];
 }
 
-/** Round 17, wave 6: each colour chart's id once, and an option's chart one of the record's charts. */
+/** Each colour chart's id once, and an option's chart one of the record's charts. */
 function checkCharts(file: string, data: Collection): Problem[] {
   const charts = data.charts ?? [];
   const ids = new Set(charts.map((chart) => chart.id));
@@ -99,7 +99,7 @@ function checkCollection(file: string, data: Collection): Problem[] {
   ];
 }
 
-/** A finish's `image` is a position in the product's gallery (SITE_PLAN.md 3.6, item 13). */
+/** A finish's `image` is a position in the product's gallery. */
 function checkFinishImages(file: string, data: Product): Problem[] {
   const count = data.gallery.length;
   const where = count === 0 ? "its gallery is empty" : `its gallery holds ${count} (positions 0 to ${count - 1})`;
@@ -117,7 +117,7 @@ function checkProduct(file: string, data: Product): Problem[] {
     ...checkRows(file, ["formats"], data.formats, finishes, data.formatLegend, "finish"),
     ...checkFinishImages(file, data),
     ...checkTechnical(file, data.technical),
-    // Round 17, wave 6: colour charts are a collection's; a product holds none for a finish to name.
+    // Colour charts are a collection's; a product holds none for a finish to name.
     ...data.finishes.flatMap((finish, i) =>
       finish.chart === undefined ? [] : [problem(file, ["finishes", i, "chart"], "rule-3", `"${finish.chart}" names a colour chart, but a product holds none`)],
     ),

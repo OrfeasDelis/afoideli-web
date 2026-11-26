@@ -1,11 +1,10 @@
-// What the site-wide error page offers a visitor when the site's frame cannot be served (round 17, wave 8, BR-14; the
-// owner's answer of 22 November, "Fix all three": the error page with the logo, the page's margin, both showrooms' phones
-// and the email): the company's email from the site record, and each showroom's name and phones from its record, in the
-// page's language. index.ts reads them through the content layer while the content serves. When the content fails its check
-// (one damaged record stops every page: CD-06, the owner keeps it so), this module reads the site record and the showroom
-// records alone, each checked with its own schema, so that a fault elsewhere leaves the shop's phones on the error page. A
-// record that fails its own schema gives nothing, and so does one the stage does not serve (production: published records
-// only), so the error page never shows what the pages would not.
+// What the site-wide error page offers a visitor when the site's frame cannot be served: the company's email from the
+// site record, and each showroom's name and phones from its record, in the page's language. index.ts reads them through
+// the content layer while the content serves. When the content fails its check (one damaged record stops every page, by
+// the owner's decision), this module reads the site record and the showroom records alone, each checked with its own
+// schema, so that a fault elsewhere leaves the shop's phones on the error page. A record that fails its own schema gives
+// nothing, and so does one the stage does not serve (production: published records only), so the error page never shows
+// what the pages would not.
 import { readdir, readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { ENTITY_FOLDERS } from "./constants.ts";

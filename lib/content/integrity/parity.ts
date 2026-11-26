@@ -1,8 +1,8 @@
-// Integrity rule 5 (SITE_PLAN.md 2.8): every Localized has non-empty Greek and English, and either both carry
-// [PLACEHOLDER] or neither does. An empty side is reported alone, not again as a parity break. Lines stored by
-// language (a showroom's address, kept in the system's shape) are held to the same rule line for line, since an entry
-// never exists in one language only (2.7, item 1): both languages have lines, as many in Greek as in English, and
-// each pair of lines carries [PLACEHOLDER] in both or in neither.
+// Integrity rule 5: every Localized has non-empty Greek and English, and either both carry [PLACEHOLDER] or neither
+// does. An empty side is reported alone, not again as a parity break. Lines stored by language (a showroom's address,
+// kept in the original design package's shape) are held to the same rule line for line, since an entry never exists in
+// one language only: both languages have lines, as many in Greek as in English, and each pair of lines carries
+// [PLACEHOLDER] in both or in neither.
 import { PLACEHOLDER } from "../constants.ts";
 import { problem } from "../problems.ts";
 import type { PathSegment, Problem } from "../problems.ts";

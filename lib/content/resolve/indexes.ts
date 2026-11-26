@@ -1,5 +1,5 @@
-// The site-wide indexes: the search index (brands, collections and products, SITE_PLAN.md 2.11) and the route list the
-// sitemap reads. Both hold only what the stage serves; the design-system preview route is never a content route.
+// The site-wide indexes: the search index (brands, collections and products) and the route list the sitemap reads.
+// Both hold only what the stage serves; the component gallery's route (/ds-preview) is never a content route.
 import { PAGE_KEYS, ROUTED_TYPES } from "../constants.ts";
 import type { RoutedType } from "../constants.ts";
 import { alternatesFor, pagePath, pathFor } from "../routes.ts";

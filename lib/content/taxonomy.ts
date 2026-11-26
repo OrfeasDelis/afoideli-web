@@ -1,10 +1,11 @@
-// The taxonomy (content/taxonomy/categories.json; SITE_PLAN.md 2.7, item 15): the categories and sub-categories that every
-// listing, menu, trail and title names, with their labels in the page's language (round 17, R-11: these come from content,
-// not from the design system's demo dataset or a list in code). It is synchronous, so that a trail or a page title can name
-// a category where no await is possible, and it reads each content folder once per server process, as the JSON adapter
-// reads the rest of content/: a change published to the folder shows from the next process, like every other record. It
-// imports nothing marked server-only, so the pure navigation modules that the templates share can read it. A record names a
-// category by its id; the integrity pass checks that every id a record names is in this file (integrity/references.ts).
+// The taxonomy (content/taxonomy/categories.json): the categories and sub-categories that every listing, menu, trail and
+// title names, with their labels in the page's language. They come from content, not from a list in code, so a category
+// the file adds has its page and its place in the lists with no code. It is synchronous, so that a trail or a page title
+// can name a category where no await is possible, and it reads each content folder once per server process, as the JSON
+// adapter reads the rest of content/: a change published to the folder shows from the next process, like every other
+// record. It imports nothing marked server-only, so the pure navigation modules that the templates share can read it. A
+// record names a category by its id; the integrity pass checks that every id a record names is in this file
+// (integrity/references.ts).
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import * as z from "zod";
@@ -12,7 +13,7 @@ import type { Locale } from "./constants.ts";
 import { deepFreeze } from "./freeze.ts";
 import { CategoriesSchema } from "./schemas/site.ts";
 
-/** A sub-category in the page's language. `proposed` marks a label the owner has not confirmed (the system's asterisk). */
+/** A sub-category in the page's language. `proposed` marks a label the owner has not confirmed. */
 export interface SubCategoryLabel {
   readonly id: string;
   readonly label: string;
@@ -50,7 +51,7 @@ function load(contentDir: string): Categories {
   return categories;
 }
 
-/** The labels of each content folder in each language mapped so far (CD-01): mapped once, as the file is read once. */
+/** The labels of each content folder in each language mapped so far: mapped once, as the file is read once. */
 const labelled = new Map<string, readonly CategoryLabel[]>();
 
 /** The categories of a content folder in the page's language, in the file's order; frozen, and the same list on every call. */

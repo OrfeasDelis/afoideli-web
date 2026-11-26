@@ -1,6 +1,6 @@
-// The cards: a record one level deep, as listings and other records' pages show it (SITE_PLAN.md 2.11). A card is
-// a name, one specific line and two or three facts, with its own href; its texts drawn as common.ts draws them, each figure
-// joined to its unit (round 17, wave 9).
+// The cards: a record one level deep, as listings and other records' pages show it. A card is a name, one specific
+// line and two or three facts, with its own href; its texts are drawn as common.ts draws them, each figure joined to its
+// unit.
 import { joinUnits } from "../../format.ts";
 import { pathFor } from "../routes.ts";
 import type { Brand, Collection, Product } from "../schemas/index.ts";
@@ -45,7 +45,7 @@ export function productCard(ctx: Context, product: Product): ProductCard {
     type: localized(ctx, product.type),
     summary: product.summary === null ? "" : localized(ctx, product.summary),
     ...(product.use === undefined ? {} : { uses: [...product.use] }),
-    // Round 17, wave 6: the facts its record says tell it from its collection's other products, for the card's facts line.
+    // The facts its record gives to tell it from its collection's other products, for the card's facts line.
     ...(product.cardFacts === undefined ? {} : { facts: texts(ctx, product.cardFacts) }),
     image: imageView(ctx, product.media.card),
     imageMode: product.imageMode,
@@ -59,8 +59,9 @@ function documentedFinishes(ctx: Context, product: Product): readonly CardFinish
 }
 
 /**
- * A product's card on its collection's page (round 15, the fittings layout's cells): the card, with the finishes its
- * record documents when it documents any. Every other card (listings, brand pages, related products) stays as it was.
+ * A product's card as its collection's page lists it (the fittings layout's cells): the card, with the finishes its
+ * record documents when it documents any. A list asks for it with `finishes: true` (ListQuery); every other card (brand
+ * pages, related products) is productCard's.
  */
 export function collectionProductCard(ctx: Context, product: Product): ProductCard {
   const card = productCard(ctx, product);
@@ -82,7 +83,7 @@ export function productsOf(ctx: Context, keep: (product: Product) => boolean): P
   return [...ctx.catalog.product.values()].filter(keep).sort(recommended(ctx, (item) => item.name));
 }
 
-/** The served products of one collection, in recommended order: its own group, never a pass over every product (CD-01). */
+/** The served products of one collection, in recommended order: its own group, never a pass over every product. */
 export function productsIn(ctx: Context, collection: string): Product[] {
   return [...(ctx.catalog.productsByCollection.get(collection) ?? [])].sort(recommended(ctx, (item) => item.name));
 }

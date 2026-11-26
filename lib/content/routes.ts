@@ -1,13 +1,14 @@
-// Every address of the site is built here and nowhere else (SITE_PLAN.md 1.3 and 2.11). Pure, with no Node built-ins
-// and no Zod, so client components may import it: Greek unprefixed, English under /en, lowercase, no trailing slash.
-// Views carry the final hrefs this module builds; components pass them to next/link.
+// The addresses of the records and pages, built here and nowhere else; the navigation's own addresses
+// (components/pages/nav.ts) are written in their Greek form and put in the page's language by localizeHref. Pure, with
+// no Node built-ins and no Zod, so client components may import it: Greek unprefixed, English under /en, lowercase, no
+// trailing slash. Views carry the final hrefs this module builds; components pass them to next/link.
 import { DEFAULT_LOCALE, ENQUIRY_TYPES, LOCALES, SLUG_MAX_LENGTH, SLUG_PATTERN } from "./constants.ts";
 import type { EnquiryType, Locale, PageKey, RoutedType } from "./constants.ts";
 
-/** A record page's own enquiry form (SITE_PLAN.md 1.3, Enquiry links). */
+/** The anchor of a record page's own enquiry form. */
 export const ENQUIRY_ANCHOR = "#enquiry";
 
-/** The addresses of one page in each language; x-default is the Greek one (SITE_PLAN.md 1.3). */
+/** The addresses of one page in each language; x-default is the Greek one. */
 export interface Alternates {
   readonly el: string;
   readonly en: string;
@@ -69,14 +70,14 @@ export function pathFor(type: RoutedType, slug: string, locale: Locale): string 
   return localizePath(`/${SEGMENTS[type]}/${assertSlug(slug, `${type} slug`)}`, locale);
 }
 
-/** Stories have no route in this iteration (SITE_PLAN.md 1.3, Reserved): a story is its block on the Moodboard page. */
+/** A story has no page of its own: it is its block on the Moodboard page. */
 export function storyPath(id: string, locale: Locale): string {
   return `${pagePath("moodboard", locale)}#${assertSlug(id, "story id")}`;
 }
 
 /**
- * Contact with the request type and showroom preset (SITE_PLAN.md 1.3): /contact?type=…&showroom=…#enquiry; since round 17
- * (D-07) also the category an enquiry is about, &category=…, which Home's empty categories send.
+ * Contact with the request type, showroom and category preset: /contact?type=…&showroom=…&category=…#enquiry. Home's
+ * empty categories send the category, since each of them opens an enquiry about it.
  */
 export function contactPath(locale: Locale, preset: { readonly type?: EnquiryType; readonly showroom?: string; readonly category?: string } = {}): string {
   if (preset.type !== undefined && !(ENQUIRY_TYPES as readonly string[]).includes(preset.type)) {
@@ -96,7 +97,7 @@ export function switchLocalePath(pathname: string, locale: Locale): string {
 }
 
 /**
- * An address of the site in `locale`, its query and hash kept: the prototype's own addresses (/contact#enquiry,
+ * An address of the site in `locale`, its query and hash kept: the site's fixed addresses (/contact#enquiry,
  * /#categories, a configurator's /collections/…?t=…) are written in Greek and put in the page's language here. An
  * address that names a language already is moved to `locale`, so applying this twice changes nothing. Anything that
  * is not a path of the site (a bare fragment, another site, mailto:, tel:, a protocol-relative //host) is returned as it is.

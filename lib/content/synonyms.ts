@@ -1,8 +1,8 @@
-// The search's synonyms (wave 8, BR-03): content/site/synonyms.json, which the owner edits, read as the taxonomy is read
-// (taxonomy.ts): synchronously, once per server process for each content folder, checked against its schema, frozen. A
-// change published to the folder shows from the next process, like every other record. content:check holds the file to its
-// schema and to its rule (integrity/synonyms.ts); the file is optional, and without it the search has no synonyms. It
-// imports nothing marked server-only and nothing of the file system's reader's own, so the search document can read it.
+// The search's synonyms: content/site/synonyms.json, which the owner edits, read as the taxonomy is read (taxonomy.ts):
+// synchronously, once per server process for each content folder, checked against its schema, frozen. A change published
+// to the folder shows from the next process, like every other record. content:check holds the file to its schema and to
+// its rule (integrity/synonyms.ts); the file is optional, and without it the search has no synonyms. It imports nothing
+// marked server-only and none of the adapters (sources/), so the code that builds the search document can read it.
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import * as z from "zod";

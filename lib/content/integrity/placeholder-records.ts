@@ -1,10 +1,9 @@
-// content/ holds no placeholder record (round 17: R-14 made the placeholder seed test fixtures, tests/fixtures/seed;
-// CN-09 had the agent API refuse one; wave 9, the owner's «Yes» to «Should npm run content:check itself refuse placeholder
-// records?»). One rule, read by npm run content:check (scripts/content-check.ts), by the agent API at a put and at a
-// validation (lib/agent-api/records.ts and overlay.ts), and by the test that content/ holds none
-// (tests/content/seed-fixtures.test.ts). It is a rule of the folder the site serves, not of every content set: the
-// loader and the integrity pass still take a placeholder record, which the tests' fixtures are, and keep their own
-// placeholder rules (placeholders.ts, gates.ts).
+// content/ holds no placeholder record, by the owner's decision: placeholder records are test fixtures
+// (tests/fixtures/seed), never content the site serves. One rule, read by npm run content:check
+// (scripts/content-check.ts), by the agent API at a put and at a validation (lib/agent-api/records.ts and overlay.ts),
+// and by the test that content/ holds none (tests/content/seed-fixtures.test.ts). It is a rule of the folder the site
+// serves, not of every content set: the loader and the integrity pass take a placeholder record, which the tests'
+// fixtures are, and keep their own placeholder rules (placeholders.ts, gates.ts).
 import { problem, sortProblems } from "../problems.ts";
 import type { Problem } from "../problems.ts";
 

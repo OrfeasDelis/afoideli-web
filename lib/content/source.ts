@@ -1,6 +1,6 @@
-// SITE_PLAN.md 2.11, Source and adapters: a ContentSource returns stored records (sources/json.ts reads content/,
-// sources/memory.ts serves fixtures, a WordPress adapter comes later). Every adapter validates with the same schemas
-// and integrity pass, and the pure resolvers turn its records into views, so every adapter yields identical views.
+// A ContentSource returns stored records: sources/json.ts reads content/, sources/memory.ts serves fixtures to tests,
+// and another store would be one more adapter. Every adapter validates with the same schemas and integrity pass, and the
+// pure resolvers turn its records into views, so every adapter yields identical views.
 import type { EntityType, PageKey } from "./constants.ts";
 import type { Categories, EntityRecords, PageRecords, Redirects, Site, SiteNavigation, SiteSettings, Synonyms } from "./schemas/index.ts";
 
@@ -16,7 +16,7 @@ export interface ContentSet {
   readonly navigation: Stored<SiteNavigation>;
   readonly redirects: Stored<Redirects> | null;
   readonly categories: Stored<Categories> | null;
-  /** The search's synonyms (wave 8, BR-03); the file is optional. */
+  /** The search's synonyms; the file is optional. */
   readonly synonyms: Stored<Synonyms> | null;
   readonly pages: readonly Stored<PageRecords[PageKey]>[];
   readonly entities: { readonly [T in EntityType]: readonly Stored<EntityRecords[T]>[] };

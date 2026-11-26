@@ -1,8 +1,8 @@
-// The data layer's functions (SITE_PLAN.md 2.11) over any ContentSource: async, language first, null for a record that
-// does not exist or that the stage hides. The catalogue is read from the source once and kept: caching stays inside
-// the layer, and since wave 8 (CD-01) so do the lists, the collections' views and the search index once computed.
-// lib/content/index.ts binds these functions to the configured source for the app. At the production stage every view
-// leaves out the copy that begins with «[PLACEHOLDER]» (A-01, placeholder-copy.ts).
+// The data layer's functions over any ContentSource: async, language first, null for a record that does not exist or
+// that the stage hides. The catalogue is read from the source once and kept, and so are the lists, the collections'
+// views and the search index once computed: caching stays inside the layer. lib/content/index.ts binds these functions
+// to the configured source for the app. At the production stage every view leaves out the copy that begins with
+// «[PLACEHOLDER]» (placeholder-copy.ts).
 import { LOCALES, PAGE_KEYS, ROUTED_TYPES, isLocale } from "./constants.ts";
 import { deepFreeze } from "./freeze.ts";
 import { withoutPlaceholders } from "./placeholder-copy.ts";
@@ -67,7 +67,7 @@ function sorter<T extends { readonly id: string; readonly order?: number; readon
   return query?.sort === "az" ? alphabetical<T>(ctx, (item) => item.name) : recommended<T>(ctx, (item) => item.name);
 }
 
-/** The functions' answers as the stage shows them: at the production stage without placeholder copy (A-01). */
+/** The functions' answers as the stage shows them: at the production stage without placeholder copy. */
 function shownAt(stage: Stage, api: ContentApi): ContentApi {
   if (stage !== "production") return api;
   const shown =
@@ -95,7 +95,7 @@ function shownAt(stage: Stage, api: ContentApi): ContentApi {
 }
 
 /**
- * The most answers one content API keeps (CD-01). The lists, collections and indexes the site asks for number a few per
+ * The most answers one content API keeps. The lists, collections and indexes the site asks for number a few per
  * category, brand and collection, twice over for the two languages; the bound only stops an address a visitor writes from
  * growing the memory without end. Past it an answer is still given, computed again each time.
  */
@@ -107,7 +107,7 @@ function queryKey(query: ListQuery | undefined): string {
 }
 
 /**
- * The answers that depend on the catalogue alone, kept once computed (CD-01): the catalogue is read once per process and
+ * The answers that depend on the catalogue alone, kept once computed: the catalogue is read once per process and
  * frozen, and the stage and the language are part of every question, so a list, a collection's view or the search index is
  * the same for every request. Each is frozen before it is kept, so no request can change what another reads. Only answers
  * the catalogue holds are kept (a collection that exists, a list that is not empty): an address a visitor makes up costs a
@@ -241,9 +241,9 @@ function createStageApi(source: ContentSource, options: ContentApiOptions): Cont
       return routeList((await context("el")).catalog);
     },
     async listBrandMarks() {
-      // Every brand record, whatever its status (round 17, wave 9): the logo files in public/brands/ are drawn at every
-      // stage, a brand the publish gate holds back included (the owner's brands stand in Home's band from code), so what
-      // its record says of its mark is read at every stage. Nothing else of a held-back record is read.
+      // Every brand record, whatever its status: the logo files in public/brands/ are drawn at every stage, a brand the
+      // publish gate holds back included (Home's band lists the owner's brands in code, components/pages/brands.ts), so
+      // what its record says of its mark is read at every stage. Nothing else of a held-back record is read.
       return (await source.all("brand")).map((brand) => ({ slug: brand.slug, onInk: brand.logo?.onInk ?? true }));
     },
   };

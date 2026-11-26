@@ -1,9 +1,10 @@
 // A problem in content/: the file, the field path inside it, the rule it breaks and what to fix. The schemas, the
-// integrity pass and the gates all report problems; nothing stops at the first one (SITE_PLAN.md 2.8).
+// integrity pass and the gates all report problems; nothing stops at the first one, so one run lists every fault.
 
 /**
- * Which check found the problem: a file-level check, a schema, an integrity rule of 2.8, the placeholder rules, a gate, the
- * redirects' rule (round 17) or the search's synonyms' rule (wave 8, BR-03).
+ * Which check found the problem: a file-level check, a schema, one of the five integrity rules (rule-1 to rule-5:
+ * identity, references, keys, files and parity, each a module of integrity/), the placeholder rules, a gate, the
+ * redirects' rule or the search synonyms' rule.
  */
 export type ProblemRule =
   | "file"

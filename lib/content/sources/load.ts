@@ -1,5 +1,5 @@
-// The loading pipeline every adapter shares (SITE_PLAN.md 2.8 and 2.11): classify each file, parse it with its
-// schema, require the files the site cannot do without, then run the integrity pass and the gates of the stage.
+// The loading pipeline every adapter shares: classify each file, parse it with its schema, require the files the site
+// cannot do without, then run the integrity pass and the gates of the stage.
 // Problems are collected, never thrown one by one. loadContent fails once, with all of them, and deep-freezes the
 // result. `npm run content:check` calls checkContent directly.
 import { ENTITY_TYPES, PAGE_KEYS } from "../constants.ts";
@@ -40,16 +40,15 @@ export interface CheckResult {
 }
 
 /**
- * The files without which no page can render, which the loader requires: the site's two (SITE_PLAN.md 2.9). Since round 17
- * a page record is optional: the seed's eight placeholder page records are test fixtures (R-14), and the pages the site
- * serves are built from the records of other types; a page record, once written, gives its page what it holds.
+ * The files without which no page can render, which the loader requires: the site's two. A page record is optional: the
+ * pages the site serves are built from the records of other types, and a page record, once written, gives its page what
+ * it holds.
  */
 export const SITE_FILES: readonly string[] = ["site/settings.json", "site/navigation.json"];
 
 /**
- * The files the agent API never deletes (lib/agent-api/overlay.ts, docs/agent-api.md): the site's two and the places of the
- * page records, the eight SITE_PLAN.md 2.9 named and the Privacy page's (R-35). Kept as it was: round 17 leaves the agent
- * API unchanged, and a page record is optional to the loader alone.
+ * The files the agent API never deletes (lib/agent-api/overlay.ts, docs/agent-api.md): the site's two and the page
+ * record of every page key. A page record is optional to the loader alone: once written, the agent API never deletes it.
  */
 export const REQUIRED_FILES: readonly string[] = [...SITE_FILES, ...PAGE_KEYS.map((key) => `pages/${key}.json`)];
 

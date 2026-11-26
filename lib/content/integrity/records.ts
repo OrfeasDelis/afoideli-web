@@ -1,6 +1,6 @@
 // Every record of a content set with its file and the status that governs it, and the lookups the rules share.
-// Records are looked up by file name: the file name is the id (SITE_PLAN.md 1.3), so a record whose `id` field
-// disagrees is reported once by rule 1 and references to it still resolve.
+// Records are looked up by file name: the file name is the id, so a record whose `id` field disagrees is reported once
+// by rule 1 and references to it still resolve.
 import { ENTITY_TYPES } from "../constants.ts";
 import type { EntityType, PageKey, Status } from "../constants.ts";
 import type { EntityRecords, PageRecords } from "../schemas/index.ts";

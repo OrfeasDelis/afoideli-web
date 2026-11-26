@@ -1,6 +1,6 @@
-// SITE_PLAN.md 2.6 and 2.9: `Site` is stored in two files (site/settings.json holds every key but `navigation`,
-// site/navigation.json holds `navigation`), beside the redirects (validated, unused in this iteration) and the
-// design system's categories (taxonomy/categories.json).
+// `Site` is stored in two files (site/settings.json holds every key but `navigation`, site/navigation.json holds
+// `navigation`), beside the redirects (site/redirects.json, which proxy.ts applies), the search's synonyms
+// (site/synonyms.json) and the categories (taxonomy/categories.json).
 import { z } from "zod";
 import { PRIVACY_MARKER, STATUSES } from "../constants.ts";
 import { HttpUrl, ImageRef, LocalId, Localized, NavItem, NonEmpty, Source } from "./shared.ts";
@@ -8,8 +8,8 @@ import { HttpUrl, ImageRef, LocalId, Localized, NavItem, NonEmpty, Source } from
 const occurrences = (text: string, part: string): number => text.split(part).length - 1;
 
 /**
- * The enquiry forms' consent sentence, in both languages (round 17, R-34): content, since it states how the business
- * uses a visitor's details. Each language writes PRIVACY_MARKER once, where the link to the Privacy page goes.
+ * The enquiry forms' consent sentence, in both languages: content, since it states how the business uses a visitor's
+ * details. Each language writes PRIVACY_MARKER once, where the link to the Privacy page goes.
  */
 const ConsentSentence = Localized.refine((line) => NonEmpty.safeParse(line.el).success && NonEmpty.safeParse(line.en).success, {
   error: "must hold the consent sentence in both languages",
@@ -49,10 +49,10 @@ export const RedirectSchema = z.strictObject({ from: SitePath, to: SitePath });
 export const RedirectsSchema = z.array(RedirectSchema);
 
 /**
- * The search's synonyms (wave 8, BR-03; the owner's answer: «a short synonyms list he can edit»): content/site/synonyms.json,
- * for each language a list of groups of words that find one another. A word is one word in lower case, letters and figures,
- * a hyphen inside allowed; a group holds two to twelve. That each group leads to something the site holds, and that a word
- * belongs to one group, is the integrity pass's (integrity/synonyms.ts).
+ * The search's synonyms, a short list the owner edits: content/site/synonyms.json, for each language a list of groups of
+ * words that find one another. A word is one word in lower case, letters and figures, a hyphen inside allowed; a group
+ * holds two to twelve. That each group leads to something the site holds, and that a word belongs to one group, is the
+ * integrity pass's (integrity/synonyms.ts).
  */
 const SynonymWord = z
   .string()
@@ -67,7 +67,7 @@ export const SynonymsSchema = z.strictObject({
   en: z.array(SynonymGroup).max(200),
 });
 
-/** The system's category with `label` and `proposed` in place of el, en and the asterisk (SITE_PLAN.md 2.7, item 15). */
+/** A category: its `label` in both languages, and `proposed` for a label the owner has not confirmed. */
 export const CategorySchema = z.strictObject({
   id: LocalId,
   label: Localized,

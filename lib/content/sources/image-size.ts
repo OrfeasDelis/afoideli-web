@@ -1,5 +1,5 @@
-// The pixel size in an image file's header, for integrity rule 4 (SITE_PLAN.md 2.8: an ImageRef's width and height
-// match the file). Node built-ins only, like scripts/lib/woff2.ts: PNG, GIF, JPEG, WebP (VP8, VP8L, VP8X) and AVIF.
+// The pixel size in an image file's header, for integrity rule 4 (integrity/files.ts): an ImageRef's width and height
+// match the file. Node built-ins only, like scripts/lib/woff2.ts: PNG, GIF, JPEG, WebP (VP8, VP8L, VP8X) and AVIF.
 // A JPEG's EXIF orientation is not applied: the size is the stored pixel grid. Anything unreadable is null.
 
 export interface PixelSize {

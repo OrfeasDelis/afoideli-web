@@ -1,7 +1,6 @@
-// The integrity pass of SITE_PLAN.md 2.8, run on a content set whose files all passed their schemas. It collects
-// every problem and fails once: rules 1 to 5, the placeholder rules, the redirects' rule (round 17) and the search's
-// synonyms' rule (wave 8) in every stage, the review gates in every stage, and the publish gates in the production stage
-// only (`npm run content:check -- --stage=production`).
+// The integrity pass, run on a content set whose files all passed their schemas. It collects every problem and fails
+// once: rules 1 to 5, the placeholder rules, the redirects' rule, the search synonyms' rule and the review gates in every
+// stage, and the publish gates in the production stage only (`npm run content:check -- --stage=production`).
 import type { Stage } from "../constants.ts";
 import type { Problem } from "../problems.ts";
 import type { ContentSet } from "../source.ts";

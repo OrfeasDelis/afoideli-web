@@ -1,6 +1,6 @@
-// The JSON adapter (SITE_PLAN.md 2.11): reads content/** once, validates every file with its schema, runs the integrity
-// pass and the gates of the stage against content/ and public/, and deep-freezes the result. Nothing is read until the
-// first question; a broken content folder fails every call with the same ContentError, naming each file and field.
+// The JSON adapter: reads content/** once, validates every file with its schema, runs the integrity pass and the gates
+// of the stage against content/ and public/, and deep-freezes the result. Nothing is read until the first question; a
+// broken content folder fails every call with the same ContentError, naming each file and field.
 import type { Stage } from "../constants.ts";
 import type { ContentSource } from "../source.ts";
 import { diskPublicFiles, readContentDir } from "./files.ts";

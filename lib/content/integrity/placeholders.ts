@@ -1,4 +1,4 @@
-// SITE_PLAN.md 2.8, Placeholders: a string that is not a confirmed fact begins with the literal "[PLACEHOLDER] " and
+// Placeholders: a string that is not a confirmed fact begins with the literal "[PLACEHOLDER] " and
 // names its slot; a record that holds one has status placeholder or review. Checked in every stage, so a published
 // record can never carry a placeholder.
 import { PLACEHOLDER } from "../constants.ts";

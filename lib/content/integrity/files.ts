@@ -1,4 +1,4 @@
-// Integrity rule 4 (SITE_PLAN.md 2.8): a non-null src, swatch or download file exists under public/; an ImageRef's
+// Integrity rule 4: a non-null src, swatch or download file exists under public/; an ImageRef's
 // width and height match the file; a download with status available has a file and a size (the file's size), and
 // one with status request has neither. The rule reads public/ through PublicFiles, so it stays pure:
 // sources/files.ts implements it on disk, tests in memory. Source.file names a source document, which need not be

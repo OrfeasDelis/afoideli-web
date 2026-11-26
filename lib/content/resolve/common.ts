@@ -1,10 +1,9 @@
-// The resolvers of the shared stored types (SITE_PLAN.md 2.2) into their views: copy into the page's language, numbers
-// formatted by lib/format.ts, links into final hrefs, and a null inside a declared row into "[PLACEHOLDER]". Round 17,
-// wave 9 (the owner, 23 November: "Join them when the page is drawn, for every record"): every text a record gives a page,
-// its copy, names and printed values, is drawn with each figure joined to the unit printed after it (lib/format.ts,
-// joinUnits, the digest's own rule), through localized, text and texts or joinUnits itself; the stored value never changes.
-// A code and a norm are left as printed, since a visitor copies them as they are, and so are addresses, ids and contact
-// details, which are no text.
+// The resolvers of the shared stored types into their views: copy into the page's language, numbers formatted by
+// lib/format.ts, links into final hrefs, and a null inside a declared row into "[PLACEHOLDER]". Every text a record gives
+// a page, its copy, names and printed values, is drawn with each figure joined by a non-breaking space to the unit printed
+// after it, so that the two stay on one line (lib/format.ts, joinUnits, the digest's own rule), through localized, text
+// and texts or joinUnits itself; the stored value never changes. A code and a norm are left as printed, since a visitor
+// copies them as they are, and so are addresses, ids and contact details, which are no text.
 import { PLACEHOLDER } from "../constants.ts";
 import { formatFileSize, formatMeasure, joinUnits } from "../../format.ts";
 import { contactPath, pagePath } from "../routes.ts";
@@ -47,9 +46,9 @@ import type {
 import { hrefOf } from "./context.ts";
 import type { Context } from "./context.ts";
 
-/** What the system's downloads show for a size or languages a source does not give. */
+/** What the downloads list shows for a size or languages a source does not give. */
 const NONE = "—";
-/** The system's separator in meta lines: "IT · EN", "Kronos · Washbasin". */
+/** The separator in meta lines: "IT · EN", "Kronos · Washbasin". */
 export const LIST_SEPARATOR = " · ";
 
 /** A localized text in the page's language, each figure joined to the unit printed after it. */
@@ -66,7 +65,7 @@ export function text(ctx: Context, value: Text): string {
   return joinUnits(typeof value === "string" ? value : value[ctx.locale]);
 }
 
-/** A value in a declared row: null is unknown and reads [PLACEHOLDER]; published records hold none (2.8). */
+/** A value in a declared row: null is unknown and reads [PLACEHOLDER]; a published record holds none. */
 export function rowValue(ctx: Context, value: Text | null): string {
   return value === null ? PLACEHOLDER : text(ctx, value);
 }
@@ -84,7 +83,7 @@ function shownView(ctx: Context, row: ShownRow): ShownView {
   };
 }
 
-/** An image with its file, or null: the template shows the system's placeholder in its place. */
+/** An image with its file, or null: the template shows the dot-grid image placeholder in its place. */
 export function imageView(ctx: Context, image: ImageRef): ImageView | null {
   if (image.src === null || image.width === null || image.height === null) return null;
   return {
@@ -113,7 +112,7 @@ export function targetHref(ctx: Context, target: LinkTarget): string {
   return hrefOf(ctx, target.type, target.id);
 }
 
-/** An authored action. Contact with a request type or showroom carries them as its query (SITE_PLAN.md 1.3). */
+/** An authored action. Contact with a request type or showroom carries them as its query. */
 export function actionView(ctx: Context, action: Action): LinkView {
   const toContact = "page" in action.target && action.target.page === "contact" && (action.enquiry !== undefined || action.showroom !== undefined);
   return {
@@ -184,10 +183,10 @@ export function specRows(ctx: Context, rows: readonly SpecRow[]): SpecRowView[] 
 
 /**
  * A technical table in the page's language: its headings, labels and values, each a plain string as printed or in the
- * page's language (round 17, wave 6: a heading may carry Greek for the words it prints). A row's norm is as printed; ""
- * where the source prints none (DCOF and the declarations, a specific gravity, a footnote), which shows no norm (round 17,
- * wave 5); null where the source prints one no one has read, unknown, which reads «[PLACEHOLDER]» as a value no one has
- * read does (round 17, wave 6; a published record holds none).
+ * page's language (a heading may carry Greek for the words it prints). A row's norm is as printed; "" where the source
+ * prints none (DCOF and the declarations, a specific gravity, a footnote), which shows no norm; null where the source
+ * prints one no one has read, unknown, which reads «[PLACEHOLDER]» as an unread value does (a published record holds
+ * none).
  */
 export function techTableView(ctx: Context, table: TechTable | undefined): TechTableView | undefined {
   if (table === undefined) return undefined;
@@ -203,7 +202,10 @@ export function techTableView(ctx: Context, table: TechTable | undefined): TechT
   };
 }
 
-/** The system's Download shape: the size written for the language, the languages joined, the file as its address. */
+/**
+ * A download as the downloads list (components/ui/Downloads) takes it: the size written for the language, the languages
+ * joined, the file as its address.
+ */
 export function downloadView(ctx: Context, download: Download): DownloadView {
   return {
     label: text(ctx, download.label),

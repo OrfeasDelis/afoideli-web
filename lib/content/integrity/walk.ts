@@ -44,7 +44,7 @@ function isStringList(value: unknown): value is readonly string[] {
   return Array.isArray(value) && value.every((item) => typeof item === "string");
 }
 
-/** Lines stored by language, as the system's Showroom.address: exactly el and en, each a list of strings. */
+/** Lines stored by language, as Showroom.address in the original design package: exactly el and en, each a list of strings. */
 export function isLocalizedLines(value: unknown): value is { readonly el: readonly string[]; readonly en: readonly string[] } {
   return isObject(value) && hasExactKeys(value, ["el", "en"]) && isStringList(value.el) && isStringList(value.en);
 }

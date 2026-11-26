@@ -1,6 +1,6 @@
-// The record pages' views: brand, collection, product, showroom, and the Moodboard stories (SITE_PLAN.md 2.3 to 2.6,
-// 2.11). Each routed view carries its own href, its alternates and its metadata; references become cards or RefViews.
-// Every text is drawn with its figures joined to their units (common.ts; round 17, wave 9); codes stay as printed.
+// The record pages' views: brand, collection, product, showroom, and the Moodboard stories. Each routed view carries its
+// own href, its alternates and its metadata; references become cards or RefViews. Every text is drawn with its figures
+// joined to their units (common.ts); codes stay as printed.
 import type { EnquiryType, RoutedType } from "../constants.ts";
 import { joinUnits } from "../../format.ts";
 import { ENQUIRY_ANCHOR, alternatesFor, contactPath, pagePath, pathFor } from "../routes.ts";
@@ -46,7 +46,7 @@ function pageCommon(ctx: Context, type: RoutedType, slug: string, fields: SeoFie
   };
 }
 
-/** A record page's own form, at #enquiry (SITE_PLAN.md 1.3), offering these request types. */
+/** A record page's own form, at #enquiry, offering these request types. */
 function enquiry(types: readonly EnquiryType[]): EnquiryView {
   return { types: [...types], href: ENQUIRY_ANCHOR };
 }
@@ -77,7 +77,7 @@ function configurationsView(ctx: Context, table: NonNullable<Collection["configu
     complete: table.complete,
     note: optionalLocalized(ctx, table.note) ?? null,
     columns: table.columns.map((column) => ({ key: column.key, label: localized(ctx, column.label) })),
-    // A cell in both languages (round 17, wave 8) reads in the page's language; one printed string reads the same in both.
+    // A cell in both languages reads in the page's language; one printed string reads the same in both.
     rows: table.rows.map((row) => ({ cells: Object.fromEntries(Object.entries(row.cells).map(([key, cell]) => [key, cell === null ? null : text(ctx, cell)])) })),
   };
 }
@@ -99,7 +99,7 @@ function codesView(ctx: Context, list: NonNullable<Collection["codes"]>): CodeLi
   };
 }
 
-/** The colour charts (round 17, wave 6), each with the names of the options it prints, in the record's order. */
+/** The colour charts, each with the names of the options it prints, in the record's order. */
 function chartsView(ctx: Context, collection: Collection): readonly ChartView[] {
   return (collection.charts ?? []).flatMap((chart) => {
     const image = imageView(ctx, chart.image);

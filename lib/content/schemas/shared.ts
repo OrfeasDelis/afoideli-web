@@ -1,6 +1,6 @@
-// The shared stored types of SITE_PLAN.md 2.2 as strict Zod schemas: an unknown key fails, an unknown value is null and
-// never omitted. Formats that can be checked on one value alone (slugs of options, URLs, dates, paths under public/)
-// are checked here; everything that needs another field or another file is the integrity pass's (2.8).
+// The shared stored types as strict Zod schemas: an unknown key fails, an unknown value is null and never omitted.
+// Formats that can be checked on one value alone (slugs of options, URLs, dates, paths under public/) are checked here;
+// everything that needs another field or another file is the integrity pass's (lib/content/integrity).
 import { z } from "zod";
 import {
   DOWNLOAD_STATUSES,
@@ -41,9 +41,9 @@ export const HttpUrl = z.url({ protocol: /^https?$/, error: "must be an http or 
 export const Measure = z.number().positive();
 
 /**
- * A thickness as the supplier prints it (round 17, wave 5): a number of millimetres where it prints «N mm», else the
- * printed text itself where it prints another unit or another order («10 cm», «mm. 15 (nobile 4 mm.)*»). The text is
- * shown unchanged in both languages: never converted, never re-punctuated.
+ * A thickness as the supplier prints it: a number of millimetres where it prints «N mm», else the printed text itself
+ * where it prints another unit or another order («10 cm», «mm. 15 (nobile 4 mm.)*»). The text is shown unchanged in both
+ * languages: never converted, never re-punctuated.
  */
 export const Thickness = z.union([
   Measure,
@@ -64,7 +64,7 @@ export const Source = z.strictObject({
   retrieved: z.iso.date({ error: "must be a date written YYYY-MM-DD" }).optional(),
 });
 
-/** SITE_PLAN.md 2.2, Meta: spread into every record type. Slug and id format are integrity rule 1. */
+/** The fields every record type shares, spread into each. Slug and id format are integrity rule 1. */
 export const metaShape = {
   id: z.string(),
   slug: z.string(),
@@ -118,7 +118,7 @@ export const ImageRef = z
     caption: Localized.optional(),
     position: z.string().regex(/^[a-z0-9.%\s-]+$/i, { error: "must be a CSS object-position such as 50% 40%" }).optional(),
     rights: z.enum(IMAGE_RIGHTS),
-    /** Who cleared the rights, and when (round 17: the owner's statement of 2026-11-20); required with, and only with, cleared. */
+    /** Who cleared the rights, and when; required with, and only with, cleared. */
     rightsSource: NonEmpty.optional(),
     shown: z.array(ShownRow).optional(),
   })
@@ -140,13 +140,13 @@ export const Option = z.strictObject({
   note: Localized.optional(),
   /** What the option belongs to when a list holds several kinds: a door type, or the part of a composition it finishes. */
   group: Localized.optional(),
-  /** Round 17, wave 6: the colour chart that prints the option, by its id in the collection's `charts` (integrity rule 3). */
+  /** The colour chart that prints the option, by its id in the collection's `charts` (integrity rule 3). */
   chart: LocalId.optional(),
 });
 
 /**
- * A product's finish: an Option that may name the photograph that shows it, by its position in the product's gallery
- * (SITE_PLAN.md 3.6, item 13). Whether the position exists is integrity rule 3's; a finish without one shows no photograph.
+ * A product's finish: an Option that may name the photograph that shows it, by its position in the product's gallery.
+ * Whether the position exists is integrity rule 3's; a finish without one shows no photograph.
  */
 export const ProductOption = Option.extend({ image: z.number().int().nonnegative().optional() });
 
@@ -164,7 +164,7 @@ export const MaterialImage = z.strictObject({ src: PublicPath.nullable(), swatch
 export const FormatRow = z.strictObject({
   /**
    * The size as printed; or, where the maker prints it with English words, the printed text in `en` and the same text with
-   * those words in Greek in `el` (round 17, wave 6: Impregnati's «width», «length»; figures, units and marks unchanged).
+   * those words in Greek in `el` (Impregnati's «width», «length», for one; figures, units and marks unchanged).
    */
   format: Text,
   thickness: Thickness.nullable(),
@@ -181,7 +181,7 @@ export const SpecRow = z.strictObject({ label: Localized, value: Text.nullable()
 export const TechTable = z.strictObject({
   /**
    * Each column's heading: as printed, a plain string; in both languages where the Greek page gives the printed words in
-   * Greek («Value required», round 17, wave 6), the figures and names as printed.
+   * Greek («Value required», for one), the figures and names as printed.
    */
   columns: z.array(Text),
   source: Localized,
@@ -191,7 +191,7 @@ export const TechTable = z.strictObject({
       /**
        * The norm the row is measured by, as printed; "" where the source prints none (a row named by its norm, a declaration,
        * a footnote, a table with no norm column: shown as no norm, published as such); null where the source prints one no
-       * one has read into the record (unknown: «[PLACEHOLDER]» in review, never published). Round 17, wave 6.
+       * one has read into the record (unknown: «[PLACEHOLDER]» in review, never published).
        */
       norm: z.union([NonEmpty, z.literal("")]).nullable(),
       /** Each column's value: as printed; "" where the source prints the cell blank (shown empty); null where no one has read it (unknown). */

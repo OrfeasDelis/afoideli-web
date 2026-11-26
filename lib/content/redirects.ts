@@ -1,10 +1,9 @@
-// The site's redirects (content/site/redirects.json; round 17, R-31): an address of the current site that the new one does
-// not serve, and the page it now stands at. proxy.ts reads the list once per server process and answers a listed address
-// with a permanent redirect before any routing, so an entry is written as the old address was, /el/… included. An entry
-// matches its path exactly as written (letter case and trailing slash count), escaped or not; an entry whose address
-// holds a query matches that query alone, and one without matches the path whatever the query. content:check refuses
-// a list that cannot work as meant (lib/content/integrity/redirects.ts). The list is empty until the owner gives the
-// current site's addresses (R-43).
+// The site's redirects (content/site/redirects.json): an address the site does not serve (a page that moved, or an
+// address of the company's current site, www.afoideli.gr) and the page that stands for it. proxy.ts reads the list once
+// per server process and answers a listed address with a permanent redirect before any routing, so an entry is written
+// as the old address was, /el/… included. An entry matches its path exactly as written (letter case and trailing slash
+// count), escaped or not; an entry whose address holds a query matches that query alone, and one without matches the
+// path whatever the query. content:check refuses a list that cannot work as meant (lib/content/integrity/redirects.ts).
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { RedirectsSchema } from "./schemas/site.ts";
@@ -15,7 +14,7 @@ export interface Redirect {
 }
 
 export interface RedirectTable {
-  /** The page a request's path and query (location.search, "" or "?…") now stand at, or null. */
+  /** The page a request's path and query (location.search, "" or "?…") redirect to, or null. */
   lookup(pathname: string, search: string): string | null;
 }
 

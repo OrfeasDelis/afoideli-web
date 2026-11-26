@@ -1,5 +1,5 @@
-// The schema of every content file, chosen by the file's place under content/ (SITE_PLAN.md 2.9), and the stored
-// types inferred from the schemas. validateFile reports each Zod issue as a problem with the file and the field path.
+// The schema of every content file, chosen by the file's place under content/, and the stored types inferred from
+// the schemas. validateFile reports each Zod issue as a problem with the file and the field path.
 import type { z } from "zod";
 import { ENTITY_FOLDERS, ENTITY_TYPES, PAGE_KEYS } from "../constants.ts";
 import type { EntityType, PageKey } from "../constants.ts";
@@ -57,7 +57,7 @@ export type PageRecord = HomePage | AboutPage | ContactPage | PrivacyPage | Page
 
 export type SiteSettings = Stored<typeof SiteSettingsSchema>;
 export type SiteNavigation = Stored<typeof SiteNavigationSchema>;
-/** `Site` as SITE_PLAN.md 2.6 declares it: site/settings.json with site/navigation.json as `navigation`. */
+/** The site record: site/settings.json with site/navigation.json as `navigation`. */
 export type Site = SiteSettings & { readonly navigation: SiteNavigation };
 export type Redirect = Stored<typeof RedirectSchema>;
 export type Redirects = Stored<typeof RedirectsSchema>;
@@ -114,7 +114,7 @@ function isPageKey(value: string): value is PageKey {
   return (PAGE_KEYS as readonly string[]).includes(value);
 }
 
-/** What a content-relative path holds, or null when it is not a content file (folders are flat, SITE_PLAN.md 2.9). */
+/** What a content-relative path holds, or null when it is not a content file (folders are flat). */
 export function classifyFile(file: string): FileKind | null {
   const fixed = FIXED_FILES[file];
   if (fixed) return fixed;
@@ -176,7 +176,7 @@ function toProblems(file: string, issue: z.core.$ZodIssue): Problem[] {
 /** Parses one file with its schema: the parsed record, or every issue as a problem with its field path. */
 export function validateFile(file: string, kind: FileKind, value: unknown): Validation {
   const result = schemaFor(kind).safeParse(value, {
-    // A missing key is "required", whatever its type: an unknown value is null, never omitted (2.7, item 14).
+    // A missing key is "required", whatever its type: an unknown value is stored as null, never omitted.
     error: (issue) => (issue.input === undefined ? "required" : undefined),
   });
   if (result.success) return { ok: true, data: result.data };

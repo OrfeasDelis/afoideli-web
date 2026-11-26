@@ -1,7 +1,8 @@
-// The data layer templates import (SITE_PLAN.md 2.11): `import { getProduct } from "@/lib/content"`, and nothing else
-// for content. The one module of lib/content marked server-only, so the schemas, the checks and the adapters also
-// run from the command line and in tests. The adapter is the one CONTENT_SOURCE names, at the stage SITE_STAGE names;
-// it is created on first use and reads content/ once per server process: caching stays inside the layer.
+// The data layer templates import: `import { getProduct } from "@/lib/content"`, and nothing else for content (an
+// ESLint rule in eslint.config.mjs enforces it). The one module of lib/content marked server-only, so the schemas, the
+// checks and the adapters also run from the command line and in tests. The adapter is the one CONTENT_SOURCE names, at
+// the stage SITE_STAGE names; it is created on first use and reads content/ once per server process: caching stays
+// inside the layer.
 import "server-only";
 import { join } from "node:path";
 import { getEnv } from "../env.ts";
@@ -55,9 +56,9 @@ function content(): ContentApi {
 }
 
 /**
- * The stage the site serves (SITE_PLAN.md 2.8; round 17): review renders every record, production published records
- * alone. What the content layer serves is decided by it; the prototype's own lists that are no records (the design
- * system's demo pages) read it too, so that they never outlast the review stage.
+ * The stage the site serves: review renders every record, production published records alone. What the content layer
+ * serves is decided by it; the lists that are not records (the original design package's demo data, in
+ * components/pages/demo-catalogue.ts) read it too, so that they are never served past the review stage.
  */
 export function getStage(): Stage {
   return getEnv().SITE_STAGE;
@@ -97,9 +98,9 @@ export async function getProduct(locale: Locale, slug: string): Promise<ProductV
 }
 
 /**
- * The photograph a category stands for (round 17, wave 8, CN-04): the card photograph of its first collection that has one
- * with its rights cleared, else that of its first such product, in the listings' order (a record's order, then its name,
- * then its id) read in Greek, so that both languages show the same record; null when the stage serves no such record.
+ * The photograph a category stands for: the card photograph of its first collection that has one with its rights
+ * cleared, else that of its first such product, in the listings' order (a record's order, then its name, then its id)
+ * read in Greek, so that both languages show the same record; null when the stage serves no such record.
  */
 export async function getCategoryPhotograph(locale: Locale, category: string): Promise<ImageView | null> {
   return content().getCategoryPhotograph(locale, category);
@@ -128,11 +129,10 @@ export async function listSlugs(type: RoutedType): Promise<readonly string[]> {
 }
 
 /**
- * What the site-wide error page offers when the site's frame cannot be served (round 17, wave 8, BR-14): the company's email
- * and each showroom's name and phones. The content layer's own while the content serves; when it fails its check, the site
- * record and the showroom records read and checked alone (error-contact.ts), so a fault elsewhere leaves the shop's phones
- * on the error page; null when no record serves. It never throws: the error page must not fail with the page it stands in
- * for.
+ * What the site-wide error page offers when the site's frame cannot be served: the company's email and each showroom's
+ * name and phones. The content layer's own while the content serves; when it fails its check, the site record and the
+ * showroom records read and checked alone (error-contact.ts), so a fault elsewhere leaves the shop's phones on the error
+ * page; null when no record serves. It never throws: the error page must not fail with the page it stands in for.
  */
 export async function getErrorContact(locale: Locale): Promise<ErrorContact | null> {
   try {
@@ -153,9 +153,8 @@ export async function listRoutes(): Promise<readonly RouteEntry[]> {
 }
 
 /**
- * What each brand record says of its maker's mark (round 17, wave 9; the owner's «Move it into the brand's record»):
- * whether it can stand in paper on Home's ink band. Every brand record at every stage, since the logo files are drawn at
- * every stage; nothing else of a record the stage hides is read.
+ * What each brand record says of its maker's mark: whether it can stand in paper on Home's ink band. Every brand record
+ * at every stage, since the logo files are drawn at every stage; nothing else of a record the stage hides is read.
  */
 export async function listBrandMarks(): Promise<readonly BrandMark[]> {
   return content().listBrandMarks();

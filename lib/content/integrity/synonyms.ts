@@ -1,9 +1,9 @@
-// The search's synonyms' rule (wave 8, BR-03; the owner's answer: «a short synonyms list he can edit», holding «only words
-// the records themselves justify»). content/site/synonyms.json lists, for each language, groups of words that find one
-// another. A group must lead to something the site holds: at least one of its words, in any of its forms (the stem the
-// search reads it by, lib/search/forms.ts), stands in the records' own words in that language (a brand's, collection's or
-// product's name, line, type and summary) or in the categories' labels. So a group is never a door to a brand or a
-// product the site does not have. And a word belongs to one group, so that what a word finds is never two lists at once.
+// The search synonyms' rule. content/site/synonyms.json, a short list the owner edits, lists for each language groups of
+// words that find one another; by the owner's decision it holds only words the records themselves justify. A group must
+// lead to something the site holds: at least one of its words, in any of its forms (the stem the search reads it by,
+// lib/search/forms.ts), stands in the records' own words in that language (a brand's, collection's or product's name,
+// line, type and summary) or in the categories' labels. So a group is never a door to a brand or a product the site does
+// not have. And a word belongs to one group, so that what a word finds is never two lists at once.
 import { LOCALES } from "../constants.ts";
 import type { Locale } from "../constants.ts";
 import { problem } from "../problems.ts";

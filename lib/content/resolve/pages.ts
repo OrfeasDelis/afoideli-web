@@ -1,6 +1,6 @@
-// The site and the page records (SITE_PLAN.md 2.6) as views: navigation targets resolved to hrefs, Home's chosen
-// collections as cards, its feature's lead and facts read from the subject record, and every page's alternates and seo.
-// Every text is drawn with its figures joined to their units (common.ts; round 17, wave 9).
+// The site and the page records as views: navigation targets resolved to hrefs, Home's chosen collections as cards, its
+// feature's lead and facts read from the subject record, and every page's alternates and seo. Every text is drawn with
+// its figures joined to their units (common.ts).
 import type { PageKey } from "../constants.ts";
 import { alternatesFor, pagePath } from "../routes.ts";
 import type { AboutPage, ContactPage, HomePage, PageBase, PageRecords, PrivacyPage } from "../schemas/index.ts";

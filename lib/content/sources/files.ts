@@ -1,6 +1,7 @@
 // The disk side of the JSON adapter and of `npm run content:check`: content/** read into a map of POSIX paths to
-// parsed JSON, and public/ seen through the PublicFiles interface of integrity rule 4. Hidden files and folders
-// (.DS_Store, .drafts) are skipped; a file that is not valid JSON is kept as InvalidJson, so the problem names it.
+// parsed JSON, and public/ seen through the PublicFiles interface of integrity rule 4 (integrity/files.ts). Hidden
+// files and folders (.DS_Store, .drafts) are skipped; a file that is not valid JSON is kept as InvalidJson, so the
+// problem names it.
 import { closeSync, existsSync, openSync, readSync, statSync } from "node:fs";
 import { readdir, readFile } from "node:fs/promises";
 import { join, relative, resolve, sep } from "node:path";

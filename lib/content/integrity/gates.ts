@@ -1,4 +1,4 @@
-// SITE_PLAN.md 2.8, Gates and Stages.
+// The gates of each stage.
 //   Every stage: a placeholder record holds no measured value (every number but an image's pixel size and the listing
 //   order); a swatch is an image path, never a colour value.
 //   Production only: the site record is published; a published record names a source, has no flags, has cleared
@@ -16,7 +16,7 @@ import type { Node } from "./walk.ts";
 const IMAGE_PATH = /^\/(?!\/)[^\s?#\\]*\.(?:png|jpe?g|webp|gif|avif)$/i;
 const COLOUR_LIKE = /^#|^[a-z-]+\(|^[a-z]+$/i;
 
-/** The numbers a placeholder may hold: the listing order, an image's pixel size, and a finish's gallery position (3.6, item 13), none of them a measurement. */
+/** The numbers a placeholder may hold: the listing order, an image's pixel size, and a finish's gallery position, none of them a measurement. */
 function isPixelSizeOrOrder({ path, parent }: Node): boolean {
   const key = path[path.length - 1];
   if (path.length === 1 && key === "order") return true;
@@ -49,7 +49,7 @@ export function swatchGate(entries: readonly RecordEntry[]): Problem[] {
 }
 
 const NULL_IN_ROW = "a published record has no null inside a declared row: state the value as the source prints it, or remove the row";
-/** A technical row's norm: null is a norm no one has read; a row whose source prints none holds "" (round 17, wave 6). */
+/** A technical row's norm: null is a norm no one has read; a row whose source prints none holds "". */
 const NULL_NORM = 'a published record has no technical norm no one has read: state it as the source prints it, "" where the source prints none, or remove the row';
 
 interface NullInRow {
