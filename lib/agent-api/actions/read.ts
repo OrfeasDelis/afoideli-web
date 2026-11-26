@@ -1,6 +1,6 @@
 // What either key may read (docs/agent-api.md): the API's status and what the key may do, the schema document, and the
-// published content files, listed with their kind, type, id, slug and status (read in the checks' worker, CD-19), or one
-// at a time with its digest.
+// published content files, listed with their kind, type, id, slug and status (read in the checks' worker, so that the
+// thread that answers visitors never waits on it), or one at a time with its digest.
 import { digestOf } from "../digests.ts";
 import { AgentApiError } from "../errors.ts";
 import { readRecord } from "../records.ts";

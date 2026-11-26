@@ -1,4 +1,4 @@
-// The worker that runs the agent API's whole-site checks (lib/agent-api/check-runner.ts; CD-19), off the thread that
+// The worker that runs the agent API's whole-site checks (lib/agent-api/check-runner.ts), off the thread that
 // answers visitors. It opens the store over the folders it is given, once, and answers each job with the checks of
 // lib/agent-api/checks.ts, the ones the command line runs in place; a check's problems come back as the first
 // MAX_PROBLEMS with the count of all, which is all any answer or stored validation keeps. It reads and never writes.

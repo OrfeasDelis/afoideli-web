@@ -1,13 +1,13 @@
 // A photograph's second reading, by the image library the site's image optimizer uses (sharp, a dependency of the site
-// at the version Next.js asks for): it must read the format and the pixel size that lib/agent-api/media.ts read from the file's own
-// headers. A file the two read differently (an AVIF whose first size box is not its primary image's, for one) is refused,
-// and so is a file sharp cannot open, since the optimizer could not show it either. Sharp reads the headers only and
-// decodes no pixels, so this costs little; its own pixel limit is set to the API's. Without sharp, no photograph is
-// accepted: the check fails closed. A photograph that carries an EXIF orientation other than 1 is refused too: it is
-// stored one way and shown another (a phone's portrait is a landscape raster with orientation 6), so the size the site
-// reads from its headers, which the records must state, is not the one the image optimizer serves, and its frame would
-// take the wrong shape (CD-10). An AVIF turned by its own header reads two sizes, and is refused as a disagreement.
-// A document (PDF) is not read here.
+// at the version Next.js asks for): it must read the format and the pixel size that lib/agent-api/media.ts read from
+// the file's own headers. A file the two read differently (an AVIF whose first size box is not its primary image's, for
+// one) is refused, and so is a file sharp cannot open, since the optimizer could not show it either. Sharp reads the
+// headers only and decodes no pixels, so this costs little; its own pixel limit is set to the API's. Without sharp, no
+// photograph is accepted: the check fails closed. A photograph that carries an EXIF orientation other than 1 is refused
+// too: it is stored one way and shown another (a phone's portrait is a landscape raster with orientation 6), so the
+// size the site reads from its headers, which the records must state, is not the one the image optimizer serves, and
+// its frame would take the wrong shape. An AVIF turned by its own header reads two sizes, and is refused as a
+// disagreement. A document (PDF) is not read here.
 import type { MediaFacts } from "./media.ts";
 
 export type DecodeCheck = { readonly ok: true } | { readonly ok: false; readonly reason: string };

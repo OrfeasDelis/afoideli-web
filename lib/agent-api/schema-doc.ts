@@ -41,7 +41,7 @@ const RECORD_SCHEMAS: Readonly<Record<string, z.ZodType>> = {
   settings: SiteSettingsSchema,
   navigation: SiteNavigationSchema,
   redirects: RedirectsSchema,
-  /** The search's synonyms (round 17, wave 8, BR-03): content/site/synonyms.json, optional, which the owner edits. */
+  /** The search's synonyms: content/site/synonyms.json, optional, which the owner edits. */
   synonyms: SynonymsSchema,
   categories: CategoriesSchema,
 };

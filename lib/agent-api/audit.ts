@@ -2,13 +2,14 @@
 // (POST, PUT, DELETE) and per failed authentication, and one per change the owner makes from the command line or the
 // supervisor makes when it restores a backup. A line names the time, the role, the first eight hexadecimal digits of the
 // key's digest, the client address, the method, the path, the changeset or publish id, the outcome and the status.
-// Never a key, never a body, never a query (the API refuses every query). The log is kept to a size (CD-17): when the next
-// line would take audit.jsonl past its limit, the file is renamed audit-<time of that line>-<random>.jsonl, which sorts by
-// time, and the line begins a new audit.jsonl; past their number, the oldest renamed logs are removed. A rename is one
-// step, and a writer that finds the log already renamed by another writes on, so no line is lost. Nor is one lost while
-// the log cannot be kept to its size (round 17, wave 9: "write past the cap and retry"): a full log that cannot be renamed
-// (on Windows, while another program, a backup say, holds it open) takes the line past its size, and the next line tries
-// the rename again; an old log that cannot be removed goes at the next rename. The server's log says so each time.
+// Never a key, never a body, never a query (the API refuses every query). The log is kept to a size, since refused
+// requests are logged too and a key looping at its limits would add some 250 MB a day: when the next line would take
+// audit.jsonl past its limit, the file is renamed audit-<time of that line>-<random>.jsonl, which sorts by time, and the
+// line begins a new audit.jsonl; past their number, the oldest renamed logs are removed. A rename is one step, and a
+// writer that finds the log already renamed by another writes on, so no line is lost. Nor is one lost while the log
+// cannot be kept to its size: a full log that cannot be renamed (on Windows, while another program, a backup say, holds
+// it open) takes the line past its size, and the next line tries the rename again; an old log that cannot be removed goes
+// at the next rename. The server's log says so each time.
 import { randomBytes } from "node:crypto";
 import type { Role } from "./changeset-model.ts";
 import { MAX_AUDIT_BYTES, MAX_AUDIT_FILES } from "./limits.ts";

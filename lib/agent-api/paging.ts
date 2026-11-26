@@ -1,4 +1,4 @@
-// A page of the agent API's history (CD-09): GET /changesets and GET /publishes answer the HISTORY_PAGE newest, and the
+// A page of the agent API's history: GET /changesets and GET /publishes answer the HISTORY_PAGE newest, and the
 // address of the next page, /changesets/before/<id> or /publishes/before/<id>, which names the last one shown. No address
 // takes a query (docs/agent-api.md), so the place in the list travels as a path segment, checked as an id.
 import { AgentApiError } from "./errors.ts";

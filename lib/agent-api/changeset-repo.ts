@@ -2,7 +2,7 @@
 // changesets/<id>/files/<path>, a content path ("collections/x.json") or a media path ("media/a/b/c.webp"), which never
 // coincide (no content folder is named media). A changeset id is read only in its generated form, so no id can name
 // another folder. A changeset.json that does not parse as one is reported as damaged, never repaired silently. Every
-// changeset is kept (the owner's answer to CD-09: keep the history); they are listed as summaries, each record read once
+// changeset is kept (by the owner's decision, the history stays); they are listed as summaries, each record read once
 // and again only when it changes (record-index.ts); once a changeset is published, its copies of the photographs and
 // documents it put are dropped, since public/media holds them, and its records' copies stay for the owner's review.
 import { AgentApiError } from "./errors.ts";

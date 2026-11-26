@@ -2,7 +2,7 @@
 // server process, configured once from the validated environment (lib/env.ts). With no key digest set, every /api
 // request answers a bare 404. A configuration that cannot work (an invalid variable, a data folder inside content/ or
 // public/) answers 500, naming nothing; the server's log says why. In the server process the whole-site checks run in a
-// worker thread (lib/agent-api/check-runner.ts; CD-19), so that a validation never holds the thread that answers visitors.
+// worker thread (lib/agent-api/check-runner.ts), so that a validation never holds the thread that answers visitors.
 import { getEnv } from "../env.ts";
 import type { ApiServices } from "./actions/context.ts";
 import { workerChecks } from "./check-runner.ts";

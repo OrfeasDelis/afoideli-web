@@ -2,9 +2,9 @@
 // site's own schema for its place (validateFile, lib/content/schemas/index.ts, the kind classifyFile gave the path), and
 // written as content/'s files are written: two-space indentation, LF line ends, a final newline. The record is kept as
 // the caller sent it, key order included; the schema only decides whether it may be kept. A record whose status is
-// "placeholder" is refused besides: content/ holds none since round 17 (R-14), the placeholder seed being a test fixture
-// (tests/fixtures/seed; CN-09). The rule is the site's own, which npm run content:check also reports and the seed test
-// reads (lib/content/integrity/placeholder-records.ts, round 17, wave 9).
+// "placeholder" is refused besides: content/ holds none, placeholder records being test fixtures (tests/fixtures/seed).
+// The rule is the site's own, which npm run content:check also reports and the seed test reads
+// (lib/content/integrity/placeholder-records.ts).
 import { placeholderStatusProblem } from "../content/integrity/placeholder-records.ts";
 import { problem } from "../content/problems.ts";
 import type { Problem } from "../content/problems.ts";

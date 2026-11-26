@@ -1,12 +1,13 @@
-// The agent API's whole-site checks in a worker thread (CD-19): the server process answers visitors on its one thread, so
-// a check run there (0.7 s today, 4 to 6 s at ten times the catalogue) held every visitor for its length. Here one worker
-// runs the checks of lib/agent-api/checks.ts over the same folders, one job at a time in the order they come (the data
-// folder's lock already lets one change run at a time), and hands back their answer; the thread that answers visitors only
-// waits for it. The worker is started for the first job, kept for the next ones while they come, and ended once it has
-// had none for CHECK_IDLE_MS. A job that fails in the worker is rejected with its message; a worker that ends, runs out of
-// its memory (CHECK_MEMORY_MB) or takes longer than CHECK_TIMEOUT_MS over a job is ended and its job rejected, and the next
-// job starts a fresh one. The worker runs the project's own source (lib/agent-api/check-worker.ts, as node runs every
-// script of the project), so the server must run from the project's folder, as npm run serve and next start do.
+// The agent API's whole-site checks in a worker thread: the server process answers visitors on its one thread, so a
+// check run there (measured: 0.7 s on the present catalogue, 4 to 6 s at ten times its size) would hold every visitor
+// for its length. Here one worker runs the checks of lib/agent-api/checks.ts over the same folders, one job at a time
+// in the order they come (the data folder's lock already lets one change run at a time), and hands back their answer;
+// the thread that answers visitors only waits for it. The worker is started for the first job, kept for the next ones
+// while they come, and ended once it has had none for CHECK_IDLE_MS. A job that fails in the worker is rejected with
+// its message; a worker that ends, runs out of its memory (CHECK_MEMORY_MB) or takes longer than CHECK_TIMEOUT_MS over
+// a job is ended and its job rejected, and the next job starts a fresh one. The worker runs the project's own source
+// (lib/agent-api/check-worker.ts, as node runs every script of the project), so the server must run from the project's
+// folder, as npm run serve and next start do.
 import { join } from "node:path";
 import { Worker } from "node:worker_threads";
 import type { Stage } from "../content/constants.ts";

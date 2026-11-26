@@ -1,4 +1,4 @@
-// The records of one kind in the data folder, listed without reading the whole history on every request (CD-09): the
+// The records of one kind in the data folder, listed without reading the whole history on every request: the
 // folder's own entries are read and each record's file is stamped, in one pass (FileArea.stamps: its size, time and file
 // identity, which every write changes, a write being a new file renamed into place; the files beside each record are
 // never walked), and only a record whose stamp changed, or that is new, is read and parsed again. What is

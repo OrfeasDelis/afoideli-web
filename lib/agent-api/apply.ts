@@ -3,7 +3,7 @@
 // (a temporary file renamed into place) or removed. If a step fails, the steps already taken are undone in reverse order
 // from the backup, so that no changeset is ever left half applied. Undoing stops at a step it cannot undo, leaving that
 // file and the ones applied before it as they were written; when the step is a file the backup has lost, the file is
-// named (round 17, wave 9: "name the missing file").
+// named, so the owner can put it back from the site's last backup (the record's note says so, lib/agent-api/publish.ts).
 import { digestOf } from "./digests.ts";
 import { AgentApiError } from "./errors.ts";
 import { areaOf } from "./plan.ts";

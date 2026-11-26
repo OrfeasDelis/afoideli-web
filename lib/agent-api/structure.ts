@@ -1,9 +1,9 @@
-// The shape of a record the agent puts, checked before the site's schema sees it (lib/agent-api/records.ts): its longest
-// list, its widest object, its depth and its count of values, each against RECORD_LIMITS (lib/agent-api/limits.ts),
-// which give the site's own records ample room. A record over one of them is refused with one problem, so that neither
-// the schema's checks nor the problems they would list can grow with what the agent sends: a list of half a million
-// numbers made half a million problems, and a deep enough value made the schema overflow its stack. The walk keeps its
-// own stack, so no depth of input can overflow this one.
+// The shape of a record the agent puts, checked before the site's schema sees it (lib/agent-api/records.ts): its
+// longest list, its widest object, its depth and its count of values, each against RECORD_LIMITS
+// (lib/agent-api/limits.ts), which give the site's own records ample room. A record over one of them is refused with
+// one problem, so that neither the schema's checks nor the problems they would list can grow with what the agent sends:
+// a list of half a million numbers would make half a million problems, and a deep enough value would overflow the
+// schema's stack. The walk keeps its own stack, so no depth of input can overflow this one.
 import { RECORD_LIMITS } from "./limits.ts";
 
 interface Pending {

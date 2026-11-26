@@ -1,4 +1,4 @@
-// The agent API's whole-site checks (docs/agent-api.md; CD-19): what a validation, a submit, a publish, a revert and the
+// The agent API's whole-site checks (docs/agent-api.md): what a validation, a submit, a publish, a revert and the
 // content list ask of content/ and public/ as they are now. inlineChecks runs them on the calling thread, as the owner's
 // command line does; lib/agent-api/check-runner.ts runs these same functions in a worker thread for the server process
 // and for npm run serve, whose thread answers visitors. Both give one answer: the problems, in the order of the site's

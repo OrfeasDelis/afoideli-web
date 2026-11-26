@@ -15,7 +15,7 @@ export const MAX_IMAGE_BYTES = 15 * MB;
 export const MAX_PDF_BYTES = 40 * MB;
 /**
  * The longest side of a photograph, and its pixels: the image optimizer decodes the whole grid before it scales it, and
- * an AVIF costs it most. Measured on the build of 2026-11-19 at w=1920, a 50-million-pixel AVIF took a server process
+ * an AVIF costs it most. Measured on a production build at w=1920, a 50-million-pixel AVIF took a server process
  * from 156 MB to 892 MB, and four at once to 1,392 MB; at 12 million pixels, 243 MB and 395 MB. The site's largest
  * photograph has 5,320,000 pixels (1900 by 2800, media/ceramica-cielo/itaca/card.webp) and its longest side is 2,800.
  */
@@ -33,8 +33,8 @@ export const MAX_REASON_LENGTH = 2000;
 
 /**
  * The shape of one record, checked before its schema (lib/agent-api/structure.ts), so that no record makes the schema's
- * checks, or the problems they find, cost more than a record of the site does. Measured on 2026-11-19, content/ holds
- * at most a list of 155 items, an object of 25 keys, 7 levels and 1,844 values in one record (and 72,895 bytes).
+ * checks, or the problems they find, cost more than a record of the site does. Measured on content/: at most a list of
+ * 155 items, an object of 25 keys, 7 levels and 1,844 values in one record (and 72,895 bytes).
  */
 export const RECORD_LIMITS = { arrayLength: 2000, objectKeys: 200, depth: 16, nodes: 25_000 } as const;
 /** Problems an answer or a stored validation carries (the total count goes beside them), and the characters of each message. */
@@ -76,9 +76,10 @@ export const MAX_AUDIT_FILES = 32;
 export const REFUSED_LINES_PER_KEY: WindowLimit = { limit: 1, windowMs: MINUTE };
 
 /**
- * The worker that runs the whole-site checks (lib/agent-api/check-runner.ts; CD-19): a job taking longer than
- * CHECK_TIMEOUT_MS ends it (a check takes 0.7 s today and 4 to 6 s at ten times the catalogue), it ends once it has had
- * no job for CHECK_IDLE_MS, and its heap is capped at CHECK_MEMORY_MB (a check at the changeset's limits peaked at 263 MB).
+ * The worker that runs the whole-site checks (lib/agent-api/check-runner.ts): a job taking longer than CHECK_TIMEOUT_MS
+ * ends it (a check takes 0.7 s on the present catalogue and 4 to 6 s at ten times its size), it ends once it has had no
+ * job for CHECK_IDLE_MS, and its heap is capped at CHECK_MEMORY_MB (a check at the changeset's limits peaked at
+ * 263 MB).
  */
 export const CHECK_TIMEOUT_MS = 120_000;
 export const CHECK_IDLE_MS = 60_000;
@@ -86,7 +87,7 @@ export const CHECK_MEMORY_MB = 1024;
 /** The niceness the checks' worker takes on Linux: the lowest priority, so that pages go first (check-worker.ts). */
 export const LOWEST_PRIORITY = 19;
 
-/** The changesets, or the publishes and reverts, one page of GET /changesets or GET /publishes holds (CD-09). */
+/** The changesets, or the publishes and reverts, one page of GET /changesets or GET /publishes holds. */
 export const HISTORY_PAGE = 50;
 
 /** Failed authentication: the same policy as the site password's (lib/security/rate-limit.ts). */

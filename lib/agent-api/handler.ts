@@ -11,7 +11,7 @@
 //   5. The route: 404 for no address, 405 for a method the address does not take, 403 for the agent key on an owner one.
 //   6. The action; every request that changes anything (POST, PUT, DELETE) is written to the audit log with its outcome,
 //      except that a key's requests refused for exceeding a rate limit are written once a minute at most, so that a key
-//      looping past its limits cannot fill the disk (CD-17).
+//      looping past its limits cannot fill the disk.
 // An error that is not the API's own answers 500 with a message that names nothing of the server; its details go to the
 // server's log only.
 import { clientAddress, limitKeyOf } from "../security/client-address.ts";
