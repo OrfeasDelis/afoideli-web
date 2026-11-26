@@ -3,11 +3,11 @@
 //   - per client address (lib/security/client-address.ts, an IPv6 address by its /64): every request the action
 //     receives, refused or not, so that one address can neither flood the owner's inbox nor probe the form's rules at
 //     speed. A person sends one or two; the numbers leave room for an office behind one address.
-//   - per network (an IPv4 /24, an IPv6 /48; finding 3 of the security review): the messages handed to the mail server,
-//     and nothing else (follow-up 4 of the re-check). One source, however many addresses it takes inside its network,
-//     spends at most a third of the site's hourly allowance and a fifth of its daily one, so that closing the form to
-//     everyone takes several networks; and refused requests, which cost the owner nothing, no longer close the form to
-//     the neighbours of the address that made them (a mobile carrier's shared addresses are many visitors). The window is
+//   - per network (an IPv4 /24, an IPv6 /48): the messages handed to the mail server, and nothing else. One source,
+//     however many addresses it takes inside its network, spends at most a third of the site's hourly allowance and a
+//     fifth of its daily one, so that closing the form to everyone takes several networks; and refused requests, which
+//     cost the owner nothing, do not close the form to the neighbours of the address that made them (a mobile carrier's
+//     shared addresses are many visitors). The window is
 //     looked at, not counted, when a request comes, so a network that has sent its share is told at once.
 //   - for the whole site: the messages handed to the mail server, so that many networks together cannot flood the inbox
 //     or exhaust the mail account's sending allowance.

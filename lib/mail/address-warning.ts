@@ -1,9 +1,9 @@
 // The form's limits count requests per visitor address (lib/mail/limits.ts), so the server must see the visitor's real
-// address (finding 1 of the security review). Behind a reverse proxy or an HTTP tunnel on this machine, npm run serve
-// sees every visitor arrive from this machine unless it was started with --tunnel (docs/agent-api.md, "The limits"): then
-// one budget serves everyone, and five requests from anyone close the form to everyone for ten minutes. The limit stays
-// as it is; the mistake is made visible instead, once per server process, when the process's first requests (three) all
-// came from this machine's address to a site whose own address is not this machine's. One request from this machine
+// address. Behind a reverse proxy or an HTTP tunnel on this machine, npm run serve sees every visitor arrive from this
+// machine unless it was started with --tunnel (docs/agent-api.md, "Limits"): then one budget serves everyone, and five
+// requests from anyone close the form to everyone for ten minutes. The limit is not loosened for it; the mistake is made
+// visible instead, once per server process, when the process's first requests (three) all came from this machine's
+// address to a site whose own address is not this machine's. One request from this machine
 // (someone trying the form on the server itself) is not the mistake; a process that has seen a visitor's address never
 // warns.
 import { isLoopbackHost } from "../env.ts";

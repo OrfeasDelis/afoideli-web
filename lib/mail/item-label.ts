@@ -1,9 +1,10 @@
-// What an enquiry calls a record of the site (finding 2 of the security review; the owner's choice for codes): the words
-// the email writes for an attached record and the chip of a product's band shows, built on the server from the record's
-// own names in content, never from words the request carries. A brand is its name; a collection is its brand's name and
-// its own («Kronos Kore»); a product is its brand's name and its own («Ceramica Cielo Back to wall one hole bidet»), and a
-// product whose name is only a code (no lower-case letter: «24028436», «42021804WF», «KR BMD») also carries its
-// collection's name («Fantini Nostromo 24028436»), so that the owner reads what it is. A name that already begins with
+// What an enquiry calls a record of the site: the words the email writes for an attached record and the chip of a
+// product's band shows, built on the server from the record's own names in content, never from words the request
+// carries, so that no visitor can write lines the email presents as the site's own. A brand is its name; a collection is
+// its brand's name and its own («Kronos Kore»); a product is its brand's name and its own («Ceramica Cielo Back to wall
+// one hole bidet»), and, by the owner's choice, a product whose name is only a code (no lower-case letter: «24028436»,
+// «42021804WF», «KR BMD») also carries its collection's name («Fantini Nostromo 24028436»), so that the owner reads what
+// it is. A name that already begins with
 // the brand's or the collection's name does not repeat it («Decor Walther BROWNIE AWB» in the Brownie collection).
 // Pure, with no Node built-ins, so the product sheet and the server share it.
 

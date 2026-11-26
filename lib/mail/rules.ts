@@ -18,7 +18,7 @@ export const ANY_SHOWROOM = "any";
  * The names the form gives what travels beside the visitor's fields: each attached item (one per item, its JSON), the
  * page's address, the page's language, the token that dates the form (lib/mail/form-token.ts), the field people never
  * see and bots fill in (the honeypot), and the category the request is about, by its id, when Contact was opened from an
- * empty category's entry on Home (D-07: /contact?type=info&category=<id>).
+ * empty category's entry on Home (/contact?type=info&category=<id>).
  */
 export const CARRIED = { item: "item", page: "page", lang: "lang", token: "token", trap: "website", category: "category" } as const;
 
@@ -29,7 +29,7 @@ export type ItemKind = (typeof ITEM_KINDS)[number];
 /**
  * An attached item as the form sends it, one JSON object per item: what it is, and, for a choice or a saved item, its
  * address on this site (isItemPath). The page's own record has no address: it is the record of the page the request came
- * from. No words travel: the server writes each item's words from content (finding 2 of the security review).
+ * from. No words travel: the server writes each item's words from content, so no visitor's words pass for the site's.
  */
 export interface CarriedItem {
   readonly kind: ItemKind;
@@ -99,8 +99,8 @@ const LINE_BREAK = /[\r\n\u2028\u2029\u0085]/u;
 const TAB = /\t/u;
 /**
  * Invisible format characters (Unicode's Cf: zero-width space, LRM and RLM, the Arabic letter mark, the BOM, the soft
- * hyphen, tag characters, interlinear annotation), which a one-line field never needs (finding 11 of the security
- * review). The zero-width non-joiner and joiner (U+200C, U+200D) are kept: some scripts' words need them.
+ * hyphen, tag characters, interlinear annotation), which a one-line field never needs. The zero-width non-joiner and
+ * joiner (U+200C, U+200D) are kept: some scripts' words need them.
  */
 const INVISIBLE = /(?![\u200C\u200D])\p{Cf}/u;
 /** Every format character, to judge whether a field holds anything visible at all. */
@@ -133,10 +133,10 @@ export function textProblem(field: TextField, value: string): Problem | null {
 }
 
 /**
- * A page's path in the site's own address grammar (finding 7 of the security review): one leading slash, then segments of
- * lower-case Latin letters, digits and hyphens, as content's slugs are (lib/content/schemas/shared.ts), with /en/ before
- * an English page's; at most ATTACHMENT_LIMITS.path long. No query, no fragment, no percent sign, no dot, no other script:
- * nothing a mail program could read as another host or link.
+ * A page's path in the site's own address grammar: one leading slash, then segments of lower-case Latin letters, digits
+ * and hyphens, as content's slugs are (lib/content/schemas/shared.ts), with /en/ before an English page's; at most
+ * ATTACHMENT_LIMITS.path long. No query, no fragment, no percent sign, no dot, no other script: nothing a mail program
+ * could read as another host or link.
  */
 export function isSitePath(value: string): boolean {
   return value.length <= ATTACHMENT_LIMITS.path && /^\/(?:[a-z0-9-]+(?:\/[a-z0-9-]+)*)?$/u.test(value);

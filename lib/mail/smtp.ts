@@ -2,8 +2,8 @@
 // and nothing else. Connect (TLS from the start, or plain then STARTTLS, or plain to a relay on this machine), EHLO,
 // AUTH PLAIN or LOGIN, MAIL FROM, one RCPT TO per recipient, DATA, the message, QUIT. Each command waits for its reply;
 // nothing is pipelined. Hardened where hand-written clients have failed:
-//   - TLS is verified (the certificate chain and the host name, whatever the environment says), at TLS 1.2 or later; STARTTLS is
-//     required when asked for, never skipped when the server does not offer it;
+//   - TLS is verified (the certificate chain and the host name, whatever the environment says), at TLS 1.2 or later;
+//     STARTTLS is required when asked for, never skipped when the server does not offer it;
 //   - bytes the server sends after its answer to STARTTLS and before the handshake are refused, not read as a reply
 //     inside TLS (the plaintext command injection of CVE-2011-0411);
 //   - credentials are never sent over a connection without TLS, but to this machine;
@@ -233,7 +233,7 @@ async function ready<T extends Duplex>(socket: T, event: string, signal: AbortSi
 /**
  * Node's own sockets: TCP, and TLS verified against the host at 1.2 or later. rejectUnauthorized is written out: left
  * out, Node takes it from NODE_TLS_REJECT_UNAUTHORIZED, and «=0» in the service's environment (a common copy-paste fix
- * for a certificate error) would send the mailbox's password to any server (finding 4 of the security review).
+ * for a certificate error) would send the mailbox's password to any server.
  */
 export const NODE_CONNECTOR: SmtpConnector = {
   open(server, signal) {
@@ -376,7 +376,7 @@ export async function sendMail(server: SmtpServer, envelope: SmtpEnvelope, messa
     await current.command("data", "DATA", [354]);
     await current.write("message", dataOf(message), [250]);
     // The message is accepted: QUIT is a courtesy, its failure changes nothing, and the visitor does not wait on it for
-    // more than QUIT_TIMEOUT_MS (note 9 of the security review: a server that never answered QUIT held "sent" 20 s).
+    // more than QUIT_TIMEOUT_MS (a server that never answers QUIT would otherwise hold "sent" back 20 s).
     await current.command("message", "QUIT", [221], QUIT_TIMEOUT_MS).catch(() => undefined);
   } finally {
     clearTimeout(timer);

@@ -1,20 +1,21 @@
-// What happens to an enquiry, from the form's data to the owner's inbox (D-04): nothing is kept, and the visitor is told
-// the truth. In order:
+// What happens to an enquiry, from the form's data to the owner's inbox: by the owner's decision nothing is kept, and
+// the visitor is told the truth. In order:
 //   1. the client address's limits (every request counts, refused or not), and whether its network has room for another
 //      message (looked at, not counted: lib/mail/limits.ts);
 //   2. the data read with the form's rules (lib/mail/request.ts): a request the form does not make is refused whole;
 //   3. the honeypot, which only a script fills in, and the token's form (lib/mail/form-token.ts);
-//   4. the fields: a broken rule goes back to the form, which says how to fix it, before the time (BR-16);
+//   4. the fields: a broken rule goes back to the form, which says how to fix it, before the time is looked at;
 //   4a. the time the token dates the form at: too soon, or too old (then a new token);
 //   5. the page and each attached item looked up in the site's content (EnquirySite.resolve): the email writes only the
-//      words and addresses content gives them, never words the request carries (finding 2 of the security review); a
-//      page the form names that the site does not serve is refused, and an item that names no record is refused with a
-//      notice that says so. The page is the form's own field, which the server writes in the form's markup, so a form
-//      sent without scripts and without a Referer names it too (follow-up 1 of the re-check); no header names it;
+//      words and addresses content gives them, never words the request carries, so no visitor can write lines the email
+//      presents as the site's own (a phishing message sent from the owner's own account); a page the form names that the
+//      site does not serve is refused, and an item that names no record is refused with a notice that says so. The page
+//      is the form's own field, which the server writes in the form's markup, so a form sent without scripts and without
+//      a Referer names it too; no header names it;
 //   6. with no mail settings (this machine, the review copy), nothing is sent, and the form says so;
 //   7. the network's and the site's limits on messages sent, then the token, which sends one message: a message is
-//      counted in those windows only once it passes every check, and a window with no room spends no token (follow-up 4
-//      of the re-check); from the first look to the count nothing waits, so parallel requests cannot pass together;
+//      counted in those windows only once it passes every check, and a window with no room spends no token; from the
+//      first look to the count nothing waits, so parallel requests cannot pass together;
 //   8. one email to the addresses of the settings, never to an address from the request, with the visitor's address as
 //      Reply-To and nowhere else in a header; "sent" only once the mail server has accepted it.
 // The only line this writes to a log is a send's failure, by its stage and code: never a name, an address or a word of
@@ -54,19 +55,19 @@ export interface SitePage {
   readonly href: string;
   /**
    * What the page is, whichever language's address names it: its Greek address. An email lists each page once by it,
-   * and gives it as the address of an attached item, since the owner reads the email in Greek (BR-26).
+   * and gives it as the address of an attached item, since the owner reads the email in Greek.
    */
   readonly key: string;
   readonly label: string | null;
 }
 
 /**
- * Each item as content names it, in the request's order, each page once (follow-up 2 of the security re-check): a copy
- * of an item, the same record from its other language's page, or a saved copy of the page's own record, is written once,
- * where it first came, since a copy adds no word and no address the first does not give. Each at its Greek address,
- * whichever language's page it was attached on (BR-26): an item saved on an English page reached the Greek email with
- * its English address beside the others' Greek ones. Null as soon as one item names no record of the site; the request's
- * limit on items counts every copy it sent (lib/mail/request.ts).
+ * Each item as content names it, in the request's order, each page once: a copy of an item, the same record from its
+ * other language's page, or a saved copy of the page's own record, is written once, where it first came, since a copy
+ * adds no word and no address the first does not give. Each at its Greek address, whichever language's page it was
+ * attached on, so that an item saved on an English page does not stand in the Greek email with an English address. Null
+ * as soon as one item names no record of the site; the request's limit on items counts every copy it sent
+ * (lib/mail/request.ts).
  */
 async function attachedItems(items: readonly ItemRef[], page: SitePage | null, resolve: EnquirySite["resolve"]): Promise<readonly AttachedItem[] | null> {
   const found = await Promise.all(items.map(async (item) => (item.kind === "page" || item.href === null ? page : resolve(item.href))));
@@ -138,9 +139,9 @@ export async function handleEnquiry(data: FormData, facts: RequestFacts, deps: E
   const age = checkFormToken(read.token, now, deps.tokenKey);
   // A token too old, or another process's, is renewed once per counted request: no cheaper than loading the page.
   const renewed = age === "expired" ? { token: issueFormToken(now, deps.tokenKey) } : {};
-  // The fields first, then the time (round 17, wave 8, BR-16): a form sent too soon that also leaves fields wrong is told
-  // what to fix, as one sent later is, where it was told only to wait; sent without scripts, that answer stands in the
-  // summary at the top of the form. An old token is renewed with it, so the form fixed sends.
+  // The fields first, then the time: a form sent too soon that also leaves fields wrong is told what to fix, as one sent
+  // later is, rather than only to wait; sent without scripts, that answer stands in the summary at the top of the form.
+  // An old token is renewed with it, so the form fixed sends.
   if (read.kind === "invalid") return { outcome: "invalid", problems: read.problems, values, ...renewed };
   if (age === "early") return { outcome: "early", values };
   if (age === "expired") return { outcome: "expired", values, ...renewed };
@@ -152,11 +153,12 @@ export async function handleEnquiry(data: FormData, facts: RequestFacts, deps: E
   if (items === null) return { outcome: "unknownItem", values };
   if (deps.mail === null) return { outcome: "unconfigured", values };
   // The network's and the site's windows count what costs the owner something: a message about to be handed to the mail
-  // server (follow-up 4). One with no room is refused before its token is taken, so the same form sends later.
+  // server. One with no room is refused before its token is taken, so the same form sends later.
   const full = deps.limits.full(facts.address);
   if (full === "network") return { outcome: "limited", values };
   if (full === "site") return { outcome: "busy", values, token: issueFormToken(now, deps.tokenKey) };
-  // One message per token (finding 3): a token that already sent one is answered as an old form is.
+  // One message per token, so a page's token cannot be replayed in a burst: a token that already sent one is answered as an
+  // old form is.
   if (!deps.spent.take(read.token, now)) return { outcome: "expired", values, token: issueFormToken(now, deps.tokenKey) };
   deps.limits.sending(facts.address);
 
@@ -182,8 +184,8 @@ export async function handleEnquiry(data: FormData, facts: RequestFacts, deps: E
     await deps.transport(deps.mail).send({ from: deps.mail.ENQUIRY_FROM, to: deps.mail.ENQUIRY_TO }, message);
   } catch (error) {
     deps.log(failureNote(error));
-    // After the whole message was written, a server that closes or stays silent may still hold it (note 10 of the
-    // security review): the visitor is told exactly that, and given the phones, so as not to send it twice.
+    // After the whole message was written, a server that closes or stays silent may still hold it: the visitor is told
+    // exactly that, and given the phones, so as not to send it twice.
     const uncertain = error instanceof SmtpError && error.stage === "message" && error.code === null;
     return { outcome: uncertain ? "uncertain" : "failed", values, token: issueFormToken(now, deps.tokenKey) };
   }

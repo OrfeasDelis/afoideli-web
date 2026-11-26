@@ -58,11 +58,11 @@ export function checkFormToken(token: string, now: number, key: Buffer = process
 }
 
 /**
- * The tokens this process has already sent a message with (finding 3 of the security review): a token is good for one
- * message, so a page's token cannot be replayed in a burst. Kept in memory until each token's day is over, at most `max`
- * of them (the oldest goes first; the site's own limit sends far fewer in a day). Behind npm run serve two server processes
- * take turns, each with its own key: a token from the other one already reads as expired, so it cannot be replayed there
- * either; a restart forgets the spent tokens together with the key that signed them.
+ * The tokens this process has already sent a message with: a token is good for one message, so a page's token cannot be
+ * replayed in a burst. Kept in memory until each token's day is over, at most `max` of them (the oldest goes first; the
+ * site's own limit sends far fewer in a day). Behind npm run serve two server processes take turns, each with its own
+ * key: a token from the other one already reads as expired, so it cannot be replayed there either; a restart forgets
+ * the spent tokens together with the key that signed them.
  */
 export interface SpentTokens {
   /** Marks the token spent at `now`; false when it already was. */

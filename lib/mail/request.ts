@@ -6,7 +6,8 @@
 //     items than the form attaches, an address outside the site's own grammar, a language the site does not have): it is
 //     refused whole, and the answer says nothing more.
 // An attached item carries no words, only what it is and its address (lib/mail/rules.ts, CarriedItem); the action looks
-// each one up in content and writes the record's own words (lib/mail/enquiry.ts; finding 2 of the security review).
+// each one up in content and writes the record's own words (lib/mail/enquiry.ts), so no visitor's words pass for the
+// site's own in the email.
 // The token and the honeypot are read here and judged by the action (lib/mail/enquiry.ts).
 import { z } from "zod";
 import { isLocale, type Locale } from "../content/constants.ts";
@@ -58,7 +59,7 @@ export interface EnquiryRequest {
   readonly items: readonly ItemRef[];
   /** The path of the page the visitor wrote from, when the form sent it. */
   readonly page: string | null;
-  /** The category the request is about (Home's empty categories, D-07), by its id; one the site names, else refused. */
+  /** The category the request is about (Home's empty categories open one), by its id; one the site names, else refused. */
   readonly category: string | null;
   readonly lang: Locale;
 }

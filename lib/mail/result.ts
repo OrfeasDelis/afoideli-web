@@ -1,7 +1,7 @@
-// What the enquiry action answers the form (lib/mail/action.ts): one outcome, and what the form needs to say it. Pure and
-// serializable, so that it crosses from the server to the form, and so that the page rendered after a submit made
-// without JavaScript starts from it. The form's words for each outcome are messages (site.enquiry); the server sends
-// codes, never sentences, so the answer reads in the page's language.
+// What the enquiry action answers the form (components/pages/enquiry-action.ts): one outcome, and what the form needs
+// to say it. Pure and serializable, so that it crosses from the server to the form, and so that the page rendered after
+// a submit made without JavaScript starts from it. The form's words for each outcome are messages (site.enquiry); the
+// server sends codes, never sentences, so the answer reads in the page's language.
 import type { EnquiryType, FieldProblem } from "./rules.ts";
 
 /**
@@ -16,7 +16,7 @@ import type { EnquiryType, FieldProblem } from "./rules.ts";
  * - early: sent sooner after the page was opened than a person can fill in the form.
  * - expired: the form is older than its token allows, or from before the server restarted (token holds a new one).
  * - unknownItem: an attached item names no record the site serves (a saved item whose page has gone): nothing was sent.
- * - uncertain: the mail server took the whole message and then never answered: it may hold it (note 10 of the review).
+ * - uncertain: the mail server took the whole message and then never answered: it may hold it.
  */
 export type EnquiryOutcome = "idle" | "sent" | "invalid" | "unconfigured" | "failed" | "refused" | "limited" | "busy" | "early" | "expired" | "unknownItem" | "uncertain";
 
@@ -39,7 +39,7 @@ export interface EnquiryResult {
   readonly problems?: readonly FieldProblem[];
   /** Every outcome but sent and idle: what was entered, so a page rendered without JavaScript keeps it. */
   readonly values?: SubmittedValues;
-  /** expired, and invalid with an old token (BR-16): a new token for the next submit; sent and busy too. */
+  /** expired, and invalid with an old token: a new token for the next submit; sent and busy too. */
   readonly token?: string;
   /** sent: the request type and what was attached, as the confirmation repeats them. */
   readonly sent?: { readonly type: EnquiryType; readonly items: readonly string[] };
