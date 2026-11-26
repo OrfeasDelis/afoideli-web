@@ -1,12 +1,13 @@
 "use client";
-// A disclosure (step 1.8): bundle.js's [data-ad-toggle] behaviour for the accordion in the filter sheet and the
-// page-level disclosure of SITE_PLAN.md M-8. The button carries aria-expanded and aria-controls, the panel carries
-// `hidden`; bundle.css turns the chevron from aria-expanded and hides the panel from `hidden`.
+// A disclosure, as the original bundle.js's [data-ad-toggle]: a button that shows and hides a panel, such as the
+// filter sheet's accordion, a collection page's technical data or the rest of a long list. The button carries
+// aria-expanded and aria-controls, the panel carries `hidden`; the stylesheet turns the chevron from aria-expanded and
+// hides the panel from `hidden`.
 import { useId, useState } from "react";
 import { ariaFlag } from "@/components/ui/html";
 
 export interface DisclosureOptions {
-  /** Open on first render, as the filter sheet's first facet is. Closed by default (M-8). */
+  /** Open on first render, as the filter sheet's first facet is. Closed by default. */
   readonly defaultOpen?: boolean;
 }
 

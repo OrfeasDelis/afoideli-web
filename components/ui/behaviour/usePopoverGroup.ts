@@ -1,9 +1,10 @@
 "use client";
-// A group of popovers, one open at a time (step 1.8): the FilterBar's facet popovers, and the behaviour of the header's
-// products panel in 30-accessibility.md. After bundle.js: a button with aria-expanded and aria-controls opens its
-// popover and closes the others (closePopovers); a click outside closes the open one; Escape closes it and returns
-// focus to its button. The keyboard table adds that a click outside returns focus too: here it does when focus would
-// otherwise be lost, and leaves it where the click put it when the click went to another control.
+// A group of popovers, one open at a time: the FilterBar's facet popovers, and SiteHeader's products panel as the
+// keyboard table of design-system/vendor/30-accessibility.md describes it. As in the original bundle.js, a button with
+// aria-expanded and aria-controls opens its popover and closes the others (closePopovers); a click outside closes the
+// open one; Escape closes it and returns focus to its button. The keyboard table adds that a click outside returns
+// focus too: here it does when focus would otherwise be lost, and leaves it where the click put it when the click went
+// to another control.
 import { useEffect, useId, useRef, useState, type Dispatch, type RefObject, type SetStateAction } from "react";
 import { ariaFlag } from "@/components/ui/html";
 import { useEscapeLayer } from "./escape-stack";

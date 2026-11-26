@@ -1,9 +1,9 @@
 "use client";
-// The Escape stack (step 1.8). One Escape closes one layer: the innermost open one. bundle.js closes the last open
-// drawer, else every open popover, and search stops the event while its field holds a query; here every layer (a
-// drawer, a popover, a search query) registers while it is open, and one listener on the document hands Escape to the
-// latest-opened layer whose element holds no other open layer. Nesting decides before opening order, so a search field
-// and its drawer that open in the same render still clear the query first.
+// The Escape stack: one Escape closes one layer, the innermost open one. Every layer (a drawer, a popover, a search
+// query) registers while it is open, and one listener on the document hands Escape to the latest-opened layer whose
+// element holds no other open layer. Nesting decides before opening order, so a search field and its drawer that open
+// in the same render still clear the query first. (The original bundle.js closes the last open drawer, else every open
+// popover, and lets search stop the event while its field holds a query.)
 import { useEffect, useEffectEvent, type RefObject } from "react";
 
 /** An open layer: its element, for nesting, and what Escape does to it. */

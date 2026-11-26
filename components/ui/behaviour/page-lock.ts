@@ -1,6 +1,6 @@
-// What a modal drawer does to the page behind it (SITE_PLAN.md 3.9, an addition to the system): the page becomes inert
-// and does not scroll until the drawer closes. bundle.css has no rule for either, so both are set on the elements
-// themselves: the `inert` attribute on what lies outside the drawer, `overflow: hidden` on the root element.
+// What a modal drawer does to the page behind it: the page becomes inert and does not scroll until the drawer closes.
+// The original design package leaves both undefined and the stylesheet has no rule for them, so both are set on the
+// elements themselves: the `inert` attribute on what lies outside the drawer, `overflow: hidden` on the root element.
 
 /** Live regions stay out of the inert page, so the toast and the filter count are still announced under a drawer. */
 const LIVE_REGION = '[aria-live]:not([aria-live="off"]), [role="status"], [role="alert"], [role="log"]';

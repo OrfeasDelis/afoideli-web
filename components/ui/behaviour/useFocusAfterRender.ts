@@ -1,8 +1,8 @@
 "use client";
-// Focus that waits for the render a change starts (step 1.9). The enquiry form's error summary and demo result take
-// focus as they appear, and a removed item (an attached product's chip, a saved item) hands focus on to the one left:
-// each target exists, or is shown, only once React has rendered the change, so the handler names the target and the
-// focus moves after that render. 30-accessibility.md: focus is never removed without a replacement.
+// Focus that waits for the render a change starts. The enquiry form's error summary and result take focus as they
+// appear, and a removed item (an attached product's chip, a saved item) hands focus on to the one left: each target
+// exists, or is shown, only once React has rendered the change, so the handler names the target and the focus moves
+// after that render. Focus is never removed without a replacement (design-system/vendor/30-accessibility.md).
 import { useEffect, useState } from "react";
 
 /** Finds the element to focus, once the render is on the page; nothing to focus leaves focus where it is. */

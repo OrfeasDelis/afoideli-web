@@ -1,15 +1,15 @@
 "use client";
-// The toast (step 1.8; Feedback README: inverse, bottom-centre, role="status", 2.6 s; bundle.js toast()). Any control
-// sends a message with showToast; the page's one toast shows it for 2.6 s. bundle.css animates .ad-toast as `hidden`
-// comes off and sets every duration to 0 under reduced motion.
+// The toast: any control sends a message with showToast, and the page's one toast shows it for 2.6 s, inverse and at
+// the bottom centre, as the original Feedback README and bundle.js's toast() do. The stylesheet animates .ad-toast as
+// `hidden` comes off and sets every duration to 0 under reduced motion.
 //
-// The live region is a wrapper that is always rendered and never hidden, with .ad-toast inside it. The system puts
-// role="status" on .ad-toast itself, which is display: none until the message arrives; a region that enters the page
-// together with its text is not reliably announced. Here the region exists, empty, before the first message, and the
-// message arrives as an addition to it.
+// The live region is a wrapper that is always rendered and never hidden, with .ad-toast inside it. The original
+// templates put role="status" on .ad-toast itself, which is display: none until the message arrives; a region that
+// enters the page together with its text is not reliably announced. Here the region exists, empty, before the first
+// message, and the message arrives as an addition to it.
 import { useSyncExternalStore } from "react";
 
-/** How long a message shows (Feedback README). */
+/** How long a message shows (the original Feedback README). */
 export const TOAST_DURATION_MS = 2600;
 
 /** One message. A new message has a new id, so the same words twice are announced twice. */
@@ -93,7 +93,7 @@ export function createToastStore(duration: number = TOAST_DURATION_MS): ToastSto
 /** The page's toast. */
 export const toastStore: ToastStore = createToastStore();
 
-/** Sends a message to the page's toast, as bundle.js's toast(message) does. */
+/** Sends a message to the page's toast, as the original bundle.js's toast(message) does. */
 export function showToast(text: string): void {
   toastStore.show(text);
 }

@@ -1,12 +1,12 @@
-// The design system's per-instance parameters, typed for React's style prop (step 1.7). bundle.css reads three custom
-// properties that no stylesheet declares and that the templates set in style attributes (DECISIONS.md 1.3): the gap
-// of a stack, and the logo's width and clear space. A port writes them as the template does, for example
-// style={{ "--ad-stack": "8px" }}; React prints the declaration unchanged. No other custom property is set inline.
+// Types React's style prop for the three per-instance custom properties that the components of components/ui set
+// inline, as the original templates do: the gap of a stack, and the logo's width and clear space. The stylesheet reads
+// each with a fallback, so they are parameters of one element rather than tokens. With these declared,
+// style={{ "--ad-stack": "8px" }} type-checks without a cast, and React prints the declaration unchanged.
 import "react";
 
 declare module "react" {
   interface CSSProperties {
-    /** .ad-stack: the gap between its children (bundle.css falls back to space-4). */
+    /** .ad-stack: the gap between its children (the stylesheet falls back to space-4). */
     "--ad-stack"?: string;
     /** .ad-logo: the logo's width (falls back to size-logo-header). */
     "--ad-logo-w"?: string;

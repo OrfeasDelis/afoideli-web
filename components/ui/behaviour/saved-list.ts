@@ -1,17 +1,19 @@
-// The saved-list store (step 1.8; SITE_PLAN.md 3.9; Shortlist README). The system keeps its enquiry list in memory
-// (AfoiDeli.store) and asks production to keep it in localStorage behind try/catch, working when storage is blocked.
-// Here: one storage key holds the system's SavedItem plus the item's address; storage is read once, after the page
-// loads (load(), from an effect), never while rendering; every access is guarded, and when storage is blocked or full
-// the list carries on in memory for the page's lifetime. What storage returns is validated, since another script or
-// an older version may have written it: an address that is not a path on this site is refused, and so is an image that
-// is not a file the image optimizer serves (lib/security/images.ts), which is how the list shows it.
+// The saved-list store: the items a visitor keeps for an enquiry, in localStorage under one key, as the original
+// Shortlist's README asks of production (design-system/vendor/components/Shortlist). Storage is read once, after the
+// page loads (load(), from an effect), never while rendering; every access is guarded, and where storage is blocked or
+// full the list carries on in memory for the page's lifetime. What storage returns is validated, since another script
+// or an older version may have written it: an address that is not a path on this site is refused, and so is an image
+// that is not a file the image optimizer serves (lib/security/images.ts), which is how the list shows it.
 import * as z from "zod/mini";
 import { isOptimizableImagePath } from "@/lib/security/images";
 
 /** The one storage key; the version changes if the stored shape ever does. */
 export const SAVED_LIST_KEY = "afoideli:saved-list:v1";
 
-/** The system's SavedItem (components/index.d.ts) plus the item's address. Never a quantity or a price. */
+/**
+ * The original SavedItem (design-system/vendor/components/index.d.ts) plus the item's address. Never a quantity or a
+ * price.
+ */
 export interface SavedItem {
   readonly id: string;
   readonly kind: "collection" | "selection" | "model" | "programme";
@@ -123,7 +125,7 @@ function guardedStorage(getStorage: () => SavedListStorage | null): GuardedStora
       try {
         getStorage()?.setItem(SAVED_LIST_KEY, JSON.stringify(items));
       } catch {
-        // Blocked or full: the list is already updated in memory, which is the fallback the Shortlist README asks for.
+        // Blocked or full: the list is already updated in memory, the fallback the original Shortlist README asks for.
       }
     },
   };

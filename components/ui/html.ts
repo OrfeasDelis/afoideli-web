@@ -1,6 +1,7 @@
-// Small helpers for writing the system's attributes the way its templates do (step 1.7).
+// Small helpers that write class and ARIA attributes exactly as the original design package's templates write them
+// (design-system/vendor/components/bundle.js), so the parity tests (tests/parity) find the same markup.
 
-/** A class attribute from its parts, in order, leaving out the empty ones, as the templates join their classes. */
+/** A class attribute from its parts, in order, leaving out the empty ones, as the original templates join theirs. */
 export function cx(...parts: readonly (string | false | null | undefined)[]): string {
   return parts.filter((part): part is string => typeof part === "string" && part !== "").join(" ");
 }

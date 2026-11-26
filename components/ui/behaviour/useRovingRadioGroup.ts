@@ -1,23 +1,23 @@
 "use client";
-// A radio group with a roving tabindex (step 1.8): the swatch groups, the segmented control and the range selector's
-// surface rows (SITE_PLAN.md M-6). As bundle.js's bindRadios and tpl.swatch mark it: role="radiogroup" around
-// role="radio" items carrying aria-checked; only one item has tabindex 0, so Tab enters the group there; arrow keys
-// move and select, wrapping. They skip what cannot be chosen: an unavailable option (aria-disabled, as the system
-// marks it), a natively disabled one, and one hidden in the markup (the swatch group's «Εμφάνιση όλων» part). Home and
-// End go to the first and last option that can be chosen.
+// A radio group with a roving tabindex: the swatch groups, the segmented controls, the range explorer's surface rows
+// and the site's other option groups. As the original bundle.js's bindRadios and tpl.swatch mark it: role="radiogroup"
+// around role="radio" items carrying aria-checked; only one item has tabindex 0, so Tab enters the group there; arrow
+// keys move and select, wrapping. They skip what cannot be chosen: an unavailable option (aria-disabled), a natively
+// disabled one, and one hidden in the markup (the swatch group's part behind «Εμφάνιση όλων»). Home and End go to the
+// first and last option that can be chosen.
 //
 // Tab enters at the chosen option, or at the first option that can be chosen when the chosen one cannot take focus:
 // nothing is chosen, or the chosen option is unavailable, natively disabled, or waits in the hidden rest of a swatch
-// group with `max`. In the last two cases bundle.js leaves the group's only tab stop where Tab cannot go, and Tab
-// passes the whole group; the keyboard table of 30-accessibility.md says "Tab enters". Only the tab stop moves, never
-// the choice.
+// group with `max`. In the last two cases the original bundle.js leaves the group's only tab stop where Tab cannot go,
+// and Tab passes the whole group; the keyboard table of design-system/vendor/30-accessibility.md says "Tab enters".
+// Only the tab stop moves, never the choice.
 import { useLayoutEffect, useRef, useState, type KeyboardEvent, type MouseEvent, type RefObject } from "react";
 import { ariaFlag } from "@/components/ui/html";
 import { isRendered } from "./focus";
 
 export interface RadioOption {
   readonly value: string;
-  /** The option cannot be chosen: the system's unavailable state, which keeps it readable but marks it aria-disabled. */
+  /** The option cannot be chosen: the unavailable state, which keeps it readable but marks it aria-disabled. */
   readonly disabled?: boolean;
 }
 
@@ -26,7 +26,7 @@ export interface RovingRadioGroupOptions {
   readonly options: readonly RadioOption[];
   /** The chosen value when the parent holds the choice; null for none. Leave it out to let the group hold it. */
   readonly value?: string | null;
-  /** The first choice when the group holds it. The system's groups choose their first option by default. */
+  /** The first choice when the group holds it. The original templates' groups start on their first option. */
   readonly defaultValue?: string | null;
   readonly onValueChange?: (value: string) => void;
 }

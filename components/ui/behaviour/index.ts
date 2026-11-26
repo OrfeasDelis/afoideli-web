@@ -1,6 +1,6 @@
-// The behaviour hooks of step 1.8, for the interactive components of step 1.9. Each returns the props its elements
-// spread; state is carried only by `hidden` and aria-* (and the saved list's count, which the header writes as
-// data-count), as bundle.css expects. useFocusAfterRender (step 1.9) moves focus once a change has rendered.
+// The behaviour hooks of the interactive components. Each returns the props its elements spread; state is carried only
+// by `hidden` and aria-* (and the saved list's count, which the header writes as data-count), as the stylesheet
+// expects. useFocusAfterRender moves focus once a change has rendered.
 export {
   useDisclosure,
   type Disclosure,
