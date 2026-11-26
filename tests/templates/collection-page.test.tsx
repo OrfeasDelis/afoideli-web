@@ -41,7 +41,10 @@ const headFacts = (container: HTMLElement): string[][] =>
 /** The page's blocks in document order: the head, each section, the enquiry band. */
 const blocks = (container: HTMLElement): string[] => [...container.querySelectorAll("main > section")].map((section) => section.id || "head");
 
-/** The declarations of a stylesheet's (styles/pages) first rule for this selector: a style the markup cannot show. */
+/**
+ * The declarations, as written, of a page stylesheet's (styles/pages) first rule for exactly this selector: a style the
+ * markup cannot show.
+ */
 function ruleOf(file: string, selector: string): string {
   const css = readFileSync(join(import.meta.dirname, "..", "..", "styles", "pages", file), "utf8");
   const escaped = selector.replace(/[.*+?^${}()|[\]\\]/gu, "\\$&");
