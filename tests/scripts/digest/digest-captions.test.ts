@@ -25,7 +25,7 @@ const SPOUT = { role: { el: "Στόμιο", en: "Spout" }, product: "SP200" };
 const site = (captions: object) => edited(FAMILY_SIDECAR, (copy) => Object.assign(copy.products, { items: { RV100: { captions } } }));
 const digest = (sidecar: unknown) => digestCollection(input(collected, sidecar, FAMILY_BRAND_SIDECAR, FOLDER));
 
-describe("a product's picture captioned by role (round 17, wave 8)", () => {
+describe("a product's picture captioned by role", () => {
   it("names each product the picture shows by its role and its printed name, in both languages, joined by « · »", () => {
     const [mixer, spout] = digest(site({ [ROOM]: { shows: [MIXER, SPOUT], proof: PROOF } })).products;
 

@@ -70,7 +70,7 @@ describe("the front proxy and the request's method", () => {
     expect(seen).toEqual([]);
   });
 
-  it.each(["GET", "HEAD", "POST", "PUT", "DELETE", "OPTIONS", "PATCH", "PROPFIND"])("hands %s on as before", async (method) => {
+  it.each(["GET", "HEAD", "POST", "PUT", "DELETE", "OPTIONS", "PATCH", "PROPFIND"])("hands %s on to the server process", async (method) => {
     const seen: string[] = [];
     const port = await front(seen);
     expect((await call(port, method)).status).toBe(204);

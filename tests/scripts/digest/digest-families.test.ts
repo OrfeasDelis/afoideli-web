@@ -189,7 +189,7 @@ describe("a technical table", () => {
     });
   });
 
-  describe("a row's norm (round 17, wave 6)", () => {
+  describe("a row's norm", () => {
     const unread = (entry: object) =>
       edited(TECH_SIDECAR, (s) => Object.assign((s as unknown as { technical: object }).technical, { unreadNorms: [{ note: "The sheet prints its norm in a column collected.json does not tie (page 11).", ...entry }] }));
     const norms = (site: unknown) => Object.fromEntries((tile(TECH_COLLECTED, site, TECH_TEXTS).collection.technical?.rows ?? []).map((row) => [row.label.en, row.norm]));
@@ -248,7 +248,7 @@ describe("a technical table", () => {
     expect(() => tile(TECH_COLLECTED, site, TECH_TEXTS)).toThrow(message);
   });
 
-  describe("a blank in one of two rows of the same label under different norms (round 17, wave 5)", () => {
+  describe("a blank in one of two rows of the same label under different norms", () => {
     const collected = edited(TECH_COLLECTED, (c) =>
       (c.collection.technical as object[]).push(
         { sheet: "6 mm", label: "Slip resistance", norm: "DIN 51130", value: "R10" },
@@ -283,7 +283,7 @@ describe("a technical table", () => {
   });
 });
 
-describe("a technical table's printed words on the Greek page (round 17, wave 6)", () => {
+describe("a technical table's printed words on the Greek page", () => {
   const collected = edited(TECH_COLLECTED, (c) =>
     (c.collection.technical as object[]).push({ sheet: "9 mm", label: "Slip resistance", norm: "DIN 51130", required: "–", value: "R10 15x15 and 7,4x15 – Matt", sourceUrl: "Journal.pdf#page=11" }),
   );

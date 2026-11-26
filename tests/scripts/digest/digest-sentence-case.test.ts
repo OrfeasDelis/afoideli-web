@@ -98,7 +98,7 @@ describe("a description and a type line printed in capitals, set in sentence cas
     expect(unknown).toContain("The printed text types «ME» and «ΑΠO» with Latin capitals inside Greek; this record writes them as the Greek «με» and «από».");
   });
 
-  it("no longer says that the Greek of a description printed in Greek translates the English", () => {
+  it("does not say that the Greek of a description printed in Greek translates the English", () => {
     const unknown = digest(sidecar()).products[0]?.unknown ?? [];
     expect(unknown.some((line) => line.includes("type, description, labels and values translates"))).toBe(false);
     expect(unknown).toContain("The source prints this record's description in Greek; the Greek of its type, labels and values translates the printed English (data/site.json) and awaits the owner's review.");

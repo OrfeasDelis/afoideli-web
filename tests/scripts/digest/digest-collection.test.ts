@@ -39,7 +39,7 @@ describe("a tile collection: colours × surfaces × codes", () => {
     });
   });
 
-  it("notes a row's printed real size, in the sidecar glossary's Greek when the glossary gives it whole, else as printed (round 17, wave 6)", () => {
+  it("notes a row's printed real size, in the sidecar glossary's Greek when the glossary gives it whole, else as printed", () => {
     const REAL = "5x30 cm with a tolerance of 1 mm (test piece)";
     // A figure and its unit stay on one line on the page: the record joins them with a non-breaking space.
     const SET_REAL = `5x30${NBSP}cm with a tolerance of 1${NBSP}mm (test piece)`;
@@ -150,7 +150,7 @@ describe("a tile collection: colours × surfaces × codes", () => {
     expect(media.hero).toMatchObject({ src: "/media/brand-test/tessera/t-p5-1.webp", width: 1600, height: 1000, shown: [{ role: "wall", product: "TESSERA Notte", size: '5x30 - 2"x12"' }] });
   });
 
-  describe("a record with no opening photograph, and a photograph captioned with what it shows (round 17, wave 6)", () => {
+  describe("a record with no opening photograph, and a photograph captioned with what it shows", () => {
     const heroless = edited(TILE_SIDECAR, (s) => delete (s.media as { hero?: unknown }).hero);
     const shows = (name: string) => edited(TILE_SIDECAR, (s) => Object.assign(s.media.card, { shows: { name, proof: "The page that prints the photograph is headed with this name." } }));
 
@@ -301,7 +301,7 @@ describe("a thickness printed in another unit or order", () => {
     expect(() => CollectionSchema.parse(collection)).not.toThrow();
   });
 
-  it("still stores one printed «N mm» as its number", () => {
+  it("stores one printed «N mm» as its number", () => {
     const { collection } = tile();
     expect(Object.values(collection.formats).flat().every((row) => typeof row.thickness === "number")).toBe(true);
   });

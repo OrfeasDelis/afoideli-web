@@ -54,14 +54,14 @@ describe("crawl", () => {
     expect(Object.fromEntries(result.failures)).toEqual({ "/missing": 404, "/moved": 308 });
   });
 
-  it("keeps where each permanent redirect leads, and asks for that page too (round 17, R-51)", async () => {
+  it("keeps where each permanent redirect leads, and asks for that page too", async () => {
     const origin = await site();
     const result = await crawl(origin, ["/"], { concurrency: 2, maxPages: 50, read, next });
     expect(Object.fromEntries(result.redirects)).toEqual({ "/moved": "/c" });
     expect(result.pages.has("/c")).toBe(true);
   });
 
-  it("keeps of each page what the check reads of it, and drops its HTML (CD-08)", async () => {
+  it("keeps of each page what the check reads of it, and drops its HTML", async () => {
     const origin = await site();
     const result = await crawl(origin, ["/"], { concurrency: 2, maxPages: 50, read, next });
     expect(result.pages.get("/b")).toEqual({ links: ["/a"], length: PAGES["/b"]?.length });

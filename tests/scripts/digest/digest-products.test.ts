@@ -67,7 +67,7 @@ describe("a product family", () => {
     ]);
   });
 
-  it("lists a product's uses from its printed type line, an item's own list first, and none when the sidecar gives none (S-04)", () => {
+  it("lists a product's uses from its printed type line, an item's own list first, and none when the sidecar gives none", () => {
     const collected = edited(FAMILY_COLLECTED, (copy) => Object.assign(copy.products[1] ?? {}, { type: "Basin and bath spout" }));
     const site = edited(FAMILY_SIDECAR, (copy) => {
       Object.assign(copy.glossary, { "Basin and bath spout": "Στόμιο νιπτήρα και μπανιέρας" });
@@ -80,7 +80,7 @@ describe("a product family", () => {
     for (const product of family().products) expect(product.use).toBeUndefined();
   });
 
-  it("refuses a use whose word the printed type line does not hold, and a type line no product prints (S-04)", () => {
+  it("refuses a use whose word the printed type line does not hold, and a type line no product prints", () => {
     const wrong = edited(FAMILY_SIDECAR, (copy) => Object.assign(copy.products, { uses: { "Basin mixer": ["basin", "shower"] } }));
     const stray = edited(FAMILY_SIDECAR, (copy) => Object.assign(copy.products, { uses: { "Bath mixer": ["bath"] } }));
 
@@ -88,7 +88,7 @@ describe("a product family", () => {
     expect(() => family(FAMILY_COLLECTED, stray)).toThrow(/site\.json: products\.uses\["Bath mixer"\]: no product of collected\.json prints the type "Bath mixer"/);
   });
 
-  it("shows a code the owner confirmed against the printed sheet, citing the sheet's page and the confirmation's date (S-05)", () => {
+  it("shows a code the owner confirmed against the printed sheet, citing the sheet's page and the confirmation's date", () => {
     const confirmed = { code: "RV 100/A", document: "documents/rv100-sheet.pdf", page: "1", date: "2026-11-20" };
     const site = edited(FAMILY_SIDECAR, (copy) => Object.assign(copy.products, { items: { "RV 100": { code: { confirmed } } } }));
     const [mixer] = family(FAMILY_COLLECTED, site).products;
@@ -102,7 +102,7 @@ describe("a product family", () => {
     });
   });
 
-  it("refuses a confirmed code whose sheet is not one of the product's printed files, or whose date is not a date (S-05)", () => {
+  it("refuses a confirmed code whose sheet is not one of the product's printed files, or whose date is not a date", () => {
     const confirm = (extra: object) =>
       edited(FAMILY_SIDECAR, (copy) =>
         Object.assign(copy.products, { items: { "RV 100": { code: { confirmed: { code: "RV 100", document: "documents/rv100-sheet.pdf", page: "1", date: "2026-11-20", ...extra } } } } }),
@@ -217,7 +217,7 @@ describe("a product family", () => {
     expect(mixer?.gallery[0]?.alt).toEqual({ el: "Rivo basin mixer, μπαταρία νιπτήρα: διαστασιολογημένο σχέδιο", en: "Rivo basin mixer, basin mixer: dimensioned drawing" });
   });
 
-  describe("the parts of a combined finish (q-axis-names)", () => {
+  describe("the parts of a combined finish", () => {
     const collected = edited(FAMILY_COLLECTED, (copy) =>
       Object.assign(copy.products[0] ?? {}, { finishes: [{ name: "Chrome / Lever A", code: "A1" }, { name: "Matt Black / Lever B", code: "A2" }] }),
     );
@@ -239,7 +239,7 @@ describe("a product family", () => {
     });
   });
 
-  describe("what the sidecar says of a product's pictures and companions (round 17, wave 4)", () => {
+  describe("what the sidecar says of a product's pictures and companions", () => {
     const collected = edited(FAMILY_COLLECTED, (copy) => {
       (copy.products[0]?.images as object[] | undefined)?.push({ file: "images/rv100-b.jpg", url: null, pageUrl: null, kind: "product", caption: null, width: 1000, height: 1500 });
     });
@@ -261,7 +261,7 @@ describe("a product family", () => {
       expect(() => family(collected, tie("Chrome", "images/other.jpg"))).toThrow(/products\.items\["RV 100"\]\.finishImages\[0\]\.image: "images\/other\.jpg" is not a picture this product shows/);
     });
 
-    it("keeps off a product's pictures one the sidecar has seen not to show it, the reason in its unknown (round 17, wave 5)", () => {
+    it("keeps off a product's pictures one the sidecar has seen not to show it, the reason in its unknown", () => {
       const note = "The picture the maker's data gives this product shows another product; it is not shown.";
       const digest = family(collected, site({ untied: [{ image: "images/rv100-b.jpg", note }] }));
       const [mixer] = digest.products;
@@ -282,7 +282,7 @@ describe("a product family", () => {
       expect(() => family(collected, site({ ...off, card: "images/rv100-b.jpg" }))).toThrow(/products\.items\["RV 100"\]\.card: "images\/rv100-b\.jpg" is not a photograph this product shows/);
     });
 
-    it("gives a product's finishes no swatch of the collection's options where the sidecar says they are its own (round 17, wave 5)", () => {
+    it("gives a product's finishes no swatch of the collection's options where the sidecar says they are its own", () => {
       const own = "Its finishes are its own colours, named like the collection's options but not them.";
       const [mixer] = family(collected, site({ ownFinishes: own })).products;
       expect(mixer?.finishes[0]).toMatchObject({ name: "Chrome", swatch: null, status: "documented" });

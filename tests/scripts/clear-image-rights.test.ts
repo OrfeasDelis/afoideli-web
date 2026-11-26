@@ -33,21 +33,21 @@ describe("clearImageRights", () => {
     expect(OWNER_RIGHTS_STATEMENT).toMatch(/I-01/);
   });
 
-  it("states the owner's confirmation of 2026-11-21 that his statement covers the three makers collected since", () => {
+  it("states the owner's dated confirmation that his statement covers the three makers collected after it", () => {
     expect(OWNER_RIGHTS_CONFIRMATION).toMatch(/2026-11-21/);
     expect(OWNER_RIGHTS_CONFIRMATION).toMatch(/2026-11-20/);
     for (const maker of ["Zebis", "Opificio Ceramico", "4Design"]) expect(OWNER_RIGHTS_CONFIRMATION).toContain(maker);
     expect(OWNER_RIGHTS_CONFIRMATION).toContain("photographs and logos");
   });
 
-  it("states the owner's answer of 2026-11-22: his statement of 2026-11-20 covers the drawings cut from the makers' data sheets", () => {
+  it("states the owner's answer, with its date and the statement's, that his statement covers the drawings cut from the makers' data sheets", () => {
     expect(OWNER_DRAWINGS_STATEMENT).toMatch(/2026-11-20/);
     expect(OWNER_DRAWINGS_STATEMENT).toMatch(/2026-11-22/);
     expect(OWNER_DRAWINGS_STATEMENT).toContain("drawings cut from the makers' data sheets");
     expect(OWNER_DRAWINGS_STATEMENT).toContain("photographs and logos");
   });
 
-  it("states the owner's answer of 2026-11-23 for the round 12 category photographs, in his words", () => {
+  it("states the owner's dated answer for the category photographs from the brands' sites, in his words", () => {
     expect(OWNER_CATEGORY_PHOTOS_STATEMENT).toMatch(/2026-11-23/);
     expect(OWNER_CATEGORY_PHOTOS_STATEMENT).toContain("round 12 category photographs");
     expect(OWNER_CATEGORY_PHOTOS_STATEMENT).toContain("«Clear them on my statement that the brands permit it, as for the makers' photographs»");

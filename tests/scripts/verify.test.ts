@@ -89,7 +89,7 @@ describe("check 1: record pages", () => {
     ]);
   });
 
-  it("counts a record whose page leads with a permanent redirect to a page that answers 200, as a kitchen composition's does (round 17, R-51)", () => {
+  it("counts a record whose page leads with a permanent redirect to a page that answers 200, as a kitchen composition's does", () => {
     const content = tempDir();
     writeRecord(content, "products", { id: "brand-a-composition-1", slug: "brand-a-composition-1" });
     const served = new Set(["/el/collections/brand-a-kitchens", "/en/collections/brand-a-kitchens"]);
@@ -135,7 +135,7 @@ describe("check 1: record pages", () => {
   });
 });
 
-describe("check 3: where it does not look (round 17, R-51)", () => {
+describe("check 3: where it does not look", () => {
   const write = (root: string, file: string, text: string): void => {
     mkdirSync(dirname(join(root, file)), { recursive: true });
     writeFileSync(join(root, file), text);
@@ -204,7 +204,7 @@ describe("check 2: internal links", () => {
   });
 });
 
-describe("what a page keeps for checks 1 and 2 (wave 8, CD-08)", () => {
+describe("what a page keeps for checks 1 and 2", () => {
   // The crawl keeps each page's links and ids, never its HTML: at ten times the catalogue the pages' HTML outgrew the
   // machine's memory. What it keeps must answer every question the HTML answered.
   it("keeps the page's hrefs as extractHrefs reads them, and the id of every element", () => {
@@ -236,7 +236,7 @@ describe("what a page keeps for checks 1 and 2 (wave 8, CD-08)", () => {
   });
 });
 
-describe("the crawl's limit (wave 8, CD-08)", () => {
+describe("the crawl's limit", () => {
   // Derived from the records, not fixed: 5,000 pages stopped a catalogue ten times today's (7,236 record pages). Twice
   // the record pages, and a thousand more for the site's own pages, leaves a crawl that never ends as the only one it stops.
   it("is twice the record pages, plus a thousand", () => {
