@@ -341,7 +341,7 @@ deployment kit (service unit, proxy template, release script, runbook) is not wr
 | `tests/behaviour/` | interactive components in jsdom, driven by user events: dialogs, focus, keys, the saved list, toasts |
 | `tests/components/` | logic inside single components: the enquiry form's validation, the filter bar, the search index |
 | `tests/content/` | the schemas, the integrity checks, the content API and views, and rules held on given records |
-| `tests/e2e/` | 26 Playwright specs on the production build: pages, families, search, enquiry, English, phones, the gallery |
+| `tests/e2e/` | 25 Playwright specs on the production build: pages, families, search, enquiry, English, phones, the gallery |
 | `tests/lib/`, `tests/mail/` | the environment, formatter, stage guard and gallery switch; the enquiry pipeline, SMTP client and limits |
 | `tests/lint/` | the ESLint content boundary, and the literal type values the stylesheets may hold | <!-- STYLING: confirm -->
 | `tests/pages/`, `tests/templates/`, `tests/shell/` | the code of `components/pages/`, `components/templates/` and `components/shell/` |

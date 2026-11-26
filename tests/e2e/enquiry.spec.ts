@@ -61,7 +61,7 @@ async function visitor(browser: Browser, options: { readonly scripts?: boolean; 
     baseURL: server.baseURL,
     javaScriptEnabled: options.scripts ?? true,
     extraHTTPHeaders: { "x-forwarded-for": `198.18.${address}.1` },
-    // The page scrolls smoothly (floor-bath.css), which keeps a control moving while Playwright scrolls to it again and
+    // The page scrolls smoothly (styles/base.css), which keeps a control moving while Playwright scrolls to it again and
     // again; the site turns smooth scrolling off for reduced motion.
     reducedMotion: "reduce",
   });

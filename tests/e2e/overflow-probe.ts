@@ -4,13 +4,13 @@
 // widens the document, and the document's own width cannot tell. A box that lets what runs past it show
 // (overflow-x: visible) is not counted: what it lets through is either cut off by a box that clips it, which is
 // counted, or widens the document, which the test measures too, or shows whole, as the system draws past a box's edge
-// on purpose (the chosen swatch's check, bundle.css line 388; an open popover past its facet, line 268). Playwright
-// serialises the function into the page, so it holds everything it uses. No colour or font literal appears here: npm
-// run verify scans this file too.
+// on purpose (the chosen swatch's check, styles/components/swatch.css; an open popover past its facet,
+// styles/components/filter-bar.css). Playwright serialises the function into the page, so it holds everything it uses.
+// No colour or font literal appears here: npm run verify scans this file too.
 
 /**
- * The containers built to scroll sideways (bundle.css gives each `overflow-x: auto`): a technical table's wrap, the
- * category tabs' list below 1024px, the gallery's thumbnails and the composition's drawing.
+ * The containers built to scroll sideways (each component's stylesheet gives it `overflow-x: auto`): a technical
+ * table's wrap, the category tabs' list below 1024px, the gallery's thumbnails and the composition's drawing.
  */
 export const SIDEWAYS_SCROLLERS = [".ad-tablewrap", ".ad-tabs__list", ".ad-gallery__thumbs", ".ad-modules-wrap"].join(", ");
 
@@ -25,9 +25,9 @@ export interface WideBox {
 /**
  * Every box in the page that clips or scrolls what it holds (overflow-x other than visible) and holds content wider
  * than itself (scrollWidth > clientWidth), except: the containers built to scroll sideways (`scrollers`); a media frame
- * (.ad-media) whose image is zoomed, as a card's hover state zooms it (bundle.css line 344), since the frame clips the
- * zoom by design; and what the system hides visually (.ad-sr, and the skip link while it has no focus), a 1px box by
- * design. Inline boxes clip nothing.
+ * (.ad-media) whose image is zoomed, as a card's hover state zooms it (styles/components/collection-card.css), since
+ * the frame clips the zoom by design; and what the system hides visually (.ad-sr, and the skip link while it has no
+ * focus), a 1px box by design. Inline boxes clip nothing.
  */
 export function wideBoxes(scrollers: string): WideBox[] {
   function clipsWiderContent(element: Element): element is HTMLElement {

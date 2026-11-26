@@ -145,8 +145,8 @@ describe("check 3: where it does not look (round 17, R-51)", () => {
     const root = tempDir();
     write(root, "docs/history/round-17/punch-list.json", JSON.stringify({ quoted: `${HASH}857d72` }));
     write(root, "public/brands/maker.svg", `<svg><path fill="${HASH}c00d0d"/></svg>`);
-    write(root, "styles/site.css", `.a{color:${HASH}111111}`);
-    expect(checkHardcodedStyles(root).problems).toEqual([expect.stringMatching(/^styles\/site\.css:1 /u)]);
+    write(root, "styles/base.css", `.a{color:${HASH}111111}`);
+    expect(checkHardcodedStyles(root).problems).toEqual([expect.stringMatching(/^styles\/base\.css:1 /u)]);
   });
 
   // Round 17, wave 6: the makers' collected data is the makers' words as printed, a colour value among them (Mutina's
@@ -156,9 +156,9 @@ describe("check 3: where it does not look (round 17, R-51)", () => {
     write(root, "scraping/MUTINA/FACES-FIGURES/data/collected.json", JSON.stringify({ colours: [{ name: "Clay", hex: `${HASH}b0663c` }] }));
     write(root, "scraping/EUVAL/MATHERIA/raw/page.html", `<style>.x{color:${FN("rgb", "1, 2, 3")}}</style>`);
     write(root, "scraping/_logos/maker.svg", `<svg><path fill="${HASH}c00d0d"/></svg>`);
-    write(root, "styles/floor-bath/home.css", `.a{color:${HASH}2b2a27}`);
-    write(root, "styles/floor-bath/bridge.css", `.b{background:${FN("rgba", "0, 0, 0, .5")}}`);
-    expect(checkHardcodedStyles(root).problems).toEqual([expect.stringMatching(/^styles\/floor-bath\/bridge\.css:1 /u), expect.stringMatching(/^styles\/floor-bath\/home\.css:1 /u)]);
+    write(root, "styles/pages/home.css", `.a{color:${HASH}2b2a27}`);
+    write(root, "styles/pages/brands.css", `.b{background:${FN("rgba", "0, 0, 0, .5")}}`);
+    expect(checkHardcodedStyles(root).problems).toEqual([expect.stringMatching(/^styles\/pages\/brands\.css:1 /u), expect.stringMatching(/^styles\/pages\/home\.css:1 /u)]);
   });
 });
 
@@ -290,22 +290,22 @@ describe("check 3: the files git tracks", () => {
     write(root, "product-pages-drafts/faucets.html", `<style>.x{color:${HASH}6e6e6e}</style>`);
     write(root, "reference/page.html", `<style>.y{background:${FN("rgb", "1, 2, 3")}}</style>`);
     write(root, "notes/sample.css", `.z{color:${HASH}fff}`);
-    write(root, "styles/site.css", `.a{color:${HASH}111111}`);
-    git(root, "add", ".gitignore", "styles/site.css");
+    write(root, "styles/base.css", `.a{color:${HASH}111111}`);
+    git(root, "add", ".gitignore", "styles/base.css");
     return root;
   };
   const files = (root: string): readonly string[] => checkHardcodedStyles(root).problems.map((problem) => problem.split(":")[0] ?? "");
 
   it("leaves out every file git ignores, the evidence folders' pages among them, and finds the literal in a tracked file", () => {
     const root = checkout();
-    expect(files(root)).toEqual(["styles/site.css"]);
+    expect(files(root)).toEqual(["styles/base.css"]);
     expect(checkHardcodedStyles(root).summary).toMatch(/git/u);
   });
 
   it("finds a literal in a new file git would track, before it is added", () => {
     const root = checkout();
-    write(root, "styles/floor-bath/new.css", `.b{color:${HASH}222222}`);
-    expect([...files(root)].sort()).toEqual(["styles/floor-bath/new.css", "styles/site.css"]);
+    write(root, "styles/pages/new.css", `.b{color:${HASH}222222}`);
+    expect([...files(root)].sort()).toEqual(["styles/base.css", "styles/pages/new.css"]);
   });
 
   it("finds a literal in a tracked file even where an ignore rule would leave it out, and skips a tracked file no longer on disk", () => {
@@ -314,24 +314,24 @@ describe("check 3: the files git tracks", () => {
     write(root, "styles/gone.css", `.c{color:${HASH}333333}`);
     git(root, "add", "styles/gone.css");
     rmSync(join(root, "styles/gone.css"));
-    expect([...files(root)].sort()).toEqual(["notes/sample.css", "styles/site.css"]);
+    expect([...files(root)].sort()).toEqual(["notes/sample.css", "styles/base.css"]);
   });
 
   it("keeps its other rules within git's list: design-system/, docs/, public/brands/ and scraping/ are not read", () => {
     const root = checkout();
-    write(root, "design-system/site/tokens.css", `.d{color:${HASH}444444}`);
+    write(root, "design-system/floor-bath/vendor/css/site.css", `.d{color:${HASH}444444}`);
     write(root, "docs/notes.json", JSON.stringify({ quoted: `${HASH}555555` }));
     write(root, "public/brands/maker.svg", `<svg><path fill="${HASH}c00d0d"/></svg>`);
     write(root, "scraping/MAKER/LINE/data/collected.json", JSON.stringify({ hex: `${HASH}b0663c` }));
     git(root, "add", "--all");
-    expect(files(root)).toEqual(["styles/site.css"]);
+    expect(files(root)).toEqual(["styles/base.css"]);
   });
 
   it("outside a git checkout reads every file under the folder, by the same rules, and says so", () => {
     const root = tempDir();
     write(root, "product-pages-drafts/faucets.html", `<style>.x{color:${HASH}6e6e6e}</style>`);
-    write(root, "styles/site.css", `.a{color:${HASH}111111}`);
-    expect([...files(root)].sort()).toEqual(["product-pages-drafts/faucets.html", "styles/site.css"]);
+    write(root, "styles/base.css", `.a{color:${HASH}111111}`);
+    expect([...files(root)].sort()).toEqual(["product-pages-drafts/faucets.html", "styles/base.css"]);
     expect(checkHardcodedStyles(root).summary).toMatch(/not a git checkout/u);
   });
 });
@@ -344,12 +344,12 @@ describe("check 3: what is scanned", () => {
       writeFileSync(join(root, path), text);
     };
     const coloured = `<svg><path fill="${HASH}c00d0d"/></svg>`;
-    write("styles/site.css", `.a { color: ${HASH}fff; }`);
+    write("styles/base.css", `.a { color: ${HASH}fff; }`);
     write("public/icon.svg", coloured);
     write("public/brands/supplier.svg", coloured);
-    write("design-system/vendor/bundle.css", `.b { color: ${HASH}000; }`);
+    write("design-system/vendor/components/bundle.css", `.b { color: ${HASH}000; }`);
     const result = checkHardcodedStyles(root);
-    expect(result.problems.map((problem) => problem.split(":")[0]).sort()).toEqual(["public/icon.svg", "styles/site.css"]);
+    expect(result.problems.map((problem) => problem.split(":")[0]).sort()).toEqual(["public/icon.svg", "styles/base.css"]);
   });
 
   it("leaves out styles/tokens.css, the one token file, and finds a literal in every other sheet of styles/", () => {
@@ -367,15 +367,15 @@ describe("check 3: what is scanned", () => {
 });
 
 describe("build staleness", () => {
-  // Since step 1.5 the layout imports tokens.css and bundle.css from design-system/, beside the fonts of step 1.4.
+  // The build reads design-system/ too: the fonts (app/fonts.ts), the logo files and the gallery's demo data and images.
   it("names the build inputs newer than the build, design-system/ included, and nothing else", () => {
     const root = tempDir();
     const builtAt = Date.now();
     const files: Record<string, number> = {
       "app/[locale]/layout.tsx": builtAt - 60_000,
-      "styles/site.css": builtAt + 60_000,
-      "design-system/generated/tokens.css": builtAt + 60_000,
-      "design-system/vendor/components/bundle.css": builtAt + 60_000,
+      "styles/tokens.css": builtAt + 60_000,
+      "design-system/vendor/fonts/Manrope-400.woff2": builtAt + 60_000,
+      "design-system/generated/demo-assets.ts": builtAt + 60_000,
       "notes/readme.md": builtAt + 60_000,
     };
     for (const [path, mtime] of Object.entries(files)) {
@@ -385,9 +385,9 @@ describe("build staleness", () => {
       utimesSync(file, new Date(mtime), new Date(mtime));
     }
     expect(newerThan(root, builtAt).sort()).toEqual([
-      "design-system/generated/tokens.css",
-      "design-system/vendor/components/bundle.css",
-      "styles/site.css",
+      "design-system/generated/demo-assets.ts",
+      "design-system/vendor/fonts/Manrope-400.woff2",
+      "styles/tokens.css",
     ]);
   });
 });
