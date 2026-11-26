@@ -47,7 +47,7 @@ afterAll(() => {
   rmSync(site, { recursive: true, force: true });
 });
 
-describe("a round 12 photograph under review at the production stage", () => {
+describe("a photograph from a brand's site, under review at the production stage", () => {
   it("stands for no category and is credited on no category's page", async () => {
     expect(getStage()).toBe("production");
     expect(credits.every((credit) => credit.rights === "review")).toBe(true);

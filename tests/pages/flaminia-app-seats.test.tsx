@@ -95,7 +95,7 @@ describe("the two seats, as Flaminia prints them", () => {
     for (const slug of Object.values(SEATS)) for (const finish of record(slug).finishes as readonly { swatch: string | null }[]) expect(finish.swatch).toMatch(/^\/media\/ceramica-flaminia\/app\//u);
   });
 
-  it("name their own pages, read on 2026-11-22, and offer their three files on request", () => {
+  it("name their own pages, with the day they were read, and offer their three files on request", () => {
     expect(record(SEATS.QKCW07).sources).toEqual([{ label: "Ceramica Flaminia, website", file: null, url: "https://www.ceramicaflaminia.it/en/product/wc/copriwater-en/quick-app-2/", retrieved: "2026-11-22" }]);
     expect(record(SEATS.QKCW09).sources).toEqual([{ label: "Ceramica Flaminia, website", file: null, url: "https://www.ceramicaflaminia.it/en/product/wc/copriwater-en/quick-app-slim/", retrieved: "2026-11-22" }]);
     for (const slug of Object.values(SEATS)) {
@@ -108,7 +108,7 @@ describe("the two seats, as Flaminia prints them", () => {
     }
   });
 
-  it("show their product picture first, as their card, then each room photograph their pages tie to them, captioned by role (wave 8)", () => {
+  it("show their product picture first, as their card, then each room photograph their pages tie to them, captioned by role", () => {
     type Picture = { readonly src: string | null; readonly caption?: { readonly el: string; readonly en: string } };
     const items = (sidecar().products as { items: Readonly<Record<string, { captions?: Readonly<Record<string, unknown>> }>> }).items;
     for (const [code, slug] of Object.entries(SEATS)) {
@@ -129,7 +129,7 @@ describe("the two seats, as Flaminia prints them", () => {
     }
   });
 
-  it("cite their own data sheet for the facts it prints, the same as the catalogue's page (wave 8)", () => {
+  it("cite their own data sheet for the facts it prints, the same as the catalogue's page", () => {
     type Spec = { readonly label: string; readonly value: string; readonly sourceUrl?: string };
     type Product = { readonly code: string; readonly specs: readonly Spec[]; readonly documents: readonly { title: string; file: string | null }[] };
     const collected = JSON.parse(readFileSync(join(ROOT, "scraping", "FLAMINIA", "APP", "data", "collected.json"), "utf8")) as { products: readonly Product[] };
@@ -170,7 +170,7 @@ describe("the ties between the seats and the WCs", () => {
 });
 
 describe("the pages", () => {
-  it("list both seats on a WC's page as cards with their pictures, linking their pages, in both languages (wave 8)", async () => {
+  it("list both seats on a WC's page as cards with their pictures, linking their pages, in both languages", async () => {
     for (const locale of LOCALES) {
       const page = await route(ProductRoute({ params: Promise.resolve({ locale, product: "ceramica-flaminia-app-ap118" }) }), locale);
       const section = page.querySelector("#related");
@@ -183,7 +183,7 @@ describe("the pages", () => {
     }
   });
 
-  it("show each picture of a seat's gallery by its thumbnail, a room photograph with its caption under the stage, in both languages (wave 8)", async () => {
+  it("show each picture of a seat's gallery by its thumbnail, a room photograph with its caption under the stage, in both languages", async () => {
     type Picture = { readonly alt: { readonly el: string; readonly en: string }; readonly caption?: { readonly el: string; readonly en: string } };
     for (const slug of Object.values(SEATS)) {
       for (const locale of LOCALES) {

@@ -19,7 +19,7 @@ describe("productPageHref", () => {
     expect(productPageHref("Koreana Umber", "el")).toBeUndefined();
   });
 
-  it("has no page for a row that names no collection of the prototype", () => {
+  it("has no page for a row that names no collection of the site", () => {
     expect(productPageHref("Dave Cabinet Highline Basin", "el")).toBeUndefined();
     expect(productPageHref("", "el")).toBeUndefined();
   });
@@ -68,7 +68,7 @@ describe("withPageLinks", () => {
   });
 });
 
-describe("in English (round 17)", () => {
+describe("in English", () => {
   it("leads a row to the collection's English page, and the page's own collection to its range", () => {
     expect(productPageHref("Pierre Vive Morvan Noble", "en")).toBe("/en/collections/kronos-pierre-vive");
     expect(productPageHref("Crush · Nativa Aurum", "en")).toBe("/en/collections/kronos-crush");

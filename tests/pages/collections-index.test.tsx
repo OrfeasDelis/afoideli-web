@@ -133,7 +133,7 @@ describe("CollectionsView", () => {
   });
 });
 
-describe("the Collections index in English (round 17)", () => {
+describe("the Collections index in English", () => {
   it("has the same cards at their English addresses, its title, counts and facets in English", async () => {
     const entries = await loadCollectionEntries("en");
     expect(entries.map((entry) => entry.id)).toEqual((await loadCollectionEntries("el")).map((entry) => entry.id));

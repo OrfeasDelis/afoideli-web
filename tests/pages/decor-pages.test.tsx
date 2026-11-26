@@ -15,11 +15,11 @@ const OLD = ["vestige", "collage", "trace-mix", "papillon", "mosaico-35x15", "mo
 const table = redirectTable(redirectsIn(join(import.meta.dirname, "..", "..", "content")));
 
 describe("the Pierre Vive decors", () => {
-  it("have no demo page left", () => {
+  it("have no demo page", () => {
     for (const old of OLD) expect(demoProductPage(`pierre-vive-${old}`, "el")).toBeNull();
   });
 
-  it("lead from their old addresses, in both languages, to the record's products, which are served", async () => {
+  it("lead from their demo product addresses, in both languages, to the record's products, which are served", async () => {
     for (const old of OLD) {
       const el = table.lookup(`/products/pierre-vive-${old}`, "");
       const en = table.lookup(`/en/products/pierre-vive-${old}`, "");

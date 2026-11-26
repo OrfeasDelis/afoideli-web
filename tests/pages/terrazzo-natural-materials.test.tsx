@@ -119,7 +119,7 @@ describe("the category pages", () => {
     }
   });
 
-  it("answer Not found for a natural material that holds nothing (Επιφάνειες, until Beat is built) and for the empty tile look", async () => {
+  it("answer Not found for a natural material that holds nothing (Επιφάνειες, which no record is filed under) and for the empty tile look", async () => {
     await expect(NaturalMaterialsSubPage(params("el", "surfaces"))).rejects.toThrow("NEXT_HTTP_ERROR_FALLBACK;404");
     await expect(NaturalMaterialsSubPage(params("en", "terrazzo"))).rejects.toThrow("NEXT_HTTP_ERROR_FALLBACK;404");
     await expect(TileSubPage(params("el", "terrazzo"))).rejects.toThrow("NEXT_HTTP_ERROR_FALLBACK;404");
@@ -193,7 +193,7 @@ describe("the sitemap and the addresses", () => {
     expect(paths).not.toContain("/categories/tiles/terrazzo");
   });
 
-  it("redirects nothing: the tile look keeps its address for the tiles that will imitate terrazzo", () => {
+  it("redirects nothing: the tile look keeps its address for tiles that imitate terrazzo", () => {
     const redirects = JSON.parse(readFileSync(join(process.cwd(), "content", "site", "redirects.json"), "utf8")) as { redirects?: readonly { from: string }[] } | readonly { from: string }[];
     const list = Array.isArray(redirects) ? redirects : ((redirects as { redirects?: readonly { from: string }[] }).redirects ?? []);
     expect(list.filter((entry) => entry.from.includes("terrazzo"))).toEqual([]);

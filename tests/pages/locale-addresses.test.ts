@@ -17,7 +17,7 @@ import {
   tileSubHref,
 } from "@/components/pages/nav";
 
-describe("the prototype's pages", () => {
+describe("the site's own pages", () => {
   it("are Greek at the root and English under /en, a hash or query kept", () => {
     expect(pageHref("home", "el")).toBe("/");
     expect(pageHref("home", "en")).toBe("/en");
@@ -56,12 +56,12 @@ describe("a record's or a listing's address", () => {
     expect(compositionHref("scavolini-poetica", "scavolini-poetica-1", "en")).toBe("/en/collections/scavolini-poetica#scavolini-poetica-1");
   });
 
-  it("leads a demo collection that is a record now to the record's page, in the page's language", () => {
+  it("leads a demo collection that has a record to the record's page, in the page's language", () => {
     expect(collectionHref("kore", "en")).toBe("/en/collections/kronos-kore");
     expect(collectionHref("giant", "en")).toBe("/en/collections/kronos-giant");
   });
 
-  it("is the shared page, in the same language, where the prototype has none", () => {
+  it("is the shared page, in the same language, where the site has none", () => {
     expect(brandHref("inda", "en")).toBe("/en/soon");
     expect(categoryHref("nowhere", "en")).toBe("/en/soon");
     expect(subCategoryHref("taps", "fantini", "en")).toBe("/en/soon");
@@ -70,7 +70,7 @@ describe("a record's or a listing's address", () => {
 });
 
 describe("a search result's page", () => {
-  it("is in the page's language, and none for a name the prototype has no page for", () => {
+  it("is in the page's language, and none for a name the site has no page for", () => {
     // The records give Pierre Vive and SensiTerre their search entries; the demo dataset gives them none.
     expect(searchHref("Pierre Vive", "en")).toBeUndefined();
     expect(searchHref("Kore", "en")).toBe("/en/collections/kronos-kore");

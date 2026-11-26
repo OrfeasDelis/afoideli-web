@@ -32,7 +32,7 @@ async function productLinks(slug: string, locale: "el" | "en"): Promise<readonly
   }));
 }
 
-describe("a brand page's products link (the owner's «Name the link for what it opens»)", () => {
+describe("a brand page's products link", () => {
   it("reads the collection's name, the category's name or the Collections page's, as it opens, in both languages", async () => {
     const kinds = { collection: 0, category: 0, index: 0 };
     for (const locale of ["el", "en"] as const) {

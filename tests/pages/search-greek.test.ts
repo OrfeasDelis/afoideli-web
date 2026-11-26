@@ -32,7 +32,7 @@ const GREEK_KEYS: Readonly<Record<string, string>> = {
 /** Greek capitals that look like Latin ones, and the Latin twin a visitor types. */
 const LOOK_ALIKES: Readonly<Record<string, string>> = { Α: "A", Β: "B", Ε: "E", Ζ: "Z", Η: "H", Ι: "I", Κ: "K", Μ: "M", Ν: "N", Ο: "O", Ρ: "P", Τ: "T", Υ: "Y", Χ: "X" };
 
-describe("the review's everyday queries, on the site's own document", async () => {
+describe("everyday queries, on the site's own document", async () => {
   const document = await siteSearchDocument("el");
   const prepared = prepareSearch(document);
   const found = (query: string): readonly string[] => hrefs(findAll(prepared, query));

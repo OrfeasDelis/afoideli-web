@@ -23,7 +23,7 @@ describe("the brand list", () => {
     expect(new Set(BRANDS.map((brand) => brand.id)).size).toBe(BRANDS.length);
   });
 
-  test("has an address exactly for the brands whose page is served, in each language (round 17: read from the records)", async () => {
+  test("has an address exactly for the brands whose page is served, read from the records, in each language", async () => {
     expect(BRANDS.some((brand) => brand.hasPage)).toBe(false);
     const linked = await linkedBrands();
     expect(linked.filter((brand) => brand.hasPage).map((brand) => brand.id).sort()).toEqual([...WITH_PAGE].sort());

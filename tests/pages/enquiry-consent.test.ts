@@ -27,7 +27,7 @@ describe("consentWithoutLinks", () => {
 });
 
 describe("prototypeEnquiryFormProps", () => {
-  it("keeps every prop of the system's call and replaces only the consent line, with words", () => {
+  it("keeps every prop of the original design package's call and replaces only the consent line, with words", () => {
     const args = [{ lang: "el", type: "info", context: ["Flow"], title: "Το αίτημά σας" }];
 
     const props = prototypeEnquiryFormProps(args);
@@ -39,7 +39,7 @@ describe("prototypeEnquiryFormProps", () => {
   });
 });
 
-describe("the site's consent line from content (round 17, R-34)", () => {
+describe("the site's consent line from content", () => {
   const SENTENCE = "[Δοκιμή] Συμφωνώ να χρησιμοποιηθούν τα στοιχεία μου ({privacy}).";
   const PRIVACY = { href: "/privacy", label: "Πολιτική απορρήτου" };
 

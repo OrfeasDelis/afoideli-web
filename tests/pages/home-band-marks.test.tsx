@@ -55,7 +55,7 @@ async function bandOf(locale: "el" | "en"): Promise<readonly { readonly logo: st
   });
 }
 
-describe("Home's ink band (the owner's «Move it into the brand's record»)", () => {
+describe("Home's ink band", () => {
   it("writes by name every brand whose record says its mark cannot stand on ink, and draws every other brand's logo file", async () => {
     const offInk = new Set(brandRecords().filter((record) => record.logo?.onInk === false).map((record) => record.slug));
     const logos = brandLogos();

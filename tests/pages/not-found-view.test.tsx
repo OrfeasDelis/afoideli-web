@@ -39,7 +39,7 @@ describe("NotFoundView", () => {
   });
 });
 
-describe("in English (round 17)", () => {
+describe("in English", () => {
   it("Not found has one English h1 and its buttons lead to the English Home and categories", () => {
     renderClient(<NotFoundView assist={assist} />, { locale: "en" });
     expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent("Page not found");

@@ -44,7 +44,7 @@ describe.each(LOCALES)("the Collections index with nothing listed (%s)", (locale
     expect(text).not.toContain(words.site.collectionsPage.deck);
   });
 
-  it("is as it was with the records: their count, the deck, the filters and the cards", async () => {
+  it("with records to list, shows their count, the deck, the filters and the cards", async () => {
     const entries = await loadCollectionEntries(locale);
     const { container } = renderClient(<CollectionsView entries={entries} assist={assist} />, { locale });
     const text = shown(container);
@@ -77,7 +77,7 @@ describe.each(LOCALES)("the Showrooms index with no showroom (%s)", (locale) => 
     expect(container.querySelector(".fb-page-hero--no-kicker")).toBeNull();
   });
 
-  it("is as it was with the records: their count and the call to choose one", async () => {
+  it("with showrooms to list, shows their count and the call to choose one", async () => {
     const showrooms = (await listShowrooms(locale)).items;
     const { container } = renderClient(<ShowroomsView showrooms={showrooms} assist={assist} />, { locale });
     const text = shown(container);

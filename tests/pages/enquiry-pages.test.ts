@@ -18,7 +18,7 @@ describe("sitePage", () => {
     expect((await sitePage("/showrooms/kolonaki"))?.label).toBe("Κολωνάκι");
   });
 
-  it("says what a page is whatever its language, by its Greek address, so that an email lists each once (follow-up 2)", async () => {
+  it("says what a page is whatever its language, by its Greek address, so that an email lists each once", async () => {
     for (const path of ["/brands/effe", "/showrooms/kolonaki", "/collections/kronos-kore"]) {
       expect((await sitePage(path))?.key, path).toBe(path);
       expect((await sitePage(`/en${path}`))?.key, `/en${path}`).toBe(path);
@@ -45,7 +45,7 @@ describe("sitePage", () => {
     ["Octo X, values the data does not hold", "/collections/zucchetti-octo-x?fn=EVIL&g=x&m=y&f=z"],
     ["Octo X, a model of another group", "/en/collections/zucchetti-octo-x?fn=bidet&g=single-lever-bidet-mixer&m=ZOX564&f=xp21"],
     ["Octo X, a query that leaves the finish out", "/collections/zucchetti-octo-x?fn=bidet&g=single-lever-bidet-mixer&m=ZOX379"],
-  ])("names no selection for %s, rather than the configurator's defaults (follow-up 3)", async (_label, path) => {
+  ])("names no selection for %s, rather than the configurator's defaults", async (_label, path) => {
     expect(await sitePage(path)).toBeNull();
   });
 
@@ -58,7 +58,7 @@ describe("sitePage", () => {
   });
 });
 
-describe("a saved tile selection, named from the collection's own range data (round 17, wave 4)", () => {
+describe("a saved tile selection, named from the collection's own range data", () => {
   it("names the collection, the colour and the surface, with the size, thickness and code where the choice names one", async () => {
     expect(await sitePage("/collections/kronos-kore?col=kaolin&sur=natural")).toEqual({
       href: "/collections/kronos-kore?col=kaolin&sur=natural",
@@ -100,7 +100,7 @@ describe("a saved tile selection, named from the collection's own range data (ro
     expect(await sitePage(path)).toBeNull();
   });
 
-  it("still names a list saved before: the collection's address alone is the collection", async () => {
+  it("names the collection for its address alone, as a list saved without a selection holds it", async () => {
     expect((await sitePage("/collections/kronos-kore"))?.label).toBe("Kronos Kore");
   });
 });

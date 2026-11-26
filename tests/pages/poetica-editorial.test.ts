@@ -89,7 +89,7 @@ describe("photoWidth", () => {
   });
 });
 
-describe("the old kitchen addresses", () => {
+describe("a kitchen composition's addresses", () => {
   it("lead to the composition's place on the collection page", () => {
     expect(compositionHref("scavolini-poetica", "scavolini-poetica-3-1", "el")).toBe("/collections/scavolini-poetica#scavolini-poetica-3-1");
     expect(compositionHref("scavolini-poetica", "scavolini-poetica-3-1", "en")).toBe("/en/collections/scavolini-poetica#scavolini-poetica-3-1");

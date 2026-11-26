@@ -40,7 +40,7 @@ async function expectedLine(category: string): Promise<string> {
     .join(" · ");
 }
 
-describe("the brands on Home's category tiles (BR-04; wave 9, «Name those brands too»)", () => {
+describe("the brands on Home's category tiles", () => {
   it("name exactly the brands of the collections and the products of no collection each category lists, in the brand list's order, in both languages", async () => {
     for (const locale of ["el", "en"] as const) {
       for (const entry of await categoryEntries(locale)) expect(entry.line, `${entry.id} ${locale}`).toBe(await expectedLine(entry.id));

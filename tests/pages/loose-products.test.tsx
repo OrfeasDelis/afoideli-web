@@ -59,7 +59,7 @@ async function looseProducts(locale: Locale): Promise<readonly ProductCard[]> {
   return (await listProducts(locale)).items.filter((card) => card.collection === null);
 }
 
-describe("products that belong to no collection (BR-06)", () => {
+describe("products that belong to no collection", () => {
   it("name a category, each of them", async () => {
     const loose = await looseProducts("el");
     expect(loose.length).toBeGreaterThan(0);

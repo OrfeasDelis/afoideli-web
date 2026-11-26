@@ -32,7 +32,7 @@ import { getCollection } from "@/lib/content";
 
 const params = (product: string, locale: "el" | "en" = "el") => ({ params: Promise.resolve({ locale, product }) });
 
-describe("Octo X's old product address while its collection is not served", () => {
+describe("Octo X's product address while its collection is not served", () => {
   it("is one of the slugs the route knows, and the fixtures serve no such collection", async () => {
     expect((await generateStaticParams()).map((entry) => entry.product)).toContain(OCTO_X_COLLECTION);
     expect(await getCollection("el", OCTO_X_COLLECTION)).toBeNull();

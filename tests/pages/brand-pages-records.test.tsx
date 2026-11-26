@@ -64,7 +64,7 @@ async function recordProductPages(locale: Locale): Promise<ReadonlySet<string>> 
 const productCardPages = (container: HTMLElement): readonly string[] =>
   [...container.querySelectorAll('section[aria-labelledby^="brand-products"] .ad-card__name a')].map((link) => link.getAttribute("href") ?? "");
 
-describe("the brand pages in the review stage (RD-06, CN-07)", () => {
+describe("the brand pages in the review stage", () => {
   it("serves a page for every brand record, and for nothing else", async () => {
     expect(getStage()).toBe("review");
     expect([...(await brandPageSlugs())].sort()).toEqual([...(await listSlugs("brand"))].sort());

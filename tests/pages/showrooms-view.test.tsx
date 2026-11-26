@@ -113,7 +113,7 @@ describe("ShowroomPageView", () => {
   });
 });
 
-describe("the showroom pages in English (round 17)", () => {
+describe("the showroom pages in English", () => {
   it("word the index in English and lead to the English pages", () => {
     const { container } = renderClient(<ShowroomsView showrooms={rooms} assist={assist} />, { locale: "en" });
     expect(container.querySelector(".fb-page-hero .kicker")).toHaveTextContent("2 showrooms in Athens");

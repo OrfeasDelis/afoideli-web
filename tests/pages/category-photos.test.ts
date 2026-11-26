@@ -49,7 +49,7 @@ const POSITION = { mirrors: "50% 50%", enclosures: "60% 50%", radiators: "60% 42
 describe("credits.json", () => {
   // The owner cleared these photographs on his statement that the brands permit it, as for the makers' photographs.
   // Recorded as a record's cleared image names its source: the rights, then the source right after them.
-  it("has the six categories, each from a brand's collection, with rights cleared on the owner's statement of 2026-11-23", () => {
+  it("has the six categories, each from a brand's collection, with rights cleared on the owner's statement", () => {
     expect(credits.map((entry) => entry.id).sort()).toEqual([...WEB_IDS].sort());
     for (const entry of credits) {
       expect(entry.brand).not.toBe("");
@@ -66,7 +66,7 @@ describe("credits.json", () => {
     }
   });
 
-  it("names the brands and collections as the table of the round gives them", () => {
+  it("names the six photographs' brands and collections", () => {
     const named = Object.fromEntries(credits.map((entry) => [entry.id, `${entry.brand} · ${entry.collection}`]));
     expect(named).toEqual({
       mirrors: "Antonio Lupi · Circus",
@@ -124,7 +124,7 @@ describe("categoryEntries", () => {
     }
   }, 30_000);
 
-  it("shows a category that holds nothing with its round 12 photograph, its alternative text and crop position", async () => {
+  it("shows a category that holds nothing with its photograph from the brand's site, its alternative text and crop position", async () => {
     const entries = await categoryEntries("el");
     const empty = entries.filter((entry) => WEB_IDS.some((id) => id === entry.id));
     for (const entry of empty) {
@@ -136,7 +136,7 @@ describe("categoryEntries", () => {
     expect(entries.some((entry) => entry.image?.src.startsWith("/categories/") === true)).toBe(true);
   });
 
-  it("shows no photograph of the design system's demo and no round 12 photograph where a category holds records", async () => {
+  it("shows no photograph of the original design package's demo, and none from a brand's site where a category holds records", async () => {
     for (const locale of ["el", "en"] as const) {
       for (const entry of await categoryEntries(locale)) {
         const src = entry.image?.src ?? "";
@@ -147,7 +147,7 @@ describe("categoryEntries", () => {
   });
 });
 
-describe("the brands of the new categories", () => {
+describe("the brands of mirrors, enclosures, radiators and shading", () => {
   it("names Antonio Lupi, Inda, Tubes and Ceràmica Ferrés in their categories", () => {
     expect(CATEGORY_BRAND_LINES.mirrors).toBe("Antonio Lupi");
     expect(CATEGORY_BRAND_LINES.enclosures).toBe("Inda");
@@ -211,7 +211,7 @@ describe("the empty category page's credit", () => {
     if (line !== "") expect(container).toHaveTextContent(line);
   });
 
-  it("credits no round 12 photograph where the category's photograph is a record's (wave 8)", async () => {
+  it("credits no photograph from a brand's site where the category's photograph is a record's", async () => {
     const { held } = await creditedCategories();
     expect(held.length).toBeGreaterThan(0);
     for (const id of held) {
@@ -222,7 +222,7 @@ describe("the empty category page's credit", () => {
   });
 });
 
-describe("in English (round 17)", () => {
+describe("in English", () => {
   it("gives every category its English name and its photograph's English alternative text, at the English address", async () => {
     const entries = await categoryEntries("en");
     expect(entries.map((entry) => entry.id)).toEqual((await categoryEntries("el")).map((entry) => entry.id));

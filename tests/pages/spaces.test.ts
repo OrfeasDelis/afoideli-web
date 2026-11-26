@@ -15,7 +15,7 @@ const space = (id: string) => {
 };
 
 describe("the spaces", () => {
-  it("are four, in the user's order, with their Greek labels and their English ones (round 17)", () => {
+  it("are four, in the user's order, with their Greek labels and their English ones", () => {
     const el = siteTranslator("el", "site.spaces");
     const en = siteTranslator("en", "site.spaces");
     expect(SPACES.map((entry) => [entry.id, spaceLabel(entry, el)])).toEqual([

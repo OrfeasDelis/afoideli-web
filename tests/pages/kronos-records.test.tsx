@@ -132,7 +132,7 @@ describe("Crush", () => {
 });
 
 describe("the pages that list them", () => {
-  it("puts Kronos's records on its brand page, Pierre Vive among them since round 17, wave 3, each card at its record's address", async () => {
+  it("puts Kronos's records on its brand page, Pierre Vive among them, each card at its record's address", async () => {
     const { container } = renderClient((await BrandRecordView({ id: "kronos", locale: "el" })) as ReactElement);
     const section = container.querySelector('[aria-labelledby="brand-collections"]') as HTMLElement;
 
@@ -144,7 +144,7 @@ describe("the pages that list them", () => {
     expect(section).toHaveTextContent("6 χρώματα");
   });
 
-  it("lists them on Πλακάκια with the listing's filter values, and no card leads to an old demo address", async () => {
+  it("lists them on Πλακάκια with the listing's filter values, and no card leads to a demo collection's address", async () => {
     const items = await tileItems("el");
 
     expect(items.map(cardHref)).toEqual(await recordPages({ category: "tiles" }, "el"));
@@ -158,7 +158,7 @@ describe("the pages that list them", () => {
     expect((await tileItems("el", "bricklane")).map(cardHref)).toContain("/collections/kronos-kore");
   });
 
-  it("lists them in English at their English addresses, with the same filter values and counts in English (round 17)", async () => {
+  it("lists them in English at their English addresses, with the same filter values and counts in English", async () => {
     const items = await tileItems("en");
     expect(items.map(cardHref)).toEqual((await tileItems("el")).map((item) => `/en${cardHref(item)}`));
     expect(items.map(cardHref)).toContain("/en/collections/florim-glam-luxe");

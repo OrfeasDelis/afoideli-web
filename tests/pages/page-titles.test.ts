@@ -22,7 +22,7 @@ describe("siteTitle", () => {
     expect(title.template).toBe("%s · Afoi Deli");
   });
 
-  it("takes the site record's title template once it is written, and never placeholder copy (round 17, R-30)", () => {
+  it("takes the site record's title template once it is written, and never placeholder copy", () => {
     expect(siteTitle("Afoi Deli", "%s | Afoi Deli, Peristeri").template).toBe("%s | Afoi Deli, Peristeri");
     expect(siteTitle("Afoi Deli", "[PLACEHOLDER] %s · Όνομα του site μετά τον τίτλο της σελίδας").template).toBe("%s · Afoi Deli");
     expect(siteTitle("Afoi Deli", "").template).toBe("%s · Afoi Deli");
@@ -60,7 +60,7 @@ describe("titleMeta", () => {
 
 describe("the names of the pages built from the demo dataset", () => {
   // A product page's name is its view's (tests/pages/product-routing.test.tsx), for the demo products as for records.
-  it("are the category names the views show, the taxonomy's (round 17)", () => {
+  it("are the category names the views show, the taxonomy's", () => {
     expect(categoryTitle("sanitary", "el")).toBe("Είδη υγιεινής");
     expect(categoryTitle("not-a-category", "el")).toBeUndefined();
   });
@@ -78,7 +78,7 @@ describe("the names of the pages built from the demo dataset", () => {
   });
 });
 
-describe("the names in English (round 17)", () => {
+describe("the names in English", () => {
   it("name the category and sub pages in English, the brand and collection as the manufacturer writes them", () => {
     expect(categoryTitle("sanitary", "en")).toBe("Sanitary ware");
     expect(sanitarySubTitle("washbasins", "en")).toBe("Washbasins · Sanitary ware");
@@ -87,7 +87,7 @@ describe("the names in English (round 17)", () => {
   });
 });
 
-describe("a page's language versions (round 17)", () => {
+describe("a page's language versions", () => {
   it("names the page's own address as canonical, both languages and the Greek page as x-default", () => {
     expect(alternatesMeta("/brands/kronos", "el")).toEqual({
       canonical: "/brands/kronos",
@@ -111,7 +111,7 @@ describe("a page's language versions (round 17)", () => {
   });
 });
 
-describe("a page's description (round 17, R-30)", () => {
+describe("a page's description", () => {
   it("keeps sourced text as it is written, trimmed", () => {
     expect(cleanDescription("  Πλακάκια πορσελανάτα για δάπεδο και τοίχο.  ")).toBe("Πλακάκια πορσελανάτα για δάπεδο και τοίχο.");
   });

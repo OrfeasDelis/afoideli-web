@@ -48,7 +48,7 @@ afterEach(cleanup);
 const params = (collection: string) => ({ params: Promise.resolve({ locale: "el", collection }) });
 
 describe("the collection route", () => {
-  it("builds a page for every served collection record, the new record among them; the demo keeps none since round 17, wave 3", async () => {
+  it("builds a page for every served collection record, the new record among them; the demo has none", async () => {
     const slugs = (await generateStaticParams()).map((entry) => entry.collection);
 
     expect(slugs).toEqual([

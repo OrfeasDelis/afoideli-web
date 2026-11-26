@@ -89,15 +89,15 @@ describe("CreditsView", () => {
   });
 });
 
-describe("CreditsView and Terrazzo (round 17, wave 6)", () => {
-  it("credits no Terrazzo photograph, which no page shows since terrazzo moved under Natural materials", () => {
+describe("CreditsView and Terrazzo", () => {
+  it("credits no Terrazzo photograph, which no page shows: terrazzo is filed under Natural materials", () => {
     const { container } = renderClient(<CreditsView />);
     expect(container.querySelector("figure#terrazzo")).toBeNull();
     expect([...container.querySelectorAll("a")].map((link) => link.getAttribute("href")).filter((href) => href?.includes("terrazzo"))).toEqual([]);
   });
 });
 
-describe("CreditsView in English (round 17)", () => {
+describe("CreditsView in English", () => {
   it("has the same six entries, the page's words in English and each category's English page", () => {
     const { container } = renderClient(<CreditsView />, { locale: "en" });
 

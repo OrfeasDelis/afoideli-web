@@ -99,7 +99,7 @@ afterAll(() => {
 
 const hrefs = (container: HTMLElement): ReadonlySet<string> => new Set([...container.querySelectorAll("a")].map((link) => link.getAttribute("href") ?? ""));
 
-describe("products of no collection at the production stage (BR-06)", () => {
+describe("products of no collection at the production stage", () => {
   it("fill a category that has no published collection: Home's tile shows a published product's photograph, names their brand and leads to the page", async () => {
     expect(getStage()).toBe("production");
     expect((await listCollections("el", { category: chosen.category })).items).toEqual([]);

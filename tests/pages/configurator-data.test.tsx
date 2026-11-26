@@ -20,7 +20,7 @@ import { getProduct, listSlugs } from "@/lib/content";
 import type { ReactElement } from "react";
 import { renderClient } from "../behaviour/render-client.tsx";
 
-describe("the configurators' places (CN-11)", () => {
+describe("the configurators' places", () => {
   it("stand on the collections their data names, which are records, and on no other collection page", async () => {
     const slugs = await listSlugs("collection");
     expect(slugs).toContain(ITACA_COLLECTION);

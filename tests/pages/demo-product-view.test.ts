@@ -215,7 +215,7 @@ describe("the dataset's products", () => {
     return view;
   };
 
-  it("are the three models with a page, each at the address the listings link to; Pierre Vive's decors are its record's products since round 17, wave 3", () => {
+  it("are the three models with a page, each at the address the listings link to; Pierre Vive's decors are its record's products", () => {
     expect(DEMO_PRODUCT_SLUGS).toEqual(["dave-cabinet-highline", "dave-cabinet-backwall", "flow"]);
     for (const id of ["highline", "backwall", "flow"]) expect(DEMO_PRODUCT_SLUGS.map((slug) => page(slug).href)).toContain(modelHref(id, "el"));
     expect(demoProductPage("pierre-vive-vestige", "el")).toBeNull();
@@ -257,7 +257,7 @@ describe("the dataset's products", () => {
   });
 });
 
-describe("the demo products in English (round 17)", () => {
+describe("the demo products in English", () => {
   it("give the same product at its English address, with the English text the entry holds and the English labels", () => {
     const view = demoProductView(DECOR, place("pierre-vive-decor", { collection: PIERRE_VIVE }), "en");
     expect(view.type).toBe("Test decor");

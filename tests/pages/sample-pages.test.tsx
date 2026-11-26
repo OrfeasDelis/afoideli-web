@@ -103,7 +103,7 @@ describe("the three sample pages in the review stage", () => {
     }
   });
 
-  it("lends Home no photograph: the furniture's tile shows a record's photograph since wave 8 (CN-04, CN-07)", async () => {
+  it("lends Home no photograph: the furniture's tile shows a record's photograph", async () => {
     for (const locale of LOCALES) {
       const image = (await categoryEntries(locale)).find((entry) => entry.id === "furniture")?.image;
       expect(image?.src.startsWith("/media/"), locale).toBe(true);

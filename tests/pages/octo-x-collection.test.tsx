@@ -62,7 +62,7 @@ describe("Octo X's collection page", () => {
     expect(collectionPageHref(SLUG, "en")).toBe(`/en${PAGE}`);
   });
 
-  it("holds the configurator after the products, as Itaca's page does, in both languages (D-09)", async () => {
+  it("holds the configurator after the products, as Itaca's page does, in both languages", async () => {
     for (const [locale, title] of [["el", "Επιλέξτε μοντέλο και φινίρισμα"], ["en", null]] as const) {
       const page = (await CollectionRoute({ params: Promise.resolve({ locale, collection: SLUG }) })) as ReactElement;
       const { container } = renderClient(page, { locale });
@@ -93,7 +93,7 @@ describe("Octo X's collection page", () => {
   });
 });
 
-describe("Octo X's collection page in English (round 17)", () => {
+describe("Octo X's collection page in English", () => {
   it("is served at its English address, in English, its cards and its products' trails leading to it", async () => {
     const page = (await CollectionRoute({ params: Promise.resolve({ locale: "en", collection: SLUG }) })) as ReactElement;
     const { container } = renderClient(page, { locale: "en" });

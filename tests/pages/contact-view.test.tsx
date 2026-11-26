@@ -34,7 +34,7 @@ describe("ContactView", () => {
     expect(container).toHaveTextContent("δεν αποστέλλεται τίποτα");
   });
 
-  it("lists each showroom once (A-27): its name as the link to its page, then its address and its phones, and embeds no map", () => {
+  it("lists each showroom once: its name as the link to its page, then its address and its phones, and embeds no map", () => {
     const { container } = renderClient(<ContactView showrooms={rooms} company={{ email: "a@b.gr", web: "example.gr" }} />);
     const blocks = [...container.querySelectorAll("#showrooms .site-contactgroup")];
     expect(blocks.map((block) => block.querySelector("h3 a")?.getAttribute("href"))).toEqual(["/showrooms/peristeri", "/showrooms/kolonaki"]);

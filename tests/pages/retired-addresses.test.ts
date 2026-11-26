@@ -40,7 +40,7 @@ async function served(path: string): Promise<boolean> {
   return false;
 }
 
-describe("the retired addresses (CN-25)", () => {
+describe("the retired addresses", () => {
   it("are entries of redirects.json in both languages, each leading to a page the site serves in the same language", async () => {
     for (const { route, slug } of RETIRED) {
       for (const locale of LOCALES) {
@@ -53,7 +53,7 @@ describe("the retired addresses (CN-25)", () => {
     }
   });
 
-  it("are no longer redirected by a route: the collection and kitchen routes answer Not found", async () => {
+  it("are redirected by no route: the collection and kitchen routes answer Not found", async () => {
     for (const { route, slug } of RETIRED) {
       for (const locale of LOCALES) {
         const page = route === "collections" ? CollectionRoute({ params: Promise.resolve({ locale, collection: slug }) }) : KitchenRoute({ params: Promise.resolve({ locale, kitchen: slug }) });

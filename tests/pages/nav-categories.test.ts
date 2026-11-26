@@ -25,7 +25,7 @@ describe("the category list", () => {
 
   // By the owner's decision terrazzo is no entry of its own: real terrazzo is «Φυσικό terrazzo» under Natural
   // materials, and «Όψη terrazzo» stays a tile look for tiles that imitate it.
-  it("lists the taxonomy's categories alone, Terrazzo no longer an entry of its own, in both languages", () => {
+  it("lists the taxonomy's categories alone, with no Terrazzo entry of its own, in both languages", () => {
     for (const locale of LOCALES) {
       const entries = navCategories(locale);
       expect(entries.map((entry) => entry.id).filter((id) => !categoryIds().includes(id))).toEqual([]);
@@ -46,7 +46,7 @@ describe("the category list", () => {
 
   // Natural materials stands right after Πλακάκια, the surfaces together; Wall panels after Παρκέ, the other wall and
   // floor finish of wood.
-  it("places the new families where they read with the surfaces: Natural materials after Πλακάκια, Wall panels after Παρκέ", () => {
+  it("places Natural materials after Πλακάκια and Wall panels after Παρκέ, where they read with the surfaces", () => {
     const ids = navCategories("el").map((entry) => entry.id);
     expect(ids.slice(0, 2)).toEqual(["tiles", "natural-materials"]);
     expect(ids[ids.indexOf("parquet") + 1]).toBe("wall-panels");
@@ -95,7 +95,7 @@ describe("the category list", () => {
     expect(tiles("en")?.links).toContainEqual({ href: "/en/categories/tiles/terrazzo", label: "Terrazzo look" });
   });
 
-  it("puts Natural materials first in the column of the floors, above Παρκέ, where Terrazzo stood", () => {
+  it("puts Natural materials first in the column of the floors, above Παρκέ", () => {
     const column = productsPanelColumns("el").find((entries) => entries.some((group) => group.id === "parquet"));
     expect(column?.slice(0, 1).map((group) => group.id)).toEqual(["natural-materials"]);
     expect(column?.map((group) => group.id).indexOf("parquet")).toBeGreaterThan(0);
@@ -114,7 +114,7 @@ describe("the category list", () => {
     expect(labelInSentence("Wellness", "en")).toBe("wellness");
   });
 
-  it("lists Αξεσουάρ, the family the owner added (round 17), last, with its page, in the panel's bathroom column", () => {
+  it("lists Αξεσουάρ, the family the owner added, last, with its page, in the panel's bathroom column", () => {
     expect(navCategories("el").at(-1)).toEqual({ id: "accessories", label: "Αξεσουάρ", href: "/categories/accessories" });
     const column = productsPanelColumns("el").find((entries) => entries.some((group) => group.id === "sanitary"));
     expect(column?.map((group) => group.id)).toEqual(["sanitary", "furniture", "mirrors", "enclosures", "accessories"]);

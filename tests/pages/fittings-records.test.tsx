@@ -80,7 +80,7 @@ describe("Fantini Nostromo", () => {
 });
 
 describe("Zucchetti Octo X", () => {
-  it("groups its 31 products by use, a bath-shower mixer under both (S-04), the diverters and the wall valve, whose types name no use, with the rest", async () => {
+  it("groups its 31 products by use, a bath-shower mixer under both, the diverters and the wall valve, whose types name no use, with the rest", async () => {
     const container = await page("zucchetti-octo-x");
 
     expect(bands(container)).toEqual([

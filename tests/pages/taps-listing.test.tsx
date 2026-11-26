@@ -44,7 +44,7 @@ describe("the taps listing", () => {
     expect(hrefs.filter((href) => href === "#" || href === "/soon")).toEqual([]);
   });
 
-  it("is the same listing in English: the three cards, the count in English and every link to an English page (round 17)", async () => {
+  it("is the same listing in English: the three cards, the count in English and every link to an English page", async () => {
     const { container } = renderClient(await listing("en"), { locale: "en" });
     const row = container.querySelector('section[aria-labelledby="taps-collections"]');
     const pages = await recordPages({ category: "taps" }, "en");

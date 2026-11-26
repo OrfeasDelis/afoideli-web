@@ -30,7 +30,7 @@ afterEach(() => {
 });
 
 describe("the retired kitchen page", () => {
-  it("leads to the kitchens category, permanently, in each language, through redirects.json before the route (CN-25)", async () => {
+  it("leads to the kitchens category, permanently, in each language, through redirects.json before the route", async () => {
     const table = redirectTable(redirectsIn(join(process.cwd(), "content")));
     expect(table.lookup("/kitchens/kover-kitchen-outdoor", "")).toBe("/categories/kitchens");
     expect(table.lookup("/en/kitchens/kover-kitchen-outdoor", "")).toBe("/en/categories/kitchens");
@@ -38,7 +38,7 @@ describe("the retired kitchen page", () => {
     expect(await generateStaticParams()).not.toContainEqual({ kitchen: "kover-kitchen-outdoor" });
   });
 
-  it("still leads a composition to its place on Poetica's page, and anything else to Not found", async () => {
+  it("leads a composition to its place on Poetica's page, and anything else to Not found", async () => {
     await expect(visit("el", "scavolini-poetica-6")).rejects.toThrow("NEXT_REDIRECT;permanent;/collections/scavolini-poetica#scavolini-poetica-6");
     await expect(visit("en", "no-such-kitchen")).rejects.toThrow(/404/u);
   });

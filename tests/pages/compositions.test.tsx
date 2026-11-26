@@ -82,8 +82,8 @@ afterAll(() => {
 const params = <T extends Record<string, string>>(values: T) => ({ params: Promise.resolve(values) });
 const place = (product: Stored, locale: "el" | "en"): string => `${locale === "el" ? "" : "/en"}/collections/${product.collection}#${product.slug}`;
 
-describe("a kitchen composition (CN-11)", () => {
-  it("leads from its product address and its old kitchen address to its own collection's page", async () => {
+describe("a kitchen composition", () => {
+  it("leads from its product address and its /kitchens/ address to its own collection's page", async () => {
     expect(clones.length).toBeGreaterThan(0);
     for (const clone of clones) {
       for (const locale of ["el", "en"] as const) {

@@ -62,7 +62,7 @@ async function heldCategories(): Promise<ReadonlySet<string>> {
   return new Set([...presence.keys()].filter((id) => holds(presence.get(id))));
 }
 
-describe("Home's category tiles at the production stage (CN-04)", () => {
+describe("Home's category tiles at the production stage", () => {
   it("shows a category with published records with the photograph of its first published record", async () => {
     expect(getStage()).toBe("production");
     const held = await heldCategories();
@@ -78,7 +78,7 @@ describe("Home's category tiles at the production stage (CN-04)", () => {
     }
   }, 30_000);
 
-  it("shows a category that holds nothing with its round 12 photograph, its rights cleared, and credits it on its page, in both languages", async () => {
+  it("shows a category that holds nothing with its photograph from the brand's site, its rights cleared, and credits it on its page, in both languages", async () => {
     const held = await heldCategories();
     let shown = 0;
     for (const locale of ["el", "en"] as const) {
@@ -99,7 +99,7 @@ describe("Home's category tiles at the production stage (CN-04)", () => {
     expect(shown, "a category that holds nothing at this stage has a round 12 photograph").toBeGreaterThan(0);
   }, 30_000);
 
-  it("shows a category that holds published records with its own record's photograph, never its round 12 one", async () => {
+  it("shows a category that holds published records with its own record's photograph, never the one from the brand's site", async () => {
     const held = await heldCategories();
     const credited = credits.filter((credit) => held.has(credit.id));
     expect(credited.length, "a category with a round 12 photograph holds published records").toBeGreaterThan(0);
@@ -110,7 +110,7 @@ describe("Home's category tiles at the production stage (CN-04)", () => {
   }, 30_000);
 });
 
-describe("the brands on Home's category tiles at the production stage (BR-04; wave 9, «Name those brands too»)", () => {
+describe("the brands on Home's category tiles at the production stage", () => {
   it("name only the brands of the published collections and products of no collection each category lists, and none where it lists none", async () => {
     const brands = await linkedBrands();
     let bare = 0;

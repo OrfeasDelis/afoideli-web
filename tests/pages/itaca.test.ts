@@ -161,7 +161,7 @@ describe("Itaca summary", () => {
   });
 });
 
-describe("Itaca's selection read exactly, as an enquiry names it (follow-up 3 of the security re-check)", () => {
+describe("Itaca's selection read exactly, as an enquiry names it", () => {
   const queryOf = (href: string) => Object.fromEntries(new URL(href, "http://localhost").searchParams);
   /** Each washbasin the type, cabinet and width steps lead to. */
   const SHAPES: readonly Query[] = [
@@ -235,7 +235,7 @@ describe("Itaca's selection read exactly, as an enquiry names it (follow-up 3 of
   });
 });
 
-describe("Itaca in English (round 17)", () => {
+describe("Itaca in English", () => {
   const en = itacaData("en");
   const enText = { t: siteTranslator("en", "site.configurator"), onRequest: siteTranslator("en", "ds")("onRequest") };
 

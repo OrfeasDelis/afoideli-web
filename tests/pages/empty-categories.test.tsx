@@ -49,7 +49,7 @@ const subsOf = (category: string): readonly string[] => taxonomy("el").find((ent
 const heldSubs = (category: string): readonly string[] => subsOf(category).filter((sub) => holds(presence.get(category), sub));
 const emptySubs = (category: string): readonly string[] => subsOf(category).filter((sub) => !holds(presence.get(category), sub));
 
-describe("the catalogue today", () => {
+describe("the catalogue in content/", () => {
   it("has empty tile looks, an empty sanitary ware and empty main categories, so that every rule below is exercised", () => {
     expect(emptySubs("tiles").length).toBeGreaterThan(0);
     expect(heldSubs("tiles").length).toBeGreaterThan(0);

@@ -95,7 +95,7 @@ describe("the results page", () => {
     expect(container.querySelector(`.brand-directory a[href="${brand.href}"]`)).not.toBeNull();
   });
 
-  it("says so, in the system's words, when nothing is found, and leads to a visit", async () => {
+  it("says so, in the original design package's words, when nothing is found, and leads to a visit", async () => {
     const container = await page("el", "zzqqxxjj");
     expect(container.querySelectorAll("section .ad-grid")).toHaveLength(0);
     expect(container).toHaveTextContent("Κανένα αποτέλεσμα για «zzqqxxjj».");

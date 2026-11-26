@@ -64,7 +64,7 @@ describe("categoryCollections", () => {
 });
 
 describe("a category page with no listing of its own", () => {
-  it("lists the category's collection records, and no longer says nothing is listed", async () => {
+  it("lists the category's collection records, and does not say that nothing is listed", async () => {
     const { container } = await renderCategory("mirrors");
 
     expect([...container.querySelectorAll(".ad-grid--collections .ad-card__name a")].map((link) => link.getAttribute("href"))).toEqual(["/collections/brand-b-mirror"]);
@@ -80,7 +80,7 @@ describe("a category page with no listing of its own", () => {
   });
 });
 
-describe("the listings that used to name their collections in code", () => {
+describe("the taps and sanitary listings, read from the records", () => {
   it("Μπαταρίες shows the taps records the content layer serves, and counts them", async () => {
     const listing = await ProductListing({ category: "taps", locale: "el" });
     if (listing === null) throw new Error("the taps listing holds nothing");

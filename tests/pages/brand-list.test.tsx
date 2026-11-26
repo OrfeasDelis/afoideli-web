@@ -97,7 +97,7 @@ describe("an added brand's page", () => {
 });
 
 describe("Home's category tiles", () => {
-  it("name the brands of the collections a category lists and of its products of no collection, in the brand list's order (BR-04)", async () => {
+  it("name the brands of the collections a category lists and of its products of no collection, in the brand list's order", async () => {
     const entries = await categoryEntries("el");
     const list = await linkedBrands();
     for (const entry of entries) {

@@ -111,7 +111,7 @@ describe("the product route", () => {
     expect((await generateMetadata(params(slug))).title).toBe(name);
   });
 
-  it("leads Octo X's product address to the configurator on its collection page, with a permanent redirect (D-09)", async () => {
+  it("leads Octo X's product address to the configurator on its collection page, with a permanent redirect", async () => {
     await expect(ProductRoute(params("zucchetti-octo-x"))).rejects.toThrow(/^NEXT_REDIRECT;permanent;\/collections\/zucchetti-octo-x#configurator$/u);
   });
 
@@ -125,7 +125,7 @@ describe("the product route", () => {
 });
 
 describe("the draft product address", () => {
-  it("is gone: no route serves it and routes.ts no longer builds it", () => {
+  it("is served by no route, and routes.ts does not build it", () => {
     const site = join(process.cwd(), "app", "[locale]", "(site)");
 
     expect(existsSync(join(site, "draft"))).toBe(false);

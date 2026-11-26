@@ -55,7 +55,7 @@ async function resolved(page: ReactElement): Promise<ReactElement> {
 }
 
 describe("the brand route", () => {
-  it("builds a page for every brand record, each once, and for nothing else: no demo brand since round 17, wave 8", async () => {
+  it("builds a page for every brand record, each once, and for nothing else: no demo brand", async () => {
     const slugs = (await generateStaticParams()).map((entry) => entry.brand);
 
     // The demo dataset's two brands (Kronos, Florim) have no page of their own: their records' pages stand for them.
@@ -83,7 +83,7 @@ describe("the brand route", () => {
 });
 
 describe("a record's kicker", () => {
-  it("links the brand to the brand's page, which every brand record now has", async () => {
+  it("links the brand to the brand's page, which every brand record has", async () => {
     const page = (await CollectionRoute({ params: Promise.resolve({ locale: "el", collection: "brand-b-new-collection" }) })) as ReactElement;
     const { container } = renderClient(page);
 

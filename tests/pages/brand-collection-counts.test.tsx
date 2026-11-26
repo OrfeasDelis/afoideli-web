@@ -35,7 +35,7 @@ async function brandCards(slug: string, locale: "el" | "en"): Promise<readonly {
   }));
 }
 
-describe("a brand page's collection cards (the owner's «The same short counts as on the Collections page»)", () => {
+describe("a brand page's collection cards", () => {
   it("state the counts the Collections index states for each collection, in both languages", async () => {
     let compared = 0;
     for (const locale of ["el", "en"] as const) {

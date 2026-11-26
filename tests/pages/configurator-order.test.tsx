@@ -45,7 +45,7 @@ describe("the configurators' reading order", () => {
     expectOrder(container);
   });
 
-  it("keeps the order in English, with the English headings (round 17)", () => {
+  it("keeps the order in English, with the English headings", () => {
     const octo = renderClient(<OctoXConfigurator data={octoXData("en")} path={`/en${OCTO_PATH}`} enquiryHref="#enquiry" />, { locale: "en" });
     expectOrder(octo.container, "Documents");
     cleanup();

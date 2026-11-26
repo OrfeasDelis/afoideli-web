@@ -27,7 +27,7 @@ const PHONE_SLOT = "calc(50vw - 27px)";
 const clauses = (sizes: string): readonly string[] => sizes.split(/,\s*(?![^()]*\))/).map((clause) => clause.trim());
 
 describe("a listing card's picture", () => {
-  it("is fetched for half a phone's column below 600px, and for the slots it had from 600px", () => {
+  it("is fetched for half a phone's column below 600px, and for a three-across card's slots from 600px", () => {
     const listing = clauses(SIZES_CARD_LISTING);
     expect(listing.at(-1)).toBe(PHONE_SLOT);
     expect(listing.slice(0, -1)).toEqual(clauses(SIZES_CARD_THREE).slice(0, -1));

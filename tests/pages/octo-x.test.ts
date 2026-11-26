@@ -61,7 +61,7 @@ describe("Octo X configurations", () => {
   });
 });
 
-describe("Octo X's selection read exactly, as an enquiry names it (follow-up 3 of the security re-check)", () => {
+describe("Octo X's selection read exactly, as an enquiry names it", () => {
   const queryOf = (href: string) => Object.fromEntries(new URL(href, "http://localhost").searchParams);
 
   test("every model in every finish the data holds reads back as itself from its address, in either language's page", () => {
@@ -140,7 +140,7 @@ describe("Octo X steps and summary", () => {
   });
 });
 
-describe("Octo X in English (round 17)", () => {
+describe("Octo X in English", () => {
   const en = octoXData("en");
   const enText = { t: siteTranslator("en", "site.configurator"), onRequest: siteTranslator("en", "ds")("onRequest") };
 
