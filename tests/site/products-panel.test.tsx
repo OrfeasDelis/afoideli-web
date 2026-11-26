@@ -70,7 +70,7 @@ describe("the products panel with previews", () => {
     expect(within(caption(container)).getByRole("link", { name: /Δείτε την κατηγορία/ })).toHaveAttribute("href", "/tiles/terrazzo");
   });
 
-  it("is the system's panel, with no preview, when it is given none", () => {
+  it("is the original design package's panel, with no preview, when it is given none", () => {
     const container = renderPanel(false);
     expect(container.querySelector(".site-mega")).toBeNull();
     expect(container.querySelectorAll(".ad-mega__group")).toHaveLength(2);

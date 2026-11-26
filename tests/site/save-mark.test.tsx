@@ -60,7 +60,7 @@ describe("the card save toggle inside SaveMarkProvider", () => {
 });
 
 describe("the card save toggle outside the provider", () => {
-  it("keeps the system's two icons", () => {
+  it("keeps the original design package's two icons", () => {
     const { container } = renderClient(<SaveToggle item={KORE} />);
     const toggle = container.querySelector("button");
     expect(toggle).not.toHaveClass("site-savebtn");

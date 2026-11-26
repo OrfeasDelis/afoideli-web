@@ -58,7 +58,7 @@ describe("the enquiry", () => {
     expect(requests).toEqual([]);
   });
 
-  it("notes in the register where messages replace the system's own words", () => {
+  it("notes in the register where messages replace the original design package's own words", () => {
     expect(register.visit.replacement).toEqual({ el: "Κλείστε ραντεβού", en: "Book a visit" });
     expect(register.request.replacement).toEqual({ el: "Αίτημα", en: "Enquiry" });
     expect(register.availability.replacement.en).toBe("Availability is confirmed with your enquiry.");

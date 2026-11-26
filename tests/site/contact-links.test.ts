@@ -5,7 +5,7 @@ import { describe, expect, it } from "vitest";
 import { emailLink, phoneLink } from "@/components/site/contact-links";
 
 describe("phoneLink", () => {
-  it("keeps the phone as written and calls +30 and its digits, as the system's templates do", () => {
+  it("keeps the phone as written and calls +30 and its digits, as the original design package's templates do", () => {
     expect(phoneLink("210 5746 000")).toEqual({ href: "tel:+302105746000", label: "210 5746 000" });
   });
 

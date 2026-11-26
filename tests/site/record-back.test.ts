@@ -12,7 +12,7 @@ describe("recordBack", () => {
     expect(recordBack("accessories", "el")).toEqual({ href: "/categories/accessories", label: "Αξεσουάρ" });
   });
 
-  it("leads an English page to the English category page, named in English (round 17)", () => {
+  it("leads an English page to the English category page, named in English", () => {
     expect(recordBack("taps", "en")).toEqual({ href: "/en/categories/taps", label: "Taps" });
     expect(recordBack("kitchens", "en")).toEqual({ href: "/en/categories/kitchens", label: categoryLabel("kitchens", "en") });
   });
