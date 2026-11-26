@@ -1,14 +1,14 @@
-// The system's header, tpl.header in bundle.js (SiteHeader README; bundle.css section "header"): a skip link to #main
-// as the first focusable element, then the bar: the logo linking home, the main navigation, and the tools (search,
-// EL / EN, the saved list with its count, and the menu button below 1024px, where the navigation moves into MobileNav).
-// The current section carries the 2px rule under its label through aria-current="page"; on a page outside the
-// navigation, such as Home, none does. The header is not sticky.
+// SiteHeader: the original design package's header (tpl.header in design-system/vendor/components/bundle.js). Only the
+// component gallery (/ds-preview) draws it: the site's header is components/shell/Header. A skip link to #main as the
+// first focusable element, then the bar: the logo linking home, the main navigation, and the tools (search, EL / EN,
+// the saved list with its count, and the menu button below 1024px, where the navigation moves into MobileNav). The
+// current section carries the 2px rule under its label through aria-current="page"; on a page outside the navigation,
+// such as Home, none does. This header is not sticky.
 //
-// Everything comes from the view (SITE_PLAN.md 1.2 and 3.9): the sections in order, the current one, the home address,
-// this page's address in each language, and the ids of the drawers the tools open, which the drawers register under
-// (components/ui/Drawer). The site's six sections are links; a section with a panel is the system's «Προϊόντα» with its
-// products panel, which the site does not render. The header is a server component; its tools, and the panel when
-// there is one, are client parts (HeaderButtons, HeaderPanels).
+// Everything comes from the view: the sections in order, the current one, the home address, this page's address in
+// each language, and the ids of the drawers the tools open, which the drawers register under (components/ui/Drawer).
+// A section with a panel is the original's «Προϊόντα» with its products panel. The header is a server component; its
+// tools, and the panel when there is one, are client parts (HeaderButtons, HeaderPanels).
 import Link from "next/link";
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
@@ -23,7 +23,7 @@ export interface SiteHeaderProps {
   readonly homeHref: string;
   /** The sections of the main navigation, in order (Site.navigation.header). */
   readonly sections: readonly HeaderSection[];
-  /** The id of the section the page belongs to (SITE_PLAN.md 1.2, «Shown as current on»); none on Home. */
+  /** The id of the section the page belongs to; none on Home. */
   readonly current?: string;
   /** This page's address in each language (switchLocalePath). */
   readonly languages: LanguageHrefs;
@@ -34,8 +34,9 @@ export interface SiteHeaderProps {
   /** The id of the saved list's drawer. */
   readonly listId?: string;
   /**
-   * Site-level addition (round 12): a second logo link beside the first, with the paper lockup and the class site-header__logo-inverse,
-   * which styles/site.css shows only where the header lies over a photograph. Without it the markup is the system's.
+   * An addition to the original: a second logo link beside the first, with the paper lockup and the class
+   * site-header__logo-inverse, meant to show only where the header lies over a photograph. Without it the markup is the
+   * original's.
    */
   readonly inverseLogo?: boolean;
 }

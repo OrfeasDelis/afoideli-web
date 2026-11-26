@@ -1,11 +1,11 @@
 "use client";
-// The system's products panel, tpl.megaMenu in bundle.js (SiteHeader README, Anatomy 4; bundle.css .ad-mega): under the
-// header, every category with its sub-categories in four columns, then «Όλα τα προϊόντα» and «Όλα τα brands» as arrow
-// links. It is a popover: `hidden` until its button in the navigation opens it (HeaderPanels).
+// The original header's products panel (tpl.megaMenu in design-system/vendor/components/bundle.js): under the header,
+// every category with its sub-categories in four columns, then «Όλα τα προϊόντα» and «Όλα τα brands» as arrow links. It
+// is a popover: `hidden` until its button in the navigation opens it (HeaderPanels).
 //
-// A prototype extension (DECISIONS.md, round 7): given `previews`, a fifth column shows a photograph of the category being
-// hovered or focused, with the brands the business carries there and a link to it, and the category's title is underlined
-// while it shows. The photograph changes with a short fade. Given none, the panel is the system's, with no image.
+// An addition to the original: given `previews`, a fifth column shows a photograph of the category being hovered or
+// focused, with the brands the business carries there and a link to it, and the category's title is underlined while
+// it shows. The photograph changes with a short fade. Given none, the panel is the original's, with no image.
 import Link from "next/link";
 import { useTranslations } from "next-intl";
 import { useState, type ReactElement, type Ref } from "react";

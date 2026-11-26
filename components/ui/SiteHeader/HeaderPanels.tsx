@@ -1,9 +1,10 @@
 "use client";
-// The products panel's behaviour (SiteHeader README; the keyboard table of 30-accessibility.md: a disclosure button
-// with aria-expanded; Escape or a click outside closes it and returns focus to «Προϊόντα»). The button sits in the
-// navigation inside the header's bar and the panel after the bar, as tpl.header writes them, so one client part holds
-// the 1.8 usePopoverGroup for both: HeaderPanels wraps the bar, which the server renders, and renders the panels after
-// it; each PanelButton in the navigation reads the group from it. Only a header with a panel section has one.
+// The products panel's behaviour, as the keyboard table of design-system/vendor/30-accessibility.md describes it: a
+// disclosure button with aria-expanded; Escape or a click outside closes it and returns focus to «Προϊόντα». The button
+// sits in the navigation inside the header's bar and the panel after the bar, as the original tpl.header writes them,
+// so one client part holds the usePopoverGroup for both: HeaderPanels wraps the bar, which the server renders, and
+// renders the panels after it; each PanelButton in the navigation reads the group from it. Only a header with a panel
+// section has one.
 import { createContext, useContext, type ReactElement, type ReactNode } from "react";
 import { usePopoverGroup, type PopoverGroup } from "@/components/ui/behaviour";
 import { Icon } from "@/components/ui/Icon";
@@ -38,7 +39,7 @@ export interface PanelButtonProps {
   readonly current: boolean;
 }
 
-/** A section's disclosure button in the navigation, with the chevron that bundle.css turns while it is open. */
+/** A section's disclosure button in the navigation, with the chevron that the stylesheet turns while it is open. */
 export function PanelButton({ id, label, current }: PanelButtonProps): ReactElement {
   const group = useContext(PanelsContext);
   if (group === null) throw new Error(`The header section "${id}" has a panel, and renders only inside HeaderPanels`);

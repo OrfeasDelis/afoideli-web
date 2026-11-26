@@ -1,11 +1,11 @@
 "use client";
-// The header's tools that open drawers (tpl.header in bundle.js; SiteHeader README, Anatomy 3): the search button, the
-// saved-list button with its count, and the menu button below 1024px (bundle.css shows .ad-header__menu only there).
-// Each names the id of the drawer it opens (components/ui/Drawer), as the template names them in data-ad-open-drawer. The
+// SiteHeader's tools that open drawers, as the original tpl.header writes them: the search button, the saved-list
+// button with its count, and the menu button below 1024px (the stylesheet shows .ad-header__menu only there). Each
+// names the id of the drawer it opens (components/ui/Drawer), as the template names them in data-ad-open-drawer. The
 // search button is disabled when the header names no search drawer, as the template writes it; the menu button's
-// aria-expanded follows its drawer, as bundle.js's openDrawer and closeDrawer set it. The count is the saved list's
-// (Shortlist README: "the count updates everywhere"): 0 on the server and through hydration, then what the list holds,
-// as data-count, which bundle.css hides at 0.
+// aria-expanded follows its drawer, as the original's openDrawer and closeDrawer set it. The count is the saved
+// list's, which updates everywhere: 0 on the server and through hydration, then what the list holds, as data-count,
+// which the stylesheet hides at 0.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { useSavedList } from "@/components/ui/behaviour";
