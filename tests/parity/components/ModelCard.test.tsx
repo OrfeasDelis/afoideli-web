@@ -1,12 +1,12 @@
-// Step 1.7: ModelCard against tpl.modelCard, in both languages: the cards the preview and the proof pages write (a
-// bathroom model in context, models with a finish note, a decor inside its collection, a drawing contained on stone,
-// hover, an availability status line, a missing image with a long Greek name), then a model with a programme and a
-// collection, an isolated product without alt text, the site's availability sentence as the status line, facts with a
-// status, and characters the template escapes. Then the preview's own cells, which are Greek only: in English its
-// composed save label cannot be read through the register, and the fixtures above make the same calls in both
-// languages. This is the card's first markup, as the server renders it: since step 1.9 its save toggle reads the saved
-// list after the page loads, so the saved card is compared after a click in tests/behaviour/card-save.test.tsx. No
-// colour or font literal appears here: npm run verify scans this file too.
+// ModelCard (components/ui/ModelCard) against the original's tpl.modelCard, in both languages: the cards the preview
+// and the proof pages write (a bathroom model in context, models with a finish note, a decor inside its collection, a
+// drawing contained on stone, hover, an availability status line, a missing image with a long Greek name), then a
+// model with a programme and a collection, an isolated product without alt text, the site's availability sentence as
+// the status line, facts with a status, and characters the template escapes. Then the preview's own cells, which are
+// Greek only: in English its composed save label cannot be read through the register, and the fixtures above make the
+// same calls in both languages. This is the card's first markup, as the server renders it: its save toggle reads the
+// saved list after the page loads, so the saved card is compared after a click in tests/behaviour/card-save.test.tsx.
+// No colour or font literal appears here: npm run verify scans this file too.
 import { describe, expect, it } from "vitest";
 import * as z from "zod";
 import { ModelCard } from "@/components/ui/ModelCard";
@@ -70,7 +70,7 @@ function stress(lang: Lang): readonly TemplateCall[] {
   ];
 }
 
-/** The preview's status sentence for unknown availability: the preview's own copy, not a string of the system's. */
+/** The preview's status sentence for unknown availability: the preview's own copy, not a dictionary string. */
 const PREVIEW_STATUS = "Διαθεσιμότητα: επιβεβαίωση κατόπιν ερωτήματος";
 
 interface PreviewCase {

@@ -1,12 +1,13 @@
-// Step 1.9: InfoPanel's first markup against tpl.infoPanel, in both languages: identity (brand, the model's name as h1,
-// programme and function, the summary with the template's own inline spacing), the features as a check list, the finish
-// group with its legend repeating the choice, the actions (the primary «Ζητήστε πληροφορίες για Highline», the text save
-// button unsaved, the visit link) and the availability note in the brand book's words (messages/register.json,
-// availability). Then a model without programme, without features, with more of them, an unavailable finish and a long
-// Greek name; the primary action as a link to the enquiry form (SITE_PLAN.md 3.9); and the InfoPanel preview's Greek and
-// English panels. SITE_PLAN.md 3.4: the site reuses the panel's parts rather than the panel. Choosing a finish and saving
-// are compared with the system's behaviour in tests/behaviour/info-panel.test.tsx. No colour or font literal appears
-// here: npm run verify scans this file too.
+// InfoPanel's first markup (components/ui/InfoPanel) against the original's tpl.infoPanel, in both languages:
+// identity (brand, the model's name as h1, programme and function, the summary with the template's own inline
+// spacing), the features as a check list, the finish group with its legend repeating the choice, the actions (the
+// primary «Ζητήστε πληροφορίες για Highline», the text save button unsaved, the visit link) and the availability note
+// in the brand book's words (messages/register.json, availability). Then a model without programme, without features,
+// with more of them, an unavailable finish and a long Greek name; the primary action as a link to the enquiry form;
+// and the InfoPanel preview's Greek and English panels. The site's pages reuse the panel's parts rather than the
+// panel, which only the component gallery draws. Choosing a finish and saving are compared with the original's
+// behaviour in tests/behaviour/info-panel.test.tsx. No colour or font literal appears here: npm run verify scans this
+// file too.
 import { JSDOM } from "jsdom";
 import { describe, expect, it } from "vitest";
 import { InfoPanel } from "@/components/ui/InfoPanel";
@@ -82,8 +83,8 @@ describe.each(LANGS)("InfoPanel in %s", (lang) => {
     expect(primary?.textContent).toMatch(new RegExp(`${highline.name}$`));
   });
 
-  // A preview's option (SITE_PLAN.md 4.7): on a page whose h1 is its own, the name is a paragraph styled as the h1, so
-  // that the page keeps one h1 (CLAUDE.md, section 3), as the MobileNav preview's phones write their page title.
+  // A preview's option: on a page whose h1 is its own, the name is a paragraph styled as the h1, so that the page keeps
+  // its one h1, as the MobileNav preview's phones write their page title.
   it("names the model in a paragraph styled as the h1 when a preview asks, and changes nothing else", () => {
     const props = infoPanelProps(fixtureArgs("infoPanel", lang, "Dave Cabinet Highline"));
     const asHeading = renderReact(<InfoPanel {...props} />, { locale: lang });

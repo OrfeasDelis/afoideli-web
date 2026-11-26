@@ -1,14 +1,15 @@
-// Step 1.9: FilterBar's first markup, as the server renders it and hydration finds it, against the system's in both
-// languages. The system's filters are bindFilters' behaviour over tpl.filterBar's markup, and bindFilters writes the
-// result count, each option's count, the numbers on «Εμφάνιση» and the hidden clear buttons as the page loads: a visitor
-// never sees the template without them. The server knows the listing, so FilterBar writes them at once, and the
-// reference is the system's listing after AfoiDeli.init (props/filter-bar.ts), which is proven here to be the FilterBar
-// preview's own listing in Greek. FilterBar renders the listing's parts in the system's order: the bar, the list head,
-// the sheet, the grid of the cards it is given, the empty state. Two site differences, each named where it is made: the
-// empty state has no paragraph until the client confirms the system's text, and a facet is offered only when the
-// listing holds two of its values (SITE_PLAN.md 3.3), where tpl.filterBar renders whatever facets it is given. Its
-// behaviour is compared in tests/behaviour/filter-bar.test.tsx. No colour or font literal appears here: npm run verify
-// scans this file too.
+// FilterBar's first markup (components/ui/FilterBar), as the server renders it and hydration finds it, against the
+// original design package's in both languages. The original's filters are bindFilters' behaviour over tpl.filterBar's
+// markup, and bindFilters writes the result count, each option's count, the numbers on «Εμφάνιση» and the hidden clear
+// buttons as the page loads: a visitor never sees the template without them. The server knows the listing, so
+// FilterBar writes them at once, and the reference is the original's listing after AfoiDeli.init
+// (tests/parity/props/filter-bar.ts), which is proven here to be the FilterBar preview's own listing in Greek.
+// FilterBar renders the listing's parts in the original's order: the bar, the list head, the sheet, the grid of the
+// cards it is given, the empty state. Two site differences, each named where it is made: the empty state has no
+// paragraph until the owner confirms the original's text, and a facet is offered only when the listing holds two of
+// its values, as the content rules ask, where tpl.filterBar renders whatever facets it is given. Its behaviour is
+// compared in tests/behaviour/filter-bar.test.tsx. No colour or font literal appears here: npm run verify scans this
+// file too.
 import { JSDOM } from "jsdom";
 import { describe, expect, it } from "vitest";
 import { FilterBar, type FilterBarProps, type FilterFacet } from "@/components/ui/FilterBar";
@@ -48,7 +49,7 @@ describe.each(LANGS)("FilterBar in %s", (lang) => {
 
   it.each(TEMPLATE_FIXTURES.filterSheet(lang))("holds tpl.filterSheet's sheet with its counts written: $label", ({ args }) => {
     const { facets, inlineSheet, sheetOpen } = filterBarConfig(args);
-    // The fixtures name their sheet ("sheet-open"). It is given an id of the system's generated form instead, because
+    // The fixtures name their sheet ("sheet-open"). It is given an id of the original's generated form instead, because
     // FilterBar's sheet has a generated one and generated ids compare by what they link (markup.ts).
     const system = mountedListing(lang, { facets, inlineSheet, sheetOpen, sheetOnly: "sheet-1" }, [], part(".ad-drawer"));
     const react = part(".ad-drawer")(JSDOM.fragment(render({ ...listingProps(lang, facetsOf(facets)), inlineSheet, sheetOpen }, lang)));

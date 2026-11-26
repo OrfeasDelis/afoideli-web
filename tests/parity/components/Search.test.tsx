@@ -1,12 +1,13 @@
-// Step 1.9: the search panel and the search drawer against tpl.searchPanel and tpl.searchDrawer, in both languages, as
-// a page shows them once the system's search behaviour has run (bindSearch fills the results when the field holds a
-// query): the same field, results, groups, underlined match and polite count. Both sides search the same data, the
-// system's index on the groups the site has (brands, collections, products: tests/components/search/system-search.ts).
-// The site's differences are made to the system's markup by named helpers (site-markup.ts): no placeholder and no
-// hint until the client confirms them, and thumbnails through next/image. The Search preview's brand and no-result
-// cells are compared too; its «πετρα» cell also finds a category, which the site's index never holds, and its loading
-// cell is for a remote search, which the site does not have. Typing, keys and Escape are compared in
-// tests/behaviour/search.test.tsx. No colour or font literal appears here: npm run verify scans this file too.
+// The search panel and the search drawer (components/ui/Search) against the original's tpl.searchPanel and
+// tpl.searchDrawer, in both languages, as a page shows them once the original's search behaviour has run (bindSearch
+// fills the results when the field holds a query): the same field, results, groups, underlined match and polite
+// count. Both sides search the same data, the original's index on the groups the site has (brands, collections,
+// products: tests/components/search/system-search.ts). The site's differences are made to the original's markup by
+// named helpers (site-markup.ts): no placeholder and no hint until the owner confirms them, and thumbnails through
+// next/image. The Search preview's brand and no-result cells are compared too; its «πετρα» cell also finds a
+// category, which the site's index never holds, and its loading cell is for a remote search, which the site does not
+// have. Typing, keys and Escape are compared in tests/behaviour/search.test.tsx. No colour or font literal appears
+// here: npm run verify scans this file too.
 import { readFileSync } from "node:fs";
 import { JSDOM } from "jsdom";
 import { describe, expect, it } from "vitest";
@@ -37,19 +38,19 @@ import { ADVISER_HREF, searchDrawerProps, searchPanelProps } from "@/components/
 
 const QueryOption = z.tuple([z.object({ query: z.string().optional() })]);
 
-/** The template's options object, which the system's own window renders. */
+/** The template's options object, which the original's own window renders. */
 function optionsOf(args: readonly unknown[]): object {
   const [options] = args;
   if (typeof options !== "object" || options === null) throw new Error("The fixture gives the template no options");
   return options;
 }
 
-/** Whether the fixture's field holds a query, so that the system's search shows results rather than its hint. */
+/** Whether the fixture's field holds a query, so that the original's search shows results rather than its hint. */
 function hasQuery(args: readonly unknown[]): boolean {
   return (QueryOption.parse(args)[0].query ?? "").trim() !== "";
 }
 
-/** The system's markup once bindSearch has run on it, as a page shows it. */
+/** The original's markup once bindSearch has run on it, as a page shows it. */
 function systemOnPage(lang: Lang, markup: (render: SystemRender) => string, read: "panel" | "html"): string {
   const page = mountSystemSearch(lang, markup);
   try {

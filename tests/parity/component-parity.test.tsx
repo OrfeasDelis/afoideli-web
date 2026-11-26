@@ -1,9 +1,9 @@
-// Step 1.7 (SITE_PLAN.md 4.4): the parts of the parity harness that the ported components need. Markup compares with
-// the system's behaviour hooks left out (attributes.ts), images by the vendored file they show (images.ts), system
-// strings in the site's wording (wording.ts), and against the system's previews as well as its templates
-// (previews.ts); React renders as a page does (render-react.tsx). The documented differences from the system's markup
-// (site-markup.ts) change exactly what they name and refuse anything else. No colour or font literal appears here: npm
-// run verify scans this file too.
+// The parts of the parity harness (component-parity.ts) that the component library's tests need. Markup compares with
+// the original's behaviour hooks left out (attributes.ts), images by the original package's file they show
+// (images.ts), the original's strings in the site's wording (wording.ts), and against the original's previews as well
+// as its templates (previews.ts); React renders as a page does (render-react.tsx). The site's deliberate differences
+// from the original's markup (site-markup.ts) change exactly what they name and refuse anything else. No colour or
+// font literal appears here: npm run verify scans this file too.
 import { JSDOM } from "jsdom";
 import Image from "next/image";
 import { describe, expect, it } from "vitest";
@@ -146,9 +146,10 @@ describe("renderReactPage", () => {
 });
 
 describe("the site's wording of system strings", () => {
-  // Round 17, wave 8 (CN-15, the owner's answer: «Κλείστε ραντεβού» / "Book a visit" for every visit, «Αίτημα» / "Enquiry"
-  // throughout): the register replaces the system's visit action in both languages and its English "Request", beside the
-  // availability sentence; the Greek replacements are these two, and nothing else differs from the system's words.
+  // One action has one name, by the owner's decision: «Κλείστε ραντεβού» / "Book a visit" for every visit, «Αίτημα» /
+  // "Enquiry" throughout. So the register replaces the original's visit action in both languages and its English
+  // "Request", beside the availability sentence; the Greek replacements are these two, and nothing else differs from
+  // the original's words.
   it("replaces in a template's markup only what the register replaces", () => {
     expect(templateWording("en").map.get("Υποκατηγορίες")).toBe("Subcategories");
     expect(templateWording("en").map.get(systemWord("en", "availability"))).toBe(MESSAGES.en.ds.availability);
@@ -177,8 +178,8 @@ describe("the site's wording of system strings", () => {
     expect(reword('<p class="ad-notice__title">Ελέγξτε τα παρακάτω:</p><button aria-label="Αναζήτηση">Αναζήτηση στο site</button>', english)).toBe(
       '<p class="ad-notice__title">Please check the following:</p><button aria-label="Search">Αναζήτηση στο site</button>',
     );
-    // «Αίτημα» was "Request" and "Enquiry" until CN-15 made it "Enquiry" throughout: no system string is worded two ways now,
-    // so the refusal is shown on a wording that holds one.
+    // Every original string has one wording («Αίτημα» is "Enquiry" throughout), so the refusal is shown on a made-up
+    // wording that holds a string worded two ways.
     expect(reword("<h2>Αίτημα</h2>", english)).toBe("<h2>Enquiry</h2>");
     expect(english.ambiguous.size).toBe(0);
     expect(() => reword("<h2>Αίτημα</h2>", { map: new Map(), ambiguous: new Set(["Αίτημα"]) })).toThrow(/Αίτημα/);

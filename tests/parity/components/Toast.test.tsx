@@ -1,8 +1,8 @@
-// Step 1.9: the toast's first markup against tpl.toast, in both languages: the system's empty, hidden .ad-toast, inside
-// the polite live region that the site keeps on a wrapper (DECISIONS.md 1.8, Toast; withToastRegion). Then the inline
-// toast of the previews: the Feedback preview's toast cell and the Shortlist preview's confirmation. The toast once a
-// message arrives is compared with the system's own behaviour in tests/behaviour/toast-port.test.tsx. No colour or font
-// literal appears here: npm run verify scans this file too.
+// The toast's first markup (components/ui/Toast) against the original's tpl.toast, in both languages: the original's
+// empty, hidden .ad-toast, inside the polite live region that the site keeps on a wrapper, so that the first message
+// is announced (withToastRegion). Then the inline toast of the previews: the Feedback preview's toast cell and the
+// Shortlist preview's confirmation. The toast once a message arrives is compared with the original's own behaviour in
+// tests/behaviour/toast-port.test.tsx. No colour or font literal appears here: npm run verify scans this file too.
 import { JSDOM } from "jsdom";
 import { describe, expect, it } from "vitest";
 import { InlineToast, Toast } from "@/components/ui/Toast";

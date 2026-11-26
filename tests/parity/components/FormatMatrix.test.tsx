@@ -1,11 +1,12 @@
-// Step 1.7: FormatMatrix against tpl.formatMatrix, in both languages: Pierre Vive's sizes by surface, the table of the
-// preview, then a collection built to stress it: a decimal thickness, a repeated row, a row with both an anti-slip
-// and a label badge, a size only one surface has, a long Greek surface name, a surface that offers no size, and names
-// the template escapes. The legend is the record's (DECISIONS.md 1.6): the parity cases give Pierre Vive's, the one the
-// template writes literally, and the legend tests place a record's own items around the interface's «— δεν
-// διατίθεται». The preview's second table, decors and trims with code ranges, is the preview's own markup built from
-// Pierre Vive's trims, which the site's schema does not hold (decors are products, shown as ModelCards: SITE_PLAN.md
-// 2.4 and 3.3); it is not ported. No colour or font literal appears here: npm run verify scans this file too.
+// FormatMatrix (components/ui/FormatMatrix) against the original's tpl.formatMatrix, in both languages: Pierre Vive's
+// sizes by surface, the table of the preview, then a collection built to stress it: a decimal thickness, a repeated
+// row, a row with both an anti-slip and a label badge, a size only one surface has, a long Greek surface name, a
+// surface that offers no size, and names the template escapes. The legend is the record's, since what a badge means is
+// a fact of the maker's, not interface: the parity cases give Pierre Vive's, the one the template writes literally,
+// and the legend tests place a record's own items around the interface's «— δεν διατίθεται». The preview's second
+// table, decors and trims with code ranges, is the preview's own markup built from Pierre Vive's trims, which the
+// site's schema does not hold (decors are products, shown as ModelCards); no component draws it. No colour or font
+// literal appears here: npm run verify scans this file too.
 import { JSDOM } from "jsdom";
 import { describe, expect, it } from "vitest";
 import { FormatMatrix, type FormatLegendItem } from "@/components/ui/FormatMatrix";

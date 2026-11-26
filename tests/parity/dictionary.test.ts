@@ -1,7 +1,8 @@
-// Step 1.6 (SITE_PLAN.md 4.4 and 3.6 item 9): the system's dictionary in messages/, and messages/register.json,
-// which classifies every dictionary key and every string the templates write as interface or fact. Interface
-// strings live in messages: the system's dictionary under "ds", with its keys and values, and the templates' own
-// strings under "tpl.<template>". A fact never does: it moves into content or waits for the client's confirmation.
+// The original design package's dictionary in messages/, and messages/register.json, which classifies every
+// dictionary key and every string the templates write as interface or fact. Interface strings live in messages: the
+// original's dictionary under "ds", with its keys and values, and the templates' own strings under "tpl.<template>".
+// A fact never does, since a string that states a fact is content: it moves into content or waits for the owner's
+// confirmation.
 // No colour or font literal appears here: npm run verify scans this file too.
 import { describe, expect, it } from "vitest";
 import * as z from "zod";

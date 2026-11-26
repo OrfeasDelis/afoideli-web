@@ -1,7 +1,7 @@
-// Arguments for each of the 37 templates, in each language, built from the demo dataset the way the component previews
-// (design-system/vendor/components/*/preview.html) and the proof pages call the templates, with their stress cases:
-// long Greek names, missing images, isolated and context images, unknown and unavailable options. Steps 1.7 and 1.9
-// render their React ports with the same data and compare the markup.
+// Arguments for each of the original design package's 37 templates, in each language, built from the demo dataset the
+// way its component previews (design-system/vendor/components/*/preview.html) and its proof pages call the templates,
+// with their stress cases: long Greek names, missing images, isolated and context images, unknown and unavailable
+// options. The parity and behaviour tests render the React components with the same data and compare the markup.
 import { brandName, byId, categoryLabel, localize, required } from "@/components/ds-preview/demo/data";
 import { afoiDeli, demo, type Lang, type TemplateName } from "./harness.ts";
 import { systemWord } from "./register.ts";
@@ -117,7 +117,7 @@ const tileTabs = (lang: Lang): readonly { readonly id: string; readonly label: s
   ...tiles.subs.map((sub) => ({ id: sub.id, label: sub[lang] || sub.el })),
 ];
 
-/** A decor's facts as the proof collection page writes them: a non-breaking space before each unit (CLAUDE.md). */
+/** A decor's facts as the proof collection page writes them: a non-breaking space before each unit, a content rule. */
 const decorFacts = (decor: (typeof pvDecors)[number], lang: Lang): readonly string[] => [
   `${decor.format} cm`,
   `${decor.thickness} mm`,

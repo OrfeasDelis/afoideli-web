@@ -1,7 +1,7 @@
-// Step 1.7: Media against tpl.media, in both languages: the preview's fixtures (a positioned context photograph loaded
-// eagerly, a missing image, an isolated drawing contained on stone), then the frames other templates ask for (the
-// composition's wide hero, a lazy 4:5 card image with a long Greek alt text, a missing wide image). No colour or font
-// literal appears here: npm run verify scans this file too.
+// Media (components/ui/Media) against the original's tpl.media, in both languages: the preview's fixtures (a
+// positioned context photograph loaded eagerly, a missing image, an isolated drawing contained on stone), then the
+// frames other templates ask for (the composition's wide hero, a lazy 4:5 card image with a long Greek alt text, a
+// missing wide image). No colour or font literal appears here: npm run verify scans this file too.
 import { JSDOM } from "jsdom";
 import { describe, expect, it } from "vitest";
 import { Media } from "@/components/ui/Media";

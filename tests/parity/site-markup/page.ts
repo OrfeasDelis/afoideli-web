@@ -1,14 +1,15 @@
-// The page-level site differences of step 1.7 (site-markup.ts lists them all): the proof pages' spacing that M-11 moves
-// onto site classes, and the enquiry actions, which the site writes as links to the enquiry form.
+// The page-level site differences (site-markup.ts lists them all): the proof pages' spacing, which the site's section
+// rhythm (components/site/Rhythm) carries on site classes, and the enquiry actions, which the site writes as links to
+// the enquiry form.
 import { editMarkup } from "../markup.ts";
 
 /**
- * Inline spacing that M-11 moves onto a site class. bundle.js spaces two of the helpers step 1.7 ports with inline
- * styles: the page recipes' private sectionHead() writes "--ad-stack:12px;margin-bottom:32px" on its stack, and
- * tpl.pageNav writes "margin-top:24px" on its row. M-11 carries the same values as tokens on site classes
- * (.site-sechead: gap space-3, margin-bottom space-8; .site-pagenav: margin-top space-6), which the page passes to the
- * port, so the port writes no inline style: an inline style would also outrank the site class. The tests check that
- * each value is its token's (tokens.ts).
+ * Inline spacing that the site carries on a site class instead. The original's bundle.js spaces two helpers with
+ * inline styles: the page recipes' private sectionHead() writes "--ad-stack:12px;margin-bottom:32px" on its stack, and
+ * tpl.pageNav writes "margin-top:24px" on its row. The site's section rhythm carries the same values as tokens on site
+ * classes (.site-sechead: gap space-3, margin-bottom space-8; .site-pagenav: margin-top space-6), which the page passes
+ * to the component, so the component writes no inline style: an inline style would also outrank the site class. The
+ * tests check that each value is its token's (tokens.ts).
  */
 export interface PageSpacing {
   /** The inline style bundle.js writes, as it writes it. */
@@ -48,8 +49,8 @@ export function declarations(style: string): readonly Declaration[] {
 }
 
 /**
- * The system's markup of one element without the inline style M-11 moves to a site class. Throws unless the markup is
- * one element whose style is exactly that one.
+ * The original's markup of one element without the inline style the site carries on a site class. Throws unless the
+ * markup is one element whose style is exactly that one.
  */
 export function withoutPageSpacing(html: string, spacing: PageSpacing): string {
   return editMarkup(html, (fragment) => {
@@ -64,10 +65,10 @@ export function withoutPageSpacing(html: string, spacing: PageSpacing): string {
 }
 
 /**
- * The system's markup with each <button> that `selector` finds written as a link to `href`: the same classes and
+ * The original's markup with each <button> that `selector` finds written as a link to `href`: the same classes and
  * content, an href in place of type="button" and the behaviour's hooks, as EnquiryAction writes an enquiry action the
- * view gives the form's address (SITE_PLAN.md 1.3 and 3.9). Throws unless the selector finds at least one element,
- * and only buttons.
+ * view gives the form's address, a link that works as an anchor without scripts too. Throws unless the selector finds
+ * at least one element, and only buttons.
  */
 export function withEnquiryLinks(html: string, selector: string, href: string): string {
   return editMarkup(html, (fragment) => {

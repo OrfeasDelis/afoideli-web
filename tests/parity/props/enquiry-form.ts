@@ -1,27 +1,27 @@
-// The system's side of the enquiry form (step 1.9): its form after a visitor's actions. systemEnquiry runs the system's
-// form with its own behaviour (bundle.js: bindForms, and the enquiry actions of bindGlobal) in a page of its own
-// (mountSystemPage), applies the steps a test applies to the port, waits as the test says, and returns the form and the
-// element that has focus, before the page is closed with its timers. The props adapter is
+// The original design package's side of the enquiry form: its form after a visitor's actions. systemEnquiry runs the
+// original's form with its own behaviour (bundle.js: bindForms, and the enquiry actions of bindGlobal) in a page of
+// its own (mountSystemPage), applies the steps a test applies to the React form, waits as the test says, and returns
+// the form and the element that has focus, before the page is closed with its timers. The props adapter is
 // components/ds-preview/demo/props/enquiry-form.ts.
 import { EnquiryFormArgs } from "@/components/ds-preview/demo/props/enquiry-form";
 import { mountSystemPage, type BundleWindow, type SystemPrepare } from "../component-parity.ts";
 
 /**
- * The site's one change to the system's <form> element (the hardening of 2026-11-19): it posts. The system's form names
- * no method, so a submit made before the page's scripts run, or without them, would send the visitor's name, email and
- * phone as a query: into the address bar, the history and the server's access log. Posted, they go in the request body,
- * and the page answers as it would a visit. Every comparison with the system's form adds it to the system's side.
+ * The site's one change to the original's <form> element: it posts. The original's form names no method, so a submit
+ * made before the page's scripts run, or without them, would send the visitor's name, email and phone as a query: into
+ * the address bar, the history and the server's access log. Posted, they go in the request body, and the page answers
+ * as it would a visit. Every comparison with the original's form adds it to the original's side.
  */
 export const SITE_FORM_METHOD = "post";
 
-/** An enquiry action as the system's templates write it: its request type, the product it attaches, its showroom. */
+/** An enquiry action as the original's templates write it: its request type, the product it attaches, its showroom. */
 export interface SystemEnquiryAction {
   readonly type: string;
   readonly context?: string;
   readonly showroom?: string;
 }
 
-/** One thing a visitor does to the system's form, in the order a test does it to the port. */
+/** One thing a visitor does to the original's form, in the order a test does it to the React form. */
 export type SystemStep =
   /** Types a value into the field of that name: its value, then an input event. */
   | { readonly fill: string; readonly value: string }
@@ -38,7 +38,7 @@ export type SystemStep =
   /** Submits the form, as the submit button does. */
   | { readonly submit: true };
 
-/** The system's form after the steps, and the element that has focus then ("" for none). */
+/** The original's form after the steps, and the element that has focus then ("" for none). */
 export interface SystemEnquiry {
   readonly form: string;
   readonly focused: string;
@@ -96,7 +96,7 @@ const withoutScrolling: SystemPrepare = (_api, window) => {
 };
 
 /**
- * tpl.enquiryForm(options) mounted with the system's behaviour, after the steps and then `waitMs` of real time (the
+ * tpl.enquiryForm(options) mounted with the original's behaviour, after the steps and then `waitMs` of real time (the
  * demonstration waits 700 ms before it says what would have been sent). An enquiry action reads the page's language
  * from the nearest data-lang, which the page sets.
  */

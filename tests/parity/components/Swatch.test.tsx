@@ -1,13 +1,14 @@
-// Step 1.9: Swatch and SwatchGroup against tpl.swatch and tpl.swatchGroup, in both languages, and against the Swatch
-// preview. This is the first markup, as the server renders it and hydration finds it: the chosen option, its tab stop
-// and the legend repeating its name; the selected, unavailable and unknown states with their cues that are not colour
-// (outline and check badge, diagonal stroke and a note, dashed outline, plus icon and a note); the options past the
-// maximum waiting in the hidden rest behind «Εμφάνιση όλων (n)»; and a group of names only, as the preview lists Fantini
-// Nostromo's finishes. Where the site differs from the system it says so through a named change of the system's markup:
-// the rest is written as display: contents from the start (withRestAsContents), and the tab stop sits on the first
-// available option when the chosen one cannot take it (withTabStopOnFirstAvailable). The markup after clicks and keys
-// is compared in tests/behaviour/swatch-group.test.tsx. No colour or font literal appears here: npm run verify scans
-// this file too.
+// Swatch and SwatchGroup (components/ui/Swatch) against the original's tpl.swatch and tpl.swatchGroup, in both
+// languages, and against the Swatch preview. This is the first markup, as the server renders it and hydration finds
+// it: the chosen option, its tab stop and the legend repeating its name; the selected, unavailable and unknown states
+// with their cues that are not colour (outline and check badge, diagonal stroke and a note, dashed outline, plus icon
+// and a note); the options past the maximum waiting in the hidden rest behind «Εμφάνιση όλων (n)»; and a group of
+// names only, as the preview lists Fantini Nostromo's finishes. Where the site differs from the original it says so
+// through a named change of the original's markup: the rest is written as display: contents from the start, so that
+// hidden alone carries its state (withRestAsContents), and the tab stop sits on the first available option when the
+// chosen one cannot take it, so that Tab can enter the group (withTabStopOnFirstAvailable). The markup after clicks
+// and keys is compared in tests/behaviour/swatch-group.test.tsx. No colour or font literal appears here: npm run
+// verify scans this file too.
 import { JSDOM } from "jsdom";
 import { describe, expect, it } from "vitest";
 import { Swatch, SwatchGroup, type SwatchGroupFields } from "@/components/ui/Swatch";
@@ -84,7 +85,7 @@ describe.each(LANGS)("Swatch in %s", (lang) => {
   });
 });
 
-/** The system's group markup as the site writes it: its rest, when it has one, as display: contents from the start. */
+/** The original's group as the site writes it: its rest, when it has one, as display: contents from the start. */
 function siteGroup(system: string): string {
   return JSDOM.fragment(system).querySelector(".ad-swatches__rest") ? withRestAsContents(system) : system;
 }
@@ -240,8 +241,8 @@ function removePreviewStyle(element: Element): void {
 }
 
 /**
- * The preview's Fantini Nostromo group as the site writes a group of names: the system's segmented control inside the
- * swatch group's option group. The preview restyles the control with inline borders, padding and gap that no template
+ * The preview's Fantini Nostromo group as the site writes a group of names: the original's segmented control inside
+ * the swatch group's option group. The preview gives the control inline borders, padding and gap that no template
  * writes, adds a caption about the demo, and keeps a note in the legend's output, which it leaves out of bindRadios's
  * reach (no data-ad-output); the site writes the choice there and names the radiogroup by its legend, as
  * tpl.swatchGroup does, where the preview gives it an aria-label. Throws unless it finds each of these.

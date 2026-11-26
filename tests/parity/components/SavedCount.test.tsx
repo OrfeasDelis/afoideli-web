@@ -1,8 +1,9 @@
-// Step 1.9: SavedCount, the saved list's count, against the counts the system writes, in both languages: the badge on
-// the header's saved-list button (tpl.header, nothing saved) and the count in the saved-list drawer's title
-// (tpl.shortlistDrawer). The server never knows the list, which is read after the page loads, so the first count is 0,
-// and bundle.css hides the header's badge through data-count="0". The count after saving is compared in
-// tests/behaviour/save-toggle.test.tsx. No colour or font literal appears here: npm run verify scans this file too.
+// SavedCount (components/ui/SavedCount), the saved list's count, against the counts the original writes, in both
+// languages: the badge on the header's saved-list button (tpl.header, nothing saved) and the count in the saved-list
+// drawer's title (tpl.shortlistDrawer). The server never knows the list, which is read after the page loads, so the
+// first count is 0, and the stylesheet hides the header's badge through data-count="0". The count after saving is
+// compared in tests/behaviour/save-toggle.test.tsx. No colour or font literal appears here: npm run verify scans this
+// file too.
 import { JSDOM } from "jsdom";
 import { describe, expect, it } from "vitest";
 import { SavedCount } from "@/components/ui/SavedCount";

@@ -1,7 +1,7 @@
-// Step 1.7: ArrowLink (components/ui/Button, ported with the Button family) against the arrow links the templates
-// write, in both languages: the products panel's two (all products, all brands), the info panel's showroom visit and
-// the editorial split's link, then a long Greek label in the editorial split. The labels come from messages, as on
-// the site, or are the editorial's own words. The Button preview's arrow links, on paper and on ink, are compared in
+// ArrowLink (components/ui/Button, one of the Button family) against the arrow links the original's templates write,
+// in both languages: the products panel's two (all products, all brands), the info panel's showroom visit and the
+// editorial split's link, then a long Greek label in the editorial split. The labels come from messages, as on the
+// site, or are the editorial's own words. The Button preview's arrow links, on paper and on ink, are compared in
 // Button.test.tsx. No colour or font literal appears here: npm run verify scans this file too.
 import { JSDOM } from "jsdom";
 import { describe, expect, it } from "vitest";

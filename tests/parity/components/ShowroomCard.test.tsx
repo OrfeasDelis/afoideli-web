@@ -1,8 +1,8 @@
-// Step 1.7: ShowroomCard against tpl.showroomCard, in both languages: the demo's two showrooms (Kolonaki closed on
-// Saturdays), then a long Greek name and address, lines written in Greek only, and a single phone and day; then the
-// booking action as the site writes it, a link to the enquiry form where the system writes a button that only its
-// behaviour wires; and the preview, which shows the two fixtures. No colour or font literal appears here: npm run
-// verify scans this file too.
+// ShowroomCard (components/ui/ShowroomCard) against the original's tpl.showroomCard, in both languages: the demo's two
+// showrooms (Kolonaki closed on Saturdays), then a long Greek name and address, lines written in Greek only, and a
+// single phone and day; then the booking action as the site writes it, a link to the enquiry form where the original
+// writes a button that only its behaviour wires; and the preview, which shows the two fixtures. No colour or font
+// literal appears here: npm run verify scans this file too.
 import { JSDOM } from "jsdom";
 import { describe, expect, it } from "vitest";
 import { ShowroomCard } from "@/components/ui/ShowroomCard";
@@ -24,7 +24,7 @@ import { showroomCardProps } from "@/components/ds-preview/demo/props/showroom-c
 
 const [peristeri, kolonaki] = demo.showrooms;
 
-/** Where «Κλείστε ραντεβού» leads from a page without its own form (SITE_PLAN.md 1.3): the contact form, preset. */
+/** Where «Κλείστε ραντεβού» leads from a page without its own form: the contact form, preset. */
 const ENQUIRY_HREF = "/contact?type=showroom&showroom=peristeri#enquiry";
 
 /** Beyond the demo's two showrooms: long Greek lines, lines in Greek only, and the fewest lines a card can have. */

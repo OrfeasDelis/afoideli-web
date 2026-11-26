@@ -1,7 +1,7 @@
-// The parity harness (SITE_PLAN.md 4.4, step 1.6). The design system's templates run from the vendored bundle.js in a
-// jsdom window, loaded once per test file; React output renders inside next-intl with the site's own messages
-// (render-react.tsx); and the two compare as normalised markup (markup.ts). The site itself never loads bundle.js
-// (SITE_PLAN.md 4.1).
+// The parity harness (component-parity.ts says what parity means). The original design package's templates run from
+// its bundle.js (design-system/vendor/components/bundle.js) in a jsdom window, loaded once per test file; React output
+// renders inside next-intl with the site's own messages (render-react.tsx); and the two compare as normalised markup
+// (markup.ts). The site itself never loads bundle.js: only these tests run it.
 import { BUNDLE_JS, loadSystemBundle, type Lang } from "../fixtures/system-bundle.ts";
 
 export { expectParity, GENERATED_IDS, normalizeHtml, type AttributeEntry, type NormalizeOptions } from "./markup.ts";
@@ -42,7 +42,7 @@ export interface AfoiDeliApi {
   facetConfig(lang: Lang): unknown;
   /** One collection's facet values, in the shape collectionCard takes. */
   facetsFor(collection: unknown): unknown;
-  /** Puts markup into an element and attaches the system's behaviour to it. */
+  /** Puts markup into an element and attaches the original's behaviour to it. */
   mount(element: Element, html: string): unknown;
 }
 
@@ -93,7 +93,7 @@ export function loadAfoiDeli(): LoadedAfoiDeli {
  */
 export const afoiDeli: AfoiDeliApi = loadAfoiDeli().api;
 
-/** Renders one of the system's templates; throws when the bundle lacks it or it returns anything but markup. */
+/** Renders one of the original's templates; throws when the bundle lacks it or it returns anything but markup. */
 export function renderTemplate(name: TemplateName, ...args: readonly unknown[]): string {
   const template = afoiDeli.tpl[name];
   if (typeof template !== "function") throw new Error(`AfoiDeli.tpl.${name} is not defined by ${BUNDLE_JS}`);

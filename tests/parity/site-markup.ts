@@ -1,14 +1,14 @@
-// The system's markup as the site writes it, where SITE_PLAN.md or DECISIONS.md documents a difference (steps 1.7 and
-// 1.9). A parity test compares a port with the system's markup changed in exactly the documented way, and each change
-// first checks that it finds what it changes, so that no other difference is ever set aside. This module is the one
-// place the documented differences live, grouped in site-markup/:
-// - page.ts: the proof pages' spacing that M-11 moves onto site classes (withoutPageSpacing); the enquiry actions, which
-//   the site writes as links to the enquiry form where the system writes buttons for its behaviour (withEnquiryLinks;
-//   SITE_PLAN.md 1.3 and 3.9);
-// - chrome.ts: the toast's live region on a wrapper (withToastRegion; DECISIONS.md 1.8, Toast); the header's count as
-//   the server writes it (withUnreadCount) and «Προϊόντα» without a products panel (withPlainProductsLink); the mobile
-//   navigation's logo at size-logo-min (withLogoAtMinimumWidth) and without its products accordion
-//   (withoutProductsAccordion); thumbnails at their drawn size through next/image (withSizedThumbnails);
+// The original design package's markup as the site writes it, where the site differs on purpose. A parity test
+// compares a React component with the original's markup changed in exactly that way, and each change first checks that
+// it finds what it changes, so that no other difference is ever set aside. This module is the one place these
+// differences live, grouped in site-markup/:
+// - page.ts: the proof pages' spacing, which the site's section rhythm carries on site classes (withoutPageSpacing);
+//   the enquiry actions, which the site writes as links to the enquiry form, so that they work without scripts, where
+//   the original writes buttons for its behaviour (withEnquiryLinks);
+// - chrome.ts: the toast's live region on a wrapper (withToastRegion); the header's count as the server writes it
+//   (withUnreadCount) and «Προϊόντα» without a products panel (withPlainProductsLink); the mobile navigation's logo at
+//   size-logo-min (withLogoAtMinimumWidth) and without its products accordion (withoutProductsAccordion); thumbnails at
+//   their drawn size through next/image (withSizedThumbnails);
 // - search.ts: the search field without the unconfirmed placeholder and hint, its thumbnails sized and one result
 //   announced in the singular (withSingularCount), all made by siteSearchMarkup;
 // - controls.ts: the swatch group's rest shown by `hidden` alone (withRestAsContents) and its tab stop on an available

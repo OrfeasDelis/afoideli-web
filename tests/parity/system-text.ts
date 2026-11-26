@@ -1,6 +1,6 @@
-// What the design system shows, per language, so that messages/register.json can be checked against it: the text and
-// attribute values of every template fixture, and what the bundle's behaviours write while the page is in use (the
-// search hint, results and help, the form's messages, the gallery's announcement, the demo toast). Also the Greek
+// What the original design package shows, per language, so that messages/register.json can be checked against it: the
+// text and attribute values of every template fixture, and what the bundle's behaviours write while the page is in use
+// (the search hint, results and help, the form's messages, the gallery's announcement, the demo toast). Also the Greek
 // strings written in the templates and behaviours, so that a string the register misses is found.
 import { readFileSync } from "node:fs";
 import { JSDOM } from "jsdom";
@@ -39,7 +39,7 @@ function shownStrings(root: ParentNode & Node): string[] {
   return [root.textContent ?? "", ...attributes];
 }
 
-/** Every template fixture of one language, as the system renders it. */
+/** Every template fixture of one language, as the original renders it. */
 function renderedStrings(lang: Lang): string[] {
   return TEMPLATE_NAMES.flatMap((name) =>
     TEMPLATE_FIXTURES[name](lang).flatMap((call) => shownStrings(JSDOM.fragment(renderTemplate(name, ...call.args)))),
@@ -72,7 +72,7 @@ function render(probe: Probe, name: TemplateName, ...args: readonly unknown[]): 
   return html;
 }
 
-/** Puts markup alone on the probe's page and attaches the system's behaviour, as AfoiDeli.mount does in a preview. */
+/** Puts markup alone on the probe's page and attaches the original's behaviour, as AfoiDeli.mount does in a preview. */
 function mount(probe: Probe, html: string): HTMLElement {
   const host = probe.document.createElement("div");
   probe.document.body.replaceChildren(host);
@@ -149,7 +149,7 @@ function behaviourStrings(lang: Lang): string[] {
   ]);
 }
 
-/** Everything the system shows in one language, from the template fixtures and from the behaviours, as one text. */
+/** Everything the original shows in one language, from the template fixtures and from the behaviours, as one text. */
 export function systemText(lang: Lang): string {
   return [...renderedStrings(lang), ...behaviourStrings(lang)].join("\n");
 }

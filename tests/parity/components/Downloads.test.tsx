@@ -1,11 +1,11 @@
-// Step 1.7: Downloads against tpl.downloads, in both languages: the preview's two lists (a collection's hosted file
-// and two documents sent on request; a model's), then a long Greek title in no stated language, and a drawing on
-// request whose size and languages the source does not state, named with characters the template escapes. One
-// difference is read on purpose: the system ends a request row's meta line with «αποστέλλεται κατόπιν αιτήματος», a
-// promise that the business sends the document, which stays out of messages until the client confirms it
-// (messages/register.json, template:downloads:sentOnRequest; DECISIONS.md 1.6). «Αίτημα» already offers the request:
-// given the page's enquiry form, it is a link to it (EnquiryAction). No colour or font literal appears here: npm run
-// verify scans this file too.
+// Downloads (components/ui/Downloads) against the original's tpl.downloads, in both languages: the preview's two lists
+// (a collection's hosted file and two documents sent on request; a model's), then a long Greek title in no stated
+// language, and a drawing on request whose size and languages the source does not state, named with characters the
+// template escapes. One difference is read on purpose: the original ends a request row's meta line with
+// «αποστέλλεται κατόπιν αιτήματος», a promise that the business sends the document, which the content rules keep off
+// the site until the owner confirms it (messages/register.json, template:downloads:sentOnRequest). «Αίτημα» already
+// offers the request: given the page's enquiry form, it is a link to it (EnquiryAction). No colour or font literal
+// appears here: npm run verify scans this file too.
 import { JSDOM } from "jsdom";
 import { describe, expect, it } from "vitest";
 import { Downloads } from "@/components/ui/Downloads";
@@ -62,7 +62,7 @@ const stressCalls = (lang: Lang): readonly TemplateCall[] => [
 /** The ending of a request row's meta line that the site leaves out, in lang. */
 const promiseOf = (lang: Lang): string => ` · ${SENT_ON_REQUEST.text[lang]}`;
 
-/** The system's markup with that ending taken off every request row; throws unless each request row ends with it. */
+/** The original's markup with that ending taken off every request row; throws unless each request row ends with it. */
 function withoutPromise(html: string, lang: Lang): string {
   const ending = promiseOf(lang);
   return editMarkup(html, (fragment) => {

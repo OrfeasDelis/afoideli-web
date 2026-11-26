@@ -1,13 +1,14 @@
-// Step 1.9: RangeExplorer's first markup, as the server renders it and hydration finds it, against tpl.explorer in both
-// languages (SITE_PLAN.md 3.4: ported although the collection page uses the range selector M-6, which reuses its
-// swatches, size list and badges). bindExplorer rewrites the explorer once as the page loads, with what the template has
-// already written, so the template's markup is the reference, and the RangeExplorer preview after its init is proven the
-// same. The legend is the record's (formatLegend, DECISIONS.md 1.6): the cases give the text the template writes. The
+// RangeExplorer's first markup (components/ui/RangeExplorer), as the server renders it and hydration finds it, against
+// the original's tpl.explorer in both languages. The standard collection template draws it
+// (components/templates/collection/RangeSection.tsx), and the tile layout reuses its parts. bindExplorer rewrites the
+// explorer once as the page loads, with what the template has already written, so the template's markup is the
+// reference, and the RangeExplorer preview after its init is proven the same. The legend is the record's
+// (formatLegend), since what a badge means is a fact of the maker's: the cases give the text the template writes. The
 // samples action is a link to the enquiry form when the view gives its address (withEnquiryLinks); the save button is
 // the text SaveToggle, unsaved on the server. Stress cases: names the template escapes, a long Greek colour, a surface
 // without a description or sizes, a row with both badges and one without the chosen colour's code. A missing material
-// image, which the template cannot render, shows the system's placeholder. No colour or font literal appears here:
-// npm run verify scans this file too.
+// image, which the template cannot render, shows the dot-grid placeholder. No colour or font literal appears here: npm
+// run verify scans this file too.
 import { JSDOM } from "jsdom";
 import { describe, expect, it } from "vitest";
 import { RangeExplorer, type RangeExplorerProps } from "@/components/ui/RangeExplorer";

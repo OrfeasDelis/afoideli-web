@@ -1,12 +1,12 @@
-// Step 1.9: EnquiryForm's first markup, as the server renders it and hydration finds it, against tpl.enquiryForm, in
-// both languages: the template's fixtures and stress cases (the EnquiryForm preview's live form with its long title, a
-// first message and labels with characters the template escapes, a long Greek title and product). The form starts with
-// its error summary, field errors and demo result hidden and empty, as the template writes them. Then the site's own
-// readings, each changing the system's markup in exactly one named way: the consent line as the site writes it while no
-// wording and no privacy page exist (SITE_PLAN.md 3.6 items 3 and 4), a showroom the form does not offer, and a product
-// attached twice. Every comparison adds the site's one change to the <form> element itself: it posts (SITE_FORM_METHOD,
-// tests/parity/props/enquiry-form.ts). Behaviour is compared in tests/behaviour/enquiry-form.test.tsx. No colour or font
-// literal appears here: npm run verify scans this file too.
+// EnquiryForm's first markup (components/ui/EnquiryForm), as the server renders it and hydration finds it, against
+// the original's tpl.enquiryForm, in both languages: the template's fixtures and stress cases (the EnquiryForm
+// preview's live form with its long title, a first message and labels with characters the template escapes, a long
+// Greek title and product). The form starts with its error summary, field errors and demo result hidden and empty, as
+// the template writes them. Then the site's own readings, each changing the original's markup in exactly one named
+// way: the consent line as the site writes it while no consent wording and no privacy page exist, a showroom the form
+// does not offer, and a product attached twice. Every comparison adds the site's one change to the <form> element
+// itself: it posts (SITE_FORM_METHOD, tests/parity/props/enquiry-form.ts). Behaviour is compared in
+// tests/behaviour/enquiry-form.test.tsx. No colour or font literal appears here: npm run verify scans this file too.
 import { describe, expect, it } from "vitest";
 import { EnquiryForm } from "@/components/ui/EnquiryForm";
 import {
@@ -61,13 +61,13 @@ function stress(lang: Lang): readonly TemplateCall[] {
   ];
 }
 
-/** The site's consent line while no wording and no privacy page exist: a labelled placeholder (SITE_PLAN.md 2.10). */
+/** The site's consent line while no wording and no privacy page exist: a labelled placeholder, as seed copy is. */
 const PLACEHOLDER_CONSENT = {
   el: "[PLACEHOLDER] Συγκατάθεση για τη χρήση των στοιχείων",
   en: "[PLACEHOLDER] Consent to the use of these details",
 } as const;
 
-/** The system's form with exactly one element changed by `edit`, which must find it. */
+/** The original's form with exactly one element changed by `edit`, which must find it. */
 function changed(html: string, selector: string, edit: (element: Element) => void): string {
   return editMarkup(html, (fragment) => {
     const found = [...fragment.querySelectorAll(selector)];
@@ -76,7 +76,7 @@ function changed(html: string, selector: string, edit: (element: Element) => voi
   });
 }
 
-/** The system's form as the site writes it: it posts (SITE_FORM_METHOD, the hardening of 2026-11-19). */
+/** The original's form as the site writes it: it posts (SITE_FORM_METHOD), so a visitor's details stay out of URLs. */
 function siteForm(html: string): string {
   return changed(html, "form.ad-form", (form) => form.setAttribute("method", SITE_FORM_METHOD));
 }
@@ -91,7 +91,7 @@ describe.each(LANGS)("EnquiryForm in %s", (lang) => {
 
   it("writes the site's consent line as its words alone while the site has no privacy page", () => {
     const args = [{ lang, type: "info" }];
-    // The consent line is content (SITE_PLAN.md 3.6 item 3); the privacy link is left out (3.6 item 4, section 5).
+    // The consent line is content, here its placeholder; the privacy link is left out while there is no privacy page.
     const system = changed(renderTemplate("enquiryForm", ...args), ".ad-consent > span", (span) => {
       span.textContent = PLACEHOLDER_CONSENT[lang];
     });
@@ -103,7 +103,7 @@ describe.each(LANGS)("EnquiryForm in %s", (lang) => {
 
   it("chooses «Όποιο εξυπηρετεί» for a showroom it does not offer, where the system chooses none", () => {
     const args = [{ lang, type: "showroom", showroom: "[test] no-such-showroom" }];
-    // SITE_PLAN.md 3.9: unknown values are ignored. The system marks no option, so a browser shows the first showroom.
+    // A prefill's unknown values are ignored. The original marks no option, so a browser shows the first showroom.
     const system = changed(renderTemplate("enquiryForm", ...args), 'select[name="showroom"] option[value="any"]', (option) => {
       option.setAttribute("selected", "");
     });

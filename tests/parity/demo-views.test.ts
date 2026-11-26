@@ -1,8 +1,8 @@
-// Step 1.10: the demo's views without bundle.js (components/ds-preview/demo). The preview route cannot load the system's
-// bundle, so the demo listing's facets, the demo's search index and the one dictionary word the views show from content
-// are read from the demo data and the site's files; here each is proven equal to what the system itself gives, in both
-// languages. The demo's files resolve to their vendored files, and every lookup fails loudly, naming what it lacks. No
-// colour or font literal appears here: npm run verify scans this file too.
+// The demo's views without bundle.js (components/ds-preview/demo). The preview route does not load the original design
+// package's bundle.js, so the demo listing's facets, the demo's search index and the one dictionary word the views
+// show from content are read from the demo data and the site's files; here each is proven equal to what the original
+// itself gives, in both languages. The demo's files resolve to their vendored files, and every lookup fails loudly,
+// naming what it lacks. No colour or font literal appears here: npm run verify scans this file too.
 import { describe, expect, it } from "vitest";
 import { demoFile, demoImage } from "@/components/ds-preview/demo/assets";
 import { demo } from "@/components/ds-preview/demo/data";

@@ -1,14 +1,14 @@
-// The system's side of the save button (steps 1.7 and 1.9): the item its markup saves, and its markup in the saved
-// state. The template writes the item to save into data-ad-save, a behaviour hook that the saved list reads; step 1.9's
+// The original design package's side of the save button: the item its markup saves, and its markup in the saved
+// state. The template writes the item to save into data-ad-save, a behaviour hook that the saved list reads;
 // SaveToggle takes that item, plus the item's page (savedItemOf), a page of the site (itemPage), so that the tests can
-// prove what outlives a reload. The preview route's own items lead to "#" instead (SITE_PLAN.md 4.7). The props adapter
-// is components/ds-preview/demo/props/save-button.ts.
+// prove what outlives a reload. The preview route's own items lead to "#" instead. The props adapter is
+// components/ds-preview/demo/props/save-button.ts.
 import { JSDOM } from "jsdom";
 import * as z from "zod";
 import type { SavedItem as SiteSavedItem } from "@/components/ui/behaviour";
 import { afoiDeli } from "../component-parity.ts";
 
-/** The page a test gives a system item: a path on this site, as the saved list keeps across loads (SITE_PLAN.md 3.9). */
+/** The page a test gives an item of the original's: a path on this site, which the saved list keeps across loads. */
 export function itemPage(id: string): string {
   return `/collections/${encodeURIComponent(id)}`;
 }
@@ -16,7 +16,7 @@ export function itemPage(id: string): string {
 /** What syncSave reads of a button's data-ad-save: the item's id. */
 const SavedItem = z.object({ id: z.string() });
 
-/** The system's SavedItem as its templates write it into data-ad-save; an empty image or selection means none. */
+/** The original's SavedItem as its templates write it into data-ad-save; an empty image or selection means none. */
 const SystemSavedItem = z.object({
   id: z.string().min(1),
   kind: z.enum(["collection", "selection", "model", "programme"]).optional(),
@@ -27,9 +27,9 @@ const SystemSavedItem = z.object({
 });
 
 /**
- * The item the first save button of the markup saves, as SaveToggle takes it: the system's SavedItem from its
+ * The item the first save button of the markup saves, as SaveToggle takes it: the original's SavedItem from its
  * data-ad-save hook, with the template's default kind (a card without one saves a collection), an empty image or
- * selection left out, as a view gives none, and the item's page added (itemPage), which the system does not keep.
+ * selection left out, as a view gives none, and the item's page added (itemPage), which the original does not keep.
  */
 export function savedItemOf(html: string): SiteSavedItem {
   const button = JSDOM.fragment(html).querySelector("[data-ad-save]");
@@ -46,7 +46,7 @@ export function savedItemOf(html: string): SiteSavedItem {
   };
 }
 
-/** The part of the system's saved list, AfoiDeli.store, that the saved state needs. */
+/** The part of the original's saved list, AfoiDeli.store, that the saved state needs. */
 interface SystemStore {
   add(item: { readonly id: string }): void;
   remove(id: string): void;
@@ -69,7 +69,7 @@ function savedIds(html: string): readonly string[] {
 }
 
 /**
- * The system's markup once its saved list holds every item the markup offers to save: AfoiDeli.init syncs each save
+ * The original's markup once its saved list holds every item the markup offers to save: AfoiDeli.init syncs each save
  * button with the store (bundle.js, syncSave), so it is pressed and its label offers to remove the item, as the
  * CollectionCard preview shows a saved card. The store is emptied again before this returns.
  */

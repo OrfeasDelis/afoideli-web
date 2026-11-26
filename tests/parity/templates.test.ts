@@ -1,6 +1,7 @@
-// Step 1.6 (SITE_PLAN.md 4.4): the parity harness. Every template of the vendored bundle.js renders in jsdom, in
-// Greek and in English, from fixtures built the way the component previews call it; markup compares by structure;
-// and React output renders inside next-intl with the site's messages, ready to be compared with the system's.
+// The parity harness itself (harness.ts, markup.ts). Every template of the original design package's bundle.js
+// renders in jsdom, in Greek and in English, from fixtures built the way the original's component previews call it;
+// markup compares by structure; and React output renders inside next-intl with the site's messages, ready to be
+// compared with the original's.
 // No colour or font literal appears here: npm run verify scans this file too.
 import { useTranslations } from "next-intl";
 import { createElement, useId, type ReactElement } from "react";
@@ -19,7 +20,7 @@ import {
   type TemplateName,
 } from "./harness.ts";
 
-/** The templates of components/bundle.js, as SITE_PLAN.md 4.4 step 1.6 lists them. A sync that adds one fails here. */
+/** The templates of the original's bundle.js. An update of the package (npm run ds:sync) that adds one fails here. */
 const SYSTEM_TEMPLATES = [
   "eyebrow", "saveButton", "media", "swatchStrip", "collectionCard", "modelCard", "swatch", "swatchGroup", "pageNav",
   "tabs", "megaMenu", "header", "mobileNav", "searchPanel", "searchDrawer", "filterBar", "filterSheet", "formatRows",
@@ -34,7 +35,7 @@ const SYSTEM_TEMPLATES = [
 const SAME_IN_BOTH_LANGUAGES: readonly TemplateName[] = ["formatRows", "toast"];
 const LANGUAGE_DEPENDENT = TEMPLATE_NAMES.filter((name) => !SAME_IN_BOTH_LANGUAGES.includes(name));
 
-/** Every fixture of a template in one language, rendered by the system and normalised with generated ids renamed. */
+/** Every fixture of a template in one language, rendered by the original and normalised with generated ids renamed. */
 function renderedFixtures(name: TemplateName, lang: Lang): string {
   const markup = TEMPLATE_FIXTURES[name](lang).map((call) => renderTemplate(name, ...call.args));
   return normalizeHtml(markup.join(""), { generatedIds: GENERATED_IDS });

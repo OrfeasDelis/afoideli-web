@@ -1,9 +1,9 @@
-// Step 1.7: Logo and LogoZone. The system has no logo template: the logo is compared with the header's link home and
-// the footer's image that tpl.header and tpl.footer write, in both languages, and the logo block with every cell of
-// the Logo preview and its clear-space figure. The lockup follows the page's language, so each preview cell is
-// rendered in the language it names and must differ in the other one. The brand book's sizes are checked against
-// their tokens: the header's display width (size-logo-header) and the smallest width (size-logo-min). No colour or
-// font literal appears here: npm run verify scans this file too.
+// Logo and LogoZone (components/ui/Logo). The original design package has no logo template: the logo is compared with
+// the header's link home and the footer's image that tpl.header and tpl.footer write, in both languages, and the logo
+// block with every cell of the Logo preview and its clear-space figure. The lockup follows the page's language, so
+// each preview cell is rendered in the language it names and must differ in the other one. The brand book's sizes are
+// checked against their tokens: the header's display width (size-logo-header) and the smallest width
+// (size-logo-min). No colour or font literal appears here: npm run verify scans this file too.
 import { JSDOM } from "jsdom";
 import { describe, expect, it } from "vitest";
 import { lockupFor, Logo, LOGO_DISPLAY_SIZE, LOGO_MIN_WIDTH, LogoZone, type LogoGround } from "@/components/ui/Logo";

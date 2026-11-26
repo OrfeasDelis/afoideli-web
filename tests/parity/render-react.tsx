@@ -1,9 +1,9 @@
-// React output for the parity harness (SITE_PLAN.md 4.4, step 1.6): an element rendered to static markup inside
-// next-intl, with the language and the messages the site uses. harness.ts re-exports renderReact and renderReactPage.
+// React output for the parity harness: an element rendered to static markup inside next-intl, with the language and
+// the messages the site uses. harness.ts re-exports renderReact and renderReactPage.
 //
-// The element renders inside <html><body>, as on a page (step 1.7): React moves what it hoists, such as the preload it
-// adds for an image that loads eagerly, into <head>. Rendered alone, that <link> would land in front of the
-// component's markup, where no page has it.
+// The element renders inside <html><body>, as on a page: React moves what it hoists, such as the preload it adds for
+// an image that loads eagerly, into <head>. Rendered alone, that <link> would land in front of the component's markup,
+// where no page has it.
 import { IntlErrorCode, NextIntlClientProvider, type IntlError } from "next-intl";
 import type { ReactElement, ReactNode } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
@@ -38,8 +38,8 @@ export interface TestIntlProviderProps {
 
 /**
  * next-intl's provider as the site's layout gives it to the components (app/[locale]/layout.tsx): the language and
- * messages/<locale>.json. A missing or malformed message throws instead of rendering its key. The behaviour tests of
- * step 1.9 render client components inside it too (tests/behaviour/render-client.tsx).
+ * messages/<locale>.json. A missing or malformed message throws instead of rendering its key. The behaviour tests
+ * render client components inside it too (tests/behaviour/render-client.tsx).
  */
 export function TestIntlProvider({ locale, children }: TestIntlProviderProps): ReactElement {
   return (
@@ -51,8 +51,8 @@ export function TestIntlProvider({ locale, children }: TestIntlProviderProps): R
 
 /**
  * Renders a React element as the body of a page, to static markup inside NextIntlClientProvider, with the language and
- * the messages/<locale>.json the site uses, so that ported components read their strings with useTranslations as they
- * will on the site. A missing or malformed message throws instead of rendering its key.
+ * the messages/<locale>.json the site uses, so that the components read their strings with useTranslations as they do
+ * on the site. A missing or malformed message throws instead of rendering its key.
  */
 export function renderReactPage(element: ReactElement, { locale }: { readonly locale: Lang }): ReactPage {
   const html = renderToStaticMarkup(

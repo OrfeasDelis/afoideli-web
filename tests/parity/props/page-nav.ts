@@ -1,5 +1,5 @@
-// tpl.pageNav's arguments as PageNav's props (step 1.7): the index's entries, each a fragment of the page and its
-// label. The template's language argument chooses its own label; the port reads that label from messages
+// tpl.pageNav's arguments as PageNav's props: the index's entries, each a fragment of the page and its label. The
+// template's language argument chooses its own label; the component reads that label from messages
 // (tpl.pageNav.label) in the page's language, so the argument is checked and not passed on.
 import * as z from "zod";
 import type { PageNavProps } from "@/components/ui/PageNav";

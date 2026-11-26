@@ -1,9 +1,10 @@
-// Step 1.7: SwatchStrip against tpl.swatchStrip, in both languages: Giant's eight textures (six and +2) and Pierre
-// Vive's four colours, then six exactly, a lower maximum, no maximum given, a colour without a material image, long
-// Greek names with characters the template escapes, and no colours at all. The strip is static markup on the cards; it
-// has no behaviour. Step 1.9 proves the system's «+n» rule over a table of colour counts and maxima, and refuses a
-// maximum that is not a positive whole number, where the template's `max || 6` would read 0 as six and slice from the
-// end for a negative one. No colour or font literal appears here: npm run verify scans this file too.
+// SwatchStrip (components/ui/SwatchStrip) against the original's tpl.swatchStrip, in both languages: Giant's eight
+// textures (six and +2) and Pierre Vive's four colours, then six exactly, a lower maximum, no maximum given, a colour
+// without a material image, long Greek names with characters the template escapes, and no colours at all. The strip
+// is static markup on the cards; it has no behaviour. The tests prove the original's «+n» rule over a table of colour
+// counts and maxima, and that the strip refuses a maximum that is not a positive whole number, where the template's
+// `max || 6` would read 0 as six and slice from the end for a negative one. No colour or font literal appears here:
+// npm run verify scans this file too.
 import { JSDOM } from "jsdom";
 import { describe, expect, it } from "vitest";
 import { SwatchStrip } from "@/components/ui/SwatchStrip";

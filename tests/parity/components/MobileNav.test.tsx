@@ -1,10 +1,11 @@
-// Step 1.9: MobileNav against tpl.mobileNav, in both languages: the drawer (dialog, scrim, head with the logo and the
-// close button), the products accordion, the sections as rows, EL / EN shown inside the drawer, and one phone link per
-// showroom; open, closed, and the previews' inline form. One site difference is made to the system's markup by a named
-// helper: the drawer's logo is size-logo-min wide (128px), where the template writes 120px, below the Logo README's
-// smallest digital width (DECISIONS.md 1.7, open points). The site's navigation has no accordion (SITE_PLAN.md 1.2).
-// The MobileNav preview's two drawers are the template's fixtures. Opening, the accordion and Escape are compared in
-// tests/behaviour/mobile-nav.test.tsx. No colour or font literal appears here: npm run verify scans this file too.
+// MobileNav (components/ui/MobileNav) against the original's tpl.mobileNav, in both languages: the drawer (dialog,
+// scrim, head with the logo and the close button), the products accordion, the sections as rows, EL / EN shown inside
+// the drawer, and one phone link per showroom; open, closed, and the previews' inline form. One site difference is
+// made to the original's markup by a named helper: the drawer's logo is size-logo-min wide (128px), where the template
+// writes 120px, below the Logo README's smallest digital width. A view may give no accordion; the drawer then lists
+// only the sections. The MobileNav preview's two drawers are the template's fixtures. Opening, the accordion and
+// Escape are compared in tests/behaviour/mobile-nav.test.tsx. No colour or font literal appears here: npm run verify
+// scans this file too.
 import { JSDOM } from "jsdom";
 import { describe, expect, it } from "vitest";
 import { LOGO_MIN_WIDTH } from "@/components/ui/Logo";

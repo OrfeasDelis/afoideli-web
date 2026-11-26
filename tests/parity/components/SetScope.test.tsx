@@ -1,9 +1,10 @@
-// Step 1.7: SetScope against tpl.scope, in both languages: the preview's two scopes (Dave Cabinet Highline's, from the
-// Kronos journal; a faucet's structure as a labelled template written in Greek only), then a scope with every group
-// empty, and one with only a group sold separately, whose long Greek item holds characters the template escapes. A
-// group the source does not fill is left out, never written as «δεν περιλαμβάνεται». The notice under the preview's
-// faucet is the preview's own note, not part of tpl.scope. No colour or font literal appears here: npm run verify
-// scans this file too.
+// SetScope (components/ui/SetScope) against the original's tpl.scope, in both languages: the preview's two scopes
+// (Dave Cabinet Highline's, from the Kronos journal; a faucet's structure as a labelled template written in Greek
+// only), then a scope with every group empty, and one with only a group sold separately, whose long Greek item holds
+// characters the template escapes. A group the source does not fill is left out, never written as
+// «δεν περιλαμβάνεται»: a fact the source does not state stays off the page. The notice under the preview's faucet is
+// the preview's own note, not part of tpl.scope. No colour or font literal appears here: npm run verify scans this
+// file too.
 import { JSDOM } from "jsdom";
 import { describe, expect, it } from "vitest";
 import { SetScope } from "@/components/ui/SetScope";

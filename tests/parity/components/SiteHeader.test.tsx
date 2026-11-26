@@ -1,14 +1,15 @@
-// Step 1.9: SiteHeader against tpl.header and its products panel against tpl.megaMenu, in both languages: the skip
-// link first, the logo link home, the main navigation with the current section's 2px rule (aria-current="page"), the
-// search button (disabled while the header names no search drawer), EL / EN with their names, the saved-list button
-// with its count, the menu button, and the products panel as a disclosure. Two of the template's options are not props
-// of the port, and are compared where they happen:
+// SiteHeader (components/ui/SiteHeader) against the original's tpl.header, and its products panel against
+// tpl.megaMenu, in both languages: the skip link first, the logo link home, the main navigation with the current
+// section's 2px rule (aria-current="page"), the search button (disabled while the header names no search drawer), EL /
+// EN with their names, the saved-list button with its count, the menu button, and the products panel as a disclosure.
+// Two of the template's options are not props of the component, and are compared where they happen:
 // - the saved count is the saved list's, read after the page loads, so the server always writes 0 (withUnreadCount);
 //   the count after saving is compared in tests/behaviour/site-header.test.tsx;
 // - the products panel opens on a click: tpl.header({ expanded: true }) writes its button expanded and the panel
 //   hidden, a state the preview completes by a script; the open panel is compared after a click in the same file.
-// The site's header has no products panel (SITE_PLAN.md 1.2): «Προϊόντα» is then a link like the others. No colour or
-// font literal appears here: npm run verify scans this file too.
+// A view without a products panel makes «Προϊόντα» a link like the others. Only the component gallery draws this
+// header; the site's is components/shell/Header. No colour or font literal appears here: npm run verify scans this
+// file too.
 import { describe, expect, it } from "vitest";
 import { ProductsPanel, SiteHeader } from "@/components/ui/SiteHeader";
 import {

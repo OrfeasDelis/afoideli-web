@@ -1,7 +1,7 @@
-// Step 1.7: BackLink against tpl.backlink, in both languages: the demo's two calls (to the category with its
-// sub-category as a caption, to the category alone), then a long Greek name that wraps, a long caption, an empty
-// caption, which the template leaves out, and characters the template escapes. No colour or font literal appears
-// here: npm run verify scans this file too.
+// BackLink (components/ui/BackLink) against the original's tpl.backlink, in both languages: the demo's two calls (to
+// the category with its sub-category as a caption, to the category alone), then a long Greek name that wraps, a long
+// caption, an empty caption, which the template leaves out, and characters the template escapes. No colour or font
+// literal appears here: npm run verify scans this file too.
 import { describe, it } from "vitest";
 import { BackLink } from "@/components/ui/BackLink";
 import { expectTemplateParity, LANGS, TEMPLATE_FIXTURES, type TemplateCall } from "../component-parity.ts";

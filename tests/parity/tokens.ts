@@ -1,6 +1,6 @@
-// The vendored design system's token values, for tests that check a component's number against the token it stands
-// for (step 1.7): a logo width, a spacing a site class carries. tokens.json lists each family's tokens as
-// { name, value, usage }.
+// The original design package's token values (design-system/vendor/tokens.json), for tests that check a component's
+// number against the token it stands for: a logo width, a spacing a site class carries. tokens.json lists each
+// family's tokens as { name, value, usage }.
 import tokens from "../../design-system/vendor/tokens.json";
 
 function isRecord(value: unknown): value is Readonly<Record<string, unknown>> {

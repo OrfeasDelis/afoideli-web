@@ -1,9 +1,10 @@
-// Step 1.7: SectionHead against the section heads bundle.js renders, in both languages. The system has no template
-// for it, so every head its page recipes render is compared (the proof collection, model and kitchen pages: their
-// sections' heads and their enquiry bands'), then heads written with the recipes' own helper: a long Greek eyebrow and
-// heading, characters the helper escapes, and a sentence under the heading. The recipes space a section's head with
-// an inline style that the site carries on .site-sechead (SITE_PLAN.md M-11), so the comparison takes that style off
-// (site-markup.ts). No colour or font literal appears here: npm run verify scans this file too.
+// SectionHead (components/ui/SectionHead) against the section heads the original's bundle.js renders, in both
+// languages. The original has no template for it, so every head its page recipes render is compared (the proof
+// collection, model and kitchen pages: their sections' heads and their enquiry bands'), then heads written with the
+// recipes' own helper: a long Greek eyebrow and heading, characters the helper escapes, and a sentence under the
+// heading. The recipes space a section's head with an inline style that the site carries on .site-sechead, so the
+// comparison takes that style off (site-markup.ts). No colour or font literal appears here: npm run verify scans this
+// file too.
 import { JSDOM } from "jsdom";
 import { describe, expect, it } from "vitest";
 import { SectionHead } from "@/components/ui/SectionHead";
@@ -53,7 +54,7 @@ const STRESS: readonly StressCase[] = [
   },
 ];
 
-/** A head's markup as the site places it: without the inline spacing that M-11 moves to .site-sechead. */
+/** A head's markup as the site places it: without the inline spacing that the site carries on .site-sechead. */
 function asPlaced(head: SystemSectionHead): string {
   return head.spaced ? withoutPageSpacing(head.html, SECTION_HEAD_SPACING) : head.html;
 }

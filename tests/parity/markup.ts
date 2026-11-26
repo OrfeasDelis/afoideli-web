@@ -1,13 +1,13 @@
-// Markup compared by structure, for the parity tests (SITE_PLAN.md 4.4, step 1.6). The system's template output and
-// the React output are each parsed and printed in one canonical form, one node per line, so that a difference reads
-// as a line diff. What does not count: comments, attribute order, class order and repeats, runs of whitespace,
-// whitespace around the whole fragment, the spelling of boolean attributes and of character references.
-// Everything a visitor or a browser would notice counts, including one space between inline elements and a
-// non-breaking space. Options set aside more, each named by its caller: generated ids, attributes by name, and an
-// <img>'s attributes in a canonical form (component-parity.ts uses all three for the ported components).
+// Markup compared by structure, for the parity tests. The original's template output and the React output are each
+// parsed and printed in one canonical form, one node per line, so that a difference reads as a line diff. What does
+// not count: comments, attribute order, class order and repeats, runs of whitespace, whitespace around the whole
+// fragment, the spelling of boolean attributes and of character references. Everything a visitor or a browser would
+// notice counts, including one space between inline elements and a non-breaking space. Options set aside more, each
+// named by its caller: generated ids, attributes by name, and an <img>'s attributes in a canonical form
+// (component-parity.ts uses all three for the component library).
 import { JSDOM } from "jsdom";
 
-/** HTML's whitespace. U+00A0 is not in it: units keep their non-breaking space (CLAUDE.md, content rules). */
+/** HTML's whitespace. U+00A0 is not in it: units keep their non-breaking space, as the content rules require. */
 const HTML_WHITESPACE = /[\t\n\f\r ]+/g;
 const HTML_NAMESPACE = "http://www.w3.org/1999/xhtml";
 const ELEMENT_NODE = 1;
@@ -32,12 +32,12 @@ const VOID_ELEMENTS: ReadonlySet<string> = new Set([
 const ID_REFERENCES: ReadonlySet<string> = new Set([
   "for", "form", "list", "headers", "aria-activedescendant", "aria-controls", "aria-describedby", "aria-details",
   "aria-errormessage", "aria-flowto", "aria-labelledby", "aria-owns",
-  // The system's drawer openers name their drawer's id (components/bundle.js, tpl.header).
+  // The original's drawer openers name their drawer's id (bundle.js, tpl.header).
   "data-ad-open-drawer",
 ]);
 
 /**
- * Ids that the system's uid() writes ("sw-3", "enq-4-title") and that React's useId() writes ("_R_1_", and its older
+ * Ids that the original's uid() writes ("sw-3", "enq-4-title") and that React's useId() writes ("_R_1_", and its older
  * forms «r1» and :r1:), each with any suffix a template adds.
  */
 export const GENERATED_IDS = /^(?:[a-z]+-\d+|_r_[0-9a-z]+_|«r[0-9a-z]+»|:r[0-9a-z]+:)(?:-[a-z0-9]+)*$/i;
@@ -54,11 +54,11 @@ export interface NormalizeOptions {
    * so that generated ids compare by what they link, not by their values. An id that does not match is never renamed.
    */
   readonly generatedIds?: RegExp;
-  /** Attributes that do not count, on every element; component-parity.ts passes the system's behaviour hooks. */
+  /** Attributes that do not count, on every element; component-parity.ts passes the original's behaviour hooks. */
   readonly ignoreAttribute?: (name: string) => boolean;
   /**
    * Puts the attributes of each HTML <img> in one canonical form before they are printed; images.ts compares the
-   * <img> that next/image renders with the system's.
+   * <img> that next/image renders with the original's.
    */
   readonly image?: (attributes: readonly AttributeEntry[]) => readonly AttributeEntry[];
 }
@@ -177,8 +177,8 @@ export function normalizeHtml(html: string, options: NormalizeOptions = {}): str
 
 /**
  * The markup with `edit` applied to a parsed copy of it, printed back; the string passed in is left as it is. This is
- * how the system's markup is read in the site's wording (wording.ts) or changed in a documented way (site-markup.ts)
- * before it is compared.
+ * how the original's markup is read in the site's wording (wording.ts) or changed in one of the site's deliberate ways
+ * (site-markup.ts) before it is compared.
  */
 export function editMarkup(html: string, edit: (fragment: DocumentFragment) => void): string {
   const fragment = JSDOM.fragment(html);
@@ -245,7 +245,7 @@ function formatDiff(lines: readonly DiffLine[]): string {
     .join("\n");
 }
 
-/** Throws, with a line diff of the normalised markup, unless the React markup has the system's structure. */
+/** Throws, with a line diff of the normalised markup, unless the React markup has the original's structure. */
 export function expectParity(systemHtml: string, reactHtml: string, options: NormalizeOptions = {}): void {
   const system = normalizeHtml(systemHtml, options);
   const react = normalizeHtml(reactHtml, options);

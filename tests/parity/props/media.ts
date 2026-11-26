@@ -1,6 +1,6 @@
-// tpl.media's arguments as Media's props (step 1.7). The template takes an address, an alt text and options; the
-// component takes the image as a view gives it. The empty label is not a prop: Media reads it from messages
-// (ds.imagePending), and the comparison shows it is the system's.
+// tpl.media's arguments as Media's props. The template takes an address, an alt text and options; the component takes
+// the image as a view gives it. The empty label is not a prop: Media reads it from messages (ds.imagePending), and the
+// comparison shows it is the original's.
 import * as z from "zod";
 import type { MediaProps, MediaRatio } from "@/components/ui/Media";
 import { demoImage } from "@/components/ds-preview/demo/assets";
@@ -24,7 +24,7 @@ const MediaArgs = z.tuple([
   }),
 ]);
 
-/** Media's props for one call of tpl.media(src, alt, options); the system's default ratio is 4:5. */
+/** Media's props for one call of tpl.media(src, alt, options); the original's default ratio is 4:5. */
 export function mediaProps(args: readonly unknown[]): MediaProps {
   const [src, alt, options] = MediaArgs.parse(args);
   return {

@@ -1,17 +1,22 @@
-// How a ported component is compared with the design system (SITE_PLAN.md 4.4, step 1.7), and the one module that the
-// component tests and the props adapters import the harness from. The markup must be the system's, element for
-// element, class for class, with the same ARIA, text and every attribute bundle.css selects on, and with these
-// readings, each explained where it lives:
+// How a component of the component library (components/ui) is compared with the original design package
+// (design-system/vendor), and the one module that the component tests and the props adapters import the harness from.
+// Parity means: the React component's markup for some data is the markup the original's own template (bundle.js,
+// AfoiDeli.tpl) renders for the same data, element for element, class for class, with the same ARIA, text and every
+// attribute the original's stylesheet selects on. It is kept because the stylesheets and the behaviour hooks rely on
+// that markup: a class, an attribute or an element that drifts breaks a style or a behaviour that no other test would
+// catch. In these names "system" is the original and "port" the React component. The markup is read with these
+// allowances, each explained where it lives:
 // - generated ids compare by what they link (markup.ts, GENERATED_IDS);
-// - behaviour hooks, the data-* attributes bundle.css never selects on, do not count (attributes.ts);
+// - behaviour hooks, the data-* attributes the original's stylesheet never selects on, do not count (attributes.ts);
 // - an <img> compares by the file it shows, without what next/image adds (images.ts);
-// - a system string that messages word differently reads as the site words it (wording.ts): a template's in its own
-//   language, a preview's, which is Greek only, through the register; the Greek label of an image that tpl.editorial
-//   and tpl.composition leave unlabelled reads in the page's language (unlabelledMediaWording).
-// Where SITE_PLAN.md documents a difference from the system's markup, the test changes the system's markup in exactly
-// that way first, with a named helper of site-markup.ts. Behaviour is compared after the same action on both sides: the
-// system's markup is mounted with its own behaviour in a page of its own (system-page.ts; system-save.ts for the save
-// toggle and its toast).
+// - an original string that messages word differently reads as the site words it (wording.ts): a template's in its
+//   own language, a preview's, which is Greek only, through the register (messages/register.json); the Greek label of
+//   an image that tpl.editorial and tpl.composition leave unlabelled reads in the page's language
+//   (unlabelledMediaWording).
+// Where the site differs from the original's markup on purpose, the test first changes the original's markup in
+// exactly that way, with a named helper of site-markup.ts. Behaviour is compared after the same action on both sides:
+// the original's markup is mounted with its own behaviour in a page of its own (system-page.ts; system-save.ts for the
+// save toggle and its toast).
 import type { ReactElement } from "react";
 import { isBehaviourHook } from "./attributes.ts";
 import { renderReact, renderTemplate, type Lang, type TemplateName } from "./harness.ts";
@@ -27,14 +32,14 @@ export const COMPONENT_PARITY: NormalizeOptions = {
 };
 
 /**
- * Throws, with a line diff, unless the React markup is the system's: a template's output or a preview's cell, read in
- * the site's wording when one is given.
+ * Throws, with a line diff, unless the React markup is the original's: a template's output or a preview's cell, read
+ * in the site's wording when one is given.
  */
 export function expectComponentParity(systemHtml: string, reactHtml: string, wording?: Wording): void {
   expectParity(wording ? reword(systemHtml, wording) : systemHtml, reactHtml, COMPONENT_PARITY);
 }
 
-/** Renders a system template and a React element in lang, and compares them with the register's replacements read. */
+/** Renders an original template and a React element in lang, and compares them, the register's replacements read. */
 export function expectTemplateParity(template: TemplateName, args: readonly unknown[], element: ReactElement, lang: Lang): void {
   expectComponentParity(renderTemplate(template, ...args), renderReact(element, { locale: lang }), templateWording(lang));
 }

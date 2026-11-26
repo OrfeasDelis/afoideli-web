@@ -1,15 +1,16 @@
-// The system's markup with its own behaviour (step 1.9), for comparing a port's markup after a click, a key, a typed
-// query or a prefill with the system's after the same action. A page is a bundle window of its own (loadAfoiDeli): the
-// markup is mounted with AfoiDeli.mount inside an element that carries the page's language, as the proof pages set it
-// (data-lang); the test acts on it as a visitor would and reads it back as markup; then the window is closed, with its
-// timers and its saved list. bundle.js asks the layout which controls are drawn (visible(): offsetWidth, offsetHeight,
-// getClientRects), which jsdom does not lay out, so the page draws every element except those under [hidden], as
-// bundle.css draws them inside .ad-page ([hidden] { display: none !important }).
+// The original design package's markup with its own behaviour, for comparing a React component's markup after a click,
+// a key, a typed query or a prefill with the original's after the same action ("system" in these names is the
+// original). A page is a window of its own with the original's bundle.js (loadAfoiDeli): the markup is mounted with
+// AfoiDeli.mount inside an element that carries the page's language, as the proof pages set it (data-lang); the test
+// acts on it as a visitor would and reads it back as markup; then the window is closed, with its timers and its saved
+// list. bundle.js asks the layout which controls are drawn (visible(): offsetWidth, offsetHeight, getClientRects),
+// which jsdom does not lay out, so the page draws every element except those under [hidden], as the original's
+// stylesheet draws them inside .ad-page ([hidden] { display: none !important }).
 import { loadAfoiDeli, type AfoiDeliApi, type Lang, type TemplateName } from "./harness.ts";
 
 export type BundleWindow = Window & typeof globalThis;
 
-/** Renders one of the system's templates in the page's own window, so that the ids it generates are the page's. */
+/** Renders one of the original's templates in the page's own window, so that the ids it generates are the page's. */
 export type SystemRender = (template: TemplateName, ...args: readonly unknown[]) => string;
 
 /** What a page mounts: markup, or what a function renders in the page's own window with its AfoiDeli. */
@@ -75,7 +76,7 @@ function pageIn(api: AfoiDeliApi, window: BundleWindow, root: HTMLElement, close
   };
 }
 
-/** The markup mounted with the system's behaviour in a new page whose language is lang. */
+/** The markup mounted with the original's behaviour in a new page whose language is lang. */
 export function mountSystemPage(lang: Lang, markup: SystemMarkup, prepare?: SystemPrepare): SystemPage {
   const { api, document, close } = loadAfoiDeli();
   try {
@@ -98,7 +99,7 @@ export function mountSystemPage(lang: Lang, markup: SystemMarkup, prepare?: Syst
   }
 }
 
-/** The system's markup after `act`, read from everything mounted; the page is closed before this returns. */
+/** The original's markup after `act`, read from everything mounted; the page is closed before this returns. */
 export function systemAfter(markup: SystemMarkup, lang: Lang, act: (page: SystemPage) => void): string {
   const page = mountSystemPage(lang, markup);
   try {

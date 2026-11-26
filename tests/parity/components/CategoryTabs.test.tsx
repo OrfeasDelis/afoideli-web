@@ -1,8 +1,9 @@
-// Step 1.7: CategoryTabs against tpl.tabs, in both languages: the tile sub-categories with All or Stone look current,
-// named, or with the system's default name, which the system writes in Greek on English pages too and messages word
-// "Subcategories" there (the register's replacement); the preview's three lists, the washbasin types among them; long
-// Greek labels, labels the template escapes and no current tab; then the tabs linked to their sub-categories'
-// addresses, as the site would link them. No colour or font literal appears here: npm run verify scans this file too.
+// CategoryTabs (components/ui/CategoryTabs) against the original's tpl.tabs, in both languages: the tile
+// sub-categories with All or Stone look current, named, or with the original's default name, which the original
+// writes in Greek on English pages too and messages word "Subcategories" there (the register's replacement); the
+// preview's three lists, the washbasin types among them; long Greek labels, labels the template escapes and no
+// current tab; then the tabs linked to their sub-categories' addresses, as the site would link them. No colour or font
+// literal appears here: npm run verify scans this file too.
 import { JSDOM } from "jsdom";
 import { describe, expect, it } from "vitest";
 import { CategoryTabs } from "@/components/ui/CategoryTabs";
@@ -63,7 +64,7 @@ const STRESS: readonly TemplateCall[] = [
   },
 ];
 
-/** The system's markup with each tab linked, in order, to the given addresses. */
+/** The original's markup with each tab linked, in order, to the given addresses. */
 function withHrefs(html: string, hrefs: readonly string[]): string {
   return editMarkup(html, (fragment) => {
     const links = [...fragment.querySelectorAll("a.ad-tab")];

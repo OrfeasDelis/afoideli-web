@@ -1,7 +1,7 @@
-// The system's component previews as markup (step 1.7). Some components have no template (Button, Logo) or document
-// states no template call shows (Feedback's notices); their preview.html is then the reference. A preview is a page
-// whose one inline script writes into #root with window.AfoiDeli, so it runs here as in the system: in its own jsdom
-// window, after the vendored bundle.js. The previews are written in Greek only.
+// The original design package's component previews as markup. Some components have no template (Button, Logo) or
+// document states no template call shows (Feedback's notices); their preview.html is then the reference. A preview is
+// a page whose one inline script writes into #root with window.AfoiDeli, so it runs here as in the original: in its
+// own jsdom window, after the package's bundle.js. The previews are written in Greek only.
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { JSDOM } from "jsdom";

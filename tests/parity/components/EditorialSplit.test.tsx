@@ -1,11 +1,12 @@
-// Step 1.7: EditorialSplit against tpl.editorial, in both languages: the preview's two splits (image left, with its
-// «Στη φωτογραφία» list and an arrow link; reverse, with English copy only, on a pool), then the product page's detail
-// split (4:5, SITE_PLAN.md 3.8, deviation 8) with a missing image and a long Greek title, and a reverse, positioned
-// split whose list has rows without a size, a role the dictionary lacks and names the template escapes. Editorial
-// photographs always cover their frame, so no isolated image applies. One reading: tpl.editorial gives tpl.media no
-// label, so the system's missing image reads «Εικόνα σε αναμονή» on English pages too, while the site writes the page's
-// language (CLAUDE.md, imagery); in English that Greek label reads as messages/en.json words it
-// (unlabelledMediaWording). No colour or font literal appears here: npm run verify scans this file too.
+// EditorialSplit (components/ui/EditorialSplit) against the original's tpl.editorial, in both languages: the
+// preview's two splits (image left, with its «Στη φωτογραφία» list and an arrow link; reverse, with English copy only,
+// on a pool), then the product page's detail split (4:5 by the owner's choice, where the original's split is 3:2)
+// with a missing image and a long Greek title, and a reverse, positioned split whose list has rows without a size, a
+// role the dictionary lacks and names the template escapes. Editorial photographs always cover their frame, so no
+// isolated image applies. One reading: tpl.editorial gives tpl.media no label, so the original's missing image reads
+// «Εικόνα σε αναμονή» on English pages too, while the site writes the page's language ("Image pending"); in English
+// that Greek label reads as messages/en.json words it (unlabelledMediaWording). No colour or font literal appears here:
+// npm run verify scans this file too.
 import { JSDOM } from "jsdom";
 import { describe, expect, it } from "vitest";
 import { EditorialSplit } from "@/components/ui/EditorialSplit";

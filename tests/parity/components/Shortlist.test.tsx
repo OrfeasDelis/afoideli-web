@@ -1,9 +1,9 @@
-// Step 1.9: the saved-list drawer's first markup, as the server renders it and hydration finds it, against
-// tpl.shortlistDrawer as AfoiDeli.init leaves it with nothing saved, in both languages: open in its preview form and
-// closed. The server never knows the saved list, which is read after the page loads, so the first list is the empty
-// state and the title's count is 0. The site's difference is named where it is made: «Αίτημα για τις επιλογές» is a
-// link to the Contact page's form where the system writes a button for its behaviour (withEnquiryLinks; SITE_PLAN.md
-// 3.9). The list once items are saved, removing them and the drawer's keyboard are compared in
+// The saved-list drawer's first markup (components/ui/Shortlist), as the server renders it and hydration finds it,
+// against the original's tpl.shortlistDrawer as AfoiDeli.init leaves it with nothing saved, in both languages: open in
+// its preview form and closed. The server never knows the saved list, which is read after the page loads, so the
+// first list is the empty state and the title's count is 0. The site's difference is named where it is made:
+// «Αίτημα για τις επιλογές» is a link to the Contact page's form where the original writes a button for its behaviour
+// (withEnquiryLinks). The list once items are saved, removing them and the drawer's keyboard are compared in
 // tests/behaviour/shortlist.test.tsx. No colour or font literal appears here: npm run verify scans this file too.
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
@@ -23,7 +23,7 @@ import { systemShortlist } from "../props/shortlist.ts";
 
 const SHORTLIST_CSS = join(import.meta.dirname, "..", "..", "..", "styles", "components", "shortlist.css");
 
-/** The system's button that sends the saved list to the enquiry form. */
+/** The original's button that sends the saved list to the enquiry form. */
 const SEND_LIST = '[data-ad-enquire="list"]';
 
 /** The declarations the site's stylesheet gives a saved item's image, as one rule's text. */

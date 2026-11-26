@@ -1,9 +1,10 @@
-// The system's side of the range explorer (step 1.9): tpl.explorer mounted with its own behaviour, after a visitor's
-// actions, to compare RangeExplorer with. The props adapter is components/ds-preview/demo/props/range-explorer.ts. No
-// colour or font literal appears here: npm run verify scans tests too.
+// The original design package's side of the range explorer: tpl.explorer mounted with its own behaviour, after a
+// visitor's actions, to compare RangeExplorer with. The props adapter is
+// components/ds-preview/demo/props/range-explorer.ts. No colour or font literal appears here: npm run verify scans
+// tests too.
 import { loadAfoiDeli } from "../component-parity.ts";
 
-/** What a test does to the system's mounted explorer, through the system's own DOM. */
+/** What a test does to the original's mounted explorer, through the DOM of the original's own window. */
 export type ExplorerAction = (explorer: Element) => void;
 
 /** The two radio groups: the colour swatches and the surface control. */
@@ -28,7 +29,7 @@ export function choose(group: ExplorerGroup, value: string): ExplorerAction {
 /** Clicks the explorer's save button: the selection is saved, or removed again. */
 export const save: ExplorerAction = (explorer) => find<HTMLElement>(explorer, "[data-ad-save]").click();
 
-/** tpl.explorer(collection, options) mounted and initialised in a bundle window of its own, after the actions. */
+/** tpl.explorer(collection, options) mounted and initialised in a bundle.js window of its own, after the actions. */
 export function mountedExplorer(args: readonly unknown[], actions: readonly ExplorerAction[] = []): string {
   const bundle = loadAfoiDeli();
   try {

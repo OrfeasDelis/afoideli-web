@@ -1,8 +1,8 @@
-// Step 1.7: Footer against tpl.footer, in both languages: the system's footer with the demo's content, every value of
-// it passed as a prop; then the footer as the site renders it (SITE_PLAN.md 1.2, 2.10): the footer line a
-// [PLACEHOLDER], no social, privacy or cookies link, since the site has none, and each showroom's name linked to its
-// page; and the preview, which shows the two fixtures. No colour or font literal appears here: npm run verify scans
-// this file too.
+// Footer (components/ui/Footer) against the original's tpl.footer, in both languages: the original's footer with the
+// demo's content, every value of it passed as a prop; then the footer as the site renders it: the footer line a
+// [PLACEHOLDER], since the original's line states a founding year the owner has not confirmed, no social, privacy or
+// cookies link while the site has none, and each showroom's name linked to its page; and the preview, which shows the
+// two fixtures. No colour or font literal appears here: npm run verify scans this file too.
 import { JSDOM } from "jsdom";
 import { describe, expect, it } from "vitest";
 import { Footer, type FooterProps } from "@/components/ui/Footer";
@@ -22,10 +22,10 @@ import {
 } from "../component-parity.ts";
 import { footerProps } from "@/components/ds-preview/demo/props/footer";
 
-/** The seed's footer line (SITE_PLAN.md 2.10): a labelled placeholder in both languages. */
+/** The seed's footer line: a labelled placeholder in both languages. */
 const PLACEHOLDER_LINE = { el: "[PLACEHOLDER] Γραμμή υποσέλιδου, μία πρόταση", en: "[PLACEHOLDER] Footer line, one sentence" };
 
-/** A showroom's page, where the site links the showroom's name in the footer (SITE_PLAN.md 1.1). */
+/** A showroom's page, where the site links the showroom's name in the footer. */
 const showroomPage = (id: string): string => `/showrooms/${id}`;
 
 /** The markup with `part` replaced; fails unless `part` occurs in it exactly once. */
@@ -35,7 +35,7 @@ function replaceOnce(html: string, part: string, by = ""): string {
   return pieces.join(by);
 }
 
-/** The site's footer: the system's props with the placeholder line, without what the site lacks, names linked. */
+/** The site's footer: the original's props with the placeholder line, without what the site lacks, names linked. */
 function siteProps(lang: Lang): FooterProps {
   const props = footerProps([{ lang }]);
   return {
@@ -48,7 +48,7 @@ function siteProps(lang: Lang): FooterProps {
   };
 }
 
-/** The system's footer with exactly the site's changes made to it, as markup. */
+/** The original's footer with exactly the site's changes made to it, as markup. */
 function siteMarkup(lang: Lang): string {
   const system = renderTemplate("footer", { lang });
   const legal = ` · <a href="#">${systemWord(lang, "privacy")}</a> · <a href="#">${systemWord(lang, "cookies")}</a>`;

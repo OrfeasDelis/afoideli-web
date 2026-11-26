@@ -1,10 +1,10 @@
-// The system's filtered listing, to compare FilterBar with (step 1.9). The system has no template for a listing: its
-// FilterBar preview builds one (listing() in preview.html), a box holding tpl.filterBar, a grid of the demo collections
-// with their facets and rank, and the empty state; bindFilters then writes the counts as the page loads. systemListing
-// builds that box in either language (the preview writes Greek only, and widens its grid to fit its frame, which
-// withoutPreviewColumns undoes); FilterBar.test.tsx proves the two equal in Greek. The props adapter, with the demo
-// listing's facets, is components/ds-preview/demo/props/filter-bar.ts; the site's documented differences from the
-// listing are in site-markup.ts. No colour or font literal appears here: npm run verify scans tests too.
+// The original design package's filtered listing, to compare FilterBar with. The original has no template for a
+// listing: its FilterBar preview builds one (listing() in preview.html), a box holding tpl.filterBar, a grid of the
+// demo collections with their facets and rank, and the empty state; bindFilters then writes the counts as the page
+// loads. systemListing builds that box in either language (the preview writes Greek only, and widens its grid to fit
+// its frame, which withoutPreviewColumns undoes); FilterBar.test.tsx proves the two equal in Greek. The props adapter,
+// with the demo listing's facets, is components/ds-preview/demo/props/filter-bar.ts; the site's deliberate differences
+// from the listing are in site-markup.ts. No colour or font literal appears here: npm run verify scans tests too.
 import type { DemoCollection } from "@/components/ds-preview/demo/facets";
 import type { SheetOptions } from "@/components/ds-preview/demo/props/filter-bar";
 import {
@@ -30,7 +30,7 @@ function template(api: SystemApi, name: string, ...args: readonly unknown[]): st
   return html;
 }
 
-/** The FilterBar preview's empty state (listing() in preview.html), in lang: the system's words and a visit link. */
+/** The FilterBar preview's empty state (listing() in preview.html), in lang: the original's words and a visit link. */
 function systemEmptyState(api: SystemApi, lang: Lang): string {
   const word = (key: string): string => api.esc(systemWord(lang, key));
   return (
@@ -43,7 +43,7 @@ function systemEmptyState(api: SystemApi, lang: Lang): string {
 
 /**
  * The FilterBar preview's listing in lang, before AfoiDeli.init: the box, tpl.filterBar (or tpl.filterSheet alone),
- * the grid of collection cards with their facets and rank, and the empty state. The grid keeps the system grid's own
+ * the grid of collection cards with their facets and rank, and the empty state. The grid keeps the original grid's own
  * columns, with the margin the preview and the category page give it.
  */
 export function systemListing(api: SystemApi, lang: Lang, options: ListingOptions = {}): string {
@@ -59,7 +59,7 @@ export function systemListing(api: SystemApi, lang: Lang, options: ListingOption
   );
 }
 
-/** What a test does to the system's mounted listing, through the system's own DOM. */
+/** What a test does to the original's mounted listing, through the DOM of the original's own window. */
 export type SystemAction = (box: Element) => void;
 
 /** The first element the selector finds in the box; throws, naming the selector, when there is none. */
@@ -69,7 +69,7 @@ function find<E extends Element>(box: Element, selector: string): E {
   return element;
 }
 
-/** Fires a bubbling event of the system's own window on its element, as the preview's tick() does. */
+/** Fires a bubbling event of the original's own window on its element, as the preview's tick() does. */
 function fire(target: Element, type: string): void {
   const view = target.ownerDocument.defaultView;
   if (view === null) throw new Error("The system's element has no window");
@@ -107,8 +107,8 @@ export function sortBy(value: "rec" | "az"): SystemAction {
 }
 
 /**
- * The system's listing mounted in a page of its own (mountSystemPage) and initialised, after the actions: the markup of
- * the box's content, or of the part `read` picks. The page is closed, with its listeners, before this returns.
+ * The original's listing mounted in a page of its own (mountSystemPage) and initialised, after the actions: the markup
+ * of the box's content, or of the part `read` picks. The page is closed, with its listeners, before this returns.
  */
 export function mountedListing(
   lang: Lang,
@@ -128,7 +128,7 @@ export function mountedListing(
 
 /**
  * The FilterBar preview's listing without its widened grid: listing() sets the grid's --ad-cols (five, three or one)
- * to fit the preview's frame, where a page keeps the system grid's own columns. Throws unless the grid's style is
+ * to fit the preview's frame, where a page keeps the original grid's own columns. Throws unless the grid's style is
  * exactly that override, then the listing's margin.
  */
 export function withoutPreviewColumns(html: string): string {

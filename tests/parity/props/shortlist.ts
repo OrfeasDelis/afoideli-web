@@ -1,18 +1,18 @@
-// The system's side of the saved-list drawer (step 1.9): tpl.shortlistDrawer as its own behaviour leaves it. The
-// template writes the list empty, and AfoiDeli.init fills it from the system's store (renderShortlist): the empty
-// state, or one row per saved item. The props adapter is components/ds-preview/demo/props/shortlist.ts.
+// The original design package's side of the saved-list drawer: tpl.shortlistDrawer as its own behaviour leaves it.
+// The template writes the list empty, and AfoiDeli.init fills it from the original's store (renderShortlist): the
+// empty state, or one row per saved item. The props adapter is components/ds-preview/demo/props/shortlist.ts.
 import * as z from "zod";
 import type { SavedItem } from "@/components/ui/behaviour";
 import { ShortlistArgs } from "@/components/ds-preview/demo/props/shortlist";
 import { mountSystemPage, type SystemSavedItem } from "../component-parity.ts";
 import { itemPage } from "./save-button.ts";
 
-/** A saved item's thumbnail in the system's list, which the site writes through next/image (withSizedThumbnails). */
+/** A saved item's thumbnail in the original's list, which the site writes through next/image (withSizedThumbnails). */
 export const SAVED_THUMBNAIL = ".ad-shortlist__item > img";
 
 const SavedKind = z.enum(["collection", "selection", "model", "programme"]);
 
-/** The system's saved item as the site's saved list keeps it: with its page (itemPage), a collection by default. */
+/** The original's saved item as the site's saved list keeps it: with its page (itemPage), a collection by default. */
 export function siteItem(item: SystemSavedItem): SavedItem {
   return {
     id: item.id,
@@ -25,7 +25,7 @@ export function siteItem(item: SystemSavedItem): SavedItem {
   };
 }
 
-/** The part of the system's store, AfoiDeli.store, that fills the list. */
+/** The part of the original's store, AfoiDeli.store, that fills the list. */
 interface SystemStore {
   add(item: SystemSavedItem): void;
 }
@@ -35,7 +35,7 @@ function isSystemStore(value: unknown): value is SystemStore {
 }
 
 /**
- * tpl.shortlistDrawer(options), mounted with the system's behaviour while its store holds the items, after a click on
+ * tpl.shortlistDrawer(options), mounted with the original's behaviour while its store holds the items, after a click on
  * the remove button of each id in `removed`, in order. Each call has a page of its own (system-page.ts).
  */
 export function systemShortlist(args: readonly unknown[], items: readonly SystemSavedItem[] = [], removed: readonly string[] = []): string {

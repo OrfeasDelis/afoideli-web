@@ -1,13 +1,14 @@
-// The system's save toggle and toast as its own behaviour leaves them (step 1.9), for comparing the ported toggle and
-// toast after a click. In bundle.js a click on a [data-ad-save] button toggles the item in AfoiDeli.store; the store
-// syncs every save button (syncSave: aria-pressed and the label) and the save handler calls its private toast(), which
-// fills [data-ad-toast] with the check icon and «Προστέθηκε στη λίστα επιλογών: <name>» (or «Αφαιρέθηκε…») and shows
-// it for 2.6 s. Here tpl.saveButton and tpl.toast run in a page of their own (system-page.ts), the button is clicked,
-// and the page is closed, its toast timer and its store with it, before the markup is returned.
+// The original design package's save toggle and toast as its own behaviour leaves them, for comparing the React
+// toggle and toast after a click. In bundle.js a click on a [data-ad-save] button toggles the item in AfoiDeli.store;
+// the store syncs every save button (syncSave: aria-pressed and the label) and the save handler calls its private
+// toast(), which fills [data-ad-toast] with the check icon and «Προστέθηκε στη λίστα επιλογών: <name>» (or
+// «Αφαιρέθηκε…») and shows it for 2.6 s. Here tpl.saveButton and tpl.toast run in a page of their own
+// (system-page.ts), the button is clicked, and the page is closed, its toast timer and its store with it, before the
+// markup is returned.
 import type { Lang } from "./harness.ts";
 import { mountSystemPage } from "./system-page.ts";
 
-/** The system's markup after the clicks. */
+/** The original's markup after the clicks. */
 export interface SystemSaveClick {
   /** The save button, synced with the store. */
   readonly button: string;

@@ -1,6 +1,6 @@
-// Step 1.7: Icon against AfoiDeli.icon(name, cls), for each of the 27 icons, with and without a class, in both
-// languages. The names and shapes are bundle.js's own: its ICONS map is read from the vendored file. No colour or
-// font literal appears here: npm run verify scans this file too.
+// Icon (components/ui/Icon) against the original's AfoiDeli.icon(name, cls), for each of the 27 icons, with and
+// without a class, in both languages. The names and shapes are bundle.js's own: its ICONS map is read from the
+// vendored file. No colour or font literal appears here: npm run verify scans this file too.
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import * as z from "zod";

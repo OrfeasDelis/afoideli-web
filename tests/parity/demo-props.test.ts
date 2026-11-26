@@ -1,7 +1,7 @@
-// Step 1.6 (SITE_PLAN.md 4.4 and 2.11): the demo records as the React components will take them, with every
-// Localized resolved to the page language. The expectations come from the system itself: AfoiDeli.L, and what the
-// system's own templates render for the same records. No colour or font literal appears here: npm run verify scans
-// this file too.
+// The demo records (components/ds-preview/demo) as the React components take them, with every Localized value
+// resolved to the page's language. The expectations come from the original design package itself: AfoiDeli.L, and
+// what the original's own templates render for the same records. No colour or font literal appears here: npm run
+// verify scans this file too.
 import { JSDOM } from "jsdom";
 import { describe, expect, it } from "vitest";
 import {
@@ -15,14 +15,14 @@ import {
 } from "@/components/ds-preview/demo/data";
 import { afoiDeli, demo, LANGS, renderTemplate } from "./harness.ts";
 
-/** The category ids the system's footer links to, in its order (components/bundle.js, tpl.footer). */
+/** The category ids the original's footer links to, in its order (bundle.js, tpl.footer). */
 const FOOTER_CATEGORIES = ["tiles", "sanitary", "taps", "furniture", "parquet", "kitchens"];
 
 function isPlainObject(value: unknown): value is Record<string, unknown> {
   return typeof value === "object" && value !== null && !Array.isArray(value);
 }
 
-/** Every object under value whose only keys are el and en: the values the system passes to L(). */
+/** Every object under value whose only keys are el and en: the values the original passes to L(). */
 function localizedValues(value: unknown): Record<string, unknown>[] {
   if (Array.isArray(value)) return value.flatMap(localizedValues);
   if (!isPlainObject(value)) return [];

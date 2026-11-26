@@ -1,4 +1,5 @@
-// Step 1.7: SpecTable's two formats, KeyFacts against tpl.specs and TechTable against tpl.techTable, in both languages.
+// SpecTable's two formats (components/ui/SpecTable), KeyFacts against the original's tpl.specs and TechTable against
+// tpl.techTable, in both languages.
 // Key facts: a model's, a composition's in the compact variant, the model's compact as the preview shows it in English,
 // values exactly as printed, characters the template escapes, unknown values as a review build shows them, and no
 // rows. Technical table: Pierre Vive's performance data (merged and separate cells, norms, the source line), one

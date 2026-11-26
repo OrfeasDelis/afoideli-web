@@ -1,9 +1,9 @@
-// Step 1.9: FormatRows against tpl.formatRows, the range explorer's size list, which the range selector (M-6) and the
-// product's formats list (M-12) reuse: one row per size of the chosen surface, «120×280 cm · 6 mm», its badges and the
-// chosen colour's code, in both languages. The fixtures, then rows built to stress it: a decimal thickness, both badges
-// on one row, a row without the colour's code, a size the template escapes. The anti-slip badge is named as the record
-// names it, here the system's «Grip» (FormatMatrix's adapter). No colour or font literal appears here: npm run verify
-// scans this file too.
+// FormatRows (components/ui/RangeExplorer/FormatRows.tsx) against the original's tpl.formatRows, the range explorer's
+// size list, which the range selector and the product's formats list reuse: one row per size of the chosen surface,
+// «120×280 cm · 6 mm», its badges and the chosen colour's code, in both languages. The fixtures, then rows built to
+// stress it: a decimal thickness, both badges on one row, a row without the colour's code, a size the template
+// escapes. The anti-slip badge is named as the record names it, here the original's «Grip» (FormatMatrix's adapter).
+// No colour or font literal appears here: npm run verify scans this file too.
 import { describe, it } from "vitest";
 import { FormatRows } from "@/components/ui/RangeExplorer";
 import { expectTemplateParity, LANGS, TEMPLATE_FIXTURES, type Lang, type TemplateCall } from "../component-parity.ts";

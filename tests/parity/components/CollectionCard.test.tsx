@@ -1,12 +1,12 @@
-// Step 1.7: CollectionCard against tpl.collectionCard, in both languages: the cards the preview and the proof category
-// page write (Pierre Vive, SensiTerre and Kore; hover; keyboard focus without the strip; a missing image; a long Greek
-// name with eight swatches; a filtered listing's card with its address), then a collection without colours, one
-// without facts, a positioned image loaded lazily and characters the template escapes. Then the preview's own cells,
-// which are Greek only: in English the preview's composed labels (the save label, «Χρώματα: …») cannot be read through
-// the register, and the fixtures above make the same calls in both languages. This is the card's first markup, as the
-// server renders it: since step 1.9 its save toggle reads the saved list after the page loads, so the saved card, and
-// the preview's saved cell, are compared after a click in tests/behaviour/card-save.test.tsx. No colour or font literal
-// appears here: npm run verify scans this file too.
+// CollectionCard (components/ui/CollectionCard) against the original's tpl.collectionCard, in both languages: the
+// cards the preview and the proof category page write (Pierre Vive, SensiTerre and Kore; hover; keyboard focus without
+// the strip; a missing image; a long Greek name with eight swatches; a filtered listing's card with its address), then
+// a collection without colours, one without facts, a positioned image loaded lazily and characters the template
+// escapes. Then the preview's own cells, which are Greek only: in English the preview's composed labels (the save
+// label, «Χρώματα: …») cannot be read through the register, and the fixtures above make the same calls in both
+// languages. This is the card's first markup, as the server renders it: its save toggle reads the saved list after the
+// page loads, so the saved card, and the preview's saved cell, are compared after a click in
+// tests/behaviour/card-save.test.tsx. No colour or font literal appears here: npm run verify scans this file too.
 import { describe, expect, it } from "vitest";
 import { CollectionCard } from "@/components/ui/CollectionCard";
 import {

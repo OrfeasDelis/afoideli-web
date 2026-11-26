@@ -1,17 +1,17 @@
-// The site's wording of the system's strings, for comparing markup (step 1.7). messages/register.json records, for
-// every string the system writes, the text messages hold for it: the system's own, or a replacement where the system's
-// carries a fact or lacks a language (availability, the tabs' default label). A template renders in both languages,
-// so in its markup only the replacements differ. A preview writes Greek only, so in English every registered string
-// reads as messages/en.json words it. Only whole strings are mapped: a composed one ({count}, <link>) never stands
-// alone in a text node or an attribute value.
+// The site's wording of the original design package's strings, for comparing markup. messages/register.json records,
+// for every string the original writes, the text messages hold for it: the original's own, or a replacement where the
+// original's carries a fact or lacks a language (availability, the tabs' default label). A template renders in both
+// languages, so in its markup only the replacements differ. A preview writes Greek only, so in English every
+// registered string reads as messages/en.json words it. Only whole strings are mapped: a composed one ({count},
+// <link>) never stands alone in a text node or an attribute value.
 import type { Lang } from "./harness.ts";
 import { editMarkup } from "./markup.ts";
 import { expectedMessage, register, registerEntries, SYSTEM_DICTIONARY, type RegisterEntry } from "./register.ts";
 
 export interface Wording {
-  /** A system string, whole, and the text the site shows for it. */
+  /** An original string, whole, and the text the site shows for it. */
   readonly map: ReadonlyMap<string, string>;
-  /** System strings that messages word in two ways (as Greek «Αίτημα» was "Request" and "Enquiry" before round 17, wave 8): reword refuses them. */
+  /** Original strings that messages word in two ways (one Greek word with two English ones): reword refuses them. */
   readonly ambiguous: ReadonlySet<string>;
 }
 
@@ -47,7 +47,7 @@ function replacementPairs(lang: Lang): Pair[] {
   });
 }
 
-/** The register's replacements, for a template's markup in lang: the system's text there, and the site's. */
+/** The register's replacements, for a template's markup in lang: the original's text there, and the site's. */
 export function templateWording(lang: Lang): Wording {
   return wordingOf(replacementPairs(lang));
 }
@@ -57,9 +57,9 @@ const IMAGE_PENDING = "imagePending";
 
 /**
  * templateWording for a template that frames an image with tpl.media but passes it no label: tpl.editorial and
- * tpl.composition. Their missing image then reads «Εικόνα σε αναμονή» on English pages too, a defect of the system,
- * where Media writes the page's language (CLAUDE.md, Imagery). In their markup that Greek label reads as messages word
- * it in lang; nothing else is read differently.
+ * tpl.composition. Their missing image then reads «Εικόνα σε αναμονή» on English pages too, a defect of the original,
+ * where the site's Media writes the label in the page's language ("Image pending" on English pages). In their markup
+ * that Greek label reads as messages word it in lang; nothing else is read differently.
  */
 export function unlabelledMediaWording(lang: Lang): Wording {
   const entry = register[IMAGE_PENDING];
@@ -69,7 +69,7 @@ export function unlabelledMediaWording(lang: Lang): Wording {
   return wordingOf([...replacementPairs(lang), [greek, site]]);
 }
 
-/** Every registered string the system writes in Greek, for a preview read in lang: the site's text for it. */
+/** Every registered string the original writes in Greek, for a preview read in lang: the site's text for it. */
 export function previewWording(lang: Lang): Wording {
   return wordingOf(
     registerEntries.flatMap(([key, entry]): Pair[] => {

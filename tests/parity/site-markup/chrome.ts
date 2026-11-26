@@ -1,13 +1,13 @@
-// The site differences of the page's chrome, step 1.9 (site-markup.ts lists them all): the header, the mobile
-// navigation, the drawers' thumbnails and the toast. Each change first checks that it finds what it changes.
+// The site's differences in the page's chrome (site-markup.ts lists them all): the header, the mobile navigation, the
+// drawers' thumbnails and the toast. Each change first checks that it finds what it changes.
 import { editMarkup } from "../markup.ts";
 
 /**
- * The system's toast with its live region moved onto a wrapper. tpl.toast writes role="status" and aria-live="polite"
- * on .ad-toast itself, which bundle.css hides (display: none) until a message arrives, and a region that appears
+ * The original's toast with its live region moved onto a wrapper. tpl.toast writes role="status" and aria-live="polite"
+ * on .ad-toast itself, which the stylesheet hides (display: none) until a message arrives, and a region that appears
  * together with its text is not reliably announced. The site's Toast keeps the polite region on a wrapper that is
- * always rendered and never hidden, with the system's .ad-toast inside it, otherwise unchanged (DECISIONS.md 1.8,
- * Toast). Throws unless the markup is one .ad-toast carrying exactly that role and aria-live.
+ * always rendered and never hidden, with the original's .ad-toast inside it, otherwise unchanged. Throws unless the
+ * markup is one .ad-toast carrying exactly that role and aria-live.
  */
 export function withToastRegion(html: string): string {
   return editMarkup(html, (fragment) => {
@@ -29,8 +29,9 @@ export function withToastRegion(html: string): string {
 }
 
 /**
- * The header's saved count as the server writes it: 0, with data-count="0", which bundle.css hides. The saved list is
- * read only after the page loads (DECISIONS.md 1.8, Saved list). Throws unless the markup has exactly one count.
+ * The header's saved count as the server writes it: 0, with data-count="0", which the stylesheet hides. The saved list
+ * is the browser's, read only after the page loads, so the server cannot know it. Throws unless the markup has exactly
+ * one count.
  */
 export function withUnreadCount(html: string): string {
   return editMarkup(html, (fragment) => {
@@ -42,8 +43,9 @@ export function withUnreadCount(html: string): string {
 }
 
 /**
- * The system's header without its products panel (SITE_PLAN.md 1.2): «Προϊόντα» a link to its page like the other
- * sections, keeping its current state, and no .ad-mega. Throws unless the header has one panel and one panel button.
+ * The original's header without its products panel, for a view that gives none: «Προϊόντα» a link to its page like the
+ * other sections, keeping its current state, and no .ad-mega. Throws unless the header has one panel and one panel
+ * button.
  */
 export function withPlainProductsLink(html: string): string {
   return editMarkup(html, (fragment) => {
@@ -69,9 +71,9 @@ export const SYSTEM_LOGO_STYLE = "width:120px;height:auto";
 export const SITE_LOGO_STYLE = "width:var(--size-logo-min);height:auto";
 
 /**
- * The system's mobile navigation with its logo at size-logo-min, the Logo README's smallest digital width, below which
- * the lockup's light top line breaks up on 1× screens; tpl.mobileNav writes 120px (DECISIONS.md 1.7, open points).
- * Throws unless the drawer's head holds one logo with the 120px style.
+ * The original's mobile navigation with its logo at size-logo-min, the Logo README's smallest digital width, below
+ * which the lockup's light top line breaks up on 1× screens; tpl.mobileNav writes 120px. Throws unless the drawer's
+ * head holds one logo with the 120px style.
  */
 export function withLogoAtMinimumWidth(html: string): string {
   return editMarkup(html, (fragment) => {
@@ -84,8 +86,8 @@ export function withLogoAtMinimumWidth(html: string): string {
 }
 
 /**
- * The system's mobile navigation without its products accordion, the first row: the site's navigation has none
- * (SITE_PLAN.md 1.2: no category pages), only the sections. Throws unless that row holds the accordion.
+ * The original's mobile navigation without its products accordion, the first row, for a view that gives none: the
+ * navigation then lists only the sections. Throws unless that row holds the accordion.
  */
 export function withoutProductsAccordion(html: string): string {
   return editMarkup(html, (fragment) => {
@@ -98,10 +100,11 @@ export function withoutProductsAccordion(html: string): string {
 }
 
 /**
- * The system's thumbnails as next/image writes them: at the size bundle.css draws them, as width and height, loading
- * lazily. The search index and the saved list keep an image's address, not its file's size, which next/image needs, so
- * the optimizer serves a file of the drawn size (the search results' 48px, the saved list's 64px); both sit in drawers
- * that stay closed until they are opened. Throws when a thumbnail the selector finds already sets its size or loading.
+ * The original's thumbnails as next/image writes them: at the size the stylesheet draws them, as width and height,
+ * loading lazily. The search index and the saved list keep an image's address, not its file's size, which next/image
+ * needs, so the optimizer serves a file of the drawn size (the search results' 48px, the saved list's 64px); both sit
+ * in drawers that stay closed until they are opened. Throws when a thumbnail the selector finds already sets its size
+ * or loading.
  */
 export function withSizedThumbnails(html: string, selector: string, size: number): string {
   return editMarkup(html, (fragment) => {

@@ -1,10 +1,10 @@
-// Step 1.7: Button, IconButton, ArrowLink, InlineLink and EnquiryAction. The system has no template for them, so they
-// are compared with the markup the Button preview writes, every state of its three rows and the arrow link of its row
-// on ink, and with the buttons the templates write (assist, downloads, showroom card, enquiry form, swatch group,
-// range explorer), so that the props cover each use. The templates' enquiry buttons are EnquiryAction without the
-// form's address; the component tests compare its link form. A button holds no string of its own: in English the
-// preview's labels give the preview's markup unchanged, and the templates' labels come from messages. No colour or
-// font literal appears here: npm run verify scans this file too.
+// Button, IconButton, ArrowLink, InlineLink and EnquiryAction (components/ui/Button). The original design package has
+// no template for them, so they are compared with the markup its Button preview writes, every state of its three rows
+// and the arrow link of its row on ink, and with the buttons its templates write (assist, downloads, showroom card,
+// enquiry form, swatch group, range explorer), so that the props cover each use. The templates' enquiry buttons are
+// EnquiryAction without the form's address; the component tests compare its link form. A button holds no string of
+// its own: in English the preview's labels give the preview's markup unchanged, and the templates' labels come from
+// messages. No colour or font literal appears here: npm run verify scans this file too.
 import { JSDOM } from "jsdom";
 import type { ReactElement } from "react";
 import { describe, expect, it } from "vitest";

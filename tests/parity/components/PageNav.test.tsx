@@ -1,8 +1,8 @@
-// Step 1.7: PageNav against tpl.pageNav, in both languages: the proof collection page's index, then the indexes the
-// site's pages give (SITE_PLAN.md 3.3: the collection's range, products and files; the product's finishes, formats,
-// specifications and files), a long Greek label and a single entry. The template also sets the row's top margin
-// inline, which the site carries on .site-pagenav (M-11), so the comparison takes that style off
-// (site-markup.ts). No colour or font literal appears here: npm run verify scans this file too.
+// PageNav (components/ui/PageNav) against the original's tpl.pageNav, in both languages: the proof collection page's
+// index, then indexes like the site's pages give (the collection's range, products and files; the product's finishes,
+// formats, specifications and files), a long Greek label and a single entry. The template also sets the row's top
+// margin inline, which the site carries on .site-pagenav, so the comparison takes that style off (site-markup.ts). No
+// colour or font literal appears here: npm run verify scans this file too.
 import { JSDOM } from "jsdom";
 import { describe, expect, it } from "vitest";
 import { PageNav } from "@/components/ui/PageNav";

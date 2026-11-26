@@ -1,9 +1,10 @@
-// Step 1.7: Assist against tpl.assist, in both languages. On the site the heading and the sentence are content
-// (Site.assist, SITE_PLAN.md 2.6 and 3.3) and the phone is a showroom's (Showroom.phones): the comparison first passes
-// the template's own text and phone as those props, then other content in their place (the seed's placeholders, a
-// long Greek heading and sentence, another showroom's phone), each compared with the template's markup holding the
-// same text. A block given no phone compares with the template's block without its phone button. The visit action's
-// label is the component's own (ds.visit). No colour or font literal appears here: npm run verify scans this file too.
+// Assist (components/ui/Assist) against the original's tpl.assist, in both languages. On the site the heading and the
+// sentence are content (the site record's assist) and the phone is a showroom's (its record's phones): the comparison
+// first passes the template's own text and phone as those props, then other content in their place (the seed's
+// placeholders, a long Greek heading and sentence, another showroom's phone), each compared with the template's markup
+// holding the same text. A block given no phone compares with the template's block without its phone button. The
+// visit action's label is the component's own (ds.visit). No colour or font literal appears here: npm run verify scans
+// this file too.
 import { describe, it } from "vitest";
 import { Assist, type AssistProps } from "@/components/ui/Assist";
 import {

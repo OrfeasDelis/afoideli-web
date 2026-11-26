@@ -1,9 +1,9 @@
-// Step 1.7: Shown against tpl.shown, in both languages: the demo's two calls (Pierre Vive's living room, the kitchen
-// composition), every other «Στη φωτογραφία» list of the demo dataset, then the stress cases: a role outside the
-// system's vocabulary, which the template writes as given, a long Greek name, characters the template escapes and an
-// empty list. Two cases are the site's own: a row whose product has no page is text, not a dead link, so it compares
-// with the template's row with its link taken off; and a size given as null is no size, as an empty one is. No colour
-// or font literal appears here: npm run verify scans this file too.
+// Shown (components/ui/Shown) against the original's tpl.shown, in both languages: the demo's two calls (Pierre Vive's
+// living room, the kitchen composition), every other «Στη φωτογραφία» list of the demo dataset, then the stress cases:
+// a role outside the original's vocabulary, which the template writes as given, a long Greek name, characters the
+// template escapes and an empty list. Two cases are the site's own: a row whose product has no page is text, not a
+// dead link, so it compares with the template's row with its link taken off; and a size given as null is no size, as
+// an empty one is. No colour or font literal appears here: npm run verify scans this file too.
 import { JSDOM } from "jsdom";
 import { describe, expect, it } from "vitest";
 import type * as z from "zod";
@@ -23,7 +23,7 @@ import {
 } from "../component-parity.ts";
 import { ShownRows, shownProps } from "@/components/ds-preview/demo/props/shown";
 
-/** A «Στη φωτογραφία» list as the system stores it: [role, product, size] rows, at least one. */
+/** A «Στη φωτογραφία» list as the original stores it: [role, product, size] rows, at least one. */
 const Rows = ShownRows.min(1);
 type Rows = z.infer<typeof Rows>;
 

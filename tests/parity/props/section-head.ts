@@ -1,8 +1,8 @@
-// bundle.js's section heads as SectionHead's props (step 1.7). The system has no template for the section head: its
-// page recipes (AfoiDeli.pages.*) write it, through a private sectionHead(eyebrow, title, extra) for their sections
-// and directly for their enquiry bands. Both are a stack holding the eyebrow, the h2.ad-h2 and what follows the
-// heading. They are read here from the rendered recipes, in each language. The private helper is written out below as
-// well, so that heads the recipes never render (the stress cases) can be compared; SectionHead.test.tsx checks it
+// The original design package's section heads as SectionHead's props. The original has no template for the section
+// head: its page recipes (AfoiDeli.pages.*) write it, through a private sectionHead(eyebrow, title, extra) for their
+// sections and directly for their enquiry bands. Both are a stack holding the eyebrow, the h2.ad-h2 and what follows
+// the heading. They are read here from the rendered recipes, in each language. The private helper is written out below
+// as well, so that heads the recipes never render (the stress cases) can be compared; SectionHead.test.tsx checks it
 // against every head the recipes do render.
 import { JSDOM } from "jsdom";
 import { createElement } from "react";

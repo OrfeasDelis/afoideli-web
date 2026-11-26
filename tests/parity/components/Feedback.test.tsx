@@ -1,8 +1,9 @@
-// Step 1.7: the static part of Feedback against the markup the Feedback preview writes: the error summary, a
-// confirmation, the demo status, the unknown-availability notice and an inline field error. The preview's sixth
-// state, the toast, is ported with its behaviour in step 1.9 and compared in Toast.test.tsx. The preview is written in
-// Greek; in English it reads through the register (wording.ts), and the strings a page passes come from messages, as
-// on the site. No colour or font literal appears here: npm run verify scans this file too.
+// The static part of Feedback (components/ui/Feedback) against the markup the original's Feedback preview writes: the
+// error summary, a confirmation, the demo status, the unknown-availability notice and an inline field error. The
+// preview's sixth state, the toast, comes with its behaviour (components/ui/Toast) and is compared in Toast.test.tsx.
+// The preview is written in Greek; in English it reads through the register (wording.ts), and the strings a page
+// passes come from messages, as on the site. No colour or font literal appears here: npm run verify scans this file
+// too.
 import { JSDOM } from "jsdom";
 import type { ReactElement } from "react";
 import { describe, expect, it } from "vitest";
@@ -22,14 +23,14 @@ import {
   type Lang,
 } from "../component-parity.ts";
 
-/** The preview's own sentences for a confirmation and a demo status: no string of the system's, so the same in English. */
+/** The preview's own sentences for a confirmation and a demo status: no dictionary string, so the same in English. */
 const PREVIEW_COPY = {
   received: "Το αίτημά σας καταχωρίστηκε.",
   reply: "Θα σας απαντήσουμε στο email που δηλώσατε.",
   demo: "Σε κανονική λειτουργία θα λαμβάνατε επιβεβαίωση στο email σας.",
 } as const;
 
-/** The toast: a live region, ported with its behaviour in step 1.9; Toast.test.tsx compares this cell. */
+/** The toast: a live region with its behaviour (components/ui/Toast); Toast.test.tsx compares this cell. */
 const TOAST_CELL = ["Toast · added to list (polite live region, 2.6s)"];
 
 interface Case {

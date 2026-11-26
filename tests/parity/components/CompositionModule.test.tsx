@@ -1,4 +1,5 @@
-// Step 1.7: CompositionModule against tpl.composition and ModulesDrawing against tpl.modulesSvg, in both languages.
+// CompositionModule and ModulesDrawing (components/ui/CompositionModule) against the original's tpl.composition and
+// tpl.modulesSvg, in both languages.
 // The module: Kover Kitchen Outdoor as the preview shows it; a long Greek name, summary and unit label; a missing
 // photograph; two units with no fitting drawn, nothing shown and the appliances in Greek only; then the project
 // enquiry as the site writes it, a link, and a programme without the manufacturer's drawing. The front view alone: one
@@ -35,7 +36,7 @@ function composition(args: readonly unknown[], change: Change = (props) => props
   return <CompositionModule {...change(compositionProps(args))} />;
 }
 
-/** The system's markup with the manufacturer's drawing, the last figure of the front-view column, taken out. */
+/** The original's markup with the manufacturer's drawing, the last figure of the front-view column, taken out. */
 function withoutDrawing(html: string): string {
   return editMarkup(html, (fragment) => {
     const figures = fragment.querySelectorAll(".ad-composition__grid > .ad-stack:last-child > figure");

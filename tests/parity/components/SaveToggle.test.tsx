@@ -1,10 +1,10 @@
-// Step 1.9: SaveToggle's first markup, as the server renders it and hydration finds it, against the system's, in both
-// languages: the card's toggle against tpl.saveButton (its fixtures and the stress cases of SaveButton.test.tsx), and
-// the text button against the save buttons tpl.explorer, tpl.infoPanel and tpl.composition write. Each toggle saves
-// the item the system's button carries in data-ad-save, plus its page. The server never knows the saved list, which is
-// read after the page loads, so the first markup is always the unsaved one; the markup after a click is compared with
-// the system's in tests/behaviour/save-toggle.test.tsx. No colour or font literal appears here: npm run verify scans
-// this file too.
+// SaveToggle's first markup (components/ui/SaveButton/SaveToggle.tsx), as the server renders it and hydration finds
+// it, against the original's, in both languages: the card's toggle against tpl.saveButton (its fixtures and the stress
+// cases of SaveButton.test.tsx), and the text button against the save buttons tpl.explorer, tpl.infoPanel and
+// tpl.composition write. Each toggle saves the item the original's button carries in data-ad-save, plus its page. The
+// server never knows the saved list, which is read after the page loads, so the first markup is always the unsaved
+// one; the markup after a click is compared with the original's in tests/behaviour/save-toggle.test.tsx. No colour or
+// font literal appears here: npm run verify scans this file too.
 import { JSDOM } from "jsdom";
 import { describe, expect, it } from "vitest";
 import { SaveToggle } from "@/components/ui/SaveButton";

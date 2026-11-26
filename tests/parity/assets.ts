@@ -1,6 +1,7 @@
-// The vendored files behind image addresses (step 1.7), through design-system/vendor/MANIFEST.json. The system's
-// templates write the demo's /_blob/<id> addresses; a ported component writes a static import's address or, through
-// next/image's optimizer, /_next/image?url=<that address>. Both name the same file, which is how images compare.
+// The original design package's files behind image addresses, through design-system/vendor/MANIFEST.json. The
+// original's templates write the demo's /_blob/<id> addresses; a React component writes a static import's address or,
+// through next/image's optimizer, /_next/image?url=<that address>. Both name the same file, which is how images
+// compare.
 import { join } from "node:path";
 import manifest from "../../design-system/vendor/MANIFEST.json";
 import { VENDOR_DIR } from "../../scripts/ds-sync.ts";

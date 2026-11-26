@@ -1,10 +1,10 @@
-// Step 1.9: Gallery's first markup against tpl.gallery, in both languages: the stage with the first image, its counter
-// «1 / 5» and the previous and next buttons; the thumbnails as buttons in a list, the first current (aria-current), each
-// named «Εικόνα n από 5: …»; the first image's «Στη φωτογραφία» rows as the caption; and the polite live region,
-// present and empty before anything is announced. Then one image, a first image without rows, a role the vocabulary
-// lacks and characters the template escapes; and the Gallery preview's two galleries. The markup after each step is
-// compared with the system's own behaviour in tests/behaviour/gallery.test.tsx. No colour or font literal appears here:
-// npm run verify scans this file too.
+// Gallery's first markup (components/ui/Gallery) against the original's tpl.gallery, in both languages: the stage with
+// the first image, its counter «1 / 5» and the previous and next buttons; the thumbnails as buttons in a list, the
+// first current (aria-current), each named «Εικόνα n από 5: …»; the first image's «Στη φωτογραφία» rows as the
+// caption; and the polite live region, present and empty before anything is announced. Then one image, a first image
+// without rows, a role the vocabulary lacks and characters the template escapes; and the Gallery preview's two
+// galleries. The markup after each step is compared with the original's own behaviour in
+// tests/behaviour/gallery.test.tsx. No colour or font literal appears here: npm run verify scans this file too.
 import { JSDOM } from "jsdom";
 import { describe, expect, it } from "vitest";
 import { Gallery } from "@/components/ui/Gallery";
