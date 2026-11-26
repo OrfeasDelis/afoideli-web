@@ -1,8 +1,8 @@
 // @vitest-environment jsdom
-// Round 13, task 1: the Floor + Bath header (components/shell/Header). The paper sticky variant and the transparent one over
-// the opener photograph, the three text buttons with their aria-expanded, the search field that opens in place (Escape closes it
-// and focus returns to the button; Enter opens the pick the arrows chose, or, with none chosen, the results page: wave 9), and
-// the saved-list button with its count.
+// The site's header (components/shell/Header). The paper sticky variant and the transparent one over the opener
+// photograph, the three text buttons with their aria-expanded, the search field that opens in place (Escape closes it and
+// focus returns to the button; Enter opens the pick the arrows chose, or, with none chosen, the results page), and the
+// saved-list button with its count.
 import "@testing-library/jest-dom/vitest";
 import { act, cleanup, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";

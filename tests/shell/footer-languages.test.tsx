@@ -1,8 +1,9 @@
 // @vitest-environment jsdom
-// The language switch (round 17; CLAUDE.md 6): in the footer's bottom row, the third of its three places, «EL» and «EN»,
-// each named in its own language and leading to the page the visitor is on in that language, never to Home unless the
-// visitor is on Home; the page's own language is marked with aria-current. The path may come with its language prefix
-// or without it, as the browser and the proxy's rewrite give it, and gives the same two links.
+// The language switch (components/shell/Footer/FooterLanguages.tsx): in the footer's bottom row, the third of its three
+// places, «EL» and «EN», each named in its own language and leading to the page the visitor is on in that language, never
+// to Home unless the visitor is on Home; the page's own language is marked with aria-current, as the accessibility rules
+// ask. The path may come with its language prefix or without it, as the browser and the proxy's rewrite give it, and
+// gives the same two links.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, screen, within } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";

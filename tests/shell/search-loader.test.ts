@@ -1,6 +1,7 @@
-// RD-02 (wave 8): the search fields load the search document from its address once per visit, when the search is first used,
-// and share it: however many fields ask, and however often a field is opened again, one request goes out. A failed load is
-// not kept, so the next use asks again; an answer that is not the document is refused at the boundary.
+// components/shell/SearchPicks/search-loader.ts: no page carries the search document, so the search fields load it from
+// its address once per visit, when the search is first used, and share it: however many fields ask, and however often a
+// field is opened again, one request goes out. A failed load is not kept, so the next use asks again; an answer that is
+// not the document is refused at the boundary.
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { loadSearchDocument, loadedSearchDocument } from "@/components/shell/SearchPicks/search-loader";
 import { searchDocument } from "@/lib/search/document";

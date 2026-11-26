@@ -1,5 +1,5 @@
 // @vitest-environment jsdom
-// Round 13, task 1: the sitemap footer and the breadcrumb (components/shell/Footer and Breadcrumb).
+// The sitemap footer and the breadcrumb (components/shell/Footer and components/shell/Breadcrumb).
 import "@testing-library/jest-dom/vitest";
 import { cleanup, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";

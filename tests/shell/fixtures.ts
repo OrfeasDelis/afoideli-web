@@ -1,5 +1,5 @@
-// Synthetic data for the Floor + Bath shell's tests (round 13, task 1): a small search index and a small menu, in Greek as the site
-// lists them. No file is read; the real lists are built by components/pages/PageFrame.tsx from the site's content.
+// Synthetic data for the shell's tests (components/shell): a small search index and a small menu, in Greek as the site
+// lists them. No file is read; the real lists are built by the page frame (components/pages/PageFrame.tsx) from the content.
 import { vi } from "vitest";
 import type { SearchEntry } from "@/components/ui/Search/search-index";
 import type { MenuData } from "@/components/site/types";
@@ -12,9 +12,10 @@ export const INDEX: readonly SearchEntry[] = [
 ];
 
 /**
- * Wave 8 (RD-02): the search fields load their list from an address. Each test file gets an address of its own (the
- * browser-side loader keeps what it loaded for the visit, which here is the test file), and the page's fetch answers it
- * with INDEX's document; `stubSearchDocument` returns the stub, to count the requests. Undo with vi.unstubAllGlobals.
+ * The search fields load their list from an address when first used, so that no page carries it. Each test file gets an
+ * address of its own (the browser-side loader keeps what it loaded for the visit, which here is the test file), and the
+ * page's fetch answers it with INDEX's document; `stubSearchDocument` returns the stub, to count the requests. Undo with
+ * vi.unstubAllGlobals.
  */
 export function stubSearchDocument(href: string, entries: readonly DocumentEntry[] = INDEX): ReturnType<typeof vi.fn> {
   const body = JSON.stringify(searchDocument(entries, []));

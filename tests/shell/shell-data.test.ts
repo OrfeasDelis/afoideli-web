@@ -1,4 +1,5 @@
-// Round 13, task 1: how the prototype's menu and footer lists are arranged from the site's own lists (components/pages/shell-data.ts).
+// How the menu panel's and the footer's lists are arranged from the site's own lists (components/pages/shell-data.ts):
+// the products panel's columns, the library, the spaces, the showrooms and the enquiry, in the page's language.
 import { describe, expect, it } from "vitest";
 import { categoryNavLinks, productsPanelColumns } from "@/components/pages/nav";
 import { footerColumns, menuData, type ShellLabels, type ShellShowroom } from "@/components/pages/shell-data";
@@ -35,7 +36,7 @@ describe("menuData", () => {
   });
 
   it("lists the library as the old header did, then the spaces, the showrooms' pages and the enquiry", () => {
-    // Moodboard is built later (D-06, round 17): the library does not link it.
+    // Moodboard is to be built later, so by the owner's decision the library does not link it.
     expect(menu.library.links.map((link) => link.href)).toEqual(["/collections", "/brands", "/showrooms", "/contact"]);
     expect(menu.spaces.links).toEqual([{ href: "/spaces/bathroom", label: "Μπάνιο" }]);
     expect(menu.showrooms.links).toEqual([
