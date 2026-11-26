@@ -1,9 +1,9 @@
-// Every package the server's own code imports is one package.json lists (RD-18). npm run serve and npm run agent:* import
-// @next/env to read .env.local as next start does; it was present only as next's own dependency, so an install that
-// does not hoist next's dependencies (another package manager, or a later npm) would break both on the server. Code that
-// runs on the server after the build (lib/, proxy.ts, instrumentation.ts, i18n/, npm run serve and the owner's agent
-// commands) imports only packages of `dependencies`; every other script, packages of either list. Every package is pinned
-// exactly (DECISIONS.md, 1.1), and @next/env at next's own version, so that the two never differ.
+// Every package the server's own code imports is one package.json lists. npm run serve and npm run agent:* import
+// @next/env to read .env.local as next start does; were it only next's own dependency, an install that does not hoist
+// next's dependencies (another package manager, or a later npm) would break both on the server. Code that runs on the
+// server after the build (lib/, proxy.ts, instrumentation.ts, i18n/, npm run serve and the owner's agent commands)
+// imports only packages of `dependencies`; every other script, packages of either list. Every package is pinned
+// exactly, and @next/env at next's own version, so that the two never differ.
 import { readdirSync, readFileSync } from "node:fs";
 import { builtinModules } from "node:module";
 import { join } from "node:path";

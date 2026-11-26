@@ -1,5 +1,5 @@
-// Step 1.10 (SITE_PLAN.md 4.4): scripts/build-demo-assets.ts writes design-system/generated/demo-assets.ts, the typed
-// map from each /_blob/<id> address of the vendored demo data to a static import of the vendored file it names
+// scripts/build-demo-assets.ts writes design-system/generated/demo-assets.ts, the typed map from each /_blob/<id>
+// address of the vendored demo data to a static import of the vendored file it names
 // (design-system/vendor/MANIFEST.json), so that the preview route serves the demo's images and documents from
 // design-system/vendor/assets and never from a copy in public/. The tests read the manifest and the demo data
 // themselves, so the expectations do not reuse the code they check. No colour or font literal appears here: npm run

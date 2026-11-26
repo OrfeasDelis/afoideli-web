@@ -1,9 +1,9 @@
-// The Node.js versions package.json admits (CD-05). Every command the owner runs on the server (npm run serve,
-// content:check, digest, verify, agent:keygen, agent:publish and the rest) is `node scripts/<name>.ts` with no flag,
-// which only a Node.js that strips TypeScript's types by default can run: Node 22 does so from 22.18.0 (on 22.17.0,
-// «TypeError [ERR_UNKNOWN_FILE_EXTENSION]: Unknown file extension ".ts"», measured in wave 7). The range starts there,
-// stays below Node 23 (Node 24 is a later step of the deployment, R-46), and the lock file's copy says the same, since
-// npm compares a machine's Node.js with it.
+// The Node.js versions package.json admits. Every command the owner runs on the server (npm run serve, content:check,
+// digest, verify, agent:keygen, agent:publish and the rest) is `node scripts/<name>.ts` with no flag, which only a
+// Node.js that strips TypeScript's types by default can run: Node 22 does so from 22.18.0 (on 22.17.0, «TypeError
+// [ERR_UNKNOWN_FILE_EXTENSION]: Unknown file extension ".ts"», measured). The range starts there, stays below Node 23
+// (a move to Node 24 is planned for later, before Node 22's support ends in April 2027), and the lock file's copy says
+// the same, since npm compares a machine's Node.js with it.
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 

@@ -201,9 +201,10 @@ describe("the supervisor", () => {
   });
 });
 
-// CD-03: a step that throws between the start of a new server process and the switch (reading the publish records to
-// list the addresses to check, or the check itself) left that process running: the next tick found its port taken,
-// "did not start", and rolled back every publish after the last good marker, a good one included, with two processes up.
+// A step that throws between the start of a new server process and the switch (reading the publish records to list the
+// addresses to check, or the check itself) must not leave that process running: the next tick would find its port
+// taken, report "did not start" and roll back every publish after the last good marker, a good one included, with two
+// processes up.
 describe("the supervisor when a step throws", () => {
   /** Server processes that hold their port while they run, as next start does: a second start on a held port fails. */
   function holdingPorts() {

@@ -1,7 +1,7 @@
-// scripts/lib/serve/front-proxy.ts with real HTTP servers on free ports: a request goes to the server process that serves
-// now, with X-Forwarded-For replaced by the connection's address, Host kept, hop-by-hop headers dropped; the answer comes
-// back streamed; a request without Host is refused; no upstream means 503, a dead one 502; the front switches between two
-// requests, and counts the requests in flight to each upstream.
+// scripts/lib/serve/front-proxy.ts with real HTTP servers on free ports: a request goes to the server process that
+// serves at that moment, with X-Forwarded-For replaced by the connection's address, Host kept, hop-by-hop headers
+// dropped; the answer comes back streamed; a request without Host is refused; no upstream means 503, a dead one 502;
+// the front switches between two requests, and counts the requests in flight to each upstream.
 import { createServer, request as send } from "node:http";
 import type { IncomingMessage, Server } from "node:http";
 import { connect } from "node:net";

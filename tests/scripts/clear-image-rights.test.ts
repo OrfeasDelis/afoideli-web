@@ -1,6 +1,7 @@
-// Image rights (round 17, D-02 and I-01): the owner states that every maker has given permission for its photographs and
+// Image rights (scripts/lib/rights.ts): the owner states that every maker has given permission for its photographs and
 // logos. Each image with a file in a brand, collection or product record moves from review to cleared, naming that
-// statement; an empty frame, an image already decided and every other value stay as they are. No record changes status.
+// statement; an empty frame, an image already decided and every other value stay as they are. No record changes status:
+// publishing stays the owner's decision.
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { clearImageRights, OWNER_CATEGORY_PHOTOS_STATEMENT, OWNER_DRAWINGS_STATEMENT, OWNER_RIGHTS_CONFIRMATION, OWNER_RIGHTS_STATEMENT, photoRights } from "../../scripts/lib/rights.ts";
@@ -54,9 +55,9 @@ describe("clearImageRights", () => {
 });
 
 describe("photoRights", () => {
-  // What scripts/fetch-category-photos.ts writes for a pick into components/pages/category-credits.json (round 17,
-  // wave 9): cleared, naming the source right after the rights as a record's image names it, for a pick the owner cleared;
-  // under review, with no source, for any other.
+  // What scripts/fetch-category-photos.ts writes for a pick into components/pages/category-credits.json: cleared, naming
+  // the source right after the rights as a record's image names it, for a pick the owner cleared; under review, with no
+  // source, for any other.
   it("records a pick the owner cleared as cleared, its source right after the rights", () => {
     const rights = photoRights(OWNER_CATEGORY_PHOTOS_STATEMENT);
     expect(rights).toEqual({ rights: "cleared", rightsSource: OWNER_CATEGORY_PHOTOS_STATEMENT });
@@ -69,8 +70,8 @@ describe("photoRights", () => {
 });
 
 /**
- * The makers collected after the owner's statement of 2026-11-20 (round 17, wave 5): he confirmed on 2026-11-21 that the
- * statement covers them, so their files state that confirmation. No maker is awaiting him.
+ * The three makers collected after the owner's statement, which he confirmed it covers, so their brand files name that
+ * confirmation (OWNER_RIGHTS_CONFIRMATION). No maker's rights await his word.
  */
 const CONFIRMED_ON_2026_11_21 = ["4DESIGN", "OPIFICIO-CERAMICO", "ZEBIS"];
 
@@ -87,8 +88,8 @@ describe("the brand files", () => {
     for (const brand of CONFIRMED_ON_2026_11_21) expect(brands, brand).toContain(brand);
   });
 
-  // Round 17, wave 6: the owner answered on 2026-11-22 that drawings cut from the makers' data sheets are covered by his
-  // statement. The brand file of a maker whose records show such a drawing states it, and no other does.
+  // The owner extended his statement to the drawings cut from the makers' data sheets. The brand file of a maker whose
+  // records show such a drawing states it, and no other does.
   it("state the owner's answer on drawings cut from data sheets where a record shows such a drawing, and nowhere else", () => {
     const shown = sheetDrawingsShown();
     for (const brand of SHOW_SHEET_DRAWINGS) expect([...shown.keys()], brand).toContain(brand);
@@ -107,7 +108,7 @@ describe("the brand files", () => {
   });
 });
 
-/** Makers whose records show a drawing cut from one of their data sheets (round 17, wave 3: Aurelia's twelve products); a later one is found by the records. */
+/** Makers whose records show a drawing cut from one of their data sheets (Treemme: Aurelia's twelve products); a later one is found by the records. */
 const SHOW_SHEET_DRAWINGS = ["TREEMME"];
 
 type Json = null | boolean | number | string | readonly Json[] | { readonly [key: string]: Json };
@@ -165,8 +166,8 @@ interface CollectedPicture {
 const isSheetDrawing = (picture: CollectedPicture): boolean => picture.kind === "drawing" && [picture.url, picture.sourceUrl].some((address) => /\.pdf(?:[#?].*)?$/iu.test(address ?? ""));
 
 describe("the pictures the owner's answer on drawings clears", () => {
-  // Wave 8 (RD-05): the drawings are those the records show, read from the records and the collected data, so that a new
-  // collection's drawings need no edit here; Aurelia's twelve stay as the rule's own case.
+  // The drawings are those the records show, read from the records and the collected data, so that a new collection's
+  // drawings need no edit here; Aurelia's twelve stand as the rule's own case.
   it("are Aurelia's twelve drawings, each the card and the one picture of its product, and no other picture", () => {
     const named = recordPictures().filter((picture) => picture.rightsSource === OWNER_DRAWINGS_STATEMENT);
     const files = new Set(named.map((picture) => picture.src));

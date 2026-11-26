@@ -1,6 +1,7 @@
-// scripts/agent-owner.ts on a temporary project: the owner reviews a submitted changeset (records added and changed with a
-// readable difference, media with their size, the validation now), publishes it, rejects another, reverts a publish; each
-// decision is in the audit log as the command line's. The changesets are made through the API, with keys of the run.
+// scripts/agent-owner.ts on a temporary project: the owner reviews a submitted changeset (records added and changed
+// with a readable difference, media with their size, its validation run again at review time), publishes it, rejects
+// another, reverts a publish; each decision is in the audit log as the command line's. The changesets are made through
+// the API, with keys of the run.
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
@@ -70,7 +71,7 @@ describe("npm run agent:review", HEAVY, () => {
     expect(text).toMatch(/Validation against the site as it is now: \d+ problems?/u);
   });
 
-  // CD-09: a published changeset keeps no copy of its uploads, which public/media holds; it is not validated again.
+  // A published changeset keeps no copy of its uploads, which public/media holds; it is not validated again.
   it("shows a published changeset in full, its uploads among its operations, without validating it again", async () => {
     const id = await submitted();
     await harness.call("DELETE", `${API}/changesets/${id}/content/brands/brand-b.json`);

@@ -1,8 +1,9 @@
-// npm run content:check (SITE_PLAN.md 2.8): the schemas and the integrity pass without a build, problems printed by
-// file, exit 1 when there are any; --stage=production adds the publish gates; --dir checks another content folder.
-// content/ arrives with step 4, so a missing folder is reported and fails. A content folder holds no placeholder record
-// (round 17, wave 9, the owner's «Yes»): the check refuses one at both stages, by the rule the agent API refuses one with
-// (lib/content/integrity/placeholder-records.ts); a valid folder here is the fixtures' records in review.
+// npm run content:check (scripts/content-check.ts): the schemas and the integrity pass without a build, problems
+// printed by file, exit 1 when there are any; --stage=production adds the publish gates; --dir checks another content
+// folder. A missing content folder is reported and fails. By the owner's decision a content folder holds no placeholder
+// record, since placeholder records are test fixtures: the check refuses one at both stages, by the rule the agent API
+// refuses one with (lib/content/integrity/placeholder-records.ts); a valid folder here is the fixtures' records in
+// review.
 import { execFileSync } from "node:child_process";
 import { mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";

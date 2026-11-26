@@ -1,5 +1,5 @@
-// scripts/serve.ts's main() as the owner runs it (CD-14): its arguments and environment, the project's folders, the front
-// and two server processes (stand-ins for next start, tests/scripts/fixtures/fake-next-start.mjs, which answer from the
+// scripts/serve.ts's main() as the owner runs it: its arguments and environment, the project's folders, the front and
+// two server processes (stand-ins for next start, tests/scripts/fixtures/fake-next-start.mjs, which answer from the
 // project's public/ as the site does), and what a publish sets going: the marker moves, a new process is checked and
 // switched in, a revert that takes a photograph away empties the image cache, a publish the new process cannot serve is
 // rolled back with its changeset rejected, and the stop ends every process. The site password's own credentials, the

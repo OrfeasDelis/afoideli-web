@@ -1,9 +1,9 @@
-// BR-20: a TRACE request reaches no answer of the site. Next.js cannot even build the request object for it (the Fetch
-// standard forbids the method), so every one answered 500 and wrote an error with its stack to the server's log; a flood
-// of them would fill the log. npm run serve's front proxy, the one listener the public reaches, now answers it 501 Not
-// Implemented itself, in plain text with the front's own headers, and hands it to no server process, as nginx refuses
-// TRACE by default. Node.js's own parser already answers TRACK with 400 and closes a CONNECT; every other method goes on
-// as before, PROPFIND included (Next.js answers it 400 at the API, docs/agent-api.md).
+// A TRACE request reaches no answer of the site. Next.js cannot even build the request object for it (the Fetch
+// standard forbids the method), so it would answer 500 and write an error with its stack to the server's log, and a
+// flood of them would fill the log. npm run serve's front proxy (scripts/lib/serve/front-proxy.ts), the one listener the
+// public reaches, answers it 501 Not Implemented itself, in plain text with the front's own headers, and hands it to no
+// server process, as nginx refuses TRACE by default. Node.js's own parser answers TRACK with 400 and closes a CONNECT;
+// every other method is handed on, PROPFIND included (Next.js answers it 400 at the API, docs/agent-api.md).
 import { createServer, request as send } from "node:http";
 import type { Server } from "node:http";
 import type { AddressInfo } from "node:net";
