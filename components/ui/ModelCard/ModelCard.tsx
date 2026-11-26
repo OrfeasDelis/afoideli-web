@@ -40,7 +40,7 @@ export interface ModelCardProps {
    * fittings page's groups, h3, put their products at h4). The original's h3 by default.
    */
   readonly headingLevel?: 3 | 4;
-  /** The site's addition: next/image's `sizes` for a grid other than the original's; the model card's slot by default. */
+  /** The site's addition: next/image's `sizes` for a grid other than the original; the model card's slot by default. */
   readonly sizes?: string;
 }
 

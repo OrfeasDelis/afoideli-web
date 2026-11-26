@@ -1,6 +1,7 @@
-// The range explorer's choice and what follows from it (step 1.9; tpl.explorer and bindExplorer in bundle.js): the first
-// colour and surface, the records they name, the size rows with the colour's codes, and the saved selection. The
-// RangeExplorer README: show only the combinations the source lists, and save the exact colour and surface.
+// The range explorer's choice and what follows from it (after the original tpl.explorer and bindExplorer): the first
+// colour and surface, the records they name, the size rows with the colour's codes, and the saved selection. As the
+// original RangeExplorer README asks: show only the combinations the source lists, and save the exact colour and
+// surface.
 import type { SavedItem } from "@/components/ui/behaviour";
 import type { EnquiryContextItem } from "@/components/ui/EnquiryForm/types";
 import type { FormatMatrixRow } from "@/components/ui/FormatMatrix";
@@ -83,7 +84,7 @@ export function rowsFor(rows: readonly ExplorerFormatRow[] | undefined, colour: 
 }
 
 /**
- * The keys of a selection's address (round 17, wave 4): the colour's and the surface's ids, in the site's address grammar
+ * The keys of a selection's address: the colour's and the surface's ids, in the site's address grammar
  * (lib/mail/rules.ts, isItemPath), so that the owner's email names the selection from the collection's own range data
  * (components/pages/tile-selection.ts), as it names a configurator's.
  */
@@ -91,7 +92,7 @@ export const SELECTION_KEYS = { colour: "col", surface: "sur" } as const;
 
 /**
  * A selection's address: the range's page with the chosen colour and surface. A range with no page of the site (the
- * system's preview, «#») keeps its own address.
+ * component gallery's, «#») keeps its own address.
  */
 export function selectionHref(page: string, colour: string, surface: string): string {
   if (!page.startsWith("/")) return page;
@@ -129,9 +130,9 @@ export function selectionItem(range: SelectionRange, { colour, surface }: Explor
 }
 
 /**
- * The band's samples request (round 17, wave 5): the chosen colour and surface attached to the enquiry form as a choice made
- * on the page, at the address a saved selection has, so the owner's email names it from the record through the same exact
- * reader (components/pages/tile-selection.ts). Its words are the chip's only: the server writes the record's.
+ * The tile colours band's samples request: the chosen colour and surface attached to the enquiry form as a choice made
+ * on the page, at the address a saved selection has, so the owner's email names it from the record through the same
+ * exact reader (components/pages/tile-selection.ts). Its words are the chip's only: the server writes the record's.
  */
 export function selectionEnquiry(range: SelectionRange, { colour, surface }: ExplorerChoice, rows: readonly ExplorerFormatRow[] | undefined): EnquiryContextItem {
   return {

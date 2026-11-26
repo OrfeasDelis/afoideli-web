@@ -21,7 +21,7 @@ import type { LinkView } from "@/components/ui/types";
 import { DrawerLogo } from "./DrawerLogo";
 import { ProductsAccordion, type MobileNavProducts } from "./ProductsAccordion";
 
-/** The original tpl.mobileNav's inline styles: the language links shown in the drawer, and the space above the phones. */
+/** The original tpl.mobileNav's inline styles: the language links in the drawer, and the space above the phones. */
 const LANGUAGES_STYLE: CSSProperties = { display: "inline-flex", margin: "16px 0 8px" };
 const PHONES_STYLE: CSSProperties = { marginTop: "8px" };
 /** The separator between a showroom's name and its phone, as the original writes it. */

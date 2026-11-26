@@ -1,8 +1,8 @@
-// The system's save toggle, tpl.saveButton in bundle.js (CollectionCard and ModelCard READMEs; bundle.css .ad-savebtn):
+// The card's save toggle, after the original template (tpl.saveButton in design-system/vendor/components/bundle.js):
 // 44 × 44 over the top-right corner of a card's image, always visible. It adds the item to the saved list, which is an
 // enquiry list, never a cart. aria-pressed carries its state, and its label names the item: «Προσθήκη στη λίστα
 // επιλογών: Pierre Vive», or, once saved, «Αφαίρεση από τη λίστα επιλογών: Pierre Vive». This is the view: SaveToggle
-// (step 1.9) renders it with the saved list's state and its click.
+// renders it with the saved list's state and its click.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { ariaFlag, cx } from "@/components/ui/html";
@@ -15,10 +15,10 @@ export interface SaveButtonProps {
   readonly name: string;
   /** Whether the saved list holds the item: the button is then pressed and offers to remove it. */
   readonly saved?: boolean;
-  /** The click SaveToggle gives it (step 1.9). */
+  /** The click SaveToggle gives it. */
   readonly behaviour?: ButtonBehaviour;
   readonly state?: PreviewState;
-  /** The prototype's plus, which turns into a cross when saved (SaveMark.tsx); the system's two icons by default. */
+  /** The site's plus, which turns into a cross when saved (SaveMark.tsx); the original's two icons by default. */
   readonly mark?: SaveMark;
 }
 

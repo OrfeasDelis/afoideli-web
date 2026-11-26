@@ -1,7 +1,7 @@
-// What a card saves (step 1.9): the system's SavedItem as tpl.collectionCard and tpl.modelCard build it for their save
-// toggle (bundle.js: id, kind, name, brand and the card image), plus the card's page, which the site's saved list keeps
-// (SITE_PLAN.md 3.9). A card without an image saves none: the saved list keeps only paths on this site, and the next
-// page load would drop an item whose image is "", as the template writes it.
+// What a card saves: the original SavedItem as tpl.collectionCard and tpl.modelCard build it for their save toggle
+// (id, kind, name, brand and the card image), plus the card's page, which the site's saved list keeps. A card without
+// an image saves none: the saved list keeps only paths on this site, and the next page load would drop an item whose
+// image is "", as the original template writes it.
 import type { SavedItem } from "@/components/ui/behaviour";
 import type { ImageView } from "@/components/ui/types";
 

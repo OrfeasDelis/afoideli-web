@@ -1,7 +1,7 @@
-// The range explorer's surfaces (tpl.explorer; bundle.css .ad-optiongroup, .ad-segmented): an option group whose legend
-// gives the chosen surface's one-line description, around the system's segmented control, a radiogroup of the surfaces'
-// names named «Επιφάνεια», with a roving tabindex (step 1.8's hook, which the explorer holds). bundle.css fills the
-// chosen surface in ink from its aria-checked.
+// The range explorer's surfaces (the original tpl.explorer's .ad-optiongroup and .ad-segmented): an option group whose
+// legend gives the chosen surface's one-line description, around the segmented control, a radiogroup of the surfaces'
+// names named «Επιφάνεια», with a roving tabindex (useRovingRadioGroup, which the explorer holds). The stylesheet fills
+// the chosen surface in ink from its aria-checked.
 import type { ReactElement } from "react";
 import type { RovingRadioGroup } from "@/components/ui/behaviour";
 import type { ExplorerSurface } from "./selection";

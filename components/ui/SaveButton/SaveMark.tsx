@@ -1,8 +1,8 @@
 "use client";
-// Which mark the card's save toggle draws (DECISIONS.md, prototype round 8). The system's toggle swaps an outline icon
-// for a filled one; the prototype's frame asks for one plus that turns into a cross once the item is saved
-// (.site-savebtn in styles/site.css). Without the provider the toggle keeps the system's markup, so the design-system
-// previews and the parity tests are unchanged.
+// Which mark the card's save toggle draws. The original toggle swaps an outline icon for a filled one; on the site, by
+// the owner's decision, it draws one plus that turns into a cross once the item is saved (.site-savebtn), so the cue
+// is shape as well as colour. The site's frame (components/pages/Shell.tsx) provides "plus"; without the provider the
+// toggle keeps the original markup, so the component gallery and the parity tests see the original.
 import { createContext, useContext, type ReactElement, type ReactNode } from "react";
 
 export type SaveMark = "system" | "plus";

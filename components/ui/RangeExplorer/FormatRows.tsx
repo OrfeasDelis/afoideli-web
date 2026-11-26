@@ -1,10 +1,10 @@
-// The size list's rows, tpl.formatRows in bundle.js (RangeExplorer README; bundle.css .ad-formatlist): for the chosen
-// surface, one row per size the supplier's code tables list: «120×280 cm · 6 mm», its badges (the anti-slip version as
-// the record names it, the supplier's label such as «2.0»), then the chosen colour's code, which bundle.css sets in
-// color-text-secondary with tabular figures, or nothing where the tables give none. Sizes and thicknesses arrive as the
-// supplier prints them, the thickness formatted for the language by the view; «cm» is added only to a size that names no
-// unit of its own (sizeWithUnit). The caller writes the .ad-formatlist
-// around them: the range explorer, the range selector (M-6) and the product's formats list (M-12).
+// The size list's rows, after the original template (tpl.formatRows in design-system/vendor/components/bundle.js): for
+// the chosen surface, one row per size the supplier's code tables list: «120×280 cm · 6 mm», its badges (the anti-slip
+// version as the record names it, the supplier's label such as «2.0»), then the chosen colour's code, which the
+// stylesheet sets in color-text-secondary with tabular figures, or nothing where the tables give none. Sizes and
+// thicknesses arrive as the supplier prints them, the thickness formatted for the language by the view; «cm» is added
+// only to a size that names no unit of its own (sizeWithUnit). The caller writes the .ad-formatlist around them
+// (SizeList, in ExplorerParts.tsx).
 import type { ReactElement } from "react";
 import type { FormatMatrixRow } from "@/components/ui/FormatMatrix";
 import { sizeWithUnit } from "./size-unit";

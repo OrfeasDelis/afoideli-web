@@ -1,8 +1,8 @@
-// Two parts of the range explorer (tpl.explorer; bundle.css section 13). The close-up: the chosen pair's material image
-// covering the 4:5 frame, eager as the template writes it, with a tag naming the pair on a solid band; a missing image
-// shows the system's dot grid and «Εικόνα σε αναμονή» (Media), never a stand-in. The size list: «Διαθέσιμα μεγέθη»
-// with the pair, the rows of the chosen surface with the colour's codes, then the legend, which comes from the record
-// (formatLegend), not from the interface dictionary (SITE_PLAN.md M-6, 3.6 item 9).
+// Two parts of the range explorer (the original tpl.explorer). The close-up: the chosen pair's material image covering
+// the 4:5 frame, eager as the template writes it, with a tag naming the pair on a solid band; a missing image shows the
+// dot-grid placeholder and «Εικόνα σε αναμονή» (Media), never a stand-in. The size list: «Διαθέσιμα μεγέθη» with the
+// pair, the rows of the chosen surface with the colour's codes, then the legend, which comes from the record
+// (formatLegend), not from the interface's messages, since it states facts about the record.
 import Image from "next/image";
 import type { ReactElement } from "react";
 import { Media } from "@/components/ui/Media";

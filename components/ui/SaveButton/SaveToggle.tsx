@@ -1,12 +1,12 @@
 "use client";
-// The save toggle (step 1.9; Shortlist README; bundle.js: syncSave and the save click in bindGlobal). It saves the
-// system's SavedItem plus the item's page in the page's saved list (components/ui/behaviour, step 1.8) and confirms
-// with the page's toast: «Προστέθηκε στη λίστα επιλογών: <name>» or «Αφαιρέθηκε από τη λίστα επιλογών: <name>». Every
-// toggle of the item and every count follow, since they read the one list. Its state is aria-pressed and its label,
-// as syncSave writes them. Two forms: the card's 44 × 44 icon toggle (tpl.saveButton), whose aria-label names the item;
-// and the text button of the range explorer, the info panel, the title row (M-4) and the range selector (M-6), whose
-// words change from «Προσθήκη στη λίστα επιλογών» to «Στη λίστα επιλογών» while the outline icon stays, as syncSave
-// leaves it. The server and hydration render it unsaved: the list is read after the page loads.
+// The save toggle, after the original bundle.js (syncSave and the save click in bindGlobal). It saves the original
+// SavedItem plus the item's page in the page's saved list (components/ui/behaviour) and confirms with the page's
+// toast: «Προστέθηκε στη λίστα επιλογών: <name>» or «Αφαιρέθηκε από τη λίστα επιλογών: <name>». Every toggle of the
+// item and every count follow, since they read the one list. Its state is aria-pressed and its label, as syncSave
+// writes them. Two forms: the card's 44 × 44 icon toggle (SaveButton), whose aria-label names the item; and the text
+// button beside a view's other actions, whose words change from «Προσθήκη στη λίστα επιλογών» to «Στη λίστα
+// επιλογών» while the outline icon stays, as syncSave leaves it. The server and hydration render it unsaved: the list
+// is read after the page loads.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { showToast, useSavedList, type SavedItem } from "@/components/ui/behaviour";
@@ -16,7 +16,7 @@ import { SaveButton } from "./SaveButton";
 import { useSaveMark } from "./SaveMark";
 
 interface SaveToggleItem {
-  /** What the toggle saves: the system's SavedItem plus the item's page. The page and the image are paths on this site. */
+  /** What the toggle saves: the original SavedItem plus the item's page; page and image are paths on this site. */
   readonly item: SavedItem;
 }
 
@@ -27,7 +27,7 @@ export interface CardSaveToggleProps extends SaveToggleItem {
   readonly state?: PreviewState;
 }
 
-/** The text button: secondary in the range explorer, the info panel and the title row; ghost in the range selector. */
+/** The text button, secondary or ghost, beside a view's other actions. */
 export interface TextSaveToggleProps extends SaveToggleItem {
   readonly variant: "secondary" | "ghost";
   /** The column's full width (.ad-btn--block), as in the range explorer and the info panel. */

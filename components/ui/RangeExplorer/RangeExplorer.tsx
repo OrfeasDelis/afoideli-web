@@ -1,13 +1,14 @@
 "use client";
-// The system's RangeExplorer (README; tpl.explorer and bindExplorer in bundle.js; bundle.css section 13), on a tile
-// collection's page: choose a colour and a surface, and see the material large with the exact sizes, thicknesses and
-// codes that exist for that pair. The close-up with its tag; the colour swatches (the Swatch port's group, large, its
-// legend repeating the colour); the surfaces as the segmented control, its legend giving the surface's description;
-// the size list with badges and codes, and the record's legend; «Ζητήστε δείγματα», a link to the enquiry form when
-// the view gives its address (SITE_PLAN.md 3.9); and the save button, which saves the exact colour and surface. Both
-// groups are radiogroups with a roving tabindex: Tab enters, arrow keys move and choose (step 1.8). Below 1024px the
-// close-up comes first, as bundle.css stacks the grid. The collection page uses the range selector M-6 instead
-// (deviation 11), which reuses the swatches, the size list and its badges; this is the system's component as built.
+// Range explorer, after the original (design-system/vendor/components/RangeExplorer, and tpl.explorer and bindExplorer
+// in its bundle.js), on a tile collection's page: choose a colour and a surface, and see the material large with the
+// exact sizes, thicknesses and codes that exist for that pair. The close-up with its tag; the colour swatches (a large
+// SwatchGroup, its legend repeating the colour); the surfaces as the segmented control, its legend giving the
+// surface's description; the size list with badges and codes, and the record's legend; «Ζητήστε δείγματα», a link to
+// the enquiry form when the view gives its address; and the save button, which saves the exact colour and surface.
+// Both groups are radiogroups with a roving tabindex: Tab enters, arrow keys move and choose. Below 1024px the close-up
+// comes first, as the stylesheet stacks the grid. The standard collection layout draws it
+// (components/templates/collection/RangeSection.tsx); the tile layout reuses its parts
+// (components/templates/collection/tile/TileColours.tsx).
 import { useTranslations } from "next-intl";
 import { useState, type ReactElement } from "react";
 import { useRovingRadioGroup } from "@/components/ui/behaviour";
@@ -41,11 +42,11 @@ export interface RangeExplorerProps extends SelectionRange {
   readonly surfaces: readonly ExplorerSurface[];
   /** Each surface's documented size rows by its id; a surface without an entry lists no size. */
   readonly formats: Readonly<Record<string, readonly ExplorerFormatRow[] | undefined>>;
-  /** The material images by colour id, then surface id; a missing pair shows the system's placeholder. */
+  /** The material images by colour id, then surface id; a missing pair shows the placeholder. */
   readonly material: Readonly<Record<string, Readonly<Record<string, ExplorerMaterial | undefined>> | undefined>>;
   /** The record's legend under the size list (formatLegend), as one line in the page's language; none leaves it out. */
   readonly legend?: string;
-  /** The enquiry form's address, for «Ζητήστε δείγματα»; without one, the system's button. */
+  /** The enquiry form's address, for «Ζητήστε δείγματα»; without one, a plain button. */
   readonly enquiryHref?: string;
   /** The colour chosen first; the first colour when left out. */
   readonly defaultColour?: string;
