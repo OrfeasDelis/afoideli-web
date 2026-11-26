@@ -21,7 +21,7 @@ describe.each(routing.locales)("the overlays page in %s", (locale) => {
     expect(parts).toEqual(["header", "main#main", `div#${OVERLAY_IDS.drawerId}`, `div#${OVERLAY_IDS.searchId}`, `div#${OVERLAY_IDS.listId}`]);
   });
 
-  it("renders every ported drawer closed and modal, the filter sheet rising from the bottom inside the listing", () => {
+  it("renders every drawer closed and modal, the filter sheet rising from the bottom inside the listing", () => {
     const fragment = page();
     const drawers = [...fragment.querySelectorAll(".ad-drawer")];
     expect(drawers).toHaveLength(4);

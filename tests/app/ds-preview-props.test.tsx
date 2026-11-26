@@ -136,7 +136,7 @@ function savedItemsOf(elements: readonly CreatedElement[]): SavedItemShape[] {
   });
 }
 
-describe.each(routing.locales)("what the preview pages give the ported components in %s", (locale) => {
+describe.each(routing.locales)("what the preview pages give the components in %s", (locale) => {
   it.each(PAGE_NAMES)("%s: no address of the asset store, and addresses that lead somewhere", (name) => {
     const { elements, page } = renderPage(name, locale);
     const strings = propStrings(elements);

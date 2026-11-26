@@ -156,7 +156,7 @@ describe("the pages' metadata at the production stage", () => {
   });
 });
 
-describe("a published showroom's structured data (D-11)", () => {
+describe("a published showroom's structured data", () => {
   it("is written on its page at the production stage, from the record's facts, in the page's language", async () => {
     for (const locale of ["el", "en"] as const) {
       const room = await getShowroom(locale, "peristeri");

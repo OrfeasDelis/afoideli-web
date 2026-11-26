@@ -73,7 +73,7 @@ describe.each(routing.locales)("the preview index in %s", (locale) => {
     expect([...links].sort()).toEqual(PREVIEW_CATALOGUE.map(({ name }) => `${prefix}/ds-preview/${name}`).sort());
   });
 
-  it("groups them as the system's preview cards are grouped, one heading per group, under one h1", () => {
+  it("groups them as the original design package's preview cards are grouped, one heading per group, under one h1", () => {
     const fragment = page();
     expect(fragment.querySelectorAll("h1")).toHaveLength(1);
     expect([...fragment.querySelectorAll("section > h2")].map((heading) => heading.textContent)).toEqual([...PREVIEW_GROUPS]);

@@ -68,7 +68,7 @@ describe.each(LANGS)("the Shortlist preview's save toggles in %s", (lang) => {
     expect(toggleIn("Focus")).toHaveClass("ad-savebtn", "is-focus");
   });
 
-  it("put Pierre Vive and Kore into the drawer with the toast, as the system's «Not saved» and «Focus» do", async () => {
+  it("put Pierre Vive and Kore into the drawer with the toast, as the original design package's «Not saved» and «Focus» do", async () => {
     renderPage(lang);
     await userEvent.click(toggleIn("Not saved"));
     expect(toast()).toBe(`${ds.addedToast}: Pierre Vive`);

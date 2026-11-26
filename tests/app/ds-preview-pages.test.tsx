@@ -33,7 +33,7 @@ function render(name: PreviewName, locale: Locale): DocumentFragment {
 }
 
 describe("the preview catalogue", () => {
-  it("has a page for each of the design system's 24 components, titled by its name, and the overlays fixture", () => {
+  it("has a page for each of the original design package's 24 components, titled by its name, and the overlays fixture", () => {
     expect(SYSTEM_COMPONENTS).toHaveLength(24);
     expect(COMPONENT_PAGES.map((entry) => entry.title).sort()).toEqual(SYSTEM_COMPONENTS);
     expect(PREVIEWS.filter((entry) => entry.group === "Fixtures").map((entry) => entry.name)).toEqual(["overlays"]);

@@ -43,7 +43,7 @@ describe.each(routing.locales)("the layout in %s", (locale) => {
     expect(shell ? childElements(shell).map((child) => child.type) : []).toEqual([page.type, Toast]);
   });
 
-  it("gives the error page of a failed frame the showrooms' phones and the email from the records (BR-14)", async () => {
+  it("gives the error page of a failed frame the showrooms' phones and the email from the records", async () => {
     const html: ReactElement<WithChildren> = await LocaleLayout({ children: <main />, params: Promise.resolve({ locale }) });
     const [body] = childElements(html);
     const [provider] = body ? childElements(body) : [];
@@ -54,7 +54,7 @@ describe.each(routing.locales)("the layout in %s", (locale) => {
   });
 });
 
-describe("the layout and the build's stage (round 17, R-40)", () => {
+describe("the layout and the build's stage", () => {
   it("serves no page when the server's stage is not the build's: it throws the guard's error", async () => {
     vi.resetModules();
     vi.doMock("../../lib/stage-guard.ts", async () => {

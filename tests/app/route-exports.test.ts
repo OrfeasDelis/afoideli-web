@@ -16,7 +16,7 @@ function sources(dir: string): readonly string[] {
   });
 }
 
-describe("the routes under app/ (CN-10)", () => {
+describe("the routes under app/", () => {
   it("export no dynamicParams", () => {
     const files = sources(APP);
     expect(files.length).toBeGreaterThan(20);

@@ -114,7 +114,7 @@ describe.each(routing.locales)("the preview pages' outlines in %s", (locale) => 
 });
 
 describe("the outlines compared", () => {
-  it("hold the system previews' titles, states and frames", () => {
+  it("hold the titles, states and frames of the original design package's previews", () => {
     const counts = PARTS.map(([, part]) =>
       COMPONENT_PAGES.flatMap(([, component]) => outlineOf(renderPreview(component))).filter((line) => line.startsWith(`${part}: `)),
     ).map((lines) => lines.length);
