@@ -1,9 +1,9 @@
-// The Octo X data as the configurator takes it: prototype-data/octo-x.json, made from the supplier data by an importer
+// The Octo X data as the configurator takes it: configurator-data/octo-x.json, made from the supplier data by an importer
 // that round 17, wave 8 deleted, and kept by hand since (RD-04; the collection's record says how it changes), reduced
 // to the page's language (round 17: Greek or English, both of which the data holds), so that the page sends the client
 // component only what it shows. Nothing is added here: a size or a language the source does not state stays «—», as the
 // system's downloads write it.
-import octoJson from "@/prototype-data/octo-x.json";
+import octoJson from "@/configurator-data/octo-x.json";
 import type { DownloadType, DownloadView } from "@/components/ui/Downloads";
 import type { Locale } from "@/lib/content/constants";
 import { formatFixed, withUnit } from "@/lib/format";

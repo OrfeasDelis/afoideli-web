@@ -51,7 +51,7 @@ function grouping(category: string, locale: Locale): ((product: ListedProduct) =
 
 /**
  * Where a washbasin of Itaca's leads: Itaca's configurator with that washbasin chosen (its type, cabinet and width), as the
- * configurator's data names the washbasin's record and its collection (prototype-data/itaca.json; round 17, wave 8,
+ * configurator's data names the washbasin's record and its collection (configurator-data/itaca.json; round 17, wave 8,
  * CN-11); every other product leads to its page.
  */
 const CONFIGURATOR_QUERIES = itacaProductQueries();

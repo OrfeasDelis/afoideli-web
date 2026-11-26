@@ -98,7 +98,7 @@ The digest step turns a collection folder into the site's records with no code p
 **Four collections are not digested.** Fantini Nostromo, Scavolini Poetica, Ceramica Cielo Itaca and Zucchetti Octo X
 (with Zucchetti's accessories, drafted from the same catalogue) are kept by hand until they are collected again, the
 owner's answer to RD-04 (round 17, wave 8), and each record says so in its `unknown`. The importers that first wrote them,
-`import:scraped` and `import:configurators`, are deleted; the configurators' data, `prototype-data/itaca.json` and
+`import:scraped` and `import:configurators`, are deleted; the configurators' data, `configurator-data/itaca.json` and
 `octo-x.json`, is kept by hand with them. A change to them is made in their files, from the sources they name; collected
 again into `data/collected.json` with a sidecar, a collection is digested like any other.
 

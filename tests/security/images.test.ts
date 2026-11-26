@@ -55,7 +55,7 @@ describe("the image optimizer's folders", () => {
   });
 
   it("hold every image the content records and the configurators' data name", () => {
-    const named = [...jsonImagePaths("content"), ...jsonImagePaths("prototype-data")];
+    const named = [...jsonImagePaths("content"), ...jsonImagePaths("configurator-data")];
     expect(named.length).toBeGreaterThan(800);
     expect(named.filter((path) => !optimizerAllows(path) || !isOptimizableImagePath(path))).toEqual([]);
   });

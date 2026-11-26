@@ -50,7 +50,7 @@ scraping/KRONOS/_scripts/
 .claude/settings.local.json
 
 # Supplier data collected for the Zucchetti and Cielo configurators: raw files, scrapes, draft records and images. Its
-# importer was deleted (round 17, wave 8, RD-13): prototype-data/itaca.json and octo-x.json are kept by hand. Still ignored,
+# importer was deleted (round 17, wave 8, RD-13): configurator-data/itaca.json and octo-x.json are kept by hand. Still ignored,
 # so that a copy of the folder on the owner's computer is never committed.
 product configurators/
 

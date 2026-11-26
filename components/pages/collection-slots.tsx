@@ -1,5 +1,5 @@
 // The one per-collection code of the collection pages (round 13, task B): what a collection's page receives besides its
-// record. One slot exists, the configurator, and two collections fill it, each from its own data in prototype-data/,
+// record. One slot exists, the configurator, and two collections fill it, each from its own data in configurator-data/,
 // kept by hand since round 17, wave 8 (RD-04): Itaca's washbasin configurator, and Octo X's, which moved here from its
 // product page (D-09, the owner's choice: inside the collection page, as Itaca's is), its choice kept in the collection
 // page's address. The template only provides the section; a collection with no entry here gets the template alone, so
