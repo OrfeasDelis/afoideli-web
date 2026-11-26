@@ -1,8 +1,7 @@
-// BR-15's second half (round 17, wave 8; the owner's «Fix all three»): the Collections and Showrooms pages say so when the
-// stage lists nothing on them (BR-15's first half), and the sitemap leaves each out, in Greek and in English, for as long as
-// it lists nothing, from what the stage serves. Here nothing is published but the site record (a copy of content/,
-// tests/fixtures/production-content.ts): both indexes are left out, and every page that still stands is listed. The
-// companion file, sitemap-showrooms-empty.test.ts, publishes collections and no showroom.
+// The Collections and Showrooms pages say so when the stage lists nothing on them, and the sitemap leaves each out, in
+// Greek and in English, for as long as it lists nothing, judged from what the stage serves. Here nothing is published
+// but the site record (a copy of content/, tests/fixtures/production-content.ts): both indexes are left out, and every
+// other page is listed. The companion file, sitemap-showrooms-empty.test.ts, publishes collections and no showroom.
 import { mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";

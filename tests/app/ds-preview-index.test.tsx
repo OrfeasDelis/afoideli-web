@@ -1,6 +1,6 @@
-// Step 1.10: the preview route's index, app/[locale]/ds-preview/page.tsx (SITE_PLAN.md 4.2 and 4.3). While DS_PREVIEW is
-// on it lists every preview of the catalogue in the page's language, grouped as the system's preview cards are, each
-// linked at its address (Greek unprefixed, English under /en), and links the index in the other language; it is never
+// The preview route's index, app/[locale]/ds-preview/page.tsx. While DS_PREVIEW is on it lists every preview of the
+// catalogue in the page's language, grouped as the original design package's preview cards are, each linked at its
+// address (Greek unprefixed, English under /en), and links the index in the other language; it is never
 // indexed or followed; it answers Not found when previews are off and for a language the site does not have.
 // notFound() and setRequestLocale need a Next.js request; they are mocked, notFound throwing as it does. No colour or
 // font literal appears here: npm run verify scans this file too.

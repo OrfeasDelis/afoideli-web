@@ -1,13 +1,13 @@
-// Step 1.10: a control that does nothing on its preview page says so next to it (CLAUDE.md, section 4: every control
-// works or states its limitation next to it; DECISIONS.md 1.10, the previews' own markup and captions). In the system's
-// previews the enquiry actions raise the demo toast «Δοκιμαστικό: εδώ ανοίγει η φόρμα αιτήματος…» (bundle.js line 781);
-// on the route, an enquiry action given no enquiry form's address is the system's inert button. Every enquiry action a
-// page renders without an address is recorded as the page renders, so a page that adds one is checked without a change
-// here. The other controls that do nothing on their page are listed below (SITE_PLAN.md 4.7): specimens of a state,
-// header buttons that name a drawer the page does not hold, an opener whose sheet is shown open, a load-more button
-// with nothing to load. For each control, a sentence quotes its label as the page shows it, in the page's language, and
-// ends by saying that here it does nothing; the sentence sits in the part of the page that holds the control (the child
-// of <main> it is in) or in the part right after it, as the Downloads caption follows its two lists
+// A control that does nothing on its preview page says so next to it, since every control of the site works or states
+// its limitation next to it. In the original design package's previews the enquiry actions raise the demo toast
+// «Δοκιμαστικό: εδώ ανοίγει η φόρμα αιτήματος…» (design-system/vendor/components/bundle.js, line 781); on the route,
+// where no preview has an enquiry form, an enquiry action given no form's address is the original's button without the
+// toast. Every enquiry action a page renders without an address is recorded as the page renders, so a page that adds
+// one is checked without a change here. The other controls that do nothing on their page are listed below: specimens of
+// a state, header buttons that name a drawer the page does not hold, an opener whose sheet is shown open, a load-more
+// button with nothing to load. For each control, a sentence quotes its label as the page shows it, in the page's
+// language, and ends by saying that here it does nothing; the sentence sits in the part of the page that holds the
+// control (the child of <main> it is in) or in the part right after it, as the Downloads caption follows its two lists
 // (tests/app/control-statement.ts). This list is the fast check; tests/e2e/ds-preview-controls.spec.ts acts on every
 // control of every page and holds each one that changes nothing to the same rule. No colour or font literal appears
 // here: npm run verify scans this file too.
@@ -28,7 +28,7 @@ interface RecordedEnquiry {
 /** The enquiry actions rendered since the last page was rendered, with what each was given. */
 const recorded = vi.hoisted((): { readonly enquiries: RecordedEnquiry[] } => ({ enquiries: [] }));
 
-// The port's buttons as they are, except that each enquiry action reports what it was given as it renders.
+// The component library's buttons as they are, except that each enquiry action reports what it was given as it renders.
 vi.mock("@/components/ui/Button", async (importOriginal) => {
   const original = await importOriginal<typeof import("@/components/ui/Button")>();
   return {
@@ -52,9 +52,9 @@ interface InertControls {
 /** The Button preview's shortened save label, its own words, which stay in its Greek (ButtonPreview.tsx). */
 const SHORT_SAVE = "Προσθήκη στη λίστα";
 
-/** Each page's other controls that do nothing there (SITE_PLAN.md 4.7). */
+/** Each page's other controls that do nothing there. */
 const OTHER_INERT_CONTROLS: Readonly<Partial<Record<PreviewName, readonly InertControls[]>>> = {
-  // The specimens of the buttons' states: no form, item, file or drawer stands behind them, as in the system's preview.
+  // The specimens of the buttons' states: no form, item, file or drawer stands behind them, as in the original preview.
   button: [
     {
       labels: ({ ds, tpl }) => [
@@ -78,9 +78,10 @@ const OTHER_INERT_CONTROLS: Readonly<Partial<Record<PreviewName, readonly InertC
   "mobile-nav": [{ labels: ({ ds }) => [ds.shortlist] }, { within: ".ad-frame:nth-child(-n+2)", labels: ({ ds }) => [ds.menu] }],
   // The states row: each swatch alone in a group of its own, showing one state or size. The groups below it work.
   swatch: [{ within: ".ad-demo-row", labels: () => ["Loire", "Άλλη επιφάνεια"] }],
-  // «Κλείστε ραντεβού» (ds.visit), the panel's visit link, which leads to "#"; the system's raises its demo toast.
+  // «Κλείστε ραντεβού» (ds.visit), the panel's visit link, which leads to "#"; the original's raises its demo toast.
   "info-panel": [{ labels: ({ ds }) => [ds.visit] }],
-  // The module's save button, server markup while kitchen pages are deferred (DECISIONS.md 1.9, RangeExplorer).
+  // The module's save button, markup that nothing wires: only the gallery draws the module, since the site's kitchen
+  // collections have their own layout (components/ui/CompositionModule/CompositionModule.tsx).
   "composition-module": [{ labels: ({ ds }) => [ds.save] }],
   // The saved list's «Αίτημα για τις επιλογές», which leads to "#": the page has no enquiry form.
   shortlist: [{ labels: ({ ds }) => [ds.sendList] }],

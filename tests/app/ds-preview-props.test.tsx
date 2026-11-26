@@ -1,17 +1,17 @@
-// Step 1.10: what the preview route's pages give the ported components, in both languages (SITE_PLAN.md 4.7,
-// Throughout). A component's props reach the browser even where nothing shows them: a client component's props travel
-// with the page, and a save toggle's item goes into the visitor's saved list, which keeps across pages every item that
-// names a path of the site (DECISIONS.md 1.8, saved list). So no page gives a component the asset store's /_blob/<id>
-// address, only the address a vendored file is served at; every address a page gives leads somewhere
+// What the preview route's pages give the components of the component library, in both languages. A component's props
+// reach the browser even where nothing shows them: a client component's props travel with the page, and a save toggle's
+// item goes into the visitor's saved list, which keeps across pages every item that names a path of the site
+// (components/ui/behaviour/saved-list.ts). So no page gives a component the asset store's /_blob/<id> address, which the
+// image optimizer refuses, only the address a vendored file is served at; every address a page gives leads somewhere
 // (preview-links.ts); and every item a preview saves, by a save toggle or by its load-time script, is in the route's
 // form: it links to "#" and names its image by its served address, so the saved list keeps it for the page's lifetime
 // only, as the overlays and Shortlist pages' items.
 //
 // The props are read as React creates each element: the JSX runtime the tests' transform calls is wrapped to record
-// each element's type and props. An element counts when its type is a ported component (an export of a components/ui
-// folder), one of the route's client scripts (PreviewScripts.tsx), next/image or next/link, or an element of the markup
-// itself. The route's own helpers take the demo's records as the system's templates take them, /_blob/ addresses and
-// all, and their props never leave the server, so they do not count. No colour or font literal appears here: npm run
+// each element's type and props. An element counts when its type is a component of the library (an export of a
+// components/ui folder), one of the route's client scripts (PreviewScripts.tsx), next/image or next/link, or an element
+// of the markup itself. The route's own helpers take the demo's records as the original templates take them, /_blob/
+// addresses and all, and their props never leave the server, so they do not count. No colour or font literal appears here: npm run
 // verify scans this file too.
 import { existsSync, readdirSync } from "node:fs";
 import { join } from "node:path";
@@ -51,7 +51,7 @@ vi.mock("react/jsx-dev-runtime", async (importOriginal) => {
 
 const DS_DIR = join(import.meta.dirname, "..", "..", "components", "ui");
 
-/** The folders of the React port, each exporting its components from index.ts. */
+/** The folders of the component library (components/ui), each exporting its components from index.ts. */
 const PORT_FOLDERS = readdirSync(DS_DIR, { withFileTypes: true })
   .filter((entry) => entry.isDirectory() && existsSync(join(DS_DIR, entry.name, "index.ts")))
   .map((entry) => entry.name);
@@ -60,7 +60,7 @@ const PORT_MODULES: readonly Readonly<Record<string, unknown>>[] = await Promise
   PORT_FOLDERS.map((folder) => import(`../../components/ui/${folder}/index.ts`)),
 );
 
-/** The component types whose props count: the port's exports, the route's client scripts, next/image and next/link. */
+/** The component types whose props count: the library's exports, the route's client scripts, next/image and next/link. */
 const COUNTED: ReadonlySet<unknown> = new Set([
   ...PORT_MODULES.flatMap((module) => Object.values(module)),
   PreviewSaved,

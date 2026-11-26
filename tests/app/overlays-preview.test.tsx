@@ -1,7 +1,7 @@
-// Step 1.9: the overlays page of the preview route (components/ds-preview/OverlaysPreview.tsx) as the server renders it,
-// in both languages: a page as the layout will compose it (SITE_PLAN.md 3.3), with the header, the page's main and the
-// drawers the header opens, so that the end-to-end tests open each ported overlay from its real button and prove it
-// stays fixed to the window on a scrolled page (tests/e2e/overlays.spec.ts). The main holds a filtered listing of two
+// The overlays page of the preview route (components/ds-preview/OverlaysPreview.tsx) as the server renders it, in both
+// languages: a page built as the site's pages are, with the header, the page's main and the drawers the header opens,
+// so that the end-to-end tests open each overlay of the component library from its real button and prove it stays
+// fixed to the window on a scrolled page (tests/e2e/overlays.spec.ts). The main holds a filtered listing of two
 // collection cards, whose phone sheet is the fourth drawer, and a model card, each card with its save toggle, which
 // raises the layout's toast. Every drawer is closed and modal, as on a page. No colour or font literal appears here:
 // npm run verify scans this file too.

@@ -1,5 +1,5 @@
-// How a control of the preview route says that it does nothing on its page (step 1.10; CLAUDE.md, section 4: every
-// control works or states its limitation next to it; SITE_PLAN.md 4.7). A sentence in the part of the page that holds
+// How a control of the preview route says that it does nothing on its page, since every control of the site works or
+// states its limitation next to it. A sentence in the part of the page that holds
 // the control, or in the part right after it, quotes one of the control's names in guillemets, «name», and ends "so
 // here it does nothing." or "so here they do nothing.", as the Downloads caption says it. A part is a child of <main>,
 // or, outside <main>, a child of the page's .ad-page (the overlays fixture's header and drawers). A control's names are

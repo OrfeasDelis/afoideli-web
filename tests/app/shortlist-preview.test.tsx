@@ -1,11 +1,11 @@
 // @vitest-environment jsdom
-// Step 1.10: the Shortlist preview's three save toggles work as the system's do (Shortlist/preview.html writes them with
-// tpl.saveButton, which bundle.js wires through its delegated [data-ad-save] click, lines 758 to 766). Once the page has
-// loaded and saved its three items, «Saved» is pressed, since Highline is one of them; «Not saved» and «Focus» put
-// Pierre Vive and Kore into the open drawer beside them, each confirmed by the page's toast; «Saved» lets go once
-// Highline is removed, by the toggle itself or from the drawer; and «Focus» keeps its focus ring while it works. What
-// the toggles save is in the route's form (SITE_PLAN.md 4.7, Throughout): it leads to "#", so the saved list keeps it
-// for the page's lifetime only. No colour or font literal appears here: npm run verify scans this file too.
+// The Shortlist preview's three save toggles work as the original design package's do (its Shortlist/preview.html
+// writes them with tpl.saveButton, which bundle.js wires through its delegated [data-ad-save] click, lines 758 to 766).
+// Once the page has loaded and saved its three items, «Saved» is pressed, since Highline is one of them; «Not saved» and
+// «Focus» put Pierre Vive and Kore into the open drawer beside them, each confirmed by the page's toast; «Saved» lets go
+// once Highline is removed, by the toggle itself or from the drawer; and «Focus» keeps its focus ring while it works.
+// What the toggles save is in the route's form: it leads to "#", so the saved list, which keeps only paths of the site,
+// keeps it for the page's lifetime only. No colour or font literal appears here: npm run verify scans this file too.
 import "@testing-library/jest-dom/vitest";
 import { act, cleanup, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";

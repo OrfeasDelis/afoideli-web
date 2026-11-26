@@ -1,6 +1,6 @@
-// Round 17, wave 8 (CN-10): every page is rendered for its request (the locale layout's `dynamic`), so a route's
-// `dynamicParams` decides nothing and GitHub's line removed it from every page (round 18). No file under app/ exports it
-// again, so that the next page does not copy it from the one that did.
+// Every page is rendered for its request (the locale layout's `dynamic`), so a route's `dynamicParams` decides nothing.
+// No file under app/ exports it, so that no page suggests otherwise and the next page does not copy it from one that
+// did.
 import { readdirSync, readFileSync } from "node:fs";
 import { join, relative } from "node:path";
 import { describe, expect, it } from "vitest";

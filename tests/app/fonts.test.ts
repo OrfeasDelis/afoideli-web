@@ -1,6 +1,7 @@
-// Step 1.4 (SITE_PLAN.md 4.4): app/fonts.ts is the single next/font/local definition, and its variable is set on
-// <html>. next/font/local is mocked to capture the options app/fonts.ts passes it; the expectations read
-// tokens.json and the site's styles/tokens.css themselves, so they do not reuse the code they check.
+// app/fonts.ts is the single next/font/local definition, and its variable is set on <html>. next/font/local is mocked
+// to capture the options app/fonts.ts passes it; the expectations read the original design package's tokens.json
+// (design-system/vendor/tokens.json, which lists the vendored font files) and the site's styles/tokens.css themselves,
+// so they do not reuse the code they check.
 // No colour or font literal appears here: npm run verify scans this file too.
 import { existsSync, readFileSync } from "node:fs";
 import { join, resolve } from "node:path";
@@ -37,7 +38,7 @@ vi.mock("next/font/local", () => ({
 }));
 // setRequestLocale needs a React Server Components request; the layout's use of it is not under test here.
 vi.mock("next-intl/server", () => ({ setRequestLocale: vi.fn() }));
-// The layout reads the error page's contact through the content layer (round 17, wave 8, BR-14), which is server-only.
+// The layout reads the error page's contact through the content layer, which is server-only.
 vi.mock("server-only", () => ({}));
 
 const ROOT = join(import.meta.dirname, "..", "..");

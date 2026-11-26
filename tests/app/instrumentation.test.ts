@@ -1,7 +1,7 @@
-// instrumentation.ts (round 17, R-40): as the server starts, it refuses to run when the stage or the preview switch it runs
-// with is not its build's, and starts otherwise. Next.js calls it in each runtime it compiles it for; the check runs in the
-// Node.js runtime, where the site's pages and the environment are, and the guard is imported there alone, so that no
-// Node.js module reaches the edge build of the hook.
+// instrumentation.ts: as the server starts, it refuses to run when the stage or the preview switch it runs with is not
+// its build's (lib/stage-guard.ts), and starts otherwise. Next.js calls it in each runtime it compiles it for; the check
+// runs in the Node.js runtime, where the site's pages and the environment are, and the guard is imported there alone, so
+// that no Node.js module reaches the edge build of the hook.
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 
 beforeEach(() => {

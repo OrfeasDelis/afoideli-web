@@ -1,9 +1,9 @@
-// Step 1.10: the preview route's own copy keeps every number with its unit (SITE_PLAN.md 4.7, Throughout; CLAUDE.md,
-// section 4). Where the system's previews write a plain space between the two, the route writes a non-breaking one, so
-// that a line never breaks between a value and its unit. The copy is what the files of components/ds-preview write
+// The preview route's own copy keeps every number with its unit, as the content rules ask of the whole site: where the
+// original design package's previews write a plain space between the two, the route writes a non-breaking one, so that
+// a line never breaks between a value and its unit. The copy is what the files of components/ds-preview write
 // themselves: their JSX text, as React renders it, and their strings, read with the TypeScript parser so that comments
-// do not count. The demo folder is left out: it holds the system's data and the templates' own arguments, which the
-// previews show as the system writes them. No colour or font literal appears here: npm run verify scans this file too.
+// do not count. The demo folder is left out: it holds the original's data and the templates' own arguments, which the
+// previews show as the original writes them. No colour or font literal appears here: npm run verify scans this file too.
 import { readdirSync, readFileSync } from "node:fs";
 import { join, sep } from "node:path";
 import ts from "typescript";

@@ -1,11 +1,12 @@
-// Step 1.10: the FilterBar preview page (components/ds-preview/pages/FilterBarPreview.tsx) beside the system's own
-// preview (design-system/vendor/components/FilterBar/preview.html, run in jsdom after bundle.js), in both languages. The
-// page holds the preview's five demonstrations in its order, titled as the preview titles them, each with the gap the
-// preview writes above it as the spacing token of that size. The listing footer for long lists, which no port draws,
-// is the preview's own markup, element for element. The caption under it keeps the preview's sentence, then says that
-// «Εμφάνιση 24 ακόμη» does nothing on this page, where nothing more loads (CLAUDE.md, section 4: every control works or
-// states its limitation next to it). The preview's own copy stays as written on both pages (SITE_PLAN.md 4.7). No
-// colour or font literal appears here: npm run verify scans this file too.
+// The FilterBar preview page (components/ds-preview/pages/FilterBarPreview.tsx) beside the original design package's
+// own preview (design-system/vendor/components/FilterBar/preview.html, run in jsdom after bundle.js), in both languages.
+// The page holds the preview's five demonstrations in its order, titled as the preview titles them, each with the gap
+// the preview writes above it as the spacing token of that size, since the site writes no literal spacing. The listing
+// footer for long lists, which no component of the library draws, is the preview's own markup, element for element.
+// The caption under it keeps the preview's sentence, then says that «Εμφάνιση 24 ακόμη» does nothing on this page, where
+// nothing more loads, since every control works or states its limitation next to it. The preview's own copy stays as
+// written on both pages: no English of it exists. No colour or font literal appears here: npm run verify scans this
+// file too.
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { JSDOM } from "jsdom";

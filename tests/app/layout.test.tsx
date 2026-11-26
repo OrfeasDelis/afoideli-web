@@ -1,9 +1,10 @@
-// Step 1.9: what the layout gives every page's client components. next-intl's provider surrounds .ad-page, so that a
-// client component reads the page's language and messages, and the page's one toast is the last child of .ad-page,
-// after the page, as the system's pages end with tpl.toast. Round 17, wave 8 (BR-14): between them, the showrooms' phones
-// and the email for the error page of a failed frame (ErrorContactProvider, which renders no element). The layout is
-// called as a function, as in fonts.test.ts; next/font/local and setRequestLocale need Next.js and are mocked, and so is
-// server-only, which the content layer imports. No colour or font literal appears here: npm run verify scans this file too.
+// What the locale layout (app/[locale]/layout.tsx) gives every page's client components. next-intl's provider surrounds
+// .ad-page, so that a client component reads the page's language and messages, and the page's one toast is the last
+// child of .ad-page, after the page, as the original design package's pages end with tpl.toast. Between them, the
+// showrooms' phones and the email for the error page of a failed frame (ErrorContactProvider, which renders no
+// element). The layout is called as a function, as in fonts.test.ts; next/font/local and setRequestLocale need Next.js
+// and are mocked, and so is server-only, which the content layer imports. No colour or font literal appears here: npm
+// run verify scans this file too.
 import { NextIntlClientProvider } from "next-intl";
 import { isValidElement, type ReactElement, type ReactNode } from "react";
 import { describe, expect, it, vi } from "vitest";

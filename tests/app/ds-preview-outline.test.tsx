@@ -1,13 +1,12 @@
-// Step 1.10: each preview page names what its system preview names, in the same order (SITE_PLAN.md 4.4, Done-when:
-// every difference from the system is recorded in that file). A preview's outline is the titles of its demonstrations
-// (.ad-demo-title), the labels of the states it documents (.ad-state__label) and the labels of its device frames
-// (.ad-frame__label). The system's own preview (design-system/vendor/components/<Name>/preview.html) runs in jsdom after
-// bundle.js (tests/parity/previews.ts) and the page renders as the server renders it, in each language. The system's
-// outline is edited only by the differences SITE_PLAN.md 4.7 records, listed below, and must then equal the page's:
-// a page that loses a section, a state or a stress case, gains one, or retitles one fails here. Each edit throws when
-// the system's outline no longer holds what it changes, so the list cannot go stale. tests/app/filter-bar-preview.test.tsx
-// adds the gaps above the FilterBar page's titles. No colour or font literal appears here: npm run verify scans this
-// file too.
+// Each preview page names what the original design package's preview names, in the same order. A preview's outline is
+// the titles of its demonstrations (.ad-demo-title), the labels of the states it documents (.ad-state__label) and the
+// labels of its device frames (.ad-frame__label). The original preview (design-system/vendor/components/<Name>/
+// preview.html) runs in jsdom after bundle.js (tests/parity/previews.ts) and the page renders as the server renders it,
+// in each language. The original's outline is edited only by the page's deliberate differences, listed below, and must
+// then equal the page's: a page that loses a section, a state or a stress case, gains one, or retitles one fails here.
+// Each edit throws when the original's outline does not hold what it changes, so the list cannot go stale.
+// tests/app/filter-bar-preview.test.tsx adds the gaps above the FilterBar page's titles. No colour or font literal
+// appears here: npm run verify scans this file too.
 import { JSDOM } from "jsdom";
 import { describe, expect, it } from "vitest";
 import { languageName } from "@/components/ds-preview/parts";
@@ -42,7 +41,7 @@ function outlineOf(html: string): readonly string[] {
   );
 }
 
-/** An edit of the system's outline, for a page in one language: one difference SITE_PLAN.md 4.7 records. */
+/** An edit of the original's outline, for a page in one language: one deliberate difference from the preview. */
 type Difference = (outline: readonly string[], locale: Locale) => readonly string[];
 
 /** Where the outline holds this line, once; throws otherwise, so that an edit never outlives what it changes. */
@@ -64,35 +63,35 @@ function without(outline: readonly string[], ...lines: readonly string[]): reado
   return outline.filter((_line, index) => !gone.has(index));
 }
 
-/** 4.7, Throughout: every cell is in the page's language, so a title that names its cells' language names the page's. */
+/** A page has one language and every cell is in it, so a title that names its cells' language names the page's. */
 const titlesNameThePageLanguage: Difference = (outline, locale) =>
   outline.map((line) => (line.startsWith("title: ") ? line.replace(/\b(?:Greek|English)\b/g, languageName(locale)) : line));
 
-/** 4.7, Logo: each page shows its own language's two lockups, of the preview's four. */
+/** Logo: the logo follows the page's language, so each page shows its own two lockups of the preview's four. */
 const ownLockupsOnly: Difference = (outline, locale) =>
   locale === "el"
     ? without(outline, "state: Latin, ink on paper (EN pages)", "state: Latin, paper on ink")
     : without(outline, "state: Greek, ink on paper (default on GR pages)", "state: Greek, paper on ink");
 
-/** 4.7, Search: on the English page the first query is «stone», which the English index finds. */
+/** Search: on the English page the first query is «stone», which the English index finds. */
 const englishFirstQuery: Difference = (outline, locale) =>
   locale === "el" ? outline : replaced(outline, "state: Typing «πετρα» (no accent) finds «πέτρα»", "state: Typing «stone» finds the stone looks");
 
-/** 4.7, SiteHeader: the preview's English row is in the page's language and lockup. */
+/** SiteHeader: the preview's English row is in the page's language and lockup. */
 const rowInThePageLockup: Difference = (outline, locale) => {
   const language = languageName(locale);
   const lockup = locale === "el" ? "Greek" : "Latin";
   return replaced(outline, `title: ${language} (Latin lockup, same structure)`, `title: ${language} (${lockup} lockup, same structure)`);
 };
 
-/** Each page's differences from its preview's outline, after those of every page (4.7, Throughout). */
+/** Each page's differences from its preview's outline, after the one every page has. */
 const PAGE_DIFFERENCES: Readonly<Partial<Record<PreviewName, readonly Difference[]>>> = {
   logo: [ownLockupsOnly],
   search: [englishFirstQuery],
   "site-header": [rowInThePageLockup],
 };
 
-/** The outline the page must have: the system preview's, edited by the differences 4.7 records for the page. */
+/** The outline the page must have: the original preview's, edited by the page's differences. */
 function expectedOutline(name: PreviewName, component: string, locale: Locale): readonly string[] {
   const differences = [titlesNameThePageLanguage, ...(PAGE_DIFFERENCES[name] ?? [])];
   return differences.reduce((outline, difference) => difference(outline, locale), outlineOf(renderPreview(component)));
@@ -105,7 +104,7 @@ function pageOutline(name: PreviewName, locale: Locale): readonly string[] {
   return outlineOf(renderReact(<Page locale={locale} />, { locale }));
 }
 
-/** The pages that reproduce a system preview, each with the component whose preview it reproduces. */
+/** The pages that reproduce an original preview, each with the component whose preview it reproduces. */
 const COMPONENT_PAGES = PREVIEWS.filter(({ group }) => group !== "Fixtures").map(({ name, title }) => [name, title] as const);
 
 describe.each(routing.locales)("the preview pages' outlines in %s", (locale) => {

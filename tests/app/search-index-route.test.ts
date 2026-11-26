@@ -1,8 +1,9 @@
-// RD-02, CD-02, BR-09 (wave 8): the search list left the pages; the route under /search/index/<version> serves it, one
-// document per language. The address names the document's version, so the answer at the current version is kept by the
-// browser for a year; an earlier version's address gets the current document, revalidated on every use. The answer is the
-// same for every visitor (no cookie, nothing of the request in it), any cache may keep it while the site is open and only
-// the visitor's own browser behind the site password. A server whose stage is not its build's answers nothing.
+// No page carries the search list: the route under /search/index/<version> (app/[locale]/(site)/search/index/[version]/
+// route.ts) serves it, one document per language. The address names the document's version, so the answer at the
+// current version is kept by the browser for a year; an earlier version's address gets the current document,
+// revalidated on every use. The answer is the same for every visitor (no cookie, nothing of the request in it), any
+// cache may keep it while the site is open and only the visitor's own browser behind the site password. A server whose
+// stage is not its build's answers nothing.
 import { describe, expect, it, vi, afterEach } from "vitest";
 
 vi.mock("server-only", () => ({}));

@@ -1,5 +1,5 @@
-// Step 1.9: the preview route, app/[locale]/ds-preview/[component]/page.tsx (SITE_PLAN.md 4.2 and 4.3; step 1.10
-// completes it). It lists the previews that exist for the build while DS_PREVIEW is on, is never indexed or followed,
+// The preview route, app/[locale]/ds-preview/[component]/page.tsx: the component gallery. It lists the previews that
+// exist for the build while DS_PREVIEW is on, is never indexed or followed,
 // answers Not found when previews are off, for a component it has no preview of and for a language the site does not
 // have, and otherwise renders the preview's page in the page's language. notFound() and setRequestLocale need a
 // Next.js request; they are mocked, notFound throwing as it does. No colour or font literal appears here: npm run

@@ -1,6 +1,7 @@
-// The review stage keeps the site out of search engines (round 17, R-29): robots.txt disallows everything and names no
-// sitemap, the sitemap lists nothing, and every page says noindex, nofollow, over the real content/ as it stands. A page
-// with no text of its own takes no description while the site record's is placeholder copy (R-30).
+// The review stage keeps the site out of search engines: robots.txt disallows everything and names no sitemap, the
+// sitemap lists nothing, and every page says noindex, nofollow, over the real content/ as it stands. A page with no text
+// of its own takes no description while the site record's is placeholder copy, which no page's metadata ever carries
+// (components/pages/page-titles.ts).
 import { afterEach, describe, expect, it, vi } from "vitest";
 
 vi.mock("server-only", () => ({}));

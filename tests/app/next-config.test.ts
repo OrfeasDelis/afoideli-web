@@ -1,16 +1,16 @@
 // next.config.ts: next dev never writes into the project's rules. When next dev (Next.js 16.3.8) detects an AI coding
 // agent, through AI_AGENT, CLAUDECODE, CLAUDE_CODE and the like, which agent sessions set, it appends a block of its own
 // rules to CLAUDE.md and creates AGENTS.md, unless the configuration sets agentRules to false (next/dist/server/lib/
-// start-server.js). CLAUDE.md holds the project's rules and is never edited (DECISIONS.md S4), and the preview route of
-// step 1.10 is meant to be viewed in next dev, so the option is pinned here on the configuration Next.js reads: the
-// file's default export, after the next-intl plugin.
+// start-server.js). CLAUDE.md holds the project's rules and changes only on the owner's word, and the preview route is
+// meant to be viewed in next dev, so the option is pinned here on the configuration Next.js reads: the file's default
+// export, after the next-intl plugin.
 //
-// The preview route's switch is the build's (SITE_PLAN.md 4.3, DECISIONS.md 1.10): the configuration hands DS_PREVIEW
-// and SITE_STAGE to the build through `env`, as the build's environment gives them, so that Next.js writes their values
-// where lib/preview.ts reads them, and a variable that is not set as "", which the switch reads as unset (Next.js would
-// leave an undefined one to the server's environment). tests/e2e/ds-preview-off.spec.ts and ds-preview.spec.ts prove
-// the built route against a server whose environment says the opposite. No colour or font literal appears here: npm
-// run verify scans this file too.
+// The preview route's switch is the build's, so that a build made with the route off never serves it, whatever the
+// server's environment says: the configuration hands DS_PREVIEW and SITE_STAGE to the build through `env`, as the
+// build's environment gives them, so that Next.js writes their values where lib/preview.ts reads them, and a variable
+// that is not set as "", which the switch reads as unset (Next.js would leave an undefined one to the server's
+// environment). tests/e2e/ds-preview-off.spec.ts and ds-preview.spec.ts prove the built route against a server whose
+// environment says the opposite. No colour or font literal appears here: npm run verify scans this file too.
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { securityHeaderRules } from "@/lib/security/headers";
 import { IMAGE_DEVICE_SIZES, IMAGE_SIZES, imageLocalPatterns } from "@/lib/security/images";
@@ -48,8 +48,8 @@ describe("next.config.ts", () => {
   });
 });
 
-// The hardening of 2026-11-19: every response carries the site's security headers (lib/security/headers.ts); the page
-// policy is proxy.ts's, since each page response needs a nonce of its own (tests/security/proxy.test.ts).
+// Every response carries the site's security headers (lib/security/headers.ts); the page's content security policy is
+// proxy.ts's, since each page response needs a nonce of its own (tests/security/proxy.test.ts).
 describe("next.config.ts's security headers", () => {
   it("names no framework in its responses", () => {
     expect(nextConfig.poweredByHeader).toBe(false);

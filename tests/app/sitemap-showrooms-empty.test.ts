@@ -1,4 +1,4 @@
-// BR-15's second half (round 17, wave 8), the companion of sitemap-empty-indexes.test.ts: each index is judged on its own.
+// The companion of sitemap-empty-indexes.test.ts: each index is judged on its own, and left out of the sitemap alone.
 // Here the shared production fixture's collections are published (tests/fixtures/production-content.ts, TEST_PUBLICATION)
 // and its showroom is not: the Collections page lists them and stands in the sitemap in both languages; the Showrooms page
 // lists nothing and is left out in both.

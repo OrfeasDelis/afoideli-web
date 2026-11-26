@@ -1,6 +1,6 @@
 // @vitest-environment jsdom
-// The page Next.js shows when the root layout itself fails (round 17, R-22), such as a server whose stage is not its
-// build's (lib/stage-guard.ts): its own document, in Greek with the English beside it, since it renders outside the
+// The page Next.js shows when the root layout itself fails (app/global-error.tsx), such as a server whose stage is not
+// its build's (lib/stage-guard.ts): its own document, in Greek with the English beside it, since it renders outside the
 // messages provider and cannot know the address's language. Its words are the error page's (messages, site.error).
 import "@testing-library/jest-dom/vitest";
 import { cleanup, fireEvent, render, screen } from "@testing-library/react";

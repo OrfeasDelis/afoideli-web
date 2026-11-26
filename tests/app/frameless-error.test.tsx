@@ -1,11 +1,11 @@
 // @vitest-environment jsdom
-// Round 17, wave 8 (BR-14; the owner's answer of 22 November, "Fix all three": the error page with the logo, the page's
-// margin, both showrooms' phones and the email). When the site's frame itself fails (app/[locale]/error.tsx: the content
-// fails its check, so every page of the site shows this one), the error page stands in the page's margin (the system's
-// .ad-wrap: the site's own stylesheets do not load without the frame), opens with the supplied logo leading home, keeps its
-// title, its sentence and its two buttons, and offers the showrooms' phones and the company's email from the records, which
-// the locale layout reads for it (lib/content, getErrorContact) and gives through ErrorContactProvider. Without records to
-// read it offers none. Every word is the site's messages': nothing new is written. Greek and English.
+// The site-wide error page (components/site/FramelessError.tsx). When the site's frame itself fails
+// (app/[locale]/error.tsx: the content fails its check, so every page of the site shows this one), the error page stands
+// in the page's margin (.ad-wrap), opens with the supplied logo leading home, keeps its title, its sentence and its two
+// buttons, and offers the showrooms' phones and the company's email from the records, so that a visitor can still call
+// or write; the locale layout reads them for it (lib/content, getErrorContact) and gives them through
+// ErrorContactProvider. Without records to read it offers none. Every word is the site's messages': nothing new is
+// written. Greek and English.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, fireEvent, screen, within } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";

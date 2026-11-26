@@ -1,9 +1,9 @@
-// The production stage opens the site to search engines while the password is off (round 17, R-29, R-30), over a copy of
-// content/ in which a handful of records are published (tests/fixtures/production-content.ts): robots.txt allows the
-// pages, keeps crawlers off the agent API and names the sitemap; the sitemap lists every page the site serves, in Greek
-// and in English, each with both versions and x-default at absolute addresses, and nothing it does not serve; every page
-// says index, follow and is described by the site record's description unless it has its own. With the password on,
-// all of it closes again. No record of the real content/ is published by this test.
+// The production stage opens the site to search engines while the password is off, over a copy of content/ in which a
+// handful of records are published (tests/fixtures/production-content.ts): robots.txt allows the pages, keeps crawlers
+// off the agent API and names the sitemap; the sitemap lists every page the site serves, in Greek and in English, each
+// with both versions and x-default at absolute addresses, and nothing it does not serve; every page says index, follow
+// and is described by the site record's description unless it has its own. With the password on, all of it closes
+// again. No record of the real content/ is published by this test.
 import { mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
@@ -92,7 +92,7 @@ describe("the sitemap at the production stage", () => {
       "/collections/pierre-vive", "/collections/sensiterre", "/brands/florim", "/brands/mutina", "/showrooms/kolonaki",
       "/collections/kore", "/kitchens/kover-kitchen-outdoor",
       "/categories/sanitary", "/categories/kitchens", "/spaces/kitchen",
-      // Wave 8b (RD-07): Octo X's old product address leads to its configurator on its collection page (D-09): a redirect.
+      // Octo X's address as a product only redirects, to its configurator on its collection page: no page of its own.
       OCTO_PATH,
     ];
     for (const path of absent) {

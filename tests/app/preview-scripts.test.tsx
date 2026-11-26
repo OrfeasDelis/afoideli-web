@@ -1,11 +1,11 @@
 // @vitest-environment jsdom
-// Step 1.10: what the previews' scripts do as they load (components/ds-preview/PreviewScripts.tsx), done once the page
-// has mounted. PreviewClick clicks one control open, as the SiteHeader and FilterBar previews' scripts open the products
+// What the previews' scripts do as they load (components/ds-preview/PreviewScripts.tsx), done once the page has
+// mounted. PreviewClick clicks one control open, as the SiteHeader and FilterBar previews' scripts open the products
 // panel and the «Χρήση» popover; PreviewSaved puts items in the saved list, as the CollectionCard and Shortlist
-// previews' A.store.add calls do (SITE_PLAN.md 4.7, Throughout). The system's page starts each preview with an empty
-// list; the site's list lasts while a visit moves between previews by their links, so each item takes the place of one
-// saved under its id before (the explorer's «Loire · Noble» before the Shortlist's own «Loire · Noble · 120×280 cm …»),
-// and what else was saved stays. next.config.ts turns React's Strict Mode on, so in
+// previews' A.store.add calls do. The original design package's page starts each preview with an empty list; the
+// site's list lasts while a visit moves between previews by their links, so each item takes the place of one saved
+// under its id before (the explorer's «Loire · Noble» before the Shortlist's own «Loire · Noble · 120×280 cm …»), and
+// what else was saved stays. next.config.ts turns React's Strict Mode on, so in
 // development (next dev, where the route is on) React runs each effect a second time as the page mounts, before the
 // first click's update has applied: the control must still be clicked once, or the second click closes what the first
 // opened, and each item saved once. Every case runs as a production build mounts the page and as next dev does, under
@@ -24,10 +24,10 @@ const MOUNTS = [
   ["next dev, under Strict Mode", (element: ReactElement): ReactElement => <StrictMode>{element}</StrictMode>],
 ] as const;
 
-/** The control the tests click, in the system's accordion markup. */
+/** The control the tests click, in the component library's accordion markup. */
 const CONTROL = ".ad-accordion__btn";
 
-/** A disclosure (the system's accordion, on the 1.8 hook) that reports every click its button receives. */
+/** A disclosure (the library's accordion, on its useDisclosure hook) that reports every click its button receives. */
 function Accordion({ onClick, defaultOpen }: { readonly onClick: () => void; readonly defaultOpen?: boolean }): ReactElement {
   const { buttonProps, panelProps } = useDisclosure({ defaultOpen });
   const click = (): void => {
