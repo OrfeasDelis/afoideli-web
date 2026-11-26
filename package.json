@@ -19,7 +19,7 @@
     "start": "next start -H localhost",
     "serve": "node scripts/serve.ts",
     "proto": "next build && next start -p 3000 -H localhost",
-    "lint": "eslint --config eslint.site.config.mjs . && stylelint \"styles/**/*.css\" --allow-empty-input",
+    "lint": "eslint . && stylelint \"styles/**/*.css\" --allow-empty-input",
     "typecheck": "next typegen && tsc --noEmit",
     "test": "vitest run",
     "test:coverage": "vitest run --coverage",

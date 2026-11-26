@@ -1,6 +1,5 @@
-// The project's ESLint configuration (flat config), passed with `--config` by `npm run lint`.
-// It is not named eslint.config.mjs because a config-protection hook in this environment blocks
-// writing any file of that name (DECISIONS.md, 1.2). Rules are only ever added here, never disabled.
+// The project's ESLint configuration (flat config), which `npm run lint` finds by its standard name.
+// Rules are only ever added here, never disabled.
 import { defineConfig, globalIgnores } from "eslint/config";
 import nextVitals from "eslint-config-next/core-web-vitals";
 import nextTs from "eslint-config-next/typescript";

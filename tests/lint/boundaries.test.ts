@@ -57,7 +57,7 @@ const ALLOWED = ["@/lib/content", "@/lib/content/routes", "../../lib/content/rou
 let eslint: ESLint;
 
 beforeAll(() => {
-  eslint = new ESLint({ cwd: ROOT, overrideConfigFile: join(ROOT, "eslint.site.config.mjs") });
+  eslint = new ESLint({ cwd: ROOT, overrideConfigFile: join(ROOT, "eslint.config.mjs") });
 });
 
 async function boundaryMessages(code: string, file: string): Promise<string[]> {
