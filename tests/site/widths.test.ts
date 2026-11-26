@@ -1,8 +1,8 @@
-// Round 17, wave 8b (RD-17): the site's widths have one definition, components/site/widths.ts. The two systems' own tokens
-// hold the same values (Floor + Bath's --bp-mobile, --bp-nav-collapse and --max; the first system's --layout-bp-md,
-// --layout-bp-lg and --layout-max-width), every media and container query of the stylesheets uses one of them (CSS cannot
-// read a variable in a media query, so the test holds the stylesheets to the module), and no other file of the site's code
-// writes a media condition by hand: the module's helpers write the `sizes` attributes and the menu's query.
+// The site's widths have one definition, components/site/widths.ts. styles/tokens.css holds the same values (--bp-mobile,
+// --bp-nav-collapse, --max, --layout-bp-md and --layout-bp-lg), every media and container query of the stylesheets under
+// styles/ uses one of them (CSS cannot read a variable in a query, so the test holds the stylesheets to the module), and no
+// other file of the site's code writes a media condition by hand: the module's helpers write the `sizes` attributes and
+// the menu's query.
 import { readdirSync, readFileSync } from "node:fs";
 import { join, relative } from "node:path";
 import { describe, expect, it } from "vitest";
@@ -18,7 +18,6 @@ import {
   sizes,
   SYSTEM_LG,
   SYSTEM_MD,
-  SYSTEM_PAGE_MAX,
   TALL_WINDOW_MIN,
   WIDE_UP,
 } from "@/components/site/widths";
@@ -42,38 +41,36 @@ function queryWidths(css: string, at: "media" | "container"): readonly string[] 
 }
 
 describe("the site's widths", () => {
-  it("are the systems' own tokens", () => {
-    const floorBath = read("design-system/floor-bath/generated/floor-bath.css");
-    expect(floorBath).toContain(`--bp-mobile:${PHONE_MAX}px`);
-    expect(floorBath).toContain(`--bp-nav-collapse:${COLLAPSE_MAX}px`);
-    expect(floorBath).toContain(`--max:${PAGE_MAX}px`);
-    const tokens = read("design-system/generated/tokens.css");
-    expect(tokens).toContain(`--layout-bp-md: ${SYSTEM_MD}px;`);
-    expect(tokens).toContain(`--layout-bp-lg: ${SYSTEM_LG}px;`);
-    expect(tokens).toContain(`--layout-max-width: ${SYSTEM_PAGE_MAX}px;`);
+  const tokens = read("styles/tokens.css");
+  const sheets = filesUnder("styles", (name) => name.endsWith(".css"));
+
+  it("are the tokens of styles/tokens.css", () => {
+    expect(tokens).toMatch(new RegExp(`--bp-mobile:\\s*${PHONE_MAX}px;`, "u"));
+    expect(tokens).toMatch(new RegExp(`--bp-nav-collapse:\\s*${COLLAPSE_MAX}px;`, "u"));
+    expect(tokens).toMatch(new RegExp(`--max:\\s*${PAGE_MAX}px;`, "u"));
+    expect(tokens).toMatch(new RegExp(`--layout-bp-md:\\s*${SYSTEM_MD}px;`, "u"));
+    expect(tokens).toMatch(new RegExp(`--layout-bp-lg:\\s*${SYSTEM_LG}px;`, "u"));
+    // The component library's page width is the site's: it reads --max.
+    expect(tokens).toMatch(/--layout-max-width:\s*var\(--max\);/u);
     expect([PHONE_UP, WIDE_UP]).toEqual([PHONE_MAX + 1, COLLAPSE_MAX + 1]);
   });
 
-  it("are the only ones Floor + Bath's queries use, the design's own and the site's layer over it", () => {
-    expect(new Set(queryWidths(read("design-system/floor-bath/generated/floor-bath.css"), "media"))).toEqual(new Set([`max-width ${COLLAPSE_MAX}`, `max-width ${PHONE_MAX}`]));
-    const allowed = new Set([`max-width ${PHONE_MAX}`, `min-width ${PHONE_UP}`, `max-width ${COLLAPSE_MAX}`, `min-width ${WIDE_UP}`, `max-width ${HOME_TILES_MAX}`, `min-height ${TALL_WINDOW_MIN}`]);
-    // The layer's restyles of the first system's components follow that system's container, at its widths.
+  it("are the only ones the stylesheets' queries use: the viewport's at the site's widths, the page container's at the component library's", () => {
+    const media = new Set([`max-width ${PHONE_MAX}`, `min-width ${PHONE_UP}`, `max-width ${COLLAPSE_MAX}`, `min-width ${WIDE_UP}`, `max-width ${HOME_TILES_MAX}`, `min-height ${TALL_WINDOW_MIN}`]);
     const containers = new Set([`min-width ${SYSTEM_MD}`, `min-width ${SYSTEM_LG}`, `max-width ${SYSTEM_MD - 1}`]);
-    const layer = filesUnder("styles/floor-bath", (name) => name.endsWith(".css"));
-    expect(layer.length).toBeGreaterThan(10);
-    for (const file of layer) {
-      for (const width of queryWidths(read(file), "media")) expect(allowed.has(width), `${file}: ${width}`).toBe(true);
+    expect(sheets.length).toBeGreaterThan(40);
+    const widths = sheets.flatMap((file) => [...queryWidths(read(file), "media"), ...queryWidths(read(file), "container")]);
+    expect(widths.length).toBeGreaterThan(60);
+    for (const file of sheets) {
+      for (const width of queryWidths(read(file), "media")) expect(media.has(width), `${file}: ${width}`).toBe(true);
       for (const width of queryWidths(read(file), "container")) expect(containers.has(width), `${file}: ${width}`).toBe(true);
     }
   });
 
-  it("are the only ones the first system's container queries use, in its bundle and in the site's own stylesheet", () => {
-    const allowed = new Set([`min-width ${SYSTEM_MD}`, `min-width ${SYSTEM_LG}`, `max-width ${SYSTEM_MD - 1}`]);
-    for (const file of ["design-system/vendor/components/bundle.css", "styles/site.css"]) {
-      const widths = queryWidths(read(file), "container");
-      expect(widths.length, file).toBeGreaterThan(0);
-      for (const width of widths) expect(allowed.has(width), `${file}: ${width}`).toBe(true);
-      expect(queryWidths(read(file), "media").filter((width) => width.includes("width")), file).toEqual([]);
+  it("leave the custom properties out of the queries: no query reads a token, since CSS cannot", () => {
+    for (const file of sheets) {
+      const preludes = [...read(file).replace(/\/\*[\s\S]*?\*\//gu, "").matchAll(/@(?:media|container)\b([^{]*)\{/gu)].map((match) => match[1] ?? "");
+      for (const prelude of preludes) expect(prelude.includes("var("), `${file}: ${prelude}`).toBe(false);
     }
   });
 
@@ -101,7 +98,7 @@ describe("the helpers", () => {
   });
 
   it("place the margins' width where Floor + Bath's gutter leaves its floor: 18px is 3vw there", () => {
-    const gutter = /--g:clamp\((\d+)px,(\d+)vw,\d+px\)/u.exec(read("design-system/floor-bath/generated/floor-bath.css"));
+    const gutter = /--g:\s*clamp\((\d+)px,\s*(\d+)vw,\s*\d+px\)/u.exec(read("styles/tokens.css"));
     expect(gutter).not.toBeNull();
     expect(GUTTER_UP).toBe((Number(gutter?.[1]) * 100) / Number(gutter?.[2]));
   });

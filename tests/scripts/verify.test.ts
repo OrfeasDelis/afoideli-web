@@ -351,6 +351,19 @@ describe("check 3: what is scanned", () => {
     const result = checkHardcodedStyles(root);
     expect(result.problems.map((problem) => problem.split(":")[0]).sort()).toEqual(["public/icon.svg", "styles/site.css"]);
   });
+
+  it("leaves out styles/tokens.css, the one token file, and finds a literal in every other sheet of styles/", () => {
+    const root = tempDir();
+    const write = (path: string, text: string): void => {
+      mkdirSync(dirname(join(root, path)), { recursive: true });
+      writeFileSync(join(root, path), text);
+    };
+    write("styles/tokens.css", `:root { --ink: ${HASH}1d1c19; --font-sans: Manrope, sans-serif; }`);
+    write("styles/components/button.css", `.a { color: ${HASH}1d1c19; }`);
+    write("styles/pages/tokens.css", `.b { font-${"family"}: Manrope; }`);
+    const result = checkHardcodedStyles(root);
+    expect(result.problems.map((problem) => problem.split(":")[0]).sort()).toEqual(["styles/components/button.css", "styles/pages/tokens.css"]);
+  });
 });
 
 describe("build staleness", () => {

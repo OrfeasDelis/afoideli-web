@@ -29,7 +29,8 @@ const SHELL_NEEDS_PREVIEW = "The design system's shell is read on the preview ro
 // The system's two container breakpoints; tokens.json names them --layout-bp-md and --layout-bp-lg.
 const MD = 600;
 const LG = 1024;
-/** .ad-wrap's side padding in each band of the page container's width (bundle.css, section 1, Layout). */
+/** .ad-wrap's side padding in each band of the page container's width (styles/base.css, Layout): the layout margin
+ * tokens, which read the page's side margin, --g. */
 const BANDS = [
   { token: "--layout-margin-sm", widths: [390, MD - 1] },
   { token: "--layout-margin-md", widths: [MD, 768, LG - 1] },
@@ -122,8 +123,7 @@ for (const { lang, path } of PAGES) {
   });
 }
 
-// Round 17 (R-50): measured on the preview route's index, which carries the system's stylesheets alone. Since round 13 the
-// site's own pages add the Floor + Bath layer (app/[locale]/(site)/layout.tsx), whose .ad-wrap pads by its own rule.
+// Measured on the preview route's index, which carries the site's one stylesheet, styles/index.css, as every page does.
 const SYSTEM_PAGE = "/ds-preview";
 
 test("container rules switch at 600 and 1024px: .ad-wrap takes the layout margin tokens", async ({ page }) => {
@@ -148,9 +148,15 @@ test("container rules switch at 600 and 1024px: .ad-wrap takes the layout margin
         const wrap = document.getElementById("fixture-wrap");
         if (!host || !wrap) throw new Error("the .ad-wrap fixture is missing");
         const style = getComputedStyle(wrap);
+        // The token's length at this width: a probe as wide as the token (it may be a clamp() of the window's width).
+        const probe = document.createElement("div");
+        probe.style.width = `var(${name})`;
+        host.append(probe);
+        const length = getComputedStyle(probe).width;
+        probe.remove();
         return {
           container: host.getBoundingClientRect().width,
-          token: getComputedStyle(document.documentElement).getPropertyValue(name).trim(),
+          token: getComputedStyle(document.documentElement).getPropertyValue(name).trim() === "" ? "" : length,
           padding: [style.paddingLeft, style.paddingRight],
         };
       }, token);

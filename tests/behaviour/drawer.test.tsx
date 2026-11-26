@@ -3,17 +3,19 @@
 // table of 30-accessibility.md and the MobileNav README: role="dialog" and aria-modal; focus moves to the first
 // control (never the scrim), stays inside and returns to the opener, also when a click gave the opener no focus, as in
 // Safari; Escape, the close button and the scrim close it. SITE_PLAN.md 3.9 adds: while one is open the page behind is
-// inert and does not scroll. Controls that CSS hides are out of the trap: bundle.css itself hides the search field's
+// inert and does not scroll. Controls that CSS hides are out of the trap: the site's stylesheet hides the search field's
 // clear button with visibility: hidden while the field shows its placeholder. No colour or font literal appears here:
 // npm run verify scans tests too.
 import "@testing-library/jest-dom/vitest";
 import { readFileSync } from "node:fs";
+import { join } from "node:path";
 import { cleanup, fireEvent, render, screen } from "@testing-library/react";
 import userEvent, { type UserEvent } from "@testing-library/user-event";
 import type { ReactElement } from "react";
 import { afterEach, describe, expect, it } from "vitest";
-import { BUNDLE_CSS } from "../parity/attributes.ts";
 import { MenuPage, SearchDrawerPage } from "./fixtures.tsx";
+
+const SEARCH_CSS = join(import.meta.dirname, "..", "..", "styles", "components", "search.css");
 
 function menuButton(): HTMLElement {
   return screen.getByRole("button", { name: "Μενού" });
@@ -71,12 +73,10 @@ const CLOSERS: readonly Closer[] = [
   },
 ];
 
-/** bundle.css's rule that hides the search field's clear button (visibility: hidden) while the placeholder shows. */
+/** The site's rule that hides the search field's clear button (visibility: hidden) while the placeholder shows. */
 function clearButtonRule(): string {
-  const rule = readFileSync(BUNDLE_CSS, "utf8")
-    .split("\n")
-    .find((line) => line.includes(":placeholder-shown + .ad-search__clear"));
-  if (rule === undefined) throw new Error("bundle.css has no rule for the search field's clear button");
+  const rule = /\.ad-search__input:placeholder-shown \+ \.ad-search__clear \{[^}]*\}/u.exec(readFileSync(SEARCH_CSS, "utf8"))?.[0];
+  if (rule === undefined) throw new Error("styles/components/search.css has no rule for the search field's clear button");
   return rule;
 }
 
@@ -281,7 +281,7 @@ describe("useDrawer's focus trap and controls out of reach", () => {
     },
   );
 
-  it("keeps Tab and Shift+Tab inside the search drawer while bundle.css hides the field's clear button", async () => {
+  it("keeps Tab and Shift+Tab inside the search drawer while the stylesheet hides the field's clear button", async () => {
     addStylesheet(clearButtonRule());
     const user = userEvent.setup();
     render(<SearchDrawerPage placeholder="[Test copy] placeholder" />);

@@ -1,9 +1,8 @@
-// Stylelint runs on every hand-written stylesheet (`npm run lint`: styles/**/*.css, which is styles/site.css and the
-// Floor + Bath layer in styles/floor-bath/). These rules catch mistakes only: a value, property, unit, function or
-// selector the browser would drop, and a declaration another one silently overrides. They say nothing about style.
-// The guard that keeps site.css to tokens and site- classes (SITE_PLAN.md 4.1) is still to come with step 2; it cannot
-// cover styles/floor-bath/ as that layer stands, which holds colour literals and viewport queries by its own design
-// (DECISIONS.md, round 13). `no-duplicate-selectors` is left off: five selectors are repeated on purpose, by section.
+// Stylelint runs on every stylesheet of the site (`npm run lint`: styles/**/*.css, the one layer that styles/index.css
+// imports). These rules catch mistakes only: a value, property, unit, function or selector the browser would drop, and a
+// declaration another one silently overrides. They say nothing about style; the rule that colour literals and font
+// families live only in styles/tokens.css is npm run verify's (check 3). `no-duplicate-selectors` is left off: a few
+// selectors are repeated on purpose, by section or by breakpoint.
 const config = {
   rules: {
     "annotation-no-unknown": true,

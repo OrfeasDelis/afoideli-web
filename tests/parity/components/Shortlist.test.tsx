@@ -6,9 +6,9 @@
 // 3.9). The list once items are saved, removing them and the drawer's keyboard are compared in
 // tests/behaviour/shortlist.test.tsx. No colour or font literal appears here: npm run verify scans this file too.
 import { readFileSync } from "node:fs";
+import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import { SHORTLIST_THUMBNAIL_SIZE, Shortlist } from "@/components/ui/Shortlist";
-import { BUNDLE_CSS } from "../attributes.ts";
 import {
   expectComponentParity,
   LANGS,
@@ -21,15 +21,15 @@ import {
 import { ENQUIRY_HREF, shortlistProps } from "@/components/ds-preview/demo/props/shortlist";
 import { systemShortlist } from "../props/shortlist.ts";
 
+const SHORTLIST_CSS = join(import.meta.dirname, "..", "..", "..", "styles", "components", "shortlist.css");
+
 /** The system's button that sends the saved list to the enquiry form. */
 const SEND_LIST = '[data-ad-enquire="list"]';
 
-/** The declarations bundle.css gives a saved item's image, as one rule's text. */
+/** The declarations the site's stylesheet gives a saved item's image, as one rule's text. */
 function thumbnailRule(): string {
-  const rule = readFileSync(BUNDLE_CSS, "utf8")
-    .split("\n")
-    .find((line) => line.startsWith(".ad-shortlist__item img"));
-  if (rule === undefined) throw new Error("bundle.css has no rule for a saved item's image");
+  const rule = /^\.ad-shortlist__item img,\s*\.ad-shortlist__thumb \{[^}]*\}/mu.exec(readFileSync(SHORTLIST_CSS, "utf8"))?.[0];
+  if (rule === undefined) throw new Error("styles/components/shortlist.css has no rule for a saved item's image");
   return rule;
 }
 
@@ -45,7 +45,7 @@ describe.each(LANGS)("Shortlist in %s", (lang) => {
 });
 
 describe("a saved item's thumbnail", () => {
-  it("is requested at the size bundle.css draws it", () => {
+  it("is requested at the size the site's stylesheet draws it", () => {
     const rule = thumbnailRule();
     expect(rule).toContain(`width: ${SHORTLIST_THUMBNAIL_SIZE}px;`);
     expect(rule).toContain(`height: ${SHORTLIST_THUMBNAIL_SIZE}px;`);

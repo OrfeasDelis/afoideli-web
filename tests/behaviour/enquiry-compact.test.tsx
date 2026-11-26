@@ -1,6 +1,6 @@
 // @vitest-environment jsdom
 // A-06: the compact enquiry band of a record's page. It starts with what the request is about, then the four request
-// types, none chosen, and every field in one group after them, which styles/floor-bath/enquiry.css shows once a type is
+// types, none chosen, and every field in one group after them, which styles/components/enquiry-form.css shows once a type is
 // chosen (from the checked radio, so without scripts too: tests/e2e/enquiry.spec.ts sees it in the browser). Choosing a type
 // moves no focus (WCAG 3.2.2); following the page's own #enquiry link chooses the page's type and moves focus to it; a
 // page opened at #enquiry opens the band; an enquiry action's prefill focuses the chosen type; a sent request closes it.

@@ -34,7 +34,7 @@ const all = entries(JSON.parse(read("design-system/vendor/tokens.json")));
 const base = (name: string): string => all.find((t) => t.name === name)?.value ?? "";
 
 describe("site request surface token", () => {
-  const css = read("design-system/site/tokens.css");
+  const css = read("styles/tokens.css");
   const clay = /--site-color-surface-request:\s*(#[0-9a-fA-F]{6})\s*;/.exec(css)?.[1] ?? "";
 
   it("is defined as a six-digit hex", () => {

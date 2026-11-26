@@ -8,8 +8,8 @@
 // with the site password and the agent API off, and every page reached from the home pages and the record pages is
 // asked for as a browser asks for it (scripts/lib/verify/site.ts). Of each page only its links and its ids are kept
 // (wave 8, CD-08), and the crawl's limit follows the records.
-//   3. No colour value or font family is hardcoded outside the design-system token files (design-system/); the
-//      documentation (docs/), the makers' logo files (public/brands/) and the makers' collected data (scraping/) are no
+//   3. No colour value or font family is hardcoded outside the site's one token file, styles/tokens.css, and the
+//      design systems' own files (design-system/), which the site no longer loads; the documentation (docs/), the makers' logo files (public/brands/) and the makers' collected data (scraping/) are no
 //      source of styles and are not scanned. It reads the files git tracks and the new ones git would track, never a file
 //      git ignores (wave 8, phase two: the evidence folders reference/ and product-pages-drafts/ on the owner's computer).
 //   4. Every spec value in content/ is "[PLACEHOLDER]" (a null value renders as [PLACEHOLDER]) or belongs
@@ -346,6 +346,8 @@ const SKIP_DIRS = new Set([
   "blob-report", "screenshots", "reference", ".agents", ".claude", "out",
 ]);
 const SKIP_FILES = new Set(["package-lock.json"]);
+/** The site's one token file: every colour value and font family of the site's styles is a custom property there. */
+export const TOKEN_FILE = "styles/tokens.css";
 /**
  * Round 17 (R-51): folders that hold no source of the site's styles. docs/ is documentation, which may quote a colour (the
  * designer's punch list does); public/brands/ holds the makers' logo files, used unchanged with their own colours. Wave 6:
@@ -463,15 +465,15 @@ export function checkHardcodedStyles(root: string): CheckResult {
   const inSkippedDir = (file: string): boolean => toPosix(relative(root, file)).split("/").slice(0, -1).some((folder) => SKIP_DIRS.has(folder));
   const tracked = gitFiles(root);
   const files = (tracked ?? walk(root, SKIP_DIRS))
-    .filter((file) => SCAN_EXTENSIONS.has(extname(file)) && !SKIP_FILES.has(file.split(sep).pop() ?? "") && !skipped(file) && !inSkippedDir(file) && isFileOnDisk(file))
+    .filter((file) => SCAN_EXTENSIONS.has(extname(file)) && !SKIP_FILES.has(file.split(sep).pop() ?? "") && !skipped(file) && !inSkippedDir(file) && toPosix(relative(root, file)) !== TOKEN_FILE && isFileOnDisk(file))
     .sort((a, b) => toPosix(relative(root, a)).localeCompare(toPosix(relative(root, b))));
   const problems = files.flatMap((file) => scanText(readFileSync(file, "utf8")).map(({ line, found }) => `${toPosix(relative(root, file))}:${line} ${found}`));
   return {
-    title: "No colour value or font family is hardcoded outside the design-system token files",
+    title: "No colour value or font family is hardcoded outside styles/tokens.css and design-system/",
     summary:
       tracked === null
-        ? `${files.length} source files scanned outside design-system/ (not a git checkout: every file under the folder)`
-        : `${files.length} source files scanned outside design-system/, those git tracks or would track (none it ignores)`,
+        ? `${files.length} source files scanned outside styles/tokens.css and design-system/ (not a git checkout: every file under the folder)`
+        : `${files.length} source files scanned outside styles/tokens.css and design-system/, those git tracks or would track (none it ignores)`,
     problems,
   };
 }

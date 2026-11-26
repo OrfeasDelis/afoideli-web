@@ -1,5 +1,437 @@
 {
-  "styles/floor-bath/collection-fittings-products.css": {
+  "styles/base.css": {
+    "font-size": {
+      "10px": 1,
+      "12px": 2,
+      "13px": 5,
+      "14px": 1,
+      "15px": 3,
+      "18px": 1,
+      "22px": 1,
+      "24px": 1,
+      "30px": 1,
+      "36px": 1
+    },
+    "font-weight": {
+      "300": 1,
+      "400": 8,
+      "500": 3,
+      "600": 3
+    },
+    "letter-spacing": {
+      "0": 8,
+      "-0.015em": 2,
+      "-0.01em": 1,
+      "-0.025em": 1,
+      "-0.02em": 1,
+      "-0.036em": 2,
+      "-0.03em": 2,
+      "-0.04em": 2,
+      "0.005em": 1,
+      "0.01em": 1,
+      "0.17em": 1
+    },
+    "line-height": {
+      "1": 2,
+      "1.02": 2,
+      "1.1": 2,
+      "1.4": 2,
+      "1.5": 8,
+      "1.55": 1,
+      "18px": 1,
+      "20px": 3,
+      "24px": 1,
+      "28px": 1,
+      "30px": 1,
+      "36px": 1,
+      "40px": 1
+    }
+  },
+  "styles/components/back-link.css": {
+    "font-size": {
+      "14px": 1
+    },
+    "font-weight": {
+      "500": 1
+    },
+    "line-height": {
+      "20px": 1
+    }
+  },
+  "styles/components/button.css": {
+    "line-height": {
+      "16px": 1
+    }
+  },
+  "styles/components/category-tabs.css": {
+    "letter-spacing": {
+      "0.08em": 1
+    },
+    "line-height": {
+      "1.2": 1
+    }
+  },
+  "styles/components/collection-card.css": {
+    "font-size": {
+      "12px": 1
+    },
+    "letter-spacing": {
+      "-0.03em": 1
+    },
+    "line-height": {
+      "1.1": 1,
+      "1.5": 2
+    }
+  },
+  "styles/components/composition-module.css": {
+    "font-size": {
+      "12px": 1,
+      "13px": 1
+    }
+  },
+  "styles/components/downloads.css": {
+    "font-weight": {
+      "700": 1
+    },
+    "letter-spacing": {
+      "-0.01em": 1
+    },
+    "line-height": {
+      "14px": 1,
+      "18px": 1,
+      "22px": 1
+    }
+  },
+  "styles/components/enquiry-form.css": {
+    "font-size": {
+      "12px": 3,
+      "13px": 1,
+      "14px": 2
+    },
+    "font-weight": {
+      "400": 1,
+      "500": 1
+    },
+    "letter-spacing": {
+      "-0.02em": 1,
+      "0.06em": 1,
+      "0.1em": 1
+    },
+    "line-height": {
+      "1.4": 1,
+      "1.5": 2,
+      "18px": 3,
+      "20px": 3
+    }
+  },
+  "styles/components/eyebrow.css": {
+    "line-height": {
+      "1.5": 1
+    }
+  },
+  "styles/components/facts.css": {
+    "line-height": {
+      "1.5": 1
+    }
+  },
+  "styles/components/feedback.css": {
+    "font-size": {
+      "13px": 2,
+      "14px": 1
+    },
+    "font-weight": {
+      "500": 1,
+      "600": 1
+    },
+    "line-height": {
+      "1.5": 1,
+      "20px": 1
+    }
+  },
+  "styles/components/filter-bar.css": {
+    "font-size": {
+      "10px": 1,
+      "12px": 2,
+      "13px": 2
+    },
+    "font-weight": {
+      "400": 1
+    },
+    "letter-spacing": {
+      "-0.01em": 1,
+      "0.08em": 2
+    },
+    "line-height": {
+      "1.2": 1,
+      "1.5": 1,
+      "18px": 1,
+      "20px": 4,
+      "22px": 1
+    }
+  },
+  "styles/components/footer.css": {
+    "font-size": {
+      "13px": 2,
+      "14px": 1,
+      "15px": 3
+    },
+    "font-weight": {
+      "600": 3
+    },
+    "letter-spacing": {
+      "0.01em": 1
+    },
+    "line-height": {
+      "18px": 2,
+      "22px": 2
+    }
+  },
+  "styles/components/format-matrix.css": {
+    "font-size": {
+      "12px": 1
+    },
+    "line-height": {
+      "18px": 1
+    }
+  },
+  "styles/components/gallery.css": {
+    "letter-spacing": {
+      "0.1em": 1
+    },
+    "line-height": {
+      "18px": 1
+    }
+  },
+  "styles/components/info-panel.css": {
+    "font-size": {
+      "14px": 1,
+      "15px": 1
+    },
+    "line-height": {
+      "20px": 1,
+      "22px": 1
+    }
+  },
+  "styles/components/media.css": {
+    "font-size": {
+      "12px": 1
+    },
+    "line-height": {
+      "18px": 1
+    }
+  },
+  "styles/components/mobile-nav.css": {
+    "font-size": {
+      "15px": 1,
+      "17px": 1
+    },
+    "font-weight": {
+      "500": 1
+    },
+    "line-height": {
+      "20px": 1,
+      "24px": 1
+    }
+  },
+  "styles/components/model-card.css": {
+    "font-size": {
+      "12px": 2
+    },
+    "letter-spacing": {
+      "-0.015em": 1
+    },
+    "line-height": {
+      "1.25": 1,
+      "1.5": 2
+    }
+  },
+  "styles/components/page-nav.css": {
+    "letter-spacing": {
+      "0.1em": 1
+    },
+    "line-height": {
+      "18px": 1,
+      "20px": 1
+    }
+  },
+  "styles/components/range-explorer.css": {
+    "font-size": {
+      "12px": 2,
+      "13px": 1
+    },
+    "font-weight": {
+      "500": 1
+    },
+    "letter-spacing": {
+      "0.07em": 1
+    },
+    "line-height": {
+      "1.2": 1,
+      "18px": 1,
+      "20px": 1
+    }
+  },
+  "styles/components/saved-count.css": {
+    "font-size": {
+      "11px": 1
+    },
+    "font-weight": {
+      "700": 1
+    },
+    "line-height": {
+      "18px": 1
+    }
+  },
+  "styles/components/search.css": {
+    "font-size": {
+      "13px": 2,
+      "14px": 2,
+      "15px": 1
+    },
+    "font-weight": {
+      "500": 1,
+      "600": 1
+    },
+    "line-height": {
+      "18px": 2,
+      "20px": 1,
+      "22px": 1,
+      "24px": 1
+    }
+  },
+  "styles/components/set-scope.css": {
+    "font-size": {
+      "14px": 1
+    },
+    "line-height": {
+      "20px": 1,
+      "22px": 1
+    }
+  },
+  "styles/components/shortlist.css": {
+    "font-size": {
+      "14px": 1
+    },
+    "line-height": {
+      "22px": 1
+    }
+  },
+  "styles/components/shown.css": {
+    "font-size": {
+      "12px": 1
+    },
+    "line-height": {
+      "18px": 1
+    }
+  },
+  "styles/components/showroom-card.css": {
+    "font-size": {
+      "13px": 1,
+      "14px": 1
+    },
+    "letter-spacing": {
+      "-0.03em": 1
+    },
+    "line-height": {
+      "1.1": 1,
+      "1.5": 1,
+      "20px": 1
+    }
+  },
+  "styles/components/site-header.css": {
+    "font-size": {
+      "14px": 2,
+      "15px": 2
+    },
+    "font-weight": {
+      "500": 2,
+      "600": 1
+    },
+    "line-height": {
+      "20px": 4
+    }
+  },
+  "styles/components/spec-table.css": {
+    "font-size": {
+      "12px": 1,
+      "13px": 1,
+      "14px": 1
+    },
+    "font-weight": {
+      "400": 1
+    },
+    "letter-spacing": {
+      "0.1em": 1
+    },
+    "line-height": {
+      "1.45": 2,
+      "16px": 1,
+      "18px": 1
+    }
+  },
+  "styles/components/swatch-strip.css": {
+    "font-size": {
+      "13px": 1
+    },
+    "line-height": {
+      "18px": 1
+    }
+  },
+  "styles/components/swatch.css": {
+    "font-size": {
+      "13px": 1
+    },
+    "font-weight": {
+      "400": 2,
+      "500": 1
+    },
+    "letter-spacing": {
+      "0.04em": 1,
+      "0.06em": 1
+    },
+    "line-height": {
+      "1.25": 1,
+      "1.5": 1,
+      "16px": 1,
+      "20px": 2
+    }
+  },
+  "styles/components/toast.css": {
+    "font-size": {
+      "14px": 1
+    },
+    "letter-spacing": {
+      "0.08em": 1
+    },
+    "line-height": {
+      "20px": 1
+    }
+  },
+  "styles/pages/brands.css": {
+    "font-size": {
+      "12px": 1,
+      "22px": 1
+    },
+    "font-weight": {
+      "400": 1,
+      "500": 2
+    },
+    "letter-spacing": {
+      "-.025em": 1,
+      "-.035em": 2,
+      "-0.04em": 1,
+      ".08em": 1,
+      ".09em": 1,
+      ".1em": 1
+    },
+    "line-height": {
+      "1": 1,
+      ".86": 1,
+      ".94": 1,
+      "1.15": 1
+    }
+  },
+  "styles/pages/collection-fittings-products.css": {
     "letter-spacing": {
       "0": 1,
       "-0.01em": 1
@@ -9,10 +441,10 @@
       "1.4": 2
     }
   },
-  "styles/floor-bath/collection-fittings.css": {
+  "styles/pages/collection-fittings.css": {
     "letter-spacing": {
-      "-0.02em": 1,
-      "-0.01em": 1
+      "-0.01em": 1,
+      "-0.02em": 1
     },
     "line-height": {
       "1.02": 1,
@@ -21,18 +453,18 @@
       "1.5": 1
     }
   },
-  "styles/floor-bath/collection-tile-opener.css": {
+  "styles/pages/collection-tile-opener.css": {
     "line-height": {
       "1.02": 1,
       "1.5": 1
     }
   },
-  "styles/floor-bath/collection-tile-range.css": {
+  "styles/pages/collection-tile-range.css": {
     "line-height": {
       "1.3": 1
     }
   },
-  "styles/floor-bath/collection-tile.css": {
+  "styles/pages/collection-tile.css": {
     "letter-spacing": {
       "-0.03em": 2
     },
@@ -41,7 +473,7 @@
       "1.5": 1
     }
   },
-  "styles/floor-bath/collection.css": {
+  "styles/pages/collection.css": {
     "--fb-c-least": {
       "12px": 1
     },
@@ -68,22 +500,55 @@
       "1.5": 3
     }
   },
-  "styles/floor-bath/detail.css": {
+  "styles/pages/configurator.css": {
+    "font-size": {
+      "12px": 1,
+      "13px": 1,
+      "14px": 1
+    }
+  },
+  "styles/pages/contact.css": {
+    "font-weight": {
+      "600": 1
+    },
     "letter-spacing": {
-      "-0.03em": 1
+      "-.038em": 1
+    },
+    "line-height": {
+      ".9": 1,
+      "1.1": 1
+    }
+  },
+  "styles/pages/detail.css": {
+    "font-size": {
+      "12px": 1
+    },
+    "font-weight": {
+      "500": 1
+    },
+    "letter-spacing": {
+      "-0.03em": 1,
+      ".08em": 1,
+      ".1em": 1
     },
     "line-height": {
       "1.1": 1,
       "1.3": 1
     }
   },
-  "styles/floor-bath/home.css": {
+  "styles/pages/enquiry.css": {
+    "line-height": {
+      "1.1": 1
+    }
+  },
+  "styles/pages/home.css": {
     "font-size": {
-      "12px": 1,
       "12.5px": 1,
-      "13px": 3,
+      "12px": 1,
       "13.5px": 1,
+      "13px": 3,
       "14px": 2,
+      "27px": 1,
       "clamp(18px, 1.6vw, 24px)": 1,
       "clamp(20px, 2vw, 26px)": 1,
       "clamp(22px, 2vw, 30px)": 1,
@@ -91,36 +556,49 @@
       "clamp(32px, 3.2vw, 46px)": 1,
       "clamp(34px, 4.6vw, 72px)": 1
     },
+    "font-weight": {
+      "500": 2,
+      "600": 1
+    },
     "letter-spacing": {
+      "-.035em": 1,
+      "-.039em": 1,
       "-0.01em": 1,
+      ".08em": 3,
       "0.01em": 1,
       "0.11em": 2,
       "0.14em": 2
     },
     "line-height": {
+      ".9": 1,
+      ".95": 1,
       "1.04": 1,
       "1.06": 1,
       "1.08": 1,
       "1.2": 1
     }
   },
-  "styles/floor-bath/pages.css": {
+  "styles/pages/page-hero.css": {
     "font-size": {
-      "12px": 1,
-      "13px": 1,
       "14px": 1
     },
+    "font-weight": {
+      "500": 1,
+      "600": 1
+    },
     "letter-spacing": {
-      "-0.04em": 2,
-      "-0.03em": 1
+      "-.035em": 1,
+      "-.043em": 1,
+      "-0.04em": 1
     },
     "line-height": {
-      "1": 2,
-      "1.1": 2,
-      "1.5": 2
+      "1": 1,
+      ".84": 1,
+      ".86": 1,
+      "1.5": 1
     }
   },
-  "styles/floor-bath/product.css": {
+  "styles/pages/product.css": {
     "--fb-p-name": {
       "calc(var(--t-section) * 0.72)": 1
     },
@@ -134,80 +612,108 @@
       "1.5": 2
     }
   },
-  "styles/floor-bath/restyle-catalogue.css": {
+  "styles/pages/section-heading.css": {
     "font-size": {
-      "10px": 1,
-      "12px": 10,
-      "13px": 7,
-      "14px": 4
+      "11px": 1,
+      "13px": 1
+    },
+    "font-weight": {
+      "600": 1
     },
     "letter-spacing": {
-      "-0.03em": 2,
-      "-0.015em": 1,
-      "-0.01em": 2,
-      "0.04em": 1,
-      "0.06em": 1,
-      "0.07em": 1,
-      "0.08em": 1,
-      "0.1em": 2
+      "-.036em": 1,
+      "-0.03em": 1
     },
     "line-height": {
-      "1.1": 2,
-      "1.2": 2,
-      "1.25": 2,
-      "1.45": 2,
-      "1.5": 5,
-      "18px": 1
+      ".9": 1,
+      "1.1": 1,
+      "1.5": 1
     }
   },
-  "styles/floor-bath/restyle-forms.css": {
-    "font-size": {
-      "12px": 3,
-      "13px": 3,
-      "14px": 5
+  "styles/pages/showrooms.css": {
+    "font-weight": {
+      "400": 1,
+      "600": 1
     },
     "letter-spacing": {
-      "-0.02em": 1,
-      "0.06em": 1,
-      "0.08em": 1,
-      "0.1em": 1
-    },
-    "line-height": {
-      "1.1": 1,
-      "1.4": 1,
-      "1.5": 3
+      "-.035em": 1,
+      "-.06em": 1,
+      ".08em": 1
     }
   },
-  "styles/floor-bath/restyle.css": {
+  "styles/preview.css": {
     "font-size": {
-      "12px": 1,
-      "13px": 2
-    },
-    "letter-spacing": {
-      "0": 1,
-      "-0.04em": 1,
-      "-0.036em": 1,
-      "-0.03em": 1,
-      "0.08em": 1,
-      "0.1em": 1
-    },
-    "line-height": {
-      "1": 1,
-      "1.02": 1,
-      "1.1": 1,
-      "1.4": 1,
-      "1.5": 5,
+      "12px": 2,
+      "13px": 2,
       "16px": 1
-    }
-  },
-  "styles/floor-bath/search.css": {
-    "font-size": {
-      "14px": 1
-    }
-  },
-  "styles/floor-bath/shell.css": {
+    },
+    "font-weight": {
+      "600": 4
+    },
     "letter-spacing": {
+      "0.02em": 1
+    },
+    "line-height": {
+      "16px": 2,
+      "18px": 2,
+      "26px": 1
+    }
+  },
+  "styles/shell/breadcrumb.css": {
+    "letter-spacing": {
+      "0.06em": 1
+    }
+  },
+  "styles/shell/footer.css": {
+    "font-size": {
+      "9px": 1
+    },
+    "font-weight": {
+      "500": 1
+    },
+    "letter-spacing": {
+      "-0.032em": 1,
+      "0.04em": 1,
       "0.08em": 1
+    },
+    "line-height": {
+      "0.91": 1,
+      "1.55": 1
+    }
+  },
+  "styles/shell/header.css": {
+    "font-weight": {
+      "600": 1
+    },
+    "letter-spacing": {
+      "-0.065em": 1,
+      "0.08em": 1
+    },
+    "line-height": {
+      "0.85": 1
+    }
+  },
+  "styles/shell/marks.css": {
+    "line-height": {
+      "1": 1
+    }
+  },
+  "styles/shell/menu.css": {
+    "font-size": {
+      "14px": 2
+    },
+    "letter-spacing": {
+      "-0.01em": 1,
+      "0.1em": 1
+    }
+  },
+  "styles/shell/search.css": {
+    "font-size": {
+      "13px": 1,
+      "14px": 2
+    },
+    "letter-spacing": {
+      "0.12em": 1
     }
   }
 }

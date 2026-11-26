@@ -1,4 +1,4 @@
-// Round 17, wave 8b (CN-24): the type literals of the hand-written sheets, for type-literals.test.ts. A value of a type
+// The type literals of the sheets of styles/ (the token file left out), for type-literals.test.ts. A value of a type
 // property (font, font-size, font-weight, line-height, letter-spacing, word-spacing) is a literal when a number, or a word
 // that is neither a reset nor a math function, stands outside var(), a fallback inside var() included; so is the value of
 // a custom property that a hand-written sheet defines and a type property reads, through any chain of them.
@@ -90,13 +90,16 @@ export function excess(more: Counts, fewer: Counts): readonly string[] {
   );
 }
 
-/** The hand-written sheets, at any depth of the folder, by their path from the repository's root. */
+/** The token file, where every value is named once: its type values are the tokens the other sheets read. */
+export const TOKEN_SHEET = "styles/tokens.css";
+
+/** The sheets of styles/ but the token file, at any depth of the folder, by their path from the repository's root. */
 export function handWrittenSheets(root: string, folder = "styles"): ReadonlyMap<string, string> {
   return new Map(
     readdirSync(join(root, folder), { withFileTypes: true }).flatMap((entry): (readonly [string, string])[] => {
       const path = `${folder}/${entry.name}`;
       if (entry.isDirectory()) return [...handWrittenSheets(root, path)];
-      return entry.name.endsWith(".css") ? [[path, readFileSync(join(root, path), "utf8")]] : [];
+      return entry.name.endsWith(".css") && path !== TOKEN_SHEET ? [[path, readFileSync(join(root, path), "utf8")]] : [];
     }),
   );
 }

@@ -18,7 +18,7 @@ const PAGES = [
   { lang: "en", path: "/en/ds-preview/overlays" },
 ] as const;
 
-/** A phone's window: below 600px, where the menu button and the sheet's «Φίλτρα» button show (bundle.css). */
+/** A phone's window: below 600px, where the menu button and the sheet's «Φίλτρα» button show (styles/base.css and the components' sheets). */
 const PHONE = { width: 390, height: 844 } as const;
 const SCROLL_TO = 2000;
 

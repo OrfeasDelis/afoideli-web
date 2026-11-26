@@ -43,7 +43,7 @@ const blocks = (container: HTMLElement): string[] => [...container.querySelector
 
 /** The declarations of a Floor + Bath stylesheet's first rule for exactly this selector, as written: a style the markup cannot show. */
 function ruleOf(file: string, selector: string): string {
-  const css = readFileSync(join(import.meta.dirname, "..", "..", "styles", "floor-bath", file), "utf8");
+  const css = readFileSync(join(import.meta.dirname, "..", "..", "styles", "pages", file), "utf8");
   const escaped = selector.replace(/[.*+?^${}()|[\]\\]/gu, "\\$&");
   const block = new RegExp(`(?:^|\\n)${escaped} \\{([^}]*)\\}`, "u").exec(css)?.[1];
   if (block === undefined) throw new Error(`${file} has no rule for ${selector}`);

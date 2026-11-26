@@ -51,15 +51,15 @@ describe("a listing card's picture", () => {
   });
 });
 
-describe("the listings' phone rules (styles/floor-bath/restyle.css)", () => {
-  const css = readFileSync(join(process.cwd(), "styles/floor-bath/restyle.css"), "utf8");
+describe("the listings' phone rules (styles/components/collection-card.css)", () => {
+  const css = readFileSync(join(process.cwd(), "styles/components/collection-card.css"), "utf8");
   const phone = (() => {
-    const start = css.indexOf("@media (max-width: 760px) {\n  .site-frame .ad-grid--collections:has(> .ad-card)");
+    const start = css.indexOf("@media (max-width: 760px) {\n  .ad-grid--collections:has(> .ad-card)");
     return start < 0 ? "" : css.slice(start, css.indexOf("\n}\n", start));
   })();
 
   it("stand a grid of collection cards two across below 761px, and leave any other grid alone", () => {
-    expect(phone).toMatch(/\.site-frame \.ad-grid--collections:has\(> \.ad-card\) \{\s*--ad-cols: 2;/);
+    expect(phone).toMatch(/\.ad-grid--collections:has\(> \.ad-card\) \{\s*--ad-cols: 2;/);
   });
 
   it("leave a card's line to the collection's page, and set a card alone in its last row beside its photograph", () => {

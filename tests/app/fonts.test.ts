@@ -1,6 +1,6 @@
 // Step 1.4 (SITE_PLAN.md 4.4): app/fonts.ts is the single next/font/local definition, and its variable is set on
 // <html>. next/font/local is mocked to capture the options app/fonts.ts passes it; the expectations read
-// tokens.json and the generated tokens.css themselves, so they do not reuse the code they check.
+// tokens.json and the site's styles/tokens.css themselves, so they do not reuse the code they check.
 // No colour or font literal appears here: npm run verify scans this file too.
 import { existsSync, readFileSync } from "node:fs";
 import { join, resolve } from "node:path";
@@ -10,7 +10,7 @@ import { describe, expect, it, vi } from "vitest";
 import LocaleLayout from "../../app/[locale]/layout.tsx";
 import { manrope } from "../../app/fonts.ts";
 import { routing } from "../../i18n/routing.ts";
-import { OUTPUT_PATH, ROOT, TOKENS_PATH } from "../../scripts/build-tokens.ts";
+import { ROOT, TOKENS_PATH } from "../../scripts/build-tokens.ts";
 import { VENDOR_DIR } from "../../scripts/ds-sync.ts";
 
 type LocalFontOptions = Parameters<typeof localFont>[0];
@@ -77,8 +77,8 @@ describe("app/fonts.ts, the single next/font/local definition", () => {
     for (const entry of entries) expect(existsSync(resolve(APP_DIR, entry.path)), entry.path).toBe(true);
   });
 
-  it("names the variable that --font-sans in the generated tokens.css reads first", () => {
-    const variable = firstVariableOfFontSans(readFileSync(OUTPUT_PATH, "utf8"));
+  it("names the variable that --font-sans in styles/tokens.css reads first", () => {
+    const variable = firstVariableOfFontSans(readFileSync(join(ROOT, "styles", "tokens.css"), "utf8"));
     expect(variable).toMatch(/^--[\w-]+$/);
     expect(fontOptions().variable).toBe(variable);
   });

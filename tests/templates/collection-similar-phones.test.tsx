@@ -114,7 +114,7 @@ interface CssRule {
 
 /** A Floor + Bath stylesheet's rules, each with the media condition it sits under (its comments removed). */
 function rulesOf(file: string): readonly CssRule[] {
-  const css = readFileSync(join(import.meta.dirname, "..", "..", "styles", "floor-bath", file), "utf8").replace(/\/\*[\s\S]*?\*\//gu, "");
+  const css = readFileSync(join(import.meta.dirname, "..", "..", "styles", "pages", file), "utf8").replace(/\/\*[\s\S]*?\*\//gu, "");
   const found: CssRule[] = [];
   const media: string[] = [];
   let start = 0;
@@ -154,7 +154,7 @@ const declared = (media: string, selector: string): Readonly<Record<string, stri
 const PHONE = "(max-width: 760px)";
 const FIRST = "(min-width: 761px)";
 const SECOND = "(min-width: 1051px)";
-const ALONE = ".site-frame .fb-tile-similar__grid > .ad-card:last-child:nth-child(odd)";
+const ALONE = ".fb-tile-similar__grid > .ad-card:last-child:nth-child(odd)";
 
 describe("the similar collections' stylesheet", () => {
   it("lays the cards two across below the first breakpoint, as a phone's first rule", () => {
@@ -162,7 +162,7 @@ describe("the similar collections' stylesheet", () => {
   });
 
   it("leaves a card's line to the collection's page on a phone, and sets a card alone in its row beside its words", () => {
-    expect(declared(PHONE, ".site-frame .fb-tile-similar .ad-card__desc")).toEqual({ display: "none" });
+    expect(declared(PHONE, ".fb-tile-similar .ad-card__desc")).toEqual({ display: "none" });
     expect(declared(PHONE, ALONE)).toEqual({
       "grid-column": "1 / -1",
       display: "grid",
@@ -177,14 +177,14 @@ describe("the similar collections' stylesheet", () => {
     const similar = RULES.filter((rule) => rule.selectors.some((selector) => selector.includes("fb-tile-similar")));
     expect(similar.map((rule) => rule.media).filter((media) => ![FIRST, SECOND].includes(media))).toEqual(["", "", PHONE, PHONE, PHONE]);
     expect(declared(FIRST, ".fb-tile-similar__grid")).toEqual({ "grid-template-columns": "repeat(2, minmax(0, 1fr))" });
-    expect(declared(FIRST, ".site-frame .fb-tile-similar__grid.fb-tile-similar__grid--few")).toEqual({ "grid-template-columns": "repeat(2, minmax(0, 1fr))" });
-    expect(declared(FIRST, ".site-frame .fb-tile-similar__grid--few .ad-card")).toEqual({
+    expect(declared(FIRST, ".fb-tile-similar__grid.fb-tile-similar__grid--few")).toEqual({ "grid-template-columns": "repeat(2, minmax(0, 1fr))" });
+    expect(declared(FIRST, ".fb-tile-similar__grid--few .ad-card")).toEqual({
       display: "grid",
       "grid-template-columns": "10rem minmax(0, 1fr)",
       "column-gap": "var(--fb-c-gap)",
       "align-items": "start",
     });
-    expect(declared(FIRST, ".site-frame .fb-tile-similar__grid--few .ad-card__body")).toEqual({ "padding-top": "0" });
+    expect(declared(FIRST, ".fb-tile-similar__grid--few .ad-card__body")).toEqual({ "padding-top": "0" });
     expect(declared(SECOND, ".fb-tile-similar__grid")).toEqual({ "grid-template-columns": "repeat(4, minmax(0, 1fr))" });
   });
 });
