@@ -1,5 +1,5 @@
 // A tile selection saved from a collection's range band (TileColours, RangeExplorer: selectionItem), read back exactly from
-// the collection's own range data for an enquiry (round 17, wave 4), as exactItaca and exactOcto read a configurator's.
+// the collection's own range data for an enquiry, as exactItaca and exactOcto read a configurator's.
 // The address names the colour and the surface by their ids (SELECTION_KEYS), and nothing else. A key missing, extra or
 // given twice, an id the record does not hold, a collection whose page has no band, or a pair the band strikes through (a
 // colour the record marks unavailable, or one the surface's code table does not name: slabOptions, the band's own rule)

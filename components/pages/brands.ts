@@ -1,9 +1,9 @@
-// The brands the business works with, one list for the Home band and the Brands index: the seventeen the client named, in
-// the client's order, then (the owner's answer S-02, round 17) each brand that has a record and is not among them, in the
-// content layer's order. A brand is filed under the categories that category-brands.ts names it in and those its served
-// records are filed in (nothing else is inferred), and has a page only where its page is served (R-11): a brand record the
-// content layer serves at this stage, or in the review stage a demo brand page (Kronos, Florim); a brand the publish gate
-// holds back has none, and is written by name. brandPageHref gives the page in a language.
+// The brands the business works with, one list for the Home band and the Brands index: the seventeen the owner named,
+// in his order, then, by his decision, each brand that has a record and is not among them, in the content layer's
+// order. A brand is filed under the categories that category-brands.ts names it in and those its served records are
+// filed in (nothing else is inferred), and has a page only where its page is served: a brand record the content layer
+// serves at this stage. A brand the publish gate holds back has none, and is written by name. brandPageHref gives the
+// page in a language.
 import { cache } from "react";
 import { listBrands, listCollections, listProducts } from "@/lib/content";
 import type { Locale } from "@/lib/content/constants";
@@ -47,7 +47,7 @@ function categoriesOf(name: string): readonly NavCategoryId[] {
     .map(([id]) => id);
 }
 
-/** The client's seventeen brands, in the client's order; none has a page until linkedBrands finds it served. */
+/** The owner's seventeen brands, in his order; none has a page until linkedBrands finds it served. */
 export const BRANDS: readonly BrandEntry[] = NAMES.map((name) => ({ id: slug(name), name, categories: categoriesOf(name), hasPage: false }));
 
 /** The literal of seed copy, which no list shows. */
@@ -74,9 +74,10 @@ function withRecordCategories(named: readonly NavCategoryId[], records: readonly
 }
 
 /**
- * The list: the client's seventeen, each with a page where its page is served at this stage, then each served brand record
- * the seventeen lack (S-02), in the content layer's order, with its page. A new brand record is linked from the Brands index
- * and Home's band with no code, and a hidden one is not. Each brand's categories are its named ones and its records'.
+ * The list: the owner's seventeen, each with a page where its page is served at this stage, then each served brand
+ * record the seventeen lack, in the content layer's order, with its page. A new brand record is linked from the Brands
+ * index and Home's band with no code, and a hidden one is not. Each brand's categories are its named ones and its
+ * records'.
  */
 export const linkedBrands = cache(async (): Promise<readonly BrandEntry[]> => {
   const [pages, records, served] = await Promise.all([brandPageSlugs(), recordCategories(), listBrands("el")]);
@@ -95,12 +96,11 @@ export async function brandEntry(id: string): Promise<BrandEntry | undefined> {
 }
 
 /**
- * The brands of a category, as its tiles name them (round 17, wave 8, BR-04; the owner's answer of 2026-11-22: only brands
- * with published collections; wave 9, his «Name those brands too»: and those with products of no collection there, which
- * the category's page lists after its collections): the brands of the collections and of the product records of no
- * collection its page lists at this stage, in the list's order, «Kronos · Florim · Mutina»; "" when it lists none. Read
- * from the records alone, never the demo's samples, so a brand is named with its first collection or its first product of
- * no collection; the brands the client named per category (category-brands.ts) file a brand in the Brands index only.
+ * The brands of a category, as its tiles name them: by the owner's decision, only the brands of what the category's
+ * page lists at this stage, its collections and its product records of no collection (which the page lists after its
+ * collections), in the list's order, «Kronos · Florim · Mutina»; "" when it lists none. Read from the records alone,
+ * never the demo's samples, so a brand is named with its first collection or its first product of no collection; the
+ * brands the owner named per category (category-brands.ts) file a brand in the Brands index only.
  */
 export async function categoryBrandLine(category: NavCategoryId): Promise<string> {
   const [collections, products] = await Promise.all([categoryCollections(category, "el"), recordProducts(category, "el")]);

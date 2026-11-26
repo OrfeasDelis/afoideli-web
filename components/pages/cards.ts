@@ -1,5 +1,6 @@
-// Card props for the prototype's listings, from the demo dataset. A model's card shows its own image; Highline has a
-// gallery instead, so its card takes the gallery's first photograph, as the system's ModelCard preview does.
+// Card props for the demo's models in the listings, from the demo dataset: review stage only, removed with the demo at
+// launch. A model's card shows its own image; Highline has a gallery instead, so its card takes the gallery's first
+// photograph, as the original ModelCard preview does.
 import { modelCardProps } from "@/components/ds-preview/demo/props/model-card";
 import { demo, localize } from "@/components/ds-preview/demo/data";
 import type { ModelCardProps } from "@/components/ui/ModelCard";

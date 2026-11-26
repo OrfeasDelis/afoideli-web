@@ -1,8 +1,8 @@
-// The catalogue as the listings, the menu, the spaces and the Collections index read it (round 17, R-11): the collection and
-// product records the content layer serves at this stage, by the category and sub-category of the taxonomy their record
-// names, with the demo's sample products added in the review stage (demo-catalogue.ts). A record the publish gate holds back is not
-// served, so it is in no list, no count and no menu; a valid record is in every one with no code. Server code: each
-// function reads the content layer once per request (React's cache), however many parts of the page ask.
+// The catalogue as the listings, the menu, the spaces and the Collections index read it: the collection and product
+// records the content layer serves at this stage, by the category and sub-category of the taxonomy their record names,
+// with the demo's sample products added in the review stage (demo-catalogue.ts). A record the publish gate holds back
+// is not served, so it is in no list, no count and no menu; a valid record is in every one with no code. Server code:
+// each function reads the content layer once per request (React's cache), however many parts of the page ask.
 import { cache, createElement, type ReactElement } from "react";
 import { ModelCard } from "@/components/ui/ModelCard";
 import { unitOf } from "@/components/site/i18n";
@@ -69,7 +69,7 @@ function productSub(category: string, type: string): string | null {
 
 /**
  * A record product's card at `href`: the brand and collection, the name as the maker writes it, the type, and how many finishes
- * it documents. Exported for the search's results page (wave 8, BR-02), which draws a product as the listings do.
+ * it documents. Exported for the search's results page, which draws a product as the listings do.
  */
 export function recordProductCard(card: ProductCard, locale: Locale, href: string): ReactElement {
   const finishes = card.finishes?.length ?? 0;
@@ -89,8 +89,8 @@ export function recordProductCard(card: ProductCard, locale: Locale, href: strin
 }
 
 /**
- * A category's served product records, each with its documented finishes, as a listing takes them: the records alone, as a
- * record's own page lists them (a brand page, round 17, wave 8: RD-06, CN-07), without the demo's samples.
+ * A category's served product records, each with its documented finishes, as a listing takes them: the records alone,
+ * as a record's own page (a brand page) lists them, without the demo's samples.
  */
 export const recordProducts = cache(async (category: string, locale: Locale): Promise<readonly ListedProduct[]> =>
   (await listProducts(locale, { category, finishes: true })).items.map((card) => ({
@@ -153,8 +153,9 @@ export const cataloguePresence = cache(async (locale: Locale): Promise<ReadonlyM
 });
 
 /**
- * Which sub-categories hold something (round 17, D-07): the menu panel, the footer and the listings' tabs show those alone,
- * and a sub-category's page is served only while it does. A sub-category appears with its first record.
+ * Which sub-categories hold something: the menu panel, the footer and the listings' tabs show those alone, since an
+ * empty sub-category is hidden by the owner's decision, and a sub-category's page is served only while it holds
+ * something. A sub-category appears with its first record.
  */
 export const subShown = cache(async (locale: Locale): Promise<SubShown> => {
   const presence = await cataloguePresence(locale);
@@ -176,8 +177,8 @@ function placeWords(view: CollectionView, locale: Locale): readonly string[] {
 }
 
 /**
- * Each listed collection's place, by its page's address (round 17, wave 6): the words the menu files it under, so that the
- * search finds Matheria by «Φυσικό terrazzo» and a tile that imitates terrazzo by «Όψη terrazzo».
+ * Each listed collection's place, by its page's address: the words the menu files it under, so that the search finds
+ * Matheria by «Φυσικό terrazzo» and a tile that imitates terrazzo by «Όψη terrazzo».
  */
 export const collectionPlaces = cache(async (locale: Locale): Promise<ReadonlyMap<string, readonly string[]>> =>
   new Map((await allCollections(locale)).map(({ view }) => [collectionPageHref(view.slug, locale), placeWords(view, locale)])),

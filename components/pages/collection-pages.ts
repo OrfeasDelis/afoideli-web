@@ -1,8 +1,7 @@
-// What /collections/<slug> serves (round 13, task B): every collection record the content layer serves at this stage,
-// each through the one collection template, with no list of slugs to keep; any other slug is Not found. The demo's
-// collections are their makers' records since round 17, wave 3, and their old addresses are redirected by
-// content/site/redirects.json before any route (round 17, wave 8, CN-25). Round 17: every page in the language it is
-// asked for, records read in that language.
+// What /collections/<slug> serves: every collection record the content layer serves at this stage, each through the one
+// collection template, with no list of slugs to keep; any other slug is Not found. Old addresses, the demo's
+// collections' among them, are redirected by content/site/redirects.json before any route. Every page is in the
+// language it is asked for, its records read in that language.
 import { similarCollections } from "@/components/templates/collection/shared/model";
 import { getCollection, listSlugs, type CollectionView } from "@/lib/content";
 import type { Locale } from "@/lib/content/constants";
@@ -33,8 +32,8 @@ async function servedCollectionViews(locale: Locale): Promise<readonly Collectio
 }
 
 /**
- * The other collections a collection's page offers (round 15: the tile layout's «Παρόμοιες συλλογές»): up to four of its
- * category, those of its sub-category first, read from the records so that a new record joins them with no code.
+ * The other collections a collection's page offers («Παρόμοιες συλλογές»): up to four of its category, those of its
+ * sub-category first, read from the records so that a new record joins them with no code.
  */
 export async function loadSimilarCollections(view: CollectionView, locale: Locale): Promise<readonly CollectionView[]> {
   return similarCollections(view, await servedCollectionViews(locale));

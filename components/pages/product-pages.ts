@@ -1,10 +1,10 @@
-// What /products/<slug> serves (round 14, task E): every product record the content layer lists and, in the review stage,
-// every demo product (demo-catalogue.ts), each through the one product sheet, with no list of record slugs to keep. A demo
-// product goes through its adapter (demo-product-view.ts) and shadows a record of the same slug. Octo X's address is the
-// slug of its collection record: the configurator's page until D-09, which put the configurator on the collection page, so
-// the route leads the address there while the record is served and it has no sheet of its own. A kitchen composition is a
-// record with no page of its own (compositions.ts, the one definition, wave 8): the route leads its address to its place
-// on its collection's page. Round 17: every page in the language it is asked for.
+// What /products/<slug> serves: every product record the content layer lists and, in the review stage, every demo
+// product (demo-catalogue.ts), each through the one product sheet, with no list of record slugs to keep. A demo
+// product goes through its adapter (demo-product-view.ts) and shadows a record of the same slug. Octo X's address is
+// the slug of its collection record, and its configurator stands on the collection page, by the owner's choice: the
+// route leads the address there while the record is served, and the address has no sheet of its own. A kitchen
+// composition is a record with no page of its own (compositions.ts, the one definition): the route leads its address
+// to its place on its collection's page. Every page is in the language it is asked for.
 import { getProduct, listProducts, listSlugs, type ProductCard, type ProductView } from "@/lib/content";
 import type { Locale } from "@/lib/content/constants";
 import { compositionHref, isCompositionCategory } from "./compositions";
@@ -12,7 +12,7 @@ import { OCTO_X_COLLECTION } from "./configurator/octo-x-data";
 import { demoProduct, demoProductSlugs } from "./demo-catalogue";
 import { categoryIds } from "./nav";
 
-/** Octo X's address segment: its collection record's slug, as the configurator's data names it (wave 8, CN-11). */
+/** Octo X's address segment: its collection record's slug, as the configurator's data names it (no slug in code). */
 export const OCTO_X_SLUG = OCTO_X_COLLECTION;
 
 export interface ProductPageData {

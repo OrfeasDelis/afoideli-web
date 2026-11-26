@@ -1,11 +1,11 @@
-// The four spaces the catalogue can be browsed by as well as by type (the user's round 8 decision, built in round 9): a space
-// is a name (messages, site.spaces, in the page's language) and the categories of nav.ts's one list it gathers. Every category
-// sits in a space; none fits nowhere. A space's collections follow the categories (a category's records are its collections),
-// except Εξωτερικοί χώροι, whose categories are only Σκίαστρα (no records): its collections are those whose source data
-// states outdoor use, by their records' `applications` (floor, wall, outdoor, pool, worktop). Nothing is added by
-// assumption: Μπαταρίες holds no kitchen faucet today, so the kitchen has none. Round 17 (R-11): the collections are the
-// catalogue's (catalogue-records.ts), records and, in the review stage, the demo's pages alike; Kover Kitchen Outdoor, the
-// demo's kitchen programme, is retired (A-22), and the kitchen space holds the kitchen records.
+// The four spaces the catalogue can be browsed by as well as by type, by the owner's decision: a space is a name
+// (messages, site.spaces, in the page's language) and the categories of nav.ts's one list it gathers. Every category
+// sits in a space; none fits nowhere. A space's collections follow the categories (a category's records are its
+// collections), except Εξωτερικοί χώροι, whose one category is Σκίαστρα: its collections are those whose source data
+// states outdoor use, by their records' `applications` (floor, wall, outdoor, pool, worktop), whatever their category.
+// Nothing is added by assumption: Μπαταρίες holds no kitchen faucet, so the kitchen space has none. The collections are
+// the catalogue's (catalogue-records.ts), records and, in the review stage, the demo's pages alike; the kitchen space
+// holds the kitchen records.
 import type { Translate } from "@/components/site/i18n";
 import type { NavCategoryId, SpaceId } from "./nav";
 

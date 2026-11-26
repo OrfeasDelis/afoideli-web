@@ -1,21 +1,18 @@
-// The product categories as the menu and the Home page show them: each with its address, the brands of the collections and
-// of the products of no collection it lists (brands.ts, BR-04; wave 9), and a photograph. A category that holds records at
-// this stage shows its own first record's photograph (round 17,
-// wave 8, CN-04, the owner's answer of 2026-11-22), with the alternative text the record gives: the card photograph of its
-// first collection, else of its first product, whose rights the record states as cleared, in the listings' order read in
-// Greek (lib/content's getCategoryPhotograph). That order is each record's own `order`, then its name, then its id, so a
-// new collection takes a tile only by coming first on its category's page, never with a photograph that has no file or
-// uncleared rights, and the owner can pin a tile by giving a collection the first `order`. A category that holds nothing
-// shows a photograph from the brand's own site in public/categories/ (round 12), fetched by
-// scripts/fetch-category-photos.ts, each with its brand, collection, source page and rights in category-credits.json. The
-// review stage shows each, as it shows everything under review; the production stage shows one only once
-// category-credits.json records its rights as cleared (until then the tile is the design's dark ground with the category's
-// name), as it records the six since round 17, wave 9, on the owner's statement of 2026-11-23 («Clear them on my statement
-// that the brands permit it, as for the makers' photographs»). Terrazzo was an entry of its own until the owner moved it under
-// Natural materials (round 17, wave 6), so its brand photograph is gone. The alternative text and the crop position of the
-// six brand photographs are kept here, in one place, beside the file each names, the alternative text in Greek and in
-// English (round 17: a photograph's description, which names the product it shows, is content, not interface; no record
-// holds it yet, and category-credits.json is written whole by the fetch script).
+// The product categories as the menu and the Home page show them: each with its address, the brands of the collections
+// and of the products of no collection it lists (brands.ts), and a photograph. A category that holds records at this
+// stage shows its own first record's photograph, by the owner's decision, with the alternative text the record gives:
+// the card photograph of its first collection, else of its first product, whose rights the record states as cleared,
+// in the listings' order read in Greek (lib/content's getCategoryPhotograph). That order is each record's own `order`,
+// then its name, then its id, so a new collection takes a tile only by coming first on its category's page, never with
+// a photograph that has no file or uncleared rights, and the owner can pin a tile by giving a collection the first
+// `order`. A category that holds nothing shows a photograph from the brand's own site in public/categories/, fetched by
+// scripts/fetch-category-photos.ts, each with its brand, collection, source page and rights in category-credits.json.
+// The review stage shows each, as it shows everything under review; the production stage shows one only once
+// category-credits.json records its rights as cleared (until then the tile is the design's dark ground with the
+// category's name). It records the six as cleared, on the owner's statement that the brands permit it. The alternative
+// text and the crop position of the six brand photographs are kept here, in one place, beside the file each names, the
+// alternative text in Greek and in English: a photograph's description, which names the product it shows, is content,
+// not interface, but no record holds these, and category-credits.json is written whole by the fetch script.
 import type { ImageView } from "@/components/ui/types";
 import { getCategoryPhotograph, getStage } from "@/lib/content";
 import type { Locale } from "@/lib/content/constants";
@@ -29,13 +26,13 @@ export interface CategoryEntry {
   readonly id: string;
   readonly label: string;
   readonly href: string;
-  /** The brands of the collections and the products of no collection the category lists at this stage, in the brand list's order; "" when none (BR-04; wave 9). */
+  /** The brands of the collections and the products of no collection the category lists at this stage, in the brand list's order; "" when none. */
   readonly line: string;
-  /** What the category shows, or null for the system's missing-image placeholder. */
+  /** What the category shows, or null for the design's missing-image placeholder. */
   readonly image: ImageView;
 }
 
-/** The entries are nav.ts's category list (the menu, the mobile navigation, the footer and Home read the same one; D-07 orders Home's). */
+/** The entries are nav.ts's category list (the menu, the mobile navigation, the footer and Home read the same one; Home puts the empty ones last). */
 export type CategoryId = NavCategoryId;
 
 /** What each brand photograph shows, for its alternative text in each language, and where its crop sits in a frame. */
@@ -88,7 +85,8 @@ function webImage(id: CategoryId, locale: Locale): ImageView {
 
 /**
  * A category's photograph: a category that holds records shows its own first record's (getCategoryPhotograph); one that
- * holds nothing its round 12 photograph, at the production stage only once credits.json records its rights as cleared.
+ * holds nothing its brand photograph (WEB_PHOTOS), at the production stage only once credits.json records its rights as
+ * cleared.
  */
 async function photographOf(id: CategoryId, locale: Locale, held: boolean): Promise<ImageView> {
   if (held) return getCategoryPhotograph(locale, id);
@@ -98,8 +96,8 @@ async function photographOf(id: CategoryId, locale: Locale, held: boolean): Prom
 
 /**
  * The category list with each category's brands and photograph, in the page's language, as Home, a space and an empty
- * category's «see also» show it (round 17, D-07): the entries that hold something first, in the list's order, then those
- * that hold nothing, each leading to the enquiry form preset for it.
+ * category's «see also» show it: the entries that hold something first, in the list's order, then, by the owner's
+ * decision, those that hold nothing, each leading to the enquiry form preset for it.
  */
 export async function categoryEntries(locale: Locale): Promise<readonly CategoryEntry[]> {
   const listed = await Promise.all(navCategories(locale).map(async (entry) => ({ ...entry, held: await categoryHolds(entry.id, locale) })));
@@ -128,7 +126,7 @@ export function photoCredit(id: string): PhotoCredit | null {
   return credit === undefined ? null : { brand: credit.brand, collection: credit.collection, href: credit.sourceUrl };
 }
 
-/** The credit under an entry's photograph: its brand photograph's, only while the entry shows that photograph (wave 8). */
+/** The credit under an entry's photograph: its brand photograph's, only while the entry shows that photograph. */
 export function entryPhotoCredit(entry: CategoryEntry | undefined): PhotoCredit | null {
   const credit = entry === undefined ? undefined : credits.find((item) => item.id === entry.id);
   return entry === undefined || credit === undefined || entry.image?.src !== `/categories/${credit.file}` ? null : photoCredit(entry.id);

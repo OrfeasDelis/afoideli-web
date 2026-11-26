@@ -1,10 +1,9 @@
-// The one per-collection code of the collection pages (round 13, task B): what a collection's page receives besides its
-// record. One slot exists, the configurator, and two collections fill it, each from its own data in configurator-data/,
-// kept by hand since round 17, wave 8 (RD-04): Itaca's washbasin configurator, and Octo X's, which moved here from its
-// product page (D-09, the owner's choice: inside the collection page, as Itaca's is), its choice kept in the collection
-// page's address. The template only provides the section; a collection with no entry here gets the template alone, so
-// a new record needs no code. Round 17: in the page's language; wave 8 (CN-11): each configurator's collection is the one
-// its data names.
+// The one per-collection code of the collection pages: what a collection's page receives besides its record. One slot
+// exists, the configurator, and two collections fill it, each from its own data in configurator-data/, kept by hand by
+// the owner's decision: Itaca's washbasin configurator, and Octo X's, which stands inside its collection page as
+// Itaca's does, by the owner's choice; each keeps its selection in the collection page's address. The template only
+// provides the section; a collection with no entry here gets the template alone, so a new record needs no code. Each
+// configurator is in the page's language, and its collection is the one its data names, so no slug is written here.
 import type { ConfiguratorSlot } from "@/components/templates/collection";
 import type { Locale } from "@/lib/content/constants";
 import { ITACA_COLLECTION, itacaData } from "./configurator/itaca-data";

@@ -1,6 +1,6 @@
 // The wording and the rhythm of the Poetica page, as pure functions so that they can be tested: kitchens are made to
 // measure, so the page shows photographs with a caption and one door line, never a pick-and-choose of finishes. The record's
-// door types are read from its Greek or its English groups alike (round 17); the page's own words are messages.
+// door types are read from its Greek or its English groups alike; the page's own words are messages.
 import type { Translate } from "@/components/site/i18n";
 
 /** How wide a photograph stands in the content grid: the reading column, the page width, or the window's edges. */

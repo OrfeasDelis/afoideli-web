@@ -1,9 +1,8 @@
-// A collection record's card in a listing (moved from RecordCollectionView, round 13 task B): the record's summary and
-// card photograph, with how many products it holds and how many options, both counted from the record. What the options
-// are called follows the record's category, as on its page: colours, finishes, or a kitchen's door types. Round 15: the
-// tile page's similar collections take the same card with what each record counts of itself (countedFacts). Round 17: the
-// counts' words are messages, given in the page's language (CardWords); since wave 9 a brand's page states the listings'
-// counts on its collection cards too (listingFacts).
+// A collection record's card in a listing: the record's summary and card photograph, with how many products it holds
+// and how many options, both counted from the record. What the options are called follows the record's category, as on
+// its page: colours, finishes, or a kitchen's door types. The similar collections at a collection page's foot take the
+// same card with what each record counts of itself (countedFacts), and a brand's page states the listings' counts on
+// its collection cards (listingFacts). The counts' words are messages, given in the page's language (CardWords).
 import { createElement, type ReactElement } from "react";
 import { CollectionCard } from "@/components/ui/CollectionCard";
 import { SIZES_CARD_LISTING } from "@/components/ui/Media";
@@ -71,9 +70,9 @@ export function countedCollectionCard(record: CollectionView, locale: Locale, wo
 }
 
 /**
- * A collection's short counts, as a listing's card states them (the Collections index, the category pages) and a brand's
- * page states them too (round 17, wave 9; the owner's «The same short counts as on the Collections page»): how many products
- * it holds, then how many options, each left out where it has none.
+ * A collection's short counts, as a listing's card states them (the Collections index, the category pages) and, by the
+ * owner's decision, a brand's page too: how many products it holds, then how many options, each left out where it has
+ * none.
  */
 export function listingFacts(record: CollectionView, words: CardWords): readonly string[] {
   const options = optionCount(record, words);
@@ -95,7 +94,7 @@ export function recordCollectionCard(record: CollectionView, href: string, words
     colours: [],
     image: record.media.card,
     eager,
-    // Two across on a phone (BR-22): the picture is fetched for half the column there.
+    // Two across on a phone: the picture is fetched for half the column there.
     sizes: SIZES_CARD_LISTING,
   });
 }

@@ -1,7 +1,7 @@
-// What a sanitary ware product is, read from its own type line (round 17, R-11): the records name no sub-category for a
-// product, so the listing reads the wording, as the fittings layout reads a tap's use (components/templates/collection/
-// fittings/model.ts). A washbasin, a WC, a bidet or a bath, in Greek or in English alike (tests/pages/sanitary-kinds.
-// test.ts reads every sanitary record in both languages); anything else is «other». The kind files a product under the
+// What a sanitary ware product is, read from its own type line: the records name no sub-category for a product, so the
+// listing reads the wording, as the fittings layout reads a tap's use (components/templates/collection/fittings/
+// model.ts). A washbasin, a WC, a bidet or a bath, in Greek or in English alike (tests/pages/sanitary-kinds.test.ts
+// reads every sanitary record in both languages); anything else is «other». The kind files a product under the
 // sanitary ware's sub-categories of the taxonomy: Νιπτήρες, Λεκάνες – Μπιντέ, Μπανιέρες. A record that names a sub-category
 // of its own is filed by it instead (catalogue-records.ts).
 

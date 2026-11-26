@@ -1,14 +1,12 @@
 // The brands the business carries in each category: pure data, so the brand list can derive from it without the content layer.
-// It files a brand under its categories in the Brands index; since round 17, wave 8 (BR-04) Home's tiles name only the
-// brands of what a category lists, its collections and (wave 9) its products of no collection (brands.ts,
-// categoryBrandLine), never a brand from this list.
+// It files a brand under its categories in the Brands index; Home's tiles name only the brands of what a category
+// lists, its collections and its products of no collection (brands.ts, categoryBrandLine), never a brand from this list.
 import type { NavCategoryId } from "./nav";
 
 /**
- * The brands per category: the data's (Kronos, Florim, Zucchetti, Ceramica Cielo) and those the client named in a message of
- * 2026-10-05, and (mirrors, enclosures, radiators, shading) those the user named on 2026-11-14: Antonio Lupi for mirrors,
- * Inda for shower enclosures, Tubes for radiators, Ceràmica Ferrés for shading. Euval, named for terrazzo, stands under
- * Natural materials since the owner moved terrazzo there (round 17, wave 6).
+ * The brands per category: those of the original demo data (Kronos, Florim, Zucchetti, Ceramica Cielo) and those the
+ * owner named, among them Antonio Lupi for mirrors, Inda for shower enclosures, Tubes for radiators and Ceràmica Ferrés
+ * for shading. Euval, named for terrazzo, stands under Natural materials, where the owner files real terrazzo.
  */
 export const CATEGORY_BRAND_LINES: Readonly<Partial<Record<NavCategoryId, string>>> = {
   tiles: "Kronos · Florim",
