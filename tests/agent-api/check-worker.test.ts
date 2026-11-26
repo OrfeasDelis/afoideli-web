@@ -1,8 +1,8 @@
-// lib/agent-api/check-worker.ts, the worker thread that runs the agent API's whole-site checks (CD-19), run here on the
-// test's own thread so that the coverage tool sees it (it sees no worker thread): the module is loaded as the worker
-// loads it, with its port to the server process a stand-in that hands it jobs and takes its answers, and the call that
-// lowers its priority watched. Its answers must be those of the checks run in place (lib/agent-api/checks.ts), which
-// tests/agent-api/check-runner.test.ts also holds against the real worker thread.
+// lib/agent-api/check-worker.ts, the worker thread that runs the agent API's whole-site checks off the thread that
+// answers visitors, run here on the test's own thread so that the coverage tool sees it (it sees no worker thread): the
+// module is loaded as the worker loads it, with its port to the server process a stand-in that hands it jobs and takes
+// its answers, and the call that lowers its priority watched. Its answers must be those of the checks run in place
+// (lib/agent-api/checks.ts), which tests/agent-api/check-runner.test.ts also holds against the real worker thread.
 import { EventEmitter } from "node:events";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import type { CheckJob, CheckReply, CheckTarget } from "@/lib/agent-api/check-runner";

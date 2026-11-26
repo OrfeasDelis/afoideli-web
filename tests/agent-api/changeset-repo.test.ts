@@ -53,7 +53,8 @@ describe("changesetRepo", () => {
     ]);
   });
 
-  // CD-09: every list read every changeset folder whole, its uploads included, and parsed every record, on every request.
+  // A key may ask for the list up to 600 times a minute, and changesets accumulate: reading every folder whole (its
+  // uploads included) and parsing every record on each request would take seconds at a few thousand changesets.
   it("reads each changeset's record once, then only those that changed, came or went", async () => {
     await repo.save(newChangeset(ID_A, "first", AGENT, "2026-11-19T15:00:00.000Z"));
     await repo.save(newChangeset(ID_B, "second", AGENT, "2026-11-19T16:00:00.000Z"));

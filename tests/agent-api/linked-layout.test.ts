@@ -1,7 +1,7 @@
-// The agent API on the layout the deployment outline gives the owner's server (docs/history/round-17/readiness.md, step 3): a
-// release whose content/ and public/media are links into a shared folder beside it, which also holds the data folder.
-// An upload, its validation, its publish and its revert all work there, writing into the shared folder; a link inside
-// the shared media folder still carries nothing anywhere (lib/agent-api/store/fs-store.ts).
+// The agent API on the layout of the owner's server (docs/agent-api.md): a release whose content/ and public/media are
+// links into a shared folder beside it, which also holds the data folder, so that a new release cannot overwrite a
+// publish. An upload, its validation, its publish and its revert all work there, writing into the shared folder; a link
+// inside the shared media folder carries nothing anywhere (lib/agent-api/store/fs-store.ts).
 import { existsSync, readFileSync, symlinkSync, mkdtempSync, readdirSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";

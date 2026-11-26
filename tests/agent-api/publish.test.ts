@@ -257,9 +257,8 @@ describe("publishChangeset, when a file moves or the disk fails under it", { tim
 });
 
 /**
- * The backup itself loses a file (round 17, wave 9: "name the missing file"): putting back stops at that file, as it
- * always did, and the note names it, says what is left as the publish wrote it, and where each file can still come from.
- * Each test also checks that what the note says is so.
+ * The backup itself loses a file: putting back stops at that file, and the note names it, says what is left as the
+ * publish wrote it, and where each file can still come from. Each test also checks that what the note says is so.
  */
 describe("publishChangeset, when its backup has lost a file it must put back", { timeout: 20_000 }, () => {
   const ONE = "moodboard/story-1.json";

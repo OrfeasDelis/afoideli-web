@@ -1,6 +1,7 @@
-// lib/agent-api/paths.ts: what a changeset may touch, by path. Content paths are the forms classifyFile accepts, with names
-// in slug form (integrity rule 1); media paths are media/<brand>/<collection or product>/<name>.<extension>. Every path is
-// taken as written: nothing is decoded, so an escape cannot turn into a "..", a "/" or a "\" after the check.
+// lib/agent-api/paths.ts: what a changeset may touch, by path. Content paths are the forms classifyFile accepts, with
+// names in slug form (lib/content/integrity/identity.ts); media paths are
+// media/<brand>/<collection or product>/<name>.<extension>. Every path is taken as written: nothing is decoded, so an
+// escape cannot turn into a "..", a "/" or a "\" after the check.
 import { describe, expect, it } from "vitest";
 import {
   checkContentPath,

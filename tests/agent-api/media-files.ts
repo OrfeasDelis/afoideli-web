@@ -24,9 +24,9 @@ function scanline(width: number, band: number): Buffer {
 
 /**
  * A real PNG of the given size: a grid of two greys, which any decoder reads. The grid has two kinds of scanline, one
- * for each band of 8 rows, so each is written once and copied (wave 8, CD-13: written pixel by pixel into JavaScript
- * arrays, the 12-megapixel photograph of media.test.ts took 4 to 13 seconds and about 440 MB). The bytes are those the
- * plain definition gives (media-files.test.ts).
+ * for each band of 8 rows, so each is written once and copied (written pixel by pixel into JavaScript arrays, the
+ * 12-megapixel photograph of media.test.ts takes 4 to 13 seconds and about 440 MB). The bytes are those the plain
+ * definition gives (media-files.test.ts).
  */
 export function pngFile(width: number, height: number): Uint8Array {
   const ihdr = Uint8Array.from([...u32be(width), ...u32be(height), 8, 2, 0, 0, 0]);

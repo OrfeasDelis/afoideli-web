@@ -26,8 +26,8 @@ describe("checkDecodable", { timeout: 20_000 }, () => {
     expect(await checkDecodable(bytes, factsOf(bytes, format), PIXELS)).toEqual({ ok: true });
   });
 
-  // CD-10: a photograph stored one way and shown another (a phone's portrait is a landscape raster with orientation 6)
-  // would have its stored size stated in the records, while the optimizer serves it turned: the frame takes the wrong shape.
+  // A photograph stored one way and shown another (a phone's portrait is a landscape raster with orientation 6) would
+  // have its stored size stated in the records while the optimizer serves it turned, in a frame of the wrong shape.
   it.each([
     ["jpeg", 6],
     ["jpeg", 3],

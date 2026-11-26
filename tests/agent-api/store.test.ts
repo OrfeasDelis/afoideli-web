@@ -212,10 +212,10 @@ describe("paths", () => {
   });
 });
 
-// The deployment outline (docs/history/round-17/readiness.md, step 3): each release is a folder of its own, and content/,
-// public/media/ and the agent's data folder lie in a shared folder outside every release, content/ and public/media
-// linked into it. The one link the store follows is public/media itself, resolved once when the store is made; below it,
-// and everywhere else, a link still carries no read or write.
+// On the owner's server (docs/agent-api.md) each release is a folder of its own, and content/, public/media/ and the
+// agent's data folder lie in a shared folder outside every release, content/ and public/media linked into it. The one
+// link the store follows is public/media itself, resolved once when the store is made; below it, and everywhere else, a
+// link carries no read or write.
 describe("a public/media that is a link to a shared folder (the deployment layout)", () => {
   let release = "";
   let shared = "";

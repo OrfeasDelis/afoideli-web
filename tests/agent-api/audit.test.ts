@@ -1,6 +1,7 @@
-// lib/agent-api/audit.ts: one JSON line per entry, the path cut to its limit, read back oldest first; the log renamed
-// once it is full and the oldest renamed logs removed past their number (CD-17), with no line lost, even while the full
-// log cannot be renamed or an old one removed (round 17, wave 9: "write past the cap and retry").
+// lib/agent-api/audit.ts: one JSON line per entry, the path cut to its limit, read back oldest first. The log is kept
+// to a size, so that a looping or stolen key cannot fill the disk: once full it is renamed, and the oldest renamed logs
+// past their number are removed. No line is lost, even while the full log cannot be renamed or an old one removed: the
+// line is written past the size, and a later line tries again.
 import { mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";

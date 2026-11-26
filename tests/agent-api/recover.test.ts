@@ -51,7 +51,7 @@ async function interrupted(): Promise<{ record: PublishRecord; id: string; story
   await accepted(harness.call("PUT", `${API}/changesets/${id}/media/${HERO}`, { body: pngFile(64, 48), type: "image/png" }));
   await put("brands/brand-z.json", placeholderBrand("brand-z"));
   await put("collections/brand-z-collection-1.json", placeholderCollection("brand-z-collection-1", "brand-z", { src: `/${HERO}`, width: 64, height: 48 }));
-  // In review, as an agent puts a record of the fixture: the API refuses a record with status placeholder (CN-09).
+  // In review, as an agent puts a record of the fixture: the API refuses a record with status placeholder.
   await put("moodboard/story-2.json", inReview(setIn(contentFiles("review"), "moodboard/story-2.json", ["title", "en"], "[PLACEHOLDER] A changed story title")["moodboard/story-2.json"]));
   await accepted(harness.call("POST", `${API}/changesets/${id}/submit`));
   const storyBefore = text(...STORY);

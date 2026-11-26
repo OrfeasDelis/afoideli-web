@@ -32,7 +32,8 @@ describe("checkRecord", () => {
     }
   });
 
-  // CN-09: content/ holds no placeholder record (R-14; tests/content/seed-fixtures.test.ts), so the API keeps none.
+  // content/ holds no placeholder record (lib/content/integrity/placeholder-records.ts, held by
+  // tests/content/seed-fixtures.test.ts), so the API keeps none.
   it("refuses a record whose status is placeholder, saying how to write it instead", () => {
     const brand = { ...(files["brands/brand-b.json"] as object), status: "placeholder" };
     const result = checkRecord(pathOf("brands/brand-b.json"), brand);

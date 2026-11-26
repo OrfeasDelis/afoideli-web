@@ -1,7 +1,7 @@
-// The agent API's history (CD-09, the owner's answer: keep the history, page the lists, drop the extra copies of
-// published uploads). Every changeset and every publish is kept; GET /changesets and GET /publishes answer a page of the
-// newest, with the address of the next page; a published changeset keeps no copy of the photographs and documents it
-// put, since public/media holds them, and keeps its records' copies, which the owner's review of it reads.
+// The agent API's history, kept by the owner's decision: every changeset and every publish is kept; GET /changesets and
+// GET /publishes answer a page of the newest, with the address of the next page, so that a long history stays quick to
+// list; a published changeset keeps no copy of the photographs and documents it put, since public/media holds them, and
+// keeps its records' copies, which the owner's review of it reads.
 import { existsSync, mkdirSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";

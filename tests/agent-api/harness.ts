@@ -2,8 +2,8 @@
 // (tests/content/fixtures.ts), public/ holding one photograph, an empty data folder, and two keys generated for this run
 // (never a real key; the API sees only their digests). call() sends a real Request through handleRequest, from a
 // client address the test may choose; the clock is the test's to move. With `layout: "linked"` the project is a release
-// as the deployment outline lays it out (docs/history/round-17/readiness.md, step 3): content/ and public/media are links into a
-// shared folder beside the release, which also holds the data folder; `root` is then the release.
+// laid out as on the owner's server (docs/agent-api.md): content/ and public/media are links into a shared folder
+// beside the release, which also holds the data folder; `root` is then the release.
 import { mkdirSync, mkdtempSync, rmSync, symlinkSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
@@ -68,7 +68,7 @@ export interface HarnessOptions {
   readonly owner?: boolean;
   /** "linked": content/ and public/media are links into a shared folder, as on the owner's server. */
   readonly layout?: "plain" | "linked";
-  /** "worker": the whole-site checks run in a worker thread, as in the server process (CD-19); in place by default. */
+  /** "worker": the whole-site checks run in a worker thread, as in the server process; in place by default. */
   readonly checks?: "inline" | "worker";
 }
 
@@ -138,7 +138,8 @@ export async function createHarness(options: HarnessOptions = {}): Promise<Harne
 
 /**
  * A brand record of [PLACEHOLDER] copy for a new brand, in review: content/ holds no record with status placeholder
- * (CN-09), so a record whose copy is not yet written is a review record with [PLACEHOLDER] copy.
+ * (the API refuses one: lib/content/integrity/placeholder-records.ts), so a record whose copy is not yet written is a
+ * review record with [PLACEHOLDER] copy.
  */
 export function placeholderBrand(id: string): Record<string, unknown> {
   return {

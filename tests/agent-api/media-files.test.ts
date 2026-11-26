@@ -1,7 +1,7 @@
-// tests/agent-api/media-files.ts: the whole media files the agent API's tests upload. The PNG builder writes its grid with
-// buffers (wave 8, CD-13: built from JavaScript arrays, the 12-megapixel photograph of media.test.ts took 4 to 13 seconds
-// and about 440 MB, and outlasted its test's limit). It must write the very bytes the plain definition gives, and a
-// decoder must read the result as the grid it describes.
+// tests/agent-api/media-files.ts: the whole media files the agent API's tests upload. The PNG builder writes its grid
+// with buffers: built pixel by pixel in JavaScript arrays, the 12-megapixel photograph of media.test.ts takes 4 to 13
+// seconds and about 440 MB, and outlasts its test's limit on a busy machine. It must write the very bytes the plain
+// definition gives, and a decoder must read the result as the grid it describes.
 import { crc32, deflateSync } from "node:zlib";
 import { describe, expect, it } from "vitest";
 import { ascii, bytes, u32be } from "../content/image-bytes";

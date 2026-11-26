@@ -178,7 +178,7 @@ describe("rate limits", () => {
     expect((await harness.call("GET", `${API}/content`)).status).toBe(200);
   });
 
-  // CD-17: every refused request of a key used to be written, so a key looping past its limits wrote without bound.
+  // Were every refused request written, a key looping past its limits would grow the log without bound.
   it("write a key's refusals for too many requests to the audit log once a minute at most", async () => {
     harness = await createHarness();
     const id = await newChangesetIn(harness);

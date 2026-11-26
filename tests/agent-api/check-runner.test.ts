@@ -1,7 +1,8 @@
-// CD-19: the agent API's whole-site checks (a validation, a submit, a publish, a revert, the content list) ran on the
-// thread that answers visitors, which then answered nothing for the check's length: 0.7 s today, 4 to 6 s at ten times
-// the catalogue. They run in a worker thread now (lib/agent-api/check-runner.ts, check-worker.ts), with the same answer
-// as the check run in place (lib/agent-api/checks.ts), and the thread that answers visitors stays free.
+// lib/agent-api/check-runner.ts: the agent API's whole-site checks (a validation, a submit, a publish, a revert, the
+// content list) run in a worker thread (lib/agent-api/check-worker.ts). On the thread that answers visitors, a check
+// leaves every visitor unanswered for its length (about 0.7 s with the site's catalogue, 4 to 6 s at ten times its
+// size, as measured); in the worker it gives the same answer as the check run in place (lib/agent-api/checks.ts), and
+// the thread that answers visitors stays free.
 import { mkdtempSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
