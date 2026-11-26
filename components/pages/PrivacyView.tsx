@@ -1,7 +1,7 @@
-// The Privacy page (round 17, R-35): the owner's privacy notice from its content record (pages/privacy.json), each section
-// a heading and its paragraphs, in the page's language. The page exists only once the record holds a section: until the
+// The Privacy page: the owner's privacy notice from its page record (getPage(locale, "privacy")), each section a
+// heading and its paragraphs, in the page's language. The page exists only once the record holds a section: until the
 // owner supplies the notice its route answers Not found and nothing links to it (app/[locale]/(site)/privacy/page.tsx).
-// Running text in the system's classes, within the measure.
+// Running text in the component library's classes, within the measure.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { PageHero } from "@/components/templates/PageHero";

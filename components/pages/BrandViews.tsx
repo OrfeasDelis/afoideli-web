@@ -1,7 +1,6 @@
 // The Brands index, one cell for each of the brands the business works with (a link only where the brand has a page), as
-// the Floor + Bath design's Brands page composes it (round 13, task 4), and the brand facts and kicker every brand page
-// states (BrandRecordView, the page of every brand record since round 17, wave 8: RD-06, CN-07). Round 17: in the page's
-// language, its words from messages.
+// the design's Brands page composes it, and the brand facts and kicker every brand page states (BrandRecordView, the
+// page of every brand record). In the page's language, its words from messages.
 import type { ReactElement } from "react";
 import { BrandDirectory, type DirectoryBrand } from "@/components/templates/brand/BrandDirectory";
 import type { BrandFact } from "@/components/templates/brand/BrandProfileHero";

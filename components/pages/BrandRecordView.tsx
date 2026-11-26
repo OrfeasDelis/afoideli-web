@@ -1,11 +1,9 @@
-// The brand pages, one for every brand record (round 17; the Kronos and Florim pages too since wave 8, RD-06, CN-07), as
-// SITE_PLAN.md 3.3 composes Brand: the back link to Brands, the title row (the record's legal name and summary, as the
-// record writes them), the wide photograph of the brand's collection, the collections with their count (each card with the
-// short counts the Collections index states for it, round 17, wave 9), a few of the brand's products with a link to their
-// listing, and the enquiry. Cards lead to the prototype's own pages for the collection and
-// the products. Round 17: in the page's language, its words from messages; the products are the brand's product records the
-// catalogue lists (R-11), never a sample of the demo (wave 8), and the link leads to their one collection's page, else to
-// their category's.
+// The brand page, one for every brand record: the hero (the trail through Brands, the name with its categories, the
+// record's summary and legal name, as the record writes them, its logo, and its own wide photograph, else its first
+// collection's), the collections with their count, each card with the short counts the Collections index states for
+// it, a few of the brand's products with a link to where they all are, and the enquiry. Cards lead to the site's own
+// pages for the collections and the products. In the page's language, its words from messages; the products are the
+// brand's product records the catalogue lists, never a sample of the demo.
 import { createElement, Fragment, type ReactElement } from "react";
 import { CollectionCard } from "@/components/ui/CollectionCard";
 import { BrandProfileHero } from "@/components/templates/brand/BrandProfileHero";
@@ -33,17 +31,17 @@ interface Listing {
   readonly id: string;
   /** The section's title: the category's label for a group of one category, none for the page's one products section. */
   readonly title?: string;
-  /** Where all its products are, and the link's words, named for what it opens (round 17, wave 9). */
+  /** Where all its products are, and the link's words, named for what it opens. */
   readonly href: string;
   readonly label: string;
   readonly cards: readonly ReactElement[];
 }
 
 /**
- * Where a brand's products all lead, named for what it opens (round 17, wave 9; the owner's «Name the link for what it
- * opens»): their one collection's page, by the collection's name as its maker writes it, when they all belong to one; else
- * their category's page, by the category's name, when they are of one category; else the Collections page, by the words
- * the menu and the footer give it.
+ * Where a brand's products all lead, the link named for what it opens, by the owner's decision: their one collection's
+ * page, by the collection's name as its maker writes it, when they all belong to one; else their category's page, by
+ * the category's name, when they are of one category; else the Collections page, by the words the menu and the footer
+ * give it.
  */
 function productsTarget(products: readonly ListedProduct[], categories: readonly string[], locale: Locale): { readonly href: string; readonly label: string } {
   const collections = new Set(products.map((product) => product.collection?.slug ?? ""));
@@ -64,8 +62,8 @@ function productCard(product: ListedProduct, category: string, locale: Locale): 
  * and where they all lead (productsTarget): their one collection's page when they all belong to one, else their category's
  * page when they are of one category, else the Collections index. A product that belongs to no collection is reached from
  * no collection card, and a link leads to one category's page only, so a brand whose products lie in several categories,
- * some of them in no collection, shows each category's first products with a link to that category's page, named for it
- * (round 17, wave 8, BR-06).
+ * some of them in no collection, shows each category's first products with a link to that category's page, named for
+ * it.
  */
 async function productListings(id: string, locale: Locale): Promise<readonly Listing[]> {
   const byCategory = await Promise.all(categoryIds().map(async (category) => ({ category, products: (await recordProducts(category, locale)).filter((product) => product.brand.slug === id) })));
@@ -96,8 +94,8 @@ function listingSection(listing: Listing, common: Translate): ReactElement {
 }
 
 /**
- * A collection's card, with the short counts the Collections index states for it (round 17, wave 9; the owner's «The same
- * short counts as on the Collections page»): `facts` is listingFacts' line, which the listings' cards read too.
+ * A collection's card, with the short counts the Collections index states for it, by the owner's decision: `facts` is
+ * listingFacts' line, which the listings' cards read too.
  */
 function collectionCard(card: CollectionCardView, facts: readonly string[], index: number, locale: Locale): ReactElement {
   return createElement(CollectionCard, {

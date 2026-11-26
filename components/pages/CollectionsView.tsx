@@ -1,9 +1,9 @@
-// The Collections index (/collections, round 11, task 4): every collection on one page, as SITE_PLAN.md 3.3 composes it: the
-// page intro, the FilterBar (facets brand and category; sort; count; chips; empty state), the CollectionCard grid, the assist
-// block. The cards are the listings' own (catalogue-records.ts), so the index holds what the category pages hold and no list
-// of its own, in the category list's order. A facet's options come from the cards' brand and category; the system offers a
-// facet only when the listing holds at least two values for it. The hero (round 13, task 4) counts what the index holds.
-// Round 17: in the page's language, its words from messages; every collection record served at this stage (R-11).
+// The Collections index (/collections): every collection on one page, with the page intro, the FilterBar (facets brand
+// and category; sort; count; chips; empty state), the CollectionCard grid and the assist block. The cards are the
+// listings' own (catalogue-records.ts), so the index holds what the category pages hold and no list of its own, in the
+// category list's order. A facet's options come from the cards' brand and category; a facet is offered only when the
+// listing holds at least two values for it. The hero counts what the index holds. In the page's language, its words
+// from messages; every collection record served at this stage.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import type { CollectionCardProps } from "@/components/ui/CollectionCard";
@@ -76,8 +76,8 @@ export function CollectionsView({ entries, assist }: { readonly entries: readonl
     values: { brand: [optionId(brand)], category: [categoryId] },
     card,
   }));
-  // Nothing listed (the production stage before a collection is published, BR-15): said plainly, as an empty category's
-  // page says it, with no filter, sort or count, and no filters' empty state.
+  // Nothing listed (the production stage before a collection is published): said plainly, as an empty category's page
+  // says it, with no filter, sort or count, and no filters' empty state.
   if (entries.length === 0) {
     return (
       <SiteMain>
@@ -96,7 +96,8 @@ export function CollectionsView({ entries, assist }: { readonly entries: readonl
         deck={t("deck")}
       />
       <div className="ad-wrap">
-        {/* The cards' h2 (BR-19), as the category pages title their collections; hidden, since the h1 says it already. */}
+        {/* The cards' h2, as the category pages title their collections; hidden, since the h1 says it already. Without
+            it the card names' h3 would follow the h1, and a screen reader would announce a missing section. */}
         <h2 className="ad-sr">{common("collections")}</h2>
         <FilterBar
           facets={collectionFacets(entries, locale, { brand: listing("facets.brand"), category: listing("facets.category") })}

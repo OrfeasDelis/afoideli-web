@@ -1,7 +1,7 @@
-// A space page (/spaces/<space>), round 9: the hero (breadcrumb, the space's name; round 13, task 4), the space's categories
-// as Home's category rows, then its collections as the listings' own cards, then the assist block. A space whose data gives no
-// collection shows no «Συλλογές» heading. Composition from existing pieces only (SITE_PLAN.md 3.3, the listing frame).
-// Round 17: in the page's language, its words from messages.
+// A space page (/spaces/<space>): the hero (breadcrumb, the space's name), the space's categories as Home's category
+// rows, then its collections as the listings' own cards, then the assist block. A space whose data gives no collection
+// shows no «Συλλογές» heading. Composed from existing pieces only, as the listing pages are. In the page's language,
+// its words from messages.
 import type { ReactElement } from "react";
 import { CategoryTiles } from "@/components/templates/home/CategoriesSection";
 import { PageHero } from "@/components/templates/PageHero";

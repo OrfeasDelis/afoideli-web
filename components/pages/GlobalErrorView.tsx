@@ -1,9 +1,9 @@
 "use client";
-// The page Next.js shows when the root layout itself fails (app/global-error.tsx; round 17, R-22), such as a server whose
-// stage is not its build's (lib/stage-guard.ts). It renders outside the messages provider and cannot tell the address's
-// language, so it is Greek with the English beside it. Its words are the error page's, messages/*.json site.error, written
-// here because the messages files would load with every page (tests/app/global-error.test.tsx keeps the two equal). Its
-// one button tries again; no link leads elsewhere, since every page shares the layout that failed.
+// The page Next.js shows when the root layout itself fails (app/global-error.tsx), such as a server whose stage is not
+// its build's (lib/stage-guard.ts). It renders outside the messages provider and cannot tell the address's language,
+// so it is Greek with the English beside it. Its words are the error page's, messages/*.json site.error, written here
+// because the messages files would load with every page (tests/app/global-error.test.tsx keeps the two equal). Its one
+// button tries again; no link leads elsewhere, since every page shares the layout that failed.
 import type { ReactElement } from "react";
 import { Button } from "@/components/ui/Button";
 

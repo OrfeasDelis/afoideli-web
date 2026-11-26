@@ -1,10 +1,11 @@
-// The category pages of the prototype: Πλακάκια (its collections, with the filters their records' values give), Είδη
-// υγιεινής (with its sub-categories), Μπαταρίες and Έπιπλα μπάνιου (collections, then products), and every other category
-// (its collections). Round 17 (R-11): everything listed is a collection or product record the content layer serves at this
-// stage, by the category and sub-category of the taxonomy its record names, with the demo's pages in the review stage only
-// (catalogue-records.ts); the labels are the taxonomy's; a facet is offered only when the listing holds two values or more
-// for it (CLAUDE.md 4). Where nothing is listed the page says so instead of showing anything. Every page in the language it
-// is asked for, its words from messages (site.listing, site.common, site.units) and its addresses from nav.ts.
+// The category pages: Πλακάκια (its collections, with the filters their records' values give), Είδη υγιεινής (with its
+// sub-categories), Μπαταρίες and Έπιπλα μπάνιου (collections, then products), and every other category (its
+// collections). Everything listed is a collection or product record the content layer serves at this stage, by the
+// category and sub-category of the taxonomy its record names, with the demo's pages in the review stage only
+// (catalogue-records.ts); the labels are the taxonomy's; a facet is offered only when the listing holds two values or
+// more for it, as the content rules on filters require. Where nothing is listed the page says so instead of showing
+// anything. Every page in the language it is asked for, its words from messages (site.listing, site.common,
+// site.units) and its addresses from nav.ts.
 import type { ReactElement } from "react";
 import { ArrowLink, Button } from "@/components/ui/Button";
 import { CategoryTabs } from "@/components/ui/CategoryTabs";
@@ -38,7 +39,7 @@ interface PageProps {
   readonly more?: ReactElement;
 }
 
-/** The listing page's frame (SITE_PLAN.md 3.3, drawn as the design's Material Category): the hero with its breadcrumb, the listing, then the assist block. */
+/** The listing page's frame (drawn as the design's Material Category): the hero with its breadcrumb, the listing, then the assist block. */
 async function Page({ locale, title, kicker, trail, current, children, more }: PageProps): Promise<ReactElement> {
   const site = await getSite(locale);
   return (
@@ -75,7 +76,7 @@ export function collectionOptions(view: CollectionView, locale: Locale): ItemOpt
   };
 }
 
-/** The tile listing's facets, in the system's order (facetConfig): brand, look, use, format, thickness. */
+/** The tile listing's facets, in the original design's order (its facetConfig): brand, look, use, format, thickness. */
 const TILE_FACETS = ["brand", "look", "app", "group", "thk"] as const;
 
 /** Πλακάκια's listing: each collection's item and what it holds for each facet (the demo's in review, then the records), those of a look when one is given. */
@@ -126,7 +127,8 @@ export async function TilesView({ sub, locale }: { readonly sub?: string; readon
           </div>
         ) : (
           <>
-            {/* The cards' h2 (BR-19), as the taps' page titles its collections; hidden, since the h1 says it already. */}
+            {/* The cards' h2, as the taps' page titles its collections; hidden, since the h1 says it already. Without
+                it the card names' h3 would follow the h1, and a screen reader would announce a missing section. */}
             <h2 className="ad-sr">{common("collections")}</h2>
             <FilterBar
               facets={facets}
@@ -145,7 +147,7 @@ export async function TilesView({ sub, locale }: { readonly sub?: string; readon
 
 /**
  * The sanitary ware's tabs: all, then its sub-categories that hold something, in the taxonomy's order (Λεκάνες – Μπιντέ,
- * Νιπτήρες, Μπανιέρες; round 17, D-07).
+ * Νιπτήρες, Μπανιέρες); an empty sub-category is hidden, by the owner's decision.
  */
 function SanitaryTabs({ current, locale, shown }: { readonly current: string; readonly locale: Locale; readonly shown: SubShown }): ReactElement {
   const subs = sanitarySubs()
@@ -203,8 +205,8 @@ export async function FurnitureView({ locale }: { readonly locale: Locale }): Pr
 }
 
 /**
- * The tabs of a category whose sub-categories have pages of their own and no view of its own (Φυσικά υλικά, round 17, wave
- * 6): all, then each sub-category that holds something, in the taxonomy's order (D-07).
+ * The tabs of a category whose sub-categories have pages of their own and no view of its own (Φυσικά υλικά): all, then
+ * each sub-category that holds something, in the taxonomy's order.
  */
 function SubTabs({ id, current, locale, shown }: { readonly id: string; readonly current: string; readonly locale: Locale; readonly shown: SubShown }): ReactElement {
   const subs = (taxonomyCategory(id, locale)?.subs ?? []).filter((sub) => shown(id, sub.id)).map((sub) => ({ id: sub.id, label: sub.label, href: subCategoryHref(id, sub.id, locale) }));
@@ -212,9 +214,10 @@ function SubTabs({ id, current, locale, shown }: { readonly id: string; readonly
 }
 
 /**
- * A category with no view of its own (round 17): its collection records as cards, read from the records so that a new
- * record joins its page with no code, as the kitchens' page lists Poetica, then the products of the category that belong
- * to no collection, which no collection page lists (wave 8, BR-06); neither, and it is EmptyCategoryView. A category whose
+ * A category with no view of its own: its collection records as cards, read from the records so that a new record
+ * joins its page with no code, as the kitchens' page lists Poetica, then the products of the category that belong to no
+ * collection, which no collection page lists and would otherwise be reached from no page; neither, and it is
+ * EmptyCategoryView. A category whose
  * sub-categories have pages (Φυσικά υλικά) opens on their tabs, and a sub-category's page lists its own collections under
  * its category's name, the trail leading back to the category.
  */
@@ -224,7 +227,8 @@ export async function RecordsCategoryView({ id, sub, locale }: { readonly id: st
   if (sub === undefined && collections.length === 0 && loose === null) return EmptyCategoryView({ id, locale });
   const common = siteTranslator(locale, "site.common");
   const units = siteTranslator(locale, "site.units");
-  // The cards' h2 (BR-19), as the taps' page titles its collections; hidden, since the h1 says it already.
+  // The cards' h2, as the taps' page titles its collections; hidden, since the h1 says it already. Without it the card
+  // names' h3 would follow the h1, and a screen reader would announce a missing section.
   const grid = (
     <>
       <h2 className="ad-sr">{common("collections")}</h2>

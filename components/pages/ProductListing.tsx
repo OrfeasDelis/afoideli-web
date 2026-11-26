@@ -1,10 +1,10 @@
-// The listings that show products beside their collections (Μπαταρίες, Είδη υγιεινής and its sub-categories, Έπιπλα μπάνιου),
-// read from the records (round 17, R-11): the category's collections first, each leading to its page, then every product
+// The listings that show products beside their collections (Μπαταρίες, Είδη υγιεινής and its sub-categories, Έπιπλα
+// μπάνιου), read from the records: the category's collections first, each leading to its page, then every product
 // record of the category as a card, grouped by what its type line names it (a tap's use, as the fittings layout groups
-// them; a sanitary product's kind), with filters only for the values the listed records hold. The demo's models join in the
-// review stage (catalogue-records.ts). A washbasin of Itaca leads to Itaca's configurator with that washbasin chosen. A
-// category without a listing of its own lists the products that belong to no collection the same way (LooseProducts,
-// round 17, wave 8, BR-06), since no collection page lists them.
+// them; a sanitary product's kind), with filters only for the values the listed records hold. The demo's models join
+// in the review stage (catalogue-records.ts). A washbasin of Itaca leads to Itaca's configurator with that washbasin
+// chosen. A category without a listing of its own lists the products that belong to no collection the same way
+// (LooseProducts), since no collection page lists them.
 import type { ReactElement } from "react";
 import { FilterBar, type FilterItem } from "@/components/ui/FilterBar";
 // The fittings layout's rule, under a name of this module's: a tap's use, read from its type line.
@@ -50,9 +50,9 @@ function grouping(category: string, locale: Locale): ((product: ListedProduct) =
 }
 
 /**
- * Where a washbasin of Itaca's leads: Itaca's configurator with that washbasin chosen (its type, cabinet and width), as the
- * configurator's data names the washbasin's record and its collection (configurator-data/itaca.json; round 17, wave 8,
- * CN-11); every other product leads to its page.
+ * Where a washbasin of Itaca's leads: Itaca's configurator with that washbasin chosen (its type, cabinet and width), as
+ * the configurator's data names the washbasin's record and its collection (configurator-data/itaca.json), so that no
+ * slug is written in code; every other product leads to its page.
  */
 const CONFIGURATOR_QUERIES = itacaProductQueries();
 
@@ -146,8 +146,8 @@ export async function ProductListing({ category, sub, locale }: ProductListingPr
 }
 
 /**
- * The products of a category that belong to no collection, as one section (round 17, wave 8, BR-06): no collection's page
- * lists them, so a category without a listing of its own lists them after its collections; null when it has none.
+ * The products of a category that belong to no collection, as one section: no collection's page lists them, so a
+ * category without a listing of its own lists them after its collections; null when it has none.
  */
 export async function LooseProducts({ category, locale }: { readonly category: string; readonly locale: Locale }): Promise<ReactElement | null> {
   return productsSection(category, await looseProducts(category, locale), locale);

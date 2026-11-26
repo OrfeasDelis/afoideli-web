@@ -1,7 +1,7 @@
-// One showroom as the Contact page and the Showrooms index draw it (round 11, task 3): the photograph in a 3:2 frame (the
-// client's file from public/showrooms/, else the system's «Εικόνα σε αναμονή» frame), the system's card, then an arrow link to
-// the showroom's own page. Home's visit band draws its own (no pending frame there). `enquiryHref` is where the card's
-// «Κλείστε ραντεβού» leads: the page's own form on Contact, the showroom's page form on the index.
+// One showroom as the Showrooms index draws it: the photograph in a 3:2 frame (the owner's file from public/showrooms/,
+// else the «Εικόνα σε αναμονή» placeholder frame), the component library's ShowroomCard, then an arrow link to the
+// showroom's own page. Home's visit band draws its own (no pending frame there). `enquiryHref` is where the card's
+// «Κλείστε ραντεβού» leads: the form on the showroom's own page.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { ArrowLink } from "@/components/ui/Button";

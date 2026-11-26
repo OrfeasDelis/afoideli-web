@@ -1,8 +1,8 @@
 "use client";
-// The prototype's navigation: the Floor + Bath header and its menu panel, which share one piece of state (whether the menu is
-// open). The header is the transparent one over the opener photograph on Home (round 12's choice, kept: home-path.ts's Home
-// detection) and the sticky one on every other page. A route change closes the menu. The data comes from Shell, which builds
-// it from the site's content and navigation lists; nothing here is the design's demo data.
+// The site's navigation: the header and its menu panel, which share one piece of state (whether the menu is open). The
+// header is the transparent one over the opener photograph on Home (isHomePath in home-path.ts), by the owner's
+// decision, and the sticky one on every other page. A route change closes the menu. The data comes from Shell, which
+// builds it from the site's content and navigation lists; nothing here is the design's demo data.
 import { usePathname } from "next/navigation";
 import { useState, type ReactElement } from "react";
 import { Header } from "@/components/shell/Header";
@@ -17,8 +17,8 @@ export interface FrameNavProps {
   readonly listId: string;
   readonly menu: MenuData;
   /**
-   * The search's addresses (wave 8): the document the search fields load when first used, so that no page carries the list
-   * (RD-02), and the results page with every match (BR-02).
+   * The search's addresses: the document the search fields load when first used, so that no page carries the list, and
+   * the results page with every match.
    */
   readonly search: SearchAddresses;
 }

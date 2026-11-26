@@ -1,6 +1,6 @@
-// The Not found page, composed as SITE_PLAN.md 3.3 says: a page intro, a button row with a primary button to Home and a
-// secondary one to the products, then the assist block the listing pages end with. It renders inside the site's frame
-// (app/[locale]/(site)/not-found.tsx gives it the assist copy of the site record), in the language of the address asked for.
+// The Not found page: a page intro, a button row with a primary button to Home and a secondary one to the products,
+// then the assist block the listing pages end with. It renders inside the site's frame, in the language of the address
+// asked for; app/[locale]/(site)/not-found.tsx gives it the assist copy of the site record.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { Button } from "@/components/ui/Button";

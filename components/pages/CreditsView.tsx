@@ -1,9 +1,7 @@
-// The photograph credits page (/credits, round 11 task 4, round 12 task 3): the sources of the category photographs from the
-// manufacturers' sites (category-credits.json: brand, collection, source page; six since Terrazzo's left with its
-// entry, round 17, wave 6), and one sentence on the makers' photographs, which the site shows with their permission: the
-// records' on the owner's statement of 2026-11-20 (D-02, I-01), these six on his statement of 2026-11-23 (round 17, wave
-// 9); that sentence covers these too. Every value is a field of credits.json. Only the system's classes and layout: the
-// three-across collection grid.
+// The photograph credits page (/credits): the sources of the six category photographs from the manufacturers' sites
+// (category-credits.json: brand, collection, source page), and one sentence on the makers' photographs, which the site
+// shows with their permission, on the owner's statement: the records' photographs and these six alike. Every value is a
+// field of credits.json. Only the component library's classes and layout: the three-across collection grid.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { Media, SIZES_CARD_THREE } from "@/components/ui/Media";

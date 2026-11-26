@@ -1,6 +1,6 @@
-// A showroom's structured data (round 17, D-11): a schema.org Store built from the showroom record's own facts, as the
-// record writes them, at absolute addresses on the site's origin. The record writes its address and its hours as text and
-// has no geo, so the address is given as its lines joined, and no opening hours or coordinates are given: converting the
+// A showroom's structured data: a schema.org Store built from the showroom record's own facts, as the record writes
+// them, at absolute addresses on the site's origin. The record writes its address and its hours as text and has no
+// geo, so the address is given as its lines joined, and no opening hours or coordinates are given: converting the
 // record's day names into schema.org's day codes, or parsing a postal code out of an address line, would be writing a
 // fact the record does not state. ShowroomStructuredData.tsx decides when it is given.
 import type { ShowroomView } from "@/lib/content";

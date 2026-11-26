@@ -1,8 +1,8 @@
-// Επικοινωνία, drawn as the Floor + Bath design's Contact page (round 13, task 4): the hero, then the studio band (paper2): on
-// the left the company's email and web lines, then one block per showroom (A-27): its name as the link to its page, its
-// address and its phones, in the order the brand book's showroom card gives them (hours stand on the showroom pages); on the
-// right the site's form, which sends (step 8) and attaches the saved list (R-27). The values are the seed's records, which
-// the design system recorded from afoideli.gr (status review). The design's map embeds are external frames and are not
+// Επικοινωνία, drawn as the design's Contact page: the hero, then the studio band (paper2): on the left the company's
+// email and web lines, then one block per showroom: its name as the link to its page, its address and its phones, in
+// the order the brand book's showroom card gives them (hours stand on the showroom pages); on the right the site's
+// form, which sends and attaches the saved list. The values are the site and showroom records, as the original design
+// package recorded them from afoideli.gr (status review). The design's map embeds are external frames and are not
 // used; the directions link stays on the showrooms' cards.
 import Link from "next/link";
 import { useTranslations } from "next-intl";
@@ -24,9 +24,9 @@ import { showroomHref } from "./nav";
 import { homeTrail } from "./trails";
 
 /**
- * What the address Contact was opened at presets (SITE_PLAN.md 1.3; contactPath): the request type, the showroom (a
- * showroom's booking link) and the category the request is about (Home's empty categories, D-07), each checked by the page
- * against what the site offers.
+ * What the address Contact was opened at presets (contactPath): the request type, the showroom (a showroom's booking
+ * link) and the category the request is about (Home's empty categories), each checked by the page against what the
+ * site offers.
  */
 export interface ContactPreset {
   readonly type?: EnquiryType;

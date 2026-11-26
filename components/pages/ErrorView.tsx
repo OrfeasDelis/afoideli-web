@@ -1,7 +1,7 @@
 "use client";
-// The error page (SITE_PLAN.md 3.6 item 7; round 17, R-22): the Not found page's intro and button row with its own words,
-// without the assist block, in the page's language. The primary button tries the page again (Next.js's retry), the
-// secondary one leads to Home. No detail of the error is shown: in production Next.js gives the browser none.
+// The error page: the Not found page's intro and button row with its own words, without the assist block, in the page's
+// language. The primary button tries the page again (Next.js's retry), the secondary one leads to Home. No detail of
+// the error is shown: in production Next.js gives the browser none.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { Button } from "@/components/ui/Button";

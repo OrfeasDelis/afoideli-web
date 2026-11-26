@@ -1,8 +1,8 @@
-// The Showrooms index and a showroom's page (round 11, task 3; SITE_PLAN.md 3.3 «Pages without an artboard»). The values are
-// the records' (recorded from afoideli.gr, status review); the intro and the description are seed placeholders and are
-// shown with their [PLACEHOLDER] marker in the review stage, as CLAUDE.md 4 says, so the client sees what copy is owed; at
-// the production stage such copy is left out, and so are the deck and the paragraphs it leaves empty (A-01, round 17). No alt or caption is
-// taken from the record's media: it has no file, and a real photograph from public/showrooms/ takes the scene alt.
+// The Showrooms index and a showroom's page. The values are the records' (recorded from afoideli.gr, status review);
+// the intro and the description are seed placeholders and are shown with their [PLACEHOLDER] marker in the review
+// stage, as the content rules require, so the owner sees what copy is owed; at the production stage such copy is left
+// out, and so are the deck and the paragraphs it leaves empty. No alt or caption is taken from the record's media: it
+// has no file, and a real photograph from public/showrooms/ takes the scene alt.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { ArrowLink } from "@/components/ui/Button";
@@ -31,15 +31,16 @@ export function ShowroomsView({ showrooms, assist }: { readonly showrooms: reado
   return (
     <SiteMain>
       {showrooms.length === 0 ? (
-        // No showroom served (the production stage before the showrooms are published, BR-15): said plainly, with no count,
-        // in the empty Collections page's arrangement, which stands the sentence under the title on a phone.
+        // No showroom served (the production stage before the showrooms are published): said plainly, with no count, in
+        // the empty Collections page's arrangement, which stands the sentence under the title on a phone.
         <PageHero variant="split" trail={homeTrail(locale, common)} title={common("showrooms")} deck={t("notListed")} />
       ) : (
         <PageHero trail={homeTrail(locale, common)} kicker={t("kicker", { count: showrooms.length })} title={common("showrooms")} deck={t("deck")} />
       )}
       {showrooms.length === 0 ? null : (
         <section className="shell showroom-grid showroom-grid-equal fb-showroom-grid" aria-label={common("showrooms")}>
-          {/* The cards' h2 (BR-19), as Contact titles the same cards; hidden, since the h1 says what the page holds. */}
+          {/* The cards' h2, in the words Contact titles its showrooms with; hidden, since the h1 says what the page
+              holds. Without it the cards' h3 would follow the h1, and a screen reader would announce a missing section. */}
           <h2 className="ad-sr">{contact("details")}</h2>
           {showrooms.map((room, index) => (
             <ShowroomEntry key={room.id} room={room} index={index} enquiryHref={`${showroomHref(room.id, locale)}#enquiry`} />
@@ -73,7 +74,7 @@ function card(room: ShowroomView, enquiryHref: string): ReactElement {
   );
 }
 
-/** A showroom's page: back link, title row, photograph, card beside the description, the form, the other showroom. */
+/** A showroom's page: the trail and title row, photograph, card beside the description, form, the other showroom. */
 export function ShowroomPageView({ room, other, showrooms }: ShowroomPageViewProps): ReactElement {
   const t = useTranslations("site.showroomsPage");
   const common = useTranslations("site.common");
@@ -90,7 +91,7 @@ export function ShowroomPageView({ room, other, showrooms }: ShowroomPageViewPro
         </a>
       </PageHero>
       <div className="ad-wrap">
-        {/* site-showroom: the frame is 3:2 below 1024px and the wide ratio from it, as on Home (styles/site.css). */}
+        {/* site-showroom: the frame is 3:2 below 1024px and the wide ratio from it, as on Home (the stylesheet). */}
         <div className="site-showroom">
           <Media image={image} ratio="3x2" eager />
         </div>
@@ -98,7 +99,8 @@ export function ShowroomPageView({ room, other, showrooms }: ShowroomPageViewPro
       <div className="ad-wrap">
         <div className="ad-cols">
           <div className="ad-span-5">
-            {/* The card's h2 (BR-19), as Contact titles the same card; hidden, since the h1 names the showroom already. */}
+            {/* The card's h2, in the words Contact titles its showrooms with; hidden, since the h1 names the showroom
+                already. Without it the card's h3 would follow the h1, and a screen reader would announce a missing section. */}
             <h2 className="ad-sr">{contact("details")}</h2>
             {card(room, "#enquiry")}
           </div>
