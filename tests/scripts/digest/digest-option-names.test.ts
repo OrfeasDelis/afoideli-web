@@ -1,8 +1,8 @@
-// A finish's descriptive name in Greek on Greek pages, its colour names as printed (round 17, wave 8: the owner's answer
-// to CN-13, «Descriptive words in Greek, colour names as printed, as on Itaca»). The sidecar gives the Greek of each
-// printed finish name that describes the finish (optionNames, opt-in); the collection's options and its products'
-// finishes then read in Greek on the Greek page and as printed on the English one, and the record says so in unknown.
-// A name the sidecar does not list (a colour's name) stays one printed string. Every value here is invented.
+// A finish's descriptive name in Greek on Greek pages, its colour names as printed, by the owner's decision, as the
+// Itaca records name theirs. The sidecar gives the Greek of each printed finish name that describes the finish
+// (optionNames, opt-in); the collection's options and its products' finishes then read in Greek on the Greek page and
+// as printed on the English one, and the record says so in unknown. A name the sidecar does not list (a colour's name)
+// stays one printed string. Every value here is invented.
 import { describe, expect, it } from "vitest";
 import { CollectionSchema, ProductSchema } from "../../../lib/content/schemas/records.ts";
 import { digestCollection } from "../../../scripts/lib/digest/digest.ts";

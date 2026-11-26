@@ -1,7 +1,7 @@
-// A code a product's description prints, withheld from its summary until a conflict between the maker's sources is settled
-// (round 17, wave 8, CN-08: Zebis prints one lacquer code on its Greek page and another in its English catalogue). The
-// sidecar transcribes the description in sentence case without the code and names it in withheldCodes, with the reason:
-// the transcription must be the printed text less that code, letter for letter, and the reason goes to the product's
+// A code a product's description prints, withheld from its summary until a conflict between the maker's sources is
+// settled (Zebis prints one lacquer code on its Greek page and another in its English catalogue). The sidecar
+// transcribes the description in sentence case without the code and names it in withheldCodes, with the reason: the
+// transcription must be the printed text less that code, letter for letter, and the reason goes to the product's
 // unknown. The page then shows no code a source contradicts, in either language. Every value here is invented.
 import { describe, expect, it } from "vitest";
 import { ProductSchema } from "../../../lib/content/schemas/records.ts";

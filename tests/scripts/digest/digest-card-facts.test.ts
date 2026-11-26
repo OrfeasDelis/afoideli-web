@@ -1,5 +1,5 @@
-// Round 17, wave 6 (4Design's patterns): a card states the facts that tell its product from the collection's others, in
-// the system's facts line. The sidecar names them by their family field (products.cardFacts); each product's card facts
+// A card states the facts that tell its product from the collection's others (4Design's patterns), in the component
+// library's facts line. The sidecar names them by their family field (products.cardFacts); each product's card facts
 // are its key facts on those fields, «label: value» in both languages. Opt-in. A field the family lacks, one no product
 // states, or one every product states alike (it tells none apart) stops the digest. Every value here is invented.
 import { describe, expect, it } from "vitest";

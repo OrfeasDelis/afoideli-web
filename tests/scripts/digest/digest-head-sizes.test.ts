@@ -1,4 +1,4 @@
-// Round 17, wave 6 (Impregnati's head): a record whose sizes tab lists its named formats may leave the sizes key fact out
+// A record whose sizes tab lists its named formats (Original Parquet Impregnati) may leave the sizes key fact out
 // (sizeFact: false), and a record whose rows print one thickness in forms that differ only by the format legend's marks
 // («mm. 15 (nobile 4 mm.)*» beside «mm. 15 (nobile 4 mm.)») states it once, in the printed form the sidecar names; each
 // row keeps its own, and the note on the sources goes to unknown. Both are opt-in. Every value here is invented.

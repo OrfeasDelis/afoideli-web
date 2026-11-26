@@ -1,5 +1,5 @@
-// One file for one picture (RD-14, round 17 wave 8): a photograph that two records of a collection name, or that two
-// collected files hold byte for byte, is written once, and every record names that one file. The shell gives each
+// One file for one picture (scripts/lib/digest/share.ts): a photograph that two records of a collection name, or that
+// two collected files hold byte for byte, is written once, and every record names that one file. The shell gives each
 // collected file the digest of its bytes; here the tests give them by hand.
 import { describe, expect, it } from "vitest";
 import { ProductSchema } from "../../../lib/content/schemas/records.ts";

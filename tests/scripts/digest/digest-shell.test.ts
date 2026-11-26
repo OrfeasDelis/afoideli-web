@@ -37,8 +37,8 @@ describe("sidecarNames", () => {
   });
 });
 
-// CD-10: the digest writes each picture turned as it is shown (sharp's rotate) and resized to the size the record
-// states; that size is the shown one, so a picture stored one way and shown another is never stretched.
+// The digest writes each picture turned as it is shown (sharp's rotate) and resized to the size the record states; that
+// size is the shown one, so a picture stored one way and shown another is never stretched.
 describe("pixelSizeOf", () => {
   it("measures a picture as it is shown: a JPEG stored 40×20 with an EXIF orientation of 6 is 20×40", async () => {
     const folder = mkdtempSync(join(tmpdir(), "digest-measure-"));

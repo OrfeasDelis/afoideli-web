@@ -1,8 +1,8 @@
-// Round 17, wave 6 (w5-layouts-fittings.md 6.1; Inda Testadura): a product finish tied to its own picture that is a sample of
-// its material (Inda's 512×512 squares) takes that picture as its swatch as well, when the sidecar says that the finishes'
-// pictures are samples (products.finishSamples). The fittings cells then show the finishes as dots with their samples, and
-// the finish keeps its picture's place in the gallery for the product's page. Each such picture must be one collected.json
-// marks as a swatch. A sidecar that does not say so keeps every finish as before. Every value here is invented.
+// A product finish tied to its own picture that is a sample of its material (Inda Testadura's 512×512 squares) takes
+// that picture as its swatch as well, when the sidecar says that the finishes' pictures are samples
+// (products.finishSamples). The fittings cells then show the finishes as dots with their samples, and the finish keeps
+// its picture's place in the gallery for the product's page. Each such picture must be one collected.json marks as a
+// swatch. A sidecar that does not say so keeps the collection's swatch for every finish. Every value here is invented.
 import { describe, expect, it } from "vitest";
 import { ProductSchema } from "../../../lib/content/schemas/records.ts";
 import { digestCollection } from "../../../scripts/lib/digest/digest.ts";

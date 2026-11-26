@@ -1,8 +1,8 @@
-// Round 17, wave 8: a product's picture captioned by role (the owner's answer on the Flaminia seats: the room photographs
-// in a seat's own gallery, after its product picture, «captioned by role»). The sidecar names the products a picture
-// shows, each by its role and its printed code; the digest checks that the picture is one the product shows, that each
-// code is a product of collected.json printed in the picture's file name, and that each role's English is words of that
-// product's printed type line, and writes «role: name» for each, joined by « · », in both languages.
+// A product's picture captioned by role, by the owner's decision (Flaminia's seats show room photographs in their own
+// gallery, after the product picture, each captioned by role). The sidecar names the products a picture shows, each by
+// its role and its printed code; the digest checks that the picture is one the product shows, that each code is a
+// product of collected.json printed in the picture's file name, and that each role's English is words of that product's
+// printed type line, and writes «role: name» for each, joined by « · », in both languages.
 import { describe, expect, it } from "vitest";
 import { ProductSchema } from "../../../lib/content/schemas/records.ts";
 import { digestCollection } from "../../../scripts/lib/digest/digest.ts";

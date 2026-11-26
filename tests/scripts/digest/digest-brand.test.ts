@@ -1,5 +1,5 @@
-// A brand record from its brand.json alone (round 17): the collectors rewrite a maker's brand file, and the record is
-// rewritten from it, while a collection's digest still writes a brand record only when there is none.
+// A brand record from its brand.json alone (scripts/lib/digest/brand.ts): the collectors rewrite a maker's brand file,
+// and the record is rewritten from it, while a collection's digest writes a brand record only when there is none.
 import { describe, expect, it } from "vitest";
 import { BrandSchema } from "../../../lib/content/schemas/records.ts";
 import { brandRecordOf } from "../../../scripts/lib/digest/brand.ts";

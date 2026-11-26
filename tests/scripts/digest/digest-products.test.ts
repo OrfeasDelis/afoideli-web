@@ -164,8 +164,8 @@ describe("a product family", () => {
     expect(family().products[0]?.gallery[0]?.rights).toBe("review");
   });
 
-  // Round 17, wave 6: a product added after the collection was collected (Flaminia App's two seats) dates its page by the
-  // day its own page was read.
+  // A product added after the collection was collected (Flaminia App's two seats) dates its page by the day its own page
+  // was read.
   it("dates a product's page by the day it was read when collected.json gives it, else by the collection's", () => {
     const collected = edited(FAMILY_COLLECTED, (copy) => Object.assign(copy.products[1] ?? {}, { retrieved: "2026-11-22" }));
     const [mixer, spout] = family(collected).products;
@@ -178,8 +178,8 @@ describe("a product family", () => {
     expect(() => family(collected)).toThrow(/collected\.json: products\[1\]\.retrieved: must be a date written YYYY-MM-DD/u);
   });
 
-  // Round 17, wave 6: the owner answered on 2026-11-22 that drawings cut from the makers' data sheets are covered by his
-  // statement; the brand file of a maker whose drawings are shown says so (rights.drawings), and such a drawing names it.
+  // The owner extended his statement on the makers' permission to the drawings cut from their data sheets; the brand file
+  // of a maker whose drawings are shown says so (rights.drawings), and such a drawing names it.
   describe("a drawing cut from a data sheet", () => {
     const STATEMENT = "The owner's statement of 2026-11-20 (D-02, I-01)";
     const DRAWINGS = "The owner's statement of 2026-11-20, as he extended it on 2026-11-22 to drawings cut from data sheets";

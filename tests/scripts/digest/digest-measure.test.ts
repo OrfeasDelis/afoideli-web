@@ -1,5 +1,6 @@
-// Pixel sizes the collector did not record (round 17, wave 3): the shell measures each file and the digest reads the
-// measured size; a size the collector recorded is kept, and checked against the file when the picture is written.
+// Pixel sizes the collector did not record (scripts/lib/digest/measure.ts): the shell measures each file and the digest
+// reads the measured size; a size the collector recorded is kept, and checked against the file when the picture is
+// written.
 import { describe, expect, it } from "vitest";
 import { unmeasured, withPixelSizes } from "../../../scripts/lib/digest/measure.ts";
 

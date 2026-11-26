@@ -1,9 +1,8 @@
 // The owner's rule for printed words (Greek for the words; figures, units, codes and names as printed) where a sidecar
-// opts in beyond technical tables and sizes (round 17, wave 8, his answer «Yes, the same rule» for 4Design's size lines
-// and mill spacing): a product spec label and a key fact the sidecar states as printed, each marked `words: true`, take
-// the site's one word list's Greek (words.ts) on the Greek page; the English page shows the print, and the record says
-// which words in unknown. Without the mark nothing changes.
-// Every value here is invented.
+// opts in beyond technical tables and sizes (4Design's size lines and mill spacing): a product spec label and a key
+// fact the sidecar states as printed, each marked `words: true`, take the site's one word list's Greek (words.ts) on
+// the Greek page; the English page shows the print, and the record says which words in unknown. Without the mark
+// nothing changes. Every value here is invented.
 import { describe, expect, it } from "vitest";
 import { CollectionSchema, ProductSchema } from "../../../lib/content/schemas/records.ts";
 import { digestCollection } from "../../../scripts/lib/digest/digest.ts";

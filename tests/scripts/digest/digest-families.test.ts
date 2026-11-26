@@ -1,9 +1,9 @@
-// The digest step for every family (round 17): what a collector prints that round 14's digest refused or did not carry
-// is now mapped through the sidecar, with no code per supplier. Technical tables become the record's technical table;
-// decors printed with codes become products of the collection; colours printed per surface become colour × surface;
-// absolute paths inside the collection folder are read as relative ones; a product's printed labels land on its family's
-// fields; every image tied to an option needs a stated proof; a printed field the record does not show is named, with
-// the reason, in the sidecar. Every value here is invented; none is a supplier's.
+// The digest step for every family: what a collector prints is mapped through the sidecar, with no code per supplier.
+// Technical tables become the record's technical table; decors printed with codes become products of the collection;
+// colours printed per surface become colour × surface; absolute paths inside the collection folder are read as relative
+// ones; a product's printed labels land on its family's fields; every image tied to an option needs a stated proof; a
+// printed field the record does not show is named, with the reason, in the sidecar. Every value here is invented; none
+// is a supplier's.
 import { describe, expect, it } from "vitest";
 import { CollectionSchema, ProductSchema } from "../../../lib/content/schemas/records.ts";
 import { digestCollection } from "../../../scripts/lib/digest/digest.ts";
@@ -728,7 +728,7 @@ describe("a sidecar that selects part of the collected products", () => {
   });
 });
 
-// ---------------------------------------------------------------- variants as products (round 17, wave 5: 4Design)
+// ---------------------------------------------------------------- variants as products (4Design)
 
 // A line prints its patterns as variants, each a name, a picture and, for some, a sheet: the sidecar makes each variant a
 // product of the selected line, named as printed, with the line's printed specs, the sheet values it names (by path) and
@@ -797,7 +797,7 @@ describe("variants as products", () => {
   });
 });
 
-// ---------------------------------------------------------------- a description printed in Greek (round 17, wave 5: Zebis)
+// ---------------------------------------------------------------- a description printed in Greek (Zebis)
 
 // A maker that prints its descriptions in Greek and their English in its catalogue: the Greek is the summary's Greek as
 // printed, and the English is the catalogue's, read from the path the sidecar names; neither is translated.
@@ -819,8 +819,8 @@ describe("a product description printed in Greek, its English in another source"
   });
 });
 
-// Round 17, wave 5 (Zebis Smile): a palette that prints only codes names each option by its code. The code is the
-// option's name, so it is not repeated beside it as a note («L1013 · L1013»); any other code still is.
+// A palette that prints only codes (Zebis Smile) names each option by its code. The code is the option's name, so it is
+// not repeated beside it as a note («L1013 · L1013»); any other code is.
 describe("an option whose printed name is its code", () => {
   const palette = edited(FAMILY_COLLECTED, (c) => {
     c.collection.finishes = [

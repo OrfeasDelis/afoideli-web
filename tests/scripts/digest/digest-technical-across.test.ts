@@ -1,9 +1,8 @@
-// A technical sheet that prints its results under several columns of one page (a thickness's surfaces) and some values in
-// one cell across some of them (round 17, wave 9: the owner's answer «give the 9 mm values a column per surface»).
-// collected.json names the columns such a cell is printed across as a list; the record gives the page one column per
-// surface, a value printed across several standing in each of them, and a value printed under one surface standing in that
-// column alone. A line printed under the page's table, under no column, is taken by the columns that also take the rows of
-// no column («»). Every value here is invented.
+// A technical sheet that prints its results under several columns of one page (a thickness's surfaces) and some values
+// in one cell across some of them. collected.json names the columns such a cell is printed across as a list; by the
+// owner's decision the record gives the page one column per surface, a value printed across several standing in each of
+// them, and a value printed under one surface standing in that column alone. A line printed under the page's table,
+// under no column, is taken by the columns that also take the rows of no column («»). Every value here is invented.
 import { describe, expect, it } from "vitest";
 import { CollectionSchema } from "../../../lib/content/schemas/records.ts";
 import { digestCollection } from "../../../scripts/lib/digest/digest.ts";

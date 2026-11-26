@@ -1,7 +1,7 @@
-// Round 17, wave 5 (Antonio Lupi): two record fields for what a maker prints as neither a range nor products. Street's
-// sheet prints configurations, one per page: the record keeps them as a table, each value as printed, and says when the
-// table is not yet complete. Collage prints model codes only in photograph captions: the record keeps each code as printed
-// with the photographs whose caption names it (empty frames while the photographs are not on file), and its builds.
+// Two record fields for what a maker prints as neither a range nor products (Antonio Lupi). Street's sheet prints
+// configurations, one per page: the record keeps them as a table, each value as printed, and says when the table is not
+// complete. Collage prints model codes only in photograph captions: the record keeps each code as printed with the
+// photographs whose caption names it (empty frames while the photographs are not on file), and its builds.
 import { describe, expect, it } from "vitest";
 import { CollectionSchema } from "../../../lib/content/schemas/records.ts";
 import { digestCollection } from "../../../scripts/lib/digest/digest.ts";
@@ -92,9 +92,9 @@ describe("a misprinted cell of a table of configurations", () => {
   });
 });
 
-// Round 17, wave 8 (the owner's «Yes, the same rule» for Street's «prof.»): a column the sidecar marks `words: true` gives
-// its cells the Greek of the site's word list on Greek pages (prof. as βάθος), figures and codes as printed, the English
-// page the printed text; every other column stays as printed, and the record's unknown names the words translated.
+// By the owner's rule for printed words, a column the sidecar marks `words: true` (Street's «prof.») gives its cells the
+// Greek of the site's word list on Greek pages (prof. as βάθος), figures and codes as printed, the English page the
+// printed text; every other column stays as printed, and the record's unknown names the words translated.
 describe("a column of a table of configurations whose printed words read in Greek", () => {
   const worded = (at: number) =>
     configured({ columns: CONFIGURATIONS.columns.map((column, index) => (index === at ? { ...column, words: true } : column)) });

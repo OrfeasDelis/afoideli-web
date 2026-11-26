@@ -1,8 +1,8 @@
-// Round 17, wave 6 (the owner's answer of 22 November): English words a maker prints inside its sizes («width 190 mm. –
-// length 1.900 mm**», Original Parquet) read in Greek on Greek pages, the words only («πλάτος», «μήκος»); the figures,
-// units, punctuation, marks and a format's name stay as printed, and the English page keeps the printed text. Opt-in by
-// the sidecar's sizeWords: a record without it keeps every size as one printed string. The Greek of each word is the
-// site's one word list's (scripts/lib/digest/words.ts, RD-16). Every value here is invented.
+// By the owner's decision, English words a maker prints inside its sizes («width 190 mm. – length 1.900 mm**», Original
+// Parquet) read in Greek on Greek pages, the words only («πλάτος», «μήκος»); the figures, units, punctuation, marks and
+// a format's name stay as printed, and the English page keeps the printed text. Opt-in by the sidecar's sizeWords: a
+// record without it keeps every size as one printed string. The Greek of each word is the site's one word list's
+// (scripts/lib/digest/words.ts). Every value here is invented.
 import { describe, expect, it } from "vitest";
 import { CollectionSchema } from "../../../lib/content/schemas/records.ts";
 import { digestCollection } from "../../../scripts/lib/digest/digest.ts";

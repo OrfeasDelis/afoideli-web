@@ -1,9 +1,8 @@
-// The site's one list of the words the makers print inside the values a page shows, and their Greek (round 17: the owner's
-// answers of 22 November, «Add Greek for the words; figures and names stay as printed», for technical values and headings
-// and for sizes; wave 8, RD-16: one list and one function for both, where wave 6 had a list in code for the tables and one
-// per sidecar for the sizes). A form is replaced only where it stands as a whole word; every other character of the
-// printed text is kept, so figures, units, classes, codes, norms and names are as printed. The test values below are the
-// makers' own, as the records print them.
+// The site's one list of the words the makers print inside the values a page shows, and their Greek
+// (scripts/lib/digest/words.ts). By the owner's decision a Greek page gives these words in Greek, figures and names as
+// printed, in technical values and headings and in sizes alike, through this one list and one function. A form is
+// replaced only where it stands as a whole word; every other character of the printed text is kept, so figures, units,
+// classes, codes, norms and names are as printed. The test values below are the makers' own, as the records print them.
 import { describe, expect, it } from "vitest";
 import { technicalNote } from "../../../scripts/lib/digest/technical.ts";
 import { greekWords, SITE_WORDS } from "../../../scripts/lib/digest/words.ts";
@@ -47,10 +46,10 @@ describe("the site's word list", () => {
     ["RIGID PANELS 3000 (GRAIN DIRECTION) × 1200 MM · FLEXIBLE PANELS 3000 (GRAIN DIRECTION) × 1200 MM", "Άκαμπτα πάνελ 3000 (κατεύθυνση νερών) × 1200 MM · Εύκαμπτα πάνελ 3000 (κατεύθυνση νερών) × 1200 MM", ["RIGID PANELS", "GRAIN DIRECTION", "FLEXIBLE PANELS"]],
     ["SHEETS 3130 (GRAIN DIRECTION) × 600 MM", "Φύλλα 3130 (κατεύθυνση νερών) × 600 MM", ["SHEETS", "GRAIN DIRECTION"]],
     ["18 mm (3 vuoto + 15 pieno) / (3 empty + 15 full)", "18 mm (3 κενό + 15 πλήρες) / (3 κενό + 15 πλήρες)", ["vuoto", "pieno", "empty", "full"]],
-    // Round 17, wave 8: the owner's «Yes, the same rule» for Street's «prof.», the depth its article lines print.
+    // Street's «prof.», the depth its article lines print, under the same rule.
     ["STREET2040/STREET1040 prof. 40 + STREET4045/STREET4054/STREET4072 prof. 40", "STREET2040/STREET1040 βάθος 40 + STREET4045/STREET4054/STREET4072 βάθος 40", ["prof."]],
-    // Round 17, wave 9: the owner's «Greek words here too» for 4Design's substrates and finish types; the classes NAF and
-    // CARB2 and the abbreviation (NWF) as printed.
+    // 4Design's substrates and finish types, under the same rule; the classes NAF and CARB2 and the abbreviation (NWF) as
+    // printed.
     [
       "STANDARD MDF · FIRE-RETARDANT MDF · MOISTURE-RESISTANT MDF · NAF MDF · CARB2 MDF · BLACK-CORE MDF · PLYWOOD · NON-WOVEN FABRIC (NWF)",
       "Απλό MDF · Βραδύκαυστο MDF · Ανθυγρό MDF · NAF MDF · CARB2 MDF · MDF με μαύρο πυρήνα · Κόντρα πλακέ · Μη υφασμένο ύφασμα (NWF)",
@@ -58,8 +57,8 @@ describe("the site's word list", () => {
     ],
     ["RECONSTITUTED WOOD VENEER · BAMBOO · RAW MDF", "Ανασυνθεμένος καπλαμάς ξύλου · Μπαμπού · Ακατέργαστο MDF", ["RECONSTITUTED WOOD VENEER", "BAMBOO", "RAW MDF"]],
     ["NATURAL WOOD VENEER · RECONSTITUTED WOOD VENEER · MELAMINE FINISH", "Φυσικός καπλαμάς ξύλου · Ανασυνθεμένος καπλαμάς ξύλου · Φινίρισμα μελαμίνης", ["NATURAL WOOD VENEER", "RECONSTITUTED WOOD VENEER", "MELAMINE FINISH"]],
-    // Round 17, wave 9: the owner's «Greek words through the same list, as in the technical tables» for Street's
-    // configurations; codes, figures and the material's name as printed.
+    // Street's configurations, through the same list as the technical tables; codes, figures and the material's name as
+    // printed.
     ["OFF CENTER SINK WITH CANAL", "Νιπτήρας εκτός κέντρου με κανάλι", ["OFF CENTER SINK", "WITH CANAL"]],
     ["CENTERED SINK", "Νιπτήρας στο κέντρο", ["CENTERED SINK"]],
     ["DOUBLE SINK WITH CANAL", "Διπλός νιπτήρας με κανάλι", ["DOUBLE SINK", "WITH CANAL"]],

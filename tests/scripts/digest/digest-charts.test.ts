@@ -1,9 +1,9 @@
-// Round 17, wave 6 (Zebis Smile; the owner's answer of 22 November, «Show them as a captioned row of pictures»): colour charts
-// a maker prints as pictures become the collection record's charts. collected.json lists each chart (`materialCharts`) with
-// the headings and codes read from its picture; the sidecar gives each its id, its alt text and its caption, the printed
+// Colour charts a maker prints as pictures (Zebis Smile) become the collection record's charts, which the page shows as
+// a captioned row of pictures, by the owner's decision. collected.json lists each chart (`materialCharts`) with the
+// headings and codes read from its picture; the sidecar gives each its id, its alt text and its caption, the printed
 // headings in sentence case, checked against them: the Greek against the chart's own headings, the English against the
-// headings the collected palette prints over the same codes. Every code a chart prints is an option of the record, which
-// names the chart. A collection whose sidecar maps no chart is unchanged. Every value here is invented.
+// headings the collected palette prints over the same codes. Every code a chart prints is an option of the record,
+// which names the chart. A collection whose sidecar maps no chart is unchanged. Every value here is invented.
 import { describe, expect, it } from "vitest";
 import { CollectionSchema } from "../../../lib/content/schemas/records.ts";
 import { digestCollection } from "../../../scripts/lib/digest/digest.ts";

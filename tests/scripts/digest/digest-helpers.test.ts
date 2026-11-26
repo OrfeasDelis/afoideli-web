@@ -1,7 +1,6 @@
-// The digest's small helpers, in its own folder since the old importer (scripts/import-scraped.ts) that first held them
-// was deleted (round 17, wave 8, RD-04): slugs, a collection's short name, a lowered first letter, a picture fitted inside
-// a box, and the non-breaking space between a figure and its unit. Their behaviour is the one the records were written
-// with, so a redigest writes the same records.
+// The digest's small helpers (scripts/lib/digest: names.ts, measure.ts, text.ts): slugs, a collection's short name, a
+// lowered first letter, a picture fitted inside a box, and the non-breaking space between a figure and its unit. Their
+// behaviour is the one the records were written with, so a redigest writes the same records.
 import { describe, expect, it } from "vitest";
 import { fitInside } from "../../../scripts/lib/digest/measure.ts";
 import { collectionShort, lowerFirst, slugify } from "../../../scripts/lib/digest/names.ts";
@@ -42,7 +41,7 @@ describe("the digest's helpers", () => {
     expect(nbsp("solid 12mm")).toBe("solid 12mm");
   });
 
-  // CN-20 (round 17, wave 8): every unit the makers print after a figure with a space, in the capitals printed.
+  // Every unit the makers print after a figure with a space, in the capitals printed.
   it.each([
     ["250 MM", `250${NBSP}MM`],
     ["3000 (GRAIN DIRECTION) × 1200 MM", `3000 (GRAIN DIRECTION) × 1200${NBSP}MM`],

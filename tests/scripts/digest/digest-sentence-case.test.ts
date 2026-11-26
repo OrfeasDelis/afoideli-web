@@ -1,9 +1,9 @@
-// Round 17, wave 6 (the owner's answer of 22 November on Zebis Smile: «Set them in sentence case with accents; codes and model
-// names stay as printed»). A maker that prints its descriptions and its type line in capitals gets them shown in sentence
-// case: the sidecar holds the transcription, so that a redigest keeps it, and collected.json keeps the printed capitals. A
-// transcription has the printed letters and digits in their order (case, accents and the Latin capitals typed inside Greek
-// words aside), keeps every printed code whole, and the record says in `unknown` that it is a transcription and which Latin
-// capitals it wrote as Greek letters. Every value here is invented; none is a supplier's.
+// By the owner's decision a maker that prints its descriptions and its type line in capitals (Zebis Smile) gets them
+// shown in sentence case, accents restored, codes and model names as printed: the sidecar holds the transcription, so
+// that a redigest keeps it, and collected.json keeps the printed capitals. A transcription has the printed letters and
+// digits in their order (case, accents and the Latin capitals typed inside Greek words aside), keeps every printed code
+// whole, and the record says in `unknown` that it is a transcription and which Latin capitals it wrote as Greek
+// letters. Every value here is invented; none is a supplier's.
 import { describe, expect, it } from "vitest";
 import { ProductSchema } from "../../../lib/content/schemas/records.ts";
 import { digestCollection } from "../../../scripts/lib/digest/digest.ts";

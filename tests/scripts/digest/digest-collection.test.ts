@@ -41,7 +41,7 @@ describe("a tile collection: colours × surfaces × codes", () => {
 
   it("notes a row's printed real size, in the sidecar glossary's Greek when the glossary gives it whole, else as printed (round 17, wave 6)", () => {
     const REAL = "5x30 cm with a tolerance of 1 mm (test piece)";
-    // A figure and its unit stay on one line on the page (CN-20): the record joins them with a non-breaking space.
+    // A figure and its unit stay on one line on the page: the record joins them with a non-breaking space.
     const SET_REAL = `5x30${NBSP}cm with a tolerance of 1${NBSP}mm (test piece)`;
     const collected = edited(TILE_COLLECTED, (c) => Object.assign(c.collection.sizes[0]!, { realSize: REAL }));
     const note = (site: unknown) => digestCollection(input(collected, site)).collection.formats.natural?.[0]?.note;
@@ -281,15 +281,16 @@ describe("a minimal collection: one captioned photograph and a use", () => {
   });
 });
 
-// Wave 5: a thickness the maker prints in another unit or in another order («10 cm», «mm. 15 (nobile 4 mm.)*») is stored
-// and shown as printed, never converted; one printed «N mm» is still stored as its number, as every record so far.
+// A thickness the maker prints in another unit or in another order («10 cm», «mm. 15 (nobile 4 mm.)*») is stored and
+// shown as printed, never converted, since the site shows a maker's values as printed; one printed «N mm» is stored as
+// its number, as the records keep a thickness in millimetres.
 describe("a thickness printed in another unit or order", () => {
   it.each([
     ["0,8 cm", `0,8${NBSP}cm`],
     ["mm. 15 (nobile 4 mm.)*", `mm. 15 (nobile 4${NBSP}mm.)*`],
     ["10 cm", `10${NBSP}cm`],
   ])("keeps %s as printed in the size row, the surface and the collection, its figure joined to its unit", (printed, shown) => {
-    // The fixture's introduction quotes «8 mm», which these rows no longer print: it leaves the thickness out.
+    // The fixture's introduction quotes «8 mm», which these rows do not print: it leaves the thickness out.
     const site = edited(TILE_SIDECAR, (s) => Object.assign(s.copy, { intro: { el: s.copy.intro.el.replace(", πάχους 8 mm", ""), en: s.copy.intro.en.replace(", 8 mm thick", "") } }));
     const { collection } = digestCollection(input(edited(TILE_COLLECTED, (c) => c.collection.sizes.forEach((row) => Object.assign(row, { thickness: printed }))), site));
     const rows = Object.values(collection.formats).flat();
@@ -306,8 +307,8 @@ describe("a thickness printed in another unit or order", () => {
   });
 });
 
-// Wave 5 (Euval Matheria): a collected list printed for the maker's whole range, which no source ties to this collection,
-// is shown by nothing in the record; the sidecar names the list and the reason, which goes to the record's unknown.
+// A collected list printed for the maker's whole range (Euval Matheria), which no source ties to this collection, is
+// shown by nothing in the record; the sidecar names the list and the reason, which goes to the record's unknown.
 describe("lists printed for the maker's whole range", () => {
   it("shows no size row and no surface of a list the sidecar names as the brand's, and says why in unknown", () => {
     // The copy may not quote a brand-wide value either: the fixture's «8 mm» goes.
@@ -332,9 +333,9 @@ describe("lists printed for the maker's whole range", () => {
   });
 });
 
-// Wave 5 (Original Parquet Impregnati): a size row the maker names («SUPERDOGHE 260») shows its name; a row whose own
-// sources disagree is withheld by name, the reason going to unknown; a footnote mark printed in the sizes is explained in
-// the format legend, in words collected.json prints.
+// A size row the maker names («SUPERDOGHE 260», Original Parquet Impregnati) shows its name; a row whose own sources
+// disagree is withheld by name, the reason going to unknown; a footnote mark printed in the sizes is explained in the
+// format legend, in words collected.json prints.
 describe("named size rows, withheld formats and the format legend", () => {
   const second = { size: "10x30 cm", thickness: "8 mm", realSize: null, surfaces: ["natural finish"], colours: ["Alba"], codes: {}, sourceUrl: "Journal.pdf#page=4" };
   const named = edited(TILE_COLLECTED, (c) => {
@@ -344,8 +345,8 @@ describe("named size rows, withheld formats and the format legend", () => {
   });
   const site = (extra: object) => edited(TILE_SIDECAR, (s) => Object.assign(s, { leftOut: { ...(s as { leftOut?: Record<string, string> }).leftOut, "collection.formatNotes": "Shown as the format legend." } }, extra));
 
-  // A row's label is a badge of the format legend (SITE_PLAN.md 2.8, integrity rule 3): a printed name is no badge, so it
-  // leads the row's size instead (round 17, wave 5, Records D).
+  // A row's label is a badge of the format legend (an integrity rule, lib/content/integrity/keys.ts): a printed name is
+  // no badge, so it leads the row's size instead.
   it("puts each row's printed name before its size, never in its label, and drops a withheld one, naming why in unknown", () => {
     const { collection } = digestCollection(input(named, site({ withheldFormats: [{ name: "DOUBT", note: "Its length differs between the pages." }] })));
     const rows = Object.values(collection.formats).flat();
@@ -375,7 +376,7 @@ describe("named size rows, withheld formats and the format legend", () => {
   });
 });
 
-// Wave 5 (4Design): a collected list whose sources disagree (three finish lists) is withheld whole, the reason in unknown.
+// A collected list whose sources disagree (4Design's three finish lists) is withheld whole, the reason in unknown.
 describe("a list withheld while its sources disagree", () => {
   it("shows no entry of the withheld list and says why in unknown", () => {
     const collected = edited(FAMILY_COLLECTED, () => undefined);
