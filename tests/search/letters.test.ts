@@ -1,8 +1,8 @@
-// BR-03 (wave 8; the owner's answer: «look-alike letters» and «the wrong keyboard»). Codes are where the letters trip a
-// visitor: Zebis prints SMILE 100Ε with a Greek capital Ε, which a Latin E does not find, and a code typed while the
-// keyboard is set to Greek (ZOX5515 comes out ΖΟΧ5515, R97778 as Ρ97778) finds nothing. A code (a word with figures, or of
-// Greek and Latin letters at once) is matched by its skeleton, each Greek capital that looks like a Latin one read as that
-// one; a word that finds nothing at all is read again as typed on the other layout of the Greek keyboard.
+// lib/search/letters.ts, look-alike letters and the wrong keyboard. Codes are where the letters trip a visitor: Zebis
+// prints SMILE 100Ε with a Greek capital Ε, which a Latin E does not find, and a code typed while the keyboard is set
+// to Greek (ZOX5515 comes out ΖΟΧ5515, R97778 as Ρ97778) finds nothing. A code (a word with figures, or of Greek and
+// Latin letters at once) is matched by its skeleton, each Greek capital that looks like a Latin one read as that one; a
+// word that finds nothing at all is read again as typed on the other layout of the Greek keyboard.
 import { describe, expect, it } from "vitest";
 import { isCodeLike, otherLayout, skeleton } from "@/lib/search/letters";
 

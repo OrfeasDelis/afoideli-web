@@ -1,8 +1,8 @@
-// BR-03 (wave 8; the owner's answer: «word forms»): a Greek visitor types the singular, the plural, the genitive; the
-// records write one of them. A word of the query is matched by its stem, the part every form of it shares: the ending is
-// taken off, and the rest found anywhere in a result's words, as the search finds every word. Endings come off only where
-// at least three letters stay, so a short word is matched whole; the ι of -ια, -ιο, -ιου stays, so that «χρώμιο» (chrome)
-// is not read as «χρώμα» (colour). English plurals lose their s. A code is never cut.
+// lib/search/forms.ts, word forms: a Greek visitor types the singular, the plural, the genitive; the records write one
+// of them. A word of the query is matched by its stem, the part every form of it shares: the ending is taken off, and
+// the rest found anywhere in a result's words, as the search finds every word. Endings come off only where at least
+// three letters stay, so a short word is matched whole; the ι of -ια, -ιο, -ιου stays, so that «χρώμιο» (chrome) is
+// not read as «χρώμα» (colour). English plurals lose their s. A code is never cut.
 import { describe, expect, it } from "vitest";
 import { wordStem } from "@/lib/search/forms";
 

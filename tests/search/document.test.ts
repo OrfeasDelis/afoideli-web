@@ -1,6 +1,7 @@
-// RD-02, CD-02, BR-09 (wave 8): the search list leaves the pages. It is one document per language, loaded once when the
-// search is first opened, from an address that names its version, so that it can be kept by the browser for as long as the
-// content does not change. The browser reads it as untrusted input: anything that is not the document's shape is refused.
+// lib/search/document.ts: the search list travels with no page, since it grows with every record and every page view
+// would carry it. It is one document per language, loaded once when the search is first opened, from an address that
+// names its version, so that it can be kept by the browser for as long as the content does not change. The browser
+// reads it as untrusted input: anything that is not the document's shape is refused.
 import { describe, expect, it } from "vitest";
 import { parseSearchDocument, searchDocument, type SearchEntry } from "@/lib/search/document";
 

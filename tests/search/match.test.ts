@@ -1,7 +1,7 @@
-// BR-02 (wave 8): the search finds every match, not the first twelve: the picks under the field show the first eight and
-// the true count, and the results page lists every one. Matching is the site's (Greek accents and final sigma folded, every
-// word of the query held by the name, the line or the extra words), in the document's order: brands, then collections, then
-// products, each in the catalogue's order.
+// lib/search/match.ts: the search finds every match: the picks under the field show the first eight and the true
+// count, and the results page lists every one. Matching is the site's (Greek accents and final sigma folded, every
+// word of the query held by the name, the line or the extra words), in the document's order: brands, then
+// collections, then products, each in the catalogue's order.
 import { describe, expect, it } from "vitest";
 import { searchDocument, type SearchEntry } from "@/lib/search/document";
 import { findAll, prepareSearch, searchAnswer } from "@/lib/search/match";
@@ -44,8 +44,8 @@ describe("finding", () => {
   });
 });
 
-// BR-03 (wave 8; the owner's answer): everyday Greek. Word forms, look-alike letters, the wrong keyboard and the owner's
-// short list of synonyms, on a document of made-up entries written as the records write theirs.
+// Everyday Greek, which visitors type: word forms, look-alike letters, the wrong keyboard and the owner's short list of
+// synonyms, on a document of made-up entries written as the records write theirs.
 describe("everyday Greek", () => {
   const document = searchDocument(
     [

@@ -1,8 +1,8 @@
-// Wave 9 (the owner's answer of 2026-11-23, «Yes: the finish names the makers print, and each product's category»): a
-// product is also found by the names of the finishes its record documents and by its category's label. Those words join
-// the entry's extra words (found, never shown), each word once, none the entry already holds as the search compares words,
-// so that a tap whose forty finishes share «PVD», «Brushed» and «Matt» carries each of them once; and the answers are the
-// same as with every name written out, since the search asks only whether a word of the query is part of a word of the entry.
+// lib/search/words.ts: a product is also found by the names of the finishes its record documents and by its
+// category's label, as the owner asked. Those words join the entry's extra words (found, never shown), each word once,
+// none the entry already holds as the search compares words, so that a tap whose forty finishes share «PVD»,
+// «Brushed» and «Matt» carries each of them once; and the answers are the same as with every name written out, since
+// the search asks only whether a word of the query is part of a word of the entry.
 import { describe, expect, it } from "vitest";
 import { searchDocument, type SearchEntry } from "@/lib/search/document";
 import { findAll, prepareSearch } from "@/lib/search/match";
