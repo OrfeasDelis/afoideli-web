@@ -52,8 +52,8 @@ function technicalKeys(ctx: Context): readonly string[] {
 export function unmappedFields(ctx: Context): readonly string[] {
   const raw = ctx.collected as unknown as Readonly<Record<string, unknown>>;
   const collection = ctx.collected.collection as unknown as Readonly<Record<string, unknown>>;
-  // Round 17, wave 6: the colour charts, when the sidecar maps them (charts.ts), and the options' printed headings, which
-  // their English captions transcribe.
+  // The colour charts, when the sidecar maps them (charts.ts), and the options' printed headings, which their English
+  // captions transcribe.
   const charts = ctx.site.charts.length > 0;
   const option = ["name", "codes", "swatch", "sourceUrl", ...(ctx.site.coloursBySurface ? [] : ["code"]), ...(charts ? ["group"] : [])];
   const decor = [...DECOR, ...(ctx.site.decorProducts === undefined ? [] : [ctx.site.decorProducts.by])];

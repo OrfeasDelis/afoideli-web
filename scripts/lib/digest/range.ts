@@ -2,7 +2,7 @@
 // sidecar names as the options), its surfaces, one size row per surface with the printed size, thickness and the code of
 // each option, the material images the sidecar proves, the thicknesses, the uses and the decors stated as printed.
 // Nothing is combined that the source does not print: a size row holds only the codes its table prints.
-// Round 17: colours printed per surface («White Matt», «White Glossy») become one colour in two surfaces, read through the
+// Colours printed per surface («White Matt», «White Glossy») become one colour in two surfaces, read through the
 // surfaces' codeKeys; every image collected.json ties to an option is shown only with the sidecar's proof (optionImages),
 // and one it leaves without proof is named in `untied`; a surface only decors print needs no entry of the record.
 import type { z } from "zod";
@@ -22,7 +22,7 @@ type FormatRow = SiteCollection["formats"][string][number];
 type Row = Collected["collection"]["sizes"][number];
 type SidecarSurface = Context["site"]["surfaces"][number];
 
-/** The key of `formats` and `material` when the record has no surfaces (SITE_PLAN.md 2.4). */
+/** The key of `formats` and `material` when the record has no surfaces. */
 const NO_SURFACE = "_";
 
 export type OptionsMode = "colours" | "surfaces" | "finishes";
@@ -104,8 +104,8 @@ function printedOptions(ctx: Context, mode: OptionsMode): readonly PrintedOption
 }
 
 /**
- * A thickness as printed: "8 mm" is 8 and "8,5 mm" is 8.5, as every record so far stores it; one printed in another unit
- * or order («10 cm», «mm. 15 (nobile 4 mm.)*», wave 5) is kept as the printed text, never converted. A value that names
+ * A thickness as printed: "8 mm" is 8 and "8,5 mm" is 8.5, as the records store it; one printed in another unit or
+ * order («10 cm», «mm. 15 (nobile 4 mm.)*») is kept as the printed text, never converted. A value that names
  * no unit (mm or cm) stops the digest: the page could not say what it measures.
  */
 export function printedThickness(ctx: Context, field: string, printed: string): number | string {
@@ -216,14 +216,13 @@ function rowsOf(rc: RowContext, row: Row, index: number): readonly (readonly [st
     // A row whose every printed code is withheld is not shown at all.
     const printed = options.some((option) => row.codes[template.replace("{colour}", option)] !== undefined);
     if (printed && Object.keys(codes).length === 0) dropped.add(name);
-    // The printed real size; its Greek is the sidecar glossary's where the glossary gives the whole printed text (round 17,
-    // wave 6: Emisferi's «… with a tolerance of 5 mm (artisanal product)», which its product's facts already give in Greek).
+    // The printed real size; its Greek is the sidecar glossary's where the glossary gives the whole printed text
+    // (Emisferi's «… with a tolerance of 5 mm (artisanal product)», which its product's facts already give in Greek).
     const note = row.realSize == null ? {} : { note: typeset({ el: `Πραγματικό μέγεθος ${ctx.site.glossary[row.realSize] ?? row.realSize}`, en: `Real size ${row.realSize}` }) };
-    // A row's label is a badge of the format legend (SITE_PLAN.md 2.8, rule 3); the maker's name for the format is none,
-    // so it leads the size as printed («DOGHE TOSCANE 190: width 190 mm. – length 1.900 mm**»), and the size's English
-    // words read in Greek on Greek pages where the sidecar opts in (round 17, wave 6: sizeWords, size-words.ts; the Greek
-    // is the site's one word list's, words.ts).
-    // Round 17, wave 8 (CN-20): a figure and the unit printed after it stay on one line.
+    // A row's label is a badge of the format legend (integrity rule 3); the maker's name for the format is none, so it
+    // leads the size as printed («DOGHE TOSCANE 190: width 190 mm. – length 1.900 mm**»), and the size's English words
+    // read in Greek on Greek pages where the sidecar opts in (sizeWords, size-words.ts; the Greek is the site's one word
+    // list's, words.ts). A figure and the unit printed after it stay on one line.
     const format = typesetText(formatText(ctx, row, field));
     return [surface?.id ?? NO_SURFACE, { format, thickness, codes, ...note }] as const;
   });
@@ -240,10 +239,10 @@ function printedOnlyOnWithheld(ctx: Context, surface: string): boolean {
 }
 
 /**
- * The one thickness the record states where the sidecar names it (round 17, wave 6: `thickness.use`), as stored: one of
- * the forms the size rows print, which differ only by the format legend's marks; null where the sidecar names none, and the
- * record states each printed thickness once. A form no row prints, a thickness printed one way, or forms that differ by
- * more than a mark stop the digest.
+ * The one thickness the record states where the sidecar names it (`thickness.use`), as stored: one of the forms the
+ * size rows print, which differ only by the format legend's marks; null where the sidecar names none, and the record
+ * states each printed thickness once. A form no row prints, a thickness printed one way, or forms that differ by more
+ * than a mark stop the digest.
  */
 function statedThickness(ctx: Context): number | string | null {
   const chosen = ctx.site.thickness;
@@ -258,7 +257,10 @@ function statedThickness(ctx: Context): number | string | null {
   return printedThickness(ctx, "thickness.use", chosen.use);
 }
 
-/** A printed option's or finish's name as the record shows it: with the sidecar's Greek where it lists the name (optionNames, CN-13). */
+/**
+ * A printed option's or finish's name as the record shows it: with the sidecar's Greek where it lists the name
+ * (optionNames).
+ */
 export function optionName(ctx: Context, printed: string): string | Words {
   const greek = ctx.site.optionNames?.[printed];
   return greek === undefined ? printed : { el: greek, en: printed };
@@ -310,7 +312,7 @@ export function mapRange(ctx: Context): RangeParts {
   }, {});
   const swatches = names.map((name) => provedImage(ctx, name));
   const jobs = unique([...swatches.flatMap((image) => (image === null ? [] : [image])), ...materials.map((entry) => entry.image)]).map((image) => pictureJob(ctx, image));
-  // Round 17, wave 6: one thickness printed with and without a legend mark is stated once, in the form the sidecar names.
+  // One thickness printed with and without a legend mark is stated once, in the form the sidecar names.
   const stated = statedThickness(ctx);
   const thicknesses = (list: readonly (number | string | null)[]): (number | string)[] => {
     const printedOnce = [...unique(list.filter((value): value is number | string => value !== null))];
@@ -364,7 +366,7 @@ const plural = (count: number, one: Words, other: Words): Words => (count === 1 
  * Greek on the Greek side where the sidecar opts in (sizeWords), as its rows show them.
  */
 export function sizeFact(ctx: Context): readonly SiteCollection["keyFacts"][number][] {
-  // Round 17, wave 6: a record whose sizes tab lists its named formats may state no sizes key fact (sizeFact: false).
+  // A record whose sizes tab lists its named formats may state no sizes key fact (sizeFact: false).
   if (!ctx.site.sizeFact) {
     if (ctx.collected.collection.sizes.length === 0) refuse(ctx.files.site, "sizeFact", "collected.json prints no size row; leave sizeFact out");
     return [];

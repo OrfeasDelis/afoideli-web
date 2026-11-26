@@ -1,10 +1,10 @@
 // npm run verify's pages (checks 1 and 2): the production build started on a free port of this machine, and every page
 // reached from the seeds (the home pages and every record page) through the links the pages name, asked for as a
-// browser asks for them. Pages are rendered per request, so the build holds none of them as files any more. The server
-// runs with the site password and the agent API off, whatever .env.local says, and is stopped when the crawl ends.
-// Wave 8 (CD-08): each page keeps only what the checks read of it, never its HTML (at ten times the catalogue the pages'
-// HTML outgrew the machine's memory and the run was killed), and the server leaves with verify however verify ends: a
-// verify killed from outside had left its `next start` running.
+// browser asks for them. Pages are rendered per request, so the build holds none of them as files. The server runs with
+// the site password and the agent API off, whatever .env.local says, and is stopped when the crawl ends. Each page keeps
+// only what the checks read of it, never its HTML: at ten times the catalogue the pages' HTML would outgrow the machine's
+// memory (measured: a run that kept it reached 5.6 GB and was killed). The server leaves with verify however verify ends,
+// so a verify killed from outside leaves no `next start` running.
 import { execFileSync, spawn } from "node:child_process";
 import type { ChildProcess } from "node:child_process";
 import { createServer } from "node:net";
@@ -27,7 +27,7 @@ export interface Crawl<Page> {
   readonly pages: ReadonlyMap<string, Page>;
   /** Each path that answered otherwise, with its status (0: no answer). */
   readonly failures: ReadonlyMap<string, number>;
-  /** Each path that answered a permanent redirect (301, 308) to a page of the site, with the path it leads to (round 17). */
+  /** Each path that answered a permanent redirect (301, 308) to a page of the site, with the path it leads to. */
   readonly redirects: ReadonlyMap<string, string>;
   readonly truncated: boolean;
 }

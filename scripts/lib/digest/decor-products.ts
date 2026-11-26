@@ -1,4 +1,4 @@
-// Decors printed with codes (round 17): each is a product of the collection, as the site's model has it (a decor has a
+// Decors printed with codes: each is a product of the collection, as the site's model has it (a decor has a
 // page of its own; a colour of it never does). The decor rows are grouped by the key the sidecar names (`by`, a family such
 // as Groove or Step); each group is one product record. Each row is one finish of it: the collection's colour whose name
 // the row prints, grouped by surface when the family prints more than one, coded as printed in the one size row of its
@@ -44,7 +44,7 @@ function readRow(ctx: Context, by: string, colours: readonly string[], decor: Co
 
 /**
  * The colour a row's name prints: one of the collection's, or two or three of them printed together, joined by a hyphen
- * («Amaranto-Rosato», «Cotone-Rosato-Mattone»), which is one finish with the row's one code, named as printed (round 17,
+ * («Amaranto-Rosato», «Cotone-Rosato-Mattone»), which is one finish with the row's one code, named as printed (as
  * SensiTerre's multi-colour decors). Colours the name prints apart are refused.
  */
 function printedColours(ctx: Context, field: string, name: string, colours: readonly string[]): string {

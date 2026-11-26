@@ -1,10 +1,10 @@
-// Printed text set in sentence case (round 17, wave 6; the owner's answer of 22 November on Zebis Smile: «Set them in
-// sentence case with accents; codes and model names stay as printed»). A maker that prints a description or a type line in
-// capitals gets it shown in sentence case; the sidecar holds the transcription, so that a redigest keeps it, and
-// collected.json keeps the printed capitals. A transcription is checked against the printed text: the same letters and
-// digits in the same order, case, accents and punctuation aside, with a Latin capital typed inside a Greek word («ME», the
-// «O» of «ΑΠO») read as the Greek letter it looks like; and every printed code, a run of letters and digits with a digit in
-// it («Μ3800», «12mm», «046»), kept whole as printed. Nothing is reworded, added or dropped. Pure.
+// Printed text set in sentence case, by the owner's decision with accents, and with codes and model names as printed. A
+// maker that prints a description or a type line in capitals gets it shown in sentence case; the sidecar holds the
+// transcription, so that a redigest keeps it, and collected.json keeps the printed capitals. A transcription is checked
+// against the printed text: the same letters and digits in the same order, case, accents and punctuation aside, with a
+// Latin capital typed inside a Greek word («ME», the «O» of «ΑΠO») read as the Greek letter it looks like; and every
+// printed code, a run of letters and digits with a digit in it («Μ3800», «12mm», «046»), kept whole as printed. Nothing
+// is reworded, added or dropped. Pure.
 import type { Words } from "./text.ts";
 
 /** The Latin capitals that look like Greek ones, by the Greek capital they look like. */

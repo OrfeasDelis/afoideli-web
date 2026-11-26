@@ -1,6 +1,6 @@
-// The checks on the sidecar's hand-written words (CLAUDE.md 4): an introduction of two sentences at most, no prestige
-// wording, and no measure the collected file does not print. Copy keeps the site's typography: a non-breaking space
-// between a number and its unit.
+// The checks on the sidecar's hand-written words, as the content rules ask: an introduction of two sentences at most,
+// no prestige wording, and no measure the collected file does not print. Copy keeps the site's typography: a
+// non-breaking space between a number and its unit.
 import { joinUnits } from "../../../lib/format.ts";
 import type { Context } from "./context.ts";
 import { refuse } from "./schemas.ts";
@@ -12,8 +12,8 @@ export function escapeRegExp(text: string): string {
 
 /**
  * A non-breaking space between a number and its unit, nowhere else; every character the reader sees stays as it was. The
- * site's one definition, lib/format.ts's joinUnits (CN-20's units, moved there in round 17, wave 9), which the content
- * layer also draws every record's values with, so that a record digested and a record kept by hand read alike.
+ * site's one definition, lib/format.ts's joinUnits, which the content layer also draws every record's values with, so
+ * that a record digested and a record kept by hand read alike.
  */
 export const nbsp: (text: string) => string = joinUnits;
 
@@ -25,7 +25,7 @@ export interface Words {
 const PRESTIGE = /\b(premium|luxury|luxurious|exclusive|exclusivity)\b|(πολυτελ\p{L}*|αποκλειστικ\p{L}*)/iu;
 const MEASURE = /\d+(?:[.,]\d+)?(?:\s?[x×]\s?\d+(?:[.,]\d+)?)*\s?(?:cm|mm)(?![\p{L}])/giu;
 const SENTENCE_END = /[.!?](?=\s|$)/g;
-/** The most sentences an introduction has (CLAUDE.md 3, Type: type-body-lg is two sentences at most). */
+/** The most sentences an introduction has: the design rules set it in type-body-lg, two sentences at most. */
 const INTRO_SENTENCES = 2;
 
 /** A measure as the checks compare it: no spaces, × as x, lower case. */
@@ -96,7 +96,7 @@ export function checkIntro(ctx: Context, field: string, copy: Words, printed: st
   checkCopy(ctx, field, copy, printed);
 }
 
-/** A printed text, in one string or in both languages, with a non-breaking space between each figure and its unit (CN-20). */
+/** A printed text, in one string or in both languages, with a non-breaking space between each figure and its unit. */
 export function typesetText<T extends string | Words>(value: T): T {
   return (typeof value === "string" ? nbsp(value) : { el: nbsp(value.el), en: nbsp(value.en) }) as T;
 }

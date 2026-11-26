@@ -1,5 +1,4 @@
-// Names the digest derives from printed ones: a slug, a collection's short name, a lowered first letter. Pure. (Round 17,
-// wave 8: here since the old importer that first held them, scripts/import-scraped.ts, was deleted; same behaviour.)
+// Names the digest derives from printed ones: a slug, a collection's short name, a lowered first letter. Pure.
 
 /** A slug: lower-case letters and digits, every other run of characters a hyphen, none at either end. */
 export function slugify(text: string): string {

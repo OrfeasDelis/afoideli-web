@@ -1,16 +1,15 @@
-// The site's one list of the words the makers print in English or Italian inside the values a page shows, with their Greek
-// (round 17: the owner's answers of 22 November, «Add Greek for the words; figures and names stay as printed», for
-// technical values and headings and for sizes; wave 8, RD-16: one list and one function, where wave 6 kept a list in code
-// for the tables and one in each sidecar for the sizes). Each entry is a word or a phrase in every form a source prints
-// it, its Greek, and where it is printed (the proof of its meaning, for the owner's review). A form is replaced only where
-// it stands as a whole word (no letter or digit touching it), in the capitals it is printed in, and every other character
-// is kept, so figures, units, classes, codes, norms, names and punctuation stay as printed; the English page shows the
-// printed text. A word whose meaning a source does not make certain is not listed, and stays as printed: Mutina's «Sp»,
-// the abbreviation «min», the pendulum's «slider 96». The technical tables apply it to every heading and value the
-// sidecar's glossary does not give whole (technical.ts); the sizes, where a sidecar opts in (sizeWords, size-words.ts);
-// a key fact written as printed, a product's spec and a configurations column, where the sidecar marks it `words: true`
-// (round 17, waves 8 and 9). A form is added to the list only with its proof, and a phrase is listed whole where its words
-// alone would reach the tables of other records.
+// The site's one list of the words the makers print in English or Italian inside the values a page shows, with their
+// Greek: by the owner's decision such words read in Greek on Greek pages, figures and names as printed, in technical
+// values and headings and in sizes, and one list serves them all, so that a word reads the same in every record. Each
+// entry is a word or a phrase in every form a source prints it, its Greek, and where it is printed (the proof of its
+// meaning, for the owner's review). A form is replaced only where it stands as a whole word (no letter or digit
+// touching it), in the capitals it is printed in, and every other character is kept, so figures, units, classes, codes,
+// norms, names and punctuation stay as printed; the English page shows the printed text. A word whose meaning a source
+// does not make certain is not listed, and stays as printed: Mutina's «Sp», the abbreviation «min», the pendulum's
+// «slider 96». The technical tables apply it to every heading and value the sidecar's glossary does not give whole
+// (technical.ts); the sizes, where a sidecar opts in (sizeWords, size-words.ts); a key fact written as printed, a
+// product's spec and a configurations column, where the sidecar marks it `words: true`. A form is added to the list
+// only with its proof, and a phrase is listed whole where its words alone would reach the tables of other records.
 import { escapeRegExp } from "./text.ts";
 
 export interface SiteWord {
@@ -271,9 +270,8 @@ export function wordPairs(forms: readonly string[]): string | null {
 }
 
 /**
- * The record's unknown sentence when a part of it other than its technical table gives printed words their Greek (round
- * 17, wave 8): `what` names the part and its verb («the key facts give», «the configurations table gives», «its facts
- * give»).
+ * The record's unknown sentence when a part of it other than its technical table gives printed words their Greek:
+ * `what` names the part and its verb («the key facts give», «the configurations table gives», «its facts give»).
  */
 export function wordsNote(what: string, forms: readonly string[]): readonly string[] {
   const listed = wordPairs(forms);

@@ -1,11 +1,11 @@
-// One file for one picture (RD-14, round 17 wave 8). The digest plans each picture under its own file's name, in the
-// folder of the record that shows it; a photograph that the collection and a product both show, or that two collected
-// files hold byte for byte (the maker's same swatch under two finishes, one room photograph under five products), would
-// be written once for each. Here the shell's digest of each collected file's bytes groups the planned pictures: a group
-// is written once, and every record names that one file. Its folder is the one folder the group's pictures share, else
-// the collection's; its name, the name of the group's picture already in that folder, else the first in path order. The
-// records change only in the paths they name, and each picture keeps the size it had, so the pages show the same
-// pictures. Pictures are shared within one collection only: a digest writes no folder of another collection's. Pure.
+// One file for one picture. The digest plans each picture under its own file's name, in the folder of the record that
+// shows it; a photograph that the collection and a product both show, or that two collected files hold byte for byte
+// (the maker's same swatch under two finishes, one room photograph under five products), would be written once for
+// each. Here the shell's digest of each collected file's bytes groups the planned pictures: a group is written once,
+// and every record names that one file. Its folder is the one folder the group's pictures share, else the collection's;
+// its name, the name of the group's picture already in that folder, else the first in path order. The records change
+// only in the paths they name, and each picture keeps the size it had, so the pages show the same pictures. Pictures
+// are shared within one collection only: a digest writes no folder of another collection's. Pure.
 import type { Digest } from "./digest.ts";
 import type { PictureJob } from "./media.ts";
 import { collectionShort } from "./names.ts";

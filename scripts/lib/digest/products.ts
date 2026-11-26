@@ -1,7 +1,7 @@
 // A product family's products (taps, sanitary ware, radiators…): each collected product becomes its own product record of
 // the collection, named and coded as printed. Its type, description and file titles are printed English, so each takes its
-// Greek from the sidecar's glossary, and the digest stops on one it has none for. Round 17: each printed label of its specs
-// lands on a field of its family (scraping/schemas/categories.json, through the sidecar's products.specs), shown under the
+// Greek from the sidecar's glossary, and the digest stops on one it has none for. Each printed label of its specs lands
+// on a field of its family (scraping/schemas/categories.json, through the sidecar's products.specs), shown under the
 // field's label or the sidecar's, in the family's order, or is left out with the reason; a value keeps its printed form
 // unless the glossary gives its Greek exactly. The sidecar may shorten a type line to the part the source prints, select
 // whole sentences of the description as the summary, choose the slug and the card, and leave labels out per product, or a
@@ -27,12 +27,15 @@ type Download = SiteProduct["downloads"][number];
 type Source = SiteProduct["sources"][number];
 type KeyFact = SiteProduct["keyFacts"][number];
 
-/** The record's `unknown` sentence for a product whose maker prints no description: it has no summary line (S-03). */
+/**
+ * The record's `unknown` sentence for a product whose maker prints no description: by the owner's decision it has no
+ * summary line.
+ */
 export const NO_DESCRIPTION = "The maker prints no description of this product, so it has no summary line (S-03).";
 const CODE = { el: "Κωδικός", en: "Code" } as const;
 const REVIEW =
   "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review.";
-/** The same for a product whose description the source prints in Greek (round 17, wave 6: Zebis): only the rest is translated. */
+/** The same for a product whose description the source prints in Greek (Zebis, for one): only the rest is translated. */
 const REVIEW_GREEK_DESCRIPTION =
   "The source prints this record's description in Greek; the Greek of its type, labels and values translates the printed English (data/site.json) and awaits the owner's review.";
 
@@ -64,8 +67,8 @@ function valueOf(ctx: Context, value: string): KeyFact["value"] {
 }
 
 /**
- * A printed value whose label the sidecar marks `words: true` (round 17, wave 8): the glossary's Greek when it has the
- * whole value, else the site's word list's Greek for the words it prints; and the forms translated, for the unknown.
+ * A printed value whose label the sidecar marks `words: true`: the glossary's Greek when it has the whole value, else
+ * the site's word list's Greek for the words it prints; and the forms translated, for the unknown.
  */
 function wordedValueOf(ctx: Context, value: string): { readonly value: KeyFact["value"]; readonly words: readonly string[] } {
   if (ctx.site.glossary[value] !== undefined) return { value: valueOf(ctx, value), words: [] };
@@ -120,7 +123,7 @@ function specFacts(ctx: Context, product: CollectedProductEntry, index: number, 
 
 type CardFact = NonNullable<SiteProduct["cardFacts"]>[number];
 
-/** A key fact as a card states it (round 17, wave 6): «label: value», in each language. */
+/** A key fact as a card states it: «label: value», in each language. */
 function cardFact({ label, value }: KeyFact): CardFact {
   const words = value === null ? { el: "", en: "" } : typeof value === "string" ? { el: value, en: value } : value;
   return { el: `${label.el}: ${words.el}`, en: `${label.en}: ${words.en}` };
@@ -134,7 +137,7 @@ function cardFactsOf(ctx: Context, keyed: readonly KeyedFact[]): readonly CardFa
 
 /**
  * Each field products.cardFacts names is a field of the family that some product states, and not alike on every product
- * that states it: a fact every product shares tells none apart (round 17, wave 6).
+ * that states it: a fact every product shares tells none apart.
  */
 function checkCardFacts(ctx: Context, keyed: readonly (readonly KeyedFact[])[]): void {
   const family: readonly FamilyField[] = ctx.input.families[ctx.site.category] ?? [];
@@ -155,7 +158,7 @@ function documentTitle(ctx: Context, collected: string): string {
   return shown;
 }
 
-/** Whether the product prints its description in Greek (wave 5: Zebis), its English elsewhere. */
+/** Whether the product prints its description in Greek (Zebis, for one), its English elsewhere. */
 function printsGreek(product: CollectedProductEntry): boolean {
   return product.description != null && (product as Readonly<Record<string, unknown>>).descriptionLang === "el";
 }
@@ -194,7 +197,10 @@ function summaryOf(ctx: Context, product: CollectedProductEntry, index: number, 
   return typeset({ el, en: description });
 }
 
-/** A transcription in sentence case (round 17, wave 6), checked in each language against the words it transcribes; the digest stops on one that differs. */
+/**
+ * A transcription in sentence case, checked in each language against the words it transcribes; the digest stops on one
+ * that differs.
+ */
 function checkCased(ctx: Context, field: string, printed: Words, cased: Words): void {
   for (const lang of ["el", "en"] as const) {
     const problem = sentenceCaseProblem(printed[lang], cased[lang]);
@@ -222,8 +228,8 @@ function typeLineOf(ctx: Context, typeEn: string): Shown<Words> {
 const wholeCode = (code: string): RegExp => new RegExp(`(?<![\\p{L}\\p{N}])${escapeRegExp(code)}(?![\\p{L}\\p{N}])`, "gu");
 
 /**
- * The printed text less the codes the sidecar withholds (round 17, wave 8, CN-08): each must be printed in one language at
- * least, and the sentence case may show none of them; what the transcription is then checked against.
+ * The printed text less the codes the sidecar withholds while the maker's sources disagree: each must be printed in one
+ * language at least, and the sentence case may show none of them; what the transcription is then checked against.
  */
 function lessWithheld(ctx: Context, item: ItemMatch, printed: Words, cased: Words): Words {
   const withheld = item.item?.withheldCodes ?? [];
@@ -260,7 +266,7 @@ function transcriptionNotes(type: Shown<Words>, summary: Shown<SiteProduct["summ
   return [transcriptionNote(type.cased, summary.cased), lookAlikeNote(once)].filter((line): line is string => line !== null);
 }
 
-/** The words of the printed English that name each use (S-04): a use the sidecar lists must be one its type line names. */
+/** The words of the printed English that name each use: a use the sidecar lists must be one its type line names. */
 const USE_WORDS: Readonly<Record<ProductUse, RegExp>> = {
   basin: /basin/iu,
   bidet: /bidet/iu,
@@ -297,7 +303,7 @@ function usesOf(ctx: Context, product: CollectedProductEntry, item: ItemMatch): 
 
 type Confirmation = Extract<NonNullable<ProductItemSidecar["code"]>, { confirmed: unknown }>["confirmed"];
 
-/** A code the owner confirmed against one of the product's printed files (S-05): the code, and the source that cites it. */
+/** A code the owner confirmed against one of the product's printed files: the code, and the source that cites it. */
 function confirmedCode(ctx: Context, product: CollectedProductEntry, key: string, confirmed: Confirmation): { readonly code: string; readonly source: Source } {
   const files = product.documents.flatMap((document) => (document.file == null ? [] : [document.file]));
   const sheet = product.documents.find((document) => document.file === confirmed.document);
@@ -321,8 +327,8 @@ function productSlug(ctx: Context, product: CollectedProductEntry): string {
 }
 
 /**
- * The pictures the sidecar keeps off a product (round 17, wave 5): each one collected.json gives the product, seen not to
- * show it. The digest stops on one the product does not have.
+ * The pictures the sidecar keeps off a product: each one collected.json gives the product, seen not to show it. The
+ * digest stops on one the product does not have.
  */
 function untiedPictures(ctx: Context, product: CollectedProductEntry, item: ItemMatch): ReadonlySet<string> {
   const entries = item.item?.untied ?? [];
@@ -342,7 +348,7 @@ const wordsOf = (text: string): readonly string[] => text.toLowerCase().split(/[
 
 type GalleryImage = SiteProduct["gallery"][number];
 
-/** Each picture the sidecar captions is one the product shows (round 17, wave 8); the digest stops on any other. */
+/** Each picture the sidecar captions is one the product shows; the digest stops on any other. */
 function checkCaptioned(ctx: Context, item: ItemMatch, shown: CollectedProductEntry["images"]): void {
   for (const file of Object.keys(item.item?.captions ?? {})) {
     if (!shown.some((image) => image.file === file)) refuse(ctx.files.site, `products.items["${item.key}"].captions["${file}"]`, `"${file}" is not a picture this product shows`);
@@ -350,8 +356,8 @@ function checkCaptioned(ctx: Context, item: ItemMatch, shown: CollectedProductEn
 }
 
 /**
- * Round 17, wave 8 (the owner's answer on Flaminia App's seats: room photographs in a seat's own gallery, «captioned by
- * role»): the caption the sidecar gives a picture, «role: name» for each product it shows, joined by « · », in each
+ * The caption the sidecar gives a picture (by the owner's decision, room photographs in a product's own gallery, as
+ * Flaminia App's seats have, are captioned by role): «role: name» for each product it shows, joined by « · », in each
  * language; none where it gives none. Each product is one of collected.json, named as printed, whose printed code the
  * picture's file name prints; each role's English is words of that product's printed type line, and no role is worded as
  * prestige. The digest stops on any other.
@@ -376,8 +382,8 @@ function captionOf(ctx: Context, item: ItemMatch, file: string): Pick<GalleryIma
 }
 
 /**
- * Whether the sidecar says the product's finishes are its own (round 17, wave 5), so that none takes the picture of a
- * collection option of the same name; the digest stops where no finish shares such a name, so the word never outlives its need.
+ * Whether the sidecar says the product's finishes are its own, so that none takes the picture of a collection option of
+ * the same name; the digest stops where no finish shares such a name, so the word never outlives its need.
  */
 function hasOwnFinishes(ctx: Context, product: CollectedProductEntry, item: ItemMatch): boolean {
   if (item.item?.ownFinishes === undefined) return false;
@@ -388,7 +394,7 @@ function hasOwnFinishes(ctx: Context, product: CollectedProductEntry, item: Item
 }
 
 /**
- * The finishes whose own picture is a sample of their material (round 17, wave 6: products.finishSamples, Inda Testadura),
+ * The finishes whose own picture is a sample of their material (products.finishSamples; Inda's Testadura, for one),
  * each with that picture's file, which becomes its swatch; none unless the sidecar says so. Each picture is one collected.json
  * marks as a swatch: the digest stops on any other.
  */
@@ -405,7 +411,7 @@ function finishSamples(ctx: Context, item: ItemMatch, shown: CollectedProductEnt
   );
 }
 
-/** The products a source says go with this one (round 17, wave 4: TERRE's shelves, rails and thermostats), by their address. */
+/** The products a source says go with this one (TERRE's shelves, rails and thermostats, for one), by their address. */
 function relatedOf(ctx: Context, item: ItemMatch): SiteProduct["related"] {
   const listed = item.item?.related ?? [];
   if (listed.length === 0) return undefined;
@@ -554,7 +560,7 @@ export function mapProducts(ctx: Context, sources: readonly Source[]): ProductPa
   const types = new Set(products.map((product) => product.type));
   const strayType = Object.keys(ctx.site.products.uses).find((type) => !types.has(type));
   if (strayType !== undefined) refuse(ctx.files.site, `products.uses["${strayType}"]`, `no product of collected.json prints the type "${strayType}"`);
-  // Round 17, wave 6: a type line set in sentence case is one a product shows (its printed line, or the part its item keeps).
+  // A type line set in sentence case is one a product shows (its printed line, or the part its item keeps).
   const shownTypes = new Set(products.map((product) => itemOf(ctx, product).item?.type ?? product.type));
   const strayLine = Object.keys(ctx.site.products.typeLines).find((type) => !shownTypes.has(type));
   if (strayLine !== undefined) refuse(ctx.files.site, `products.typeLines["${strayLine}"]`, `no product of collected.json prints the type "${strayLine}"`);

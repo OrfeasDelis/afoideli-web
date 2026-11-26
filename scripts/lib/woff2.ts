@@ -1,5 +1,5 @@
-// Reads the tables of a WOFF2 font with Node built-ins only, so the design-system
-// sync can confirm Greek coverage and tabular figures before any dependency exists.
+// Reads the tables of a WOFF2 font with Node built-ins only, so that the design package's sync (scripts/ds-sync.ts) can
+// confirm Greek coverage and tabular figures with Node alone, no font library.
 // Spec: https://www.w3.org/TR/WOFF2/ (table directory, UIntBase128, one brotli stream).
 import { brotliDecompressSync } from "node:zlib";
 

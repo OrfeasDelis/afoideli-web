@@ -1,11 +1,10 @@
-// Colour charts a maker prints as pictures (round 17, wave 6: Zebis Smile's «Χρωματολόγιο»; the owner's answer of 22
-// November, «Show them as a captioned row of pictures»). collected.json lists each chart (`collection.materialCharts`): its
-// picture, one of the collection's images, and what the Records track read from it, the headings and the codes it prints.
-// The sidecar gives every chart its id, its alt text and its caption: the printed headings in sentence case, the Greek the
-// chart's own and the English the headings the collected options print over the chart's codes (their `group`), each checked
-// letter for letter (sentence-case.ts). Every code a chart prints is an option of the record, on one chart only, and the
-// option names its chart. The charts stand in the order of the options they print, so that the row reads as the options'
-// list does. A sidecar that maps no chart leaves the record as it was. Pure.
+// Colour charts a maker prints as pictures (as Zebis Smile's «Χρωματολόγιο»). collected.json lists each chart
+// (`collection.materialCharts`): its picture, one of the collection's images, and what was read from it, the headings
+// and the codes it prints. The sidecar gives every chart its id, its alt text and its caption: the printed headings in
+// sentence case, the Greek the chart's own and the English the headings the collected options print over the chart's
+// codes (their `group`), each checked letter for letter (sentence-case.ts). Every code a chart prints is an option of
+// the record, on one chart only, and the option names its chart. The charts stand in the order of the options they
+// print, so that they read as the options' list does. A sidecar that maps no chart leaves the record as it was. Pure.
 import type { z } from "zod";
 import type { CollectionSchema } from "../../../lib/content/schemas/records.ts";
 import { fitInside } from "./measure.ts";

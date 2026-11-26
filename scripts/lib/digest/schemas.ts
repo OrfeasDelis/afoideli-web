@@ -75,8 +75,8 @@ const CollectedApplication = z.union([
   z.looseObject({ text: NonEmpty, sourceUrl: Reference }),
 ]);
 /**
- * A colour chart the maker prints as a picture (round 17, wave 6: Zebis's «Χρωματολόγιο»): its file, one of the collection's
- * images, and what the Records track read from the picture, as printed: its headings, line by line, and the codes it prints.
+ * A colour chart the maker prints as a picture (as Zebis's «Χρωματολόγιο»): its file, one of the collection's images, and
+ * what was read from the picture, as printed: its headings, line by line, and the codes it prints.
  */
 const CollectedChart = z.looseObject({
   name: NonEmpty,
@@ -87,7 +87,7 @@ const CollectedProduct = z.looseObject({
   name: NonEmpty,
   code: Maybe,
   pageUrl: Reference,
-  /** The day its own page was read, when that is not the collection's (round 17, wave 6: a product added later). */
+  /** The day its own page was read, when that is not the collection's (a product added after the collection was read). */
   retrieved: z.iso.date({ error: "must be a date written YYYY-MM-DD" }).optional(),
   type: NonEmpty,
   description: Maybe,
@@ -149,7 +149,7 @@ const Picture = z.strictObject({
   caption: z.enum(["rows", "none"]).default("rows"),
   /**
    * What the picture shows, named as collected.json prints it («83.10 KOREN»), with the proof that ties the picture to it:
-   * the picture's caption, the same in both languages (round 17, wave 6).
+   * the picture's caption, the same in both languages.
    */
   shows: z.strictObject({ name: NonEmpty, proof: NonEmpty }).optional(),
 });
@@ -177,7 +177,7 @@ const TechnicalMap = z.strictObject({
   /**
    * Rows whose norm the source prints and no one has read into collected.json, by label (and which rows), with where it is
    * printed: the norm stays null, unknown. Every other row collected.json prints without a norm prints none, and holds ""
-   * (round 17, wave 6: Glam Luxe's sheets print ISO 10545-2, -4 and -6 beside three rows collected.json does not tie).
+   * (as Glam Luxe's sheets print ISO 10545-2, -4 and -6 beside three rows collected.json does not tie).
    */
   unreadNorms: z.array(z.strictObject({ label: NonEmpty, rows: RowMatch.optional(), note: NonEmpty })).default([]),
 });
@@ -196,11 +196,11 @@ const DecorProducts = z.strictObject({
 
 /**
  * A printed spec label's place: a field of the family (its label when not the field's), with `words: true` where its values
- * take the site's word list's Greek on Greek pages (round 17, wave 8: 4Design's mill spacing); or left out with the reason.
+ * take the site's word list's Greek on Greek pages (as 4Design's mill spacing); or left out with the reason.
  */
 const SpecTarget = z.union([z.strictObject({ key: NonEmpty, label: Copy.optional(), words: z.literal(true).optional() }), z.strictObject({ leaveOut: NonEmpty })]);
 
-/** The uses a printed type line names (S-04), each once. */
+/** The uses a printed type line names, each once. */
 const Uses = z
   .array(z.enum(PRODUCT_USES))
   .min(1, { error: "lists at least one use" })
@@ -209,16 +209,16 @@ const Uses = z
 /** What the sidecar says of one product, found by its printed code, else its name. */
 const ProductItem = z.strictObject({
   /**
-   * The name of each part of its combined finishes («Crystal clear / Chrome»: glass, handle; q-axis-names), in the parts'
-   * order, each a word its type line, description or spec labels print (English, with its Greek), and where the source says so.
+   * The name of each part of its combined finishes («Crystal clear / Chrome»: glass, handle), in the parts' order, each
+   * a word its type line, description or spec labels print (English, with its Greek), and where the source says so.
    */
   finishParts: z.strictObject({ names: z.array(Copy).min(1, { error: "names a part" }), proof: NonEmpty }).optional(),
   /** The alt text of a picture it shows, by file, written once the picture was seen (the generic line names only the product). */
   alts: z.record(z.string(), Copy).default({}),
   /**
-   * Round 17, wave 8 (the owner's answer on Flaminia App's seats: room photographs in a seat's own gallery, «captioned by
-   * role»): a picture's caption, by file, written once the picture was seen: the products it shows, each by its role in
-   * both languages and by its printed code, with the proof that ties the picture to them. Each code is a product of
+   * A picture's caption, by file, written once the picture was seen (by the owner's decision, room photographs in a
+   * product's own gallery, as Flaminia App's seats have, are captioned by role): the products it shows, each by its role
+   * in both languages and by its printed code, with the proof that ties the picture to them. Each code is a product of
    * collected.json that the picture's file name prints; each role's English is words of that product's printed type line.
    */
   captions: z
@@ -227,35 +227,35 @@ const ProductItem = z.strictObject({
   /** A finish tied to its own picture, with the proof (the picture's page names the finish). */
   finishImages: z.array(z.strictObject({ finish: NonEmpty, image: NonEmpty, proof: NonEmpty })).default([]),
   /**
-   * Pictures collected.json gives the product that, seen, do not show it (round 17, wave 5: Mutina's data gives «Noses
-   * Glossy» the file of «Nipples Glossy»): not shown and not written, each note in the product's unknown.
+   * Pictures collected.json gives the product that, seen, do not show it (Mutina's data gives «Noses Glossy» the file of
+   * «Nipples Glossy», for one): not shown and not written, each note in the product's unknown.
    */
   untied: z.array(z.strictObject({ image: NonEmpty, note: NonEmpty })).default([]),
   /**
-   * Why its finishes are its own, though named like options of the collection (round 17, wave 5: Body's terracotta «Chalk»
-   * beside the plain tiles' Chalk): no option's picture becomes the swatch of one of its finishes.
+   * Why its finishes are its own, though named like options of the collection (as Body's terracotta «Chalk» beside the
+   * plain tiles' Chalk): no option's picture becomes the swatch of one of its finishes.
    */
   ownFinishes: NonEmpty.optional(),
   /** Its image mode, when its pictures are not those of the collection's other products (a close room photograph: context). */
   imageMode: z.enum(IMAGE_MODES).optional(),
-  /** The products a source says go with it (round 17, wave 4), by printed code or name, with the source. */
+  /** The products a source says go with it, by printed code or name, with the source. */
   related: z.array(z.strictObject({ product: NonEmpty, proof: NonEmpty })).default([]),
-  /** The uses its printed type line names, when they differ from the list `products.uses` gives that line (S-04). */
+  /** The uses its printed type line names, when they differ from the list `products.uses` gives that line. */
   use: Uses.optional(),
   /** The printed type line to show, when the collected one carries more than the source prints: part of it. */
   type: NonEmpty.optional(),
   /** The summary: whole sentences of the printed description in English, and their Greek. */
   summary: Copy.optional(),
   /**
-   * Round 17, wave 6 (the owner's answer of 22 November: «Set them in sentence case with accents; codes and model names stay
-   * as printed»): its description, printed in capitals, set in sentence case in each language (sentence-case.ts checks it
-   * against the printed text); collected.json keeps the capitals.
+   * Its description, printed in capitals, set in sentence case in each language, by the owner's decision with accents
+   * and with codes and model names as printed (sentence-case.ts checks it against the printed text); collected.json keeps
+   * the capitals.
    */
   sentenceCase: Copy.optional(),
   /**
-   * Round 17, wave 8 (CN-08): printed codes its sentence case leaves out until a conflict between the maker's sources is
-   * settled (Zebis prints one lacquer code in Greek, another in English); each code must be printed in the description, the
-   * transcription must be the printed text less it, and the note goes to the product's unknown.
+   * Printed codes its sentence case leaves out until a conflict between the maker's sources is settled (Zebis prints
+   * one lacquer code in Greek, another in English); each code must be printed in the description, the transcription
+   * must be the printed text less it, and the note goes to the product's unknown.
    */
   withheldCodes: z.array(z.strictObject({ code: NonEmpty, note: NonEmpty })).default([]),
   /** The product's slug after the collection's, when its code would make a poor one. */
@@ -263,8 +263,8 @@ const ProductItem = z.strictObject({
   /** The photograph its card shows, one of its own. */
   card: NonEmpty.optional(),
   /**
-   * A printed code the collector read short or wrong: not shown, and the reason goes to the product's unknown; or a code
-   * the owner confirmed against the printed sheet (S-05): shown in place of the collected one, the sheet (one of the
+   * A printed code the collector read short or wrong: not shown, and the reason goes to the product's unknown; or a
+   * code the owner confirmed against the printed sheet: shown in place of the collected one, the sheet (one of the
    * product's printed files), its page and the confirmation's date cited in the record's sources.
    */
   code: z
@@ -309,7 +309,7 @@ export const SiteSidecarSchema = z.strictObject({
   optionsGroup: Copy.optional(),
   copy: z.strictObject({ summary: Copy, intro: Copy, source: NonEmpty, greek: z.enum(["translated", "printed"]) }),
   facts: z.array(Copy).default([]),
-  /** Key facts the facts cannot give; `words: true` gives a value written as printed the word list's Greek (round 17, wave 8). */
+  /** Key facts the facts cannot give; `words: true` gives a value written as printed the word list's Greek. */
   keyFacts: z.array(z.strictObject({ label: Copy, value: z.union([NonEmpty, Copy]), words: z.literal(true).optional() })).default([]),
   /** The Greek of a printed English string the record shows: a decor's surface, a product's type, a label. */
   glossary: z.record(z.string(), NonEmpty).default({}),
@@ -329,16 +329,16 @@ export const SiteSidecarSchema = z.strictObject({
   untied: z.array(z.strictObject({ image: NonEmpty, note: NonEmpty })).default([]),
   applications: z.array(z.strictObject({ from: NonEmpty, as: z.array(z.enum(APPLICATIONS)) })).default([]),
   formatGroups: z.array(z.enum(FORMAT_GROUPS)).default([]),
-  /** A caption's printed role ("FLOOR") and the system's role key it stands for ("floor"). */
+  /** A caption's printed role ("FLOOR") and the role key it stands for ("floor", a key of the ds.roles messages). */
   roles: z.record(z.string(), NonEmpty).default({}),
-  /** The hero is left out where the source prints no opening photograph (round 17, wave 6: Euval Matheria). */
+  /** The hero is left out where the source prints no opening photograph (as for Euval's Matheria). */
   media: z.strictObject({ card: Picture, hero: Picture.optional(), portraits: z.tuple([Picture, Picture]).optional(), wide: Picture.optional() }),
   downloads: z.array(z.strictObject({ document: NonEmpty, label: Copy })).default([]),
   technical: TechnicalMap.optional(),
   /**
    * The configurations collected.json prints (Street's sheet): the columns shown, by the row key holding each value, and
-   * whether every row has been read. A column marked `words: true` (round 17, wave 8: the owner's «Yes, the same rule» for
-   * Street's «prof.») gives its cells the site's word list's Greek on Greek pages, figures and codes as printed.
+   * whether every row has been read. A column marked `words: true` (as Street's «prof.») gives its cells the site's word
+   * list's Greek on Greek pages, figures and codes as printed.
    */
   configurations: z
     .strictObject({
@@ -367,10 +367,10 @@ export const SiteSidecarSchema = z.strictObject({
     })
     .optional(),
   /**
-   * Round 17, wave 6 (the owner's answer of 22 November, «Show them as a captioned row of pictures»): the colour charts
-   * collected.json lists (`collection.materialCharts`), every one, each by its file with the id the record gives it, its alt
-   * text, and its caption, the chart's printed headings in sentence case: the Greek the chart's own, the English the headings
-   * the collected options print over the chart's codes (their `group`). charts.ts checks both.
+   * The colour charts collected.json lists (`collection.materialCharts`), every one, each by its file with the id the
+   * record gives it, its alt text, and its caption, the chart's printed headings in sentence case: the Greek the chart's
+   * own, the English the headings the collected options print over the chart's codes (their `group`). charts.ts checks
+   * both.
    */
   charts: z.array(z.strictObject({ file: NonEmpty, id: Slug, alt: Copy, caption: Copy })).default([]),
   decorProducts: DecorProducts.optional(),
@@ -386,8 +386,8 @@ export const SiteSidecarSchema = z.strictObject({
       /** Every printed label of the products' specs: the family's field it goes to, or left out with the reason. */
       specs: z.record(z.string(), SpecTarget).default({}),
       /**
-       * The family's fields whose key facts each product's card states (round 17, wave 6: a wall panel's finish thickness and
-       * mill spacing), because they tell the record's products apart; each as «label: value», in the key facts' order.
+       * The family's fields whose key facts each product's card states (a wall panel's finish thickness and mill spacing),
+       * because they tell the record's products apart; each as «label: value», in the key facts' order.
        */
       cardFacts: z
         .array(NonEmpty)
@@ -396,25 +396,26 @@ export const SiteSidecarSchema = z.strictObject({
         .optional(),
       items: z.record(z.string(), ProductItem).default({}),
       /**
-       * The uses each printed type line names (S-04), by the line as collected.json prints it: a product of that line lists
+       * The uses each printed type line names, by the line as collected.json prints it: a product of that line lists
        * them; a line not given here lists none, and the page groups it by its words.
        */
       uses: z.record(z.string(), Uses).default({}),
       /**
-       * Round 17, wave 6: a type line printed in capitals, by the line as collected.json prints it, set in sentence case: its
-       * English the printed line's words, its Greek the glossary's (sentence-case.ts checks both).
+       * A type line printed in capitals, by the line as collected.json prints it, set in sentence case: its English the
+       * printed line's words, its Greek the glossary's (sentence-case.ts checks both).
        */
       typeLines: z.record(z.string(), Copy).default({}),
       /**
-       * Round 17, wave 6 (w5-layouts-fittings.md 6.1; Inda Testadura): each finish's own picture (an item's finishImages) is
-       * a sample of the finish's material, not the product in that finish: the finish takes it as its swatch as well, so that
-       * the fittings cells show the finish as a dot with its sample, and keeps it as its `image` for the product's page. Each
-       * such picture is one collected.json marks as a swatch.
+       * Each finish's own picture (an item's finishImages) is a sample of the finish's material, not the product in that
+       * finish (as for Inda's Testadura): the finish takes it as its swatch as well, so that the fittings cells show the
+       * finish as a dot with its sample, and keeps it as its `image` for the product's page. Each such picture is one
+       * collected.json marks as a swatch.
        */
       finishSamples: z.boolean().default(false),
       /**
-       * Where a product printed with its description in Greek (`descriptionLang` "el", wave 5: Zebis) prints its English: a
-       * dotted path on the product to a text or a list of printed lines. The summary is the Greek and that English, as printed.
+       * Where a product printed with its description in Greek (`descriptionLang` "el", as Zebis's) prints its English:
+       * a dotted path on the product to a text or a list of printed lines. The summary is the Greek and that English,
+       * as printed.
        */
       englishDescription: NonEmpty.optional(),
       /** A file's collected title that carries the collector's remark, and the part of it the source prints, which the file is offered under. */
@@ -422,11 +423,11 @@ export const SiteSidecarSchema = z.strictObject({
     })
     .optional(),
   /**
-   * A line whose patterns the page prints as variants (round 17, wave 5: 4Design): each variant of the selected products'
-   * list `from` becomes a product of the record, named as printed, with its picture, the line's printed specs, the values of
-   * its sheet named in `sheetSpecs` (by path, with the label they are shown under) and its sheet as its file. `lineFields`
-   * and `variantFields` give the reason for every printed field of the line and of a variant that no product carries
-   * (a variant's sheet field as "sheet.<key>"); `unknown` goes to every such product.
+   * A line whose patterns the page prints as variants (as 4Design's): each variant of the selected products' list
+   * `from` becomes a product of the record, named as printed, with its picture, the line's printed specs, the values of
+   * its sheet named in `sheetSpecs` (by path, with the label they are shown under) and its sheet as its file.
+   * `lineFields` and `variantFields` give the reason for every printed field of the line and of a variant that no
+   * product carries (a variant's sheet field as "sheet.<key>"); `unknown` goes to every such product.
    */
   variantProducts: z
     .strictObject({
@@ -438,53 +439,56 @@ export const SiteSidecarSchema = z.strictObject({
     })
     .optional(),
   /**
-   * Lists collected.json prints for the maker's whole range, which no source ties to this collection (round 17, wave 5:
-   * Euval's general sizes, thicknesses and surfaces beside Matheria's colours): the record shows none of their entries, and
-   * each reason goes to the record's unknown.
+   * Lists collected.json prints for the maker's whole range, which no source ties to this collection (as Euval's general
+   * sizes, thicknesses and surfaces beside Matheria's colours): the record shows none of their entries, and each reason
+   * goes to the record's unknown.
    */
   brandWide: z.strictObject({ surfaces: NonEmpty.optional(), sizes: NonEmpty.optional() }).optional(),
-  /** Collected lists withheld whole while their own sources disagree (wave 5: 4Design's three finish lists), each with the conflict, which goes to unknown. */
+  /**
+   * Collected lists withheld whole while their own sources disagree (as 4Design's three finish lists), each with the
+   * conflict, which goes to unknown.
+   */
   withheldLists: z.strictObject({ finishes: NonEmpty.optional(), surfaces: NonEmpty.optional(), sizes: NonEmpty.optional() }).optional(),
   /** Printed fields of collected.json the record does not show, by path ("collection.year", "products[].versions"), with the reason. */
   leftOut: z.record(z.string(), NonEmpty).default({}),
   /**
-   * Printed codes the record does not show until a conflict between sources is settled (round 17: Pierre Vive's PV042
-   * and PV057, SensiTerre's brick), each with the conflict: its cell is left out, a size row or decor family left with no
+   * Printed codes the record does not show until a conflict between sources is settled (as Pierre Vive's PV042 and
+   * PV057, SensiTerre's brick), each with the conflict: its cell is left out, a size row or decor family left with no
    * code is dropped, and the note goes to the record's unknown.
    */
   withheld: z.array(z.strictObject({ code: NonEmpty, note: NonEmpty })).default([]),
   /**
    * Size rows printed without codes that the record does not show until a conflict between the maker's own sources is
-   * settled (round 17, wave 5: Impregnati's JUMBO SPINA 45° and SUPERDOGHE 260), by the row's printed name, each with the
-   * conflict, which goes to the record's unknown.
+   * settled (as Impregnati's JUMBO SPINA 45° and SUPERDOGHE 260), by the row's printed name, each with the conflict,
+   * which goes to the record's unknown.
    */
   withheldFormats: z.array(z.strictObject({ name: NonEmpty, note: NonEmpty })).default([]),
   /** What a mark printed in the sizes or thicknesses means («*»), in words collected.json prints, and their Greek. */
   formatLegend: z.array(z.strictObject({ badge: NonEmpty, meaning: Copy })).default([]),
   /**
-   * Whether English words a printed size holds read in Greek on Greek pages (round 17, wave 6, the owner's answer:
-   * Impregnati's «width», «length»): matched whole, their Greek the site's one word list's (words.ts, wave 8, RD-16); the
-   * figures, units, punctuation, marks and a format's name stay as printed, and English pages keep the printed text
-   * (size-words.ts). Opt-in: without it every size stays one printed string. It concerns the size (the row's format and
-   * the sizes key fact), not a real size's note.
+   * Whether English words a printed size holds read in Greek on Greek pages, by the owner's decision (Impregnati's
+   * «width», «length»): matched whole, their Greek the site's one word list's (words.ts); the figures, units,
+   * punctuation, marks and a format's name stay as printed, and English pages keep the printed text (size-words.ts).
+   * Opt-in: without it every size stays one printed string. It concerns the size (the row's format and the sizes key
+   * fact), not a real size's note.
    */
   sizeWords: z.boolean().default(false),
   /**
-   * The Greek of a printed finish or option name that describes it in English (round 17, wave 8, the owner's answer to
-   * CN-13: «Descriptive words in Greek, colour names as printed, as on Itaca»: Ceramica Cielo's «gloss white»): on Greek
-   * pages the collection's option and each product's finish of that name read in Greek, on English pages as printed; a
-   * name not listed (a colour's own name) stays as printed. Opt-in; a name collected.json does not print is refused.
+   * The Greek of a printed finish or option name that describes it in English (by the owner's decision descriptive
+   * words read in Greek and colour names as printed: Ceramica Cielo's «gloss white»): on Greek pages the collection's
+   * option and each product's finish of that name read in Greek, on English pages as printed; a name not listed (a
+   * colour's own name) stays as printed. Opt-in; a name collected.json does not print is refused.
    */
   optionNames: z.record(NonEmpty, NonEmpty).optional(),
   /**
    * Whether the record states its printed sizes as a key fact («Μέγεθος», «Μεγέθη»; default true). False where the band's
-   * sizes tab lists the formats by name and the key fact would repeat them as one long line (round 17, wave 6: Impregnati).
+   * sizes tab lists the formats by name and the key fact would repeat them as one long line (as Impregnati's).
    */
   sizeFact: z.boolean().default(true),
   /**
-   * The one thickness the record states, where its size rows print one thickness in forms that differ only by the format
-   * legend's marks (round 17, wave 6: Impregnati's «mm. 15 (nobile 4 mm.)*» beside «mm. 15 (nobile 4 mm.)»): `use`, one of
-   * the printed forms, as printed; each row keeps its own, and `note`, saying which sources print which, goes to unknown.
+   * The one thickness the record states, where its size rows print one thickness in forms that differ only by the
+   * format legend's marks (Impregnati's «mm. 15 (nobile 4 mm.)*» beside «mm. 15 (nobile 4 mm.)»): `use`, one of the
+   * printed forms, as printed; each row keeps its own, and `note`, saying which sources print which, goes to unknown.
    */
   thickness: z.strictObject({ use: NonEmpty, note: NonEmpty }).optional(),
   enquiry: z.array(z.enum(ENQUIRY_TYPES)).min(1, { error: "names at least one request type" }),
@@ -522,9 +526,9 @@ export const BrandSidecarSchema = z.strictObject({
     .min(1, { error: "names at least one source" }),
   unknown: z.array(NonEmpty).default([]),
   /**
-   * The maker's permission to publish its photographs, and who states it: the digest writes them cleared, naming the source.
-   * `drawings` (round 17, wave 6): who states that the drawings cut from the maker's data sheets are covered too; a drawing
-   * cut from a data sheet names it, and stays under review where the brand file does not state it.
+   * The maker's permission to publish its photographs, and who states it: the digest writes them cleared, naming the
+   * source. `drawings`: who states that the drawings cut from the maker's data sheets are covered too; a drawing cut
+   * from a data sheet names it, and stays under review where the brand file does not state it.
    */
   rights: z.strictObject({ source: NonEmpty, drawings: NonEmpty.optional() }).optional(),
 });

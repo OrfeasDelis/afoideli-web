@@ -1,6 +1,7 @@
-// Pixel sizes the collector did not record (round 17, wave 3: SensiTerre's 205 files). Pure: the shell measures each listed
-// file and hands the sizes in; a size the collector recorded is kept as it is (the shell checks it against the file when
-// the picture is written), and a file that was not measured keeps its missing size, which the digest refuses where it needs one.
+// Pixel sizes the collector did not record (as for SensiTerre's 205 files). Pure: the shell measures each listed file
+// and hands the sizes in; a size the collector recorded is kept as it is (the shell checks it against the file when the
+// picture is written), and a file that was not measured keeps its missing size, which the digest refuses where it needs
+// one.
 
 interface Sized {
   readonly file: string;

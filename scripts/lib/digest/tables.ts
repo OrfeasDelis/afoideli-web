@@ -1,8 +1,8 @@
-// Two record fields for what a maker prints as neither a range nor products (round 17, wave 5: Antonio Lupi). Street's
-// sheet prints configurations, one per page: the record keeps them as a table, each cell the printed value, in the
-// columns the sidecar names, and says when rows are still unread. Collage prints its model codes only in photograph
-// captions: the record keeps each code as printed with the photographs whose caption names it, as empty frames while
-// they are not on file, and the builds its sheet prints, in facts whose measures collected.json prints.
+// Two record fields for what a maker prints as neither a range nor products (as Antonio Lupi does). Street's sheet
+// prints configurations, one per page: the record keeps them as a table, each cell the printed value, in the columns
+// the sidecar names, and says when rows are still unread. Collage prints its model codes only in photograph captions:
+// the record keeps each code as printed with the photographs whose caption names it, as empty frames while they are not
+// on file, and the builds its sheet prints, in facts whose measures collected.json prints.
 import type { z } from "zod";
 import type { CollectionSchema } from "../../../lib/content/schemas/records.ts";
 import type { Context } from "./context.ts";
@@ -14,7 +14,7 @@ type SiteCollection = z.output<typeof CollectionSchema>;
 type ConfigurationTable = NonNullable<SiteCollection["configurations"]>;
 type Row = Readonly<Record<string, unknown>>;
 
-/** The record's configurations table, and the printed forms whose Greek a column the sidecar marks gives (round 17, wave 8). */
+/** The record's configurations table, and the printed forms whose Greek a column the sidecar marks gives. */
 export interface ConfigurationParts {
   readonly table: ConfigurationTable;
   readonly words: readonly string[];
@@ -64,7 +64,7 @@ export function mapConfigurations(ctx: Context): ConfigurationParts | undefined 
   });
   const shown = (key: string, value: string | null): string | null =>
     value === null ? null : (map.fixes.find((fix) => fix.value === key && fix.printed === value)?.use ?? value);
-  // Round 17, wave 8: a marked column's cells take the word list's Greek; the mark on a column that prints none of its words is refused.
+  // A marked column's cells take the word list's Greek; the mark on a column that prints none of its words is refused.
   const cells = rows.map((row) =>
     map.columns.map((column) => {
       const value = shown(column.value, cell(row[column.value]));

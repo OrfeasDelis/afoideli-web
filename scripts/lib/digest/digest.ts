@@ -295,7 +295,7 @@ type SidecarKeyFact = Context["site"]["keyFacts"][number];
 
 /**
  * A key fact the sidecar states: copy in both languages, or a value written as printed, one string; marked `words: true`,
- * the printed value takes the site's word list's Greek on the Greek page (round 17, wave 8: 4Design's size lines).
+ * the printed value takes the site's word list's Greek on the Greek page (as 4Design's size lines).
  */
 function sidecarKeyFact(ctx: Context, fact: SidecarKeyFact, at: number): { readonly value: SiteCollection["keyFacts"][number]; readonly words: readonly string[] } {
   if (fact.words === true) {

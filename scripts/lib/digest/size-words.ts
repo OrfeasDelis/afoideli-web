@@ -1,11 +1,10 @@
-// Round 17, wave 6 (the owner's answer of 22 November): English words a maker prints inside its sizes read in Greek on
-// Greek pages, the words only. Original Parquet prints «width 190 mm. – length 1.900 mm**»; the Greek page reads «πλάτος
-// 190 mm. – μήκος 1.900 mm**», and the English page the printed text. The figures, units, punctuation, marks and a
-// format's name stay as printed, and collected.json keeps the printed text. Opt-in by the sidecar's sizeWords: without
-// it every size stays one printed string. Wave 8 (RD-16): the Greek of each word is the site's one word list's (words.ts),
-// the list the technical tables use, where each sidecar held its own; a word is matched whole and as printed. An opt-in
-// where no size prints a listed word, or a size that still holds an English word once the listed ones are Greek, stops the
-// digest.
+// By the owner's decision, English words a maker prints inside its sizes read in Greek on Greek pages, the words only.
+// Original Parquet prints «width 190 mm. – length 1.900 mm**»; the Greek page reads «πλάτος 190 mm. – μήκος
+// 1.900 mm**», and the English page the printed text. The figures, units, punctuation, marks and a format's name stay
+// as printed, and collected.json keeps the printed text. Opt-in by the sidecar's sizeWords: without it every size stays
+// one printed string. The Greek of each word is the site's one word list's (words.ts), the list the technical tables
+// use, so that a word reads the same in every record; a word is matched whole and as printed. An opt-in where no size
+// prints a listed word, or a size that still holds an English word once the listed ones are Greek, stops the digest.
 import type { Context } from "./context.ts";
 import type { Collected } from "./schemas.ts";
 import { refuse } from "./schemas.ts";
@@ -47,7 +46,7 @@ export function sizeText(ctx: Context, size: string, field: string): string | Wo
 
 /**
  * A size row's format: its printed name (a format the maker names, «DOGHE TOSCANE 190») before its size, in each language,
- * or the size alone. The name stays as printed on both pages (round 17, wave 5: a name is no legend badge).
+ * or the size alone. The name stays as printed on both pages (a name is no legend badge).
  */
 export function formatText(ctx: Context, row: Row, field: string): string | Words {
   const size = sizeText(ctx, row.size, `${field}.size`);

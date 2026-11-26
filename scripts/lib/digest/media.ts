@@ -94,8 +94,8 @@ export function isSheetDrawing(image: Pick<CollectedImageEntry, "kind" | "source
 
 /**
  * The rights of a picture with a file: cleared, naming the source, when the brand file states the maker's permission. A
- * drawing cut from a data sheet (round 17, wave 6) names the owner's word on such drawings, and stays under review where
- * the brand file does not state it.
+ * drawing cut from a data sheet names the owner's statement on such drawings, and stays under review where the brand file
+ * does not state it.
  */
 export function imageRights(ctx: Context, image?: Pick<CollectedImageEntry, "kind" | "sourceUrl" | "url">): { readonly rights: "cleared"; readonly rightsSource: string } | { readonly rights: "review" } {
   const rights = ctx.brand.rights;
@@ -104,7 +104,7 @@ export function imageRights(ctx: Context, image?: Pick<CollectedImageEntry, "kin
   return rights.drawings === undefined ? { rights: "review" } : { rights: "cleared", rightsSource: rights.drawings };
 }
 
-/** The caption the sidecar names, as collected.json prints it (round 17, wave 6); none where it names none. */
+/** The caption the sidecar names, as collected.json prints it; none where it names none. */
 function namedCaption(ctx: Context, choice: PictureChoice, field: string): Pick<ImageRef, "caption"> {
   if (choice.shows === undefined) return {};
   const { name } = choice.shows;

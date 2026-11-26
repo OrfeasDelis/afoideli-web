@@ -1,6 +1,7 @@
 // npm run serve's front: the one listener the public reaches, which hands every request to the server process that is
-// serving now (a `next start` on the loopback address) and switches to a new one between two requests, so that a publish is shown
-// with no moment in which nothing answers (scripts/lib/serve/supervisor.ts). It also does four things the site relies on:
+// serving now (a `next start` on the loopback address) and switches to a new one between two requests, so that a
+// publish is shown with no moment in which nothing answers (scripts/lib/serve/supervisor.ts). It also does five things
+// the site relies on:
 //   - X-Forwarded-For is replaced by the connection's own address, so that the site password's and the API's
 //     per-address limits count real addresses (lib/security/client-address.ts reads its last entry);
 //   - a request without a Host header is refused (Node.js already refuses one over HTTP/1.1; this is for HTTP/1.0), so
@@ -9,7 +10,7 @@
 //     is refused, a chunked body goes on chunked, and a Connection header cannot take Host or Content-Length away, so
 //     that no body can reach the server process as a second request of the sender's making;
 //   - hop-by-hop headers are not passed on, an upgrade (WebSocket) is refused: the site has none;
-//   - a TRACE request is answered 501 here: Next.js cannot read one, and wrote an error with its stack to the log for each.
+//   - a TRACE request is answered 501 here: Next.js cannot read one, and would write an error with its stack to the log.
 // Requests and responses are streamed, never buffered; the requests in flight to each server process are counted, so
 // that an old one is stopped only when it has answered them.
 import { Agent, createServer, request as forward } from "node:http";
@@ -49,7 +50,8 @@ const BODILESS = new Set(["GET", "HEAD", "DELETE", "OPTIONS", "TRACE"]);
 const UPSTREAM_HOST = "localhost";
 /**
  * Methods no address of the site answers and Next.js cannot even build a request for (the Fetch standard forbids them):
- * each TRACE answered 500 and wrote an error with its stack to the server's log (BR-20). Node.js answers TRACK 400 itself.
+ * Next.js would answer each TRACE 500 and write an error with its stack to the server's log. Node.js answers TRACK 400
+ * itself.
  */
 const UNSUPPORTED = new Set(["TRACE"]);
 const LOOPBACK = new Set(["127.0.0.1", "::1"]);

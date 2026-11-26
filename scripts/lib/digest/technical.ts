@@ -4,14 +4,13 @@
 // label become one row; their norm is the one they print (a row printed without one takes it from its sibling, two
 // different norms make two rows). A row with no printed label is named by its norm. A row that prints no norm holds "" (it
 // is named by its norm, or its source prints none), but where the sidecar names its norm printed and unread, which stays
-// null, unknown (round 17, wave 6). A row whose values are equal in every
-// column spans them. A value the collector read wrong is corrected only with a value the sources print (collected.json, or
-// a collected document's extracted text); a row the record does not show is left out by name, with the reason. Labels take
-// their Greek from the glossary; values are kept as printed unless the glossary gives one exactly. Round 17, wave 6: a
-// value the sidecar's glossary does not give whole, and every column heading, take the Greek of the site's one word list
-// for the words they print (words.ts, since wave 8 the list the sizes use too), figures and names as printed; the forms it
-// translated are returned with the table, for the record's unknown. A heading or value with no such word stays a plain
-// string, as before.
+// null, unknown. A row whose values are equal in every column spans them. A value the collector read wrong is corrected
+// only with a value the sources print (collected.json, or a collected document's extracted text); a row the record does
+// not show is left out by name, with the reason. Labels take their Greek from the glossary; values are kept as printed
+// unless the glossary gives one exactly. A value the sidecar's glossary does not give whole, and every column heading,
+// take the Greek of the site's one word list for the words they print (words.ts, the list the sizes use too), figures
+// and names as printed; the forms it translated are returned with the table, for the record's unknown. A heading or
+// value with no such word stays a plain string.
 import type { z } from "zod";
 import type { CollectionSchema } from "../../../lib/content/schemas/records.ts";
 import { greek, listed, type Context } from "./context.ts";
@@ -47,8 +46,8 @@ const text = (value: unknown): string | null => (typeof value === "string" && va
 
 /**
  * What a row prints under a key, as a match reads it: its text, or "" where it prints none; where collected.json lists
- * several (a value printed in one cell across several columns of a page: round 17, wave 9, the owner's «a column per
- * surface»), each of them.
+ * several (a value printed in one cell across several columns of a page, which the table, by the owner's decision, shows
+ * in a column per surface), each of them.
  */
 function printedUnder(row: Readonly<Record<string, unknown>>, key: string): readonly string[] {
   const value = row[key];
@@ -159,7 +158,7 @@ function valueOf(ctx: Context, value: string): Glossed<TechRow["values"][number]
   return { value: textValue(typeset({ el: glossed.el, en: value })), words: glossed.words };
 }
 
-/** A column heading: as printed, a figure joined to its unit (CN-20), with the word list's Greek for the words it prints. */
+/** A column heading: as printed, a figure joined to its unit, with the word list's Greek for the words it prints. */
 function headingOf(heading: string): Glossed<TechTable["columns"][number]> {
   const glossed = greekWords(heading);
   return { value: textValue(typeset({ el: glossed.el, en: heading })), words: glossed.words };
@@ -167,7 +166,7 @@ function headingOf(heading: string): Glossed<TechTable["columns"][number]> {
 
 /**
  * The cells the source prints blank, kept blank (""): each must be a cell of the table that holds no value. A blank may name
- * its row's norm too (round 17, wave 5), where two rows share a label under different norms (Faces & Figures' two sheets).
+ * its row's norm too, where two rows share a label under different norms (Faces & Figures' two sheets).
  */
 function withBlanks(ctx: Context, rows: readonly TechRow[]): TechRow[] {
   const map = ctx.site.technical;
