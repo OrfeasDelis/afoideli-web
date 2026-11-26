@@ -1,7 +1,7 @@
-// Parquet (round 17, wave 5: Original Parquet Impregnati) takes the tile layout through FAMILIES. Its colour pictures are a
-// plank's slats, shown whole in the system's widest frame, contained, their colours kept; its named formats stand in the
-// band's sizes tab, printed in millimetres under a heading that names no centimetres, their printed thickness as printed.
-// Every value is a test value, not a fact of any product.
+// Parquet takes the tile layout through FAMILIES (components/templates/collection/model.ts), as Original Parquet
+// Impregnati shows. Its colour pictures are a plank's slats, shown whole in the widest frame, contained, their colours
+// kept; its named formats stand in the band's sizes tab, printed in millimetres under a heading that names no
+// centimetres, their printed thickness as printed. Every value is a test value, not a fact of any product.
 // @vitest-environment jsdom
 import "@testing-library/jest-dom/vitest";
 import { cleanup, within } from "@testing-library/react";

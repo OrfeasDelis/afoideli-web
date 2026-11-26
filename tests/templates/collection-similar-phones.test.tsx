@@ -1,11 +1,11 @@
 // @vitest-environment jsdom
-// Round 17, wave 6: the similar collections at a collection page's foot stand two across on phones, on every layout that
-// offers them (the owner, 22 November 2026: "Two across, on every collection page"). Below 761px each card is half the
-// page's column: its picture is fetched for that slot, it keeps its one link on its name and its save toggle, and it
-// leaves its line to the collection's own page; a card alone in its row (one similar collection, or the last of an odd
-// number) sets its words beside its photograph, as A-21's horizontal cards do from 761px. From 761px nothing changes: the
-// slots and the rules there are as before. The stylesheet's part is read from its file, as collection-page.test.tsx reads
-// a rule; the browser proves the columns (tests/e2e/similar-phones.spec.ts). The standard template offers no similar
+// The similar collections at a collection page's foot stand two across on phones, on every layout that offers them, by
+// the owner's decision. Below 761px each card is half the page's column: its picture is fetched for that slot, it
+// keeps its one link on its name and its save toggle, and it leaves its line to the collection's own page; a card
+// alone in its row (one similar collection, or the last of an odd number) sets its words beside its photograph, as the
+// horizontal cards of one or two similar collections do from 761px. From 761px the phone's rules play no part. The
+// stylesheet's part is read from its file (styles/pages/collection-tile.css), as collection-page.test.tsx reads a rule;
+// the browser proves the columns (tests/e2e/similar-phones.spec.ts). The standard template offers no similar
 // collections, so it has none to lay out.
 import "@testing-library/jest-dom/vitest";
 import { readFileSync } from "node:fs";
@@ -66,7 +66,8 @@ describe.each([
     const cards = [...grid.children];
 
     expect(cards).toHaveLength(count);
-    // One or two stand as A-21's horizontal cards from 761px; more stand four across from 1051px. Unchanged.
+    // One or two stand as horizontal cards from 761px, since a lone card in a row of four leaves the row nearly empty;
+    // more stand four across from 1051px.
     expect(grid.classList.contains("fb-tile-similar__grid--few")).toBe(count <= 2);
     for (const [index, card] of cards.entries()) {
       expect(card).toHaveClass("ad-card", "ad-card--collection");
@@ -112,7 +113,7 @@ interface CssRule {
   readonly declarations: Readonly<Record<string, string>>;
 }
 
-/** A Floor + Bath stylesheet's rules, each with the media condition it sits under (its comments removed). */
+/** A page stylesheet's (styles/pages) rules, each with the media condition it sits under (its comments removed). */
 function rulesOf(file: string): readonly CssRule[] {
   const css = readFileSync(join(import.meta.dirname, "..", "..", "styles", "pages", file), "utf8").replace(/\/\*[\s\S]*?\*\//gu, "");
   const found: CssRule[] = [];

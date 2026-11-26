@@ -1,7 +1,7 @@
 // @vitest-environment jsdom
-// Round 17, wave 5: where a sheet's configurations and a list of codes stand on a collection page: after the products and
-// before the files, in the page index, in every layout that finds the field; absent for a record that carries neither.
-// Test values only.
+// Where a sheet's configurations and a list of codes stand on a collection page (components/templates/collection):
+// after the products and before the files, in the page index, in every layout that finds the field; absent for a
+// record that carries neither. Test values only.
 import "@testing-library/jest-dom/vitest";
 import { cleanup } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";

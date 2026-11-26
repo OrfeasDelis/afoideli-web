@@ -1,6 +1,6 @@
-// The tile layout's rules (round 15), pure: which photograph goes to which part of the page, what the about split says,
-// which tabs the range band has and what its slabs show, the page index, the similar collections chosen and the facts
-// their cards count. Every value is a test value, not a fact of any product.
+// components/templates/collection/tile/model.ts, the tile layout's rules, pure: which photograph goes to which part of
+// the page, what the about split says, which tabs the range band has and what its slabs show, the page index, the
+// similar collections chosen and the facts their cards count. Every value is a test value, not a fact of any product.
 import { describe, expect, it } from "vitest";
 import { familyOf, headStatements } from "@/components/templates/collection/model";
 import { OPENER_MIN_RATIO, OPENER_MIN_WIDTH, openerShape, rowEdges, similarCollections } from "@/components/templates/collection/shared/model";

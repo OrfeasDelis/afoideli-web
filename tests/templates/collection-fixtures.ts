@@ -1,7 +1,7 @@
-// Synthetic collection views for the collection template's tests (round 13, task B): a tile-like record (colours,
-// surfaces, sizes, material, technical data, files), a product family's (products, finishes as colours, key facts and
-// fact sentences), a kitchen's (compositions, door types), and a minimal one (a name, a summary, one photograph). Every
-// value is a test value, not a fact of any product.
+// Synthetic collection views for the collection template's tests (components/templates/collection): a tile-like record
+// (colours, surfaces, sizes, material, technical data, files), a product family's (products, finishes as colours, key
+// facts and fact sentences), a kitchen's (compositions, door types), and a minimal one (a name, a summary, one
+// photograph). Every value is a test value, not a fact of any product.
 import type { CollectionView, ImageView, OptionView, ProductCard } from "@/lib/content";
 
 const NB = " ";
@@ -97,7 +97,7 @@ export const TILE = collection({
 
 /**
  * TILE's data filed under no category: the standard template's range explorer, sizes, gallery and documents, which every
- * family without a layout of its own still takes (tiles take the tile layout since round 15).
+ * family without a layout of its own takes (tiles take the tile layout).
  */
 export const RANGED: CollectionView = { ...TILE, name: "Γκάμα δοκιμής", category: null, sub: null };
 
@@ -114,9 +114,9 @@ export const FITTINGS = collection({
 });
 
 /**
- * FITTINGS' data filed under shower enclosures: a product family that still takes the standard template (taps take the
- * fittings layout since round 15, sanitary ware since round 17, bathroom furniture since round 17, wave 5; enclosures wait
- * for their first collection). The name is the one it had while bathroom furniture waited too.
+ * FITTINGS' data filed under shower enclosures: a product family with no layout of its own, which takes the standard
+ * template (taps, sanitary ware and bathroom furniture take the fittings layout). Despite its name it stands for no
+ * furniture.
  */
 export const FURNITURE: CollectionView = { ...FITTINGS, category: "enclosures" };
 

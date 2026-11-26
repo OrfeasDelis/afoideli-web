@@ -1,4 +1,5 @@
-// The size list adds «cm» only to a size that prints no unit of its own: never «60x120 cm cm».
+// components/ui/RangeExplorer/size-unit.ts: the size list adds «cm» only to a size that prints no unit of its own:
+// never «60x120 cm cm».
 import { describe, expect, it } from "vitest";
 import { headingUnit, sizeWithUnit } from "@/components/ui/RangeExplorer/size-unit";
 
@@ -18,7 +19,7 @@ describe("sizeWithUnit", () => {
   });
 });
 
-// Round 17, wave 5: the size column's heading names centimetres only when no row prints its size in another metric unit:
+// The size column's heading names centimetres only when no row prints its size in another metric unit:
 // Impregnati prints its formats in millimetres («width 190 mm. – length 1.900 mm**»), so «Μέγεθος (cm)» would misstate
 // them. A size printed in centimetres beside inches (Kore, Pierre Vive, DIN) keeps «(cm)».
 describe("headingUnit", () => {

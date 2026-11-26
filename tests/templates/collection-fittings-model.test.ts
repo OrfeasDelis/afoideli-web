@@ -1,7 +1,7 @@
-// The fittings layout's rules (round 15), pure: which use a product's type line names and so which group it joins, the
-// groups in their fixed order, which photograph goes where (each file once), the designer the head states under the
-// name and the facts it leaves for the list, the catalogue the head offers, the finishes a cell shows, and the page
-// index. Every value is a test value, not a fact of any product.
+// components/templates/collection/fittings/model.ts, the fittings layout's rules, pure: which use a product's type line
+// names and so which group it joins, the groups in their fixed order, which photograph goes where (each file once), the
+// designer the head states under the name and the facts it leaves for the list, the catalogue the head offers, the
+// finishes a cell shows, and the page index. Every value is a test value, not a fact of any product.
 import { describe, expect, it } from "vitest";
 import {
   catalogueOf,
@@ -228,7 +228,7 @@ describe("the images' slots", () => {
   // the words from 1051px.
   const CELLS = [[390, 175.5], [760, 355.7], [761, 237.1], [800, 249.3], [1050, 327.6], [1051, 245.7], [1440, 337.1], [1560, 365.3], [1920, 363.7]] as const;
   const HEADS = [[390, 354], [600, 564], [1030, 968.2], [1050, 987], [1051, 398.5], [1440, 546], [1560, 591.5], [1920, 587.5]] as const;
-  // Round 17: a head that stands in two columns from 761px (one that opens the page, or sanitary ware's and accessories'),
+  // A head that stands in two columns from 761px (one that opens the page, or sanitary ware's and accessories'),
   // measured on Flaminia App's head.
   const EARLY_HEADS = [[390, 354], [600, 564], [760, 714.4], [761, 288.5], [800, 303.3], [1030, 390.5], [1050, 398.1], [1051, 398.5], [1440, 546], [1560, 591.5], [1920, 587.5]] as const;
 
@@ -428,9 +428,9 @@ describe("in English (round 17)", () => {
   });
 });
 
-// Round 17, wave 5 (Faces & Figures): a tile collection that also sells a 3D element (a brick) is a set of different
-// pieces, so its products stand in the kinds its maker names on each type line, in the order their first piece comes in
-// the record, the 3D element last; each group's title is its type line as the record writes it.
+// A tile collection that also sells a 3D element (a brick, as Faces & Figures does) is a set of different pieces, so
+// its products stand in the kinds its maker names on each type line, in the order their first piece comes in the
+// record, the 3D element last; each group's title is its type line as the record writes it.
 describe("productGroups by type line", () => {
   const set = [
     card("body", { name: "Body", type: "Χειροποίητο τρισδιάστατο στοιχείο της Δοκιμής" }),

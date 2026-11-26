@@ -1,9 +1,9 @@
 // @vitest-environment jsdom
-// A wall panel pattern's page (round 17, wave 5): its one picture is the maker's dimensioned drawing, upright or near
-// square, which the editorial 3:2 stage drew small in a wide frame of stone. A family that asks for it (wall panels,
-// stage: "own") shows such a drawing in the system's square frame, contained and whole; a picture wider than the editorial
-// frame, a photograph, or any other family's product keeps the editorial frame. Every value is a test value, not a fact
-// of any product.
+// A wall panel pattern's product page (components/templates/product/model.ts, stageFrame): its one picture is the
+// maker's dimensioned drawing, upright or near square, which the editorial 3:2 stage would draw small in a wide frame
+// of stone. A family that asks for it (wall panels, stage: "own") shows such a drawing in the square frame, contained
+// and whole; a picture wider than the editorial frame, a photograph, or any other family's product keeps the editorial
+// frame. Every value is a test value, not a fact of any product.
 import "@testing-library/jest-dom/vitest";
 import { cleanup } from "@testing-library/react";
 import { afterEach, describe, expect, it } from "vitest";

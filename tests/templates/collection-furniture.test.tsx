@@ -1,10 +1,10 @@
 // @vitest-environment jsdom
-// Round 17, wave 5 (drafts awaiting the owner): bathroom furniture and mirrors take the fittings layout by the record's
-// category. A series led by room photographs (Inda Testadura, Zebis Smile) opens on its photograph, names its designer and
-// finishes in the head and stands its pieces in one grid; a grid of isolated renders stands in the editorial frame, each
-// render trimmed of its own ground once the trim test allows it (fittings/trim.ts); a type line every piece shares is said
-// by no cell; a series printed without pieces (Antonio Lupi Street) shows its sheet's configurations, and a mirror series
-// (Antonio Lupi Collage) its codes. Every other family keeps its layout. Test values only.
+// Bathroom furniture and mirrors take the fittings layout (components/templates/collection/fittings) by the record's
+// category. A series led by room photographs (Inda Testadura, Zebis Smile) opens on its photograph, names its designer
+// and finishes in the head and stands its pieces in one grid; a grid of isolated renders stands in the editorial frame,
+// each render trimmed of its own ground once the trim test allows it (fittings/trim.ts); a type line every piece shares
+// is said by no cell; a series printed without pieces (Antonio Lupi Street) shows its sheet's configurations, and a
+// mirror series (Antonio Lupi Collage) its codes. Every other family keeps its layout. Test values only.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, within } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";

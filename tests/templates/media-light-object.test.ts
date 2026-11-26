@@ -1,7 +1,7 @@
-// A contained picture (an isolated product) is multiplied onto the stone frame (the system's .ad-media--contain), which
-// lays a packshot on the page's ground with no white box. A large, light object on white (Tubes' WI-FI Thermostat Matt
-// WHITE) would take the stone's colour and lose its edge, so it keeps its own white ground (round 17, wave 3): its
-// corners are white, the object covers much of the picture, and even its darker tenth stays light.
+// components/ui/Media/light-object.ts: a contained picture (an isolated product) is multiplied onto the stone frame
+// (.ad-media--contain), which lays a packshot on the page's ground with no white box. A large, light object on white
+// (Tubes' WI-FI Thermostat Matt WHITE) would take the stone's colour and lose its edge, so it keeps its own white
+// ground: its corners are white, the object covers much of the picture, and even its darker tenth stays light.
 import { describe, expect, it } from "vitest";
 import { containedMarks, isLightObject } from "@/components/ui/Media/light-object";
 
@@ -43,11 +43,12 @@ describe("isLightObject", () => {
   });
 });
 
-// Round 17, wave 5 (Faces & Figures): eight Chalk pieces photographed on white, four judged light objects and kept on their
-// own white ground, four multiplied onto the stone. The two rules already built decide them as one set. A light object
-// keeps its white ground because the stone would swallow it; a cut-out for certain (D-14: plain corners, a centre clearly
-// darker than them) keeps its edges on the stone, so it lies there as every other packshot does. The frame carries all
-// three marks, so the stylesheet can also apply the cut-out test's group rule (data-ground beside data-cutout).
+// Eight Chalk pieces of Faces & Figures, photographed on white: four judged light objects and kept on their own white
+// ground, four multiplied onto the stone. The two rules, the light object's and the cut-out's, decide them as one set.
+// A light object keeps its white ground because the stone would swallow it; a cut-out for certain (plain corners, a
+// centre clearly darker than them) keeps its edges on the stone, so it lies there as every other packshot does. The
+// frame carries all three marks, so the stylesheet can also apply the cut-out test's group rule (data-ground beside
+// data-cutout).
 describe("containedMarks", () => {
   const SMALL = 24;
   const shrink = (big: { data: Uint8ClampedArray; size: number }): { data: Uint8ClampedArray; size: number } => {

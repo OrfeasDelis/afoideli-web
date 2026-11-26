@@ -1,7 +1,8 @@
 // @vitest-environment jsdom
-// Round 17, wave 5: a sheet's configurations (Antonio Lupi Street), for a collection the maker prints without products: a
-// table at every width, scrolling inside a labelled region with its first column the rows' headers, an empty cell empty,
-// the view's note shown while the table is not complete, and the request named for the collection. Test values only.
+// components/templates/collection/ConfigurationsSection.tsx: a sheet's configurations (Antonio Lupi Street), for a
+// collection the maker prints without products: a table at every width, scrolling inside a labelled region with its
+// first column the rows' headers, an empty cell empty, the view's note shown while the table is not complete, and the
+// request named for the collection, since a row has no address of its own for the enquiry to attach. Test values only.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, within } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";

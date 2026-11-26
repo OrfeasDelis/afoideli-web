@@ -1,4 +1,4 @@
-// Round 13, task 2: the category tiles' column spans, ported from the design's site.tileSpan.
+// components/templates/home/tile-span.ts: the category tiles' column spans, the rule of the design's site.tileSpan.
 import { describe, expect, it } from "vitest";
 import { tileSpan } from "@/components/templates/home/tile-span";
 

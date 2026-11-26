@@ -1,8 +1,8 @@
 // @vitest-environment jsdom
-// The tile layout's range band (round 15; moved out of collection-tile.test.tsx, round 15 review): what the record offers
-// to choose from, on the light ground, in tabs that follow the WAI-ARIA tabs pattern; the colours as slabs that choose the
-// colour whose sizes and codes show, loaded lazily at the slab's own width; the surfaces and the sizes. Every value is a
-// test value, not a fact of any product.
+// The tile layout's range band (components/templates/collection/tile: TileRange.tsx, TileTabs.tsx): what the record
+// offers to choose from, on the light ground, in tabs that follow the WAI-ARIA tabs pattern; the colours as slabs that
+// choose the colour whose sizes and codes show, loaded lazily at the slab's own width; the surfaces and the sizes.
+// Every value is a test value, not a fact of any product.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, fireEvent, within } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
@@ -91,8 +91,8 @@ describe("the range band", () => {
     expect(slabs).toHaveTextContent("Κατόπιν ερωτήματος");
   });
 
-  // Round 17, wave 5 (Faces & Figures): a record that states no size row has no «Διαθέσιμα μεγέθη» line to show, so the
-  // band does not draw an empty one; the samples request and the save toggle stay.
+  // A record that states no size row (Faces & Figures) has no «Διαθέσιμα μεγέθη» line to show, so the band does not
+  // draw an empty one; it keeps its samples request and its save toggle.
   it("draws no «Διαθέσιμα μεγέθη» line when the chosen surface has no size row", () => {
     // One kind of range data left, the colours: the band shows its one panel without tabs.
     const panel = render({ ...PAGE, formats: {} }).container.querySelector("#range") as HTMLElement;

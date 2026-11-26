@@ -1,9 +1,9 @@
-// The templates' imports of the prototype's wiring (CLAUDE.md 5: "new code keeps templates free of components/pages";
-// round 17, wave 8, CN-12). components/templates and components/shell hold the templates and the shell,
-// components/pages the page wiring; the templates and the page wiring still import each other, but the list of
-// templates that import components/pages only shrinks: a pure helper moves out of components/pages (the count and
-// its unit, components/site/count-label.ts) and a template that needs it imports it from there. A template added to the
-// list below fails this test: move what it needs instead.
+// The templates' imports of the page wiring. components/templates and components/shell hold the templates and the
+// shell, components/pages the page wiring; new code keeps the templates free of components/pages, so that the templates
+// stay a layer below the wiring rather than knotted with it. The templates listed below import components/pages, and
+// the list may only shrink: a pure helper moves out of components/pages (as the count and its unit did, to
+// components/site/count-label.ts) and a template that needs it imports it from there. A template added to the list
+// fails this test, and so does a listed one that imports none of it: move what it needs instead.
 import { readdirSync, readFileSync } from "node:fs";
 import { join, relative, sep } from "node:path";
 import { describe, expect, it } from "vitest";
@@ -12,7 +12,7 @@ const ROOT = join(import.meta.dirname, "..", "..");
 const COMPONENTS = join(ROOT, "components");
 const TEMPLATES = [join(COMPONENTS, "templates"), join(COMPONENTS, "shell")];
 
-/** The templates that still import components/pages, to leave this list one by one in the cleanup's second phase. */
+/** The templates that import components/pages; each leaves this list once what it imports has moved out. */
 const STILL_IMPORTING: readonly string[] = [
   "templates/collection/HeadParts.tsx",
   "templates/collection/ProductsSection.tsx",

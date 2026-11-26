@@ -1,5 +1,6 @@
-// The collection template's rules (round 13, task B), pure: a family by the record's category, which sections a record
-// has data for, what the head states, the one action's request and the photographs of the stage.
+// components/templates/collection/model.ts, the collection template's rules, pure: a family by the record's category,
+// which sections a record has data for, what the head states, the one action's request and the photographs of the
+// stage.
 import { describe, expect, it } from "vitest";
 import {
   collectionSections,
@@ -28,8 +29,8 @@ describe("familyOf", () => {
   it("reads the family from the record's category, the default for any other or none", () => {
     expect(familyOf("tiles")).toMatchObject({ options: "colours", products: "cards", prefers: "samples" });
     expect(familyOf("kitchens")).toMatchObject({ options: "door-types", products: "compositions", prefers: "showroom", sentences: false });
-    // Round 15: taps keep the default's words and take the fittings layout; round 17, wave 3: a product without a photograph
-    // is a line of its name under its group's cells.
+    // Taps keep the default's words and take the fittings layout, where a product without a photograph is a line of its
+    // name under its group's cells.
     expect(familyOf("taps")).toEqual({ ...familyOf(null), layout: "fittings" });
     expect(familyOf("radiators")).toMatchObject({ options: "finishes", products: "cards", prefers: "info", sentences: true });
   });

@@ -1,6 +1,6 @@
-// A swatch picture is a cut-out (D-14, A-18) when its corners are the plain ground (white or transparent) and its centre
-// is not white: only then does the chip lay it on the page's ground by a multiply blend. A full-bleed material picture,
-// a white one included, is never a cut-out, so its colours are never tinted.
+// components/ui/Swatch/cutout.ts: a swatch picture is a cut-out when its corners are the plain ground (white or
+// transparent) and its centre is not white: only then does the chip lay it on the page's ground by a multiply blend. A
+// full-bleed material picture, a white one included, is never a cut-out, so its colours are never tinted.
 import { describe, expect, it } from "vitest";
 import { hasGroundCorners, isCutout } from "@/components/ui/Swatch/cutout";
 

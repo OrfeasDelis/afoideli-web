@@ -1,9 +1,10 @@
 // @vitest-environment jsdom
-// The product sheet (round 13, task C; the product page since round 14, task E), rendered from fixture views: a product rich
-// in options and files, one with grouped finishes, one with a single photograph and few facts, and a minimal record. The
-// blocks always come in the one order and an absent one is simply missing; there is one h1 and one primary action; the
-// stage's gallery steps with the keyboard and its caption follows; the finishes keep the three states; the technical data
-// stays in one closed disclosure beside the files; the sheet has no configurator slot (round 17, wave 9).
+// The product sheet, the product page's template (components/templates/product), rendered from fixture views: a
+// product rich in options and files, one with grouped finishes, one with a single photograph and few facts, and a
+// minimal record. The blocks always come in the one order and an absent one is simply missing; there is one h1 and one
+// primary action; the stage's gallery steps with the keyboard and its caption follows; the finishes keep an option's
+// three states (documented, unavailable, unknown); the technical data stays in one closed disclosure beside the files;
+// the sheet has no configurator slot.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, fireEvent, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
@@ -13,7 +14,7 @@ import type { ProductView } from "@/lib/content";
 import { renderClient } from "../behaviour/render-client.tsx";
 import { GROUPED, MINIMAL, NB, RICH, SINGLE } from "./product-fixtures";
 
-/** jsdom has no IntersectionObserver, which the system's pieces may reach for. */
+/** jsdom has no IntersectionObserver, which the component library's pieces may reach for. */
 class QuietObserver {
   observe(): void {}
   unobserve(): void {}
@@ -65,7 +66,7 @@ describe("the sheet, one order for every product", () => {
 
     expect(kicker).toHaveTextContent("Brand Test · Σειρά δοκιμής");
     expect(within(kicker).getByRole("link", { name: "Σειρά δοκιμής" })).toHaveAttribute("href", "/collections/series-test");
-    // Every brand of a record has its page (round 17): the kicker links the view's own address for it.
+    // Every brand of a record has its page: the kicker links the view's own address for it.
     expect(within(kicker).getByRole("link", { name: "Brand Test" })).toHaveAttribute("href", "/brands/brand-test");
     expect(title).toHaveTextContent("Μίκτης δοκιμής με μία λαβή.");
     expect(title.compareDocumentPosition(sheet(container)) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
@@ -110,8 +111,8 @@ describe("the sheet, one order for every product", () => {
   });
 });
 
-// Round 17, wave 9 (the owner, 23 November: "Remove it; a future configurator brings its own"): the sheet takes the
-// product's view alone. A page that hands it a configurator has nowhere to put it, and the sheet draws no such section.
+// The sheet takes the product's view alone, by the owner's decision: a configurator brings its own. A page that hands
+// it a configurator has nowhere to put it, and the sheet draws no such section.
 describe("no configurator slot", () => {
   it("draws the sheet from the product alone: a configurator handed to it is no prop of the sheet and is not drawn", () => {
     const configurator = { title: "Επιλέξτε δοκιμή", content: <p data-testid="configurator">Διαμόρφωση δοκιμής</p> };
@@ -239,8 +240,8 @@ describe("the sections under the sheet", () => {
   it("ends with the enquiry band, with the product attached", () => {
     render(SINGLE);
 
-    // A name that is only a code carries its brand (and its collection, where it has one) in the band (finding 2 of the
-    // enquiries' security review, the owner's choice).
+    // A name that is only a code carries its brand (and its collection, where it has one) in the band, by the owner's
+    // choice, so that the request says what the product is (lib/mail/item-label.ts, which the email shares).
     expect(screen.getByRole("heading", { name: "Ρωτήστε για το Brand Test S-200" })).toBeInTheDocument();
   });
 });

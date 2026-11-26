@@ -1,7 +1,7 @@
-// Round 17, wave 5: the line under a collection's actions names what the source does not give. A sheet's configurations
-// (Antonio Lupi Street) and a list of codes as printed (Antonio Lupi Collage) are codes the page shows, and the builds a
-// code list prints from the technical sheet are technical data it shows, so the line no longer says the opposite of the
-// sections under it. Test values only.
+// missingNote (components/templates/collection/model.ts): the line under a collection's actions names what the source
+// does not give. A sheet's configurations (Antonio Lupi Street) and a list of codes as printed (Antonio Lupi Collage)
+// are codes the page shows, and the builds a code list prints from the technical sheet are technical data it shows, so
+// the line does not say the opposite of the sections under it. Test values only.
 import { describe, expect, it } from "vitest";
 import { missingNote } from "@/components/templates/collection/model";
 import { siteTranslator } from "@/components/pages/messages";

@@ -1,10 +1,10 @@
 // @vitest-environment jsdom
-// Round 17, wave 5 (a draft awaiting the owner): a bathroom furniture piece's page (Family.finishPhotos "sample"). Inda
-// photographs each washbasin's finishes as square samples of the material, which its record ties to its finishes as
-// gallery pictures with no swatch of their own: the page opens on the washbasin with no finish chosen yet (its first
-// photograph may show another finish than the first), each finish's chip shows its sample, and choosing a finish still
-// shows its sample on the stage. A family whose finish photographs show
-// the product in that finish (taps) opens on the first finish's photograph, as before. Test values only.
+// A bathroom furniture piece's product page (Family.finishPhotos "sample" in components/templates/collection/model.ts).
+// Inda photographs each washbasin's finishes as square samples of the material, which its record ties to its finishes
+// as gallery pictures with no swatch of their own: the page opens on the washbasin with no finish chosen (its first
+// photograph may show another finish than the first), each finish's chip shows its sample, and choosing a finish
+// shows its sample on the stage. A family whose finish photographs show the product in that finish (taps) opens on the
+// first finish's photograph. Test values only.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";

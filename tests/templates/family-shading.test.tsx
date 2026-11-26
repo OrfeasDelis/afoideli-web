@@ -1,7 +1,7 @@
-// «Σκίαστρα» (round 17, wave 5: Mutina Emisferi) take the tile layout through FAMILIES, their colours as slabs named
-// colours. A collection that is one element folds it into the head: no grid of one card, no count of products, a link to
-// the element's own page, and no sizes tab that would repeat the head's size. Every value is a test value, not a fact of
-// any product.
+// «Σκίαστρα» (Mutina Emisferi) take the tile layout through FAMILIES (components/templates/collection/model.ts), their
+// colours as slabs named colours. A collection that is one element folds it into the head: no grid of one card, no
+// count of products, a link to the element's own page, and no sizes tab that would repeat the head's size. Every value
+// is a test value, not a fact of any product.
 // @vitest-environment jsdom
 import "@testing-library/jest-dom/vitest";
 import { cleanup, within } from "@testing-library/react";

@@ -1,8 +1,8 @@
-// What the collection layouts send to the browser (round 15, review): a client component's value imports go into the
-// browser's bundle with everything they import in turn, so no client component of the layouts may reach the demo
-// dataset (components/ds-preview/demo/data.ts, some 50 KB), which the prototype's navigation and trails read. Type-only
-// imports are erased by the compiler and do not count. The walk follows the project's own modules ("@/…" and relative
-// names), not packages.
+// What the collection layouts (components/templates/collection) send to the browser: a client component's value
+// imports go into the browser's bundle with everything they import in turn, so no client component of the layouts may
+// reach the demo dataset (components/ds-preview/demo/data.ts, which brings in some 50 KB of the original design
+// package's demo JSON for the review stage's demo products). Type-only imports are erased by the compiler and do not
+// count. The walk follows the project's own modules ("@/…" and relative names), not packages.
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { dirname, join, relative, resolve, sep } from "node:path";
 import { describe, expect, it } from "vitest";
@@ -46,8 +46,8 @@ function reached(file: string, seen: ReadonlySet<string> = new Set()): ReadonlyS
 
 describe("the collection layouts' client components", () => {
   it("the walk finds the demo dataset behind the demo's catalogue, and skips type-only imports", () => {
-    // Round 17: the prototype's trails no longer read the demo dataset (their labels are the taxonomy's); the module that
-    // hands the demo to the catalogue does (wave 8b: the demo's addresses no longer do, its decor pages gone, RD-07).
+    // A control for the walk: the module that hands the demo products to the catalogue reaches the dataset; the
+    // breadcrumb trails, whose labels are the taxonomy's (content/taxonomy/categories.json), do not.
     expect(reached(join(ROOT, "components", "pages", "demo-catalogue.ts")).has(DEMO_DATA)).toBe(true);
     expect(reached(join(ROOT, "components", "pages", "trails.ts")).has(DEMO_DATA)).toBe(false);
     const names = [...'import type { A } from "@/x";\nimport { b } from "@/y";\nexport type { C } from "@/z";\nimport "./w";'.matchAll(VALUE_IMPORT)].map((match) => match[1]);

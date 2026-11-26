@@ -1,10 +1,10 @@
 // @vitest-environment jsdom
-// What the product sheet gains for the five families locked in round 17, each a part that shows only when the record has
-// data for it and keeps the sheet's one order: related products without a photograph as lines (a radiator's accessories,
-// a WC's seat); a fact printed as bullets, each on a line (sanitary ware's data sheets); finishes the maker names as pairs
-// («Crystal clear / Chrome»), chosen one part at a time; a code printed as a pattern («TE# 1400 tttt»), its parts to be
-// completed marked; a model's versions with the measures printed for each (Yoku S 105 to 45). The same sheet in Greek and
-// in English. Every value is a test value, not a fact of any product.
+// The parts of the product sheet (components/templates/product) that some families' records need, each shown only when
+// the record has data for it, in the sheet's one order: related products without a photograph as lines (a radiator's
+// accessories, a WC's seat); a fact printed as bullets, each on a line (sanitary ware's data sheets); finishes the
+// maker names as pairs («Crystal clear / Chrome»), chosen one part at a time; a code printed as a pattern
+// («TE# 1400 tttt»), its parts to be completed marked; a model's versions with the measures printed for each (Yoku S
+// 105 to 45). The same sheet in Greek and in English. Every value is a test value, not a fact of any product.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, fireEvent, within } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";

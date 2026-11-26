@@ -1,7 +1,8 @@
-// Synthetic product views for the draft product sheet's tests (round 13, task C): a product rich in options and files
-// (finishes with their codes and photographs, sizes with codes, key facts, features, a set's scope, technical data,
-// files, products of its collection), one whose finishes are grouped by the part they finish, one with a single
-// photograph and few facts, and a minimal one (a name and a summary). Every value is a test value, not a fact of any product.
+// Synthetic product views for the product sheet's tests (components/templates/product): a product rich in options and
+// files (finishes with their codes and photographs, sizes with codes, key facts, features, a set's scope, technical
+// data, files, products of its collection), one whose finishes are grouped by the part they finish, one with a single
+// photograph and few facts, and a minimal one (a name and a summary). Every value is a test value, not a fact of any
+// product.
 import type { ImageView, OptionView, ProductCard, ProductView } from "@/lib/content";
 
 /** The non-breaking space between a value and its unit, as the views write it. */

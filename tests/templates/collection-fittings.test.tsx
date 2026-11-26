@@ -1,9 +1,10 @@
 // @vitest-environment jsdom
-// The fittings layout (round 15): a taps record's collection page in the order of the reference page the user chose
-// (product-pages-drafts/faucets-schema.html), in this site's own design. The hero to the window's edges with no word on
-// it; the head in two columns, the name and the designer beside the lead, the facts, the actions and the finishes; the
-// products grouped by the use their type names, under quiet bands, in a dense grid of cells, each with its finishes;
-// files beside the showrooms; similar collections; the enquiry once. Every other family keeps its own layout.
+// The fittings layout (components/templates/collection/fittings): a taps record's collection page in the order of a
+// reference page of taps the owner chose (kept outside the repository), in this site's own design. The hero to the
+// window's edges with no word on it; the head in two columns, the name and the designer beside the lead, the facts, the
+// actions and the finishes; the products grouped by the use their type names, under quiet bands, in a dense grid of
+// cells, each with its finishes; files beside the showrooms; similar collections; the enquiry once. Every other family
+// keeps its own layout.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, screen, within } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
@@ -188,7 +189,7 @@ describe("the head", () => {
     const image = head(container).querySelector(".fb-fit-head__figure img");
 
     expect(image?.getAttribute("sizes")).toBe(HEAD_PHOTO_SIZES);
-    // Under the opener it lies below the first view: it loads lazily, as before.
+    // Under the opener it lies below the first view: it loads lazily.
     expect(image?.getAttribute("loading")).toBe("lazy");
   });
 

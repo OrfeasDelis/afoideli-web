@@ -1,6 +1,7 @@
-// Round 17, wave 5: whether a contained render may stand trimmed of its own ground in the editorial frame (bathroom
-// furniture's washbasin tops, far wider than tall in the middle of a large white ground). Only when the bands the frame
-// trims, and the system's inset inside it, are the picture's plain ground; any other picture stays contained. Synthetic
+// components/templates/collection/fittings/trim.ts: whether a contained render may stand trimmed of its own ground in
+// the editorial frame (bathroom furniture's washbasin tops, far wider than tall in the middle of a large white ground).
+// Only when the bands the frame trims, and the inset of a contained picture inside it (8% of the frame's width), are
+// the picture's plain ground; any other picture stays contained, since the product is never cropped. Synthetic
 // pictures only.
 import { describe, expect, it } from "vitest";
 import { onPlainGround, TRIM_INSET, TRIM_ZOOM, trims, trimWindow, trimZoom } from "@/components/templates/collection/fittings/trim";

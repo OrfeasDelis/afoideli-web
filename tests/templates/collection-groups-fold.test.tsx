@@ -1,8 +1,9 @@
 // @vitest-environment jsdom
-// Round 17, wave 4, the owner's answers on the family layouts. Groups of one or two products stand side by side in one row
-// (q-small-groups): each keeps its band, its count and its index entry, and the page's order. A group of products shows
-// its first eight, then «Εμφάνιση όλων (n)» (q-tall, as A-07 on the listings): a native disclosure that opens in place
-// without scripts, the count still naming every product, each product's cell reachable by its slug. Test values only.
+// How the family layouts fold their product groups, by the owner's decision. Groups of one or two products stand side
+// by side in one row: each keeps its band, its count and its index entry, and the page's order. A group of products
+// shows its first eight, then «Εμφάνιση όλων (n)», as the listings do, so that a long group does not stretch the page:
+// a native disclosure that opens in place without scripts, the count naming every product, each product's cell
+// reachable by its slug. Test values only.
 import "@testing-library/jest-dom/vitest";
 import { cleanup } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";

@@ -1,9 +1,10 @@
 // @vitest-environment jsdom
-// The tile layout (round 15): a tiles record's collection page in the order of the reference collection page the user
-// chose, in this site's own design. The opener by its hero's shape, with the one h1 and the one action on a solid panel;
-// the about split with what the head stated; a landscape band; the other photographs as a row or a grid by the visitor's
-// choice; files beside the showrooms; similar collections with what each counts; the enquiry once. Every other family
-// keeps the standard template. The range band's tests are in collection-tile-range.test.tsx.
+// The tile layout (components/templates/collection/tile): a tiles record's collection page in the order of a reference
+// collection page the owner chose (kept outside the repository), in this site's own design. The opener by its hero's
+// shape, with the one h1 and the one action on a solid panel; the about split with what the head stated; a landscape
+// band; the other photographs as a row or a grid by the visitor's choice; files beside the showrooms; similar
+// collections with what each counts; the enquiry once. Every other family keeps the standard template. The range
+// band's tests are in collection-tile-range.test.tsx.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, fireEvent, screen, within } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
@@ -102,7 +103,7 @@ describe("the opener", () => {
     expect(screen.getAllByRole("heading", { level: 1 })).toHaveLength(1);
     expect(within(opener).getByRole("heading", { level: 1 })).toHaveTextContent(PAGE.name);
     expect(container.querySelector(".crumb a")).toHaveTextContent("Αρχική");
-    // Every brand of a record has its page (round 17): the kicker links the view's own address for it.
+    // Every brand of a record has its page: the kicker links the view's own address for it.
     expect(opener.querySelector(".fb-tile-opener__panel .kicker")).toHaveTextContent("Brand Test");
     expect(opener.querySelector(".fb-tile-opener__panel .kicker a")).toHaveAttribute("href", "/brands/brand-test");
     expect(opener.querySelector(".fb-tile-opener__lead")).toHaveTextContent(PAGE.intro);
@@ -121,7 +122,7 @@ describe("the opener", () => {
     expect(opener).not.toHaveClass("fb-tile-opener--wide");
     expect(media.querySelector("img")).toHaveAttribute("alt", PAGE.media.hero?.alt);
     expect(media.querySelector("img")).toHaveAttribute("sizes", OPENER_SIZES.split);
-    // The split's frame is the system's ratio, set by the stylesheet: no shape of its own on the element.
+    // The split's frame is the 4:5 ratio the stylesheet sets: no shape of its own on the element.
     expect(media).not.toHaveAttribute("style");
     expect(opener.querySelector(".fb-tile-opener__panel img")).toBeNull();
     expect(opener.querySelector(".fb-tile-opener__shown")).toHaveTextContent("Πλακάκι δοκιμής c1");
@@ -291,8 +292,8 @@ describe("files, showrooms, similar collections and the enquiry", () => {
     expect(within(similar).getByRole("heading", { level: 2 })).toHaveTextContent("Παρόμοιες συλλογές");
     expect([...similar.querySelectorAll(".ad-card__name a")].map((link) => link.getAttribute("href"))).toEqual(["/collections/a", "/collections/b"]);
     expect([...(similar.querySelector(".ad-facts")?.querySelectorAll("li") ?? [])].map((item) => item.textContent)).toEqual(["2 χρώματα", "2 πάχη"]);
-    // Two collections stand as horizontal cards (A-21): each photograph fetched for its 160px column, and on a phone for
-    // half the column (round 17, wave 6: two across there too).
+    // Two collections stand as horizontal cards, so that the row is not left nearly empty: each photograph fetched for
+    // its 160px column, and on a phone, where similar collections stand two across, for half the column.
     expect(similar.querySelector(".fb-tile-similar__grid--few")).not.toBeNull();
     for (const image of similar.querySelectorAll("img")) expect(image).toHaveAttribute("sizes", "(min-width: 761px) 160px, calc(50vw - 23px)");
   });

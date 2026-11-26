@@ -1,8 +1,9 @@
-// The five families locked in round 17 (sanitary ware, accessories, radiators, wellness, kitchens), as the collection
-// page's rules see them: the registry gives each its layout and its grouping by the record's category alone; a sanitary
-// or radiator product joins the group of the piece it is, read from its record's uses, else its name, else its type
-// line, in Greek and in English alike; the head leaves out what it already states (the designer's own credit line, a
-// count of the finishes the list names). Every value is a test value, not a fact of any product.
+// Five families (sanitary ware, accessories, radiators, wellness, kitchens) as the collection page's rules see them
+// (components/templates/collection: model.ts, fittings/model.ts, kitchen/model.ts): the registry gives each its layout
+// and its grouping by the record's category alone; a sanitary or radiator product joins the group of the piece it is,
+// read from its record's uses, else its name, else its type line, in Greek and in English alike; the head leaves out
+// what it already states (the designer's own credit line, a count of the finishes the list names). Every value is a
+// test value, not a fact of any product.
 import { describe, expect, it } from "vitest";
 import { fewAcross, fittingsPhotos, fittingsStatements, pieceOf, productGroups, sharedNote } from "@/components/templates/collection/fittings/model";
 import { kitchenSections } from "@/components/templates/collection/kitchen/model";
@@ -30,8 +31,8 @@ describe("the registry, by the record's category", () => {
   it("gives radiators the tile layout with their products grouped by piece, and lists a group without photographs by name", () => {
     expect(familyOf("radiators")).toMatchObject({ layout: "tile", groups: "pieces", pictureless: "lines" });
     expect(familyOf("taps").pictureless).toBe("lines");
-    // Round 17, wave 4: every family's card grids list a product without a picture by name; a kitchen's compositions keep
-    // the system's placeholder in their editorial sequence.
+    // Every family's card grids list a product without a picture by name, never as an empty frame; a kitchen's
+    // compositions keep the dot-grid image placeholder in their editorial sequence.
     expect(familyOf("tiles").pictureless).toBe("lines");
     expect(familyOf(null).pictureless).toBe("lines");
     expect(familyOf("kitchens").pictureless).toBe("cells");
@@ -45,7 +46,7 @@ describe("the registry, by the record's category", () => {
     expect(familyOf("tiles").layout).toBe("tile");
     expect(familyOf("kitchens")).toMatchObject({ layout: "kitchen", products: "compositions", options: "door-types", prefers: "showroom" });
     expect(familyOf(null).layout).toBe("standard");
-    // Round 17, wave 5: parquet takes the tile layout (collection-families-w5.test.ts); enclosures wait for a collection.
+    // Parquet takes the tile layout (family-parquet.test.tsx); a category with no family, as enclosures, the standard.
     expect(familyOf("enclosures").layout).toBe("standard");
   });
 });

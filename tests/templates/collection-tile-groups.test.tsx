@@ -1,9 +1,9 @@
 // @vitest-environment jsdom
-// A tile collection that also sells a 3D element (round 17, wave 5: Faces & Figures, a shaped tile, five relief elements,
-// a composition of them and a brick) shows its products in the kinds its maker names on each type line, as the radiators
-// show theirs by piece: a jump to each kind, each kind's band with its count, small kinds side by side, the 3D element
-// last; a card leaves out a type line its kind's title already says. A tile collection of tile pieces alone keeps its one
-// grid of cards. Every value is a test value, not a fact of any product.
+// A tile collection that also sells a 3D element (Faces & Figures: a shaped tile, five relief elements, a composition
+// of them and a brick) shows its products in the kinds its maker names on each type line, as the radiators show theirs
+// by piece: a jump to each kind, each kind's band with its count, small kinds side by side, the 3D element last; a card
+// leaves out a type line its kind's title already says. A tile collection of tile pieces alone keeps its one grid of
+// cards. Every value is a test value, not a fact of any product.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, within } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";

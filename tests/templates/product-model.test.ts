@@ -1,7 +1,7 @@
-// The product sheet's model (round 13, task C; the product page since round 14, task E): one template for every product,
-// so these pure rules decide what it shows. A block or section appears only when the record declares data for it, in one
-// fixed order; the facts state only what the record states, each once; finishes are grouped by the part they finish when
-// the record says so; the stage shows the photographs that have a file, each with its caption.
+// components/templates/product/model.ts, the product sheet's rules: one template for every product page, so these pure
+// rules decide what it shows. A block or section appears only when the record declares data for it, in one fixed
+// order; the facts state only what the record states, each once; finishes are grouped by the part they finish when the
+// record says so; the stage shows the photographs that have a file, each with its caption.
 import { describe, expect, it } from "vitest";
 import {
   finishGroups,
@@ -50,8 +50,8 @@ describe("which blocks and sections a product's sheet shows", () => {
     expect(sheetPlan(product({ formats: RICH.formats }), t).panel).toContain("options");
   });
 
-  // Round 17, wave 9 (the owner, 23 November: "Remove it; a future configurator brings its own"): the sheet has no
-  // configurator slot. Its sections come from the record alone.
+  // The sheet has no configurator slot, by the owner's decision: a configurator brings its own. Its sections come from
+  // the record alone.
   it("has two sections under the sheet, the technical data with the files and the related products, and no configurator slot", () => {
     expect(SHEET_SECTION_ORDER).toEqual(["documents", "related"]);
     // @ts-expect-error The plan takes the view and the sheet's words only: no slot to fill.

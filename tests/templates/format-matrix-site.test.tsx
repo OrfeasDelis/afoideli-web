@@ -1,8 +1,8 @@
 // @vitest-environment jsdom
-// The site's FormatMatrix beyond the system's template (round 17, wave 5): the legend names the dash, «— δεν διατίθεται»,
-// only when a cell of the table is one (a size a surface does not offer), and draws no legend at all when it has nothing
-// to say; the size column's heading names centimetres only when no row prints millimetres or metres. Every value is a
-// test value, not a fact of any product.
+// Where components/ui/FormatMatrix goes beyond the original design package's template: the legend names the dash,
+// «— δεν διατίθεται», only when a cell of the table is one (a size a surface does not offer), and draws no legend at
+// all when it has nothing to say; the size column's heading names centimetres only when no row prints millimetres or
+// metres. Every value is a test value, not a fact of any product.
 import "@testing-library/jest-dom/vitest";
 import { cleanup } from "@testing-library/react";
 import { afterEach, describe, expect, it } from "vitest";

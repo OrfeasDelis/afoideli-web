@@ -1,11 +1,12 @@
 // @vitest-environment jsdom
-// The five families locked in round 17, as their collection pages render: each record takes its family's layout by its
-// category alone (the registry), shows a section only when it has data for it, and makes the same page in Greek and in
-// English. Sanitary ware takes the fittings layout with its products grouped by piece and a long finish list shortened
-// to twelve; accessories take it with one grid as many across as the series has pieces, and the still life in the head;
-// radiators take the tile layout with their products grouped by piece, a group without photographs listed by name;
-// wellness takes the tile layout, its materials on the band and its models as cards; kitchens take a layout of their
-// own, the opener and the compositions first. Every value is a test value, not a fact of any product.
+// Five families (sanitary ware, accessories, radiators, wellness, kitchens) as their collection pages render
+// (components/templates/collection): each record takes its family's layout by its category alone (the registry in
+// model.ts), shows a section only when it has data for it, and makes the same page in Greek and in English. Sanitary
+// ware takes the fittings layout with its products grouped by piece and a long finish list shortened to twelve;
+// accessories take it with one grid as many across as the series has pieces, and the still life in the head; radiators
+// take the tile layout with their products grouped by piece, a group without photographs listed by name; wellness
+// takes the tile layout, its materials on the band and its models as cards; kitchens take a layout of their own, the
+// opener and the compositions first. Every value is a test value, not a fact of any product.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, fireEvent, within } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
@@ -240,7 +241,7 @@ describe("accessories", () => {
   });
 });
 
-/** A radiator collection: a landscape hero, glazes, a radiator and two accessories, none of them photographed yet. */
+/** A radiator collection: a landscape hero, glazes, a radiator and two accessories, none of them photographed. */
 const RADIATORS: CollectionView = collection({
   name: "RADIATOR TEST",
   category: "radiators",

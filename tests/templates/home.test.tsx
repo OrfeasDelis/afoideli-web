@@ -1,6 +1,6 @@
 // @vitest-environment jsdom
-// Round 13, task 2: Home's sections (components/templates/home): the opener, the category tiles, the company band with its
-// sliding line of brands (the review of round 13), and the showroom cards.
+// Home's sections (components/templates/home): the opener, the category tiles, the company band with its sliding line
+// of brands, and the showroom cards.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, fireEvent, screen, within } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";

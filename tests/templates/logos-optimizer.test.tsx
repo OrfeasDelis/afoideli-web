@@ -1,10 +1,10 @@
 // @vitest-environment jsdom
-// Round 17, wave 8 (BR-17): the logos are fetched at the size they are shown. Home's line of brands drew each raster logo
-// from its raw file (4Design's PNG is 2,560px wide and 72 kB for a slot of at most 140px), where the Brands page sends the
-// same files through the image optimizer (A-28): a raster logo now comes through the optimizer at the slot's width and twice
-// it, an SVG as it is (the optimizer serves none). The header's wordmark is shown 154px wide (113px on a phone) and was
-// fetched at 1,920px, the optimizer's widest: it now names the slot it fills, so the browser takes a file of that size.
-// No colour or font literal appears in this file: npm run verify scans it.
+// The logos are fetched at the size they are shown (components/templates/home/BrandLine, components/shell/Wordmark),
+// never from their raw files (4Design's PNG is 2,560px wide and 72 kB for a slot of at most 140px). On Home's line of
+// brands, as on the Brands page, a raster logo comes through the image optimizer at the slot's width and twice it, an
+// SVG as it is (the optimizer serves none). The header's wordmark is shown 154px wide (113px on a phone) and names the
+// slot it fills, so the browser takes a file of that size rather than the optimizer's widest, 1,920px. No colour or
+// font literal appears in this file: npm run verify scans it.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, screen, within } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
@@ -40,7 +40,8 @@ describe("Home's line of brands", () => {
       expect(decodeURIComponent(src)).toContain(`url=${file}`);
       const widths = widthsOf(logo.getAttribute("srcset") ?? "");
       expect(widths).toHaveLength(2);
-      // The slot is at most 140px wide (home.css, .fb-home-brand__logo): its file at most 384px, never the raw one.
+      // The slot is at most 140px wide (styles/pages/home.css, .fb-home-brand__logo): its file at most 384px, never the
+      // raw one.
       expect(Math.max(...widths)).toBeLessThanOrEqual(384);
       expect(Math.min(...widths)).toBeGreaterThanOrEqual(140);
     }

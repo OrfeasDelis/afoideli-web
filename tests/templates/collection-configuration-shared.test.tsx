@@ -1,7 +1,8 @@
 // @vitest-environment jsdom
-// Round 17, wave 5 (a draft awaiting the owner): a configuration table's columns that barely vary (Antonio Lupi Street's
-// material, printed alike on 43 of 44 pages, and its overflow, «NO» on all 44) are said once, above the table, with the one
-// row that prints otherwise named by its first cell; every other column stays in the table, as printed. Test values only.
+// components/templates/collection/configuration-layout.ts: a configuration table's columns that barely vary (Antonio
+// Lupi Street's material, printed alike on 43 of 44 pages, and its overflow, «NO» on all 44) tell no configuration
+// apart and would make the table scroll on every window, so they are said once, above the table, with the one row that
+// prints otherwise named by its first cell; every other column stays in the table, as printed. Test values only.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, within } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";

@@ -1,8 +1,8 @@
 // @vitest-environment jsdom
-// The row of photographs the tile and fittings layouts share (round 15, review): its two step buttons follow the row's
-// edges, which it reads when the row is resized and when it scrolls. jsdom lays nothing out and has no ResizeObserver,
-// so a stand-in observer measures the row as a browser would and reports once when it starts observing, as the
-// browser's does; each test sets the measures. Every value is a test value.
+// components/templates/collection/shared/PhotoRow.tsx, the row of photographs the tile and fittings layouts share: its
+// two step buttons follow the row's edges, which it reads when the row is resized and when it scrolls. jsdom lays
+// nothing out and has no ResizeObserver, so a stand-in observer measures the row as a browser would and reports once
+// when it starts observing, as the browser's does; each test sets the measures. Every value is a test value.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, fireEvent, screen } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";

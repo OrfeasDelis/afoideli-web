@@ -1,9 +1,9 @@
-// Natural materials (round 17, wave 5: Euval Matheria; Opificio Ceramico Beat once its files are on file) take the tile
-// layout through FAMILIES, their colours as slabs. The material leads: the page opens on its name, never on a photograph
-// (Matheria's maker has none, and a colour's still life is no collection's opening photograph); a record's photograph
-// stands in the about split. A colour's code printed as its note is a code the page shows; a technical table of a value
-// per colour takes the page's width; a long list of files is drawn in rows on a phone. Every value is a test value, not a
-// fact of any product.
+// Natural materials (Euval Matheria) take the tile layout through FAMILIES (components/templates/collection/model.ts),
+// their colours as slabs. The material leads: the page opens on its name, never on a photograph (Matheria's maker has
+// none, and a colour's still life is no collection's opening photograph); a record's photograph stands in the about
+// split. A colour's code printed as its note is a code the page shows; a technical table of a value per colour takes
+// the page's width; a long list of files is drawn in rows on a phone. Every value is a test value, not a fact of any
+// product.
 // @vitest-environment jsdom
 import "@testing-library/jest-dom/vitest";
 import { cleanup, within } from "@testing-library/react";

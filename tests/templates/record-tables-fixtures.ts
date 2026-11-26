@@ -1,4 +1,4 @@
-// Fixture views for the configuration table and the code list (round 17, wave 5), shared by their tests: test values only.
+// Fixture views for the configuration table and the code list, shared by their tests: test values only.
 import type { CodeListView, CollectionView, ConfigurationTableView } from "@/lib/content";
 import { collection, photo } from "./collection-fixtures";
 

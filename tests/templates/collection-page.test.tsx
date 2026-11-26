@@ -1,13 +1,13 @@
 // @vitest-environment jsdom
-// The one collection template (round 13, task B), rendered from fixture views of three product families and a minimal
-// record: the sections always come in the one order, an absent section is simply missing, the head states only what the
-// record states, there is one h1, the stage's gallery steps with the keyboard, the technical data opens from its one
-// disclosure, and a configurator arrives through its slot. Since round 15 tiles take their own layout
-// (tests/templates/collection-tile.test.tsx): the template's range, sizes, gallery and documents are tested on RANGED,
-// the tile fixture's data under no category; the invariants every layout keeps (one h1, the trail, no dead link) still
-// run on TILE too. Taps take the fittings layout since round 15 (tests/templates/collection-fittings.test.tsx): the
-// template's product family is tested on FURNITURE, the fittings fixture's data under bathroom furniture, and the invariants
-// still run on FITTINGS.
+// The collection template (components/templates/collection), rendered from fixture views of three product families and
+// a minimal record: the sections always come in the one order, an absent section is simply missing, the head states
+// only what the record states, there is one h1, the stage's gallery steps with the keyboard, the technical data opens
+// from its one disclosure, and a configurator arrives through its slot. Tiles take their own layout
+// (tests/templates/collection-tile.test.tsx), so the standard template's range, sizes, gallery and documents are
+// tested on RANGED, the tile fixture's data under no category; the invariants every layout keeps (one h1, the trail,
+// no dead link) run on TILE too. Taps take the fittings layout (tests/templates/collection-fittings.test.tsx), so the
+// standard template's product family is tested on FURNITURE, the fittings fixture's data under shower enclosures, and
+// the invariants run on FITTINGS too.
 import "@testing-library/jest-dom/vitest";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
@@ -41,7 +41,7 @@ const headFacts = (container: HTMLElement): string[][] =>
 /** The page's blocks in document order: the head, each section, the enquiry band. */
 const blocks = (container: HTMLElement): string[] => [...container.querySelectorAll("main > section")].map((section) => section.id || "head");
 
-/** The declarations of a Floor + Bath stylesheet's first rule for exactly this selector, as written: a style the markup cannot show. */
+/** The declarations of a stylesheet's (styles/pages) first rule for this selector: a style the markup cannot show. */
 function ruleOf(file: string, selector: string): string {
   const css = readFileSync(join(import.meta.dirname, "..", "..", "styles", "pages", file), "utf8");
   const escaped = selector.replace(/[.*+?^${}()|[\]\\]/gu, "\\$&");
@@ -179,7 +179,7 @@ describe("the sections", () => {
     expect(container.querySelector("#comp-1 figcaption")).toHaveTextContent("Κουζίνα 1 — σύνθεση με νησίδα");
     expect(container.querySelector("#comp-1 figcaption")).toHaveTextContent("Πόρτες δοκιμής Ash");
     expect(container.querySelector(".fb-collection-notes")).toBeNull();
-    // Round 17: a kitchen takes the kitchen layout, whose opener's panel holds the one action.
+    // A kitchen takes the kitchen layout, whose opener's panel holds the one action.
     expect(container.querySelector(".fb-tile-opener__panel .ad-btn--primary")).toHaveTextContent("Κλείστε ραντεβού");
   });
 

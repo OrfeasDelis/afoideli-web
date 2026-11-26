@@ -1,8 +1,7 @@
 // @vitest-environment jsdom
-// Round 13, task 5: the pieces the detail pages share (section nav, readout), with the breadcrumb trails of the detail
-// pages: the trail from Home, and the sections a record has. The product pages are the one sheet since round 14, task E
-// (tests/templates/product-sheet.test.tsx). The fact rail, the lab section, the lab head and the hero media of round 13's
-// detail pages, which no page drew any longer, are gone (wave 8b, RD-07).
+// The pieces the detail pages share (components/templates/detail: the section nav and the configuration readout),
+// with the breadcrumb trails of the detail pages (components/pages/trails.ts): the trail from Home, and the sections a
+// record has. The product page's own template, the sheet, is tested in tests/templates/product-sheet.test.tsx.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, screen, within } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
@@ -78,8 +77,8 @@ describe("the trails", () => {
     const real = { slug: "fantini-nostromo", name: "Nostromo", href: "/collections/fantini-nostromo" };
     expect(labels(productTrail(back, real, "el", common))).toEqual(["Αρχική", "Μπαταρίες", "Nostromo"]);
     expect(labels(productTrail({ href: real.href, label: "Nostromo" }, real, "el", common))).toEqual(["Αρχική", "Nostromo"]);
-    // Octo X has its collection page since the round 15 review. (An old demo address such as /collections/kore is no
-    // collection a record can name: content/site/redirects.json leads it to its record since round 17, wave 8, CN-25.)
+    // Octo X has its collection page, which the trail names. (An old demo address such as /collections/kore is no
+    // collection a record can name: content/site/redirects.json leads it to its record.)
     expect(labels(productTrail(back, { slug: "zucchetti-octo-x", name: "Octo X", href: "/collections/zucchetti-octo-x" }, "el", common))).toEqual(["Αρχική", "Μπαταρίες", "Octo X"]);
     expect(labels(productTrail(back, null, "el", common))).toEqual(["Αρχική", "Μπαταρίες"]);
   });

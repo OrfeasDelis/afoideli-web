@@ -1,10 +1,10 @@
 // @vitest-environment jsdom
-// Round 17, wave 6 (Zebis Smile; the owner's answer of 22 November, «Show them as a captioned row of pictures»): the colour
-// charts a record holds stand on the fittings page as a row in the photograph row's form, after the page index and before
-// the products. Each chart is contained whole in the system's 4:5 frame, its printed heading under it; the row is a
-// labelled region the keyboard can scroll, with two step buttons named for the charts; the page index names the row. A
-// record without charts shows no row and no index entry. jsdom lays nothing out: a stand-in observer measures the row as a
-// browser would. Every value is a test value.
+// components/templates/collection/fittings/ChartRow.tsx: the colour charts a record holds (Zebis Smile prints its
+// palette as charts) stand on the fittings page as a captioned row of pictures, by the owner's decision, in the
+// photograph row's form, after the page index and before the products. Each chart is contained whole in a 4:5 frame,
+// its printed heading under it; the row is a labelled region the keyboard can scroll, with two step buttons named for
+// the charts; the page index names the row. A record without charts shows no row and no index entry. jsdom lays
+// nothing out: a stand-in observer measures the row as a browser would. Every value is a test value.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, fireEvent, screen, within } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
@@ -103,9 +103,9 @@ describe("the row of colour charts", () => {
     expect(scrollBy).toHaveBeenCalledWith({ left: 390 * 0.85, behavior: "smooth" });
   });
 
-  // Round 17, wave 8 (the owner's answer of 22 November: "A chart opens at full size when clicked"): each chart's picture is
-  // a plain link to the chart's own file, which the browser opens at the file's size; its name says so, its caption stays
-  // outside it, and nothing else on the row changes.
+  // A chart opens at full size when clicked, since its printed codes are too small to read in the row: each chart's
+  // picture is a plain link to the chart's own file, which the browser opens at the file's size; its name says so, its
+  // caption stays outside it, and the row holds no other link.
   it("opens each chart at full size: its picture is a link to the chart's own file, named for it", () => {
     const { container } = renderClient(<ChartRow charts={CHARTS} />);
     const figures = [...container.querySelectorAll("section#charts figure")];

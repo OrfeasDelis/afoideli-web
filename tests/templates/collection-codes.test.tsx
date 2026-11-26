@@ -1,7 +1,8 @@
 // @vitest-environment jsdom
-// Round 17, wave 5: model codes as a maker prints them (Antonio Lupi Collage), for a collection the maker prints without
-// products: the builds, then each code a card with its photograph or a line of its name, never an empty frame, each printed
-// caption once; photographs that arrive later turn lines into cards with no change to the section. Test values only.
+// components/templates/collection/CodesSection.tsx: model codes as a maker prints them (Antonio Lupi Collage), for a
+// collection the maker prints without products: the builds, then each code a card with its photograph or a line of its
+// name, never an empty frame, each printed caption once; photographs that arrive later turn lines into cards with no
+// change to the section. Test values only.
 import "@testing-library/jest-dom/vitest";
 import { cleanup } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
@@ -38,8 +39,8 @@ describe("the code list", () => {
     expect([...section.querySelectorAll(".fb-code-card h3")].map((code) => code.textContent)).toEqual(["code101"]);
     expect(section.querySelector(".fb-code-card img")).not.toBeNull();
     expect(section.querySelector(".fb-code-card")).toHaveTextContent("code101 + code102");
-    // Round 17, wave 5: a code without a photograph is its name in the list of names under their own heading, with no
-    // caption of a photograph the page does not show.
+    // A code without a photograph is its name in the list of names under their own heading, with no caption: a caption
+    // names what a photograph shows, and the page shows none of that code.
     expect(section.querySelector(".fb-code-names-title")).toHaveTextContent("Οι κωδικοί, όπως τυπώνονται");
     expect([...section.querySelectorAll(".fb-code-names li")].map((code) => code.textContent)).toEqual(["code102", "code103"]);
     expect(section.querySelector(".fb-code-names")).not.toHaveTextContent("code103 + code101");

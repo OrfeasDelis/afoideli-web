@@ -1,5 +1,6 @@
 // @vitest-environment jsdom
-// Round 13, task 4: the page hero, the brand directory (link or plain cell) and the breadcrumb trails of the index pages.
+// The page hero (components/templates/PageHero.tsx), the brand directory (link or plain cell) and the breadcrumb trails
+// of the index pages (components/pages/trails.ts).
 import "@testing-library/jest-dom/vitest";
 import { cleanup, screen, within } from "@testing-library/react";
 import { afterEach, describe, expect, it } from "vitest";

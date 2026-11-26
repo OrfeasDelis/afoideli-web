@@ -1,8 +1,9 @@
-// Wall panels (round 17, wave 5: 4Design's seven lines) take the tile layout through FAMILIES: the line's opening
-// photograph and facts, no band while the finishes are withheld, its patterns as cards of the maker's drawings, the first
-// eight then «Εμφάνιση όλων». A pattern's page draws its one drawing in a frame of its own orientation
-// (product-stage-drawing.test.tsx). The families before wave 5 keep their slabs, their one-product grid and their
-// editorial stage. Every value is a test value, not a fact of any product.
+// Wall panels (4Design's seven lines) take the tile layout through FAMILIES (components/templates/collection/model.ts):
+// the line's opening photograph and facts, no band while the finishes are withheld, its patterns as cards of the
+// maker's drawings, the first eight then «Εμφάνιση όλων». A pattern's page draws its one drawing in a frame of its own
+// orientation (product-stage-drawing.test.tsx). Tiles, taps, sanitary ware, accessories, radiators, wellness and
+// kitchens keep their 4:5 slabs, their one-product grid and their editorial stage. Every value is a test value, not a
+// fact of any product.
 // @vitest-environment jsdom
 import "@testing-library/jest-dom/vitest";
 import { cleanup, within } from "@testing-library/react";
