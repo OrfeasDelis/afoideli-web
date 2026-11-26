@@ -1,0 +1,104 @@
+/* SpecTable (components/ui/SpecTable): technical data, as a table that scrolls inside its own labelled box with its
+   first column pinned, or as a list of label and value. The table's base (.ad-tablewrap, .ad-table) serves the format
+   matrix too (format-matrix.css). Technical data stands on the page's light ground (the client's decision). */
+.ad-tablewrap {
+  position: relative;
+  overflow-x: auto;
+  border-top: 1px solid var(--line);
+  -webkit-overflow-scrolling: touch;
+}
+.ad-tablewrap:focus-visible {
+  outline-offset: 4px;
+}
+.ad-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+.ad-table caption {
+  text-align: left;
+}
+.ad-table th,
+.ad-table td {
+  padding: 11px 16px 11px 0;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+  font-size: 13px;
+  line-height: 1.45;
+}
+.ad-table thead th {
+  font-size: var(--kicker-size);
+  font-weight: var(--weight-semibold);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-text-secondary);
+  white-space: nowrap;
+}
+/* The rows' headers stay pinned while the table scrolls, on the ground of the band they stand on (--ad-table-bg). */
+.ad-table tbody th {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  background: var(--ad-table-bg, var(--color-surface-page));
+  font-weight: var(--weight-medium);
+  white-space: nowrap;
+}
+.ad-table td.is-none {
+  color: var(--color-text-secondary);
+}
+.ad-table td .ad-badge {
+  margin: 0 4px 4px 0;
+}
+.ad-table--tech {
+  min-width: 720px;
+}
+/* The standard a value is measured to, under it. */
+.ad-table__norm {
+  display: block;
+  font-size: var(--label-size);
+  line-height: 16px;
+  font-weight: 400;
+  color: var(--color-text-secondary);
+}
+.ad-table td[colspan] {
+  color: var(--color-text-primary);
+}
+
+/* The list form: label over value on a phone, side by side from 600px; a compact list keeps them side by side on a
+   phone too, closer together. */
+.ad-specs {
+  border-top: 1px solid var(--line);
+}
+.ad-specs__row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2px;
+  padding: 11px 0;
+  border-bottom: 1px solid var(--line);
+}
+.ad-specs dt {
+  font-size: 12px;
+  line-height: 18px;
+  font-weight: var(--weight-regular);
+  color: var(--color-text-secondary);
+}
+.ad-specs dd {
+  font-size: 14px;
+  line-height: 1.45;
+  font-variant-numeric: tabular-nums;
+}
+@container page (min-width: 600px) {
+  .ad-specs__row {
+    grid-template-columns: minmax(140px, 0.42fr) minmax(0, 1.58fr);
+    gap: var(--space-4);
+  }
+}
+.ad-specs--compact .ad-specs__row {
+  gap: var(--space-3);
+}
+@container page (max-width: 599px) {
+  .ad-specs--compact .ad-specs__row {
+    grid-template-columns: minmax(96px, 2fr) 3fr;
+  }
+}

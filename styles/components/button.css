@@ -1,0 +1,206 @@
+/* Button, ArrowLink, IconButton and InlineLink (components/ui/Button). */
+
+/* A button or an arrow link is a text button: uppercase tracked text over a 1px rule, and a mark after it that moves
+   under the pointer. The rule is a background line, not a border, so that the button keeps the 44px touch height
+   (--size-touch) with the rule under its text. The one filled button is a form's submit, an ink block (below). */
+.ad-btn,
+.ad-arrowlink {
+  --fb-rule-gap: calc((var(--size-touch) - 16px) / 2 - 4px);
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 12px;
+  min-height: var(--size-touch);
+  height: auto;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: linear-gradient(currentColor, currentColor) left bottom var(--fb-rule-gap) / 100% 1px no-repeat;
+  color: var(--ink);
+  font-size: var(--label-size);
+  line-height: 16px;
+  font-weight: var(--weight-semibold);
+  letter-spacing: var(--label-tracking);
+  text-transform: uppercase;
+  text-decoration: none;
+  white-space: normal;
+  text-align: start;
+  transition:
+    color var(--duration-fast, 0.15s) ease,
+    background-size var(--duration-fast, 0.15s) ease;
+}
+.ad-btn {
+  cursor: pointer;
+}
+
+/* The marks: a link ends with the site's mark for "leads elsewhere" (--fb-go-mark); a button that opens in place
+   ends with «+», turned to × while open; any other button (the save toggle, a form's submit, a choice) has none. */
+.ad-btn::after,
+.ad-arrowlink::after {
+  content: none;
+  flex: none;
+  transition: transform 0.2s;
+}
+a.ad-btn::after,
+.ad-arrowlink::after {
+  content: var(--fb-go-mark);
+}
+button.ad-btn[aria-expanded]::after {
+  content: "+";
+}
+button.ad-btn[aria-expanded="true"]::after {
+  transform: rotate(45deg);
+}
+a.ad-btn:hover::after,
+.ad-arrowlink:hover::after {
+  transform: translate(3px, -3px);
+}
+/* The mark is the device: an icon inside a button or an arrow link steps aside. */
+.ad-btn > .ad-icon,
+.ad-arrowlink > .ad-icon {
+  display: none;
+}
+.ad-arrowlink span {
+  text-decoration: none;
+  text-underline-offset: 4px;
+}
+.ad-arrowlink .ad-icon {
+  transition: transform var(--duration-fast) var(--easing-standard);
+}
+.ad-arrowlink:hover .ad-icon {
+  transform: translateX(2px);
+}
+.ad-btn:hover,
+.ad-arrowlink:hover {
+  color: var(--muted);
+  background-color: transparent;
+}
+
+/* The variants: a full-width button sets its mark at its far end; a secondary one is the muted ink; a ghost draws its
+   rule only under the pointer. */
+.ad-btn--block {
+  width: 100%;
+  justify-content: space-between;
+}
+.ad-btn--secondary {
+  color: var(--color-text-secondary);
+}
+.ad-btn--ghost {
+  color: var(--ink);
+  background-size: 0 1px;
+}
+.ad-btn--ghost:hover {
+  background-size: 100% 1px;
+}
+
+/* A toggled or open button doubles its rule; a busy one waits; a disabled one is struck through. */
+.ad-btn[aria-pressed="true"],
+.ad-btn[aria-expanded="true"] {
+  background-size: 100% 2px;
+}
+.ad-btn[aria-busy="true"] {
+  cursor: progress;
+}
+.ad-btn[disabled],
+.ad-btn[aria-disabled="true"] {
+  background-color: transparent;
+  color: var(--color-text-disabled);
+  border-color: transparent;
+  cursor: not-allowed;
+  text-decoration: line-through;
+}
+.ad-btn[disabled]::after,
+.ad-btn[aria-disabled="true"]::after {
+  transform: none;
+}
+
+/* The one filled button: a form's submit, an ink block with no mark. */
+.ad-btn--primary[type="submit"] {
+  justify-content: center;
+  padding: 0 20px;
+  background: var(--ink);
+  color: var(--paper);
+  font-size: var(--kicker-size);
+  letter-spacing: var(--label-tracking);
+}
+.ad-btn--primary[type="submit"]::after {
+  content: none;
+}
+.ad-btn--primary[type="submit"]:hover {
+  background: var(--ink-panel-hover);
+  color: var(--paper);
+}
+.ad-btn--primary[type="submit"][disabled],
+.ad-btn--primary[type="submit"][aria-disabled="true"] {
+  background: var(--img-contain-bg);
+  color: var(--color-text-disabled);
+}
+
+/* A busy button shows its spinner in place of its icon. */
+.ad-spinner {
+  display: none;
+  width: 12px;
+  height: 12px;
+  border: 2px solid currentColor;
+  border-right-color: transparent;
+  border-radius: 50%;
+  animation: ad-spin 0.8s linear infinite;
+}
+.ad-btn[aria-busy="true"] .ad-spinner {
+  display: inline-block;
+}
+.ad-btn[aria-busy="true"] .ad-icon {
+  display: none;
+}
+@keyframes ad-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* An icon button (close, the filter sheet, a gallery's steps): a square 44px target, no box; under the pointer its icon
+   turns the muted ink. .is-hover draws the gallery's hover state. */
+.ad-iconbtn {
+  position: relative;
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  width: var(--size-touch);
+  height: var(--size-touch);
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--ink);
+  cursor: pointer;
+  transition:
+    background-color 0.2s,
+    color 0.2s;
+}
+.ad-iconbtn:hover {
+  background: transparent;
+  color: var(--muted);
+}
+.ad-iconbtn.is-hover {
+  background: var(--color-surface-sunken);
+}
+
+/* A row of buttons. */
+.ad-btnrow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  align-items: center;
+}
+
+/* An inline link in running text: always underlined, thin and set off from the letters, so that a link is never marked
+   by its colour alone; under the pointer it turns the muted ink. */
+.ad-link {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+.ad-link:hover {
+  text-decoration-thickness: 1px;
+  color: var(--muted);
+}

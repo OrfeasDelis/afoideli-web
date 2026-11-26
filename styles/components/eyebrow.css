@@ -1,0 +1,27 @@
+/* Eyebrow (components/ui/Eyebrow): the small uppercase tracked label over a section's heading, in the secondary text. */
+.ad-eyebrow {
+  display: block;
+  align-items: center;
+  gap: var(--space-3);
+  font-size: var(--kicker-size);
+  line-height: 1.5;
+  font-weight: var(--weight-semibold);
+  letter-spacing: var(--kicker-tracking);
+  text-transform: uppercase;
+  color: var(--color-text-secondary);
+}
+/* No lead rule before it (content: none); the rule's measures are the library's. */
+.ad-eyebrow::before {
+  content: none;
+  flex: none;
+  width: var(--size-rule-lead);
+  height: var(--border-rule);
+  background: var(--color-border-strong);
+}
+/* On ink: the muted paper. */
+.ad-inverse .ad-eyebrow {
+  color: var(--muted-on-ink);
+}
+.ad-inverse .ad-eyebrow::before {
+  background: var(--color-text-inverse);
+}

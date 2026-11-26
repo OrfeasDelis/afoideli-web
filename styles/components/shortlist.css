@@ -1,0 +1,23 @@
+/* Shortlist (components/ui/Shortlist): the saved list's rows in its drawer, each a 64px thumbnail, the name and the
+   remove button between hairlines, and the line shown while nothing is saved. */
+.ad-shortlist__item {
+  display: grid;
+  grid-template-columns: 64px minmax(0, 1fr) auto;
+  gap: var(--space-3);
+  align-items: start;
+  padding: var(--space-3) 0;
+  border-bottom: 1px solid var(--line);
+}
+.ad-shortlist__item img,
+.ad-shortlist__thumb {
+  width: 64px;
+  height: 64px;
+  object-fit: cover;
+  background: var(--color-surface-sunken);
+}
+.ad-shortlist__empty {
+  padding: var(--space-8) 0;
+  font-size: 14px;
+  line-height: 22px;
+  color: var(--color-text-secondary);
+}

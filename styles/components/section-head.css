@@ -1,0 +1,6 @@
+/* SectionHead (components/ui/SectionHead): a section's eyebrow, heading and line, a row step apart, a block step above
+   the section's body. */
+.site-sechead {
+  --ad-stack: var(--s-row);
+  margin-bottom: var(--s-block);
+}

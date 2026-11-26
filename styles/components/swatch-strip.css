@@ -1,0 +1,31 @@
+/* SwatchStrip (components/ui/SwatchStrip): a card's row of small colour chips, each the maker's material picture inside
+   a hairline, and the count of the rest. */
+.ad-swatchstrip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-1);
+  margin-top: var(--space-3);
+}
+.ad-swatchstrip > li {
+  width: var(--size-swatch-sm);
+  height: var(--size-swatch-sm);
+  background: var(--color-surface-sunken);
+  box-shadow: inset 0 0 0 1px var(--line);
+  overflow: hidden;
+}
+.ad-swatchstrip > li img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+/* «+n»: the count of the colours not shown, in the strip's hairline box. */
+.ad-swatchstrip > li.ad-swatchstrip__more {
+  width: auto;
+  height: auto;
+  background: none;
+  margin-left: var(--space-1);
+  font-size: 13px;
+  line-height: 18px;
+  color: var(--color-text-secondary);
+}

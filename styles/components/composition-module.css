@@ -1,0 +1,72 @@
+/* CompositionModule (components/ui/CompositionModule): a kitchen composition, its photograph beside its words, and the
+   drawing of its modules, which scrolls sideways on a phone. Its static chips are FilterBar's (filter-bar.css). */
+.ad-composition {
+  display: grid;
+  gap: var(--space-8);
+}
+.ad-composition__grid {
+  display: grid;
+  gap: var(--space-8);
+}
+@container page (min-width: 1024px) {
+  .ad-composition__grid {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    gap: var(--space-12);
+    align-items: start;
+  }
+}
+.ad-composition__grid > *,
+.ad-composition .ad-stack > * {
+  min-width: 0;
+}
+.ad-modules {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.ad-modules-wrap {
+  position: relative;
+  max-width: 100%;
+  min-width: 0;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+.ad-modules-wrap:focus-visible {
+  outline-offset: 4px;
+}
+@container page (max-width: 599px) {
+  .ad-modules {
+    min-width: 640px;
+  }
+}
+/* The drawing: the modules on the stone, the fittings on paper, the dimension lines and their small labels. */
+.ad-modules .m-box {
+  fill: var(--color-surface-sunken);
+  stroke: var(--color-border-strong);
+  stroke-width: 1.5;
+}
+.ad-modules .m-fit {
+  fill: var(--color-surface-page);
+  stroke: var(--color-border-strong);
+  stroke-width: 1;
+}
+.ad-modules .m-dim {
+  stroke: var(--color-text-secondary);
+  stroke-width: 1;
+  fill: none;
+}
+.ad-modules text {
+  font-family: var(--font-sans);
+  fill: var(--color-text-primary);
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+.ad-modules .m-small {
+  fill: var(--color-text-secondary);
+  font-size: 12px;
+}
+.ad-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}

@@ -1,0 +1,20 @@
+/* Logo (components/ui/Logo): the supplied lockup at the header's width, and the gallery's clear-space frames around it
+   (on paper, on ink, and the guide). */
+.ad-logo {
+  display: block;
+  width: var(--ad-logo-w, var(--size-logo-header));
+  height: auto;
+}
+.ad-logo-zone {
+  position: relative;
+  display: inline-block;
+  padding: var(--ad-x, 14px);
+  background: var(--color-surface-page);
+}
+.ad-logo-zone--ink {
+  background: var(--color-surface-inverse);
+}
+.ad-logo-zone--guide {
+  outline: 1px dashed var(--color-border-control);
+  outline-offset: 0;
+}

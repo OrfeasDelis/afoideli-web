@@ -1,0 +1,13 @@
+/* Assist (components/ui/Assist): the band that offers help, on paper2, its words beside its action from 1024px. */
+.ad-assist {
+  display: grid;
+  gap: var(--space-6);
+  padding: var(--s-block) var(--g);
+  background: var(--paper2);
+}
+@container page (min-width: 1024px) {
+  .ad-assist {
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+  }
+}

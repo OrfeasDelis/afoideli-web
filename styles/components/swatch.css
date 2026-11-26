@@ -1,0 +1,235 @@
+/* Swatch (components/ui/Swatch): a colour or finish to choose, as the maker's material picture in a chip with its name;
+   the option group around a set of them; and the segmented control, the options as bordered cells. A chosen swatch is
+   outlined in ink and ticked, an unavailable one struck through, an unknown one («Κατόπιν ερωτήματος») outlined in
+   dashes: each state has a cue besides colour. */
+
+/* ---------- The swatches ---------- */
+.ad-swatches {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px 8px;
+}
+.ad-swatch {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  width: max-content;
+  min-width: var(--ad-sw, var(--size-swatch));
+  max-width: max(calc(var(--ad-sw, var(--size-swatch)) + 28px), 104px);
+  padding: 0;
+  border: 0;
+  background: none;
+  text-align: left;
+  cursor: pointer;
+}
+/* --ad-sw is the chip's size. */
+.ad-swatch--lg {
+  --ad-sw: var(--size-swatch-lg);
+}
+.ad-swatch--sm {
+  --ad-sw: 32px;
+}
+.ad-swatch__chip {
+  position: relative;
+  display: block;
+  width: var(--ad-sw, var(--size-swatch));
+  height: var(--ad-sw, var(--size-swatch));
+  background: var(--color-surface-sunken);
+  box-shadow: inset 0 0 0 1px var(--line);
+  transition: outline-color var(--duration-fast) var(--easing-standard);
+}
+.ad-swatch__chip img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+/* A cut-out on a plain ground (ChipImage.tsx) lies on the page's own ground: no fill, no frame, its white
+   multiplied away; so do the plain-cornered pictures beside a cut-out, so that the chips read as one set. A full-bleed
+   material picture keeps the chip and its own colours. */
+.ad-swatch__chip[data-cutout],
+.ad-swatches:has(.ad-swatch__chip[data-cutout]) .ad-swatch__chip[data-ground] {
+  background: transparent;
+  box-shadow: none;
+}
+.ad-swatch__chip[data-cutout] img,
+.ad-swatches:has(.ad-swatch__chip[data-cutout]) .ad-swatch__chip[data-ground] img {
+  mix-blend-mode: multiply;
+}
+.ad-swatch__name {
+  font-size: var(--label-size);
+  line-height: 1.25;
+  font-weight: 500;
+  overflow-wrap: break-word;
+}
+.ad-swatch__note {
+  display: block;
+  font-size: var(--label-size);
+  line-height: 16px;
+  font-weight: 400;
+  color: var(--color-text-secondary);
+}
+/* Under the pointer a hairline ring; chosen, a 2px ink ring and the tick at its corner, the name heavier. .is-hover and
+   .is-focus draw the states in the gallery. */
+.ad-swatch:hover .ad-swatch__chip,
+.ad-swatch.is-hover .ad-swatch__chip {
+  outline: var(--border-hairline) solid var(--color-border-strong);
+  outline-offset: 2px;
+}
+.ad-swatch[aria-checked="true"] .ad-swatch__chip {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+.ad-swatch[aria-checked="true"] .ad-swatch__chip::after {
+  content: "";
+  position: absolute;
+  right: -7px;
+  bottom: -7px;
+  width: 18px;
+  height: 18px;
+  background: var(--ink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M4.5 10.25 8.25 14l7.25-7.75' fill='none' stroke='%23ffffff' stroke-width='2.2' stroke-linecap='square'/%3E%3C/svg%3E") center / 13px no-repeat;
+}
+.ad-swatch[aria-checked="true"] .ad-swatch__name {
+  font-weight: var(--weight-semibold);
+}
+/* Keyboard focus rings the chip, further out than the chosen ring. */
+.ad-swatch:focus-visible {
+  outline: none;
+}
+.ad-swatch:focus-visible .ad-swatch__chip,
+.ad-swatch.is-focus .ad-swatch__chip {
+  outline: var(--border-strong) solid var(--color-focus-ring);
+  outline-offset: 5px;
+}
+.ad-swatch.is-focus {
+  outline: none;
+}
+/* Unavailable: struck through and dimmed. Unknown: a dashed outline round an empty chip. */
+.ad-swatch--unavailable .ad-swatch__chip::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top right, transparent calc(50% - 1px), var(--color-text-primary) calc(50% - 1px), var(--color-text-primary) calc(50% + 1px), transparent calc(50% + 1px));
+}
+.ad-swatch--unavailable .ad-swatch__chip img {
+  opacity: 0.55;
+}
+.ad-swatch--unavailable {
+  cursor: not-allowed;
+}
+.ad-swatch--unknown .ad-swatch__chip {
+  outline: var(--border-hairline) dashed var(--color-border-control);
+  outline-offset: 0;
+  background: var(--color-surface-page);
+  display: grid;
+  place-items: center;
+  color: var(--color-text-secondary);
+}
+.ad-swatches__more {
+  align-self: center;
+}
+
+/* ---------- The option group: its legend a small uppercase label, the chosen option's name after it ---------- */
+.ad-optiongroup {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+}
+.ad-optiongroup > legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px var(--space-2);
+  padding: 0;
+  margin-bottom: var(--space-3);
+  font-size: var(--kicker-size);
+  line-height: 20px;
+  font-weight: var(--weight-semibold);
+  letter-spacing: var(--kicker-tracking);
+  text-transform: uppercase;
+  color: var(--color-text-secondary);
+}
+.ad-optiongroup > legend output {
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  color: var(--ink);
+}
+/* Why some options are unavailable, said once under the group. */
+.ad-optiongroup__note {
+  margin: 8px 0 0;
+  max-width: 56ch;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--color-text-secondary);
+}
+
+/* ---------- The segmented control: the options as bordered cells, the chosen one inked ---------- */
+.ad-segmented {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 7px;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-none);
+}
+.ad-segmented button {
+  position: relative;
+  min-height: var(--size-touch);
+  padding: 0 14px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-none);
+  background: transparent;
+  color: var(--ink);
+  font-size: var(--label-size);
+  line-height: 20px;
+  font-weight: var(--weight-regular);
+  letter-spacing: 0.04em;
+  text-align: start;
+  cursor: pointer;
+  transition: color var(--duration-fast) var(--easing-standard);
+}
+/* The cell draws no rule under it (content: none); the rule's measures and states stay with it. */
+.ad-segmented button::before {
+  content: none;
+  position: absolute;
+  bottom: calc(-1 * var(--border-hairline));
+  left: 0;
+  right: 0;
+  height: var(--border-hairline);
+  background: var(--color-border-control);
+  opacity: 0;
+  transition: opacity var(--duration-fast) var(--easing-standard);
+}
+.ad-segmented button:hover {
+  border-color: var(--ink);
+  background: transparent;
+  color: var(--ink);
+}
+.ad-segmented button:hover::before {
+  opacity: 1;
+}
+.ad-segmented button[aria-checked="true"] {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: var(--paper);
+  font-weight: var(--weight-semibold);
+}
+.ad-segmented button[aria-checked="true"]::before {
+  height: var(--border-rule);
+  background: var(--color-border-strong);
+  opacity: 1;
+}
+/* An unavailable option: its name in the secondary text, which reads at 5.3:1 on paper (the disabled grey at 0.6
+   measured 3.35:1), struck through inside a dashed border, two cues besides colour; the reason is stated once under the
+   group (.ad-optiongroup__note). */
+.ad-segmented button[aria-disabled="true"] {
+  border-style: dashed;
+  border-color: var(--color-border-control);
+  color: var(--color-text-secondary);
+  cursor: not-allowed;
+  text-decoration: line-through;
+}
+.ad-segmented button[aria-disabled="true"]::before {
+  opacity: 0;
+}

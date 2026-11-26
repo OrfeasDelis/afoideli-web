@@ -1,0 +1,120 @@
+/* Search (components/ui/Search): the component library's search panel (its field, the results by group with their
+   thumbnails, the status line); the site's header search is the chrome's (shell/header.css). The field is borderless
+   on an ink line; a hovered or chosen result has the faint ground. */
+.ad-search {
+  background: var(--paper2);
+}
+.ad-search__field {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+.ad-search__field .ad-icon {
+  position: absolute;
+  left: 14px;
+  pointer-events: none;
+}
+.ad-search__input {
+  width: 100%;
+  min-height: 52px;
+  padding: 12px 48px 12px 44px;
+  border: 0;
+  border-bottom: 1px solid var(--ink);
+  border-radius: 0;
+  background: transparent;
+  font-size: 14px;
+  line-height: 24px;
+}
+.ad-search__input::placeholder {
+  color: var(--color-text-secondary);
+  opacity: 1;
+}
+/* The clear button shows once something is typed. */
+.ad-search__clear {
+  position: absolute;
+  right: 4px;
+}
+.ad-search__input:placeholder-shown + .ad-search__clear {
+  visibility: hidden;
+}
+.ad-search__results {
+  position: relative;
+  margin-top: var(--space-3);
+  max-height: 440px;
+  overflow: auto;
+}
+.ad-search__group + .ad-search__group {
+  margin-top: var(--space-4);
+}
+.ad-search__group-title {
+  font-size: 13px;
+  line-height: 18px;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  padding: 0 var(--space-3) var(--space-1);
+}
+.ad-search__option {
+  display: grid;
+  grid-template-columns: 48px 1fr auto;
+  gap: var(--space-3);
+  align-items: center;
+  padding: 6px var(--space-3);
+  min-height: 60px;
+  cursor: pointer;
+  text-decoration: none;
+}
+.ad-search__option[aria-selected="true"],
+.ad-search__option:hover {
+  background: var(--site-fb-ink-a035);
+}
+.ad-search__thumb {
+  width: 48px;
+  height: 48px;
+  object-fit: cover;
+  background: var(--color-surface-sunken);
+}
+.ad-search__thumb--empty {
+  display: grid;
+  place-items: center;
+  color: var(--color-text-secondary);
+}
+.ad-search__name {
+  font-size: 15px;
+  line-height: 20px;
+  font-weight: 500;
+}
+/* The typed words in a result, underlined. */
+.ad-search__name mark {
+  background: none;
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+.ad-search__meta {
+  font-size: 13px;
+  line-height: 18px;
+  color: var(--color-text-secondary);
+}
+.ad-search__status {
+  padding: var(--space-4) var(--space-3);
+  font-size: 14px;
+  line-height: 22px;
+  color: var(--color-text-secondary);
+}
+/* A result's line while the list loads. */
+.ad-skeleton {
+  display: block;
+  height: 14px;
+  background: linear-gradient(90deg, var(--color-surface-sunken) 0%, var(--color-surface-subtle) 50%, var(--color-surface-sunken) 100%);
+  background-size: 200% 100%;
+  animation: ad-shimmer 1.2s linear infinite;
+}
+@keyframes ad-shimmer {
+  from {
+    background-position: 200% 0;
+  }
+  to {
+    background-position: -200% 0;
+  }
+}

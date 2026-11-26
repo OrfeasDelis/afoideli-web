@@ -1,0 +1,64 @@
+/* Media (components/ui/Media): a picture's frame in one of the system's ratios, on the contained-picture stone. A
+   photograph covers its frame; an isolated product (.ad-media--contain) is contained with the system's 8% inset and
+   multiplied onto the stone, so a packshot on white shows no white square. An empty frame shows the dot grid
+   and «Εικόνα σε αναμονή». */
+.ad-media {
+  position: relative;
+  overflow: hidden;
+  background: var(--card-media-bg);
+}
+.ad-media > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.ad-media--contain > img {
+  object-fit: contain;
+  padding: 8%;
+  mix-blend-mode: multiply;
+}
+/* A large, light object on white (light-object.ts, Tubes' WI-FI Thermostat Matt WHITE) keeps its own white ground:
+   multiplied, it would take the stone's colour and merge with the frame. A light piece that is a cut-out for certain
+   keeps the multiply, so that its edges lie on the stone. */
+.ad-media--contain[data-light]:not([data-cutout]) > img {
+  mix-blend-mode: normal;
+}
+.ad-media--4x5 {
+  aspect-ratio: var(--aspect-collection-card);
+}
+.ad-media--1x1 {
+  aspect-ratio: var(--aspect-model-card);
+}
+.ad-media--3x2 {
+  aspect-ratio: var(--aspect-editorial);
+}
+/* The wide frame: 4:5 below 1024px, 21:9 from there. */
+.ad-media--wide {
+  aspect-ratio: 4 / 5;
+}
+@container page (min-width: 1024px) {
+  .ad-media--wide {
+    aspect-ratio: var(--aspect-wide);
+  }
+}
+.ad-media--empty {
+  display: grid;
+  place-items: center;
+  background-color: var(--img-contain-bg);
+  background-image: radial-gradient(circle, var(--color-placeholder-dot) 1.25px, transparent 1.5px);
+  background-size: 16px 16px;
+  background-position: 8px 8px;
+}
+.ad-media--empty .ad-media__msg {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  background: var(--img-contain-bg);
+  font-size: 12px;
+  line-height: 18px;
+  color: var(--color-text-secondary);
+}
+.ad-figcaption {
+  margin-top: 10px;
+}

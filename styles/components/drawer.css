@@ -1,0 +1,95 @@
+/* Drawer (components/ui/Drawer): a panel over the page (the saved list, the filter sheet, the library's mobile
+   navigation and search), on paper2 beside an ink rule, over the scrim; it slides in from the right, or rises from the
+   foot (--bottom). An inline drawer stands inside its container, as the gallery draws one. */
+.ad-drawer {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-drawer);
+  display: flex;
+  justify-content: flex-end;
+}
+.ad-drawer[hidden] {
+  display: none;
+}
+.ad-drawer--inline {
+  position: absolute;
+}
+.ad-drawer--bottom {
+  align-items: flex-end;
+  justify-content: stretch;
+}
+.ad-drawer__scrim {
+  position: absolute;
+  inset: 0;
+  background: var(--color-scrim);
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+.ad-drawer__panel {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: min(100%, 420px);
+  height: 100%;
+  background: var(--paper2);
+  border-left: 1px solid var(--ink);
+  box-shadow: var(--shadow-overlay);
+  overflow: auto;
+  animation: ad-slide-in var(--duration-slow) var(--easing-standard);
+}
+.ad-drawer--bottom .ad-drawer__panel {
+  width: 100%;
+  height: auto;
+  max-height: 92%;
+  border-left: 0;
+  border-top: 1px solid var(--ink);
+  animation-name: ad-rise;
+}
+@keyframes ad-slide-in {
+  from {
+    transform: translateX(24px);
+    opacity: 0;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}
+@keyframes ad-rise {
+  from {
+    transform: translateY(24px);
+    opacity: 0;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}
+/* The head (its title and close button) and the foot (its action) stay in view while the body scrolls. */
+.ad-drawer__head {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  min-height: var(--layout-header-height-sm);
+  padding-inline: var(--space-4) var(--space-2);
+  background: var(--paper2);
+  border-bottom: var(--border-hairline) solid;
+  border-color: var(--line);
+}
+.ad-drawer__body {
+  flex: 1;
+  padding: var(--space-2) var(--space-4) var(--space-6);
+}
+.ad-drawer__foot {
+  position: sticky;
+  bottom: 0;
+  padding: var(--space-3) var(--space-4) var(--space-4);
+  background: var(--paper2);
+  border-top: var(--border-hairline) solid;
+  border-color: var(--line);
+}

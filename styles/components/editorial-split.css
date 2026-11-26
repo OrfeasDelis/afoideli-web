@@ -1,0 +1,33 @@
+/* EditorialSplit (components/ui/EditorialSplit): a photograph beside its words, seven columns and four from 1024px, the
+   words at its foot; --reverse sets the photograph on the right. */
+.ad-editorial {
+  display: grid;
+  gap: var(--space-6);
+}
+.ad-editorial__text {
+  display: grid;
+  gap: var(--s-row);
+  align-content: end;
+}
+@container page (min-width: 1024px) {
+  .ad-editorial {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: var(--layout-gutter-lg);
+    align-items: end;
+  }
+  .ad-editorial__media {
+    grid-column: 1 / span 7;
+  }
+  .ad-editorial__text {
+    grid-column: 9 / span 4;
+    padding-bottom: var(--space-2);
+  }
+  .ad-editorial--reverse .ad-editorial__media {
+    grid-column: 6 / span 7;
+    grid-row: 1;
+  }
+  .ad-editorial--reverse .ad-editorial__text {
+    grid-column: 1 / span 4;
+    grid-row: 1;
+  }
+}

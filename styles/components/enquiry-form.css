@@ -1,0 +1,258 @@
+/* EnquiryForm (components/ui/EnquiryForm): the request form, drawn as the design's Contact page draws its form:
+   borderless fields on a 1px ink line under small uppercase labels, the request types as cells that share their
+   hairlines, the consent checkbox, the context of the request; and the compact band, closed until a request type is
+   chosen. */
+.ad-form {
+  display: grid;
+  gap: 28px;
+}
+.ad-form__row {
+  display: grid;
+  gap: 25px;
+}
+@container page (min-width: 600px) {
+  .ad-form__row--2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.ad-field {
+  display: grid;
+  gap: 7px;
+  min-width: 0;
+}
+.ad-field__label {
+  font-size: var(--kicker-size);
+  line-height: 1.4;
+  font-weight: var(--weight-medium);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-text-secondary);
+}
+/* «(προαιρετικό)» after an optional field's label. */
+.ad-field__opt {
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  color: var(--color-text-secondary);
+}
+.ad-field__hint {
+  font-size: 12px;
+  line-height: 18px;
+  color: var(--color-text-secondary);
+}
+
+/* ---------- The fields: under the pointer a faint ground; with focus the line doubles; invalid it is the error's red ---------- */
+.ad-input,
+.ad-textarea {
+  width: 100%;
+  min-height: var(--size-control);
+  padding: 12px 0;
+  border: 0;
+  border-bottom: 1px solid var(--ink);
+  border-radius: 0;
+  background: transparent;
+  font-size: 14px;
+  line-height: 1.5;
+  transition: border-color var(--duration-fast) var(--easing-standard);
+}
+.ad-textarea {
+  min-height: 145px;
+  resize: vertical;
+}
+.ad-input:hover,
+.ad-textarea:hover {
+  border-bottom-color: var(--ink);
+  background: var(--site-fb-ink-a035);
+}
+.ad-input::placeholder,
+.ad-textarea::placeholder {
+  color: var(--color-text-secondary);
+}
+.ad-input:focus-visible,
+.ad-textarea:focus-visible {
+  outline-offset: 2px;
+  border-bottom-width: 2px;
+}
+.ad-input[aria-invalid="true"],
+.ad-textarea[aria-invalid="true"] {
+  border-bottom: 2px solid var(--input-border-invalid);
+  box-shadow: none;
+}
+.ad-input:disabled {
+  background: transparent;
+  color: var(--color-text-disabled);
+  border-bottom-style: dashed;
+  cursor: not-allowed;
+}
+
+/* ---------- The request types: bordered cells sharing their hairlines; the chosen one an ink cell with a filled mark ---------- */
+.ad-choices {
+  display: grid;
+  gap: 0;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  border-top: 1px solid var(--line);
+  border-left: 1px solid var(--line);
+}
+.ad-choice {
+  position: relative;
+  display: grid;
+  gap: 2px;
+  min-height: 96px;
+  padding: 15px 44px 15px 18px;
+  border: 0;
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  border-radius: 0;
+  cursor: pointer;
+  background: transparent;
+  transition: background 0.25s;
+}
+.ad-choice:hover {
+  background: var(--site-fb-ink-a035);
+}
+.ad-choice input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+.ad-choice__title {
+  font-size: var(--t-lead);
+  line-height: 20px;
+  font-weight: var(--weight-medium);
+  letter-spacing: -0.02em;
+}
+.ad-choice__desc {
+  font-size: 12px;
+  line-height: 18px;
+  color: var(--color-text-secondary);
+}
+/* The radio mark: a ring, filled once chosen. */
+.ad-choice::after {
+  content: "";
+  position: absolute;
+  right: 12px;
+  top: 14px;
+  width: 18px;
+  height: 18px;
+  border: var(--border-control) solid var(--ink);
+  border-radius: 50%;
+}
+.ad-choice:has(input:checked) {
+  border-color: var(--color-border-strong);
+  background: var(--ink);
+  color: var(--paper);
+  box-shadow: none;
+}
+.ad-choice:has(input:checked) .ad-choice__desc {
+  color: var(--muted-on-ink);
+}
+.ad-choice:has(input:checked)::after {
+  border: 5px solid var(--paper);
+}
+.ad-choice:has(input:focus-visible) {
+  outline: 2px solid currentColor;
+  outline-offset: -5px;
+}
+.ad-fieldset {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+}
+.ad-fieldset > legend {
+  padding: 0;
+  margin-bottom: var(--space-3);
+  font-size: var(--kicker-size);
+  line-height: 20px;
+  font-weight: var(--weight-semibold);
+  letter-spacing: var(--kicker-tracking);
+  text-transform: uppercase;
+  color: var(--color-text-secondary);
+}
+
+/* ---------- The consent: a square ink box, filled ink with a white tick once ticked ---------- */
+.ad-consent {
+  display: grid;
+  grid-template-columns: 20px 1fr;
+  gap: var(--space-3);
+  align-items: start;
+  font-size: 13px;
+  line-height: 1.5;
+  cursor: pointer;
+}
+.ad-consent input {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 20px;
+  height: 20px;
+  margin: 1px 0 0;
+  border: 1px solid var(--ink);
+  border-radius: 0;
+  background-color: transparent;
+  cursor: pointer;
+}
+.ad-consent input:checked {
+  background: var(--color-selected) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M4.5 10.25 8.25 14l7.25-7.75' fill='none' stroke='%23ffffff' stroke-width='2' stroke-linecap='square'/%3E%3C/svg%3E") center / 16px no-repeat;
+}
+.ad-consent input[aria-invalid="true"] {
+  box-shadow: inset 0 0 0 1px var(--input-border-invalid);
+}
+.ad-consent input:focus-visible {
+  outline: var(--border-strong) solid var(--color-focus-ring);
+  outline-offset: 2px;
+}
+
+/* ---------- The request beside its context: four and seven columns from 1024px ---------- */
+.ad-enquiry {
+  display: grid;
+  gap: var(--s-block) var(--gap);
+}
+@container page (min-width: 1024px) {
+  .ad-enquiry {
+    grid-template-columns: minmax(0, 4fr) minmax(0, 7fr);
+  }
+}
+/* What the request is about: each item's thumbnail, name and choice. */
+.ad-context {
+  display: grid;
+  gap: var(--space-3);
+}
+.ad-context__item {
+  display: grid;
+  grid-template-columns: 56px 1fr auto;
+  gap: var(--space-3);
+  align-items: center;
+  padding: var(--space-2) 0;
+  border-bottom: 1px solid var(--line);
+}
+.ad-context__item img {
+  width: 56px;
+  height: 56px;
+  object-fit: cover;
+  background: var(--color-surface-sunken);
+}
+.ad-context__name {
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 500;
+}
+.ad-context__sel {
+  font-size: 12px;
+  line-height: 18px;
+  color: var(--color-text-secondary);
+}
+
+/* ---------- The compact band: closed until a request type is chosen (the checked radio, so without scripts too) ---------- */
+/* The fields as one group, in the form's own grid. */
+.site-enquiry__fields {
+  display: contents;
+}
+.site-enquiry--compact:not(:has(input[name="type"]:checked)) .site-enquiry__fields {
+  display: none;
+}
+/* What the request is about: the label beside its chips, so that the closed band is the chips' row and the types' row. */
+.site-enquiry--compact .site-enquiry__about {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--gap-tight);
+}

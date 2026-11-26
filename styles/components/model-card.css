@@ -1,0 +1,26 @@
+/* ModelCard (components/ui/ModelCard): a product's card. The card's frame, photograph, maker and stretched link are
+   the collection card's (collection-card.css); a model's name is a step smaller, and it adds a type line and a status. */
+.ad-card--model .ad-card__name {
+  font-size: var(--t-lead);
+  line-height: 1.25;
+  letter-spacing: -0.015em;
+}
+.ad-card__type {
+  margin-top: 8px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--color-text-secondary);
+}
+/* What the product's state is (for example, available on request), with its icon. */
+.ad-status {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 6px;
+  margin-top: var(--space-2);
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--color-text-secondary);
+}
+.ad-status .ad-icon {
+  margin-top: 1px;
+}

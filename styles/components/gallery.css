@@ -1,0 +1,104 @@
+/* Gallery (components/ui/Gallery): the photograph stage with its round step buttons and its counter, and the
+   thumbnails under it, the current one framed in ink. A gallery of isolated products (.site-gallery--contain) contains
+   each picture on the stone, multiplied onto it, never cropped. */
+.ad-gallery {
+  display: grid;
+  gap: var(--space-3);
+  min-width: 0;
+}
+.ad-gallery__stage {
+  position: relative;
+  aspect-ratio: var(--aspect-gallery);
+  background: var(--card-media-bg);
+  overflow: hidden;
+}
+.ad-gallery__stage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.ad-gallery__nav {
+  position: absolute;
+  right: var(--space-3);
+  bottom: var(--space-3);
+  display: flex;
+  gap: 8px;
+}
+.ad-gallery__nav .ad-iconbtn {
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--paper);
+  color: var(--ink);
+}
+.ad-gallery__nav .ad-iconbtn:hover {
+  background: var(--ink);
+  color: var(--paper);
+}
+.ad-gallery__counter {
+  position: absolute;
+  left: var(--space-3);
+  bottom: var(--space-3);
+  padding: 5px 10px;
+  background: var(--paper);
+  font-size: var(--label-size);
+  line-height: 18px;
+  letter-spacing: 0.1em;
+  font-variant-numeric: tabular-nums;
+}
+.ad-gallery__thumbs {
+  position: relative;
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding: 4px 2px;
+  scrollbar-width: thin;
+}
+.ad-gallery__thumb {
+  flex: none;
+  width: 80px;
+  height: 60px;
+  padding: 0;
+  border: 1px solid var(--line);
+  background: var(--img-placeholder);
+  overflow: hidden;
+  cursor: pointer;
+}
+.ad-gallery__thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.7;
+  transition: opacity var(--duration-fast) var(--easing-standard);
+}
+.ad-gallery__thumb[aria-current="true"] img {
+  opacity: 1;
+}
+.ad-gallery__thumb[aria-current="true"] {
+  border-color: var(--ink);
+  outline: 0;
+  outline-offset: 2px;
+}
+.ad-gallery__thumb:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+
+/* Isolated products: contained, with the stage's inset, multiplied onto the stone. A large, light object on white keeps
+   its own white ground on the stage and in its thumbnail (light-object.ts); not when it is a cut-out for certain, nor
+   when a cut-out is among the gallery's pictures and it has plain corners: the pictures then lie on the stone as one
+   set. */
+.site-gallery--contain .ad-gallery__stage img {
+  object-fit: contain;
+  padding: var(--space-8);
+  mix-blend-mode: multiply;
+}
+.site-gallery--contain .ad-gallery__thumb img {
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+.site-gallery--contain :is(.ad-gallery__stage, .ad-gallery__thumb)[data-light]:not([data-cutout]) img {
+  mix-blend-mode: normal;
+}
+.site-gallery--contain:has(.ad-gallery__thumb[data-cutout]) :is(.ad-gallery__stage, .ad-gallery__thumb)[data-light][data-ground] img {
+  mix-blend-mode: multiply;
+}

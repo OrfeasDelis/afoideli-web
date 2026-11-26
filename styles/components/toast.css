@@ -1,0 +1,34 @@
+/* Toast (components/ui/Toast): the page's confirmation, an ink band at the window's foot for 2.6s, its check icon and
+   its words; it rises in (ad-rise, drawer.css). The gallery's toast (.ad-toast--inline) stands in the flow, in the
+   site's small uppercase labels and without the shadow. */
+.ad-toast {
+  position: fixed;
+  left: 50%;
+  bottom: var(--space-6);
+  z-index: var(--z-toast);
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  background: var(--color-surface-inverse);
+  color: var(--color-text-inverse);
+  font-size: 14px;
+  line-height: 20px;
+  box-shadow: var(--shadow-overlay);
+  animation: ad-rise var(--duration-base) var(--easing-standard);
+}
+.ad-toast[hidden] {
+  display: none;
+}
+.ad-toast--inline {
+  position: static;
+  transform: none;
+  display: inline-flex;
+  background: var(--ink);
+  color: var(--paper);
+  font-size: var(--label-size);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  box-shadow: none;
+}

@@ -1,0 +1,409 @@
+/* FilterBar (components/ui/FilterBar): a listing's toolbar of facets, the sheet button and the sort, the head with the
+   result count and the applied filters' chips, the facet popovers and their checkboxes, the empty state, the grouped
+   grids and the accordions. The select (.ad-select) serves the sort here and the enquiry form's selects. */
+
+/* ---------- The toolbar: under an ink rule, the facets and the sheet button as pills, the sort at its end ---------- */
+.ad-filterbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding-top: var(--gap-tight);
+  border-top: 1px solid var(--ink);
+}
+.ad-filterbar__sort {
+  margin-left: auto;
+  min-width: 0;
+}
+@container page (max-width: 599px) {
+  .ad-filterbar {
+    flex-wrap: nowrap;
+  }
+  .ad-filterbar__sort {
+    flex: 1;
+  }
+  .ad-filterbar__sort select {
+    width: 100%;
+  }
+}
+/* The facets show from 1024px; the sheet button («Φίλτρα») that opens them all in a drawer shows at every width. */
+.ad-filterbar__facets {
+  display: none;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.ad-filterbar__sheetbtn {
+  display: inline-flex;
+}
+@container page (min-width: 1024px) {
+  .ad-filterbar .ad-filterbar__facets {
+    display: flex;
+  }
+}
+
+/* ---------- A facet: a pill that opens its popover; open, it inks ---------- */
+.ad-filter {
+  position: relative;
+}
+.ad-filterbtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: var(--size-touch);
+  padding: 0 14px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ink);
+  font-size: var(--label-size);
+  line-height: 1.2;
+  font-weight: var(--weight-regular);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: border-color var(--duration-fast) var(--easing-standard);
+}
+.ad-filterbtn:hover {
+  border-color: var(--ink);
+  color: var(--ink);
+}
+.ad-filterbtn[aria-expanded="true"] {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: var(--paper);
+}
+.ad-filterbtn[aria-expanded="true"] .ad-icon {
+  transform: rotate(180deg);
+}
+.ad-filterbtn .ad-icon {
+  width: 14px;
+  height: 14px;
+  transition: transform var(--duration-base) var(--easing-standard);
+}
+/* The count of a facet's ticked options: an ink pill, paper on an open facet; none while it is empty. */
+.ad-filterbtn__n {
+  min-width: 18px;
+  height: 18px;
+  padding: 0 5px;
+  border-radius: 9px;
+  background: var(--ink);
+  color: var(--paper);
+  font-size: 10px;
+  line-height: 18px;
+  font-weight: var(--weight-semibold);
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+.ad-filterbtn__n:empty {
+  display: none;
+}
+.ad-filterbtn[aria-expanded="true"] .ad-filterbtn__n {
+  background: var(--paper);
+  color: var(--ink);
+}
+
+/* ---------- The popover: it floats on paper2 inside an ink border, with no shadow ---------- */
+.ad-popover {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  z-index: var(--z-popover);
+  min-width: 280px;
+  max-width: 340px;
+  padding: 4px 16px 12px;
+  background: var(--paper2);
+  border: 1px solid var(--ink);
+  box-shadow: none;
+  animation: ad-pop var(--duration-base) var(--easing-standard);
+}
+.ad-popover[hidden] {
+  display: none;
+}
+@keyframes ad-pop {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.ad-popover__foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-3);
+  padding-top: var(--space-3);
+  margin-top: var(--space-2);
+  border-top: 1px solid var(--line);
+}
+
+/* ---------- A checkbox option: a square ink box, filled ink with a white tick once ticked ---------- */
+.ad-check {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-height: var(--size-touch);
+  cursor: pointer;
+  font-size: 13px;
+  line-height: 20px;
+}
+.ad-check input {
+  appearance: none;
+  -webkit-appearance: none;
+  flex: none;
+  width: 20px;
+  height: 20px;
+  margin: 0;
+  border: 1px solid var(--ink);
+  border-radius: 0;
+  background-color: transparent;
+  cursor: pointer;
+}
+.ad-check input:checked {
+  background: var(--color-selected) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M4.5 10.25 8.25 14l7.25-7.75' fill='none' stroke='%23ffffff' stroke-width='2' stroke-linecap='square'/%3E%3C/svg%3E") center / 16px no-repeat;
+}
+.ad-check input:focus-visible {
+  outline: var(--border-strong) solid var(--color-focus-ring);
+  outline-offset: 2px;
+}
+/* An option that would leave nothing is disabled (never while it is ticked): its label in the disabled text. */
+.ad-check input:disabled {
+  cursor: not-allowed;
+}
+.ad-check input:disabled + .ad-check__text {
+  color: var(--color-text-disabled);
+}
+.ad-check__text {
+  flex: 1;
+}
+.ad-check__n {
+  font-size: var(--label-size);
+  color: var(--color-text-secondary);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------- The select: borderless on a hairline, its chevron at the end ---------- */
+.ad-select {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+.ad-select select,
+.ad-filterbar__sort select {
+  appearance: none;
+  -webkit-appearance: none;
+  min-height: var(--size-touch);
+  padding: 0 28px 0 0;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  border-radius: 0;
+  background: transparent;
+  font-size: 13px;
+  line-height: 20px;
+  font-weight: var(--weight-regular);
+  cursor: pointer;
+}
+.ad-select select:hover,
+.ad-filterbar__sort select:hover {
+  border-bottom-color: var(--ink);
+}
+.ad-select .ad-icon {
+  position: absolute;
+  right: 2px;
+  width: 16px;
+  height: 16px;
+  pointer-events: none;
+}
+.ad-select--block,
+.ad-select--block select {
+  width: 100%;
+}
+
+/* ---------- The head: the result count and the applied filters' chips, between hairlines ---------- */
+.ad-listhead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--gap-tight);
+  padding: var(--gap-tight) 0;
+  border-bottom: 1px solid var(--line);
+}
+.ad-resultcount {
+  font-size: var(--kicker-size);
+  line-height: 1.5;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-text-secondary);
+  font-variant-numeric: tabular-nums;
+}
+.ad-resultcount strong {
+  color: var(--ink);
+  font-weight: var(--weight-semibold);
+}
+.ad-chiprow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+}
+.ad-chiprow:empty {
+  display: none;
+}
+.ad-listhead .ad-chiprow {
+  column-gap: 8px;
+}
+/* An applied filter: an outlined ink pill with its cross (the cross and the words are the cue); under the pointer it
+   inks. The enquiry form's context chips (.ad-chip--context) take the hairline; the kitchen's static chips
+   (.ad-chip--static) are not buttons. */
+.ad-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: var(--size-touch);
+  padding: 0 12px;
+  border: 1px solid var(--ink);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ink);
+  font-size: 12px;
+  line-height: 20px;
+  font-weight: var(--weight-regular);
+  cursor: pointer;
+}
+.ad-chip .ad-icon {
+  width: 16px;
+  height: 16px;
+}
+.ad-chip:hover {
+  background: var(--ink);
+  color: var(--paper);
+}
+.ad-chip--static {
+  cursor: default;
+}
+.ad-chip--context {
+  border-color: var(--line);
+  background: transparent;
+}
+/* «Καθαρισμός»: clears every filter, an underlined uppercase label. */
+.ad-clear {
+  font-size: var(--label-size);
+  line-height: 20px;
+  font-weight: var(--weight-semibold);
+  letter-spacing: var(--label-tracking);
+  text-transform: uppercase;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  background: none;
+  border: 0;
+  padding: 0;
+  min-height: var(--size-touch);
+  cursor: pointer;
+}
+
+/* ---------- When nothing is left, and the foot of a long listing ---------- */
+.ad-empty {
+  display: grid;
+  justify-items: start;
+  gap: var(--space-3);
+  padding: var(--space-10) var(--space-6);
+  background: var(--paper2);
+}
+.ad-empty[hidden] {
+  display: none;
+}
+.ad-listfoot {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-3);
+  padding-top: var(--space-10);
+}
+.ad-progress {
+  width: 200px;
+  height: 2px;
+  background: var(--color-border-subtle);
+}
+.ad-progress > span {
+  display: block;
+  height: 100%;
+  background: var(--color-border-strong);
+}
+
+/* ---------- Grouped listings: titled groups under one toolbar, a block step apart ---------- */
+.site-groups {
+  display: grid;
+  gap: var(--s-block);
+}
+/* A section's head row: its heading and its count or link; the cards under it carry the hairline. */
+.site-headrow {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: var(--gap-tight);
+  padding-bottom: 0;
+  border-bottom: 0;
+  margin-bottom: var(--s-block);
+}
+.site-headrow .ad-h2 {
+  font-size: var(--t-section);
+}
+.site-group .site-headrow {
+  margin-bottom: var(--s-row);
+}
+/* A group shows its first eight cards until «Εμφάνιση όλων»: before hydration by position, then by the hidden attribute
+   (GroupedGrids.tsx marks the grid data-ready). */
+.site-group__grid--rest:not([data-ready]) > :nth-child(n + 9) {
+  display: none;
+}
+.site-group__more {
+  margin-top: var(--s-row);
+}
+
+/* ---------- Accordions (the filter sheet's facets, a page's technical data): rows between hairlines under an ink rule ---------- */
+.ad-accordion {
+  border-top: 1px solid var(--ink);
+}
+.ad-accordion > div {
+  border-bottom: 1px solid var(--line);
+}
+.ad-accordion__btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  width: 100%;
+  min-height: 56px;
+  padding: 0;
+  border: 0;
+  background: none;
+  text-align: left;
+  cursor: pointer;
+  font-size: var(--t-lead);
+  line-height: 22px;
+  font-weight: var(--weight-medium);
+  letter-spacing: -0.01em;
+}
+.ad-accordion__btn .ad-icon {
+  transition: transform var(--duration-base) var(--easing-standard);
+}
+.ad-accordion__btn[aria-expanded="true"] .ad-icon {
+  transform: rotate(180deg);
+}
+.ad-accordion__panel {
+  padding-bottom: var(--space-4);
+}
+.ad-accordion__panel[hidden] {
+  display: none;
+}
+.ad-accordion__val {
+  margin-left: auto;
+  margin-right: var(--space-3);
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--color-text-secondary);
+}

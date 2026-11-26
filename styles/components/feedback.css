@@ -1,0 +1,56 @@
+/* Feedback (components/ui/Feedback): notices and a field's error, each with its icon and its words. A notice stands on
+   the neutral, the confirmation or the error ground; an error notice is framed in the error's red. */
+.ad-notice {
+  display: grid;
+  grid-template-columns: 20px 1fr;
+  gap: var(--space-3);
+  padding: 16px;
+  background: var(--color-feedback-notice-subtle);
+  font-size: 13px;
+  line-height: 1.5;
+}
+.ad-notice[hidden] {
+  display: none;
+}
+.ad-notice--success {
+  background: var(--color-feedback-success-subtle);
+}
+.ad-notice--success > .ad-icon {
+  color: var(--color-feedback-success);
+}
+.ad-notice--error {
+  background: var(--color-feedback-error-subtle);
+  border: var(--border-hairline) solid var(--color-feedback-error);
+}
+.ad-notice--error > .ad-icon,
+.ad-notice--error .ad-notice__title {
+  color: var(--color-feedback-error);
+}
+.ad-notice__title {
+  font-size: 14px;
+  font-weight: 600;
+}
+.ad-notice ul {
+  margin-top: var(--space-2);
+}
+.ad-notice li + li {
+  margin-top: 4px;
+}
+/* A field's error, under the field: how to fix it. */
+.ad-field__error {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  color: var(--color-feedback-error);
+  font-size: 13px;
+  line-height: 20px;
+  font-weight: 500;
+}
+.ad-field__error[hidden] {
+  display: none;
+}
+.ad-field__error .ad-icon {
+  width: 18px;
+  height: 18px;
+  margin-top: 1px;
+}

@@ -1,0 +1,44 @@
+/* SaveButton (components/ui/SaveButton): the card's save toggle, a round paper disc over the photograph; under the
+   pointer and once saved it inks. Its plus turns into a cross while the item is saved (.site-savebtn); the library's
+   two icons (.ad-i-off, .ad-i-on) swap where it draws them. */
+.ad-savebtn {
+  position: absolute;
+  top: 22px;
+  right: 12px;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  width: var(--size-touch);
+  height: var(--size-touch);
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--paper);
+  color: var(--color-text-primary);
+  cursor: pointer;
+  transition: background-color var(--duration-fast) var(--easing-standard), color var(--duration-fast) var(--easing-standard);
+}
+.ad-savebtn:hover {
+  background: var(--ink);
+  color: var(--paper);
+}
+.ad-savebtn[aria-pressed="true"] {
+  background: var(--ink);
+  color: var(--paper);
+  border-color: var(--ink);
+}
+.ad-savebtn .ad-i-on {
+  display: none;
+}
+.ad-savebtn[aria-pressed="true"] .ad-i-on {
+  display: block;
+}
+.ad-savebtn[aria-pressed="true"] .ad-i-off {
+  display: none;
+}
+.site-savebtn .ad-icon {
+  transition: transform var(--duration-base) var(--easing-standard);
+}
+.site-savebtn[aria-pressed="true"] .ad-icon {
+  transform: rotate(45deg);
+}

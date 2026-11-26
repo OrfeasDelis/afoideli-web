@@ -1,0 +1,14 @@
+/* FormatMatrix (components/ui/FormatMatrix): which sizes a range comes in, by colour and surface, as the technical
+   table (its base is in spec-table.css) with its legend under it. */
+.ad-table--matrix {
+  min-width: 680px;
+}
+.ad-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-6);
+  margin-top: var(--space-3);
+  font-size: 12px;
+  line-height: 18px;
+  color: var(--color-text-secondary);
+}

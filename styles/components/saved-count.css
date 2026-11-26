@@ -1,0 +1,20 @@
+/* SavedCount (components/ui/SavedCount): the number of saved items on a button's corner, an ink pill; none while it is
+   0. */
+.ad-count {
+  position: absolute;
+  top: 4px;
+  right: 2px;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 5px;
+  border-radius: 9px;
+  background: var(--color-selected);
+  color: var(--color-on-selected);
+  font-size: 11px;
+  line-height: 18px;
+  font-weight: 700;
+  text-align: center;
+}
+.ad-count[data-count="0"] {
+  display: none;
+}

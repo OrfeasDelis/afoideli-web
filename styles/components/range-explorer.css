@@ -1,0 +1,74 @@
+/* RangeExplorer (components/ui/RangeExplorer): a range's colour and surface shown on a close-up, beside the formats the
+   chosen pair comes in, each row its size, code and badges. The badge (.ad-badge) serves the format matrix too. */
+.ad-explorer {
+  display: grid;
+  gap: var(--space-8);
+}
+@container page (min-width: 1024px) {
+  .ad-explorer {
+    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+    gap: var(--space-12);
+    align-items: start;
+  }
+}
+.ad-explorer__media {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  background: var(--img-contain-bg);
+  overflow: hidden;
+}
+.ad-explorer__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+/* The chosen colour's name on the close-up, on a paper band. */
+.ad-explorer__tag {
+  position: absolute;
+  left: var(--space-3);
+  bottom: var(--space-3);
+  padding: 6px 10px;
+  background: var(--paper);
+  font-size: var(--kicker-size);
+  line-height: 18px;
+  font-weight: 500;
+  letter-spacing: var(--kicker-tracking);
+  text-transform: uppercase;
+}
+.ad-explorer__panel {
+  display: grid;
+  gap: var(--space-8);
+  align-content: start;
+}
+.ad-formatlist {
+  border-top: 1px solid var(--ink);
+}
+.ad-formatlist__row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  gap: var(--space-3);
+  align-items: baseline;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 13px;
+  line-height: 20px;
+  font-variant-numeric: tabular-nums;
+}
+.ad-formatlist__code {
+  color: var(--color-text-secondary);
+  font-size: 12px;
+}
+/* A badge: a small uppercase label in a hairline box (a finish, an edge, a thickness). */
+.ad-badge {
+  display: inline-block;
+  padding: 4px 7px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-xs);
+  font-size: 12px;
+  line-height: 1.2;
+  font-weight: var(--weight-medium);
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--color-text-primary);
+  white-space: nowrap;
+}

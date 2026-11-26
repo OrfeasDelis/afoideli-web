@@ -1,0 +1,51 @@
+/* PageNav (components/ui/PageNav): a page's index of its sections, small uppercase tracked labels in a row between two
+   hairlines, the hovered one on an ink bar. */
+.ad-pagenav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 var(--gap);
+  padding-block: 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.ad-pagenav__label {
+  font-size: var(--kicker-size);
+  line-height: 18px;
+  font-weight: var(--weight-semibold);
+  letter-spacing: var(--kicker-tracking);
+  text-transform: uppercase;
+  color: var(--color-text-secondary);
+}
+.ad-pagenav a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: var(--size-touch);
+  font-size: var(--label-size);
+  line-height: 20px;
+  font-weight: var(--weight-semibold);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--color-text-secondary);
+  border-bottom: 2px solid transparent;
+}
+.ad-pagenav a .ad-icon {
+  display: none;
+}
+.ad-pagenav a:hover {
+  color: var(--ink);
+  border-bottom-color: var(--ink);
+}
+.ad-pagenav a:hover span {
+  text-decoration: none;
+  text-underline-offset: 3px;
+}
+/* The site's page index, a row step under what it follows. */
+.site-pagenav {
+  margin-top: var(--s-row);
+}
+.site-pagenav a {
+  min-height: var(--size-touch);
+}

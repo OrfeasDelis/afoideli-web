@@ -1,0 +1,98 @@
+/* CollectionCard (components/ui/CollectionCard), and the card every listing shares with ModelCard (model-card.css): its
+   photograph, the maker, the name, a line and the facts. The card's top is a hairline; the name is its one link,
+   stretched over the whole card, and the focus ring rings the card. */
+.ad-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  border-top: 1px solid var(--line);
+  padding-top: 11px;
+}
+.ad-card__media {
+  position: relative;
+}
+/* The photograph's slow zoom under the pointer (.is-hover draws it in the gallery). */
+.ad-card__media .ad-media > img {
+  transition: transform var(--hover-scale-duration) var(--ease-image);
+}
+.ad-card:hover .ad-card__media .ad-media > img,
+.ad-card.is-hover .ad-card__media .ad-media > img {
+  transform: scale(var(--hover-scale));
+}
+.ad-card__body {
+  display: flex;
+  flex-direction: column;
+  padding-top: 14px;
+}
+/* The maker: the small uppercase label. */
+.ad-card__brand {
+  display: block;
+  font-size: var(--kicker-size);
+  line-height: 1.5;
+  font-weight: var(--weight-semibold);
+  letter-spacing: var(--kicker-tracking);
+  text-transform: uppercase;
+  color: var(--color-text-secondary);
+}
+.ad-card__name {
+  margin-top: 6px;
+  font-size: var(--t-card);
+  line-height: 1.1;
+  font-weight: var(--weight-medium);
+  letter-spacing: -0.03em;
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+.ad-card__name a {
+  text-decoration: none;
+}
+.ad-card__name a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+.ad-card:hover .ad-card__name a,
+.ad-card.is-hover .ad-card__name a {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+.ad-card__name a:focus-visible {
+  outline: none;
+}
+.ad-card:has(.ad-card__name a:focus-visible),
+.ad-card.is-focus {
+  outline: var(--border-strong) solid var(--color-focus-ring);
+  outline-offset: 4px;
+}
+.ad-card__desc {
+  margin-top: 8px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--color-text-secondary);
+}
+
+/* In a listing's grid below 761px (the owner, 22 November: "Two across on phones, like the similar collections"): the
+   collection cards stand two across. A card half a phone's column shows its photograph, maker, name and counts; its
+   line is left to the collection's own page. A card alone in its last row spans the row, its words beside its
+   photograph, which keeps one column's width. A grid of anything else (the credits' photographs) is left alone. */
+@media (max-width: 760px) {
+  .ad-grid--collections:has(> .ad-card) {
+    --ad-cols: 2;
+  }
+  .ad-grid--collections > .ad-card .ad-card__desc {
+    display: none;
+  }
+  .ad-grid--collections > .ad-card:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: var(--gap);
+    align-items: start;
+  }
+  .ad-grid--collections > .ad-card:last-child:nth-child(odd) .ad-card__body {
+    padding-top: 0;
+  }
+}

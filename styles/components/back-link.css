@@ -1,0 +1,27 @@
+/* BackLink (components/ui/BackLink): the underlined link back to the page above, and the bar that holds it with the
+   page's context. */
+.ad-backlink {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: var(--size-touch);
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 500;
+  text-decoration: none;
+}
+.ad-backlink span {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+.ad-backlink:hover span {
+  text-decoration-thickness: 2px;
+}
+.ad-contextbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-6);
+  padding-block: var(--space-2);
+}

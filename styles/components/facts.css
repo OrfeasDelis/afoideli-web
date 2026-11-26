@@ -1,0 +1,18 @@
+/* Facts (components/ui/Facts): a card's two or three facts under a hairline, in small tabular secondary text, parted by
+   a middle dot. */
+.ad-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 8px;
+  margin-top: 14px;
+  padding-top: 8px;
+  border-top: 1px solid var(--line);
+  font-size: var(--label-size);
+  line-height: 1.5;
+  color: var(--color-text-secondary);
+  font-variant-numeric: tabular-nums;
+}
+.ad-facts > li:not(:last-child)::after {
+  content: "·";
+  margin-left: var(--space-2);
+}

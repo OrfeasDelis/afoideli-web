@@ -1,0 +1,27 @@
+/* Shown (components/ui/Shown): what a photograph shows, by role, each product named and linked to its page. */
+.ad-shown {
+  display: grid;
+  gap: var(--space-2);
+  margin-top: var(--space-3);
+  font-size: 12px;
+  line-height: 18px;
+}
+.ad-shown__title {
+  color: var(--color-text-secondary);
+}
+.ad-shown li {
+  display: grid;
+  grid-template-columns: minmax(84px, max-content) 1fr;
+  gap: var(--space-3);
+}
+.ad-shown__role {
+  color: var(--color-text-secondary);
+}
+.ad-shown a {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+.ad-shown a:hover {
+  text-decoration-thickness: 2px;
+}

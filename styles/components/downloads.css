@@ -1,0 +1,56 @@
+/* Downloads (components/ui/Downloads): a page's documents as cells of paper2 that share their hairlines, each its type,
+   name, size and action. */
+.ad-downloads {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr));
+  gap: 1px;
+  background: var(--line);
+  border: 1px solid var(--line);
+}
+.ad-download {
+  display: flex;
+  grid-template-columns: 44px minmax(0, 1fr) auto;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+  min-height: 150px;
+  padding: 20px;
+  border: 0;
+  background: var(--paper2);
+}
+.ad-download__type {
+  display: grid;
+  place-items: center;
+  width: auto;
+  height: auto;
+  padding: 0;
+  background: none;
+  font-size: var(--kicker-size);
+  line-height: 14px;
+  font-weight: 700;
+  letter-spacing: var(--kicker-tracking);
+  color: var(--color-text-secondary);
+}
+.ad-download__name {
+  font-size: var(--t-lead);
+  line-height: 22px;
+  font-weight: var(--weight-regular);
+  letter-spacing: -0.01em;
+}
+.ad-download__meta {
+  font-size: var(--label-size);
+  line-height: 18px;
+  color: var(--color-text-secondary);
+}
+.ad-download__action {
+  justify-self: start;
+}
+@container page (max-width: 599px) {
+  .ad-download {
+    grid-template-columns: 44px minmax(0, 1fr);
+  }
+  .ad-download__action {
+    grid-column: 2;
+  }
+}

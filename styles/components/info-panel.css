@@ -1,0 +1,30 @@
+/* InfoPanel (components/ui/InfoPanel): a model's panel beside its pictures: its head, the programme, the actions and the
+   features with their icons. */
+.ad-info {
+  display: grid;
+  gap: var(--space-6);
+}
+.ad-info__head {
+  display: grid;
+  gap: var(--space-2);
+}
+.ad-info__programme {
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--color-text-secondary);
+}
+.ad-actions {
+  display: grid;
+  gap: var(--space-2);
+}
+.ad-features {
+  display: grid;
+  gap: var(--space-2);
+}
+.ad-features li {
+  display: grid;
+  grid-template-columns: 20px 1fr;
+  gap: var(--space-2);
+  font-size: 15px;
+  line-height: 22px;
+}

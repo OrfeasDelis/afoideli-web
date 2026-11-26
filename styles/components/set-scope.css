@@ -1,0 +1,26 @@
+/* SetScope (components/ui/SetScope): what a set includes and what the photograph shows, as lists between hairlines
+   under a small uppercase title. */
+.ad-scope {
+  display: grid;
+  gap: var(--space-5);
+}
+.ad-scope__title {
+  font-size: var(--kicker-size);
+  line-height: 20px;
+  font-weight: var(--weight-semibold);
+  letter-spacing: var(--kicker-tracking);
+  text-transform: uppercase;
+  margin-bottom: var(--space-2);
+}
+.ad-scope__list li {
+  display: grid;
+  grid-template-columns: 20px 1fr;
+  gap: var(--space-2);
+  padding: 6px 0;
+  font-size: 14px;
+  line-height: 22px;
+  border-bottom: var(--border-hairline) solid var(--line);
+}
+.ad-scope__list--shown li {
+  color: var(--color-text-secondary);
+}
