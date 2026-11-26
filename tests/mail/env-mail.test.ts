@@ -1,6 +1,7 @@
-// lib/env.ts, the enquiries' mail account (D-04): none by default, so the forms send nothing; with SMTP_HOST, both
-// addresses are required; the port and the protection take their defaults; the user and the password go together; no
-// connection without TLS but to this machine; every rule names its variable, and no error repeats a mail setting's value.
+// lib/env.ts, the mail account through which each enquiry goes as one email to the owner's inbox, nothing kept: none
+// by default, so the forms send nothing; with SMTP_HOST, both addresses are required; the port and the protection take
+// their defaults; the user and the password go together; no connection without TLS but to this machine; every rule
+// names its variable, and no error repeats a mail setting's value.
 import { describe, expect, it } from "vitest";
 import { EnvError, isLoopbackHost, parseEnv } from "@/lib/env";
 

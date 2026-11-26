@@ -1,7 +1,7 @@
-// lib/mail/limits.ts on a clock the test moves (follow-up 4 of the security re-check): the per-address window counts
-// every request, refused or not, as before; the per-network window counts only what costs the owner something, a message
-// handed to the mail server; the site's window counts messages too. The numbers of what one sender can do are measured
-// here, window by window.
+// lib/mail/limits.ts on a clock the test moves: the per-address window counts every request, refused or not; the
+// per-network window counts only what costs the owner something, a message handed to the mail server, so that refused
+// requests from one visitor cannot close the form to everyone who shares the network (a mobile carrier's NAT, say);
+// the site's window counts messages too. The numbers of what one sender can do are measured here, window by window.
 import { describe, expect, it } from "vitest";
 import { createEnquiryLimits, ENQUIRY_LIMITS, networkKeyOf } from "@/lib/mail/limits";
 

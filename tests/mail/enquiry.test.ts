@@ -435,9 +435,9 @@ describe("an enquiry that is refused", () => {
     expect(run.sent).toEqual([]);
   });
 
-  // Round 17, wave 8 (BR-16; the owner's answer of 22 November: "fields first, then the time"): a form sent too soon that
-  // also leaves fields wrong is told what to fix, as one sent later is, where it was told only to wait; the time is checked
-  // once the fields hold. Sent without scripts, the answer then stands in the summary at the top of the form.
+  // A form sent too soon that also leaves fields wrong is told what to fix, as one sent later is: told only to wait,
+  // the visitor would not learn what is missing. The time is checked once the fields hold. Sent without scripts, the
+  // answer then stands in the summary at the top of the form.
   it("answers a form sent too soon with what its fields lack first, and with the time only once they hold", async () => {
     const run = setup();
     const early = issueFormToken(NOW - 1500, KEY);

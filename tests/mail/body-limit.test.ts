@@ -1,5 +1,6 @@
-// Finding 6 of the security review: the Server Action's body limit is 256 kB, well above the largest request a form can
-// make and well under Next.js's own 1 MB.
+// The Server Action's body limit (next.config.ts) is 256 kB, well above the largest request a form can make and well
+// under Next.js's own 1 MB: every action request is read into memory before the action's own limits run, so the limit
+// bounds the memory a stranger can make the server spend.
 import { describe, expect, it } from "vitest";
 import { ATTACHMENT_LIMITS, FIELD_LIMITS } from "@/lib/mail/rules";
 

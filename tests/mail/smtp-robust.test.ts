@@ -1,7 +1,7 @@
 // The SMTP client against servers that misbehave, over Node's own TCP (NODE_CONNECTOR, to a server on this machine, as
 // security «none» allows): an endless reply line, endless reply lines at the greeting and after EHLO, a reply of mixed
 // codes, a server that closes mid-command. Each send fails by its stage within a moment, and the client's socket is
-// closed every time, so that no failure leaves a connection open (the security review's "Tests" section).
+// closed every time, so that no failure leaves a connection open.
 import { createServer, type Server, type Socket } from "node:net";
 import { afterEach, describe, expect, it } from "vitest";
 import { sendMail, SmtpError } from "@/lib/mail/smtp";

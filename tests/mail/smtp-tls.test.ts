@@ -1,8 +1,8 @@
 // The SMTP client's real TLS (lib/mail/smtp.ts, NODE_CONNECTOR), against mail servers on this machine with certificates
 // made by the test (openssl): implicit TLS and STARTTLS send with a trusted certificate; a certificate for another host,
 // an untrusted one, a server that does not offer STARTTLS, and NODE_TLS_REJECT_UNAUTHORIZED=0 in the environment are each
-// refused before the password is sent (finding 4 of the security review, and its "Tests" section). The client runs in a
-// process of its own (tests/fixtures/send-mail-child.ts), started with the certificate authority it should trust.
+// refused before the password is sent. The client runs in a process of its own (tests/fixtures/send-mail-child.ts),
+// started with the certificate authority it should trust.
 import { execFileSync, spawn } from "node:child_process";
 import { mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { createServer as createNetServer, type Server, type Socket } from "node:net";

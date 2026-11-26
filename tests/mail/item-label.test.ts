@@ -1,4 +1,6 @@
-// What an enquiry calls a record (finding 2; the owner's choice for a product named by a code): built from content's names.
+// lib/mail/item-label.ts: what an enquiry calls a record, built from content's names, never from the visitor's words,
+// so that no visitor writes a line the email presents as the site's own. A product named only by a code is called by
+// its brand, its collection and the code, as the owner chose.
 import { describe, expect, it } from "vitest";
 import { isCodeName, productLabel, productRequestName, recordLabel } from "@/lib/mail/item-label";
 
