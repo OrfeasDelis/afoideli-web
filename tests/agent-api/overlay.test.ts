@@ -158,7 +158,7 @@ describe("the overlays", () => {
   });
 });
 
-describe("a record with status placeholder (CN-09)", () => {
+describe("a record with status placeholder", () => {
   it("is a problem of the changeset that puts it, wherever it came from", () => {
     const path = "brands/brand-c.json";
     const problems = validateOverlay({

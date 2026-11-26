@@ -36,7 +36,7 @@ describe("pngFile", () => {
     expect(Buffer.from(pngFile(width, height)).equals(Buffer.from(plainPng(width, height)))).toBe(true);
   });
 
-  it("gives a plain Uint8Array of its own, as the earlier builder did", () => {
+  it("gives a plain Uint8Array with a buffer of its own", () => {
     const png = pngFile(4, 3);
     expect(Object.getPrototypeOf(png)).toBe(Uint8Array.prototype);
     expect(png.byteOffset).toBe(0);

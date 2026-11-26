@@ -165,7 +165,7 @@ describe("the copies of a published changeset's uploads", { timeout: 20_000 }, (
     expect(existsSync(join(filesOf(id), HERO))).toBe(true);
   });
 
-  it("left by a publish made before this change go when npm run serve sweeps, and only a published changeset's", async () => {
+  it("left behind after a publish go when npm run serve sweeps, and only a published changeset's", async () => {
     const waiting = await submittedUpload();
     const [old] = await history(1);
     await services().changesets.writeFile(old ?? "", HERO, pngFile(8, 8));

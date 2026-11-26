@@ -35,7 +35,7 @@ describe("PUT media/<path>", () => {
     expect((await harness.call("POST", `${API}/changesets/${id}/validate`)).body?.data).toMatchObject({ ok: true, problems: [] });
   });
 
-  it("refuses a photograph that carries an EXIF rotation, before anything is kept (CD-10)", async () => {
+  it("refuses a photograph that carries an EXIF rotation, before anything is kept", async () => {
     const rotated = new Uint8Array(
       await sharp({ create: { width: 40, height: 20, channels: 3, background: { r: 255, g: 0, b: 0 } } }).withMetadata({ orientation: 6 }).jpeg().toBuffer(),
     );

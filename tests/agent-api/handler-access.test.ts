@@ -241,7 +241,7 @@ describe("what one process takes at once", () => {
     expect(await services.changesets.summaries()).toEqual([]);
   });
 
-  it("refuses the reviewer's two record shapes with one problem each, quickly and in a small answer", async () => {
+  it("refuses a list of 524,000 numbers, and one key holding such a list, with one problem each, quickly and in a small answer", async () => {
     harness = await createHarness();
     const id = await newChangesetIn(harness, "Shapes");
     for (const json of [{ facts: new Array(524_000).fill(0) }, { formats: { _: new Array(524_000).fill(0) } }]) {
