@@ -63,7 +63,7 @@ const describeResult = (entry: SearchEntry): string => `${entry.name} | ${entry.
 describe.each(LANGS)("finding entries in %s", (lang) => {
   const prepared = prepareSearchIndex(siteSearchIndex(lang));
 
-  it.each(QUERIES[lang])("finds and groups what the system's search shows for «%s», in its order", (query) => {
+  it.each(QUERIES[lang])("finds and groups what the original design package's search shows for «%s», in its order", (query) => {
     const groups = groupEntries(findEntries(prepared, queryTokens(query)));
     const shown = systemShows(lang, query);
     expect(groups.map((group) => groupTitle(group.kind, lang))).toEqual(shown.groups);

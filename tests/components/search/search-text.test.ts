@@ -25,7 +25,7 @@ function systemRange(name: string, token: string): readonly [number, number] | n
 }
 
 describe("foldSearchText", () => {
-  it("folds every string of the system's index as AfoiDeli.norm does", () => {
+  it("folds every string of the original design package's index as AfoiDeli.norm does", () => {
     expect(SAMPLES.length).toBeGreaterThan(50);
     for (const sample of SAMPLES) expect(foldSearchText(sample)).toBe(systemNorm(sample));
   });
@@ -51,7 +51,7 @@ describe("foldSearchText", () => {
     }
   });
 
-  it("folds folded text to itself, so the index's pre-folded extra words match as the system's do", () => {
+  it("folds folded text to itself, so the index's pre-folded extra words match as the original design package's do", () => {
     for (const sample of SAMPLES) expect(foldSearchText(foldSearchText(sample))).toBe(foldSearchText(sample));
   });
 });
@@ -74,7 +74,7 @@ describe("matchRange", () => {
     expect(matchRange("Pierre Vive", "vive")).toEqual([7, 11]);
   });
 
-  it("gives the system's range for every word of every name in the system's index", () => {
+  it("gives the original design package's range for every word of every name in its index", () => {
     const cases = NAMES.flatMap((name) => systemNorm(name).split(/\s+/).filter(Boolean).map((token) => ({ name, token })));
     expect(cases.length).toBeGreaterThan(40);
     for (const { name, token } of cases) {

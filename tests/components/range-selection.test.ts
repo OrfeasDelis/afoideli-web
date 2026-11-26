@@ -37,7 +37,7 @@ describe("a saved tile selection", () => {
   });
 });
 
-describe("the band's samples request (round 17, wave 5)", () => {
+describe("the band's samples request", () => {
   const choice = { colour: { id: "kaolin", name: "Kaolin" }, surface: { id: "natural", name: "Natural finish", description: "" } };
 
   it("attaches the chosen colour and surface at the address a saved selection has, with the same words", async () => {
