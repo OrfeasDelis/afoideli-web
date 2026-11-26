@@ -1,4 +1,4 @@
-// Whether search engines may index the site (round 17, R-29): only at the production stage, and only while the site
+// Whether search engines may index the site: only at the production stage, and only while the site
 // password is off (proxy.ts). In the review stage, or with the password on, robots.txt disallows everything, every page
 // says noindex, nofollow and the sitemap lists nothing. The origin comes from SITE_URL, which the production stage
 // requires (lib/env.ts), so every address search engines are given is absolute.

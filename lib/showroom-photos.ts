@@ -1,6 +1,7 @@
-// The photographs of the showrooms the client supplies, found in public/showrooms/: a file named <showroom id>.jpg, .webp or
-// .png (peristeri.jpg, kolonaki.jpg). Until one is supplied the Home page shows the system's «Εικόνα σε αναμονή» frame in its
-// place: a photograph of another place is never shown as the showroom. Read at build time, on the server.
+// The photographs of the showrooms the owner supplies, found in public/showrooms/: a file named <showroom id>.jpg, .webp
+// or .png (peristeri.jpg, kolonaki.jpg). Until one is supplied the Home page shows the image placeholder, «Εικόνα σε
+// αναμονή», in its place: a photograph of another place is never shown as the showroom. Read on the server, as each page
+// is rendered.
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { imageSize } from "@/lib/content/sources/image-size";

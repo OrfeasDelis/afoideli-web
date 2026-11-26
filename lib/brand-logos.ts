@@ -1,8 +1,9 @@
-// The brand logos the client supplies, found in public/brands/: a file named <slug>.svg, .png or .webp (the slug is the
+// The brand logos the owner supplies, found in public/brands/: a file named <slug>.svg, .png or .webp (the slug is the
 // brand's name in lower case, accents left off, with hyphens: ceramica-cielo.svg, ceramica-ferres.svg; a file's address
-// carries no escape, which proxy.ts refuses). The Home page's brand line draws each one in paper on its ink
-// band through a filter, so a logo in one dark colour on a transparent ground works best; a brand with no file, or whose
-// record says its mark cannot stand on ink (inkLogos, round 17, wave 9), is written by name. Read at build time, on the server.
+// carries no escape, which proxy.ts refuses). The Home page's brand line draws each one in paper on its ink band
+// through a filter, so a logo in one dark colour on a transparent ground works best; a brand with no file, or whose
+// record says its mark cannot stand on ink (inkLogos), is written by name. Read on the server, as each page is
+// rendered.
 import { existsSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 
@@ -26,8 +27,8 @@ export interface InkMark {
 }
 
 /**
- * The logos Home's ink band draws (round 17, wave 9; the owner's «Move it into the brand's record»): every logo supplied
- * but those of the brands whose record says the mark cannot stand on ink, which the band writes by name.
+ * The logos Home's ink band draws: every logo supplied but those of the brands whose record says the mark cannot stand
+ * on ink, which the band writes by name.
  */
 export function inkLogos(logos: Readonly<Record<string, string>>, marks: readonly InkMark[]): Readonly<Record<string, string>> {
   const offInk = new Set(marks.filter((mark) => !mark.onInk).map((mark) => mark.slug));

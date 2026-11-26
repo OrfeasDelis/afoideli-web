@@ -1,7 +1,7 @@
-// The build and the server running it must not disagree on the stage (round 17, R-40; DECISIONS.md 1.10). The preview
-// route's switch is fixed when the site is built (lib/preview.ts), while the content layer reads SITE_STAGE when the
-// server runs (lib/env.ts): a build made without SITE_STAGE and run with SITE_STAGE=production would serve the production
-// stage's content beside the design system's preview, with its review-only supplier imagery. So the site refuses to run
+// The build and the server running it must not disagree on the stage. The preview route's switch is fixed when the site
+// is built (lib/preview.ts), while the content layer reads SITE_STAGE when the server runs (lib/env.ts): a build made
+// without SITE_STAGE and run with SITE_STAGE=production would serve the production stage's content beside the component
+// gallery (/ds-preview), with its review-only supplier imagery. So the site refuses to run
 // when the stage or the preview switch it was built with differs from the server's: instrumentation.ts stops the server
 // as it starts, and the locale layout answers every page with an error, failing closed, should a server run anyway. Under
 // Node tooling and tests nothing is built in, and the two are the same.

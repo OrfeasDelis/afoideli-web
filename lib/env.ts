@@ -1,7 +1,7 @@
-// The environment (SITE_PLAN.md 4.3), validated with Zod at the boundary. SITE_URL is the site's origin, required in
-// production for absolute canonical, hreflang and sitemap addresses; SITE_STAGE is review by default (2.8); CONTENT_SOURCE
-// names the adapter (json is the only one in this iteration); DS_PREVIEW turns the preview route on, by default in the
-// review stage only, and never in production, where the route would show review-only supplier imagery.
+// The environment, validated with Zod at the boundary. SITE_URL is the site's origin, required in production for
+// absolute canonical, hreflang and sitemap addresses; SITE_STAGE is review by default; CONTENT_SOURCE names the adapter
+// (json is the only one); DS_PREVIEW turns the preview route on, by default in the review stage only, and never in
+// production, where the route would show review-only supplier imagery.
 //
 // The agent API (lib/agent-api, docs/agent-api.md) and the site password (proxy.ts) are set by SHA-256 digests only, never
 // by a key or a password: AGENT_API_KEY_SHA256 and OWNER_API_KEY_SHA256 (with neither, the API answers 404),
@@ -10,13 +10,13 @@
 // <project>/.agent-data). An invalid digest is reported without the value it was given: the usual mistake is to paste
 // the key or the password itself, which must not reach a log.
 //
-// The mail account that sends enquiries (D-04, lib/mail): SMTP_HOST turns sending on, and then ENQUIRY_FROM (the address
+// The mail account that sends enquiries (lib/mail): SMTP_HOST turns sending on, and then ENQUIRY_FROM (the address
 // the account sends from) and ENQUIRY_TO (one to five addresses that receive every enquiry) are required; SMTP_PORT and
 // SMTP_SECURITY default to 465 with TLS, or 587 with STARTTLS; SMTP_USER and SMTP_PASSWORD go together. A connection
 // without TLS (SMTP_SECURITY=none) is accepted only to a relay on this machine. No error repeats a mail setting's value:
 // the password is a secret, and the addresses are the owner's.
 //
-// NEXT_SERVER_ACTIONS_ENCRYPTION_KEY is Next.js's own (CD-07): next build derives every Server Action's id from it and
+// NEXT_SERVER_ACTIONS_ENCRYPTION_KEY is Next.js's own: next build derives every Server Action's id from it and
 // the server encrypts an action's bound values with it. Unset, each build makes a key of its own, so the enquiry form's
 // action changes its id with every release in a new folder and a form opened before the release cannot be sent after it.
 // Set once in the environment file that every build and every server reads, the ids stay the same. It is checked here
