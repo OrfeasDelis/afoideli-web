@@ -8,7 +8,7 @@ vi.mock("server-only", () => ({}));
 import * as siteLayout from "@/app/[locale]/(site)/layout";
 import robots from "@/app/robots";
 import sitemap from "@/app/sitemap";
-import { servedPagePaths } from "@/components/prototype/site-pages";
+import { servedPagePaths } from "@/components/pages/site-pages";
 import { listProducts } from "@/lib/content";
 
 afterEach(() => {

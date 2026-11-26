@@ -10,8 +10,8 @@ import { cleanup } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 
-import { CollectionsView, loadCollectionEntries } from "@/components/prototype/CollectionsView";
-import { ShowroomsView } from "@/components/prototype/ShowroomViews";
+import { CollectionsView, loadCollectionEntries } from "@/components/pages/CollectionsView";
+import { ShowroomsView } from "@/components/pages/ShowroomViews";
 import { listShowrooms } from "@/lib/content";
 import el from "../../messages/el.json";
 import en from "../../messages/en.json";

@@ -5,9 +5,9 @@ vi.mock("server-only", () => ({}));
 
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
-import { siteTranslator } from "@/components/prototype/messages";
-import { compositionHref, isCompositionCategory } from "@/components/prototype/compositions";
-import { compositionCaption, doorLine, doorTypeNames, materialsText, photoWidth } from "@/components/prototype/poetica-editorial";
+import { siteTranslator } from "@/components/pages/messages";
+import { compositionHref, isCompositionCategory } from "@/components/pages/compositions";
+import { compositionCaption, doorLine, doorTypeNames, materialsText, photoWidth } from "@/components/pages/poetica-editorial";
 
 /** Poetica's colour groups as the record writes them, in each language. */
 const poeticaGroups = (locale: "el" | "en"): readonly string[] => {

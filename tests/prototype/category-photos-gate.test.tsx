@@ -16,15 +16,15 @@ import { afterAll, afterEach, beforeAll, describe, expect, it, vi } from "vitest
 vi.mock("server-only", () => ({}));
 vi.mock("next/navigation", () => ({ notFound: vi.fn(), permanentRedirect: vi.fn(), redirect: vi.fn(), usePathname: (): string | null => null }));
 vi.mock("next-intl/server", () => ({ setRequestLocale: vi.fn(), getTranslations: vi.fn() }));
-vi.mock("@/components/prototype/category-credits.json", async (importOriginal) => {
+vi.mock("@/components/pages/category-credits.json", async (importOriginal) => {
   const real = (await importOriginal<{ default: readonly Record<string, unknown>[] }>()).default;
   return { default: real.map((entry) => Object.fromEntries([...Object.entries(entry).filter(([key]) => key !== "rightsSource" && key !== "rights"), ["rights", "review"]])) };
 });
 
-import { cataloguePresence, holds } from "@/components/prototype/catalogue-records";
-import { categoryEntries } from "@/components/prototype/categories";
-import credits from "@/components/prototype/category-credits.json";
-import { EmptyCategoryView } from "@/components/prototype/CategoryViews";
+import { cataloguePresence, holds } from "@/components/pages/catalogue-records";
+import { categoryEntries } from "@/components/pages/categories";
+import credits from "@/components/pages/category-credits.json";
+import { EmptyCategoryView } from "@/components/pages/CategoryViews";
 import { getStage } from "@/lib/content";
 import { publishedCopy } from "../fixtures/production-content";
 import { renderClient } from "../behaviour/render-client.tsx";

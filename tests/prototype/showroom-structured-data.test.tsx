@@ -7,8 +7,8 @@ import { afterEach, describe, expect, it, vi } from "vitest";
 
 vi.mock("server-only", () => ({}));
 
-import { JsonLd, ShowroomStructuredData } from "@/components/prototype/ShowroomStructuredData";
-import { showroomStructuredData } from "@/components/prototype/showroom-structured-data";
+import { JsonLd, ShowroomStructuredData } from "@/components/pages/ShowroomStructuredData";
+import { showroomStructuredData } from "@/components/pages/showroom-structured-data";
 import { getShowroom } from "@/lib/content";
 import type { ShowroomView } from "@/lib/content";
 

@@ -10,7 +10,7 @@ import { afterAll, beforeAll, describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 
 import { GET } from "@/app/[locale]/(site)/search/index/[version]/route";
-import { siteSearchDocument } from "@/components/prototype/site-search";
+import { siteSearchDocument } from "@/components/pages/site-search";
 import { publishedCopy } from "../fixtures/production-content";
 
 const ROOT = join(import.meta.dirname, "..", "..");

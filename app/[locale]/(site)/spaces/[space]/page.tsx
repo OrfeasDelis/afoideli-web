@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { setRequestLocale } from "next-intl/server";
-import { siteTranslator } from "@/components/prototype/messages";
-import { SPACE_IDS, spaceHref } from "@/components/prototype/nav";
-import { pageLocale } from "@/components/prototype/page-locale";
-import { pageMeta } from "@/components/prototype/page-titles";
-import { SpaceView } from "@/components/prototype/SpaceView";
-import { spaceById, spaceLabel } from "@/components/prototype/spaces";
+import { siteTranslator } from "@/components/pages/messages";
+import { SPACE_IDS, spaceHref } from "@/components/pages/nav";
+import { pageLocale } from "@/components/pages/page-locale";
+import { pageMeta } from "@/components/pages/page-titles";
+import { SpaceView } from "@/components/pages/SpaceView";
+import { spaceById, spaceLabel } from "@/components/pages/spaces";
 
 export function generateStaticParams() {
   return SPACE_IDS.map((space) => ({ space }));

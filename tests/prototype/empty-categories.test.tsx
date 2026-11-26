@@ -24,10 +24,10 @@ vi.mock("next-intl/server", () => ({ setRequestLocale: vi.fn(), getTranslations:
 import NaturalMaterialsSubPage from "@/app/[locale]/(site)/categories/natural-materials/[sub]/page";
 import SanitarySubPage from "@/app/[locale]/(site)/categories/sanitary/[sub]/page";
 import TileSubPage from "@/app/[locale]/(site)/categories/tiles/[sub]/page";
-import { cataloguePresence, holds, subShown, type CategoryPresence } from "@/components/prototype/catalogue-records";
-import { categoryEntries } from "@/components/prototype/categories";
-import { RecordsCategoryView, SanitaryView, TilesView } from "@/components/prototype/CategoryViews";
-import { categoryHref, categoryNavLinks, navCategories, productsPanelColumns, sanitarySubHref, subCategoryHref, tileSubHref } from "@/components/prototype/nav";
+import { cataloguePresence, holds, subShown, type CategoryPresence } from "@/components/pages/catalogue-records";
+import { categoryEntries } from "@/components/pages/categories";
+import { RecordsCategoryView, SanitaryView, TilesView } from "@/components/pages/CategoryViews";
+import { categoryHref, categoryNavLinks, navCategories, productsPanelColumns, sanitarySubHref, subCategoryHref, tileSubHref } from "@/components/pages/nav";
 import { taxonomy } from "@/lib/content/taxonomy";
 import { contactPath } from "@/lib/content/routes";
 import { renderClient } from "../behaviour/render-client.tsx";

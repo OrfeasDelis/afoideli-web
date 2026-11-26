@@ -2,8 +2,8 @@
 // from the record and the taxonomy, in the page's language; a record that names none, or a category the taxonomy lacks, has
 // none, and the page keeps its own way back.
 import { describe, expect, it } from "vitest";
-import { categoryHref, categoryLabel } from "@/components/prototype/nav";
-import { recordBack } from "@/components/prototype/record-back";
+import { categoryHref, categoryLabel } from "@/components/pages/nav";
+import { recordBack } from "@/components/pages/record-back";
 
 describe("recordBack", () => {
   it("leads a record of a category to that category's page, named as the taxonomy names it", () => {

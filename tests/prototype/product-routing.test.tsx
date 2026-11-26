@@ -48,7 +48,7 @@ vi.mock("@/lib/content/sources/json", async () => {
 });
 
 import ProductRoute, { generateMetadata, generateStaticParams } from "@/app/[locale]/(site)/products/[product]/page";
-import { DEMO_PRODUCT_SLUGS } from "@/components/prototype/demo-product-view";
+import { DEMO_PRODUCT_SLUGS } from "@/components/pages/demo-product-view";
 import * as routes from "@/lib/content/routes";
 import { listSlugs } from "@/lib/content";
 import { renderClient } from "../behaviour/render-client.tsx";

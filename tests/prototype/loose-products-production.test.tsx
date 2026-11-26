@@ -24,11 +24,11 @@ vi.mock("next/navigation", () => ({
 }));
 vi.mock("next-intl/server", () => ({ setRequestLocale: vi.fn(), getTranslations: vi.fn() }));
 
-import { BrandRecordView } from "@/components/prototype/BrandRecordView";
-import { linkedBrands } from "@/components/prototype/brands";
-import { categoryEntries } from "@/components/prototype/categories";
-import { CategoryView } from "@/components/prototype/CategoryViews";
-import { categoryHref } from "@/components/prototype/nav";
+import { BrandRecordView } from "@/components/pages/BrandRecordView";
+import { linkedBrands } from "@/components/pages/brands";
+import { categoryEntries } from "@/components/pages/categories";
+import { CategoryView } from "@/components/pages/CategoryViews";
+import { categoryHref } from "@/components/pages/nav";
 import { getStage, listCollections, listProducts } from "@/lib/content";
 import { publishedCopy, TEST_PUBLICATION } from "../fixtures/production-content";
 import { renderClient } from "../behaviour/render-client.tsx";

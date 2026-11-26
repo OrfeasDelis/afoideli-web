@@ -1,6 +1,6 @@
 // Finding 1 of the security review: behind a reverse proxy on this machine, npm run serve without --tunnel sees every
 // visitor at this machine's address, and the form's limits count them all as one. The limit stays; the server says so
-// once per process (lib/mail/address-warning.ts, components/prototype/enquiry-action.ts).
+// once per process (lib/mail/address-warning.ts, components/pages/enquiry-action.ts).
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { HIDDEN_BEFORE_WARNING, hidesVisitors, isLoopbackAddress, LOOPBACK_WARNING, NONE_SEEN, seenAfter } from "@/lib/mail/address-warning";
 import { issueFormToken } from "@/lib/mail/form-token";
@@ -14,7 +14,7 @@ vi.mock("@/lib/content", () => ({
   listShowrooms: async () => ({ items: [] }),
 }));
 
-const { sendEnquiry } = await import("@/components/prototype/enquiry-action");
+const { sendEnquiry } = await import("@/components/pages/enquiry-action");
 const SEEN = Symbol.for("afoideli.enquiry.addresses-seen");
 
 describe("isLoopbackAddress", () => {

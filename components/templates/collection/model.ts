@@ -7,7 +7,7 @@
 import type { ExplorerFormatRow, RangeExplorerProps } from "@/components/ui/RangeExplorer";
 import type { FormatMatrixProps } from "@/components/ui/FormatMatrix";
 import type { SwatchOption } from "@/components/ui/Swatch";
-import { doorTypeNames } from "@/components/prototype/poetica-editorial";
+import { doorTypeNames } from "@/components/pages/poetica-editorial";
 import type { CountUnit, Translate } from "@/components/site/i18n";
 import { PHONE_UP, WIDE_UP } from "@/components/site/widths";
 import type { Application, CollectionView, EnquiryType, FormatRowView, ImageView, OptionView, SpecRowView } from "@/lib/content";

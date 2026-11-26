@@ -8,8 +8,8 @@
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { SectionNav } from "@/components/templates/detail";
-import { EnquirySection } from "@/components/prototype/EnquirySection";
-import { collectionTrail } from "@/components/prototype/trails";
+import { EnquirySection } from "@/components/pages/EnquirySection";
+import { collectionTrail } from "@/components/pages/trails";
 import { useSiteLocale } from "@/components/site/i18n";
 import type { CollectionView } from "@/lib/content";
 import { CollectionHead } from "./CollectionHead";

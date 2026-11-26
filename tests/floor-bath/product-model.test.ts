@@ -18,7 +18,7 @@ import {
   stagePictures,
 } from "@/components/templates/product/model";
 import { sheetBack } from "@/components/templates/product/sheet-back";
-import { siteTranslator } from "@/components/prototype/messages";
+import { siteTranslator } from "@/components/pages/messages";
 import { GROUPED, MINIMAL, NB, option, product, RICH, SINGLE } from "./product-fixtures";
 
 const t = siteTranslator("el", "site.product");

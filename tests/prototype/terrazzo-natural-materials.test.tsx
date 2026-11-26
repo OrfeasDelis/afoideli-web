@@ -29,16 +29,16 @@ import NaturalMaterialsSubPage, { generateMetadata, generateStaticParams } from 
 import TileSubPage from "@/app/[locale]/(site)/categories/tiles/[sub]/page";
 import { findEntries, prepareSearchIndex } from "@/components/ui/Search/search-index";
 import { queryTokens } from "@/components/ui/Search/search-text";
-import { categoryCollections } from "@/components/prototype/catalogue-records";
-import { categoryEntries } from "@/components/prototype/categories";
-import { CategoryView, tileItems } from "@/components/prototype/CategoryViews";
-import { collectionTrail } from "@/components/prototype/trails";
-import { siteTranslator } from "@/components/prototype/messages";
-import { productsPanelColumns, subCategoryLabel } from "@/components/prototype/nav";
-import { siteSearchIndex } from "@/components/prototype/site-search";
-import { servedPagePaths } from "@/components/prototype/site-pages";
-import { spaceById } from "@/components/prototype/spaces";
-import { subShown } from "@/components/prototype/catalogue-records";
+import { categoryCollections } from "@/components/pages/catalogue-records";
+import { categoryEntries } from "@/components/pages/categories";
+import { CategoryView, tileItems } from "@/components/pages/CategoryViews";
+import { collectionTrail } from "@/components/pages/trails";
+import { siteTranslator } from "@/components/pages/messages";
+import { productsPanelColumns, subCategoryLabel } from "@/components/pages/nav";
+import { siteSearchIndex } from "@/components/pages/site-search";
+import { servedPagePaths } from "@/components/pages/site-pages";
+import { spaceById } from "@/components/pages/spaces";
+import { subShown } from "@/components/pages/catalogue-records";
 import { listCollections } from "@/lib/content";
 import { renderClient } from "../behaviour/render-client.tsx";
 

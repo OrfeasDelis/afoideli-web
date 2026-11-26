@@ -1,7 +1,7 @@
 // The header's search index (round 18): the demo dataset's entries that have a page, and every record the content layer
 // serves, so that a product, collection or brand an importer or the agent API writes can be found. Before, the index
 // was the demo dataset's alone, and none of the product records could be found by search.
-// Merged into round 17, whose index stands (components/prototype/search-index.ts, composed in Shell.tsx): the demo's
+// Merged into round 17, whose index stands (components/pages/search-index.ts, composed in Shell.tsx): the demo's
 // entries first, in the review stage only, then each record whose page none of them leads to, once. Round 18's own order
 // (by kind, a record standing for the demo entry of the same name) went with its index; a placeholder sentence is blanked
 // by the content layer at the production stage (A-01), and the review stage keeps the markers.
@@ -9,8 +9,8 @@ import { describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 
 import type { SearchEntry } from "@/components/ui/Search/search-index";
-import { demoSearchEntries } from "@/components/prototype/demo-catalogue";
-import { mergeSearchIndex } from "@/components/prototype/search-index";
+import { demoSearchEntries } from "@/components/pages/demo-catalogue";
+import { mergeSearchIndex } from "@/components/pages/search-index";
 import { getSearchIndex } from "@/lib/content";
 
 const entry = (kind: SearchEntry["kind"], name: string, href: string, extra = ""): SearchEntry => ({ kind, name, meta: "", href, image: null, extra });

@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import { getLocale } from "next-intl/server";
-import { siteTranslator } from "@/components/prototype/messages";
-import { NotFoundView } from "@/components/prototype/NotFoundView";
-import { titleMeta } from "@/components/prototype/page-titles";
+import { siteTranslator } from "@/components/pages/messages";
+import { NotFoundView } from "@/components/pages/NotFoundView";
+import { titleMeta } from "@/components/pages/page-titles";
 import { asLocale } from "@/components/site/i18n";
 import { getSite } from "@/lib/content";
 

@@ -13,9 +13,9 @@ vi.mock("server-only", () => ({}));
 vi.mock("next/navigation", () => ({ notFound: vi.fn(), permanentRedirect: vi.fn(), redirect: vi.fn(), usePathname: (): string | null => null }));
 vi.mock("next-intl/server", () => ({ setRequestLocale: vi.fn(), getTranslations: vi.fn() }));
 
-import { BrandRecordView } from "@/components/prototype/BrandRecordView";
-import { siteTranslator } from "@/components/prototype/messages";
-import { categoryHref, categoryIds, categoryLabel, collectionPageHref, pageHref } from "@/components/prototype/nav";
+import { BrandRecordView } from "@/components/pages/BrandRecordView";
+import { siteTranslator } from "@/components/pages/messages";
+import { categoryHref, categoryIds, categoryLabel, collectionPageHref, pageHref } from "@/components/pages/nav";
 import { listCollections, listSlugs } from "@/lib/content";
 import { renderClient } from "../behaviour/render-client.tsx";
 

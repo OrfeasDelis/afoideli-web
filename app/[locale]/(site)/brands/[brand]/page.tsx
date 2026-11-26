@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { setRequestLocale } from "next-intl/server";
-import { brandPageSlugs } from "@/components/prototype/brand-pages";
-import { BrandRecordView } from "@/components/prototype/BrandRecordView";
-import { pageLocale } from "@/components/prototype/page-locale";
-import { pageMeta } from "@/components/prototype/page-titles";
+import { brandPageSlugs } from "@/components/pages/brand-pages";
+import { BrandRecordView } from "@/components/pages/BrandRecordView";
+import { pageLocale } from "@/components/pages/page-locale";
+import { pageMeta } from "@/components/pages/page-titles";
 import { getBrand } from "@/lib/content";
 import { pathFor } from "@/lib/content/routes";
 

@@ -9,10 +9,10 @@ import { cleanup, screen, within } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 
-import { photoSources } from "@/components/prototype/categories";
-import { CreditsView } from "@/components/prototype/CreditsView";
-import { navCategoryIds } from "@/components/prototype/nav";
-import credits from "@/components/prototype/category-credits.json";
+import { photoSources } from "@/components/pages/categories";
+import { CreditsView } from "@/components/pages/CreditsView";
+import { navCategoryIds } from "@/components/pages/nav";
+import credits from "@/components/pages/category-credits.json";
 import { renderClient } from "../behaviour/render-client.tsx";
 
 afterEach(cleanup);

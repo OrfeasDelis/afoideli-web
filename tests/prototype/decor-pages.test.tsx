@@ -7,8 +7,8 @@ vi.mock("server-only", () => ({}));
 
 import { join } from "node:path";
 import { demoSearchIndex } from "@/components/ds-preview/demo/search";
-import { searchHref } from "@/components/prototype/demo-addresses";
-import { demoProductPage } from "@/components/prototype/demo-product-view";
+import { searchHref } from "@/components/pages/demo-addresses";
+import { demoProductPage } from "@/components/pages/demo-product-view";
 import { getProduct } from "@/lib/content";
 import { redirectsIn, redirectTable } from "@/lib/content/redirects";
 

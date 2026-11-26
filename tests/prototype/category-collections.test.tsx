@@ -33,9 +33,9 @@ vi.mock("@/lib/content/sources/json", async () => {
   return { createJsonSource: () => createMemorySource(files) };
 });
 
-import { categoryCollections } from "@/components/prototype/catalogue-records";
-import { RecordsCategoryView } from "@/components/prototype/CategoryViews";
-import { ProductListing } from "@/components/prototype/ProductListing";
+import { categoryCollections } from "@/components/pages/catalogue-records";
+import { RecordsCategoryView } from "@/components/pages/CategoryViews";
+import { ProductListing } from "@/components/pages/ProductListing";
 import { renderClient } from "../behaviour/render-client.tsx";
 
 afterEach(cleanup);

@@ -5,7 +5,7 @@ import { describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 
 import { headStatements } from "@/components/templates/collection/model";
-import { siteTranslator } from "@/components/prototype/messages";
+import { siteTranslator } from "@/components/pages/messages";
 import { getCollection, type Application } from "@/lib/content";
 import { readFileSync } from "node:fs";
 

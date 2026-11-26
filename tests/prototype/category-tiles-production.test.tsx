@@ -31,12 +31,12 @@ vi.mock("next/navigation", () => ({
 }));
 vi.mock("next-intl/server", () => ({ setRequestLocale: vi.fn(), getTranslations: vi.fn() }));
 
-import { linkedBrands } from "@/components/prototype/brands";
-import { categoryCollections, cataloguePresence, holds, recordProducts } from "@/components/prototype/catalogue-records";
-import { categoryEntries } from "@/components/prototype/categories";
-import { EmptyCategoryView } from "@/components/prototype/CategoryViews";
+import { linkedBrands } from "@/components/pages/brands";
+import { categoryCollections, cataloguePresence, holds, recordProducts } from "@/components/pages/catalogue-records";
+import { categoryEntries } from "@/components/pages/categories";
+import { EmptyCategoryView } from "@/components/pages/CategoryViews";
 import { getStage, listCollections, listProducts } from "@/lib/content";
-import credits from "@/components/prototype/category-credits.json";
+import credits from "@/components/pages/category-credits.json";
 import { publishedCopy } from "../fixtures/production-content";
 import { renderClient } from "../behaviour/render-client.tsx";
 

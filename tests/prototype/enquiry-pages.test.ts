@@ -3,7 +3,7 @@
 import { describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 
-const { sitePage } = await import("@/components/prototype/enquiry-pages");
+const { sitePage } = await import("@/components/pages/enquiry-pages");
 
 describe("sitePage", () => {
   it("names a record's page by the record's own words, in Greek, in either language's address", async () => {

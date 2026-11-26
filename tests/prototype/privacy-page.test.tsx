@@ -22,8 +22,8 @@ vi.mock("@/lib/content/sources/json", async () => {
 });
 
 import PrivacyRoute, { generateMetadata } from "@/app/[locale]/(site)/privacy/page";
-import { footerColumns, type ShellLabels } from "@/components/prototype/shell-data";
-import { categoryNavLinks } from "@/components/prototype/nav";
+import { footerColumns, type ShellLabels } from "@/components/pages/shell-data";
+import { categoryNavLinks } from "@/components/pages/nav";
 
 afterEach(cleanup);
 

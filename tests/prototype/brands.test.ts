@@ -1,9 +1,9 @@
 import { describe, expect, test, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 
-import { BRANDS, brandCategoryLine, brandPageHref, linkedBrands } from "@/components/prototype/brands";
-import { CATEGORY_BRAND_LINES } from "@/components/prototype/category-brands";
-import { isSoon } from "@/components/prototype/nav";
+import { BRANDS, brandCategoryLine, brandPageHref, linkedBrands } from "@/components/pages/brands";
+import { CATEGORY_BRAND_LINES } from "@/components/pages/category-brands";
+import { isSoon } from "@/components/pages/nav";
 import { listBrands } from "@/lib/content";
 import { SLUG_PATTERN } from "@/lib/content/constants";
 

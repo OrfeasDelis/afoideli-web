@@ -3,9 +3,9 @@
 import { describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 
-import { siteTranslator } from "@/components/prototype/messages";
-import { spaceCollections, spaceLabel, SPACES, type SpaceCollection } from "@/components/prototype/spaces";
-import { navCategoryIds, spaceHref } from "@/components/prototype/nav";
+import { siteTranslator } from "@/components/pages/messages";
+import { spaceCollections, spaceLabel, SPACES, type SpaceCollection } from "@/components/pages/spaces";
+import { navCategoryIds, spaceHref } from "@/components/pages/nav";
 
 const space = (id: string) => {
   const found = SPACES.find((entry) => entry.id === id);

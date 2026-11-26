@@ -7,8 +7,8 @@ import { describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 
 import { byId, demo } from "@/components/ds-preview/demo/data";
-import { DEMO_PRODUCT_SLUGS, demoProductPage, demoProductView, type DemoPlace } from "@/components/prototype/demo-product-view";
-import { modelHref } from "@/components/prototype/demo-addresses";
+import { DEMO_PRODUCT_SLUGS, demoProductPage, demoProductView, type DemoPlace } from "@/components/pages/demo-product-view";
+import { modelHref } from "@/components/pages/demo-addresses";
 import type { ProductView } from "@/lib/content";
 
 /** The non-breaking space between a value and its unit, as the views write it. */

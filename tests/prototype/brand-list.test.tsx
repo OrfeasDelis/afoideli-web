@@ -9,11 +9,11 @@ import type { ReactElement } from "react";
 import { afterEach, describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 
-import { BRANDS, brandCategoryLine, linkedBrands } from "@/components/prototype/brands";
-import { BrandsIndexView } from "@/components/prototype/BrandViews";
-import { BrandRecordView } from "@/components/prototype/BrandRecordView";
-import { categoryEntries } from "@/components/prototype/categories";
-import { navCategories, navCategoryIds } from "@/components/prototype/nav";
+import { BRANDS, brandCategoryLine, linkedBrands } from "@/components/pages/brands";
+import { BrandsIndexView } from "@/components/pages/BrandViews";
+import { BrandRecordView } from "@/components/pages/BrandRecordView";
+import { categoryEntries } from "@/components/pages/categories";
+import { navCategories, navCategoryIds } from "@/components/pages/nav";
 import { listBrands, listCollections, listProducts } from "@/lib/content";
 import { renderClient } from "../behaviour/render-client.tsx";
 

@@ -11,8 +11,8 @@ import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 
 import { CollectionPage } from "@/components/templates/collection";
-import { BrandRecordView } from "@/components/prototype/BrandRecordView";
-import { tileItems } from "@/components/prototype/CategoryViews";
+import { BrandRecordView } from "@/components/pages/BrandRecordView";
+import { tileItems } from "@/components/pages/CategoryViews";
 import type { FilterItem } from "@/components/ui/FilterBar";
 import { getCollection, type CollectionView } from "@/lib/content";
 import { renderClient } from "../behaviour/render-client.tsx";

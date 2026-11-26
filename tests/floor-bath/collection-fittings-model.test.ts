@@ -24,7 +24,7 @@ import {
   productGroups,
   useGroupOf,
 } from "@/components/templates/collection/fittings/model";
-import { siteTranslator } from "@/components/prototype/messages";
+import { siteTranslator } from "@/components/pages/messages";
 import type { Application, CardFinishView, CollectionView, DownloadView, EditorialView, ImageView } from "@/lib/content";
 import { card, collection, FITTINGS, MINIMAL, photo } from "./collection-fixtures";
 

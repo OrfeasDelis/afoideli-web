@@ -12,7 +12,7 @@ import {
   siteTitle,
   tileSubTitle,
   titleMeta,
-} from "@/components/prototype/page-titles";
+} from "@/components/pages/page-titles";
 
 describe("siteTitle", () => {
   it("gives Home the company alone and every other page «name · company»", () => {

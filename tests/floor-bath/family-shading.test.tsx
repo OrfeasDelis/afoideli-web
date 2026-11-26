@@ -9,7 +9,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { CollectionPage } from "@/components/templates/collection";
 import { familyOf } from "@/components/templates/collection/model";
 import { foldedProduct, foldedStatements, rangeTabs } from "@/components/templates/collection/tile/model";
-import { siteTranslator } from "@/components/prototype/messages";
+import { siteTranslator } from "@/components/pages/messages";
 import type { CollectionView, OptionView } from "@/lib/content";
 import { renderClient } from "../behaviour/render-client.tsx";
 import { card, collection, photo } from "./collection-fixtures";

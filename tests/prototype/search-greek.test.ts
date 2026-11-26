@@ -6,7 +6,7 @@ import { describe, expect, it, vi } from "vitest";
 
 vi.mock("server-only", () => ({}));
 
-import { siteSearchDocument } from "@/components/prototype/site-search";
+import { siteSearchDocument } from "@/components/pages/site-search";
 import { category } from "@/lib/content/taxonomy";
 import type { SearchDocument, SearchEntry } from "@/lib/search/document";
 import { findAll, prepareSearch } from "@/lib/search/match";

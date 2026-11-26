@@ -3,7 +3,7 @@
 // https address (or one beginning with //), a mailto: or tel: address, an email address, a path on the site (one slash
 // first), an address written inside a text, and a link target ({ page } or { type, id }; { external } is its address).
 // And found by name, for the plain strings the templates turn into links: `web` (https:// before it,
-// components/prototype/ContactView.tsx) and `phones` (tel:). Every address type of the schemas (HttpUrl, PublicPath,
+// components/pages/ContactView.tsx) and `phones` (tel:). Every address type of the schemas (HttpUrl, PublicPath,
 // SitePath, z.email, LinkTarget) is found by value; tests/scripts/agent-addresses.test.ts fails when a schema gains an
 // address-like field that is neither one of them nor named here.
 import { formatPath } from "../../../lib/content/problems.ts";

@@ -1,7 +1,7 @@
 // A listing's filters from what its items hold (round 17, R-11): the options are the values the records hold, in the order
 // they first appear, and a facet is offered only when the listing holds two values or more for it (CLAUDE.md 4, Filters).
 import { describe, expect, it } from "vitest";
-import { facetsFrom, optionId, textOption, valuesFrom } from "@/components/prototype/listing-facets";
+import { facetsFrom, optionId, textOption, valuesFrom } from "@/components/pages/listing-facets";
 
 const NAMES = [
   { id: "brand", label: "Brand" },

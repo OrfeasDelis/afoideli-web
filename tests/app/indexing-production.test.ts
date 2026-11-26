@@ -19,8 +19,8 @@ import * as showroomRoute from "@/app/[locale]/(site)/showrooms/[showroom]/page"
 import robots from "@/app/robots";
 import sitemap from "@/app/sitemap";
 import { renderToStaticMarkup } from "react-dom/server";
-import { OCTO_PATH } from "@/components/prototype/configurator/octo-x-data";
-import { ShowroomStructuredData } from "@/components/prototype/ShowroomStructuredData";
+import { OCTO_PATH } from "@/components/pages/configurator/octo-x-data";
+import { ShowroomStructuredData } from "@/components/pages/ShowroomStructuredData";
 import { getCollection, getShowroom, getSite } from "@/lib/content";
 import { publishedCopy } from "../fixtures/production-content";
 

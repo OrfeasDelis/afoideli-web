@@ -19,8 +19,8 @@ vi.mock("next-intl/server", () => ({ setRequestLocale: vi.fn() }));
 import { join } from "node:path";
 import KitchenRoute, { generateStaticParams } from "@/app/[locale]/(site)/kitchens/[kitchen]/page";
 import { redirectsIn, redirectTable } from "@/lib/content/redirects";
-import { mergeSearchIndex } from "@/components/prototype/search-index";
-import { searchHref } from "@/components/prototype/demo-addresses";
+import { mergeSearchIndex } from "@/components/pages/search-index";
+import { searchHref } from "@/components/pages/demo-addresses";
 import { getSearchIndex } from "@/lib/content";
 
 const visit = (locale: string, kitchen: string) => KitchenRoute({ params: Promise.resolve({ locale, kitchen }) });

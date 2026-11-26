@@ -1,7 +1,7 @@
 import { describe, expect, test } from "vitest";
-import { OCTO_PATH, octoXData } from "@/components/prototype/configurator/octo-x-data";
-import { chooseOcto, exactOcto, octoHref, octoSteps, octoSummary, resolveOcto } from "@/components/prototype/configurator/octo-x";
-import { siteTranslator } from "@/components/prototype/messages";
+import { OCTO_PATH, octoXData } from "@/components/pages/configurator/octo-x-data";
+import { chooseOcto, exactOcto, octoHref, octoSteps, octoSummary, resolveOcto } from "@/components/pages/configurator/octo-x";
+import { siteTranslator } from "@/components/pages/messages";
 
 const data = octoXData("el");
 const text = { t: siteTranslator("el", "site.configurator"), onRequest: siteTranslator("el", "ds")("onRequest") };

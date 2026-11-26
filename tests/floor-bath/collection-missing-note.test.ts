@@ -4,7 +4,7 @@
 // sections under it. Test values only.
 import { describe, expect, it } from "vitest";
 import { missingNote } from "@/components/templates/collection/model";
-import { siteTranslator } from "@/components/prototype/messages";
+import { siteTranslator } from "@/components/pages/messages";
 import type { CollectionView, DownloadView } from "@/lib/content";
 import { collection } from "./collection-fixtures";
 import { CODES, CONFIGURATIONS } from "./record-tables-fixtures";

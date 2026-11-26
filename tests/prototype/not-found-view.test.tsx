@@ -4,8 +4,8 @@
 import "@testing-library/jest-dom/vitest";
 import { cleanup, screen } from "@testing-library/react";
 import { afterEach, describe, expect, it } from "vitest";
-import { NotFoundView } from "@/components/prototype/NotFoundView";
-import { pageHref } from "@/components/prototype/nav";
+import { NotFoundView } from "@/components/pages/NotFoundView";
+import { pageHref } from "@/components/pages/nav";
 import { renderClient } from "../behaviour/render-client.tsx";
 
 afterEach(cleanup);

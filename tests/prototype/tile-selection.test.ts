@@ -1,10 +1,10 @@
-// components/prototype/tile-selection.ts (round 17, wave 4): the band's own states decide. A colour the record leaves
+// components/pages/tile-selection.ts (round 17, wave 4): the band's own states decide. A colour the record leaves
 // unknown is named as a question; one it marks unavailable names nothing.
 import { describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 
 const { getCollection } = await import("@/lib/content");
-const { exactTileSelection } = await import("@/components/prototype/tile-selection");
+const { exactTileSelection } = await import("@/components/pages/tile-selection");
 
 describe("exactTileSelection", () => {
   it("asks about a colour the record leaves unknown, and names none it marks unavailable", async () => {

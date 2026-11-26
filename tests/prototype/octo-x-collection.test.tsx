@@ -26,10 +26,10 @@ vi.mock("next-intl/server", () => ({ setRequestLocale: vi.fn() }));
 
 import CollectionRoute from "@/app/[locale]/(site)/collections/[collection]/page";
 import { ProductSheet } from "@/components/templates/product";
-import { BrandRecordView } from "@/components/prototype/BrandRecordView";
-import { collectionPageHref } from "@/components/prototype/nav";
-import { loadProductPage } from "@/components/prototype/product-pages";
-import { categoryCollections } from "@/components/prototype/catalogue-records";
+import { BrandRecordView } from "@/components/pages/BrandRecordView";
+import { collectionPageHref } from "@/components/pages/nav";
+import { loadProductPage } from "@/components/pages/product-pages";
+import { categoryCollections } from "@/components/pages/catalogue-records";
 import { renderClient } from "../behaviour/render-client.tsx";
 
 /** The section nav and the configurator's selection bar watch the page with an IntersectionObserver, which jsdom lacks. */

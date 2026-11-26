@@ -8,9 +8,9 @@ import { join } from "node:path";
 import { describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 
-import { brandPageSlugs } from "@/components/prototype/brand-pages";
-import { collectionPageSlugs } from "@/components/prototype/collection-pages";
-import { productPageSlugs } from "@/components/prototype/product-pages";
+import { brandPageSlugs } from "@/components/pages/brand-pages";
+import { collectionPageSlugs } from "@/components/pages/collection-pages";
+import { productPageSlugs } from "@/components/pages/product-pages";
 import { getBrand, getCollection, getPage, getProduct, listStories } from "@/lib/content";
 import { placeholderRecordProblems } from "@/lib/content/integrity/placeholder-records";
 import { readContentDir } from "@/lib/content/sources/files";

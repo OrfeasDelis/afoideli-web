@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import { setRequestLocale } from "next-intl/server";
-import { CreditsView } from "@/components/prototype/CreditsView";
-import { siteTranslator } from "@/components/prototype/messages";
-import { pageHref } from "@/components/prototype/nav";
-import { pageLocale } from "@/components/prototype/page-locale";
-import { pageMeta } from "@/components/prototype/page-titles";
+import { CreditsView } from "@/components/pages/CreditsView";
+import { siteTranslator } from "@/components/pages/messages";
+import { pageHref } from "@/components/pages/nav";
+import { pageLocale } from "@/components/pages/page-locale";
+import { pageMeta } from "@/components/pages/page-titles";
 
 type CreditsProps = { params: Promise<{ locale: string }> };
 

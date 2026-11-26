@@ -16,8 +16,8 @@ import {
   tilePhotos,
   tileSections,
 } from "@/components/templates/collection/tile/model";
-import { siteTranslator } from "@/components/prototype/messages";
-import { countedFacts } from "@/components/prototype/record-collection-card";
+import { siteTranslator } from "@/components/pages/messages";
+import { countedFacts } from "@/components/pages/record-collection-card";
 import type { Application, CollectionView, ImageView } from "@/lib/content";
 import { collection, FITTINGS, MINIMAL, photo, TILE } from "./collection-fixtures";
 

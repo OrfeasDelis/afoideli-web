@@ -1,8 +1,8 @@
-// components/prototype/enquiry-live.ts: what makes a page's form the site's own (the Server Action, a token dated now,
+// components/pages/enquiry-live.ts: what makes a page's form the site's own (the Server Action, a token dated now,
 // whether this server has mail settings, the page's language) and what the frame gives every form (each showroom's
 // phones and the company's email address, the consent line from content with or without the Privacy page's link).
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { enquirySite, liveEnquiry } from "@/components/prototype/enquiry-live";
+import { enquirySite, liveEnquiry } from "@/components/pages/enquiry-live";
 import type { ShowroomView, SiteView } from "@/lib/content";
 import { checkFormToken, MAX_FORM_AGE_MS } from "@/lib/mail/form-token";
 import { MIN_FILL_MS } from "@/lib/mail/rules";

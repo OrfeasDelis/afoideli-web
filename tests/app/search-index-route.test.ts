@@ -16,7 +16,7 @@ vi.mock("@/lib/stage-guard", async (original) => {
 });
 
 import { GET } from "@/app/[locale]/(site)/search/index/[version]/route";
-import { siteSearchDocument, siteSearchHref } from "@/components/prototype/site-search";
+import { siteSearchDocument, siteSearchHref } from "@/components/pages/site-search";
 
 afterEach(() => {
   guard.refuse = false;

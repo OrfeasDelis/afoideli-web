@@ -12,7 +12,7 @@ import { afterEach, describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 
 import { SIZES_CARD_LISTING, SIZES_CARD_THREE } from "@/components/ui/Media";
-import { allCollections } from "@/components/prototype/catalogue-records";
+import { allCollections } from "@/components/pages/catalogue-records";
 import { listCollections } from "@/lib/content";
 import { renderClient } from "../behaviour/render-client.tsx";
 

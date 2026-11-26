@@ -8,7 +8,7 @@ vi.mock("server-only", () => ({}));
 
 import { designerOf, finishesShown, fittingsStatements, productGroups } from "@/components/templates/collection/fittings/model";
 import { collectionSections, familyOf, headStatements, missingNote } from "@/components/templates/collection/model";
-import { siteTranslator } from "@/components/prototype/messages";
+import { siteTranslator } from "@/components/pages/messages";
 import { getCollection, listSlugs, type Application, type CollectionView } from "@/lib/content";
 import type { Locale } from "@/lib/content/constants";
 

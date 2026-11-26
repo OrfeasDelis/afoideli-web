@@ -2,7 +2,7 @@
 // has no such page (SITE_PLAN.md 3.6 item 4: those links are left out), so the label stays as words and nothing links.
 import { describe, expect, it } from "vitest";
 import { enquiryFormProps } from "@/components/ds-preview/demo/props/enquiry-form";
-import { consentParts, consentText, consentWithoutLinks, privacyLink, prototypeEnquiryFormProps } from "@/components/prototype/enquiry-consent";
+import { consentParts, consentText, consentWithoutLinks, privacyLink, prototypeEnquiryFormProps } from "@/components/pages/enquiry-consent";
 import type { PrivacyPageView } from "@/lib/content";
 
 describe("consentWithoutLinks", () => {

@@ -1,4 +1,4 @@
-// components/prototype/enquiry-action.ts, the Server Action every enquiry form posts to: it reads the client address from
+// components/pages/enquiry-action.ts, the Server Action every enquiry form posts to: it reads the client address from
 // the last X-Forwarded-For entry (as npm run serve's front proxy sets it), the showrooms, the company and the consent
 // sentence from content, the mail settings from this process's environment, and keeps one set of limits per process.
 // Next's request headers and the content layer are the test's; with no mail settings nothing is sent; with settings that
@@ -22,7 +22,7 @@ vi.mock("@/lib/content", () => ({
   listShowrooms: async () => ({ items: [{ id: "kolonaki", name: "Κολωνάκι" }] }),
 }));
 
-const { sendEnquiry } = await import("@/components/prototype/enquiry-action");
+const { sendEnquiry } = await import("@/components/pages/enquiry-action");
 
 function form(overrides: Readonly<Record<string, string>> = {}): FormData {
   const data = new FormData();

@@ -18,7 +18,7 @@ const ROOT = join(import.meta.dirname, "..", "..");
 const scripts = (JSON.parse(readFileSync(join(ROOT, "package.json"), "utf8")) as { scripts: Record<string, string> }).scripts;
 const coverage = (config.test?.coverage ?? {}) as { include?: string[]; reportOnFailure?: boolean; thresholds?: Record<string, unknown> };
 
-const SERVER_SIDE = ["proxy.ts", "instrumentation.ts", "lib/**", "app/api/**", "i18n/**", "scripts/**", "components/prototype/enquiry-action.ts"];
+const SERVER_SIDE = ["proxy.ts", "instrumentation.ts", "lib/**", "app/api/**", "i18n/**", "scripts/**", "components/pages/enquiry-action.ts"];
 const FIGURES = ["statements", "branches", "functions", "lines"] as const;
 
 /** Whether a repository path lies under a glob of the forms the thresholds use: a file, "dir/**" or "dir/*.ts". */

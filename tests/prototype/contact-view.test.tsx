@@ -5,7 +5,7 @@
 import "@testing-library/jest-dom/vitest";
 import { cleanup, screen } from "@testing-library/react";
 import { afterEach, describe, expect, it } from "vitest";
-import { ContactView } from "@/components/prototype/ContactView";
+import { ContactView } from "@/components/pages/ContactView";
 import type { ShowroomView } from "@/lib/content";
 import { renderClient } from "../behaviour/render-client.tsx";
 

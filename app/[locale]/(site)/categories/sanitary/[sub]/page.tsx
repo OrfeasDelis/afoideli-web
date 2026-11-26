@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { setRequestLocale } from "next-intl/server";
-import { subShown } from "@/components/prototype/catalogue-records";
-import { SanitaryView } from "@/components/prototype/CategoryViews";
-import { sanitarySubHref, sanitarySubs, type SanitarySub } from "@/components/prototype/nav";
-import { pageLocale } from "@/components/prototype/page-locale";
-import { pageMeta, sanitarySubTitle } from "@/components/prototype/page-titles";
+import { subShown } from "@/components/pages/catalogue-records";
+import { SanitaryView } from "@/components/pages/CategoryViews";
+import { sanitarySubHref, sanitarySubs, type SanitarySub } from "@/components/pages/nav";
+import { pageLocale } from "@/components/pages/page-locale";
+import { pageMeta, sanitarySubTitle } from "@/components/pages/page-titles";
 
 // The sanitary ware's sub-categories of the taxonomy (round 17, R-11).
 export function generateStaticParams() {

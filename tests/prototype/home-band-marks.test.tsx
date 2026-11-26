@@ -16,7 +16,7 @@ vi.mock("next/navigation", () => ({ notFound: vi.fn(), permanentRedirect: vi.fn(
 vi.mock("next-intl/server", () => ({ setRequestLocale: vi.fn(), getTranslations: vi.fn() }));
 
 import { HomePage } from "@/components/templates/home/HomePage";
-import { linkedBrands } from "@/components/prototype/brands";
+import { linkedBrands } from "@/components/pages/brands";
 import { brandLogos, inkLogos } from "@/lib/brand-logos";
 import { renderClient } from "../behaviour/render-client.tsx";
 

@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import { setRequestLocale } from "next-intl/server";
-import { pageLocale } from "@/components/prototype/page-locale";
-import { Shell } from "@/components/prototype/Shell";
-import { descriptionMeta, siteTitle } from "@/components/prototype/page-titles";
+import { pageLocale } from "@/components/pages/page-locale";
+import { Shell } from "@/components/pages/Shell";
+import { descriptionMeta, siteTitle } from "@/components/pages/page-titles";
 import { getSite } from "@/lib/content";
 import { getEnv } from "@/lib/env";
 import { isIndexable } from "@/lib/indexing";

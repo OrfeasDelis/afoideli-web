@@ -10,9 +10,9 @@ const navigation = vi.hoisted(() => ({
 }));
 vi.mock("next/navigation", () => navigation);
 
-import { pageLocale } from "@/components/prototype/page-locale";
+import { pageLocale } from "@/components/pages/page-locale";
 import { asLocale, isLocale, unitOf } from "@/components/site/i18n";
-import { siteTranslator } from "@/components/prototype/messages";
+import { siteTranslator } from "@/components/pages/messages";
 
 describe("the page's language", () => {
   it("is Greek or English, and nothing else", () => {

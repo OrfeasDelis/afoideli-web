@@ -9,13 +9,13 @@ import { describe, expect, it, vi } from "vitest";
 
 vi.mock("server-only", () => ({}));
 
-import { categoryProducts } from "@/components/prototype/catalogue-records";
-import { collectionSlots } from "@/components/prototype/collection-slots";
-import { resolveItaca } from "@/components/prototype/configurator/itaca";
-import { ITACA_COLLECTION, itacaData, itacaProductQueries } from "@/components/prototype/configurator/itaca-data";
-import { OCTO_X_COLLECTION } from "@/components/prototype/configurator/octo-x-data";
-import { collectionPageHref } from "@/components/prototype/nav";
-import { ProductListing } from "@/components/prototype/ProductListing";
+import { categoryProducts } from "@/components/pages/catalogue-records";
+import { collectionSlots } from "@/components/pages/collection-slots";
+import { resolveItaca } from "@/components/pages/configurator/itaca";
+import { ITACA_COLLECTION, itacaData, itacaProductQueries } from "@/components/pages/configurator/itaca-data";
+import { OCTO_X_COLLECTION } from "@/components/pages/configurator/octo-x-data";
+import { collectionPageHref } from "@/components/pages/nav";
+import { ProductListing } from "@/components/pages/ProductListing";
 import { getProduct, listSlugs } from "@/lib/content";
 import type { ReactElement } from "react";
 import { renderClient } from "../behaviour/render-client.tsx";

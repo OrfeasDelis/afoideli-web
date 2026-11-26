@@ -12,7 +12,7 @@ import { CollectionPage } from "@/components/templates/collection";
 import { familyOf, missingNote } from "@/components/templates/collection/model";
 import { wideTechnical } from "@/components/templates/collection/shared/model";
 import { tilePhotos } from "@/components/templates/collection/tile/model";
-import { siteTranslator } from "@/components/prototype/messages";
+import { siteTranslator } from "@/components/pages/messages";
 import type { CollectionView, DownloadView, OptionView } from "@/lib/content";
 import { renderClient } from "../behaviour/render-client.tsx";
 import { collection, photo } from "./collection-fixtures";

@@ -28,12 +28,12 @@ vi.mock("next-intl/server", () => ({ setRequestLocale: vi.fn(), getTranslations:
 
 import ProductRoute from "@/app/[locale]/(site)/products/[product]/page";
 import sitemap from "@/app/sitemap";
-import { categoryEntries } from "@/components/prototype/categories";
-import { CategoryView } from "@/components/prototype/CategoryViews";
-import { demoSearchEntries, demoShown } from "@/components/prototype/demo-catalogue";
-import { productPageSlugs } from "@/components/prototype/product-pages";
-import { mergeSearchIndex } from "@/components/prototype/search-index";
-import { servedPagePaths } from "@/components/prototype/site-pages";
+import { categoryEntries } from "@/components/pages/categories";
+import { CategoryView } from "@/components/pages/CategoryViews";
+import { demoSearchEntries, demoShown } from "@/components/pages/demo-catalogue";
+import { productPageSlugs } from "@/components/pages/product-pages";
+import { mergeSearchIndex } from "@/components/pages/search-index";
+import { servedPagePaths } from "@/components/pages/site-pages";
 import { getSearchIndex, getStage } from "@/lib/content";
 import { renderClient } from "../behaviour/render-client.tsx";
 

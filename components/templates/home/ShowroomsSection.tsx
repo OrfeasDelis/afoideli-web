@@ -7,7 +7,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
-import { showroomNumber } from "@/components/prototype/ShowroomEntry";
+import { showroomNumber } from "@/components/pages/ShowroomEntry";
 import { Go } from "@/components/shell/Mark";
 import { maxWidth, PHONE_MAX, sizes } from "@/components/site/widths";
 

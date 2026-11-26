@@ -1,6 +1,6 @@
 // @vitest-environment jsdom
 // Round 12, task 3: every category's photograph comes from a real collection. A category without records shows a
-// photograph from the brand's own site (components/prototype/category-credits.json: brand, collection, page, image address, rights
+// photograph from the brand's own site (components/pages/category-credits.json: brand, collection, page, image address, rights
 // cleared on the owner's statement of 2026-11-23 since round 17, wave 9, a file that exists at its recorded size); since
 // round 17, wave 8 (CN-04), a category with records shows its own
 // first record's photograph, with the alternative text the record gives; the brand list carries the brands the user named
@@ -14,13 +14,13 @@ import { afterEach, describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 
 import type { ImageView } from "@/components/ui/types";
-import { BRANDS } from "@/components/prototype/brands";
-import { CATEGORY_BRAND_LINES } from "@/components/prototype/category-brands";
-import { cataloguePresence, holds } from "@/components/prototype/catalogue-records";
-import { categoryEntries, photoCredit } from "@/components/prototype/categories";
-import { EmptyCategoryView } from "@/components/prototype/CategoryViews";
+import { BRANDS } from "@/components/pages/brands";
+import { CATEGORY_BRAND_LINES } from "@/components/pages/category-brands";
+import { cataloguePresence, holds } from "@/components/pages/catalogue-records";
+import { categoryEntries, photoCredit } from "@/components/pages/categories";
+import { EmptyCategoryView } from "@/components/pages/CategoryViews";
 import { getCollection, listCollections, listProducts } from "@/lib/content";
-import credits from "@/components/prototype/category-credits.json";
+import credits from "@/components/pages/category-credits.json";
 import { OWNER_CATEGORY_PHOTOS_STATEMENT } from "../../scripts/lib/rights.ts";
 import { renderClient } from "../behaviour/render-client.tsx";
 

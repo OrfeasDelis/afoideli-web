@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { siteTranslator } from "@/components/prototype/messages";
-import { pageLocale } from "@/components/prototype/page-locale";
-import { titleMeta } from "@/components/prototype/page-titles";
+import { siteTranslator } from "@/components/pages/messages";
+import { pageLocale } from "@/components/pages/page-locale";
+import { titleMeta } from "@/components/pages/page-titles";
 
 // Every address no page answers lands here and is Not found, so the 404 renders inside the site's frame (not-found.tsx
 // next to the layout). Pages that exist win over a catch-all, which has the lowest priority in the router.

@@ -1,5 +1,5 @@
 import { describe, expect, test } from "vitest";
-import { ITACA_PATH, itacaData } from "@/components/prototype/configurator/itaca-data";
+import { ITACA_PATH, itacaData } from "@/components/pages/configurator/itaca-data";
 import {
   chooseItaca,
   exactItaca,
@@ -10,10 +10,10 @@ import {
   selectionOf,
   selectionQuery,
   type ItacaSelection,
-} from "@/components/prototype/configurator/itaca";
-import type { Query } from "@/components/prototype/configurator/query";
-import type { StepView } from "@/components/prototype/configurator/types";
-import { siteTranslator } from "@/components/prototype/messages";
+} from "@/components/pages/configurator/itaca";
+import type { Query } from "@/components/pages/configurator/query";
+import type { StepView } from "@/components/pages/configurator/types";
+import { siteTranslator } from "@/components/pages/messages";
 
 const data = itacaData("el");
 const text = { t: siteTranslator("el", "site.configurator"), onRequest: siteTranslator("el", "ds")("onRequest") };

@@ -85,7 +85,7 @@ export function rowsFor(rows: readonly ExplorerFormatRow[] | undefined, colour: 
 /**
  * The keys of a selection's address (round 17, wave 4): the colour's and the surface's ids, in the site's address grammar
  * (lib/mail/rules.ts, isItemPath), so that the owner's email names the selection from the collection's own range data
- * (components/prototype/tile-selection.ts), as it names a configurator's.
+ * (components/pages/tile-selection.ts), as it names a configurator's.
  */
 export const SELECTION_KEYS = { colour: "col", surface: "sur" } as const;
 
@@ -131,7 +131,7 @@ export function selectionItem(range: SelectionRange, { colour, surface }: Explor
 /**
  * The band's samples request (round 17, wave 5): the chosen colour and surface attached to the enquiry form as a choice made
  * on the page, at the address a saved selection has, so the owner's email names it from the record through the same exact
- * reader (components/prototype/tile-selection.ts). Its words are the chip's only: the server writes the record's.
+ * reader (components/pages/tile-selection.ts). Its words are the chip's only: the server writes the record's.
  */
 export function selectionEnquiry(range: SelectionRange, { colour, surface }: ExplorerChoice, rows: readonly ExplorerFormatRow[] | undefined): EnquiryContextItem {
   return {

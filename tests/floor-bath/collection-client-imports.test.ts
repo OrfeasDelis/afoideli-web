@@ -48,8 +48,8 @@ describe("the collection layouts' client components", () => {
   it("the walk finds the demo dataset behind the demo's catalogue, and skips type-only imports", () => {
     // Round 17: the prototype's trails no longer read the demo dataset (their labels are the taxonomy's); the module that
     // hands the demo to the catalogue does (wave 8b: the demo's addresses no longer do, its decor pages gone, RD-07).
-    expect(reached(join(ROOT, "components", "prototype", "demo-catalogue.ts")).has(DEMO_DATA)).toBe(true);
-    expect(reached(join(ROOT, "components", "prototype", "trails.ts")).has(DEMO_DATA)).toBe(false);
+    expect(reached(join(ROOT, "components", "pages", "demo-catalogue.ts")).has(DEMO_DATA)).toBe(true);
+    expect(reached(join(ROOT, "components", "pages", "trails.ts")).has(DEMO_DATA)).toBe(false);
     const names = [...'import type { A } from "@/x";\nimport { b } from "@/y";\nexport type { C } from "@/z";\nimport "./w";'.matchAll(VALUE_IMPORT)].map((match) => match[1]);
     expect(names).toEqual(["@/y", "./w"]);
   });

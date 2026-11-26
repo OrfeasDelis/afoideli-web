@@ -6,8 +6,8 @@
 import "@testing-library/jest-dom/vitest";
 import { cleanup, screen } from "@testing-library/react";
 import { afterEach, describe, expect, it } from "vitest";
-import { ShowroomPageView, ShowroomsView } from "@/components/prototype/ShowroomViews";
-import { pageHref, showroomHref } from "@/components/prototype/nav";
+import { ShowroomPageView, ShowroomsView } from "@/components/pages/ShowroomViews";
+import { pageHref, showroomHref } from "@/components/pages/nav";
 import type { ShowroomView } from "@/lib/content";
 import { renderClient } from "../behaviour/render-client.tsx";
 

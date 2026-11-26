@@ -14,9 +14,9 @@ vi.mock("next/navigation", () => ({ usePathname: () => "/search", useRouter: () 
 vi.mock("next-intl/server", () => ({ setRequestLocale: vi.fn() }));
 
 import SearchRoute, { generateMetadata } from "@/app/[locale]/(site)/search/page";
-import { MAX_QUERY_LENGTH, readQuery, searchResults } from "@/components/prototype/search-results";
-import { SearchResultsView } from "@/components/prototype/SearchResultsView";
-import { siteSearchDocument } from "@/components/prototype/site-search";
+import { MAX_QUERY_LENGTH, readQuery, searchResults } from "@/components/pages/search-results";
+import { SearchResultsView } from "@/components/pages/SearchResultsView";
+import { siteSearchDocument } from "@/components/pages/site-search";
 import { findAll, prepareSearch } from "@/lib/search/match";
 import type { SearchDocument, SearchEntry, SearchKind } from "@/lib/search/document";
 import { renderClient } from "../behaviour/render-client.tsx";

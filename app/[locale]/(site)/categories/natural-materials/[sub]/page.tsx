@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { setRequestLocale } from "next-intl/server";
-import { subShown } from "@/components/prototype/catalogue-records";
-import { RecordsCategoryView } from "@/components/prototype/CategoryViews";
-import { subCategoryHref, subCategoryLabel } from "@/components/prototype/nav";
-import { pageLocale } from "@/components/prototype/page-locale";
-import { naturalMaterialSubTitle, pageMeta } from "@/components/prototype/page-titles";
+import { subShown } from "@/components/pages/catalogue-records";
+import { RecordsCategoryView } from "@/components/pages/CategoryViews";
+import { subCategoryHref, subCategoryLabel } from "@/components/pages/nav";
+import { pageLocale } from "@/components/pages/page-locale";
+import { naturalMaterialSubTitle, pageMeta } from "@/components/pages/page-titles";
 import { category } from "@/lib/content/taxonomy";
 
 // The natural materials' sub-categories of the taxonomy (round 17, wave 6: terrazzo moved under Natural materials, so

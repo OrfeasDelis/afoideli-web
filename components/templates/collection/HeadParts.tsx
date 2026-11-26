@@ -4,7 +4,7 @@
 import Link from "next/link";
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
-import { isSoon } from "@/components/prototype/nav";
+import { isSoon } from "@/components/pages/nav";
 import type { EnquiryType, RefView } from "@/lib/content";
 import type { HeadFact } from "./model";
 

@@ -2,7 +2,7 @@
 // shading, wellness, parquet; terrazzo's left when the owner moved terrazzo under Natural materials, round 17, wave 6, whose
 // record shows the same Matheria still): one photograph of a real collection from the brand's own site, at the direct image
 // address chosen by eye (round 12, task 3), resized to at most 1600px wide (never enlarged) into public/categories/<id>-<collection>.jpg,
-// with components/prototype/category-credits.json recording the brand, the collection, the collection's page, the image address and
+// with components/pages/category-credits.json recording the brand, the collection, the collection's page, the image address and
 // the rights of every one: "cleared", naming its source, for a pick the owner has cleared (the six of round 12, on his
 // statement of 2026-11-23, round 17, wave 9), else "review", which the production stage does not show (CLAUDE.md 3). Run
 // with `npm run fetch:category-photos`; a download that fails is reported and left without an entry, so the category shows
@@ -13,8 +13,8 @@ import sharp from "sharp";
 import { OWNER_CATEGORY_PHOTOS_STATEMENT, photoRights } from "./lib/rights.ts";
 
 const OUT = join(import.meta.dirname, "..", "public", "categories");
-/** The credits beside their reader, components/prototype/categories.ts: data, never served from public/ (RD-23). */
-const CREDITS = join(import.meta.dirname, "..", "components", "prototype", "category-credits.json");
+/** The credits beside their reader, components/pages/categories.ts: data, never served from public/ (RD-23). */
+const CREDITS = join(import.meta.dirname, "..", "components", "pages", "category-credits.json");
 const USER_AGENT = "AfoiDeliPrototype/1.0 (local review)";
 const WIDTH = 1600;
 const QUALITY = 82;

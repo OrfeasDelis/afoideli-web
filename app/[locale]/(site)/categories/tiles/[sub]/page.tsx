@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { setRequestLocale } from "next-intl/server";
-import { subShown } from "@/components/prototype/catalogue-records";
-import { TilesView, tileSubs } from "@/components/prototype/CategoryViews";
-import { tileSubHref } from "@/components/prototype/nav";
-import { pageLocale } from "@/components/prototype/page-locale";
-import { pageMeta, tileSubTitle } from "@/components/prototype/page-titles";
+import { subShown } from "@/components/pages/catalogue-records";
+import { TilesView, tileSubs } from "@/components/pages/CategoryViews";
+import { tileSubHref } from "@/components/pages/nav";
+import { pageLocale } from "@/components/pages/page-locale";
+import { pageMeta, tileSubTitle } from "@/components/pages/page-titles";
 
 export function generateStaticParams() {
   return tileSubs("el").map(({ id }) => ({ sub: id }));

@@ -6,8 +6,8 @@ import { describe, expect, it, vi } from "vitest";
 
 vi.mock("server-only", () => ({}));
 
-import { categoryIds } from "@/components/prototype/nav";
-import { siteSearchDocument } from "@/components/prototype/site-search";
+import { categoryIds } from "@/components/pages/nav";
+import { siteSearchDocument } from "@/components/pages/site-search";
 import { getSearchIndex, listProducts } from "@/lib/content";
 import { category } from "@/lib/content/taxonomy";
 import { wordStem } from "@/lib/search/forms";

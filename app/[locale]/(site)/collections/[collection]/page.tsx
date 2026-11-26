@@ -2,10 +2,10 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { setRequestLocale } from "next-intl/server";
 import { CollectionPage as Template } from "@/components/templates/collection";
-import { collectionPageSlugs, loadCollectionPage, loadSimilarCollections } from "@/components/prototype/collection-pages";
-import { collectionPageHref } from "@/components/prototype/nav";
-import { pageLocale } from "@/components/prototype/page-locale";
-import { pageMeta } from "@/components/prototype/page-titles";
+import { collectionPageSlugs, loadCollectionPage, loadSimilarCollections } from "@/components/pages/collection-pages";
+import { collectionPageHref } from "@/components/pages/nav";
+import { pageLocale } from "@/components/pages/page-locale";
+import { pageMeta } from "@/components/pages/page-titles";
 
 // Every collection page is the one template: each served collection record and each demo collection, so adding a record
 // adds a page with no code (round 13, task B); any other slug is Not found (an old address is redirected by

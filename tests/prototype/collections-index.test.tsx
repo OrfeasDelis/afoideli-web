@@ -7,8 +7,8 @@ import { cleanup, screen } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 
-import { CollectionsView, collectionFacets, loadCollectionEntries } from "@/components/prototype/CollectionsView";
-import { collectionPageHref, navCategories, navCategoryIds, pageHref } from "@/components/prototype/nav";
+import { CollectionsView, collectionFacets, loadCollectionEntries } from "@/components/pages/CollectionsView";
+import { collectionPageHref, navCategories, navCategoryIds, pageHref } from "@/components/pages/nav";
 import { listCollections } from "@/lib/content";
 import type { Locale } from "@/lib/content";
 import { renderClient } from "../behaviour/render-client.tsx";

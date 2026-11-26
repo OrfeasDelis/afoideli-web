@@ -33,7 +33,7 @@ export default defineConfig({
     // own files, scripts/lib's own files' branches, scripts/lib/verify) are raised as their tests come.
     coverage: {
       provider: "v8",
-      include: ["proxy.ts", "instrumentation.ts", "lib/**", "app/api/**", "i18n/**", "scripts/**", "components/prototype/enquiry-action.ts"],
+      include: ["proxy.ts", "instrumentation.ts", "lib/**", "app/api/**", "i18n/**", "scripts/**", "components/pages/enquiry-action.ts"],
       // json-summary (coverage/coverage-summary.json) gives each file's counts, to measure a folder again.
       reporter: ["text-summary", "text", "json-summary"],
       // CD-14: a failing test no longer hides the report.
@@ -57,7 +57,7 @@ export default defineConfig({
         "scripts/lib/digest/**": { statements: 97, branches: 87, functions: 99, lines: 100 },
         "scripts/lib/serve/**": { statements: 94, branches: 85, functions: 88, lines: 96 },
         "scripts/lib/verify/**": { statements: 65, branches: 58, functions: 53, lines: 69 },
-        "components/prototype/enquiry-action.ts": { statements: 96, branches: 100, functions: 85, lines: 96 },
+        "components/pages/enquiry-action.ts": { statements: 96, branches: 100, functions: 85, lines: 96 },
         // Step 3's Done-when (SITE_PLAN.md 4.4): the formatter and the environment, each on its own, at what each measures.
         "lib/format.ts": { statements: 100, branches: 100, functions: 100, lines: 100 },
         "lib/env.ts": { statements: 100, branches: 98, functions: 100, lines: 100 },

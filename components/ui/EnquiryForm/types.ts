@@ -73,7 +73,7 @@ export interface EnquiryPrefill {
  * says so (the design system's previews keep it).
  */
 export interface EnquiryLive {
-  /** The Server Action that sends the request (components/prototype/enquiry-action.ts). */
+  /** The Server Action that sends the request (components/pages/enquiry-action.ts). */
   readonly action: EnquiryAction;
   /** The token that dates the form, written with the page (lib/mail/form-token.ts). */
   readonly token: string;

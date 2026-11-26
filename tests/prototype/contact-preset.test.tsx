@@ -5,9 +5,9 @@
 import "@testing-library/jest-dom/vitest";
 import { cleanup, fireEvent, screen } from "@testing-library/react";
 import { afterEach, describe, expect, it } from "vitest";
-import { contactPreset } from "@/components/prototype/contact-preset";
-import { ContactView } from "@/components/prototype/ContactView";
-import { enquiryCategory, enquiryCategoryNames } from "@/components/prototype/enquiry-category";
+import { contactPreset } from "@/components/pages/contact-preset";
+import { ContactView } from "@/components/pages/ContactView";
+import { enquiryCategory, enquiryCategoryNames } from "@/components/pages/enquiry-category";
 import type { ShowroomView } from "@/lib/content";
 import { renderClient } from "../behaviour/render-client.tsx";
 

@@ -9,7 +9,7 @@ import type { ReactElement } from "react";
 import { afterEach, describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 
-import { CategoryView } from "@/components/prototype/CategoryViews";
+import { CategoryView } from "@/components/pages/CategoryViews";
 import { renderClient } from "../behaviour/render-client.tsx";
 
 afterEach(cleanup);

@@ -1,5 +1,5 @@
 import { describe, expect, test } from "vitest";
-import { parseQuery, sameQuery, withQuery } from "@/components/prototype/configurator/query";
+import { parseQuery, sameQuery, withQuery } from "@/components/pages/configurator/query";
 
 describe("configurator query", () => {
   test("reads a query string into a record, with or without the question mark", () => {

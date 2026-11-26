@@ -7,9 +7,9 @@ import { cleanup } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 
-import { NotFoundView } from "@/components/prototype/NotFoundView";
-import { ShowroomPageView } from "@/components/prototype/ShowroomViews";
-import { SiteAssist } from "@/components/prototype/SiteAssist";
+import { NotFoundView } from "@/components/pages/NotFoundView";
+import { ShowroomPageView } from "@/components/pages/ShowroomViews";
+import { SiteAssist } from "@/components/pages/SiteAssist";
 import { getShowroom } from "@/lib/content";
 import { renderClient } from "../behaviour/render-client.tsx";
 

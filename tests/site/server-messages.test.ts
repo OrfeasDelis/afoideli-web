@@ -1,6 +1,6 @@
 // The site's message files stay on the server (round 17): next-intl gives client components their words through the
 // provider, so no client component may import the message files, or the server's translator over them
-// (components/prototype/messages.ts), which would put both files, every word of both languages, in the browser's bundle.
+// (components/pages/messages.ts), which would put both files, every word of both languages, in the browser's bundle.
 // A client component's value imports go into the bundle with everything they import in turn; type-only imports are
 // erased and do not count. The walk follows the project's own modules ("@/…" and relative names), not packages.
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
@@ -8,7 +8,7 @@ import { dirname, join, relative, resolve, sep } from "node:path";
 import { describe, expect, it } from "vitest";
 
 const ROOT = join(import.meta.dirname, "..", "..");
-const SERVER_ONLY = [join(ROOT, "components", "prototype", "messages.ts"), join(ROOT, "messages", "el.json"), join(ROOT, "messages", "en.json")];
+const SERVER_ONLY = [join(ROOT, "components", "pages", "messages.ts"), join(ROOT, "messages", "el.json"), join(ROOT, "messages", "en.json")];
 
 /** A value import's module name: import … from "x", import "x", export … from "x"; never import type or export type. */
 const VALUE_IMPORT = /^\s*(?:import|export)\s+(?!type\s)(?:[^"';]*?\sfrom\s+)?["']([^"']+)["']/gm;
@@ -51,13 +51,13 @@ const reachesMessages = (file: string): boolean => {
 
 describe("the message files", () => {
   it("are reached, through the server's translator, by the server code that reads words outside a component", () => {
-    expect(reachesMessages(join(ROOT, "components", "prototype", "collection-slots.tsx"))).toBe(true);
+    expect(reachesMessages(join(ROOT, "components", "pages", "collection-slots.tsx"))).toBe(true);
     expect(reachesMessages(join(ROOT, "components", "templates", "home", "HomePage.tsx"))).toBe(true);
   });
 
   it("are reached by no client component of the site", () => {
     const clients = [...sourceFiles(join(ROOT, "components")), ...sourceFiles(join(ROOT, "app"))].filter((file) => CLIENT.test(readFileSync(file, "utf8")));
-    expect(clients.map(posix)).toEqual(expect.arrayContaining(["components/shell/Footer/FooterLanguages.tsx", "components/templates/home/Hero.tsx", "components/prototype/configurator/ItacaConfigurator.tsx"]));
+    expect(clients.map(posix)).toEqual(expect.arrayContaining(["components/shell/Footer/FooterLanguages.tsx", "components/templates/home/Hero.tsx", "components/pages/configurator/ItacaConfigurator.tsx"]));
     expect(clients.filter(reachesMessages).map(posix)).toEqual([]);
   });
 });

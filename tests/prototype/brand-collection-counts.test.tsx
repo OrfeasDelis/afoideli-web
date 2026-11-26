@@ -14,11 +14,11 @@ vi.mock("next/navigation", () => ({ notFound: vi.fn(), permanentRedirect: vi.fn(
 vi.mock("next-intl/server", () => ({ setRequestLocale: vi.fn(), getTranslations: vi.fn() }));
 
 import type { CollectionCardProps } from "@/components/ui/CollectionCard";
-import { BrandRecordView } from "@/components/prototype/BrandRecordView";
-import { allCollections, cardWords } from "@/components/prototype/catalogue-records";
-import { loadCollectionEntries } from "@/components/prototype/CollectionsView";
-import { collectionPageHref } from "@/components/prototype/nav";
-import { listingFacts, recordCollectionCard } from "@/components/prototype/record-collection-card";
+import { BrandRecordView } from "@/components/pages/BrandRecordView";
+import { allCollections, cardWords } from "@/components/pages/catalogue-records";
+import { loadCollectionEntries } from "@/components/pages/CollectionsView";
+import { collectionPageHref } from "@/components/pages/nav";
+import { listingFacts, recordCollectionCard } from "@/components/pages/record-collection-card";
 import { listSlugs } from "@/lib/content";
 import { renderClient } from "../behaviour/render-client.tsx";
 

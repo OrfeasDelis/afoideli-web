@@ -1,7 +1,7 @@
 // @vitest-environment jsdom
 // The three sample pages (round 17, wave 6; the owner's answer of 2026-11-22: «Take them off at launch»): the design
 // system's demo models Dave Cabinet Highline and Dave Cabinet Backwall (bathroom furniture) and Flow (sanitary ware) have
-// pages, cards, links and search results in the review stage only (components/prototype/demo-catalogue.ts, demoShown). At
+// pages, cards, links and search results in the review stage only (components/pages/demo-catalogue.ts, demoShown). At
 // the production stage none of them is served: no page, no card on a listing that lists records of their categories, no
 // link on Home, a brand page, a space or the Collections index, no search result and no sitemap line, in either language.
 // Run over a copy of content/ in which a sanitary collection (Flaminia App), a furniture collection (Zebis Smile) and the
@@ -37,13 +37,13 @@ import ProductRoute from "@/app/[locale]/(site)/products/[product]/page";
 import SpaceRoute from "@/app/[locale]/(site)/spaces/[space]/page";
 import sitemap from "@/app/sitemap";
 import { HomePage } from "@/components/templates/home/HomePage";
-import { categoryProducts } from "@/components/prototype/catalogue-records";
-import { categoryEntries } from "@/components/prototype/categories";
-import { CategoryView } from "@/components/prototype/CategoryViews";
-import { demoProductSlugs, demoSearchEntries, demoShown } from "@/components/prototype/demo-catalogue";
-import { productPageSlugs } from "@/components/prototype/product-pages";
-import { mergeSearchIndex } from "@/components/prototype/search-index";
-import { servedPagePaths } from "@/components/prototype/site-pages";
+import { categoryProducts } from "@/components/pages/catalogue-records";
+import { categoryEntries } from "@/components/pages/categories";
+import { CategoryView } from "@/components/pages/CategoryViews";
+import { demoProductSlugs, demoSearchEntries, demoShown } from "@/components/pages/demo-catalogue";
+import { productPageSlugs } from "@/components/pages/product-pages";
+import { mergeSearchIndex } from "@/components/pages/search-index";
+import { servedPagePaths } from "@/components/pages/site-pages";
 import { getSearchIndex, getStage } from "@/lib/content";
 import { publishedCopy, type Publication } from "../fixtures/production-content";
 import { renderClient } from "../behaviour/render-client.tsx";

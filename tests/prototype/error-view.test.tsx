@@ -8,7 +8,7 @@ import { cleanup, fireEvent, screen } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import LocaleError from "@/app/[locale]/error";
 import SiteError from "@/app/[locale]/(site)/error";
-import { ErrorView } from "@/components/prototype/ErrorView";
+import { ErrorView } from "@/components/pages/ErrorView";
 import el from "@/messages/el.json";
 import en from "@/messages/en.json";
 import { renderClient } from "../behaviour/render-client.tsx";

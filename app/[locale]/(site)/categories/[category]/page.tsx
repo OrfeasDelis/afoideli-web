@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { setRequestLocale } from "next-intl/server";
-import { CategoryView } from "@/components/prototype/CategoryViews";
-import { categoryHref, categoryIds, isCategory } from "@/components/prototype/nav";
-import { pageLocale } from "@/components/prototype/page-locale";
-import { categoryTitle, pageMeta } from "@/components/prototype/page-titles";
+import { CategoryView } from "@/components/pages/CategoryViews";
+import { categoryHref, categoryIds, isCategory } from "@/components/pages/nav";
+import { pageLocale } from "@/components/pages/page-locale";
+import { categoryTitle, pageMeta } from "@/components/pages/page-titles";
 
 // Every category of the taxonomy (content/taxonomy/categories.json) has its page, so a category the taxonomy adds has one
 // with no code (round 17, R-11); any other address is Not found.

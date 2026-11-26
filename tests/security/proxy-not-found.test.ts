@@ -8,7 +8,7 @@
 import { NextRequest } from "next/server";
 import { describe, expect, it, vi } from "vitest";
 import { PREVIEWS } from "@/components/ds-preview";
-import { servedPagePaths } from "@/components/prototype/site-pages";
+import { servedPagePaths } from "@/components/pages/site-pages";
 import { SLUG_PATTERN } from "@/lib/content/constants";
 import { FILE_CONTENT_SECURITY_POLICY } from "@/lib/security/headers";
 import { isDottedPath, isFilePath } from "@/lib/security/paths";

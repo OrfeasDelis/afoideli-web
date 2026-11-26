@@ -7,11 +7,11 @@
 import type { ReactElement } from "react";
 import { SiteMain } from "@/components/site/Rhythm";
 import type { Translate } from "@/components/site/i18n";
-import { brandPageHref, linkedBrands, type BrandEntry } from "@/components/prototype/brands";
-import { categoryEntries, type CategoryEntry } from "@/components/prototype/categories";
-import { siteTranslator } from "@/components/prototype/messages";
-import { pageHref, showroomHref, spaceHref } from "@/components/prototype/nav";
-import { SPACES, spaceLabel } from "@/components/prototype/spaces";
+import { brandPageHref, linkedBrands, type BrandEntry } from "@/components/pages/brands";
+import { categoryEntries, type CategoryEntry } from "@/components/pages/categories";
+import { siteTranslator } from "@/components/pages/messages";
+import { pageHref, showroomHref, spaceHref } from "@/components/pages/nav";
+import { SPACES, spaceLabel } from "@/components/pages/spaces";
 import { brandLogos, inkLogos } from "@/lib/brand-logos";
 import { getSite, listBrandMarks, listShowrooms } from "@/lib/content";
 import type { Locale } from "@/lib/content/constants";

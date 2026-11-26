@@ -7,7 +7,7 @@ import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { RangeExplorer } from "@/components/ui/RangeExplorer";
 import { SwatchGroup } from "@/components/ui/Swatch";
-import { materialsText } from "@/components/prototype/poetica-editorial";
+import { materialsText } from "@/components/pages/poetica-editorial";
 import type { CollectionView, SurfaceView } from "@/lib/content";
 import { CollectionSection } from "./CollectionSection";
 import { doorTypes, explorerProps, familyWord, optionsWord, rangeTitle, showsExplorer, swatchOption, type Family } from "./model";

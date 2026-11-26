@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import { setRequestLocale } from "next-intl/server";
-import { CollectionsPage } from "@/components/prototype/CollectionsView";
-import { siteTranslator } from "@/components/prototype/messages";
-import { pageHref } from "@/components/prototype/nav";
-import { pageLocale } from "@/components/prototype/page-locale";
-import { pageMeta } from "@/components/prototype/page-titles";
+import { CollectionsPage } from "@/components/pages/CollectionsView";
+import { siteTranslator } from "@/components/pages/messages";
+import { pageHref } from "@/components/pages/nav";
+import { pageLocale } from "@/components/pages/page-locale";
+import { pageMeta } from "@/components/pages/page-titles";
 
 type CollectionsProps = { params: Promise<{ locale: string }> };
 

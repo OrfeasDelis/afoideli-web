@@ -14,8 +14,8 @@ import type { ReactElement } from "react";
 import { afterEach, describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 
-import { linkedBrands } from "@/components/prototype/brands";
-import { BrandsIndexView } from "@/components/prototype/BrandViews";
+import { linkedBrands } from "@/components/pages/brands";
+import { BrandsIndexView } from "@/components/pages/BrandViews";
 import { renderClient } from "../behaviour/render-client.tsx";
 
 afterEach(cleanup);

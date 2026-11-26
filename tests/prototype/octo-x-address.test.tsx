@@ -25,8 +25,8 @@ vi.mock("@/lib/content/sources/json", async () => {
 });
 
 import ProductRoute, { generateMetadata, generateStaticParams } from "@/app/[locale]/(site)/products/[product]/page";
-import { OCTO_X_COLLECTION } from "@/components/prototype/configurator/octo-x-data";
-import { loadProductPage } from "@/components/prototype/product-pages";
+import { OCTO_X_COLLECTION } from "@/components/pages/configurator/octo-x-data";
+import { loadProductPage } from "@/components/pages/product-pages";
 import { getCollection } from "@/lib/content";
 
 const params = (product: string, locale: "el" | "en" = "el") => ({ params: Promise.resolve({ locale, product }) });

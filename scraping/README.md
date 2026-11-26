@@ -69,7 +69,7 @@ owner's seventeen (S-02, round 17). The sections keep one order; a section rende
 | `colours[].group` | Range for kitchens: one paragraph naming the door types | category `kitchens` |
 | `colours[].group`, the same on every option | the range's heading and legend, the card's count: the source's own word for the options (Giant: «Υφές») | any other family |
 | `formats`, `formatLegend` | Sizes: the format matrix | rows on two or more surfaces, or rows no range explorer lists |
-| (`components/prototype/collection-slots.tsx`) | Configurator | the slug has a slot (Itaca, and Octo X inside its collection page, D-09) |
+| (`components/pages/collection-slots.tsx`) | Configurator | the slug has a slot (Itaca, and Octo X inside its collection page, D-09) |
 | `editorial` | the editorial split | declared |
 | `technical`, `downloads` | Technical data and files: the downloads beside one closed disclosure | either |
 | `enquiry.types` | the one action and the enquiry band: samples where offered, else a showroom visit for kitchens, else information | always |

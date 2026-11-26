@@ -20,9 +20,9 @@ vi.mock("next/navigation", () => ({
 }));
 vi.mock("next-intl/server", () => ({ setRequestLocale: vi.fn(), getTranslations: vi.fn() }));
 
-import { BrandRecordView } from "@/components/prototype/BrandRecordView";
-import { CategoryView } from "@/components/prototype/CategoryViews";
-import { categoryHref, categoryIds } from "@/components/prototype/nav";
+import { BrandRecordView } from "@/components/pages/BrandRecordView";
+import { CategoryView } from "@/components/pages/CategoryViews";
+import { categoryHref, categoryIds } from "@/components/pages/nav";
 import { listProducts, listSlugs, type ProductCard } from "@/lib/content";
 import type { Locale } from "@/lib/content/constants";
 import { renderClient } from "../behaviour/render-client.tsx";

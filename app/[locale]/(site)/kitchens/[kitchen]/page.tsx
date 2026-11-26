@@ -1,9 +1,9 @@
 import { notFound, permanentRedirect } from "next/navigation";
 import { setRequestLocale } from "next-intl/server";
-import { categoryIds } from "@/components/prototype/nav";
-import { pageLocale } from "@/components/prototype/page-locale";
-import { isCompositionCategory } from "@/components/prototype/compositions";
-import { compositionPlace } from "@/components/prototype/product-pages";
+import { categoryIds } from "@/components/pages/nav";
+import { pageLocale } from "@/components/pages/page-locale";
+import { isCompositionCategory } from "@/components/pages/compositions";
+import { compositionPlace } from "@/components/pages/product-pages";
 import { listProducts } from "@/lib/content";
 
 // Kover Kitchen Outdoor, once the one kitchen page, built from the design system's demo dataset, was retired by the owner

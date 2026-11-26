@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import { setRequestLocale } from "next-intl/server";
-import { siteTranslator } from "@/components/prototype/messages";
-import { pageHref } from "@/components/prototype/nav";
-import { pageLocale } from "@/components/prototype/page-locale";
-import { pageMeta } from "@/components/prototype/page-titles";
-import { ShowroomsView } from "@/components/prototype/ShowroomViews";
+import { siteTranslator } from "@/components/pages/messages";
+import { pageHref } from "@/components/pages/nav";
+import { pageLocale } from "@/components/pages/page-locale";
+import { pageMeta } from "@/components/pages/page-titles";
+import { ShowroomsView } from "@/components/pages/ShowroomViews";
 import { getSite, listShowrooms } from "@/lib/content";
 
 type ShowroomsProps = { params: Promise<{ locale: string }> };

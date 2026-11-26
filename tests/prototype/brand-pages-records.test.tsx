@@ -26,8 +26,8 @@ vi.mock("next/navigation", () => navigation);
 vi.mock("next-intl/server", () => ({ setRequestLocale: vi.fn(), getTranslations: vi.fn() }));
 
 import BrandRoute, { generateMetadata } from "@/app/[locale]/(site)/brands/[brand]/page";
-import { brandPageSlugs } from "@/components/prototype/brand-pages";
-import { pageMeta } from "@/components/prototype/page-titles";
+import { brandPageSlugs } from "@/components/pages/brand-pages";
+import { pageMeta } from "@/components/pages/page-titles";
 import { getBrand, getStage, listProducts, listSlugs } from "@/lib/content";
 import { LOCALES, type Locale } from "@/lib/content/constants";
 import { pathFor } from "@/lib/content/routes";

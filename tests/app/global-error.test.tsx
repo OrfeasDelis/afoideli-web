@@ -11,7 +11,7 @@ import { afterEach, describe, expect, it, vi } from "vitest";
 vi.mock("next/font/local", () => ({ default: () => ({ variable: "manrope-variable", className: "manrope" }) }));
 
 import GlobalError from "@/app/global-error";
-import { GLOBAL_ERROR_COPY, GlobalErrorView } from "@/components/prototype/GlobalErrorView";
+import { GLOBAL_ERROR_COPY, GlobalErrorView } from "@/components/pages/GlobalErrorView";
 import el from "@/messages/el.json";
 import en from "@/messages/en.json";
 

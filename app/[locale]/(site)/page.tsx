@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import { setRequestLocale } from "next-intl/server";
 import { HomePage as HomeTemplate } from "@/components/templates/home/HomePage";
-import { pageHref } from "@/components/prototype/nav";
-import { pageLocale } from "@/components/prototype/page-locale";
-import { alternatesMeta } from "@/components/prototype/page-titles";
+import { pageHref } from "@/components/pages/nav";
+import { pageLocale } from "@/components/pages/page-locale";
+import { alternatesMeta } from "@/components/pages/page-titles";
 
 type HomeProps = { params: Promise<{ locale: string }> };
 

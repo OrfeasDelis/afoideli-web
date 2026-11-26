@@ -11,10 +11,10 @@ import type { ReactElement } from "react";
 import { afterEach, describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 
-import { CategoryView } from "@/components/prototype/CategoryViews";
-import { CollectionsView, loadCollectionEntries } from "@/components/prototype/CollectionsView";
-import { navCategoryIds } from "@/components/prototype/nav";
-import { ShowroomPageView, ShowroomsView } from "@/components/prototype/ShowroomViews";
+import { CategoryView } from "@/components/pages/CategoryViews";
+import { CollectionsView, loadCollectionEntries } from "@/components/pages/CollectionsView";
+import { navCategoryIds } from "@/components/pages/nav";
+import { ShowroomPageView, ShowroomsView } from "@/components/pages/ShowroomViews";
 import { listShowrooms } from "@/lib/content";
 import el from "../../messages/el.json";
 import en from "../../messages/en.json";

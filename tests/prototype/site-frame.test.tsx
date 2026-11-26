@@ -10,7 +10,7 @@ import { afterEach, describe, expect, it, vi } from "vitest";
 const pathname = vi.hoisted(() => ({ value: "/" }));
 vi.mock("next/navigation", () => ({ usePathname: () => pathname.value }));
 
-import { SiteFrame, isHomePath } from "@/components/prototype/SiteFrame";
+import { SiteFrame, isHomePath } from "@/components/pages/SiteFrame";
 import { SiteHeader } from "@/components/ui/SiteHeader";
 import { renderClient } from "../behaviour/render-client.tsx";
 

@@ -54,7 +54,7 @@ describe("clearImageRights", () => {
 });
 
 describe("photoRights", () => {
-  // What scripts/fetch-category-photos.ts writes for a pick into components/prototype/category-credits.json (round 17,
+  // What scripts/fetch-category-photos.ts writes for a pick into components/pages/category-credits.json (round 17,
   // wave 9): cleared, naming the source right after the rights as a record's image names it, for a pick the owner cleared;
   // under review, with no source, for any other.
   it("records a pick the owner cleared as cleared, its source right after the rights", () => {

@@ -9,7 +9,7 @@
 // or a brand. The stage and the finishes share one selection (SITE_PLAN.md 3.6, item 13).
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
-import { EnquirySection } from "@/components/prototype/EnquirySection";
+import { EnquirySection } from "@/components/pages/EnquirySection";
 import { FinishLinkProvider } from "@/components/site/FinishLink";
 import type { ProductView } from "@/lib/content";
 import { productRequestName } from "@/lib/mail/item-label";

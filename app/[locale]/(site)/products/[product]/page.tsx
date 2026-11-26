@@ -2,10 +2,10 @@ import type { Metadata } from "next";
 import { notFound, permanentRedirect } from "next/navigation";
 import { setRequestLocale } from "next-intl/server";
 import { ProductSheet } from "@/components/templates/product";
-import { collectionPageHref } from "@/components/prototype/nav";
-import { pageLocale } from "@/components/prototype/page-locale";
-import { pageMeta } from "@/components/prototype/page-titles";
-import { compositionPlace, loadProductPage, OCTO_X_SLUG, productPageSlugs } from "@/components/prototype/product-pages";
+import { collectionPageHref } from "@/components/pages/nav";
+import { pageLocale } from "@/components/pages/page-locale";
+import { pageMeta } from "@/components/pages/page-titles";
+import { compositionPlace, loadProductPage, OCTO_X_SLUG, productPageSlugs } from "@/components/pages/product-pages";
 import { getCollection } from "@/lib/content";
 import { pathFor } from "@/lib/content/routes";
 

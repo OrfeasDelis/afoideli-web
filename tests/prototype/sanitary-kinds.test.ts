@@ -3,7 +3,7 @@
 import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
-import { sanitaryKindOf, sanitarySubOf } from "@/components/prototype/sanitary-kinds";
+import { sanitaryKindOf, sanitarySubOf } from "@/components/pages/sanitary-kinds";
 
 const PRODUCTS = join(import.meta.dirname, "..", "..", "content", "products");
 

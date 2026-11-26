@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { setRequestLocale } from "next-intl/server";
-import { pageLocale } from "@/components/prototype/page-locale";
-import { pageMeta } from "@/components/prototype/page-titles";
-import { PrivacyView } from "@/components/prototype/PrivacyView";
+import { pageLocale } from "@/components/pages/page-locale";
+import { pageMeta } from "@/components/pages/page-titles";
+import { PrivacyView } from "@/components/pages/PrivacyView";
 import { getPage } from "@/lib/content";
 import { pagePath } from "@/lib/content/routes";
 

@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { setRequestLocale } from "next-intl/server";
-import { showroomHref } from "@/components/prototype/nav";
-import { pageLocale } from "@/components/prototype/page-locale";
-import { pageMeta } from "@/components/prototype/page-titles";
-import { ShowroomStructuredData } from "@/components/prototype/ShowroomStructuredData";
-import { ShowroomPageView } from "@/components/prototype/ShowroomViews";
+import { showroomHref } from "@/components/pages/nav";
+import { pageLocale } from "@/components/pages/page-locale";
+import { pageMeta } from "@/components/pages/page-titles";
+import { ShowroomStructuredData } from "@/components/pages/ShowroomStructuredData";
+import { ShowroomPageView } from "@/components/pages/ShowroomViews";
 import { getShowroom, listShowrooms } from "@/lib/content";
 
 export async function generateStaticParams() {

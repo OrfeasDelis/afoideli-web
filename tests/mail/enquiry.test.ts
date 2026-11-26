@@ -28,7 +28,7 @@ const MAIL: MailEnv = {
 };
 
 /**
- * The site's pages as content would name them (components/prototype/enquiry-pages.ts does it for the site): the address
+ * The site's pages as content would name them (components/pages/enquiry-pages.ts does it for the site): the address
  * the site builds, what the page is in either language (its Greek address), and the record's words.
  */
 const PAGES: ReadonlyMap<string, SitePage> = new Map([

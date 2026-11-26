@@ -1,4 +1,4 @@
-// CD-01 (wave 8): the frame (components/prototype/Shell.tsx) asks the catalogue for the same two things on every page —
+// CD-01 (wave 8): the frame (components/pages/Shell.tsx) asks the catalogue for the same two things on every page —
 // which sub-categories hold something (the menu, the footer) and the search document's address — and the answer depends on the content
 // alone, which is read once per server process. So it is computed once per process and language, not once per page: the
 // second page asks the content layer nothing, and gets what the first got.
@@ -23,10 +23,10 @@ vi.mock("@/lib/content", async (original) => {
   };
 });
 
-import { subShown } from "@/components/prototype/catalogue-records";
-import { frameCatalogue } from "@/components/prototype/frame-data";
-import { categoryIds } from "@/components/prototype/nav";
-import { siteSearchHref } from "@/components/prototype/site-search";
+import { subShown } from "@/components/pages/catalogue-records";
+import { frameCatalogue } from "@/components/pages/frame-data";
+import { categoryIds } from "@/components/pages/nav";
+import { siteSearchHref } from "@/components/pages/site-search";
 import { taxonomy } from "@/lib/content/taxonomy";
 
 describe("the frame's catalogue", () => {

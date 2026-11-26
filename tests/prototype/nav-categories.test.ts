@@ -4,8 +4,8 @@
 import { describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 
-import { categoryEntries } from "@/components/prototype/categories";
-import { categoryIds, categoryLabel, categoryNavLinks, isSoon, labelInSentence, navCategories, productsPanelColumns, subCategoryHref, subCategoryLabel } from "@/components/prototype/nav";
+import { categoryEntries } from "@/components/pages/categories";
+import { categoryIds, categoryLabel, categoryNavLinks, isSoon, labelInSentence, navCategories, productsPanelColumns, subCategoryHref, subCategoryLabel } from "@/components/pages/nav";
 import { LOCALES } from "@/lib/content/constants";
 
 const homeIds = async (): Promise<readonly string[]> => (await categoryEntries("el")).map((entry) => entry.id);

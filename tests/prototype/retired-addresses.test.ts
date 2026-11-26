@@ -23,7 +23,7 @@ vi.mock("next-intl/server", () => ({ setRequestLocale: vi.fn() }));
 import CollectionRoute from "@/app/[locale]/(site)/collections/[collection]/page";
 import KitchenRoute from "@/app/[locale]/(site)/kitchens/[kitchen]/page";
 import { demo } from "@/components/ds-preview/demo/data";
-import { isCategory } from "@/components/prototype/nav";
+import { isCategory } from "@/components/pages/nav";
 import { listSlugs } from "@/lib/content";
 import { LOCALES } from "@/lib/content/constants";
 import { redirectsIn, redirectTable } from "@/lib/content/redirects";

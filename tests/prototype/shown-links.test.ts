@@ -4,7 +4,7 @@ import { describe, expect, it } from "vitest";
 import { compositionProps } from "@/components/ds-preview/demo/props/composition";
 import { demo } from "@/components/ds-preview/demo/data";
 import { shownItems } from "@/components/ds-preview/demo/props/shown";
-import { productPageHref, withPageLinks } from "@/components/prototype/shown-links";
+import { productPageHref, withPageLinks } from "@/components/pages/shown-links";
 
 describe("productPageHref", () => {
   it("leads a colour and surface of a collection to the collection's page", () => {

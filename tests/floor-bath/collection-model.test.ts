@@ -13,7 +13,7 @@ import {
   stageImages,
   thicknessValue,
 } from "@/components/templates/collection/model";
-import { siteTranslator } from "@/components/prototype/messages";
+import { siteTranslator } from "@/components/pages/messages";
 import type { Application } from "@/lib/content";
 import { collection, FITTINGS, KITCHEN, MINIMAL, photo, TILE } from "./collection-fixtures";
 

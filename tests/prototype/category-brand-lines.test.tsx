@@ -15,10 +15,10 @@ vi.mock("server-only", () => ({}));
 vi.mock("next/navigation", () => ({ notFound: vi.fn(), permanentRedirect: vi.fn(), redirect: vi.fn(), usePathname: (): string | null => null }));
 vi.mock("next-intl/server", () => ({ setRequestLocale: vi.fn(), getTranslations: vi.fn() }));
 
-import { linkedBrands } from "@/components/prototype/brands";
-import { categoryCollections, recordProducts } from "@/components/prototype/catalogue-records";
-import { categoryEntries } from "@/components/prototype/categories";
-import { EmptyCategoryView } from "@/components/prototype/CategoryViews";
+import { linkedBrands } from "@/components/pages/brands";
+import { categoryCollections, recordProducts } from "@/components/pages/catalogue-records";
+import { categoryEntries } from "@/components/pages/categories";
+import { EmptyCategoryView } from "@/components/pages/CategoryViews";
 import { renderClient } from "../behaviour/render-client.tsx";
 
 afterEach(cleanup);

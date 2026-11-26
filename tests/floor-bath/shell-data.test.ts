@@ -1,7 +1,7 @@
-// Round 13, task 1: how the prototype's menu and footer lists are arranged from the site's own lists (components/prototype/shell-data.ts).
+// Round 13, task 1: how the prototype's menu and footer lists are arranged from the site's own lists (components/pages/shell-data.ts).
 import { describe, expect, it } from "vitest";
-import { categoryNavLinks, productsPanelColumns } from "@/components/prototype/nav";
-import { footerColumns, menuData, type ShellLabels, type ShellShowroom } from "@/components/prototype/shell-data";
+import { categoryNavLinks, productsPanelColumns } from "@/components/pages/nav";
+import { footerColumns, menuData, type ShellLabels, type ShellShowroom } from "@/components/pages/shell-data";
 
 const LABELS: ShellLabels = {
   allProducts: "Όλα τα προϊόντα",

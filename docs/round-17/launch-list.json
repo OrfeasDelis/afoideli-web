@@ -84,7 +84,7 @@
     "group": "build",
     "status": "open",
     "blocksLaunch": true,
-    "evidence": "Words moved to messages in wave 1 (no Greek literal in components), but the facts did not move to content: Home's company band, services and showroom lines are messages (site.home.*), the category photographs' alt texts are in components/prototype/categories.ts (WEB_PHOTOS), the owner's seventeen brand names in brands.ts (NAMES) and the brands per category in category-brands.ts.",
+    "evidence": "Words moved to messages in wave 1 (no Greek literal in components), but the facts did not move to content: Home's company band, services and showroom lines are messages (site.home.*), the category photographs' alt texts are in components/pages/categories.ts (WEB_PHOTOS), the owner's seventeen brand names in brands.ts (NAMES) and the brands per category in category-brands.ts.",
     "from": [
       "R-07",
       "wave 1 Open (business statements, category alt texts)"
@@ -1083,7 +1083,7 @@
     "group": "decisions",
     "status": "done",
     "blocksLaunch": true,
-    "evidence": "public/categories/credits.json marks all six «review». Home shows them for Καθρέπτες, Wellness, Καλοριφέρ, Παρκέ, Σκίαστρα and Καμπίνες, though five of those categories now hold records with cleared photographs (components/prototype/categories.ts photographOf: the web photograph wins in the default branch). The same six stand on /credits and /categories/enclosures. Wave 8 (2026-11-23): a category with records shows its own first cleared photograph and the round 12 photograph stands only where a category is empty (CN-04, w8-catalogue.md). Whether the round 12 photographs are cleared on the owner's statement is before him. Wave 9 (2026-11-23): the owner answered \"Clear them on my statement that the brands permit it, as for the makers' photographs\": the six round 12 photographs are cleared in components/prototype/category-credits.json, and at the production stage a category with no collection shows its photograph and credit (w9-catalogue.md).",
+    "evidence": "public/categories/credits.json marks all six «review». Home shows them for Καθρέπτες, Wellness, Καλοριφέρ, Παρκέ, Σκίαστρα and Καμπίνες, though five of those categories now hold records with cleared photographs (components/pages/categories.ts photographOf: the web photograph wins in the default branch). The same six stand on /credits and /categories/enclosures. Wave 8 (2026-11-23): a category with records shows its own first cleared photograph and the round 12 photograph stands only where a category is empty (CN-04, w8-catalogue.md). Whether the round 12 photographs are cleared on the owner's statement is before him. Wave 9 (2026-11-23): the owner answered \"Clear them on my statement that the brands permit it, as for the makers' photographs\": the six round 12 photographs are cleared in components/pages/category-credits.json, and at the production stage a category with no collection shows its photograph and credit (w9-catalogue.md).",
     "from": [
       "R-01 remainder",
       "round 12"

@@ -7,7 +7,7 @@ import { describe, expect, it } from "vitest";
 import { fewAcross, fittingsPhotos, fittingsStatements, pieceOf, productGroups, sharedNote } from "@/components/templates/collection/fittings/model";
 import { kitchenSections } from "@/components/templates/collection/kitchen/model";
 import { familyOf } from "@/components/templates/collection/model";
-import { siteTranslator } from "@/components/prototype/messages";
+import { siteTranslator } from "@/components/pages/messages";
 import type { Application, ImageView, OptionView } from "@/lib/content";
 import { card, collection, photo } from "./collection-fixtures";
 

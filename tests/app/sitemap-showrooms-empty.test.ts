@@ -10,7 +10,7 @@ import { afterAll, beforeAll, describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 
 import sitemap from "@/app/sitemap";
-import { loadCollectionEntries } from "@/components/prototype/CollectionsView";
+import { loadCollectionEntries } from "@/components/pages/CollectionsView";
 import { listShowrooms } from "@/lib/content";
 import { publishedCopy, TEST_PUBLICATION } from "../fixtures/production-content";
 

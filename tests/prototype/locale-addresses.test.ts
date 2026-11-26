@@ -2,8 +2,8 @@
 // page's language, Greek at the root and English under /en, with lib/content/routes.ts. A link inside an English page
 // stays in English; a page the prototype has not built is the shared page in the same language.
 import { describe, expect, it } from "vitest";
-import { compositionHref } from "@/components/prototype/compositions";
-import { brandHref, collectionHref, modelHref, searchHref } from "@/components/prototype/demo-addresses";
+import { compositionHref } from "@/components/pages/compositions";
+import { brandHref, collectionHref, modelHref, searchHref } from "@/components/pages/demo-addresses";
 import {
   categoryHref,
   collectionPageHref,
@@ -14,7 +14,7 @@ import {
   spaceHref,
   subCategoryHref,
   tileSubHref,
-} from "@/components/prototype/nav";
+} from "@/components/pages/nav";
 
 describe("the prototype's pages", () => {
   it("are Greek at the root and English under /en, a hash or query kept", () => {
