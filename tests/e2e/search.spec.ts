@@ -83,7 +83,7 @@ function manyWord(entries: readonly Entry[]): string {
   return best[0];
 }
 
-test.describe("the search's answers (BR-02)", () => {
+test.describe("the search's answers", () => {
   test.use({ viewport: DESKTOP });
 
   test("a query that finds nothing says so on screen", async ({ page }) => {
@@ -130,7 +130,7 @@ test.describe("the search's answers (BR-02)", () => {
 
 // Enter in a search field with no pick chosen opens the results page with what was typed, in the page's language; a
 // pick the arrows chose is what Enter opens.
-test.describe("Enter in the header's field (wave 9)", () => {
+test.describe("Enter in the header's field", () => {
   test.use({ viewport: DESKTOP });
 
   for (const prefix of ["", "/en"]) {
@@ -155,7 +155,7 @@ async function openMenuSearch(page: Page): Promise<readonly Entry[]> {
   return ((await (await loaded).json()) as { readonly entries: readonly Entry[] }).entries;
 }
 
-test.describe("Enter in the menu's field below 1050px (wave 9)", () => {
+test.describe("Enter in the menu's field below 1050px", () => {
   test.use({ viewport: { width: 390, height: 844 } });
 
   for (const prefix of ["", "/en"]) {
@@ -191,7 +191,7 @@ async function box(page: Page, selector: string): Promise<{ readonly left: numbe
 
 // By the owner's decision, below 1050px the menu's picks and its no-results line stand under its field, across the
 // field's width, where the original layout's flex row would put them beside it in a narrow column.
-test.describe("the menu's picks below 1050px (wave 9)", () => {
+test.describe("the menu's picks below 1050px", () => {
   for (const width of [390, 1024]) {
     test(`stand under the field at ${width}px, as does the line that says nothing was found`, async ({ page }) => {
       await page.setViewportSize({ width, height: 900 });
@@ -216,7 +216,7 @@ test.describe("the menu's picks below 1050px (wave 9)", () => {
 
 // By the owner's decision a brand among the picks shows the interface's word for a brand as its line, not the brand's
 // summary. The brand tested is one of the list's whose line holds more than that word.
-test.describe("a brand among the picks (wave 9)", () => {
+test.describe("a brand among the picks", () => {
   test.use({ viewport: DESKTOP });
 
   for (const [prefix, lang] of [["", "el"], ["/en", "en"]] as const) {

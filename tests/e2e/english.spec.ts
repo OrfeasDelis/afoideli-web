@@ -143,7 +143,7 @@ test("the header's search finds an English category word and opens the English p
   await expect(page.locator("html")).toHaveAttribute("lang", "en");
 });
 
-test("the header's search finds an imported record by an English word of its text and opens its English page", async ({ page }) => {
+test("the header's search finds a digested record by an English word of its text and opens its English page", async ({ page }) => {
   await openHydrated(page, "/en/contact");
   await page.getByRole("button", { name: EN.ds.search }).click();
   const field = page.getByRole("combobox", { name: EN.ds.searchLabel });

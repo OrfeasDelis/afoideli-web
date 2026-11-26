@@ -194,7 +194,7 @@ async function ringOf(page: Page, host: "toggle" | "card"): Promise<{ focused: b
 }
 
 for (const width of [761, 1024]) {
-  test(`from the first breakpoint, at ${width}px, the similar collections are as they were: two across with their line, or horizontal`, async ({ page }) => {
+  test(`from the first breakpoint, at ${width}px, the similar collections stand two across with their line, or horizontal`, async ({ page }) => {
     await page.setViewportSize({ width, height: 900 });
     await openHydrated(page, "/collections/kronos-kore");
     const four = await measure(page);
@@ -212,7 +212,7 @@ for (const width of [761, 1024]) {
   });
 }
 
-test("at 1440px the similar collections stand four across with their line, as they were", async ({ page }) => {
+test("at 1440px the similar collections stand four across with their line", async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 900 });
   await openHydrated(page, "/collections/kronos-kore");
   const { cards } = await measure(page);

@@ -97,7 +97,7 @@ const PHONE_FRAME_BOXES = [
   { width: 768, box: { x: 24, width: 390 } },
 ] as const;
 
-test("keeps each phone's frame at its 390px up to the window's width (SITE_PLAN.md 4.7, Throughout)", async ({ page }) => {
+test("keeps each phone's frame at its 390px up to the window's width", async ({ page }) => {
   for (const { width, box } of PHONE_FRAME_BOXES) {
     await page.setViewportSize({ width, height: HEIGHT });
     for (const { path, count } of PHONE_FRAMES) {

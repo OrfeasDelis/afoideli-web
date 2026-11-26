@@ -224,7 +224,7 @@ test("Greek and Latin text in .ad-page renders in the next/font Manrope face at 
 
 // Measured on the preview route's index too: it has no site frame, so the component library's drawers and toast are
 // the only overlays on it, where Home has the site's own header and menu panel (components/shell).
-test("the system's drawers and toast stay fixed to the window when the page scrolls", async ({ page }) => {
+test("the original design package's drawers and toast stay fixed to the window when the page scrolls", async ({ page }) => {
   test.skip(previewRouteBuilt() !== "on", SHELL_NEEDS_PREVIEW);
   await openHydrated(page, SYSTEM_PAGE);
   await page.evaluate(

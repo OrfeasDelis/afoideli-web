@@ -190,7 +190,7 @@ for (const { kind, path, about } of RECORD_PAGES) {
     ["en", EN],
   ] as const) {
     const at = lang === "el" ? path : `/en${path}`;
-    test(`without scripts and without a Referer, a ${kind} page's form sends and the email names the page (${lang}, follow-up 1)`, async ({ browser }) => {
+    test(`without scripts and without a Referer, a ${kind} page's form sends and the email names the page (${lang})`, async ({ browser }) => {
       const page = await visitor(browser, { scripts: false, referer: false });
       await open(page, at, false);
       const form = page.locator("#enquiry form");
@@ -221,7 +221,7 @@ function greekCategory(id: string): string {
   return `${parent.label.el} · ${sub.label.el}`;
 }
 
-test("Home's entry for a category that holds nothing opens Contact about it, and the email names it from the taxonomy (D-07)", async ({ browser }) => {
+test("Home's entry for a category that holds nothing opens Contact about it, and the email names it from the taxonomy", async ({ browser }) => {
   const page = await visitor(browser);
   await open(page, "/en");
   const entry = page.locator("a[href*='/contact?'][href*='category=']").first();
@@ -275,7 +275,7 @@ test("without the page's scripts a refused field comes back named, with what the
   await page.context().close();
 });
 
-test("the saved list reaches the request: Contact attaches each saved item, and the email lists it with its page (R-27)", async ({ browser }) => {
+test("the saved list reaches the request: Contact attaches each saved item, and the email lists it with its page", async ({ browser }) => {
   const page = await visitor(browser);
   await open(page, "/products/ceramica-cielo-enjoy-ejbi");
   await page.locator("[data-block='action']").getByRole("button", { name: /^Προσθήκη στη λίστα επιλογών/u }).click();
@@ -301,7 +301,7 @@ for (const [lang, words, contact, href] of [
   ["el", EL, "/contact", "/collections/kronos-kore"],
   ["en", EN, "/en/contact", "/en/collections/kronos-kore"],
 ] as const) {
-  test(`fifty copies of one item in the saved list are one chip, and one line in the email (${lang}, follow-up 2)`, async ({ browser }) => {
+  test(`fifty copies of one item in the saved list are one chip, and one line in the email (${lang})`, async ({ browser }) => {
     const page = await visitor(browser);
     // The visitor's own storage: fifty entries under ids of their own, each the same page in the same words.
     const copies = Array.from({ length: 50 }, (_, index) => ({ id: `kore-copy-${index}`, kind: "collection", name: "Kore", brand: "Kronos", href }));
@@ -331,7 +331,7 @@ for (const [lang, words] of [
   const at = lang === "el" ? ITACA : `/en${ITACA}`;
   const configurator = (words as unknown as Configurator).site.configurator;
 
-  test(`the configurator's own choice sends, and the email names exactly the selection made (${lang}, follow-up 3)`, async ({ browser }) => {
+  test(`the configurator's own choice sends, and the email names exactly the selection made (${lang})`, async ({ browser }) => {
     const page = await visitor(browser);
     await open(page, `${at}?t=on-top&cc=ceramic-bl&o=without&a=none`);
     await page.locator("#configurator").getByRole("radio", { name: configurator.itaca.withOverflow ?? "" }).click();
@@ -350,7 +350,7 @@ for (const [lang, words] of [
     await page.context().close();
   });
 
-  test(`a saved selection whose values the configurator's data does not hold is refused, and nothing is sent (${lang}, follow-up 3)`, async ({ browser }) => {
+  test(`a saved selection whose values the configurator's data does not hold is refused, and nothing is sent (${lang})`, async ({ browser }) => {
     const page = await visitor(browser);
     const invented = [{ id: "itaca-invented", kind: "selection", name: "Itaca", brand: "Ceramica Cielo", sel: "Lavabo", href: `${at}?t=EVIL&cc=PHISH&o=without&a=none` }];
     await page.addInitScript((list) => window.localStorage.setItem("afoideli:saved-list:v1", JSON.stringify(list)), invented);
@@ -425,7 +425,7 @@ for (const [lang, words] of [
   const prefix = lang === "el" ? "" : "/en";
   const ds = (words as unknown as SamplesWords).ds;
 
-  test(`«request samples» on a tile band attaches the pair chosen at that moment, named in the email from the record (${lang}, wave 5)`, async ({ browser }) => {
+  test(`«request samples» on a tile band attaches the pair chosen at that moment, named in the email from the record (${lang})`, async ({ browser }) => {
     const page = await visitor(browser);
     await open(page, `${prefix}/collections/kronos-kore`);
     const band = page.locator("#range");
@@ -449,7 +449,7 @@ for (const [lang, words] of [
     await page.context().close();
   });
 
-  test(`without scripts «request samples» on a tile band leads to the form with the collection alone (${lang}, wave 5)`, async ({ browser }) => {
+  test(`without scripts «request samples» on a tile band leads to the form with the collection alone (${lang})`, async ({ browser }) => {
     const page = await visitor(browser, { scripts: false });
     await open(page, `${prefix}/collections/kronos-kore`, false);
     await page.locator("#range").getByRole("link", { name: ds.requestSamples }).click();
@@ -460,7 +460,7 @@ for (const [lang, words] of [
   });
 }
 
-test("a record's band is compact: closed, it is what the request is about and the four types; the head's link lands on it open (A-06)", async ({ browser }) => {
+test("a record's band is compact: closed, it is what the request is about and the four types; the head's link lands on it open", async ({ browser }) => {
   const page = await visitor(browser);
   await page.setViewportSize({ width: 1440, height: 900 });
   await open(page, "/products/fantini-nostromo-24028436");

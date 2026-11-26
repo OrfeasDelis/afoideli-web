@@ -145,7 +145,7 @@ test("the English listings stand two across on a phone too", async ({ page }) =>
   }
 });
 
-test("from 761px the listings are as they were: the line shown, two across, then three from 1024px", async ({ page }) => {
+test("from 761px the listings show the line, two across, then three from 1024px", async ({ page }) => {
   for (const [width, across] of [
     [761, 2],
     [1024, 3],

@@ -176,7 +176,7 @@ async function stageBlend(page: import("@playwright/test").Page, path: string): 
   return picture.evaluate((img) => getComputedStyle(img).mixBlendMode);
 }
 
-test("a white product keeps its own white ground on its own page too; tap and sanitary packshots there stay multiplied (A-04)", async ({ page }) => {
+test("a white product keeps its own white ground on its own page too; tap and sanitary packshots there stay multiplied", async ({ page }) => {
   test.setTimeout(150_000);
   await page.setViewportSize({ width: 1440, height: 900 });
   expect(await stageBlend(page, "/products/tubes-terre-wi-fi-thermostat-matt-white")).toBe("normal");
@@ -216,7 +216,7 @@ async function smallPair(request: APIRequestContext): Promise<{ path: string; fi
   return undefined;
 }
 
-test("small groups stand side by side in one row, in the page's order (q-small-groups)", async ({ page, request }) => {
+test("small groups stand side by side in one row, in the page's order", async ({ page, request }) => {
   test.setTimeout(120_000);
   const pair = await smallPair(request);
   test.skip(pair === undefined, "no collection page holds two groups of one column one after the other");
@@ -244,7 +244,7 @@ test("small groups stand side by side in one row, in the page's order (q-small-g
   }
 });
 
-test("a group shows its first eight products, then «Εμφάνιση όλων (n)», which opens in place (q-tall)", async ({ page }) => {
+test("a group shows its first eight products, then «Εμφάνιση όλων (n)», which opens in place", async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 900 });
   await openHydrated(page, "/collections/ceramica-cielo-itaca");
   const basins = page.locator("#products-basin");

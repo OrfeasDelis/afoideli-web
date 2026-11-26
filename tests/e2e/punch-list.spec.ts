@@ -4,7 +4,7 @@
 import { expect, test } from "@playwright/test";
 import { openHydrated } from "./hydration.ts";
 
-test("a packshot on a white ground is multiplied onto the sheet's stage, never drawn as a white square (A-04)", async ({ page }) => {
+test("a packshot on a white ground is multiplied onto the sheet's stage, never drawn as a white square", async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 900 });
   await openHydrated(page, "/products/zucchetti-z92254");
   const stage = page.locator(".site-gallery--contain .ad-gallery__stage img").first();
@@ -13,7 +13,7 @@ test("a packshot on a white ground is multiplied onto the sheet's stage, never d
   await expect(thumb).toHaveCSS("mix-blend-mode", "multiply");
 });
 
-test("the sheet's action stands under the facts, in the first view, and covers none of the finishes (A-05)", async ({ page }) => {
+test("the sheet's action stands under the facts, in the first view, and covers none of the finishes", async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 900 });
   // The longest column of the Nostromo records, where an action held in place would cut its finish chips in half.
   await openHydrated(page, "/products/fantini-nostromo-8702z692b-4400z692a");
@@ -34,7 +34,7 @@ test("a size that prints its own unit is listed once with it, never «cm cm»", 
   }
 });
 
-test("Kore's slabs, cut-outs on white, lie on the page's ground; DIN's full-bleed colours keep theirs (D-14)", async ({ page }) => {
+test("Kore's slabs, cut-outs on white, lie on the page's ground; DIN's full-bleed colours keep theirs", async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 900 });
   await openHydrated(page, "/collections/kronos-kore");
   const kore = page.locator("#range .ad-swatch__chip img").first();

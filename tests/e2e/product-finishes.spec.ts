@@ -102,7 +102,7 @@ test.describe("a product page's finishes and photographs", () => {
   }
 });
 
-test.describe("the Octo X configurator, on its collection page (D-09)", () => {
+test.describe("the Octo X configurator, on its collection page", () => {
   /** The model the configurator's summary names. */
   const model = (page: Page) => page.locator("#configurator .site-config__id .type-h2");
 
