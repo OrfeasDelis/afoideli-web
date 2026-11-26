@@ -1,7 +1,6 @@
-// The six Pierre Vive decors had a demo product page each (round 11, task 2). Since round 17, wave 3 Pierre Vive is its
-// maker's record: its decors are the record's products (kronos-pierre-vive-*), the demo serves no decor page and its search
-// lists none, and each old address leads to the record's product (content/site/redirects.json), Mosaico 3x3, which the
-// record withholds, to the collection.
+// The six Pierre Vive decors are products of their maker's record (kronos-pierre-vive-*): the demo dataset serves no
+// decor page and its search lists none, and each retired demo address leads to the record's product
+// (content/site/redirects.json), and Mosaico 3x3, which the record withholds, to the collection.
 import { describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 

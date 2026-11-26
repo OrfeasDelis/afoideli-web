@@ -1,5 +1,6 @@
-// The four spaces (round 9, task 5): browse by space as well as by type. Pure data: every category id is a real one, every
-// category sits in a space, the labels and order are the user's, and the collections of a space follow the data.
+// The four spaces (components/pages/spaces.ts): browse by space as well as by type. Pure data: every category id is a
+// real one, every category sits in a space, the labels and order are the owner's, and the collections of a space follow
+// the data.
 import { describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 
@@ -39,7 +40,7 @@ describe("the spaces", () => {
   it("map the categories as the user approved", () => {
     expect(space("bathroom").categoryIds).toEqual(["sanitary", "taps", "furniture", "mirrors", "enclosures", "wellness", "radiators", "accessories"]);
     expect(space("kitchen").categoryIds).toEqual(["kitchens"]);
-    // Wave 6: Terrazzo is no longer an entry of its own; real terrazzo is under Natural materials.
+    // Terrazzo is no entry of its own; real terrazzo is under Natural materials.
     expect(space("floors-walls").categoryIds).toEqual(["tiles", "natural-materials", "parquet", "wall-panels"]);
     expect(space("outdoor").categoryIds).toEqual(["shading"]);
   });
@@ -51,7 +52,7 @@ describe("the spaces", () => {
 });
 
 describe("the collections of a space", () => {
-  /** The catalogue's collections with the categories their records name, as catalogue-records.ts lists them (round 17). */
+  /** The catalogue's collections with the categories their records name, as catalogue-records.ts lists them. */
   const COLLECTIONS: readonly SpaceCollection[] = [
     { id: "pierre-vive", category: "tiles", outdoor: true },
     { id: "sensiterre", category: "tiles", outdoor: true },
@@ -68,7 +69,7 @@ describe("the collections of a space", () => {
 
   it("follow the categories: the bathroom has Itaca, Octo X and Nostromo, the kitchen Poetica, floors and walls the tiles", () => {
     expect(ids("bathroom")).toEqual(["ceramica-cielo-itaca", "zucchetti-octo-x", "fantini-nostromo"]);
-    // Kover Kitchen Outdoor, the demo's programme, is retired (round 17, A-22).
+    // Kover Kitchen Outdoor, the demo's kitchen programme, is retired.
     expect(ids("kitchen")).toEqual(["scavolini-poetica"]);
     expect(ids("floors-walls")).toEqual(TILES);
   });

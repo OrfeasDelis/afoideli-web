@@ -1,8 +1,8 @@
 // @vitest-environment jsdom
-// Round 11, task 3: the Showrooms index and a page for each showroom. The index has one h1 and no sentence, both showrooms
-// with an arrow link to their page and a «Κλείστε ραντεβού» that leads to that page's form; the showroom page has the
-// name as its one h1, the record's values on the card, its own form with the showroom and the request type preset, the
-// other showroom, seed placeholders shown with their marker and no frame for the photograph set the record lacks.
+// The Showrooms index and a page for each showroom. The index has one h1 and no sentence, both showrooms with an arrow
+// link to their page and a «Κλείστε ραντεβού» that leads to that page's form; the showroom page has the name as its one
+// h1, the record's values on the card, its own form with the showroom and the request type preset, the other showroom,
+// seed placeholders shown with their marker and no frame for the photograph set the record lacks.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, screen } from "@testing-library/react";
 import { afterEach, describe, expect, it } from "vitest";

@@ -1,7 +1,7 @@
-// CD-01 (wave 8): the frame (components/pages/PageFrame.tsx) asks the catalogue for the same two things on every page —
-// which sub-categories hold something (the menu, the footer) and the search document's address — and the answer depends on the content
-// alone, which is read once per server process. So it is computed once per process and language, not once per page: the
-// second page asks the content layer nothing, and gets what the first got.
+// components/pages/frame-data.ts: the frame (components/pages/PageFrame.tsx) asks the catalogue for the same two things on
+// every page, which sub-categories hold something (the menu, the footer) and the search document's address, and the
+// answer depends on the content alone, which is read once per server process. So it is computed once per process and
+// language, not once per page: the second page asks the content layer nothing, and gets what the first got.
 import { describe, expect, it, vi } from "vitest";
 
 vi.mock("server-only", () => ({}));

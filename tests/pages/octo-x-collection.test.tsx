@@ -1,10 +1,10 @@
 // @vitest-environment jsdom
-// Octo X's collection page (round 15, review): the user's reference for the faucets page is Octo X's own collection page,
-// so on this draft branch /collections/zucchetti-octo-x is served from its record through the fittings layout, no longer
-// redirected to the configurator's product page. Every card that stands for the collection leads there (the Collections
-// index, the Μπαταρίες listing and the space pages share the catalogue's card, round 17; the Zucchetti brand page), and its
-// products' pages name it in their trail and title. The configurator's old address, /products/zucchetti-octo-x, leads to
-// the configurator on this page (D-09; tests/pages/product-routing.test.tsx). The content layer reads the real records.
+// Octo X's collection page: the owner's reference for the taps pages is Octo X's own collection page, so
+// /collections/zucchetti-octo-x is served from its record through the fittings layout, and its configurator stands on
+// it. Every card that stands for the collection leads there (the Collections index, the Μπαταρίες listing and the space
+// pages share the catalogue's card; the Zucchetti brand page), and its products' pages name it in their trail and
+// title. The collection's address as a product, /products/zucchetti-octo-x, leads to the configurator on this page
+// (tests/pages/product-routing.test.tsx). The content layer reads the real records.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, screen, within } from "@testing-library/react";
 import type { ReactElement } from "react";

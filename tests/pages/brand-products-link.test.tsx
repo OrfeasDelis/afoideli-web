@@ -1,10 +1,10 @@
 // @vitest-environment jsdom
-// The link of a brand page's products section is named for what it opens (round 17, wave 9; the owner's «Name the link for
-// what it opens»): «Όλα τα προϊόντα» / "All products" led to one collection's page for some brands and to a whole
-// category of every brand for others. It now reads the collection's name where it opens one collection, as its maker
-// writes it, the category's name where it opens a category, and the interface's own words for the Collections page where
-// it opens that, each in the page's language. Read from the records: every brand page the stage serves, every products
-// section on it, in both languages; nothing is named.
+// The link of a brand page's products section is named for what it opens, by the owner's decision, since one wording
+// («Όλα τα προϊόντα» / "All products") would lead to one collection's page for some brands and to a whole category of
+// every brand for others. It reads the collection's name where it opens one collection, as its maker writes it, the
+// category's name where it opens a category, and the interface's own words for the Collections page where it opens
+// that, each in the page's language. Read from the records: every brand page the stage serves, every products section
+// on it, in both languages; nothing is named.
 import "@testing-library/jest-dom/vitest";
 import { cleanup } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";

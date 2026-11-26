@@ -1,8 +1,8 @@
 // @vitest-environment jsdom
-// Home's ink band and the makers' marks (round 17, wave 9; the owner's «Move it into the brand's record»): the band draws a
-// brand's logo file in paper unless the brand's record says that the mark cannot stand on an ink ground (`logo.onInk`
-// false), and then writes the brand's name, as it writes the name of a brand with no logo file. What the records say
-// decides, never a list in Home's code: Home's code names no brand. Read here over content/ as it is, in the review stage;
+// Home's ink band and the makers' marks: the band draws a brand's logo file in paper unless the brand's record says
+// that the mark cannot stand on an ink ground (`logo.onInk` false), and then writes the brand's name, as it writes the
+// name of a brand with no logo file. What the records say decides, by the owner's decision, never a list in Home's
+// code: Home's code names no brand. Read here over content/ as it is, in the review stage;
 // tests/pages/home-band-marks-production.test.tsx moves the property between records at the production stage.
 import "@testing-library/jest-dom/vitest";
 import { readdirSync, readFileSync } from "node:fs";

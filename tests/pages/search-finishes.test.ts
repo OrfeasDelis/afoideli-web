@@ -1,7 +1,7 @@
-// Wave 9 (the owner's answer of 2026-11-23, «Yes: the finish names the makers print, and each product's category»): on the
-// site's own documents, in Greek and in English, a product is found by the name of every finish its record documents and by
-// its category's label, through the search's own matching, and by no other new word: every word the document adds to a
-// product is a word of those names. What each must find is read from the data layer and the taxonomy, so no record is named.
+// By the owner's decision the search finds a product by the name of every finish its record documents and by its
+// category's label, on the site's own documents, in Greek and in English, through the search's own matching, and by no
+// other new word: every word the document adds to a product is a word of those names. What each must find is read from
+// the data layer and the taxonomy, so no record is named.
 import { describe, expect, it, vi } from "vitest";
 
 vi.mock("server-only", () => ({}));

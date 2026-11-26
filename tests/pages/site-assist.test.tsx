@@ -1,7 +1,7 @@
 // @vitest-environment jsdom
-// The help block under the listings (A-01, round 17): drawn with its copy, and not at all when the production stage has left
-// its title or its body out (copy that was still «[PLACEHOLDER]»), never half a block; a showroom's page draws no empty
-// paragraph of its description and no empty deck.
+// The help block under the listings (components/pages/SiteAssist.tsx): drawn with its copy, and not at all when the
+// production stage has left its title or its body out (copy that began with «[PLACEHOLDER]», which that stage renders
+// as nothing), never half a block; a showroom's page draws no empty paragraph of its description and no empty deck.
 import "@testing-library/jest-dom/vitest";
 import { cleanup } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";

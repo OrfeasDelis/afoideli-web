@@ -1,5 +1,6 @@
-// The document titles (round 11, task 1): the tab reads «<page name> · <company>» and Home reads the company alone; a page's
-// name is the string its h1 shows, found in the same data; a title never carries the placeholder marker.
+// The document titles (components/pages/page-titles.ts): the tab reads «<page name> · <company>» and Home reads the
+// company alone; a page's name is the string its h1 shows, found in the same data; a title never carries the
+// placeholder marker.
 import { describe, expect, it } from "vitest";
 import {
   alternatesMeta,

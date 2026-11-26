@@ -1,12 +1,12 @@
 // @vitest-environment jsdom
-// The three sample pages (round 17, wave 6; the owner's answer of 2026-11-22: «Take them off at launch»): the design
-// system's demo models Dave Cabinet Highline and Dave Cabinet Backwall (bathroom furniture) and Flow (sanitary ware) have
-// pages, cards, links and search results in the review stage only (components/pages/demo-catalogue.ts, demoShown). At
-// the production stage none of them is served: no page, no card on a listing that lists records of their categories, no
-// link on Home, a brand page, a space or the Collections index, no search result and no sitemap line, in either language.
-// Run over a copy of content/ in which a sanitary collection (Flaminia App), a furniture collection (Zebis Smile) and the
-// demo models' brand (Kronos, with Kore) are published (tests/fixtures/production-content.ts), so that their listings and
-// the brand page list records beside where the samples stood. tests/pages/sample-pages.test.tsx holds the review stage.
+// The three sample pages, which by the owner's decision come off at launch: the demo dataset's models Dave Cabinet
+// Highline and Dave Cabinet Backwall (bathroom furniture) and Flow (sanitary ware) have pages, cards, links and search
+// results in the review stage only (components/pages/demo-catalogue.ts, demoShown). At the production stage none of
+// them is served: no page, no card on a listing that lists records of their categories, no link on Home, a brand page,
+// a space or the Collections index, no search result and no sitemap line, in either language. Run over a copy of
+// content/ in which a sanitary collection (Flaminia App), a furniture collection (Zebis Smile) and the demo models'
+// brand (Kronos, with Kore) are published (tests/fixtures/production-content.ts), so that their listings and the brand
+// page list records beside where the samples stood. tests/pages/sample-pages.test.tsx holds the review stage.
 import "@testing-library/jest-dom/vitest";
 import { mkdtempSync, readdirSync, readFileSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";

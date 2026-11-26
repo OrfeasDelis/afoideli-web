@@ -1,5 +1,6 @@
-// The Poetica page is an editorial sequence, not a catalogue of finishes: its captions, the one door line under a photograph,
-// the sentence on the door types, the width each photograph takes in the content grid, and the old addresses that lead to it.
+// The Poetica page is an editorial sequence, not a catalogue of finishes: its captions, the one door line under a
+// photograph, the sentence on the door types, the width each photograph takes in the content grid, and the retired
+// /kitchens/ addresses that lead to it.
 import { describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 
@@ -92,7 +93,7 @@ describe("the old kitchen addresses", () => {
   it("lead to the composition's place on the collection page", () => {
     expect(compositionHref("scavolini-poetica", "scavolini-poetica-3-1", "el")).toBe("/collections/scavolini-poetica#scavolini-poetica-3-1");
     expect(compositionHref("scavolini-poetica", "scavolini-poetica-3-1", "en")).toBe("/en/collections/scavolini-poetica#scavolini-poetica-3-1");
-    // Round 17, wave 8 (CN-11): a composition is a product of a category whose family shows compositions (compositions.ts).
+    // A composition is a product of a category whose family shows compositions (components/pages/compositions.ts).
     expect(isCompositionCategory("kitchens")).toBe(true);
     expect(isCompositionCategory("taps")).toBe(false);
   });

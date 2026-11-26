@@ -1,10 +1,10 @@
 // @vitest-environment jsdom
-// /products/<slug> (round 14, task E): the sheet is the product page for every product. The route knows every product
-// record the content layer lists, every demo product and Octo X's old address, renders each product through the one sheet,
-// leads Octo X's address to its configurator on its collection page (D-09) and a kitchen composition to its place on its
-// collection page, and answers Not found for any other slug. The draft address and its route are gone. The content layer reads the test fixtures plus one
-// kitchen record, through the memory adapter, as tests/pages/collection-routing.test.tsx does; notFound and
-// permanentRedirect throw as Next.js's do.
+// /products/<slug>: the sheet is the product page for every product. The route knows every product record the content
+// layer lists, every demo product and Octo X's address as a product, renders each product through the one sheet, leads
+// Octo X's address to its configurator on its collection page and a kitchen composition to its place on its collection
+// page, and answers Not found for any other slug. No route serves the sheet's retired draft address. The content layer
+// reads the test fixtures plus one kitchen record, through the memory adapter, as
+// tests/pages/collection-routing.test.tsx does; notFound and permanentRedirect throw as Next.js's do.
 import "@testing-library/jest-dom/vitest";
 import { existsSync } from "node:fs";
 import { join } from "node:path";
@@ -34,11 +34,11 @@ vi.mock("@/lib/content/sources/json", async () => {
   const files = contentFiles();
   const taxonomy = files["taxonomy/categories.json"] as readonly unknown[];
   const template = files["products/brand-a-product-2.json"] as Readonly<Record<string, unknown>>;
-  // A kitchen composition, as the importer writes Poetica's: a product record of the kitchens category, inside a collection
-  // (round 17, wave 8, CN-11: its place is on its own collection's page).
+  // A kitchen composition, as Poetica's records are written: a product record of the kitchens category, inside a
+  // collection, whose place is on its own collection's page.
   const kitchen = { ...template, id: "brand-b-kitchen-1", slug: "brand-b-kitchen-1", brand: "brand-b", category: "kitchens", collection: "brand-b-collection-1" };
   const withKitchens = withFile(files, "taxonomy/categories.json", [...taxonomy, { id: "kitchens", label: { el: "Κουζίνες", en: "Kitchens" }, subs: [] }]);
-  // Octo X's configurator page stands on its collection record (round 17: none while the record is not served).
+  // Octo X's configurator stands on its collection record's page, and there is none while the record is not served.
   const collection = files["collections/brand-a-collection-1.json"] as Readonly<Record<string, unknown>>;
   const brand = files["brands/brand-a.json"] as Readonly<Record<string, unknown>>;
   const octo = { ...collection, id: "zucchetti-octo-x", slug: "zucchetti-octo-x", brand: "zucchetti", name: "Octo X" };
@@ -130,7 +130,7 @@ describe("the draft product address", () => {
 
     expect(existsSync(join(site, "draft"))).toBe(false);
     expect("draftProductPath" in routes).toBe(false);
-    // Octo X's own route is folded into /products/<slug>: one route serves every product page.
+    // One route, /products/<slug>, serves every product page, Octo X's address included.
     expect(existsSync(join(site, "products", "zucchetti-octo-x"))).toBe(false);
   });
 });

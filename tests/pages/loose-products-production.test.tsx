@@ -1,10 +1,10 @@
 // @vitest-environment jsdom
-// Products that belong to no collection at the production stage (round 17, wave 8, BR-06), over a copy of content/ in which
-// the test publication (tests/fixtures/production-content.ts) and two products of no collection of a category that has no
-// published collection are published: the category holds those products alone, so Home shows its tile with a published
-// product's photograph, names their brand (wave 9, the owner's «Name those brands too») and leads to its page, the page
-// lists them (it is not the empty category's page), and their brand's page leads to it. The two are chosen from the records (the first pair of such products of one category that
-// name only each other as related), never by name. No record of the real content/ is published by this test.
+// Products that belong to no collection at the production stage, over a copy of content/ in which the test publication
+// (tests/fixtures/production-content.ts) and two products of no collection of a category that has no published
+// collection are published: the category holds those products alone, so Home shows its tile with a published product's
+// photograph, names their brand and leads to its page, the page lists them (it is not the empty category's page), and
+// their brand's page leads to it. The two are chosen from the records (the first pair of such products of one category
+// that name only each other as related), never by name. No record of the real content/ is published by this test.
 import "@testing-library/jest-dom/vitest";
 import { mkdtempSync, readdirSync, readFileSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
@@ -108,7 +108,7 @@ describe("products of no collection at the production stage (BR-06)", () => {
     const entry = (await categoryEntries("el")).find((candidate) => candidate.id === chosen.category);
     expect(entry?.href).toBe(categoryHref(chosen.category, "el"));
     expect(cards.map((card) => card.image?.src)).toContain(entry?.image?.src);
-    // Wave 9 (the owner's «Name those brands too»): the tile names the brand whose products of no collection it lists.
+    // By the owner's decision the tile names the brand whose products of no collection it lists.
     expect(entry?.line).toBe((await linkedBrands()).find((brand) => brand.id === chosen.brand)?.name);
   });
 

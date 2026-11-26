@@ -1,11 +1,9 @@
 // @vitest-environment jsdom
-// Round 18: every category page lists the collection records of its category, read from the content layer, so a record
-// the agent API publishes joins its category's page with no code. Before, only Πλακάκια read the records: Μπαταρίες,
-// Είδη υγιεινής and Κουζίνες named their collections in code, and a category with no listing of its own said it had
-// nothing whatever its records held. The content layer reads the test fixtures plus three new records through the
-// memory adapter, as tests/pages/collection-routing.test.tsx does. Merged into round 17, whose listings stand: a
-// category's collections are read by categoryCollections (catalogue-records.ts) in the content layer's order, and a
-// category with no view of its own is RecordsCategoryView (CategoryViews.tsx); round 18's lead option went with its module.
+// Every category page lists the collection records of its category, read from the content layer, so a record the agent
+// API publishes joins its category's page with no code, and no listing names its collections in code. The content layer
+// reads the test fixtures plus three new records through the memory adapter, as tests/pages/collection-routing.test.tsx
+// does. A category's collections are read by categoryCollections (components/pages/catalogue-records.ts) in the content
+// layer's order, and a category with no view of its own is RecordsCategoryView (components/pages/CategoryViews.tsx).
 import "@testing-library/jest-dom/vitest";
 import { cleanup } from "@testing-library/react";
 import type { ReactElement } from "react";
@@ -22,7 +20,7 @@ vi.mock("@/lib/content/sources/json", async () => {
     ["brand-b-tap", "taps"],
     ["brand-b-basin", "sanitary"],
   ] as const;
-  // The fixtures' taxonomy holds tiles only; the site's own names all eleven categories.
+  // The fixtures' taxonomy holds tiles only; the site's own names every category.
   const { readFileSync } = await import("node:fs");
   const { join } = await import("node:path");
   const taxonomy: unknown = JSON.parse(readFileSync(join(process.cwd(), "content", "taxonomy", "categories.json"), "utf8"));

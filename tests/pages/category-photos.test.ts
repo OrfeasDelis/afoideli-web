@@ -1,10 +1,9 @@
 // @vitest-environment jsdom
-// Round 12, task 3: every category's photograph comes from a real collection. A category without records shows a
-// photograph from the brand's own site (components/pages/category-credits.json: brand, collection, page, image address, rights
-// cleared on the owner's statement of 2026-11-23 since round 17, wave 9, a file that exists at its recorded size); since
-// round 17, wave 8 (CN-04), a category with records shows its own
-// first record's photograph, with the alternative text the record gives; the brand list carries the brands the user named
-// on 2026-11-14; the empty category page credits the brand and the collection and links the source.
+// Every category's photograph comes from a real collection. A category without records shows a photograph from the
+// brand's own site (components/pages/category-credits.json: brand, collection, page, image address, rights cleared on
+// the owner's statement, a file that exists at its recorded size); a category with records shows its own first record's
+// photograph, with the alternative text the record gives; the brand list carries the brands the owner named; the empty
+// category page credits the brand and the collection and links the source.
 import "@testing-library/jest-dom/vitest";
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
@@ -26,8 +25,8 @@ import { renderClient } from "../behaviour/render-client.tsx";
 
 afterEach(cleanup);
 
-// Wave 6: Terrazzo is no longer an entry of its own (terrazzo moved under Natural materials, whose record shows the same
-// Matheria still), so its brand photograph left credits.json and public/categories.
+// Terrazzo is no entry of its own (it stands under Natural materials, whose record shows Matheria), so credits.json and
+// public/categories hold no photograph for it.
 const WEB_IDS = ["mirrors", "enclosures", "radiators", "shading", "wellness", "parquet"] as const;
 const ALT = {
   mirrors: "Στρογγυλός καθρέπτης Circus της Antonio Lupi με περιμετρικό φωτισμό, πίσω από επιδαπέδιο νιπτήρα",
@@ -48,8 +47,8 @@ const ALT_EN = {
 const POSITION = { mirrors: "50% 50%", enclosures: "60% 50%", radiators: "60% 42%", shading: "45% 50%", wellness: "55% 60%", parquet: "35% 35%" } as const;
 
 describe("credits.json", () => {
-  // Round 17, wave 9: the owner's «Clear them on my statement that the brands permit it, as for the makers' photographs»
-  // (2026-11-23). Recorded as a record's cleared image names its source: the rights, then the source right after them.
+  // The owner cleared these photographs on his statement that the brands permit it, as for the makers' photographs.
+  // Recorded as a record's cleared image names its source: the rights, then the source right after them.
   it("has the six categories, each from a brand's collection, with rights cleared on the owner's statement of 2026-11-23", () => {
     expect(credits.map((entry) => entry.id).sort()).toEqual([...WEB_IDS].sort());
     for (const entry of credits) {
@@ -99,9 +98,9 @@ async function holdsSomething(id: string): Promise<boolean> {
 }
 
 /**
- * The photograph a category with records shows, read from the listings as a visitor sees them (wave 8, CN-04): the card of
- * its first collection in the Greek listing's order that has a photograph, else the card of its first such product, the
- * same record in both languages; null when none has one.
+ * The photograph a category with records shows, read from the listings as a visitor sees them: the card of its first
+ * collection in the Greek listing's order that has a photograph, else the card of its first such product, the same
+ * record in both languages; null when none has one.
  */
 async function firstRecordPhotograph(id: string, locale: "el" | "en"): Promise<ImageView> {
   const collection = (await listCollections("el", { category: id })).items.find((card) => card.image !== null);
@@ -111,8 +110,8 @@ async function firstRecordPhotograph(id: string, locale: "el" | "en"): Promise<I
 }
 
 describe("categoryEntries", () => {
-  // Wave 8 (CN-04, the owner's answer of 2026-11-22): a category that holds records shows its own first record's photograph,
-  // and the round 12 photograph only where the category is empty. No tile shows a photograph of the design system's demo.
+  // By the owner's decision a category that holds records shows its own first record's photograph, and a photograph of
+  // credits.json only where the category is empty. No tile shows a photograph of the demo dataset.
   it("shows a category that holds records with its first record's photograph, in both languages", async () => {
     for (const locale of ["el", "en"] as const) {
       const entries = await categoryEntries(locale);

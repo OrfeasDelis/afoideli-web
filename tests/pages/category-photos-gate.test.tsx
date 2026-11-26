@@ -1,10 +1,11 @@
 // @vitest-environment jsdom
-// The round 12 category photographs at the production stage follow their rights in credits.json (round 17, wave 8, CN-04):
-// one whose rights it records as cleared stands for its category where the category holds nothing (since wave 9 all six
-// are, on the owner's statement of 2026-11-23), and one it records under review does not, nor is it credited: the tile is
-// the design's dark ground and the category's page shows the pending frame. Here credits.json is read with every entry
-// under review, as a new pick is listed until the owner clears it, over a copy of content/ with the test publication
-// (tests/fixtures/production-content.ts). No record of the real content/ is published by this test.
+// The category photographs from the brands' own sites (components/pages/category-credits.json) follow their rights at
+// the production stage: one whose rights the file records as cleared stands for its category where the category holds
+// nothing (the owner's statement clears all six the file lists), and one it records under review does not, nor is it
+// credited: the tile is the design's dark ground and the category's page shows the pending frame. Here credits.json is
+// read with every entry under review, as a new pick is listed until the owner clears it, over a copy of content/ with
+// the test publication (tests/fixtures/production-content.ts). No record of the real content/ is published by this
+// test.
 import "@testing-library/jest-dom/vitest";
 import { mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";

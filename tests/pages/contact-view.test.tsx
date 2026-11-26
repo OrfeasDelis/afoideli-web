@@ -1,7 +1,7 @@
 // @vitest-environment jsdom
-// Contact: the enquiry stands on the clay request band with the company's links and each showroom once, its name, address
-// and phones (A-27); the form is the site's, which says that nothing is sent where the site has no mail settings; the page
-// has one h1.
+// Contact: the enquiry stands on the clay request band with the company's links and each showroom once, its name,
+// address and phones; the form is the site's, which says that nothing is sent where the site has no mail settings; the
+// page has one h1.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, screen } from "@testing-library/react";
 import { afterEach, describe, expect, it } from "vitest";
@@ -38,7 +38,7 @@ describe("ContactView", () => {
     const { container } = renderClient(<ContactView showrooms={rooms} company={{ email: "a@b.gr", web: "example.gr" }} />);
     const blocks = [...container.querySelectorAll("#showrooms .site-contactgroup")];
     expect(blocks.map((block) => block.querySelector("h3 a")?.getAttribute("href"))).toEqual(["/showrooms/peristeri", "/showrooms/kolonaki"]);
-    // The name, then the site's one mark for a link that leads elsewhere (A-23: the Go piece, its glyph from --fb-go-mark).
+    // The name, then the site's one mark for a link that leads elsewhere (the Go piece, its glyph from --fb-go-mark).
     expect(blocks.map((block) => block.querySelector("h3")?.textContent?.trim())).toEqual(["Περιστέρι", "Κολωνάκι"]);
     for (const block of blocks) expect(block.querySelector("h3 a .fb-go[aria-hidden='true']")).not.toBeNull();
     expect(blocks.map((block) => block.querySelector("address")?.textContent)).toEqual(["Οδός 1", "Οδός 1"]);

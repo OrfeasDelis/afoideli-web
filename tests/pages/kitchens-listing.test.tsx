@@ -1,8 +1,8 @@
 // @vitest-environment jsdom
-// Κουζίνες (round 17, A-22): the kitchens category lists its records, one card per programme (Poetica), and no longer the
-// demo's Kover Kitchen Outdoor, retired with its sample data; nothing on the page leads to the old kitchen page. The page is
-// the one every category without a view of its own has (CategoryView, RecordsCategoryView; wave 8b: the kitchens' own name
-// for it, KitchensView, which no page called, is gone).
+// Κουζίνες: the kitchens category lists its records, one card per programme (Poetica), and nothing of the demo
+// dataset's retired Kover Kitchen Outdoor; nothing on the page leads to the retired kitchen page. The page is the one
+// every category without a view of its own has (CategoryView, RecordsCategoryView in
+// components/pages/CategoryViews.tsx).
 import "@testing-library/jest-dom/vitest";
 import { cleanup } from "@testing-library/react";
 import type { ReactElement } from "react";

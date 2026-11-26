@@ -1,7 +1,7 @@
-// /kitchens/<slug> (round 17, A-22): Kover Kitchen Outdoor, the demo's kitchen programme, is retired with the sample data
-// it was made of. Its address leads, permanently, to the kitchens category in the page's language, through
-// content/site/redirects.json since wave 8 (CN-25), so the route answers Not found for it; a composition's old address
-// still leads to its place on its collection page; any other slug is Not found. Nothing links to the old page.
+// /kitchens/<slug>: Kover Kitchen Outdoor, the demo dataset's kitchen programme, is retired with the sample data it was
+// made of. Its address leads, permanently, to the kitchens category in the page's language, through
+// content/site/redirects.json, so the route answers Not found for it; a composition's /kitchens/ address leads to its
+// place on its collection page; any other slug is Not found. Nothing links to the retired page.
 import { afterEach, describe, expect, it, vi } from "vitest";
 
 vi.mock("server-only", () => ({}));

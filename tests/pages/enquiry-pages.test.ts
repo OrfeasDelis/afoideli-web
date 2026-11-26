@@ -1,5 +1,6 @@
-// The server's lookup of the site's pages for an enquiry (finding 2): against the site's own content, each path named by
-// the record's words and the address the site builds, and everything else named by nothing.
+// The server's lookup of the site's pages for an enquiry (components/pages/enquiry-pages.ts): the email names what a
+// request is about from the site's own content, never from words the visitor's post carries. Each path is named by the
+// record's words and the address the site builds, and everything else by nothing.
 import { describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 

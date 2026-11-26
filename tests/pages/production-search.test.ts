@@ -1,7 +1,7 @@
-// RD-02 and the stage guard (wave 8): the search document is an address any browser may keep, so at the production stage it
-// must hold the published records and nothing else: no record in review, no demo page. Run over a copy of content/ in which
-// a handful of records are published (tests/fixtures/production-content.ts); what the document should hold is read from that
-// copy's own files, so no record is named here.
+// The search document is an address any browser may keep, so at the production stage it must hold the published records
+// and nothing else: no record in review, no demo page. Run over a copy of content/ in which a handful of records are
+// published (tests/fixtures/production-content.ts); what the document should hold is read from that copy's own files,
+// so no record is named here.
 import { mkdtempSync, readdirSync, readFileSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";

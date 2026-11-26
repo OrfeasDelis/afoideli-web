@@ -1,7 +1,8 @@
-// A showroom's structured data (round 17, D-11: «Yes, once the showroom facts are confirmed»): a schema.org Store built
-// from the showroom record's own facts, as the record writes them, and given only for a published record, which the
-// content layer serves at the production stage alone. The record writes its hours and its address as text, so the data
-// carries the address as text and no opening hours; geo is null in the record and is left out.
+// A showroom's structured data: a schema.org Store built from the showroom record's own facts, as the record writes
+// them, and given only for a published record, which the content layer serves at the production stage alone, so that,
+// by the owner's decision, no showroom fact is announced before he has confirmed it. The record writes its hours and
+// its address as text, so the data carries the address as text and no opening hours; geo is null in the record and is
+// left out.
 import { renderToStaticMarkup } from "react-dom/server";
 import { afterEach, describe, expect, it, vi } from "vitest";
 

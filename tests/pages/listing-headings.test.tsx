@@ -1,10 +1,11 @@
 // @vitest-environment jsdom
-// Round 17, wave 8 (BR-19): on the listing pages a card's name no longer follows the page's h1 two levels down (axe-core's
-// heading-order). A listing of cards that stood directly under the h1 is named by a visually hidden h2 the site already
-// writes for the same cards elsewhere: «Συλλογές» / "Collections" over collection cards, as the taps, sanitary-ware, brand
-// and space pages title theirs; «Στοιχεία επικοινωνίας» / "Contact details" over the showrooms' cards, as Contact titles
-// them. Nothing a visitor sees changes (.ad-sr). Every category of the taxonomy is rendered, so a new one joins the test;
-// the browser checks the served pages (tests/e2e/heading-order.spec.ts).
+// On the listing pages no heading follows the one before it more than one level down, so a card's name never follows
+// the page's h1 two levels down (axe-core's heading-order rule): a screen-reader user moves by heading level, and a
+// missing level reads as a missing section. A listing of cards directly under the h1 is named by a visually hidden h2
+// the site writes for the same cards elsewhere: «Συλλογές» / "Collections" over collection cards, as the taps,
+// sanitary-ware, brand and space pages title theirs; «Στοιχεία επικοινωνίας» / "Contact details" over the showrooms'
+// cards, as Contact titles them. Nothing a visitor sees changes (.ad-sr). Every category of the taxonomy is rendered,
+// so a new one joins the test; the browser checks the served pages (tests/e2e/heading-order.spec.ts).
 import "@testing-library/jest-dom/vitest";
 import { cleanup } from "@testing-library/react";
 import type { ReactElement } from "react";

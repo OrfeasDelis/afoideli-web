@@ -1,9 +1,8 @@
 // @vitest-environment jsdom
-// Round 17, wave 8 (RD-06, CN-07; the owner's answer of 2026-11-22: "brand pages and tiles from the real records now; the
-// three sample pages stay until launch"): in the review stage the owner looks at, every brand page is its record's page, as
-// the production stage serves it. No brand page is drawn from the design system's demo dataset any longer, so the review
-// copy shows what launches: the record's name, summary and description, its collections, the products of its records
-// alone (never a sample of the demo), and the enquiry. Every expectation is read from the records.
+// In the review stage the owner looks at, every brand page is its record's page, as the production stage serves it, by
+// the owner's decision: no brand page is drawn from the demo dataset, so the review copy shows what launches: the
+// record's name, summary and description, its collections, the products of its records alone (never a sample of the
+// demo), and the enquiry. Every expectation is read from the records.
 import "@testing-library/jest-dom/vitest";
 import { cleanup } from "@testing-library/react";
 import type { ReactElement } from "react";

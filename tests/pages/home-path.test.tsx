@@ -1,8 +1,8 @@
 // @vitest-environment jsdom
 // isHomePath, which FrameNav reads for the header's variant, names the addresses at which Home is served; no page is
-// wrapped in a frame of its own any more (the site's one stylesheet, styles/index.css, styles every page alike). The
-// header's second (paper) logo is asserted here too: without the prop SiteHeader's markup is the system's, with it a second
-// home link carries the paper lockup.
+// wrapped in a frame element of its own, since the site's one stylesheet, styles/index.css, styles every page alike.
+// The header's second (paper) logo is asserted here too: without the prop SiteHeader's markup is the original design
+// package's, with it a second home link carries the paper lockup.
 import "@testing-library/jest-dom/vitest";
 import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";

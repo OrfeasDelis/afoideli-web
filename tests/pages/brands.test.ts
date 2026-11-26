@@ -8,9 +8,9 @@ import { listBrands } from "@/lib/content";
 import { SLUG_PATTERN } from "@/lib/content/constants";
 
 /**
- * The brands whose page is served in the review stage: the demo's two, those of the client's list with a record, and the
- * brands with a record he did not list (S-02). Every brand record has its page, so they are the brand records, read from
- * the records (wave 8, RD-05: written out by hand, each new maker meant an edit here); the demo's two have records too.
+ * The brands whose page is served in the review stage: the demo's two, those of the owner's list with a record, and the
+ * brands with a record he did not list. Every brand record has its page, so they are the brand records, read from the
+ * records so that a new maker needs no edit here; the demo's two have records too.
  */
 const WITH_PAGE = (await listBrands("el")).items.map((card) => card.slug);
 
@@ -45,7 +45,7 @@ describe("the brand list", () => {
   });
 
   test("writes the categories as a line, empty for none", () => {
-    // Wave 6: Euval, named in Terrazzo, stands under Natural materials, where terrazzo moved.
+    // Euval, which the owner's list names under terrazzo, stands under Natural materials, which holds terrazzo.
     expect(brandCategoryLine(BRANDS.find((brand) => brand.id === "euval")!, "el")).toBe("Φυσικά υλικά");
     expect(brandCategoryLine(BRANDS.find((brand) => brand.id === "fantini")!, "el")).toBe("Μπαταρίες");
     expect(brandCategoryLine(BRANDS.find((brand) => brand.id === "fima")!, "el")).toBe("");
@@ -53,8 +53,8 @@ describe("the brand list", () => {
     expect(brandCategoryLine(BRANDS.find((brand) => brand.id === "euval")!, "en")).toBe("Natural materials");
   });
 
-  // Round 17, wave 8, phase two: an id is written as a record's slug is (SLUG_PATTERN), accents left off, so that a brand
-  // record of a listed maker joins its entry, and its logo file's address needs no escape (proxy.ts answers one 400).
+  // An id is written as a record's slug is (SLUG_PATTERN), accents left off, so that a brand record of a listed maker
+  // joins its entry, and its logo file's address needs no escape (proxy.ts answers one 400).
   test("writes each brand's id as a record's slug is written: lower case, accents left off, words joined by hyphens", () => {
     for (const brand of BRANDS) expect(SLUG_PATTERN.test(brand.id), `${brand.name}: ${brand.id}`).toBe(true);
   });

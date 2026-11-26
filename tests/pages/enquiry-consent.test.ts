@@ -1,5 +1,8 @@
-// The consent line of the prototype's enquiry forms: the system's own line links the privacy page to "#", and the prototype
-// has no such page (SITE_PLAN.md 3.6 item 4: those links are left out), so the label stays as words and nothing links.
+// The consent line of the site's enquiry forms (components/pages/enquiry-consent.ts). The original design package's own
+// line links the privacy page to "#": a form's fallback props keep its words and leave that link out
+// (consentWithoutLinks). The site's line comes from content and links the Privacy page where its {privacy} marker
+// stands, only once the page holds a section of the owner's notice; until then the marker is left out with its
+// brackets, so nothing links to a page the site lacks.
 import { describe, expect, it } from "vitest";
 import { enquiryFormProps } from "@/components/ds-preview/demo/props/enquiry-form";
 import { consentParts, consentText, consentWithoutLinks, privacyLink, prototypeEnquiryFormProps } from "@/components/pages/enquiry-consent";

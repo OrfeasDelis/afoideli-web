@@ -1,7 +1,7 @@
 // @vitest-environment jsdom
-// The error page (SITE_PLAN.md 3.6 item 7; round 17, R-22): the Not found page's intro and button row with its own words
-// and without the assist block, in the page's language. Its primary button tries the page again; its secondary one leads
-// to Home. app/[locale]/(site)/error.tsx shows it inside the site's frame, app/[locale]/error.tsx when the frame itself
+// The error page (components/pages/ErrorView.tsx): the Not found page's intro and button row with its own words and
+// without the assist block, in the page's language. Its primary button tries the page again; its secondary one leads to
+// Home. app/[locale]/(site)/error.tsx shows it inside the site's frame, app/[locale]/error.tsx when the frame itself
 // failed.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, fireEvent, screen } from "@testing-library/react";

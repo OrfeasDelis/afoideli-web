@@ -1,7 +1,8 @@
-// BR-03 (wave 8): the browser review's everyday queries, on the site's own search document. Each found nothing before:
-// «κουζίνα» (the records write «Κουζίνες»), «βρύσες» (they write «μπαταρία»), «καθρέφτης» («Καθρέπτες»), «έπιπλο μπάνιου»
-// («Έπιπλα μπάνιου»), a code typed while the keyboard was set to Greek, and a name whose Greek capital the visitor types as
-// the Latin letter it looks like. What each must find is read from the document and the taxonomy, so no record is named.
+// Everyday queries a visitor types, on the site's own search document, each of which must find what it means although
+// the records write it otherwise: «κουζίνα» (the records write «Κουζίνες»), «βρύσες» (they write «μπαταρία»),
+// «καθρέφτης» («Καθρέπτες»), «έπιπλο μπάνιου» («Έπιπλα μπάνιου»), a code typed while the keyboard was set to Greek, and
+// a name whose Greek capital the visitor types as the Latin letter it looks like. What each must find is read from the
+// document and the taxonomy, so no record is named.
 import { describe, expect, it, vi } from "vitest";
 
 vi.mock("server-only", () => ({}));

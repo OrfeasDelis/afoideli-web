@@ -1,5 +1,5 @@
-// components/pages/tile-selection.ts (round 17, wave 4): the band's own states decide. A colour the record leaves
-// unknown is named as a question; one it marks unavailable names nothing.
+// components/pages/tile-selection.ts: the band's own states decide. A colour the record leaves unknown is named as a
+// question; one it marks unavailable names nothing.
 import { describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 

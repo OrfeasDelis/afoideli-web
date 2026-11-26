@@ -1,9 +1,8 @@
 // @vitest-environment jsdom
-// The photograph credits page (round 11 task 4, round 12 task 3): one entry for each photograph of credits.json, in the
-// category list's order, each value a field of the record (the category as a link, «brand · collection», and «Πηγή» linking
-// the source page); no creator, licence or crop line, since the photographs are the manufacturers' own. Since round 17,
-// wave 9 (the owner's «Clear them on my statement that the brands permit it, as for the makers' photographs») the page
-// says that the makers' photographs are shown with their permission, no longer that their rights are unconfirmed.
+// The photograph credits page: one entry for each photograph of credits.json, in the category list's order, each value
+// a field of the record (the category as a link, «brand · collection», and «Πηγή» linking the source page); no creator,
+// licence or crop line, since the photographs are the manufacturers' own. The page says that the makers' photographs
+// are shown with their permission, as the owner states.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, screen, within } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
@@ -18,8 +17,8 @@ import { renderClient } from "../behaviour/render-client.tsx";
 afterEach(cleanup);
 
 describe("photoSources", () => {
-  // Wave 6: Terrazzo is no longer an entry of its own, so its photograph, Matheria's KOREN still, which Natural materials
-  // shows from its record, left credits.json: six photographs.
+  // Terrazzo is no entry of its own, and Natural materials shows Matheria from its record, so credits.json holds six
+  // photographs.
   it("lists the six photographs in the order of the category list", () => {
     const order = navCategoryIds().filter((id) => credits.some((entry) => entry.id === id));
 

@@ -1,9 +1,9 @@
 // @vitest-environment jsdom
-// The two configurators read where they stand from their own data (round 17, wave 8, CN-11: no record's slug in the site's
-// code): configurator-data/itaca.json and octo-x.json each name the collection record they stand on, so that collection's page
-// carries the configurator and an enquiry from it is named from the data; and each washbasin of Itaca's data names its
-// product record, so the listings lead that product's card to the configurator with it chosen. Read from the data and the
-// records; nothing is named here.
+// The two configurators read where they stand from their own data, so that no record's slug is named in the site's
+// code: configurator-data/itaca.json and octo-x.json each name the collection record they stand on, so that
+// collection's page carries the configurator and an enquiry from it is named from the data; and each washbasin of
+// Itaca's data names its product record, so the listings lead that product's card to the configurator with it chosen.
+// Read from the data and the records; nothing is named here.
 import "@testing-library/jest-dom/vitest";
 import { describe, expect, it, vi } from "vitest";
 

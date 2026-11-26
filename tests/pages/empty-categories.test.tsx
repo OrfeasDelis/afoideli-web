@@ -1,10 +1,9 @@
 // @vitest-environment jsdom
-// Empty categories (round 17, D-07: «Hide empty sub-categories; keep empty main categories on Home, at the end of the grid,
-// each opening an enquiry»). A sub-category that holds nothing (a tile look, a sanitary ware, a natural material) is left
-// out of the menu panel and the listing's tabs, and its page answers Not found; it appears with its first record. A main
-// category that holds nothing stays on Home, after the entries that hold something, and opens the enquiry form preset for
-// it. Wave 6: Terrazzo is no longer an entry of its own (the owner moved it under Natural materials), so every entry of the
-// list is a category. Read from the catalogue as it stands, so that the test holds whatever records are added.
+// Empty categories, by the owner's decision: a sub-category that holds nothing (a tile look, a sanitary ware, a natural
+// material) is left out of the menu panel and the listing's tabs, and its page answers Not found; it appears with its
+// first record. A main category that holds nothing stays on Home, after the entries that hold something, and opens the
+// enquiry form preset for it. Every entry of the list is a category (terrazzo stands under Natural materials). Read
+// from the catalogue as it stands, so that the test holds whatever records are added.
 import "@testing-library/jest-dom/vitest";
 import { cleanup } from "@testing-library/react";
 import type { ReactElement } from "react";
@@ -79,8 +78,8 @@ describe("an empty sub-category", () => {
     expect(categoryNavLinks("el")).toHaveLength(navCategories("el").length);
   });
 
-  // Wave 6: «Όψη terrazzo» stays a tile look for tiles that imitate terrazzo; no tile record is filed under it today, so it
-  // has no tab, menu link or page until one is, while real terrazzo, Matheria, stands under Natural materials.
+  // «Όψη terrazzo» is a tile look for tiles that imitate terrazzo: while no tile record is filed under it, it has no
+  // tab, menu link or page, and real terrazzo, Matheria, stands under Natural materials.
   it("leaves the tile look «Όψη terrazzo» out while no tile collection is filed under it, and keeps Natural materials' terrazzo", async () => {
     const shown = await subShown("el");
     expect(shown("tiles", "terrazzo")).toBe(holds(presence.get("tiles"), "terrazzo"));

@@ -1,8 +1,8 @@
 // @vitest-environment jsdom
-// Μπαταρίες (round 11, task 2): the collections row holds the collections that have a page (Octo X, Fantini Nostromo, and
-// since round 17 every other taps record, Treemme Aurelia); a companion series (Helm) has none, so it has no card and no
-// link to the shared page, and the count follows the cards. Its products stay in the listing below. The page's listing is
-// ProductListing for the category (wave 8b: TapsListing, a wrapper of it that no page called, is gone).
+// Μπαταρίες: the collections row holds the collections that have a page (Octo X, Fantini Nostromo and every other taps
+// record, Treemme Aurelia among them); a companion series (Helm) has none, so it has no card and no link to the shared
+// page, and the count follows the cards. Its products stand in the listing below. The page's listing is ProductListing
+// for the category (components/pages/ProductListing.tsx).
 import "@testing-library/jest-dom/vitest";
 import { cleanup } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
@@ -26,7 +26,7 @@ describe("the taps listing", () => {
 
     const row = container.querySelector('section[aria-labelledby="taps-collections"]');
 
-    // Wave 8 (RD-05): every taps collection record, counted from the records, Aurelia among them.
+    // Every taps collection record, counted from the records, Aurelia among them.
     const pages = await recordPages({ category: "taps" }, "el");
     expect(row?.querySelectorAll("article")).toHaveLength(pages.length);
     expect(row).toHaveTextContent(collectionsCount(pages.length, "el"));

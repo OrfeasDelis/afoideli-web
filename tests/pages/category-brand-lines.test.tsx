@@ -1,11 +1,10 @@
 // @vitest-environment jsdom
-// Home's category tiles name brands (round 17, wave 8, BR-04; the owner's answer of 2026-11-22: only brands with published
-// collections, which in the review stage means the collections the stage shows; wave 9, his «Name those brands too»: and
-// the brands that have only products of no collection there, which the category's page lists after its collections): a
-// tile names exactly the brands of the collections its category's page lists and of its products that belong to no
-// collection, in the order of the brand list (the owner's seventeen, then the others), and a category that lists neither
-// names no brand, on Home and on its own page. Read from the records alone, never the demo's samples, so a brand appears
-// on a tile with its first collection or its first product of no collection, and never before.
+// Home's category tiles name brands, by the owner's decision only those the category lists: a tile names exactly the
+// brands of the collections its category's page lists (in the review stage, the collections the stage shows) and of its
+// products that belong to no collection, which the page lists after its collections, in the order of the brand list
+// (the owner's seventeen, then the others), and a category that lists neither names no brand, on Home and on its own
+// page. Read from the records alone, never the demo's samples, so a brand appears on a tile with its first collection
+// or its first product of no collection, and never before.
 import "@testing-library/jest-dom/vitest";
 import { cleanup } from "@testing-library/react";
 import type { ReactElement } from "react";

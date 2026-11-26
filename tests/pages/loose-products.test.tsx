@@ -1,9 +1,9 @@
 // @vitest-environment jsdom
-// Products that belong to no collection (round 17, wave 8, BR-06; the owner's answer of 2026-11-22: list the nineteen
-// Zucchetti accessories under «Αξεσουάρ» and on Zucchetti's brand page). No collection page lists such a product, so its
-// record names its category, its category's page lists it after the collections, and its brand's page leads to it: a
-// brand whose products lie in several categories, some of them in no collection, shows each category's first products
-// with a link to that category's page. Read from the records, for every brand and category, in both languages.
+// Products that belong to no collection, such as Zucchetti's nineteen accessories, which by the owner's decision stand
+// under «Αξεσουάρ» and on Zucchetti's brand page. No collection page lists such a product, so its record names its
+// category, its category's page lists it after the collections, and its brand's page leads to it: a brand whose
+// products lie in several categories, some of them in no collection, shows each category's first products with a link
+// to that category's page. Read from the records, for every brand and category, in both languages.
 import "@testing-library/jest-dom/vitest";
 import { cleanup } from "@testing-library/react";
 import type { ReactElement } from "react";

@@ -1,9 +1,9 @@
 // @vitest-environment jsdom
-// /collections/<slug> (round 13, task B; SITE_PLAN.md 4.4 step 6: "a test adds one JSON file and gets a new page with no
-// code change"): the route builds a page for every collection record the content layer serves and every demo
-// collection, renders each through the one template, redirects a record whose page stands elsewhere and answers Not
-// found for any other slug. The content layer reads the test fixtures plus one new record, through the memory adapter,
-// as tests/content/index.test.ts does; notFound and permanentRedirect throw as Next.js's do.
+// /collections/<slug>: adding one JSON record adds its page, with no code change. The route builds a page for every
+// collection record the content layer serves, renders each through the one template, redirects a record whose page
+// stands elsewhere and answers Not found for any other slug. The content layer reads the test fixtures plus one new
+// record, through the memory adapter, as tests/content/index.test.ts does; notFound and permanentRedirect throw as
+// Next.js's do.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, screen } from "@testing-library/react";
 import type { ReactElement } from "react";
@@ -67,7 +67,7 @@ describe("the collection route", () => {
     expect(container.querySelector("#enquiry")).not.toBeNull();
     // Its category, read from the record, places it under Πλακάκια in the trail.
     expect([...container.querySelectorAll(".crumb a")].map((link) => link.textContent)).toEqual(["Αρχική", "Πλακάκια"]);
-    // A tab's title never carries the placeholder marker (round 11).
+    // A tab's title never carries the placeholder marker.
     expect((await generateMetadata(params("brand-b-new-collection"))).title).toBe("New Collection");
   });
 
@@ -88,16 +88,16 @@ describe("the collection route", () => {
     expect(container.querySelector(".fb-tile-opener__media")).toBeNull();
   });
 
-  // The old demo addresses (/collections/kore and the others) lead to their records' pages through content/site/
-  // redirects.json, before any route (round 17, wave 8, CN-25: tests/pages/retired-addresses.test.ts).
+  // The demo dataset's retired addresses (/collections/kore and the others) lead to their records' pages through
+  // content/site/redirects.json, before any route (tests/pages/retired-addresses.test.ts).
 
   it("answers Not found for a slug that names no served collection", async () => {
     await expect(CollectionRoute(params("no-such-collection"))).rejects.toThrow(/404/);
   });
 
-  // Every page is rendered for its request since the hardening of 2026-11-19 (app/[locale]/layout.tsx), and Next.js
-  // enforces dynamicParams = false only for routes it prerendered: an unlisted slug reaches the page, whose lookups must
-  // not read a property every object has (it led /collections/toString to a redirect to "function toString() …").
+  // Every page is rendered for its request (app/[locale]/layout.tsx), and Next.js enforces dynamicParams = false only
+  // for routes it prerendered: an unlisted slug reaches the page, whose lookups must not read a property every object
+  // has (one that did would lead /collections/toString to a redirect to "function toString() …").
   it.each(["toString", "constructor", "__proto__", "hasOwnProperty", "valueOf"])("answers Not found for the slug %s, a name every object has", async (slug) => {
     await expect(CollectionRoute(params(slug))).rejects.toThrow(/404/);
   });

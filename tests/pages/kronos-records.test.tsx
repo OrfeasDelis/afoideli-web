@@ -1,9 +1,8 @@
 // @vitest-environment jsdom
-// Kore, Giant and Crush as content records made by the digest step from the Kronos journal (round 13, task D), through
-// the tile layout since round 15: Kore's range in both surfaces with the size and the code of each pair, Giant's textures
-// under the journal's word and its one size, Crush's opener, photographs and enquiry only, each with the one line on what
-// the source does not give. Then the places that list them: the Kronos brand page (its record's page in every stage since
-// round 17, wave 8) and Πλακάκια.
+// Kore, Giant and Crush as content records made by the digest step from the Kronos journal, through the tile layout:
+// Kore's range in both surfaces with the size and the code of each pair, Giant's textures under the journal's word and
+// its one size, Crush's opener, photographs and enquiry only, each with the one line on what the source does not give.
+// Then the places that list them: the Kronos brand page (its record's page in every stage) and Πλακάκια.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, fireEvent, screen, within } from "@testing-library/react";
 import type { ReactElement } from "react";
@@ -47,7 +46,7 @@ const render = async (slug: string) => renderClient(<CollectionPage collection={
 const sectionIds = (container: HTMLElement): string[] => [...container.querySelectorAll("main section[id]")].map((section) => section.id);
 const headFacts = (container: HTMLElement): string[][] =>
   [...container.querySelectorAll(".fb-collection-facts > div")].map((fact) => [fact.querySelector("dt")?.textContent ?? "", fact.querySelector("dd")?.textContent ?? ""]);
-/** The line on what the source omits: in the about split, or in a split opener's panel (A-09). */
+/** The line on what the source omits: in the about split, or in a split opener's panel. */
 const note = (container: HTMLElement): string | null | undefined => container.querySelector(".fb-tile-about__note, .fb-tile-opener__note")?.textContent;
 /** The range band's panel on show. */
 const shownPanel = (range: HTMLElement): HTMLElement => within(range).getByRole("tabpanel");
@@ -100,7 +99,7 @@ describe("Giant", () => {
     const { container } = await render("kronos-giant");
     const range = container.querySelector("#range") as HTMLElement;
 
-    // A split opener carries the facts (A-09): with no photograph left for it, Giant's about split is not drawn.
+    // A split opener carries the facts: with no photograph left for it, Giant's about split is not drawn.
     expect(sectionIds(container)).toEqual(["range", "showrooms", "enquiry"]);
     expect(range.querySelector("h2")).toHaveTextContent("Υφές");
     expect(within(range).getAllByRole("tab").map((tab) => tab.textContent)).toEqual(["Υφές", "Μεγέθη και πάχη"]);
@@ -137,7 +136,7 @@ describe("the pages that list them", () => {
     const { container } = renderClient((await BrandRecordView({ id: "kronos", locale: "el" })) as ReactElement);
     const section = container.querySelector('[aria-labelledby="brand-collections"]') as HTMLElement;
 
-    // Wave 8 (RD-05): Kronos's collection records, read from the records, in the content layer's order.
+    // Kronos's collection records, read from the records, in the content layer's order.
     const hrefs = [...section.querySelectorAll(".ad-card__name a")].map((link) => link.getAttribute("href"));
     expect(hrefs).toEqual(await recordPages({ brand: "kronos" }, "el"));
     expect(hrefs).toContain("/collections/kronos-pierre-vive");

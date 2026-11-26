@@ -1,6 +1,7 @@
 // @vitest-environment jsdom
-// The Not found page: one Greek h1, the page intro, a primary button to Home and a secondary one to the products, and the
-// assist block of the listing pages. The «not built yet» page is gone (round 17, D-06): Moodboard was the last link to it.
+// The Not found page: one Greek h1, the page intro, a primary button to Home and a secondary one to the products, and
+// the assist block of the listing pages. A page not yet built has no page of its own: nothing links to it, and its
+// address answers Not found.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, screen } from "@testing-library/react";
 import { afterEach, describe, expect, it } from "vitest";

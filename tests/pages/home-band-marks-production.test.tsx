@@ -1,11 +1,11 @@
 // @vitest-environment jsdom
-// Home's ink band follows what the brand records say of their marks, at the production stage too (round 17, wave 9; the
-// owner's «Move it into the brand's record»). Over a copy of content/ with the test publication (tests/fixtures/
-// production-content.ts), the property `logo.onInk: false` is taken off every record that has it and given to two other
-// brands of the owner's list with a logo file, one record published and one the publish gate holds back: the band then
-// writes those two by name and draws the logos of the brands it no longer marks. A held-back record still decides, since
-// the owner's brands stand in the band and their logo files are drawn at every stage. Every brand is chosen from the
-// records, the owner's list and public/brands/, never by name; no record of the real content/ changes.
+// Home's ink band follows what the brand records say of their marks (inkLogos, lib/brand-logos.ts), at the production
+// stage too. Over a copy of content/ with the test publication (tests/fixtures/production-content.ts), the property
+// `logo.onInk: false` is taken off every record that has it and given to two other brands of the owner's list with a
+// logo file, one record published and one the publish gate holds back: the band then writes those two by name and draws
+// the logos of the brands whose mark the copy took off. A held-back record decides all the same, since the owner's
+// brands stand in the band and their logo files are drawn at every stage. Every brand is chosen from the records, the
+// owner's list and public/brands/, never by name; no record of the real content/ changes.
 import "@testing-library/jest-dom/vitest";
 import { mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";

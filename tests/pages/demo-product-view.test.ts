@@ -1,8 +1,8 @@
-// The demo dataset's products as the content layer's ProductView, so that they stand on the one product sheet: the adapter
-// carries each field an entry states into the view's field for it, formatted as the site formats it, and invents nothing.
-// One fixture per demo kind (a furniture model with sizes, a thin model, a decor, and a decor whose thickness the source
-// prints two ways), then the dataset's own nine products. The fixtures' values are test values; their photographs are the
-// dataset's files, since a demo address names a vendored file.
+// The demo dataset's products as the content layer's ProductView, so that they stand on the one product sheet: the
+// adapter carries each field an entry states into the view's field for it, formatted as the site formats it, and
+// invents nothing. One fixture per demo kind (a furniture model with sizes, a thin model, a decor, and a decor whose
+// thickness the source prints two ways), then the dataset's own products with a page, the three models. The fixtures'
+// values are test values; their photographs are the dataset's files, since a demo address names a vendored file.
 import { describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 

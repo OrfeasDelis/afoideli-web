@@ -1,10 +1,10 @@
 // @vitest-environment jsdom
-// Round 17, wave 8 (BR-15; the owner's answer of 22 November: "Fix all three", here the empty states' wording): while the
-// production stage serves no collection or no showroom (the staging period behind the password, or a day a record is
-// withdrawn), the Collections index and the Showrooms index say so plainly, as an empty category's page does («Χωρίς
-// καταχωρισμένα προϊόντα», «… δεν έχουν καταχωριστεί ακόμη στον ιστότοπο»), where they said «0 συλλογές · 0 brands»,
-// «Καμία συλλογή δεν ταιριάζει με αυτά τα φίλτρα» with no filter set, and «0 showrooms στην Αθήνα» above «Επιλέξτε
-// showroom…». With records, both pages are as they were. Greek and English.
+// While the production stage serves no collection or no showroom (the staging period behind the password, or a day a
+// record is withdrawn), the Collections index and the Showrooms index say so plainly, as an empty category's page does
+// («Χωρίς καταχωρισμένα προϊόντα», «… δεν έχουν καταχωριστεί ακόμη στον ιστότοπο»), by the owner's decision, rather
+// than «0 συλλογές · 0 brands», «Καμία συλλογή δεν ταιριάζει με αυτά τα φίλτρα» with no filter set, or «0 showrooms
+// στην Αθήνα» above «Επιλέξτε showroom…». With records, both pages show their counts, filters and cards. Greek and
+// English.
 import "@testing-library/jest-dom/vitest";
 import { cleanup } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
@@ -67,8 +67,9 @@ describe.each(LOCALES)("the Showrooms index with no showroom (%s)", (locale) => 
   });
 
   it("stands its sentence under the title on a phone, in the empty Collections page's arrangement", () => {
-    // With no kicker, the hero's three-part grid keeps two columns on a phone (pages.css, .fb-page-hero--no-kicker), which
-    // squeezed the sentence into a column a word or two wide at 390px; the split arrangement stacks below 761px.
+    // With no kicker, the hero's three-part grid keeps two columns on a phone (.fb-page-hero--no-kicker,
+    // styles/pages/page-hero.css), which would squeeze the sentence into a column a word or two wide at 390px; the
+    // split arrangement stacks below 761px.
     const { container } = renderClient(<ShowroomsView showrooms={[]} assist={assist} />, { locale });
     const hero = container.querySelector("section.fb-page-hero--split");
     expect(hero).not.toBeNull();

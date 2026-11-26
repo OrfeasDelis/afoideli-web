@@ -1,11 +1,11 @@
 // @vitest-environment jsdom
-// A maker's logo is kept as public/brands/<the brand's id>.<svg|png|webp>, which lib/brand-logos.ts finds by the brand's id
-// (round 17, wave 3; BR-07 in wave 8: the owner's «Fetch the five logos from the makers' sites with the downloader»). Every
-// file there is named for a brand the site lists, so that none is drawn for no brand, and the Brands page draws each listed
-// brand's file in that brand's cell, in both languages. A file's address carries no escape (proxy.ts answers one 400), so
-// its name, like the id, leaves a name's accents off (Ceràmica Ferrés: ceramica-ferres). An SVG logo, a maker's file or the
-// mark its own page draws inline taken whole (Ceramica Cielo, Tubes; Zucchetti in wave 9), is one svg element in the SVG
-// namespace with a viewBox, so a browser draws it as a picture, and carries no script, event attribute or outside reference.
+// A maker's logo is kept as public/brands/<the brand's id>.<svg|png|webp>, which lib/brand-logos.ts finds by the
+// brand's id. Every file there is named for a brand the site lists, so that none is drawn for no brand, and the Brands
+// page draws each listed brand's file in that brand's cell, in both languages. A file's address carries no escape
+// (proxy.ts answers one 400), so its name, like the id, leaves a name's accents off (Ceràmica Ferrés: ceramica-ferres).
+// An SVG logo, a maker's file or the mark its own page draws inline taken whole (Ceramica Cielo, Tubes, Zucchetti), is
+// one svg element in the SVG namespace with a viewBox, so a browser draws it as a picture, and carries no script, event
+// attribute or outside reference.
 import "@testing-library/jest-dom/vitest";
 import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";

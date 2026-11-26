@@ -1,5 +1,6 @@
-// What a sanitary ware product is, from its type line (round 17, R-11): a washbasin, a WC, a bidet, a bath or other, read in
-// Greek and in English alike, so that a product joins the same group and the same sub-category on both pages.
+// What a sanitary ware product is, from its type line (components/pages/sanitary-kinds.ts): a washbasin, a WC, a bidet,
+// a bath or other, read in Greek and in English alike, so that a product joins the same group and the same sub-category
+// on both pages.
 import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";

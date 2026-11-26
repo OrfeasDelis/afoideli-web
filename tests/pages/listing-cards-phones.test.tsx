@@ -1,9 +1,9 @@
 // @vitest-environment jsdom
-// Round 17, wave 8 (BR-22; the owner, 22 November: "Two across on phones, like the similar collections"): below 761px a
-// listing of collection cards stands two across. Each listing card's picture is fetched for its slot, half a phone's column
-// below 600px, as wide as before from 600px; the stylesheet's part is read from its file, as the similar collections' test
-// reads theirs, and the browser proves the columns (tests/e2e/listings-phones.spec.ts). Every collection record's card is
-// checked, in both languages, so a new record joins the test.
+// By the owner's decision a listing of collection cards stands two across below 761px, as the similar collections do.
+// Each listing card's picture is fetched for its slot, half a phone's column below 600px, and for the wider layouts'
+// slots from 600px; the stylesheet's part is read from its file, as the similar collections' test reads theirs, and the
+// browser proves the columns (tests/e2e/listings-phones.spec.ts). Every collection record's card is checked, in both
+// languages, so a new record joins the test.
 import "@testing-library/jest-dom/vitest";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";

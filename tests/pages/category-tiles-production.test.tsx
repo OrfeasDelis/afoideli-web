@@ -1,13 +1,12 @@
 // @vitest-environment jsdom
-// Home's category tiles at the production stage (round 17, wave 8), over a copy of content/ in which a handful of records
-// are published (tests/fixtures/production-content.ts). CN-04: a category with published records shows its own first
-// record's photograph; a category with none shows its round 12 photograph only once credits.json records its rights as
-// cleared, which it does since round 17, wave 9 (the owner's «Clear them on my statement that the brands permit it, as for
-// the makers' photographs»), and its page credits the photograph it shows and none it does not
-// (tests/pages/category-photos-gate.test.tsx holds a photograph under review back). BR-04: a tile names only the brands of the published
-// collections its category lists, and (wave 9, the owner's «Name those brands too») of its published products that belong
-// to no collection. Every expectation is read from the published records and from credits.json. No record of the real
-// content/ is published by this test.
+// Home's category tiles at the production stage, over a copy of content/ in which a handful of records are published
+// (tests/fixtures/production-content.ts). A category with published records shows its own first record's photograph; a
+// category with none shows its photograph of credits.json only once that file records its rights as cleared, as it does
+// for every entry it lists, and its page credits the photograph it shows and none it does not
+// (tests/pages/category-photos-gate.test.tsx holds a photograph under review back). A tile names only the brands of the
+// published collections its category lists and of its published products that belong to no collection. Every
+// expectation is read from the published records and from credits.json. No record of the real content/ is published by
+// this test.
 import "@testing-library/jest-dom/vitest";
 import { mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";

@@ -1,10 +1,9 @@
 // @vitest-environment jsdom
-// The three sample pages in the review stage (round 17, wave 6): the owner takes Highline, Backwall and Flow off at launch
-// (his answer of 2026-11-22), which the production stage does (tests/pages/sample-pages-production.test.tsx). Until
-// then, in the review stage he is looking at, they stay as they are: their pages answer in both languages, their cards
-// stand on the furniture and sanitary listings, the search finds them, and the served pages count them; the sitemap stays
-// empty, as every review sitemap is. Since wave 8 (CN-04, CN-07) Home's furniture tile shows a record's photograph, not
-// Highline's vanity.
+// The three sample pages in the review stage: by the owner's decision Highline, Backwall and Flow come off at launch,
+// which the production stage does (tests/pages/sample-pages-production.test.tsx). In the review stage he is looking at,
+// they stand: their pages answer in both languages, their cards stand on the furniture and sanitary listings, the
+// search finds them, and the served pages count them; the sitemap stays empty, as every review sitemap is. Home's
+// furniture tile shows a record's photograph, never Highline's vanity.
 import "@testing-library/jest-dom/vitest";
 import { cleanup } from "@testing-library/react";
 import type { ReactElement } from "react";

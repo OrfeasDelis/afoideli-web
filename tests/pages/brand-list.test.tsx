@@ -1,8 +1,9 @@
 // @vitest-environment jsdom
-// The owner's answer S-02 (round 17): a brand that has a record but is not on his list of seventeen (Decor Walther, Ceramica
-// Flaminia, Mutina, and any later one) joins the Brands index and Home's line of brands, after the seventeen, which keep
-// their order. A brand is filed under the categories the owner names it in and those its served records are filed in; its
-// count, its page and its categories come from the records, in both languages; a placeholder seed is never listed.
+// By the owner's decision a brand that has a record but is not on his list of seventeen (components/pages/brands.ts;
+// Decor Walther, Ceramica Flaminia, Mutina, and any later one) joins the Brands index and Home's line of brands, after
+// the seventeen, which keep their order. A brand is filed under the categories the owner names it in and those its
+// served records are filed in; its count, its page and its categories come from the records, in both languages; a
+// placeholder seed is never listed.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, screen } from "@testing-library/react";
 import type { ReactElement } from "react";
@@ -22,8 +23,8 @@ afterEach(cleanup);
 const OWNER = BRANDS.map((brand) => brand.name);
 const OWNER_IDS = new Set(BRANDS.map((brand) => brand.id));
 /**
- * The brands with a record that are not among the owner's seventeen, in the content layer's order, from the records
- * (wave 8, RD-05: written out by hand, each new maker meant an edit here).
+ * The brands with a record that are not among the owner's seventeen, in the content layer's order, read from the records
+ * so that a new maker needs no edit here.
  */
 const ADDED = (await listBrands("el")).items.filter((card) => !OWNER_IDS.has(card.slug));
 const EXTRA = ADDED.map((card) => card.name);
@@ -100,7 +101,7 @@ describe("Home's category tiles", () => {
     const entries = await categoryEntries("el");
     const list = await linkedBrands();
     for (const entry of entries) {
-      // Wave 9 (the owner's «Name those brands too»): a brand whose products there belong to no collection is named too.
+      // By the owner's decision a brand whose products there belong to no collection is named too.
       const [collections, products] = await Promise.all([listCollections("el", { category: entry.id }), listProducts("el", { category: entry.id })]);
       const makers = new Set([...collections.items.map((card) => card.brand.slug), ...products.items.filter((card) => card.collection === null).map((card) => card.brand.slug)]);
       const listed = list.filter((brand) => makers.has(brand.id)).map((brand) => brand.name);

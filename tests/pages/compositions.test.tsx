@@ -1,7 +1,7 @@
 // @vitest-environment jsdom
-// One definition of a kitchen composition (round 17, wave 8, CN-11): a product of a category whose family shows its products
-// as compositions, inside a collection, has no page of its own; its collection's page shows it, at an anchor named by its
-// slug. The product route, the old /kitchens/ address and the brand page all follow that one rule, so a second kitchen
+// One definition of a kitchen composition: a product of a category whose family shows its products as compositions,
+// inside a collection, has no page of its own; its collection's page shows it, at an anchor named by its slug. The
+// product route, the retired /kitchens/ address and the brand page all follow that one rule, so a second kitchen
 // collection needs no code. Proved over a copy of content/ to which a second such collection is added, cloned from the
 // first one the records hold (its slug and its products' with a suffix); nothing is named here.
 import "@testing-library/jest-dom/vitest";

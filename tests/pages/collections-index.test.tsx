@@ -1,7 +1,7 @@
 // @vitest-environment jsdom
-// The Collections index (round 11, task 4): one list of every collection the catalogue lists (round 17: from the records, and
-// the demo's in review), the cards the listings draw, the FilterBar with its two facets, and the navigation that leads to it; in Greek and, since round 17, in
-// English, with every imported collection.
+// The Collections index: one list of every collection the catalogue lists, from the records, the cards the listings
+// draw, the FilterBar with its two facets, and the navigation that leads to it; in Greek and in English, with every
+// digested collection.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, screen } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
@@ -19,10 +19,10 @@ const assist = { title: "Χρειάζεστε βοήθεια;", body: "Μιλή�
 const LABELS = { brand: "Brand", category: "Κατηγορία" };
 
 /**
- * Every collection the index holds, from the records (wave 8, RD-05: the 34 rows were written out by hand, and every
- * import had to add its own): each collection record filed under a category of the list, the categories in the list's
- * order, each category's records in the content layer's recommended order (Nostromo before Octo X, by name), with the
- * category its record names and the page its card leads to. Adding a collection adds its row here by itself.
+ * Every collection the index holds, read from the records so that a new collection needs no edit here: each
+ * collection record filed under a category of the list, the categories in the list's order, each category's records
+ * in the content layer's recommended order (Nostromo before Octo X, by name), with the category its record names and
+ * the page its card leads to. Adding a collection adds its row here by itself.
  */
 async function indexRows(locale: Locale): Promise<readonly (readonly [key: string, category: string, href: string])[]> {
   const rows = await Promise.all(
@@ -79,7 +79,7 @@ describe("the index's collections", () => {
 describe("loadCollectionEntries", () => {
   it("has a card for each, each leading to a real page and never to the shared page", async () => {
     const entries = await loadCollectionEntries("el");
-    // Octo X's card leads to its collection page (round 15 review), no longer to the configurator's product page.
+    // Octo X's card leads to its collection page, where its configurator stands.
     const real = COLLECTIONS.map(([, , href]) => href);
 
     expect(entries).toHaveLength(COUNT);

@@ -1,10 +1,8 @@
-// The header's search index (round 18): the demo dataset's entries that have a page, and every record the content layer
-// serves, so that a product, collection or brand an importer or the agent API writes can be found. Before, the index
-// was the demo dataset's alone, and none of the product records could be found by search.
-// Merged into round 17, whose index stands (components/pages/search-index.ts, composed in site-search.ts): the demo's
-// entries first, in the review stage only, then each record whose page none of them leads to, once. Round 18's own order
-// (by kind, a record standing for the demo entry of the same name) went with its index; a placeholder sentence is blanked
-// by the content layer at the production stage (A-01), and the review stage keeps the markers.
+// The header's search index (components/pages/search-index.ts, composed in the page frame, components/pages/PageFrame.tsx):
+// the demo dataset's entries that have a page, in the review stage only, first, then each record the content layer
+// serves whose page none of them leads to, once, so that a product, collection or brand an importer or the agent API
+// writes can be found. A placeholder sentence is blanked by the content layer at the production stage, and the review
+// stage keeps the markers.
 import { describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 
@@ -42,7 +40,7 @@ describe("the site's search index", () => {
     expect(hrefOf("collection", "Octo X")).toEqual(["/collections/zucchetti-octo-x"]);
     expect(hrefOf("collection", "Kore")).toEqual(["/collections/kronos-kore"]);
     expect(hrefOf("brand", "Zucchetti")).toEqual(["/brands/zucchetti"]);
-    // Pierre Vive is its maker's record since round 17 (D-03); the demo's page it replaced redirects to it.
+    // Pierre Vive is its maker's record; the demo's retired page redirects to it.
     expect(hrefOf("collection", "Pierre Vive")).toEqual(["/collections/kronos-pierre-vive"]);
     expect(index.some((item) => item.name.includes("[PLACEHOLDER]") || item.extra.includes("[PLACEHOLDER]"))).toBe(false);
     expect(new Set(index.map((item) => item.href)).size).toBe(index.length);

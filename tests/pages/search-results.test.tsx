@@ -1,10 +1,10 @@
 // @vitest-environment jsdom
-// BR-02 (wave 8): the results page, /search?q=…, lists every match of a query, matched on the server as the header's field
-// matches in the browser, grouped as the document orders them (brands, then collections, then products), each drawn by the
-// listings' own components: the brand directory's cells, the collection cards, the model cards, each group's first eight and
-// then «Εμφάνιση όλων (n)», as the listings show long groups. One h1; the count and the query over it; a search form that
-// works without scripts; a query that finds nothing says so in the system's words. The queries come from the document, so
-// no record is named here.
+// The results page, /search?q=…, lists every match of a query, matched on the server as the header's field matches in
+// the browser, grouped as the document orders them (brands, then collections, then products), each drawn by the
+// listings' own components: the brand directory's cells, the collection cards, the model cards, each group's first
+// eight and then «Εμφάνιση όλων (n)», as the listings show long groups. One h1; the count and the query over it; a
+// search form that works without scripts; a query that finds nothing says so in the component library's words. The
+// queries come from the document, so no record is named here.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, screen, within } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
@@ -101,7 +101,8 @@ describe("the results page", () => {
     expect(container).toHaveTextContent("Κανένα αποτέλεσμα για «zzqqxxjj».");
     const visit = screen.getByRole("link", { name: "ρωτήστε έναν σύμβουλο" });
     expect(visit).toHaveAttribute("href", "/contact");
-    // The system's link in running text, underlined (CLAUDE.md 6: links are underlined), as its own search panel draws it.
+    // The component library's link in running text, underlined, as the accessibility rules ask of links and as its own
+    // search panel draws it.
     expect(visit).toHaveClass("ad-link");
   });
 

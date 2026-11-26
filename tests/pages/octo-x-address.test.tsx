@@ -1,9 +1,10 @@
 // @vitest-environment jsdom
-// Octo X's old product address (D-09; round 17, wave 8b): the route leads it to the configurator on its collection page only
-// while the collection record is served (tests/pages/product-routing.test.tsx); with no such record the address is Not
-// found, as the collection page is, and it has no metadata of its own. The route builds no product sheet for it. The slug is
-// the one the configurator's data names, so no record is named here. The content layer reads the test fixtures, which hold
-// no Octo X record, through the memory adapter; notFound and permanentRedirect throw as Next.js's do.
+// Octo X's address as a product: the route leads it to the configurator on its collection page, where the configurator
+// stands by the owner's decision, only while the collection record is served (tests/pages/product-routing.test.tsx);
+// with no such record the address is Not found, as the collection page is, and it has no metadata of its own. The route
+// builds no product sheet for it. The slug is the one the configurator's data names, so no record is named here. The
+// content layer reads the test fixtures, which hold no Octo X record, through the memory adapter; notFound and
+// permanentRedirect throw as Next.js's do.
 import { describe, expect, it, vi } from "vitest";
 
 vi.mock("server-only", () => ({}));

@@ -1,6 +1,6 @@
 // @vitest-environment jsdom
-// Round 17 (R-35): once the Privacy page's record holds the owner's notice, the route shows each section in the page's
-// language, titled by the record. The content layer reads the fixtures plus a written notice through the memory adapter.
+// Once the Privacy page's record holds the owner's notice, the route shows each section in the page's language, titled
+// by the record. The content layer reads the fixtures plus a written notice through the memory adapter.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, screen } from "@testing-library/react";
 import type { ReactElement } from "react";

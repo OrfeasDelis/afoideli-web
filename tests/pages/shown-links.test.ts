@@ -1,5 +1,6 @@
-// The «Στη φωτογραφία» rows of the prototype's pages: a row names a colour or a surface, which is never a page of its own, so
-// it links to its collection's page when the prototype has one, and is plain text otherwise. Never "#", never the shared page.
+// The «Στη φωτογραφία» rows of the site's pages (components/pages/shown-links.ts): a row names a colour or a surface,
+// which is never a page of its own, so it links to its collection's page when the site has one, and is plain text
+// otherwise. Never "#", never the shared page.
 import { describe, expect, it } from "vitest";
 import { compositionProps } from "@/components/ds-preview/demo/props/composition";
 import { demo } from "@/components/ds-preview/demo/data";

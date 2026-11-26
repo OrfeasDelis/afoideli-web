@@ -1,9 +1,9 @@
 // @vitest-environment jsdom
-// A brand page's collection cards state the short counts the Collections index states for the same collection (round 17,
-// wave 9; the owner's «The same short counts as on the Collections page»): how many products it holds and how many
-// options, from one function, listingFacts (record-collection-card.ts), which the listings' cards read too. Before, a
-// brand page's card printed its record's key facts (Mutina's DIN: about twenty lines of special pieces). Read from the
-// records: every brand page the stage serves, every collection card on it, in both languages; nothing is named.
+// A brand page's collection cards state the short counts the Collections index states for the same collection, by the
+// owner's decision: how many products it holds and how many options, from one function, listingFacts
+// (components/pages/record-collection-card.ts), which the listings' cards read too, so that a card never prints its
+// record's key facts (Mutina's DIN's would run to about twenty lines of special pieces). Read from the records: every
+// brand page the stage serves, every collection card on it, in both languages; nothing is named.
 import "@testing-library/jest-dom/vitest";
 import { cleanup } from "@testing-library/react";
 import type { ReactElement } from "react";

@@ -1,12 +1,12 @@
 // @vitest-environment jsdom
-// Terrazzo under Natural materials (round 17, wave 6; the owner's answer of 2026-11-22: «Move Terrazzo under Natural
-// materials, and keep «Όψη terrazzo» for tiles that imitate it»). The taxonomy, the menu, the category pages, the
-// filters, Home's entries, the search and the sitemap say one thing: real terrazzo is «Φυσικό terrazzo» / "Natural
-// terrazzo", a sub-category of Natural materials with a page of its own (Euval Matheria: «EUVAL® is a terrazzo produced
-// with marble grits and white cement»); «Όψη terrazzo» / "Terrazzo look" stays a tile look, for tile collections that
-// imitate terrazzo, and none of the tile records says it imitates terrazzo, so the look holds nothing and shows nowhere
-// (D-07) until one is filed under it. No address a page answered at changes: the tile look keeps its own, and Natural
-// materials' sub-categories are new pages. Read from the catalogue as it stands, in both languages.
+// Terrazzo under Natural materials, by the owner's decision, and «Όψη terrazzo» a tile look for tiles that imitate it.
+// The taxonomy, the menu, the category pages, the filters, Home's entries, the search and the sitemap say one thing:
+// real terrazzo is «Φυσικό terrazzo» / "Natural terrazzo", a sub-category of Natural materials with a page of its own
+// (Euval Matheria: «EUVAL® is a terrazzo produced with marble grits and white cement»); «Όψη terrazzo» / "Terrazzo
+// look" is a tile look, for tile collections that imitate terrazzo, and none of the tile records says it imitates
+// terrazzo, so the look holds nothing and, as an empty sub-category, shows nowhere until one is filed under it. The
+// tile look keeps its own address, so nothing redirects, and Natural materials' sub-categories have pages of their own.
+// Read from the catalogue as it stands, in both languages.
 import "@testing-library/jest-dom/vitest";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";

@@ -1,9 +1,9 @@
 // @vitest-environment jsdom
-// The production stage serves the site (round 17, R-17): run over a copy of content/ in which a handful of records are
-// published (tests/fixtures/production-content.ts: the site record, Tubes TERRE, Kronos Kore and Zucchetti Octo X with
-// their brands and products, two Zucchetti accessories, the Peristeri showroom), every page renders, a published record
-// appears everywhere it belongs, and a record the publish gate holds back (every other record, a product with flags, the
-// products that name it) and the design system's demo pages appear nowhere and answer Not found. No record of the real
+// The production stage serves the site: run over a copy of content/ in which a handful of records are published
+// (tests/fixtures/production-content.ts: the site record, Tubes TERRE, Kronos Kore and Zucchetti Octo X with their
+// brands and products, two Zucchetti accessories, the Peristeri showroom), every page renders, a published record
+// appears everywhere it belongs, and a record the publish gate holds back (every other record, a product with flags,
+// the products that name it) and the demo dataset's pages appear nowhere and answer Not found. No record of the real
 // content/ is published by this test.
 import "@testing-library/jest-dom/vitest";
 import { mkdtempSync, rmSync } from "node:fs";
@@ -133,13 +133,14 @@ describe("the production stage", () => {
     const page = (collection: string) => CollectionRoute({ params: Promise.resolve({ locale: "el", collection }) });
     expect((await route(page("tubes-terre"))).querySelector("h1")).toHaveTextContent("TERRE");
     for (const hidden of ["fantini-nostromo", "ceramica-cielo-itaca", "kronos-pierre-vive", "florim-sensiterre"]) await expect(page(hidden)).rejects.toThrow(/404/u);
-    // The demo's old addresses lead to the records that replaced them (round 17, wave 3), which this stage holds back,
-    // through content/site/redirects.json before any route (wave 8, CN-25): the route itself answers Not found.
+    // The demo's retired addresses lead to their records' pages, which this stage holds back, through
+    // content/site/redirects.json before any route: the route itself answers Not found.
     expect(redirectTable(redirectsIn(join(site, "content"))).lookup("/collections/pierre-vive", "")).toBe("/collections/kronos-pierre-vive");
     await expect(page("pierre-vive")).rejects.toThrow(/404/u);
     const product = (slug: string) => ProductRoute({ params: Promise.resolve({ locale: "en", product: slug }) });
     expect((await route(product("zucchetti-zox564"), "en")).querySelector("h1")).toHaveTextContent("ZOX564");
-    // Octo X's configurator stands on its collection page (D-09): its product address leads there while the collection is served.
+    // Octo X's configurator stands on its collection page: its product address leads there while the collection is
+    // served.
     await expect(product("zucchetti-octo-x")).rejects.toThrow("NEXT_REDIRECT;permanent;/en/collections/zucchetti-octo-x#configurator");
     for (const hidden of [...HELD_BACK, "dave-cabinet-highline", "flow"]) await expect(product(hidden)).rejects.toThrow(/404/u);
     const brand = (slug: string) => BrandRoute({ params: Promise.resolve({ locale: "el", brand: slug }) });

@@ -1,6 +1,6 @@
 // @vitest-environment jsdom
-// The configurators' reading order (round 9): the summary first, then the steps, then the documents, so that on a phone
-// the choices are not pushed down by the list of files. From 1024px the stylesheet seats the documents under the summary.
+// The configurators' reading order: the summary first, then the steps, then the documents, so that on a phone the
+// choices are not pushed down by the list of files. From 1024px the stylesheet seats the documents under the summary.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, screen } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";

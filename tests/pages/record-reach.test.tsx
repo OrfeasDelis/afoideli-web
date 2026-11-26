@@ -1,9 +1,9 @@
 // @vitest-environment jsdom
-// Round 17: a collection record reaches its category page, its brand page, the Collections index and the search with no
-// code. A category with no view of its own lists its collection records (or says it has none); the sanitary and tap pages
-// list every record of theirs (R-11); every brand with a record has a page, which lists its collections; the
-// header's search holds the content layer's records beside the demo's entries, each page once, and no placeholder seed.
-// In both languages since the merge with the English pages (round 17): each card and page at its English address there.
+// A collection record reaches its category page, its brand page, the Collections index and the search with no code. A
+// category with no view of its own lists its collection records (or says it has none); the sanitary and tap pages list
+// every record of theirs; every brand with a record has a page, which lists its collections; the header's search holds
+// the content layer's records beside the demo's entries, each page once, and no placeholder seed. In both languages:
+// each card and page at its English address there.
 import "@testing-library/jest-dom/vitest";
 import { cleanup } from "@testing-library/react";
 import type { ReactElement } from "react";
@@ -23,8 +23,8 @@ import { collectionsCount as collections, recordPages } from "./record-listing";
 
 afterEach(cleanup);
 
-// Wave 8 (RD-05): the counts and lists below come from the records, so that adding a collection needs no edit here; the
-// named collections that stay are the rule's own cases, which no addition changes.
+// The counts and lists below come from the records, so that adding a collection needs no edit here; the collections
+// named are the rule's own cases, which no addition changes.
 
 /** A category of the list that holds no record at all, while there is one. */
 const EMPTY = (
@@ -105,7 +105,7 @@ describe("the brand list's links", () => {
     const records = new Set(await brandPageSlugs());
     const linked = await linkedBrands();
 
-    // The client's seventeen first, in his order; the brands with a record he did not list follow (S-02, round 17).
+    // The owner's seventeen first, in his order; the brands with a record he did not list follow.
     expect(linked.slice(0, BRANDS.length).map((brand) => brand.name)).toEqual(BRANDS.map((brand) => brand.name));
     for (const brand of linked) expect(brand.hasPage).toBe(records.has(brand.id));
     const page = (id: string, locale: "el" | "en") => {

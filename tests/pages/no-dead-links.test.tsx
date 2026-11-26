@@ -1,9 +1,8 @@
 // @vitest-environment jsdom
-// No link in the body of a prototype page goes to "#" or to the shared «not built yet» page (round 11, task 2): the consent
-// line of every enquiry form reads as words, and a «Στη φωτογραφία» row is a link to its collection's page or plain text.
-// Since the sheet became the product page (round 14, task E), no page links to the removed draft address either, and every
-// link to a product page, from a collection page, a listing, the search index or another product page, leads to a page
-// the product route builds.
+// No link in the body of a page goes to "#" or to the shared «not built yet» address: the consent line of every enquiry
+// form reads as words, and a «Στη φωτογραφία» row is a link to its collection's page or plain text. No page links to
+// the product sheet's retired draft address either, and every link to a product page, from a collection page, a
+// listing, the search index or another product page, leads to a page the product route builds.
 import "@testing-library/jest-dom/vitest";
 import { cleanup } from "@testing-library/react";
 import type { ReactElement } from "react";
@@ -69,7 +68,7 @@ const otherLanguage = (hrefs: readonly (string | null | undefined)[], locale: Lo
     return english === (locale === "en") ? [] : [href];
   });
 
-/** Pierre Vive's page: the one collection template, from its maker's record since round 17, wave 3. */
+/** Pierre Vive's page: the one collection template, from its maker's record. */
 async function pierreVive(locale: Locale): Promise<ReactElement> {
   const view = await getCollection(locale, "kronos-pierre-vive");
   if (view === null) throw new Error("no Pierre Vive record");
@@ -110,7 +109,7 @@ describe("the «Στη φωτογραφία» rows", () => {
 });
 
 describe("the product pages", () => {
-  /** Every demo product and one record product of each brand with records (Octo X's address has no sheet: it leads to its collection page, D-09). */
+  /** Every demo product and one record product of each brand with records (Octo X's address has no sheet: it leads to its collection page). */
   const SHOWN = [...DEMO_PRODUCT_SLUGS, "fantini-nostromo-24028436", "ceramica-cielo-itaca-oval-washbasin", "zucchetti-zox564"];
   const CASES = LOCALES.flatMap((locale) => SHOWN.map((slug) => [slug, locale] as const));
 

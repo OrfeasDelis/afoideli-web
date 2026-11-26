@@ -1,6 +1,6 @@
-// The one category list (round 9): the menu's panel, the mobile navigation, the footer and Home read the same ids in the
-// same order from nav.ts, and no category link in them leads to the shared «not in the prototype yet» page. Round 17: the
-// list is given in the page's language, its labels the demo dataset's in that language and every address in it.
+// The one category list (components/pages/nav.ts): the menu's panel, the mobile navigation, the footer and Home read
+// the same ids in the same order, and no category link in them leads to the shared «not built» address. The list is
+// given in the page's language, its labels the taxonomy's in that language and every address in it.
 import { describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 
@@ -11,7 +11,7 @@ import { LOCALES } from "@/lib/content/constants";
 const homeIds = async (): Promise<readonly string[]> => (await categoryEntries("el")).map((entry) => entry.id);
 
 describe("the category list", () => {
-  // Round 17 (D-07): Home lists the same entries, those that hold something first (tests/pages/empty-categories.test.tsx).
+  // Home lists the same entries, those that hold something first (tests/pages/empty-categories.test.tsx).
   it("has the same ids for the navigation and for Home", async () => {
     expect([...navCategories("el").map((entry) => entry.id)].sort()).toEqual([...(await homeIds())].sort());
     expect(navCategories("en").map((entry) => entry.id)).toEqual(navCategories("el").map((entry) => entry.id));
@@ -23,8 +23,8 @@ describe("the category list", () => {
     for (const entry of navCategories(locale)) expect(labels.get(entry.id)).toBe(entry.label);
   });
 
-  // Wave 6 (the owner's answer of 2026-11-22): «Move Terrazzo under Natural materials, and keep «Όψη terrazzo» for tiles
-  // that imitate it». Terrazzo is no longer an entry of its own: real terrazzo is «Φυσικό terrazzo» under Natural materials.
+  // By the owner's decision terrazzo is no entry of its own: real terrazzo is «Φυσικό terrazzo» under Natural
+  // materials, and «Όψη terrazzo» stays a tile look for tiles that imitate it.
   it("lists the taxonomy's categories alone, Terrazzo no longer an entry of its own, in both languages", () => {
     for (const locale of LOCALES) {
       const entries = navCategories(locale);
@@ -44,8 +44,8 @@ describe("the category list", () => {
     expect(subCategoryLabel("sanitary", "wc", "en")).toBe("Toilets and bidets");
   });
 
-  // Wave 5: Natural materials beside the tiles, the surfaces together; Wall panels after Παρκέ, the other wall and floor
-  // finish of wood. Wave 6: Natural materials takes the place Terrazzo held, right after Πλακάκια.
+  // Natural materials stands right after Πλακάκια, the surfaces together; Wall panels after Παρκέ, the other wall and
+  // floor finish of wood.
   it("places the new families where they read with the surfaces: Natural materials after Πλακάκια, Wall panels after Παρκέ", () => {
     const ids = navCategories("el").map((entry) => entry.id);
     expect(ids.slice(0, 2)).toEqual(["tiles", "natural-materials"]);

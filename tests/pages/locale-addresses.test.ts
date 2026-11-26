@@ -1,6 +1,7 @@
-// The prototype's own addresses in both languages (round 17): nav.ts builds every link of the prototype's pages for the
-// page's language, Greek at the root and English under /en, with lib/content/routes.ts. A link inside an English page
-// stays in English; a page the prototype has not built is the shared page in the same language.
+// The addresses of the site's own pages (categories, spaces and the like) in both languages: components/pages/nav.ts
+// builds every link of those pages for the page's language, Greek at the root and English under /en, with
+// lib/content/routes.ts. A link inside an English page stays in English; a page the site has not built is the shared
+// «not built» address (/soon) in the same language, which every link list leaves out.
 import { describe, expect, it } from "vitest";
 import { compositionHref } from "@/components/pages/compositions";
 import { brandHref, collectionHref, modelHref, searchHref } from "@/components/pages/demo-addresses";
@@ -44,10 +45,11 @@ describe("a record's or a listing's address", () => {
     expect(spaceHref("floors-walls", "en")).toBe("/en/spaces/floors-walls");
     expect(showroomHref("kolonaki", "en")).toBe("/en/showrooms/kolonaki");
     expect(brandHref("kronos", "en")).toBe("/en/brands/kronos");
-    // A record brand's page is the record's (brands.ts, linkedBrands); the demo's links know only its own two (round 17).
+    // A record brand's page is the record's (components/pages/brands.ts, linkedBrands); the demo's links know only its
+    // own two.
     expect(brandHref("zucchetti", "el")).toBe("/soon");
     expect(modelHref("flow", "en")).toBe("/en/products/flow");
-    // Pierre Vive and SensiTerre are their makers' records since round 17, wave 3: the demo's address leads there.
+    // Pierre Vive and SensiTerre are their makers' records: the demo's address leads there.
     expect(collectionHref("pierre-vive", "en")).toBe("/en/collections/kronos-pierre-vive");
     expect(collectionHref("sensiterre", "el")).toBe("/collections/florim-sensiterre");
     expect(collectionPageHref("fantini-nostromo", "en")).toBe("/en/collections/fantini-nostromo");
@@ -69,11 +71,11 @@ describe("a record's or a listing's address", () => {
 
 describe("a search result's page", () => {
   it("is in the page's language, and none for a name the prototype has no page for", () => {
-    // The records give Pierre Vive and SensiTerre their search entries; the demo's no longer do (round 17, wave 3).
+    // The records give Pierre Vive and SensiTerre their search entries; the demo dataset gives them none.
     expect(searchHref("Pierre Vive", "en")).toBeUndefined();
     expect(searchHref("Kore", "en")).toBe("/en/collections/kronos-kore");
     expect(searchHref("Florim", "en")).toBe("/en/brands/florim");
-    // Kover Kitchen Outdoor is retired (round 17, A-22): no result leads to it.
+    // Kover Kitchen Outdoor, the demo's kitchen programme, is retired: no result leads to it.
     expect(searchHref("Kover Kitchen Outdoor", "el")).toBeUndefined();
     expect(searchHref("Nowhere", "en")).toBeUndefined();
   });

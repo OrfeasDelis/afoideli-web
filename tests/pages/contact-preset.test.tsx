@@ -1,7 +1,7 @@
 // @vitest-environment jsdom
-// Contact opened at an address that presets its form (D-07; contactPath): the request type, the showroom and the category
-// the request is about, each taken only when the site offers it. The category's words are the taxonomy's, never the
-// address's; the form shows it as a removable chip and sends its id.
+// Contact opened at an address that presets its form (contactPath; Home's empty categories open it so): the request
+// type, the showroom and the category the request is about, each taken only when the site offers it. The category's
+// words are the taxonomy's, never the address's; the form shows it as a removable chip and sends its id.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, fireEvent, screen } from "@testing-library/react";
 import { afterEach, describe, expect, it } from "vitest";
@@ -25,7 +25,7 @@ describe("enquiryCategory", () => {
     expect(enquiryCategory("natural-materials", "en")).toEqual({ id: "natural-materials", label: "Natural materials" });
   });
 
-  // Wave 6: Terrazzo is no longer an entry of the list (the owner moved it under Natural materials), so its id names nothing.
+  // Terrazzo is no entry of the list (it stands under Natural materials), so its id names nothing.
   it("names nothing for an id the list does not hold", () => {
     for (const id of ["garden", "Καθρέπτες", "__proto__", "constructor", "mirrors ", "", "tiles/terrazzo", "terrazzo", "natural-terrazzo"]) expect(enquiryCategory(id, "el"), id).toBeNull();
   });

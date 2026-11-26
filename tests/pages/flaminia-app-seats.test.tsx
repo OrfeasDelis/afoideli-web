@@ -1,13 +1,12 @@
 // @vitest-environment jsdom
-// Flaminia App's two WC seats as products (round 17, wave 6; the owner's answer of 2026-11-22: «Add them as products, so
-// that App's WCs can point to them»). QKCW07 and QKCW09 are records of the App collection, built through collected.json,
-// the sidecar and the digest from what Flaminia prints: each seat's own page (name, code, description, colours with their
-// codes, files) and its sheet in App's catalogue (pages 36 and 37: weight, complements). Each seat and the five WCs with
-// a record that its sheet and the WC's own sheet name (AP118, AP118G, AP118S, AP119G, AP117RG) point to each other, the
-// proof in the sidecar. The urinal and the line's accessories named beside the seats stay out. Round 17, wave 8 (the
-// owner's answers «Yes, run the downloader» and «Yes, show them»): the files of the download list arrived; each seat shows
-// its product picture first, as its card, then the room photographs the maker's pages tie to it, captioned by role, and
-// its facts cite its own data sheet, which prints what the catalogue's page does.
+// Flaminia App's two WC seats as products, by the owner's decision, so that App's WCs can point to them. QKCW07 and
+// QKCW09 are records of the App collection, built through collected.json, the sidecar and the digest from what Flaminia
+// prints: each seat's own page (name, code, description, colours with their codes, files) and its sheet in App's
+// catalogue (pages 36 and 37: weight, complements). Each seat and the five WCs with a record that its sheet and the
+// WC's own sheet name (AP118, AP118G, AP118S, AP119G, AP117RG) point to each other, the proof in the sidecar. The
+// urinal and the line's accessories named beside the seats stay out. Each seat shows its product picture first, as its
+// card, then the room photographs the maker's pages tie to it, captioned by role, and its facts cite its own data
+// sheet, which prints what the catalogue's page does.
 import "@testing-library/jest-dom/vitest";
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
@@ -78,7 +77,7 @@ describe("the two seats, as Flaminia prints them", () => {
     for (const slug of Object.values(SEATS)) {
       const facts = record(slug).keyFacts as readonly { label: { en: string }; value: unknown }[];
       expect(facts.map((fact) => fact.label.en)).toEqual(["Code", "Weight"]);
-      expect(facts[1]?.value).toBe("3\u00A0kg"); // as printed, the figure joined to its unit (CN-20)
+      expect(facts[1]?.value).toBe("3\u00A0kg"); // as printed, the figure joined to its unit
     }
   });
 

@@ -1,6 +1,6 @@
-// What a listing must hold, read from the records (wave 8, RD-05): tests that named every collection of a category or a
-// brand by hand needed an edit for each import. The pages are the content layer's, in its recommended order, at the
-// address the site gives a collection's page; a count is written in the words the pages use (site.units).
+// What a listing must hold, read from the records, so that no test names every collection of a category or a brand by
+// hand and a new record needs no edit. The pages are the content layer's, in its recommended order, at the address the
+// site gives a collection's page; a count is written in the words the pages use (site.units).
 import { collectionPageHref } from "@/components/pages/nav";
 import { getCollection, listCollections } from "@/lib/content";
 import type { Locale } from "@/lib/content";

@@ -1,8 +1,8 @@
 // @vitest-environment jsdom
-// The two taps records through the fittings layout (round 15): Fantini Nostromo and Zucchetti Octo X, their products
-// grouped by the use each product's own type line names, with the counts the records give; the designer stated once,
-// under the name; the finishes once, in the head; each cell's finishes from its own product record. Each view is rendered
-// here directly, as the route serves it (Octo X's address is served since the round 15 review: octo-x-collection.test.tsx).
+// The two taps records through the fittings layout: Fantini Nostromo and Zucchetti Octo X, their products grouped by
+// the use each product's own type line names, with the counts the records give; the designer stated once, under the
+// name; the finishes once, in the head; each cell's finishes from its own product record. Each view is rendered here
+// directly, as the route serves it (Octo X's own address: octo-x-collection.test.tsx).
 import "@testing-library/jest-dom/vitest";
 import { cleanup, screen, within } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";

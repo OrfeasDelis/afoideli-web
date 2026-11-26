@@ -1,8 +1,8 @@
-// Old addresses are redirected from one place (round 17, wave 8, CN-25): content/site/redirects.json, which proxy.ts applies
-// before any route. The addresses the site once served from the design system's demo dataset and has retired since (its
-// collections, now their makers' records, and its kitchen programme, A-22) are entries of that list, in both languages,
-// each leading to a page the site serves in the same language; the collection and kitchen routes no longer redirect them.
-// The retired addresses are read from the demo dataset itself.
+// Retired addresses are redirected from one place: content/site/redirects.json, which proxy.ts applies before any
+// route. The addresses of the demo dataset's collections, which are their makers' records, and of its retired kitchen
+// programme are entries of that list, in both languages, each leading to a page the site serves in the same language;
+// the collection and kitchen routes do not redirect them themselves. The retired addresses are read from the demo
+// dataset itself.
 import { join } from "node:path";
 import { describe, expect, it, vi } from "vitest";
 

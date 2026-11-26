@@ -1,11 +1,9 @@
 // @vitest-environment jsdom
-// /brands/<slug> (round 18): the route serves a page for every brand record the content layer serves (beside the demo
-// dataset's two until round 17, wave 8, when their records' pages replaced them), so a brand an importer or the agent API
-// writes has its page with no code; a record's kicker links to
-// it, and the Brands index lists it once one of its collections is listed. Before, four brand slugs were named in code
-// and any other brand record answered Not found. The content layer reads the test fixtures plus one new collection
-// through the memory adapter, as tests/pages/collection-routing.test.tsx does. Merged into round 17, whose route and
-// views stand: the Brands index is round 17's list (S-02, components/pages/brands.ts), tested in record-reach.test.tsx.
+// /brands/<slug>: the route serves a page for every brand record the content layer serves, so a brand an importer or
+// the agent API writes has its page with no code, and no brand slug is named in code; a record's kicker links to it,
+// and the Brands index lists it once one of its collections is listed. The content layer reads the test fixtures plus
+// one new collection through the memory adapter, as tests/pages/collection-routing.test.tsx does. The Brands index's
+// list (components/pages/brands.ts) is tested in record-reach.test.tsx.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, screen } from "@testing-library/react";
 import type { ReactElement } from "react";
@@ -60,7 +58,7 @@ describe("the brand route", () => {
   it("builds a page for every brand record, each once, and for nothing else: no demo brand since round 17, wave 8", async () => {
     const slugs = (await generateStaticParams()).map((entry) => entry.brand);
 
-    // RD-06, CN-07: the demo dataset's two brands have no page of their own any longer; their records' pages stand.
+    // The demo dataset's two brands (Kronos, Florim) have no page of their own: their records' pages stand for them.
     expect([...slugs].sort()).toEqual([...(await listSlugs("brand"))].sort());
     expect(slugs).toContain("brand-a");
     expect(slugs).toContain("brand-b");
@@ -75,7 +73,7 @@ describe("the brand route", () => {
     expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent("Brand B");
     expect(hrefs).toContain("/collections/brand-b-new-collection");
     expect(hrefs.every((href) => href !== "/soon" && href !== "#")).toBe(true);
-    // A tab's title never carries the placeholder marker (round 11).
+    // A tab's title never carries the placeholder marker.
     expect(String((await generateMetadata(params("brand-b"))).title)).not.toContain("[PLACEHOLDER]");
   });
 
