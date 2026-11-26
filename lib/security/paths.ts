@@ -3,6 +3,7 @@
 // address it then hands on is one Next.js answers with 500 (or, after the redirect, sends the visitor to). A path that
 // cannot be decoded at all (an escape that is no UTF-8) ends in 500 as well. The site's own addresses are plain ASCII
 // slugs, so no page is lost by answering such a path 400.
+import type { RuntimeMode } from "./headers.ts";
 import { IMAGE_FOLDERS } from "./images.ts";
 
 /** A "%" that does not begin an escape of two hexadecimal digits. */
@@ -37,6 +38,30 @@ export function isFilePath(pathname: string): boolean {
   if (pathname.startsWith("/_next/") || pathname.startsWith("/_vercel/")) return true;
   if (!isDottedPath(pathname)) return false;
   return ROUTE_FILES.includes(pathname) || IMAGE_FOLDERS.some((folder) => pathname.startsWith(folder));
+}
+
+/** The folder of the build's own files, as their addresses are written. */
+const BUILD_FILES = "/_next/static/";
+
+/**
+ * The escapes in next dev's chunk names. Turbopack names a chunk after the files it holds and keeps in the name the
+ * brackets of its own roots ([turbopack], [next], [root-of-the-server]) and the "@" of a scoped package (@swc); Next.js
+ * writes each address with encodeURIComponent (encodeURIPath), which makes them %5B, %5D and %40, in capitals. None of
+ * the three is a slash, a backslash, a dot, a letter or a percent sign, so a path holding them names the same folder and
+ * the same extension, and matches the same header rules of next.config.ts, whether it is read as written or decoded.
+ */
+const DEV_CHUNK_ESCAPES = /%(?:5B|5D|40)/gu;
+
+/**
+ * Whether a file's path holds an escape that proxy.ts answers 400. In production, any escape: no address of the build
+ * holds one, and Next.js matches next.config.ts's header rules against the path as written while it reads the file at
+ * the path decoded, so /%6Dedia/… would reach /media/… without its folder's rule. Under next dev, a path under the
+ * build's folder may hold the escapes of next dev's chunk names, without which no page hydrates; any other escape there,
+ * and every escape anywhere else, is refused as in production.
+ */
+export function holdsRefusedEscape(mode: RuntimeMode, pathname: string): boolean {
+  const devBuildFile = mode === "development" && pathname.startsWith(BUILD_FILES);
+  return (devBuildFile ? pathname.replace(DEV_CHUNK_ESCAPES, "") : pathname).includes("%");
 }
 
 /**

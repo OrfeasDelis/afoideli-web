@@ -7,13 +7,16 @@ import { parseSiteAccessEnv } from "./lib/env";
 import { API_CONTENT_SECURITY_POLICY, CONTENT_SECURITY_POLICY, contentSecurityPolicy, createNonce, FILE_CONTENT_SECURITY_POLICY, runtimeMode } from "./lib/security/headers";
 import { createHealthCheck, HEALTH_PATH, healthAnswer, healthDepsAt, healthRefusal, type HealthAnswer, type HealthCheck } from "./lib/security/health";
 import { isOptimizableImagePath } from "./lib/security/images";
-import { isApiPath, isDottedPath, isFilePath, isReadablePath } from "./lib/security/paths";
+import { holdsRefusedEscape, isApiPath, isDottedPath, isFilePath, isReadablePath } from "./lib/security/paths";
 import { siteGateFromEnv, type GateDecision, type SiteGate } from "./lib/security/site-gate";
 
 // Rewrites unprefixed paths to the Greek pages and redirects /el/… to the unprefixed path.
 const handleI18nRouting = createMiddleware(routing);
 
-/** next dev relaxes the page policy for what it needs (lib/security/headers.ts); next build and next start never do. */
+/**
+ * next dev relaxes, for what it needs, the page policy (lib/security/headers.ts) and the escapes a path of the build's
+ * files may hold (lib/security/paths.ts); next build and next start never do.
+ */
 const MODE = runtimeMode(process.env.NODE_ENV);
 
 const TEXT = { "Content-Type": "text/plain; charset=utf-8" } as const;
@@ -93,15 +96,16 @@ function refused(decision: Exclude<GateDecision, { kind: "pass" }>): NextRespons
 
 /**
  * A file of public/ or of the build (lib/security/paths.ts, isFilePath): passed on untouched, with no page policy and no
- * language handling; only a path written with an escape answers 400. No file's address needs one, and Next.js would
- * resolve /%6Dedia/… to /media/… while matching next.config.ts's header rules against the address as written, so the
- * file would go out without its folder's policy (lib/security/headers.ts). The image optimizer answers 400 here to an
+ * language handling; only a path written with an escape answers 400 (holdsRefusedEscape). No file's address in a build
+ * needs one, and Next.js would resolve /%6Dedia/… to /media/… while matching next.config.ts's header rules against the
+ * address as written, so the file would go out without its folder's policy (lib/security/headers.ts). Under next dev the
+ * build's own chunk names hold escaped brackets and "@", which pass. The image optimizer answers 400 here to an
  * address it does not serve (lib/security/images.ts), before Next.js reads it, logs it or fetches it: an address with
  * an escape sequence would otherwise reach the server's log as it is. Each 400 carries the file policy itself, since no
  * header rule need match the address as written (BR-21).
  */
 function passFile(pathname: string, searchParams: URLSearchParams): NextResponse {
-  if (pathname.includes("%")) return new NextResponse("Bad Request", { status: 400, headers: ABOUT_A_FILE });
+  if (holdsRefusedEscape(MODE, pathname)) return new NextResponse("Bad Request", { status: 400, headers: ABOUT_A_FILE });
   if (pathname === "/_next/image" && !isOptimizableImagePath(searchParams.get("url") ?? "")) return new NextResponse("Bad Request", { status: 400, headers: ABOUT_A_FILE });
   return NextResponse.next();
 }
