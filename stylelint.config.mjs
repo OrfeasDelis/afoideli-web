@@ -1,8 +1,8 @@
-// Stylelint runs on every stylesheet of the site (`npm run lint`: styles/**/*.css, the one layer that styles/index.css
-// imports). These rules catch mistakes only: a value, property, unit, function or selector the browser would drop, and a
-// declaration another one silently overrides. They say nothing about style; the rule that colour literals and font
-// families live only in styles/tokens.css is npm run verify's (check 3). `no-duplicate-selectors` is left off: a few
-// selectors are repeated on purpose, by section or by breakpoint.
+// Stylelint runs on every stylesheet of the site (`npm run lint`: styles/**/*.css, the sheets that styles/index.css
+// imports and the gallery's preview.css). These rules catch mistakes only: a value, property, unit, function or selector
+// the browser would drop, and a declaration another one silently overrides. They say nothing about style; the rule that
+// colour literals and font families live only in styles/tokens.css is npm run verify's (check 3).
+// `no-duplicate-selectors` is left off: a few selectors are repeated on purpose, by section or by breakpoint.
 const config = {
   rules: {
     "annotation-no-unknown": true,

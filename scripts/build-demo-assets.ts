@@ -1,6 +1,7 @@
 // npm run demo-assets:build: writes design-system/generated/demo-assets.ts, the typed map from each /_blob/<id> address
 // of the vendored demo data (design-system/vendor/data/catalogue-demo.json) to a static import of the vendored file it
-// names (design-system/vendor/MANIFEST.json), for the component gallery's route (/ds-preview).
+// names (design-system/vendor/MANIFEST.json), for the component gallery (/ds-preview) and the demonstration products
+// shown at the review stage.
 //   - Only the files the demo data names, each once, in the order of their paths.
 //   - Each is imported where it is, through the @/ alias, and never copied into public/: an image import gives
 //     next/image's StaticImageData (DEMO_IMAGES); a document's gives the address it is served at (DEMO_FILES), since

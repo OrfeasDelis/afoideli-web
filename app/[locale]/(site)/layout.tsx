@@ -10,11 +10,12 @@ import { isIndexable } from "@/lib/indexing";
 // The site's pages load no stylesheet of their own: the locale layout's styles/index.css styles every page.
 
 // Every tab reads «<page name> · <company name>» and Home the company name alone; the company name is the site record's, in
-// the page's language, and so is the title template once the record has one written (round 17). Search engines may index the pages only at the production stage with the site password off
-// (lib/indexing.ts, round 17, R-29): index, follow then, and noindex, nofollow in the review stage or behind the password,
-// as robots.ts and sitemap.ts say too. A page with no description of its own takes the site record's (R-30), never
-// placeholder copy. Each page names its canonical address and its language versions (page-titles.ts, pageMeta): relative
-// addresses, made absolute against SITE_URL once the site has one (required in the production stage, lib/env.ts).
+// the page's language, and so is the title template once the record has one written. Search engines may index the
+// pages only at the production stage with the site password off (lib/indexing.ts): index, follow then, and noindex,
+// nofollow in the review stage or behind the password, as robots.ts and sitemap.ts say too. A page with no description
+// of its own takes the site record's, never placeholder copy. Each page names its canonical address and its language
+// versions (page-titles.ts, pageMeta): relative addresses, made absolute against SITE_URL once the site has one
+// (required in the production stage, lib/env.ts).
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const locale = pageLocale((await params).locale);
   const site = await getSite(locale);
@@ -28,8 +29,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   };
 }
 
-// Round 17: the site is Greek and English, Greek at the root and English under /en (i18n/routing.ts). Any other language
-// segment is Not found, as the locale layout already answers.
+// The site is Greek and English: Greek at the root, English under /en (i18n/routing.ts). Any other language segment
+// is Not found, here (pageLocale) as in the locale layout.
 export default async function SiteLayout({
   children,
   params,

@@ -1,17 +1,18 @@
 // npm run verify: the site's four guarantees, checked against content/ and the production build in .next/.
 //   1. Every brand, collection and product in content/ has a page, in Greek and in English, that answers 200, or
-//      leads with a permanent redirect to one that does (round 17: a kitchen composition's place on its collection).
-//      The summary counts those redirects, and a record whose address answers a temporary one says so (round 18).
+//      leads with a permanent redirect to one that does (a kitchen composition leads to its place on its collection's
+//      page). The summary counts those redirects, and a record whose address answers a temporary one says so.
 //   2. Every internal link of every page the site serves points to an existing route, and every same-page
 //      anchor points to an id on that page.
 // Pages are rendered per request, so checks 1 and 2 ask the build itself: it is started on a free port of this machine,
 // with the site password and the agent API off, and every page reached from the home pages and the record pages is
-// asked for as a browser asks for it (scripts/lib/verify/site.ts). Of each page only its links and its ids are kept
-// (wave 8, CD-08), and the crawl's limit follows the records.
+// asked for as a browser asks for it (scripts/lib/verify/site.ts). Of each page only its links and its ids are kept, so
+// that the run's memory does not grow with the pages' HTML, and the crawl's limit follows the records.
 //   3. No colour value or font family is hardcoded outside the site's one token file, styles/tokens.css, and the
-//      design systems' own files (design-system/), which the site no longer loads; the documentation (docs/), the makers' logo files (public/brands/) and the makers' collected data (scraping/) are no
-//      source of styles and are not scanned. It reads the files git tracks and the new ones git would track, never a file
-//      git ignores (wave 8, phase two: the evidence folders reference/ and product-pages-drafts/ on the owner's computer).
+//      original design packages (design-system/), which carry their own and are not loaded as stylesheets. The
+//      documentation (docs/), the makers' logo files (public/brands/) and the makers' collected data (scraping/) are no
+//      source of styles and are not scanned. It reads the files git tracks and the new ones git would track, never a
+//      file git ignores, such as the evidence folders reference/ and product-pages-drafts/ on the owner's computer.
 //   4. Every spec value in content/ is "[PLACEHOLDER]" (a null value renders as [PLACEHOLDER]) or belongs
 //      to a record that names a source.
 // Run it after `npm run build`. It exits 1 when a check fails or when the build is older than the source.
@@ -27,7 +28,7 @@ const LOCALES = [DEFAULT_LOCALE, "en"] as const;
 const PLACEHOLDER = "[PLACEHOLDER]";
 const MAX_LISTED = 40;
 
-/** Content folders whose records each own a page, and that page's path segment (SITE_PLAN.md 1.1). */
+/** Content folders whose records each own a page, and that page's path segment. */
 export const RECORD_PAGES = [
   { folder: "brands", segment: "brands" },
   { folder: "collections", segment: "collections" },
@@ -35,8 +36,8 @@ export const RECORD_PAGES = [
 ] as const;
 
 /**
- * Sources the build is made from; a file here newer than the build makes the check meaningless. design-system/
- * holds the fonts (step 1.4) and the generated tokens.css and vendored bundle.css the layout imports (step 1.5).
+ * Sources the build is made from; a file here newer than the build makes the check meaningless. The build imports from
+ * design-system/ the fonts, the logos and the gallery's demo data and images.
  */
 const SOURCE_PATHS = [
   "app", "components", "lib", "i18n", "messages", "styles", "content", "public", "design-system", "proxy.ts", "next.config.ts",
@@ -91,9 +92,9 @@ export interface PageFacts {
 export interface SiteOutput {
   readonly served: ReadonlySet<string>;
   readonly pages: ReadonlyMap<string, PageFacts>;
-  /** Each route that leads to another with a permanent redirect, by its route (round 17). */
+  /** Each route that leads to another with a permanent redirect, by its route. */
   readonly redirects?: ReadonlyMap<string, string>;
-  /** Each route that was asked for and did not answer 200 with a page, with its status (0: no answer; round 18). */
+  /** Each route that was asked for and did not answer 200 with a page, with its status (0: no answer). */
   readonly unserved?: ReadonlyMap<string, number>;
   /** Why the crawl itself fell short, if it did. */
   readonly shortfall: readonly string[];
@@ -106,9 +107,10 @@ const CONCURRENCY = 6;
 const OWN_PAGES = 1000;
 
 /**
- * The most pages one run asks for (wave 8, CD-08): twice the record pages, and a thousand more. The site serves one page
- * per record per language and some fifty of its own (898 in all today), so only a crawl that never ends meets it, and it
- * says so; a fixed 5,000 stopped a catalogue ten times today's, whose record pages alone are 7,236.
+ * The most pages one run asks for: twice the record pages, and a thousand more. The site serves one page per record per
+ * language and some fifty of its own, so only a crawl that never ends meets it, and it says so. A fixed limit would not
+ * follow the catalogue: 5,000 stopped a catalogue ten times the size of the present one, whose record pages alone are
+ * 7,236.
  */
 export function crawlLimit(recordPages: number): number {
   return 2 * recordPages + OWN_PAGES;
@@ -166,13 +168,13 @@ export function toInternalRoute(pathname: string): string {
 
 // ---------------------------------------------------------------- 1. record pages
 
-/** A temporary redirect promises nothing: a record whose address answers one is still listed, and its line says so (round 18). */
+/** A temporary redirect promises nothing: a record whose address answers one is a problem, and its line says so. */
 const TEMPORARY_REDIRECTS: ReadonlySet<number> = new Set([302, 303, 307]);
 
 /**
  * A record has its page when its address answers 200, or leads with a permanent redirect to a page that does: a kitchen
- * composition's address leads to its place on its collection's page, by the owner's choice (round 17, R-51). The summary
- * counts the records that lead so (round 18), and `unserved` gives the status each other address answered.
+ * composition's address leads to its place on its collection's page, by the owner's decision. The summary counts the
+ * records that lead so, and `unserved` gives the status each other address answered.
  */
 export function checkRecordPages(
   contentDir: string,
@@ -279,8 +281,8 @@ const ID_ATTRIBUTE = /\sid\s*=\s*(?=("|')(.*?)\1)/gs;
 
 /**
  * Strings of their own, copied out of a page. A regular expression's match is, in V8, a slice that keeps the whole string
- * it was taken from alive: kept as matched, the links and ids of ten times today's catalogue held every page, 4.5 GB, as
- * keeping the HTML itself had. One JSON round trip per page copies them all.
+ * it was taken from alive: kept as matched, the links and ids of a catalogue ten times the present one held every page
+ * in memory, 4.5 GB, as keeping the HTML itself had. One JSON round trip per page copies them all.
  */
 const ownCopies = (strings: readonly string[]): string[] => JSON.parse(JSON.stringify(strings)) as string[];
 
@@ -349,10 +351,10 @@ const SKIP_FILES = new Set(["package-lock.json"]);
 /** The site's one token file: every colour value and font family of the site's styles is a custom property there. */
 export const TOKEN_FILE = "styles/tokens.css";
 /**
- * Round 17 (R-51): folders that hold no source of the site's styles. docs/ is documentation, which may quote a colour (the
- * designer's punch list does); public/brands/ holds the makers' logo files, used unchanged with their own colours. Wave 6:
- * scraping/ holds the makers' collected data, their words as printed (Mutina's collected.json names two colour values), and
- * their pages and logos as saved: data and evidence, which no page reads as a style.
+ * Folders that hold no source of the site's styles. docs/ is documentation, which may quote a colour (the designer's
+ * punch list does); public/brands/ holds the makers' logo files, used unchanged with their own colours; scraping/ holds
+ * the makers' collected data, their words as printed (Mutina's collected.json names two colour values), and their pages
+ * and logos as saved: data and evidence, which no page reads as a style.
  */
 const SKIP_PATHS: readonly string[] = ["docs", "public/brands", "scraping"];
 
@@ -433,9 +435,9 @@ export function scanText(text: string): { line: number; found: string }[] {
 
 /**
  * The files git tracks under `root`, and the new ones it would track (untracked and not ignored), each once, as full
- * paths; null where `root` is no git checkout or git cannot be run (round 17, wave 8, phase two). A file git ignores is
- * never listed: the owner's evidence folders (reference/, product-pages-drafts/) hold other sites' pages with their own
- * colours, and are no source of the site's styles. A tracked file is listed even where an ignore rule names it.
+ * paths; null where `root` is no git checkout or git cannot be run. A file git ignores is never listed: the owner's
+ * evidence folders (reference/, product-pages-drafts/) hold other sites' pages with their own colours, and are no
+ * source of the site's styles. A tracked file is listed even where an ignore rule names it.
  */
 export function gitFiles(root: string): readonly string[] | null {
   try {

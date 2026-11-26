@@ -1,11 +1,11 @@
-// The prototype's frame around every page: the Floor + Bath header and menu panel, the sitemap footer, and the saved list's
-// drawer (round 13, task 1; the system's _ds_nav.js, ported in components/shell). The menu's categories, library and
-// showrooms, and the footer's columns, come from the site's navigation lists and the content records through @/lib/content;
-// the search index holds the brands, collections and products the content layer serves at this stage, and in the review
-// stage the demo's pages before them (round 17, R-12); since wave 8 the page carries only its address, and the search
-// fields load it when first used (RD-02). Everything is in the page's language: its words from messages, its
-// addresses from nav.ts. The old header, footer, mobile navigation and search drawer
-// stay in components/ui for the design-system preview.
+// The frame around every page of the site: the skip link, the header and its menu panel (FrameNav), the footer and the
+// saved list's drawer, from components/shell and components/ui, with the save mark every save button draws and what
+// every enquiry form on the page needs from the site (the showrooms' phones, the email, the consent line). The menu's
+// categories, library and showrooms, and the footer's columns, come from the site's navigation lists and the content
+// records through @/lib/content. The search fields receive only the address of the search document, which they load
+// when first used. Everything is in the page's language: its words from messages, its addresses from nav.ts.
+// components/ui's own header, footer, mobile navigation and search (SiteHeader, Footer, MobileNav, Search) are drawn
+// only by the gallery (/ds-preview).
 import { getTranslations } from "next-intl/server";
 import type { ReactElement, ReactNode } from "react";
 import { EnquirySiteProvider } from "@/components/ui/EnquiryForm";
@@ -29,12 +29,12 @@ export async function Shell({ locale, children }: { readonly locale: Locale; rea
   const shell = await getTranslations({ locale, namespace: "site.shell" });
   const header = await getTranslations({ locale, namespace: "tpl.header" });
   const spaces = await getTranslations({ locale, namespace: "site.spaces" });
-  // Round 17 (D-07): the menu leaves out a sub-category that holds nothing.
-  // The demo's results lead to its pages, in the review stage only; the content layer's records follow, in the page's
-  // language, each page once, so a new record is found with no code and a hidden one is not (site-search.ts).
-  // Wave 8 (CD-01): both are the frame's catalogue, computed once per server process, not on every page (frame-data.ts).
+  // The menu leaves out a sub-category that holds nothing (frame.shown). The search document lists the demo's pages
+  // first, at the review stage only, then the records the content layer serves, in the page's language, each page once,
+  // so a new record is found with no code and a hidden one is not (site-search.ts). Both come from the frame's
+  // catalogue, computed once per server process and language rather than on every page (frame-data.ts).
   const [site, showrooms, frame, privacyPage] = await Promise.all([getSite(locale), listShowrooms(locale), frameCatalogue(locale), getPage(locale, "privacy")]);
-  // The Privacy page, once it holds the owner's notice: linked from the footer and from every form's consent line (R-35).
+  // The Privacy page, once it holds the owner's notice: linked from the footer and from every form's consent line.
   const privacy = privacyLink(privacyPage, ds("privacy"));
   const labels: ShellLabels = {
     allProducts: ds("allProducts"),

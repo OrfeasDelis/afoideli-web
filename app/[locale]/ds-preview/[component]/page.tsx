@@ -10,11 +10,11 @@ import { isPreviewEnabled } from "@/lib/preview";
 // locale layout loads for every page: the gallery shows the components as the site draws them.
 import "@/styles/preview.css";
 
-// The preview route (SITE_PLAN.md 4.2 and 4.3), for development and review only: /ds-preview/<name> renders a page of
-// components/ds-preview, one of the system's 24 component previews (step 1.10) or the overlays fixture (step 1.9);
-// ../page.tsx is the index. In a build made with DS_PREVIEW off (lib/preview.ts: the switch is the build's, whatever the
-// server's environment) it lists no page and answers Not found, also for a page rendered on demand; it answers Not
-// found for a name it has no page of too. It is never indexed.
+// A page of the component gallery, for development and review only: /ds-preview/<name> renders a page of
+// components/ds-preview, one of the original design package's 24 component previews rebuilt from components/ui, or the
+// overlays page; ../page.tsx is the index. In a build made with DS_PREVIEW off, and at the production stage
+// (lib/preview.ts: the switch is the build's, whatever the server's environment), it lists no page and answers Not
+// found, also for a page rendered on demand; it answers Not found for a name it has no page of too. It is never indexed.
 
 interface PreviewRouteProps {
   readonly params: Promise<{ readonly locale: string; readonly component: string }>;
