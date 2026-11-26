@@ -8,8 +8,8 @@
 // Playwright's web server runs in the run's environment, whatever it holds, and one test starts a server of its own
 // whose environment turns the route on, which refuses to run (lib/stage-guard.ts); each address is asked twice, so that
 // an answer kept from the first request would show in the second. This file runs only against a build with the route
-// off, read from the build itself (preview-build.ts); the other specs assume the route on. No colour or font literal appears in this
-// file: npm run verify scans it.
+// off, read from the build itself (preview-build.ts); the other specs assume the route on. No colour or font literal
+// appears in this file: npm run verify scans it.
 import { expect, test, type APIRequestContext } from "@playwright/test";
 import { PREVIEW_CATALOGUE } from "../../components/ds-preview/catalogue.ts";
 import { sidePort, startServer } from "./next-server.ts";

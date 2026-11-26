@@ -98,7 +98,8 @@ describe("the family field lists (scraping/schemas/categories.json)", () => {
   ])("grounds %s in the collected makers' pages", (id, folders, keys) => {
     const family = families.find((entry) => entry.id === id);
     expect(family?.basis).toBe("uploaded");
-    // A family's evidence may name more folders than these (tiles names other collections too): each listed must be there.
+    // A family's evidence may name more folders than these (tiles names other collections too): each listed must be
+    // there.
     for (const folder of folders) expect(family?.evidence.join(" "), folder).toContain(`/${folder})`);
     expect(family?.specs.map((field) => field.key)).toEqual(keys);
   });

@@ -108,7 +108,10 @@ describe("the brand files", () => {
   });
 });
 
-/** Makers whose records show a drawing cut from one of their data sheets (Treemme: Aurelia's twelve products); a later one is found by the records. */
+/**
+ * Makers whose records show a drawing cut from one of their data sheets (Treemme: Aurelia's twelve products); a later
+ * one is found by the records.
+ */
 const SHOW_SHEET_DRAWINGS = ["TREEMME"];
 
 type Json = null | boolean | number | string | readonly Json[] | { readonly [key: string]: Json };

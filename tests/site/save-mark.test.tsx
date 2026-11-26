@@ -1,8 +1,8 @@
 // @vitest-environment jsdom
 // The card's save toggle as a plus that turns into a cross (components/ui/SaveButton/SaveMark.tsx), by the owner's
-// decision. Inside SaveMarkProvider the card's toggle draws one plus mark under the site-savebtn class, which turns it 45°
-// once the item is saved; its state stays aria-pressed and its label names the item, as the original toggle writes them.
-// Outside the provider the toggle keeps the original's two icons (the parity tests cover that markup).
+// decision. Inside SaveMarkProvider the card's toggle draws one plus mark under the site-savebtn class, which turns it
+// 45° once the item is saved; its state stays aria-pressed and its label names the item, as the original toggle writes
+// them. Outside the provider the toggle keeps the original's two icons (the parity tests cover that markup).
 import "@testing-library/jest-dom/vitest";
 import { cleanup, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";

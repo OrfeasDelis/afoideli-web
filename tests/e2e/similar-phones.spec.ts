@@ -203,7 +203,8 @@ for (const width of [761, 1024]) {
     await openHydrated(page, "/collections/fantini-nostromo");
     const two = await measure(page);
     for (const card of two.cards) {
-      // Two similar collections stand as horizontal cards: the photograph 160px wide beside the words, which keep their line.
+      // Two similar collections stand as horizontal cards: the photograph 160px wide beside the words, which keep their
+      // line.
       expect(near(card.media.width, 160)).toBe(true);
       expect(card.body.left).toBeGreaterThan(card.media.left + card.media.width);
       expect(card.lineShown).toBe(true);

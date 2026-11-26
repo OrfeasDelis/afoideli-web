@@ -1,6 +1,6 @@
-// The review copy answers this computer only. `next start` listens on every network address unless -H names one
-// (next start --help: «-H, --hostname … (default: 0.0.0.0)»), so with no .env.local, which leaves the site open,
-// anyone on the same office or café network could open the owner's review copy and its preview route. package.json's start and
+// The review copy answers this computer only. `next start` listens on every network address unless -H names one (next
+// start --help: «-H, --hostname … (default: 0.0.0.0)»), so with no .env.local, which leaves the site open, anyone on
+// the same office or café network could open the owner's review copy and its preview route. package.json's start and
 // proto therefore pass -H localhost: "localhost", not 127.0.0.1, for the reason scripts/lib/serve/backend.ts gives
 // (with 127.0.0.1 Next.js and next-intl disagree on the request's origin, and Home answers a redirect). review-site.bat
 // starts the site through npm run start, so it inherits the setting, and every caller of npm run start reaches it at

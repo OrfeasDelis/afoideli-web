@@ -1,8 +1,8 @@
 // @vitest-environment jsdom
-// The products panel's preview (ProductsPanel, components/ui/SiteHeader): beside the columns, the category being hovered or
-// focused shows its photograph's caption (the brands, its name and a link to it); a sub-category link may name its own
-// preview (Terrazzo); the category's title is marked while it shows; given no previews, the panel is the original design
-// package's, with no extra column.
+// The products panel's preview (ProductsPanel, components/ui/SiteHeader): beside the columns, the category being
+// hovered or focused shows its photograph's caption (the brands, its name and a link to it); a sub-category link may
+// name its own preview (Terrazzo); the category's title is marked while it shows; given no previews, the panel is the
+// original design package's, with no extra column.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, fireEvent, screen, within } from "@testing-library/react";
 import { afterEach, describe, expect, it } from "vitest";

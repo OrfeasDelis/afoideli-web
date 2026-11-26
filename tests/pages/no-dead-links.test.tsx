@@ -109,7 +109,10 @@ describe("the «Στη φωτογραφία» rows", () => {
 });
 
 describe("the product pages", () => {
-  /** Every demo product and one record product of each brand with records (Octo X's address has no sheet: it leads to its collection page). */
+  /**
+   * Every demo product and one record product of each brand with records (Octo X's address has no sheet: it leads to its
+   * collection page).
+   */
   const SHOWN = [...DEMO_PRODUCT_SLUGS, "fantini-nostromo-24028436", "ceramica-cielo-itaca-oval-washbasin", "zucchetti-zox564"];
   const CASES = LOCALES.flatMap((locale) => SHOWN.map((slug) => [slug, locale] as const));
 

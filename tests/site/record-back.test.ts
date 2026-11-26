@@ -1,6 +1,6 @@
-// components/pages/record-back.ts: where a record page's trail leads back through. It is the category page of the category
-// its record names, read from the record and the taxonomy, never from a list in code, in the page's language; a record that
-// names none, or a category the taxonomy lacks, has none, and the page keeps its own way back.
+// components/pages/record-back.ts: where a record page's trail leads back through. It is the category page of the
+// category its record names, read from the record and the taxonomy, never from a list in code, in the page's language;
+// a record that names none, or a category the taxonomy lacks, has none, and the page keeps its own way back.
 import { describe, expect, it } from "vitest";
 import { categoryHref, categoryLabel } from "@/components/pages/nav";
 import { recordBack } from "@/components/pages/record-back";

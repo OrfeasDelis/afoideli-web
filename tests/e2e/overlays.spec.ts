@@ -85,8 +85,8 @@ async function toastBox(page: Page): Promise<Box | null> {
 
 /**
  * Waits until the drawers' slide-in and the toast's rise animations, and a card's hover zoom, have ended: they move
- * what they animate. An animation cancelled on the way, such as a hover transition under the pointer when the page behind turns
- * inert (WebKit rejects its `finished` with an AbortError), moves nothing any more and counts as ended.
+ * what they animate. An animation cancelled on the way, such as a hover transition under the pointer when the page
+ * behind turns inert (WebKit rejects its `finished` with an AbortError), moves nothing any more and counts as ended.
  */
 async function settle(page: Page): Promise<void> {
   await page.evaluate(async () => {

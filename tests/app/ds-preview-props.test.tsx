@@ -11,8 +11,8 @@
 // each element's type and props. An element counts when its type is a component of the library (an export of a
 // components/ui folder), one of the route's client scripts (PreviewScripts.tsx), next/image or next/link, or an element
 // of the markup itself. The route's own helpers take the demo's records as the original templates take them, /_blob/
-// addresses and all, and their props never leave the server, so they do not count. No colour or font literal appears here: npm run
-// verify scans this file too.
+// addresses and all, and their props never leave the server, so they do not count. No colour or font literal appears
+// here: npm run verify scans this file too.
 import { existsSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 import { JSDOM } from "jsdom";

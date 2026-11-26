@@ -3,10 +3,10 @@
 // holds the agent's data folder. The agent uploads a photograph and a collection that names it, validates and submits;
 // the owner publishes; npm run serve checks a new server process and switches to it; the collection's page shows the
 // collection, and Next.js serves its photograph through the linked folder, directly and through the image optimizer;
-// the owner reverts, and the page and the photograph are gone again. The release is this checkout's build seen through links (its code, .next,
-// node_modules) with its own scripts/serve.ts, a copy of content/ and the pictures hard-linked; nothing of the checkout is
-// written but .next/cache. Requests only, in one engine. Ports: E2E_SERVE_PORT and the two after it (3141 to 3143 by
-// default). Run after npm run build.
+// the owner reverts, and the page and the photograph are gone again. The release is this checkout's build seen through
+// links (its code, .next, node_modules) with its own scripts/serve.ts, a copy of content/ and the pictures hard-linked;
+// nothing of the checkout is written but .next/cache. Requests only, in one engine. Ports: E2E_SERVE_PORT and the two
+// after it (3141 to 3143 by default). Run after npm run build.
 import { spawn, type ChildProcess } from "node:child_process";
 import { createHash, randomBytes } from "node:crypto";
 import { copyFileSync, cpSync, existsSync, linkSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, symlinkSync } from "node:fs";
