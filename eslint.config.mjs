@@ -56,11 +56,9 @@ export default defineConfig([
     // An original design package, an unmodified copy, there for reference; generated files are script output.
     "design-system/vendor/**",
     "design-system/generated/**",
-    // The other original design package: its vendored files and its pages are unmodified copies, and what is generated
-    // from it is script output.
+    // The other original design package: its vendored files and its pages are unmodified copies.
     "design-system/floor-bath/vendor/**",
     "design-system/floor-bath/source/**",
-    "design-system/floor-bath/generated/**",
     // Collected supplier material for the digest (npm run digest), not site code: git-ignored raw downloads,
     // third-party scripts among them, and the collectors' schemas.
     "scraping/**",
