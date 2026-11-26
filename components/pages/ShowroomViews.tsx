@@ -40,7 +40,8 @@ export function ShowroomsView({ showrooms, assist }: { readonly showrooms: reado
       {showrooms.length === 0 ? null : (
         <section className="shell showroom-grid showroom-grid-equal fb-showroom-grid" aria-label={common("showrooms")}>
           {/* The cards' h2, in the words Contact titles its showrooms with; hidden, since the h1 says what the page
-              holds. Without it the cards' h3 would follow the h1, and a screen reader would announce a missing section. */}
+              holds. Without it the cards' h3 would follow the h1, and a screen reader would announce a missing
+              section. */}
           <h2 className="ad-sr">{contact("details")}</h2>
           {showrooms.map((room, index) => (
             <ShowroomEntry key={room.id} room={room} index={index} enquiryHref={`${showroomHref(room.id, locale)}#enquiry`} />
@@ -100,7 +101,8 @@ export function ShowroomPageView({ room, other, showrooms }: ShowroomPageViewPro
         <div className="ad-cols">
           <div className="ad-span-5">
             {/* The card's h2, in the words Contact titles its showrooms with; hidden, since the h1 names the showroom
-                already. Without it the card's h3 would follow the h1, and a screen reader would announce a missing section. */}
+                already. Without it the card's h3 would follow the h1, and a screen reader would announce a missing
+                section. */}
             <h2 className="ad-sr">{contact("details")}</h2>
             {card(room, "#enquiry")}
           </div>

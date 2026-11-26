@@ -59,8 +59,8 @@ export function showroomHref(id: string, locale: Locale): string {
 }
 
 /**
- * A collection's page: /collections/<slug>. An old address of a collection, like every old address of the site, is
- * redirected to its page by content/site/redirects.json, before any route.
+ * A collection's page: /collections/<slug>. An old address of a collection, like every old address listed in
+ * content/site/redirects.json, is redirected to its page before any route.
  */
 export function collectionPageHref(slug: string, locale: Locale): string {
   return at(`/collections/${slug}`, locale);

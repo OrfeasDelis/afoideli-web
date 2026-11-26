@@ -1,6 +1,6 @@
 // What /collections/<slug> serves: every collection record the content layer serves at this stage, each through the one
-// collection template, with no list of slugs to keep; any other slug is Not found. Old addresses, the demo's
-// collections' among them, are redirected by content/site/redirects.json before any route. Every page is in the
+// collection template, with no list of slugs to keep; any other slug is Not found. Old addresses, those of the demo's
+// collections among them, are redirected by content/site/redirects.json before any route. Every page is in the
 // language it is asked for, its records read in that language.
 import { similarCollections } from "@/components/templates/collection/shared/model";
 import { getCollection, listSlugs, type CollectionView } from "@/lib/content";
