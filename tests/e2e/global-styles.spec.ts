@@ -8,9 +8,11 @@ import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import { expect, test } from "@playwright/test";
 import type { Page } from "@playwright/test";
-import { FONT_VARIABLE } from "../../scripts/build-tokens.ts";
 import { openHydrated, ROUTE_ANNOUNCER } from "./hydration.ts";
 import { previewRouteBuilt } from "./preview-build.ts";
+
+/** The custom property next/font sets on <html> for the Manrope face: `variable` in app/fonts.ts. */
+const FONT_VARIABLE = "--font-manrope";
 
 /** Prints the overlay markup. It runs as a separate Node process: jsdom cannot load in a Playwright worker (see there). */
 const OVERLAY_FIXTURE = fileURLToPath(new URL("../fixtures/overlay-fixture.ts", import.meta.url));

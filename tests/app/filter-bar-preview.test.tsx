@@ -7,10 +7,11 @@
 // states its limitation next to it). The preview's own copy stays as written on both pages (SITE_PLAN.md 4.7). No
 // colour or font literal appears here: npm run verify scans this file too.
 import { readFileSync } from "node:fs";
+import { join } from "node:path";
 import { JSDOM } from "jsdom";
 import { describe, expect, it } from "vitest";
 import { FilterBarPreview } from "@/components/ds-preview/pages/FilterBarPreview";
-import { TOKENS_PATH } from "../../scripts/build-tokens.ts";
+import { VENDOR_DIR } from "../../scripts/ds-sync.ts";
 import { expectComponentParity, LANGS, renderPreview, renderReact } from "../parity/component-parity.ts";
 
 interface SpacingToken {
@@ -20,7 +21,7 @@ interface SpacingToken {
 
 /** The spacing scale (space-1 … space-32) by value, «40px» → var(--space-10); the named spaces share their values. */
 const SPACING_SCALE: ReadonlyMap<string, string> = new Map(
-  (JSON.parse(readFileSync(TOKENS_PATH, "utf8")) as { spacing: { tokens: SpacingToken[] } }).spacing.tokens
+  (JSON.parse(readFileSync(join(VENDOR_DIR, "tokens.json"), "utf8")) as { spacing: { tokens: SpacingToken[] } }).spacing.tokens
     .filter(({ name }) => /^space-\d+$/.test(name))
     .map(({ name, value }) => [value, `var(--${name})`]),
 );

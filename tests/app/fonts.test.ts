@@ -10,7 +10,6 @@ import { describe, expect, it, vi } from "vitest";
 import LocaleLayout from "../../app/[locale]/layout.tsx";
 import { manrope } from "../../app/fonts.ts";
 import { routing } from "../../i18n/routing.ts";
-import { ROOT, TOKENS_PATH } from "../../scripts/build-tokens.ts";
 import { VENDOR_DIR } from "../../scripts/ds-sync.ts";
 
 type LocalFontOptions = Parameters<typeof localFont>[0];
@@ -41,6 +40,8 @@ vi.mock("next-intl/server", () => ({ setRequestLocale: vi.fn() }));
 // The layout reads the error page's contact through the content layer (round 17, wave 8, BR-14), which is server-only.
 vi.mock("server-only", () => ({}));
 
+const ROOT = join(import.meta.dirname, "..", "..");
+const TOKENS_PATH = join(VENDOR_DIR, "tokens.json");
 const APP_DIR = join(ROOT, "app");
 const tokenFonts = (JSON.parse(readFileSync(TOKENS_PATH, "utf8")) as { type: { fonts: TokenFontFile[] } }).type.fonts;
 

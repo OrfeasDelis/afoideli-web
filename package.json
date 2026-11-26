@@ -27,7 +27,6 @@
     "content:check": "node scripts/content-check.ts",
     "ds:sync": "node scripts/ds-sync.ts",
     "ds:verify": "node scripts/ds-verify.ts",
-    "tokens:build": "node scripts/build-tokens.ts",
     "floor-bath:build": "node scripts/build-floor-bath.ts",
     "digest": "node scripts/digest-collected.ts",
     "demo-assets:build": "node scripts/build-demo-assets.ts",
