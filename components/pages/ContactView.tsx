@@ -22,8 +22,6 @@ import { prototypeEnquiryFormProps } from "./enquiry-consent";
 import { liveEnquiry } from "./enquiry-live";
 import { showroomHref } from "./nav";
 import { homeTrail } from "./trails";
-// Contact's own rules (A-27) and the form's (styles/floor-bath/enquiry.css), after the site's stylesheets.
-import "@/styles/floor-bath/enquiry.css";
 
 /**
  * What the address Contact was opened at presets (SITE_PLAN.md 1.3; contactPath): the request type, the showroom (a

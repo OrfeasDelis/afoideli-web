@@ -1,0 +1,74 @@
+/* The site's stylesheet: every sheet of styles/ in cascade order, imported once by app/[locale]/layout.tsx. Where two
+   rules of equal specificity disagree, the later one wins, so the order of the groups below is part of the design. */
+
+/* The custom properties, first: every other sheet reads them. */
+@import "./tokens.css";
+
+/* The page root, the reset, the type classes and the layout primitives: under everything they style. */
+@import "./base.css";
+
+/* The components of components/ui, in the component library's own order, before the chrome and the pages that hold them. */
+@import "./components/eyebrow.css";
+@import "./components/button.css";
+@import "./components/saved-count.css";
+@import "./components/site-header.css";
+@import "./components/drawer.css";
+@import "./components/mobile-nav.css";
+@import "./components/search.css";
+@import "./components/page-nav.css";
+@import "./components/category-tabs.css";
+@import "./components/filter-bar.css";
+@import "./components/media.css";
+@import "./components/collection-card.css";
+@import "./components/model-card.css";
+@import "./components/facts.css";
+@import "./components/swatch-strip.css";
+@import "./components/save-button.css";
+@import "./components/swatch.css";
+@import "./components/range-explorer.css";
+@import "./components/spec-table.css";
+@import "./components/format-matrix.css";
+@import "./components/downloads.css";
+@import "./components/gallery.css";
+@import "./components/info-panel.css";
+@import "./components/set-scope.css";
+@import "./components/feedback.css";
+@import "./components/back-link.css";
+@import "./components/editorial-split.css";
+@import "./components/shown.css";
+@import "./components/composition-module.css";
+@import "./components/enquiry-form.css";
+@import "./components/showroom-card.css";
+@import "./components/assist.css";
+@import "./components/footer.css";
+@import "./components/shortlist.css";
+@import "./components/toast.css";
+@import "./components/logo.css";
+@import "./components/section-head.css";
+
+/* The chrome of components/shell: the header, its search, the menu, the breadcrumb, the footer and the marks. */
+@import "./shell/header.css";
+@import "./shell/search.css";
+@import "./shell/menu.css";
+@import "./shell/breadcrumb.css";
+@import "./shell/footer.css";
+@import "./shell/marks.css";
+
+/* The page templates, last: a page's rule for a component in its place wins over the component's own. */
+@import "./pages/section-heading.css";
+@import "./pages/home.css";
+@import "./pages/page-hero.css";
+@import "./pages/brands.css";
+@import "./pages/showrooms.css";
+@import "./pages/contact.css";
+@import "./pages/configurator.css";
+@import "./pages/detail.css";
+@import "./pages/collection.css";
+@import "./pages/collection-tile.css";
+@import "./pages/collection-tile-opener.css";
+@import "./pages/collection-tile-range.css";
+@import "./pages/collection-fittings.css";
+@import "./pages/collection-fittings-products.css";
+@import "./pages/product.css";
+@import "./pages/enquiry.css";
+@import "./pages/privacy.css";

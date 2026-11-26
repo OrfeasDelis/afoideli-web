@@ -9,7 +9,6 @@ import { SiteMain } from "@/components/site/Rhythm";
 import { useSiteLocale } from "@/components/site/i18n";
 import type { PrivacyPageView } from "@/lib/content";
 import { homeTrail } from "./trails";
-import "@/styles/floor-bath/enquiry.css";
 
 export function PrivacyView({ page }: { readonly page: PrivacyPageView }): ReactElement {
   const common = useTranslations("site.common");

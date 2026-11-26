@@ -6,6 +6,9 @@ import type { ReactElement } from "react";
 import { findPreview, PREVIEWS, type PreviewPageProps } from "@/components/ds-preview";
 import { routing } from "@/i18n/routing";
 import { isPreviewEnabled } from "@/lib/preview";
+// The gallery's own scaffolding (its frames, state labels and demo rows), after the site's styles/index.css, which the
+// locale layout loads for every page: the gallery shows the components as the site draws them.
+import "@/styles/preview.css";
 
 // The preview route (SITE_PLAN.md 4.2 and 4.3), for development and review only: /ds-preview/<name> renders a page of
 // components/ds-preview, one of the system's 24 component previews (step 1.10) or the overlays fixture (step 1.9);

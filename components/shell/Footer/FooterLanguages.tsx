@@ -5,7 +5,7 @@
 // items in that row): no new visual design. The addresses come from lib/content/routes.ts (languageHrefs), which reads the
 // path with or without its language prefix: the browser's address (/contact, /en/contact) and the one the proxy rewrites
 // the Greek pages to on the server (/el/contact) give the same two links, so the server's HTML and the browser's agree.
-// Home leads to Home in the other language, never elsewhere. next/navigation's hook, as SiteFrame's reader uses it: it is
+// Home leads to Home in the other language, never elsewhere. next/navigation's hook, as FrameNav uses it: it is
 // null only outside the app router (a test without its context), and the switch then names Home.
 import { usePathname } from "next/navigation";
 import type { ReactElement } from "react";

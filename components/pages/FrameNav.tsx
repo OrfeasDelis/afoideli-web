@@ -1,6 +1,6 @@
 "use client";
 // The prototype's navigation: the Floor + Bath header and its menu panel, which share one piece of state (whether the menu is
-// open). The header is the transparent one over the opener photograph on Home (round 12's choice, kept: SiteFrame's Home
+// open). The header is the transparent one over the opener photograph on Home (round 12's choice, kept: home-path.ts's Home
 // detection) and the sticky one on every other page. A route change closes the menu. The data comes from Shell, which builds
 // it from the site's content and navigation lists; nothing here is the design's demo data.
 import { usePathname } from "next/navigation";
@@ -9,7 +9,7 @@ import { Header } from "@/components/shell/Header";
 import { MenuPanel } from "@/components/shell/MenuPanel";
 import type { SearchAddresses } from "@/components/shell/SearchPicks";
 import type { MenuData } from "@/components/site/types";
-import { isHomePath } from "./SiteFrame";
+import { isHomePath } from "./home-path";
 
 export interface FrameNavProps {
   readonly homeHref: string;

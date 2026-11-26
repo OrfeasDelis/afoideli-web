@@ -11,8 +11,6 @@ import { SectionHead } from "@/components/ui/SectionHead";
 import { useSiteLocale } from "@/components/site/i18n";
 import { prototypeEnquiryFormProps } from "./enquiry-consent";
 import { liveEnquiry } from "./enquiry-live";
-// The band's own rules (A-06, A-27): after the site's stylesheets, on selectors that outrank theirs.
-import "@/styles/floor-bath/enquiry.css";
 
 interface EnquirySectionProps {
   /** What the enquiry is about: the name attached to the form and used in its heading. Left out when there is no product. */

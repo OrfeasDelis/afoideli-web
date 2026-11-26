@@ -19,7 +19,6 @@ import { frameCatalogue } from "./frame-data";
 import { FrameNav } from "./FrameNav";
 import { categoryNavLinks, pageHref, productsPanelColumns, spaceHref } from "./nav";
 import { footerColumns, menuData, type ShellLabels } from "./shell-data";
-import { SiteFrame } from "./SiteFrame";
 import { spaceLabel, SPACES } from "./spaces";
 
 const LIST_ID = "list-drawer";
@@ -58,20 +57,17 @@ export async function Shell({ locale, children }: { readonly locale: Locale; rea
 
   return (
     <SaveMarkProvider mark="plus">
-      {/* SiteFrame renders div.site-frame, which scopes the prototype's own styles of the system's controls (styles/site.css); it draws no box. */}
-      <SiteFrame>
-        <a className="ad-skip" href="#main">
-          {header("skipLink")}
-        </a>
-        <FrameNav homeHref={pageHref("home", locale)} listId={LIST_ID} menu={menuData(labels, productsPanelColumns(locale, frame.shown), spaceLinks, rooms, locale)} search={{ index: frame.searchIndexHref, results: pageHref("search", locale) }} />
-        <EnquirySiteProvider value={enquirySite(site, showrooms.items, privacy)}>{children}</EnquirySiteProvider>
-        <Footer
-          columns={footerColumns(labels, categoryNavLinks(locale), rooms, site.company.web, locale, privacy)}
-          year={new Date().getFullYear()}
-          company={site.company.name}
-        />
-        <Shortlist id={LIST_ID} enquiryHref={pageHref("enquiry", locale)} />
-      </SiteFrame>
+      <a className="ad-skip" href="#main">
+        {header("skipLink")}
+      </a>
+      <FrameNav homeHref={pageHref("home", locale)} listId={LIST_ID} menu={menuData(labels, productsPanelColumns(locale, frame.shown), spaceLinks, rooms, locale)} search={{ index: frame.searchIndexHref, results: pageHref("search", locale) }} />
+      <EnquirySiteProvider value={enquirySite(site, showrooms.items, privacy)}>{children}</EnquirySiteProvider>
+      <Footer
+        columns={footerColumns(labels, categoryNavLinks(locale), rooms, site.company.web, locale, privacy)}
+        year={new Date().getFullYear()}
+        company={site.company.name}
+      />
+      <Shortlist id={LIST_ID} enquiryHref={pageHref("enquiry", locale)} />
     </SaveMarkProvider>
   );
 }
