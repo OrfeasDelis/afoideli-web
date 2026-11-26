@@ -1,8 +1,8 @@
 "use client";
 // The site's navigation: the header and its menu panel, which share one piece of state (whether the menu is open). The
 // header is the transparent one over the opener photograph on Home (isHomePath in home-path.ts), by the owner's
-// decision, and the sticky one on every other page. A route change closes the menu. The data comes from Shell, which
-// builds it from the site's content and navigation lists; nothing here is the design's demo data.
+// decision, and the sticky one on every other page. A route change closes the menu. The data comes from PageFrame,
+// which builds it from the site's content and navigation lists; nothing here is the design's demo data.
 import { usePathname } from "next/navigation";
 import { useState, type ReactElement } from "react";
 import { Header } from "@/components/shell/Header";

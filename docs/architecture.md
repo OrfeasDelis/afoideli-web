@@ -42,8 +42,9 @@ dynamic route's `generateStaticParams` only lists its known slugs, for tests; no
 
 - `app/[locale]/layout.tsx`: `<html lang>`, the Manrope font (`app/fonts.ts`), next-intl's provider, the toast, and
   the showrooms' phones for the error page.
-- `app/[locale]/(site)/layout.tsx`: the metadata and the frame, `components/pages/Shell.tsx`, which loads the menu's and
-  footer's data and renders `components/shell/` around the page. The gallery, `app/[locale]/ds-preview/`, has no frame.
+- `app/[locale]/(site)/layout.tsx`: the metadata and the frame, `components/pages/PageFrame.tsx`, which loads the
+  menu's and footer's data and renders `components/shell/` around the page. The gallery, `app/[locale]/ds-preview/`,
+  has no frame.
 - `(site)/[...rest]/page.tsx` catches every unknown address, so that `not-found.tsx` renders inside the frame; errors
   show in it (`(site)/error.tsx`), without it (`app/[locale]/error.tsx`) or alone (`app/global-error.tsx`).
 - `instrumentation.ts` runs `assertBuiltStage` (`lib/stage-guard.ts`) as the server starts, and the locale layout on
@@ -167,8 +168,8 @@ A route file reads its language (`pageLocale`), calls `setRequestLocale`, loads 
 gives the title, the canonical address and the language versions (`components/pages/page-titles.ts`).
 
 `components/pages/` holds what the routes render: page views (`*View.tsx`, `*Views.tsx`), loaders, listings, the frame
-(`Shell.tsx`, `FrameNav.tsx`), navigation (`nav.ts`, `trails.ts`, `shell-data.ts`), the enquiry and search wiring, the
-configurators, the server's translator (`messages.ts`) and the demo adapters. `components/templates/` holds the
+(`PageFrame.tsx`, `FrameNav.tsx`), navigation (`nav.ts`, `trails.ts`, `shell-data.ts`), the enquiry and search wiring,
+the configurators, the server's translator (`messages.ts`) and the demo adapters. `components/templates/` holds the
 templates: `collection/`, `product/`, `home/`, `brand/`, `detail/`, `PageHero.tsx`, `SectionHeading.tsx`. A template
 names no slug and no brand, so a new JSON record adds its page, its cards and its search entry with no code.
 
@@ -377,7 +378,6 @@ resolves, no colour or font family is written outside the token files, and every
   only by the gallery. The site's header, menu, footer and search are in `components/shell/`, which still takes
   `LanguageLinks` from `ui/Footer`; `components/pages/` takes the types `ProductsPanelGroup` from `ui/SiteHeader` and
   `SearchEntry` from `ui/Search`.
-- `components/pages/Shell.tsx`: the frame's data and providers, beside the `components/shell/` folder of its parts.
 - `components/templates/home/HomePage.tsx`: the one template that loads data itself (`getSite`, `listShowrooms`,
   `listBrandMarks`) and helpers from `components/pages/`; the other templates receive a view.
 - `components/pages/poetica-editorial.ts`: named after one collection, it holds the kitchen family's rules, and three

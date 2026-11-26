@@ -1,9 +1,9 @@
 // What the menu panel and the footer list, arranged from the site's own lists: the products panel's columns (nav.ts
 // productsPanelColumns), the library links, the two showrooms from the content records, the spaces and the category
-// list. Pure: Shell resolves the words and passes them in, so the arrangement is tested without a page. Nothing here is
-// the demo dataset, and no count is shown, because the site holds no real number for a category's rows. Every address
-// is in the page's language. Moodboard is to be built later, so neither the menu nor the footer links it, by the
-// owner's decision.
+// list. Pure: PageFrame resolves the words and passes them in, so the arrangement is tested without a page. Nothing
+// here is the demo dataset, and no count is shown, because the site holds no real number for a category's rows. Every
+// address is in the page's language. Moodboard is to be built later, so neither the menu nor the footer links it, by
+// the owner's decision.
 import type { ProductsPanelGroup } from "@/components/ui/SiteHeader";
 import type { FooterColumn, MenuData, NavLink } from "@/components/site/types";
 import type { Locale } from "@/lib/content/constants";

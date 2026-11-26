@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import { setRequestLocale } from "next-intl/server";
 import { pageLocale } from "@/components/pages/page-locale";
-import { Shell } from "@/components/pages/Shell";
+import { PageFrame } from "@/components/pages/PageFrame";
 import { descriptionMeta, siteTitle } from "@/components/pages/page-titles";
 import { getSite } from "@/lib/content";
 import { getEnv } from "@/lib/env";
@@ -40,5 +40,5 @@ export default async function SiteLayout({
 }) {
   const locale = pageLocale((await params).locale);
   setRequestLocale(locale);
-  return <Shell locale={locale}>{children}</Shell>;
+  return <PageFrame locale={locale}>{children}</PageFrame>;
 }

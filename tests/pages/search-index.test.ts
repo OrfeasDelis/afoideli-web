@@ -1,7 +1,7 @@
 // The header's search index (round 18): the demo dataset's entries that have a page, and every record the content layer
 // serves, so that a product, collection or brand an importer or the agent API writes can be found. Before, the index
 // was the demo dataset's alone, and none of the product records could be found by search.
-// Merged into round 17, whose index stands (components/pages/search-index.ts, composed in Shell.tsx): the demo's
+// Merged into round 17, whose index stands (components/pages/search-index.ts, composed in site-search.ts): the demo's
 // entries first, in the review stage only, then each record whose page none of them leads to, once. Round 18's own order
 // (by kind, a record standing for the demo entry of the same name) went with its index; a placeholder sentence is blanked
 // by the content layer at the production stage (A-01), and the review stage keeps the markers.
@@ -34,7 +34,7 @@ describe("mergeSearchIndex", () => {
 
 describe("the site's search index", () => {
   it("finds the product, collection and brand records beside the demo's entries", async () => {
-    // The header's index, as Shell.tsx composes it for a Greek page.
+    // The header's index, as site-search.ts composes it for a Greek page.
     const index = mergeSearchIndex(demoSearchEntries("el"), await getSearchIndex("el"));
     const hrefOf = (kind: SearchEntry["kind"], name: string): readonly string[] => index.filter((item) => item.kind === kind && item.name === name).map((item) => item.href);
 

@@ -1,7 +1,7 @@
 // What makes a form of the site the site's own, which sends: the Server Action, a token stamped with the time of
 // rendering (lib/mail/form-token.ts), whether this server has mail settings, and the page's language. Called while the
 // page renders on the server, once per request: pages are rendered per request, so every form gets a fresh token. And
-// what the frame gives every form on the page (EnquirySiteProvider, in components/pages/Shell.tsx): each showroom's
+// what the frame gives every form on the page (EnquirySiteProvider, in components/pages/PageFrame.tsx): each showroom's
 // phones and the company's email address from content, for a visitor whose request was not sent, and the consent line
 // from content, linking the Privacy page once that page has the owner's notice. Server code: it reads the environment
 // and signs with node:crypto, which no page's scripts can load.

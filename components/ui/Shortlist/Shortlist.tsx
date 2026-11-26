@@ -1,6 +1,6 @@
 "use client";
 // The saved-list drawer, after the original tpl.shortlistDrawer and bundle.js's renderShortlist and its remove click;
-// the site's frame draws it too (components/pages/Shell.tsx). A dialog with aria-modal (useDrawer, through
+// the site's frame draws it too (components/pages/PageFrame.tsx). A dialog with aria-modal (useDrawer, through
 // DrawerFrame): a header's saved-list button opens it by its id (useDrawerOpener, components/ui/Drawer); focus moves to
 // its close button, stays inside and returns to the opener; Escape, the scrim and the close button close it, and the
 // page behind is inert. Its title counts the saved items; its body lists them (SavedItems) from the page's saved list,

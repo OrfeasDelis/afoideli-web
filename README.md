@@ -111,7 +111,7 @@ Follow `/collections/kronos-kore`, a tile collection (`/en/collections/kronos-ko
    applies `content/site/redirects.json`, passes files through, makes a nonce and the page's Content-Security-Policy,
    and hands the request to next-intl, which serves an unprefixed address as the Greek page.
 2. `app/[locale]/layout.tsx` (the `<html>`, the font, next-intl's provider) and `app/[locale]/(site)/layout.tsx` (the
-   metadata; the frame, `components/pages/Shell.tsx`, with its parts from `components/shell/`) wrap the route,
+   metadata; the frame, `components/pages/PageFrame.tsx`, with its parts from `components/shell/`) wrap the route,
    `app/[locale]/(site)/collections/[collection]/page.tsx`.
 3. The route calls `loadCollectionPage(slug, locale)` in `components/pages/collection-pages.ts`, which calls
    `getCollection(locale, slug)` from `@/lib/content`: a `CollectionView`, every string in the page's language and every
@@ -132,7 +132,7 @@ Follow `/collections/kronos-kore`, a tile collection (`/en/collections/kronos-ko
 | A colour, a spacing step, a type size | `styles/tokens.css`, the one file with colour values and font families (`docs/styling.md`). | <!-- STYLING: confirm -->
 | One component's look | `styles/components/<component>.css`, one per component of `components/ui`, in kebab-case; the markup is in `components/ui/<Component>/`. | <!-- STYLING: confirm -->
 | A page's layout | Its template in `components/templates/` and its sheet in `styles/pages/`. | <!-- STYLING: confirm -->
-| The header, menu or footer | `components/shell/Header`, `MenuPanel` and `Footer`, styled in `styles/shell/`; what they list comes from `components/pages/Shell.tsx`, `shell-data.ts` and `nav.ts`. | <!-- STYLING: confirm -->
+| The header, menu or footer | `components/shell/Header`, `MenuPanel` and `Footer`, styled in `styles/shell/`; what they list comes from `components/pages/PageFrame.tsx`, `shell-data.ts` and `nav.ts`. | <!-- STYLING: confirm -->
 | Interface wording | `messages/el.json` and `messages/en.json`, with the same keys in the same order (a test fails otherwise). Never a visible string in a component. |
 | A product's or a collection's content | Its record, `content/products/<slug>.json` or `content/collections/<slug>.json`. Most records are written by the digest: edit the collection's sidecar, `scraping/<BRAND>/<COLLECTION>/data/site.json`, and run `npm run digest -- scraping/<BRAND>/<COLLECTION>` (`scraping/README.md`). Four collections are kept by hand. On the server, an agent drafts changes through the agent API and the owner publishes them. Then `npm run content:check`. |
 | Site-wide texts: the footer line, the help block, the consent line, the SEO texts | `content/site/settings.json` |

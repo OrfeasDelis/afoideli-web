@@ -23,7 +23,7 @@ import { spaceLabel, SPACES } from "./spaces";
 
 const LIST_ID = "list-drawer";
 
-export async function Shell({ locale, children }: { readonly locale: Locale; readonly children: ReactNode }): Promise<ReactElement> {
+export async function PageFrame({ locale, children }: { readonly locale: Locale; readonly children: ReactNode }): Promise<ReactElement> {
   const ds = await getTranslations({ locale, namespace: "ds" });
   const nav = await getTranslations({ locale, namespace: "site.nav" });
   const shell = await getTranslations({ locale, namespace: "site.shell" });

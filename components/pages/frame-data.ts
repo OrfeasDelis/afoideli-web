@@ -1,9 +1,9 @@
-// The frame's catalogue: what Shell.tsx asks of the catalogue for every page, which sub-categories hold something (the
-// menu panel and the footer leave out the others) and the search document's address, computed once per server process
-// and language rather than on every page, since every page is rendered for its request and the work grows with the
-// catalogue. Both depend on the content alone: it is read once per process and frozen, and the stage is fixed for the
-// process, so they change only with a new process, which is how a publish reaches the site (npm run serve). Nothing of
-// a visitor's request goes into them. A failed computation is not kept, so the next page tries again.
+// The frame's catalogue: what PageFrame.tsx asks of the catalogue for every page, which sub-categories hold something
+// (the menu panel and the footer leave out the others) and the search document's address, computed once per server
+// process and language rather than on every page, since every page is rendered for its request and the work grows with
+// the catalogue. Both depend on the content alone: it is read once per process and frozen, and the stage is fixed for
+// the process, so they change only with a new process, which is how a publish reaches the site (npm run serve). Nothing
+// of a visitor's request goes into them. A failed computation is not kept, so the next page tries again.
 import type { Locale } from "@/lib/content/constants";
 import { subShown } from "./catalogue-records";
 import type { SubShown } from "./nav";

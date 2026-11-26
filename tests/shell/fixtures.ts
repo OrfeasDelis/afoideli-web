@@ -1,5 +1,5 @@
 // Synthetic data for the Floor + Bath shell's tests (round 13, task 1): a small search index and a small menu, in Greek as the site
-// lists them. No file is read; the real lists are built by components/pages/Shell.tsx from the site's content.
+// lists them. No file is read; the real lists are built by components/pages/PageFrame.tsx from the site's content.
 import { vi } from "vitest";
 import type { SearchEntry } from "@/components/ui/Search/search-index";
 import type { MenuData } from "@/components/site/types";

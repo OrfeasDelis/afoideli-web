@@ -1,7 +1,7 @@
 // The view data the shell's components (components/shell) take. Every string is already in the page's language and
 // every href final: the components never see a stored record or build an address. The menu's products, library and
-// showrooms are the site's own (components/pages/Shell.tsx builds them through components/pages/shell-data.ts), never
-// the original layouts' demo data.
+// showrooms are the site's own (components/pages/PageFrame.tsx builds them through components/pages/shell-data.ts),
+// never the original layouts' demo data.
 
 /** A link as the shell lists it. `meta` is a small line under the label (the footer's showroom address). */
 export interface NavLink {
