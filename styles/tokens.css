@@ -1,0 +1,309 @@
+/* The site's custom properties, each defined once with the value the pages use. Two tiers, in this order: the palette
+   and the raw scales (colours, type, spacing, layout, sizes, borders, motion), then the roles that read them (what a
+   surface, a text, a border or a control is drawn in). A rule reads a role where one exists, and a scale value
+   otherwise. This is the only stylesheet of the site that holds a colour value or a font family (npm run verify,
+   check 3); every other sheet reads these properties. CSS cannot read a custom property inside a media or container
+   query, so the breakpoints below are written as numbers in the queries too, held to components/site/widths.ts by
+   tests/site/widths.test.ts. */
+
+:root {
+  /* ---------- Palette ---------- */
+
+  /* Paper, ink and their tones: the page's ground, the quiet bands and overlays, and text and rules. */
+  --paper: #eee9df;
+  --paper2: #f7f3eb;
+  --ink: #1d1c19;
+  /* Secondary text in small sizes. The design's own grey, #777168, measures 3.99:1 on --paper, below AA for small
+     text; this value measures 4.89:1. */
+  --muted: #6a635a;
+  /* The hairline: ink at 23%. */
+  --line: rgba(29,28,25,.23);
+  --img-placeholder: #c8c1b6;
+  /* The ground of a contained product picture, a swatch or an empty frame. */
+  --img-contain-bg: #e4ded4;
+  --surface-reference: #d8d1c5;
+  --surface-category-all: #ddd6ca;
+  --ink-panel-hover: #34322d;
+  --line-on-ink: rgba(255,255,255,.24);
+  --muted-on-ink: #aaa59b;
+  /* Secondary text: 5.3:1 on --paper and 4.8:1 on --img-contain-bg, where #6a635a would measure 4.3:1 and fail AA for
+     small text. */
+  --muted-on-reference: #625e57;
+
+  /* The clay of the request areas (a surface only, never text or a button): ink measures 12.9:1 on it, #6a635a 4.69:1
+     and #857d72 3.21:1 (tests/site/request-token.test.ts). */
+  --site-color-surface-request: #EFE3D6;
+
+  /* Home's photographs: the ground behind a photograph while it loads, paper as it is set on a photograph, and ink at an
+     alpha for the shades over the photographs and the hairlines between Home's sections. */
+  --site-fb-photo-ground: #2b2a27;
+  --site-fb-on-photo: #f5f0e6;
+  --site-fb-on-photo-strong: #fff;
+  --site-fb-on-photo-a85: rgba(245, 240, 230, 0.85);
+  --site-fb-on-photo-a78: rgba(245, 240, 230, 0.78);
+  --site-fb-on-photo-a75: rgba(245, 240, 230, 0.75);
+  --site-fb-on-photo-a60: rgba(245, 240, 230, 0.6);
+  --site-fb-on-photo-a50: rgba(245, 240, 230, 0.5);
+  --site-fb-on-photo-a42: rgba(245, 240, 230, 0.42);
+  --site-fb-on-photo-a28: rgba(245, 240, 230, 0.28);
+  --site-fb-ink-a78: rgba(29, 28, 25, 0.78);
+  --site-fb-ink-a66: rgba(29, 28, 25, 0.66);
+  --site-fb-ink-a55: rgba(29, 28, 25, 0.55);
+  --site-fb-ink-a42: rgba(29, 28, 25, 0.42);
+  --site-fb-ink-a40: rgba(29, 28, 25, 0.4);
+  --site-fb-ink-a16: rgba(29, 28, 25, 0.16);
+  --site-fb-ink-a10: rgba(29, 28, 25, 0.1);
+  --site-fb-ink-a04: rgba(29, 28, 25, 0.04);
+  /* The faint ground under a hovered row, field, choice or search result. */
+  --site-fb-ink-a035: rgb(29 28 25 / 3.5%);
+  /* The scrim behind the drawers: ink at 48%; the fainter one behind the menu panel, 18%. */
+  --site-fb-scrim: rgba(29, 28, 25, 0.48);
+  --site-fb-ink-a18: rgba(29,28,25,.18);
+  --site-fb-muted: #6a635a;
+  /* The sticky header: paper at 94%, over a blur of the page under it. */
+  --site-fb-paper-a94: rgba(238,233,223,.94);
+  /* On the ink footer: the bottom row's rule (white at 25%), a photo note's rule (20%) and its text. */
+  --site-fb-white-a25: rgba(255,255,255,.25);
+  --site-fb-white-a20: rgba(255,255,255,.2);
+  --site-fb-note-on-ink: #8f8a82;
+
+  /* The stones and feedback hues of the component library: disabled text and control borders, the inverse footer's
+     secondary text, the empty frame's dots, and the notices. */
+  --base-paper: #ffffff;
+  --base-stone-50: #f7f5f2;
+  --base-stone-100: #efece7;
+  --base-stone-200: #e3ded6;
+  --base-stone-300: #cfc8bd;
+  --base-stone-400: #a39b90;
+  --base-stone-500: #857d72;
+  --base-stone-600: #6a635a;
+  --base-stone-700: #4e4842;
+  --base-red-700: #a3301e;
+  --base-red-50: #fbefec;
+  --base-teal-700: #235c78;
+  --base-teal-50: #edf4f5;
+
+  /* ---------- Type ---------- */
+
+  /* Manrope, self-hosted: next/font sets --font-manrope on <html>, which this reads first. */
+  --font-sans: var(--font-manrope, Manrope), "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+  --weight-light: 300;
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  /* Running text: 15px at 1.55. */
+  --text-base: 15px;
+  --leading-body: 1.55;
+  /* The kicker: the small uppercase label over a heading. */
+  --kicker-size: 10px;
+  --kicker-tracking: .17em;
+  /* Labels and text buttons. */
+  --label-size: 11px;
+  --label-tracking: .12em;
+  /* The display steps, each between a floor and a ceiling: page, display, section, card and lead. */
+  --t-page: clamp(62px,8.4vw,132px);
+  --t-display: clamp(52px,6.4vw,110px);
+  --t-section: clamp(39px,4.6vw,70px);
+  --t-card: clamp(21px,2vw,31px);
+  --t-lead: clamp(15px,1.1vw,18px);
+  --display-weight: 500;
+  --display-tracking: -.035em;
+  --display-leading: .86;
+
+  /* ---------- Spacing ---------- */
+
+  /* The component library's steps. */
+  --space-0: 0px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+  --space-32: 128px;
+  --space-section: 96px;
+  --space-section-sm: 64px;
+  --space-card-row: 40px;
+  --space-card-text: 12px;
+  /* The page's rhythm, growing with the window: between sections, under a hero, between blocks, between rows. */
+  --s-section: clamp(68px,8vw,124px);
+  --s-hero: clamp(58px,7.2vw,108px);
+  --s-block: clamp(30px,4vw,64px);
+  --s-row: clamp(17px,2vw,29px);
+  /* Gaps between columns, and the page's side margin (--g). */
+  --gap: clamp(18px,3vw,50px);
+  --gap-tight: clamp(10px,1.4vw,22px);
+  --g: clamp(18px,3vw,50px);
+
+  /* ---------- Layout ---------- */
+
+  /* The page's widest column, and the header's height (66px on phones). */
+  --max: 1560px;
+  --header-h: 74px;
+  --header-h-mobile: 66px;
+  --stepper-bar-h: 56px;
+  /* The breakpoints, for reference (components/site/widths.ts): the menu collapses to 1050px, phones are to 760px; the
+     component library's containers change at 600px and 1024px. */
+  --bp-nav-collapse: 1050px;
+  --bp-mobile: 760px;
+  --layout-bp-md: 600px;
+  --layout-bp-lg: 1024px;
+  --layout-gutter-lg: 24px;
+  --layout-gutter-sm: 16px;
+  --layout-columns-lg: 12;
+  --layout-columns-md: 8;
+  --layout-columns-sm: 4;
+  /* The longest line of running text. */
+  --layout-measure: 68ch;
+
+  /* ---------- Sizes ---------- */
+
+  /* The smallest target a pointer or a finger is given (WCAG 2.2, 2.5.8 and the site's 44px). */
+  --size-touch: 44px;
+  --size-control: 44px;
+  --size-control-lg: 52px;
+  --size-icon: 20px;
+  --size-icon-sm: 16px;
+  --size-swatch-sm: 20px;
+  --size-swatch: 48px;
+  --size-swatch-lg: 64px;
+  --size-logo-header: 168px;
+  --size-logo-header-sm: 136px;
+  --size-logo-min: 128px;
+  /* The lead rule before an eyebrow. */
+  --size-rule-lead: 32px;
+
+  /* ---------- Borders, corners and shadows ---------- */
+
+  --border-hairline: 1px;
+  --border-control: 1px;
+  --border-strong: 2px;
+  --border-rule: 2px;
+  /* Square geometry: no rounded corners on controls either. */
+  --radius-none: 0px;
+  --radius-xs: 0px;
+  --shadow-none: none;
+  /* The one shadow, for what floats over the page. */
+  --shadow-overlay: 0 12px 32px rgba(35, 31, 32, 0.14);
+
+  /* ---------- Frames ---------- */
+
+  --aspect-collection-card: 4 / 5;
+  --aspect-model-card: 1 / 1;
+  --aspect-gallery: 4 / 5;
+  --aspect-editorial: 3 / 2;
+  --aspect-wide: 21 / 9;
+  --aspect-swatch: 1 / 1;
+
+  /* ---------- Motion ---------- */
+
+  /* Hover and focus colour, popovers and accordions, drawers. */
+  --duration-fast: 120ms;
+  --duration-base: 200ms;
+  --duration-slow: 320ms;
+  --easing-standard: cubic-bezier(0.2, 0, 0, 1);
+  --easing-exit: cubic-bezier(0.4, 0, 1, 1);
+  /* The slow zoom of a photograph under the pointer. */
+  --hover-scale: 1.025;
+  --hover-scale-duration: .8s;
+  --ease-image: cubic-bezier(.2,.65,.2,1);
+
+  /* ---------- Layers ---------- */
+
+  --z-header: 100;
+  --z-popover: 200;
+  --z-drawer: 300;
+  --z-toast: 400;
+
+  /* ---------- Marks ---------- */
+
+  /* The site's one mark for "leads elsewhere": every navigating link's mark reads it, so it is changed here for the
+     whole site. «+» stays the mark of what opens in place. */
+  --fb-go-mark: "↗";
+
+  /* ---------- Roles ---------- */
+
+  /* Surfaces: the page is paper; quiet bands and overlays paper2; isolated products, swatch grounds and neutral notices
+     the contained-picture stone; the footer and the inverse panels ink. */
+  --color-surface-page: var(--paper);
+  --color-surface-subtle: var(--paper2);
+  --color-surface-sunken: var(--img-contain-bg);
+  --color-surface-inverse: var(--ink);
+  --color-surface-overlay: var(--paper2);
+  --surface-page: var(--paper);
+  --surface-editorial: var(--paper2);
+  --surface-dark: var(--ink);
+
+  /* Text: what a visitor must read is ink; brand labels, meta and captions are the secondary grey; disabled text is
+     only the label of a disabled control. */
+  --color-text-primary: var(--ink);
+  --color-text-secondary: var(--muted-on-reference);
+  --color-text-disabled: var(--base-stone-500);
+  --color-text-inverse: var(--paper);
+  --color-text-inverse-secondary: var(--base-stone-300);
+  --color-text-link: var(--ink);
+  --text-body: var(--ink);
+  --text-muted: var(--muted);
+  --text-on-dark: var(--paper);
+
+  /* Borders: hairlines for dividers, the stone for a control's boundary, ink for selection and the strong rules. */
+  --color-border-subtle: var(--line);
+  --color-border-control: var(--base-stone-500);
+  --color-border-strong: var(--ink);
+
+  /* Actions, selection and focus. */
+  --color-action-primary: var(--ink);
+  --color-action-primary-hover: var(--ink-panel-hover);
+  --color-on-action-primary: var(--paper);
+  --color-selected: var(--ink);
+  --color-on-selected: var(--paper);
+  --color-focus-ring: var(--ink);
+  --color-focus-ring-inverse: var(--paper);
+
+  /* Feedback: errors, confirmations and neutral notices, each drawn with an icon and words. */
+  --color-feedback-error: var(--base-red-700);
+  --color-feedback-error-subtle: var(--base-red-50);
+  --color-feedback-success: var(--base-teal-700);
+  --color-feedback-success-subtle: var(--base-teal-50);
+  --color-feedback-notice-subtle: var(--base-stone-100);
+  --color-scrim: var(--site-fb-scrim);
+  --color-placeholder-dot: var(--base-stone-300);
+
+  /* What the components read. */
+  --button-primary-bg: var(--color-action-primary);
+  --button-primary-bg-hover: var(--color-action-primary-hover);
+  --button-secondary-border: var(--color-border-strong);
+  --input-border: var(--color-border-control);
+  --input-border-hover: var(--color-border-strong);
+  --input-border-invalid: var(--color-feedback-error);
+  --card-media-bg: var(--color-surface-sunken);
+  --chip-selected-bg: var(--color-selected);
+  --header-bg: var(--paper);
+  --footer-bg: var(--ink);
+
+  /* The type steps under their roles. */
+  --display-hero: var(--t-display);
+  --display-page: var(--t-page);
+  --display-section: var(--t-section);
+  --display-card: var(--t-card);
+
+  /* The page's width, margins and header heights, as the component library reads them. */
+  --layout-max-width: var(--max);
+  --layout-margin-lg: var(--g);
+  --layout-margin-md: var(--g);
+  --layout-margin-sm: var(--g);
+  --layout-header-height: var(--header-h);
+  --layout-header-height-sm: var(--header-h-mobile);
+  --section-pad: var(--s-section);
+
+  /* The component library's own ink names, read as the palette's. */
+  --base-ink: var(--ink);
+  --base-ink-hover: var(--ink-panel-hover);
+  --base-scrim: var(--site-fb-scrim);
+}
