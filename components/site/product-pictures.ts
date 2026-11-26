@@ -1,13 +1,13 @@
-// What a product's view hands the gallery and the finish group (SITE_PLAN.md 3.6, item 13 and M-13). The view's gallery
-// may hold a photograph the record declares without a file (null); the system's gallery takes only images, so such a
-// photograph has no frame, and the positions that finishes name are moved up to match. A finish whose own photograph
-// has no file shows none. Pure, so each rule is proved without a page.
+// What a product's view hands the gallery and the finish group. The view's gallery may hold a photograph the record
+// declares without a file (null); the gallery (components/ui/Gallery) takes only images, so such a photograph has no
+// frame, and the positions that finishes name are moved up to match. A finish whose own photograph has no file shows
+// none. Pure, so each rule is proved without a page.
 import type { GalleryImage } from "@/components/ui/Gallery/types";
 import type { SwatchOption } from "@/components/ui/Swatch";
 import type { ImageView, OptionView } from "@/lib/content";
 import type { FinishChoice } from "./finish-link";
 
-/** A swatch chip's image size in pixels: next/image needs one, and the system's CSS sizes the chip (SITE_PLAN.md 4.1, Images). */
+/** A swatch chip's image size in pixels: next/image needs one, and the stylesheet sizes the chip. */
 export const SWATCH_PIXELS = 96;
 
 export interface ProductPictures {

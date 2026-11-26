@@ -1,5 +1,5 @@
-// The page's language and its words, as the prototype's views and their pure models take them (round 17: the site is
-// Greek and English). A component reads the language with useSiteLocale and its words with next-intl's useTranslations
+// The page's language and its words, as the site's views and their pure models take them (the site is in Greek and
+// English). A component reads the language with useSiteLocale and its words with next-intl's useTranslations
 // (getTranslations on an async server page); a pure model, which cannot call a hook, is given the translator as a
 // parameter (Translate), so the same rule gives the same page in both languages. No word is written here.
 import { useLocale } from "next-intl";

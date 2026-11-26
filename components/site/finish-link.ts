@@ -1,4 +1,4 @@
-// The rules that link a product's finishes to its photographs (SITE_PLAN.md 3.6, item 13). A finish names its
+// The rules that link a product's finishes to its photographs. A finish names its
 // photograph by its position in the product's gallery. Choosing a finish shows that photograph, or says that there is
 // none and leaves the stage as it is; choosing a photograph selects the finish that shows it, keeping the current
 // finish when it shows that photograph too. Pure and free of React, so each rule is proved without a page.
@@ -48,10 +48,10 @@ export function finishShowing(finishes: readonly FinishChoice[], position: numbe
 }
 
 /**
- * The first finish and its photograph; a first finish with none leaves the stage on the gallery's first image. Round 17,
- * wave 5: where a finish's photograph is a sample of the material (`product`, bathroom furniture), the stage opens on the
- * gallery's first image, the product's own, and no finish is chosen yet, so that the choice never names a finish the
- * photograph does not show (RAFFAELLO's first photograph is a grey stone top; its first finish a white marble).
+ * The first finish and its photograph; a first finish with none leaves the stage on the gallery's first image. Where a
+ * finish's photograph is a sample of the material (`product`, bathroom furniture), the stage opens on the gallery's
+ * first image, the product's own, and no finish is chosen yet, so that the choice never names a finish the photograph
+ * does not show (RAFFAELLO's first photograph is a grey stone top; its first finish a white marble).
  */
 export function initialLink(finishes: readonly FinishChoice[], opens: "finish" | "product" = "finish"): FinishLink {
   if (opens === "product") return { finish: null, image: 0, notice: null };

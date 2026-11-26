@@ -1,5 +1,5 @@
 "use client";
-// What the site-wide error page offers a visitor (round 17, wave 8, BR-14): the showrooms' phones and the company's email,
+// What the site-wide error page offers a visitor: the showrooms' phones and the company's email,
 // which the locale layout reads for every page (lib/content, getErrorContact) and gives here, above the error boundary of the
 // site's frame, so that the page shown when the frame itself fails (app/[locale]/error.tsx) can still offer them. Null when
 // no record can give them.

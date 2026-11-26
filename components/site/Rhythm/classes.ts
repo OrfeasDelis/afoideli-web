@@ -1,6 +1,7 @@
-// The site- classes that a page or a site piece puts on the system's own helpers (styles/site.css), named once, so that
-// no page spells them out: the section head's and page index's spacing (SITE_PLAN.md M-11), and the size-touch raise of
-// the helpers bundle.css draws below the system's own size-touch rule (3.9: the page index's and contact list's links).
+// The site- classes that a page or a site piece puts on the component library's helpers, named once, so that no page
+// spells them out: the section head's and page index's spacing, and the size-touch raise of the two helpers whose
+// links the original stylesheet draws below size-touch, the smallest target the accessibility rules allow (the page
+// index's and contact list's links).
 
 /** On the section head's stack (SectionHead's className): gap space-3, margin-bottom space-8. */
 export const SECTION_HEAD_CLASS = "site-sechead";

@@ -1,5 +1,5 @@
 "use client";
-// The one selection a product's gallery and finish group share (SITE_PLAN.md 3.6, item 13). It owns the chosen finish
+// The one selection a product's gallery and finish group share. It owns the chosen finish
 // and the photograph on the stage, and gives them to the two components that sit apart on the product sheet: SheetStage
 // and SheetOptions (components/templates/product). The rules are finish-link.ts's; this holds the state and hands out the
 // two ways to change it.
@@ -19,7 +19,7 @@ const FinishLinkContext = createContext<FinishLinkValue | null>(null);
 export interface FinishLinkProviderProps {
   /** The product's finishes, as its view gives them. */
   readonly finishes: readonly FinishChoice[];
-  /** Round 17, wave 5: the stage opens on the first finish's photograph, or on the product's own first one (initialLink). */
+  /** The stage opens on the first finish's photograph, or on the product's own first one (initialLink). */
   readonly opens?: "finish" | "product";
   readonly children: ReactNode;
 }
