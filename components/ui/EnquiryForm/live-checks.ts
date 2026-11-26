@@ -1,5 +1,5 @@
 "use client";
-// The site's form's checks in the browser (step 8): the rules of lib/mail/rules.ts, the same the server applies again
+// The site's form's checks in the browser: the rules of lib/mail/rules.ts, the same the server applies again
 // to what is sent, each problem with a message that says how to fix it, in the page's language. A field's element id,
 // which the error summary links to and focus moves to.
 import { useLocale, useTranslations } from "next-intl";

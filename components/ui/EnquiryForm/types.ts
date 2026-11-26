@@ -1,12 +1,11 @@
-// The enquiry form's view data (step 1.9; SITE_PLAN.md 2.2, 3.3 and 3.9): the request types, what the form is about,
-// the showrooms to choose from, the consent line, and the prefill an enquiry action sends. Every string arrives in the
-// page's language.
+// The enquiry form's view data: the request types, what the form is about, the showrooms to choose from, the consent
+// line, and the prefill an enquiry action sends. Every string arrives in the page's language.
 import type { LinkView } from "@/components/ui/types";
 import type { Locale } from "@/lib/content/constants";
 import type { EnquiryAction } from "@/lib/mail/result";
 import type { ItemKind } from "@/lib/mail/rules";
 
-/** The system's four request types (SITE_PLAN.md 2.2, EnquiryType), in the order the form offers them. */
+/** The original form's four request types, in the order the form offers them. */
 export const ENQUIRY_TYPES = ["info", "samples", "project", "showroom"] as const;
 export type EnquiryType = (typeof ENQUIRY_TYPES)[number];
 
@@ -18,7 +17,7 @@ export const ENQUIRY_TYPE_MESSAGES: Readonly<Record<EnquiryType, { readonly titl
   showroom: { title: "typeShowroom", description: "typeShowroomDesc" },
 };
 
-/** Whether a value read in the browser, such as an address's ?type=, is a request type; others are ignored (3.9). */
+/** Whether a value read in the browser, such as an address's ?type=, is a request type; others are ignored. */
 export function isEnquiryType(value: string): value is EnquiryType {
   return ENQUIRY_TYPES.some((type) => type === value);
 }
@@ -34,8 +33,8 @@ export interface EnquiryContextItem {
   readonly label: string;
   /**
    * What the item is, as the site's form sends it (lib/mail/rules.ts): the page's own record (the page's items), a choice
-   * made on the page (what an enquiry action attaches), or a saved-list item; or the category the request is about (D-07),
-   * which the form sends as its id (CarriedFields). The system's form has no such notion.
+   * made on the page (what an enquiry action attaches), or a saved-list item; or the category the request is about,
+   * which the form sends as its id (CarriedFields). The demonstration form has no such notion.
    */
   readonly kind?: ItemKind | "category";
   /** The item's page on this site, which the email links. */
@@ -54,7 +53,7 @@ export interface EnquiryShowroom {
 export type ConsentPart = string | LinkView;
 
 /**
- * What an enquiry action sets in the page's form (SITE_PLAN.md 3.9): the request type it stands for, what it attaches
+ * What an enquiry action sets in the page's form: the request type it stands for, what it attaches
  * and the showroom it names. A type or showroom the form does not offer is ignored; an item already attached stays once.
  */
 export interface EnquiryPrefill {
@@ -62,15 +61,15 @@ export interface EnquiryPrefill {
   readonly context?: readonly EnquiryContextItem[];
   readonly showroom?: string;
   /**
-   * Moves focus to the form's title, as an enquiry action does once it has led to the form. A prefill the page makes on
-   * its own, such as the Contact page attaching the saved list (step 8), leaves focus where it is.
+   * Moves focus to the form's title, as an enquiry action does once it has led to the form. A prefill without it leaves
+   * focus where it is.
    */
   readonly focus?: boolean;
 }
 
 /**
- * The site's form, which sends (step 8, D-04): without it, the form is the system's demonstration, which never sends and
- * says so (the design system's previews keep it).
+ * The site's form, which sends: without it, the form is the demonstration, which never sends and says so (the
+ * component gallery shows it).
  */
 export interface EnquiryLive {
   /** The Server Action that sends the request (components/pages/enquiry-action.ts). */
@@ -81,17 +80,18 @@ export interface EnquiryLive {
   readonly sending: boolean;
   /** The page's language, sent with the request so that the email names it. */
   readonly lang: Locale;
-  /** Attaches the saved list's items, each a removable chip (Contact, R-27). */
+  /** Attaches the saved list's items, each a removable chip (on Contact). */
   readonly attachSaved?: boolean;
   /**
    * The category the request is about, when Contact was opened from Home's entry for a category that holds nothing yet
-   * (D-07, /contact?type=info&category=<id>): its id and its label in the page's language, from the taxonomy. It shows as
+   * (/contact?type=info&category=<id>): its id and its label in the page's language, from the taxonomy. It shows as
    * a removable chip, and the form sends its id; the server writes the category's label in the email.
    */
   readonly category?: { readonly id: string; readonly label: string };
   /**
-   * The compact band of a record's page (A-06): what the request is about and the four request types first, none
-   * chosen; the fields show once a type is chosen, or the page's own type when one of its enquiry links is followed.
+   * The compact band of a record's page, which keeps the band short: what the request is about and the four request
+   * types first, none chosen; the fields show once a type is chosen, or the page's own type when one of its enquiry
+   * links is followed.
    */
   readonly compact?: boolean;
 }

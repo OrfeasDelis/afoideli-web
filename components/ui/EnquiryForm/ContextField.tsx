@@ -1,7 +1,7 @@
-// The enquiry form's «Σχετικά με» (tpl.enquiryForm; EnquiryForm README: chips from the page or the saved list,
-// removable): each attached product as a context chip whose button removes it and names it, «Αφαίρεση <product>».
-// With nothing attached the list holds the template's hint, «Δεν έχουν επισυναφθεί προϊόντα. Περιγράψτε τι χρειάζεστε
-// παρακάτω.»; once the visitor has removed the last product, the short one bindForms writes, «Δεν έχουν επισυναφθεί
+// The enquiry form's «Σχετικά με», after the original template (tpl.enquiryForm): each attached product, from the page
+// or the saved list, as a context chip whose button removes it and names it, «Αφαίρεση <product>». With nothing
+// attached the list holds the template's hint, «Δεν έχουν επισυναφθεί προϊόντα. Περιγράψτε τι χρειάζεστε παρακάτω.»;
+// once the visitor has removed the last product, the short one the original bindForms writes, «Δεν έχουν επισυναφθεί
 // προϊόντα.». The site's form may add a note under the chips: that some of the saved list's items were not attached.
 import { useTranslations } from "next-intl";
 import type { ReactElement, RefObject } from "react";
@@ -15,7 +15,7 @@ export interface ContextFieldProps {
   /** The list, where focus moves on from a removed product. */
   readonly listRef: RefObject<HTMLUListElement | null>;
   readonly onRemove: (id: string, index: number) => void;
-  /** A line under the chips; the system's form has none. */
+  /** A line under the chips; the demonstration form has none. */
   readonly note?: string;
   /** A class beside the field's own, for the site's compact band, which sets the label beside the chips. */
   readonly className?: string;

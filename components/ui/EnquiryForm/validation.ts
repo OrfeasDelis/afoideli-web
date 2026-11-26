@@ -1,8 +1,8 @@
-// The enquiry form's checks in the browser, exactly as bundle.js's bindForms makes them (EnquiryForm README,
-// Validation; 30-accessibility.md, Forms). The required fields are the unmarked ones: the name, the email address and
-// the consent box. A text field must hold more than spaces; the email address must have the form name@example.com; the
-// box must be ticked. Each problem's message says how to fix it (messages, tpl.enquiryForm). The Server Action's own
-// check of what is sent is step 8's.
+// The demonstration form's checks in the browser, exactly as the original bundle.js's bindForms makes them. The
+// required fields are the unmarked ones: the name, the email address and the consent box. A text field must hold more
+// than spaces; the email address must have the form name@example.com; the box must be ticked. Each problem's message
+// says how to fix it (messages, tpl.enquiryForm). The site's form checks with the server's rules instead
+// (live-checks.ts).
 
 /** The required fields, in the order the form shows them and the error summary lists them. */
 export const REQUIRED_FIELDS = ["name", "email", "consent"] as const;
@@ -18,7 +18,7 @@ export interface RequiredValues {
   readonly consent: boolean;
 }
 
-/** bundle.js's test of an email address: something, @, something, a dot, something; no spaces. */
+/** The original bundle.js's test of an email address: something, @, something, a dot, something; no spaces. */
 const EMAIL_ADDRESS = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 /** A required field's problem with what it holds, or null when it is fine. */

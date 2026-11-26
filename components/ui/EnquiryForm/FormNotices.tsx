@@ -1,9 +1,9 @@
-// The enquiry form's two notices (tpl.enquiryForm; Feedback README): the error summary at the top and the demo result at
-// the bottom, the Feedback port's ErrorSummary and Notice with the state the form gives them: hidden until needed,
-// focusable from script (tabindex -1), and the result a status region. The summary links each problem to its field; the
-// form moves focus to the field and keeps the page's address. The result says plainly that nothing was sent,
-// «Δοκιμαστική λειτουργία: το αίτημα ΔΕΝ στάλθηκε.», and what would have been: the request type and the attached
-// products. It becomes focusable once it has been shown, as bindForms leaves it.
+// The enquiry form's two notices, after the original template (tpl.enquiryForm): the error summary at the top and the
+// demonstration's result at the bottom, Feedback's ErrorSummary and Notice with the state the form gives them: hidden
+// until needed, focusable from script (tabindex -1), and the result a status region. The summary links each problem to
+// its field; the form moves focus to the field and keeps the page's address. The result says plainly that nothing was
+// sent, «Δοκιμαστική λειτουργία: το αίτημα ΔΕΝ στάλθηκε.», and what would have been: the request type and the attached
+// products. It becomes focusable once it has been shown, as the original bindForms leaves it.
 import { useTranslations } from "next-intl";
 import type { MouseEvent, ReactElement, RefObject } from "react";
 import { ErrorSummary, Notice } from "@/components/ui/Feedback";

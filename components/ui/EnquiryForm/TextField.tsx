@@ -1,9 +1,9 @@
-// The enquiry form's text fields (tpl.enquiryForm's field(); 30-accessibility.md, Forms): a visible label, «(προαιρετικό)»
-// after an optional one's, a hint under the label when the field has one, the input or the message's textarea, then
-// the field's error line, hidden until a check finds a problem. Name, email and phone carry autocomplete values. A
-// required field carries aria-invalid while it shows an error and names its hint and error in aria-describedby
-// (form-state.ts, describedBy). The error line is the Feedback port's FieldError with the state the form gives it:
-// hidden, and empty until its first message. The site's form (step 8) gives every field its longest length (maxlength,
+// The enquiry form's text fields, after the original template's field() (tpl.enquiryForm): a visible label,
+// «(προαιρετικό)» after an optional one's, a hint under the label when the field has one, the input or the message's
+// textarea, then the field's error line, hidden until a check finds a problem. Name, email and phone carry
+// autocomplete values. A required field carries aria-invalid while it shows an error and names its hint and error in
+// aria-describedby (form-state.ts, describedBy). The error line is Feedback's FieldError with the state the form gives
+// it: hidden, and empty until its first message. The site's form gives every field its longest length (maxlength,
 // lib/mail/rules.ts), what was entered before a submit made without scripts, and a check to the optional fields too.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
@@ -39,9 +39,9 @@ export interface TextFieldProps {
   readonly autoComplete?: "name" | "email" | "tel";
   /** The field's first text. */
   readonly defaultValue?: string;
-  /** The longest the field may be; the system's form sets none. */
+  /** The longest the field may be; the demonstration form sets none. */
   readonly maxLength?: number;
-  /** The field's check: a required field's in the system's form, every field's in the site's. */
+  /** The field's check: a required field's in the demonstration form, every field's in the site's. */
   readonly check?: FieldCheck;
 }
 

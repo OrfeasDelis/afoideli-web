@@ -1,5 +1,6 @@
-// The system's arrow link (Button README and preview; bundle.css .ad-arrowlink): navigation that is not the view's
-// action, its underlined label followed by the arrow, at least 44px tall. A link through next/link to a final address.
+// Arrow link: navigation that is not the view's action, its underlined label followed by the arrow, at least 44px tall,
+// as the original Button README and preview draw it (design-system/vendor/components/Button). A link through next/link
+// to a final address.
 import Link from "next/link";
 import type { ReactElement } from "react";
 import { Icon } from "@/components/ui/Icon";

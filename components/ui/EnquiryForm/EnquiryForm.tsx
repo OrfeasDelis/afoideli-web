@@ -1,17 +1,14 @@
 "use client";
-// The system's enquiry form, tpl.enquiryForm in bundle.js with bindForms's behaviour (step 1.9; EnquiryForm README;
-// 30-accessibility.md; SITE_PLAN.md 3.3, 3.9): the contextual enquiry. In order: the error summary, hidden until a
-// failed submit; the title, which an enquiry action moves focus to; the request type as four choice cards; «Σχετικά με»
-// with the attached products as removable chips; the showroom and who is asking; name, email, phone, project area and
-// message; the consent box; the submit row; the demo result, hidden until a valid submit has waited. The form never
-// sends: it says so beside its button and, after a valid submit, says what would have been sent. The Server Action is
-// step 8's. The props give the first state; an enquiry action changes it later through prefillEnquiry (prefill.ts).
-// The page's band carries #enquiry, so the form's markup stays the system's, with one change to the <form> element: it
-// posts. The system's form names no method, so a submit made before the page's scripts run, or without them, would send
-// the visitor's name, email and phone as a query, into the address bar, the history and the server's access log; posted,
-// they go in the request body and the page answers as it does a visit (the hardening of 2026-11-19).
-// Given `live`, the form is the site's, which sends (LiveEnquiryForm, step 8); without it, the demonstration, which the
-// design system's previews keep.
+// The enquiry form, after the original template (tpl.enquiryForm in design-system/vendor/components/bundle.js) and its
+// bindForms behaviour. In order: the error summary, hidden until a failed submit; the title, which an enquiry action
+// moves focus to; the request type as four choice cards; «Σχετικά με» with the attached products as removable chips;
+// the showroom and who is asking; name, email, phone, project area and message; the consent box; the submit row.
+// Given `live`, it is the site's form, which sends (LiveEnquiryForm); without it, the demonstration form that the
+// component gallery shows, which never sends: it says so beside its button and, after a valid submit, says what would
+// have been sent. The props give the first state; an enquiry action changes it later through prefillEnquiry.
+// The page's band carries #enquiry. The <form> posts, where the original names no method: a submit made before the
+// page's scripts run, or without them, would otherwise put the visitor's name, email and phone in the query, and so in
+// the address bar, the history and the server's access log.
 import { useTranslations } from "next-intl";
 import { useId, useRef, type ReactElement } from "react";
 import { ConsentField } from "./ConsentField";
@@ -28,9 +25,9 @@ import { partId, useEnquiryForm } from "./useEnquiryForm";
 export interface EnquiryFormProps {
   /** The form's heading; «Αίτημα» / "Enquiry" when none is given. */
   readonly title?: string;
-  /** The request type chosen first; information when none is given, as the system's form. */
+  /** The request type chosen first; information when none is given, as in the original form. */
   readonly type?: EnquiryType;
-  /** What the page attaches (SITE_PLAN.md 3.3): each a removable chip, once. */
+  /** What the page attaches: each a removable chip, once. */
   readonly context?: readonly EnquiryContextItem[];
   /** The showroom chosen first, by id; «Όποιο εξυπηρετεί» when none is given or the form does not offer it. */
   readonly showroom?: string;
@@ -40,7 +37,7 @@ export interface EnquiryFormProps {
   readonly message?: string;
   /** The consent line, from content: words, and the privacy page's link once one exists. */
   readonly consent: readonly [ConsentPart, ...ConsentPart[]];
-  /** The site's form, which sends; the system's demonstration when not given. */
+  /** The site's form, which sends; the demonstration form when not given. */
   readonly live?: EnquiryLive;
 }
 
@@ -48,7 +45,7 @@ export function EnquiryForm(props: EnquiryFormProps): ReactElement {
   return props.live === undefined ? <DemoEnquiryForm {...props} /> : <LiveEnquiryForm {...props} live={props.live} />;
 }
 
-/** The system's form, which never sends and says so. */
+/** The demonstration form, which never sends and says so. */
 function DemoEnquiryForm(props: EnquiryFormProps): ReactElement {
   const { title, showrooms, message, consent } = props;
   const t = useTranslations("tpl.enquiryForm");

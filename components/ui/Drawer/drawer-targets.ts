@@ -1,13 +1,11 @@
 "use client";
-// How the header's buttons open drawers that the page renders elsewhere (step 1.9). The system pairs them by id: the
-// header's search, saved-list and menu buttons name a drawer's id (tpl.header's searchId, listId and drawerId, written
-// as data-ad-open-drawer), and a document click listener opens the drawer with that id (bundle.js bindGlobal). Here each
-// drawer component registers under its id while it is mounted (useDrawerTarget, with the 1.8 useDrawer it holds), and
-// an opener naming that id opens it with the clicked button as its opener, so focus returns there on close
-// (useDrawerOpener). The opener also reads whether the drawer is open, for the menu button's aria-expanded, which
-// bundle.js's openDrawer and closeDrawer set. Drawers register after the page loads, so the server and hydration render
-// every opener as if its drawer were closed; until then a click does nothing, as before bundle.js has run. One drawer
-// per id on a page, as one element per id.
+// How a header's buttons open drawers that the page renders elsewhere, paired by id as in the original templates (the
+// header's searchId, listId and drawerId). Each drawer component registers under its id while it is mounted
+// (useDrawerTarget, with the useDrawer it holds), and an opener naming that id opens it with the clicked button as its
+// opener, so focus returns there on close (useDrawerOpener). The opener also reads whether the drawer is open, for the
+// menu button's aria-expanded. Drawers register after the page loads, so the server and hydration render every opener
+// as if its drawer were closed, and until then a click does nothing. One drawer per id on a page, as one element per
+// id.
 import { useEffect, useEffectEvent, useSyncExternalStore, type MouseEvent } from "react";
 import type { Drawer } from "@/components/ui/behaviour";
 

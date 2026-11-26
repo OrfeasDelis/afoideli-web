@@ -1,8 +1,9 @@
-// The enquiry form's two selects, side by side (tpl.enquiryForm; EnquiryForm README, Anatomy): the showroom, from the
+// The enquiry form's two selects, side by side, after the original template (tpl.enquiryForm): the showroom, from the
 // showroom records then «Όποιο εξυπηρετεί», and who is asking. The showroom select is the form's to change, since an
-// enquiry action may choose a showroom; the role select keeps the template's options, whose value is their words. The
-// site's form (step 8) gives each role its id as its value, which the server checks against the list, and keeps the role
-// a visitor chose on a page rendered after a submit made without scripts; each select names its error line.
+// enquiry action may choose a showroom. In the demonstration form the role select keeps the template's options, whose
+// value is their words; the site's form gives each role its id as its value, which the server checks against the
+// list, and keeps the role a visitor chose on a page rendered after a submit made without scripts; there each select
+// names its error line.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { Icon } from "@/components/ui/Icon";
@@ -37,7 +38,7 @@ export interface SelectFieldsProps {
   /** The chosen showroom's id, or ANY_SHOWROOM. */
   readonly showroom: string;
   readonly onShowroomChange: (showroom: string) => void;
-  /** The site's form; the system's when not given. */
+  /** The site's form; the demonstration form when not given. */
   readonly live?: LiveSelects;
 }
 

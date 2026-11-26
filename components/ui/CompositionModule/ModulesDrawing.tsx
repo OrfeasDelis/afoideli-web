@@ -1,13 +1,16 @@
-// The system's schematic front view of a composition, tpl.modulesSvg in bundle.js (bundle.css .ad-modules): each unit
-// drawn to scale from the manufacturer's widths and height, its label and fitting above it, its width dimensioned in
-// millimetres under it, the height beside the first unit, and the fitting a unit is drawn with. Only what the source
-// dimensions is drawn (CompositionModule README). The drawing names itself in words for assistive technology:
-// «Σύνθεση: …; ύψος … mm». The coordinates come from modules-geometry.ts.
+// The schematic front view of a composition, after the original template (tpl.modulesSvg in
+// design-system/vendor/components/bundle.js): each unit drawn to scale from the manufacturer's widths and height, its
+// label and fitting above it, its width dimensioned in millimetres under it, the height beside the first unit, and the
+// fitting a unit is drawn with. Only what the source dimensions is drawn. The drawing names itself in words for
+// assistive technology: «Σύνθεση: …; ύψος … mm». The coordinates come from modules-geometry.ts.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { modulesGeometry, type CompositionUnit, type UnitShapes } from "./modules-geometry";
 
-/** The part of a programme the drawing reads, under the system's names (components/index.d.ts, Programme). */
+/**
+ * The part of a programme the drawing reads, under the original package's names
+ * (design-system/vendor/components/index.d.ts, Programme).
+ */
 export interface ModulesDrawingProps {
   /** The units of the photographed composition, left to right; at least one. */
   readonly composition: readonly CompositionUnit[];

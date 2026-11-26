@@ -1,8 +1,8 @@
-// The enquiry form's request types (tpl.enquiryForm; EnquiryForm README, Anatomy): four choice cards in a fieldset
+// The enquiry form's request types, after the original template (tpl.enquiryForm): four choice cards in a fieldset
 // whose legend asks «Τι χρειάζεστε;». Each card is a native radio inside its label, so the four are one radio group:
-// Tab enters at the chosen one and arrow keys move and choose, as the browser gives every radio group. bundle.css
-// draws the chosen card from its checked radio (.ad-choice:has(input:checked)). The site's compact band (A-06) starts
-// with none chosen; the site's form gives the first radio an id, which its error summary links to.
+// Tab enters at the chosen one and arrow keys move and choose, as the browser gives every radio group. The stylesheet
+// draws the chosen card from its checked radio (.ad-choice:has(input:checked)). The compact band of a record's page
+// starts with none chosen; the site's form gives the first radio an id, which its error summary links to.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { ENQUIRY_TYPE_MESSAGES, ENQUIRY_TYPES, type EnquiryType } from "./types";
@@ -11,7 +11,7 @@ export interface RequestTypesProps {
   /** The chosen type, or null for none yet. */
   readonly chosen: EnquiryType | null;
   readonly onChoose: (type: EnquiryType) => void;
-  /** The first radio's id, for a link to the group; the system's form writes none. */
+  /** The first radio's id, for a link to the group; the demonstration form writes none. */
   readonly firstId?: string;
 }
 

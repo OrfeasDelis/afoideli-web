@@ -1,16 +1,14 @@
-// The system's drawer around a panel (bundle.css section 6, .ad-drawer; tpl.mobileNav, tpl.searchDrawer,
-// tpl.shortlistDrawer and tpl.filterSheet write it alike): the dialog with its label, the scrim behind the panel (a
-// «Κλείσιμο» button that Tab never reaches), the panel's head, which holds the logo or a title and the close button,
-// then the body the drawer gives, and its foot where it has one. Its state and its keys come from the 1.8 useDrawer the
-// drawer component holds: role="dialog" and aria-modal on .ad-drawer, `hidden` while closed, focus moved in, trapped
-// and returned, Escape, the scrim and the close button. The preview form (`inline`, .ad-drawer--inline) sits in the
-// page and is not modal. Every ported drawer renders through it: the mobile navigation, the search drawer, the saved
-// list and the filter sheet (.ad-drawer--bottom).
+// The frame every drawer of components/ui renders through (the mobile navigation, the search drawer, the saved list
+// and the filter sheet, .ad-drawer--bottom), as the original templates write it (tpl.mobileNav, tpl.searchDrawer,
+// tpl.shortlistDrawer and tpl.filterSheet alike): the dialog with its label, the scrim behind the panel (a «Κλείσιμο»
+// button that Tab never reaches), the panel's head with the logo or a title and the close button, then the body the
+// drawer gives, and its foot where it has one. Its state and keys come from the useDrawer the drawer component holds.
+// The preview form (`inline`, .ad-drawer--inline) sits in the page and is not modal.
 //
-// One addition: a link followed inside the drawer closes it. The system's pages load anew on every link, which closes
-// any drawer; the site's layout keeps its drawers across client-side navigation, so the mobile navigation, the search
-// drawer and the saved list would otherwise stay open over the page they lead to. A click with a modifier key, which
-// opens the link elsewhere, leaves the drawer open, and so does the preview form.
+// A link followed inside the drawer closes it: the site's layout keeps its drawers across client-side navigation, so
+// the mobile navigation, the search drawer and the saved list would otherwise stay open over the page they lead to
+// (the original's pages load anew on every link, which closes any drawer). A click with a modifier key, which opens
+// the link elsewhere, leaves the drawer open, and so does the preview form.
 import { useTranslations } from "next-intl";
 import type { CSSProperties, MouseEvent, ReactElement, ReactNode, Ref } from "react";
 import type { Drawer } from "@/components/ui/behaviour";
@@ -29,7 +27,7 @@ export interface DrawerFrameProps {
   readonly drawer: Drawer;
   /** The preview form, in the page's flow and not modal. */
   readonly inline?: boolean;
-  /** The system's modifier of the drawer: ad-drawer--bottom, the filter sheet that rises from the bottom. */
+  /** A modifier of the drawer: ad-drawer--bottom, the filter sheet that rises from the bottom. */
   readonly className?: string;
   /** What the head shows before the close button: the logo, or the drawer's title. */
   readonly head: ReactNode;

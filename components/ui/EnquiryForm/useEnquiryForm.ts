@@ -1,10 +1,10 @@
 "use client";
-// The enquiry form's behaviour (step 1.9), as bundle.js's bindForms and its enquiry actions give it (EnquiryForm README;
-// 30-accessibility.md, the keyboard table and Forms). A submit never sends anything: it is a demonstration, and the
-// Server Action is step 8's. A failed submit shows the error summary, which takes focus; a valid one waits 700 ms, then
-// shows what would have been sent, which takes focus. An error clears as soon as its field is fixed and is checked
-// again when the field is left. An enquiry action's prefill (prefill.ts) changes the form and, when it asks, moves focus
-// to the title. Removing an attached product hands focus on, where the system's chip leaves the page with focus on it.
+// The demonstration form's behaviour, as the original bundle.js's bindForms and its enquiry actions give it. A submit
+// never sends anything (the site's form is LiveEnquiryForm). A failed submit shows the error summary, which takes
+// focus; a valid one waits 700 ms, then shows what would have been sent, which takes focus. An error clears as soon as
+// its field is fixed and is checked again when the field is left. An enquiry action's prefill (prefill.ts) changes the
+// form and, when it asks, moves focus to the title. Removing an attached product hands focus on to the chip that takes
+// its place, or the next control; in the original, focus is lost with the removed chip.
 import { useLocale, useTranslations } from "next-intl";
 import { useEffect, useEffectEvent, useReducer, type Dispatch, type FormEvent, type MouseEvent, type RefObject } from "react";
 import { buttonAt, useFocusAfterRender } from "@/components/ui/behaviour";
@@ -24,7 +24,7 @@ import { useEnquiryPrefill } from "./prefill";
 import type { EnquiryType } from "./types";
 import { problemOf, readRequired, REQUIRED_FIELDS, valueOf, type Problem, type RequiredField, type RequiredValues } from "./validation";
 
-/** How long the demonstration waits before it says what would have been sent (bundle.js, bindForms). */
+/** How long the demonstration waits before it says what would have been sent (the original bindForms's wait). */
 export const DEMO_SEND_DELAY_MS = 700;
 
 export type { FieldCheck } from "./field-check";
@@ -119,7 +119,7 @@ export function useEnquiryForm(init: EnquiryFormInit, formId: string, parts: Enq
 
   const submit = (event: FormEvent<HTMLFormElement>): void => {
     event.preventDefault();
-    // A submit while the demonstration waits is ignored, as the system's disabled button ignores it.
+    // A submit while the demonstration waits is ignored, as the original's disabled button ignores it.
     if (state.busy) return;
     const messages = messagesFor(readRequired(event.currentTarget), messageOf);
     if (REQUIRED_FIELDS.some((field) => messages[field] !== null)) {

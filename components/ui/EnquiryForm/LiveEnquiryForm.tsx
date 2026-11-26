@@ -1,6 +1,6 @@
 "use client";
-// The site's enquiry form (step 8, D-04; R-26): the system's form, which sends. Its markup is the system's with the
-// changes sending needs, each made here and nowhere else:
+// The site's enquiry form, which sends: the demonstration form's markup with the changes sending needs, each made here
+// and nowhere else:
 //   - the form's action is the Server Action (through useActionState), so a submit made before the page's scripts run, or
 //     without them, posts to it and the page answers at #enquiry with the result; it posts (React sets the method);
 //   - beside the fields go the page's language, the token that dates the form, the page's own address (page-path.ts),
@@ -11,9 +11,9 @@
 //   - the caption beside the button says that nothing is sent only where the site has no mail settings;
 //   - the demonstration's result is replaced by the answer's notice (ResultNotice), which tells the truth.
 // The consent line is the site's (EnquirySiteProvider) when content holds one, else the props'. The compact band of a
-// record's page (A-06) puts what the request is about before the request types, keeps its title for assistive technology
-// only (the band's heading stands beside it), and holds every field after the types in one group, which its stylesheet
-// shows once a type is chosen.
+// record's page, kept short there, puts what the request is about before the request types, keeps its title for
+// assistive technology only (the band's heading stands beside it), and holds every field after the types in one group,
+// which its stylesheet shows once a type is chosen.
 import { useTranslations } from "next-intl";
 import { useId, useRef, type ReactElement } from "react";
 import { ATTACHMENT_LIMITS, FIELD_LIMITS } from "@/lib/mail/rules";
@@ -39,7 +39,7 @@ export interface LiveEnquiryFormProps extends EnquiryFormProps {
   readonly live: EnquiryLive;
 }
 
-/** The form's props with the category the request is about (D-07) as its first chip. */
+/** The form's props with the category the request is about as its first chip. */
 function withCategory(props: LiveEnquiryFormProps): LiveEnquiryFormProps {
   const { category } = props.live;
   if (category === undefined) return props;
@@ -92,7 +92,7 @@ export function LiveEnquiryForm(given: LiveEnquiryFormProps): ReactElement {
       {compact ? context : types}
       {compact ? types : context}
       <CarriedFields lang={live.lang} token={form.token} page={page} items={state.context} trapId={id("website")} />
-      {/* The fields: in the compact band, shown once a request type is chosen (styles/floor-bath/enquiry.css). */}
+      {/* The fields: in the compact band, shown once a request type is chosen (by the band's stylesheet). */}
       <div className="site-enquiry__fields">
         <SelectFields
           roomId={id("room")}

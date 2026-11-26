@@ -1,6 +1,6 @@
-// A checked field's check, for its control: its state, and the handlers that check it again (bundle.js's bindForms: an
-// error clears as soon as the field is fixed, and is checked again when the field is left). The system's form checks
-// its three required fields with it; the site's form, every field a visitor fills in.
+// A checked field's check, for its control: its state, and the handlers that check it again (as the original
+// bundle.js's bindForms does: an error clears as soon as the field is fixed, and is checked again when the field is
+// left). The demonstration form checks its three required fields with it; the site's form checks every field.
 import type { ChangeEvent, FocusEvent } from "react";
 import type { FieldState } from "./form-state";
 

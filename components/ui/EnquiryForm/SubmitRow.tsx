@@ -1,9 +1,9 @@
-// The enquiry form's submit row (tpl.enquiryForm): the large primary button with the system's spinner, then the caption
-// that says the demonstration form sends nothing, «Δοκιμαστική φόρμα: δεν αποστέλλεται τίποτα.» (CLAUDE.md, content
-// rules). While the demonstration waits the button is busy («Αποστολή…», aria-busy shows the spinner) and marked
-// aria-disabled, which bundle.css draws as it draws a disabled button, where bindForms sets disabled: state stays in
-// aria-* (SITE_PLAN.md 4.4, step 1.9) and focus stays on the button. The site's form (step 8) writes its own caption:
-// that nothing is sent where the site has no mail settings, and none where it sends.
+// The enquiry form's submit row (tpl.enquiryForm): the large primary button with its spinner, then the caption that
+// says the demonstration form sends nothing, «Δοκιμαστική φόρμα: δεν αποστέλλεται τίποτα.». While the form is busy the
+// button reads «Αποστολή…» (aria-busy shows the spinner) and is marked aria-disabled, which the stylesheet draws as a
+// disabled button, where the original bindForms sets disabled: focus stays on the button, which a disabled one would
+// lose. The site's form writes its own caption: that nothing is sent where the site has no mail settings, and none
+// where it sends.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { Button } from "@/components/ui/Button";

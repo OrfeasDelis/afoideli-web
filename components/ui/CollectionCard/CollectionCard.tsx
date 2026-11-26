@@ -1,9 +1,9 @@
-// The system's collection card, tpl.collectionCard in bundle.js (CollectionCard README; bundle.css section 11): one
-// collection in a listing. A 4:5 image covers its frame, with the save toggle over its corner. Below it come the
-// manufacturer, the collection's name, one specific line, two or three facts and the colour strip. The name is the
-// card's one link, and bundle.css stretches it over the card. Colours and sizes stay grouped in the card: never one card
-// per colour or size. The card is a server component; its save toggle is the client SaveToggle (step 1.9), which saves
-// the collection with its page and image and renders unsaved until the saved list is read after the page loads.
+// Collection card: one collection in a listing, after the original template (tpl.collectionCard in
+// design-system/vendor/components/bundle.js). A 4:5 image covers its frame, with the save toggle over its corner;
+// below come the manufacturer, the collection's name, one specific line, two or three facts and the colour strip. The
+// name is the card's one link, which the stylesheet stretches over the card. Colours and sizes stay grouped in the
+// card: never one card per colour or size. The card is a server component; its save toggle is the client SaveToggle,
+// which saves the collection with its page and image and renders unsaved until the saved list is read.
 import Link from "next/link";
 import type { ReactElement } from "react";
 import { Facts } from "@/components/ui/Facts";
@@ -14,7 +14,7 @@ import { SwatchStrip, type SwatchStripColour } from "@/components/ui/SwatchStrip
 import type { ImageView, PreviewState } from "@/components/ui/types";
 
 export interface CollectionCardProps {
-  /** The collection's id: the saved list's key (SITE_PLAN.md 1.3, Ids). */
+  /** The collection's id, its record's immutable id: the saved list's key. */
   readonly id: string;
   /** The manufacturer's name, as it writes it. */
   readonly brand: string;
@@ -33,7 +33,7 @@ export interface CollectionCardProps {
   /** Loads the image at once: the cards in the first view. */
   readonly eager?: boolean;
   readonly state?: PreviewState;
-  /** A prototype addition (round 15): next/image's `sizes` for a grid that is not three across; the three-across slot by default. */
+  /** The site's addition: next/image's `sizes` for a grid not three across; the three-across slot by default. */
   readonly sizes?: string;
 }
 

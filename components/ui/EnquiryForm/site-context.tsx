@@ -1,8 +1,8 @@
 "use client";
 // What the site gives every enquiry form on its pages, once, from the frame around them (components/pages/Shell.tsx):
 // the ways to reach the business when a request cannot be sent (each showroom's phones and the company's email address,
-// from content), and the consent line when content holds one. A form outside the site's frame (the design system's
-// previews) has none, and keeps what its props give it.
+// from content), and the consent line when content holds one. A form outside the site's frame (the component gallery)
+// has none, and keeps what its props give it.
 import { createContext, useContext, type ReactElement, type ReactNode } from "react";
 import type { LinkView } from "@/components/ui/types";
 import type { ConsentPart } from "./types";

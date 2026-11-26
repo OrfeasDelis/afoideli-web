@@ -1,10 +1,10 @@
-// The system's composition module, tpl.composition in bundle.js (CompositionModule README; bundle.css .ad-composition):
-// a programme sold as compositions, not as a grid of codes. The photograph (wide from 1024px, 4:5 below) with
-// «Στη φωτογραφία» under it; the programme's brand, name and summary; its key facts; what it can integrate (not what is
-// included); the schematic front view drawn from the manufacturer's dimensions, with its caption; the manufacturer's
-// drawing, never cropped; and the actions: «Συζητήστε το έργο σας», then save. Kitchen pages and the Programme type
-// are deferred (SITE_PLAN.md section 6), so no page renders it in this iteration. «Στη φωτογραφία» is the Shown port,
-// the key facts SpecTable's compact KeyFacts. The save button is server markup: the saved list wires it (step 1.9).
+// Composition module: a programme sold as compositions, not as a grid of codes, after the original template
+// (tpl.composition in design-system/vendor/components/bundle.js). The photograph (wide from 1024px, 4:5 below) with
+// «Στη φωτογραφία» (Shown) under it; the programme's brand, name and summary; its key facts (SpecTable's compact
+// KeyFacts); what it can integrate (not what is included); the schematic front view drawn from the manufacturer's
+// dimensions, with its caption; the manufacturer's drawing, never cropped; and the actions: «Συζητήστε το έργο σας»,
+// then save. Only the component gallery draws it, and its save button is markup that nothing wires: the site's kitchen
+// collections have their own layout (components/templates/collection/kitchen).
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
@@ -22,7 +22,10 @@ export interface CompositionDrawing {
   readonly caption: string;
 }
 
-/** A programme as a view gives it, under the system's names (components/index.d.ts, Programme), in one language. */
+/**
+ * A programme as a view gives it, under the original package's names (design-system/vendor/components/index.d.ts,
+ * Programme), in one language.
+ */
 export interface CompositionModuleProps extends ModulesDrawingProps {
   /** The programme's id; the module is named by its heading, whose id is `${id}-t`. */
   readonly id: string;
@@ -37,7 +40,7 @@ export interface CompositionModuleProps extends ModulesDrawingProps {
   /** What the photograph shows, by role («Στη φωτογραφία»), in its caption; none leaves the caption empty. */
   readonly shown?: readonly ShownItem[];
   readonly media: {
-    /** The photograph of the composition, with its chosen position; null shows the system's placeholder. */
+    /** The photograph of the composition, with its chosen position; null shows the placeholder. */
     readonly hero: ImageView;
     /** The manufacturer's drawing; left out when the programme has none. */
     readonly drawing?: CompositionDrawing;
@@ -45,11 +48,11 @@ export interface CompositionModuleProps extends ModulesDrawingProps {
   /** The caption under the front view: what it is drawn from and which totals are calculated (content). */
   readonly note: string;
   /**
-   * Where «Συζητήστε το έργο σας» leads: the enquiry form with the project request preset (SITE_PLAN.md 1.3, 3.9).
-   * Without it the action is the system's button, which does nothing until a behaviour wires it.
+   * Where «Συζητήστε το έργο σας» leads: the enquiry form with the project request preset. Without it the action is a
+   * plain button, which does nothing until a behaviour wires it.
    */
   readonly enquiryHref?: string;
-  /** The name's heading level: h2 as the system has it, h1 where the module is the page's own subject (a prototype option). */
+  /** The name's heading level: h2 as the original has it, h1 where the module is the page's own subject. */
   readonly headingLevel?: "h1" | "h2";
 }
 

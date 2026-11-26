@@ -1,8 +1,8 @@
-// The system's assist block, tpl.assist in bundle.js (bundle.css .ad-assist): the help under a listing, on the quiet
-// ground: a heading and one sentence, then the showroom-visit action and a showroom's phone. The heading and the
-// sentence are content (Site.assist, SITE_PLAN.md 2.6 and 3.3), because the system's own sentence states a claim no
-// source supports (messages/register.json, assistBody); the phone is a showroom record's. Only the action's label is
-// the interface's (ds.visit). The stack's gap is the template's own per-instance parameter, written as it writes it.
+// Assist: the help block under a listing, on the quiet ground: a heading and one sentence, then the showroom-visit
+// action and a showroom's phone, after the original template (tpl.assist in design-system/vendor/components/bundle.js).
+// The heading and the sentence are content (Site.assist), because the original sentence states a claim no source
+// supports (messages/register.json, assistBody); the phone is a showroom record's. Only the action's label is interface
+// text (ds.visit).
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { Button } from "@/components/ui/Button";

@@ -1,7 +1,8 @@
-// The arithmetic of the system's schematic front view (bundle.js, tpl.modulesSvg), unchanged, so that the drawing is
-// the system's to the last digit: a view 760 wide, the units scaled to share 660 of it from x = 64 and drawn to the
-// same scale from y = 104, every coordinate written as the template writes it: with one decimal where it rounds, in
-// full where it does not. The operations keep the template's order, since floating-point sums depend on it.
+// The arithmetic of the schematic front view, exactly as the original template computes it (tpl.modulesSvg in
+// design-system/vendor/components/bundle.js), so that the drawing matches it to the last digit: a view 760 wide, the
+// units scaled to share 660 of it from x = 64 and drawn to the same scale from y = 104, every coordinate written as the
+// template writes it: with one decimal where it rounds, in full where it does not. The operations keep the template's
+// order, since floating-point sums depend on it.
 
 /** One unit of a composition, as the manufacturer dimensions it, in the page's language. */
 export interface CompositionUnit {
@@ -12,8 +13,8 @@ export interface CompositionUnit {
   /** What the unit is fitted with («με ψησταριά»), or null. */
   readonly fit: string | null;
   /**
-   * The fitting drawn above the unit: a barbecue's lid or a sink's tap. The system draws them over the units its demo
-   * calls "central" and "corner-b"; a view names them, so that any composition can have them.
+   * The fitting drawn above the unit: a barbecue's lid or a sink's tap. The original draws them over the units its
+   * demo calls "central" and "corner-b"; a view names them, so that any composition can have them.
    */
   readonly mark?: "barbecue" | "sink";
 }

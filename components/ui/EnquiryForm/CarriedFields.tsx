@@ -1,6 +1,6 @@
 // What the site's form sends beside the visitor's fields (lib/mail/rules.ts, CARRIED): the page's language, the token
 // that dates the form, the page's own address (page-path.ts), each attached item as JSON (what it is, and a choice's or
-// a saved item's page on this site), the category the request is about as its id (D-07), and the honeypot. The
+// a saved item's page on this site), the category the request is about, as its id, and the honeypot. The
 // honeypot is a text field that people never see or reach (visually hidden, out of the tab order, hidden from assistive
 // technology, autocomplete off) and that a script filling in every field fills in; the server refuses a request that
 // has it filled. These are in the page's markup, so a submit made before the page's scripts run, or without them and
@@ -23,7 +23,8 @@ export interface CarriedFieldsProps {
 
 /**
  * An attached item as the form sends it: what it is, and a choice's or a saved item's address. Its words stay in the
- * page: the server writes each item's words from content (finding 2 of the security review). A category goes as its id.
+ * page: the server writes each item's words from content, so that a visitor cannot write parts of the email that the
+ * site presents as its own. A category goes as its id.
  */
 export function carriedItem(item: EnquiryContextItem): string {
   const kind = item.kind === undefined || item.kind === "category" ? "page" : item.kind;

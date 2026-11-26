@@ -1,9 +1,8 @@
-// The system's EditorialSplit, tpl.editorial in bundle.js (README; bundle.css .ad-editorial): an image and a short
-// text that explain a material, a detail or an application, ending in the products shown. From 1024px the image takes
-// seven of the twelve columns and the text four, bottom-aligned; the reverse form swaps the sides. The frame is 3:2
-// (aspect-editorial), or 4:5 for the product page's detail split (SITE_PLAN.md 3.8, deviation 8), and the photograph
-// covers it from its position. The text is the eyebrow with its lead rule, the h2, two to four sentences, the
-// «Στη φωτογραφία» list and an optional arrow link. On catalogue pages the split comes after the range, never before.
+// Editorial split: an image and a short text that explain a material, a detail or an application, ending in the
+// products shown, after the original template (tpl.editorial in design-system/vendor/components/bundle.js). From
+// 1024px the image takes seven of the twelve columns and the text four, bottom-aligned; the reverse form swaps the
+// sides. The frame is 3:2 (aspect-editorial) or 4:5, and the photograph covers it from its position. The text is the
+// eyebrow with its lead rule, the h2, two to four sentences, the «Στη φωτογραφία» list and an optional arrow link.
 import type { ReactElement } from "react";
 import { ArrowLink } from "@/components/ui/Button";
 import { Eyebrow } from "@/components/ui/Eyebrow";
@@ -12,7 +11,7 @@ import { Media, SIZES_HALF, type MediaRatio } from "@/components/ui/Media";
 import { Shown, type ShownItem } from "@/components/ui/Shown";
 import type { ImageView, LinkView } from "@/components/ui/types";
 
-/** 3:2, the system's editorial ratio, or 4:5 for the product page's detail split (SITE_PLAN.md 3.8, deviation 8). */
+/** 3:2, the editorial ratio, or 4:5, which the original template offers for a product page's detail split. */
 export type EditorialRatio = Extract<MediaRatio, "3x2" | "4x5">;
 
 export interface EditorialSplitProps {

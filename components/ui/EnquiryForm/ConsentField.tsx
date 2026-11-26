@@ -1,8 +1,7 @@
-// The enquiry form's consent box (tpl.enquiryForm; EnquiryForm README, Anatomy: consent*). The box sits inside its
-// label, followed by the consent line and the box's error line. The line is content, not interface: the client has
-// supplied no consent wording (SITE_PLAN.md 3.6 item 3; messages/register.json keeps the system's for confirmation), so
-// the page passes it, as words and, once a privacy page exists, the link to it (3.6 item 4). The box names its error
-// line in aria-describedby from the start, as the template writes it.
+// The enquiry form's consent box, after the original template (tpl.enquiryForm): the box sits inside its label,
+// followed by the consent line and the box's error line. The line is content, not interface, since it states how the
+// business uses a visitor's details: the page passes it, as words and, once a privacy page exists, the link to it. The
+// box names its error line in aria-describedby from the start, as the original template writes it.
 import { Fragment, type ReactElement } from "react";
 import { InlineLink } from "@/components/ui/Button";
 import { describedBy } from "./form-state";

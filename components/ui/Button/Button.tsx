@@ -1,9 +1,9 @@
-// The system's Button (design-system/vendor/components/Button: README and preview; bundle.css section 4): the .ad-btn
-// action in its weights and sizes, as a <button> or, given an href, a link through next/link (a plain link for a file to
-// download, which nothing may fetch before a click: round 17, wave 8, BR-08). The system has no
-// template for it: the markup follows the preview and the templates that write buttons (assist, downloads, showroom
-// card, enquiry form, swatch group, range explorer). One primary per view; labels start with a verb and arrive in the
-// page's language. A client component gives a <button> its behaviour through `behaviour` (step 1.9).
+// Button: the site's .ad-btn action in its weights and sizes, as a <button> or, given an href, a link through next/link
+// (a plain link for a file to download, which nothing may fetch before a click). The original design package has no
+// template for it, so the markup follows its Button preview (design-system/vendor/components/Button) and the templates
+// that write buttons (assist, downloads, showroom card, enquiry form, swatch group, range explorer); the parity tests
+// hold it to them. One primary per view; labels arrive in the page's language. A client component gives a <button>
+// its behaviour through `behaviour`.
 import Link from "next/link";
 import type { ReactElement, ReactNode } from "react";
 import { ariaFlag, cx } from "@/components/ui/html";
@@ -18,7 +18,7 @@ export interface ButtonBaseProps {
   readonly size?: "lg";
   /** The container's full width (.ad-btn--block). */
   readonly block?: boolean;
-  /** An icon before the label; the label is then wrapped in a <span>, as every system button with an icon writes it. */
+  /** An icon before the label; the label is then wrapped in a <span>, as the original buttons with an icon write it. */
   readonly icon?: IconName;
   /** The label. Without an icon it is written as given, so a caller may wrap it as a template does. */
   readonly children: ReactNode;
@@ -34,7 +34,7 @@ export interface ButtonAsButtonProps extends ButtonBaseProps {
   readonly type?: "button" | "submit";
   readonly disabled?: boolean;
   /**
-   * For an action that can be in progress: renders the system's spinner, shown while busy is true (aria-busy).
+   * For an action that can be in progress: renders the spinner, shown while busy is true (aria-busy).
    * Leave it out for an action that never waits.
    */
   readonly busy?: boolean;
@@ -44,7 +44,7 @@ export interface ButtonAsButtonProps extends ButtonBaseProps {
   readonly expanded?: boolean;
   /** Hidden while it has nothing to do, as the empty state hides «Καθαρισμός φίλτρων» with nothing ticked. */
   readonly hidden?: boolean;
-  /** What a client component's hook gives the button (step 1.9): spread last, so the hook's state wins. */
+  /** What a client component's hook gives the button: spread last, so the hook's state wins. */
   readonly behaviour?: ButtonBehaviour;
 }
 
@@ -71,8 +71,8 @@ export function Button(props: ButtonProps): ReactElement {
   const { variant, size, block = false, icon, children, srSuffix, className, state } = props;
   const classes = cx("ad-btn", variant && `ad-btn--${variant}`, size && `ad-btn--${size}`, block && "ad-btn--block", className, state);
   const label = <ButtonLabel icon={icon} srSuffix={srSuffix}>{children}</ButtonLabel>;
-  // A file to download is a plain link (round 17, wave 8, BR-08): Next.js prefetches a Link as soon as it scrolls into
-  // view, which for a document meant the whole file in the background, without a click. A page stays a Link.
+  // A file to download is a plain link: Next.js prefetches a Link as soon as it scrolls into view, which for a document
+  // would fetch the whole file in the background, without a click. A page stays a Link.
   if (props.href !== undefined && props.download) {
     return (
       <a className={classes} href={props.href} download>

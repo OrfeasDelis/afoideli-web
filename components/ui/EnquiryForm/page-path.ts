@@ -1,6 +1,6 @@
-// The page's own address as the site's form writes it in its markup (follow-up 1 of the security re-check): the server
-// renders it with the page, as a hidden field (CarriedFields), so a form sent without the page's scripts, from a browser
-// that sends no Referer, still names its page; with scripts the form sends the same field. The address is the path the
+// The page's own address as the site's form writes it in its markup: the server renders it with the page, as a hidden
+// field (CarriedFields), so a form sent without the page's scripts, from a browser that sends no Referer, still names
+// its page; with scripts the form sends the same field. The address is the path the
 // router renders the page at, in the page's language: next-intl rewrites a Greek page to /el/… on the server, and the
 // form writes the address visitors use (lib/content/routes.ts, switchLocalePath). Only an address of the site's own
 // grammar is written (lib/mail/rules.ts, isSitePath): the server looks it up in content, refuses one the site does not

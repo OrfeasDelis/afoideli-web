@@ -1,10 +1,10 @@
-// The site's form's answer (step 8, D-04), the system's Notice with the state the form gives it: hidden until an answer
-// comes, then a status region that takes focus. It tells the truth: «sent» only once the mail server has accepted the
-// request; otherwise that nothing was sent and why, in words a visitor can act on, with each showroom's phones and the
-// email address beside it (from content, through EnquirySiteProvider) wherever sending failed or was refused. An answer
-// that names fields is shown by the error summary instead. A page opened before the site was updated, whose action the
-// server no longer recognises, has a notice of its own: the title of a request not sent, then the owner's sentence alone
-// (round 17, wave 9, the owner's answer of 23 November: "A notice of its own, as worded").
+// The site's form's answer, a Notice with the state the form gives it: hidden until an answer comes, then a status
+// region that takes focus. It tells the truth: «sent» only once the mail server has accepted the request; otherwise
+// that nothing was sent and why, in words a visitor can act on, with each showroom's phones and the email address
+// beside it (from content, through EnquirySiteProvider) wherever sending failed or was refused. An answer that names
+// fields is shown by the error summary instead. A page opened before the site was updated, whose action the server no
+// longer recognises («changed», form-result.ts), has a notice of its own, worded by the owner: the title of a request
+// not sent, then his sentence alone.
 import { useTranslations } from "next-intl";
 import type { ReactElement, RefObject } from "react";
 import { Notice, type NoticeTone } from "@/components/ui/Feedback";

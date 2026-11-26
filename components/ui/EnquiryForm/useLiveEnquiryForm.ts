@@ -1,21 +1,21 @@
 "use client";
-// The site's enquiry form's behaviour (step 8, D-04): the system's form's behaviour (useEnquiryForm.ts), sending for real.
+// The site's enquiry form's behaviour: the demonstration form's (useEnquiryForm.ts), sending for real.
 //   - A submit is checked in the browser with the rules the server applies again (live-checks.ts); a failed check shows
-//     the error summary, which takes focus, as the system's does.
+//     the error summary, which takes focus, as the demonstration's does.
 //   - A valid one waits out what is left of the form's minimum time (lib/mail/rules.ts, MIN_FILL_MS), so that a quick
 //     visitor never meets that check, then calls the Server Action with the form's data, which holds the page's address
 //     as the server wrote it in the markup (page-path.ts). The submit button is busy meanwhile.
 //   - The action's answer is shown as a notice that takes focus; an answer that names fields marks them and fills the
 //     summary; a sent request empties the form, which starts again as the page gave it. A call that fails on the way
 //     (the visitor's connection, a server error) reads as not sent; a call the server does not recognise, from a page
-//     opened before the site was updated, has a notice of its own (form-result.ts; round 17, wave 9).
+//     opened before the site was updated, has a notice of its own (form-result.ts).
 //   - Without scripts the form posts to the same Server Action (React's useActionState, through #enquiry so that the page
 //     that answers opens at the form), and the page rendered with the answer starts from it (startingState).
 // An enquiry action's prefill attaches what it carries as a choice made on the page and moves focus to the title. On
-// Contact the form attaches the saved list (R-27) once the list is read from storage, and follows it while the page is
+// Contact the form attaches the saved list once the list is read from storage, and follows it while the page is
 // open; an item the visitor removes from the request stays in the list, and a request sent leaves the list as it is.
-// The compact band (A-06) starts with no request type chosen, and its fields show once one is (styles/floor-bath/
-// enquiry.css, from the checked radio, so that it works without scripts too). Choosing a type moves no focus (WCAG 3.2.2:
+// The compact band starts with no request type chosen, and its fields show once one is (the stylesheet reads the
+// checked radio, so that it works without scripts too). Choosing a type moves no focus (WCAG 3.2.2:
 // arrow keys move through the types, and a change of focus on each would be a change of context). Following one of the
 // page's own enquiry links (#enquiry: the head's «Ζητήστε πληροφορίες», a document's «Αίτημα») chooses the page's type,
 // so the band lands open, and moves focus to the chosen type; a page opened at #enquiry opens the band too.
@@ -54,7 +54,7 @@ import { partId } from "./useEnquiryForm";
 /** Every field the site's form checks, so that a server's answer can mark any of them. */
 export const LIVE_CHECKED: readonly EnquiryField[] = ["type", "showroom", "role", "name", "email", "phone", "area", "message", "consent"];
 
-/** The answer page without scripts opens at: the page's own form (SITE_PLAN.md 1.3, Enquiry links). */
+/** Where the answer page opens after a submit made without scripts: the page's own form. */
 export const LIVE_PERMALINK = "#enquiry";
 
 export interface LiveParts {

@@ -1,6 +1,6 @@
-// The system's inline link (Button README and preview; bundle.css .ad-link): a link inside running text, always
-// underlined. A link through next/link to a final address. A client component may add what a click does besides
-// following it (step 1.9: the error summary's links move focus to their field).
+// Inline link: a link inside running text, always underlined, as the original Button README and preview draw it. A
+// link through next/link to a final address. A client component may add what a click does besides following it (the
+// error summary's links move focus to their field).
 import Link from "next/link";
 import type { MouseEvent, ReactElement } from "react";
 
