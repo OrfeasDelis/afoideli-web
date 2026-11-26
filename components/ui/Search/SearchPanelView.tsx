@@ -1,11 +1,11 @@
-// The search panel's markup, tpl.searchPanel in bundle.js (Search README; bundle.css .ad-search): a visually hidden
-// label, the field with its search icon and its clear button, the results (SearchResults), and a visually hidden polite
-// status that announces the count (SearchStatus). The field is a combobox controlling the listbox: aria-expanded while
-// there are results, aria-activedescendant naming the active option. SearchPanel gives it its state and its handlers.
+// The search panel's markup, after the original template (tpl.searchPanel): a visually hidden label, the field with its
+// search icon and its clear button, the results (SearchResults), and a visually hidden polite status that announces the
+// count (SearchStatus). The field is a combobox controlling the listbox: aria-expanded while there are results,
+// aria-activedescendant naming the active option. SearchPanel gives it its state and its handlers.
 //
-// The field has no placeholder: the system's names demo products and a supplier, and stays out of messages until the
-// client confirms it (DECISIONS.md 1.6). Without one, bundle.css never hides the clear button, whose rule waits for the
-// placeholder to show.
+// The field has no placeholder: the original's names demo products and a supplier, so it stays out of messages until
+// the owner confirms it (messages/register.json, searchPh). Without one, the stylesheet never hides the clear button,
+// whose rule waits for the placeholder to show.
 import { useTranslations } from "next-intl";
 import type { KeyboardEvent, ReactElement, Ref } from "react";
 import { IconButton } from "@/components/ui/Button";

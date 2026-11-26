@@ -1,12 +1,12 @@
-// The results of the search panel (the listbox of tpl.searchPanel, as bundle.js bindSearch fills it; Search README).
-// Each group carries the name of its kind for assistive technology and shows it as a title that is hidden from it; each
-// result is an option linking to its page: the thumbnail, or the grid icon when there is none, the name with the
-// matched part underlined (<mark>, which bundle.css underlines 2px, never colours), the line under it, and an arrow.
-// When nothing matches, the query is repeated with a next step: check the spelling, or ask an adviser, which links to
-// the enquiry the view gives. Under an empty field there is nothing: the system's hint names demo products and waits
-// for the client's confirmation (DECISIONS.md 1.6).
+// The results of the search panel (the listbox of the original tpl.searchPanel, as its bindSearch fills it). Each group
+// carries the name of its kind for assistive technology and shows it as a title that is hidden from it; each result
+// is an option linking to its page: the thumbnail, or the grid icon when there is none, the name with the matched part
+// underlined (<mark>, which the stylesheet underlines 2px, never colours), the line under it, and an arrow. When
+// nothing matches, the query is repeated with a next step: check the spelling, or ask an adviser, which links to the
+// enquiry the view gives. Under an empty field there is nothing: the original's hint names demo products and waits for
+// the owner's confirmation (messages/register.json, template:searchPanel:hint).
 //
-// The thumbnail is next/image at its display size, 48 × 48 (bundle.css .ad-search__thumb), and lazy: the index gives
+// The thumbnail is next/image at its display size, 48 × 48 (.ad-search__thumb), and lazy: the index gives
 // an image's address without its size, and the optimizer then serves a small file rather than the full photograph. The
 // result links do not prefetch: they change with every key typed.
 import Image from "next/image";
@@ -18,10 +18,10 @@ import { Icon } from "@/components/ui/Icon";
 import type { SearchEntry, SearchGroup, SearchKind } from "./search-index";
 import { matchRange } from "./search-text";
 
-/** The thumbnail's display size in pixels: bundle.css draws .ad-search__thumb 48 × 48. */
+/** The thumbnail's display size in pixels: the stylesheet draws .ad-search__thumb 48 × 48. */
 export const SEARCH_THUMBNAIL_SIZE = 48;
 
-/** The title of each kind's group, a key of tpl.searchPanel: the site's products are the system's models and decors. */
+/** The title of each kind's group, a key of tpl.searchPanel: the site's products are the original models and decors. */
 const GROUP_TITLES = {
   brand: "groupBrands",
   collection: "groupCollections",

@@ -1,12 +1,13 @@
-// How the site's search reads text (step 1.9; Search README: Greek matching ignores tonos and final sigma, «πετρα» finds
-// «πέτρας», and the matched part of each name is underlined). It is the system's AfoiDeli.norm (bundle.js) applied one
-// character at a time: canonical decomposition, the combining accents of U+0300 to U+036F dropped (tonos, dialytika),
-// lower case, final sigma read as sigma. Two things differ from norm, both on purpose:
+// How the search panel reads text, as the original Search README asks: Greek matching ignores tonos and final sigma,
+// «πετρα» finds «πέτρας», and the matched part of each name is underlined. It is the original AfoiDeli.norm
+// (bundle.js) applied one character at a time: canonical decomposition, the combining accents of U+0300 to U+036F
+// dropped (tonos, dialytika), lower case, final sigma read as sigma. (The site's search fields fold text in
+// lib/search/text.ts.) Two things differ from norm, both on purpose:
 // - norm lowers the case of the whole text after it replaces ς, so a capital Σ at the end of a word, which lowering
 //   turns into ς there, stays ς and «ΠΕΤΡΑΣ» finds nothing. Here each character is lowered alone, with no word around
 //   it, so Σ always becomes σ.
 // - each folded character keeps the span of the name it came from, so the match is underlined in the name's own
-//   characters also where folding changes the length (an accent written as a combining mark). The system's hl() reads
+//   characters also where folding changes the length (an accent written as a combining mark). The original hl() reads
 //   the folded positions back in the name, which holds only while folding keeps the name's length.
 
 /** The combining accents folding drops: tonos, dialytika and the other marks of U+0300 to U+036F. */

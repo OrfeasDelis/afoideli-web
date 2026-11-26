@@ -1,14 +1,15 @@
 "use client";
-// The search combobox (step 1.9; Search README; the keyboard table of 30-accessibility.md; bundle.js bindSearch): type
-// to search the index the view gives (step 3's getSearchIndex), accent-insensitive; ↓ and ↑ move through the results,
-// wrapping at both ends; Enter opens the active result; Escape clears the query, and the clear button clears it and
-// gives the field focus. A query is an Escape layer of the 1.8 stack only while the panel is shown, so inside the search
-// drawer the first Escape clears it and the next closes the drawer. The results and the announced count follow from
-// the query on every render, so the server renders them too for a query the previews start with.
+// The search combobox, after the original bindSearch (design-system/vendor/components/bundle.js) and the keyboard table
+// of design-system/vendor/30-accessibility.md: type to search the index the view gives (getSearchIndex),
+// accent-insensitive; ↓ and ↑ move through the results, wrapping at both ends; Enter opens the active result; Escape
+// clears the query, and the clear button clears it and gives the field focus. A query is an Escape layer only while
+// the panel is shown, so inside the search drawer the first Escape clears it and the next closes the drawer. The
+// results and the announced count follow from the query on every render, so the server renders them too for a query
+// the gallery's previews start with. Only the component gallery draws this panel.
 //
-// Two defects of bindSearch are fixed: from no active result, ↑ goes to the last result (the system's arithmetic goes
-// to the one before it), and a new query clears the active result and aria-activedescendant with it (the system leaves
-// the attribute naming an option of the old results).
+// Two defects of bindSearch are fixed: from no active result, ↑ goes to the last result (the original's arithmetic
+// goes to the one before it), and a new query clears the active result and aria-activedescendant with it (the
+// original leaves the attribute naming an option of the old results).
 import { useEffect, useId, useMemo, useRef, useState, type KeyboardEvent, type ReactElement, type RefObject } from "react";
 import { useEscapeLayer } from "@/components/ui/behaviour";
 import { findEntries, groupEntries, prepareSearchIndex, type SearchEntry } from "./search-index";

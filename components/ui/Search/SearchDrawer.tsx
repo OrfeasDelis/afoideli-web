@@ -1,10 +1,11 @@
 "use client";
-// The search drawer, tpl.searchDrawer in bundle.js (Search README; SITE_PLAN.md 3.9: search is the system's combobox at
-// every width, in a dialog): the drawer titled «Αναζήτηση», at most 560px wide, around the search panel. The header's
-// search button opens it by its id (SiteHeader's searchId); the field takes focus as it opens, the system's
-// data-ad-autofocus. Its state and its keys are the 1.8 useDrawer's: the page behind is inert and does not scroll, focus
-// stays inside and returns to the search button; the first Escape clears the query, the next closes the drawer. The
-// query stays when the drawer closes, as the system leaves it. A result followed closes it (DrawerFrame).
+// The original design package's search drawer (tpl.searchDrawer in design-system/vendor/components/bundle.js): the
+// drawer titled «Αναζήτηση», at most 560px wide, around the search panel, a combobox at every width. Only the component
+// gallery draws it: the site's search is components/shell/SearchPicks. The original header's search button opens it by
+// its id (SiteHeader's searchId); the field takes focus as it opens (the original's data-ad-autofocus). Its state and
+// keys are useDrawer's: the page behind is inert and does not scroll, focus stays inside and returns to the search
+// button; the first Escape clears the query, the next closes the drawer. The query stays when the drawer closes, as
+// the original leaves it. A result followed closes it (DrawerFrame).
 import { useTranslations } from "next-intl";
 import { useRef, type CSSProperties, type ReactElement } from "react";
 import { useDrawer } from "@/components/ui/behaviour";

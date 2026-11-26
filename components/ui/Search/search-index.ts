@@ -1,14 +1,15 @@
-// The site's search index and what a query finds in it (step 1.9; Search README; bundle.js bindSearch). The index is
-// what step 3's getSearchIndex returns (SITE_PLAN.md 2.11): brands, collections and products, each with its name, the
-// line shown under it, its page, a thumbnail and extra words to match, such as its summary. A query finds the entries
-// whose folded name, line and extra words hold every token of the folded query; at most twelve are shown, in the
-// index's order, grouped by kind in the order the kinds first appear among them, as bindSearch groups its results.
+// The search panel's index and what a query finds in it, after the original bundle.js's bindSearch. The index is what
+// getSearchIndex (lib/content) returns: brands, collections and products, each with its name, the line shown under
+// it, its page, a thumbnail and extra words to match, such as its summary. A query finds the entries whose folded
+// name, line and extra words hold every token of the folded query; at most twelve are shown, in the index's order,
+// grouped by kind in the order the kinds first appear among them, as bindSearch groups its results. The site's own
+// search fields (components/shell/SearchPicks) match through lib/search instead.
 import { foldSearchText } from "./search-text";
 
 /** The kinds of record the site's search finds; each is one result group. */
 export type SearchKind = "brand" | "collection" | "product";
 
-/** One entry of the search index: step 3's SearchEntry (lib/content/views.ts), every string in the page's language. */
+/** One entry of the search index: the content layer's SearchEntry (lib/content/views.ts), in the page's language. */
 export interface SearchEntry {
   readonly kind: SearchKind;
   /** The record's name, exactly as the manufacturer writes it: the result's title, where the match is underlined. */
@@ -23,7 +24,7 @@ export interface SearchEntry {
   readonly extra: string;
 }
 
-/** The most results shown at once (bundle.js bindSearch). */
+/** The most results shown at once (the original bindSearch's limit). */
 export const MAX_RESULTS = 12;
 
 /** An entry with the folded text a query is matched against, folded once per index. */
