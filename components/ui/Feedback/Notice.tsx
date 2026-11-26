@@ -1,8 +1,8 @@
-// The system's notice (Feedback README and preview; bundle.css .ad-notice): a status in an icon and words, never in
-// colour alone. Neutral for the demo status, unknown availability and limitations; success for a confirmation; error
-// for the error summary. A notice either states one message, as one paragraph, or opens with a bold title followed by
-// its body. A form's notices carry the state its behaviour gives them (step 1.9): hidden until needed, focusable from
-// script once shown, and a status region for a result that is announced politely (tpl.enquiryForm's demo result).
+// Notice, after the original Feedback README and preview (design-system/vendor/components/Feedback): a status in an
+// icon and words, never in colour alone. Neutral for the demo status, unknown availability and limitations; success
+// for a confirmation; error for the error summary. A notice either states one message, as one paragraph, or opens with
+// a bold title followed by its body. A form's notices carry the state its behaviour gives them: hidden until needed,
+// focusable from script once shown, and a status region for a result that is announced politely.
 import type { ReactElement, ReactNode, Ref } from "react";
 import { cx } from "@/components/ui/html";
 import { Icon, type IconName } from "@/components/ui/Icon";

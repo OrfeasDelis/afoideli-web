@@ -1,7 +1,7 @@
-// The system's inline field error (Feedback preview; the enquiry form's .ad-field__error in bundle.js): the alert icon
+// The inline field error, after the original Feedback preview and the enquiry form's .ad-field__error: the alert icon
 // and a message that says how to fix the problem, under the field. The field names it in aria-describedby and marks
-// itself aria-invalid. In the form it waits hidden and empty until a check finds a problem (step 1.9: the form gives it
-// hidden and the current message).
+// itself aria-invalid. In the form it waits hidden and empty until a check finds a problem (the form gives it hidden
+// and the current message).
 import type { ReactElement } from "react";
 import { Icon } from "@/components/ui/Icon";
 

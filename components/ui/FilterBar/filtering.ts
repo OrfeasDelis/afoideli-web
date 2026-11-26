@@ -1,6 +1,6 @@
-// The FilterBar's filtering, as pure functions over the listing (step 1.9; SITE_PLAN.md 3.3 and 3.9; FilterBar README;
-// bundle.js bindFilters). The listing is already rendered: these decide which of its items show, what each option
-// would leave, and in which order the items stand. OR inside a facet, AND across facets; an option's count reflects
+// The FilterBar's filtering, as pure functions over the listing, after the original bundle.js's bindFilters. The
+// listing is already rendered: these decide which of its items show, what each option would leave, and in which order
+// the items stand. OR inside a facet, AND across facets; an option's count reflects
 // the other facets, so ticking it never contradicts its own number; a facet is offered only when the listing holds at
 // least two of its values. Nothing here keeps state: a selection is replaced, never changed.
 
@@ -42,10 +42,10 @@ export interface SelectedOption {
   readonly option: FilterOption;
 }
 
-/** Nothing ticked, as every listing starts: filters keep no state in the address (SITE_PLAN.md 3.9). */
+/** Nothing ticked, as every listing starts: filters keep no state in the address. */
 export const NO_SELECTION: FilterSelection = Object.freeze({});
 
-/** A facet is worth offering from this many distinct values in the listing (SITE_PLAN.md 3.3, the system's rule). */
+/** A facet is worth offering from this many distinct values in the listing, as the content rules for filters say. */
 const MIN_FACET_VALUES = 2;
 
 /** A facet's id names its popover (usePopoverGroup), which takes letters, digits and hyphens. */

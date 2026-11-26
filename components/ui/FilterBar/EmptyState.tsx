@@ -1,7 +1,7 @@
-// The honest empty result (FilterBar README, Empty result; the preview's .ad-empty): when nothing matches, say so,
-// offer «Καθαρισμός φίλτρων» and a human route, a showroom visit; never a blank grid. Its paragraph is left out until
-// the client confirms the system's text, which claims a service (messages/register.json, emptyBody). The clear button
-// is hidden while nothing is ticked, as bindFilters hides every clear button outside the sheet.
+// The honest empty result, as the original FilterBar README asks (.ad-empty): when nothing matches, say so, offer
+// «Καθαρισμός φίλτρων» and a human route, a showroom visit; never a blank grid. The original's paragraph is left out:
+// it claims a service the business has not confirmed (messages/register.json, emptyBody). The clear button is hidden
+// while nothing is ticked, as the original bindFilters hides every clear button outside the sheet.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { Button } from "@/components/ui/Button";

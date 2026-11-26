@@ -1,6 +1,6 @@
 // The sort (tpl.filterBar: .ad-select.ad-filterbar__sort): «Ταξινόμηση: Προτεινόμενα», the listing's own order, or
-// «Ταξινόμηση: Αλφαβητικά (Α–Ω)»; never price or popularity (CLAUDE.md, filters). A native select, labelled for
-// assistive technology; the browser holds its value, and the first option is the one a page loads with.
+// «Ταξινόμηση: Αλφαβητικά (Α–Ω)»; never price or popularity, which the content rules forbid. A native select, labelled
+// for assistive technology; the browser holds its value, and the first option is the one a page loads with.
 import { useTranslations } from "next-intl";
 import { useId, type ReactElement } from "react";
 import { Icon } from "@/components/ui/Icon";

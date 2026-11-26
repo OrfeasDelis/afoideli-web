@@ -1,9 +1,9 @@
-// The phone's filters (tpl.filterSheet; FilterBar README, anatomy item 5): «Φίλτρα» opens a bottom sheet, a modal
-// dialog (step 1.8's drawer, through the shared DrawerFrame with the system's .ad-drawer--bottom: focus moves in, stays
-// in and returns to the button; Escape, the scrim and the close button close it; the page behind is inert and still).
-// It holds an accordion item per facet, the first open, each naming the options ticked in it, then a sticky foot with
-// «Καθαρισμός φίλτρων» and «Εμφάνιση (n)», which closes it. It is the same filter state as the popovers. In a preview
-// the sheet shows inline (.ad-drawer--inline) and is not modal.
+// The phone's filters (the original tpl.filterSheet): «Φίλτρα» opens a bottom sheet, a modal dialog (useDrawer, through
+// the shared DrawerFrame with .ad-drawer--bottom: focus moves in, stays in and returns to the button; Escape, the scrim
+// and the close button close it; the page behind is inert and does not scroll). It holds an accordion item per facet,
+// the first open, each naming the options ticked in it, then a sticky foot with «Καθαρισμός φίλτρων» and
+// «Εμφάνιση (n)», which closes it. It is the same filter state as the popovers. In the component gallery the sheet
+// shows inline (.ad-drawer--inline) and is not modal.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { useDisclosure, type Drawer } from "@/components/ui/behaviour";
@@ -20,7 +20,7 @@ interface SheetPartProps {
   readonly drawer: Drawer;
 }
 
-/** «Φίλτρα», the sheet's opener, with the number of options ticked. bundle.css shows it below 1024px only. */
+/** «Φίλτρα», the sheet's opener, with the number of options ticked. The stylesheet shows it below 1024px only. */
 export function SheetButton({ state, drawer }: SheetPartProps): ReactElement {
   const t = useTranslations("ds");
   const ticked = state.chips.length;
@@ -67,7 +67,7 @@ export interface FilterSheetProps extends SheetPartProps {
   readonly inline: boolean;
 }
 
-/** tpl.filterSheet's inline style on the foot: its two buttons stay on one row. */
+/** The original tpl.filterSheet's inline style on the foot: its two buttons stay on one row. */
 const FOOT_STYLE = { flexWrap: "nowrap" } as const;
 
 export function FilterSheet({ state, drawer, inline }: FilterSheetProps): ReactElement {

@@ -1,6 +1,6 @@
-// The system's facts line (bundle.css .ad-facts), as tpl.collectionCard and tpl.modelCard write it: two or three counts
-// and ranges from the source, «4 χρώματα · 3 επιφάνειες · 6 / 9 / 20 mm», in tabular figures. bundle.css draws the
-// middle dot between them. A card writes the line under its name; a title row may write it too (SITE_PLAN.md M-4).
+// The facts line (.ad-facts), as the original tpl.collectionCard and tpl.modelCard write it: two or three counts and
+// ranges from the source, «4 χρώματα · 3 επιφάνειες · 6 / 9 / 20 mm», in tabular figures. The stylesheet draws the
+// middle dot between them. A card writes the line under its name; a title row may write it too.
 import type { ReactElement } from "react";
 
 export interface FactsProps {

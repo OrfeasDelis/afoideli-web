@@ -1,9 +1,10 @@
 "use client";
-// The filter state of one listing (step 1.9; bundle.js bindFilters' apply): the ticked options and everything the
+// The filter state of one listing (after the original bindFilters' apply): the ticked options and everything the
 // FilterBar's views read from them: the facets offered, the items left, each option's count and the chips. A control
 // that hides itself once it acts (a chip, «Καθαρισμός φίλτρων» in the list head or the empty state) sends focus to the
-// result count, which then takes tabindex="-1", as bindFilters prepares it after a chip: focus is never lost
-// (30-accessibility.md). A popover's «Επαναφορά» and the sheet's clear button stay where they are, and so does focus.
+// result count, which then takes tabindex="-1", as the original prepares it after a chip: focus is never lost
+// (design-system/vendor/30-accessibility.md). A popover's «Επαναφορά» and the sheet's clear button stay where they
+// are, and so does focus.
 import { useMemo, useState, type RefObject } from "react";
 import { flushSync } from "react-dom";
 import {

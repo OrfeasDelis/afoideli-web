@@ -1,7 +1,7 @@
-// A facet's options as checkboxes (tpl.filterBar and tpl.filterSheet: .ad-check), each with the number of items it
-// would leave. The popovers and the sheet render the same list over one filter state, so ticking in one ticks in the
-// other (FilterBar README). An option that would leave nothing is disabled, unless it is ticked, and stays in the list:
-// bundle.css greys it through .ad-check input:disabled, as bindFilters disables it.
+// A facet's options as checkboxes (.ad-check, as the original tpl.filterBar and tpl.filterSheet write them), each with
+// the number of items it would leave. The popovers and the sheet render the same list over one filter state, so
+// ticking in one ticks in the other. An option that would leave nothing is disabled, unless it is ticked, and stays in
+// the list: the stylesheet greys it through .ad-check input:disabled, as the original bindFilters disables it.
 import type { ReactElement } from "react";
 import { isTicked, type FilterFacet } from "./filtering";
 import type { FilterState } from "./useFilterState";

@@ -1,7 +1,7 @@
-// The system's error summary (Feedback preview; the enquiry form's .ad-notice--error in bundle.js): the error notice
+// The error summary, after the original Feedback preview and the enquiry form's .ad-notice--error: the error notice
 // with the form's title for it, «Ελέγξτε τα παρακάτω:», and one link per problem to the field that has it. Each message
 // says how to fix the problem. In the form it waits hidden, takes focus after a failed submit, and its links move focus
-// to their field (step 1.9: the form gives it hidden, tabIndex, ref and onFollow).
+// to their field (the form gives it hidden, tabIndex, ref and onFollow).
 import { useTranslations } from "next-intl";
 import type { MouseEvent, ReactElement, Ref } from "react";
 import { InlineLink } from "@/components/ui/Button";

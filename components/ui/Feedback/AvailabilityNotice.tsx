@@ -1,7 +1,7 @@
-// The system's unknown-availability notice (Feedback preview; the info panel's notice in bundle.js): neutral, not an
-// error. Its sentence is the brand book's, «Η διαθεσιμότητα επιβεβαιώνεται με το αίτημά σας.», which messages hold in
-// place of the system's: the system's also promises a lead time the client has not confirmed (messages/register.json,
-// availability).
+// The unknown-availability notice, after the original Feedback preview and info panel: neutral, not an error. Its
+// sentence is the brand book's, «Η διαθεσιμότητα επιβεβαιώνεται με το αίτημά σας.», which messages hold in place of the
+// original's: that one also promises a lead time, and the content rules forbid promises the business has not confirmed
+// (messages/register.json, availability).
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { Notice } from "./Notice";

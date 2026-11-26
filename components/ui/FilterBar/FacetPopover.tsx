@@ -1,7 +1,7 @@
 // One facet of the bar (tpl.filterBar: .ad-filter): its button, which shows how many of its options are ticked and
 // carries aria-expanded and aria-controls, and its popover of checkboxes (role="group", named by the facet), with
-// «Επαναφορά» for the facet and «Εμφάνιση (n)». The facets share one popover group (step 1.8): one open at a time;
-// Escape, a click outside and «Εμφάνιση» close it, and focus goes back to its button.
+// «Επαναφορά» for the facet and «Εμφάνιση (n)». The facets share one popover group (usePopoverGroup): one open at a
+// time; Escape, a click outside and «Εμφάνιση» close it, and focus goes back to its button.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import type { PopoverGroup } from "@/components/ui/behaviour";

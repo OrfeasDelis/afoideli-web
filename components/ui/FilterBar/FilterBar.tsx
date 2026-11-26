@@ -1,16 +1,16 @@
 "use client";
-// The system's FilterBar (README; tpl.filterBar, tpl.filterSheet and bindFilters in bundle.js; bundle.css section 9):
-// the filters of a catalogue listing, which work in the browser over the listing already rendered (SITE_PLAN.md 3.9).
-// A popover per facet on desktop and one bottom sheet on phones, over one filter state; OR inside a facet and AND
-// across facets; per-option counts, options that would leave nothing disabled but visible; a chip per ticked option;
-// «Καθαρισμός φίλτρων»; the result count in a polite role="status" line; the sort, «Προτεινόμενα» or A–Z; and the
-// empty state. A facet is offered only when the listing holds at least two of its values (SITE_PLAN.md 3.3). Filters
-// keep no state in the address: every page loads with nothing ticked and the listing's own order.
+// FilterBar: the filters of a catalogue listing, after the original (design-system/vendor/components/FilterBar, and
+// tpl.filterBar, tpl.filterSheet and bindFilters in its bundle.js). They work in the browser over the listing already
+// rendered. A popover per facet on desktop and one bottom sheet on phones, over one filter state; OR inside a facet and
+// AND across facets; per-option counts, options that would leave nothing disabled but visible; a chip per ticked
+// option; «Καθαρισμός φίλτρων»; the result count in a polite role="status" line; the sort, «Προτεινόμενα» or A–Z; and
+// the empty state. A facet is offered only when the listing holds at least two of its values. Filters keep no state in
+// the address: every page loads with nothing ticked and the listing's own order.
 //
 // The API is the listing: each item's card, rendered by the page (a server CollectionCard or ModelCard), the option ids
 // it holds for each facet, and its name for A–Z; the items arrive in the recommended order, the content's own. The
-// component places the cards in the system's grid and hides those the filters leave out (useHiddenCards); the page
-// gives the words that depend on what the listing holds: the count's unit and the empty state's title.
+// component places the cards in the grid and hides those the filters leave out (useHiddenCards); the page gives the
+// words that depend on what the listing holds: the count's unit and the empty state's title.
 import { useLocale } from "next-intl";
 import { Fragment, useMemo, useRef, useState, type ReactElement, type ReactNode } from "react";
 import { useDrawer, usePopoverGroup } from "@/components/ui/behaviour";
@@ -36,8 +36,8 @@ export interface FilterItem extends FilterEntry {
   /** The item's card as the page renders it, such as a CollectionCard: exactly one element. */
   readonly card: ReactNode;
   /**
-   * The group the item sits in, when the listing shows its cards in titled sections (GroupedGrids): either every item has one
-   * or none does. A prototype extension of the system's FilterBar; without groups the listing is the system's single grid.
+   * The group the item sits in, when the listing shows its cards in titled sections (GroupedGrids): either every item
+   * has one or none does. The site's addition to the original FilterBar; without groups the listing is one grid.
    */
   readonly group?: FilterGroup;
 }
@@ -50,7 +50,7 @@ export interface FilterBarProps {
   readonly facets: readonly FilterFacet[];
   /** The listing, in the recommended order. */
   readonly items: readonly FilterItem[];
-  /** The system grid for the cards: 4:5 collection cards, or 1:1 model cards. */
+  /** The grid for the cards: 4:5 collection cards, or 1:1 model cards. */
   readonly grid: "collections" | "models";
   /** The result count's unit, singular and plural, in the page's language. */
   readonly countUnit: CountUnit;
@@ -60,9 +60,9 @@ export interface FilterBarProps {
   readonly visitHref?: string;
   /** A grouped listing only: the page index above the filters, linking to the groups that have cards showing (GroupNav). */
   readonly groupNav?: boolean;
-  /** Preview only: the sheet shown inline (the system's inlineSheet). */
+  /** Preview only: the sheet shown inline (the original's inlineSheet). */
   readonly inlineSheet?: boolean;
-  /** Preview only: the sheet open on first render (the system's sheetOpen). */
+  /** Preview only: the sheet open on first render (the original's sheetOpen). */
   readonly sheetOpen?: boolean;
   /**
    * Preview only: the options ticked on first render, as the FilterBar preview shows its applied and empty listings;
