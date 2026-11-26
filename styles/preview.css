@@ -1,0 +1,72 @@
+/* The component gallery's own scaffolding (/ds-preview, components/ds-preview), loaded by its pages after the site's
+   styles/index.css: the page's padding, the rows and labels of the states it shows, the frames that hold a component at
+   a phone's or a desktop's width, and the do and don't tags. The components themselves are drawn as the site draws
+   them. */
+.ad-preview {
+  padding: var(--space-6);
+}
+.ad-demo-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-6) var(--space-8);
+  align-items: flex-start;
+}
+/* A state shown with its label over it. */
+.ad-state {
+  display: grid;
+  gap: var(--space-2);
+  align-content: start;
+}
+.ad-state__label {
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--color-text-secondary);
+}
+.ad-demo-title {
+  font-size: 13px;
+  line-height: 18px;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  margin-bottom: var(--space-3);
+  padding-bottom: var(--space-2);
+  border-bottom: var(--border-hairline) solid var(--color-border-subtle);
+}
+/* A frame of a given width with its label over it. The page root inside it (.ad-page) is the container the component
+   responds to, and keeps the component library's base text, 16px at 26px. */
+.ad-frame {
+  position: relative;
+  overflow: hidden;
+  border: var(--border-hairline) solid var(--color-border-subtle);
+  background: var(--color-surface-page);
+}
+.ad-frame__label {
+  display: block;
+  padding: 6px 10px;
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  background: var(--color-surface-subtle);
+  border-bottom: var(--border-hairline) solid var(--color-border-subtle);
+}
+.ad-page .ad-page {
+  font-size: 16px;
+  line-height: 26px;
+}
+.ad-dodont {
+  display: grid;
+  gap: var(--space-2);
+}
+.ad-dodont__tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  line-height: 18px;
+  font-weight: 600;
+}
+.ad-dodont__tag--dont {
+  color: var(--color-feedback-error);
+}

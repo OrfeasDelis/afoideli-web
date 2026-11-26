@@ -1,0 +1,569 @@
+/* The page root, the reset, the accessibility helpers, the type classes, the layout primitives and the icons: what
+   every page and every component stands on. Component rules are in components/, the chrome in shell/, the page
+   templates in pages/. */
+
+/* ---------- The page and its root ---------- */
+
+/* The window's ground is paper from the very top; an in-page jump scrolls smoothly (never under reduced motion, below). */
+html {
+  scroll-behavior: smooth;
+  background: var(--paper);
+}
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.55;
+}
+/* div.ad-page is the only child of <body> and everything renders inside it (app/[locale]/layout.tsx). It sets the
+   page's running text, 15px at 1.55, which every element inherits, and it is the `page` container whose width every
+   component's @container rule reads: components respond to the page's width, not the window's. */
+.ad-page {
+  container: page / inline-size;
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  line-height: var(--leading-body);
+  color: var(--color-text-primary);
+  background: var(--color-surface-page);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  font-kerning: normal;
+}
+
+/* ---------- Reset ---------- */
+
+*,
+.ad-page *::before,
+.ad-page *::after {
+  box-sizing: border-box;
+}
+/* A picture is a block that fills its frame (a photograph covers it); it is never drawn wider than its box. */
+img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.ad-page :where(img, svg) {
+  display: block;
+  max-width: 100%;
+}
+a {
+  text-decoration: none;
+}
+.ad-page :where(a) {
+  color: inherit;
+}
+.ad-page :where(p, h1, h2, h3, h4, ul, ol, dl, dd, figure) {
+  margin: 0;
+}
+.ad-page :where(ul, ol) {
+  padding: 0;
+  list-style: none;
+}
+.ad-page :where(button, input, select, textarea) {
+  font: inherit;
+  color: inherit;
+}
+[hidden] {
+  display: none !important;
+}
+
+/* ---------- Focus ---------- */
+
+/* Keyboard focus is a 2px ring at a 2px offset on every interactive element; a pointer's focus draws none. The ring is
+   paper on ink (.ad-inverse), on the footer and over Home's photograph (shell/). .is-focus draws the ring in the
+   gallery, to show the state. */
+.ad-page :focus {
+  outline: none;
+}
+.ad-page :focus-visible,
+.ad-page .is-focus {
+  outline: var(--border-strong) solid var(--color-focus-ring);
+  outline-offset: 2px;
+}
+.ad-inverse :focus-visible,
+.ad-inverse .is-focus {
+  outline-color: var(--color-focus-ring-inverse);
+}
+
+/* ---------- Accessibility helpers ---------- */
+
+/* Text for screen readers only. */
+.ad-sr {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+/* The skip link: the first focusable element, an ink block over the page's corner while it has focus. */
+.ad-skip {
+  position: absolute;
+  left: var(--space-4);
+  top: var(--space-2);
+  z-index: var(--z-toast);
+  padding: var(--space-3) var(--space-4);
+  background: var(--color-action-primary);
+  color: var(--color-on-action-primary);
+  text-decoration: none;
+  font-weight: 600;
+}
+.ad-skip:not(:focus) {
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+/* Sizes, codes and phone numbers in tabular figures. */
+.ad-tech {
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------- Reduced motion: nothing moves ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+  .ad-page *,
+  .ad-page *::before,
+  .ad-page *::after {
+    transition-duration: 0ms !important;
+    animation-duration: 0ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  * {
+    transition: none !important;
+  }
+}
+
+/* ---------- Type ----------
+   Each style has one use: the display and h1 styles for the page's name, h2 for a section's heading, h3 for a
+   sub-section, a panel's or a drawer's title, body-lg for an introduction, caption for captions and counts, eyebrow
+   and brand-label for the small uppercase label over a heading or a name. The headings' leading is 1 or a little
+   more, not the design's .82 to .9: Greek accented capitals (Έ, Ά, Ώ) and descenders collide on two lines below that.
+   Uppercase labels drop Greek accents, as Greek typography does. */
+.type-display,
+.type-h1 {
+  font-family: var(--font-sans);
+  font-size: var(--t-display);
+  line-height: 1;
+  font-weight: var(--weight-semibold);
+  letter-spacing: -0.04em;
+}
+.type-display-sm {
+  font-family: var(--font-sans);
+  font-size: 36px;
+  line-height: 40px;
+  font-weight: 300;
+  letter-spacing: -0.025em;
+}
+.type-h1-sm {
+  font-family: var(--font-sans);
+  font-size: 30px;
+  line-height: 36px;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+}
+.type-h2 {
+  font-family: var(--font-sans);
+  font-size: var(--t-section);
+  line-height: 1.02;
+  font-weight: var(--weight-semibold);
+  letter-spacing: -0.036em;
+}
+.type-h2-sm {
+  font-family: var(--font-sans);
+  font-size: 24px;
+  line-height: 30px;
+  font-weight: 400;
+  letter-spacing: -0.015em;
+}
+.type-h3 {
+  font-family: var(--font-sans);
+  font-size: var(--t-card);
+  line-height: 1.1;
+  font-weight: var(--weight-medium);
+  letter-spacing: -0.03em;
+}
+.type-body-lg {
+  font-family: var(--font-sans);
+  font-size: var(--t-lead);
+  line-height: 1.5;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.type-body {
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  line-height: var(--leading-body);
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.type-body-sm {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  line-height: 1.5;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.type-collection-name {
+  font-family: var(--font-sans);
+  font-size: 22px;
+  line-height: 28px;
+  font-weight: 400;
+  letter-spacing: -0.015em;
+}
+.type-product-name {
+  font-family: var(--font-sans);
+  font-size: 18px;
+  line-height: 24px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+.type-fact,
+.type-tech-data {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.type-tech-label {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  line-height: 18px;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+.type-nav {
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 20px;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+.type-label {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  line-height: 1.4;
+  font-weight: var(--weight-medium);
+  letter-spacing: 0;
+}
+.type-button {
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 20px;
+  font-weight: 600;
+  letter-spacing: 0.005em;
+}
+.type-caption {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  line-height: 1.5;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.type-eyebrow,
+.type-brand-label {
+  display: block;
+  font-family: var(--font-sans);
+  font-size: var(--kicker-size);
+  line-height: 1.5;
+  font-weight: var(--weight-semibold);
+  letter-spacing: var(--kicker-tracking);
+  text-transform: uppercase;
+  color: var(--color-text-secondary);
+}
+
+/* The component library's type classes, the same styles under its own names. */
+.ad-h1 {
+  font-size: var(--t-display);
+  line-height: 1;
+  font-weight: var(--weight-semibold);
+  letter-spacing: -0.04em;
+}
+.ad-h2 {
+  font-size: var(--t-section);
+  line-height: 1.02;
+  font-weight: var(--weight-semibold);
+  letter-spacing: -0.036em;
+}
+.ad-h3 {
+  font-size: var(--t-card);
+  line-height: 1.1;
+  font-weight: var(--weight-medium);
+  letter-spacing: -0.03em;
+}
+.ad-body-lg {
+  font-size: var(--t-lead);
+  line-height: 1.5;
+}
+.ad-body-sm {
+  font-size: 13px;
+  line-height: 1.5;
+}
+.ad-caption {
+  font-size: 12px;
+  line-height: 1.5;
+  letter-spacing: 0;
+  color: var(--color-text-secondary);
+}
+.ad-label {
+  font-size: 13px;
+  line-height: 1.4;
+  font-weight: var(--weight-medium);
+}
+.ad-brand-label {
+  display: block;
+  font-size: var(--kicker-size);
+  line-height: 1.5;
+  font-weight: var(--weight-semibold);
+  letter-spacing: var(--kicker-tracking);
+  text-transform: uppercase;
+  color: var(--color-text-secondary);
+}
+.ad-muted {
+  color: var(--color-text-secondary);
+}
+/* On ink, the labels are the muted paper. */
+.ad-inverse .ad-brand-label {
+  color: var(--muted-on-ink);
+}
+
+/* The design's kicker: the small uppercase tracked label over a heading. */
+.kicker {
+  text-transform: uppercase;
+  letter-spacing: 0.17em;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+/* ---------- The design's own primitives ---------- */
+
+/* A section that opens on a hairline. */
+.rule {
+  border-top: 1px solid var(--line);
+}
+/* A photograph's frame: the stone ground while it loads, and the slow zoom under the pointer of a link around it. */
+.image {
+  overflow: hidden;
+  background: var(--img-placeholder);
+}
+.image img {
+  transition: transform var(--hover-scale-duration) var(--ease-image);
+}
+a:hover .image img {
+  transform: scale(var(--hover-scale));
+}
+/* The design's text button: small uppercase tracked text over a 1px rule in the text's colour, and the mark for "leads
+   elsewhere" after it (--fb-go-mark), which steps up and to the right under the pointer. Paper on ink (.button-light). */
+.button {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid currentColor;
+  text-transform: uppercase;
+  letter-spacing: var(--label-tracking);
+  font-size: var(--label-size);
+}
+.button::after {
+  content: var(--fb-go-mark);
+  transition: transform 0.2s;
+}
+.button:hover::after {
+  transform: translate(3px, -3px);
+}
+.button-light {
+  color: var(--paper);
+}
+/* A quieter text link: small uppercase tracked text over a hairline, as a link or a button. */
+.editorial-link {
+  font-size: var(--label-size);
+  font-weight: var(--weight-semibold);
+  letter-spacing: var(--kicker-tracking);
+  text-transform: uppercase;
+  text-decoration: none;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 3px;
+  white-space: nowrap;
+  background: transparent;
+  border-top: 0;
+  border-left: 0;
+  border-right: 0;
+  cursor: pointer;
+  font-family: inherit;
+  color: inherit;
+}
+
+/* ---------- Layout ---------- */
+
+/* The page's column: at most --max wide, centred, between the page's side margins (--g, which grows with the window). */
+.shell {
+  width: min(100%, var(--max));
+  margin: auto;
+  padding-inline: var(--g);
+}
+.ad-wrap {
+  width: 100%;
+  max-width: var(--layout-max-width);
+  margin-inline: auto;
+  padding-inline: var(--g);
+}
+/* A band of the page: a section step above and below. */
+.ad-section {
+  padding-block: var(--s-section);
+}
+/* A stack: its children a step apart; --ad-stack chooses the step. */
+.ad-stack > * + * {
+  margin-top: var(--ad-stack, var(--space-4));
+}
+.ad-measure {
+  max-width: var(--layout-measure);
+}
+/* Twelve columns from 1024px, one below. */
+.ad-cols {
+  display: grid;
+  row-gap: var(--s-block);
+  column-gap: var(--gap);
+}
+@container page (min-width: 1024px) {
+  .ad-cols {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+  }
+  .ad-span-3 {
+    grid-column-end: span 3;
+  }
+  .ad-span-4 {
+    grid-column-end: span 4;
+  }
+  .ad-span-5 {
+    grid-column-end: span 5;
+  }
+  .ad-span-6 {
+    grid-column-end: span 6;
+  }
+  .ad-span-7 {
+    grid-column-end: span 7;
+  }
+  .ad-span-8 {
+    grid-column-end: span 8;
+  }
+  .ad-span-12 {
+    grid-column: 1 / -1;
+  }
+  .ad-start-6 {
+    grid-column-start: 6;
+  }
+  .ad-start-7 {
+    grid-column-start: 7;
+  }
+  .ad-start-8 {
+    grid-column-start: 8;
+  }
+  .ad-start-9 {
+    grid-column-start: 9;
+  }
+}
+/* A catalogue grid: --ad-cols columns of equal width. Collection cards one, two and three across; model cards two,
+   two and three, and four from 1051px, as the collection pages draw the same products. The phones' two-across
+   collection cards are in components/collection-card.css. */
+.ad-grid {
+  display: grid;
+  grid-template-columns: repeat(var(--ad-cols, 1), minmax(0, 1fr));
+  gap: var(--s-block) var(--gap);
+}
+.ad-grid--collections {
+  --ad-cols: 1;
+}
+.ad-grid--models {
+  --ad-cols: 2;
+}
+@container page (min-width: 600px) {
+  .ad-grid--collections,
+  .ad-grid--models {
+    --ad-cols: 2;
+  }
+}
+@container page (min-width: 1024px) {
+  .ad-grid--collections,
+  .ad-grid--models {
+    --ad-cols: 3;
+  }
+}
+@media (min-width: 1051px) {
+  .ad-grid--models {
+    --ad-cols: 4;
+  }
+}
+
+/* The page's main: its children are the page's sections, a block step apart; Home keeps the section step
+   (pages/home.css). A long code or name breaks rather than widen the page, running text avoids a lone last word, and
+   headings balance their lines. */
+.site-main {
+  padding-top: var(--s-block);
+  padding-bottom: var(--s-section);
+  overflow-wrap: break-word;
+  text-wrap: pretty;
+}
+.site-main > * + *,
+.site-listing > * + * {
+  margin-top: var(--s-block);
+}
+.site-main :is(h1, h2, h3, h4) {
+  text-wrap: balance;
+}
+
+/* ---------- Motion ---------- */
+
+/* A fade in: a configurator's photograph as its choice changes, and the products panel's photograph. */
+@keyframes site-config-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* ---------- Icons ---------- */
+
+/* The system's line icons, inline so that they take the text's colour. */
+.ad-icon {
+  width: var(--size-icon);
+  height: var(--size-icon);
+  flex: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+  stroke-linecap: square;
+  stroke-linejoin: miter;
+}
+.ad-icon--sm {
+  width: var(--size-icon-sm);
+  height: var(--size-icon-sm);
+}
