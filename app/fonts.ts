@@ -1,6 +1,6 @@
 // The single next/font/local definition: the five font files of the original design package
 // (design-system/vendor/fonts), each with the weight and style the package's tokens.json gives it, in its order. The
-// fonts load through next/font rather than the package's own @font-face rules, so that the files are preloaded and a
+// fonts load through next/font rather than the package's own font-face rules, so that the files are preloaded and a
 // metric-matched fallback face is added; next/font declares the faces with display swap (the package names none) and no
 // other fallback is listed, so no family name is written outside design-system/. app/[locale]/layout.tsx sets
 // `variable` on <html>, where the tokens' --font-sans (styles/tokens.css) reads it first. next/font takes literals
