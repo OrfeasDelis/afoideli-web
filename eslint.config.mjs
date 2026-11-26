@@ -4,14 +4,14 @@ import { defineConfig, globalIgnores } from "eslint/config";
 import nextVitals from "eslint-config-next/core-web-vitals";
 import nextTs from "eslint-config-next/typescript";
 
-// SITE_PLAN.md 2.11, Boundary: templates (app/**, components/**) import @/lib/content and the pure
-// @/lib/content/routes for content, and nothing else: never content/**, the adapters (lib/content/sources), the
-// schemas, the integrity pass or the file system. no-restricted-imports covers import and export declarations,
-// type-only imports and `import x = require(…)` included; no-restricted-syntax adds import types
-// (`typeof import("…")`), dynamic import() and require(). Their module must be a string literal: a template literal or
-// a computed name cannot be checked, so a template never writes one. node:module (createRequire) and
-// process.getBuiltinModule load node:fs without naming it in an import, so they are refused as well.
-// tests/lint/boundaries.test.ts proves each form is refused once and the allowed imports stay silent.
+// The content boundary: templates (app/**, components/**) import @/lib/content and the pure @/lib/content/routes for
+// content, and nothing else: never content/**, the adapters (lib/content/sources), the schemas, the integrity pass or
+// the file system, so that a template sees only the data layer's views, never how content is stored or read.
+// no-restricted-imports covers import and export declarations, type-only imports and `import x = require(…)`
+// included; no-restricted-syntax adds import types (`typeof import("…")`), dynamic import() and require(). Their module
+// must be a string literal: a template literal or a computed name cannot be checked, so a template never writes one.
+// node:module (createRequire) and process.getBuiltinModule load node:fs without naming it in an import, so they are
+// refused as well. tests/lint/boundaries.test.ts proves each form is refused once and the allowed imports stay silent.
 const CONTENT_BOUNDARY = "Templates import @/lib/content and the pure @/lib/content/routes only (SITE_PLAN.md 2.11).";
 const LITERAL_MODULE = "A template names the module of import() or require() in a string literal, so the content boundary can check it (SITE_PLAN.md 2.11).";
 const CONTENT_INTERNALS = String.raw`^(?:@\/|(?:\.\.\/)+)(?:content(?:\/|$)|lib\/content\/(?:sources|schemas|integrity)(?:\/|$))`;
@@ -53,14 +53,16 @@ export default defineConfig([
     "playwright-report/**",
     "screenshots/**",
     "next-env.d.ts",
-    // The vendored design system is an unmodified copy; generated files are script output.
+    // An original design package, an unmodified copy kept for reference; generated files are script output.
     "design-system/vendor/**",
     "design-system/generated/**",
-    // The Floor + Bath system (round 13): its vendored files and the design's pages are unmodified copies, the generated stylesheet script output.
+    // The other original design package: its vendored files and its pages are unmodified copies, and what is generated
+    // from it is script output.
     "design-system/floor-bath/vendor/**",
     "design-system/floor-bath/source/**",
     "design-system/floor-bath/generated/**",
-    // Scraped supplier pages (git-ignored raw downloads of third-party scripts): material for the importers, not site code.
+    // Collected supplier material for the digest (npm run digest), not site code: git-ignored raw downloads,
+    // third-party scripts among them, and the collectors' schemas.
     "scraping/**",
     ".agents/**",
     "reference/**",

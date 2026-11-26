@@ -21,7 +21,10 @@ const MODE = runtimeMode(process.env.NODE_ENV);
 
 const TEXT = { "Content-Type": "text/plain; charset=utf-8" } as const;
 
-/** What proxy.ts says about a file: plain text with the strict policy of a file, since no header rule may match its path. */
+/**
+ * The headers of this proxy's own answers about a file path (its 400s and 404s): plain text with the strict policy of
+ * a file, set here since the path as written may match no header rule of next.config.ts.
+ */
 const ABOUT_A_FILE = { ...TEXT, [CONTENT_SECURITY_POLICY]: FILE_CONTENT_SECURITY_POLICY } as const;
 
 /** A neutral realm: the challenge names nothing of the site. */
@@ -30,9 +33,10 @@ const CHALLENGE = 'Basic realm="Site", charset="UTF-8"';
 let gate: SiteGate | null = null;
 
 /**
- * The site password (lib/security/site-gate.ts), read from its own two settings once per server process: with
- * SITE_ACCESS_PASSWORD_SHA256 set, every path this runs for (all but /api) needs it. An invalid setting of them fails
- * every request rather than leave the site open; another setting of the environment is not this one's to judge.
+ * The site password (lib/security/site-gate.ts), read once per server process from SITE_ACCESS_PASSWORD_SHA256 and
+ * SITE_ACCESS_SUPERVISOR_SHA256 (lib/env.ts): with the first set, every path this runs for (all but /api) needs it. An
+ * invalid value of either fails every request rather than leave the site open; no other setting is parsed here, so an
+ * error in one of them does not close the site.
  */
 function siteGate(): SiteGate {
   gate ??= siteGateFromEnv(parseSiteAccessEnv(process.env));
@@ -54,7 +58,7 @@ function healthResponse(answer: HealthAnswer): NextResponse {
 }
 
 /**
- * The health address (CD-06): 200 «ok» when this server process can serve its pages, else 503 and why, in one line.
+ * The health address: 200 «ok» when this server process can serve its pages, else 503 and why, in one line.
  * Answered before the site password, so that an uptime check needs none, and it says no more than up or down.
  */
 async function healthy(method: string): Promise<NextResponse> {
@@ -66,9 +70,8 @@ async function healthy(method: string): Promise<NextResponse> {
 let moved: RedirectTable | null = null;
 
 /**
- * The site's redirects (content/site/redirects.json, lib/content/redirects.ts; round 17, R-31), read once per server
- * process, as the content is. An invalid list fails every request rather than send visitors astray; content:check
- * refuses it first.
+ * The site's redirects (content/site/redirects.json, lib/content/redirects.ts), read once per server process, as the
+ * content is. An invalid list fails every request rather than send visitors astray; content:check refuses it first.
  */
 function redirects(): RedirectTable {
   moved ??= redirectTable(redirectsIn(join(process.cwd(), "content")));
@@ -76,8 +79,9 @@ function redirects(): RedirectTable {
 }
 
 /**
- * 308 to the page an old address now stands at, loading nothing. Next.js sends the address relative to the request's
- * own (adapter.js), so the redirect holds behind a front proxy that names another scheme.
+ * 308 to the page that took over an old address, under the API's policy, which lets nothing load. Next.js sends the
+ * address relative to the request's own (next/dist/server/web/adapter.js), so the redirect holds behind a front proxy
+ * that names another scheme.
  */
 function redirected(request: NextRequest, to: string): NextResponse {
   const response = NextResponse.redirect(new URL(to, request.url), 308);
@@ -102,7 +106,7 @@ function refused(decision: Exclude<GateDecision, { kind: "pass" }>): NextRespons
  * build's own chunk names hold escaped brackets and "@", which pass. The image optimizer answers 400 here to an
  * address it does not serve (lib/security/images.ts), before Next.js reads it, logs it or fetches it: an address with
  * an escape sequence would otherwise reach the server's log as it is. Each 400 carries the file policy itself, since no
- * header rule need match the address as written (BR-21).
+ * header rule need match the address as written.
  */
 function passFile(pathname: string, searchParams: URLSearchParams): NextResponse {
   if (holdsRefusedEscape(MODE, pathname)) return new NextResponse("Bad Request", { status: 400, headers: ABOUT_A_FILE });
@@ -112,8 +116,9 @@ function passFile(pathname: string, searchParams: URLSearchParams): NextResponse
 
 /**
  * The answer to an address that names no page and no file (a dotted path, lib/security/paths.ts): «Not Found» in plain
- * text, never cached, with the strict policy of a file, and no page rendered for it (BR-11). The whole Not found page,
- * its frame and its search list, went to every browser's /favicon.ico and every bot's /.env.local or /wp-login.php.
+ * text, never cached, with the strict policy of a file, and no page rendered for it. Every browser asks for
+ * /favicon.ico and bots probe /.env.local or /wp-login.php: the whole Not found page, with its frame and its search
+ * list, would waste every first visit's bandwidth and cost a full page render per probe.
  */
 function notFound(): NextResponse {
   return new NextResponse("Not Found", { status: 404, headers: { ...ABOUT_A_FILE, "Cache-Control": "no-store" } });
@@ -138,9 +143,12 @@ function isEscapedApiPath(pathname: string): boolean {
 }
 
 /**
- * Every page response this makes carries the page policy with a nonce of its own. The policy goes into the request as
- * well: Next.js reads the nonce there and puts it on every script it renders (its CSP guide), and next-intl hands the
- * request's headers on to the page it rewrites to, so the policy is set before next-intl runs.
+ * Next.js 16's request proxy (what earlier versions called middleware), run for every path but /api (config below): it
+ * answers the health address, enforces the site password, applies the redirects, passes files on, refuses malformed
+ * paths, and sends every page on through next-intl with a Content-Security-Policy of its own. The other security
+ * headers come from next.config.ts (lib/security/headers.ts). Each page's policy carries a nonce of its own and goes
+ * into the request as well: Next.js reads the nonce there and puts it on every script it renders (its CSP guide), and
+ * next-intl hands the request's headers on to the page it rewrites to, so the policy is set before next-intl runs.
  */
 export default function proxy(request: NextRequest): NextResponse | Promise<NextResponse> {
   const { pathname, searchParams } = request.nextUrl;
@@ -148,7 +156,7 @@ export default function proxy(request: NextRequest): NextResponse | Promise<Next
   if (pathname === HEALTH_PATH) return healthy(request.method);
   const decision = siteGate().check({ method: request.method, pathname, searchParams, headers: request.headers });
   if (decision.kind !== "pass") return refused(decision);
-  // An address of the current site that the new one does not serve leads to its new page, before any routing.
+  // An old address listed in content/site/redirects.json leads to the page that took it over, before any routing.
   const to = redirects().lookup(pathname, request.nextUrl.search);
   if (to !== null) return redirected(request, to);
   // A file's path written with escapes (/%6Dedia/…) is a file's path too, and answers 400 in passFile.
