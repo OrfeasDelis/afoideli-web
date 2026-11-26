@@ -28,14 +28,14 @@ const ROOMS: readonly ShellShowroom[] = [
 describe("menuData", () => {
   const menu = menuData(LABELS, productsPanelColumns("el"), [{ href: "/spaces/bathroom", label: "Μπάνιο" }], ROOMS, "el");
 
-  it("carries the old Products panel's columns and categories, with their links", () => {
+  it("carries the products panel's columns and categories, with their links", () => {
     const source = productsPanelColumns("el");
     expect(menu.columns).toHaveLength(source.length);
     expect(menu.columns.map((column) => column.map((group) => group.title.label))).toEqual(source.map((column) => column.map((group) => group.title.label)));
     expect(menu.columns.flat().every((group) => group.id !== "")).toBe(true);
   });
 
-  it("lists the library as the old header did, then the spaces, the showrooms' pages and the enquiry", () => {
+  it("lists the library (Collections, Brands, Showrooms, Contact), then the spaces, the showrooms' pages and the enquiry", () => {
     // Moodboard is to be built later, so by the owner's decision the library does not link it.
     expect(menu.library.links.map((link) => link.href)).toEqual(["/collections", "/brands", "/showrooms", "/contact"]);
     expect(menu.spaces.links).toEqual([{ href: "/spaces/bathroom", label: "Μπάνιο" }]);
@@ -59,7 +59,7 @@ describe("footerColumns", () => {
     expect(columns.map((column) => column.title)).toEqual(["Προϊόντα", "Βιβλιοθήκη", "Επίσκεψη", "Επικοινωνία"]);
   });
 
-  it("lists the collections and the brands in the library, and no Moodboard, which is built later (D-06, round 17)", () => {
+  it("lists the collections and the brands in the library, and no Moodboard, which has no page", () => {
     expect(columns[1].links.map((link) => link.href)).toEqual(["/collections", "/brands"]);
   });
 
@@ -86,7 +86,7 @@ describe("footerColumns", () => {
   });
 });
 
-describe("in English (round 17)", () => {
+describe("in English", () => {
   const menu = menuData(LABELS, productsPanelColumns("en"), [{ href: "/en/spaces/bathroom", label: "Bathroom" }], ROOMS, "en");
   const columns = footerColumns(LABELS, categoryNavLinks("en"), ROOMS, "afoideli.example", "en");
 

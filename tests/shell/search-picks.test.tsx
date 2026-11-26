@@ -80,7 +80,7 @@ describe("matching", () => {
     expect(nextActive(-1, "ArrowDown", 0)).toBe(-1);
   });
 
-  it("leads Enter to the option the arrows chose, else to the results page with the query, and nowhere for a query too short to match (wave 9)", () => {
+  it("leads Enter to the option the arrows chose, else to the results page with the query, and nowhere for a query too short to match", () => {
     const options = pickOptions({ status: "ready", answer: { total: 12, entries: MANY.slice(0, 8) } }, "νιπ", "/en/search");
     expect(enterHref(options, 1, "νιπ", "/en/search")).toBe(MANY[1]?.href);
     expect(enterHref(options, 8, "νιπ", "/en/search")).toBe("/en/search?q=%CE%BD%CE%B9%CF%80");
@@ -92,7 +92,7 @@ describe("matching", () => {
   });
 });
 
-describe("the list's loading (wave 8, RD-02)", () => {
+describe("the list's loading", () => {
   it("asks for nothing until the field is used", () => {
     renderClient(<Field onOpen={vi.fn()} indexHref="/search/index/unused" />);
     expect(fetched).not.toHaveBeenCalled();
@@ -144,7 +144,7 @@ describe("the field", () => {
     expect(screen.getByRole("status")).toHaveTextContent("2 αποτελέσματα");
   });
 
-  it("shows a brand's line as the interface's word for a brand alone, not the brand's summary, in each language (wave 9)", async () => {
+  it("shows a brand's line as the interface's word for a brand alone, not the brand's summary, in each language", async () => {
     const user = userEvent.setup();
     for (const [locale, messages] of [["el", el], ["en", en]] as const) {
       const href = `/search/index/brand-line-${locale}`;
@@ -168,7 +168,7 @@ describe("the field", () => {
     expect(pickLine("Κ", { kind: "product", meta: "Κ" })).toBe("Κ");
   });
 
-  it("says when nothing is found, on screen as well as to assistive technology (BR-02)", async () => {
+  it("says when nothing is found, on screen as well as to assistive technology", async () => {
     const user = userEvent.setup();
     renderClient(<Field onOpen={vi.fn()} />);
     await user.type(field(), "zzzz");
@@ -182,7 +182,7 @@ describe("the field", () => {
     expect(screen.getByRole("status")).toHaveClass("sr-only");
   });
 
-  it("shows the first eight picks, announces the true count and offers every match on the results page (BR-02)", async () => {
+  it("shows the first eight picks, announces the true count and offers every match on the results page", async () => {
     const user = userEvent.setup();
     const onOpen = vi.fn();
     stubSearchDocument("/search/index/many", MANY);
@@ -240,7 +240,7 @@ describe("the field", () => {
     expect(field()).toHaveFocus();
   });
 
-  it("opens the results page with the query on Enter when no pick is chosen, and the pick the arrows chose (wave 9)", async () => {
+  it("opens the results page with the query on Enter when no pick is chosen, and the pick the arrows chose", async () => {
     const user = userEvent.setup();
     const onOpen = vi.fn();
     renderClient(<Field onOpen={onOpen} />);

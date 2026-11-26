@@ -92,7 +92,7 @@ describe("the search button", () => {
     expect(screen.getByRole("button", { name: "Αναζήτηση" })).toHaveAttribute("aria-expanded", "false");
   });
 
-  it("opens the results page with what was typed on Enter when no pick is chosen, in the page's language, and closes the field (wave 9)", async () => {
+  it("opens the results page with what was typed on Enter when no pick is chosen, in the page's language, and closes the field", async () => {
     const user = userEvent.setup();
     renderClient(<Header {...BASE} search={{ index: INDEX_HREF, results: "/en/search" }} />, { locale: "en" });
     await user.click(screen.getByRole("button", { name: "Search" }));

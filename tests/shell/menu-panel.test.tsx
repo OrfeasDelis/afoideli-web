@@ -155,7 +155,7 @@ describe("closing", () => {
     expect(onClose).toHaveBeenCalledTimes(1);
   });
 
-  it("opens the results page with what was typed on Enter when no pick is chosen, in the page's language, and closes (wave 9)", async () => {
+  it("opens the results page with what was typed on Enter when no pick is chosen, in the page's language, and closes", async () => {
     const onClose = vi.fn();
     const user = userEvent.setup();
     renderClient(<MenuPanel {...props({ onClose, search: { index: INDEX_HREF, results: "/en/search" } })} />, { locale: "en" });
