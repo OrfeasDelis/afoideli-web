@@ -100,7 +100,7 @@ describe("the site's form carries", () => {
     expect(trap?.closest("[aria-hidden='true']")).toHaveClass("ad-sr");
   });
 
-  it("the page's own address in the server's markup, as visitors write it, so that a form sent without scripts or a Referer names its page (follow-up 1)", () => {
+  it("the page's own address in the server's markup, as visitors write it, so that a form sent without scripts or a Referer names its page", () => {
     const html = renderToString(<TestIntlProvider locale="el">{liveForm(fakeAction([], { data: [] }))}</TestIntlProvider>);
     expect(html).toContain('<input type="hidden" name="page" value="/collections/kronos-kore"/>');
     router.pathname = "/en/collections/kronos-kore";
@@ -317,7 +317,7 @@ describe("a submit", () => {
     ]);
   });
 
-  it("says that a request may have been sent when the mail server never confirmed it (note 10 of the review)", async () => {
+  it("says that a request may have been sent when the mail server never confirmed it", async () => {
     await renderPage(liveForm(fakeAction([{ outcome: "uncertain" }], { data: [] })));
     const user = userEvent.setup({ advanceTimers: vi.advanceTimersByTime });
     await fillValid(user);

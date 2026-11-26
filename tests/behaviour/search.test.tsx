@@ -108,7 +108,7 @@ function drawer(): HTMLElement {
 }
 
 describe.each(LANGS)("typing in the search field in %s", (lang) => {
-  it.each(QUERIES[lang])("shows what the system's search shows for «%s»", async (query) => {
+  it.each(QUERIES[lang])("shows what the original design package's search shows for «%s»", async (query) => {
     renderPanel(lang);
     await userEvent.type(field(), query);
     const system = systemPanel(lang);
@@ -132,7 +132,7 @@ describe.each(LANGS)("typing in the search field in %s", (lang) => {
     expect(field()).toHaveAttribute("aria-expanded", "false");
   });
 
-  it("announces one result in the singular, where the system writes the plural for every number", async () => {
+  it("announces one result in the singular, where the original design package writes the plural for every number", async () => {
     renderPanel(lang, TEST_INDEX);
     await userEvent.type(field(), "alpha");
     expect(screen.getByRole("status").textContent).toBe(SEARCH_COUNTS[lang].one);
@@ -149,7 +149,7 @@ describe.each(LANGS)("typing in the search field in %s", (lang) => {
 describe.each(LANGS)("moving through the results in %s", (lang) => {
   const KEYS = ["ArrowDown", "ArrowDown", "ArrowDown", "ArrowUp"] as const;
 
-  it("moves the active option with ↓ and ↑ as the system's keys do, changing only aria-activedescendant and aria-selected", async () => {
+  it("moves the active option with ↓ and ↑ as the original design package's keys do, changing only aria-activedescendant and aria-selected", async () => {
     const user = userEvent.setup();
     renderPanel(lang);
     await user.type(field(), "kronos");
@@ -182,7 +182,7 @@ describe.each(LANGS)("moving through the results in %s", (lang) => {
     expect(field()).toHaveAttribute("aria-activedescendant", options[0]?.id);
   });
 
-  it("goes to the last option on ↑ when none is active, where the system goes to the one before it", async () => {
+  it("goes to the last option on ↑ when none is active, where the original design package goes to the one before it", async () => {
     const user = userEvent.setup();
     renderPanel(lang);
     await user.type(field(), "kronos");
@@ -220,7 +220,7 @@ describe("Enter", () => {
 });
 
 describe.each(LANGS)("Escape and the clear button in %s", (lang) => {
-  it("clears the query with the first Escape, as the system does, and closes the drawer with the second", async () => {
+  it("clears the query with the first Escape, as the original design package does, and closes the drawer with the second", async () => {
     const user = userEvent.setup();
     renderDrawer(lang);
     await user.click(openerButton());
@@ -239,7 +239,7 @@ describe.each(LANGS)("Escape and the clear button in %s", (lang) => {
     expect(openerButton()).toHaveFocus();
   });
 
-  it("clears the query with the clear button and gives the field focus, as the system's button does", async () => {
+  it("clears the query with the clear button and gives the field focus, as the original design package's button does", async () => {
     const user = userEvent.setup();
     renderPanel(lang);
     await user.type(field(), "kronos");

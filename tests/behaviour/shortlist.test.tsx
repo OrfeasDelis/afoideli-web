@@ -148,7 +148,7 @@ afterEach(() => {
 describe.each(LANGS)("the saved list in %s", (lang) => {
   const { ds } = MESSAGES[lang];
 
-  it("lists each saved item with its thumbnail, brand, name, selection and remove button, as the system's list shows them", () => {
+  it("lists each saved item with its thumbnail, brand, name, selection and remove button, as the original design package's list shows them", () => {
     const items = [...PREVIEW_ITEMS, KORE];
     renderClient(previewDrawer(lang), { locale: lang });
     save(items);
@@ -254,7 +254,7 @@ describe("the saved-list drawer on a page", () => {
     expect(window.location.hash).toBe(FORM_ON_PAGE);
   });
 
-  it("keeps its preview form open when the link is followed, as the system leaves an inline drawer", async () => {
+  it("keeps its preview form open when the link is followed, as the original design package leaves an inline drawer", async () => {
     const user = userEvent.setup();
     renderClient(previewDrawer("el", FORM_ON_PAGE));
     await user.click(screen.getByRole("link", { name: ds.sendList }));

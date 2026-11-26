@@ -225,7 +225,7 @@ async function tabIntoGroup(user: UserEvent): Promise<void> {
 afterEach(cleanup);
 
 describe("useRovingRadioGroup", () => {
-  it("marks the group and its options as the system does, with one tab stop on the chosen option", () => {
+  it("marks the group and its options as the original design package does, with one tab stop on the chosen option", () => {
     render(<Colours />);
     expect(screen.getByRole("radiogroup", { name: "Χρώμα" })).toHaveClass("ad-swatches");
     expect(radio("loire")).toHaveAttribute("aria-checked", "true");

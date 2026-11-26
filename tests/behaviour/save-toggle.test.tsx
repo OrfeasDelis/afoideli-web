@@ -71,7 +71,7 @@ afterEach(() => {
 describe.each(LANGS)("the card's save toggle in %s", (lang) => {
   const { ds } = MESSAGES[lang];
 
-  it("saves the item with its page, presses the toggle and offers to remove it, as the system's click does", async () => {
+  it("saves the item with its page, presses the toggle and offers to remove it, as the original design package's click does", async () => {
     const item = highline(lang);
     renderClient(<SaveToggle item={item} />, { locale: lang });
     const toggle = screen.getByRole("button", { name: `${ds.save}: ${item.name}` });
@@ -86,7 +86,7 @@ describe.each(LANGS)("the card's save toggle in %s", (lang) => {
     expect(watch.changed()).toEqual(["aria-label", "aria-pressed"]);
   });
 
-  it("removes the item on a second click and returns to the system's unsaved markup", async () => {
+  it("removes the item on a second click and returns to the original design package's unsaved markup", async () => {
     const item = highline(lang);
     renderClient(<SaveToggle item={item} />, { locale: lang });
     const toggle = screen.getByRole("button", { name: `${ds.save}: ${item.name}` });

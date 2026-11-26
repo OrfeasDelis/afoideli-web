@@ -132,7 +132,7 @@ afterEach(() => {
 describe.each(LANGS)("FilterBar's popovers in %s", (lang) => {
   const { ds } = MESSAGES[lang];
 
-  it("filter the listing as the system does when an option is ticked, and «Εμφάνιση» closes the popover", async () => {
+  it("filter the listing as the original design package does when an option is ticked, and «Εμφάνιση» closes the popover", async () => {
     const user = userEvent.setup();
     const page = renderListing(lang);
     await tickInPopover(user, lang, "brand", ["kronos"]);
@@ -171,7 +171,7 @@ describe.each(LANGS)("FilterBar's popovers in %s", (lang) => {
 describe.each(LANGS)("FilterBar's list head in %s", (lang) => {
   const { ds } = MESSAGES[lang];
 
-  it("removes one filter with each chip and sends focus to the result count, as the system makes it focusable", async () => {
+  it("removes one filter with each chip and sends focus to the result count, as the original design package makes it focusable", async () => {
     const user = userEvent.setup();
     const page = renderListing(lang);
     await tickInPopover(user, lang, "brand", ["kronos"]);
@@ -194,7 +194,7 @@ describe.each(LANGS)("FilterBar's list head in %s", (lang) => {
     expectSystem(page, lang, actions, {}, withCountFocusTarget);
   });
 
-  it("sorts A–Z and back to the recommended order, as the system's select does", async () => {
+  it("sorts A–Z and back to the recommended order, as the original design package's select does", async () => {
     const user = userEvent.setup();
     const page = renderListing(lang);
     const sort = screen.getByRole("combobox", { name: ds.sort });
@@ -216,7 +216,7 @@ describe.each(LANGS)("FilterBar's list head in %s", (lang) => {
 describe.each(LANGS)("FilterBar's preset selections in %s", (lang) => {
   const { ds } = MESSAGES[lang];
 
-  it("start a preview from the system preview's applied listing: Kronos and outdoors", () => {
+  it("start a preview from the applied listing of the original design package's preview: Kronos and outdoors", () => {
     const page = renderListing(lang, { defaultSelection: { app: ["outdoor"], brand: ["kronos"] } });
     const ticks = [["brand", "kronos"], ["app", "outdoor"]] as const;
     expectSystem(page, lang, [tick("brand", "kronos"), tick("app", "outdoor")], {}, (html) => withTickedBoxes(html, ticks));
@@ -306,7 +306,7 @@ describe.each(LANGS)("FilterBar's sheet in %s", (lang) => {
     expect(opener).toHaveFocus();
   });
 
-  it("shows inline and open in a preview, as the system's phone frame does, with floors ticked there", async () => {
+  it("shows inline and open in a preview, as the original design package's phone frame does, with floors ticked there", async () => {
     const user = userEvent.setup();
     const page = renderListing(lang, { inlineSheet: true, sheetOpen: true });
     const sheet = sheetOf();
@@ -365,7 +365,7 @@ describe("what filtering changes", () => {
 });
 
 describe("FilterBar's cards", () => {
-  it("are the items' own elements, hidden by the hidden attribute, so the grid keeps the system's markup", async () => {
+  it("are the items' own elements, hidden by the hidden attribute, so the grid keeps the original design package's markup", async () => {
     const user = userEvent.setup();
     renderListing("en");
     await tickInPopover(user, "en", "brand", ["florim"]);

@@ -63,7 +63,7 @@ describe.each(LANGS)("a failed submit in %s", (lang) => {
   const form = MESSAGES[lang].tpl.enquiryForm;
   const required = (label: string): string => form.errorRequired.replace("{field}", label.toLocaleLowerCase(lang));
 
-  it("shows the error summary, which takes focus and links to each field, as the system's form does", async () => {
+  it("shows the error summary, which takes focus and links to each field, as the original design package's form does", async () => {
     const args = fixtureArgs("enquiryForm", lang, NOTHING_ATTACHED);
     const system = await systemEnquiry(args, [{ submit: true }]);
     await renderPage(<EnquiryForm {...enquiryFormProps(args)} />, lang);
@@ -79,7 +79,7 @@ describe.each(LANGS)("a failed submit in %s", (lang) => {
     expectComponentParity(system.focused, focused(), templateWording(lang));
   });
 
-  it("clears an error as the visitor types, checks it again when the field is left, as the system's form does", async () => {
+  it("clears an error as the visitor types, checks it again when the field is left, as the original design package's form does", async () => {
     const args = fixtureArgs("enquiryForm", lang, ATTACHED);
     const typed: readonly SystemStep[] = [
       { submit: true },
@@ -158,7 +158,7 @@ describe("the error summary", () => {
 describe.each(LANGS)("a valid submit in %s", (lang) => {
   const form = MESSAGES[lang].tpl.enquiryForm;
 
-  it("waits, then says that nothing was sent and what would have been, as the system's form does, and sends nothing", async () => {
+  it("waits, then says that nothing was sent and what would have been, as the original design package's form does, and sends nothing", async () => {
     const args = fixtureArgs("enquiryForm", lang, ATTACHED);
     const labels = (enquiryFormProps(args).context ?? []).map((item) => item.label);
     const wouldSend = form.demoSummaryAbout.replace("{type}", form.typeSamples).replace("{items}", labels.join(", "));

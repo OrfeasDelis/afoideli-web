@@ -44,7 +44,7 @@ afterEach(() => {
 describe.each(LANGS)("the toast in %s", (lang) => {
   const { ds } = MESSAGES[lang];
 
-  it("shows the system's markup and words once an item is saved, as the system's own click leaves its toast", async () => {
+  it("shows the original design package's markup and words once an item is saved, as the package's own click leaves its toast", async () => {
     renderClient(
       <>
         <SaveToggle item={KORE} />
@@ -57,7 +57,7 @@ describe.each(LANGS)("the toast in %s", (lang) => {
     expectComponentParity(withToastRegion(systemSaveClick(KORE, lang).toast), region().outerHTML);
   });
 
-  it("says the item was removed after a second click, in the system's markup", async () => {
+  it("says the item was removed after a second click, in the original design package's markup", async () => {
     renderClient(
       <>
         <SaveToggle item={KORE} />

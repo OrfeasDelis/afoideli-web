@@ -126,7 +126,7 @@ afterEach(() => {
 });
 
 describe("the saved-list store", () => {
-  it("keeps the system's SavedItem plus its address under one storage key", () => {
+  it("keeps the original design package's SavedItem plus its address under one storage key", () => {
     const store = createSavedListStore();
     store.add(PIERRE_VIVE);
     store.add(HIGHLINE);

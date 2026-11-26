@@ -59,7 +59,7 @@ afterEach(() => {
 describe.each(LANGS)("InfoPanel in %s", (lang) => {
   const { ds } = MESSAGES[lang];
 
-  it("chooses the other finish as the system's panel does, and its legend repeats it", async () => {
+  it("chooses the other finish as the original design package's panel does, and its legend repeats it", async () => {
     const { container } = renderClient(<InfoPanel {...infoPanelProps(args(lang))} />, { locale: lang });
     const watch = watchAttributes(container);
     const name = localize(other.name, lang);
@@ -70,7 +70,7 @@ describe.each(LANGS)("InfoPanel in %s", (lang) => {
     expect(watch.changed()).toEqual(["aria-checked", "tabindex"]);
   });
 
-  it("saves the model the system's button carries, in the preview route's form, and says it is saved", async () => {
+  it("saves the model the original design package's button carries, in the preview route's form, and says it is saved", async () => {
     renderClient(<InfoPanel {...infoPanelProps(args(lang))} />, { locale: lang });
     await userEvent.click(screen.getByRole("button", { name: ds.save }));
     const system = savedItemOf(renderTemplate("infoPanel", ...args(lang)));

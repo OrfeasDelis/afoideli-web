@@ -56,7 +56,7 @@ afterEach(() => {
 describe.each(LANGS)("RangeExplorer in %s", (lang) => {
   const { ds } = MESSAGES[lang];
 
-  it("shows a colour chosen with a click as the system does: close-up, tag, codes and the save button's selection", async () => {
+  it("shows a colour chosen with a click as the original design package does: close-up, tag, codes and the save button's selection", async () => {
     const user = userEvent.setup();
     const explorer = renderExplorer(lang);
     await user.click(radio(colourGroup(lang), "Orval"));
@@ -64,7 +64,7 @@ describe.each(LANGS)("RangeExplorer in %s", (lang) => {
     expectSystem(explorer, lang, [choose("colour", "orval")]);
   });
 
-  it("shows a surface chosen with a click as the system does: its description, its sizes and the swatches' images", async () => {
+  it("shows a surface chosen with a click as the original design package does: its description, its sizes and the swatches' images", async () => {
     const user = userEvent.setup();
     const explorer = renderExplorer(lang);
     await user.click(radio(surfaceGroup(lang), "Ancienne Vintage"));

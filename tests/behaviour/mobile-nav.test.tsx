@@ -78,7 +78,7 @@ function closeButton(): HTMLElement {
 }
 
 describe.each(LANGS)("the products accordion in %s", (lang) => {
-  it("opens and closes as the system's toggle does, changing only aria-expanded and hidden", async () => {
+  it("opens and closes as the original design package's toggle does, changing only aria-expanded and hidden", async () => {
     const user = userEvent.setup();
     const options = { lang, inline: true, open: true, id: "nav-accordion" };
     renderClient(<MobileNav {...mobileNavProps([options])} />, { locale: lang });
@@ -144,7 +144,7 @@ describe.each(LANGS)("the navigation opened from the menu button in %s", (lang) 
 });
 
 describe("the navigation's preview form", () => {
-  it("stays open when a link is followed, as the system's previews do", async () => {
+  it("stays open when a link is followed, as the original design package's previews do", async () => {
     const user = userEvent.setup();
     renderClient(<MobileNav {...mobileNavProps([{ lang: "el", id: "nav", inline: true, open: true }])} links={SECTIONS} />);
     await user.click(screen.getByRole("link", { name: "[Test copy] Brands" }));

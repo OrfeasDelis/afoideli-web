@@ -124,7 +124,7 @@ describe("the header's keyboard order", () => {
 describe.each(LANGS)("the menu button in %s", (lang) => {
   const { ds } = MESSAGES[lang];
 
-  it("opens the navigation it names and marks itself expanded, as the system's click does, with focus moved inside", async () => {
+  it("opens the navigation it names and marks itself expanded, as the original design package's click does, with focus moved inside", async () => {
     const user = userEvent.setup();
     renderPage(lang);
     const menu = button(ds.menu);
@@ -199,7 +199,7 @@ describe.each(LANGS)("the search and saved-list buttons in %s", (lang) => {
 describe.each(LANGS)("the products panel in %s", (lang) => {
   const { ds } = MESSAGES[lang];
 
-  it("opens and closes on its button as the system's toggle does, changing only aria-expanded and hidden", async () => {
+  it("opens and closes on its button as the original design package's toggle does, changing only aria-expanded and hidden", async () => {
     const user = userEvent.setup();
     renderClient(<SiteHeader {...siteHeaderProps([{ lang, active: "products" }])} />, { locale: lang });
     const system = systemChrome(lang, (render) => render("header", { lang, active: "products" }));

@@ -99,13 +99,13 @@ describe("a grouped FilterBar", () => {
 });
 
 describe("an ungrouped FilterBar", () => {
-  it("is the system's single grid, with no sections", () => {
+  it("is the original design package's single grid, with no sections", () => {
     const page = renderListing([item("A1", "steel"), item("A2", "gold")]);
     expect(page.querySelectorAll(".site-group")).toHaveLength(0);
     expect(page.querySelectorAll(".ad-grid")).toHaveLength(1);
   });
 
-  it("shows a group's first eight cards the filters leave, then «Εμφάνιση όλων (n)» opens the rest (A-07)", async () => {
+  it("shows a group's first eight cards the filters leave, then «Εμφάνιση όλων (n)» opens the rest", async () => {
     const many = Array.from({ length: 11 }, (_, index) => item(`P${index + 1}`, index % 2 === 0 ? "steel" : "gold", BASIN));
     const page = renderListing([...many, item("B1", "steel", BIDET)]);
     const basin = within(page.querySelector<HTMLElement>(`#${BASIN.id}`) as HTMLElement);

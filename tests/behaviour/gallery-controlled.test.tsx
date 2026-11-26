@@ -77,7 +77,7 @@ describe("Gallery with a client parent holding its choice", () => {
 });
 
 describe("Gallery left alone", () => {
-  it("keeps its own choice, as before, and reports it when asked", async () => {
+  it("keeps its own choice and reports it when asked", async () => {
     const onCurrentChange = vi.fn();
     const { container } = renderClient(<Gallery images={images} onCurrentChange={onCurrentChange} />);
     await userEvent.click(screen.getByRole("button", { name: ds.next }));

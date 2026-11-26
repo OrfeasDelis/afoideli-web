@@ -82,7 +82,7 @@ const ARROWS = ["ArrowRight", "ArrowRight", "ArrowRight", "ArrowDown", "ArrowLef
 afterEach(cleanup);
 
 describe.each(LANGS)("SwatchGroup in %s", (lang) => {
-  it("chooses an option on click, as the system's click does, and the legend repeats it", async () => {
+  it("chooses an option on click, as the original design package's click does, and the legend repeats it", async () => {
     const container = renderGroup(colours(lang), lang);
     const watch = watchAttributes(container);
     await userEvent.click(radio(morvan.name));
@@ -92,7 +92,7 @@ describe.each(LANGS)("SwatchGroup in %s", (lang) => {
     expect(watch.changed()).toEqual(["aria-checked", "tabindex"]);
   });
 
-  it("moves and chooses with the arrow keys, wrapping, as the system's keys do", async () => {
+  it("moves and chooses with the arrow keys, wrapping, as the original design package's keys do", async () => {
     const user = userEvent.setup();
     const container = renderGroup(colours(lang), lang);
     const watch = watchAttributes(container);
@@ -107,7 +107,7 @@ describe.each(LANGS)("SwatchGroup in %s", (lang) => {
     expect(watch.changed()).toEqual(["aria-checked", "tabindex"]);
   });
 
-  it("passes over an unavailable option with the arrow keys and leaves it unchosen on click, as the system does", async () => {
+  it("passes over an unavailable option with the arrow keys and leaves it unchosen on click, as the original design package does", async () => {
     const user = userEvent.setup();
     const container = renderGroup(withUnavailable(lang), lang);
     radio(loire.name).focus();
@@ -123,7 +123,7 @@ describe.each(LANGS)("SwatchGroup in %s", (lang) => {
     expectComponentParity(system, container.innerHTML, templateWording(lang));
   });
 
-  it("shows and hides the rest with «Εμφάνιση όλων», as the system's button does, through hidden and aria-expanded", async () => {
+  it("shows and hides the rest with «Εμφάνιση όλων», as the original design package's button does, through hidden and aria-expanded", async () => {
     const container = renderGroup(textures(lang), lang);
     const watch = watchAttributes(container);
     const more = showAll(lang, 8);
@@ -143,7 +143,7 @@ describe.each(LANGS)("SwatchGroup in %s", (lang) => {
     expect(watch.changed()).toEqual(["aria-expanded", "hidden"]);
   });
 
-  it("chooses nothing on an arrow key at «Εμφάνιση όλων», where the system's keys choose the next option", async () => {
+  it("chooses nothing on an arrow key at «Εμφάνιση όλων», where the original design package's keys choose the next option", async () => {
     const user = userEvent.setup();
     renderGroup(textures(lang), lang);
     const more = showAll(lang, 8);
@@ -213,7 +213,7 @@ describe("SwatchGroup", () => {
     expect(waiting).toHaveFocus();
   });
 
-  it("lets a client parent hold the choice, as the range selector holds its colour (M-6)", async () => {
+  it("lets a client parent hold the choice, as the range selector holds its colour", async () => {
     const user = userEvent.setup();
     const changes = vi.fn();
     function Parent(): ReactElement {
@@ -232,7 +232,7 @@ describe("SwatchGroup", () => {
     expect(changes.mock.calls).toEqual([[morvan.id], [pierreVive.colours[3].id]]);
   });
 
-  it("loads its chips at once and at their own width, as the system does, and lazily at a slot's width when given one", () => {
+  it("loads its chips at once and at their own width, as the original design package does, and lazily at a slot's width when given one", () => {
     const own = renderClient(<SwatchGroup {...swatchGroupProps(colours("el"))} />).container.querySelectorAll(".ad-swatch img");
     expect(own.length).toBeGreaterThan(0);
     for (const image of own) {
@@ -249,7 +249,7 @@ describe("SwatchGroup", () => {
     }
   });
 
-  it("lists options without material images by name, in the system's segmented control, with their notes", async () => {
+  it("lists options without material images by name, in the original design package's segmented control, with their notes", async () => {
     const user = userEvent.setup();
     const { ds, tpl } = MESSAGES.el;
     const options: readonly SwatchOption[] = [

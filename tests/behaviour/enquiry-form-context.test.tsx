@@ -38,7 +38,7 @@ afterEach(() => {
 describe.each(LANGS)("attached products in %s", (lang) => {
   const form = MESSAGES[lang].tpl.enquiryForm;
 
-  it("are removed by their buttons, leaving the system's short hint, and focus stays in the form", async () => {
+  it("are removed by their buttons, leaving the original design package's short hint, and focus stays in the form", async () => {
     const args = fixtureArgs("enquiryForm", lang, ATTACHED);
     const steps: readonly SystemStep[] = [{ removeChip: 0 }, { removeChip: 0 }];
     const system = await systemEnquiry(args, steps);

@@ -80,7 +80,7 @@ afterEach(cleanup);
 describe.each(LANGS)("Gallery in %s", (lang) => {
   const { ds } = MESSAGES[lang];
 
-  it("shows the next image with its button, as the system's does, and announces it", async () => {
+  it("shows the next image with its button, as the original design package's gallery does, and announces it", async () => {
     const gallery = renderGallery(lang);
     const changed = watchBesideStage(gallery);
     expect(liveRegion(gallery)).toHaveTextContent("");
@@ -90,21 +90,21 @@ describe.each(LANGS)("Gallery in %s", (lang) => {
     expect(changed()).toEqual(["aria-current"]);
   });
 
-  it("goes from the first image to the last with the previous button, as the system's does", async () => {
+  it("goes from the first image to the last with the previous button, as the original design package's gallery does", async () => {
     const gallery = renderGallery(lang);
     await userEvent.click(screen.getByRole("button", { name: ds.prev }));
     expectComponentParity(systemGallery(lang, ({ find }) => find("[data-ad-gallery-prev]").click()), gallery.outerHTML, templateWording(lang));
     expect(screen.getByRole("button", { name: imageLabel(lang, 5) })).toHaveAttribute("aria-current", "true");
   });
 
-  it("shows a thumbnail's image, as the system's thumbnail does", async () => {
+  it("shows a thumbnail's image, as the original design package's thumbnail does", async () => {
     const gallery = renderGallery(lang);
     await userEvent.click(screen.getByRole("button", { name: imageLabel(lang, 4) }));
     expectComponentParity(systemGallery(lang, ({ find }) => find('[data-ad-thumb="3"]').click()), gallery.outerHTML, templateWording(lang));
     expect(liveRegion(gallery)).toHaveTextContent(imageLabel(lang, 4));
   });
 
-  it("steps with → and ← while the gallery or one of its buttons has focus, as the system's keys do", async () => {
+  it("steps with → and ← while the gallery or one of its buttons has focus, as the original design package's keys do", async () => {
     const user = userEvent.setup();
     const gallery = renderGallery(lang);
     const changed = watchBesideStage(gallery);
@@ -160,7 +160,7 @@ describe("Gallery", () => {
     expect(gallery).toHaveAttribute("tabindex", "-1");
   });
 
-  it("anchors a photograph that covers the stage at the position its view gives (SITE_PLAN.md M-13)", async () => {
+  it("anchors a photograph that covers the stage at the position its view gives", async () => {
     const [first, second] = galleryProps(args("el")).images;
     const images = [{ ...first, image: { ...first.image, position: "50% 62%" } }, second];
     const { container } = renderClient(<Gallery images={images} />);

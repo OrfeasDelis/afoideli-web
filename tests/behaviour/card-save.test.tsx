@@ -53,7 +53,7 @@ afterEach(() => {
 });
 
 describe.each(LANGS)("CollectionCard in %s", (lang) => {
-  it.each(TEMPLATE_FIXTURES.collectionCard(lang))("has the system's markup once the collection is saved: $label", async ({ args }) => {
+  it.each(TEMPLATE_FIXTURES.collectionCard(lang))("has the original design package's markup once the collection is saved: $label", async ({ args }) => {
     const { container } = renderClient(<CollectionCard {...collectionCardProps(args)} />, { locale: lang });
     const watch = watchAttributes(container);
     expect(await clickSave()).toHaveAttribute("aria-pressed", "true");
@@ -63,7 +63,7 @@ describe.each(LANGS)("CollectionCard in %s", (lang) => {
 });
 
 describe.each(LANGS)("ModelCard in %s", (lang) => {
-  it.each(TEMPLATE_FIXTURES.modelCard(lang))("has the system's markup once the model is saved: $label", async ({ args }) => {
+  it.each(TEMPLATE_FIXTURES.modelCard(lang))("has the original design package's markup once the model is saved: $label", async ({ args }) => {
     const { container } = renderClient(<ModelCard {...modelCardProps(args)} />, { locale: lang });
     const watch = watchAttributes(container);
     expect(await clickSave()).toHaveAttribute("aria-pressed", "true");

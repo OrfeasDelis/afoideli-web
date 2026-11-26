@@ -111,7 +111,7 @@ describe("the saved list on Contact", () => {
     expect(attached().parentElement).toHaveTextContent("2 επιλογές της λίστας σας δεν επισυνάφθηκαν");
   });
 
-  it("is one chip for entries that name the same page in the same words, however many the list holds (follow-up 2)", async () => {
+  it("is one chip for entries that name the same page in the same words, however many the list holds", async () => {
     for (let index = 0; index < 50; index += 1) savedList.add({ ...KORE, id: `kore-copy-${index}` });
     savedList.add(ZOX);
     await renderPage(contactForm([]));
@@ -164,14 +164,14 @@ describe("a saved item as the request attaches it", () => {
     expect(savedContextItem(ZOX)).toEqual({ id: "saved:/products/zucchetti-zox5515 Zucchetti ZOX5515", label: "Zucchetti ZOX5515", kind: "saved", href: "/products/zucchetti-zox5515" });
   });
 
-  it("is the same chip for any entry that names the same page in the same words (follow-up 2)", () => {
+  it("is the same chip for any entry that names the same page in the same words", () => {
     expect(savedContextItem({ ...ZOX, id: "another-id" })?.id).toBe(savedContextItem(ZOX)?.id);
     expect(savedContextItem({ ...ZOX, sel: "Chrome" })?.id).not.toBe(savedContextItem(ZOX)?.id);
   });
 });
 
 describe("the drawer's empty list", () => {
-  it("names the plus and the text button on the site's pages, and the system's icon elsewhere", async () => {
+  it("names the plus and the text button on the site's pages, and the original design package's icon elsewhere", async () => {
     await renderPage(
       <SaveMarkProvider mark="plus">
         <Shortlist id="list" enquiryHref="/contact#enquiry" inline open />
