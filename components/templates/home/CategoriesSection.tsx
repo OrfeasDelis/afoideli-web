@@ -1,7 +1,8 @@
-// Home's «Προϊόντα και κατηγορίες» (section.home-categories of the design's Home page): a heading row, then the six-column
-// editorial grid of tiles, one for each category, in the list's order. Each tile is its number, a + mark, the photograph, the
-// category's name and the brands the business carries in it (omitted when none is named). A category without a photograph is the
-// design's dark ground with the title only. Copy: the design's, in the page's language (messages, site.home), a draft for the client.
+// Home's «Προϊόντα και κατηγορίες» (section.home-categories of the design's Home page): a heading row, then the
+// six-column editorial grid of tiles, one for each category, in the list's order. Each tile is its number, a + mark,
+// the photograph, the category's name and the brands the business carries in it (omitted when none is named). A
+// category without a photograph is the design's dark ground with the title only. Copy: the design's, in the page's
+// language (messages, site.home), a draft for the owner.
 import Image from "next/image";
 import Link from "next/link";
 import { useTranslations } from "next-intl";
@@ -12,7 +13,7 @@ import { tileSpan } from "./tile-span";
 import { Go } from "@/components/shell/Mark";
 import { HOME_TILES_MAX, maxWidth, sizes } from "@/components/site/widths";
 
-/** A tile's photograph slot: the page's width while the tiles stand one across (to 900px, home.css), half of it after. */
+/** A tile's photograph slot: the page's width while the tiles stand one across (to 900px), half of it after. */
 const TILE_SIZES = sizes([[maxWidth(HOME_TILES_MAX), "100vw"]], "50vw");
 
 export interface CategoryTile {
@@ -25,7 +26,7 @@ export interface CategoryTile {
 
 export interface CategoriesSectionProps {
   readonly categories: readonly CategoryTile[];
-  /** The spaces, as tiles of the same grid: given, the section offers «Ανά είδος» / «Ανά χώρο» over the tiles (A-17). */
+  /** The spaces, as tiles of the same grid: given, the section offers «Ανά είδος» / «Ανά χώρο» over the tiles. */
   readonly spaces?: readonly CategoryTile[];
   readonly allHref: string;
 }

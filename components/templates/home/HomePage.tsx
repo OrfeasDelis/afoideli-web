@@ -1,9 +1,9 @@
-// Home, rebuilt as the Floor + Bath design's Home page (round 13, task 2): the opener with the product worlds, the category
-// tiles, the dark company band with its counts and the sliding line of brands, «Τι κάνουμε», and the two showrooms. The design's
-// «Moodboards & journal» section and its prototype notice are left out (the site has no Moodboard page). The data is the site's
-// own (categories, showrooms, brands); the editorial strings that carry no fact are the design's copy, in Greek and in the
-// design's own English, a draft for the client, kept in messages (site.home). Templates read content only through @/lib/content
-// and the prototype's own lists.
+// Home, after the Home page of the original design package (design-system/floor-bath/source/pages/1. Home
+// Page.dc.html): the opener with the product worlds, the category tiles, the dark company band with its counts and the
+// sliding line of brands, «Τι κάνουμε», and the two showrooms. The design's «Moodboards & journal» section is left out:
+// the site has no Moodboard page. The data is the site's own (categories, showrooms, brands); the editorial strings
+// that carry no fact are the design's copy, in Greek and in its own English, a draft for the owner, kept in messages
+// (site.home). Templates read content only through @/lib/content and the lists of components/pages.
 import type { ReactElement } from "react";
 import { SiteMain } from "@/components/site/Rhythm";
 import type { Translate } from "@/components/site/i18n";
@@ -45,9 +45,9 @@ function heroWorlds(entries: readonly CategoryEntry[], t: Translate): readonly H
 }
 
 /**
- * Every brand, in the list's order: with its logo where the band can draw one, otherwise to be written by name. The band's
- * filter (paper on ink, home.css) cannot draw a mark whose brand record says it cannot stand on ink (round 17, wave 9: the
- * owner's «Move it into the brand's record»), such as lettering cut out of a red square, which it turns into a solid block.
+ * Every brand, in the list's order: with its logo where the band can draw one, otherwise to be written by name. The
+ * band's filter (paper on ink) cannot draw a mark whose brand record says it cannot stand on ink, such as lettering cut
+ * out of a red square, which the filter turns into a solid block.
  */
 function bandBrands(brands: readonly BrandEntry[], logos: Readonly<Record<string, string>>, locale: Locale): readonly BandBrand[] {
   return brands.map((brand) => {
@@ -58,9 +58,9 @@ function bandBrands(brands: readonly BrandEntry[], logos: Readonly<Record<string
 }
 
 /**
- * The four spaces as tiles (A-17): each named in the page's language, leading to its page, with the first three of its
- * categories as its line and the photograph of its first category that has one, so no picture stands for a space it
- * does not show.
+ * The four spaces as tiles, so that browsing by space has a way in besides the menu: each named in the page's language,
+ * leading to its page, with the first three of its categories as its line and the photograph of its first category that
+ * has one, so no picture stands for a space it does not show.
  */
 function spaceTiles(entries: readonly CategoryEntry[], locale: Locale): readonly CategoryTile[] {
   const names = siteTranslator(locale, "site.spaces");

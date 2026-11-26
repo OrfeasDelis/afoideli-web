@@ -1,8 +1,8 @@
 "use client";
-// Home's two ways in (A-17, the round 8 decision brought back): over the category tiles, the system's segmented control
-// «Ανά είδος» / «Ανά χώρο» (bundle.css .ad-segmented, a radiogroup with a roving tab stop) shows either the categories or
-// the four spaces, each a tile of the same grid. Without script the categories show, as before, and the spaces stay a
-// click away in the menu. The words are messages (site.home), in the page's language.
+// Home's two ways in, by type and by space, by the owner's decision: over the category tiles, the segmented control
+// «Ανά είδος» / «Ανά χώρο» (.ad-segmented, a radiogroup with a roving tab stop) shows either the categories or the four
+// spaces, each a tile of the same grid. Without script the categories show, and the spaces stay a click away in the
+// menu. The words are messages (site.home), in the page's language.
 import { useTranslations } from "next-intl";
 import { useId, type ReactElement } from "react";
 import { useRovingRadioGroup } from "@/components/ui/behaviour";

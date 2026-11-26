@@ -1,8 +1,9 @@
-// Home's showrooms (section.home-showrooms of the design's Home page): a compact heading and two cards, one for each showroom,
-// each linking to the showroom's page. The card's small paragraph is the showroom's real address (the design's descriptive
-// sentences are not facts the site holds). A showroom whose photograph has not been supplied shows the system's pending frame.
-// Copy: the design's, in the page's language, a draft for the client (messages, site.home). The kicker and the link's words are
-// messages (site.showrooms), which the collection pages' foot reads too (round 15).
+// Home's showrooms (section.home-showrooms of the design's Home page): a compact heading and two cards, one for each
+// showroom, each linking to the showroom's page. The card's small paragraph is the showroom's real address (the
+// design's descriptive sentences are not facts the site holds). A showroom whose photograph has not been supplied shows
+// the pending frame («Εικόνα σε αναμονή»). Copy: the design's, in the page's language, a draft for the owner (messages,
+// site.home). The kicker and the link's words are messages (site.showrooms), which the collection pages' foot reads
+// too.
 import Image from "next/image";
 import Link from "next/link";
 import { useTranslations } from "next-intl";

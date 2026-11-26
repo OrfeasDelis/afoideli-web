@@ -1,6 +1,6 @@
-// Home's «Τι κάνουμε» (section.home-services of the design's Home page): four numbered items. The copy is the design's, in the
-// page's language (messages, site.home.services): a draft for the client. Nothing here is a fact about the business beyond what
-// the client's brief states of its role.
+// Home's «Τι κάνουμε» (section.home-services of the design's Home page): four numbered items. The copy is the design's,
+// in the page's language (messages, site.home.services): a draft for the owner. Nothing here is a fact about the
+// business beyond what the owner's brief states of its role.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 

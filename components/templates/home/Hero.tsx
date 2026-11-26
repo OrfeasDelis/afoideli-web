@@ -1,9 +1,9 @@
 "use client";
-// Home's opener, as the design's Home page has it (design-system/floor-bath/source/pages/1. Home Page.dc.html): a window-tall
-// section of stacked photographs that cross-fade, two gradient veils, and the product worlds as very large links. Hovering or
-// focusing a link brings its photograph forward and dims the others. The design's hero has no heading, so the page's one h1 is
-// visually hidden here. The copy is the design's, in the page's language (messages, site.home): a draft for the client.
-// Reduced motion: no fade-up, no transitions (home.css).
+// Home's opener, as the design's Home page has it (design-system/floor-bath/source/pages/1. Home Page.dc.html): a
+// window-tall section of stacked photographs that cross-fade, two gradient veils, and the product worlds as very large
+// links. Hovering or focusing a link brings its photograph forward and dims the others. The design's hero has no
+// heading, so the page's one h1 is visually hidden here. The copy is the design's, in the page's language (messages,
+// site.home): a draft for the owner. Reduced motion: no fade-up, no transitions.
 import Image from "next/image";
 import Link from "next/link";
 import { useTranslations } from "next-intl";

@@ -1,11 +1,10 @@
 "use client";
-// Home's line of brands on the ink band, in place of the design's static logo grid (the user's review of round 13: "the brand
-// line in the home page needs to be sliding like rotating slowly"; the round-7 BrandMarquee recovered and redrawn as Floor +
-// Bath). Every brand in order, as its logo where the band can draw one (paper on ink, home.css) and otherwise as its name; a
-// link only when the brand has a page. The line is written twice for a seamless loop: the copy is hidden from assistive
-// technology and left out of the tab order, so each brand is named once. The movement can be stopped (WCAG 2.2.2): it pauses
-// under the pointer and with focus inside it, and has a «Παύση» button (site.common.pause); a brand that takes focus is brought
-// whole into view. Under reduced motion it stands still as a grid (home.css) and the button is left out.
+// Home's line of brands on the ink band, sliding slowly by the owner's decision, in place of the design's static logo
+// grid. Every brand in order, as its logo where the band can draw one (paper on ink) and otherwise as its name; a link
+// only when the brand has a page. The line is written twice for a seamless loop: the copy is hidden from assistive
+// technology and left out of the tab order, so each brand is named once. The movement can be stopped (WCAG 2.2.2): it
+// pauses under the pointer and with focus inside it, and has a «Παύση» button (site.common.pause); a brand that takes
+// focus is brought whole into view. Under reduced motion it stands still as a grid and the button is left out.
 import Link from "next/link";
 import { useTranslations } from "next-intl";
 import { useState, type CSSProperties, type FocusEvent, type ReactElement } from "react";
@@ -38,8 +37,8 @@ interface ItemProps {
 
 function BrandFace({ brand, copy }: ItemProps): ReactElement {
   if (brand.logo === undefined) return <span className="fb-home-brand__name">{brand.name}</span>;
-  // A plain img: the logo files are SVG or PNG of unknown size, drawn contained in their box; a raster file comes through
-  // the image optimizer at the box's width (brand-line.ts, logoSource; round 17, wave 8, BR-17).
+  // A plain img: the logo files are SVG or PNG of unknown size, drawn contained in their box; a raster file comes
+  // through the image optimizer at the box's width (brand-line.ts, logoSource).
   // eslint-disable-next-line @next/next/no-img-element
   return <img className="fb-home-brand__logo" {...logoSource(brand.logo)} alt={copy ? "" : brand.name} />;
 }
@@ -60,8 +59,8 @@ function BrandItem({ brand, copy }: ItemProps): ReactElement {
   );
 }
 
-/** Focus inside the line pauses it (home.css); the brand that took focus is brought whole into view by moving the paused
- * slide to the offset that shows it (brand-line.ts). Without a running slide (reduced motion: a static grid) nothing moves. */
+/** Focus inside the line pauses it; the brand that took focus is brought whole into view by moving the paused slide to
+ * the offset that shows it (brand-line.ts). Without a running slide (reduced motion: a static grid) nothing moves. */
 function showFocused(event: FocusEvent<HTMLDivElement>): void {
   const viewport = event.currentTarget;
   const track = viewport.firstElementChild;

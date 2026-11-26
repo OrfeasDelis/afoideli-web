@@ -1,7 +1,7 @@
-// Home's dark company band (section.company-band of the design's Home page): the company paragraph with its button, three counts
-// the site's own data gives (showrooms, categories, brands), and the line of every brand sliding slowly across the band
-// (BrandLine), where the design has a static grid of logos. The copy is the design's, in the page's language (messages,
-// site.home): a draft for the client.
+// Home's dark company band (section.company-band of the design's Home page): the company paragraph with its button,
+// three counts the site's own data gives (showrooms, categories, brands), and the line of every brand sliding slowly
+// across the band (BrandLine), where the design has a static grid of logos. The copy is the design's, in the page's
+// language (messages, site.home): a draft for the owner.
 import Link from "next/link";
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";

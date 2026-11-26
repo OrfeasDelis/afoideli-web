@@ -1,8 +1,8 @@
-// The page hero every page but Home opens with (round 13, task 4): the breadcrumb, then the title in the design's three-part
-// grid (kicker, large h1, short deck; .page-hero in floor-bath.css), or in its two other arrangements: "split" (Material
-// Category and Collection Archive: kicker and h1 on the left, the deck on the right) and "stack" (Contact: kicker, h1, deck
-// one under the other). The h1 is the page's one h1. Every ancestor is a link, the current page is text (Breadcrumb); a page
-// with no trail (Not found) shows none.
+// The page hero every page but Home opens with: the breadcrumb, then the title in the design's three-part grid (kicker,
+// large h1, short deck; .page-hero), or in its two other arrangements: "split" (Material Category and Collection
+// Archive: kicker and h1 on the left, the deck on the right) and "stack" (Contact: kicker, h1, deck one under the
+// other). The h1 is the page's one h1. Every ancestor is a link, the current page is text (Breadcrumb); a page with no
+// trail (Not found) shows none.
 import type { ReactElement, ReactNode } from "react";
 import { Breadcrumb } from "@/components/shell/Breadcrumb";
 import type { NavLink } from "@/components/site/types";
