@@ -1,8 +1,9 @@
-// The system's language switch (bundle.js: the footer's, the header's and the mobile navigation's .ad-lang): «EL» and
-// «EN», each a link to the same page in that language, named in its own language, and aria-current="true" on the
-// page's own language, which bundle.css underlines. The container is the caller's: the footer writes span.ad-lang,
-// the header and the mobile navigation div.ad-lang. The addresses come from the view (SITE_PLAN.md 1.3,
-// switchLocalePath); the current language is the page's.
+// The language switch, as the original templates write it in the footer, the header and the mobile navigation
+// (.ad-lang): «EL» and «EN», each a link to the same page in that language, named in its own language, and
+// aria-current="true" on the page's own language, which the stylesheet underlines. The container is the caller's: the
+// original footer writes span.ad-lang, the header and the mobile navigation div.ad-lang. The site's footer draws it
+// too (components/shell/Footer/FooterLanguages.tsx). The addresses come from the view; the current language is the
+// page's.
 import Link from "next/link";
 import { useLocale, useTranslations } from "next-intl";
 import type { ReactElement } from "react";

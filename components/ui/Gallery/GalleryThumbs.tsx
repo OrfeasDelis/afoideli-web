@@ -1,7 +1,7 @@
-// The gallery's thumbnails, as tpl.gallery writes them (30-accessibility.md: «thumbnails are buttons with
-// aria-current»; bundle.css .ad-gallery__thumbs): a list of buttons, each named «Εικόνα 2 από 5: <alt text>», the
-// current one carrying aria-current="true", which bundle.css outlines in ink and brightens. The images are decorative,
-// since each button carries the name, and load lazily, as the template's do. Round 17, wave 4: each marks its button
+// The gallery's thumbnails, as the original tpl.gallery writes them (.ad-gallery__thumbs; «thumbnails are buttons with
+// aria-current», design-system/vendor/30-accessibility.md): a list of buttons, each named «Εικόνα 2 από 5: <alt text>»,
+// the current one carrying aria-current="true", which the stylesheet outlines in ink and brightens. The images are
+// decorative, since each button carries the name, and load lazily, as the template's do. Each marks its button
 // data-light for a large, light object on white (ContainedImage), which a contained gallery keeps unblended.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
@@ -14,7 +14,7 @@ export interface GalleryThumbsProps {
   readonly images: readonly GalleryImage[];
   /** The current image's index, from 0. */
   readonly current: number;
-  /** Shows the image of a thumbnail, by its index (step 1.9). */
+  /** Shows the image of a thumbnail, by its index. */
   readonly onSelect: (index: number) => void;
 }
 

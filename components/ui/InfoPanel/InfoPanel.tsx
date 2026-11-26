@@ -1,10 +1,10 @@
-// The system's information panel, tpl.infoPanel in bundle.js (InfoPanel README; bundle.css .ad-info): beside the
-// gallery on the system's model page, the model's identity (brand, name as the page's h1, programme and function, a
-// summary of at most two sentences), what tells it apart as a check list, its documented options as swatch groups, the
-// contextual actions (one primary «Ζητήστε πληροφορίες για Highline», the text save button, the visit link) and the
-// availability note in the brand book's words. SITE_PLAN.md 3.4: the site does not use it as a panel; the product
-// page's title row takes its heading and the finishes section its parts. It is a server component: the option groups
-// and the save button are the client SwatchGroup and SaveToggle (step 1.9).
+// Information panel, after the original template (tpl.infoPanel in design-system/vendor/components/bundle.js): beside
+// the gallery on the original's model page, the model's identity (brand, name as the page's h1, programme and
+// function, a summary of at most two sentences), what tells it apart as a check list, its documented options as swatch
+// groups, the contextual actions (one primary «Ζητήστε πληροφορίες για Highline», the text save button, the visit
+// link) and the availability note in the brand book's words. Only the component gallery draws it: the site's product
+// sheet (components/templates/product) lays out the same parts its own way. It is a server component: the option
+// groups and the save button are the client SwatchGroup and SaveToggle.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import type { SavedItem } from "@/components/ui/behaviour";
@@ -19,7 +19,7 @@ export interface InfoPanelProps {
   readonly brand: string;
   /** The model's name, exactly as the manufacturer writes it. */
   readonly name: string;
-  /** The name the primary action uses, when shorter: the system's «Highline» for «Dave Cabinet Highline». */
+  /** The name the primary action uses, when shorter: the original's «Highline» for «Dave Cabinet Highline». */
   readonly actionName?: string;
   /** The programme the model belongs to («Kover Bathroom»); it comes before the function line. */
   readonly programme?: string;
@@ -31,16 +31,16 @@ export interface InfoPanelProps {
   readonly features: readonly string[];
   /** The documented options, each group with its legend from content («Επένδυση»); the template has one. */
   readonly optionGroups: readonly SwatchGroupFields[];
-  /** What the save button saves: the model, its image and its selection, plus its page (SITE_PLAN.md 3.9). */
+  /** What the save button saves: the model, its image and its selection, plus its page. */
   readonly item: SavedItem;
-  /** The enquiry form's address: the primary action is then a link to it (SITE_PLAN.md 3.9), else the system's button. */
+  /** The enquiry form's address: the primary action is then a link to it, else a plain button. */
   readonly enquiryHref?: string;
   /** The visit link's address: the enquiry form with the showroom request preset. */
   readonly visitHref: string;
   /**
-   * The element that carries the name: the page's h1, as on the system's model page (the default); or, on a preview
-   * page whose h1 is its own, a paragraph styled as one, so that the page keeps one h1 (SITE_PLAN.md 4.7). A preview's
-   * option, as SaveButton's `state`; pages never set it.
+   * The element that carries the name: the page's h1, as on the original's model page (the default); or, on a preview
+   * page whose h1 is its own, a paragraph styled as one, so that the page keeps one h1. A preview's option, as
+   * SaveButton's `state`; pages never set it.
    */
   readonly heading?: "h1" | "p";
 }

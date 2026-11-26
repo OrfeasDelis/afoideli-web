@@ -1,7 +1,7 @@
-// The design system's 27 icons (bundle.js ICONS; design-system/vendor/assets/Icons/README.md): strokes on a 20 × 20
-// grid, so that an inlined icon takes the text colour. Every shape and value is bundle.js's, unchanged;
-// tests/parity/components/Icon.test.tsx renders each icon against AfoiDeli.icon and checks these names against
-// bundle.js and the icon files.
+// The original design package's 27 icons (ICONS in design-system/vendor/components/bundle.js;
+// design-system/vendor/assets/Icons/README.md): strokes on a 20 × 20 grid, so that an inlined icon takes the text
+// colour. Every shape and value is the original's, unchanged; tests/parity/components/Icon.test.tsx renders each icon
+// against AfoiDeli.icon and checks these names against bundle.js and the icon files.
 
 /** The icon names, in bundle.js's order. */
 export const ICON_NAMES = [

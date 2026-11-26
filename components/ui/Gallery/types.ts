@@ -1,6 +1,5 @@
-// A gallery image as a view gives it (step 1.9; SITE_PLAN.md 2.5, gallery: ImageRef[]): the image itself, never missing,
-// and what the photograph shows, by role, for its caption (Gallery README: images without a supplier caption get no
-// list).
+// A gallery image as a view gives it: the image itself, never missing, and what the photograph shows, by role, for its
+// caption (images without a supplier caption get no list, as the original Gallery README says).
 import type { ShownItem } from "@/components/ui/Shown";
 import type { ImageView } from "@/components/ui/types";
 

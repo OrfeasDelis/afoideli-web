@@ -1,5 +1,5 @@
-// Whether a contained picture is a large, light object on a white ground (round 17, wave 3): Tubes' WI-FI Thermostat Matt
-// WHITE, photographed white on white. The system multiplies a contained picture onto its stone frame (.ad-media--contain),
+// Whether a contained picture is a large, light object on a white ground, such as Tubes' WI-FI Thermostat Matt WHITE,
+// photographed white on white. The stylesheet multiplies a contained picture onto its stone frame (.ad-media--contain),
 // which lays a packshot on the ground with no white box; such an object would take the stone's colour and its faces would
 // merge with the frame, so the frame keeps the picture's own white ground (ContainedImage). A tap, however light, is a
 // small object; a rendered washbasin's shading reaches well below the threshold; a render on its own grey or a full-bleed
@@ -54,7 +54,7 @@ export function isLightObject(square: PixelSquare): boolean {
   return (sorted[Math.floor(sorted.length * 0.1)] ?? 0) >= LIGHT;
 }
 
-/** What a contained picture's frame is marked with: the light-object rule, and the cut-out test's two marks (D-14). */
+/** What a contained picture's frame is marked with: the light-object rule, and the cut-out test's two marks. */
 export interface ContainedMarks {
   /** A large, light object on a white ground (isLightObject). */
   readonly light: boolean;
@@ -65,7 +65,7 @@ export interface ContainedMarks {
 }
 
 /**
- * The marks of a contained picture (round 17, wave 5), from a square drawing of the whole picture for the light-object
+ * The marks of a contained picture, from a square drawing of the whole picture for the light-object
  * rule (`light`, 48px) and a smaller one for the cut-out test (`cut`, 24px, the size swatch chips are judged at). The
  * stylesheet keeps a light object on its own white ground only when it is no cut-out: a piece clearly darker than its
  * white ground (Faces & Figures' Chalk tiles) keeps its edges on the stone, so it lies there as every other packshot

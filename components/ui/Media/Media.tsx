@@ -1,9 +1,9 @@
-// The system's media frame, tpl.media in bundle.js (bundle.css section 10): a frame of fixed ratio around one image,
-// or, when the image is missing, the system's dot grid with «Εικόνα σε αναμονή» / "Image pending". The image is
-// next/image with the file's intrinsic width and height (SITE_PLAN.md 4.1). next/image renders one bare <img>, so it
-// is the frame's direct child, as `.ad-media > img` needs: bundle.css then sizes it to the frame (cover, or contained
-// with the system's inset on stone). It loads lazily, as the template's images do, unless it is eager. Round 17, wave 3:
-// a contained picture of a large, light object on white keeps its own white ground (ContainedImage, light-object.ts).
+// Media: a frame of fixed ratio around one image, after the original template (tpl.media in
+// design-system/vendor/components/bundle.js), or, when the image is missing, the dot-grid placeholder with
+// «Εικόνα σε αναμονή» / "Image pending". The image is next/image with the file's intrinsic width and height. next/image
+// renders one bare <img>, so it is the frame's direct child, as `.ad-media > img` needs: the stylesheet then sizes it
+// to the frame (cover, or contained with its inset on stone). It loads lazily, as the template's images do, unless it
+// is eager. A contained picture of a large, light object on white keeps its own white ground (ContainedImage).
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
@@ -19,14 +19,14 @@ export interface MediaProps {
   /** The image, or null when it is missing. */
   readonly image: ImageView;
   readonly ratio: MediaRatio;
-  /** Contains the image on stone, never cropped: isolated products and drawings (the system's media "isolated"). */
+  /** Contains the image on stone, never cropped: isolated products and drawings (the original's media "isolated"). */
   readonly contain?: boolean;
   /** Loads the image at once, as the template's eager option: images in the first view. Otherwise it loads lazily. */
   readonly eager?: boolean;
   /**
-   * next/image's `sizes`: the slot's width, so the browser picks a file that fits it (see sizes.ts). Without it, the window's
-   * width up to the file's own (fileSizes, A-28): never a larger file than before, and a phone no longer takes the file's
-   * full width for a frame of a third of it.
+   * next/image's `sizes`: the slot's width, so the browser picks a file that fits it (see sizes.ts). Without it, the
+   * window's width up to the file's own (fileSizes): never a file wider than the image, and on a phone a file no wider
+   * than the window, even for a frame of a third of it.
    */
   readonly sizes?: string;
 }
@@ -59,6 +59,6 @@ export function Media({ image, ratio, contain = false, eager = false, sizes }: M
     loading: eager ? "eager" : "lazy",
     style: image.position ? { objectPosition: image.position } : undefined,
   } as const;
-  // Round 17, wave 3: a contained picture marks its frame when it is a large, light object on white (ContainedImage).
+  // A contained picture marks its frame when it is a large, light object on white (ContainedImage).
   return <div className={frame}>{contain ? <ContainedImage {...props} /> : <Image {...props} alt={props.alt} />}</div>;
 }

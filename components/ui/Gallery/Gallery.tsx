@@ -1,12 +1,12 @@
 "use client";
-// The system's gallery, tpl.gallery and bindGallery in bundle.js (Gallery README; 30-accessibility.md, keyboard table;
-// bundle.css .ad-gallery): the model page's stage with its counter and previous and next buttons, the thumbnails, the
-// caption listing what the image shows, and a polite live region, present from the start, that names each image the
-// visitor moves to: «Εικόνα 2 από 5: <alt text>». The previous button wraps from the first image to the last and the
-// next one back. ← and → step while the gallery has focus: on one of its buttons, or on the gallery itself, which a
-// click on the stage focuses (tabindex -1, never a tab stop); with Alt, Ctrl or Meta the key is left to the browser,
-// which may go back or forward with it. The README's Image order and captions are the view's: SITE_PLAN.md M-13 adds
-// its stage modifiers through className.
+// Gallery, after the original template and behaviour (tpl.gallery and bindGallery in
+// design-system/vendor/components/bundle.js): the model page's stage with its counter and previous and next buttons,
+// the thumbnails, the caption listing what the image shows, and a polite live region, present from the start, that
+// names each image the visitor moves to: «Εικόνα 2 από 5: <alt text>». The previous button wraps from the first image
+// to the last and the next one back. ← and → step while the gallery has focus: on one of its buttons, or on the
+// gallery itself, which a click on the stage focuses (tabindex -1, never a tab stop); with Alt, Ctrl or Meta the key is
+// left to the browser, which may go back or forward with it. The images' order and captions are the view's; a page
+// adds its stage modifiers through className.
 import { useTranslations } from "next-intl";
 import { useState, type KeyboardEvent, type ReactElement } from "react";
 import { cx } from "@/components/ui/html";
@@ -16,14 +16,14 @@ import { GalleryThumbs } from "./GalleryThumbs";
 import type { GalleryImage } from "./types";
 
 export interface GalleryProps {
-  /** The images, the model in context first (Gallery README, Image order); at least one. */
+  /** The images, the model in context first (as the original Gallery README orders them); at least one. */
   readonly images: readonly GalleryImage[];
-  /** A site modifier of the stage (SITE_PLAN.md M-13: site-gallery--wide, site-gallery--contain). */
+  /** A page's modifier of the gallery, such as site-gallery--contain. */
   readonly className?: string;
   /**
-   * The shown image's position when a client parent holds the choice, as a finish group linked to the gallery does
-   * (SITE_PLAN.md 3.6, item 13). Left out, the gallery holds it, exactly as the system's does. When the parent moves
-   * it, the gallery follows without announcing: the parent announces its own choice.
+   * The shown image's position when a client parent holds the choice, as a finish group linked to the gallery does.
+   * Left out, the gallery holds it, exactly as the original does. When the parent moves it, the gallery follows
+   * without announcing: the parent announces its own choice.
    */
   readonly current?: number;
   /** Told the position a visitor chooses inside the gallery (thumbnail, previous, next, arrow keys), wrapped into range. */

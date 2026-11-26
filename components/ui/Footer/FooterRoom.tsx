@@ -1,6 +1,6 @@
-// One showroom in the footer's showrooms column (bundle.js, tpl.footer; bundle.css .ad-footer__room): the name in
-// bold, linked to the showroom's own page where the site gives one, then the address, the phones and the opening
-// hours, each group on its own line, phones and hours separated by « · ».
+// One showroom in the original footer's showrooms column (tpl.footer: .ad-footer__room): the name in bold, linked to
+// the showroom's own page where one is given, then the address, the phones and the opening hours, each group on its
+// own line, phones and hours separated by « · ».
 import Link from "next/link";
 import { Fragment, type ReactElement } from "react";
 import { AddressLines, type ShowroomHours } from "@/components/ui/ShowroomCard";
@@ -9,7 +9,7 @@ import type { LinkView } from "@/components/ui/types";
 /** A showroom as the footer shows it. */
 export interface FooterShowroom {
   readonly name: string;
-  /** The showroom's page (SITE_PLAN.md 1.2); without it the name is not a link, as in the system's footer. */
+  /** The showroom's page; without it the name is not a link, as in the original footer. */
   readonly href?: string;
   /** The address, one entry per line. */
   readonly address: readonly string[];
@@ -19,7 +19,7 @@ export interface FooterShowroom {
   readonly hours: readonly ShowroomHours[];
 }
 
-/** The system's separator between the items of one footer line: phones, hours, the bottom line's links. */
+/** The separator between the items of one footer line: phones, hours, the bottom line's links. */
 export const SEPARATOR = " · ";
 
 export function FooterRoom({ name, href, address, phones, hours }: FooterShowroom): ReactElement {

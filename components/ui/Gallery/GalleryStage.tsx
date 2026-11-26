@@ -1,9 +1,9 @@
-// The gallery's stage, as tpl.gallery writes it (Gallery README; bundle.css .ad-gallery__stage): the image shown,
-// covering the system's 4:5 frame from its position; its number of the total, «2 / 5», in tabular figures and hidden
-// from assistive technology, which hears the announcement instead; and the previous and next buttons over the lower
-// right corner. The image is next/image, loaded at once since the stage opens the product page; it stays one element
-// while the gallery steps, so the browser keeps showing it until the next file has loaded. Round 17, wave 4: it marks the
-// stage data-light for a large, light object on white (ContainedImage), which a contained gallery keeps unblended.
+// The gallery's stage, as the original tpl.gallery writes it (.ad-gallery__stage): the image shown, covering the 4:5
+// frame from its position; its number of the total, «2 / 5», in tabular figures and hidden from assistive technology,
+// which hears the announcement instead; and the previous and next buttons over the lower right corner. The image is
+// next/image, loaded at once since the stage opens the product page; it stays one element while the gallery steps, so
+// the browser keeps showing it until the next file has loaded. It marks the stage data-light for a large, light object
+// on white (ContainedImage), which a contained gallery keeps unblended.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { IconButton } from "@/components/ui/Button";
@@ -17,7 +17,7 @@ export interface GalleryStageProps {
   /** The image's number, from 1. */
   readonly position: number;
   readonly total: number;
-  /** What the gallery's buttons do (step 1.9). */
+  /** What the gallery's buttons do. */
   readonly previous?: ButtonBehaviour;
   readonly next?: ButtonBehaviour;
 }

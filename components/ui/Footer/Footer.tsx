@@ -1,9 +1,9 @@
-// The system's footer, tpl.footer in bundle.js (Footer README; bundle.css .ad-footer): the ink band that closes every
-// page. The paper lockup of the page's language with the footer line under it; the link columns; both showrooms with
-// phones and hours; then the bottom line: the year and the company, the language switch, and the web address under the
-// letterhead's short rule. Every value comes from content (SITE_PLAN.md 1.2, 2.6): Site.footer, Site.navigation,
-// Site.company and the showroom records. The site has no social, privacy or cookies link yet, so those are optional;
-// given all of them, the component writes the system's own footer. The logo is the Logo port's footer form.
+// Footer: the original design package's footer (tpl.footer in design-system/vendor/components/bundle.js), the ink band
+// that closes every page there. Only the component gallery (/ds-preview) draws it: the site's footer is
+// components/shell/Footer. The paper lockup of the page's language with the footer line under it; the link columns;
+// both showrooms with phones and hours; then the bottom line: the year and the company, the language switch, and the
+// web address under the letterhead's short rule. The social, privacy and cookies links are optional; given all of
+// them, the component writes the original footer. The logo is Logo's footer form.
 import Link from "next/link";
 import { useTranslations } from "next-intl";
 import { Fragment, type ReactElement } from "react";
@@ -21,19 +21,19 @@ export interface FooterColumn {
 export interface FooterProps {
   /** The line under the logo (Site.footer.line). */
   readonly line: string;
-  /** The link columns in order (Site.navigation.footer): on the site, the catalogue column, then the company column. */
+  /** The link columns in order (Site.navigation.footer): the catalogue column, then the company column. */
   readonly columns: readonly FooterColumn[];
   /**
-   * Links to verified social profiles (Site.footer.social), listed after the last column's links, as the system lists
-   * Facebook and Instagram after the company links. The site has none yet (SITE_PLAN.md 1.2).
+   * Links to verified social profiles (Site.footer.social), listed after the last column's links, as the original
+   * lists Facebook and Instagram after the company links.
    */
   readonly social?: readonly LinkView[];
   readonly showrooms: readonly FooterShowroom[];
-  /** The copyright line's year: the current one, and only one (Footer README). */
+  /** The copyright line's year: the current one, and only one (the original Footer README). */
   readonly year: number;
   /** The company's name (Site.company.name). */
   readonly company: string;
-  /** The Privacy and Cookies pages. The site has neither yet, so its bottom line names neither (SITE_PLAN.md 5). */
+  /** The Privacy and Cookies pages; the bottom line names only those given. */
   readonly privacyHref?: string;
   readonly cookiesHref?: string;
   /** This page's address in each language, for the language switch. */

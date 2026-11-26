@@ -1,6 +1,6 @@
-// The system's icon, AfoiDeli.icon(name, cls) in bundle.js: an inline svg on the 20 × 20 grid, hidden from assistive
-// technology and never focusable, stroked in the text colour by bundle.css (.ad-icon), so it follows ink, paper and
-// the error colour. Icons pair with words; an icon-only button carries an aria-label (IconButton).
+// Icon, as the original bundle.js's AfoiDeli.icon(name, cls) draws it: an inline svg on the 20 × 20 grid, hidden from
+// assistive technology and never focusable, stroked in the text colour by the stylesheet (.ad-icon), so it follows
+// ink, paper and the error colour. Icons pair with words; an icon-only button carries an aria-label (IconButton).
 import type { ReactElement } from "react";
 import { cx } from "@/components/ui/html";
 import { ICON_SHAPES, type IconName, type IconShape } from "./paths";

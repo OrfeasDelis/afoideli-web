@@ -1,11 +1,10 @@
 "use client";
-// A contained picture (round 17, wave 3; the product sheet's gallery stage and thumbnails, wave 4): next/image, which
-// marks its frame (its parent element) once it has loaded: data-light when it is a large, light object on a white ground
-// (light-object.ts), so that the stylesheet keeps its own white ground instead of multiplying it onto the stone; and,
-// since wave 5, data-cutout and data-ground, the cut-out test's two marks (D-14), so that a light piece that is a cut-out
-// for certain, and a picture with plain corners beside one, lie on the stone as one set (containedMarks). Every other
-// contained picture keeps the system's multiply. A picture the browser cannot read (an error, a foreign origin) is left
-// as the system draws it.
+// A contained picture (in Media, and on the gallery's stage and thumbnails): next/image, which marks its frame (its
+// parent element) once it has loaded: data-light when it is a large, light object on a white ground (light-object.ts),
+// so that the stylesheet keeps its own white ground instead of multiplying it onto the stone; and data-cutout and
+// data-ground, the cut-out test's two marks, so that a light piece that is a cut-out for certain, and a picture with
+// plain corners beside one, lie on the stone as one set (containedMarks). Every other contained picture keeps the
+// stylesheet's multiply. A picture the browser cannot read (an error, a foreign origin) is left unmarked.
 import Image, { type ImageProps } from "next/image";
 import { useCallback, useEffect, useRef, type ReactElement } from "react";
 import { containedMarks } from "./light-object";
@@ -37,7 +36,7 @@ function mark(img: HTMLImageElement): void {
     frame.toggleAttribute("data-cutout", marks.cutout);
     frame.toggleAttribute("data-ground", marks.ground);
   } catch {
-    // A tainted canvas or no 2D context: the frame stays as the system draws it.
+    // A tainted canvas or no 2D context: the frame stays unmarked.
   }
 }
 

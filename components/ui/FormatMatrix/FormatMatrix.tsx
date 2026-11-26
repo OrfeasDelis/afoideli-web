@@ -1,13 +1,13 @@
-// The system's FormatMatrix, tpl.formatMatrix in bundle.js (README; bundle.css .ad-table--matrix, .ad-legend): which
-// sizes exist in which surface and thickness, as one table instead of a card per format. The rows are the sizes, in
-// the order the surfaces first list them; the columns are the surfaces; a cell holds the badges of that size in that
+// Format matrix: which sizes exist in which surface and thickness, as one table instead of a card per format, after
+// the original template (tpl.formatMatrix in design-system/vendor/components/bundle.js). The rows are the sizes, in the
+// order the surfaces first list them; the columns are the surfaces; a cell holds the badges of that size in that
 // surface, or «—» with «δεν διατίθεται» for assistive technology. The table keeps its structure on narrow screens: it
-// scrolls inside a focusable, labelled region whose size column bundle.css pins. The legend under it explains the
-// badges in the record's own words (formatLegend, DECISIONS.md 1.6), then the dash, then the record's notes, which is
-// the order of the system's literal legend. Sizes, thicknesses and labels arrive as the supplier prints them, the
-// thickness formatted for the language by the view. Round 17, wave 5: the legend names the dash only when a cell is one,
-// and is not drawn when it has nothing to say; the size column's heading names centimetres only when no row prints its
-// size in millimetres or metres (headingUnit); a thickness the supplier prints as text stands as printed, not as a badge.
+// scrolls inside a focusable, labelled region whose size column the stylesheet pins. The legend under it explains the
+// badges in the record's own words (formatLegend), then the dash, then the record's notes, the order of the original
+// legend; it names the dash only when a cell is one, and is not drawn when it has nothing to say. Sizes, thicknesses
+// and labels arrive as the supplier prints them, the thickness formatted for the language by the view. The size
+// column's heading names centimetres only when no row prints its size in millimetres or metres (headingUnit); a
+// thickness the supplier prints as text stands as printed, not as a badge.
 import { useTranslations } from "next-intl";
 import { Fragment, type ReactElement } from "react";
 import { headingUnit } from "@/components/ui/RangeExplorer/size-unit";
@@ -57,8 +57,8 @@ function badgeOf({ thickness, grip, label }: FormatMatrixRow): string {
 const MEASURE = /^\d+(?:[.,]\d+)?\s?(?:mm|cm)(?:\s|\(|$)/u;
 
 /**
- * Round 17, wave 5: whether a cell's badge holds a thickness the supplier prints as text («mm. 15 (nobile 4 mm.)*»,
- * Impregnati), which is shown as printed, not as a badge, whose capitals would change it.
+ * Whether a cell's badge holds a thickness the supplier prints as text («mm. 15 (nobile 4 mm.)*», Impregnati), which
+ * is shown as printed, not as a badge, whose capitals would change it.
  */
 const printedText = (badge: string): boolean => !MEASURE.test(badge);
 
