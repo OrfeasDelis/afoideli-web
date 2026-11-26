@@ -1,12 +1,12 @@
 // @vitest-environment jsdom
-// Round 13, task 1: the menu panel (components/floor-bath/MenuPanel). A dialog with aria-modal that renders only while open, moves
+// Round 13, task 1: the menu panel (components/shell/MenuPanel). A dialog with aria-modal that renders only while open, moves
 // focus in, keeps Tab inside, and closes on Escape, the scrim, its own button and a followed link, returning focus to the
 // header's menu toggle. Below 1050px (a stubbed media query) its categories are an accordion.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { MenuPanel, type MenuPanelProps } from "@/components/floor-bath/MenuPanel";
+import { MenuPanel, type MenuPanelProps } from "@/components/shell/MenuPanel";
 import { TestIntlProvider } from "../parity/render-react.tsx";
 import { renderClient } from "../behaviour/render-client.tsx";
 import { MENU, stubSearchDocument } from "./fixtures.ts";

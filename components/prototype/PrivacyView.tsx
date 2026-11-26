@@ -4,7 +4,7 @@
 // Running text in the system's classes, within the measure.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
-import { PageHero } from "@/components/floor-bath/PageHero";
+import { PageHero } from "@/components/templates/PageHero";
 import { SiteMain } from "@/components/site/Rhythm";
 import { useSiteLocale } from "@/components/site/i18n";
 import type { PrivacyPageView } from "@/lib/content";

@@ -7,8 +7,8 @@
 // words are the record's: the colour's and the surface's names, and, where the surface's one size row gives the colour a
 // code, its size, thickness and code (selectionDetail, which the saved item's words use too). Pure; loaded by the action.
 import { selectionDetail, SELECTION_KEYS } from "@/components/ui/RangeExplorer/selection";
-import { explorerProps, familyOf, showsExplorer } from "@/components/floor-bath/collection/model";
-import { slabOptions } from "@/components/floor-bath/collection/tile/model";
+import { explorerProps, familyOf, showsExplorer } from "@/components/templates/collection/model";
+import { slabOptions } from "@/components/templates/collection/tile/model";
 import type { CollectionView, OptionView, SurfaceView } from "@/lib/content";
 import type { Query } from "./configurator/query";
 

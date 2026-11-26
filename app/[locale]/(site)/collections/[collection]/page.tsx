@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { setRequestLocale } from "next-intl/server";
-import { CollectionPage as Template } from "@/components/floor-bath/collection";
+import { CollectionPage as Template } from "@/components/templates/collection";
 import { collectionPageSlugs, loadCollectionPage, loadSimilarCollections } from "@/components/prototype/collection-pages";
 import { collectionPageHref } from "@/components/prototype/nav";
 import { pageLocale } from "@/components/prototype/page-locale";

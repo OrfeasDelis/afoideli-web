@@ -4,7 +4,7 @@
 import { describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 
-import { productGroups } from "@/components/floor-bath/collection/fittings/model";
+import { productGroups } from "@/components/templates/collection/fittings/model";
 import { siteTranslator } from "@/components/prototype/messages";
 import { getCollection } from "@/lib/content";
 import { LOCALES } from "@/lib/content/constants";

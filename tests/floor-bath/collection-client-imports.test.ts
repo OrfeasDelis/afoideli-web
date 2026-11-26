@@ -8,7 +8,7 @@ import { dirname, join, relative, resolve, sep } from "node:path";
 import { describe, expect, it } from "vitest";
 
 const ROOT = join(import.meta.dirname, "..", "..");
-const LAYOUTS = join(ROOT, "components", "floor-bath", "collection");
+const LAYOUTS = join(ROOT, "components", "templates", "collection");
 const DEMO_DATA = join(ROOT, "components", "ds-preview", "demo", "data.ts");
 
 /** A value import's module name: import … from "x", import "x", export … from "x"; never import type or export type. */
@@ -56,7 +56,7 @@ describe("the collection layouts' client components", () => {
 
   it("reach no demo dataset through what they import", () => {
     const clients = sourceFiles(LAYOUTS).filter((file) => CLIENT.test(readFileSync(file, "utf8")));
-    expect(clients.map(posix)).toEqual(expect.arrayContaining(["components/floor-bath/collection/shared/PhotoRow.tsx", "components/floor-bath/collection/tile/TileTabs.tsx"]));
+    expect(clients.map(posix)).toEqual(expect.arrayContaining(["components/templates/collection/shared/PhotoRow.tsx", "components/templates/collection/tile/TileTabs.tsx"]));
     expect(clients.filter((file) => reached(file).has(DEMO_DATA)).map(posix)).toEqual([]);
   });
 });

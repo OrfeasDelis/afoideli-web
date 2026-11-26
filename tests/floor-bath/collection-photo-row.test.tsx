@@ -6,7 +6,7 @@
 import "@testing-library/jest-dom/vitest";
 import { cleanup, fireEvent, screen } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { PhotoRow } from "@/components/floor-bath/collection/shared/PhotoRow";
+import { PhotoRow } from "@/components/templates/collection/shared/PhotoRow";
 import { renderClient } from "../behaviour/render-client.tsx";
 import { photo } from "./collection-fixtures";
 

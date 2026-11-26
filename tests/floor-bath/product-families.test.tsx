@@ -8,9 +8,9 @@
 import "@testing-library/jest-dom/vitest";
 import { cleanup, fireEvent, within } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { ProductSheet } from "@/components/floor-bath/product";
-import { axisChoice, axisStates, finishAxes } from "@/components/floor-bath/product/finish-axes";
-import { bulletItems, codePattern, productVersions } from "@/components/floor-bath/product/model";
+import { ProductSheet } from "@/components/templates/product";
+import { axisChoice, axisStates, finishAxes } from "@/components/templates/product/finish-axes";
+import { bulletItems, codePattern, productVersions } from "@/components/templates/product/model";
 import type { ProductView } from "@/lib/content";
 import type { Lang } from "../fixtures/system-bundle.ts";
 import { renderClient } from "../behaviour/render-client.tsx";

@@ -4,9 +4,9 @@
 // line, in Greek and in English alike; the head leaves out what it already states (the designer's own credit line, a
 // count of the finishes the list names). Every value is a test value, not a fact of any product.
 import { describe, expect, it } from "vitest";
-import { fewAcross, fittingsPhotos, fittingsStatements, pieceOf, productGroups, sharedNote } from "@/components/floor-bath/collection/fittings/model";
-import { kitchenSections } from "@/components/floor-bath/collection/kitchen/model";
-import { familyOf } from "@/components/floor-bath/collection/model";
+import { fewAcross, fittingsPhotos, fittingsStatements, pieceOf, productGroups, sharedNote } from "@/components/templates/collection/fittings/model";
+import { kitchenSections } from "@/components/templates/collection/kitchen/model";
+import { familyOf } from "@/components/templates/collection/model";
 import { siteTranslator } from "@/components/prototype/messages";
 import type { Application, ImageView, OptionView } from "@/lib/content";
 import { card, collection, photo } from "./collection-fixtures";

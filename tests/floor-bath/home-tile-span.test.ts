@@ -1,6 +1,6 @@
 // Round 13, task 2: the category tiles' column spans, ported from the design's site.tileSpan.
 import { describe, expect, it } from "vitest";
-import { tileSpan } from "@/components/floor-bath/home/tile-span";
+import { tileSpan } from "@/components/templates/home/tile-span";
 
 const spans = (n: number): number[] => Array.from({ length: n }, (_, i) => tileSpan(i, n));
 

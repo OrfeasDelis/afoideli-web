@@ -6,8 +6,8 @@
 import "@testing-library/jest-dom/vitest";
 import { cleanup, fireEvent, within } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { CollectionPage } from "@/components/floor-bath/collection";
-import { SLAB_SIZES } from "@/components/floor-bath/collection/tile/model";
+import { CollectionPage } from "@/components/templates/collection";
+import { SLAB_SIZES } from "@/components/templates/collection/tile/model";
 import type { CollectionView } from "@/lib/content";
 import { renderClient } from "../behaviour/render-client.tsx";
 import { MINIMAL, TILE } from "./collection-fixtures";

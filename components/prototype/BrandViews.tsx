@@ -3,9 +3,9 @@
 // states (BrandRecordView, the page of every brand record since round 17, wave 8: RD-06, CN-07). Round 17: in the page's
 // language, its words from messages.
 import type { ReactElement } from "react";
-import { BrandDirectory, type DirectoryBrand } from "@/components/floor-bath/pages/BrandDirectory";
-import type { BrandFact } from "@/components/floor-bath/pages/BrandProfileHero";
-import { PageHero } from "@/components/floor-bath/PageHero";
+import { BrandDirectory, type DirectoryBrand } from "@/components/templates/brand/BrandDirectory";
+import type { BrandFact } from "@/components/templates/brand/BrandProfileHero";
+import { PageHero } from "@/components/templates/PageHero";
 import { SiteMain } from "@/components/site/Rhythm";
 import { brandLogos } from "@/lib/brand-logos";
 import { getSite } from "@/lib/content";

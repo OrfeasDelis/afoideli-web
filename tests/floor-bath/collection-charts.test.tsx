@@ -8,9 +8,9 @@
 import "@testing-library/jest-dom/vitest";
 import { cleanup, fireEvent, screen, within } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { CollectionPage } from "@/components/floor-bath/collection";
-import { ChartRow } from "@/components/floor-bath/collection/fittings/ChartRow";
-import { fittingsSections } from "@/components/floor-bath/collection/fittings/model";
+import { CollectionPage } from "@/components/templates/collection";
+import { ChartRow } from "@/components/templates/collection/fittings/ChartRow";
+import { fittingsSections } from "@/components/templates/collection/fittings/model";
 import type { ChartView, CollectionView, OptionView } from "@/lib/content";
 import { renderClient } from "../behaviour/render-client.tsx";
 import { card, collection, photo } from "./collection-fixtures";

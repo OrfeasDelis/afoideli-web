@@ -25,7 +25,7 @@ vi.mock("next/navigation", () => navigation);
 vi.mock("next-intl/server", () => ({ setRequestLocale: vi.fn() }));
 
 import CollectionRoute from "@/app/[locale]/(site)/collections/[collection]/page";
-import { ProductSheet } from "@/components/floor-bath/product";
+import { ProductSheet } from "@/components/templates/product";
 import { BrandRecordView } from "@/components/prototype/BrandRecordView";
 import { collectionPageHref } from "@/components/prototype/nav";
 import { loadProductPage } from "@/components/prototype/product-pages";

@@ -1,7 +1,7 @@
 // The breadcrumb trails of the pages with a hero (round 13, task 4): every ancestor is a link, «Αρχική» first. The current page
 // is given to PageHero as text. Addresses come from nav.ts, never assembled here; every trail is in the page's language
 // (round 17), its words the site.common messages the caller passes (useTranslations("site.common"), or siteTranslator).
-import type { Trail } from "@/components/floor-bath/PageHero";
+import type { Trail } from "@/components/templates/PageHero";
 import type { Translate } from "@/components/site/i18n";
 import type { Locale } from "@/lib/content/constants";
 import { categoryHref, categoryLabel, isCategory, isSoon, pageHref, subCategoryHref, subCategoryLabel } from "./nav";

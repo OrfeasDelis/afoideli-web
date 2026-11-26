@@ -33,7 +33,7 @@ vi.mock("next-intl/server", () => ({ setRequestLocale: vi.fn(), getTranslations:
 import BrandRoute from "@/app/[locale]/(site)/brands/[brand]/page";
 import CollectionRoute from "@/app/[locale]/(site)/collections/[collection]/page";
 import ProductRoute from "@/app/[locale]/(site)/products/[product]/page";
-import { HomePage } from "@/components/floor-bath/home/HomePage";
+import { HomePage } from "@/components/templates/home/HomePage";
 import { brandPageSlugs } from "@/components/prototype/brand-pages";
 import { linkedBrands } from "@/components/prototype/brands";
 import { allCollections, categoryProducts } from "@/components/prototype/catalogue-records";

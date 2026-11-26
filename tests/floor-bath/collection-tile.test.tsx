@@ -7,10 +7,10 @@
 import "@testing-library/jest-dom/vitest";
 import { cleanup, fireEvent, screen, within } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { CollectionPage } from "@/components/floor-bath/collection";
-import { SIMILAR_SIZES } from "@/components/floor-bath/collection/shared/model";
-import { OPENER_SIZES } from "@/components/floor-bath/collection/tile/model";
-import { ShowroomsSection } from "@/components/floor-bath/home/ShowroomsSection";
+import { CollectionPage } from "@/components/templates/collection";
+import { SIMILAR_SIZES } from "@/components/templates/collection/shared/model";
+import { OPENER_SIZES } from "@/components/templates/collection/tile/model";
+import { ShowroomsSection } from "@/components/templates/home/ShowroomsSection";
 import type { CollectionView, ImageView } from "@/lib/content";
 import elMessages from "../../messages/el.json";
 import { renderClient } from "../behaviour/render-client.tsx";

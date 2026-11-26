@@ -11,7 +11,7 @@ const WINDOWS = [
   { name: "phone", width: 390, height: 844 },
 ] as const;
 
-/** The brand line's button, as components/floor-bath/home/BrandLine.tsx writes it. */
+/** The brand line's button, as components/templates/home/BrandLine.tsx writes it. */
 const PAUSE = "Παύση";
 const PLAY = "Αναπαραγωγή";
 

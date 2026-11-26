@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound, permanentRedirect } from "next/navigation";
 import { setRequestLocale } from "next-intl/server";
-import { ProductSheet } from "@/components/floor-bath/product";
+import { ProductSheet } from "@/components/templates/product";
 import { collectionPageHref } from "@/components/prototype/nav";
 import { pageLocale } from "@/components/prototype/page-locale";
 import { pageMeta } from "@/components/prototype/page-titles";

@@ -1,5 +1,5 @@
 // @vitest-environment jsdom
-// Round 13, task 1: the Floor + Bath header (components/floor-bath/Header). The paper sticky variant and the transparent one over
+// Round 13, task 1: the Floor + Bath header (components/shell/Header). The paper sticky variant and the transparent one over
 // the opener photograph, the three text buttons with their aria-expanded, the search field that opens in place (Escape closes it
 // and focus returns to the button; Enter opens the pick the arrows chose, or, with none chosen, the results page: wave 9), and
 // the saved-list button with its count.
@@ -8,7 +8,7 @@ import { act, cleanup, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { savedList } from "@/components/ui/behaviour";
-import { Header, type HeaderProps } from "@/components/floor-bath/Header";
+import { Header, type HeaderProps } from "@/components/shell/Header";
 import { renderClient } from "../behaviour/render-client.tsx";
 import { TestIntlProvider } from "../parity/render-react.tsx";
 import { stubSearchDocument } from "./fixtures.ts";

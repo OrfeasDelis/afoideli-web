@@ -2,7 +2,7 @@
 // and share it: however many fields ask, and however often a field is opened again, one request goes out. A failed load is
 // not kept, so the next use asks again; an answer that is not the document is refused at the boundary.
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { loadSearchDocument, loadedSearchDocument } from "@/components/floor-bath/SearchPicks/search-loader";
+import { loadSearchDocument, loadedSearchDocument } from "@/components/shell/SearchPicks/search-loader";
 import { searchDocument } from "@/lib/search/document";
 
 const DOCUMENT = searchDocument([{ kind: "brand", name: "Brand A", meta: "", href: "/brands/brand-a", extra: "" }], []);

@@ -6,7 +6,7 @@
 import "@testing-library/jest-dom/vitest";
 import { cleanup, screen, within } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { ConfigReadout, SectionNav } from "@/components/floor-bath/detail";
+import { ConfigReadout, SectionNav } from "@/components/templates/detail";
 import { siteTranslator } from "@/components/prototype/messages";
 import { detailTrail, productTrail } from "@/components/prototype/trails";
 import { renderClient } from "../behaviour/render-client.tsx";

@@ -10,7 +10,7 @@
 // and send the first picks with the count, and the fields would ask it instead of loading the document.
 import { createElement, type ReactElement } from "react";
 import { ModelCard } from "@/components/ui/ModelCard";
-import type { DirectoryBrand } from "@/components/floor-bath/pages/BrandDirectory";
+import type { DirectoryBrand } from "@/components/templates/brand/BrandDirectory";
 import { brandLogos } from "@/lib/brand-logos";
 import { listProducts } from "@/lib/content";
 import type { Locale } from "@/lib/content/constants";

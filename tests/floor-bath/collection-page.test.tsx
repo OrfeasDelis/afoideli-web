@@ -13,7 +13,7 @@ import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { cleanup, fireEvent, screen, within } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { CollectionPage, SECTION_ORDER } from "@/components/floor-bath/collection";
+import { CollectionPage, SECTION_ORDER } from "@/components/templates/collection";
 import type { CollectionView } from "@/lib/content";
 import { renderClient } from "../behaviour/render-client.tsx";
 import { FITTINGS, FURNITURE, KITCHEN, MINIMAL, RANGED, TILE } from "./collection-fixtures";

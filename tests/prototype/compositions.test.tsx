@@ -28,7 +28,7 @@ vi.mock("next-intl/server", () => ({ setRequestLocale: vi.fn(), getTranslations:
 
 import KitchenRoute from "@/app/[locale]/(site)/kitchens/[kitchen]/page";
 import ProductRoute from "@/app/[locale]/(site)/products/[product]/page";
-import { familyOf } from "@/components/floor-bath/collection/model";
+import { familyOf } from "@/components/templates/collection/model";
 import { BrandRecordView } from "@/components/prototype/BrandRecordView";
 import { renderClient } from "../behaviour/render-client.tsx";
 

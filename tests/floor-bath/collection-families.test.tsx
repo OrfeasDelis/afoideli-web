@@ -9,8 +9,8 @@
 import "@testing-library/jest-dom/vitest";
 import { cleanup, fireEvent, within } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { CollectionPage } from "@/components/floor-bath/collection";
-import { HEAD_PHOTO_SIZES, HEAD_PHOTO_SIZES_EARLY } from "@/components/floor-bath/collection/fittings/model";
+import { CollectionPage } from "@/components/templates/collection";
+import { HEAD_PHOTO_SIZES, HEAD_PHOTO_SIZES_EARLY } from "@/components/templates/collection/fittings/model";
 import type { CollectionView, OptionView } from "@/lib/content";
 import type { Lang } from "../fixtures/system-bundle.ts";
 import { renderClient } from "../behaviour/render-client.tsx";

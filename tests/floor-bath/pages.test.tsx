@@ -3,8 +3,8 @@
 import "@testing-library/jest-dom/vitest";
 import { cleanup, screen, within } from "@testing-library/react";
 import { afterEach, describe, expect, it } from "vitest";
-import { BrandDirectory } from "@/components/floor-bath/pages/BrandDirectory";
-import { PageHero } from "@/components/floor-bath/PageHero";
+import { BrandDirectory } from "@/components/templates/brand/BrandDirectory";
+import { PageHero } from "@/components/templates/PageHero";
 import { siteTranslator } from "@/components/prototype/messages";
 import { brandsTrail, categoryTrail, countLabel, homeTrail, showroomsTrail } from "@/components/prototype/trails";
 import { renderClient } from "../behaviour/render-client.tsx";

@@ -8,7 +8,7 @@ import "@testing-library/jest-dom/vitest";
 import { cleanup, fireEvent, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { ProductSheet } from "@/components/floor-bath/product";
+import { ProductSheet } from "@/components/templates/product";
 import type { ProductView } from "@/lib/content";
 import { renderClient } from "../behaviour/render-client.tsx";
 import { GROUPED, MINIMAL, NB, RICH, SINGLE } from "./product-fixtures";

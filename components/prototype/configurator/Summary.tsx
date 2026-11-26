@@ -12,7 +12,7 @@ import { prefillEnquiry } from "@/components/ui/EnquiryForm";
 import { Icon } from "@/components/ui/Icon";
 import { Media, SIZES_THIRD } from "@/components/ui/Media";
 import { SaveToggle } from "@/components/ui/SaveButton";
-import { ConfigReadout } from "@/components/floor-bath/detail";
+import { ConfigReadout } from "@/components/templates/detail";
 import { SUMMARY_ID, type SummaryView } from "./types";
 
 export interface SummaryProps {

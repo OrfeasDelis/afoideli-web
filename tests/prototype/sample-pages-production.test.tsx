@@ -36,7 +36,7 @@ import CollectionsRoute from "@/app/[locale]/(site)/collections/page";
 import ProductRoute from "@/app/[locale]/(site)/products/[product]/page";
 import SpaceRoute from "@/app/[locale]/(site)/spaces/[space]/page";
 import sitemap from "@/app/sitemap";
-import { HomePage } from "@/components/floor-bath/home/HomePage";
+import { HomePage } from "@/components/templates/home/HomePage";
 import { categoryProducts } from "@/components/prototype/catalogue-records";
 import { categoryEntries } from "@/components/prototype/categories";
 import { CategoryView } from "@/components/prototype/CategoryViews";

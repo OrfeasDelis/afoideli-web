@@ -12,7 +12,7 @@ import {
   showsSizes,
   stageImages,
   thicknessValue,
-} from "@/components/floor-bath/collection/model";
+} from "@/components/templates/collection/model";
 import { siteTranslator } from "@/components/prototype/messages";
 import type { Application } from "@/lib/content";
 import { collection, FITTINGS, KITCHEN, MINIMAL, photo, TILE } from "./collection-fixtures";

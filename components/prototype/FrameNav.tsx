@@ -5,10 +5,10 @@
 // it from the site's content and navigation lists; nothing here is the design's demo data.
 import { usePathname } from "next/navigation";
 import { useState, type ReactElement } from "react";
-import { Header } from "@/components/floor-bath/Header";
-import { MenuPanel } from "@/components/floor-bath/MenuPanel";
-import type { SearchAddresses } from "@/components/floor-bath/SearchPicks";
-import type { MenuData } from "@/components/floor-bath/types";
+import { Header } from "@/components/shell/Header";
+import { MenuPanel } from "@/components/shell/MenuPanel";
+import type { SearchAddresses } from "@/components/shell/SearchPicks";
+import type { MenuData } from "@/components/site/types";
 import { isHomePath } from "./SiteFrame";
 
 export interface FrameNavProps {

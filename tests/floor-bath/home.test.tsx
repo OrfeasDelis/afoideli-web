@@ -1,16 +1,16 @@
 // @vitest-environment jsdom
-// Round 13, task 2: Home's sections (components/floor-bath/home): the opener, the category tiles, the company band with its
+// Round 13, task 2: Home's sections (components/templates/home): the opener, the category tiles, the company band with its
 // sliding line of brands (the review of round 13), and the showroom cards.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, fireEvent, screen, within } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { BrandLine, type LineBrand } from "@/components/floor-bath/home/BrandLine";
-import { offsetToShow } from "@/components/floor-bath/home/brand-line";
-import { CategoriesSection, type CategoryTile } from "@/components/floor-bath/home/CategoriesSection";
-import { CompanyBand } from "@/components/floor-bath/home/CompanyBand";
-import { Hero, type HeroWorld } from "@/components/floor-bath/home/Hero";
-import { ShowroomsSection } from "@/components/floor-bath/home/ShowroomsSection";
-import { ServicesSection } from "@/components/floor-bath/home/ServicesSection";
+import { BrandLine, type LineBrand } from "@/components/templates/home/BrandLine";
+import { offsetToShow } from "@/components/templates/home/brand-line";
+import { CategoriesSection, type CategoryTile } from "@/components/templates/home/CategoriesSection";
+import { CompanyBand } from "@/components/templates/home/CompanyBand";
+import { Hero, type HeroWorld } from "@/components/templates/home/Hero";
+import { ShowroomsSection } from "@/components/templates/home/ShowroomsSection";
+import { ServicesSection } from "@/components/templates/home/ServicesSection";
 import { renderClient } from "../behaviour/render-client.tsx";
 
 afterEach(cleanup);

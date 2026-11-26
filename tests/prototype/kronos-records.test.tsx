@@ -10,7 +10,7 @@ import type { ReactElement } from "react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 
-import { CollectionPage } from "@/components/floor-bath/collection";
+import { CollectionPage } from "@/components/templates/collection";
 import { BrandRecordView } from "@/components/prototype/BrandRecordView";
 import { tileItems } from "@/components/prototype/CategoryViews";
 import type { FilterItem } from "@/components/ui/FilterBar";

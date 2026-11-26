@@ -5,7 +5,7 @@
 // page's address. The template only provides the section; a collection with no entry here gets the template alone, so
 // a new record needs no code. Round 17: in the page's language; wave 8 (CN-11): each configurator's collection is the one
 // its data names.
-import type { ConfiguratorSlot } from "@/components/floor-bath/collection";
+import type { ConfiguratorSlot } from "@/components/templates/collection";
 import type { Locale } from "@/lib/content/constants";
 import { ITACA_COLLECTION, itacaData } from "./configurator/itaca-data";
 import { ItacaConfigurator } from "./configurator/ItacaConfigurator";

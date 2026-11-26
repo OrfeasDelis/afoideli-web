@@ -8,8 +8,8 @@
 // their category's.
 import { createElement, Fragment, type ReactElement } from "react";
 import { CollectionCard } from "@/components/ui/CollectionCard";
-import { BrandProfileHero } from "@/components/floor-bath/pages/BrandProfileHero";
-import { SectionHeading } from "@/components/floor-bath/pages/SectionHeading";
+import { BrandProfileHero } from "@/components/templates/brand/BrandProfileHero";
+import { SectionHeading } from "@/components/templates/SectionHeading";
 import { SiteMain } from "@/components/site/Rhythm";
 import { unitOf, type Translate } from "@/components/site/i18n";
 import { brandLogos } from "@/lib/brand-logos";

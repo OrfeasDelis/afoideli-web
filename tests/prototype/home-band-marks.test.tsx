@@ -15,7 +15,7 @@ vi.mock("server-only", () => ({}));
 vi.mock("next/navigation", () => ({ notFound: vi.fn(), permanentRedirect: vi.fn(), redirect: vi.fn(), usePathname: (): string | null => null }));
 vi.mock("next-intl/server", () => ({ setRequestLocale: vi.fn(), getTranslations: vi.fn() }));
 
-import { HomePage } from "@/components/floor-bath/home/HomePage";
+import { HomePage } from "@/components/templates/home/HomePage";
 import { linkedBrands } from "@/components/prototype/brands";
 import { brandLogos, inkLogos } from "@/lib/brand-logos";
 import { renderClient } from "../behaviour/render-client.tsx";
@@ -75,7 +75,7 @@ describe("Home's ink band (the owner's «Move it into the brand's record»)", ()
 
   it("is drawn from code that names no brand", () => {
     const slugs = new Set(brandRecords().map((record) => record.slug));
-    const dir = join(ROOT, "components", "floor-bath", "home");
+    const dir = join(ROOT, "components", "templates", "home");
     const named = readdirSync(dir)
       .filter((name) => /\.(ts|tsx)$/u.test(name))
       .flatMap((name) => [...readFileSync(join(dir, name), "utf8").matchAll(/["'`]([a-z0-9-]+)["'`]/gu)].map((match) => ({ name, value: match[1] ?? "" })))

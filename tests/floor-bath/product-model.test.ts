@@ -16,8 +16,8 @@ import {
   sizeLegend,
   sizeRows,
   stagePictures,
-} from "@/components/floor-bath/product/model";
-import { sheetBack } from "@/components/floor-bath/product/sheet-back";
+} from "@/components/templates/product/model";
+import { sheetBack } from "@/components/templates/product/sheet-back";
 import { siteTranslator } from "@/components/prototype/messages";
 import { GROUPED, MINIMAL, NB, option, product, RICH, SINGLE } from "./product-fixtures";
 

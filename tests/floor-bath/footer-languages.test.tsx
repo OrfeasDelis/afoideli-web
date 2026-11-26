@@ -10,7 +10,7 @@ import { afterEach, describe, expect, it, vi } from "vitest";
 const pathname = vi.hoisted(() => ({ value: "/" as string | null }));
 vi.mock("next/navigation", () => ({ usePathname: () => pathname.value }));
 
-import { Footer } from "@/components/floor-bath/Footer";
+import { Footer } from "@/components/shell/Footer";
 import type { Locale } from "@/lib/content/constants";
 import { renderClient } from "../behaviour/render-client.tsx";
 

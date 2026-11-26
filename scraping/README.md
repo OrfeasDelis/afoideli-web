@@ -48,7 +48,7 @@ or change its fields before they are relied on.
 
 ## What the collection page shows from a record
 
-Every `/collections/<slug>` page is one template (`components/floor-bath/collection/`), built from the site record
+Every `/collections/<slug>` page is one template (`components/templates/collection/`), built from the site record
 `content/collections/<slug>.json` alone. A valid record adds its page, its breadcrumb, its card in its space, on its
 category's page and on the Collections index, and its entry in the header's search, with no code. Its brand record adds
 the brand's page (`/brands/<slug>`), which lists the collection, and the brand's place in the Brands index, after the

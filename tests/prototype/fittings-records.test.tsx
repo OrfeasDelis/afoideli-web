@@ -8,7 +8,7 @@ import { cleanup, screen, within } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 
-import { CollectionPage } from "@/components/floor-bath/collection";
+import { CollectionPage } from "@/components/templates/collection";
 import { getCollection, type CollectionView } from "@/lib/content";
 import { renderClient } from "../behaviour/render-client.tsx";
 

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { setRequestLocale } from "next-intl/server";
-import { HomePage as HomeTemplate } from "@/components/floor-bath/home/HomePage";
+import { HomePage as HomeTemplate } from "@/components/templates/home/HomePage";
 import { pageHref } from "@/components/prototype/nav";
 import { pageLocale } from "@/components/prototype/page-locale";
 import { alternatesMeta } from "@/components/prototype/page-titles";

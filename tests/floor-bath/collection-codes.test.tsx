@@ -5,7 +5,7 @@
 import "@testing-library/jest-dom/vitest";
 import { cleanup } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { CodesSection } from "@/components/floor-bath/collection/CodesSection";
+import { CodesSection } from "@/components/templates/collection/CodesSection";
 import type { CodeListView } from "@/lib/content";
 import type { Lang } from "../fixtures/system-bundle.ts";
 import { renderClient } from "../behaviour/render-client.tsx";

@@ -7,8 +7,8 @@
 import "@testing-library/jest-dom/vitest";
 import { cleanup } from "@testing-library/react";
 import { afterEach, describe, expect, it } from "vitest";
-import { ProductSheet } from "@/components/floor-bath/product";
-import { stageFrame, stagePictures } from "@/components/floor-bath/product/model";
+import { ProductSheet } from "@/components/templates/product";
+import { stageFrame, stagePictures } from "@/components/templates/product/model";
 import type { ProductView } from "@/lib/content";
 import { renderClient } from "../behaviour/render-client.tsx";
 import { photo, product } from "./product-fixtures";

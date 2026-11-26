@@ -3,7 +3,7 @@
 // trims, and the system's inset inside it, are the picture's plain ground; any other picture stays contained. Synthetic
 // pictures only.
 import { describe, expect, it } from "vitest";
-import { onPlainGround, TRIM_INSET, TRIM_ZOOM, trims, trimWindow, trimZoom } from "@/components/floor-bath/collection/fittings/trim";
+import { onPlainGround, TRIM_INSET, TRIM_ZOOM, trims, trimWindow, trimZoom } from "@/components/templates/collection/fittings/trim";
 
 const SIZE = 50;
 const WHITE = [255, 255, 255] as const;

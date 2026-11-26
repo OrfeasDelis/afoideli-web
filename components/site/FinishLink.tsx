@@ -1,7 +1,7 @@
 "use client";
 // The one selection a product's gallery and finish group share (SITE_PLAN.md 3.6, item 13). It owns the chosen finish
 // and the photograph on the stage, and gives them to the two components that sit apart on the product sheet: SheetStage
-// and SheetOptions (components/floor-bath/product). The rules are finish-link.ts's; this holds the state and hands out the
+// and SheetOptions (components/templates/product). The rules are finish-link.ts's; this holds the state and hands out the
 // two ways to change it.
 import { createContext, useContext, useMemo, useState, type ReactElement, type ReactNode } from "react";
 import { chooseFinish, chooseImage, initialLink, type FinishChoice, type FinishLink } from "./finish-link";

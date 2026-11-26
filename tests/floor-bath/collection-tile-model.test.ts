@@ -2,8 +2,8 @@
 // which tabs the range band has and what its slabs show, the page index, the similar collections chosen and the facts
 // their cards count. Every value is a test value, not a fact of any product.
 import { describe, expect, it } from "vitest";
-import { familyOf, headStatements } from "@/components/floor-bath/collection/model";
-import { OPENER_MIN_RATIO, OPENER_MIN_WIDTH, openerShape, rowEdges, similarCollections } from "@/components/floor-bath/collection/shared/model";
+import { familyOf, headStatements } from "@/components/templates/collection/model";
+import { OPENER_MIN_RATIO, OPENER_MIN_WIDTH, openerShape, rowEdges, similarCollections } from "@/components/templates/collection/shared/model";
 import {
   aboutText,
   BAND_MIN_RATIO,
@@ -15,7 +15,7 @@ import {
   tabKeyTarget,
   tilePhotos,
   tileSections,
-} from "@/components/floor-bath/collection/tile/model";
+} from "@/components/templates/collection/tile/model";
 import { siteTranslator } from "@/components/prototype/messages";
 import { countedFacts } from "@/components/prototype/record-collection-card";
 import type { Application, CollectionView, ImageView } from "@/lib/content";

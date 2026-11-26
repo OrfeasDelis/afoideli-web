@@ -4,7 +4,7 @@
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { Button } from "@/components/ui/Button";
-import { PageHero } from "@/components/floor-bath/PageHero";
+import { PageHero } from "@/components/templates/PageHero";
 import { SiteMain } from "@/components/site/Rhythm";
 import { useSiteLocale } from "@/components/site/i18n";
 import { pageHref } from "./nav";

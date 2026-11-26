@@ -3,9 +3,9 @@
 // collection shows no «Συλλογές» heading. Composition from existing pieces only (SITE_PLAN.md 3.3, the listing frame).
 // Round 17: in the page's language, its words from messages.
 import type { ReactElement } from "react";
-import { CategoryTiles } from "@/components/floor-bath/home/CategoriesSection";
-import { PageHero } from "@/components/floor-bath/PageHero";
-import { SectionHeading } from "@/components/floor-bath/pages/SectionHeading";
+import { CategoryTiles } from "@/components/templates/home/CategoriesSection";
+import { PageHero } from "@/components/templates/PageHero";
+import { SectionHeading } from "@/components/templates/SectionHeading";
 import { SiteMain } from "@/components/site/Rhythm";
 import { unitOf } from "@/components/site/i18n";
 import { getSite } from "@/lib/content";

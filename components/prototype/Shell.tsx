@@ -1,5 +1,5 @@
 // The prototype's frame around every page: the Floor + Bath header and menu panel, the sitemap footer, and the saved list's
-// drawer (round 13, task 1; the system's _ds_nav.js, ported in components/floor-bath). The menu's categories, library and
+// drawer (round 13, task 1; the system's _ds_nav.js, ported in components/shell). The menu's categories, library and
 // showrooms, and the footer's columns, come from the site's navigation lists and the content records through @/lib/content;
 // the search index holds the brands, collections and products the content layer serves at this stage, and in the review
 // stage the demo's pages before them (round 17, R-12); since wave 8 the page carries only its address, and the search
@@ -11,7 +11,7 @@ import type { ReactElement, ReactNode } from "react";
 import { EnquirySiteProvider } from "@/components/ui/EnquiryForm";
 import { SaveMarkProvider } from "@/components/ui/SaveButton";
 import { Shortlist } from "@/components/ui/Shortlist";
-import { Footer } from "@/components/floor-bath/Footer";
+import { Footer } from "@/components/shell/Footer";
 import { getPage, getSite, listShowrooms } from "@/lib/content";
 import type { Locale } from "@/lib/content/constants";
 import { enquirySite, privacyLink } from "./enquiry-live";

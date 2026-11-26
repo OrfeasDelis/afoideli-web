@@ -6,8 +6,8 @@
 import "@testing-library/jest-dom/vitest";
 import { cleanup, within } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { CollectionPage } from "@/components/floor-bath/collection";
-import { familyOf } from "@/components/floor-bath/collection/model";
+import { CollectionPage } from "@/components/templates/collection";
+import { familyOf } from "@/components/templates/collection/model";
 import type { CollectionView, OptionView } from "@/lib/content";
 import { renderClient } from "../behaviour/render-client.tsx";
 import { collection } from "./collection-fixtures";

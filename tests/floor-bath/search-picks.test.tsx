@@ -1,5 +1,5 @@
 // @vitest-environment jsdom
-// Round 13, task 1: the search field with its picks (components/floor-bath/SearchPicks). It matches as the whole site matches
+// Round 13, task 1: the search field with its picks (components/shell/SearchPicks). It matches as the whole site matches
 // (Greek folding, every token of the query), offers nothing for one character, announces the number of picks politely, and is a
 // combobox: arrows move the active option, Enter opens the active option, Escape clears and then calls onEscape. Wave 9 (the
 // owner's answer of 2026-11-23, «Open the results page»): Enter with no option chosen opens the results page with the query.
@@ -8,7 +8,7 @@ import { cleanup, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { useState, type ReactElement } from "react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { SearchPicks, enterHref, findPicks, nextActive, pickLine, pickOptions, resultsAddress } from "@/components/floor-bath/SearchPicks";
+import { SearchPicks, enterHref, findPicks, nextActive, pickLine, pickOptions, resultsAddress } from "@/components/shell/SearchPicks";
 import { searchDocument } from "@/lib/search/document";
 import el from "@/messages/el.json";
 import en from "@/messages/en.json";

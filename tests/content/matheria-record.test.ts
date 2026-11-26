@@ -6,7 +6,7 @@ import { readFileSync } from "node:fs";
 import { describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 
-import { tilePhotos } from "@/components/floor-bath/collection/tile/model";
+import { tilePhotos } from "@/components/templates/collection/tile/model";
 import { getCollection, listCollections } from "@/lib/content";
 
 const SLUG = "euval-matheria";

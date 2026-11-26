@@ -52,12 +52,12 @@ const reachesMessages = (file: string): boolean => {
 describe("the message files", () => {
   it("are reached, through the server's translator, by the server code that reads words outside a component", () => {
     expect(reachesMessages(join(ROOT, "components", "prototype", "collection-slots.tsx"))).toBe(true);
-    expect(reachesMessages(join(ROOT, "components", "floor-bath", "home", "HomePage.tsx"))).toBe(true);
+    expect(reachesMessages(join(ROOT, "components", "templates", "home", "HomePage.tsx"))).toBe(true);
   });
 
   it("are reached by no client component of the site", () => {
     const clients = [...sourceFiles(join(ROOT, "components")), ...sourceFiles(join(ROOT, "app"))].filter((file) => CLIENT.test(readFileSync(file, "utf8")));
-    expect(clients.map(posix)).toEqual(expect.arrayContaining(["components/floor-bath/Footer/FooterLanguages.tsx", "components/floor-bath/home/Hero.tsx", "components/prototype/configurator/ItacaConfigurator.tsx"]));
+    expect(clients.map(posix)).toEqual(expect.arrayContaining(["components/shell/Footer/FooterLanguages.tsx", "components/templates/home/Hero.tsx", "components/prototype/configurator/ItacaConfigurator.tsx"]));
     expect(clients.filter(reachesMessages).map(posix)).toEqual([]);
   });
 });

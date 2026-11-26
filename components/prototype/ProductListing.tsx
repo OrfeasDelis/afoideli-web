@@ -8,8 +8,8 @@
 import type { ReactElement } from "react";
 import { FilterBar, type FilterItem } from "@/components/ui/FilterBar";
 // The fittings layout's rule, under a name of this module's: a tap's use, read from its type line.
-import { useGroupOf as tapUseOf, type UseGroupId } from "@/components/floor-bath/collection/fittings/model";
-import { SectionHeading } from "@/components/floor-bath/pages/SectionHeading";
+import { useGroupOf as tapUseOf, type UseGroupId } from "@/components/templates/collection/fittings/model";
+import { SectionHeading } from "@/components/templates/SectionHeading";
 import { unitOf } from "@/components/site/i18n";
 import type { Locale } from "@/lib/content/constants";
 import { categoryCollections, categoryProducts, type ListedProduct } from "./catalogue-records";
@@ -20,7 +20,7 @@ import { ITACA_COLLECTION, itacaProductQueries } from "./configurator/itaca-data
 import { collectionPageHref, pageHref } from "./nav";
 import { SANITARY_KINDS, sanitaryKindOf } from "./sanitary-kinds";
 
-/** The order of the taps' groups: the fittings layout's uses (components/floor-bath/collection/fittings/model.ts). */
+/** The order of the taps' groups: the fittings layout's uses (components/templates/collection/fittings/model.ts). */
 const USE_ORDER: readonly UseGroupId[] = ["basin", "bidet", "shower", "bath", "kitchen", "other"];
 
 /** A product's group: its id (also its section's id), its title in the page's language and its place in the listing's order. */

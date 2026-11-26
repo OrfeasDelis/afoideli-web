@@ -11,8 +11,8 @@ import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 
 import { demoSearchIndex } from "@/components/ds-preview/demo/search";
-import { CollectionPage } from "@/components/floor-bath/collection";
-import { ProductSheet } from "@/components/floor-bath/product";
+import { CollectionPage } from "@/components/templates/collection";
+import { ProductSheet } from "@/components/templates/product";
 import { ContactView } from "@/components/prototype/ContactView";
 import { DEMO_PRODUCT_SLUGS } from "@/components/prototype/demo-product-view";
 import { EnquirySection } from "@/components/prototype/EnquirySection";

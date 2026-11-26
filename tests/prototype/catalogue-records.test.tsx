@@ -11,7 +11,7 @@ import { afterEach, describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 
 import { findEntries, prepareSearchIndex } from "@/components/ui/Search/search-index";
-import { ProductSheet } from "@/components/floor-bath/product";
+import { ProductSheet } from "@/components/templates/product";
 import { queryTokens } from "@/components/ui/Search/search-text";
 import { categoryCollections, categoryProducts, cataloguePresence, holds } from "@/components/prototype/catalogue-records";
 import { tileItems, TilesView } from "@/components/prototype/CategoryViews";

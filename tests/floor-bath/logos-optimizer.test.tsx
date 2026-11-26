@@ -8,8 +8,8 @@
 import "@testing-library/jest-dom/vitest";
 import { cleanup, screen, within } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { Wordmark, WORDMARK_SIZES } from "@/components/floor-bath/Wordmark/Wordmark";
-import { BrandLine, type LineBrand } from "@/components/floor-bath/home/BrandLine";
+import { Wordmark, WORDMARK_SIZES } from "@/components/shell/Wordmark/Wordmark";
+import { BrandLine, type LineBrand } from "@/components/templates/home/BrandLine";
 import { renderClient } from "../behaviour/render-client.tsx";
 
 afterEach(() => {

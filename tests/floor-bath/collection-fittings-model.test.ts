@@ -23,7 +23,7 @@ import {
   holdsThreeDElement,
   productGroups,
   useGroupOf,
-} from "@/components/floor-bath/collection/fittings/model";
+} from "@/components/templates/collection/fittings/model";
 import { siteTranslator } from "@/components/prototype/messages";
 import type { Application, CardFinishView, CollectionView, DownloadView, EditorialView, ImageView } from "@/lib/content";
 import { card, collection, FITTINGS, MINIMAL, photo } from "./collection-fixtures";

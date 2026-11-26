@@ -1,13 +1,13 @@
 // @vitest-environment jsdom
-// Round 13, task 1: the sitemap footer and the breadcrumb (components/floor-bath/Footer and Breadcrumb).
+// Round 13, task 1: the sitemap footer and the breadcrumb (components/shell/Footer and Breadcrumb).
 import "@testing-library/jest-dom/vitest";
 import { cleanup, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import type { ReactElement } from "react";
 import { afterEach, describe, expect, it } from "vitest";
-import { Breadcrumb } from "@/components/floor-bath/Breadcrumb";
-import { Footer } from "@/components/floor-bath/Footer";
-import type { FooterColumn } from "@/components/floor-bath/types";
+import { Breadcrumb } from "@/components/shell/Breadcrumb";
+import { Footer } from "@/components/shell/Footer";
+import type { FooterColumn } from "@/components/site/types";
 import { renderClient } from "../behaviour/render-client.tsx";
 import { TestIntlProvider } from "../parity/render-react.tsx";
 

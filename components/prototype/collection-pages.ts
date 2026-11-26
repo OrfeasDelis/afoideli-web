@@ -3,7 +3,7 @@
 // collections are their makers' records since round 17, wave 3, and their old addresses are redirected by
 // content/site/redirects.json before any route (round 17, wave 8, CN-25). Round 17: every page in the language it is
 // asked for, records read in that language.
-import { similarCollections } from "@/components/floor-bath/collection/shared/model";
+import { similarCollections } from "@/components/templates/collection/shared/model";
 import { getCollection, listSlugs, type CollectionView } from "@/lib/content";
 import type { Locale } from "@/lib/content/constants";
 import { collectionSlots, type CollectionSlots } from "./collection-slots";

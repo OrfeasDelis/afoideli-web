@@ -2,7 +2,7 @@
 // lists them. No file is read; the real lists are built by components/prototype/Shell.tsx from the site's content.
 import { vi } from "vitest";
 import type { SearchEntry } from "@/components/ui/Search/search-index";
-import type { MenuData } from "@/components/floor-bath/types";
+import type { MenuData } from "@/components/site/types";
 import { searchDocument, type SearchEntry as DocumentEntry } from "@/lib/search/document";
 
 export const INDEX: readonly SearchEntry[] = [

@@ -6,8 +6,8 @@
 import { describe, expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 
-import { designerOf, finishesShown, fittingsStatements, productGroups } from "@/components/floor-bath/collection/fittings/model";
-import { collectionSections, familyOf, headStatements, missingNote } from "@/components/floor-bath/collection/model";
+import { designerOf, finishesShown, fittingsStatements, productGroups } from "@/components/templates/collection/fittings/model";
+import { collectionSections, familyOf, headStatements, missingNote } from "@/components/templates/collection/model";
 import { siteTranslator } from "@/components/prototype/messages";
 import { getCollection, listSlugs, type Application, type CollectionView } from "@/lib/content";
 import type { Locale } from "@/lib/content/constants";

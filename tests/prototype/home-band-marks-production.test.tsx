@@ -18,7 +18,7 @@ vi.mock("server-only", () => ({}));
 vi.mock("next/navigation", () => ({ notFound: vi.fn(), permanentRedirect: vi.fn(), redirect: vi.fn(), usePathname: (): string | null => null }));
 vi.mock("next-intl/server", () => ({ setRequestLocale: vi.fn(), getTranslations: vi.fn() }));
 
-import { HomePage } from "@/components/floor-bath/home/HomePage";
+import { HomePage } from "@/components/templates/home/HomePage";
 import { BRANDS, linkedBrands } from "@/components/prototype/brands";
 import { brandLogos } from "@/lib/brand-logos";
 import { getStage } from "@/lib/content";

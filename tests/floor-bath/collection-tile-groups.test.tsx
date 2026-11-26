@@ -7,7 +7,7 @@
 import "@testing-library/jest-dom/vitest";
 import { cleanup, within } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { CollectionPage } from "@/components/floor-bath/collection";
+import { CollectionPage } from "@/components/templates/collection";
 import type { CollectionView } from "@/lib/content";
 import { renderClient } from "../behaviour/render-client.tsx";
 import { card, collection } from "./collection-fixtures";

@@ -7,7 +7,7 @@
 import { createElement, type ReactElement } from "react";
 import { CollectionCard } from "@/components/ui/CollectionCard";
 import { SIZES_CARD_LISTING } from "@/components/ui/Media";
-import { doorTypes, familyOf, familyWord, optionsWord, productUnits } from "@/components/floor-bath/collection/model";
+import { doorTypes, familyOf, familyWord, optionsWord, productUnits } from "@/components/templates/collection/model";
 import { unitOf, type Translate } from "@/components/site/i18n";
 import type { CollectionView } from "@/lib/content";
 import type { Locale } from "@/lib/content/constants";
