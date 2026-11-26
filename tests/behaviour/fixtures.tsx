@@ -1,11 +1,11 @@
-// Small pages that use the behaviour hooks (step 1.8) the way step 1.9's components will: the system's classes, roles
-// and labels around the props each hook returns. They hold test copy only, labelled as such; npm run verify scans this
-// file too, so it has no colour or font literal.
+// Small pages that use the behaviour hooks (components/ui/behaviour) the way the components do: the ad-* classes, roles
+// and labels of the original design package around the props each hook returns. They hold test copy only, labelled as
+// such; npm run verify scans this file too, so it has no colour or font literal.
 import { useId, useRef, useState, type ReactElement, type ReactNode, type RefObject } from "react";
 import { useDrawer, useEscapeLayer, usePopoverGroup } from "@/components/ui/behaviour";
 
 export interface MenuPageProps {
-  /** The preview form of a drawer (the system's `inline` option), which is not modal. */
+  /** The preview form of a drawer (the original's `inline` option), which is not modal. */
   readonly inline?: boolean;
   readonly defaultOpen?: boolean;
   /** Controls after the drawer's links, the last in its body: a test puts hidden controls, or its own, there. */
@@ -68,9 +68,9 @@ export function MenuPage({ inline = false, defaultOpen = false, trailing }: Menu
 
 /**
  * A synthetic nested layer: the filter bar's desktop facet popover inside the filter sheet's bottom drawer, so that
- * two Escape layers of different hooks nest. No page of the site has this: the system's filter sheet holds an
- * accordion per facet (tpl.filterSheet; FilterBar README, anatomy item 5), and no piece in SITE_PLAN.md 3.5 puts a
- * popover in a drawer. The nesting the site does have, a search query inside the search drawer, is SearchDrawerPage.
+ * two Escape layers of different hooks nest. No page of the site has this: the filter sheet holds an accordion per
+ * facet (the original's tpl.filterSheet; FilterBar README, anatomy item 5), and no component puts a popover in a
+ * drawer. The nesting the site does have, a search query inside the search drawer, is SearchDrawerPage.
  */
 export function PopoverInDrawerPage(): ReactElement {
   const sheet = useDrawer();
@@ -115,7 +115,7 @@ interface SearchBoxProps {
 }
 
 /**
- * The search panel (tpl.searchPanel) as a child of its drawer, as step 1.9 will compose it: the field, then its clear
+ * The search panel (tpl.searchPanel) as a child of its drawer, as SearchDrawer composes it: the field, then its clear
  * button. While it is shown and holds a query it is an Escape layer of its own. Being a child, its layer registers
  * before the drawer's when both open in the same render, so only the nesting of their elements can put it first.
  */
@@ -153,8 +153,9 @@ function SearchBox({ open, field, placeholder }: SearchBoxProps): ReactElement {
 
 export interface SearchDrawerPageProps {
   /**
-   * The field's placeholder. The site writes none until the client confirms the system's (DECISIONS.md 1.6); with one,
-   * bundle.css hides the clear button (visibility: hidden) while the field is empty.
+   * The field's placeholder. The site writes none: the original's names demo products and a supplier, and waits for
+   * the owner's confirmation. With one, the stylesheet hides the clear button (visibility: hidden) while the field is
+   * empty.
    */
   readonly placeholder?: string;
 }

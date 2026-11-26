@@ -1,7 +1,8 @@
 // @vitest-environment jsdom
-// SITE_PLAN.md 3.6, item 13: a client parent may hold the gallery's choice, so that a finish chosen elsewhere on the page
-// shows its photograph and a thumbnail chosen here can tell the page which finish it shows. Left alone, the gallery keeps
-// its own choice exactly as the system's does (tests/behaviour/gallery.test.tsx, which compares it with bundle.js).
+// components/ui/Gallery, controlled: a client parent may hold the gallery's choice, so that a finish chosen elsewhere
+// on the page shows its photograph and a thumbnail chosen here can tell the page which finish it shows. Left alone,
+// the gallery keeps its own choice exactly as the original design package's does (tests/behaviour/gallery.test.tsx,
+// which compares it with bundle.js).
 import "@testing-library/jest-dom/vitest";
 import { cleanup, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";

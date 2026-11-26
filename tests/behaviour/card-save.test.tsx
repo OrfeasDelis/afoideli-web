@@ -1,11 +1,13 @@
 // @vitest-environment jsdom
-// Step 1.9: the two cards with their save toggle. A card is a server component and its toggle the client SaveToggle, so
-// a card's first markup is the unsaved one (CollectionCard.test.tsx, ModelCard.test.tsx). Here each card of the
-// templates' fixtures is rendered as the browser renders it, its toggle is clicked, and the card has the system's markup
-// once the item is saved (the template's output after syncSave), in both languages; the CollectionCard preview's saved
-// card is compared the same way. A card saves its page and its image, which are paths on this site, so the next page
-// load keeps the item. The card keeps one link, its name; the toggle is a separate button with aria-pressed
-// (30-accessibility.md, Cards). No colour or font literal appears here: npm run verify scans tests too.
+// The two cards (components/ui: CollectionCard, ModelCard) with their save toggle. A card is a server component and its
+// toggle the client SaveToggle, so a card's first markup is the unsaved one (tests/parity/components: CollectionCard
+// and ModelCard). Here each card of the template fixtures (tests/parity/fixtures.ts) is rendered as the browser renders
+// it, its toggle is clicked, and the card has the original design package's markup once the item is saved (the
+// template's output after syncSave), in both languages; the saved card of the original's CollectionCard preview is
+// compared the same way. A card saves its page and its image, which are paths on this site, so the next page load keeps
+// the item. The card keeps one link, its name; the toggle is a separate button with aria-pressed
+// (design-system/vendor/30-accessibility.md, Cards). No colour or font literal appears here: npm run verify scans
+// tests too.
 import "@testing-library/jest-dom/vitest";
 import { act, cleanup, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";

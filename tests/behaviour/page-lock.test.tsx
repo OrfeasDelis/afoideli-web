@@ -1,8 +1,8 @@
 // @vitest-environment jsdom
-// Step 1.8: what a modal drawer does to the page behind it (SITE_PLAN.md 3.9): it becomes inert and does not scroll.
-// Live regions stay out of it, so that the toast and the filter count are still announced while a drawer is open;
-// nothing outside .ad-page is touched; whatever was inert before stays inert. No colour or font literal appears here:
-// npm run verify scans tests too.
+// What a modal drawer does to the page behind it (components/ui/behaviour/page-lock.ts): it becomes inert and does not
+// scroll. Live regions stay out of it, so that the toast and the filter count are still announced while a drawer is
+// open; nothing outside .ad-page is touched; whatever was inert before stays inert. No colour or font literal appears
+// here: npm run verify scans tests too.
 import "@testing-library/jest-dom/vitest";
 import { afterEach, describe, expect, it } from "vitest";
 import { inertOutside, lockScroll } from "@/components/ui/behaviour/page-lock";

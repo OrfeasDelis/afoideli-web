@@ -1,11 +1,12 @@
 // @vitest-environment jsdom
-// Step 1.9: the save toggle (SaveToggle) on the saved list of step 1.8. The keyboard table of 30-accessibility.md (Cards:
-// the save toggle is a separate button with aria-pressed) and the Shortlist README (saving confirms with a polite
-// toast; the count updates everywhere; items keep their selections). A click saves the system's SavedItem plus its
-// page, presses the toggle and swaps its label as bundle.js's syncSave does, and updates every count; a second click
-// undoes it. After each click the toggle has the system's markup after the same click, and only aria-* and data-count
-// changed. The toast it raises is compared in toast-port.test.tsx. No colour or font literal appears here: npm run
-// verify scans tests too.
+// The save toggle (components/ui/SaveButton/SaveToggle.tsx) on the saved list (components/ui/behaviour/saved-list.ts),
+// as the keyboard table of the original design package's accessibility document (Cards: the save toggle is a separate
+// button with aria-pressed) and its Shortlist README (saving confirms with a polite toast; the count updates
+// everywhere; items keep their selections) describe it. A click saves the original's SavedItem plus its page, presses
+// the toggle and swaps its label as bundle.js's syncSave does, and updates every count; a second click undoes it.
+// After each click the toggle has the original's markup after the same click, and only aria-* and data-count changed.
+// The toast it raises is compared in toast-port.test.tsx. No colour or font literal appears here: npm run verify scans
+// tests too.
 import "@testing-library/jest-dom/vitest";
 import { act, cleanup, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
@@ -38,7 +39,7 @@ function pierreVive(lang: Lang): SavedItem {
   return savedItemOf(renderTemplate("saveButton", ...fixtureArgs("saveButton", lang, "not saved")));
 }
 
-/** The range explorer's text save button, as the system writes it (data-ad-save-text). */
+/** The range explorer's text save button, as the original writes it (data-ad-save-text). */
 function explorerSaveButton(lang: Lang): string {
   const html = renderTemplate("explorer", ...fixtureArgs("explorer", lang, "Loire on Noble"));
   return JSDOM.fragment(html).querySelector("[data-ad-save-text]")?.outerHTML ?? "";

@@ -1,11 +1,12 @@
 // @vitest-environment jsdom
-// Step 1.9: Gallery's behaviour, from the keyboard table of 30-accessibility.md («Gallery: thumbnails are buttons with
-// aria-current; ← → step when the gallery has focus; changes announced») and the Gallery README (announced politely:
-// «Εικόνα 2 από 5: …»). After each step the gallery has the system's markup after the same click or key, with
-// bundle.js's bindGallery (systemAfter): the stage shows the image, the counter its number, the current thumbnail
-// carries aria-current, the caption lists what the image shows, and the live region, present from the start, says
-// which image it is. On the gallery's elements only aria-current changes, besides the stage image, which shows the next
-// file. No colour or font literal appears here: npm run verify scans tests too.
+// Gallery's behaviour (components/ui/Gallery), from the keyboard table of the original design package's accessibility
+// document («Gallery: thumbnails are buttons with aria-current; ← → step when the gallery has focus; changes
+// announced») and its Gallery README (announced politely: «Εικόνα 2 από 5: …»). After each step the gallery has the
+// original's markup after the same click or key, with bundle.js's bindGallery (systemAfter): the stage shows the
+// image, the counter its number, the current thumbnail carries aria-current, the caption lists what the image shows,
+// and the live region, present from the start, says which image it is. On the gallery's elements only aria-current
+// changes, besides the stage image, which shows the next file. No colour or font literal appears here: npm run verify
+// scans tests too.
 import "@testing-library/jest-dom/vitest";
 import { act, cleanup, fireEvent, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";

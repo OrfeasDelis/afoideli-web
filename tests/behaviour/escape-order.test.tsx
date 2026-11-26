@@ -1,10 +1,10 @@
 // @vitest-environment jsdom
-// Step 1.8: the Escape stack. One Escape closes one layer, the innermost open one: search clears its query on the
-// first Escape (bundle.js bindSearch stops the event there) and its drawer closes on the second, and a popover nested
-// in a drawer (a synthetic page; the site nests none) closes before the drawer. Layers that open together still close
-// inner first. The Escape a layer uses is taken from the browser (preventDefault); an Escape a control has already
-// used, or one that ends an input method's composition, closes nothing. No colour or font literal appears here: npm
-// run verify scans tests too.
+// The Escape stack (components/ui/behaviour/escape-stack.ts). One Escape closes one layer, the innermost open one:
+// search clears its query on the first Escape (the original's bindSearch stops the event there) and its drawer closes
+// on the second, and a popover nested in a drawer (a synthetic page; the site nests none) closes before the drawer.
+// Layers that open together close inner first too. The Escape a layer uses is taken from the browser
+// (preventDefault); an Escape a control has already used, or one that ends an input method's composition, closes
+// nothing. No colour or font literal appears here: npm run verify scans tests too.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, fireEvent, render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";

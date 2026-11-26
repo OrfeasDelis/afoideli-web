@@ -1,14 +1,15 @@
 // @vitest-environment jsdom
-// Step 1.9: the enquiry form's validation and demonstration (EnquiryForm README: Validation and Demo behaviour;
-// 30-accessibility.md: the keyboard table and Forms). The form is rendered as a page has it (tests/components/
-// enquiry-form/) and, after each of a visitor's actions, has the system's markup after the same actions, run by
-// bundle.js itself (props/enquiry-form.ts, systemEnquiry): a failed submit shows the error summary, which takes focus
-// and links to each field; each field says how to fix it and carries aria-invalid and aria-describedby; an error clears
-// as the visitor types and is checked again when the field is left; a valid submit waits, then says plainly that
-// nothing was sent and what would have been, and takes focus. Nothing is sent. The site's difference is named where it
-// is made: the submit button waits marked aria-disabled where the system disables it. Only hidden, aria-* and the
-// result's tabindex change. Attached products, the prefill and the keyboard are in enquiry-form-context.test.tsx. No
-// colour or font literal appears here: npm run verify scans tests too.
+// The enquiry form's validation and demonstration (components/ui/EnquiryForm), as the original design package's
+// EnquiryForm README (Validation and Demo behaviour) and its accessibility document (the keyboard table and Forms)
+// describe them. The form is rendered as a page has it (tests/components/enquiry-form/enquiry-form-page.tsx) and,
+// after each of a visitor's actions, has the original's markup after the same actions, run by bundle.js itself
+// (tests/parity/props/enquiry-form.ts, systemEnquiry): a failed submit shows the error summary, which takes focus and
+// links to each field; each field says how to fix it and carries aria-invalid and aria-describedby; an error clears as
+// the visitor types and is checked again when the field is left; a valid submit waits, then says plainly that nothing
+// was sent and what would have been, and takes focus. Nothing is sent. The site's difference is named where it is
+// made: the submit button waits marked aria-disabled where the original disables it, so that focus stays on it. Only
+// hidden, aria-* and the result's tabindex change. Attached products, the prefill and the keyboard are in
+// enquiry-form-context.test.tsx. No colour or font literal appears here: npm run verify scans tests too.
 import "@testing-library/jest-dom/vitest";
 import { act, cleanup, fireEvent, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
@@ -47,7 +48,7 @@ import {
 } from "../components/enquiry-form/enquiry-form-page.tsx";
 import { isStateAttribute, watchAttributes } from "./state-changes.ts";
 
-/** Real time the system's demonstration is given past its 700 ms, so that its timer has surely run. */
+/** Real time the original's demonstration is given past its 700 ms, so that its timer has surely run. */
 const SYSTEM_SLACK_MS = 100;
 
 afterEach(() => {

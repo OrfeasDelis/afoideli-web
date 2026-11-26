@@ -1,10 +1,11 @@
 // @vitest-environment jsdom
-// Step 1.9: InfoPanel with its client parts, the finish group and the save toggle. Choosing the other finish leaves
-// the panel as the system's click leaves it (systemAfter): the choice moves, with its tab stop, and the legend repeats
-// it; nothing else changes. Saving saves the item the system's button carries in data-ad-save, in the preview route's
-// form (SITE_PLAN.md 4.7): it links to "#", and its image is the address its vendored file is served at, where the
-// system's names the asset store's /_blob/<id>, so the two compare by the file they show (canonicalImage). The button's
-// words turn to «Στη λίστα επιλογών». No colour or font literal appears here: npm run verify scans tests too.
+// InfoPanel (components/ui/InfoPanel) with its client parts, the finish group and the save toggle. Choosing the other
+// finish leaves the panel as the original's click leaves it (systemAfter): the choice moves, with its tab stop, and
+// the legend repeats it; nothing else changes. Saving saves the item the original's button carries in data-ad-save, in
+// the preview route's form: it links to "#", and its image is the address its vendored file is served at, where the
+// original's names the asset store's /_blob/<id>, which the image optimizer refuses; so the two compare by the file
+// they show (canonicalImage). The button's words turn to «Στη λίστα επιλογών». No colour or font literal appears here:
+// npm run verify scans tests too.
 import "@testing-library/jest-dom/vitest";
 import { act, cleanup, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";

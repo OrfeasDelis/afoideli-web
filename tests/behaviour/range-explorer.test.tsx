@@ -1,12 +1,13 @@
 // @vitest-environment jsdom
-// Step 1.9: RangeExplorer's behaviour against the system's explorer after the same action (bindRadios and bindExplorer
-// in a bundle window of their own: props/range-explorer.ts), in both languages, and the keyboard table of
-// 30-accessibility.md (Swatch groups, surface selector: a radiogroup with a roving tabindex; Tab enters, arrow keys move
-// and select). A colour or a surface, chosen by click or arrow key, changes the close-up and its tag, the swatches'
-// images for the surface, the surface's description, the size list with the colour's codes, and what the save button
-// saves: the exact selection (RangeExplorer README), which the saved list keeps with the collection's page. State is
-// aria-checked, the roving tabindex and aria-pressed; what else changes is content, the images shown (src, srcset,
-// alt), as bindExplorer changes them. No colour or font literal appears here: npm run verify scans tests too.
+// RangeExplorer's behaviour (components/ui/RangeExplorer) against the original design package's explorer after the
+// same action (its bindRadios and bindExplorer in a window of their own: tests/parity/props/range-explorer.ts), in
+// both languages, and the keyboard table of the original's accessibility document (Swatch groups, surface selector: a
+// radiogroup with a roving tabindex; Tab enters, arrow keys move and select). A colour or a surface, chosen by click or
+// arrow key, changes the close-up and its tag, the swatches' images for the surface, the surface's description, the
+// size list with the colour's codes, and what the save button saves: the exact selection (RangeExplorer README), which
+// the saved list keeps with the collection's page. State is aria-checked, the roving tabindex and aria-pressed; what
+// else changes is content, the images shown (src, srcset, alt), as bindExplorer changes them. No colour or font
+// literal appears here: npm run verify scans tests too.
 import "@testing-library/jest-dom/vitest";
 import { act, cleanup, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
@@ -30,7 +31,7 @@ function renderExplorer(lang: Lang, props: RangeExplorerProps = explorerProps(lo
   return explorer;
 }
 
-/** Expects the explorer to have the system's markup after the same actions. */
+/** Expects the explorer to have the original's markup after the same actions. */
 function expectSystem(explorer: Element, lang: Lang, actions: readonly ExplorerAction[]): void {
   expectComponentParity(mountedExplorer(loireNoble(lang), actions), explorer.outerHTML, templateWording(lang));
 }
@@ -74,7 +75,7 @@ describe.each(LANGS)("RangeExplorer in %s", (lang) => {
 
   // bindRadios finds the radios an arrow key can reach by their layout (offsetWidth, getClientRects), which jsdom does
   // not compute, so in jsdom its keys reach none. A key chooses the radio it reaches as a click on it does (select()),
-  // so the system's markup after that click is the reference.
+  // so the original's markup after that click is the reference.
   it("enters each group with Tab at its choice; arrow keys move and select, wrapping", async () => {
     const user = userEvent.setup();
     const explorer = renderExplorer(lang);

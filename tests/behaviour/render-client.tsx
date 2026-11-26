@@ -1,6 +1,6 @@
-// Client rendering for the behaviour tests of the interactive ports (step 1.9): a component rendered by Testing Library
-// into the jsdom page, inside next-intl's provider with the site's messages, as app/[locale]/layout.tsx gives it to
-// every client component. Callers set `// @vitest-environment jsdom` and call cleanup after each test.
+// Client rendering for the behaviour tests of the interactive components: a component rendered by Testing Library into
+// the jsdom page, inside next-intl's provider with the site's messages, as app/[locale]/layout.tsx gives it to every
+// client component. Callers set `// @vitest-environment jsdom` and call cleanup after each test.
 import { render, type RenderResult } from "@testing-library/react";
 import type { ReactElement } from "react";
 import type { Lang } from "../fixtures/system-bundle.ts";

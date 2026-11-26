@@ -1,12 +1,12 @@
-// What a behaviour may change in the system's markup (SITE_PLAN.md 4.4, step 1.9: "state is carried only by hidden,
-// aria-* and data-count, as the stylesheet expects"). A test watches a component's elements while it acts on them and
-// reads which attributes changed. Text and elements that a behaviour adds or removes (a toast's message, a list's
-// rows) are content, not attributes, and are not reported. Two more attributes change through the 1.8 hooks for focus,
-// not for anything bundle.css styles: the roving tabindex of a radio group, and inert on the page behind a modal drawer.
-// A change is read between one delivery of the observer's records and the next, as the browser draws the page: an
-// attribute set again to its value, or changed and set back within one update, has not changed for a visitor. React
-// does both to a controlled input on every update (react-dom's updateInput: its type set again, its name emptied and
-// restored), which nothing a visitor or bundle.css sees reflects.
+// What a behaviour may change in a component's markup: state is carried only by hidden, aria-* and data-count, as the
+// stylesheet expects. A test watches a component's elements while it acts on them and reads which attributes changed.
+// Text and elements that a behaviour adds or removes (a toast's message, a list's rows) are content, not attributes,
+// and the watch leaves them out. Two more attributes change through the behaviour hooks for focus, not for anything the
+// stylesheet styles: the roving tabindex of a radio group, and inert on the page behind a modal drawer. A change is
+// read between one delivery of the observer's records and the next, as the browser draws the page: an attribute set
+// again to its value, or changed and set back within one update, has not changed for a visitor. React does both to a
+// controlled input on every update (react-dom's updateInput: its type set again, its name emptied and restored), which
+// nothing a visitor or the stylesheet sees reflects.
 
 /** True for an attribute that may carry a behaviour's state: hidden, aria-*, data-count, and the hooks' tabindex and inert. */
 export function isStateAttribute(name: string): boolean {

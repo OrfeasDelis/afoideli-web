@@ -1,9 +1,10 @@
 // @vitest-environment jsdom
-// R-27 (SITE_PLAN.md 3.9, Saved list into the form): on Contact the site's form reads the saved list in the browser and
-// attaches each item as a removable chip, which the request sends with the item's page. An item removed from the
-// request stays in the list and is not attached again when the list changes; a request sent leaves the list as it is
-// and its items are not attached again; as many items as one request takes, with a note for the rest. The drawer's
-// empty list names the site's own controls. The fake Server Action records the form data it was given.
+// The saved list in the enquiry form (components/ui/EnquiryForm/saved-items.ts): on Contact the site's form reads the
+// saved list in the browser and attaches each item as a removable chip, which the request sends with the item's page.
+// An item removed from the request stays in the list and is not attached again when the list changes; a request sent
+// leaves the list as it is and its items are not attached again; as many items as one request takes, with a note for
+// the rest. The drawer's empty list names the site's own controls. The fake Server Action records the form data it was
+// given.
 import "@testing-library/jest-dom/vitest";
 import { act, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";

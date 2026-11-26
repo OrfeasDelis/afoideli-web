@@ -1,7 +1,8 @@
 // @vitest-environment jsdom
-// Step 1.8: useDisclosure, the system's [data-ad-toggle] behaviour (bundle.js bindGlobal) for the accordion and the
-// page-level disclosure of SITE_PLAN.md M-8: the button carries aria-expanded and aria-controls, the panel carries
-// hidden, and nothing else changes. No colour or font literal appears here: npm run verify scans tests too.
+// useDisclosure (components/ui/behaviour), the original design package's [data-ad-toggle] behaviour (bundle.js
+// bindGlobal), for the accordion and the page-level disclosure that holds the technical data beside the files: the
+// button carries aria-expanded and aria-controls, the panel carries hidden, and nothing else changes. No colour or font
+// literal appears here: npm run verify scans tests too.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";

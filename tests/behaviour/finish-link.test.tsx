@@ -1,8 +1,8 @@
 // @vitest-environment jsdom
-// SITE_PLAN.md 3.6, item 13: a finish group and a gallery that share one selection, as the product sheet's stage and options
-// hold it (round 14, task E: the sheet is the product page). Choosing a finish shows its photograph, or says there is none
-// and leaves the stage as it is; choosing a thumbnail selects the finish it shows. The status line is a role="status"
-// paragraph that is present from the start, so its text is announced when it changes.
+// A finish group and a gallery that share one selection (components/site/FinishLink.tsx), as the product sheet's stage
+// and options hold it. Choosing a finish shows its photograph, or says there is none and leaves the stage as it is;
+// choosing a thumbnail selects the finish it shows. The status line is a role="status" paragraph that is present from
+// the start, so its text is announced when it changes.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";

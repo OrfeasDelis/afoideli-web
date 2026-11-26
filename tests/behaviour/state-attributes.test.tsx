@@ -1,8 +1,8 @@
 // @vitest-environment jsdom
-// Step 1.8: the hooks express state only through hidden and aria-* (SITE_PLAN.md 4.4, steps 1.8 and 1.9), as
-// bundle.css expects. Every prop a hook hands a component is a role, an id, the roving tabindex, a ref, an event
-// handler, hidden or an aria-* attribute: never a class, a style or a data-* attribute. No colour or font literal
-// appears here: npm run verify scans tests too.
+// The behaviour hooks (components/ui/behaviour) express state only through hidden and aria-*, as the stylesheet
+// expects. Every prop a hook hands a component is a role, an id, the roving tabindex, a ref, an event handler, hidden
+// or an aria-* attribute: never a class, a style or a data-* attribute. No colour or font literal appears here: npm
+// run verify scans tests too.
 import { cleanup, renderHook } from "@testing-library/react";
 import { afterEach, describe, expect, it } from "vitest";
 import {

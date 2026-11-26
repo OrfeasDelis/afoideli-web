@@ -1,11 +1,13 @@
 // @vitest-environment jsdom
-// Step 1.9: SwatchGroup's behaviour, from the keyboard table of 30-accessibility.md («Swatch groups: role="radiogroup"
-// with roving tabindex: Tab enters, arrow keys move and select») and the Swatch README (the legend repeats the choice;
-// past the maximum, options wait behind «Εμφάνιση όλων (n)»). After each click or key the group has the system's
-// markup after the same click or key, with bundle.js's own behaviour (systemAfter), and only aria-*, tabindex and hidden
-// changed. The site differs where DECISIONS.md says: the tab stop never waits where Tab cannot reach it (1.8), an arrow
-// key on «Εμφάνιση όλων» chooses nothing, and the rest's display: contents is written from the start (1.9). No colour
-// or font literal appears here: npm run verify scans tests too.
+// SwatchGroup's behaviour (components/ui/Swatch), from the keyboard table of the original design package's
+// accessibility document («Swatch groups: role="radiogroup" with roving tabindex: Tab enters, arrow keys move and
+// select») and its Swatch README (the legend repeats the choice; past the maximum, options wait behind
+// «Εμφάνιση όλων (n)»). After each click or key the group has the original's markup after the same click or key, with
+// bundle.js's own behaviour (systemAfter), and only aria-*, tabindex and hidden changed. The site differs in three
+// places: the tab stop never waits on a radio Tab cannot reach, where the original's lets Tab pass the whole group; an
+// arrow key on «Εμφάνιση όλων» chooses nothing, where the original's chooses an option; and the rest's display:
+// contents is written from the start, so that hidden alone carries its state. No colour or font literal appears here:
+// npm run verify scans tests too.
 import "@testing-library/jest-dom/vitest";
 import { act, cleanup, fireEvent, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
@@ -58,7 +60,7 @@ function renderGroup(args: readonly unknown[], lang: Lang): HTMLElement {
   return renderClient(<SwatchGroup {...swatchGroupProps(args)} />, { locale: lang }).container;
 }
 
-/** The system's group after the same action, with bundle.js's behaviour. */
+/** The original's group after the same action, with bundle.js's behaviour. */
 function systemGroup(args: readonly unknown[], lang: Lang, action: (page: SystemPage) => void): string {
   return systemAfter(renderTemplate("swatchGroup", ...args), lang, action);
 }
@@ -260,7 +262,7 @@ describe("SwatchGroup", () => {
     expect(screen.getByRole("radiogroup")).toHaveClass("ad-segmented");
     expect(container.querySelector("img, .ad-swatch, .ad-swatch__chip")).toBeNull();
     expect(radio(`Matt British Gold PVD · ${tpl.swatch.unavailable}`)).toHaveAttribute("aria-disabled", "true");
-    // A-14: the unavailable option shows its name only; its reason is stated once under the group.
+    // The unavailable option shows its name only; its reason is stated once under the group, not repeated on each.
     expect(radio(`Matt British Gold PVD · ${tpl.swatch.unavailable}`)).toHaveTextContent(/^Matt British Gold PVD$/);
     expect(container.querySelectorAll(".ad-optiongroup__note")).toHaveLength(1);
     expect(container.querySelector(".ad-optiongroup__note")).toHaveTextContent(tpl.swatch.unavailable);

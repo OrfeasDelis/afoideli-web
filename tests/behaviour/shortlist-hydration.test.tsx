@@ -1,9 +1,9 @@
 // @vitest-environment jsdom
-// Step 1.9: the saved-list drawer on a page load. The server renders the list empty and its count at 0, since the saved
-// list is read only after the page loads (DECISIONS.md 1.8, Saved list); hydration finds that markup, then the list is
-// read and the drawer shows the saved item, with no hydration mismatch. A file of its own: the page's saved list is read
-// once per page, so this test needs a list that no other test has read. No colour or font literal appears here: npm run
-// verify scans tests too.
+// The saved-list drawer on a page load. The server renders the list empty and its count at 0, since the saved list is
+// the browser's, read from storage only after the page loads (components/ui/behaviour/saved-list.ts); hydration finds
+// that markup, then the list is read and the drawer shows the saved item, with no hydration mismatch. A file of its
+// own: the page's saved list is read once per page, so this test needs a list that no other test has read. No colour
+// or font literal appears here: npm run verify scans tests too.
 import "@testing-library/jest-dom/vitest";
 import { act } from "@testing-library/react";
 import { hydrateRoot, type Root } from "react-dom/client";

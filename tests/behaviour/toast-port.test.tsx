@@ -1,9 +1,10 @@
 // @vitest-environment jsdom
-// Step 1.9: the page's toast (components/ui/Toast) and the save toggle that raises it. Once a message arrives, the toast
-// has the system's markup after the same click on the same item: tpl.toast filled by bundle.js's toast() with the check
-// icon and «Προστέθηκε στη λίστα επιλογών: <name>» or «Αφαιρέθηκε…», inside the live region the site keeps on a wrapper
-// (withToastRegion; DECISIONS.md 1.8, Toast). It shows for 2.6 s, the region stays, and only `hidden` changes on the
-// system's elements. No colour or font literal appears here: npm run verify scans tests too.
+// The page's toast (components/ui/Toast) and the save toggle that raises it. Once a message arrives, the toast has the
+// original design package's markup after the same click on the same item: tpl.toast filled by bundle.js's toast()
+// with the check icon and «Προστέθηκε στη λίστα επιλογών: <name>» or «Αφαιρέθηκε…», inside the live region the site
+// keeps on a wrapper that is always rendered (withToastRegion), since a region that appears together with its text is
+// not reliably announced. It shows for 2.6 s, the region stays, and only `hidden` changes on the original's elements.
+// No colour or font literal appears here: npm run verify scans tests too.
 import "@testing-library/jest-dom/vitest";
 import { act, cleanup, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";

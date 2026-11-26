@@ -1,11 +1,12 @@
 // @vitest-environment jsdom
-// Step 8 (D-04, R-26): the site's enquiry form, which sends, rendered as a page has it (the server's markup, then
+// The site's enquiry form, which sends (components/ui/EnquiryForm/LiveEnquiryForm.tsx): an enquiry goes to the owner's
+// inbox as an email, and the site keeps nothing. It is rendered as a page has it (the server's markup, then
 // hydration), with a fake Server Action that records the form data it was given and answers as the test says. What it
 // carries beside the fields (the page's language, the token, the attached items, a honeypot no person reaches); the
 // browser's checks with the server's rules; the wait for the form's minimum time before the action is called; each
-// answer: sent (the form empties), named fields (the summary, which takes focus), not sent (the notice, with the phones
-// and the email address, the visitor's words kept), a new token, no mail settings; a call that fails on the way; and a call
-// the site no longer recognises, from a page opened before the site was updated (round 17, wave 9).
+// answer: sent (the form empties), named fields (the summary, which takes focus), not sent (the notice, with the
+// phones and the email address, the visitor's words kept), a new token, no mail settings; a call that fails on the
+// way; and a call the server does not recognise, from a page opened before the site was updated.
 import "@testing-library/jest-dom/vitest";
 import { act, fireEvent, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
@@ -252,9 +253,9 @@ describe("a submit", () => {
     expect(named("email")).toHaveValue("eleni@example.com");
   });
 
-  // Round 17, wave 9 (the owner's answer of 23 November: "A notice of its own, as worded"): the page was opened before the
-  // site was updated, so the server does not recognise the action it holds. The notice says so, and nothing else: not the
-  // mail server's fault, and no phones, since copying the message and reloading the page sends it.
+  // The page was opened before the site was updated, so the server does not recognise the action it holds. A notice
+  // of its own, as the owner asked, says so and nothing else: not the mail server's fault, and no phones, since copying
+  // the message and reloading the page sends it.
   it.each(["el", "en"] as const)("reads a call the site no longer recognises as a page opened before an update, in its own notice (%s)", async (lang) => {
     const words = MESSAGES[lang].site.enquiry;
     const stale = new UnrecognizedActionError('Server Action "ff00" was not found on the server.');
@@ -309,7 +310,8 @@ describe("a submit", () => {
     await act(async () => vi.advanceTimersByTime(MIN_FILL_MS));
 
     expect(calls.data[0]?.getAll("item").map((value) => JSON.parse(String(value)))).toEqual([
-      // What it is and its address, never its words: the server names it from content (finding 2 of the security review).
+      // What it is and its address, never its words: the server names it from content, so that no visitor writes lines
+      // the email presents as the site's own.
       { kind: "page" },
       { kind: "choice", href: "/collections/zucchetti-octo-x?fn=basin&g=a&m=ZOX379&f=chrome" },
     ]);

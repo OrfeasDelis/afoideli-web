@@ -1,14 +1,15 @@
 // @vitest-environment jsdom
-// Step 1.9: FilterBar's behaviour, against the system's markup after the same action (props/filter-bar.ts: the FilterBar
-// preview's listing, mounted and initialised in a bundle window of its own), in both languages, and the keyboard table
-// of 30-accessibility.md: a facet's button carries aria-expanded and opens a popover of checkboxes; Escape closes it and
-// returns focus; the count and the chips update a role="status" line; the filter sheet is a dialog that focus enters
-// and leaves back to its opener. OR inside a facet, AND across facets; options that would leave nothing are disabled
-// and stay visible; each chip removes one filter; the popover and the sheet are one filter state (FilterBar README).
-// Where a control hides itself (a chip, clear all), focus goes to the result count, which the system makes focusable
-// after a chip only; the site does the same after clear all (withCountFocusTarget). State is carried by hidden, aria-*,
-// the options' disabled (bundle.css styles .ad-check input:disabled) and the count's tabindex. No colour or font
-// literal appears here: npm run verify scans tests too.
+// FilterBar's behaviour (components/ui/FilterBar), against the original design package's markup after the same action
+// (tests/parity/props/filter-bar.ts: the original FilterBar preview's listing, mounted and initialised in a window of
+// its own with the original's bundle.js), in both languages, and the keyboard table of the original's accessibility
+// document: a facet's button carries aria-expanded and opens a popover of checkboxes; Escape closes it and returns
+// focus; the count and the chips update a role="status" line; the filter sheet is a dialog that focus enters and
+// leaves back to its opener. OR inside a facet, AND across facets; options that would leave nothing are disabled and
+// stay visible; each chip removes one filter; the popover and the sheet are one filter state (FilterBar README). Where
+// a control hides itself (a chip, clear all), focus goes to the result count rather than being lost: the original
+// makes the count focusable after a chip only; the site does the same after clear all (withCountFocusTarget). State is
+// carried by hidden, aria-*, the options' disabled (the stylesheet styles .ad-check input:disabled) and the count's
+// tabindex. No colour or font literal appears here: npm run verify scans tests too.
 import "@testing-library/jest-dom/vitest";
 import { act, cleanup, screen, within } from "@testing-library/react";
 import userEvent, { type UserEvent } from "@testing-library/user-event";
@@ -60,7 +61,7 @@ function renderListing(lang: Lang, props: Partial<FilterBarProps> = {}): HTMLEle
   return page;
 }
 
-/** Expects the page to hold the system's listing after the same actions, read with a named edit when one is given. */
+/** Expects the page to hold the original's listing after the same actions, read with a named edit when one is given. */
 function expectSystem(
   page: Element,
   lang: Lang,
@@ -221,7 +222,7 @@ describe.each(LANGS)("FilterBar's preset selections in %s", (lang) => {
     expectSystem(page, lang, [tick("brand", "kronos"), tick("app", "outdoor")], {}, (html) => withTickedBoxes(html, ticks));
   });
 
-  // Ticking never leaves nothing (an option that would is disabled), so the system's preview reaches its empty result
+  // Ticking never leaves nothing (an option that would is disabled), so the original's preview reaches its empty result
   // by ticking from its script: Florim, then 12 mm, which Florim's collections lack. A preview presets the same.
   it("show the empty state with its clear button and the visit link; clearing sends focus to the count", async () => {
     const user = userEvent.setup();

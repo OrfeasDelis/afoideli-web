@@ -1,10 +1,11 @@
 // @vitest-environment jsdom
-// Step 1.8: useRovingRadioGroup, the system's swatch groups and segmented control (bundle.js bindRadios) and the range
-// selector's surface rows (SITE_PLAN.md M-6): role="radiogroup" with role="radio" items carrying aria-checked and a
-// roving tabindex; Tab enters at the chosen option, or at the first option that can be chosen when the chosen one
-// cannot take focus (none chosen, unavailable, natively disabled, or waiting in a swatch group's hidden rest); arrow
-// keys move and select, skipping disabled and aria-disabled options, and do not scroll the page; Home and End reach
-// the first and last options that can be chosen. No colour or font literal appears here: npm run verify scans tests.
+// useRovingRadioGroup (components/ui/behaviour), for the swatch groups and the segmented control (the original design
+// package's bindRadios in bundle.js) and the range selector's surface rows: role="radiogroup" with role="radio" items
+// carrying aria-checked and a roving tabindex; Tab enters at the chosen option, or at the first option that can be
+// chosen when the chosen one cannot take focus (none chosen, unavailable, natively disabled, or waiting in a swatch
+// group's hidden rest); arrow keys move and select, skipping disabled and aria-disabled options, and do not scroll the
+// page; Home and End reach the first and last options that can be chosen. No colour or font literal appears here: npm
+// run verify scans tests.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, fireEvent, render, screen, waitFor } from "@testing-library/react";
 import userEvent, { type UserEvent } from "@testing-library/user-event";
@@ -171,8 +172,8 @@ interface SurfaceRowsProps {
 }
 
 /**
- * The range selector's surface rows (SITE_PLAN.md M-6): the parent holds the surface, and the chosen colour decides
- * which surfaces are available.
+ * The range selector's surface rows: the parent holds the surface, and the chosen colour decides which surfaces are
+ * available.
  */
 function SurfaceRows({ value, lacking }: SurfaceRowsProps): ReactElement {
   const options = SURFACES.map((option) => ({ ...option, disabled: lacking.includes(option.value) }));
@@ -343,7 +344,7 @@ describe("useRovingRadioGroup", () => {
     const { rerender } = render(<SurfaceRows value="ancienne" lacking={[]} />);
     expectTabStop("ancienne");
 
-    // The visitor picks a colour that lacks the chosen surface and the one before it (SITE_PLAN.md M-6).
+    // The visitor picks a colour that lacks the chosen surface and the one before it.
     rerender(<SurfaceRows value="ancienne" lacking={["noble", "ancienne"]} />);
     expect(radio("noble")).toHaveAttribute("aria-disabled", "true");
     expect(radio("ancienne")).toHaveAttribute("aria-disabled", "true");

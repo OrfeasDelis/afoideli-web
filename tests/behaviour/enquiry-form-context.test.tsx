@@ -1,13 +1,13 @@
 // @vitest-environment jsdom
-// Step 1.9: what the enquiry form is about (EnquiryForm README: Anatomy and Context; SITE_PLAN.md 3.9, Enquiry actions;
-// 30-accessibility.md, the keyboard table). The attached products are chips the visitor removes, which leave the
-// system's short hint; an enquiry action's prefill chooses the request type, attaches the product once and the
-// showroom, and moves focus to the form's title, as bundle.js's [data-ad-enquire] click does; a prefill reaches only a
-// form that is on the page. After each action the form has the system's markup after the same action
-// (props/enquiry-form.ts, systemEnquiry). The site's difference is named where it is made: removing an attached product
-// keeps focus in the form, where the system's chip leaves the page with focus on it. From the keyboard, Tab enters the
-// request types at the chosen one and arrow keys choose. No colour or font literal appears here: npm run verify scans
-// tests too.
+// What the enquiry form (components/ui/EnquiryForm) is about, as the original design package's EnquiryForm README
+// (Anatomy and Context) and its accessibility document's keyboard table describe it. The attached products are chips
+// the visitor removes, which leave the original's short hint; an enquiry action's prefill chooses the request type,
+// attaches the product once and the showroom, and moves focus to the form's title, as bundle.js's [data-ad-enquire]
+// click does; a prefill reaches only a form that is on the page. After each action the form has the original's markup
+// after the same action (tests/parity/props/enquiry-form.ts, systemEnquiry). The site's difference is named where it
+// is made: removing an attached product keeps focus in the form, where the original's chip leaves the page with focus
+// on it. From the keyboard, Tab enters the request types at the chosen one and arrow keys choose. No colour or font
+// literal appears here: npm run verify scans tests too.
 import "@testing-library/jest-dom/vitest";
 import { act, cleanup, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
@@ -48,7 +48,7 @@ describe.each(LANGS)("attached products in %s", (lang) => {
     await portStep(user, steps[0]);
     const [rest] = within(attached()).getAllByRole("button");
     expect(rest).toHaveAccessibleName(form.removeItem.replace("{item}", "Dave Cabinet Highline"));
-    // The system's chip leaves the page with focus on it; the port moves focus to the product left, then on.
+    // The original's chip leaves the page with focus on it; the React form moves focus to the product left, then on.
     expect(rest).toHaveFocus();
     await portStep(user, steps[1]);
     expect(screen.getByRole("combobox", { name: form.showroom })).toHaveFocus();

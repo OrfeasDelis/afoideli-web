@@ -1,8 +1,9 @@
 // @vitest-environment jsdom
-// Step 1.8: the toast (Feedback README: inverse, bottom-centre, role="status", 2.6 s; bundle.js toast()). The polite
-// live region is rendered, empty, before any message, so that the first announcement is not lost; the message is
-// written into that same region; .ad-toast inside it shows for 2.6 s and is hidden again through `hidden`. No colour or
-// font literal appears here: npm run verify scans tests too.
+// The toast's behaviour (components/ui/behaviour/toast.ts), as the original design package's Feedback README describes
+// the toast (inverse, bottom-centre, role="status", 2.6 s) and its bundle.js toast() shows it. The polite live region
+// is rendered, empty, before any message, so that the first announcement is not lost; the message is written into that
+// same region; .ad-toast inside it shows for 2.6 s and is hidden again through `hidden`. No colour or font literal
+// appears here: npm run verify scans tests too.
 import "@testing-library/jest-dom/vitest";
 import { act, cleanup, render, screen } from "@testing-library/react";
 import type { ReactElement } from "react";
@@ -16,7 +17,7 @@ import {
   type ToastStore,
 } from "@/components/ui/behaviour";
 
-/** The toast as step 1.9 renders it: the region, then the system's .ad-toast, then the message. */
+/** The toast as components/ui/Toast renders it: the region, then the original's .ad-toast, then the message. */
 function Toast({ store }: { readonly store?: ToastStore }): ReactElement {
   const { regionProps, toastProps, message } = useToast(store);
   return (

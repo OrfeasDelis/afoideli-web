@@ -1,13 +1,15 @@
 // @vitest-environment jsdom
-// Step 1.9: the search combobox (Search README; the keyboard table of 30-accessibility.md: ↑ ↓ move through results,
-// Enter opens, Escape clears, the result count is announced politely). Typing, the arrow keys and Escape are compared
-// with the system's own search after the same input (bundle.js bindSearch, on the same data: the system's index on the
-// groups the site has, tests/components/search/system-search.ts), with the site's differences made by named helpers
-// (site-markup.ts). Two defects of bindSearch are fixed and tested as such: ↑ with no active option goes to the last
-// option (the system's arithmetic lands on the one before it), and typing again clears aria-activedescendant (the
-// system leaves it naming an option of the old results). In the drawer the first Escape clears the query and the
-// second closes the drawer, focus going back to its opener; a result followed closes the drawer, which the layout keeps
-// across client-side navigation. No colour or font literal appears here: npm run verify scans tests too.
+// The search combobox (components/ui/Search), as the original design package's Search README and its accessibility
+// document's keyboard table describe it: ↑ ↓ move through results, Enter opens, Escape clears, the result count is
+// announced politely. Typing, the arrow keys and Escape are compared with the original's own search after the same
+// input (bundle.js bindSearch, on the same data: the original's index on the groups the site has,
+// tests/components/search/system-search.ts), with the site's differences made by named helpers
+// (tests/parity/site-markup.ts). Two defects of bindSearch are fixed and tested as such: ↑ with no active option goes
+// to the last option (the original's arithmetic lands on the one before it), and typing again clears
+// aria-activedescendant (the original leaves it naming an option of the old results). In the drawer the first Escape
+// clears the query and the second closes the drawer, focus going back to its opener; a result followed closes the
+// drawer, which the layout keeps across client-side navigation. No colour or font literal appears here: npm run
+// verify scans tests too.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, fireEvent, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
@@ -47,7 +49,7 @@ const TEST_INDEX: readonly SearchEntry[] = [
 
 const openPages: SystemSearchPage[] = [];
 
-/** The system's search panel in lang, closed after the test. */
+/** The original's search panel in lang, closed after the test. */
 function systemPanel(lang: Lang): SystemSearchPage {
   const page = mountSystemSearch(lang, (render) => render("searchPanel", { lang }));
   openPages.push(page);
@@ -66,7 +68,7 @@ function field(): HTMLInputElement {
   return element;
 }
 
-/** The port's panel as markup, the field's value written as the system's side writes it. */
+/** The React panel as markup, the field's value written as the original's side writes it. */
 function portPanel(): string {
   const panel = document.querySelector(".ad-search");
   if (panel === null) throw new Error("no search panel on the page");

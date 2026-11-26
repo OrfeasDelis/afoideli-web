@@ -1,9 +1,9 @@
 // @vitest-environment jsdom
-// Step 1.9: the watch that the behaviour tests read state changes through (state-changes.ts). It reports an attribute
-// whose value changed, was added or was removed anywhere under the watched element, including a change that is later
+// The watch that the behaviour tests read state changes through (state-changes.ts). It reports an attribute whose
+// value changed, was added or was removed anywhere under the watched element, including a change that is later
 // undone; it does not report an attribute set again to the value it already had, as React sets an input's name and
-// type again on every update (react-dom's updateInput), since nothing a visitor or bundle.css sees has changed. No
-// colour or font literal appears here: npm run verify scans tests too.
+// type again on every update (react-dom's updateInput), since nothing a visitor or the stylesheet sees has changed.
+// No colour or font literal appears here: npm run verify scans tests too.
 import { afterEach, describe, expect, it } from "vitest";
 import { isStateAttribute, watchAttributes } from "./state-changes.ts";
 

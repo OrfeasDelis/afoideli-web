@@ -1,7 +1,8 @@
 // @vitest-environment jsdom
-// The grouped listing (GroupedGrids, a prototype extension of FilterBar): the cards sit in titled sections, each with its
-// own count; the one filter state hides the cards the filters leave out, updates each section's count and hides a section
-// with nothing left, heading included; without groups the listing is the system's single grid.
+// The grouped listing (components/ui/FilterBar/GroupedGrids.tsx, the site's extension of FilterBar): the cards sit in
+// titled sections, each with its own count; the one filter state hides the cards the filters leave out, updates each
+// section's count and hides a section with nothing left, heading included; without groups the listing is the original
+// design package's single grid.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";

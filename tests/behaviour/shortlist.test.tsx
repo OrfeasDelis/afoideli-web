@@ -1,13 +1,14 @@
 // @vitest-environment jsdom
-// Step 1.9: the saved-list drawer (Shortlist README; 30-accessibility.md: the shortlist drawer is a dialog with
-// aria-modal, focus moves in, stays inside and returns to the opener, Escape and the scrim close it; SITE_PLAN.md 3.9).
-// Once items are saved, the drawer lists each with its thumbnail, brand, name and selection and a remove button, as the
-// system's list shows the same items (renderShortlist), and the Shortlist preview's drawer with its three items is
-// matched. Removing an item updates the list, the count and storage, and keeps focus in the drawer, where the system's
-// list drops it; the last removal leaves the system's empty state. «Αίτημα για τις επιλογές» leads to the enquiry form
-// and closes a modal drawer on the way. The drawer opens from a button that names its id, as the header's saved-list
-// button does (components/ui/Drawer). The site's differences are named where they are made: the thumbnail at its drawn
-// size through next/image (withSizedThumbnails), the enquiry link (withEnquiryLinks). Only hidden, aria-*, data-count and
+// The saved-list drawer (components/ui/Shortlist), as the original design package's Shortlist README and its
+// accessibility document describe it: the shortlist drawer is a dialog with aria-modal, focus moves in, stays inside
+// and returns to the opener, Escape and the scrim close it. Once items are saved, the drawer lists each with its
+// thumbnail, brand, name and selection and a remove button, as the original's list shows the same items
+// (renderShortlist), and the original Shortlist preview's drawer with its three items is matched. Removing an item
+// updates the list, the count and storage, and keeps focus in the drawer, where the original's list drops it; the last
+// removal leaves the original's empty state. «Αίτημα για τις επιλογές» leads to the enquiry form and closes a modal
+// drawer on the way. The drawer opens from a button that names its id, as the header's saved-list button does
+// (components/ui/Drawer). The site's differences are named where they are made: the thumbnail at its drawn size
+// through next/image (withSizedThumbnails), the enquiry link (withEnquiryLinks). Only hidden, aria-*, data-count and
 // the page's inert change. No colour or font literal appears here: npm run verify scans tests too.
 import "@testing-library/jest-dom/vitest";
 import { act, cleanup, fireEvent, screen, within } from "@testing-library/react";
@@ -40,7 +41,7 @@ import { SAVED_THUMBNAIL, siteItem, systemShortlist } from "../parity/props/shor
 import { renderClient } from "./render-client.tsx";
 import { isStateAttribute, watchAttributes } from "./state-changes.ts";
 
-/** The system's button that sends the saved list to the enquiry form. */
+/** The original's button that sends the saved list to the enquiry form. */
 const SEND_LIST = '[data-ad-enquire="list"]';
 /** An enquiry form on the test's own page, so that following the link changes only the address's fragment. */
 const FORM_ON_PAGE = "#enquiry";
@@ -165,7 +166,8 @@ describe.each(LANGS)("the saved list in %s", (lang) => {
 
     await user.click(screen.getByRole("button", { name: `${ds.removeFrom}: ${first.name}` }));
     const rest = screen.getByRole("button", { name: `${ds.removeFrom}: ${KORE.name}` });
-    // The system's list is written anew and the focused button leaves the page; the port moves focus to the item left.
+    // The original's list is written anew and the focused button leaves the page; the React drawer moves focus to the
+    // item left.
     expect(rest).toHaveFocus();
     expect(savedList.getSnapshot()).toEqual([siteItem(KORE)]);
     expect(stored()).toEqual([siteItem(KORE)]);
@@ -186,7 +188,7 @@ describe("the Shortlist preview", () => {
   it("has its drawer with three saved items", () => {
     const preview = JSDOM.fragment(renderPreview("Shortlist")).querySelector(".ad-frame .ad-drawer");
     expect(preview).not.toBeNull();
-    // The preview's drawer is open in its inline form, with the id the system's template generated for it.
+    // The preview's drawer is open in its inline form, with the id the original's template generated for it.
     renderClient(<Shortlist id={preview?.id ?? ""} enquiryHref={ENQUIRY_HREF} open inline />);
     save(PREVIEW_ITEMS);
     const system = withSizedThumbnails(preview?.outerHTML ?? "", SAVED_THUMBNAIL, SHORTLIST_THUMBNAIL_SIZE);

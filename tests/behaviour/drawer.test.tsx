@@ -1,11 +1,12 @@
 // @vitest-environment jsdom
-// Step 1.8: useDrawer, for the mobile navigation, the saved list, the filter sheet and search on phones. The keyboard
-// table of 30-accessibility.md and the MobileNav README: role="dialog" and aria-modal; focus moves to the first
-// control (never the scrim), stays inside and returns to the opener, also when a click gave the opener no focus, as in
-// Safari; Escape, the close button and the scrim close it. SITE_PLAN.md 3.9 adds: while one is open the page behind is
-// inert and does not scroll. Controls that CSS hides are out of the trap: the site's stylesheet hides the search field's
-// clear button with visibility: hidden while the field shows its placeholder. No colour or font literal appears here:
-// npm run verify scans tests too.
+// useDrawer (components/ui/behaviour), for the mobile navigation, the saved list, the filter sheet and search on
+// phones, as the keyboard table of the original design package's accessibility document
+// (design-system/vendor/30-accessibility.md) and its MobileNav README ask: role="dialog" and aria-modal; focus moves to
+// the first control (never the scrim), stays inside and returns to the opener, also when a click gave the opener no
+// focus, as in Safari; Escape, the close button and the scrim close it. The site adds what the original leaves
+// undefined: while one is open the page behind is inert and does not scroll. Controls that CSS hides are out of the
+// trap: the site's stylesheet hides the search field's clear button with visibility: hidden while the field shows its
+// placeholder. No colour or font literal appears here: npm run verify scans tests too.
 import "@testing-library/jest-dom/vitest";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";

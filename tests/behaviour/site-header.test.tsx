@@ -1,13 +1,14 @@
 // @vitest-environment jsdom
-// Step 1.9: the header's behaviour (SiteHeader README; the keyboard table of 30-accessibility.md; bundle.js bindGlobal).
-// The skip link is the first focusable element and Tab reaches every section and tool in order. The menu, search and
-// saved-list buttons open the drawers they name by id, as the system's data-ad-open-drawer does: the menu button marks
-// itself expanded while its navigation is open and gets focus back when it closes; the search drawer opens with focus
-// in its field; the saved list's drawer opens from its button, whose count follows the saved list, and shows what the
-// list holds. The products panel, which the site does not render, opens and closes
-// on its button as the system's toggle does, matches the SiteHeader preview's open header, and closes on Escape, focus
-// back on «Προϊόντα», or on a click outside. State changes are aria-*, hidden, data-count and the page lock's inert.
-// No colour or font literal appears here: npm run verify scans tests too.
+// The header's behaviour (components/ui/SiteHeader), as the original design package's SiteHeader README and its
+// accessibility document's keyboard table describe it and its bundle.js does (bindGlobal). The skip link is the first
+// focusable element and Tab reaches every section and tool in order. The menu, search and saved-list buttons open the
+// drawers they name by id, as the original's data-ad-open-drawer does: the menu button marks itself expanded while its
+// navigation is open and gets focus back when it closes; the search drawer opens with focus in its field; the saved
+// list's drawer opens from its button, whose count follows the saved list, and shows what the list holds. The products
+// panel, which the site does not render, opens and closes on its button as the original's toggle does, matches the
+// original SiteHeader preview's open header, and closes on Escape, focus back on «Προϊόντα», or on a click outside.
+// State changes are aria-*, hidden, data-count and the page lock's inert. No colour or font literal appears here: npm
+// run verify scans tests too.
 import "@testing-library/jest-dom/vitest";
 import { act, cleanup, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
@@ -50,7 +51,7 @@ const ITEMS: readonly SavedItem[] = [
 
 const systems: SystemPage[] = [];
 
-/** The system's header and navigation with their behaviour, closed after the test. */
+/** The original's header and navigation with their behaviour, closed after the test. */
 function systemChrome(lang: Lang, markup: SystemMarkup): SystemPage {
   const system = mountSystemPage(lang, markup);
   systems.push(system);
@@ -135,7 +136,7 @@ describe.each(LANGS)("the menu button in %s", (lang) => {
     const system = systemChrome(lang, (render) => render("header", { lang, drawerId: "nav-system" }) + render("mobileNav", { lang, id: "nav-system" }));
     system.click(".ad-header__menu");
     expectComponentParity(system.markup(".ad-header__menu"), menu.outerHTML, templateWording(lang));
-    // The header is the page behind the drawer: inert while it is open (SITE_PLAN.md 3.9).
+    // The header is the page behind the drawer: inert while it is open (components/ui/behaviour/page-lock.ts).
     expect(header()).toHaveAttribute("inert");
     expect(watch.changed()).toEqual(["aria-expanded", "inert"]);
   });

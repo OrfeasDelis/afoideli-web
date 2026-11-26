@@ -1,8 +1,8 @@
 // @vitest-environment jsdom
-// Step 1.8: the saved-list store (SITE_PLAN.md 3.9; Shortlist README). Browser storage under one key holds the
-// system's SavedItem plus the item's address; it is read after the page loads; every access is guarded, and the list
-// works in memory when storage is blocked; the count updates everywhere. No colour or font literal appears here: npm
-// run verify scans tests too.
+// The saved-list store (components/ui/behaviour/saved-list.ts), as the original design package's Shortlist README asks
+// of production: browser storage under one key holds the original's SavedItem plus the item's address; it is read
+// after the page loads; every access is guarded, and the list works in memory when storage is blocked; the count
+// updates everywhere. No colour or font literal appears here: npm run verify scans tests too.
 import "@testing-library/jest-dom/vitest";
 import { act, cleanup, render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";

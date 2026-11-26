@@ -1,11 +1,11 @@
 // @vitest-environment jsdom
-// Step 1.9: the mobile navigation's behaviour (MobileNav README; the keyboard table of 30-accessibility.md; bundle.js
-// bindGlobal and openDrawer). The «Προϊόντα» accordion opens and closes as the system's toggle does, changing only
-// aria-expanded and hidden. Opened from the header's menu button, the drawer moves focus to its first control, the
-// close button, and keeps Tab and Shift+Tab inside; the scrim and the close button close it, focus back on the menu
-// button. A section followed closes it, since the layout keeps it across client-side navigation; a link opened with a
-// modifier key, and the previews' inline form, leave it open. No colour or font literal appears here: npm run verify
-// scans tests too.
+// The mobile navigation's behaviour (components/ui/MobileNav), as the original design package's MobileNav README and
+// its accessibility document's keyboard table describe it and its bundle.js does (bindGlobal and openDrawer). The
+// «Προϊόντα» accordion opens and closes as the original's toggle does, changing only aria-expanded and hidden. Opened
+// from the header's menu button, the drawer moves focus to its first control, the close button, and keeps Tab and
+// Shift+Tab inside; the scrim and the close button close it, focus back on the menu button. A section followed closes
+// it, since the layout keeps it across client-side navigation; a link opened with a modifier key, and the previews'
+// inline form, leave it open. No colour or font literal appears here: npm run verify scans tests too.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, fireEvent, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";

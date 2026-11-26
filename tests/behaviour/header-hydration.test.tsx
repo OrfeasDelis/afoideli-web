@@ -1,10 +1,10 @@
 // @vitest-environment jsdom
-// Step 1.9: the header and its drawers on a page load. The server renders the saved count at 0, every drawer closed and
-// the menu button not expanded, since the saved list is read only after the page loads and the drawers register with
-// the header's buttons from their effects (drawer-targets.ts). Hydration finds that markup, with no mismatch; then the
-// count shows what storage holds and the buttons open their drawers. A file of its own: the page's saved list is read
-// once per page, so this test needs a list that no other test has read. No colour or font literal appears here: npm
-// run verify scans tests too.
+// The header and its drawers on a page load. The server renders the saved count at 0, every drawer closed and the
+// menu button not expanded, since the saved list is read only after the page loads and the drawers register with the
+// header's buttons from their effects (components/ui/Drawer/drawer-targets.ts). Hydration finds that markup, with no
+// mismatch; then the count shows what storage holds and the buttons open their drawers. A file of its own: the page's
+// saved list is read once per page, so this test needs a list that no other test has read. No colour or font literal
+// appears here: npm run verify scans tests too.
 import "@testing-library/jest-dom/vitest";
 import { act } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";

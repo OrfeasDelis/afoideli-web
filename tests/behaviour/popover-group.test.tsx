@@ -1,8 +1,9 @@
 // @vitest-environment jsdom
-// Step 1.8: usePopoverGroup, the FilterBar's facet popovers (bundle.js bindGlobal: [data-ad-toggle] on a
-// [data-ad-popover], closePopovers) and the keyboard table of 30-accessibility.md: one popover open at a time; a
-// button with aria-expanded; Escape and a click outside close the open one and return focus to its button. No colour
-// or font literal appears here: npm run verify scans tests too.
+// usePopoverGroup (components/ui/behaviour), the filter bar's facet popovers, as the original design package's
+// bundle.js does them (bindGlobal: [data-ad-toggle] on a [data-ad-popover], closePopovers) and its accessibility
+// document's keyboard table describes them: one popover open at a time; a button with aria-expanded; Escape and a
+// click outside close the open one and return focus to its button. No colour or font literal appears here: npm run
+// verify scans tests too.
 import "@testing-library/jest-dom/vitest";
 import { act, cleanup, fireEvent, render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
