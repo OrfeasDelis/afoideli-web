@@ -390,6 +390,24 @@ describe("build staleness", () => {
       "styles/tokens.css",
     ]);
   });
+
+  // The two configurators import their data from configurator-data/ (components/pages/configurator/): the build holds
+  // it, and a change there needs a new build.
+  it("names a file of configurator-data/ newer than the build", () => {
+    const root = tempDir();
+    const builtAt = Date.now();
+    const files: Record<string, number> = {
+      "configurator-data/itaca.json": builtAt + 60_000,
+      "configurator-data/octo-x.json": builtAt - 60_000,
+    };
+    for (const [path, mtime] of Object.entries(files)) {
+      const file = join(root, path);
+      mkdirSync(dirname(file), { recursive: true });
+      writeFileSync(file, "{}");
+      utimesSync(file, new Date(mtime), new Date(mtime));
+    }
+    expect(newerThan(root, builtAt)).toEqual(["configurator-data/itaca.json"]);
+  });
 });
 
 describe("check 4: spec values", () => {
