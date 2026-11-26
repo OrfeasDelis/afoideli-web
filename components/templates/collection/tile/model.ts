@@ -1,4 +1,4 @@
-// The tile layout's rules (round 15), pure and tested (tests/floor-bath/collection-tile-model.test.ts). The tile page
+// The tile layout's rules (round 15), pure and tested (tests/templates/collection-tile-model.test.ts). The tile page
 // follows the order of the reference collection page the user chose (product-pages-drafts/tile-schema.html), drawn in this
 // site's own design: an opener on the hero photograph, the about split, a wide band, a row of photographs, the range band,
 // files and showrooms, similar collections. These rules decide which photograph goes where (each file once), what the

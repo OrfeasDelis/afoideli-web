@@ -89,7 +89,7 @@ describe("the collection route", () => {
   });
 
   // The old demo addresses (/collections/kore and the others) lead to their records' pages through content/site/
-  // redirects.json, before any route (round 17, wave 8, CN-25: tests/prototype/retired-addresses.test.ts).
+  // redirects.json, before any route (round 17, wave 8, CN-25: tests/pages/retired-addresses.test.ts).
 
   it("answers Not found for a slug that names no served collection", async () => {
     await expect(CollectionRoute(params("no-such-collection"))).rejects.toThrow(/404/);

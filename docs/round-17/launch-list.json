@@ -124,7 +124,7 @@
     "group": "decisions",
     "status": "done",
     "blocksLaunch": false,
-    "evidence": "D-03: Pierre Vive and SensiTerre are their makers' records (41472b0); Kover retired (cf9fbb5, A-22); Highline, Backwall and Flow come off at launch (owner 2026-11-22; tests/prototype/sample-pages-production.test.tsx holds the production stage to none of them). Kronos and Florim brand records exist (c98ec87); the demo still draws /brands/kronos and /brands/florim in review (see N-07).",
+    "evidence": "D-03: Pierre Vive and SensiTerre are their makers' records (41472b0); Kover retired (cf9fbb5, A-22); Highline, Backwall and Flow come off at launch (owner 2026-11-22; tests/pages/sample-pages-production.test.tsx holds the production stage to none of them). Kronos and Florim brand records exist (c98ec87); the demo still draws /brands/kronos and /brands/florim in review (see N-07).",
     "from": [
       "R-10",
       "D-03",

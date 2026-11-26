@@ -3,7 +3,7 @@
 // brand's logo file in paper unless the brand's record says that the mark cannot stand on an ink ground (`logo.onInk`
 // false), and then writes the brand's name, as it writes the name of a brand with no logo file. What the records say
 // decides, never a list in Home's code: Home's code names no brand. Read here over content/ as it is, in the review stage;
-// tests/prototype/home-band-marks-production.test.tsx moves the property between records at the production stage.
+// tests/pages/home-band-marks-production.test.tsx moves the property between records at the production stage.
 import "@testing-library/jest-dom/vitest";
 import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";

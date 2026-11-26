@@ -1,7 +1,7 @@
 // @vitest-environment jsdom
 // Round 13, task 5: the pieces the detail pages share (section nav, readout), with the breadcrumb trails of the detail
 // pages: the trail from Home, and the sections a record has. The product pages are the one sheet since round 14, task E
-// (tests/floor-bath/product-sheet.test.tsx). The fact rail, the lab section, the lab head and the hero media of round 13's
+// (tests/templates/product-sheet.test.tsx). The fact rail, the lab section, the lab head and the hero media of round 13's
 // detail pages, which no page drew any longer, are gone (wave 8b, RD-07).
 import "@testing-library/jest-dom/vitest";
 import { cleanup, screen, within } from "@testing-library/react";

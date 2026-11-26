@@ -3,7 +3,7 @@
 // the agent API publishes joins its category's page with no code. Before, only Πλακάκια read the records: Μπαταρίες,
 // Είδη υγιεινής and Κουζίνες named their collections in code, and a category with no listing of its own said it had
 // nothing whatever its records held. The content layer reads the test fixtures plus three new records through the
-// memory adapter, as tests/prototype/collection-routing.test.tsx does. Merged into round 17, whose listings stand: a
+// memory adapter, as tests/pages/collection-routing.test.tsx does. Merged into round 17, whose listings stand: a
 // category's collections are read by categoryCollections (catalogue-records.ts) in the content layer's order, and a
 // category with no view of its own is RecordsCategoryView (CategoryViews.tsx); round 18's lead option went with its module.
 import "@testing-library/jest-dom/vitest";
@@ -40,7 +40,7 @@ import { renderClient } from "../behaviour/render-client.tsx";
 
 afterEach(cleanup);
 
-/** Renders the category page: its frame is an async component, resolved here as the server would (tests/prototype/category-photos.test.ts). */
+/** Renders the category page: its frame is an async component, resolved here as the server would (tests/pages/category-photos.test.ts). */
 async function renderCategory(id: string): Promise<ReturnType<typeof renderClient>> {
   const element = (await RecordsCategoryView({ id, locale: "el" })) as ReactElement<Record<string, unknown>>;
   const frame = element.type as (props: Record<string, unknown>) => Promise<ReactElement>;

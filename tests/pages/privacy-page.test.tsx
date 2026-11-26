@@ -3,7 +3,7 @@
 // route answers Not found, the footer has no link to it and the forms' consent line links nothing; once it holds one, the
 // page shows each section in the page's language, the footer's contact column ends with its link and the consent line
 // links it where the sentence's {privacy} marker stands. The content layer reads the test fixtures through the memory
-// adapter, as tests/prototype/collection-routing.test.tsx does.
+// adapter, as tests/pages/collection-routing.test.tsx does.
 import "@testing-library/jest-dom/vitest";
 import { cleanup } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";

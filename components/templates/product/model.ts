@@ -1,5 +1,5 @@
 // The product sheet's model (round 13, task C; every product's page since round 14, task E): one template for every
-// product, so these rules are its whole logic, pure and tested (tests/floor-bath/product-model.test.ts). The sheet has a
+// product, so these rules are its whole logic, pure and tested (tests/templates/product-model.test.ts). The sheet has a
 // fixed order: the title row, the photographs beside one column of blocks (the facts, the options, the action), then the
 // technical data with the files, the related products and the enquiry band. A block or section appears only when the
 // record declares data for it; the facts state only what the record states, each once; nothing branches on a slug or a

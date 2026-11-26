@@ -58,7 +58,7 @@ describe("titleMeta", () => {
 });
 
 describe("the names of the pages built from the demo dataset", () => {
-  // A product page's name is its view's (tests/prototype/product-routing.test.tsx), for the demo products as for records.
+  // A product page's name is its view's (tests/pages/product-routing.test.tsx), for the demo products as for records.
   it("are the category names the views show, the taxonomy's (round 17)", () => {
     expect(categoryTitle("sanitary", "el")).toBe("Είδη υγιεινής");
     expect(categoryTitle("not-a-category", "el")).toBeUndefined();

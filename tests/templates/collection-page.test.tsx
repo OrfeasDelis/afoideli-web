@@ -3,9 +3,9 @@
 // record: the sections always come in the one order, an absent section is simply missing, the head states only what the
 // record states, there is one h1, the stage's gallery steps with the keyboard, the technical data opens from its one
 // disclosure, and a configurator arrives through its slot. Since round 15 tiles take their own layout
-// (tests/floor-bath/collection-tile.test.tsx): the template's range, sizes, gallery and documents are tested on RANGED,
+// (tests/templates/collection-tile.test.tsx): the template's range, sizes, gallery and documents are tested on RANGED,
 // the tile fixture's data under no category; the invariants every layout keeps (one h1, the trail, no dead link) still
-// run on TILE too. Taps take the fittings layout since round 15 (tests/floor-bath/collection-fittings.test.tsx): the
+// run on TILE too. Taps take the fittings layout since round 15 (tests/templates/collection-fittings.test.tsx): the
 // template's product family is tested on FURNITURE, the fittings fixture's data under bathroom furniture, and the invariants
 // still run on FITTINGS.
 import "@testing-library/jest-dom/vitest";

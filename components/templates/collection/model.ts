@@ -1,5 +1,5 @@
 // The collection page's model (round 13, task B): one template for every product family, so these rules are its whole
-// logic, pure and tested (tests/floor-bath/collection-page.test.tsx). A section renders only when the record declares
+// logic, pure and tested (tests/templates/collection-page.test.tsx). A section renders only when the record declares
 // data for it, in one fixed order; the head states only what the record states; the stage shows the photographs the
 // record has. Family differences come from the record's category through FAMILIES, never from a slug or a brand. The page's
 // own words are messages (site.collection), passed in as a translator (`t`) in the page's language (round 17); what the

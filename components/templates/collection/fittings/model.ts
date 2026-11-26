@@ -1,4 +1,4 @@
-// The fittings layout's rules (round 15), pure and tested (tests/floor-bath/collection-fittings-model.test.ts). The
+// The fittings layout's rules (round 15), pure and tested (tests/templates/collection-fittings-model.test.ts). The
 // fittings page follows the order of the reference collection page the user chose (product-pages-drafts/faucets-schema.html),
 // drawn in this site's own design: the hero to the window's edges, the head in two columns (the name and the designer
 // beside the lead, the facts, the actions and the finishes), a row of photographs, the products grouped by use, files

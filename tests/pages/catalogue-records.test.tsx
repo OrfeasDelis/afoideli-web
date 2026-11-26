@@ -2,7 +2,7 @@
 // The catalogue from the records (round 17, R-11 and R-12): the tap and sanitary listings list the product records of their
 // category, grouped by what each type line names, with filters only for the values the listed records hold; the tile
 // listing's filters are the values the tile records hold; the search holds every brand, collection and product the content
-// layer serves, in both languages. The demo's pages join in the review stage only (tests/prototype/production-stage.test.tsx
+// layer serves, in both languages. The demo's pages join in the review stage only (tests/pages/production-stage.test.tsx
 // runs the production stage).
 import "@testing-library/jest-dom/vitest";
 import { cleanup } from "@testing-library/react";

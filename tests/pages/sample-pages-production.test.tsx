@@ -6,7 +6,7 @@
 // link on Home, a brand page, a space or the Collections index, no search result and no sitemap line, in either language.
 // Run over a copy of content/ in which a sanitary collection (Flaminia App), a furniture collection (Zebis Smile) and the
 // demo models' brand (Kronos, with Kore) are published (tests/fixtures/production-content.ts), so that their listings and
-// the brand page list records beside where the samples stood. tests/prototype/sample-pages.test.tsx holds the review stage.
+// the brand page list records beside where the samples stood. tests/pages/sample-pages.test.tsx holds the review stage.
 import "@testing-library/jest-dom/vitest";
 import { mkdtempSync, readdirSync, readFileSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";

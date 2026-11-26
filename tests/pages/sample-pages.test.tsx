@@ -1,6 +1,6 @@
 // @vitest-environment jsdom
 // The three sample pages in the review stage (round 17, wave 6): the owner takes Highline, Backwall and Flow off at launch
-// (his answer of 2026-11-22), which the production stage does (tests/prototype/sample-pages-production.test.tsx). Until
+// (his answer of 2026-11-22), which the production stage does (tests/pages/sample-pages-production.test.tsx). Until
 // then, in the review stage he is looking at, they stay as they are: their pages answer in both languages, their cards
 // stand on the furniture and sanitary listings, the search finds them, and the served pages count them; the sitemap stays
 // empty, as every review sitemap is. Since wave 8 (CN-04, CN-07) Home's furniture tile shows a record's photograph, not

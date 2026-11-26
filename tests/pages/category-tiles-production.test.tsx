@@ -4,7 +4,7 @@
 // record's photograph; a category with none shows its round 12 photograph only once credits.json records its rights as
 // cleared, which it does since round 17, wave 9 (the owner's «Clear them on my statement that the brands permit it, as for
 // the makers' photographs»), and its page credits the photograph it shows and none it does not
-// (tests/prototype/category-photos-gate.test.tsx holds a photograph under review back). BR-04: a tile names only the brands of the published
+// (tests/pages/category-photos-gate.test.tsx holds a photograph under review back). BR-04: a tile names only the brands of the published
 // collections its category lists, and (wave 9, the owner's «Name those brands too») of its published products that belong
 // to no collection. Every expectation is read from the published records and from credits.json. No record of the real
 // content/ is published by this test.

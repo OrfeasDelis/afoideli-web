@@ -4,7 +4,7 @@
 // writes has its page with no code; a record's kicker links to
 // it, and the Brands index lists it once one of its collections is listed. Before, four brand slugs were named in code
 // and any other brand record answered Not found. The content layer reads the test fixtures plus one new collection
-// through the memory adapter, as tests/prototype/collection-routing.test.tsx does. Merged into round 17, whose route and
+// through the memory adapter, as tests/pages/collection-routing.test.tsx does. Merged into round 17, whose route and
 // views stand: the Brands index is round 17's list (S-02, components/pages/brands.ts), tested in record-reach.test.tsx.
 import "@testing-library/jest-dom/vitest";
 import { cleanup, screen } from "@testing-library/react";

@@ -11,7 +11,7 @@ import { LOCALES } from "@/lib/content/constants";
 const homeIds = async (): Promise<readonly string[]> => (await categoryEntries("el")).map((entry) => entry.id);
 
 describe("the category list", () => {
-  // Round 17 (D-07): Home lists the same entries, those that hold something first (tests/prototype/empty-categories.test.tsx).
+  // Round 17 (D-07): Home lists the same entries, those that hold something first (tests/pages/empty-categories.test.tsx).
   it("has the same ids for the navigation and for Home", async () => {
     expect([...navCategories("el").map((entry) => entry.id)].sort()).toEqual([...(await homeIds())].sort());
     expect(navCategories("en").map((entry) => entry.id)).toEqual(navCategories("el").map((entry) => entry.id));

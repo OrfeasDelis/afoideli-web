@@ -1,5 +1,5 @@
 // The rules of the parts the tile and fittings layouts share (round 15), pure and tested
-// (tests/floor-bath/collection-tile-model.test.ts): whether a hero opens the page across the window, where the row of
+// (tests/templates/collection-tile-model.test.ts): whether a hero opens the page across the window, where the row of
 // photographs stands while it scrolls, and which other collections a page offers at its foot. Nothing branches on a slug
 // or a brand.
 import { minWidth, PAGE_MAX, PHONE_UP, sizes, WIDE_UP } from "@/components/site/widths";

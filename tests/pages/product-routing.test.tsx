@@ -3,7 +3,7 @@
 // record the content layer lists, every demo product and Octo X's old address, renders each product through the one sheet,
 // leads Octo X's address to its configurator on its collection page (D-09) and a kitchen composition to its place on its
 // collection page, and answers Not found for any other slug. The draft address and its route are gone. The content layer reads the test fixtures plus one
-// kitchen record, through the memory adapter, as tests/prototype/collection-routing.test.tsx does; notFound and
+// kitchen record, through the memory adapter, as tests/pages/collection-routing.test.tsx does; notFound and
 // permanentRedirect throw as Next.js's do.
 import "@testing-library/jest-dom/vitest";
 import { existsSync } from "node:fs";
