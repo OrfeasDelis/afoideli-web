@@ -1,8 +1,8 @@
-// The system's SetScope, tpl.scope in bundle.js (README; bundle.css .ad-scope): what a presented model or set
-// includes («Περιλαμβάνει», check icon), what is sold separately or required («Πωλείται χωριστά ή απαιτείται», plus
-// icon), and what the photograph shows without belonging to the product («Στη φωτογραφία, εκτός περιγραφής μοντέλου»,
-// minus icon, secondary text). Each group is filled only from the manufacturer's documents; a group the source does
-// not fill is left out, never written as «δεν περιλαμβάνεται».
+// Set scope, after the original template (tpl.scope in design-system/vendor/components/bundle.js): what a presented
+// model or set includes («Περιλαμβάνει», check icon), what is sold separately or required («Πωλείται χωριστά ή
+// απαιτείται», plus icon), and what the photograph shows without belonging to the product («Στη φωτογραφία, εκτός
+// περιγραφής μοντέλου», minus icon, secondary text). Each group is filled only from the manufacturer's documents; a
+// group the source does not fill is left out, never written as «δεν περιλαμβάνεται».
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { cx } from "@/components/ui/html";

@@ -1,14 +1,15 @@
-// The system's «Στη φωτογραφία» list, tpl.shown in bundle.js (bundle.css .ad-shown): what a photograph shows, one row
-// per product: its role in the picture, then its name, linked to its page, and the size shown. A caption names the
-// products by role (CLAUDE.md, Imagery). Roles are the system's vocabulary, worded from messages (ds.roles); a role the
-// vocabulary lacks is written as given, as the template writes it. An empty list renders nothing, as the template does.
+// The «Στη φωτογραφία» list, after the original template (tpl.shown in design-system/vendor/components/bundle.js): what
+// a photograph shows, one row per product: its role in the picture, then its name, linked to its page, and the size
+// shown. A caption names the products by role. Roles are the original's vocabulary, worded from messages (ds.roles); a
+// role the vocabulary lacks is written as given, as the template writes it. An empty list renders nothing, as the
+// template does.
 import Link from "next/link";
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 
-/** One product in the photograph, as a view gives it (SITE_PLAN.md 2.2, ImageRef.shown). */
+/** One product in the photograph, as a view gives it (an image record's `shown` rows). */
 export interface ShownItem {
-  /** The product's role in the photograph: a key of the system's roles (wall, floor, washbasin…). */
+  /** The product's role in the photograph: a key of the roles in messages (ds.roles: wall, floor, washbasin…). */
   readonly role: string;
   /** The product, named as the manufacturer writes it. */
   readonly product: string;

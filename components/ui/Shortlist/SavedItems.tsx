@@ -1,10 +1,10 @@
-// The saved list's rows, bundle.js's renderShortlist (Shortlist README, Anatomy): each saved item with its thumbnail,
-// its brand, its name and its selection («Loire · Noble · 120×280 cm · 6 mm»), and a remove button that names it. An
-// item without an image keeps the empty thumbnail; an empty list says how to fill it. No quantities, prices or totals:
-// the list is not an order. The saved list keeps an image's path only (SITE_PLAN.md 3.9), so next/image requests the
-// thumbnail at the size bundle.css draws it, lazily: the list sits in a drawer that stays closed until it is opened.
-// The empty list's words name the controls that save: the system's bookmark icon, or, on the site's pages, where the
-// cards' toggle is a plus (SaveMarkProvider), the plus and the text button's words (R-27).
+// The saved list's rows, after the original bundle.js's renderShortlist: each saved item with its thumbnail, its
+// brand, its name and its selection («Loire · Noble · 120×280 cm · 6 mm»), and a remove button that names it. An item
+// without an image keeps the empty thumbnail; an empty list says how to fill it. No quantities, prices or totals: the
+// list is not an order. The saved list keeps an image's path only, so next/image requests the thumbnail at the size the
+// stylesheet draws it, lazily: the list sits in a drawer that stays closed until it is opened. The empty list's words
+// name the controls that save: the original's bookmark icon, or, on the site's pages, where the cards' toggle is a
+// plus (SaveMarkProvider), the plus and the text button's words.
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
@@ -12,7 +12,7 @@ import type { SavedItem } from "@/components/ui/behaviour";
 import { IconButton } from "@/components/ui/Button";
 import { useSaveMark } from "@/components/ui/SaveButton";
 
-/** The size bundle.css draws a saved item's image (.ad-shortlist__item img: 64 × 64). */
+/** The size the stylesheet draws a saved item's image (.ad-shortlist__item img: 64 × 64). */
 export const SHORTLIST_THUMBNAIL_SIZE = 64;
 
 export interface SavedItemsProps {
