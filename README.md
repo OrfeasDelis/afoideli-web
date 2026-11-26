@@ -54,7 +54,7 @@ Nothing else is needed. Without a `.env.local`:
 | `npm run start` | Serves the build on `localhost`, port 3000, for this machine only. |
 | `npm run lint` | ESLint, with the content boundary, and Stylelint on `styles/**/*.css`. |
 | `npm run typecheck` | Next.js's route types (`next typegen`), then `tsc --noEmit`. |
-| `npm test` | The unit suite: about 5,600 Vitest tests in 411 files, about six minutes on an idle machine. |
+| `npm test` | The unit suite: about 5,560 Vitest tests in 411 files, about six minutes on an idle machine. |
 | `npm run e2e` | Playwright on Chromium against the build. Run `npm run build` first, and `npx playwright install chromium` once; it starts its own server on port 3100. |
 | `npm run content:check` | Every file in `content/` against its schema and the integrity rules, in about a second. `-- --stage=production` adds the publish gates. |
 | `npm run verify` | After a build: every record has a page, or a redirect to one, in both languages; every internal link leads somewhere; no colour or font family is written outside the token files; every spec value has a source. Under a minute. |
@@ -78,7 +78,7 @@ components/
   ds-preview/         the component gallery at /ds-preview, with its demo data
 configurator-data/    the data of the two configurators (Ceramica Cielo Itaca, Zucchetti Octo X), kept by hand
 content/              the catalogue: a JSON record per brand, collection, product and showroom; site/ and taxonomy/
-design-system/        the original design packages, for reference and the parity tests; styles live in styles/ <!-- STYLING: confirm -->
+design-system/        the two original design packages, kept for reference; the site's styles are in styles/
 docs/                 the architecture, reference documents, the launch list and the decision log
 i18n/                 next-intl's routing (Greek at the root, English under /en) and message loading
 lib/
@@ -92,7 +92,7 @@ messages/             the interface's words: el.json and en.json, with the same 
 public/               files served as they are: photographs, documents and logos (media/ holds the records' own)
 scraping/             how supplier data is collected and turned into records (scraping/README.md)
 scripts/              command-line tools: content check, digest, serve, verify, the owner's agent commands
-styles/               the site's stylesheets (docs/styling.md) <!-- STYLING: confirm -->
+styles/               the site's stylesheets (docs/styling.md)
 tests/                Vitest suites by area, and tests/e2e/ for Playwright
 proxy.ts              runs before every page: health check, site password, redirects, nonce, language routing
 instrumentation.ts    refuses to start a server whose stage is not its build's
@@ -123,16 +123,16 @@ Follow `/collections/kronos-kore`, a tile collection (`/en/collections/kronos-ko
    `FAMILIES` in `model.ts`, and `tiles` takes `tile/TileLayout.tsx`. A section renders only if the record has its data.
 6. The layout is built from components of `components/ui` (`Media`, `Swatch`, `RangeExplorer`, `Button` and others) and
    its own `fb-` sections.
-   Their look comes from `styles/`: the tokens, then each component's sheet, then the page's. <!-- STYLING: confirm -->
+   Their look comes from `styles/`: the tokens, then each component's sheet, then the page's.
 
 ## Where do I change…
 
 | What | Where |
 | --- | --- |
-| A colour, a spacing step, a type size | `styles/tokens.css`, the one file with colour values and font families (`docs/styling.md`). | <!-- STYLING: confirm -->
-| One component's look | `styles/components/<component>.css`, one per component of `components/ui`, in kebab-case; the markup is in `components/ui/<Component>/`. | <!-- STYLING: confirm -->
-| A page's layout | Its template in `components/templates/` and its sheet in `styles/pages/`. | <!-- STYLING: confirm -->
-| The header, menu or footer | `components/shell/Header`, `MenuPanel` and `Footer`, styled in `styles/shell/`; what they list comes from `components/pages/PageFrame.tsx`, `shell-data.ts` and `nav.ts`. | <!-- STYLING: confirm -->
+| A colour, a spacing step, a type size | `styles/tokens.css`, the one file with colour values and font families (`docs/styling.md`). |
+| One component's look | `styles/components/<component>.css`, one per component of `components/ui`, in kebab-case; the markup is in `components/ui/<Component>/`. |
+| A page's layout | Its template in `components/templates/` and its sheet in `styles/pages/`. |
+| The header, menu or footer | `components/shell/Header`, `MenuPanel` and `Footer`, styled in `styles/shell/`; what they list comes from `components/pages/PageFrame.tsx`, `shell-data.ts` and `nav.ts`. |
 | Interface wording | `messages/el.json` and `messages/en.json`, with the same keys in the same order (a test fails otherwise). Never a visible string in a component. |
 | A product's or a collection's content | Its record, `content/products/<slug>.json` or `content/collections/<slug>.json`. Most records are written by the digest: edit the collection's sidecar, `scraping/<BRAND>/<COLLECTION>/data/site.json`, and run `npm run digest -- scraping/<BRAND>/<COLLECTION>` (`scraping/README.md`). Four collections are kept by hand. On the server, an agent drafts changes through the agent API and the owner publishes them. Then `npm run content:check`. |
 | Site-wide texts: the footer line, the help block, the consent line, the SEO texts | `content/site/settings.json` |
@@ -170,23 +170,25 @@ Follow `/collections/kronos-kore`, a tile collection (`/en/collections/kronos-ko
 - **Every text in both languages**, Greek at the root and English under `/en`. A record's copy fields are
   `{ "el": …, "en": … }` and an integrity rule refuses an empty side; the interface's words are in `messages/`. A string
   that states a fact belongs in `content/`, never in `messages/` or a component. A slug is the same in both languages.
-- **Three class prefixes, from two design packages.** `ad-` is a component of `components/ui`, from the first package;
-  `fb-` is a piece of Floor + Bath, the design every page is drawn in; `site-` is a piece the site added.
-  The shell and some templates also use Floor + Bath's own unprefixed classes (`shell`, `kicker`, `hbtn`). <!-- STYLING: confirm -->
+- **Three class prefixes, one design.** `ad-` is a component of `components/ui`; `fb-` is a part of a page template
+  or of the chrome; `site-` is a piece the site adds to one of them. The chrome and some templates also use the
+  design's own unprefixed classes (`shell`, `kicker`, `hbtn`). Each has one stylesheet (`docs/styling.md`).
 - **A large test suite, of several kinds.** Unit tests; behaviour tests (`tests/behaviour/`: components in jsdom, driven
   by user events); parity tests (`tests/parity/`: each ported component's markup against the original design package's
   own templates, run from its `bundle.js`); browser tests (`tests/e2e/`, 25 Playwright specs on the production build);
   and the site check, `npm run verify`, which crawls a running build. `docs/architecture.md` maps the folders.
 - **Scripts are TypeScript run by Node itself**, `node scripts/<name>.ts` with no build step: Node strips the types from
   22.18 on. Hence the `engines` range, and the `.ts` extension on the relative imports of `lib/` and `scripts/`.
-- **Comments are long and cite the decision log**: most files open with why they are as they are, naming a round or an
-  id that `docs/DECISIONS.md` or `docs/launch-list.md` explains.
+- **Comments say why, at length.** Most files open with what they guarantee and why they are as they are. Where a
+  comment says "by the owner's decision", the behaviour is deliberate: `docs/DECISIONS.md` has the decision.
 - **No continuous integration.** Nothing runs `npm run check` on GitHub; run it yourself before a merge.
 
 ## What is not finished
 
-`docs/launch-list.md` is the one list of what launch still needs: of its 113 items, 49 are open and 27 of those block
-launch. Its item on the development server not hydrating is out of date: that is fixed. In short:
+`docs/launch-list.md` is the one list of what launch still needs: of its 113 items, 48 are open and 27 of those block
+launch. Rough edges found while the repository was prepared for handoff are listed at the end of `docs/architecture.md`
+and of `docs/styling.md`; two of them a visitor can see (the breadcrumb's «…» button, and the phone filter button on a
+desktop). In short:
 
 - **Only the owner can supply:** the site-wide texts still marked `[PLACEHOLDER]` and his approval of Home's draft
   copy; a review of the Greek that agents translated; the company's and the showrooms' facts (founding year, ΑΦΜ,

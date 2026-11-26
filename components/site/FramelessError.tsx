@@ -1,7 +1,8 @@
 "use client";
 // The site-wide error page: the page every visitor sees when the site's frame itself fails (app/[locale]/error.tsx), as
-// when the content fails its check. The frame and the stylesheets it loads are absent then, so the page is drawn only
-// with the component library's classes, which the locale layout loads: the page's margin (.ad-wrap), the supplied logo
+// when the content fails its check. The frame (header, menu, footer) is absent then, so the page is drawn with the
+// component library's classes alone; the locale layout loads the site's stylesheet for every page, this one included:
+// the page's margin (.ad-wrap), the supplied logo
 // leading home (Logo, its lockup in the page's language), the error page's title, sentence and two buttons, and the
 // showrooms' phones and the company's email from the records (ErrorContact), as the enquiry form offers them when a
 // request is not sent. Every word comes from the site's messages.

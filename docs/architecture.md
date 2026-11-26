@@ -51,7 +51,7 @@ dynamic route's `generateStaticParams` only lists its known slugs, for tests; no
   every page: `next.config.ts` writes `SITE_STAGE` and `DS_PREVIEW` into the build, and a server whose values differ
   stops, so that a review build is never served as the production site.
 
-The stylesheets are imported once, in order, through `styles/index.css` (`docs/styling.md`). <!-- STYLING: confirm -->
+The stylesheets are imported once, in order, through `styles/index.css` (`docs/styling.md`).
 
 ## The content model
 
@@ -223,7 +223,7 @@ normalised markup with each React component's output, in both languages. The gal
 `/en/ds-preview` (`components/ds-preview/`), rebuilds the package's 24 component previews and an overlays page; it is
 on in development and at the review stage, never at the production stage (`DS_PREVIEW`, `lib/preview.ts`).
 
-Each component's stylesheet is `styles/components/<component>.css`, in kebab-case. <!-- STYLING: confirm -->
+Each component's stylesheet is `styles/components/<component>.css`, in kebab-case.
 
 ## Enquiries
 
@@ -344,7 +344,7 @@ deployment kit (service unit, proxy template, release script, runbook) is not wr
 | `tests/content/` | the schemas, the integrity checks, the content API and views, and rules held on given records |
 | `tests/e2e/` | 25 Playwright specs on the production build: pages, families, search, enquiry, English, phones, the gallery |
 | `tests/lib/`, `tests/mail/` | the environment, formatter, stage guard and gallery switch; the enquiry pipeline, SMTP client and limits |
-| `tests/lint/` | the ESLint content boundary, and the literal type values the stylesheets may hold | <!-- STYLING: confirm -->
+| `tests/lint/` | the ESLint content boundary, and the literal type values the stylesheets may hold |
 | `tests/pages/`, `tests/templates/`, `tests/shell/` | the code of `components/pages/`, `components/templates/` and `components/shell/` |
 | `tests/parity/` | the ported components' markup against the first design package's own templates, and its dictionary |
 | `tests/scripts/` | the command-line scripts: digest, serve, verify, content check, the owner's commands, key generation |
@@ -398,3 +398,18 @@ resolves, no colour or font family is written outside the token files, and every
 - `vitest.config.ts`: coverage thresholds below the owner's 80% for `app/api`, `i18n`, `scripts/*.ts`,
   `scripts/lib/verify` and the branches of `scripts/lib/*.ts`, set at what each measured.
 - `playwright.config.ts`: Firefox and WebKit projects that the gate never runs.
+- `components/pages/collection-pages.ts`: `openIssues` is always an empty list, so the template's `OpenIssues` block
+  never renders.
+- `components/ui/Downloads/Downloads.tsx` copies `DOWNLOAD_TYPES` of `lib/content/constants.ts` by hand, and
+  `components/ui/Search/search-text.ts` repeats the text folding of `lib/search/text.ts` for the gallery's search panel.
+- Strings that still carry the project's history, because they are data or messages and not comments: the rights
+  statements `scripts/lib/rights.ts` writes into cleared images' records, the `(S-03)` note
+  `scripts/lib/digest/products.ts` writes into a record's `unknown` list, the proofs in `scripts/lib/digest/words.ts`,
+  the error message at `scripts/content-check.ts` ("checklist step 4") and the photo fetcher's user agent
+  (`AfoiDeliPrototype/1.0`).
+- `tests/parity/attributes.ts` takes the `data-*` attributes that parity ignores from the original package's
+  `bundle.css`, so it also ignores attributes the site's own stylesheets select on (`data-cutout`, `data-light`,
+  `data-ground`, `data-active`, `data-trim`, `data-ready`, `data-paused`, `data-contain`).
+- `scripts/verify.ts` does not count `instrumentation.ts` among the build's sources when it decides whether the build is
+  out of date.
+- The styles have their own list: `docs/styling.md`, "Known rough edges".

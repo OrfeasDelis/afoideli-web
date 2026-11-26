@@ -40,7 +40,7 @@ entry. It cites paths as they were when each entry was written, and these have m
 | `tests/prototype/`, `tests/floor-bath/` | `tests/pages/`; `tests/templates/` and `tests/shell/` |
 | `DECISIONS.md`, `SITE_PLAN.md`, the brief, at the root | `docs/DECISIONS.md`, `docs/history/` |
 | `docs/round-17/`, `docs/prompts/` | `docs/history/round-17/`, `docs/history/prompts/`; the launch list is `docs/launch-list.md` |
-| `styles/site.css`, `styles/floor-bath/`, the generated `tokens.css` and `floor-bath.css`, `design-system/site/` | `styles/`, described in `styling.md` | <!-- STYLING: confirm -->
+| `styles/site.css`, `styles/floor-bath/`, the generated `tokens.css` and `floor-bath.css`, `design-system/site/` | `styles/`, described in `styling.md` |
 
 The round 17 commit hashes cited before the entry of 22 November 2026, 11:51, changed when the commits took the owner's
 name; `history/round-17/commit-map.md` gives each one's hash on `main`. Most of the log's ids are defined in the owner's

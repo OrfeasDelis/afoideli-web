@@ -1167,13 +1167,13 @@
     "id": "N-10",
     "title": "next dev does not hydrate",
     "group": "build",
-    "status": "open",
+    "status": "done",
     "blocksLaunch": false,
-    "evidence": "Wave 2 Open, unchanged: proxy.ts:75 answers 400 to any file path holding «%» (curl :3412/_next/static/chunks/app/%5Blocale%5D/page.js → 400); next dev's chunk names hold %5B. Not run under next dev by this lens.",
+    "evidence": "Fixed on 2026-11-26 (fix(dev): pass next dev's escaped chunk names through the proxy): under next dev only, a path under /_next/static/ may hold the escapes of Turbopack's chunk names (%5B, %5D, %40); production refuses every escape as before. Checked in Chrome: Home, a collection, a product, the search and an English page hydrate, and a saved stylesheet or component shows without a reload.",
     "from": [
       "wave 2 Open (design)"
     ],
-    "next": "CN-17."
+    "next": ""
   },
   {
     "id": "N-11",

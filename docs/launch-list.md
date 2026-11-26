@@ -5,7 +5,7 @@ Open section of `DECISIONS.md`, and its entry of 22 November 16:25, against the 
 the check that shows it; «replaced» names the later decision; «open» says what is left. Evidence paths marked
 `prod-sim/` and `crawl` are in `/home/claude/round17/audit7/consistency/`.
 
-**Totals:** 113 items: 56 done, 49 open, 8 replaced. **27 open items block launch.** Brought up to date after the cleanup (wave 8, 2026-11-23) and after the owner's answers to it (wave 9, 2026-11-23): each row says what changed after «Wave 8 (2026-11-23):» or «Wave 9 (2026-11-23):».
+**Totals:** 113 items: 57 done, 48 open, 8 replaced. **27 open items block launch.** Brought up to date after the cleanup (wave 8, 2026-11-23) and after the owner's answers to it (wave 9, 2026-11-23): each row says what changed after «Wave 8 (2026-11-23):» or «Wave 9 (2026-11-23):».
 
 ## The owner's inputs (16: 14 open, 0 done, 2 replaced)
 
@@ -55,7 +55,7 @@ the check that shows it; «replaced» names the later decision; «open» says wh
 | R-42 | Confirm the choices awaiting the owner's word | done |  | D-12: accepted. |  |
 | R-44 | Where catalogue changes happen after launch | done |  | D-05: on the server through the agent, each approved change also saved to the private repository. The saving is not built: see N-05. |  |
 
-## Build (69: 24 open, 42 done, 3 replaced)
+## Build (69: 23 open, 43 done, 3 replaced)
 
 | Id | Item | Status | Blocks launch | Evidence | Left to do |
 | --- | --- | --- | --- | --- | --- |
@@ -67,7 +67,7 @@ the check that shows it; «replaced» names the later decision; «open» says wh
 | N-06 | Nostromo and Octo X still come from the old importer | replaced |  | Wave 2 Open, unchanged: their use lists (40 of 42 Nostromo records) were set by hand, and scripts/lib/scraped/ has no notion of use, so npm run import:scraped would drop them; the same importer converts decimal points (translate.ts decimalComma). Wave 8 (2026-11-23): the owner chose "Keep all four by hand and delete the old importer": the importers and their tests are deleted, and Nostromo, Poetica, Octo X and Itaca are kept by hand until they are collected again (RD-04, CN-18, w8-records.md). |  |
 | N-08 | Showroom photographs from a code list outside the rights gate | open |  | Wave 2 Open, unchanged: lib/showroom-photos.ts. |  |
 | N-09 | A 404 under /_next/static/ without a Content-Security-Policy | done |  | Wave 2 Open, unchanged: curl -I :3412/_next/static/chunks/nothing-here.js answers 404 with no content-security-policy header; a missing page's 404 carries one. Wave 8 (2026-11-23): a missing file under /_next/static/ answers 404 with a Content-Security-Policy (BR-21, w8-edge.md; curl on the merged build, 2026-11-23). |  |
-| N-10 | next dev does not hydrate | open |  | Wave 2 Open, unchanged: proxy.ts:75 answers 400 to any file path holding «%» (curl :3412/_next/static/chunks/app/%5Blocale%5D/page.js → 400); next dev's chunk names hold %5B. Not run under next dev by this lens. | CN-17. |
+| N-10 | next dev does not hydrate | done |  | Fixed on 2026-11-26 (`fix(dev): pass next dev's escaped chunk names through the proxy`): under next dev only, a path under /_next/static/ may hold the escapes of Turbopack's chunk names (%5B, %5D, %40); production refuses every escape as before. Checked in Chrome: Home, a collection, a product, the search and an English page hydrate, and a saved stylesheet or component shows without a reload. |  |
 | N-15 | Pages to read again with the basic proxy | open |  | Inda's series page, Caravaggio, Giglio and Leonardo, 4Design's finishes page, Street's Italian page (wave 5 and 6 Open; their data is marked readVia). |  |
 | N-16 | Records' leftovers named in wave 6 | open |  | DIN's and Emisferi's real-size notes; Mutina's «Sp» and «min» as printed until Mutina confirms; Poetica's 20 «Στη φωτογραφία» roles held in Greek only (wave 1 Open; 20 of 20 roles are one plain string). |  |
 | N-18 | Known defects named in wave 6 | done |  | Opening a technical table at 390px widens the page; tests/agent-api/media.test.ts can time out at 5 s under load (wave 6 Known). Wave 8 (2026-11-23): a collection page's open technical table scrolls inside its own region at every width (BR-05, w8-pages.md), and the media test runs in 0.1 s (CD-13, w8-gate.md). |  |
