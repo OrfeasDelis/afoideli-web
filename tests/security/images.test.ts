@@ -107,8 +107,8 @@ describe("an image path read back from the browser", () => {
 
 describe("the image widths", () => {
   it("are those the pages ask for, and none above the widest photograph's useful width", () => {
-    // The site's 950 images (871 in public/, 79 vendored for the preview route) are 2640px wide at most, and only two are
-    // wider than 2000px (2026-11-19); the optimizer never enlarges, so a wider file would only repeat the photograph.
+    // When counted, the site's 950 images (871 in public/, 79 vendored for the preview route) were 2640px wide at most,
+    // and only two wider than 2000px; the optimizer never enlarges, so a wider file would only repeat the photograph.
     expect(IMAGE_DEVICE_SIZES).toEqual([640, 828, 1080, 1200, 1920]);
     expect(IMAGE_SIZES).toEqual([48, 64, 96, 128, 256, 384]);
   });

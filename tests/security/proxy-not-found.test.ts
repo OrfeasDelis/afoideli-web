@@ -1,10 +1,10 @@
-// BR-11: an address that names no page and no file answers a small plain Not found from proxy.ts, before any page is
-// rendered. No page of the site holds a dot in its path (record slugs are SLUG_PATTERN, the prototype's own pages are
-// plain words), so a dotted path that is no file (isFilePath: Next.js's own, an image folder's, robots.txt, sitemap.xml)
-// is a browser's /favicon.ico or a bot's /.env.local, /wp-login.php, /package.json: each was the whole 207 KB Not found
-// page, its search list included, rendered for nothing. It now answers «Not Found» in 9 bytes of plain text, with the
-// strict policy of a file that may load nothing and run nothing. Old addresses of the redirects list are answered first,
-// and the site password before both; an address without a dot still gets the site's own Not found page.
+// An address that names no page and no file answers a small plain Not found from proxy.ts, before any page is
+// rendered. No page of the site holds a dot in its path (record slugs are SLUG_PATTERN, the site's own pages are plain
+// words), so a dotted path that is no file (isFilePath: Next.js's own, an image folder's, robots.txt, sitemap.xml) is a
+// browser's /favicon.ico or a bot's /.env.local, /wp-login.php, /package.json, for which the whole Not found page (some
+// 207 KB, its search list included) would be rendered for nothing. It answers «Not Found» in 9 bytes of plain text,
+// with the strict policy of a file that may load nothing and run nothing. Old addresses of the redirects list are
+// answered first, and the site password before both; an address without a dot gets the site's own Not found page.
 import { NextRequest } from "next/server";
 import { describe, expect, it, vi } from "vitest";
 import { PREVIEWS } from "@/components/ds-preview";

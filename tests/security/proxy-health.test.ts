@@ -1,4 +1,4 @@
-// proxy.ts and the health address (CD-06, lib/security/health.ts): /healthz is answered before the site password and
+// proxy.ts and the health address (lib/security/health.ts): /healthz is answered before the site password and
 // before any routing, so that an uptime check needs no password and learns only whether the pages can be served: 200
 // «ok», or 503 and one line of why. Plain text, never cached, loading nothing. GET and HEAD read it; any other method
 // is refused; /healthz/ and /en/healthz are no health address. The verdict is reached once per server process.

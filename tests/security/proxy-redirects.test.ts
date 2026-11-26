@@ -1,7 +1,7 @@
-// proxy.ts applies the site's redirects (content/site/redirects.json; round 17, R-31) before any routing: an address of
-// the current site that the new one does not serve answers 308 to its new page, behind the site password like every
-// other address, with a policy that lets it load nothing. Every other address goes on exactly as before. The list is read
-// once per server process; here it is the test's own.
+// proxy.ts applies the site's redirects (content/site/redirects.json) before any routing: an address the site does not
+// serve answers 308 to the page that takes its place, behind the site password like every other address, with a
+// policy that lets it load nothing. Every other address goes on as it would without the list. The list is read once
+// per server process; here it is the test's own.
 import { NextRequest } from "next/server";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { sha256Hex } from "@/lib/security/secrets";

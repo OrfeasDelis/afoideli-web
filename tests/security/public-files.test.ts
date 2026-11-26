@@ -1,4 +1,4 @@
-// public/ is served as it is, to anyone (RD-23): it holds the site's pictures and documents only, each under an image
+// public/ is served as it is, to anyone: it holds the site's pictures and documents only, each under an image
 // folder (lib/security/images.ts), and no data. A file the code imports, as the category photographs' credits are, is
 // read at build time and needs no address: it lives beside its reader, so that nothing the code reads is served for it.
 import { readdirSync } from "node:fs";

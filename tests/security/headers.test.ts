@@ -245,10 +245,10 @@ describe("next.config.ts's header rules", () => {
     expect(securityHeaderRules("production").some((rule) => rule.headers.some((header) => header.value.includes("sandbox")) && matches(rule.source, path))).toBe(true);
   });
 
-  // BR-21: what Next.js answers under /_next/static/ for a file it does not have is an HTML page with inline scripts, and
-  // it had no policy; so had the optimizer's refusals, robots.txt and the sitemap. Every one of them now loads nothing
-  // and runs nothing opened on its own. On a script, a stylesheet or a font a page loads, the header changes nothing:
-  // a policy applies to the document it comes with, and those are no documents.
+  // What Next.js answers under /_next/static/ for a file it does not have is an HTML page with inline scripts, and the
+  // optimizer's refusals, robots.txt and the sitemap are documents of their own too: each gets the file policy, under
+  // which, opened on its own, it loads nothing and runs nothing. On a script, a stylesheet or a font a page loads, the
+  // header changes nothing: a policy applies to the document it comes with, and those are no documents.
   it.each([
     "/_next/static/chunks/0630dcc23t8v_.js",
     "/_next/static/chunks/doesnotexist.js",

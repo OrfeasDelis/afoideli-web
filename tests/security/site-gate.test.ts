@@ -91,8 +91,8 @@ describe("a gated site", () => {
   it("answers wrong passwords from an address 429 after ten, for a growing time; the right one always passes", () => {
     const { gate, time } = gated();
     const wrong = (): ReturnType<typeof gate.check> => gate.check(request("/", { authorization: basic("x", "guess") }));
-    // Ten are challenged, as the API answers ten wrong keys 401 (docs/agent-api.md: "after 10"; BR-20): the tenth starts
-    // the lock-out, which answers the ones after it.
+    // Ten are challenged, as the API answers ten wrong keys 401 (docs/agent-api.md: "after 10"): the tenth starts the
+    // lock-out, which answers the ones after it.
     for (let i = 0; i < 10; i += 1) expect(wrong()).toEqual({ kind: "challenge" });
     expect(wrong()).toEqual({ kind: "locked", retryAfterSeconds: 60 });
     expect(wrong()).toEqual({ kind: "locked", retryAfterSeconds: 60 });

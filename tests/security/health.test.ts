@@ -1,6 +1,6 @@
-// lib/security/health.ts (CD-06): what the health address says, which an uptime check reads. The owner's answer of
-// 2026-11-22: content that fails its check still stops every page (the site never serves bad content), and the server
-// says so where an uptime check can read it. So the address answers 200 only when this server process can serve its
+// lib/security/health.ts: what the health address says, which an uptime check reads. By the owner's decision, content
+// that fails its check stops every page (the site never serves bad content), and the server says so where an uptime
+// check can read it. So the address answers 200 only when this server process can serve its
 // pages: its environment is valid (lib/env.ts), it runs the stage and the preview switch it was built with
 // (lib/stage-guard.ts), and its content passes the check the pages' loader runs (lib/content/sources). Otherwise 503,
 // and the reason in one line, once, in the server's log. Computed once per server process, as the pages read their

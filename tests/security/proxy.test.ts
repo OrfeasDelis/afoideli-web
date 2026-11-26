@@ -1,8 +1,9 @@
 // proxy.ts: every response it makes carries the page policy with a nonce of its own, and the renderer is handed the same
 // policy in the request, where Next.js reads the nonce to put it on every script it renders (its CSP guide). NextResponse
-// hands request headers on as x-middleware-request-<name>. next-intl's routing is unchanged: an unprefixed path is
-// rewritten to the Greek page, /el/… redirects to the unprefixed path. Under Vitest NODE_ENV is "test", which is
-// production for the policy. No colour or font literal appears here: npm run verify scans this file too.
+// hands request headers on as x-middleware-request-<name>. next-intl's routing is left as next-intl does it: an
+// unprefixed path is rewritten to the Greek page, /el/… redirects to the unprefixed path. Under Vitest NODE_ENV is
+// "test", which is production for the policy. No colour or font literal appears here: npm run verify scans this file
+// too.
 import { readdirSync } from "node:fs";
 import { join, relative, sep } from "node:path";
 import * as pageStaticInfo from "next/dist/build/analysis/get-page-static-info";
@@ -65,13 +66,16 @@ describe("proxy.ts", () => {
   });
 
   // Next.js compiles a matcher and tests a request's path, and its decoded form, against it (resolve-routes.js); the same
-  // functions answer here which paths reach proxy.ts at all, and which reached it before it also ran for files.
+  // functions answer here which paths reach proxy.ts at all, and which a matcher for pages alone would send it.
   const matcherOf = (matcher: string) => {
     const matches = getMiddlewareRouteMatcher(getMiddlewareMatchers(matcher, {}));
     return (path: string): boolean => matches(path, { headers: {} } as never, {});
   };
   const runsOn = matcherOf(config.matcher);
-  /** The matcher before the proxy ran for files, which chose the paths that get the language handling and the page policy. */
+  /**
+   * A matcher for pages alone, which leaves out Next.js's own paths and every dotted one: each path it takes is a page,
+   * and gets the language handling and the page policy from proxy.ts, which runs for files too.
+   */
   const ranOnBefore = matcherOf("/((?!_next|_vercel|.*\\..*).*)");
 
   it.each(["/api", "/api/", "/api/agent/v1/status", "/api/agent/v1/changesets/cs-0123456789abcdef01234567/content/brands/x.json", "/api/anything"])(
@@ -111,7 +115,7 @@ describe("proxy.ts", () => {
 
   /** The paths among PATHS that are files: Next.js's own, an image folder's, or a route's (app/robots.ts, app/sitemap.ts). */
   const FILES = new Set(["/media/kronos/kore/kore-p4-1.webp", "/brands/fantini.svg", "/_next/static/chunks/a.js", "/_next/image", "/_vercel/insights", "/robots.txt", "/sitemap.xml"]);
-  /** The dotted paths among PATHS that are no file: they name nothing, and answer the small Not found (BR-11, proxy-not-found.test.ts). */
+  /** The dotted paths among PATHS that are no file: they name nothing and get the small Not found (proxy-not-found.test.ts). */
   const NOWHERE = new Set(["/favicon.ico", "/a.b/c"]);
 
   it.each(PATHS)("gives %s the language handling and the page policy unless it is a file, or names nothing", (path) => {
@@ -147,7 +151,7 @@ describe("proxy.ts", () => {
     const routes = readdirSync("app", { recursive: true }).map(String).filter((file) => /(?:^|[\\/])(?:robots|sitemap|manifest|icon|apple-icon|opengraph-image|twitter-image|favicon)\.[a-z]+$/u.test(file));
     expect(routes.map((file) => file.split(sep).join("/")).sort()).toEqual(["robots.ts", "sitemap.ts"]);
     expect(isFilePath("/robots.txt")).toBe(true);
-    // Round 17 (R-29): the sitemap, which the site password covers as it covers robots.txt (below).
+    // The sitemap, which the site password covers as it covers robots.txt (below).
     expect(isFilePath("/sitemap.xml")).toBe(true);
   });
 
@@ -175,7 +179,7 @@ describe("proxy.ts", () => {
     const response = call(path);
     expect(response.status).toBe(400);
     expect(response.headers.get("x-middleware-next")).toBeNull();
-    // No header rule matches the path as written, so the answer carries the file policy itself (BR-21).
+    // No header rule matches the path as written, so the answer carries the file policy itself.
     expect(response.headers.get("content-security-policy")).toBe("default-src 'none'; frame-ancestors 'none'; sandbox");
   });
 
@@ -186,7 +190,8 @@ describe("proxy.ts", () => {
 
   // next-intl decodes the path (decodeURI) before it rewrites or redirects: "%25" becomes a lone "%", and the address it
   // then hands on is one Next.js answers with 500 (/x%25y), or one it redirects the visitor to (/el/x%25y). A path that
-  // cannot be decoded at all (an escape that is no UTF-8) ended in 500 too. Such a path is the visitor's error: 400.
+  // cannot be decoded at all (an escape that is no UTF-8) would end in 500 too. Such a path is the visitor's error, so
+  // it answers 400.
   it.each([
     ["an escaped percent sign, which decoding turns into a broken escape", "/x%25y"],
     ["the same under the Greek prefix, which next-intl would redirect to the broken address", "/el/x%25y"],
