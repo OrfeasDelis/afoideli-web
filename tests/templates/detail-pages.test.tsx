@@ -73,7 +73,7 @@ describe("the trails", () => {
     ]);
   });
 
-  it("add a product's collection only where the prototype has its page, and not twice", () => {
+  it("add a product's collection only where the site has its page, and not twice", () => {
     const real = { slug: "fantini-nostromo", name: "Nostromo", href: "/collections/fantini-nostromo" };
     expect(labels(productTrail(back, real, "el", common))).toEqual(["Αρχική", "Μπαταρίες", "Nostromo"]);
     expect(labels(productTrail({ href: real.href, label: "Nostromo" }, real, "el", common))).toEqual(["Αρχική", "Nostromo"]);

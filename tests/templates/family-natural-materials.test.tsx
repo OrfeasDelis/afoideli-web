@@ -59,7 +59,7 @@ describe("a page that opens on no photograph", () => {
     expect(tilePhotos(view).opener?.src).toBe(still.src);
   });
 
-  it("stands the card's photograph in the about split, with its caption, when the record has no hero (round 17, wave 6)", () => {
+  it("stands the card's photograph in the about split, with its caption, when the record has no hero", () => {
     const captioned = photo("still", { width: 1600, height: 1600, caption: "83.10 KOREN" });
     const heroless = collection({ category: "natural-materials", media: { card: captioned, hero: null } });
     const photos = tilePhotos(heroless, false);

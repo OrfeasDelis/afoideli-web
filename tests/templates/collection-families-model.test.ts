@@ -42,7 +42,7 @@ describe("the registry, by the record's category", () => {
     expect(familyOf("wellness")).toMatchObject({ layout: "tile", products: "cards", groups: "uses" });
   });
 
-  it("keeps tiles and a record with no category where they were, and gives kitchens a layout of their own", () => {
+  it("gives tiles the tile layout, a record with no category the standard one, and kitchens a layout of their own", () => {
     expect(familyOf("tiles").layout).toBe("tile");
     expect(familyOf("kitchens")).toMatchObject({ layout: "kitchen", products: "compositions", options: "door-types", prefers: "showroom" });
     expect(familyOf(null).layout).toBe("standard");
@@ -91,7 +91,7 @@ describe("productGroups by piece", () => {
     expect(productGroups(items, en, "pieces").map((group) => group.title)).toEqual(["Washbasin", "WC", "Bidet", "Other items"]);
   });
 
-  it("puts a product in each use its record lists (S-04), before its name and type are read", () => {
+  it("puts a product in each use its record lists, before its name and type are read", () => {
     const listed = [card("l1", { name: "Wall-hung toilet", type: "Λεκάνη", uses: ["basin", "bidet"] })];
     expect(productGroups(listed, t, "pieces").map((group) => group.id)).toEqual(["basin", "bidet"]);
   });
@@ -164,7 +164,7 @@ describe("the head's finishes and photograph, for a family's records", () => {
     expect(photos.row.map((image) => image.src)).toEqual(["/media/test/p1.webp", "/media/test/p2.webp", "/media/test/card.webp"]);
   });
 
-  it("keeps a page that opens on its hero as it was: its photographs left over all in the row", () => {
+  it("leaves the head without a photograph on a page that opens on its hero: its photographs left over all in the row", () => {
     const view = collection({ media: { hero: photo("hero", { width: 1600, height: 800 }), card: photo("card"), portraits: [photo("p1"), photo("p2")] } });
     const photos = fittingsPhotos(view);
     expect(photos.head).toBeNull();

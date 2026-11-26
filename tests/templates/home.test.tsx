@@ -274,7 +274,7 @@ describe("ShowroomsSection", () => {
   });
 });
 
-describe("Home's sections in English (round 17)", () => {
+describe("Home's sections in English", () => {
   const en = { locale: "en" } as const;
 
   it("names the worlds' navigation, the categories, the company band and the services in English", () => {

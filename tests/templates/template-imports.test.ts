@@ -40,7 +40,7 @@ function sources(dir: string): readonly string[] {
 
 const IMPORT = /from\s+["']@\/components\/pages\//u;
 
-describe("the templates' imports of components/pages (CN-12)", () => {
+describe("the templates' imports of components/pages", () => {
   it("come from the listed templates alone, and never for the count and its unit", () => {
     const importing = TEMPLATES.flatMap(sources)
       .filter((file) => IMPORT.test(readFileSync(file, "utf8")))

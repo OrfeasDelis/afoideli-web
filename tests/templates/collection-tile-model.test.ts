@@ -216,7 +216,7 @@ describe("slabOptions", () => {
     ]);
   });
 
-  it("shows a colour's own picture where the pair has none, and a colour the surface's codes leave out as not offered on it (round 17, wave 3)", () => {
+  it("shows a colour's own picture where the pair has none, and a colour the surface's codes leave out as not offered on it", () => {
     // c2 has no code on s2: SensiTerre's Grana colours under Matte - R10 + PTV.
     expect(slabOptions(TILE, "s2", notIn)).toEqual([
       { value: "c1", name: "Option c1", swatch: slab("/media/test/m-c1-s2.webp"), status: "documented" },
@@ -312,7 +312,7 @@ describe("countedFacts", () => {
   });
 });
 
-describe("in English (round 17)", () => {
+describe("in English", () => {
   const en = { t: siteTranslator("en", "site.collection"), common: siteTranslator("en", "site.common") };
   const enCards = { collection: en.t, units: siteTranslator("en", "site.units") };
 

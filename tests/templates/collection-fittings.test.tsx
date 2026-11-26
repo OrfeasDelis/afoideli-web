@@ -117,7 +117,7 @@ describe("the opener", () => {
     expect(editorial.style.getPropertyValue("--fb-hero-ratio")).toBe("");
   });
 
-  it("states the file's width, so the opener is never drawn wider than the photograph (A-15)", () => {
+  it("states the file's width, so the opener is never drawn wider than the photograph", () => {
     const media = render(PAGE).container.querySelector(".fb-fit-opener__media") as HTMLElement;
     expect(media.style.getPropertyValue("--fb-hero-max")).toBe("1200px");
   });
@@ -129,7 +129,7 @@ describe("the opener", () => {
     expect(head(container).querySelector("figure img")).toHaveAttribute("alt", "Φωτογραφία δοκιμής card");
   });
 
-  it("is left out for a portrait hero, which stands in the head in the system's 4:5 frame, once", () => {
+  it("is left out for a portrait hero, which stands in the head in the original design package's 4:5 frame, once", () => {
     const hero = photo("hero", { width: 1123, height: 1600 });
     const { container } = render({ ...PAGE, media: { hero, card: hero } });
     const figure = head(container).querySelector(".fb-fit-head__figure") as HTMLElement;
@@ -237,7 +237,7 @@ describe("the finishes", () => {
     expect(within(head(container)).queryAllByRole("radio")).toEqual([]);
   });
 
-  it("shows the system's placeholder for a finish without an image, and the names alone when none has one", () => {
+  it("shows the original design package's placeholder for a finish without an image, and the names alone when none has one", () => {
     const one = { ...PAGE, colours: PAGE.colours.map((colour, index) => (index === 0 ? { ...colour, swatch: null } : colour)) };
     expect(head(render(one).container).querySelectorAll(".fb-fit-finish__chip.ad-media--empty")).toHaveLength(1);
     cleanup();
@@ -253,7 +253,7 @@ describe("the finishes", () => {
 });
 
 describe("the products", () => {
-  it("lists a tap without a photograph by name under its group's cells, never as an empty frame (round 17, wave 3)", () => {
+  it("lists a tap without a photograph by name under its group's cells, never as an empty frame", () => {
     const view: CollectionView = { ...FITTINGS, products: { items: [card("p1"), card("p2", { image: null })], total: 2 } };
     const { container } = render(view);
     const products = container.querySelector("#products") as HTMLElement;
@@ -298,7 +298,7 @@ describe("the products", () => {
     expect(within(cell(container, "O-001")).queryByRole("list", { name: "Φινιρίσματα" })).toBeNull();
   });
 
-  it("names how many finishes a product comes in when none of them has an image (round 17), with no empty placeholders", () => {
+  it("names how many finishes a product comes in when none of them has an image, with no empty placeholders", () => {
     const imageless = { ...PAGE, products: { items: [card("x1", { name: "X-001", type: "Στόμιο νιπτήρα", finishes: [{ name: "A", swatch: null }, { name: "B", swatch: null }] })], total: 1 } };
     const { container } = render(imageless);
 

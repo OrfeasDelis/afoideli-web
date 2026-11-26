@@ -198,7 +198,7 @@ describe("finishes named as pairs, on the sheet", () => {
     expect([...container.querySelectorAll(".fb-product-axes legend")].map((legend) => legend.textContent)).toEqual(["Choice 1 Clear", "Choice 2 Chrome"]);
   });
 
-  it("names each part as the record names it, and keeps «Επιλογή n» where the record names none (q-axis-names)", () => {
+  it("names each part as the record names it, and keeps «Επιλογή n» where the record names none", () => {
     const named = render(product({ finishes: PAIRS, finishParts: ["Γυαλί", "Λαβή"] })).container;
     expect([...named.querySelectorAll(".fb-product-axes legend")].map((legend) => legend.textContent)).toEqual(["Γυαλί Clear", "Λαβή Chrome"]);
     cleanup();

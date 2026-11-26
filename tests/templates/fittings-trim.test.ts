@@ -77,7 +77,7 @@ describe("trims", () => {
     expect(trims(drawing({ x0: 0.04, y0: 0.4, x1: 0.7, y1: 0.6 }), WIDE, EDITORIAL)).toBe(false);
   });
 
-  it("keeps contained a product that would come closer to the frame's edge than the system's inset", () => {
+  it("keeps contained a product that would come closer to the frame's edge than the original design package's inset", () => {
     expect(trims(drawing({ x0: 0.05, y0: 0.4, x1: 0.7, y1: 0.6 }), SQUARISH, EDITORIAL)).toBe(false);
     expect(trims(drawing({ x0: 0.12, y0: 0.4, x1: 0.88, y1: 0.6 }), WIDE, EDITORIAL)).toBe(false);
   });

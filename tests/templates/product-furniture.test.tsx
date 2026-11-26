@@ -106,7 +106,7 @@ describe("a washbasin's page", () => {
     expect(stageAlt(container)).toBe("Φωτογραφία δοκιμής render-1");
   });
 
-  it("leaves a taps product as it was: the stage on the first finish's photograph, the finishes by name", () => {
+  it("opens a taps product's stage on its first finish's photograph, and lists its finishes by name", () => {
     const { container } = render({ ...WASHBASIN, category: "taps" });
     expect(stageAlt(container)).toBe("Φωτογραφία δοκιμής sample-white");
     expect(container.querySelectorAll("[data-block=options] .ad-swatch__chip img")).toHaveLength(0);

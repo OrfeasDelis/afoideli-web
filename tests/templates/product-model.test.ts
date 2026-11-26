@@ -126,7 +126,7 @@ describe("the options", () => {
     expect(finishGroups([], t)).toEqual([]);
   });
 
-  it("keeps one group as the system draws it, and shows several on the small chip, four each, so the action stays on the first screen", () => {
+  it("keeps one group as the original design package draws it, and shows several on the small chip, four each, so the action stays on the first screen", () => {
     expect(groupDisplay(1, 27)).toEqual({});
     expect(groupDisplay(3, 27)).toEqual({ size: "sm", max: GROUP_SHOWN });
     // A group of one more than four shows all of them rather than hide one behind a button.
@@ -178,7 +178,7 @@ describe("the request, the way back and the related products", () => {
     expect(sheetRequest(product({ enquiry: { types: ["showroom"], href: "#enquiry" } }))).toBe("showroom");
   });
 
-  it("leads back to the page of the category its record names (round 17), or to the record's own way back when it names none", () => {
+  it("leads back to the page of the category its record names, or to the record's own way back when it names none", () => {
     expect(sheetBack(product({ category: "taps" }), "el")).toEqual({ href: "/categories/taps", label: "Μπαταρίες" });
     expect(sheetBack(RICH, "el")).toEqual({ href: "/collections/series-test", label: "Σειρά δοκιμής" });
   });
@@ -190,7 +190,7 @@ describe("the request, the way back and the related products", () => {
   });
 });
 
-describe("in English (round 17)", () => {
+describe("in English", () => {
   const en = siteTranslator("en", "site.product");
 
   it("labels the facts and the finishes' group in English and plans the same blocks", () => {

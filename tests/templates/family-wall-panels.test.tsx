@@ -36,7 +36,7 @@ describe("the registry, by the record's category", () => {
     expect(familyOf("wall-panels")).toMatchObject({ layout: "tile", options: "finishes", prefers: "samples", stage: "own" });
   });
 
-  it("leaves every earlier family as it was: 4:5 slabs, a one-product grid, the editorial stage", () => {
+  it("gives tiles, the fittings families, radiators, wellness, kitchens and no category 4:5 slabs, a one-product grid and the editorial stage", () => {
     for (const category of ["tiles", "taps", "sanitary", "accessories", "radiators", "wellness", "kitchens", null]) {
       expect(familyOf(category), String(category)).toMatchObject({ slab: "slab", single: "card", stage: "editorial" });
     }

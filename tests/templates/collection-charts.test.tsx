@@ -78,7 +78,7 @@ const SERIES: CollectionView = collection({ ...BASE, charts: CHARTS });
 const PLAIN: CollectionView = collection(BASE);
 
 describe("the row of colour charts", () => {
-  it("stands each chart whole in the system's 4:5 frame, contained, with its printed heading under it", () => {
+  it("stands each chart whole in the original design package's 4:5 frame, contained, with its printed heading under it", () => {
     const { container } = renderClient(<ChartRow charts={CHARTS} />);
     const section = container.querySelector("section#charts") as HTMLElement;
     expect(within(section).getByRole("heading", { level: 2, name: "Χρωματολόγια" })).toBeInTheDocument();
@@ -151,7 +151,7 @@ describe("on the fittings page", () => {
     expect(index.slice(0, 2)).toEqual(["Χρωματολόγια", "Προϊόντα"]);
   });
 
-  it("leaves the head's list of codes as it was", () => {
+  it("keeps the head's list of codes, every code in the record's order", () => {
     const { container } = renderClient(<CollectionPage collection={SERIES} />);
     const head = container.querySelector(".fb-fit-head") as HTMLElement;
     expect([...head.querySelectorAll(".fb-fit-finish__name")].map((name) => name.textContent)).toEqual(["L1013", "L9005", "M3800", "D1001", "E2000", "S1000"]);

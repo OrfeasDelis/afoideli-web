@@ -53,7 +53,7 @@ describe("the trails", () => {
     expect(categoryTrail("tiles", "el", common).map((link) => link.href)).toEqual(["/", "/categories/tiles"]);
   });
 
-  it("are in English on English pages, every ancestor at its English address (round 17)", () => {
+  it("are in English on English pages, every ancestor at its English address", () => {
     const english = siteTranslator("en", "site.common");
     expect(homeTrail("en", english)).toEqual([{ href: "/en", label: "Home" }]);
     expect(brandsTrail("en", english)).toEqual([
@@ -92,13 +92,13 @@ describe("BrandDirectory", () => {
     expect(plain).not.toHaveTextContent("Δείτε τη σελίδα");
   });
 
-  it("words its link and names its list in English on English pages (round 17)", () => {
+  it("words its link and names its list in English on English pages", () => {
     const { container } = renderClient(<BrandDirectory brands={[{ ...brands[0], href: "/en/brands/zucchetti", line: "Taps" }]} />, { locale: "en" });
     expect(container.querySelector(".brand-card-link")).toHaveTextContent("See the page");
     expect(screen.getByRole("region", { name: "Brands" })).toBeInTheDocument();
   });
 
-  it("numbers the cells, shows the logo where a file exists and no empty well where none does (A-10)", () => {
+  it("numbers the cells, shows the logo where a file exists and no empty well where none does", () => {
     const { container } = renderClient(<BrandDirectory brands={brands} />);
     const cells = [...container.querySelectorAll(".brand-card")];
     expect(cells[0]?.querySelector(".brand-card-meta")).toHaveTextContent("01 / 02Μπαταρίες");

@@ -48,7 +48,7 @@ const others = (view: CollectionView, count: number): readonly CollectionView[] 
   });
 
 describe("the similar collections' pictures", () => {
-  it("are fetched for half the page's column below 761px, and for the slots they had from 761px", () => {
+  it("are fetched for half the page's column below 761px, and for their grid's slots from 761px", () => {
     expect(SIMILAR_SIZES).toBe(`(min-width: 1560px) 351px, (min-width: 1051px) 23vw, (min-width: 761px) 47vw, ${PHONE_SLOT}`);
     expect(SIMILAR_FEW_SIZES).toBe(`(min-width: 761px) 160px, ${PHONE_SLOT}`);
   });
@@ -174,7 +174,7 @@ describe("the similar collections' stylesheet", () => {
     expect(declared(PHONE, `${ALONE} .ad-card__body`)).toEqual({ "padding-top": "0" });
   });
 
-  it("keeps every other rule of the similar collections where it stood, from the first breakpoint up", () => {
+  it("holds every other rule of the similar collections at the first breakpoint and up", () => {
     const similar = RULES.filter((rule) => rule.selectors.some((selector) => selector.includes("fb-tile-similar")));
     expect(similar.map((rule) => rule.media).filter((media) => ![FIRST, SECOND].includes(media))).toEqual(["", "", PHONE, PHONE, PHONE]);
     expect(declared(FIRST, ".fb-tile-similar__grid")).toEqual({ "grid-template-columns": "repeat(2, minmax(0, 1fr))" });

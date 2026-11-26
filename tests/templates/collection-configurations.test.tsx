@@ -43,7 +43,7 @@ describe("the configuration table", () => {
     expect(section).toHaveTextContent("Πηγή: Τεχνικό φύλλο δοκιμής");
   });
 
-  it("shows the view's note while the table is not complete, the system's words when it gives none, and nothing once complete", () => {
+  it("shows the view's note while the table is not complete, the original design package's words when it gives none, and nothing once complete", () => {
     const first = render(CONFIGURATIONS);
     expect(first.container.querySelector("#configurations .ad-notice")).toHaveTextContent("οι σελίδες 4 έως 6 δεν έχουν διαβαστεί");
     cleanup();
@@ -62,7 +62,7 @@ describe("the configuration table", () => {
 });
 
 describe("in English", () => {
-  it("names the section and the system's note in English", () => {
+  it("names the section and the original design package's note in English", () => {
     const { container } = render({ ...CONFIGURATIONS, note: null }, "en");
     expect(container.querySelector("#configurations h2")).toHaveTextContent("Configurations");
     expect(container.querySelector("#configurations .ad-notice")).toHaveTextContent("The table is not complete.");

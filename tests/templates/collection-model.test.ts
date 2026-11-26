@@ -182,7 +182,7 @@ describe("the options' own word", () => {
   });
 });
 
-describe("in English (round 17)", () => {
+describe("in English", () => {
   const en = siteTranslator("en", "site.collection");
   const enCommon = siteTranslator("en", "site.common");
   const enApps = (application: Application): string => ({ floor: "Floors", wall: "Walls", outdoor: "Outdoors", pool: "Pools", worktop: "Worktops and furniture" })[application];

@@ -113,7 +113,7 @@ describe("the opener", () => {
     expect(within(opener).getByRole("button", { pressed: false })).toBeInTheDocument();
   });
 
-  it("opens a portrait hero as a split: the panel beside the photograph in the system's 4:5 frame, what it shows below", () => {
+  it("opens a portrait hero as a split: the panel beside the photograph in the original design package's 4:5 frame, what it shows below", () => {
     const { container } = render(PAGE);
     const opener = container.querySelector(".fb-tile-opener") as HTMLElement;
     const media = opener.querySelector(".fb-tile-opener__media") as HTMLElement;
@@ -178,7 +178,7 @@ describe("the about split", () => {
     expect(about.querySelector("figcaption")).toHaveTextContent("Λεζάντα δοκιμής");
   });
 
-  it("moves the facts into a split opener's panel, so they stand in the first view, and keeps the photograph in the split (A-09)", () => {
+  it("moves the facts into a split opener's panel, so they stand in the first view, and keeps the photograph in the split", () => {
     const { container } = render(PAGE);
     const panel = container.querySelector(".fb-tile-opener--split .fb-tile-opener__panel") as HTMLElement;
     const about = container.querySelector("#about") as HTMLElement;
@@ -192,7 +192,7 @@ describe("the about split", () => {
     expect(about.querySelectorAll("figure img")).toHaveLength(1);
   });
 
-  it("leaves the about split out when a split opener took its facts and it has no photograph or editorial (A-09)", () => {
+  it("leaves the about split out when a split opener took its facts and it has no photograph or editorial", () => {
     const { container } = render({ ...PAGE, media: { hero: tall("hero"), card: tall("hero") } });
     expect(container.querySelector("#about")).toBeNull();
     expect(factsOf(container.querySelector(".fb-tile-opener__panel") as HTMLElement)).toHaveLength(3);
@@ -298,7 +298,7 @@ describe("files, showrooms, similar collections and the enquiry", () => {
     for (const image of similar.querySelectorAll("img")) expect(image).toHaveAttribute("sizes", "(min-width: 761px) 160px, calc(50vw - 23px)");
   });
 
-  it("lays three or more similar collections four across, each image fetched for a quarter of the page (A-21)", () => {
+  it("lays three or more similar collections four across, each image fetched for a quarter of the page", () => {
     const { container } = render(PAGE, { similar: [other("a", "stone"), other("b", null), other("c", null)] });
     const similar = container.querySelector("#similar") as HTMLElement;
     expect(similar.querySelector(".fb-tile-similar__grid--few")).toBeNull();

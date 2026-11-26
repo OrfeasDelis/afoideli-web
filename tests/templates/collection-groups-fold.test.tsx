@@ -42,7 +42,7 @@ const PAGE: CollectionView = collection({
 
 const groupIds = (container: HTMLElement): readonly string[] => [...products(container).querySelectorAll(".fb-fit-group")].map((group) => group.id);
 
-describe("small groups side by side (q-small-groups)", () => {
+describe("small groups side by side", () => {
   it("marks each group of one or two cells with its width, in the page's order, each with its own band, count and index entry", () => {
     const { container } = render(PAGE);
     const groups = [...products(container).querySelectorAll(".fb-fit-group")];
@@ -76,7 +76,7 @@ describe("small groups side by side (q-small-groups)", () => {
   });
 });
 
-describe("the first eight of a group (q-tall)", () => {
+describe("the first eight of a group", () => {
   it("shows a group's first eight cells, then the rest in a native disclosure named «Εμφάνιση όλων (n)» for every product", () => {
     expect(GROUP_FIRST).toBe(8);
     const { container } = render(PAGE);

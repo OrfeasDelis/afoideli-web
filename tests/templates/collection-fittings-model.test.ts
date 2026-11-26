@@ -116,7 +116,7 @@ describe("productGroups", () => {
     expect(productGroups([], t)).toEqual([]);
   });
 
-  it("puts a product whose record lists its uses in each of them, and reads the type line only when it lists none (S-04)", () => {
+  it("puts a product whose record lists its uses in each of them, and reads the type line only when it lists none", () => {
     const listed = [
       card("p", { type: "Νιπτήρας, μπανιέρα", uses: ["basin", "bath"] }),
       card("q", { type: "Χωνευτή μπαταρία μπάνιου-ντους", uses: ["bath", "shower"] }),
@@ -164,7 +164,7 @@ describe("fittingsPhotos", () => {
     expect(photos.head?.src).toBe("/media/test/card.webp");
   });
 
-  it("opens with a 2:1 hero of 1200 pixels across the window, as before", () => {
+  it("opens with a 2:1 hero of 1200 pixels across the window", () => {
     const hero = photo("hero", { width: 1200, height: 600 });
     expect(fittingsPhotos(collection({ media: { hero, card: photo("card") } }))).toEqual({ opener: hero, head: photo("card"), row: [] });
   });
@@ -195,7 +195,7 @@ describe("fittingsPhotos", () => {
 });
 
 describe("headFrame", () => {
-  it("frames a landscape photograph in the head's 3:2 and a square or portrait one in the system's 4:5", () => {
+  it("frames a landscape photograph in the head's 3:2 and a square or portrait one in the original design package's 4:5", () => {
     expect(headFrame(photo("p", { width: 1200, height: 1000 }))).toBe("3x2");
     expect(headFrame(photo("p", { width: 1000, height: 1000 }))).toBe("4x5");
     expect(headFrame(portrait("p"))).toBe("4x5");
@@ -212,7 +212,7 @@ describe("editorialShowsPhoto", () => {
     expect(editorialShowsPhoto(editorial(hero), fittingsPhotos(view))).toBe(false);
   });
 
-  it("shows it anywhere else, and keeps the frame's placeholder for an editorial without one, as before", () => {
+  it("shows it anywhere else, and keeps the frame's placeholder for an editorial without one", () => {
     const wide = { opener: photo("hero", { width: 1200, height: 600 }) };
 
     expect(editorialShowsPhoto(editorial(photo("card")), wide)).toBe(true);
@@ -302,7 +302,7 @@ describe("headCatalogue", () => {
 });
 
 describe("heroKeepsShape", () => {
-  it("keeps a hero wider than the system's 3:2 in its own shape, so nothing at its sides is cut", () => {
+  it("keeps a hero wider than the original design package's 3:2 in its own shape, so nothing at its sides is cut", () => {
     expect(heroKeepsShape(photo("h", { width: 1200, height: 600 }))).toBe(true);
     expect(heroKeepsShape(photo("h", { width: 1200, height: 800 }))).toBe(false);
     expect(heroKeepsShape(photo("h", { width: 800, height: 1000 }))).toBe(false);
@@ -390,7 +390,7 @@ describe("fittingsSections", () => {
   });
 });
 
-describe("in English (round 17)", () => {
+describe("in English", () => {
   const en = siteTranslator("en", "site.collection");
   const enCommon = siteTranslator("en", "site.common");
 

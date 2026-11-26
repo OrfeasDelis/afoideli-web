@@ -116,7 +116,7 @@ describe("sanitary ware", () => {
     expect(container.querySelectorAll("#photos li")).toHaveLength(3);
   });
 
-  it("stands a sanitary head with a photograph in two columns from 761px, under an opener too, its slot drawn for it; a taps head as round 15 drew it", () => {
+  it("stands a sanitary head with a photograph in two columns from 761px, under an opener too, its slot drawn for it; a taps head has no such early split", () => {
     const square = photo("hero", { width: 1200, height: 1162 });
     const first = render({ ...SANITARY_PAGE, media: { hero: square, card: photo("card", { width: 1200, height: 1586 }), portraits: [photo("p1"), photo("p2")] as const } });
     expect(first.container.querySelector(".fb-fit-head")).toHaveClass("fb-fit-head--early");
@@ -140,7 +140,7 @@ describe("sanitary ware", () => {
     expect(list.querySelectorAll(".fb-fit-finish__note")).toHaveLength(0);
   });
 
-  it("lists twelve finishes or fewer whole, with no button: a taps head is drawn as before", () => {
+  it("lists twelve finishes or fewer whole, with no button, and a taps head shows none either", () => {
     const { container } = render({ ...SANITARY_PAGE, colours: finishes(12) });
     expect(container.querySelectorAll(".fb-fit-finishes li")).toHaveLength(12);
     expect(container.querySelector(".fb-fit-finishes__rest")).toBeNull();
@@ -297,7 +297,7 @@ describe("radiators", () => {
     expect(products(container).querySelector(".ad-media--empty")).toBeNull();
   });
 
-  it("list a tile record's product without a picture by name under the cards, never as an empty frame (round 17, wave 4: Pierre Vive's skirting)", () => {
+  it("list a tile record's product without a picture by name under the cards, never as an empty frame (Pierre Vive's skirting)", () => {
     const tile = collection({ category: "tiles", products: { items: [card("t1"), card("t2", { name: "Skirting test", type: "Σοβατεπί", image: null }), card("t3")], total: 3 } });
     const { container } = render(tile);
     expect([...products(container).querySelectorAll(".fb-collection-grid .ad-card__name a")].map((link) => link.textContent)).toEqual(["Product t1", "Product t3"]);

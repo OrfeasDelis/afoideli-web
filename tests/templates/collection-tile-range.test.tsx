@@ -154,7 +154,7 @@ describe("the range band", () => {
     expect(rangePanel(container)).toHaveTextContent("Ανάγλυφη επιφάνεια");
   });
 
-  it("shows the system's placeholder for a colour without an image, and the colours by name when none has one", () => {
+  it("shows the original design package's placeholder for a colour without an image, and the colours by name when none has one", () => {
     const one: CollectionView = { ...PAGE, material: {}, formats: {}, colours: TILE.colours.map((colour, index) => (index === 1 ? { ...colour, swatch: null } : colour)) };
     const { container } = render(one);
     expect(rangePanel(container).querySelectorAll(".ad-media--empty")).toHaveLength(1);
