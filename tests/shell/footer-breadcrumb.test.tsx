@@ -75,6 +75,22 @@ describe("Breadcrumb", () => {
     expect(nav).toHaveClass("expanded");
   });
 
+  it.each([
+    { name: "Enter", key: "{Enter}" },
+    { name: "Space", key: " " },
+  ])(
+    "hands focus from «…», which the expanded trail no longer draws, to the first item it revealed, when $name uses it",
+    async ({ key }) => {
+      const user = userEvent.setup();
+      renderClient(<Breadcrumb items={[...ITEMS, { href: "/categories/tiles", label: "Πλακάκια" }]} current="Pierre Vive" />);
+      await user.tab();
+      expect(screen.getByRole("button", { name: "Εμφάνιση πλήρους διαδρομής" })).toHaveFocus();
+      await user.keyboard(key);
+      expect(screen.getByRole("navigation", { name: "Διαδρομή πλοήγησης" })).toHaveClass("expanded");
+      expect(screen.getByRole("link", { name: "Αρχική" })).toHaveFocus();
+    },
+  );
+
   it("has no «…» for one ancestor, and renders nothing without a path", () => {
     const { container, rerender } = renderClient(<Breadcrumb items={[ITEMS[0]]} current="Συλλογές" />);
     expect(screen.queryByRole("button")).toBeNull();

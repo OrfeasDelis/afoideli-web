@@ -50,7 +50,8 @@
   content: none;
 }
 @media (max-width: 1050px) {
-  .crumb li:not(.crumb-parent):not([aria-current]):not(.crumb-more) {
+  /* Only the collapsed trail hides the items above the parent: once expanded, every item shows. */
+  .crumb:not(.expanded) li:not(.crumb-parent):not([aria-current]):not(.crumb-more) {
     display: none;
   }
   .crumb:not(.expanded) li.crumb-more {

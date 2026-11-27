@@ -57,6 +57,11 @@ export function productsWithTechnical(): readonly string[] {
     .map((record) => `/products/${record.slug}`);
 }
 
+/** Every product page. */
+export function productPages(): readonly string[] {
+  return recordsOf("products", Slugged).map((record) => `/products/${record.slug}`);
+}
+
 /** Every showroom's page. */
 export function showroomPages(): readonly string[] {
   return recordsOf("showrooms", Slugged).map((record) => `/showrooms/${record.slug}`);
