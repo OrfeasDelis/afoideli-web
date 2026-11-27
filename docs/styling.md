@@ -42,7 +42,8 @@ the component library's own; keep a new component near the ones it resembles.
    weights; the spacing steps (`--space-*`) and the page's rhythm; `--g` (the page's side margin, which grows with the
    window) and `--max` (the widest column, 1560px).
 2. **The roles** that read them: `--color-text-primary`, `--color-surface-page`, `--color-border-subtle`,
-   `--color-focus-ring` and the rest. Component sheets use roles; page sheets use roles or the palette.
+   `--color-focus-ring` and the rest. Sheets read either tier: most rules read the palette directly (`var(--ink)`,
+   `var(--line)`), and the component library's older rules read roles.
 
 It is the only file that may hold a colour value or a font family. `npm run verify` (its third check) fails on a colour
 or a font family written anywhere else, so a new colour starts as a token here. Several values were chosen for
