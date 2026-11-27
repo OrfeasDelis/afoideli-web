@@ -86,9 +86,11 @@ export function FilterBar({
   checkListing(facets, items);
   const locale = useLocale();
   const countRef = useRef<HTMLParagraphElement>(null);
+  const toolbarRef = useRef<HTMLDivElement>(null);
   const state = useFilterState({ facets, entries: items, countRef, defaultSelection });
   const popovers = usePopoverGroup();
-  const sheet = useDrawer({ inline: inlineSheet, defaultOpen: sheetOpen });
+  // A sheet still open when the page grows to 1024px closes onto the toolbar, whose «Φίλτρα» is no longer displayed.
+  const sheet = useDrawer({ inline: inlineSheet, defaultOpen: sheetOpen, fallbackFocus: toolbarRef });
   const [order, setOrder] = useState<SortOrder>("recommended");
   const collator = useMemo(() => new Intl.Collator(locale, { sensitivity: "base" }), [locale]);
   const sorted = useMemo(() => sortEntries(items, order, collator), [items, order, collator]);
@@ -98,7 +100,7 @@ export function FilterBar({
   return (
     <>
       {grouped && groupNav ? <GroupNav items={sorted} visible={state.visible} /> : null}
-      <div className="ad-filterbar">
+      <div ref={toolbarRef} className="ad-filterbar">
         {filtered && <SheetButton state={state} drawer={sheet} />}
         {filtered && (
           <div className="ad-filterbar__facets">

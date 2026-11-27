@@ -1,9 +1,10 @@
 // The phone's filters (the original tpl.filterSheet): «Φίλτρα» opens a bottom sheet, a modal dialog (useDrawer, through
-// the shared DrawerFrame with .ad-drawer--bottom: focus moves in, stays in and returns to the button; Escape, the scrim
-// and the close button close it; the page behind is inert and does not scroll). It holds an accordion item per facet,
-// the first open, each naming the options ticked in it, then a sticky foot with «Καθαρισμός φίλτρων» and
-// «Εμφάνιση (n)», which closes it. It is the same filter state as the popovers. In the component gallery the sheet
-// shows inline (.ad-drawer--inline) and is not modal.
+// the shared DrawerFrame with .ad-drawer--bottom: focus moves in, stays in and returns to the button, or to the first
+// facet if the page has grown to 1024px and no longer draws the button; Escape, the scrim and the close button close
+// it; the page behind is inert and does not scroll). It holds an accordion item per facet, the first open, each naming
+// the options ticked in it, then a sticky foot with «Καθαρισμός φίλτρων» and «Εμφάνιση (n)», which closes it. It is
+// the same filter state as the popovers. In the component gallery the sheet shows inline (.ad-drawer--inline) and is
+// not modal.
 import { useTranslations } from "next-intl";
 import type { ReactElement } from "react";
 import { useDisclosure, type Drawer } from "@/components/ui/behaviour";

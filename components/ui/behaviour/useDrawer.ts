@@ -2,8 +2,9 @@
 // A drawer: the mobile navigation, the saved list, the filter sheet and search on phones. As the original bundle.js's
 // openDrawer, closeDrawer and Tab handler and the keyboard table of design-system/vendor/30-accessibility.md: a dialog
 // with aria-modal; focus moves to the first control (the scrim has tabindex -1, so never to it), stays inside and
-// returns to the opener; Escape, the close button and the scrim close it. While it is open the page behind is inert
-// and does not scroll (page-lock.ts), which the original leaves undefined.
+// returns to the opener, or, when the opener can no longer take it, to the drawer's fallback (fallbackFocus), so that
+// it is not lost; Escape, the close button and the scrim close it. While it is open the page behind is inert and does
+// not scroll (page-lock.ts), which the original leaves undefined.
 //
 // role and aria-modal sit on the drawer's root (.ad-drawer, which holds the scrim and the panel), where the original
 // templates write them; `hidden` on the same element shows and hides it.
@@ -22,6 +23,12 @@ export interface DrawerOptions {
   readonly inline?: boolean;
   /** The control that takes focus when the drawer opens, such as the search field; otherwise its first control. */
   readonly initialFocus?: RefObject<HTMLElement | null>;
+  /**
+   * Where focus goes on close when the opener cannot take it, such as an opener the page no longer draws: the first
+   * control inside this element. The filter sheet names its toolbar, whose «Φίλτρα» is not displayed once the page is
+   * 1024px wide. Without it, focus stays where closing left it.
+   */
+  readonly fallbackFocus?: RefObject<HTMLElement | null>;
 }
 
 /** Spread on the drawer's root, .ad-drawer; the component adds aria-label. */
@@ -65,7 +72,7 @@ function focusedElement(): HTMLElement | null {
   return active instanceof HTMLElement && active !== document.body ? active : null;
 }
 
-export function useDrawer({ defaultOpen = false, inline = false, initialFocus }: DrawerOptions = {}): Drawer {
+export function useDrawer({ defaultOpen = false, inline = false, initialFocus, fallbackFocus }: DrawerOptions = {}): Drawer {
   const id = useId();
   const [open, setOpen] = useState(defaultOpen);
   const dialog = useRef<HTMLDivElement>(null);
@@ -85,6 +92,7 @@ export function useDrawer({ defaultOpen = false, inline = false, initialFocus }:
     const element = dialog.current;
     if (!modal || element === null) return undefined;
     const returnTo = opener.current;
+    const fallback = fallbackFocus?.current ?? null;
     const restorePage = inertOutside(element);
     const unlockScroll = lockScroll();
     focusInside(element, initialFocus?.current);
@@ -98,8 +106,10 @@ export function useDrawer({ defaultOpen = false, inline = false, initialFocus }:
       restorePage();
       // After the page stops being inert, or the opener could not take focus.
       if (returnTo?.isConnected) returnTo.focus();
+      // An opener that took no focus, such as one the page no longer draws, leaves it to the fallback.
+      if (fallback?.isConnected && document.activeElement !== returnTo) focusInside(fallback);
     };
-  }, [modal, initialFocus]);
+  }, [modal, initialFocus, fallbackFocus]);
 
   return {
     open,

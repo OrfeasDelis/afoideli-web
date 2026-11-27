@@ -7,9 +7,10 @@
 // leaves back to its opener. OR inside a facet, AND across facets; options that would leave nothing are disabled and
 // stay visible; each chip removes one filter; the popover and the sheet are one filter state (FilterBar README). Where
 // a control hides itself (a chip, clear all), focus goes to the result count rather than being lost: the original
-// makes the count focusable after a chip only; the site does the same after clear all (withCountFocusTarget). State is
-// carried by hidden, aria-*, the options' disabled (the stylesheet styles .ad-check input:disabled) and the count's
-// tabindex. No colour or font literal appears here: npm run verify scans tests too.
+// makes the count focusable after a chip only; the site does the same after clear all (withCountFocusTarget). A sheet
+// whose «Φίλτρα» can no longer take focus when it closes hands it to the first facet. State is carried by hidden,
+// aria-*, the options' disabled (the stylesheet styles .ad-check input:disabled) and the count's tabindex. No colour
+// or font literal appears here: npm run verify scans tests too.
 import "@testing-library/jest-dom/vitest";
 import { act, cleanup, screen, within } from "@testing-library/react";
 import userEvent, { type UserEvent } from "@testing-library/user-event";
@@ -304,6 +305,20 @@ describe.each(LANGS)("FilterBar's sheet in %s", (lang) => {
     await user.keyboard("{Escape}");
     expect(sheetOf()).toHaveAttribute("hidden");
     expect(opener).toHaveFocus();
+  });
+
+  it("hands focus to the toolbar's first facet when «Φίλτρα» can no longer take it, as once the page has grown to 1024px", async () => {
+    const user = userEvent.setup();
+    renderListing(lang);
+    const opener = screen.getByRole("button", { name: ds.filters });
+    await user.click(opener);
+    // jsdom lays nothing out, so a disabled «Φίλτρα», which it refuses focus too, stands in for one the page no
+    // longer draws.
+    opener.setAttribute("disabled", "");
+    await user.keyboard("{Escape}");
+    expect(sheetOf()).toHaveAttribute("hidden");
+    const firstFacet = required(document.querySelector<HTMLElement>(".ad-filterbar__facets .ad-filterbtn"), "first facet");
+    expect(firstFacet).toHaveFocus();
   });
 
   it("shows inline and open in a preview, as the original design package's phone frame does, with floors ticked there", async () => {
