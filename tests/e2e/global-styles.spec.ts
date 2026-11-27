@@ -151,11 +151,13 @@ test("container rules switch at 600 and 1024px: .ad-wrap takes the layout margin
         const wrap = document.getElementById("fixture-wrap");
         if (!host || !wrap) throw new Error("the .ad-wrap fixture is missing");
         const style = getComputedStyle(wrap);
-        // The token's length at this width: a probe as wide as the token (it may be a clamp() of the window's width).
+        // The token's length at this width, read as a padding like the one it is compared with: a probe padded by the
+        // token (it may be a clamp() of the window's width). A probe's width would not do: a box is laid out in whole
+        // layout units, 1/64px, so that 3% of a 768px window, 23.04px, reads 23.0312px as a width.
         const probe = document.createElement("div");
-        probe.style.width = `var(${name})`;
+        probe.style.paddingLeft = `var(${name})`;
         host.append(probe);
-        const length = getComputedStyle(probe).width;
+        const length = getComputedStyle(probe).paddingLeft;
         probe.remove();
         return {
           container: host.getBoundingClientRect().width,
