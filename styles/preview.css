@@ -2,8 +2,11 @@
    styles/index.css: the page's padding, the rows and labels of the states it shows, the frames that hold a component at
    a phone's or a desktop's width, and the do and don't tags. The components themselves are drawn as the site draws
    them. */
+/* A long word breaks rather than widen the page, as in the site's main (.site-main, base.css): each preview's heading
+   names its component in one word at the page title's size, and «CompositionModule» is wider than a phone's column. */
 .ad-preview {
   padding: var(--space-6);
+  overflow-wrap: break-word;
 }
 .ad-demo-row {
   display: flex;
