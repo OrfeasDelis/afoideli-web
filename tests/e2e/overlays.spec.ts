@@ -3,15 +3,17 @@
 // a scrolled page, as global-styles.spec.ts proves for the original design package's own markup. Each drawer is opened
 // from its real button at a phone's width, where the header shows its menu button and the listing its «Φίλτρα» button:
 // the mobile navigation, the search drawer, the saved list and the filter sheet. Each is a modal dialog over the whole
-// window with the page behind inert; the drawer and its panel keep their boxes when the window scrolls 2000px; Escape
-// closes it and focus returns to its button. The toast, raised by a card's save toggle, keeps its box too. The route is
-// never indexed and answers Not found for a page it does not have. The expected words come from the site's messages. No
-// colour or font literal appears in this file: npm run verify scans it.
+// window with the page behind inert; the drawer and its panel keep their boxes when the window has scrolled 2000px, as
+// smoothly as it scrolls on every page (window-scroll.ts); Escape closes it and focus returns to its button. The toast,
+// raised by a card's save toggle, keeps its box too. The route is never indexed and answers Not found for a page it does
+// not have. The expected words come from the site's messages. No colour or font literal appears in this file: npm run
+// verify scans it.
 import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { expect, test, type Locator, type Page } from "@playwright/test";
 import * as z from "zod";
 import { openHydrated } from "./hydration.ts";
+import { scrollWindow } from "./window-scroll.ts";
 
 const PAGES = [
   { lang: "el", path: "/ds-preview/overlays" },
@@ -95,14 +97,6 @@ async function settle(page: Page): Promise<void> {
   });
 }
 
-/** Scrolls the window, as a script can while a modal drawer locks the page's own scrolling, and reads where it is. */
-async function scrollWindow(page: Page, top: number): Promise<number> {
-  return page.evaluate((to) => {
-    window.scrollTo(0, to);
-    return window.scrollY;
-  }, top);
-}
-
 for (const { lang, path } of PAGES) {
   for (const { drawer, name } of DRAWERS) {
     test(`${lang}: the ${drawer}, opened from its button, covers the window and stays fixed to it when the page scrolls`, async ({
@@ -122,6 +116,7 @@ for (const { lang, path } of PAGES) {
       await expect(page.locator("header.ad-header"), "the page behind is inert while the drawer is open").toHaveAttribute("inert", "");
       await settle(page);
 
+      // A script scrolls the window even while the drawer locks the page's own scrolling (overflow: hidden on the root).
       const before = await layoutOf(dialog);
       const scrolled = await scrollWindow(page, SCROLL_TO);
       const after = await layoutOf(dialog);

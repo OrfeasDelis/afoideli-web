@@ -10,6 +10,7 @@ import { expect, test } from "@playwright/test";
 import type { Page } from "@playwright/test";
 import { openHydrated, ROUTE_ANNOUNCER } from "./hydration.ts";
 import { previewRouteBuilt } from "./preview-build.ts";
+import { scrollWindow } from "./window-scroll.ts";
 
 /** The custom property next/font sets on <html> for the Manrope face: `variable` in app/fonts.ts. */
 const FONT_VARIABLE = "--font-manrope";
@@ -251,10 +252,7 @@ test("the original design package's drawers and toast stay fixed to the window w
   }, OVERLAYS);
 
   const before = await measureOverlays(page);
-  const scrolled = await page.evaluate((top) => {
-    window.scrollTo(0, top);
-    return window.scrollY;
-  }, SCROLL_TO);
+  const scrolled = await scrollWindow(page, SCROLL_TO);
   const after = await measureOverlays(page);
 
   for (const name of Object.keys(OVERLAYS)) expect(before.boxes[name], `${name} is in the fixture`).not.toBeNull();

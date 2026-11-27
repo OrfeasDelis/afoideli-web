@@ -57,10 +57,12 @@ export function listControls(selector: string): ControlView[] {
  * Whether a click at the control's centre reaches it or its label, once it is scrolled to the middle of the window. A
  * control that something else covers, such as a phone's header under its open inline drawer in the MobileNav preview,
  * is out of the mouse's reach but not of the keyboard's: the gallery draws that drawer inline, and an inline drawer is
- * not modal.
+ * not modal. The control is scrolled there at once: the page's own scrolling is smooth (html's scroll-behavior in
+ * styles/base.css), and a smooth scroll would still be on its way when the control's box is read, so that a control
+ * out of the window would seem covered.
  */
 export function receivesClick(control: Element): boolean {
-  control.scrollIntoView({ block: "center", inline: "center" });
+  control.scrollIntoView({ block: "center", inline: "center", behavior: "instant" });
   const box = control.getBoundingClientRect();
   const hit = document.elementFromPoint(box.left + box.width / 2, box.top + box.height / 2);
   const label = control.closest("label");
