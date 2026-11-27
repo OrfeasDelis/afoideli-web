@@ -9,6 +9,7 @@ import { expect, test, type Locator, type Page } from "@playwright/test";
 import sharp from "sharp";
 import { openHydrated } from "./hydration.ts";
 import { collectionsWithCharts } from "./records.ts";
+import { windowAtRest } from "./window-scroll.ts";
 
 const PAGES = collectionsWithCharts();
 
@@ -48,8 +49,11 @@ const REACH = 6;
 /**
  * Which sides of the focused link show its ring in the window's pixels: for each side, a line of pixels parallel to the edge,
  * within REACH of it either way, of which nine tenths or more are the ring's colour (read from the page, within 12 levels).
+ * The keyboard's move to the link scrolls the window smoothly, so the window first comes to rest: a smooth scroll still
+ * under way would move the link between the reading of its box and the screenshot.
  */
 async function ringShows(page: Page, link: Locator): Promise<Record<Side, boolean>> {
+  await windowAtRest(page);
   await link.evaluate((element) => element.scrollIntoView({ block: "center", inline: "nearest", behavior: "instant" }));
   const box = await link.boundingBox();
   if (box === null) throw new Error("the chart's link has no box");
