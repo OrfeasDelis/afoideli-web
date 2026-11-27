@@ -1575,3 +1575,22 @@ Firefox, WebKit and Safari; real phones; screen readers; Windows (the developmen
 - `CLAUDE.md`, section 6, says a dialog's focus "returns to the opener". The filter drawer now sends it to the first filter when its opener is no longer displayed. The file is frozen and was not edited; the sentence waits for his word, with the fourteen points of `docs/history/round-19/claude-md-changes.md`.
 - The gallery's first-system mobile navigation has the same case (its button hides from 1024px) and was left: only the gallery draws it.
 - Still his: making the repository private; whether the clay tone is drawn or dropped.
+
+### The README opens with what is being built (2026-11-27)
+
+**The owner's words.** 09:41: "Now make a nice read me intro page, with the whole website architecture, diagrams, categories, methodologies, scraping collections, workflows, scope, aesthetic direction etc. Like a detailed cheatsheet for a viewer to see what we are building".
+
+- **`README.md` has two parts** (`docs`). Part 1, "What we are building", is new and written for any viewer: the site at a glance, four screens of it, its scope and what launch still needs, the aesthetic direction with the palette by token name, the site map with every address in both languages, the catalogue by category, family and brand, the architecture, where the catalogue comes from with every collected folder, five workflows, and the methods. Part 2, "Working on it", is the README as it stood: every line is kept, and only the heading levels changed.
+- **Ten diagrams**, written as Mermaid blocks, which GitHub draws: the site map, the whole system, a request's life, the layers of the code, the content model, statuses and stages, the catalogue's pipeline, an agent's change, an enquiry, and the gate.
+- **Four screenshots** of a production build of this commit's tree, in Greek, under `docs/images/readme/`: Home, Kronos Kore, the sheet of Fantini Nostromo 5002E904WF, and the menu on a phone.
+- **Where `CLAUDE.md` and the stylesheets differ, the page describes the stylesheets**: running text at 15px and 1.55, headings in medium and semibold, the clay tone defined and drawn nowhere. `CLAUDE.md` was not edited; the differences are the ones already listed in `docs/history/round-19/claude-md-changes.md`.
+- Nothing a visitor sees changed: no code, no style and no record.
+
+**Checked.** By the builder: every count by script from `content/` and `scraping/` (18 brands, 34 collections, 371 products, 2 showrooms, 14 categories, 27 sub-categories, 27 collected folders); 900 pages, 450 in each language, from the crawl of `verify`; 5,567 unit tests in 412 files, from a full run; each of the ten diagrams rendered with Mermaid 11.17 and 12.3, and looked at; the 60 relative links and images, and the contents list against the 33 headings; lint, `content:check` (430 files), build and `verify`, all 4 checks; the colour scanner of `verify` on the README itself, which the check does not read: no hit. By the orchestrator: Part 2 against the README of `5893cba` line by line, none missing and none added; the counts computed again, independently; the token values against `styles/tokens.css`; the ten rendered diagrams and the rendered page, looked at; no email address, phone number, colour value or font family in the file.
+
+**Not checked.** The page as GitHub itself draws it, in its light and dark themes: the diagrams keep to syntax both Mermaid versions accept and set no colours of their own. The unit and browser suites were not run again after the README changed, since no code did.
+
+**Open.**
+- The Home screenshot shows the opener photograph, whose origin is still open (R-02 of the launch list). The photograph was already in the repository; the screenshot adds a second copy of it, one more reason for the repository to be private.
+- The figures on the page are a count of this day. A collection added later changes them: `npm run verify` and the records are the source, not the page.
+- Shown to the owner on the branch `docs/readme-overview` before `main` takes it.
