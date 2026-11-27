@@ -175,7 +175,7 @@ Follow `/collections/kronos-kore`, a tile collection (`/en/collections/kronos-ko
   design's own unprefixed classes (`shell`, `kicker`, `hbtn`). Each has one stylesheet (`docs/styling.md`).
 - **A large test suite, of several kinds.** Unit tests; behaviour tests (`tests/behaviour/`: components in jsdom, driven
   by user events); parity tests (`tests/parity/`: each ported component's markup against the original design package's
-  own templates, run from its `bundle.js`); browser tests (`tests/e2e/`, 25 Playwright specs on the production build);
+  own templates, run from its `bundle.js`); browser tests (`tests/e2e/`, 27 Playwright specs on the production build);
   and the site check, `npm run verify`, which crawls a running build. `docs/architecture.md` maps the folders.
 - **Scripts are TypeScript run by Node itself**, `node scripts/<name>.ts` with no build step: Node strips the types from
   22.18 on. Hence the `engines` range, and the `.ts` extension on the relative imports of `lib/` and `scripts/`.
@@ -187,8 +187,7 @@ Follow `/collections/kronos-kore`, a tile collection (`/en/collections/kronos-ko
 
 `docs/launch-list.md` is the one list of what launch still needs: of its 113 items, 48 are open and 27 of those block
 launch. Rough edges found while the repository was prepared for handoff are listed at the end of `docs/architecture.md`
-and of `docs/styling.md`; two of them a visitor can see (the breadcrumb's «…» button, and the phone filter button on a
-desktop). In short:
+and of `docs/styling.md`. In short:
 
 - **Only the owner can supply:** the site-wide texts still marked `[PLACEHOLDER]` and his approval of Home's draft
   copy; a review of the Greek that agents translated; the company's and the showrooms' facts (founding year, ΑΦΜ,

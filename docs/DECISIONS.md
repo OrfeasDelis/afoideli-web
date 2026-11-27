@@ -1558,3 +1558,20 @@ Firefox, WebKit and Safari; real phones; screen readers; Windows (the developmen
 
 - **For the owner**: approve the branch, or say what to change; make the repository private; the fourteen points of `CLAUDE.md`; whether the two visible faults are corrected now (each changes what a visitor sees); whether the clay tone is drawn or dropped.
 - **Unchanged from wave 9**: his inputs, the makers' questions and the launch list, now 113 items with 57 done, 8 replaced and 48 open, 27 of which block launch.
+
+### The two visible faults corrected, and `main` takes the branch (2026-11-27)
+
+**The owner's words.** 08:10, asked whether the two faults should be corrected on the same branch before he sends the repository: "Yes fix them, merge and push to main".
+
+- **The breadcrumb's «…» button** (`fix(shell)`): below 1050px the rule that hides a long trail's middle items outranked the rule that shows them once the trail is expanded, so a click hid the button and revealed nothing. Only the collapsed trail hides them now. Focus, which fell to the page when the button it was on disappeared, moves to the first link the button revealed.
+- **The phone filter button «Φίλτρα»** (`fix(ui)`): from 1024px of page width the filters stand in a row, and the button that opens them in a drawer showed beside them, because a later rule for every filter button displayed it again; the original component hides it there. It is no longer displayed from 1024px, and so is out of the tab order. Below 1024px nothing changes. A drawer left open while the page grows past 1024px stays drawn and closable, as in the original; closing it then returned focus to a button no longer displayed, so the filter bar now names its first filter as the place focus goes instead.
+- **Tests, written first**: two browser specs on the site's own pages (`tests/e2e/breadcrumb.spec.ts`: at 390 and 900px, by keyboard and by mouse, the expanded trail matches the trail at 1440px; `tests/e2e/filter-bar.spec.ts`: on the six listings with filters, hidden and out of the tab order at 1024 and 1440px, shown at 1023px, opening the drawer at 390 and 900px), and four unit tests.
+
+**Checked.** By the builder: lint; type check; the unit suite, 412 files and 5,567 tests; `content:check`; build; `verify`, all 4 checks; the browser tests, 550 passed and 2 skipped. By the orchestrator: of the 35 pages at three widths, before and after, 101 of 105 captures are identical, and the four that differ are the listings with filters at 1440px (Collections, tiles, taps, sanitary ware), in the filters' row alone: the button is gone and the filters stand where it stood; and in Chromium on the final build, the button is not displayed at 1440px and is at 390px, and a click on «…» at 900 and 390px shows all four items of a product's trail. In the gallery, the filter bar's and the overlays' pages differ at 1040 and 1440px for the same reason.
+
+**`main`.** Fast-forwarded on GitHub from `f72e248` to this branch's tip; nothing was forced. `handoff/developer-ready` stays, at the same commit. The owner's own folder is at `f72e248` until he pulls; `push-to-github.bat` would be refused until then, and forces nothing.
+
+**Open.**
+- `CLAUDE.md`, section 6, says a dialog's focus "returns to the opener". The filter drawer now sends it to the first filter when its opener is no longer displayed. The file is frozen and was not edited; the sentence waits for his word, with the fourteen points of `docs/history/round-19/claude-md-changes.md`.
+- The gallery's first-system mobile navigation has the same case (its button hides from 1024px) and was left: only the gallery draws it.
+- Still his: making the repository private; whether the clay tone is drawn or dropped.

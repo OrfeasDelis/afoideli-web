@@ -120,24 +120,22 @@ A stylesheet cannot read a custom property in a media query, so the widths are n
 ## Known rough edges
 
 These were found while the styles were consolidated, on 26 November 2026. The consolidation changed nothing a visitor
-sees, so the first three are as they were before it. The second is a side effect of the old override layer: the
-original component hides the button from 1024px, and a later rule for every filter button showed it again.
+sees. Two faults it brought to light were corrected the next day, with the owner's approval: the breadcrumb's «…»
+button now reveals the hidden items below 1050px, and the phone filter button «Φίλτρα» is no longer displayed from
+1024px of page width, beside the filters.
 
-1. **The breadcrumb's «…» button does not reveal the hidden items.** Below 1050px a long trail hides its middle items
-   behind «…». Clicking it hides the button, and the items stay hidden: the rule that hides them outranks
-   `.crumb.expanded li` (`styles/shell/breadcrumb.css`).
-2. **The «Φίλτρα» button of the phone filter sheet shows at every width**, beside the filters themselves on a desktop
-   (`ad-filterbar__sheetbtn`, `styles/components/filter-bar.css`).
-3. **The clay tone of the request areas is drawn nowhere.** `--site-color-surface-request` is defined and tested, and
+1. **The clay tone of the request areas is drawn nowhere.** `--site-color-surface-request` is defined and tested, and
    the request band takes `--paper2` from a later rule.
-4. **Two greys for secondary text.** `--muted` (28 uses) and `--color-text-secondary`, which reads
+2. **Two greys for secondary text.** `--muted` (28 uses) and `--color-text-secondary`, which reads
    `--muted-on-reference` (87 uses). Both pass AA on paper; no test holds either value to its contrast.
-5. **Page sheets still hold some overrides.** Component sheets are folded to one rule per selector. In `styles/pages/`
+3. **Page sheets still hold some overrides.** Component sheets are folded to one rule per selector. In `styles/pages/`
    a few elements are still styled through two classes with the later rule winning (`.page-hero h1` and
    `.fb-page-hero h1`); folding those is safe to do one page at a time.
-6. `.photo-note` in the footer has rules and is never rendered.
-7. `SYSTEM_PAGE_MAX` (1440) in `components/site/widths.ts` is the width the component library's `sizes` attributes
+4. `.photo-note` in the footer has rules and is never rendered.
+5. `SYSTEM_PAGE_MAX` (1440) in `components/site/widths.ts` is the width the component library's `sizes` attributes
    assume; the page's real widest column is `PAGE_MAX` (1560).
+6. `.crumb.expanded li` and `.crumb.expanded .crumb-more` in `styles/shell/breadcrumb.css` repeat what the collapsed
+   trail's rules already leave true.
 
 ## How this was checked
 
