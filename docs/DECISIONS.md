@@ -1594,3 +1594,5 @@ Firefox, WebKit and Safari; real phones; screen readers; Windows (the developmen
 - The Home screenshot shows the opener photograph, whose origin is still open (R-02 of the launch list). The photograph was already in the repository; the screenshot adds a second copy of it, one more reason for the repository to be private.
 - The figures on the page are a count of this day. A collection added later changes them: `npm run verify` and the records are the source, not the page.
 - Shown to the owner on the branch `docs/readme-overview` before `main` takes it.
+
+**`main`.** 12:50, shown the page and asked whether `main` should take it: "yes". Fast-forwarded on GitHub from `5893cba` to this branch's tip; nothing was forced. The owner's own folder follows by a pull.
