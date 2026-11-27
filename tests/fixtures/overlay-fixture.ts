@@ -1,5 +1,5 @@
-// The markup for step 1.5's fixed-overlay test (SITE_PLAN.md 3.9): the system's mobile navigation and saved list,
-// open, and its toast as shown, all rendered by the vendored bundle.js in jsdom.
+// The markup for the fixed-overlay test: the original design package's mobile navigation and saved list, open, and
+// its toast as shown, all rendered by the vendored bundle.js in jsdom.
 // Run it as its own process, `node tests/fixtures/overlay-fixture.ts`, which prints the markup.
 // tests/e2e/global-styles.spec.ts does exactly that, because jsdom cannot be loaded inside a Playwright worker on
 // Node 22.18: Playwright installs module.registerHooks, and with any such hooks Node fails jsdom's require() of an

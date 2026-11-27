@@ -100,7 +100,7 @@ next.config.ts        security headers, the image optimizer, next-intl
 .env.example          every setting the site reads, without values
 CLAUDE.md             the design, content and architecture rules, written for AI coding agents
 review-site.bat       the owner's double-click helper on Windows: build the site and open it at localhost:3000
-push-to-github.bat    the owner's double-click helper on Windows: push main, the work branch and the tags to GitHub
+push-to-github.bat    the owner's double-click helper on Windows; it pushes his own folder's branches and fails in a fresh clone
 ```
 
 ## How a page is built
@@ -131,9 +131,9 @@ Follow `/collections/kronos-kore`, a tile collection (`/en/collections/kronos-ko
 | --- | --- |
 | A colour, a spacing step, a type size | `styles/tokens.css`, the one file with colour values and font families (`docs/styling.md`). |
 | One component's look | `styles/components/<component>.css`, one per component of `components/ui`, in kebab-case; the markup is in `components/ui/<Component>/`. |
-| A page's layout | Its template in `components/templates/` and its sheet in `styles/pages/`. |
+| A page's layout | Home, the collection pages, the product sheet and the brand pages: the template in `components/templates/` and its sheet in `styles/pages/`. Every other page (categories, contact, showrooms, search, credits): its `*View.tsx` in `components/pages/` and its sheet in `styles/pages/`. |
 | The header, menu or footer | `components/shell/Header`, `MenuPanel` and `Footer`, styled in `styles/shell/`; what they list comes from `components/pages/PageFrame.tsx`, `shell-data.ts` and `nav.ts`. |
-| Interface wording | `messages/el.json` and `messages/en.json`, with the same keys in the same order (a test fails otherwise). Never a visible string in a component. |
+| Interface wording | `messages/el.json` and `messages/en.json`, with the same keys in the same order (a test fails otherwise). Never a visible string in a component. Two guards watch the words: the keys under `ds` are the original design package's dictionary, and a value changed there must be recorded in `messages/register.json` or `tests/parity/dictionary.test.ts` fails; and `tests/site/visit-enquiry-wording.test.ts` holds one name per action in each language («Κλείστε ραντεβού» / "Book a visit"). A label is often shared: the product sheet's request button takes its words from the same keys as the collection head and the showroom cards. |
 | A product's or a collection's content | Its record, `content/products/<slug>.json` or `content/collections/<slug>.json`. Most records are written by the digest: edit the collection's sidecar, `scraping/<BRAND>/<COLLECTION>/data/site.json`, and run `npm run digest -- scraping/<BRAND>/<COLLECTION>` (`scraping/README.md`). Four collections are kept by hand. On the server, an agent drafts changes through the agent API and the owner publishes them. Then `npm run content:check`. |
 | Site-wide texts: the footer line, the help block, the consent line, the SEO texts | `content/site/settings.json` |
 | Categories and sub-categories | `content/taxonomy/categories.json` |

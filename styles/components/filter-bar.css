@@ -26,7 +26,8 @@
     width: 100%;
   }
 }
-/* The facets show from 1024px; the sheet button («Φίλτρα») that opens them all in a drawer shows at every width. */
+/* The facets show from 1024px. The sheet button («Φίλτρα») opens them all in a drawer on narrower pages; it also shows
+   from 1024px, beside the facets, which is a known rough edge (docs/styling.md). */
 .ad-filterbar__facets {
   display: none;
   flex-wrap: wrap;

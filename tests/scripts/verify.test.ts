@@ -104,10 +104,10 @@ describe("check 1: record pages", () => {
     ]);
   });
 
-  // A record whose one page stands elsewhere answers at its own address with a permanent redirect (round 14: a kitchen
-  // composition leads to its place on the collection page). That is an address that works, by decision, so it passes
-  // and the summary counts it; a temporary redirect promises nothing and is still listed. (Round 18's test, merged in
-  // round 17: both languages are asked for, and a permanent redirect counts only when the page it leads to answers 200.)
+  // A record whose one page stands elsewhere answers at its own address with a permanent redirect (a kitchen
+  // composition leads to its place on the collection page). That is an address that works, by the owner's decision,
+  // so it passes and the summary counts it; a temporary redirect promises nothing and is still listed. Both languages
+  // are asked for, and a permanent redirect counts only when the page it leads to answers 200.
   it("accepts a record whose address leads to its page for good, and counts it", () => {
     const content = tempDir();
     writeRecord(content, "products", { id: "brand-a-product-1", slug: "brand-a-product-1" });
@@ -149,7 +149,7 @@ describe("check 3: where it does not look", () => {
     expect(checkHardcodedStyles(root).problems).toEqual([expect.stringMatching(/^styles\/base\.css:1 /u)]);
   });
 
-  // Round 17, wave 6: the makers' collected data is the makers' words as printed, a colour value among them (Mutina's
+  // The makers' collected data is the makers' words as printed, a colour value among them (Mutina's
   // collected.json names two), and their pages and logos as saved: data and evidence, never a source of the site's styles.
   it("leaves out the makers' collected data under scraping/, and still lists the stylesheets", () => {
     const root = tempDir();
@@ -272,7 +272,7 @@ describe("check 3: hardcoded colours and fonts", () => {
   });
 });
 
-// Round 17, wave 8, phase two: check 3 reads what git tracks, and the new files it would track, never what it ignores, so
+// Check 3 reads what git tracks, and the new files it would track, never what it ignores, so
 // that the evidence folders the owner keeps beside the site (reference/, product-pages-drafts/: other sites' pages, with
 // their own colours) cannot fail it on his computer; a tracked file with a colour literal still does, wherever it lies.
 describe("check 3: the files git tracks", () => {

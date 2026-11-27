@@ -194,7 +194,8 @@ finishes or door types, the request the main action prefers, how products are gr
 page, and a few framing choices, each explained in `model.ts`. A category with no entry takes `DEFAULT_FAMILY` and the
 standard layout. Today 20 collections take the tile layout, 13 the fittings layout and one the kitchen layout.
 
-A section renders only when the record has data for it, in one order (`SECTION_ORDER`: range, sizes, products,
+A section renders only when the record has data for it, in its layout's order (`TILE_SECTION_ORDER`,
+`FITTINGS_SECTION_ORDER` and `KITCHEN_SECTION_ORDER` in the layouts' own `model.ts`; the standard layout's is `SECTION_ORDER`: range, sizes, products,
 configurations, codes, configurator, editorial, documents). To add a layout, add a member to `CollectionLayout`, a
 family that names it, and its entry in `LAYOUTS` in `CollectionPage.tsx`. The one per-collection code is
 `components/pages/collection-slots.tsx`, which gives Itaca and Octo X their configurators.

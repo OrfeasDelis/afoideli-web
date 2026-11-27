@@ -1,7 +1,7 @@
 // scripts/lib/verify/site.ts: npm run verify's pages, asked of a running server as a browser asks for them, every page
 // reached from the seeds through the links it names; a page that does not answer 200 is kept apart with what it answered.
-// Wave 8 (CD-08): each page keeps only what the check reads of it (its links and ids), never its HTML, so that a catalogue
-// ten times larger does not hold every page in memory; and the server verify starts stops when verify ends, however it ends.
+// Each page keeps only what the check reads of it (its links and ids), never its HTML, so that a catalogue ten times
+// larger does not hold every page in memory; and the server verify starts stops when verify ends, however it ends.
 import { spawn } from "node:child_process";
 import { existsSync, readFileSync } from "node:fs";
 import { createServer } from "node:http";
@@ -106,8 +106,8 @@ describe("startSite", { timeout: 20_000 }, () => {
     for (const pid of started.splice(0)) if (running(pid)) process.kill(pid);
   });
 
-  // CD-08: a verify killed from outside (the memory limit, Ctrl+C, a closed window) left its `next start` running. The
-  // server now leaves with verify, however verify ends: here it is killed outright, with no chance to clean up.
+  // A verify killed from outside (the memory limit, Ctrl+C, a closed window) must not leave its `next start` running:
+  // the server leaves with verify, however verify ends. Here verify is killed outright, with no chance to clean up.
   it("stops the server it started when verify itself is killed", async () => {
     const parent = spawn(process.execPath, [join(process.cwd(), "tests", "fixtures", "verify-parent.ts")], { stdio: ["ignore", "pipe", "inherit"] });
     const pid = await new Promise<number>((done, fail) => {

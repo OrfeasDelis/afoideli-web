@@ -1,4 +1,4 @@
-// A copy of content/ in which a handful of records are published, to run the production stage over (round 17, R-17). No
+// A copy of content/ in which a handful of records are published, to run the production stage over. No
 // record of the real content/ is published: that waits for the owner's texts and his photographs' rights. The copy names, in
 // test copy, what the real records still need before a production build serves them: the site record and the showrooms are
 // published with their placeholder copy replaced by test text, and every published record's photographs marked cleared.
@@ -82,7 +82,7 @@ export function publishedCopy(fromContent: string, fromPublic: string, root: str
   mkdirSync(root, { recursive: true });
   cpSync(fromContent, content, { recursive: true });
   // A junction, as the agent API's tests link folders: on Windows a "dir" link needs the right to create symbolic links
-  // (an administrator, or Developer Mode), which an ordinary account lacks; elsewhere the kind is ignored (wave 8, R-50).
+  // (an administrator, or Developer Mode), which an ordinary account lacks; elsewhere the kind is ignored.
   symlinkSync(fromPublic, join(root, "public"), "junction");
   const collections = publication.records.filter((path) => path.startsWith("collections/")).map((path) => path.slice("collections/".length));
   const products = collections.flatMap((slug) => productsOf(content, slug)).filter((path) => !publication.holdBack.includes(path));
