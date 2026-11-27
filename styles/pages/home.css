@@ -173,6 +173,17 @@
   align-items: flex-start;
   margin-top: 0;
 }
+/* The opener's words rise into place as the page opens, each a little after the one before it. */
+@keyframes heroFade {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
 .fb-home-world {
   display: block;
   text-decoration: none;
@@ -268,6 +279,17 @@
   display: grid;
   grid-template-columns: repeat(6, 1fr);
   gap: 14px;
+}
+/* A category tile rises into place as the page opens, each a little after the one before it. */
+@keyframes catFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
 }
 .fb-home-tile {
   position: relative;
@@ -370,6 +392,12 @@
   overflow: clip;
   border-top: 1px solid var(--line-on-ink);
   border-bottom: 1px solid var(--line-on-ink);
+}
+/* The brand line's one pass: the row is written twice and slides by half its width, so the loop has no seam. */
+@keyframes fbBrandsSlide {
+  to {
+    transform: translateX(-50%);
+  }
 }
 .fb-home-brands__track {
   display: flex;
