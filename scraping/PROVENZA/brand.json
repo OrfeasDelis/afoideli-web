@@ -1,0 +1,46 @@
+{
+  "slug": "provenza",
+  "name": "Provenza",
+  "legal": "Emilceramica Srl a socio unico",
+  "website": "https://www.emilgroup.com/collections/brand/provenza/",
+  "status": "review",
+  "summary": {
+    "el": "Πλακίδια από γρες πορσελανάτο της Provenza, μίας από τις μάρκες της Emilceramica Srl.",
+    "en": "Porcelain stoneware tiles of Provenza, one of the brands of Emilceramica Srl."
+  },
+  "sources": [
+    {
+      "label": "Provenza, website www.emilgroup.com, Fornace Provenza collection page: footer",
+      "url": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+      "page": "«© Emilceramica Srl a socio unico»; «Company subject to the management and coordination of Mohawk Industries Inc Fiorano Modenese (MO), Via Ghiarola Nuova n. 29 Share Capital: €10,000,000 fully paid up»; «Registered in the Modena Company Register»; «Fiscal Code and VAT no. 03716700368»",
+      "retrieved": "2026-11-28"
+    },
+    {
+      "label": "Provenza, website www.emilgroup.com, Fornace Provenza collection page: brand line, breadcrumb and header menu",
+      "url": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+      "page": "«By Provenza»; breadcrumb «Homepage» › «Collections» › «Provenza» › «Fornace Provenza», «Provenza» linking https://www.emilgroup.com/collections/brand/provenza/; menu «Our brands»: «Emilceramica», «Ergon», «Provenza», «Viva», «Level»",
+      "retrieved": "2026-11-28"
+    },
+    {
+      "label": "Provenza, website www.emilgroup.com, Fornace Provenza collection page: gallery alt texts, a heading and the page's metadata",
+      "url": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+      "page": "8 alt texts of the form «Porcelain Stoneware Provenza Fornace Provenza Terracotta,brick Living Room Terra Fondo Gallery Image | Emilceramica»; the heading «Terracotta-effect porcelain stoneware tiles»; og:site_name «Emilceramica»",
+      "retrieved": "2026-11-28"
+    },
+    {
+      "label": "Provenza, website www.emilgroup.com, Fornace Provenza collection page: certifications",
+      "url": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+      "page": "the link «Greenguard» leads to https://spot.ul.com/main-app/products/catalog/?keywords=EMILCERAMICA+S.r.l.+, an address that names the company «EMILCERAMICA S.r.l.»",
+      "retrieved": "2026-11-28"
+    }
+  ],
+  "unknown": [
+    "The pages read print nothing about Provenza itself beyond its name, its place in the menu «Our brands» beside Emilceramica, Ergon, Viva and Level, and the collections linked to it. Its own page, https://www.emilgroup.com/collections/brand/provenza/ (linked by the breadcrumb), was not read: the scrape tool's allowance was spent on 2026-11-28. It is the one page to read for the brand's own description and logo.",
+    "The company is printed as «Emilceramica Srl a socio unico» (the footer's copyright line), «EMILCERAMICA S.r.l.» (in the address of the «Greenguard» link) and «Emilceramica» (the page metadata's site name and the end of every gallery alt text); the legal name follows the footer, whole.",
+    "The footer prints «Company subject to the management and coordination of Mohawk Industries Inc Fiorano Modenese (MO), Via Ghiarola Nuova n. 29 Share Capital: €10,000,000 fully paid up», with no punctuation between the parent company's name and the address, so the pages do not say plainly whose address it is; the summary names no place.",
+    "The site also calls itself «Emilgroup» in its own lines (the newsletter banner, the magazine, the international site); the brand file names the company, not the group.",
+    "The summary keeps to the material the pages print for the brand's collection: «Porcelain Stoneware» (the gallery alt texts) and «Terracotta-effect porcelain stoneware tiles» (a heading of the collection page). The brand's other collections were not read.",
+    "No logo of the brand is on the pages read: the header draws the site's own mark, and the collection's logo picture is the collection's.",
+    "The Greek summary translates the English and awaits the owner's review."
+  ]
+}

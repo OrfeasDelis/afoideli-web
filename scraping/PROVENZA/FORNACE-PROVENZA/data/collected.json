@@ -1,0 +1,1502 @@
+{
+  "retrieved": "2026-11-28",
+  "robots": "www.emilgroup.com: User-agent «*»; Disallow «*?q=*», «/search?*», «/it/search?*», «/en/search?*», «/de/search?*», «/fra/search?*», «/esp/search?*», «/us/search?*», «/fr/search?*» and «/es/search?*»; Sitemap https://www.emilgroup.com/d/sitemap-index.xml; www.emilgroup.it: User-agent «*»; Disallow «*?q=*», «/search?*», «/it/search?*», «/en/search?*», «/de/search?*», «/fra/search?*», «/esp/search?*», «/us/search?*», «/fr/search?*» and «/es/search?*»; Sitemap https://www.emilgroup.it/d/sitemap-index.xml. Read 2026-11-28 (the texts in /home/claude/imports/scratch/robots/): every page read and every file listed is allowed.",
+  "brand": {
+    "name": "Provenza",
+    "site": "https://www.emilgroup.com",
+    "page": "https://www.emilgroup.com/collections/brand/provenza/",
+    "company": "Emilceramica Srl a socio unico",
+    "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/"
+  },
+  "collection": {
+    "name": "Fornace Provenza",
+    "category": "tiles",
+    "pageUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+    "designer": null,
+    "brandLine": "By Provenza",
+    "intro": [
+      {
+        "lang": "en",
+        "text": "Fornace Provenza redefines the aesthetic of ‘cotto’. Thanks to a die-formed structure that creates a perimeter with the imperfections of hand-made brickware and a matching graphic design that emphasises the texture right to the surface’s limits, Fornace Provenza has none of the uniformity usual with industrial products and offers coverings with a distinctive architectural identity.",
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/"
+      },
+      {
+        "lang": "en",
+        "text": "The collection adopts a proportional grid based on a module of 37.5 cm, which generates the 37.5x37.5 square tile, the 18.6x37.5 half-size tile, the 9.1x37.5 strip tile and the Tegolo decor. The collection’s power is also derived from its three-dimensional and decorative tiles, including the Parentesi extruded ceramic module, the Intarsi – Nodo Mini, Nodo Maxi and Armonia – which combine graphic detail and material depth, and the Tessere mosaic, which breaks down the surface to adapt to complex volumes. The collection is completed by the distinctive Palazza installation layout idea, a contemporary reworking of the coffered pattern.",
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/"
+      }
+    ],
+    "features": [
+      {
+        "lang": "en",
+        "text": "Compact, dense, honest matter",
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/"
+      },
+      {
+        "lang": "en",
+        "text": "Precision achieved through imperfection",
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-calce/"
+      }
+    ],
+    "look": {
+      "altText": "Terracotta,brick",
+      "altTextPrinted": "in each of the 8 gallery pictures' alt texts, after «Provenza Fornace Provenza» («Porcelain Stoneware Provenza Fornace Provenza Terracotta,brick Living Room Terra Fondo Gallery Image | Emilceramica»)",
+      "category": "Terracotta Effect",
+      "categoryPrinted": "the heading of a section of the collection page, whose link «Learn more» leads to https://www.emilgroup.com/collections/effects/terracotta-effect/ (data: props.pageProps.collezione.categoriaEffetto)",
+      "dataTitle": "Terracotta",
+      "dataTitlePrinted": "data only: props.pageProps.collezione.effetto.title",
+      "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/"
+    },
+    "material": {
+      "text": "Porcelain Stoneware",
+      "printed": "the first words of each of the 8 gallery pictures' alt texts",
+      "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/"
+    },
+    "colours": [
+      {
+        "name": "Fondo - Calce",
+        "code": null,
+        "swatch": "images/ENXR_FORNACE_PROVENZA_CALCE.jpg",
+        "group": "Fondo",
+        "colour": "Calce",
+        "page": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-calce/",
+        "gallery": [
+          "images/Fornaceprovenza_Calce_37_5x37_5-9_1x37_5_Nodo_Mini_Calce-Paglia_Amb_Cucina.jpg",
+          "images/Fornaceprovenza_Calce_120x120-9_1x37_5_Parentesi_Amb_Camera_da_letto.jpg"
+        ],
+        "printed": "«Fondo - Calce»: the h1 of its page, after «Collection Fornace Provenza»; its breadcrumb ends «Calce». On the collection page, the card «Calce» under the heading «Fondo» (section «Formats and colors»), linking its page.",
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-calce/"
+      },
+      {
+        "name": "Fondo - Paglia",
+        "code": null,
+        "swatch": "images/ENXQ_FORNACE_PROVENZA_PAGLIA.jpg",
+        "group": "Fondo",
+        "colour": "Paglia",
+        "page": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-paglia/",
+        "gallery": [
+          "images/Fornaceprovenza_Paglia_9_1x37_5_Tegolo_18_6x37_5_Amb_Studio.jpg",
+          "images/Fornaceprovenza_Moka-Paglia_Armonia_32_3x35_8_Amb_Ristorante.jpg"
+        ],
+        "printed": "«Fondo - Paglia»: the h1 of its page, after «Collection Fornace Provenza»; its breadcrumb ends «Paglia». On the collection page, the card «Paglia» under the heading «Fondo» (section «Formats and colors»), linking its page.",
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-paglia/"
+      },
+      {
+        "name": "Fondo - Terra",
+        "code": null,
+        "swatch": "images/ENXS_FORNACE_PROVENZA_TERRA.jpg",
+        "group": "Fondo",
+        "colour": "Terra",
+        "page": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-terra/",
+        "gallery": [
+          "images/Fornaceprovenza_Terra_120x120_Parentesi_Terra_Amb_Living.jpg",
+          "images/Fornaceprovenza_Terra_37_5x37_5-9_1x9_1_Moka_9_1x37_5_Parentesi_Terra_Amb_Negozio.jpg",
+          "images/Fornaceprovenza_Terra_Nodo_Maxi_35_4x57_Paglia_37_5x37_5_Parentesi_Paglia_Amb_Studio.jpg",
+          "images/Fornaceprovenza_Terra_120x120_Part_Amb_Living.jpg"
+        ],
+        "printed": "«Fondo - Terra»: the h1 of its page, after «Collection Fornace Provenza»; its breadcrumb ends «Terra». On the collection page, the card «Terra» under the heading «Fondo» (section «Formats and colors»), linking its page.",
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-terra/"
+      },
+      {
+        "name": "Fondo - Moka",
+        "code": null,
+        "swatch": "images/ENXT_FORNACE_PROVENZA_MOKA.jpg",
+        "group": "Fondo",
+        "colour": "Moka",
+        "page": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-moka/",
+        "gallery": [
+          "images/Fornaceprovenza_Moka-Paglia_Armonia_32_3x35_8_Amb_Ristorante.jpg",
+          "images/Fornaceprovenza_Terra_37_5x37_5-9_1x9_1_Moka_9_1x37_5_Parentesi_Terra_Amb_Negozio.jpg"
+        ],
+        "printed": "«Fondo - Moka»: the h1 of its page, after «Collection Fornace Provenza»; its breadcrumb ends «Moka». On the collection page, the card «Moka» under the heading «Fondo» (section «Formats and colors»), linking its page.",
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-moka/"
+      },
+      {
+        "name": "Tegolo - Calce",
+        "code": null,
+        "swatch": "images/ENY3_FORNACE_PROVENZA_CALCE_DEC_TEGOLO.jpg",
+        "group": "Tegolo",
+        "colour": "Calce",
+        "page": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/tegolo-calce/",
+        "gallery": [],
+        "printed": "«Tegolo - Calce»: the h1 of its page, after «Collection Fornace Provenza»; its breadcrumb ends «Calce». On the collection page, the card «Calce» under the heading «Tegolo» (section «Formats and colors»), linking its page.",
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/tegolo-calce/"
+      },
+      {
+        "name": "Tegolo - Paglia",
+        "code": null,
+        "swatch": "images/ENY4_FORNACE_PROVENZA_PAGLIA_DEC_TEGOLO.jpg",
+        "group": "Tegolo",
+        "colour": "Paglia",
+        "page": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/tegolo-paglia/",
+        "gallery": [
+          "images/Fornaceprovenza_Paglia_9_1x37_5_Tegolo_18_6x37_5_Amb_Studio.jpg"
+        ],
+        "printed": "«Tegolo - Paglia»: the h1 of its page, after «Collection Fornace Provenza»; its breadcrumb ends «Paglia». On the collection page, the card «Paglia» under the heading «Tegolo» (section «Formats and colors»), linking its page.",
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/tegolo-paglia/"
+      },
+      {
+        "name": "Tegolo - Terra",
+        "code": null,
+        "swatch": "images/ENY5_FORNACE_PROVENZA_TERRA_DEC_TEGOLO.jpg",
+        "group": "Tegolo",
+        "colour": "Terra",
+        "page": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/tegolo-terra/",
+        "gallery": [],
+        "printed": "«Tegolo - Terra»: the h1 of its page, after «Collection Fornace Provenza»; its breadcrumb ends «Terra». On the collection page, the card «Terra» under the heading «Tegolo» (section «Formats and colors»), linking its page.",
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/tegolo-terra/"
+      },
+      {
+        "name": "Tegolo - Moka",
+        "code": null,
+        "swatch": "images/ENY2_FORNACE_PROVENZA_MOKA_DEC_TEGOLO.jpg",
+        "group": "Tegolo",
+        "colour": "Moka",
+        "page": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/tegolo-moka/",
+        "gallery": [],
+        "printed": "«Tegolo - Moka»: the h1 of its page, after «Collection Fornace Provenza»; its breadcrumb ends «Moka». On the collection page, the card «Moka» under the heading «Tegolo» (section «Formats and colors»), linking its page.",
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/tegolo-moka/"
+      }
+    ],
+    "surfaces": [
+      {
+        "name": "Silktech",
+        "description": null,
+        "printedOn": [
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-calce/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-paglia/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-terra/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-moka/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/tegolo-calce/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/tegolo-paglia/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/tegolo-terra/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/tegolo-moka/"
+        ],
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-calce/"
+      },
+      {
+        "name": "Silktech Plus",
+        "description": null,
+        "printedOn": [
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-calce/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-paglia/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-terra/"
+        ],
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-calce/"
+      }
+    ],
+    "sizes": [
+      {
+        "size": "9,1x9,1 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Silktech"
+        ],
+        "colours": [
+          "Fondo - Calce",
+          "Fondo - Paglia",
+          "Fondo - Terra",
+          "Fondo - Moka"
+        ],
+        "codes": {},
+        "groups": [
+          "Fondo"
+        ],
+        "printedOn": [
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-calce/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-paglia/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-terra/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-moka/"
+        ],
+        "dataOnly": {
+          "thicknessCode": "BN",
+          "lato1Intero": "3",
+          "lato2Intero": "3",
+          "lato1Numeratore": "5",
+          "lato2Numeratore": "5",
+          "lato1Denominatore": "8",
+          "lato2Denominatore": "8"
+        },
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-calce/"
+      },
+      {
+        "size": "9,1x37,5 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Silktech"
+        ],
+        "colours": [
+          "Fondo - Calce",
+          "Fondo - Paglia",
+          "Fondo - Terra",
+          "Fondo - Moka"
+        ],
+        "codes": {},
+        "groups": [
+          "Fondo"
+        ],
+        "printedOn": [
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-calce/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-paglia/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-terra/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-moka/"
+        ],
+        "dataOnly": {
+          "thicknessCode": "BN"
+        },
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-calce/"
+      },
+      {
+        "size": "120x120 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Silktech"
+        ],
+        "colours": [
+          "Fondo - Calce",
+          "Fondo - Paglia",
+          "Fondo - Terra",
+          "Fondo - Moka"
+        ],
+        "codes": {},
+        "groups": [
+          "Fondo"
+        ],
+        "printedOn": [
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-calce/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-paglia/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-terra/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-moka/"
+        ],
+        "dataOnly": {
+          "thicknessCode": "BN",
+          "lato1Intero": "47",
+          "lato2Intero": "47",
+          "lato1Numeratore": "1",
+          "lato2Numeratore": "1",
+          "lato1Denominatore": "4",
+          "lato2Denominatore": "4"
+        },
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-calce/"
+      },
+      {
+        "size": "18,6x37,5 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Silktech"
+        ],
+        "colours": [
+          "Fondo - Calce",
+          "Fondo - Paglia",
+          "Fondo - Terra",
+          "Fondo - Moka"
+        ],
+        "codes": {},
+        "groups": [
+          "Fondo"
+        ],
+        "printedOn": [
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-calce/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-paglia/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-terra/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-moka/"
+        ],
+        "dataOnly": {
+          "thicknessCode": "BN"
+        },
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-calce/"
+      },
+      {
+        "size": "37,5x37,5 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Silktech"
+        ],
+        "colours": [
+          "Fondo - Calce",
+          "Fondo - Paglia",
+          "Fondo - Terra",
+          "Fondo - Moka"
+        ],
+        "codes": {},
+        "groups": [
+          "Fondo"
+        ],
+        "printedOn": [
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-calce/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-paglia/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-terra/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-moka/"
+        ],
+        "dataOnly": {
+          "thicknessCode": "BN",
+          "lato1Intero": "14",
+          "lato2Intero": "14",
+          "lato1Numeratore": "13",
+          "lato2Numeratore": "13",
+          "lato1Denominatore": "16",
+          "lato2Denominatore": "16"
+        },
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-calce/"
+      },
+      {
+        "size": "18,6x37,5 cm",
+        "thickness": "13 mm",
+        "realSize": null,
+        "surfaces": [
+          "Silktech"
+        ],
+        "colours": [
+          "Tegolo - Calce",
+          "Tegolo - Paglia",
+          "Tegolo - Terra",
+          "Tegolo - Moka"
+        ],
+        "codes": {},
+        "groups": [
+          "Tegolo"
+        ],
+        "printedOn": [
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/tegolo-calce/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/tegolo-paglia/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/tegolo-terra/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/tegolo-moka/"
+        ],
+        "dataOnly": {
+          "thicknessCode": "CG"
+        },
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/tegolo-calce/"
+      },
+      {
+        "size": "9,1x37,5 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Silktech Plus"
+        ],
+        "colours": [
+          "Fondo - Terra"
+        ],
+        "codes": {},
+        "groups": [
+          "Fondo"
+        ],
+        "printedOn": [
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-terra/"
+        ],
+        "dataOnly": {
+          "thicknessCode": "BN"
+        },
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-terra/"
+      },
+      {
+        "size": "120x120 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Silktech Plus"
+        ],
+        "colours": [
+          "Fondo - Calce",
+          "Fondo - Paglia",
+          "Fondo - Terra"
+        ],
+        "codes": {},
+        "groups": [
+          "Fondo"
+        ],
+        "printedOn": [
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-calce/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-paglia/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-terra/"
+        ],
+        "dataOnly": {
+          "thicknessCode": "BN",
+          "lato1Intero": "47",
+          "lato2Intero": "47",
+          "lato1Numeratore": "1",
+          "lato2Numeratore": "1",
+          "lato1Denominatore": "4",
+          "lato2Denominatore": "4"
+        },
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-calce/"
+      },
+      {
+        "size": "18,6x37,5 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Silktech Plus"
+        ],
+        "colours": [
+          "Fondo - Terra"
+        ],
+        "codes": {},
+        "groups": [
+          "Fondo"
+        ],
+        "printedOn": [
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-terra/"
+        ],
+        "dataOnly": {
+          "thicknessCode": "BN"
+        },
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-terra/"
+      },
+      {
+        "size": "37,5x37,5 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Silktech Plus"
+        ],
+        "colours": [
+          "Fondo - Terra"
+        ],
+        "codes": {},
+        "groups": [
+          "Fondo"
+        ],
+        "printedOn": [
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-terra/"
+        ],
+        "dataOnly": {
+          "thicknessCode": "BN",
+          "lato1Intero": "14",
+          "lato2Intero": "14",
+          "lato1Numeratore": "13",
+          "lato2Numeratore": "13",
+          "lato1Denominatore": "16",
+          "lato2Denominatore": "16"
+        },
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-terra/"
+      }
+    ],
+    "formatsByThickness": [
+      {
+        "thickness": "9 mm",
+        "formats": [
+          "9,1x9,1 cm",
+          "9,1x37,5 cm",
+          "120x120 cm",
+          "18,6x37,5 cm",
+          "37,5x37,5 cm"
+        ],
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/"
+      },
+      {
+        "thickness": "13 mm",
+        "formats": [
+          "18,6x37,5 cm"
+        ],
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/"
+      }
+    ],
+    "decors": [
+      {
+        "name": "INTARSI - ARMONIA",
+        "heading": "INTARSI - ARMONIA 32,3X35,8 SILKTECH R10",
+        "size": "32,3X35,8",
+        "thickness": null,
+        "realSize": null,
+        "surface": "SILKTECH",
+        "slipResistance": "R10",
+        "colours": [
+          "Calce",
+          "Paglia",
+          "Terra",
+          "Moka"
+        ],
+        "codes": {},
+        "code": null,
+        "image": null,
+        "pictures": [
+          {
+            "colour": "Calce",
+            "file": "images/FORNACE_PROVENZA_CALCE_ARMONIA_37x37.jpg",
+            "dataId": 61862
+          },
+          {
+            "colour": "Paglia",
+            "file": "images/FORNACE_PROVENZA_PAGLIA_ARMONIA_37x37.jpg",
+            "dataId": 61860
+          },
+          {
+            "colour": "Terra",
+            "file": "images/FORNACE_PROVENZA_TERRA_ARMONIA_37x37.jpg",
+            "dataId": 61861
+          },
+          {
+            "colour": "Moka",
+            "file": "images/FORNACE_PROVENZA_MOKA_ARMONIA_37x37.jpg",
+            "dataId": 61859
+          }
+        ],
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/"
+      },
+      {
+        "name": "INTARSI - NODO MINI",
+        "heading": "INTARSI - NODO MINI 36,2X36,2 SILKTECH R10",
+        "size": "36,2X36,2",
+        "thickness": null,
+        "realSize": null,
+        "surface": "SILKTECH",
+        "slipResistance": "R10",
+        "colours": [
+          "Calce",
+          "Paglia",
+          "Terra",
+          "Moka"
+        ],
+        "codes": {},
+        "code": null,
+        "image": null,
+        "pictures": [
+          {
+            "colour": "Calce",
+            "file": "images/ENZA_FORNACE_PROVENZA_CALCE_MOSAICO_NODO_MIDI.jpg",
+            "dataId": 61818
+          },
+          {
+            "colour": "Paglia",
+            "file": "images/ENZD_FORNACE_PROVENZA_PAGLIA_MOSAICO_NODO_MIDI.jpg",
+            "dataId": 61820
+          },
+          {
+            "colour": "Terra",
+            "file": "images/ENZ9_FORNACE_PROVENZA_TERRA_MOSAICO_NODO_MIDI.jpg",
+            "dataId": 61817
+          },
+          {
+            "colour": "Moka",
+            "file": "images/ENZC_FORNACE_PROVENZA_MOKA_MOSAICO_NODO_MIDI.jpg",
+            "dataId": 61819
+          }
+        ],
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/"
+      },
+      {
+        "name": "INTARSI - NODO MAXI",
+        "heading": "INTARSI - NODO MAXI 35,4X57 SILKTECH R10",
+        "size": "35,4X57",
+        "thickness": null,
+        "realSize": null,
+        "surface": "SILKTECH",
+        "slipResistance": "R10",
+        "colours": [
+          "Calce",
+          "Paglia",
+          "Terra",
+          "Moka"
+        ],
+        "codes": {},
+        "code": null,
+        "image": null,
+        "pictures": [
+          {
+            "colour": "Calce",
+            "file": "images/ENZG_FORNACE_PROVENZA_CALCE_MOSAICO_NODO_MAXI.jpg",
+            "dataId": 61823
+          },
+          {
+            "colour": "Paglia",
+            "file": "images/ENZF_FORNACE_PROVENZA_PAGLIA_MOSAICO_NODO_MAXI.jpg",
+            "dataId": 61822
+          },
+          {
+            "colour": "Terra",
+            "file": "images/ENZH_FORNACE_PROVENZA_TERRA_MOSAICO_NODO_MAXI.jpg",
+            "dataId": 61824
+          },
+          {
+            "colour": "Moka",
+            "file": "images/ENZE_FORNACE_PROVENZA_MOKA_MOSAICO_NODO_MAXI.jpg",
+            "dataId": 61821
+          }
+        ],
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/"
+      },
+      {
+        "name": "MOSAICO TESSERE",
+        "heading": "MOSAICO TESSERE - 28X28 SILKTECH R10",
+        "size": "28X28",
+        "thickness": null,
+        "realSize": null,
+        "surface": "SILKTECH",
+        "slipResistance": "R10",
+        "colours": [
+          "Calce",
+          "Paglia",
+          "Terra",
+          "Moka"
+        ],
+        "codes": {},
+        "code": null,
+        "image": null,
+        "pictures": [
+          {
+            "colour": "Calce",
+            "file": "images/ENZ8_FORNACE_PROVENZA_CALCE_MOSAICO_TESSERE_28x28.jpg",
+            "dataId": 61816
+          },
+          {
+            "colour": "Paglia",
+            "file": "images/ENZ6_FORNACE_PROVENZA_PAGLIA_MOSAICO_TESSERE_28x28.jpg",
+            "dataId": 61814
+          },
+          {
+            "colour": "Terra",
+            "file": "images/ENZ5_FORNACE_PROVENZA_TERRA_MOSAICO_TESSERE_28x28.jpg",
+            "dataId": 61813
+          },
+          {
+            "colour": "Moka",
+            "file": "images/ENZ7_FORNACE_PROVENZA_MOKA_MOSAICO_TESSERE_28x28.jpg",
+            "dataId": 61815
+          }
+        ],
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/"
+      },
+      {
+        "name": "PARENTESI",
+        "heading": "PARENTESI - 10,5X23 MATT",
+        "size": "10,5X23",
+        "thickness": null,
+        "realSize": null,
+        "surface": "MATT",
+        "slipResistance": null,
+        "colours": [
+          "Calce",
+          "Paglia",
+          "Terra",
+          "Moka"
+        ],
+        "codes": {},
+        "code": null,
+        "image": null,
+        "pictures": [
+          {
+            "colour": "Calce",
+            "file": "images/gelosia_Parentes_calce.jpg",
+            "dataId": 61712
+          },
+          {
+            "colour": "Paglia",
+            "file": "images/gelosia_Parentesi_paglia.jpg",
+            "dataId": 61714
+          },
+          {
+            "colour": "Terra",
+            "file": "images/gelosia_Parentesi_terra.jpg",
+            "dataId": 61713
+          },
+          {
+            "colour": "Moka",
+            "file": "images/gelosia_Parentesi_moka.jpg",
+            "dataId": 61711
+          }
+        ],
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/"
+      }
+    ],
+    "technical": [
+      {
+        "label": null,
+        "norm": "DIN EN 16165 Annex B",
+        "surface": "Silktech",
+        "value": "R10",
+        "printedOn": [
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-calce/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-paglia/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-terra/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-moka/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/tegolo-calce/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/tegolo-paglia/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/tegolo-terra/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/tegolo-moka/"
+        ],
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-calce/"
+      },
+      {
+        "label": null,
+        "norm": "DIN EN 16165 Annex A",
+        "surface": "Silktech",
+        "value": "B (A+B)",
+        "printedOn": [
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-calce/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-paglia/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-terra/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-moka/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/tegolo-calce/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/tegolo-paglia/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/tegolo-terra/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/tegolo-moka/"
+        ],
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-calce/"
+      },
+      {
+        "label": null,
+        "norm": "DCOF",
+        "surface": "Silktech",
+        "value": "Wet ≥ 0.50",
+        "printedOn": [
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-calce/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-paglia/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-terra/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-moka/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/tegolo-calce/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/tegolo-paglia/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/tegolo-terra/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/tegolo-moka/"
+        ],
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-calce/"
+      },
+      {
+        "label": null,
+        "norm": "BCRA",
+        "surface": "Silktech",
+        "value": "> 0.40",
+        "printedOn": [
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-calce/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-paglia/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-terra/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-moka/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/tegolo-calce/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/tegolo-paglia/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/tegolo-terra/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/tegolo-moka/"
+        ],
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-calce/"
+      },
+      {
+        "label": null,
+        "norm": "AS 4586",
+        "surface": "Silktech",
+        "value": "P3",
+        "printedOn": [
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-calce/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-paglia/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-terra/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-moka/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/tegolo-calce/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/tegolo-paglia/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/tegolo-terra/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/tegolo-moka/"
+        ],
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-calce/"
+      },
+      {
+        "label": null,
+        "norm": "BS 7976",
+        "surface": "Silktech",
+        "value": ">36 Low Slip Potential Both Sliders",
+        "printedOn": [
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-calce/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-paglia/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-terra/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-moka/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/tegolo-calce/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/tegolo-paglia/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/tegolo-terra/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/tegolo-moka/"
+        ],
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-calce/"
+      },
+      {
+        "label": null,
+        "norm": "UNE 41901",
+        "surface": "Silktech",
+        "value": "2",
+        "printedOn": [
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-calce/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-paglia/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-terra/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-moka/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/tegolo-calce/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/tegolo-paglia/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/tegolo-terra/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/tegolo-moka/"
+        ],
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-calce/"
+      },
+      {
+        "label": null,
+        "norm": "DIN EN 16165 Annex B",
+        "surface": "Silktech Plus",
+        "value": "R11",
+        "printedOn": [
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-calce/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-paglia/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-terra/"
+        ],
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-calce/"
+      },
+      {
+        "label": null,
+        "norm": "DIN EN 16165 Annex A",
+        "surface": "Silktech Plus",
+        "value": "B (A+B)",
+        "printedOn": [
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-calce/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-paglia/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-terra/"
+        ],
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-calce/"
+      },
+      {
+        "label": null,
+        "norm": "DCOF",
+        "surface": "Silktech Plus",
+        "value": "Wet ≥ 0.65",
+        "printedOn": [
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-calce/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-paglia/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-terra/"
+        ],
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-calce/"
+      },
+      {
+        "label": null,
+        "norm": "BCRA",
+        "surface": "Silktech Plus",
+        "value": "> 0.40",
+        "printedOn": [
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-calce/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-paglia/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-terra/"
+        ],
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-calce/"
+      },
+      {
+        "label": null,
+        "norm": "AS 4586",
+        "surface": "Silktech Plus",
+        "value": "P4",
+        "printedOn": [
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-calce/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-paglia/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-terra/"
+        ],
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-calce/"
+      },
+      {
+        "label": null,
+        "norm": "BS 7976",
+        "surface": "Silktech Plus",
+        "value": ">36 Low Slip Potential Both Sliders",
+        "printedOn": [
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-calce/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-paglia/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-terra/"
+        ],
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-calce/"
+      },
+      {
+        "label": null,
+        "norm": "UNE 41901",
+        "surface": "Silktech Plus",
+        "value": "3",
+        "printedOn": [
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-calce/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-paglia/",
+          "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-terra/"
+        ],
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-calce/"
+      }
+    ],
+    "applications": [
+      {
+        "text": "Heavy pedestrian traffic (e.g. railway stations, airports, retail malls)",
+        "name": "HEAVY COMMERCIAL",
+        "dataPath": "props.pageProps.collezione.destinazioni[0]",
+        "printed": "data only: under «Intended uses» the page prints only a picture, Heavy_Commercial.png, with an empty alt text",
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/"
+      }
+    ],
+    "images": [
+      {
+        "file": "images/Fornaceprovenza_Terra_120x120_Parentesi_Terra_Amb_Living.jpg",
+        "url": "https://www.emilgroup.it/emil/prodotti/immaginicollezioni_emil/Fornaceprovenza%20Terra%20120x120%20Parentesi%20Terra%20Amb%20Living.jpg",
+        "pageUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "kind": "ambient",
+        "caption": "Porcelain Stoneware Provenza Fornace Provenza Terracotta,brick Living Room Terra Fondo Gallery Image | Emilceramica",
+        "width": null,
+        "height": null,
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "dataPath": "props.pageProps.collezione.gallery[0].url",
+        "shows": [
+          {
+            "colour": "Terra",
+            "group": "Fondo",
+            "page": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-terra/"
+          }
+        ]
+      },
+      {
+        "file": "images/Fornaceprovenza_Paglia_9_1x37_5_Tegolo_18_6x37_5_Amb_Studio.jpg",
+        "url": "https://www.emilgroup.it/emil/prodotti/immaginicollezioni_emil/Fornaceprovenza%20Paglia%209,1x37,5%20Tegolo%2018,6x37,5%20Amb%20Studio.jpg",
+        "pageUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "kind": "ambient",
+        "caption": "Porcelain Stoneware Provenza Fornace Provenza Terracotta,brick Living Room Paglia Fondo,paglia Tegolo Gallery Image | Emilceramica",
+        "width": null,
+        "height": null,
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "dataPath": "props.pageProps.collezione.gallery[1].url",
+        "shows": [
+          {
+            "colour": "Paglia",
+            "group": "Tegolo",
+            "page": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/tegolo-paglia/"
+          },
+          {
+            "colour": "Paglia",
+            "group": "Fondo",
+            "page": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-paglia/"
+          }
+        ]
+      },
+      {
+        "file": "images/Fornaceprovenza_Calce_37_5x37_5-9_1x37_5_Nodo_Mini_Calce-Paglia_Amb_Cucina.jpg",
+        "url": "https://www.emilgroup.it/emil/prodotti/immaginicollezioni_emil/Fornaceprovenza%20Calce%2037,5x37,5-9,1x37,5%20Nodo%20Mini%20Calce-Paglia%20Amb%20Cucina.jpg",
+        "pageUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "kind": "ambient",
+        "caption": "Porcelain Stoneware Provenza Fornace Provenza Terracotta,brick Kitchen Calce Fondo Gallery Image | Emilceramica",
+        "width": null,
+        "height": null,
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "dataPath": "props.pageProps.collezione.gallery[2].url",
+        "shows": [
+          {
+            "colour": "Calce",
+            "group": "Fondo",
+            "page": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-calce/"
+          }
+        ]
+      },
+      {
+        "file": "images/Fornaceprovenza_Moka-Paglia_Armonia_32_3x35_8_Amb_Ristorante.jpg",
+        "url": "https://www.emilgroup.it/emil/prodotti/immaginicollezioni_emil/Fornaceprovenza%20Moka-Paglia%20Armonia%2032,3x35,8%20Amb%20Ristorante.jpg",
+        "pageUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "kind": "ambient",
+        "caption": "Porcelain Stoneware Provenza Fornace Provenza Terracotta,brick Restaurant Paglia Fondo,moka Fondo Gallery Image | Emilceramica",
+        "width": null,
+        "height": null,
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "dataPath": "props.pageProps.collezione.gallery[3].url",
+        "shows": [
+          {
+            "colour": "Moka",
+            "group": "Fondo",
+            "page": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-moka/"
+          },
+          {
+            "colour": "Paglia",
+            "group": "Fondo",
+            "page": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-paglia/"
+          }
+        ]
+      },
+      {
+        "file": "images/Fornaceprovenza_Calce_120x120-9_1x37_5_Parentesi_Amb_Camera_da_letto.jpg",
+        "url": "https://www.emilgroup.it/emil/prodotti/immaginicollezioni_emil/Fornaceprovenza%20Calce%20120x120-9,1x37,5%20Parentesi%20Amb%20Camera%20da%20letto.jpg",
+        "pageUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "kind": "ambient",
+        "caption": "Porcelain Stoneware Provenza Fornace Provenza Terracotta,brick Bedroom Calce Fondo Gallery Image | Emilceramica",
+        "width": null,
+        "height": null,
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "dataPath": "props.pageProps.collezione.gallery[4].url",
+        "shows": [
+          {
+            "colour": "Calce",
+            "group": "Fondo",
+            "page": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-calce/"
+          }
+        ]
+      },
+      {
+        "file": "images/Fornaceprovenza_Terra_37_5x37_5-9_1x9_1_Moka_9_1x37_5_Parentesi_Terra_Amb_Negozio.jpg",
+        "url": "https://www.emilgroup.it/emil/prodotti/immaginicollezioni_emil/Fornaceprovenza%20Terra%2037,5x37,5-9,1x9,1%20Moka%209,1x37,5%20Parentesi%20Terra%20Amb%20Negozio.jpg",
+        "pageUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "kind": "ambient",
+        "caption": "Porcelain Stoneware Provenza Fornace Provenza Terracotta,brick Shop Terra Fondo,moka Fondo Gallery Image | Emilceramica",
+        "width": null,
+        "height": null,
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "dataPath": "props.pageProps.collezione.gallery[5].url",
+        "shows": [
+          {
+            "colour": "Moka",
+            "group": "Fondo",
+            "page": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-moka/"
+          },
+          {
+            "colour": "Terra",
+            "group": "Fondo",
+            "page": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-terra/"
+          }
+        ]
+      },
+      {
+        "file": "images/Fornaceprovenza_Terra_Nodo_Maxi_35_4x57_Paglia_37_5x37_5_Parentesi_Paglia_Amb_Studio.jpg",
+        "url": "https://www.emilgroup.it/emil/prodotti/immaginicollezioni_emil/Fornaceprovenza%20Terra%20Nodo%20Maxi%2035,4x57%20Paglia%2037,5x37,5%20Parentesi%20Paglia%20Amb%20Studio.jpg",
+        "pageUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "kind": "ambient",
+        "caption": "Porcelain Stoneware Provenza Fornace Provenza Terracotta,brick Living Room Terra Fondo Gallery Image | Emilceramica",
+        "width": null,
+        "height": null,
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "dataPath": "props.pageProps.collezione.gallery[6].url",
+        "shows": [
+          {
+            "colour": "Terra",
+            "group": "Fondo",
+            "page": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-terra/"
+          }
+        ]
+      },
+      {
+        "file": "images/Fornaceprovenza_Terra_120x120_Part_Amb_Living.jpg",
+        "url": "https://www.emilgroup.it/emil/prodotti/immaginicollezioni_emil/Fornaceprovenza%20Terra%20120x120%20Part%20Amb%20Living.jpg",
+        "pageUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "kind": "ambient",
+        "caption": "Porcelain Stoneware Provenza Fornace Provenza Terracotta,brick Living Room Terra Fondo Gallery Image | Emilceramica",
+        "width": null,
+        "height": null,
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "dataPath": "props.pageProps.collezione.gallery[7].url",
+        "shows": [
+          {
+            "colour": "Terra",
+            "group": "Fondo",
+            "page": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/fondo-terra/"
+          }
+        ]
+      },
+      {
+        "file": "images/Fornaceprovenza_Terra_37_5x37_5-9_1x9_1_Moka_9_1x37_5_Part_Amb_Negozio.jpg",
+        "url": "https://www.emilgroup.it/emil/prodotti/immaginicollezioni_emil/Fornaceprovenza%20Terra%2037,5x37,5-9,1x9,1%20Moka%209,1x37,5%20Part%20Amb%20Negozio.jpg",
+        "pageUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "kind": "editorial",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "dataPath": "props.pageProps.collezione.immagineVideo.url"
+      },
+      {
+        "file": "images/Provenza_Abaco_FornaceProvenza_2026-03.jpg",
+        "url": "https://www.emilgroup.it/emil/prodotti/immaginicollezioni_emil/Provenza%20Abaco%20FornaceProvenza%202026-03.jpg",
+        "pageUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "kind": "editorial",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "dataPath": "props.pageProps.collezione.abaco.url"
+      },
+      {
+        "file": "images/Fornace_Provenza_Logo.jpg",
+        "url": "https://www.emilgroup.it/emil/prodotti/immaginicollezioni_emil/Fornace%20Provenza_Logo.jpg",
+        "pageUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "kind": "logo",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "dataPath": "props.pageProps.collezione.logo"
+      },
+      {
+        "file": "images/ENXR_FORNACE_PROVENZA_CALCE.jpg",
+        "url": "https://www.emilgroup.it/emil/prodotti/immaginiarticoli_emil/ENXR_FORNACE%20PROVENZA%20CALCE.jpg",
+        "pageUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "kind": "swatch",
+        "caption": "Calce",
+        "width": null,
+        "height": null,
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "dataPath": "props.pageProps.collezione.colori[0].tonalita[0].image.url"
+      },
+      {
+        "file": "images/ENXQ_FORNACE_PROVENZA_PAGLIA.jpg",
+        "url": "https://www.emilgroup.it/emil/prodotti/immaginiarticoli_emil/ENXQ_FORNACE%20PROVENZA%20PAGLIA.jpg",
+        "pageUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "kind": "swatch",
+        "caption": "Paglia",
+        "width": null,
+        "height": null,
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "dataPath": "props.pageProps.collezione.colori[0].tonalita[1].image.url"
+      },
+      {
+        "file": "images/ENXS_FORNACE_PROVENZA_TERRA.jpg",
+        "url": "https://www.emilgroup.it/emil/prodotti/immaginiarticoli_emil/ENXS_FORNACE%20PROVENZA%20TERRA.jpg",
+        "pageUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "kind": "swatch",
+        "caption": "Terra",
+        "width": null,
+        "height": null,
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "dataPath": "props.pageProps.collezione.colori[0].tonalita[2].image.url"
+      },
+      {
+        "file": "images/ENXT_FORNACE_PROVENZA_MOKA.jpg",
+        "url": "https://www.emilgroup.it/emil/prodotti/immaginiarticoli_emil/ENXT_FORNACE%20PROVENZA%20MOKA.jpg",
+        "pageUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "kind": "swatch",
+        "caption": "Moka",
+        "width": null,
+        "height": null,
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "dataPath": "props.pageProps.collezione.colori[0].tonalita[3].image.url"
+      },
+      {
+        "file": "images/ENY3_FORNACE_PROVENZA_CALCE_DEC_TEGOLO.jpg",
+        "url": "https://www.emilgroup.it/emil/prodotti/immaginiarticoli_emil/ENY3_FORNACE%20PROVENZA%20CALCE%20DEC%20TEGOLO.jpg",
+        "pageUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "kind": "swatch",
+        "caption": "Calce",
+        "width": null,
+        "height": null,
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "dataPath": "props.pageProps.collezione.colori[1].tonalita[0].image.url"
+      },
+      {
+        "file": "images/ENY4_FORNACE_PROVENZA_PAGLIA_DEC_TEGOLO.jpg",
+        "url": "https://www.emilgroup.it/emil/prodotti/immaginiarticoli_emil/ENY4_FORNACE%20PROVENZA%20PAGLIA%20DEC%20TEGOLO.jpg",
+        "pageUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "kind": "swatch",
+        "caption": "Paglia",
+        "width": null,
+        "height": null,
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "dataPath": "props.pageProps.collezione.colori[1].tonalita[1].image.url"
+      },
+      {
+        "file": "images/ENY5_FORNACE_PROVENZA_TERRA_DEC_TEGOLO.jpg",
+        "url": "https://www.emilgroup.it/emil/prodotti/immaginiarticoli_emil/ENY5_FORNACE%20PROVENZA%20TERRA%20DEC%20TEGOLO.jpg",
+        "pageUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "kind": "swatch",
+        "caption": "Terra",
+        "width": null,
+        "height": null,
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "dataPath": "props.pageProps.collezione.colori[1].tonalita[2].image.url"
+      },
+      {
+        "file": "images/ENY2_FORNACE_PROVENZA_MOKA_DEC_TEGOLO.jpg",
+        "url": "https://www.emilgroup.it/emil/prodotti/immaginiarticoli_emil/ENY2_FORNACE%20PROVENZA%20MOKA%20DEC%20TEGOLO.jpg",
+        "pageUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "kind": "swatch",
+        "caption": "Moka",
+        "width": null,
+        "height": null,
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "dataPath": "props.pageProps.collezione.colori[1].tonalita[3].image.url"
+      },
+      {
+        "file": "images/FORNACE_PROVENZA_CALCE_ARMONIA_37x37.jpg",
+        "url": "https://www.emilgroup.it/emil/prodotti/immaginiarticoli_emil/FORNACE%20PROVENZA%20CALCE%20ARMONIA_37x37.jpg",
+        "pageUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "kind": "detail",
+        "caption": "Calce",
+        "width": null,
+        "height": null,
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "dataPath": "props.pageProps.collezione.decori[0].decori[0].image.url"
+      },
+      {
+        "file": "images/FORNACE_PROVENZA_PAGLIA_ARMONIA_37x37.jpg",
+        "url": "https://www.emilgroup.it/emil/prodotti/immaginiarticoli_emil/FORNACE%20PROVENZA%20PAGLIA%20ARMONIA_37x37.jpg",
+        "pageUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "kind": "detail",
+        "caption": "Paglia",
+        "width": null,
+        "height": null,
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "dataPath": "props.pageProps.collezione.decori[0].decori[1].image.url"
+      },
+      {
+        "file": "images/FORNACE_PROVENZA_TERRA_ARMONIA_37x37.jpg",
+        "url": "https://www.emilgroup.it/emil/prodotti/immaginiarticoli_emil/FORNACE%20PROVENZA%20TERRA%20ARMONIA_37x37.jpg",
+        "pageUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "kind": "detail",
+        "caption": "Terra",
+        "width": null,
+        "height": null,
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "dataPath": "props.pageProps.collezione.decori[0].decori[2].image.url"
+      },
+      {
+        "file": "images/FORNACE_PROVENZA_MOKA_ARMONIA_37x37.jpg",
+        "url": "https://www.emilgroup.it/emil/prodotti/immaginiarticoli_emil/FORNACE%20PROVENZA%20MOKA%20ARMONIA_37x37.jpg",
+        "pageUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "kind": "detail",
+        "caption": "Moka",
+        "width": null,
+        "height": null,
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "dataPath": "props.pageProps.collezione.decori[0].decori[3].image.url"
+      },
+      {
+        "file": "images/ENZA_FORNACE_PROVENZA_CALCE_MOSAICO_NODO_MIDI.jpg",
+        "url": "https://www.emilgroup.it/emil/prodotti/immaginiarticoli_emil/ENZA_FORNACE%20PROVENZA%20CALCE%20MOSAICO%20NODO%20MIDI.jpg",
+        "pageUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "kind": "detail",
+        "caption": "Calce",
+        "width": null,
+        "height": null,
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "dataPath": "props.pageProps.collezione.decori[1].decori[0].image.url"
+      },
+      {
+        "file": "images/ENZD_FORNACE_PROVENZA_PAGLIA_MOSAICO_NODO_MIDI.jpg",
+        "url": "https://www.emilgroup.it/emil/prodotti/immaginiarticoli_emil/ENZD_FORNACE%20PROVENZA%20PAGLIA%20MOSAICO%20NODO%20MIDI.jpg",
+        "pageUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "kind": "detail",
+        "caption": "Paglia",
+        "width": null,
+        "height": null,
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "dataPath": "props.pageProps.collezione.decori[1].decori[1].image.url"
+      },
+      {
+        "file": "images/ENZ9_FORNACE_PROVENZA_TERRA_MOSAICO_NODO_MIDI.jpg",
+        "url": "https://www.emilgroup.it/emil/prodotti/immaginiarticoli_emil/ENZ9_FORNACE%20PROVENZA%20TERRA%20MOSAICO%20NODO%20MIDI.jpg",
+        "pageUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "kind": "detail",
+        "caption": "Terra",
+        "width": null,
+        "height": null,
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "dataPath": "props.pageProps.collezione.decori[1].decori[2].image.url"
+      },
+      {
+        "file": "images/ENZC_FORNACE_PROVENZA_MOKA_MOSAICO_NODO_MIDI.jpg",
+        "url": "https://www.emilgroup.it/emil/prodotti/immaginiarticoli_emil/ENZC_FORNACE%20PROVENZA%20MOKA%20MOSAICO%20NODO%20MIDI.jpg",
+        "pageUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "kind": "detail",
+        "caption": "Moka",
+        "width": null,
+        "height": null,
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "dataPath": "props.pageProps.collezione.decori[1].decori[3].image.url"
+      },
+      {
+        "file": "images/ENZG_FORNACE_PROVENZA_CALCE_MOSAICO_NODO_MAXI.jpg",
+        "url": "https://www.emilgroup.it/emil/prodotti/immaginiarticoli_emil/ENZG_FORNACE%20PROVENZA%20CALCE%20MOSAICO%20NODO%20MAXI.jpg",
+        "pageUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "kind": "detail",
+        "caption": "Calce",
+        "width": null,
+        "height": null,
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "dataPath": "props.pageProps.collezione.decori[2].decori[0].image.url"
+      },
+      {
+        "file": "images/ENZF_FORNACE_PROVENZA_PAGLIA_MOSAICO_NODO_MAXI.jpg",
+        "url": "https://www.emilgroup.it/emil/prodotti/immaginiarticoli_emil/ENZF_FORNACE%20PROVENZA%20PAGLIA%20MOSAICO%20NODO%20MAXI.jpg",
+        "pageUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "kind": "detail",
+        "caption": "Paglia",
+        "width": null,
+        "height": null,
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "dataPath": "props.pageProps.collezione.decori[2].decori[1].image.url"
+      },
+      {
+        "file": "images/ENZH_FORNACE_PROVENZA_TERRA_MOSAICO_NODO_MAXI.jpg",
+        "url": "https://www.emilgroup.it/emil/prodotti/immaginiarticoli_emil/ENZH_FORNACE%20PROVENZA%20TERRA%20MOSAICO%20NODO%20MAXI.jpg",
+        "pageUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "kind": "detail",
+        "caption": "Terra",
+        "width": null,
+        "height": null,
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "dataPath": "props.pageProps.collezione.decori[2].decori[2].image.url"
+      },
+      {
+        "file": "images/ENZE_FORNACE_PROVENZA_MOKA_MOSAICO_NODO_MAXI.jpg",
+        "url": "https://www.emilgroup.it/emil/prodotti/immaginiarticoli_emil/ENZE_FORNACE%20PROVENZA%20MOKA%20MOSAICO%20NODO%20MAXI.jpg",
+        "pageUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "kind": "detail",
+        "caption": "Moka",
+        "width": null,
+        "height": null,
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "dataPath": "props.pageProps.collezione.decori[2].decori[3].image.url"
+      },
+      {
+        "file": "images/ENZ8_FORNACE_PROVENZA_CALCE_MOSAICO_TESSERE_28x28.jpg",
+        "url": "https://www.emilgroup.it/emil/prodotti/immaginiarticoli_emil/ENZ8_FORNACE%20PROVENZA%20CALCE%20%20MOSAICO%20TESSERE_28x28.jpg",
+        "pageUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "kind": "detail",
+        "caption": "Calce",
+        "width": null,
+        "height": null,
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "dataPath": "props.pageProps.collezione.decori[3].decori[0].image.url"
+      },
+      {
+        "file": "images/ENZ6_FORNACE_PROVENZA_PAGLIA_MOSAICO_TESSERE_28x28.jpg",
+        "url": "https://www.emilgroup.it/emil/prodotti/immaginiarticoli_emil/ENZ6_FORNACE%20PROVENZA%20PAGLIA%20%20MOSAICO%20TESSERE_28x28.jpg",
+        "pageUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "kind": "detail",
+        "caption": "Paglia",
+        "width": null,
+        "height": null,
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "dataPath": "props.pageProps.collezione.decori[3].decori[1].image.url"
+      },
+      {
+        "file": "images/ENZ5_FORNACE_PROVENZA_TERRA_MOSAICO_TESSERE_28x28.jpg",
+        "url": "https://www.emilgroup.it/emil/prodotti/immaginiarticoli_emil/ENZ5_FORNACE%20PROVENZA%20TERRA%20%20MOSAICO%20TESSERE_28x28.jpg",
+        "pageUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "kind": "detail",
+        "caption": "Terra",
+        "width": null,
+        "height": null,
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "dataPath": "props.pageProps.collezione.decori[3].decori[2].image.url"
+      },
+      {
+        "file": "images/ENZ7_FORNACE_PROVENZA_MOKA_MOSAICO_TESSERE_28x28.jpg",
+        "url": "https://www.emilgroup.it/emil/prodotti/immaginiarticoli_emil/ENZ7_FORNACE%20PROVENZA%20MOKA%20%20MOSAICO%20TESSERE_28x28.jpg",
+        "pageUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "kind": "detail",
+        "caption": "Moka",
+        "width": null,
+        "height": null,
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "dataPath": "props.pageProps.collezione.decori[3].decori[3].image.url"
+      },
+      {
+        "file": "images/gelosia_Parentes_calce.jpg",
+        "url": "https://www.emilgroup.it/emil/prodotti/immaginiarticoli_emil/gelosia%20Parentes_calce.jpg",
+        "pageUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "kind": "detail",
+        "caption": "Calce",
+        "width": null,
+        "height": null,
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "dataPath": "props.pageProps.collezione.decori[4].decori[0].image.url"
+      },
+      {
+        "file": "images/gelosia_Parentesi_paglia.jpg",
+        "url": "https://www.emilgroup.it/emil/prodotti/immaginiarticoli_emil/gelosia%20Parentesi_paglia.jpg",
+        "pageUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "kind": "detail",
+        "caption": "Paglia",
+        "width": null,
+        "height": null,
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "dataPath": "props.pageProps.collezione.decori[4].decori[1].image.url"
+      },
+      {
+        "file": "images/gelosia_Parentesi_terra.jpg",
+        "url": "https://www.emilgroup.it/emil/prodotti/immaginiarticoli_emil/gelosia%20Parentesi_terra.jpg",
+        "pageUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "kind": "detail",
+        "caption": "Terra",
+        "width": null,
+        "height": null,
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "dataPath": "props.pageProps.collezione.decori[4].decori[2].image.url"
+      },
+      {
+        "file": "images/gelosia_Parentesi_moka.jpg",
+        "url": "https://www.emilgroup.it/emil/prodotti/immaginiarticoli_emil/gelosia%20Parentesi_moka.jpg",
+        "pageUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "kind": "detail",
+        "caption": "Moka",
+        "width": null,
+        "height": null,
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "dataPath": "props.pageProps.collezione.decori[4].decori[3].image.url"
+      }
+    ],
+    "documents": [
+      {
+        "file": "documents/FornaceProvenza_Catalogo_2026.07_Web.pdf",
+        "url": "https://www.emilgroup.it/emil/prodotti/documenticollezioni_emil/FornaceProvenza%20Catalogo%202026.07%20Web.pdf",
+        "title": "Fornace Provenza Catalogue 2026.07",
+        "kind": "catalogue",
+        "pages": null,
+        "textFile": null,
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+        "dataPath": "props.pageProps.collezione.catalogo.url"
+      }
+    ],
+    "certifications": [
+      {
+        "title": "CE DoP-T",
+        "url": "https://www.emilgroup.it/emil/prodotti/caratteristiche_emil/documentazione/DoP-T.pdf",
+        "logo": "https://www.emilgroup.it/emil/prodotti/caratteristiche_emil/loghi/CE.png",
+        "dataPath": "props.pageProps.collezione.certificazioni[0]",
+        "printed": "a link",
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/"
+      },
+      {
+        "title": "CE DoP-F",
+        "url": "https://www.emilgroup.it/emil/prodotti/caratteristiche_emil/documentazione/DoP-F%20Rev%207%20with%20slipperiness%20table%2020260511.pdf",
+        "logo": "https://www.emilgroup.it/emil/prodotti/caratteristiche_emil/loghi/CE.png",
+        "dataPath": "props.pageProps.collezione.certificazioni[1]",
+        "printed": "a link",
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/"
+      },
+      {
+        "title": "Greenguard",
+        "url": "https://spot.ul.com/main-app/products/catalog/?keywords=EMILCERAMICA+S.r.l.+",
+        "logo": "https://www.emilgroup.it/emil/prodotti/caratteristiche_emil/loghi/GREENGUARD.png",
+        "dataPath": "props.pageProps.collezione.certificazioni[2]",
+        "printed": "a link",
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/"
+      },
+      {
+        "title": "CCC",
+        "url": null,
+        "logo": "https://www.emilgroup.it/emil/prodotti/caratteristiche_emil/loghi/CCC.png",
+        "dataPath": "props.pageProps.collezione.certificazioni[3]",
+        "printed": "a label with no link (the data's url is empty)",
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/"
+      },
+      {
+        "title": "UKCA DoC-F",
+        "url": "https://www.emilgroup.it/emil/prodotti/caratteristiche_emil/documentazione/DoC-F.pdf",
+        "logo": "https://www.emilgroup.it/emil/prodotti/caratteristiche_emil/loghi/UKCA.png",
+        "dataPath": "props.pageProps.collezione.certificazioni[4]",
+        "printed": "a link",
+        "sourceUrl": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/"
+      }
+    ]
+  },
+  "products": [],
+  "notes": [
+    "Read on 2026-11-28 through the Firecrawl connector and saved by save_page.py: the collection page https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/ and its 8 colour pages, each as rendered HTML, markdown and its embedded data (__NEXT_DATA__, saved as .next.json). Every saved file matches the checksum save_page.py recorded, and every page answered 200 for the address requested. Served from Firecrawl's cache: https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/ (cached at 2026-11-28T12:31:30.598Z); the colour pages were read fresh.",
+    "Built by /home/claude/imports/tools/build_fornace_provenza.py from those files alone: every value here is read out of the pages by code and checked between the rendered page and its embedded data. A value only the embedded data holds says so, with its path under props.pageProps (dataPath, dataOnly).",
+    "Each colour page is the page its name says, checked for all 8: its address, the route's slug, its data's own address and name, its record id (pk 607, 611, 613, 609, 608, 612, 614 and 610), its breadcrumb's last item, its h1 and its opening picture agree with the card that links it. «Tegolo - Calce» and «Tegolo - Terra»: their saved data are as long; they hold the same 2680 values at the same paths, and the 40 that differ (defaultLocale, href, id, image, label, pk, slug_tonalita, tonalitaNome and url) are of equal length in both, the data's default locale among them («it» against «en»); their surfaces and formats are the same.",
+    "Colours, as printed: the section «Formats and colors» of the collection page prints two groups, «Fondo» and «Tegolo», each over the same 4 names («Calce», «Paglia», «Terra» and «Moka»), each card linking a page of its own, and each page names itself by group and colour («Fondo - Calce», «Fondo - Paglia», «Fondo - Terra», «Fondo - Moka», «Tegolo - Calce», «Tegolo - Paglia», «Tegolo - Terra» and «Tegolo - Moka»). colours[] holds the 8 pages under those names, with the group and the card's caption apart. The pages do not say whether a colour of one group is the same shade as the colour of the same name in the other.",
+    "Two readings of «Tegolo» on the maker's own pages: the section «Formats and colors» prints it as a colour group beside «Fondo», with colour pages of its own; the description prints «the Tegolo decor», and the file names of its four pictures print «DEC TEGOLO» («ENY3_FORNACE PROVENZA CALCE DEC TEGOLO.jpg», «ENY4_FORNACE PROVENZA PAGLIA DEC TEGOLO.jpg», «ENY5_FORNACE PROVENZA TERRA DEC TEGOLO.jpg» and «ENY2_FORNACE PROVENZA MOKA DEC TEGOLO.jpg»). The section «Decors» does not list it. Both recorded; neither chosen.",
+    "Range per colour page, as each prints it under «Available surfaces, thicknesses and formats»: «Fondo - Calce»: «Silktech» 9 mm (9,1x9,1 cm, 9,1x37,5 cm, 120x120 cm, 18,6x37,5 cm, 37,5x37,5 cm) and «Silktech Plus» 9 mm (120x120 cm); «Fondo - Paglia»: «Silktech» 9 mm (9,1x9,1 cm, 9,1x37,5 cm, 120x120 cm, 18,6x37,5 cm, 37,5x37,5 cm) and «Silktech Plus» 9 mm (120x120 cm); «Fondo - Terra»: «Silktech» 9 mm (9,1x9,1 cm, 9,1x37,5 cm, 120x120 cm, 18,6x37,5 cm, 37,5x37,5 cm) and «Silktech Plus» 9 mm (9,1x37,5 cm, 120x120 cm, 18,6x37,5 cm, 37,5x37,5 cm); «Fondo - Moka»: «Silktech» 9 mm (9,1x9,1 cm, 9,1x37,5 cm, 120x120 cm, 18,6x37,5 cm, 37,5x37,5 cm); «Tegolo - Calce»: «Silktech» 13 mm (18,6x37,5 cm); «Tegolo - Paglia»: «Silktech» 13 mm (18,6x37,5 cm); «Tegolo - Terra»: «Silktech» 13 mm (18,6x37,5 cm); «Tegolo - Moka»: «Silktech» 13 mm (18,6x37,5 cm). «Silktech Plus» is not printed on the pages «Fondo - Moka», «Tegolo - Calce», «Tegolo - Paglia», «Tegolo - Terra» and «Tegolo - Moka». sizes[] holds one row per surface, thickness and format, with the colours whose page prints it. No code is printed for any combination: codes stay empty, and these colour lists are the only availability the pages give.",
+    "Formats by thickness: the collection page prints 9 mm: 9,1x9,1 cm, 9,1x37,5 cm, 120x120 cm, 18,6x37,5 cm, 37,5x37,5 cm; 13 mm: 18,6x37,5 cm (formatsByThickness); per thickness, these are exactly the formats the colour pages print (checked). The description prints the module's sizes with a decimal point («37.5x37.5», «18.6x37.5» and «9.1x37.5») where the formats print a decimal comma; both kept as printed.",
+    "Slip values: technical[] holds, per surface, the 7 values each colour page prints under it, each with the norm or test printed beside it (label null, as the page prints no other label); each value is the same on every page that prints that surface (checked) and repeated in the collection page's data (props.pageProps.collezione.superfici, data only there). The pages print no other technical value.",
+    "Data only, kept but printed nowhere: each thickness's code («Silktech» 9 mm: «BN», «Silktech Plus» 9 mm: «BN» and «Silktech» 13 mm: «CG») and the inch fractions of some formats, under sizes[].dataOnly as the data holds them (superficiSpessoriFormati[].spessori[].codice and .formati[].lato…), never converted; the intended use (applications[]); the effect's data title (look.dataTitle). The subtitle is in the collection page's data and printed on every colour page, so its source is a colour page.",
+    "No article code is printed on any page. Picture file names begin with four characters and an underscore (ENXQ, ENXR, ENXS, ENXT, ENY2, ENY3, ENY4, ENY5, ENZ5, ENZ6, ENZ7, ENZ8, ENZ9, ENZA, ENZC, ENZD, ENZE, ENZF, ENZG and ENZH), which may be the maker's article codes; a file name is not a printed code, so none is recorded as one. Phase 2 compares them with the catalogue's code tables.",
+    "Decors: the section «Decors» prints 5 headings, each over 4 pictures captioned by colour. decors[] keeps each heading whole (heading) and, read from it by its pattern, the parts it prints: name, size, surface and slipResistance, each a substring of the heading. The headings print no unit for the sizes. The description names the decors in italics in another case («Parentesi», «Nodo Mini», «Nodo Maxi», «Armonia» and «Tessere»).",
+    "Decor pictures whose file names print words their heading does not (recorded as printed; a file name is neither a name nor a size): «INTARSI - ARMONIA 32,3X35,8 SILKTECH R10»: «37x37» (files «FORNACE PROVENZA CALCE ARMONIA_37x37.jpg», «FORNACE PROVENZA PAGLIA ARMONIA_37x37.jpg», «FORNACE PROVENZA TERRA ARMONIA_37x37.jpg» and «FORNACE PROVENZA MOKA ARMONIA_37x37.jpg»); «INTARSI - NODO MINI 36,2X36,2 SILKTECH R10»: «MOSAICO» and «MIDI» (files «ENZA_FORNACE PROVENZA CALCE MOSAICO NODO MIDI.jpg», «ENZD_FORNACE PROVENZA PAGLIA MOSAICO NODO MIDI.jpg», «ENZ9_FORNACE PROVENZA TERRA MOSAICO NODO MIDI.jpg» and «ENZC_FORNACE PROVENZA MOKA MOSAICO NODO MIDI.jpg»); «INTARSI - NODO MAXI 35,4X57 SILKTECH R10»: «MOSAICO» (files «ENZG_FORNACE PROVENZA CALCE MOSAICO NODO MAXI.jpg», «ENZF_FORNACE PROVENZA PAGLIA MOSAICO NODO MAXI.jpg», «ENZH_FORNACE PROVENZA TERRA MOSAICO NODO MAXI.jpg» and «ENZE_FORNACE PROVENZA MOKA MOSAICO NODO MAXI.jpg»); «PARENTESI - 10,5X23 MATT»: «gelosia» and «Parentes» (files «gelosia Parentes_calce.jpg», «gelosia Parentesi_paglia.jpg», «gelosia Parentesi_terra.jpg» and «gelosia Parentesi_moka.jpg»). The gallery's file names name the decors as «ARMONIA» in 1 (with its size, «Fornaceprovenza Moka-Paglia Armonia 32,3x35,8 Amb Ristorante.jpg»); «NODO MINI» in 1 (without its size); «NODO MAXI» in 1 (with its size, «Fornaceprovenza Terra Nodo Maxi 35,4x57 Paglia 37,5x37,5 Parentesi Paglia Amb Studio.jpg»); «MOSAICO TESSERE» in none; «PARENTESI» in 4 (without its size).",
+    "Gallery: the opening slider prints 8 pictures whose alt texts are of one form; the data ties each to the colour pages it shows (articoliGallery, recorded as images[].shows). Alt text against file name: «Porcelain Stoneware Provenza Fornace Provenza Terracotta,brick Living Room Terra Fondo Gallery Image» on «Fornaceprovenza Terra 120x120 Parentesi Terra Amb Living.jpg»; «Porcelain Stoneware Provenza Fornace Provenza Terracotta,brick Living Room Paglia Fondo,paglia Tegolo Gallery Image» on «Fornaceprovenza Paglia 9,1x37,5 Tegolo 18,6x37,5 Amb Studio.jpg»; «Porcelain Stoneware Provenza Fornace Provenza Terracotta,brick Kitchen Calce Fondo Gallery Image» on «Fornaceprovenza Calce 37,5x37,5-9,1x37,5 Nodo Mini Calce-Paglia Amb Cucina.jpg»; «Porcelain Stoneware Provenza Fornace Provenza Terracotta,brick Restaurant Paglia Fondo,moka Fondo Gallery Image» on «Fornaceprovenza Moka-Paglia Armonia 32,3x35,8 Amb Ristorante.jpg»; «Porcelain Stoneware Provenza Fornace Provenza Terracotta,brick Bedroom Calce Fondo Gallery Image» on «Fornaceprovenza Calce 120x120-9,1x37,5 Parentesi Amb Camera da letto.jpg»; «Porcelain Stoneware Provenza Fornace Provenza Terracotta,brick Shop Terra Fondo,moka Fondo Gallery Image» on «Fornaceprovenza Terra 37,5x37,5-9,1x9,1 Moka 9,1x37,5 Parentesi Terra Amb Negozio.jpg»; «Porcelain Stoneware Provenza Fornace Provenza Terracotta,brick Living Room Terra Fondo Gallery Image» on «Fornaceprovenza Terra Nodo Maxi 35,4x57 Paglia 37,5x37,5 Parentesi Paglia Amb Studio.jpg»; «Porcelain Stoneware Provenza Fornace Provenza Terracotta,brick Living Room Terra Fondo Gallery Image» on «Fornaceprovenza Terra 120x120 Part Amb Living.jpg». The file names name more than the alt texts (decors, sizes, sometimes another colour or room); nothing is tied by a file name. The colour pages' galleries print only pictures of this gallery, listed once, and every colour page's banner prints the first.",
+    "Effect and material (look, material): the gallery alt texts print «Porcelain Stoneware» and the effect «Terracotta,brick»; the collection page prints a section «Terracotta Effect» linking https://www.emilgroup.com/collections/effects/terracotta-effect/, headed «Terracotta-effect porcelain stoneware tiles»; the data's effect title is «Terracotta». The site's sub-category rests on these words.",
+    "Intended use: under «Intended uses» the pages print only a picture (Heavy_Commercial.png, empty alt text; held); the data names it «HEAVY COMMERCIAL», «Heavy pedestrian traffic (e.g. railway stations, airports, retail malls)» (applications[], data only).",
+    "Certifications: «CE DoP-T», «CE DoP-F», «Greenguard», «CCC» and «UKCA DoC-F», printed under «Certifications» on the collection page and on every colour page (checked), are brand-wide documents or outside links: recorded by address in certifications[] and held. «CCC» is printed as a label with no link, and its data address is empty. The data's brochure «Manutenzione_Full_Lappato_Brochure_EN_2023.11_Web.pdf» is printed nowhere (lappato is false) and is held.",
+    "Left out as the site's own furniture, not facts of the collection: the menus and their cards, the most-viewed list, the section «Terracotta Effect» with its text and picture (the effect category's), the blog, the contact and newsletter banners, the footer's links, the notice for the United States and the colour pages' banner (its «Discover the Collection» button; its title and subtitle are recorded). The footer's company lines serve only the brand file. The data's flags (novita, quickship, shield, nsf, isUsa) are not recorded: the site imports no filter for new collections.",
+    "The description also names, in italics, «Palazza» («installation layout idea»), with no picture, size or code on the pages; not recorded as a decor.",
+    "Pictures: each url is the original address the page's data holds, its spaces percent-encoded as a browser sends them (%20, commas kept); it decodes back to the data's string exactly, and the rendered pages print the same address inside /_next/image/?url=…&w=…&q=75 (checked for every picture). No pixel size is stated: the img elements' width and height are display sizes, and so are the data's styleWidth and styleHeight of some decor pictures. The pictures and the catalogue are on www.emilgroup.it, the pages on www.emilgroup.com; fetch.py checks the robots.txt of each line's own address, so a line needs nothing more.",
+    "Phase 2 must read, from the downloaded files: (1) the catalogue, documents/FornaceProvenza_Catalogo_2026.07_Web.pdf: its code tables (an article code per colour, surface, thickness and format, for «Fondo» and «Tegolo», and per decor and colour; compare them with the file-name prefixes and the data's thickness codes, and with the colour pages' availability), its pieces and special pieces (and what it calls «Tegolo»), the decors' sizes with their units, thicknesses, real sizes and surfaces, its technical table (values with their norms, shade variation, edge, real sizes), the layout the description names in italics («Palazza»), the captions of its photographs by role, its page count, languages and text; (2) every picture, once seen: what it shows (whether the colour pictures are material swatches, what the abaco picture shows, whether each decor picture shows the colour of its caption) and its pixel size, which the pages do not state.",
+    "The description's evaluative wording is the maker's; it is recorded as printed in intro[] and is not to be reused as the site's copy."
+  ]
+}

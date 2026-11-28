@@ -1,0 +1,37 @@
+{
+  "slug": "zucchetti",
+  "name": "Zucchetti",
+  "legal": "Zucchetti Rubinetteria S.p.A.",
+  "website": "https://www.zucchettidesign.it",
+  "status": "review",
+  "summary": {
+    "el": "Μπαταρίες, εξαρτήματα ντους και αξεσουάρ μπάνιου της Zucchetti Rubinetteria S.p.A.",
+    "en": "Taps, shower fittings and bathroom accessories by Zucchetti Rubinetteria S.p.A."
+  },
+  "sources": [
+    {
+      "label": "Zucchetti, website, Veloce collection page: its footer, in the page's data",
+      "url": "https://www.zucchettidesign.it/en/zucchetti/veloce",
+      "page": "footer «Zucchetti Rubinetteria S.p.A.» (data path data.footer-SmX5a56ssM.data.entry.bar[1].text, and the print footer); the company card's first lines «Zucchetti Rubinetteria S. p. A. » / «Via Molini di Resiga 29» / «28024 Gozzano (NO) - Italia» (data path data.site-SmX5a56ssM.data.entry.virtualCardsInfo); the saved page renders neither",
+      "retrieved": "2026-11-28"
+    },
+    {
+      "label": "Zucchetti, website, menu of every page",
+      "url": "https://www.zucchettidesign.it/en/zucchetti/veloce",
+      "page": "the menu's printed links to the lines «Waterwords», «Lab», «Kos» and to the categories «Basin», «Bidet», «Shower», «Tub», «Kitchen», «Complements», «Accessories»; the page's title «Zucchetti  -  Veloce»",
+      "retrieved": "2026-11-28"
+    },
+    {
+      "label": "Zucchetti, website, a Veloce product page: structured data",
+      "url": "https://www.zucchettidesign.it/en/products/zve546",
+      "page": "JSON-LD Product brand «Zucchetti»; JSON-LD WebSite url https://www.zucchettidesign.it",
+      "retrieved": "2026-11-28"
+    }
+  ],
+  "unknown": [
+    "The brand's history and description are not collected: only the Veloce pages were read.",
+    "The legal name is the footer's, which the saved pages hold only in their data; the company card in the same data writes it «Zucchetti Rubinetteria S. p. A. », spaced. The brand record already names it as the footer does.",
+    "The summary is the brand record's, unchanged (this file must agree with it); the menu's lines and categories are the facts it rests on. The pages' meta description, in Italian on the English pages, describes the company in prestige words and is not used.",
+    "The brand's logo is already on the site (public/brands/zucchetti.svg): no logo line on this import's list."
+  ]
+}

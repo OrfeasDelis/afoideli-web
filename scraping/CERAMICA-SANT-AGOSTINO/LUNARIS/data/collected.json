@@ -1,0 +1,4627 @@
+{
+  "retrieved": "2026-11-28",
+  "robots": "https://www.ceramicasantagostino.it/robots.txt, read on 2026-11-28 through the scrape tool (saved text: /home/claude/imports/scratch/robots/www.ceramicasantagostino.it.txt): «User-agent: *​», «Sitemap: https://www.ceramicasantagostino.it/ww/it/sitemap.xml», «Sitemap: https://www.ceramicasantagostino.it/ww/en/sitemap.xml», «Sitemap: https://www.ceramicasantagostino.it/ww/de/sitemap.xml», «Sitemap: https://www.ceramicasantagostino.it/ww/fr/sitemap.xml». The line «User-agent: *» ends with U+200B ZERO WIDTH SPACE (bytes E2 80 8B) in the saved text, invisible when printed. There is no Allow or Disallow line, so nothing is disallowed: the pages, the pictures (/oven/media/…), the PDFs (/oven/attachment/…) and /assets/ are all allowed. Python's robotparser, which fetch.py uses, reads the group's agent with that character, matches no group and allows every address; read without it, the group allows every address too.",
+  "brand": {
+    "name": "Ceramica Sant'Agostino",
+    "site": "https://www.ceramicasantagostino.it",
+    "legal": "Ceramica Sant'Agostino S.p.A",
+    "about": null,
+    "printed": {
+      "siteName": {
+        "text": "Ceramica Sant'Agostino",
+        "where": "og:site_name, the structured data's brand name and the footer's copyright line of every page read"
+      },
+      "company": {
+        "text": "Ceramica Sant'Agostino S.p.A",
+        "where": "the footer's first line, under the logo"
+      },
+      "companyInMeta": {
+        "text": "Ceramica Sant'Agostino S.P.A",
+        "where": "the meta tag twitter:image:alt"
+      },
+      "registeredOffice": {
+        "text": "Sede legale in Località Sant’Agostino, Via Statale, 247, 44047 Terre del Reno (FE), Italy",
+        "where": "the footer's second line"
+      },
+      "copyright": {
+        "text": "©2026 Ceramica Sant'Agostino - Capitale Sociale € 10.000.000 int. vers. - Codice Fiscale/Registro delle Imprese di Ferrara 00443010376 - R.E.A. Ferrara 111298 - Partita I.V.A. IT 00531230381",
+        "where": "the footer's last line"
+      },
+      "typographicApostrophe": {
+        "lines": [
+          "Subscribe to the newsletter to stay updated on new products, collections, and events from the world of Ceramica Sant’Agostino",
+          "The Lunaris collection can be purchased through the Ceramica Sant’Agostino network of distributors and authorized dealers."
+        ],
+        "where": "running text of the pages read"
+      }
+    },
+    "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris"
+  },
+  "collection": {
+    "name": "Lunaris",
+    "category": "tiles",
+    "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+    "designer": null,
+    "intro": [
+      {
+        "lang": "en",
+        "text": "Lunaris is a precious marble effect inspired by the Taj Mahal, reinterpreting the aesthetics to forge a collection that conveys a balance between strength and delicacy, presence and lightness.",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "where": {
+          "dataPath": "props.pageProps.page.abstract",
+          "inHtml": true
+        }
+      },
+      {
+        "lang": "en",
+        "text": "Lunar reflections radiating on the surface like gleams on a body of water. Lunaris is a porcelain stoneware collection inspired by the uniqueness of precious marble. In particular, the prestigious and refined aesthetics of Taj Mahal marble.  A sophisticated collection that pleases the eye of those who appreciate the beauty of a material with timeless charm.",
+        "heading": "Concept",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "where": {
+          "dataPath": "props.pageProps.page.components[1].abstract",
+          "inHtml": true
+        }
+      },
+      {
+        "lang": "en",
+        "text": "The Nat surface, together with Carve 3D technology, exalts the veins and movements of the graphics with visual and tactile depth. The Kry surface then embellishes the marble effect with shine, accentuating its exclusive character. Plissè completes the range with a striped structure that confers movement and directionality.",
+        "heading": "Style & personality",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "where": {
+          "dataPath": "props.pageProps.page.components[2].abstract",
+          "inHtml": false
+        }
+      }
+    ],
+    "features": [
+      {
+        "text": "4 formats",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory",
+        "where": {
+          "dataPath": "props.pageProps.page.formats",
+          "inHtml": true,
+          "alsoOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white",
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl",
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean"
+          ]
+        }
+      },
+      {
+        "text": "3 surfaces",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory",
+        "where": {
+          "dataPath": "props.pageProps.page.surfaces",
+          "inHtml": true,
+          "alsoOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white",
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl",
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean"
+          ]
+        }
+      },
+      {
+        "text": "1 thicknesses",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory",
+        "where": {
+          "dataPath": "props.pageProps.page.thicknesses",
+          "inHtml": true,
+          "alsoOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white",
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl",
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean"
+          ]
+        }
+      }
+    ],
+    "colours": [
+      {
+        "name": "Lunaris ivory",
+        "code": null,
+        "swatch": "images/LUNARIS_IVORY_NAT_6060_S11_SCT1_04.jpg",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory",
+        "colour": {
+          "name": "Ivory",
+          "group": "Beige",
+          "dataPath": "props.pageProps.page.color.title, props.pageProps.page.colorGroup.title (https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory)",
+          "inHtml": false
+        },
+        "belongsTo": {
+          "name": "Lunaris",
+          "dataPath": "props.pageProps.page.category.title (https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory)",
+          "inHtml": true
+        },
+        "swatchProof": "The collection page prints the picture in its «Colors» tab above the heading «Lunaris ivory» and the link «Discover Lunaris ivory» (aria-label); the page «Lunaris ivory» prints it as its opening picture above its h1; alt «LUNARIS_IVORY_NAT». Not seen.",
+        "where": {
+          "dataPath": "props.pageProps.page.components[5].colors[0].title",
+          "inHtml": true
+        }
+      },
+      {
+        "name": "Lunaris white",
+        "code": null,
+        "swatch": "images/LUNARIS_WHITE_NAT_60120_S11_SCT1_02.jpg",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white",
+        "colour": {
+          "name": "White",
+          "group": "White",
+          "dataPath": "props.pageProps.page.color.title, props.pageProps.page.colorGroup.title (https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white)",
+          "inHtml": false
+        },
+        "belongsTo": {
+          "name": "Lunaris",
+          "dataPath": "props.pageProps.page.category.title (https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white)",
+          "inHtml": true
+        },
+        "swatchProof": "The collection page prints the picture in its «Colors» tab above the heading «Lunaris white» and the link «Discover Lunaris white» (aria-label); the page «Lunaris white» prints it as its opening picture above its h1; alt «LUNARIS_WHITE_NAT_60120». Not seen.",
+        "where": {
+          "dataPath": "props.pageProps.page.components[5].colors[1].title",
+          "inHtml": true
+        }
+      },
+      {
+        "name": "Lunaris pearl",
+        "code": null,
+        "swatch": "images/LUNARIS_PEARL_NAT_60120_S11_SCT1_03-1.jpg",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl",
+        "colour": {
+          "name": "Pearl",
+          "group": "Grey",
+          "dataPath": "props.pageProps.page.color.title, props.pageProps.page.colorGroup.title (https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl)",
+          "inHtml": false
+        },
+        "belongsTo": {
+          "name": "Lunaris",
+          "dataPath": "props.pageProps.page.category.title (https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl)",
+          "inHtml": true
+        },
+        "swatchProof": "The collection page prints the picture in its «Colors» tab above the heading «Lunaris pearl» and the link «Discover Lunaris pearl» (aria-label); the page «Lunaris pearl» prints it as its opening picture above its h1; alt «LUNARIS_PEARL_NAT_60120». Not seen.",
+        "where": {
+          "dataPath": "props.pageProps.page.components[5].colors[2].title",
+          "inHtml": true
+        }
+      },
+      {
+        "name": "Lunaris ocean",
+        "code": null,
+        "swatch": "images/LUNARIS_OCEAN_NAT_60120_S11_SCT1_02.jpg",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean",
+        "colour": {
+          "name": "Ocean",
+          "group": "Blue",
+          "dataPath": "props.pageProps.page.color.title, props.pageProps.page.colorGroup.title (https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean)",
+          "inHtml": false
+        },
+        "belongsTo": {
+          "name": "Lunaris",
+          "dataPath": "props.pageProps.page.category.title (https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean)",
+          "inHtml": true
+        },
+        "swatchProof": "The collection page prints the picture in its «Colors» tab above the heading «Lunaris ocean» and the link «Discover Lunaris ocean» (aria-label); the page «Lunaris ocean» prints it as its opening picture above its h1; alt «LUNARIS_OCEAN_NAT_60120». Not seen.",
+        "where": {
+          "dataPath": "props.pageProps.page.components[5].colors[3].title",
+          "inHtml": true
+        }
+      }
+    ],
+    "finishes": [],
+    "surfaces": [
+      {
+        "name": "Natural (NAT)",
+        "description": "The NAT finish expresses the authentic essence of ceramic material: a matte surface that is soft to the touch and free of reflections, ideal for environments that seek naturalness, elegance, and visual continuity. Perfect for modern and refined interiors.",
+        "descriptionLang": "en",
+        "swatch": "images/NATURALE_LUNARIS.jpg",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "where": {
+          "dataPath": "props.pageProps.page.components[7].surfaces[0]",
+          "inHtml": false
+        }
+      },
+      {
+        "name": "Krystal (KRY)",
+        "description": "The exclusive “mirrored” Krystal finish, with its special smoothing technique and fine raw materials, ensures the utmost brilliance and greater resistance compared to other shiny tiles. The perfect choice for illuminating elegant spaces.",
+        "descriptionLang": "en",
+        "swatch": "images/KRYSTAL_LUNARIS.jpg",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "where": {
+          "dataPath": "props.pageProps.page.components[7].surfaces[1]",
+          "inHtml": false
+        }
+      },
+      {
+        "name": "PLISSE’",
+        "description": "La superficie Plissé riprende l’ispirazione rigata ma la reinterpreta con una texture più ampia e ritmata. Le scanalature larghe creano un effetto grafico elegante e contemporaneo, ideale per ambienti ricercati e scenografici.",
+        "descriptionLang": "it",
+        "swatch": "images/PLISSE_LUNARIS.jpg",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "where": {
+          "dataPath": "props.pageProps.page.components[7].surfaces[2]",
+          "inHtml": false
+        }
+      }
+    ],
+    "sizes": [],
+    "articles": [
+      {
+        "page": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory",
+        "of": "Lunaris ivory",
+        "kind": "colour",
+        "title": "Lunaris ivory 90180 kry",
+        "format": "900x1800",
+        "width": 900,
+        "height": 1800,
+        "image": "images/LUNARIS_IVORY_KRY_90180_S11_SCT2_M1_04.jpg",
+        "alt": "LUNARIS_IVORY_KRY_90180",
+        "surfaceWords": {
+          "title": [
+            "kry"
+          ],
+          "picture": [
+            "KRY"
+          ]
+        },
+        "dataPath": "props.pageProps.page.components[2].formats[0]",
+        "inHtml": true
+      },
+      {
+        "page": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory",
+        "of": "Lunaris ivory",
+        "kind": "colour",
+        "title": "Lunaris ivory 90180",
+        "format": "900x1800",
+        "width": 900,
+        "height": 1800,
+        "image": "images/LUNARIS_IVORY_NAT_90180_S11_SCT2_M1_07.jpg",
+        "alt": "LUNARIS_IVORY_NAT_90180",
+        "surfaceWords": {
+          "title": [],
+          "picture": [
+            "NAT"
+          ]
+        },
+        "dataPath": "props.pageProps.page.components[2].formats[1]",
+        "inHtml": true
+      },
+      {
+        "page": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory",
+        "of": "Lunaris ivory",
+        "kind": "colour",
+        "title": "Lunaris plissè ivory 60120",
+        "format": "600x1200",
+        "width": 600,
+        "height": 1200,
+        "image": "images/LUNARIS_IVORY_PLISSE_60120_S11_SCT1_01.jpg",
+        "alt": "LUNARIS_IVORY_PLISSE_60120",
+        "surfaceWords": {
+          "title": [
+            "plissè"
+          ],
+          "picture": [
+            "PLISSE"
+          ]
+        },
+        "dataPath": "props.pageProps.page.components[2].formats[2]",
+        "inHtml": true
+      },
+      {
+        "page": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory",
+        "of": "Lunaris ivory",
+        "kind": "colour",
+        "title": "Lunaris ivory 60120 kry",
+        "format": "600x1200",
+        "width": 600,
+        "height": 1200,
+        "image": "images/LUNARIS_IVORY_KRY_60120_S11_SCT1_04.jpg",
+        "alt": "LUNARIS_IVORY_KRY_60120",
+        "surfaceWords": {
+          "title": [
+            "kry"
+          ],
+          "picture": [
+            "KRY"
+          ]
+        },
+        "dataPath": "props.pageProps.page.components[2].formats[3]",
+        "inHtml": true
+      },
+      {
+        "page": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory",
+        "of": "Lunaris ivory",
+        "kind": "colour",
+        "title": "Lunaris ivory 60120",
+        "format": "600x1200",
+        "width": 600,
+        "height": 1200,
+        "image": "images/LUNARIS_IVORY_NAT_60120_S11_SCT1_04.jpg",
+        "alt": "LUNARIS_IVORY_NAT",
+        "surfaceWords": {
+          "title": [],
+          "picture": [
+            "NAT"
+          ]
+        },
+        "dataPath": "props.pageProps.page.components[2].formats[4]",
+        "inHtml": true
+      },
+      {
+        "page": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory",
+        "of": "Lunaris ivory",
+        "kind": "colour",
+        "title": "Lunaris ivory 6060 kry",
+        "format": "600x600",
+        "width": 600,
+        "height": 600,
+        "image": "images/LUNARIS_IVORY_KRY_6060_S11_SCT1_04.jpg",
+        "alt": "LUNARIS_IVORY_KRY",
+        "surfaceWords": {
+          "title": [
+            "kry"
+          ],
+          "picture": [
+            "KRY"
+          ]
+        },
+        "dataPath": "props.pageProps.page.components[2].formats[5]",
+        "inHtml": true
+      },
+      {
+        "page": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory",
+        "of": "Lunaris ivory",
+        "kind": "colour",
+        "title": "Lunaris ivory 6060",
+        "format": "600x600",
+        "width": 600,
+        "height": 600,
+        "image": "images/LUNARIS_IVORY_NAT_6060_S11_SCT1_05.jpg",
+        "alt": "LUNARIS_IVORY_NAT",
+        "surfaceWords": {
+          "title": [],
+          "picture": [
+            "NAT"
+          ]
+        },
+        "dataPath": "props.pageProps.page.components[2].formats[6]",
+        "inHtml": true
+      },
+      {
+        "page": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory",
+        "of": "Lunaris ivory",
+        "kind": "colour",
+        "title": "Lunaris ivory 3060 kry",
+        "format": "300x600",
+        "width": 300,
+        "height": 600,
+        "image": "images/LUNARIS_IVORY_KRY_3060_S11_SCT1_02.jpg",
+        "alt": "LUNARIS_IVORY_KRY",
+        "surfaceWords": {
+          "title": [
+            "kry"
+          ],
+          "picture": [
+            "KRY"
+          ]
+        },
+        "dataPath": "props.pageProps.page.components[2].formats[7]",
+        "inHtml": true
+      },
+      {
+        "page": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory",
+        "of": "Lunaris ivory",
+        "kind": "colour",
+        "title": "Lunaris ivory 3060",
+        "format": "300x600",
+        "width": 300,
+        "height": 600,
+        "image": "images/LUNARIS_IVORY_NAT_3060_S11_SCT1_03.jpg",
+        "alt": "LUNARIS_IVORY_NAT_3060",
+        "surfaceWords": {
+          "title": [],
+          "picture": [
+            "NAT"
+          ]
+        },
+        "dataPath": "props.pageProps.page.components[2].formats[8]",
+        "inHtml": true
+      },
+      {
+        "page": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory",
+        "of": "Lunaris ivory",
+        "kind": "colour",
+        "title": "Maxi class lunaris ivory",
+        "format": "300x345",
+        "width": 300,
+        "height": 345,
+        "image": "images/MAXI-CLASS-LUNARIS-IVORY3.jpg",
+        "alt": "Maxi class lunaris ivory",
+        "surfaceWords": {
+          "title": [],
+          "picture": []
+        },
+        "dataPath": "props.pageProps.page.components[2].formats[9]",
+        "inHtml": true
+      },
+      {
+        "page": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory",
+        "of": "Lunaris ivory",
+        "kind": "colour",
+        "title": "Mosaico lunaris ivory",
+        "format": "300x300",
+        "width": 300,
+        "height": 300,
+        "image": "images/MOSAICO-LUNARIS-IVORY2.jpg",
+        "alt": "MOSAICO LUNARIS IVORY",
+        "surfaceWords": {
+          "title": [],
+          "picture": []
+        },
+        "dataPath": "props.pageProps.page.components[2].formats[10]",
+        "inHtml": true
+      },
+      {
+        "page": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory",
+        "of": "Lunaris ivory",
+        "kind": "colour",
+        "title": "Maxi rete lunaris ivory kry",
+        "format": "300x300",
+        "width": 300,
+        "height": 300,
+        "image": "images/MAXI-RETE-IVORY4-KRY.jpg",
+        "alt": "MAXI RETE IVORY4 KRY.",
+        "surfaceWords": {
+          "title": [
+            "kry"
+          ],
+          "picture": [
+            "KRY"
+          ]
+        },
+        "dataPath": "props.pageProps.page.components[2].formats[11]",
+        "inHtml": true
+      },
+      {
+        "page": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white",
+        "of": "Lunaris white",
+        "kind": "colour",
+        "title": "Lunaris white 90180 kry",
+        "format": "900x1800",
+        "width": 900,
+        "height": 1800,
+        "image": "images/LUNARIS_WHITE_KRY_90180_S11_SCT2_M1_04.jpg",
+        "alt": "LUNARIS_WHITE_KRY_90180_",
+        "surfaceWords": {
+          "title": [
+            "kry"
+          ],
+          "picture": [
+            "KRY"
+          ]
+        },
+        "dataPath": "props.pageProps.page.components[2].formats[0]",
+        "inHtml": true
+      },
+      {
+        "page": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white",
+        "of": "Lunaris white",
+        "kind": "colour",
+        "title": "Lunaris white 90180",
+        "format": "900x1800",
+        "width": 900,
+        "height": 1800,
+        "image": "images/LUNARIS_WHITE_NAT_90180_S11_SCT2_M1_03.jpg",
+        "alt": "Lunaris white 90180",
+        "surfaceWords": {
+          "title": [],
+          "picture": [
+            "NAT"
+          ]
+        },
+        "dataPath": "props.pageProps.page.components[2].formats[1]",
+        "inHtml": true
+      },
+      {
+        "page": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white",
+        "of": "Lunaris white",
+        "kind": "colour",
+        "title": "Lunaris white 60120 kry",
+        "format": "600x1200",
+        "width": 600,
+        "height": 1200,
+        "image": "images/LUNARIS_WHITE_KRY_60120_S11_SCT1_03.jpg",
+        "alt": "LUNARIS_WHITE_KRY_60120",
+        "surfaceWords": {
+          "title": [
+            "kry"
+          ],
+          "picture": [
+            "KRY"
+          ]
+        },
+        "dataPath": "props.pageProps.page.components[2].formats[2]",
+        "inHtml": true
+      },
+      {
+        "page": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white",
+        "of": "Lunaris white",
+        "kind": "colour",
+        "title": "Lunaris white 60120",
+        "format": "600x1200",
+        "width": 600,
+        "height": 1200,
+        "image": "images/LUNARIS_WHITE_NAT_60120_S11_SCT1_03.jpg",
+        "alt": "Lunaris white 60120",
+        "surfaceWords": {
+          "title": [],
+          "picture": [
+            "NAT"
+          ]
+        },
+        "dataPath": "props.pageProps.page.components[2].formats[3]",
+        "inHtml": true
+      },
+      {
+        "page": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white",
+        "of": "Lunaris white",
+        "kind": "colour",
+        "title": "Lunaris plissè white 60120",
+        "format": "600x1200",
+        "width": 600,
+        "height": 1200,
+        "image": "images/LUNARIS_WHITE_PLISSE_60120_S11_SCT1_05.jpg",
+        "alt": "LUNARIS_WHITE_PLISSE_60120",
+        "surfaceWords": {
+          "title": [
+            "plissè"
+          ],
+          "picture": [
+            "PLISSE"
+          ]
+        },
+        "dataPath": "props.pageProps.page.components[2].formats[4]",
+        "inHtml": true
+      },
+      {
+        "page": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white",
+        "of": "Lunaris white",
+        "kind": "colour",
+        "title": "Lunaris white 6060 kry",
+        "format": "600x600",
+        "width": 600,
+        "height": 600,
+        "image": "images/LUNARIS_WHITE_KRY_6060_S11_SCT1_02.jpg",
+        "alt": "Lunaris white 6060 kry",
+        "surfaceWords": {
+          "title": [
+            "kry"
+          ],
+          "picture": [
+            "KRY",
+            "kry"
+          ]
+        },
+        "dataPath": "props.pageProps.page.components[2].formats[5]",
+        "inHtml": true
+      },
+      {
+        "page": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white",
+        "of": "Lunaris white",
+        "kind": "colour",
+        "title": "Lunaris white 6060",
+        "format": "600x600",
+        "width": 600,
+        "height": 600,
+        "image": "images/LUNARIS_WHITE_NAT_6060_S11_SCT1_03.jpg",
+        "alt": "LUNARIS_WHITE_NAT_6060",
+        "surfaceWords": {
+          "title": [],
+          "picture": [
+            "NAT"
+          ]
+        },
+        "dataPath": "props.pageProps.page.components[2].formats[6]",
+        "inHtml": true
+      },
+      {
+        "page": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white",
+        "of": "Lunaris white",
+        "kind": "colour",
+        "title": "Lunaris white 3060 kry",
+        "format": "300x600",
+        "width": 300,
+        "height": 600,
+        "image": "images/LUNARIS_WHITE_KRY_3060_S11_SCT1_02.jpg",
+        "alt": "LUNARIS_WHITE_KRY_3060",
+        "surfaceWords": {
+          "title": [
+            "kry"
+          ],
+          "picture": [
+            "KRY"
+          ]
+        },
+        "dataPath": "props.pageProps.page.components[2].formats[7]",
+        "inHtml": true
+      },
+      {
+        "page": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white",
+        "of": "Lunaris white",
+        "kind": "colour",
+        "title": "Lunaris white 3060",
+        "format": "300x600",
+        "width": 300,
+        "height": 600,
+        "image": "images/LUNARIS_WHITE_NAT_3060_S11_SCT1_09.jpg",
+        "alt": "LUNARIS_WHITE_NAT_3060",
+        "surfaceWords": {
+          "title": [],
+          "picture": [
+            "NAT"
+          ]
+        },
+        "dataPath": "props.pageProps.page.components[2].formats[8]",
+        "inHtml": true
+      },
+      {
+        "page": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white",
+        "of": "Lunaris white",
+        "kind": "colour",
+        "title": "Maxi class lunaris white",
+        "format": "300x345",
+        "width": 300,
+        "height": 345,
+        "image": "images/MAXI-CLASS-LUNARIS-WHITE3.jpg",
+        "alt": "MAXI CLASS LUNARIS WHITE",
+        "surfaceWords": {
+          "title": [],
+          "picture": []
+        },
+        "dataPath": "props.pageProps.page.components[2].formats[9]",
+        "inHtml": true
+      },
+      {
+        "page": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white",
+        "of": "Lunaris white",
+        "kind": "colour",
+        "title": "Mosaico lunaris white",
+        "format": "300x300",
+        "width": 300,
+        "height": 300,
+        "image": "images/MOSAICO-LUNARIS-WHITE4.jpg",
+        "alt": "MOSAICO LUNARIS WHITE",
+        "surfaceWords": {
+          "title": [],
+          "picture": []
+        },
+        "dataPath": "props.pageProps.page.components[2].formats[10]",
+        "inHtml": true
+      },
+      {
+        "page": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white",
+        "of": "Lunaris white",
+        "kind": "colour",
+        "title": "Maxi rete lunaris white kry",
+        "format": "300x300",
+        "width": 300,
+        "height": 300,
+        "image": "images/MAXI-RETE-WHITE2-KRY.jpg",
+        "alt": "MAXI RETE WHITE2 KRY",
+        "surfaceWords": {
+          "title": [
+            "kry"
+          ],
+          "picture": [
+            "KRY"
+          ]
+        },
+        "dataPath": "props.pageProps.page.components[2].formats[11]",
+        "inHtml": true
+      },
+      {
+        "page": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl",
+        "of": "Lunaris pearl",
+        "kind": "colour",
+        "title": "Lunaris pearl 90180 kry",
+        "format": "900x1800",
+        "width": 900,
+        "height": 1800,
+        "image": "images/LUNARIS_PEARL_KRY_90180_S11_SCT2_M1_02.jpg",
+        "alt": "LUNARIS_PEARL_KRY_90180",
+        "surfaceWords": {
+          "title": [
+            "kry"
+          ],
+          "picture": [
+            "KRY"
+          ]
+        },
+        "dataPath": "props.pageProps.page.components[2].formats[0]",
+        "inHtml": true
+      },
+      {
+        "page": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl",
+        "of": "Lunaris pearl",
+        "kind": "colour",
+        "title": "Lunaris pearl 90180",
+        "format": "900x1800",
+        "width": 900,
+        "height": 1800,
+        "image": "images/LUNARIS_PEARL_NAT_90180_S11_SCT2_M1_07.jpg",
+        "alt": "LUNARIS_PEARL_NAT_90180",
+        "surfaceWords": {
+          "title": [],
+          "picture": [
+            "NAT"
+          ]
+        },
+        "dataPath": "props.pageProps.page.components[2].formats[1]",
+        "inHtml": true
+      },
+      {
+        "page": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl",
+        "of": "Lunaris pearl",
+        "kind": "colour",
+        "title": "Lunaris plissè pearl 60120",
+        "format": "600x1200",
+        "width": 600,
+        "height": 1200,
+        "image": "images/LUNARIS_PEARL_PLISSE_60120_S11_SCT1_04.jpg",
+        "alt": "LUNARIS_PEARL_PLISSE_60120",
+        "surfaceWords": {
+          "title": [
+            "plissè"
+          ],
+          "picture": [
+            "PLISSE"
+          ]
+        },
+        "dataPath": "props.pageProps.page.components[2].formats[2]",
+        "inHtml": true
+      },
+      {
+        "page": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl",
+        "of": "Lunaris pearl",
+        "kind": "colour",
+        "title": "Lunaris pearl 60120 kry",
+        "format": "600x1200",
+        "width": 600,
+        "height": 1200,
+        "image": "images/LUNARIS_PEARL_KRY_60120_S11_SCT1_02.jpg",
+        "alt": "Lunaris pearl 60120 kry",
+        "surfaceWords": {
+          "title": [
+            "kry"
+          ],
+          "picture": [
+            "KRY",
+            "kry"
+          ]
+        },
+        "dataPath": "props.pageProps.page.components[2].formats[3]",
+        "inHtml": true
+      },
+      {
+        "page": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl",
+        "of": "Lunaris pearl",
+        "kind": "colour",
+        "title": "Lunaris pearl 60120",
+        "format": "600x1200",
+        "width": 600,
+        "height": 1200,
+        "image": "images/LUNARIS_PEARL_NAT_60120_S11_SCT1_03.jpg",
+        "alt": "Lunaris pearl 60120",
+        "surfaceWords": {
+          "title": [],
+          "picture": [
+            "NAT"
+          ]
+        },
+        "dataPath": "props.pageProps.page.components[2].formats[4]",
+        "inHtml": true
+      },
+      {
+        "page": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl",
+        "of": "Lunaris pearl",
+        "kind": "colour",
+        "title": "Lunaris pearl 6060 kry",
+        "format": "600x600",
+        "width": 600,
+        "height": 600,
+        "image": "images/LUNARIS_PEARL_KRY_6060_S11_SCT1_09.jpg",
+        "alt": "LUNARIS_PEARL_KRY_6060",
+        "surfaceWords": {
+          "title": [
+            "kry"
+          ],
+          "picture": [
+            "KRY"
+          ]
+        },
+        "dataPath": "props.pageProps.page.components[2].formats[5]",
+        "inHtml": true
+      },
+      {
+        "page": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl",
+        "of": "Lunaris pearl",
+        "kind": "colour",
+        "title": "Lunaris pearl 6060",
+        "format": "600x600",
+        "width": 600,
+        "height": 600,
+        "image": "images/LUNARIS_PEARL_NAT_6060_S11_SCT1_05.jpg",
+        "alt": "LUNARIS_PEARL_NAT_",
+        "surfaceWords": {
+          "title": [],
+          "picture": [
+            "NAT"
+          ]
+        },
+        "dataPath": "props.pageProps.page.components[2].formats[6]",
+        "inHtml": true
+      },
+      {
+        "page": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl",
+        "of": "Lunaris pearl",
+        "kind": "colour",
+        "title": "Lunaris pearl 3060 kry",
+        "format": "300x600",
+        "width": 300,
+        "height": 600,
+        "image": "images/LUNARIS_PEARL_KRY_3060_S11_SCT1_04.jpg",
+        "alt": "LUNARIS_PEARL_KRY_3060",
+        "surfaceWords": {
+          "title": [
+            "kry"
+          ],
+          "picture": [
+            "KRY"
+          ]
+        },
+        "dataPath": "props.pageProps.page.components[2].formats[7]",
+        "inHtml": true
+      },
+      {
+        "page": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl",
+        "of": "Lunaris pearl",
+        "kind": "colour",
+        "title": "Lunaris pearl 3060",
+        "format": "300x600",
+        "width": 300,
+        "height": 600,
+        "image": "images/LUNARIS_PEARL_NAT_3060_S11_SCT1_05.jpg",
+        "alt": "LUNARIS_PEARL_NAT_3060",
+        "surfaceWords": {
+          "title": [],
+          "picture": [
+            "NAT"
+          ]
+        },
+        "dataPath": "props.pageProps.page.components[2].formats[8]",
+        "inHtml": true
+      },
+      {
+        "page": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl",
+        "of": "Lunaris pearl",
+        "kind": "colour",
+        "title": "Maxi class lunaris pearl",
+        "format": "300x345",
+        "width": 300,
+        "height": 345,
+        "image": "images/MAXI-CLASS-LUNARIS-PEARL3.jpg",
+        "alt": "Maxi class lunaris pearl",
+        "surfaceWords": {
+          "title": [],
+          "picture": []
+        },
+        "dataPath": "props.pageProps.page.components[2].formats[9]",
+        "inHtml": true
+      },
+      {
+        "page": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl",
+        "of": "Lunaris pearl",
+        "kind": "colour",
+        "title": "Mosaico lunaris pearl",
+        "format": "300x300",
+        "width": 300,
+        "height": 300,
+        "image": null,
+        "alt": null,
+        "surfaceWords": {
+          "title": [],
+          "picture": []
+        },
+        "dataPath": "props.pageProps.page.components[2].formats[10]",
+        "inHtml": true
+      },
+      {
+        "page": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl",
+        "of": "Lunaris pearl",
+        "kind": "colour",
+        "title": "Maxi rete lunaris pearl kry",
+        "format": "300x300",
+        "width": 300,
+        "height": 300,
+        "image": "images/MAXI-RETE-PEARL2-KRY.jpg",
+        "alt": "MAXI RETE PEARL2 KRY",
+        "surfaceWords": {
+          "title": [
+            "kry"
+          ],
+          "picture": [
+            "KRY"
+          ]
+        },
+        "dataPath": "props.pageProps.page.components[2].formats[11]",
+        "inHtml": true
+      },
+      {
+        "page": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean",
+        "of": "Lunaris ocean",
+        "kind": "colour",
+        "title": "Lunaris ocean 90180 kry",
+        "format": "900x1800",
+        "width": 900,
+        "height": 1800,
+        "image": "images/LUNARIS_OCEAN_KRY_90180_S11_SCT2_M1_02.jpg",
+        "alt": "LUNARIS_OCEAN_KRY_90180",
+        "surfaceWords": {
+          "title": [
+            "kry"
+          ],
+          "picture": [
+            "KRY"
+          ]
+        },
+        "dataPath": "props.pageProps.page.components[2].formats[0]",
+        "inHtml": true
+      },
+      {
+        "page": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean",
+        "of": "Lunaris ocean",
+        "kind": "colour",
+        "title": "Lunaris ocean 90180",
+        "format": "900x1800",
+        "width": 900,
+        "height": 1800,
+        "image": "images/LUNARIS_OCEAN_NAT_90180_S11_SCT2_M1_05.jpg",
+        "alt": "LUNARIS_OCEAN_NAT_90180",
+        "surfaceWords": {
+          "title": [],
+          "picture": [
+            "NAT"
+          ]
+        },
+        "dataPath": "props.pageProps.page.components[2].formats[1]",
+        "inHtml": true
+      },
+      {
+        "page": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean",
+        "of": "Lunaris ocean",
+        "kind": "colour",
+        "title": "Lunaris plissè ocean 60120",
+        "format": "600x1200",
+        "width": 600,
+        "height": 1200,
+        "image": "images/LUNARIS_OCEAN_PLISSE_60120_S11_SCT1_07.jpg",
+        "alt": "LUNARIS_OCEAN_PLISSE_60120",
+        "surfaceWords": {
+          "title": [
+            "plissè"
+          ],
+          "picture": [
+            "PLISSE"
+          ]
+        },
+        "dataPath": "props.pageProps.page.components[2].formats[2]",
+        "inHtml": true
+      },
+      {
+        "page": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean",
+        "of": "Lunaris ocean",
+        "kind": "colour",
+        "title": "Lunaris ocean 60120 kry",
+        "format": "600x1200",
+        "width": 600,
+        "height": 1200,
+        "image": "images/LUNARIS_OCEAN_KRY_60120_S11_SCT1_09.jpg",
+        "alt": "LUNARIS_OCEAN_KRY_60120",
+        "surfaceWords": {
+          "title": [
+            "kry"
+          ],
+          "picture": [
+            "KRY"
+          ]
+        },
+        "dataPath": "props.pageProps.page.components[2].formats[3]",
+        "inHtml": true
+      },
+      {
+        "page": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean",
+        "of": "Lunaris ocean",
+        "kind": "colour",
+        "title": "Lunaris ocean 60120",
+        "format": "600x1200",
+        "width": 600,
+        "height": 1200,
+        "image": "images/LUNARIS_OCEAN_NAT_60120_S11_SCT1_07.jpg",
+        "alt": "LUNARIS_OCEAN_NAT_60120",
+        "surfaceWords": {
+          "title": [],
+          "picture": [
+            "NAT"
+          ]
+        },
+        "dataPath": "props.pageProps.page.components[2].formats[4]",
+        "inHtml": true
+      },
+      {
+        "page": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean",
+        "of": "Lunaris ocean",
+        "kind": "colour",
+        "title": "Lunaris ocean 6060 kry",
+        "format": "600x600",
+        "width": 600,
+        "height": 600,
+        "image": "images/LUNARIS_OCEAN_KRY_6060_S11_SCT1_06.jpg",
+        "alt": "LUNARIS_OCEAN_KRY_6060",
+        "surfaceWords": {
+          "title": [
+            "kry"
+          ],
+          "picture": [
+            "KRY"
+          ]
+        },
+        "dataPath": "props.pageProps.page.components[2].formats[5]",
+        "inHtml": true
+      },
+      {
+        "page": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean",
+        "of": "Lunaris ocean",
+        "kind": "colour",
+        "title": "Lunaris ocean 6060",
+        "format": "600x600",
+        "width": 600,
+        "height": 600,
+        "image": "images/LUNARIS_OCEAN_NAT_6060_S11_SCT1_05.jpg",
+        "alt": "Lunaris ocean 6060",
+        "surfaceWords": {
+          "title": [],
+          "picture": [
+            "NAT"
+          ]
+        },
+        "dataPath": "props.pageProps.page.components[2].formats[6]",
+        "inHtml": true
+      },
+      {
+        "page": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean",
+        "of": "Lunaris ocean",
+        "kind": "colour",
+        "title": "Lunaris ocean 3060 kry",
+        "format": "300x600",
+        "width": 300,
+        "height": 600,
+        "image": "images/LUNARIS_OCEAN_KRY_3060_S11_SCT1_05.jpg",
+        "alt": "LUNARIS_OCEAN_KRY_3060",
+        "surfaceWords": {
+          "title": [
+            "kry"
+          ],
+          "picture": [
+            "KRY"
+          ]
+        },
+        "dataPath": "props.pageProps.page.components[2].formats[7]",
+        "inHtml": true
+      },
+      {
+        "page": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean",
+        "of": "Lunaris ocean",
+        "kind": "colour",
+        "title": "Lunaris ocean 3060",
+        "format": "300x600",
+        "width": 300,
+        "height": 600,
+        "image": "images/LUNARIS_OCEAN_NAT_3060_S11_SCT1_09.jpg",
+        "alt": "LUNARIS_OCEAN_NAT_3060",
+        "surfaceWords": {
+          "title": [],
+          "picture": [
+            "NAT"
+          ]
+        },
+        "dataPath": "props.pageProps.page.components[2].formats[8]",
+        "inHtml": true
+      },
+      {
+        "page": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean",
+        "of": "Lunaris ocean",
+        "kind": "colour",
+        "title": "Maxi class lunaris ocean",
+        "format": "300x345",
+        "width": 300,
+        "height": 345,
+        "image": "images/MAXI-CLASS-LUNARIS-OCEAN3.jpg",
+        "alt": "Maxi class lunaris ocean",
+        "surfaceWords": {
+          "title": [],
+          "picture": []
+        },
+        "dataPath": "props.pageProps.page.components[2].formats[9]",
+        "inHtml": true
+      },
+      {
+        "page": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean",
+        "of": "Lunaris ocean",
+        "kind": "colour",
+        "title": "Mosaico lunaris ocean",
+        "format": "300x300",
+        "width": 300,
+        "height": 300,
+        "image": "images/MOSAICO-LUNARIS-OCEAN3.jpg",
+        "alt": "MOSAICO LUNARIS OCEAN",
+        "surfaceWords": {
+          "title": [],
+          "picture": []
+        },
+        "dataPath": "props.pageProps.page.components[2].formats[10]",
+        "inHtml": true
+      },
+      {
+        "page": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean",
+        "of": "Lunaris ocean",
+        "kind": "colour",
+        "title": "Maxi rete lunaris ocean kry",
+        "format": "300x300",
+        "width": 300,
+        "height": 300,
+        "image": "images/MAXI-RETE-OCEAN4-KRY.jpg",
+        "alt": "MAXI RETE OCEAN4 KRY",
+        "surfaceWords": {
+          "title": [
+            "kry"
+          ],
+          "picture": [
+            "KRY"
+          ]
+        },
+        "dataPath": "props.pageProps.page.components[2].formats[11]",
+        "inHtml": true
+      },
+      {
+        "page": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-deco-01",
+        "of": "Lunaris deco 01",
+        "kind": "decor",
+        "title": "Lunaris deco 01 60120 kry",
+        "format": "600x1200",
+        "width": 600,
+        "height": 1200,
+        "image": "images/LUNARIS_DECO_01_KRY_60120_S11_TD2_04.jpg",
+        "alt": "LUNARIS_DECO_01_KRY",
+        "surfaceWords": {
+          "title": [
+            "kry"
+          ],
+          "picture": [
+            "KRY"
+          ]
+        },
+        "dataPath": "props.pageProps.page.components[2].formats[0]",
+        "inHtml": true
+      },
+      {
+        "page": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-deco-01",
+        "of": "Lunaris deco 01",
+        "kind": "decor",
+        "title": "Lunaris deco 01 60120",
+        "format": "600x1200",
+        "width": 600,
+        "height": 1200,
+        "image": "images/LUNARIS_DECO_01_NAT_60120_S11_TD2_02.jpg",
+        "alt": "LUNARIS_DECO_01_NAT",
+        "surfaceWords": {
+          "title": [],
+          "picture": [
+            "NAT"
+          ]
+        },
+        "dataPath": "props.pageProps.page.components[2].formats[1]",
+        "inHtml": true
+      },
+      {
+        "page": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-deco-02",
+        "of": "Lunaris deco 02",
+        "kind": "decor",
+        "title": "Lunaris deco 02 60120 kry",
+        "format": "600x1200",
+        "width": 600,
+        "height": 1200,
+        "image": "images/LUNARIS_DECO_KRY_02_60120_S11_TD2_02.jpg",
+        "alt": "DECO_KRY_02_6",
+        "surfaceWords": {
+          "title": [
+            "kry"
+          ],
+          "picture": [
+            "KRY"
+          ]
+        },
+        "dataPath": "props.pageProps.page.components[2].formats[0]",
+        "inHtml": true
+      },
+      {
+        "page": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-deco-02",
+        "of": "Lunaris deco 02",
+        "kind": "decor",
+        "title": "Lunaris deco 02 60120",
+        "format": "600x1200",
+        "width": 600,
+        "height": 1200,
+        "image": "images/LUNARIS_DECO_NAT_02_60120_S11_TD2_04.jpg",
+        "alt": "LUNARIS_DECO_NAT_",
+        "surfaceWords": {
+          "title": [],
+          "picture": [
+            "NAT"
+          ]
+        },
+        "dataPath": "props.pageProps.page.components[2].formats[1]",
+        "inHtml": true
+      }
+    ],
+    "decors": [
+      {
+        "name": "Lunaris deco 01",
+        "size": "600x1200",
+        "thickness": null,
+        "realSize": null,
+        "surface": null,
+        "colours": [],
+        "codes": {},
+        "code": null,
+        "image": "images/LUNARIS_DECO_01_NAT_60120_S11_TD2_02-1.jpg",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-deco-01",
+        "sizeFrom": "«600x1200», printed under each of its 2 articles (props.pageProps.page.components[2].formats[].format)",
+        "features": [
+          {
+            "text": "1 formats",
+            "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-deco-01",
+            "where": {
+              "dataPath": "props.pageProps.page.formats",
+              "inHtml": true
+            }
+          },
+          {
+            "text": "2 surfaces",
+            "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-deco-01",
+            "where": {
+              "dataPath": "props.pageProps.page.surfaces",
+              "inHtml": true
+            }
+          }
+        ],
+        "colourInData": {
+          "name": "Ivory",
+          "dataPath": "props.pageProps.page.color.title (https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-deco-01)",
+          "inHtml": false
+        },
+        "belongsTo": {
+          "name": "Lunaris",
+          "dataPath": "props.pageProps.page.category.title (https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-deco-01)",
+          "inHtml": true
+        },
+        "where": {
+          "dataPath": "props.pageProps.page.title (https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-deco-01); props.pageProps.page.components[6].decors[0] (https://www.ceramicasantagostino.it/en/collections/lunaris)",
+          "inHtml": true
+        }
+      },
+      {
+        "name": "Lunaris deco 02",
+        "size": "600x1200",
+        "thickness": null,
+        "realSize": null,
+        "surface": null,
+        "colours": [],
+        "codes": {},
+        "code": null,
+        "image": "images/LUNARIS_DECO_NAT_02_60120_S11_TD2_01.jpg",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-deco-02",
+        "sizeFrom": "«600x1200», printed under each of its 2 articles (props.pageProps.page.components[2].formats[].format)",
+        "features": [
+          {
+            "text": "1 formats",
+            "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-deco-02",
+            "where": {
+              "dataPath": "props.pageProps.page.formats",
+              "inHtml": true
+            }
+          },
+          {
+            "text": "2 surfaces",
+            "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-deco-02",
+            "where": {
+              "dataPath": "props.pageProps.page.surfaces",
+              "inHtml": true
+            }
+          }
+        ],
+        "colourInData": {
+          "name": "Ocean",
+          "dataPath": "props.pageProps.page.color.title (https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-deco-02)",
+          "inHtml": false
+        },
+        "belongsTo": {
+          "name": "Lunaris",
+          "dataPath": "props.pageProps.page.category.title (https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-deco-02)",
+          "inHtml": true
+        },
+        "where": {
+          "dataPath": "props.pageProps.page.title (https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-deco-02); props.pageProps.page.components[6].decors[1] (https://www.ceramicasantagostino.it/en/collections/lunaris)",
+          "inHtml": true
+        }
+      }
+    ],
+    "technical": [],
+    "applications": [],
+    "images": [
+      {
+        "file": "images/APERTURA-PC-LUNARIS.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/APERTURA%20PC%20LUNARIS.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "kind": null,
+        "slot": "opening",
+        "caption": null,
+        "alt": "APERTURA PC LUNARIS.jpg",
+        "width": 7680,
+        "height": 4500,
+        "stored": {
+          "filename": "APERTURA PC LUNARIS.jpg",
+          "filesize": 2936300,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [],
+        "where": {
+          "dataPath": "props.pageProps.page.media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris",
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory",
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white",
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl",
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean",
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-deco-01",
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-deco-02"
+          ]
+        }
+      },
+      {
+        "file": "images/CSA_LUNARIS-IVORY_detail.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/CSA_LUNARIS%20IVORY_detail.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "kind": null,
+        "slot": "gallery",
+        "caption": "Lunaris Ivory",
+        "alt": "LUNARIS IVORY",
+        "width": 3024,
+        "height": 4032,
+        "stored": {
+          "filename": "CSA_LUNARIS IVORY_detail.jpg",
+          "filesize": 2013643,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "images/NATURALE_LUNARIS.jpg",
+          "images/CSA_LUNARIS-IVORY_detail-1.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[4].gallery[0].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris"
+          ]
+        }
+      },
+      {
+        "file": "images/CSA_LUNARIS__White60120-Kry-Maxi-Rete-Kry_detail.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/CSA_LUNARIS__White60120%20Kry-Maxi%20Rete%20Kry_detail.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "kind": null,
+        "slot": "gallery",
+        "caption": "Lunaris White Kry, Maxi Rete Lunaris Ivory Kry",
+        "alt": "LUNARIS__White60120 Kry-Maxi Rete Kry_",
+        "width": 4800,
+        "height": 6000,
+        "stored": {
+          "filename": "CSA_LUNARIS__White60120 Kry-Maxi Rete Kry_detail.jpg",
+          "filesize": 3535001,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "images/CSA_LUNARIS__White60120-Kry-Maxi-Rete-Kry_detail-1.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[4].gallery[1].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris"
+          ]
+        }
+      },
+      {
+        "file": "images/CSA_LUNARIS_Deco02-60120-Kry-Plisse-Pearl60120_detail-1.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/CSA_LUNARIS_Deco02%2060120%20Kry-Pliss%C3%83%C2%A8%20Pearl60120_detail-1.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "kind": null,
+        "slot": "gallery",
+        "caption": "Lunaris Deco 02 Kry, Lunaris Plissè Pearl",
+        "alt": "LUNARIS_Deco02 60120 Kry-Plissè Pearl60120",
+        "width": 4800,
+        "height": 6000,
+        "stored": {
+          "filename": "CSA_LUNARIS_Deco02 60120 Kry-PlissÃ¨ Pearl60120_detail-1.jpg",
+          "filesize": 4908132,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "images/CSA_LUNARIS_Deco02-60120-Kry-Plisse-Pearl60120_detail-2.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[4].gallery[2].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris"
+          ]
+        }
+      },
+      {
+        "file": "images/CSA_LUNARIS_Deco02-60120-Kry-Plisse-Pearl60120-Tetris-Forest-Luc_hall-1.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/CSA_LUNARIS_Deco02%2060120%20Kry-Pliss%C3%83%C2%A8%20Pearl60120-Tetris%20Forest%20Luc_hall-1.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "kind": null,
+        "slot": "gallery",
+        "caption": "Lunaris Deco 02 Kry, Lunaris Plissè Pearl, Tetris Forest Luc",
+        "alt": "Deco02 60120 Kry-Plissè Pearl60120-Tetris Forest Luc",
+        "width": 4800,
+        "height": 6000,
+        "stored": {
+          "filename": "CSA_LUNARIS_Deco02 60120 Kry-PlissÃ¨ Pearl60120-Tetris Forest Luc_hall-1.jpg",
+          "filesize": 3235493,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "images/CSA_LUNARIS_Deco02-60120-Kry-Plisse-Pearl60120-Tetris-Forest-Luc_hall-2.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[4].gallery[3].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris"
+          ]
+        }
+      },
+      {
+        "file": "images/CSA_LUNARIS_Ivory_Still-life.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/CSA_LUNARIS_Ivory_Still%20life.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "kind": null,
+        "slot": "gallery",
+        "caption": "Lunaris Ivory Kry",
+        "alt": "CSA_LUNARIS_Ivory_Still life",
+        "width": 4000,
+        "height": 5000,
+        "stored": {
+          "filename": "CSA_LUNARIS_Ivory_Still life.jpg",
+          "filesize": 2162519,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "images/KRYSTAL_LUNARIS.jpg",
+          "images/CSA_LUNARIS_Ivory_Still-life-1.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[4].gallery[4].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris"
+          ]
+        }
+      },
+      {
+        "file": "images/CSA_LUNARIS_Ivory90180-Kry_detail-1.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/CSA_LUNARIS_Ivory90180%20Kry_detail%201.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "kind": null,
+        "slot": "gallery",
+        "caption": "Lunaris Ivory Kry",
+        "alt": "LUNARIS_Ivory90180 Kry",
+        "width": 4800,
+        "height": 6000,
+        "stored": {
+          "filename": "CSA_LUNARIS_Ivory90180 Kry_detail 1.jpg",
+          "filesize": 3201069,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "images/CSA_LUNARIS_Ivory90180-Kry_detail-1-1.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[4].gallery[5].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris"
+          ]
+        }
+      },
+      {
+        "file": "images/CSA_LUNARIS_Ivory90180-Kry_detail-2.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/CSA_LUNARIS_Ivory90180%20Kry_detail%202.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "kind": null,
+        "slot": "gallery",
+        "caption": "Lunaris Ivory Kry",
+        "alt": "LUNARIS_Ivory90180 Kry",
+        "width": 4800,
+        "height": 6000,
+        "stored": {
+          "filename": "CSA_LUNARIS_Ivory90180 Kry_detail 2.jpg",
+          "filesize": 2402311,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "images/CSA_LUNARIS_Ivory90180-Kry_detail-2-1.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[4].gallery[6].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris"
+          ]
+        }
+      },
+      {
+        "file": "images/CSA_LUNARIS_Ivory90180-Kry_living-2.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/CSA_LUNARIS_Ivory90180%20Kry_living-2.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "kind": null,
+        "slot": "gallery",
+        "caption": "Lunaris Ivory Kry",
+        "alt": "Lunaris Ivory Kry",
+        "width": 5942,
+        "height": 3750,
+        "stored": {
+          "filename": "CSA_LUNARIS_Ivory90180 Kry_living-2.jpg",
+          "filesize": 2081737,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "CSA_LUNARIS_Ivory90180 Kry_living-1.jpg (held)",
+          "images/CSA_LUNARIS_Ivory90180-Kry_living-3.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[4].gallery[7].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris"
+          ]
+        }
+      },
+      {
+        "file": "images/CSA_LUNARIS_Maxiclass-Pearl_detail.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/CSA_LUNARIS_Maxiclass%20Pearl_detail.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "kind": null,
+        "slot": "gallery",
+        "caption": "Maxi Class Lunaris Pearl",
+        "alt": "Lunaris Maxiclass Pearl",
+        "width": 4800,
+        "height": 6000,
+        "stored": {
+          "filename": "CSA_LUNARIS_Maxiclass Pearl_detail.jpg",
+          "filesize": 3793369,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "images/CSA_LUNARIS_Maxiclass-Pearl_detail-1.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[4].gallery[8].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris"
+          ]
+        }
+      },
+      {
+        "file": "images/CSA_LUNARIS_Ocean_Still-life.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/CSA_LUNARIS_Ocean_Still%20life.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "kind": null,
+        "slot": "gallery",
+        "caption": "Lunaris Ocean ",
+        "alt": "Lunaris Maxiclass Pearl",
+        "width": 4000,
+        "height": 5000,
+        "stored": {
+          "filename": "CSA_LUNARIS_Ocean_Still life.jpg",
+          "filesize": 4908076,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "images/CSA_LUNARIS_Ocean_Still-life-1.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[4].gallery[9].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris"
+          ]
+        }
+      },
+      {
+        "file": "images/CSA_LUNARIS_Ocean90180-Kry_detail.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/CSA_LUNARIS_Ocean90180%20Kry_detail.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "kind": null,
+        "slot": "gallery",
+        "caption": "Lunaris Ocean Kry",
+        "alt": "Lunaris Ocean Kry",
+        "width": 4800,
+        "height": 6000,
+        "stored": {
+          "filename": "CSA_LUNARIS_Ocean90180 Kry_detail.jpg",
+          "filesize": 5638022,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "images/CSA_LUNARIS_Ocean90180-Kry_detail-1.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[4].gallery[10].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris"
+          ]
+        }
+      },
+      {
+        "file": "images/CSA_LUNARIS_Ocean90180-Kry_Ivory90180_living.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/CSA_LUNARIS_Ocean90180%20Kry_Ivory90180_living.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "kind": null,
+        "slot": "gallery",
+        "caption": "Lunaris Ocean Kry, Lunaris Ivory",
+        "alt": "Lunaris Ocean Kry,",
+        "width": 4800,
+        "height": 6000,
+        "stored": {
+          "filename": "CSA_LUNARIS_Ocean90180 Kry_Ivory90180_living.jpg",
+          "filesize": 4528524,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "images/CSA_LUNARIS_Ocean90180-Kry_Ivory90180_living-1.jpg",
+          "images/CSA_LUNARIS_Ocean90180-Kry_Ivory90180_living-2.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[4].gallery[11].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris"
+          ]
+        }
+      },
+      {
+        "file": "images/CSA_LUNARIS_Ocean90180-Kry-Pearl90180-Kry_kitchen-1.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/CSA_LUNARIS_Ocean90180%20Kry-Pearl90180%20Kry_kitchen-1.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "kind": null,
+        "slot": "gallery",
+        "caption": "Lunaris Ocean Kry, Lunaris Pearl Kry",
+        "alt": "Lunaris Ocean Kry,",
+        "width": 6000,
+        "height": 3750,
+        "stored": {
+          "filename": "CSA_LUNARIS_Ocean90180 Kry-Pearl90180 Kry_kitchen-1.jpg",
+          "filesize": 2720470,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "CSA_LUNARIS_Ocean90180 Kry-Pearl90180 Kry_kitchen.jpg (held)",
+          "images/CSA_LUNARIS_Ocean90180-Kry-Pearl90180-Kry_kitchen-2.jpg",
+          "images/CSA_LUNARIS_Ocean90180-Kry-Pearl90180-Kry_kitchen-3.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[4].gallery[12].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris"
+          ]
+        }
+      },
+      {
+        "file": "images/CSA_LUNARIS_Pearl_Still-life.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/CSA_LUNARIS_Pearl_Still%20life.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "kind": null,
+        "slot": "gallery",
+        "caption": "Lunaris Pearl Kry",
+        "alt": "Lunaris Pearl",
+        "width": 4000,
+        "height": 5000,
+        "stored": {
+          "filename": "CSA_LUNARIS_Pearl_Still life.jpg",
+          "filesize": 2981542,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "images/CSA_LUNARIS_Pearl_Still-life-1.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[4].gallery[13].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris"
+          ]
+        }
+      },
+      {
+        "file": "images/CSA_LUNARIS_Pearl3060-Pixel-White-Luc-Pixel-Black-Luc_bathroom-1.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/CSA_LUNARIS_Pearl3060-Pixel%20White%20Luc-Pixel%20Black%20Luc_bathroom-1.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "kind": null,
+        "slot": "gallery",
+        "caption": "Lunaris Pearl, Pixel White Luc, Pixel Black Luc",
+        "alt": "Lunaris Pearl, Pixel White Luc, Pixel Black Luc",
+        "width": 4800,
+        "height": 6000,
+        "stored": {
+          "filename": "CSA_LUNARIS_Pearl3060-Pixel White Luc-Pixel Black Luc_bathroom-1.jpg",
+          "filesize": 3910784,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "CSA_LUNARIS_Pearl3060-Pixel White Luc-Pixel Black Luc_bathroom.jpg (held)",
+          "images/CSA_LUNARIS_Pearl3060-Pixel-White-Luc-Pixel-Black-Luc_bathroom-2.jpg",
+          "images/CSA_LUNARIS_Pearl3060-Pixel-White-Luc-Pixel-Black-Luc_bathroom-3.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[4].gallery[14].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris"
+          ]
+        }
+      },
+      {
+        "file": "images/CSA_LUNARIS_Pearl90180_detail.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/CSA_LUNARIS_Pearl90180_detail.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "kind": null,
+        "slot": "gallery",
+        "caption": "Lunaris Pearl",
+        "alt": "LUNARIS_Pearl",
+        "width": 4800,
+        "height": 6000,
+        "stored": {
+          "filename": "CSA_LUNARIS_Pearl90180_detail.jpg",
+          "filesize": 3702647,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "images/CSA_LUNARIS_Pearl90180_detail-1.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[4].gallery[15].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris"
+          ]
+        }
+      },
+      {
+        "file": "images/CSA_LUNARIS_Pearl90180_restaurant-1.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/CSA_LUNARIS_Pearl90180_restaurant-1.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "kind": null,
+        "slot": "gallery",
+        "caption": "Lunaris Pearl",
+        "alt": "Lunaris Pearl",
+        "width": 6000,
+        "height": 6000,
+        "stored": {
+          "filename": "CSA_LUNARIS_Pearl90180_restaurant-1.jpg",
+          "filesize": 3925995,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "CSA_LUNARIS_Pearl90180_restaurant.jpg (held)",
+          "images/CSA_LUNARIS_Pearl90180_restaurant-2.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[4].gallery[16].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris"
+          ]
+        }
+      },
+      {
+        "file": "images/CSA_LUNARIS_White_Still-life.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/CSA_LUNARIS_White_Still%20life.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "kind": null,
+        "slot": "gallery",
+        "caption": "Lunaris White",
+        "alt": "Lunaris White",
+        "width": 4000,
+        "height": 5000,
+        "stored": {
+          "filename": "CSA_LUNARIS_White_Still life.jpg",
+          "filesize": 2341062,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "images/CSA_LUNARIS_White_Still-life-1.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[4].gallery[17].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris"
+          ]
+        }
+      },
+      {
+        "file": "images/CSA_LUNARIS_White60120-Kry-Lunaris-Deco01-60120-Kry-_bathroom.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/CSA_LUNARIS_White60120%20Kry-Lunaris%20Deco01%2060120%20Kry%20_bathroom.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "kind": null,
+        "slot": "gallery",
+        "caption": "Lunaris White Kry, Lunaris Deco 01 Kry",
+        "alt": "Kry-Lunaris Deco",
+        "width": 7200,
+        "height": 4000,
+        "stored": {
+          "filename": "CSA_LUNARIS_White60120 Kry-Lunaris Deco01 60120 Kry _bathroom.jpg",
+          "filesize": 2860614,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "images/CSA_LUNARIS_White60120-Kry-Lunaris-Deco01-60120-Kry-_bathroom-1.jpg",
+          "images/CSA_LUNARIS_White60120-Kry-Lunaris-Deco01-60120-Kry-_bathroom-2.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[4].gallery[18].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris"
+          ]
+        }
+      },
+      {
+        "file": "images/CSA_LUNARIS_White60120-Maxi-Rete-Pearl-Kry_detail.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/CSA_LUNARIS_White60120-Maxi%20Rete%20Pearl%20Kry_detail.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "kind": null,
+        "slot": "gallery",
+        "caption": "Lunaris White Kry, Maxi Rete Lunaris Pearl Kry",
+        "alt": "LUNARIS_White60120-Maxi Rete Pearl Kry",
+        "width": 4000,
+        "height": 5000,
+        "stored": {
+          "filename": "CSA_LUNARIS_White60120-Maxi Rete Pearl Kry_detail.jpg",
+          "filesize": 2351814,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "images/CSA_LUNARIS_White60120-Maxi-Rete-Pearl-Kry_detail-1.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[4].gallery[19].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris"
+          ]
+        }
+      },
+      {
+        "file": "images/CSA_LUNARIS_White60120-Plisse-White60120_store.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/CSA_LUNARIS_White60120-Pliss%C3%83%C2%A8%20White60120_store.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "kind": null,
+        "slot": "gallery",
+        "caption": "Lunaris White, Lunaris Plissè White",
+        "alt": "LUNARIS_White60120-Plissè White",
+        "width": 4800,
+        "height": 6000,
+        "stored": {
+          "filename": "CSA_LUNARIS_White60120-PlissÃ¨ White60120_store.jpg",
+          "filesize": 3681063,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "images/CSA_LUNARIS_White60120-Plisse-White60120_store-1.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[4].gallery[20].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris"
+          ]
+        }
+      },
+      {
+        "file": "images/LUNARIS_IVORY_NAT_6060_S11_SCT1_04.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/LUNARIS_IVORY_NAT_6060_S11_SCT1_04.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "kind": null,
+        "slot": "colour",
+        "caption": "Lunaris ivory",
+        "alt": "LUNARIS_IVORY_NAT",
+        "width": 1250,
+        "height": 2500,
+        "stored": {
+          "filename": "LUNARIS_IVORY_NAT_6060_S11_SCT1_04.jpg",
+          "filesize": 434876,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "images/LUNARIS_IVORY_KRY_60120_S11_SCT1_04.jpg",
+          "images/LUNARIS_IVORY_NAT_60120_S11_SCT1_04.jpg",
+          "images/LUNARIS_IVORY_KRY_6060_S11_SCT1_04.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[5].colors[0].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris",
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory",
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white",
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl",
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean",
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-deco-01",
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-deco-02"
+          ]
+        }
+      },
+      {
+        "file": "images/LUNARIS_WHITE_NAT_60120_S11_SCT1_02.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/LUNARIS_WHITE_NAT_60120_S11_SCT1_02.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "kind": null,
+        "slot": "colour",
+        "caption": "Lunaris white",
+        "alt": "LUNARIS_WHITE_NAT_60120",
+        "width": 1250,
+        "height": 2500,
+        "stored": {
+          "filename": "LUNARIS_WHITE_NAT_60120_S11_SCT1_02.jpg",
+          "filesize": 304561,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "images/LUNARIS_WHITE_KRY_6060_S11_SCT1_02.jpg",
+          "images/LUNARIS_WHITE_KRY_3060_S11_SCT1_02.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[5].colors[1].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris",
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory",
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white",
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl",
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean",
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-deco-01",
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-deco-02"
+          ]
+        }
+      },
+      {
+        "file": "images/LUNARIS_PEARL_NAT_60120_S11_SCT1_03-1.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/LUNARIS_PEARL_NAT_60120_S11_SCT1_03-1.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "kind": null,
+        "slot": "colour",
+        "caption": "Lunaris pearl",
+        "alt": "LUNARIS_PEARL_NAT_60120",
+        "width": 1250,
+        "height": 2500,
+        "stored": {
+          "filename": "LUNARIS_PEARL_NAT_60120_S11_SCT1_03-1.jpg",
+          "filesize": 434156,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "images/LUNARIS_PEARL_NAT_60120_S11_SCT1_03.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[5].colors[2].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris",
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory",
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white",
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl",
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean",
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-deco-01",
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-deco-02"
+          ]
+        }
+      },
+      {
+        "file": "images/LUNARIS_OCEAN_NAT_60120_S11_SCT1_02.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/LUNARIS_OCEAN_NAT_60120_S11_SCT1_02.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "kind": null,
+        "slot": "colour",
+        "caption": "Lunaris ocean",
+        "alt": "LUNARIS_OCEAN_NAT_60120",
+        "width": 1250,
+        "height": 2500,
+        "stored": {
+          "filename": "LUNARIS_OCEAN_NAT_60120_S11_SCT1_02.jpg",
+          "filesize": 1038621,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [],
+        "where": {
+          "dataPath": "props.pageProps.page.components[5].colors[3].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris",
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory",
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white",
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl",
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean",
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-deco-01",
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-deco-02"
+          ]
+        }
+      },
+      {
+        "file": "images/LUNARIS_DECO_01_NAT_60120_S11_TD2_02-1.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/LUNARIS_DECO_01_NAT_60120_S11_TD2_02-1.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "kind": null,
+        "slot": "decor",
+        "caption": "Lunaris deco 01",
+        "alt": "LUNARIS_DECO_01_NAT",
+        "width": 1250,
+        "height": 2500,
+        "stored": {
+          "filename": "LUNARIS_DECO_01_NAT_60120_S11_TD2_02-1.jpg",
+          "filesize": 411877,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "images/LUNARIS_DECO_01_NAT_60120_S11_TD2_02.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[6].decors[0].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-deco-01"
+          ]
+        }
+      },
+      {
+        "file": "images/LUNARIS_DECO_NAT_02_60120_S11_TD2_01.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/LUNARIS_DECO_NAT_02_60120_S11_TD2_01.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "kind": null,
+        "slot": "decor",
+        "caption": "Lunaris deco 02",
+        "alt": "LUNARIS_DECO_NAT 02",
+        "width": 1250,
+        "height": 2500,
+        "stored": {
+          "filename": "LUNARIS_DECO_NAT_02_60120_S11_TD2_01.jpg",
+          "filesize": 735040,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [],
+        "where": {
+          "dataPath": "props.pageProps.page.components[6].decors[1].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-deco-02"
+          ]
+        }
+      },
+      {
+        "file": "images/NATURALE_LUNARIS.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/NATURALE_LUNARIS.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "kind": null,
+        "slot": "surface",
+        "caption": "Natural (NAT)",
+        "alt": "NATURALE_LUNARIS",
+        "width": 3024,
+        "height": 4032,
+        "stored": {
+          "filename": "NATURALE_LUNARIS.jpg",
+          "filesize": 2013643,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "images/CSA_LUNARIS-IVORY_detail.jpg",
+          "images/CSA_LUNARIS-IVORY_detail-1.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[7].surfaces[0].media",
+          "printedOn": []
+        }
+      },
+      {
+        "file": "images/KRYSTAL_LUNARIS.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/KRYSTAL_LUNARIS.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "kind": null,
+        "slot": "surface",
+        "caption": "Krystal (KRY)",
+        "alt": "KRYSTAL_LUNARIS",
+        "width": 4000,
+        "height": 5000,
+        "stored": {
+          "filename": "KRYSTAL_LUNARIS.jpg",
+          "filesize": 2162519,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "images/CSA_LUNARIS_Ivory_Still-life.jpg",
+          "images/CSA_LUNARIS_Ivory_Still-life-1.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[7].surfaces[1].media",
+          "printedOn": []
+        }
+      },
+      {
+        "file": "images/PLISSE_LUNARIS.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/PLISSE_LUNARIS.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "kind": null,
+        "slot": "surface",
+        "caption": "PLISSE’",
+        "alt": "PLISSE_LUNARIS",
+        "width": 4000,
+        "height": 5000,
+        "stored": {
+          "filename": "PLISSE_LUNARIS.jpg",
+          "filesize": 2390799,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [],
+        "where": {
+          "dataPath": "props.pageProps.page.components[7].surfaces[2].media",
+          "printedOn": []
+        }
+      },
+      {
+        "file": "images/CSA_LUNARIS-IVORY_detail-1.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/CSA_LUNARIS%20IVORY_detail-1.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory",
+        "kind": null,
+        "slot": "colour carousel",
+        "caption": null,
+        "alt": "CSA_LUNARIS IVORY",
+        "width": 3024,
+        "height": 4032,
+        "stored": {
+          "filename": "CSA_LUNARIS IVORY_detail-1.jpg",
+          "filesize": 2013643,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "images/CSA_LUNARIS-IVORY_detail.jpg",
+          "images/NATURALE_LUNARIS.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[1].carousel[0].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory"
+          ]
+        }
+      },
+      {
+        "file": "images/CSA_LUNARIS_Ivory_Still-life-1.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/CSA_LUNARIS_Ivory_Still%20life-1.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory",
+        "kind": null,
+        "slot": "colour carousel",
+        "caption": null,
+        "alt": "CSA_LUNARIS IVORY",
+        "width": 4000,
+        "height": 5000,
+        "stored": {
+          "filename": "CSA_LUNARIS_Ivory_Still life-1.jpg",
+          "filesize": 2162519,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "images/CSA_LUNARIS_Ivory_Still-life.jpg",
+          "images/KRYSTAL_LUNARIS.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[1].carousel[1].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory"
+          ]
+        }
+      },
+      {
+        "file": "images/CSA_LUNARIS_Ivory90180-Kry_detail-2-1.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/CSA_LUNARIS_Ivory90180%20Kry_detail%202-1.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory",
+        "kind": null,
+        "slot": "colour carousel",
+        "caption": null,
+        "alt": "CSA_LUNARIS IVORY",
+        "width": 4800,
+        "height": 6000,
+        "stored": {
+          "filename": "CSA_LUNARIS_Ivory90180 Kry_detail 2-1.jpg",
+          "filesize": 2402311,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "images/CSA_LUNARIS_Ivory90180-Kry_detail-2.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[1].carousel[2].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory"
+          ]
+        }
+      },
+      {
+        "file": "images/CSA_LUNARIS_Ivory90180-Kry_detail-1-1.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/CSA_LUNARIS_Ivory90180%20Kry_detail%201-1.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory",
+        "kind": null,
+        "slot": "colour carousel",
+        "caption": null,
+        "alt": "CSA_LUNARIS IVORY",
+        "width": 4800,
+        "height": 6000,
+        "stored": {
+          "filename": "CSA_LUNARIS_Ivory90180 Kry_detail 1-1.jpg",
+          "filesize": 3201069,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "images/CSA_LUNARIS_Ivory90180-Kry_detail-1.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[1].carousel[3].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory"
+          ]
+        }
+      },
+      {
+        "file": "images/CSA_LUNARIS_Ivory90180-Kry_living-3.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/CSA_LUNARIS_Ivory90180%20Kry_living-3.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory",
+        "kind": null,
+        "slot": "colour carousel",
+        "caption": null,
+        "alt": "CSA_LUNARIS IVORY",
+        "width": 5942,
+        "height": 3750,
+        "stored": {
+          "filename": "CSA_LUNARIS_Ivory90180 Kry_living-3.jpg",
+          "filesize": 2081737,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "images/CSA_LUNARIS_Ivory90180-Kry_living-2.jpg",
+          "CSA_LUNARIS_Ivory90180 Kry_living-1.jpg (held)"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[1].carousel[4].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory"
+          ]
+        }
+      },
+      {
+        "file": "images/CSA_LUNARIS_Ocean90180-Kry_Ivory90180_living-1.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/CSA_LUNARIS_Ocean90180%20Kry_Ivory90180_living-1.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory",
+        "kind": null,
+        "slot": "colour carousel",
+        "caption": null,
+        "alt": "CSA_LUNARIS_Ocean90180 Kry_Ivory90180",
+        "width": 4800,
+        "height": 6000,
+        "stored": {
+          "filename": "CSA_LUNARIS_Ocean90180 Kry_Ivory90180_living-1.jpg",
+          "filesize": 4528524,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "images/CSA_LUNARIS_Ocean90180-Kry_Ivory90180_living.jpg",
+          "images/CSA_LUNARIS_Ocean90180-Kry_Ivory90180_living-2.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[1].carousel[5].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory"
+          ]
+        }
+      },
+      {
+        "file": "images/LUNARIS_IVORY_KRY_90180_S11_SCT2_M1_04.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/LUNARIS_IVORY_KRY_90180_S11_SCT2_M1_04.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory",
+        "kind": null,
+        "slot": "article",
+        "caption": "Lunaris ivory 90180 kry",
+        "alt": "LUNARIS_IVORY_KRY_90180",
+        "width": 1250,
+        "height": 2500,
+        "stored": {
+          "filename": "LUNARIS_IVORY_KRY_90180_S11_SCT2_M1_04.jpg",
+          "filesize": 411892,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [],
+        "where": {
+          "dataPath": "props.pageProps.page.components[2].formats[0].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory"
+          ]
+        }
+      },
+      {
+        "file": "images/LUNARIS_IVORY_NAT_90180_S11_SCT2_M1_07.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/LUNARIS_IVORY_NAT_90180_S11_SCT2_M1_07.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory",
+        "kind": null,
+        "slot": "article",
+        "caption": "Lunaris ivory 90180",
+        "alt": "LUNARIS_IVORY_NAT_90180",
+        "width": 1250,
+        "height": 2500,
+        "stored": {
+          "filename": "LUNARIS_IVORY_NAT_90180_S11_SCT2_M1_07.jpg",
+          "filesize": 391558,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [],
+        "where": {
+          "dataPath": "props.pageProps.page.components[2].formats[1].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory"
+          ]
+        }
+      },
+      {
+        "file": "images/LUNARIS_IVORY_PLISSE_60120_S11_SCT1_01.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/LUNARIS_IVORY_PLISSE_60120_S11_SCT1_01.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory",
+        "kind": null,
+        "slot": "article",
+        "caption": "Lunaris plissè ivory 60120",
+        "alt": "LUNARIS_IVORY_PLISSE_60120",
+        "width": 1250,
+        "height": 2500,
+        "stored": {
+          "filename": "LUNARIS_IVORY_PLISSE_60120_S11_SCT1_01.jpg",
+          "filesize": 508943,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [],
+        "where": {
+          "dataPath": "props.pageProps.page.components[2].formats[2].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory"
+          ]
+        }
+      },
+      {
+        "file": "images/LUNARIS_IVORY_KRY_60120_S11_SCT1_04.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/LUNARIS_IVORY_KRY_60120_S11_SCT1_04.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory",
+        "kind": null,
+        "slot": "article",
+        "caption": "Lunaris ivory 60120 kry",
+        "alt": "LUNARIS_IVORY_KRY_60120",
+        "width": 1250,
+        "height": 2500,
+        "stored": {
+          "filename": "LUNARIS_IVORY_KRY_60120_S11_SCT1_04.jpg",
+          "filesize": 434876,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "images/LUNARIS_IVORY_NAT_6060_S11_SCT1_04.jpg",
+          "images/LUNARIS_IVORY_NAT_60120_S11_SCT1_04.jpg",
+          "images/LUNARIS_IVORY_KRY_6060_S11_SCT1_04.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[2].formats[3].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory"
+          ]
+        }
+      },
+      {
+        "file": "images/LUNARIS_IVORY_NAT_60120_S11_SCT1_04.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/LUNARIS_IVORY_NAT_60120_S11_SCT1_04.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory",
+        "kind": null,
+        "slot": "article",
+        "caption": "Lunaris ivory 60120",
+        "alt": "LUNARIS_IVORY_NAT",
+        "width": 1250,
+        "height": 2500,
+        "stored": {
+          "filename": "LUNARIS_IVORY_NAT_60120_S11_SCT1_04.jpg",
+          "filesize": 434876,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "images/LUNARIS_IVORY_NAT_6060_S11_SCT1_04.jpg",
+          "images/LUNARIS_IVORY_KRY_60120_S11_SCT1_04.jpg",
+          "images/LUNARIS_IVORY_KRY_6060_S11_SCT1_04.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[2].formats[4].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory"
+          ]
+        }
+      },
+      {
+        "file": "images/LUNARIS_IVORY_KRY_6060_S11_SCT1_04.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/LUNARIS_IVORY_KRY_6060_S11_SCT1_04.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory",
+        "kind": null,
+        "slot": "article",
+        "caption": "Lunaris ivory 6060 kry",
+        "alt": "LUNARIS_IVORY_KRY",
+        "width": 1250,
+        "height": 2500,
+        "stored": {
+          "filename": "LUNARIS_IVORY_KRY_6060_S11_SCT1_04.jpg",
+          "filesize": 434876,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "images/LUNARIS_IVORY_NAT_6060_S11_SCT1_04.jpg",
+          "images/LUNARIS_IVORY_KRY_60120_S11_SCT1_04.jpg",
+          "images/LUNARIS_IVORY_NAT_60120_S11_SCT1_04.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[2].formats[5].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory"
+          ]
+        }
+      },
+      {
+        "file": "images/LUNARIS_IVORY_NAT_6060_S11_SCT1_05.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/LUNARIS_IVORY_NAT_6060_S11_SCT1_05.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory",
+        "kind": null,
+        "slot": "article",
+        "caption": "Lunaris ivory 6060",
+        "alt": "LUNARIS_IVORY_NAT",
+        "width": 1250,
+        "height": 2500,
+        "stored": {
+          "filename": "LUNARIS_IVORY_NAT_6060_S11_SCT1_05.jpg",
+          "filesize": 430822,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [],
+        "where": {
+          "dataPath": "props.pageProps.page.components[2].formats[6].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory"
+          ]
+        }
+      },
+      {
+        "file": "images/LUNARIS_IVORY_KRY_3060_S11_SCT1_02.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/LUNARIS_IVORY_KRY_3060_S11_SCT1_02.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory",
+        "kind": null,
+        "slot": "article",
+        "caption": "Lunaris ivory 3060 kry",
+        "alt": "LUNARIS_IVORY_KRY",
+        "width": 1250,
+        "height": 2500,
+        "stored": {
+          "filename": "LUNARIS_IVORY_KRY_3060_S11_SCT1_02.jpg",
+          "filesize": 449226,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [],
+        "where": {
+          "dataPath": "props.pageProps.page.components[2].formats[7].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory"
+          ]
+        }
+      },
+      {
+        "file": "images/LUNARIS_IVORY_NAT_3060_S11_SCT1_03.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/LUNARIS_IVORY_NAT_3060_S11_SCT1_03.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory",
+        "kind": null,
+        "slot": "article",
+        "caption": "Lunaris ivory 3060",
+        "alt": "LUNARIS_IVORY_NAT_3060",
+        "width": 1250,
+        "height": 2500,
+        "stored": {
+          "filename": "LUNARIS_IVORY_NAT_3060_S11_SCT1_03.jpg",
+          "filesize": 433187,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [],
+        "where": {
+          "dataPath": "props.pageProps.page.components[2].formats[8].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory"
+          ]
+        }
+      },
+      {
+        "file": "images/MAXI-CLASS-LUNARIS-IVORY3.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/MAXI%20CLASS%20LUNARIS%20IVORY3.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory",
+        "kind": null,
+        "slot": "article",
+        "caption": "Maxi class lunaris ivory",
+        "alt": "Maxi class lunaris ivory",
+        "width": 2500,
+        "height": 2165,
+        "stored": {
+          "filename": "MAXI CLASS LUNARIS IVORY3.jpg",
+          "filesize": 768710,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [],
+        "where": {
+          "dataPath": "props.pageProps.page.components[2].formats[9].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory"
+          ]
+        }
+      },
+      {
+        "file": "images/MOSAICO-LUNARIS-IVORY2.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/MOSAICO%20LUNARIS%20IVORY2.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory",
+        "kind": null,
+        "slot": "article",
+        "caption": "Mosaico lunaris ivory",
+        "alt": "MOSAICO LUNARIS IVORY",
+        "width": 2500,
+        "height": 2500,
+        "stored": {
+          "filename": "MOSAICO LUNARIS IVORY2.jpg",
+          "filesize": 729305,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [],
+        "where": {
+          "dataPath": "props.pageProps.page.components[2].formats[10].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory"
+          ]
+        }
+      },
+      {
+        "file": "images/MAXI-RETE-IVORY4-KRY.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/MAXI%20RETE%20IVORY4%20KRY.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory",
+        "kind": null,
+        "slot": "article",
+        "caption": "Maxi rete lunaris ivory kry",
+        "alt": "MAXI RETE IVORY4 KRY.",
+        "width": 2492,
+        "height": 2500,
+        "stored": {
+          "filename": "MAXI RETE IVORY4 KRY.jpg",
+          "filesize": 794706,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [],
+        "where": {
+          "dataPath": "props.pageProps.page.components[2].formats[11].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory"
+          ]
+        }
+      },
+      {
+        "file": "images/CSA_LUNARIS_White_Still-life-1.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/CSA_LUNARIS_White_Still%20life-1.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white",
+        "kind": null,
+        "slot": "colour carousel",
+        "caption": null,
+        "alt": "CSA_LUNARIS_White_Still life.jpg",
+        "width": 4000,
+        "height": 5000,
+        "stored": {
+          "filename": "CSA_LUNARIS_White_Still life-1.jpg",
+          "filesize": 2341062,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "images/CSA_LUNARIS_White_Still-life.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[1].carousel[0].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white"
+          ]
+        }
+      },
+      {
+        "file": "images/CSA_LUNARIS__White60120-Kry-Maxi-Rete-Kry_detail-1.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/CSA_LUNARIS__White60120%20Kry-Maxi%20Rete%20Kry_detail-1.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white",
+        "kind": null,
+        "slot": "colour carousel",
+        "caption": null,
+        "alt": "CSA_LUNARIS__White60120 Kry",
+        "width": 4800,
+        "height": 6000,
+        "stored": {
+          "filename": "CSA_LUNARIS__White60120 Kry-Maxi Rete Kry_detail-1.jpg",
+          "filesize": 3535001,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "images/CSA_LUNARIS__White60120-Kry-Maxi-Rete-Kry_detail.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[1].carousel[1].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white"
+          ]
+        }
+      },
+      {
+        "file": "images/CSA_LUNARIS_White60120-Kry-Lunaris-Deco01-60120-Kry-_bathroom-1.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/CSA_LUNARIS_White60120%20Kry-Lunaris%20Deco01%2060120%20Kry%20_bathroom-1.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white",
+        "kind": null,
+        "slot": "colour carousel",
+        "caption": null,
+        "alt": "CSA_LUNARIS_White",
+        "width": 7200,
+        "height": 4000,
+        "stored": {
+          "filename": "CSA_LUNARIS_White60120 Kry-Lunaris Deco01 60120 Kry _bathroom-1.jpg",
+          "filesize": 2860614,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "images/CSA_LUNARIS_White60120-Kry-Lunaris-Deco01-60120-Kry-_bathroom.jpg",
+          "images/CSA_LUNARIS_White60120-Kry-Lunaris-Deco01-60120-Kry-_bathroom-2.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[1].carousel[2].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white"
+          ]
+        }
+      },
+      {
+        "file": "images/CSA_LUNARIS_White60120-Plisse-White60120_store-1.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/CSA_LUNARIS_White60120-Pliss%C3%83%C2%A8%20White60120_store-1.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white",
+        "kind": null,
+        "slot": "colour carousel",
+        "caption": null,
+        "alt": "CSA_LUNARIS_White60120-Plissè White60120_store",
+        "width": 4800,
+        "height": 6000,
+        "stored": {
+          "filename": "CSA_LUNARIS_White60120-PlissÃ¨ White60120_store-1.jpg",
+          "filesize": 3681063,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "images/CSA_LUNARIS_White60120-Plisse-White60120_store.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[1].carousel[3].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white"
+          ]
+        }
+      },
+      {
+        "file": "images/CSA_LUNARIS_Pearl3060-Pixel-White-Luc-Pixel-Black-Luc_bathroom-2.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/CSA_LUNARIS_Pearl3060-Pixel%20White%20Luc-Pixel%20Black%20Luc_bathroom-2.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white",
+        "kind": null,
+        "slot": "colour carousel",
+        "caption": null,
+        "alt": "CSA_LUNARIS_Pearl3060-Pixel White Luc-Pixel Black Luc",
+        "width": 4800,
+        "height": 6000,
+        "stored": {
+          "filename": "CSA_LUNARIS_Pearl3060-Pixel White Luc-Pixel Black Luc_bathroom-2.jpg",
+          "filesize": 3910784,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "images/CSA_LUNARIS_Pearl3060-Pixel-White-Luc-Pixel-Black-Luc_bathroom-1.jpg",
+          "CSA_LUNARIS_Pearl3060-Pixel White Luc-Pixel Black Luc_bathroom.jpg (held)",
+          "images/CSA_LUNARIS_Pearl3060-Pixel-White-Luc-Pixel-Black-Luc_bathroom-3.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[1].carousel[4].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white"
+          ]
+        }
+      },
+      {
+        "file": "images/CSA_LUNARIS_White60120-Maxi-Rete-Pearl-Kry_detail-1.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/CSA_LUNARIS_White60120-Maxi%20Rete%20Pearl%20Kry_detail-1.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white",
+        "kind": null,
+        "slot": "colour carousel",
+        "caption": null,
+        "alt": "CSA_LUNARIS_White60120-Maxi Rete Pearl Kry",
+        "width": 4000,
+        "height": 5000,
+        "stored": {
+          "filename": "CSA_LUNARIS_White60120-Maxi Rete Pearl Kry_detail-1.jpg",
+          "filesize": 2351814,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "images/CSA_LUNARIS_White60120-Maxi-Rete-Pearl-Kry_detail.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[1].carousel[5].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white"
+          ]
+        }
+      },
+      {
+        "file": "images/LUNARIS_WHITE_KRY_90180_S11_SCT2_M1_04.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/LUNARIS_WHITE_KRY_90180_S11_SCT2_M1_04.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white",
+        "kind": null,
+        "slot": "article",
+        "caption": "Lunaris white 90180 kry",
+        "alt": "LUNARIS_WHITE_KRY_90180_",
+        "width": 1250,
+        "height": 2500,
+        "stored": {
+          "filename": "LUNARIS_WHITE_KRY_90180_S11_SCT2_M1_04.jpg",
+          "filesize": 291188,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [],
+        "where": {
+          "dataPath": "props.pageProps.page.components[2].formats[0].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white"
+          ]
+        }
+      },
+      {
+        "file": "images/LUNARIS_WHITE_NAT_90180_S11_SCT2_M1_03.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/LUNARIS_WHITE_NAT_90180_S11_SCT2_M1_03.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white",
+        "kind": null,
+        "slot": "article",
+        "caption": "Lunaris white 90180",
+        "alt": "Lunaris white 90180",
+        "width": 1250,
+        "height": 2500,
+        "stored": {
+          "filename": "LUNARIS_WHITE_NAT_90180_S11_SCT2_M1_03.jpg",
+          "filesize": 295064,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [],
+        "where": {
+          "dataPath": "props.pageProps.page.components[2].formats[1].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white"
+          ]
+        }
+      },
+      {
+        "file": "images/LUNARIS_WHITE_KRY_60120_S11_SCT1_03.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/LUNARIS_WHITE_KRY_60120_S11_SCT1_03.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white",
+        "kind": null,
+        "slot": "article",
+        "caption": "Lunaris white 60120 kry",
+        "alt": "LUNARIS_WHITE_KRY_60120",
+        "width": 1250,
+        "height": 2500,
+        "stored": {
+          "filename": "LUNARIS_WHITE_KRY_60120_S11_SCT1_03.jpg",
+          "filesize": 305871,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "images/LUNARIS_WHITE_NAT_60120_S11_SCT1_03.jpg",
+          "images/LUNARIS_WHITE_NAT_6060_S11_SCT1_03.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[2].formats[2].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white"
+          ]
+        }
+      },
+      {
+        "file": "images/LUNARIS_WHITE_NAT_60120_S11_SCT1_03.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/LUNARIS_WHITE_NAT_60120_S11_SCT1_03.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white",
+        "kind": null,
+        "slot": "article",
+        "caption": "Lunaris white 60120",
+        "alt": "Lunaris white 60120",
+        "width": 1250,
+        "height": 2500,
+        "stored": {
+          "filename": "LUNARIS_WHITE_NAT_60120_S11_SCT1_03.jpg",
+          "filesize": 305871,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "images/LUNARIS_WHITE_KRY_60120_S11_SCT1_03.jpg",
+          "images/LUNARIS_WHITE_NAT_6060_S11_SCT1_03.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[2].formats[3].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white"
+          ]
+        }
+      },
+      {
+        "file": "images/LUNARIS_WHITE_PLISSE_60120_S11_SCT1_05.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/LUNARIS_WHITE_PLISSE_60120_S11_SCT1_05.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white",
+        "kind": null,
+        "slot": "article",
+        "caption": "Lunaris plissè white 60120",
+        "alt": "LUNARIS_WHITE_PLISSE_60120",
+        "width": 1250,
+        "height": 2500,
+        "stored": {
+          "filename": "LUNARIS_WHITE_PLISSE_60120_S11_SCT1_05.jpg",
+          "filesize": 432649,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [],
+        "where": {
+          "dataPath": "props.pageProps.page.components[2].formats[4].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white"
+          ]
+        }
+      },
+      {
+        "file": "images/LUNARIS_WHITE_KRY_6060_S11_SCT1_02.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/LUNARIS_WHITE_KRY_6060_S11_SCT1_02.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white",
+        "kind": null,
+        "slot": "article",
+        "caption": "Lunaris white 6060 kry",
+        "alt": "Lunaris white 6060 kry",
+        "width": 1250,
+        "height": 2500,
+        "stored": {
+          "filename": "LUNARIS_WHITE_KRY_6060_S11_SCT1_02.jpg",
+          "filesize": 304561,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "images/LUNARIS_WHITE_NAT_60120_S11_SCT1_02.jpg",
+          "images/LUNARIS_WHITE_KRY_3060_S11_SCT1_02.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[2].formats[5].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white"
+          ]
+        }
+      },
+      {
+        "file": "images/LUNARIS_WHITE_NAT_6060_S11_SCT1_03.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/LUNARIS_WHITE_NAT_6060_S11_SCT1_03.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white",
+        "kind": null,
+        "slot": "article",
+        "caption": "Lunaris white 6060",
+        "alt": "LUNARIS_WHITE_NAT_6060",
+        "width": 1250,
+        "height": 2500,
+        "stored": {
+          "filename": "LUNARIS_WHITE_NAT_6060_S11_SCT1_03.jpg",
+          "filesize": 305871,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "images/LUNARIS_WHITE_KRY_60120_S11_SCT1_03.jpg",
+          "images/LUNARIS_WHITE_NAT_60120_S11_SCT1_03.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[2].formats[6].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white"
+          ]
+        }
+      },
+      {
+        "file": "images/LUNARIS_WHITE_KRY_3060_S11_SCT1_02.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/LUNARIS_WHITE_KRY_3060_S11_SCT1_02.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white",
+        "kind": null,
+        "slot": "article",
+        "caption": "Lunaris white 3060 kry",
+        "alt": "LUNARIS_WHITE_KRY_3060",
+        "width": 1250,
+        "height": 2500,
+        "stored": {
+          "filename": "LUNARIS_WHITE_KRY_3060_S11_SCT1_02.jpg",
+          "filesize": 304561,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "images/LUNARIS_WHITE_NAT_60120_S11_SCT1_02.jpg",
+          "images/LUNARIS_WHITE_KRY_6060_S11_SCT1_02.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[2].formats[7].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white"
+          ]
+        }
+      },
+      {
+        "file": "images/LUNARIS_WHITE_NAT_3060_S11_SCT1_09.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/LUNARIS_WHITE_NAT_3060_S11_SCT1_09.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white",
+        "kind": null,
+        "slot": "article",
+        "caption": "Lunaris white 3060",
+        "alt": "LUNARIS_WHITE_NAT_3060",
+        "width": 1250,
+        "height": 2500,
+        "stored": {
+          "filename": "LUNARIS_WHITE_NAT_3060_S11_SCT1_09.jpg",
+          "filesize": 303418,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [],
+        "where": {
+          "dataPath": "props.pageProps.page.components[2].formats[8].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white"
+          ]
+        }
+      },
+      {
+        "file": "images/MAXI-CLASS-LUNARIS-WHITE3.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/MAXI%20CLASS%20LUNARIS%20WHITE3.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white",
+        "kind": null,
+        "slot": "article",
+        "caption": "Maxi class lunaris white",
+        "alt": "MAXI CLASS LUNARIS WHITE",
+        "width": 2500,
+        "height": 2165,
+        "stored": {
+          "filename": "MAXI CLASS LUNARIS WHITE3.jpg",
+          "filesize": 554977,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [],
+        "where": {
+          "dataPath": "props.pageProps.page.components[2].formats[9].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white"
+          ]
+        }
+      },
+      {
+        "file": "images/MOSAICO-LUNARIS-WHITE4.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/MOSAICO%20LUNARIS%20WHITE4.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white",
+        "kind": null,
+        "slot": "article",
+        "caption": "Mosaico lunaris white",
+        "alt": "MOSAICO LUNARIS WHITE",
+        "width": 2500,
+        "height": 2500,
+        "stored": {
+          "filename": "MOSAICO LUNARIS WHITE4.jpg",
+          "filesize": 491739,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [],
+        "where": {
+          "dataPath": "props.pageProps.page.components[2].formats[10].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white"
+          ]
+        }
+      },
+      {
+        "file": "images/MAXI-RETE-WHITE2-KRY.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/MAXI%20RETE%20WHITE2%20KRY.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white",
+        "kind": null,
+        "slot": "article",
+        "caption": "Maxi rete lunaris white kry",
+        "alt": "MAXI RETE WHITE2 KRY",
+        "width": 2492,
+        "height": 2500,
+        "stored": {
+          "filename": "MAXI RETE WHITE2 KRY.jpg",
+          "filesize": 648371,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [],
+        "where": {
+          "dataPath": "props.pageProps.page.components[2].formats[11].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white"
+          ]
+        }
+      },
+      {
+        "file": "images/CSA_LUNARIS_Maxiclass-Pearl_detail-1.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/CSA_LUNARIS_Maxiclass%20Pearl_detail-1.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl",
+        "kind": null,
+        "slot": "colour carousel",
+        "caption": null,
+        "alt": "CSA_LUNARIS_Maxiclass Pearl_",
+        "width": 4800,
+        "height": 6000,
+        "stored": {
+          "filename": "CSA_LUNARIS_Maxiclass Pearl_detail-1.jpg",
+          "filesize": 3793369,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "images/CSA_LUNARIS_Maxiclass-Pearl_detail.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[1].carousel[0].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl"
+          ]
+        }
+      },
+      {
+        "file": "images/CSA_LUNARIS_Ocean90180-Kry-Pearl90180-Kry_kitchen-2.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/CSA_LUNARIS_Ocean90180%20Kry-Pearl90180%20Kry_kitchen-2.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl",
+        "kind": null,
+        "slot": "colour carousel",
+        "caption": null,
+        "alt": "CSA_LUNARIS_Maxiclass Pearl_",
+        "width": 6000,
+        "height": 3750,
+        "stored": {
+          "filename": "CSA_LUNARIS_Ocean90180 Kry-Pearl90180 Kry_kitchen-2.jpg",
+          "filesize": 2720470,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "images/CSA_LUNARIS_Ocean90180-Kry-Pearl90180-Kry_kitchen-1.jpg",
+          "CSA_LUNARIS_Ocean90180 Kry-Pearl90180 Kry_kitchen.jpg (held)",
+          "images/CSA_LUNARIS_Ocean90180-Kry-Pearl90180-Kry_kitchen-3.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[1].carousel[1].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl"
+          ]
+        }
+      },
+      {
+        "file": "images/CSA_LUNARIS_Pearl_Still-life-1.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/CSA_LUNARIS_Pearl_Still%20life-1.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl",
+        "kind": null,
+        "slot": "colour carousel",
+        "caption": null,
+        "alt": "CSA_LUNARIS_Maxiclass Pearl_",
+        "width": 4000,
+        "height": 5000,
+        "stored": {
+          "filename": "CSA_LUNARIS_Pearl_Still life-1.jpg",
+          "filesize": 2981542,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "images/CSA_LUNARIS_Pearl_Still-life.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[1].carousel[2].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl"
+          ]
+        }
+      },
+      {
+        "file": "images/CSA_LUNARIS_Pearl90180_detail-1.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/CSA_LUNARIS_Pearl90180_detail-1.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl",
+        "kind": null,
+        "slot": "colour carousel",
+        "caption": null,
+        "alt": "CSA_LUNARIS_Maxiclass Pearl_",
+        "width": 4800,
+        "height": 6000,
+        "stored": {
+          "filename": "CSA_LUNARIS_Pearl90180_detail-1.jpg",
+          "filesize": 3702647,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "images/CSA_LUNARIS_Pearl90180_detail.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[1].carousel[3].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl"
+          ]
+        }
+      },
+      {
+        "file": "images/CSA_LUNARIS_Pearl3060-Pixel-White-Luc-Pixel-Black-Luc_bathroom-3.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/CSA_LUNARIS_Pearl3060-Pixel%20White%20Luc-Pixel%20Black%20Luc_bathroom-3.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl",
+        "kind": null,
+        "slot": "colour carousel",
+        "caption": null,
+        "alt": "CSA_LUNARIS_Maxiclass Pearl_",
+        "width": 4800,
+        "height": 6000,
+        "stored": {
+          "filename": "CSA_LUNARIS_Pearl3060-Pixel White Luc-Pixel Black Luc_bathroom-3.jpg",
+          "filesize": 3910784,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "images/CSA_LUNARIS_Pearl3060-Pixel-White-Luc-Pixel-Black-Luc_bathroom-1.jpg",
+          "CSA_LUNARIS_Pearl3060-Pixel White Luc-Pixel Black Luc_bathroom.jpg (held)",
+          "images/CSA_LUNARIS_Pearl3060-Pixel-White-Luc-Pixel-Black-Luc_bathroom-2.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[1].carousel[4].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl"
+          ]
+        }
+      },
+      {
+        "file": "images/CSA_LUNARIS_Pearl90180_restaurant-2.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/CSA_LUNARIS_Pearl90180_restaurant-2.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl",
+        "kind": null,
+        "slot": "colour carousel",
+        "caption": null,
+        "alt": "CSA_LUNARIS_Pearl",
+        "width": 6000,
+        "height": 6000,
+        "stored": {
+          "filename": "CSA_LUNARIS_Pearl90180_restaurant-2.jpg",
+          "filesize": 3925995,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "images/CSA_LUNARIS_Pearl90180_restaurant-1.jpg",
+          "CSA_LUNARIS_Pearl90180_restaurant.jpg (held)"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[1].carousel[5].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl"
+          ]
+        }
+      },
+      {
+        "file": "images/LUNARIS_PEARL_KRY_90180_S11_SCT2_M1_02.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/LUNARIS_PEARL_KRY_90180_S11_SCT2_M1_02.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl",
+        "kind": null,
+        "slot": "article",
+        "caption": "Lunaris pearl 90180 kry",
+        "alt": "LUNARIS_PEARL_KRY_90180",
+        "width": 1250,
+        "height": 2500,
+        "stored": {
+          "filename": "LUNARIS_PEARL_KRY_90180_S11_SCT2_M1_02.jpg",
+          "filesize": 422694,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [],
+        "where": {
+          "dataPath": "props.pageProps.page.components[2].formats[0].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl"
+          ]
+        }
+      },
+      {
+        "file": "images/LUNARIS_PEARL_NAT_90180_S11_SCT2_M1_07.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/LUNARIS_PEARL_NAT_90180_S11_SCT2_M1_07.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl",
+        "kind": null,
+        "slot": "article",
+        "caption": "Lunaris pearl 90180",
+        "alt": "LUNARIS_PEARL_NAT_90180",
+        "width": 1250,
+        "height": 2500,
+        "stored": {
+          "filename": "LUNARIS_PEARL_NAT_90180_S11_SCT2_M1_07.jpg",
+          "filesize": 406512,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [],
+        "where": {
+          "dataPath": "props.pageProps.page.components[2].formats[1].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl"
+          ]
+        }
+      },
+      {
+        "file": "images/LUNARIS_PEARL_PLISSE_60120_S11_SCT1_04.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/LUNARIS_PEARL_PLISSE_60120_S11_SCT1_04.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl",
+        "kind": null,
+        "slot": "article",
+        "caption": "Lunaris plissè pearl 60120",
+        "alt": "LUNARIS_PEARL_PLISSE_60120",
+        "width": 1250,
+        "height": 2500,
+        "stored": {
+          "filename": "LUNARIS_PEARL_PLISSE_60120_S11_SCT1_04.jpg",
+          "filesize": 510691,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [],
+        "where": {
+          "dataPath": "props.pageProps.page.components[2].formats[2].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl"
+          ]
+        }
+      },
+      {
+        "file": "images/LUNARIS_PEARL_KRY_60120_S11_SCT1_02.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/LUNARIS_PEARL_KRY_60120_S11_SCT1_02.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl",
+        "kind": null,
+        "slot": "article",
+        "caption": "Lunaris pearl 60120 kry",
+        "alt": "Lunaris pearl 60120 kry",
+        "width": 1250,
+        "height": 2500,
+        "stored": {
+          "filename": "LUNARIS_PEARL_KRY_60120_S11_SCT1_02.jpg",
+          "filesize": 443069,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [],
+        "where": {
+          "dataPath": "props.pageProps.page.components[2].formats[3].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl"
+          ]
+        }
+      },
+      {
+        "file": "images/LUNARIS_PEARL_NAT_60120_S11_SCT1_03.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/LUNARIS_PEARL_NAT_60120_S11_SCT1_03.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl",
+        "kind": null,
+        "slot": "article",
+        "caption": "Lunaris pearl 60120",
+        "alt": "Lunaris pearl 60120",
+        "width": 1250,
+        "height": 2500,
+        "stored": {
+          "filename": "LUNARIS_PEARL_NAT_60120_S11_SCT1_03.jpg",
+          "filesize": 434156,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "images/LUNARIS_PEARL_NAT_60120_S11_SCT1_03-1.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[2].formats[4].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl"
+          ]
+        }
+      },
+      {
+        "file": "images/LUNARIS_PEARL_KRY_6060_S11_SCT1_09.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/LUNARIS_PEARL_KRY_6060_S11_SCT1_09.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl",
+        "kind": null,
+        "slot": "article",
+        "caption": "Lunaris pearl 6060 kry",
+        "alt": "LUNARIS_PEARL_KRY_6060",
+        "width": 1250,
+        "height": 2500,
+        "stored": {
+          "filename": "LUNARIS_PEARL_KRY_6060_S11_SCT1_09.jpg",
+          "filesize": 425717,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [],
+        "where": {
+          "dataPath": "props.pageProps.page.components[2].formats[5].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl"
+          ]
+        }
+      },
+      {
+        "file": "images/LUNARIS_PEARL_NAT_6060_S11_SCT1_05.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/LUNARIS_PEARL_NAT_6060_S11_SCT1_05.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl",
+        "kind": null,
+        "slot": "article",
+        "caption": "Lunaris pearl 6060",
+        "alt": "LUNARIS_PEARL_NAT_",
+        "width": 1250,
+        "height": 2500,
+        "stored": {
+          "filename": "LUNARIS_PEARL_NAT_6060_S11_SCT1_05.jpg",
+          "filesize": 427875,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "images/LUNARIS_PEARL_NAT_3060_S11_SCT1_05.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[2].formats[6].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl"
+          ]
+        }
+      },
+      {
+        "file": "images/LUNARIS_PEARL_KRY_3060_S11_SCT1_04.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/LUNARIS_PEARL_KRY_3060_S11_SCT1_04.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl",
+        "kind": null,
+        "slot": "article",
+        "caption": "Lunaris pearl 3060 kry",
+        "alt": "LUNARIS_PEARL_KRY_3060",
+        "width": 1250,
+        "height": 2500,
+        "stored": {
+          "filename": "LUNARIS_PEARL_KRY_3060_S11_SCT1_04.jpg",
+          "filesize": 430361,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [],
+        "where": {
+          "dataPath": "props.pageProps.page.components[2].formats[7].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl"
+          ]
+        }
+      },
+      {
+        "file": "images/LUNARIS_PEARL_NAT_3060_S11_SCT1_05.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/LUNARIS_PEARL_NAT_3060_S11_SCT1_05.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl",
+        "kind": null,
+        "slot": "article",
+        "caption": "Lunaris pearl 3060",
+        "alt": "LUNARIS_PEARL_NAT_3060",
+        "width": 1250,
+        "height": 2500,
+        "stored": {
+          "filename": "LUNARIS_PEARL_NAT_3060_S11_SCT1_05.jpg",
+          "filesize": 427875,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "images/LUNARIS_PEARL_NAT_6060_S11_SCT1_05.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[2].formats[8].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl"
+          ]
+        }
+      },
+      {
+        "file": "images/MAXI-CLASS-LUNARIS-PEARL3.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/MAXI%20CLASS%20LUNARIS%20PEARL3.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl",
+        "kind": null,
+        "slot": "article",
+        "caption": "Maxi class lunaris pearl",
+        "alt": "Maxi class lunaris pearl",
+        "width": 2500,
+        "height": 2165,
+        "stored": {
+          "filename": "MAXI CLASS LUNARIS PEARL3.jpg",
+          "filesize": 778226,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [],
+        "where": {
+          "dataPath": "props.pageProps.page.components[2].formats[9].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl"
+          ]
+        }
+      },
+      {
+        "file": "images/MAXI-RETE-PEARL2-KRY.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/MAXI%20RETE%20PEARL2%20KRY.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl",
+        "kind": null,
+        "slot": "article",
+        "caption": "Maxi rete lunaris pearl kry",
+        "alt": "MAXI RETE PEARL2 KRY",
+        "width": 2492,
+        "height": 2500,
+        "stored": {
+          "filename": "MAXI RETE PEARL2 KRY.jpg",
+          "filesize": 853115,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [],
+        "where": {
+          "dataPath": "props.pageProps.page.components[2].formats[11].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl"
+          ]
+        }
+      },
+      {
+        "file": "images/CSA_LUNARIS_Ocean_Still-life-1.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/CSA_LUNARIS_Ocean_Still%20life-1.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean",
+        "kind": null,
+        "slot": "colour carousel",
+        "caption": null,
+        "alt": "CSA_LUNARIS_Ocean_Still life.",
+        "width": 4000,
+        "height": 5000,
+        "stored": {
+          "filename": "CSA_LUNARIS_Ocean_Still life-1.jpg",
+          "filesize": 4908076,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "images/CSA_LUNARIS_Ocean_Still-life.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[1].carousel[0].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean"
+          ]
+        }
+      },
+      {
+        "file": "images/CSA_LUNARIS_Ocean90180-Kry_detail-1.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/CSA_LUNARIS_Ocean90180%20Kry_detail-1.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean",
+        "kind": null,
+        "slot": "colour carousel",
+        "caption": null,
+        "alt": "CSA_LUNARIS_Ocean_Still life.",
+        "width": 4800,
+        "height": 6000,
+        "stored": {
+          "filename": "CSA_LUNARIS_Ocean90180 Kry_detail-1.jpg",
+          "filesize": 5638022,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "images/CSA_LUNARIS_Ocean90180-Kry_detail.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[1].carousel[1].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean"
+          ]
+        }
+      },
+      {
+        "file": "images/CSA_LUNARIS_Ocean90180-Kry-Pearl90180-Kry_kitchen-3.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/CSA_LUNARIS_Ocean90180%20Kry-Pearl90180%20Kry_kitchen-3.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean",
+        "kind": null,
+        "slot": "colour carousel",
+        "caption": null,
+        "alt": "CSA_LUNARIS_Ocean_Still life.",
+        "width": 6000,
+        "height": 3750,
+        "stored": {
+          "filename": "CSA_LUNARIS_Ocean90180 Kry-Pearl90180 Kry_kitchen-3.jpg",
+          "filesize": 2720470,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "images/CSA_LUNARIS_Ocean90180-Kry-Pearl90180-Kry_kitchen-1.jpg",
+          "CSA_LUNARIS_Ocean90180 Kry-Pearl90180 Kry_kitchen.jpg (held)",
+          "images/CSA_LUNARIS_Ocean90180-Kry-Pearl90180-Kry_kitchen-2.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[1].carousel[2].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean"
+          ]
+        }
+      },
+      {
+        "file": "images/CSA_LUNARIS_Ocean90180-Kry_Ivory90180_living-2.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/CSA_LUNARIS_Ocean90180%20Kry_Ivory90180_living-2.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean",
+        "kind": null,
+        "slot": "colour carousel",
+        "caption": null,
+        "alt": "CSA_LUNARIS_Ocean_Still life.",
+        "width": 4800,
+        "height": 6000,
+        "stored": {
+          "filename": "CSA_LUNARIS_Ocean90180 Kry_Ivory90180_living-2.jpg",
+          "filesize": 4528524,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "images/CSA_LUNARIS_Ocean90180-Kry_Ivory90180_living.jpg",
+          "images/CSA_LUNARIS_Ocean90180-Kry_Ivory90180_living-1.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[1].carousel[3].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean"
+          ]
+        }
+      },
+      {
+        "file": "images/LUNARIS_OCEAN_KRY_90180_S11_SCT2_M1_02.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/LUNARIS_OCEAN_KRY_90180_S11_SCT2_M1_02.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean",
+        "kind": null,
+        "slot": "article",
+        "caption": "Lunaris ocean 90180 kry",
+        "alt": "LUNARIS_OCEAN_KRY_90180",
+        "width": 1250,
+        "height": 2500,
+        "stored": {
+          "filename": "LUNARIS_OCEAN_KRY_90180_S11_SCT2_M1_02.jpg",
+          "filesize": 904057,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [],
+        "where": {
+          "dataPath": "props.pageProps.page.components[2].formats[0].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean"
+          ]
+        }
+      },
+      {
+        "file": "images/LUNARIS_OCEAN_NAT_90180_S11_SCT2_M1_05.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/LUNARIS_OCEAN_NAT_90180_S11_SCT2_M1_05.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean",
+        "kind": null,
+        "slot": "article",
+        "caption": "Lunaris ocean 90180",
+        "alt": "LUNARIS_OCEAN_NAT_90180",
+        "width": 1250,
+        "height": 2500,
+        "stored": {
+          "filename": "LUNARIS_OCEAN_NAT_90180_S11_SCT2_M1_05.jpg",
+          "filesize": 755773,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [],
+        "where": {
+          "dataPath": "props.pageProps.page.components[2].formats[1].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean"
+          ]
+        }
+      },
+      {
+        "file": "images/LUNARIS_OCEAN_PLISSE_60120_S11_SCT1_07.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/LUNARIS_OCEAN_PLISSE_60120_S11_SCT1_07.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean",
+        "kind": null,
+        "slot": "article",
+        "caption": "Lunaris plissè ocean 60120",
+        "alt": "LUNARIS_OCEAN_PLISSE_60120",
+        "width": 1250,
+        "height": 2500,
+        "stored": {
+          "filename": "LUNARIS_OCEAN_PLISSE_60120_S11_SCT1_07.jpg",
+          "filesize": 896206,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [],
+        "where": {
+          "dataPath": "props.pageProps.page.components[2].formats[2].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean"
+          ]
+        }
+      },
+      {
+        "file": "images/LUNARIS_OCEAN_KRY_60120_S11_SCT1_09.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/LUNARIS_OCEAN_KRY_60120_S11_SCT1_09.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean",
+        "kind": null,
+        "slot": "article",
+        "caption": "Lunaris ocean 60120 kry",
+        "alt": "LUNARIS_OCEAN_KRY_60120",
+        "width": 1250,
+        "height": 2500,
+        "stored": {
+          "filename": "LUNARIS_OCEAN_KRY_60120_S11_SCT1_09.jpg",
+          "filesize": 877245,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "images/LUNARIS_OCEAN_NAT_3060_S11_SCT1_09.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[2].formats[3].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean"
+          ]
+        }
+      },
+      {
+        "file": "images/LUNARIS_OCEAN_NAT_60120_S11_SCT1_07.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/LUNARIS_OCEAN_NAT_60120_S11_SCT1_07.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean",
+        "kind": null,
+        "slot": "article",
+        "caption": "Lunaris ocean 60120",
+        "alt": "LUNARIS_OCEAN_NAT_60120",
+        "width": 1250,
+        "height": 2500,
+        "stored": {
+          "filename": "LUNARIS_OCEAN_NAT_60120_S11_SCT1_07.jpg",
+          "filesize": 890627,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [],
+        "where": {
+          "dataPath": "props.pageProps.page.components[2].formats[4].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean"
+          ]
+        }
+      },
+      {
+        "file": "images/LUNARIS_OCEAN_KRY_6060_S11_SCT1_06.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/LUNARIS_OCEAN_KRY_6060_S11_SCT1_06.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean",
+        "kind": null,
+        "slot": "article",
+        "caption": "Lunaris ocean 6060 kry",
+        "alt": "LUNARIS_OCEAN_KRY_6060",
+        "width": 1250,
+        "height": 2500,
+        "stored": {
+          "filename": "LUNARIS_OCEAN_KRY_6060_S11_SCT1_06.jpg",
+          "filesize": 1023694,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [],
+        "where": {
+          "dataPath": "props.pageProps.page.components[2].formats[5].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean"
+          ]
+        }
+      },
+      {
+        "file": "images/LUNARIS_OCEAN_NAT_6060_S11_SCT1_05.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/LUNARIS_OCEAN_NAT_6060_S11_SCT1_05.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean",
+        "kind": null,
+        "slot": "article",
+        "caption": "Lunaris ocean 6060",
+        "alt": "Lunaris ocean 6060",
+        "width": 1250,
+        "height": 2500,
+        "stored": {
+          "filename": "LUNARIS_OCEAN_NAT_6060_S11_SCT1_05.jpg",
+          "filesize": 1006456,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "images/LUNARIS_OCEAN_KRY_3060_S11_SCT1_05.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[2].formats[6].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean"
+          ]
+        }
+      },
+      {
+        "file": "images/LUNARIS_OCEAN_KRY_3060_S11_SCT1_05.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/LUNARIS_OCEAN_KRY_3060_S11_SCT1_05.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean",
+        "kind": null,
+        "slot": "article",
+        "caption": "Lunaris ocean 3060 kry",
+        "alt": "LUNARIS_OCEAN_KRY_3060",
+        "width": 1250,
+        "height": 2500,
+        "stored": {
+          "filename": "LUNARIS_OCEAN_KRY_3060_S11_SCT1_05.jpg",
+          "filesize": 1006456,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "images/LUNARIS_OCEAN_NAT_6060_S11_SCT1_05.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[2].formats[7].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean"
+          ]
+        }
+      },
+      {
+        "file": "images/LUNARIS_OCEAN_NAT_3060_S11_SCT1_09.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/LUNARIS_OCEAN_NAT_3060_S11_SCT1_09.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean",
+        "kind": null,
+        "slot": "article",
+        "caption": "Lunaris ocean 3060",
+        "alt": "LUNARIS_OCEAN_NAT_3060",
+        "width": 1250,
+        "height": 2500,
+        "stored": {
+          "filename": "LUNARIS_OCEAN_NAT_3060_S11_SCT1_09.jpg",
+          "filesize": 877245,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "images/LUNARIS_OCEAN_KRY_60120_S11_SCT1_09.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[2].formats[8].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean"
+          ]
+        }
+      },
+      {
+        "file": "images/MAXI-CLASS-LUNARIS-OCEAN3.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/MAXI%20CLASS%20LUNARIS%20OCEAN3.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean",
+        "kind": null,
+        "slot": "article",
+        "caption": "Maxi class lunaris ocean",
+        "alt": "Maxi class lunaris ocean",
+        "width": 2500,
+        "height": 2165,
+        "stored": {
+          "filename": "MAXI CLASS LUNARIS OCEAN3.jpg",
+          "filesize": 1518431,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [],
+        "where": {
+          "dataPath": "props.pageProps.page.components[2].formats[9].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean"
+          ]
+        }
+      },
+      {
+        "file": "images/MOSAICO-LUNARIS-OCEAN3.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/MOSAICO%20LUNARIS%20OCEAN3.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean",
+        "kind": null,
+        "slot": "article",
+        "caption": "Mosaico lunaris ocean",
+        "alt": "MOSAICO LUNARIS OCEAN",
+        "width": 2500,
+        "height": 2500,
+        "stored": {
+          "filename": "MOSAICO LUNARIS OCEAN3.jpg",
+          "filesize": 1514929,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [],
+        "where": {
+          "dataPath": "props.pageProps.page.components[2].formats[10].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean"
+          ]
+        }
+      },
+      {
+        "file": "images/MAXI-RETE-OCEAN4-KRY.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/MAXI%20RETE%20OCEAN4%20KRY.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean",
+        "kind": null,
+        "slot": "article",
+        "caption": "Maxi rete lunaris ocean kry",
+        "alt": "MAXI RETE OCEAN4 KRY",
+        "width": 2492,
+        "height": 2500,
+        "stored": {
+          "filename": "MAXI RETE OCEAN4 KRY.jpg",
+          "filesize": 1498302,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [],
+        "where": {
+          "dataPath": "props.pageProps.page.components[2].formats[11].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean"
+          ]
+        }
+      },
+      {
+        "file": "images/CSA_LUNARIS_White60120-Kry-Lunaris-Deco01-60120-Kry-_bathroom-2.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/CSA_LUNARIS_White60120%20Kry-Lunaris%20Deco01%2060120%20Kry%20_bathroom-2.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-deco-01",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-deco-01",
+        "kind": null,
+        "slot": "decor carousel",
+        "caption": null,
+        "alt": "CSA_LUNARIS_White60120 Kry-Lunaris Deco01 ",
+        "width": 7200,
+        "height": 4000,
+        "stored": {
+          "filename": "CSA_LUNARIS_White60120 Kry-Lunaris Deco01 60120 Kry _bathroom-2.jpg",
+          "filesize": 2860614,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "images/CSA_LUNARIS_White60120-Kry-Lunaris-Deco01-60120-Kry-_bathroom.jpg",
+          "images/CSA_LUNARIS_White60120-Kry-Lunaris-Deco01-60120-Kry-_bathroom-1.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[1].carousel[0].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-deco-01"
+          ]
+        }
+      },
+      {
+        "file": "images/LUNARIS_DECO_01_KRY_60120_S11_TD2_04.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/LUNARIS_DECO_01_KRY_60120_S11_TD2_04.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-deco-01",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-deco-01",
+        "kind": null,
+        "slot": "decor article",
+        "caption": "Lunaris deco 01 60120 kry",
+        "alt": "LUNARIS_DECO_01_KRY",
+        "width": 1250,
+        "height": 2500,
+        "stored": {
+          "filename": "LUNARIS_DECO_01_KRY_60120_S11_TD2_04.jpg",
+          "filesize": 397304,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [],
+        "where": {
+          "dataPath": "props.pageProps.page.components[2].formats[0].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-deco-01"
+          ]
+        }
+      },
+      {
+        "file": "images/LUNARIS_DECO_01_NAT_60120_S11_TD2_02.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/LUNARIS_DECO_01_NAT_60120_S11_TD2_02.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-deco-01",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-deco-01",
+        "kind": null,
+        "slot": "decor article",
+        "caption": "Lunaris deco 01 60120",
+        "alt": "LUNARIS_DECO_01_NAT",
+        "width": 1250,
+        "height": 2500,
+        "stored": {
+          "filename": "LUNARIS_DECO_01_NAT_60120_S11_TD2_02.jpg",
+          "filesize": 411877,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "images/LUNARIS_DECO_01_NAT_60120_S11_TD2_02-1.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[2].formats[1].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-deco-01"
+          ]
+        }
+      },
+      {
+        "file": "images/CSA_LUNARIS_Deco02-60120-Kry-Plisse-Pearl60120_detail-2.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/CSA_LUNARIS_Deco02%2060120%20Kry-Pliss%C3%83%C2%A8%20Pearl60120_detail-2.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-deco-02",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-deco-02",
+        "kind": null,
+        "slot": "decor carousel",
+        "caption": null,
+        "alt": "CSA_LUNARIS_Deco02 ",
+        "width": 4800,
+        "height": 6000,
+        "stored": {
+          "filename": "CSA_LUNARIS_Deco02 60120 Kry-PlissÃ¨ Pearl60120_detail-2.jpg",
+          "filesize": 4908132,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "images/CSA_LUNARIS_Deco02-60120-Kry-Plisse-Pearl60120_detail-1.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[1].carousel[0].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-deco-02"
+          ]
+        }
+      },
+      {
+        "file": "images/CSA_LUNARIS_Deco02-60120-Kry-Plisse-Pearl60120-Tetris-Forest-Luc_hall-2.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/CSA_LUNARIS_Deco02%2060120%20Kry-Pliss%C3%83%C2%A8%20Pearl60120-Tetris%20Forest%20Luc_hall-2.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-deco-02",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-deco-02",
+        "kind": null,
+        "slot": "decor carousel",
+        "caption": null,
+        "alt": "CSA_LUNARIS_Deco02 ",
+        "width": 4800,
+        "height": 6000,
+        "stored": {
+          "filename": "CSA_LUNARIS_Deco02 60120 Kry-PlissÃ¨ Pearl60120-Tetris Forest Luc_hall-2.jpg",
+          "filesize": 3235493,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [
+          "images/CSA_LUNARIS_Deco02-60120-Kry-Plisse-Pearl60120-Tetris-Forest-Luc_hall-1.jpg"
+        ],
+        "where": {
+          "dataPath": "props.pageProps.page.components[1].carousel[1].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-deco-02"
+          ]
+        }
+      },
+      {
+        "file": "images/LUNARIS_DECO_KRY_02_60120_S11_TD2_02.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/LUNARIS_DECO_KRY_02_60120_S11_TD2_02.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-deco-02",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-deco-02",
+        "kind": null,
+        "slot": "decor article",
+        "caption": "Lunaris deco 02 60120 kry",
+        "alt": "DECO_KRY_02_6",
+        "width": 1250,
+        "height": 2500,
+        "stored": {
+          "filename": "LUNARIS_DECO_KRY_02_60120_S11_TD2_02.jpg",
+          "filesize": 745986,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [],
+        "where": {
+          "dataPath": "props.pageProps.page.components[2].formats[0].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-deco-02"
+          ]
+        }
+      },
+      {
+        "file": "images/LUNARIS_DECO_NAT_02_60120_S11_TD2_04.jpg",
+        "url": "https://www.ceramicasantagostino.it/oven/media/LUNARIS_DECO_NAT_02_60120_S11_TD2_04.jpg",
+        "pageUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-deco-02",
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-deco-02",
+        "kind": null,
+        "slot": "decor article",
+        "caption": "Lunaris deco 02 60120",
+        "alt": "LUNARIS_DECO_NAT_",
+        "width": 1250,
+        "height": 2500,
+        "stored": {
+          "filename": "LUNARIS_DECO_NAT_02_60120_S11_TD2_04.jpg",
+          "filesize": 709577,
+          "mimeType": "image/jpeg"
+        },
+        "sameSizeAs": [],
+        "where": {
+          "dataPath": "props.pageProps.page.components[2].formats[1].media",
+          "printedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-deco-02"
+          ]
+        }
+      }
+    ],
+    "documents": [
+      {
+        "file": "documents/CSA_LUNARIS_Scheda-Tecnica_2026-1.pdf",
+        "url": "https://www.ceramicasantagostino.it/oven/attachment/CSA_LUNARIS_Scheda%20Tecnica_2026-1.pdf",
+        "title": "Collection sheet",
+        "kind": "technical-sheet",
+        "pages": null,
+        "textFile": null,
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "stored": {
+          "filename": "CSA_LUNARIS_Scheda Tecnica_2026-1.pdf",
+          "filesize": 2923241,
+          "mimeType": "application/pdf"
+        },
+        "where": {
+          "dataPath": "props.pageProps.page.sheet",
+          "linkedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris",
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory",
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white",
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl",
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean",
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-deco-01",
+            "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-deco-02"
+          ]
+        }
+      },
+      {
+        "file": "documents/CSA_LUNARIS_Catalogo_2026.pdf",
+        "url": "https://www.ceramicasantagostino.it/oven/attachment/CSA_LUNARIS_Catalogo_2026.pdf",
+        "title": "Collection catalogue",
+        "kind": "catalogue",
+        "pages": null,
+        "textFile": null,
+        "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+        "stored": {
+          "filename": "CSA_LUNARIS_Catalogo_2026.pdf",
+          "filesize": 16654552,
+          "mimeType": "application/pdf"
+        },
+        "where": {
+          "dataPath": "props.pageProps.page.catalogue",
+          "linkedOn": [
+            "https://www.ceramicasantagostino.it/en/collections/lunaris"
+          ]
+        }
+      }
+    ],
+    "counts": {
+      "colors": 4,
+      "decors": 2,
+      "surfaces": 3,
+      "formats": 4,
+      "thicknesses": 1,
+      "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+      "dataPath": "props.pageProps.page.{colors,decors,surfaces,formats,thicknesses}"
+    },
+    "effect": {
+      "effect": [
+        "MARMO"
+      ],
+      "effectDataPath": "props.pageProps.page.effect[].title",
+      "effectGroup": [
+        "Marble and Travertine "
+      ],
+      "effectGroupDataPath": "props.pageProps.page.effectGroup.title (each colour page)",
+      "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+      "inHtml": false
+    },
+    "releaseYear": {
+      "collection": 2026,
+      "collectionDataPath": "props.pageProps.page.releaseYear",
+      "pages": [
+        {
+          "name": "Lunaris ivory",
+          "releaseYear": 2025,
+          "page": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory"
+        },
+        {
+          "name": "Lunaris white",
+          "releaseYear": 2025,
+          "page": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white"
+        },
+        {
+          "name": "Lunaris pearl",
+          "releaseYear": 2025,
+          "page": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl"
+        },
+        {
+          "name": "Lunaris ocean",
+          "releaseYear": 2025,
+          "page": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean"
+        },
+        {
+          "name": "Lunaris deco 01",
+          "releaseYear": 2025,
+          "page": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-deco-01"
+        },
+        {
+          "name": "Lunaris deco 02",
+          "releaseYear": 2025,
+          "page": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-deco-02"
+        }
+      ],
+      "inHtml": false
+    },
+    "technologies": [
+      {
+        "name": "Carve3d",
+        "mark": "https://www.ceramicasantagostino.it/oven/media/CARVE%203D_bianco.svg",
+        "dataPath": "props.pageProps.page.technologies[0]",
+        "inHtml": false
+      },
+      {
+        "name": "Krystal",
+        "mark": "https://www.ceramicasantagostino.it/oven/media/KRYSTAL_bianco.svg",
+        "dataPath": "props.pageProps.page.technologies[1]",
+        "inHtml": false
+      },
+      {
+        "name": "Digital Plus Technology",
+        "mark": "https://www.ceramicasantagostino.it/oven/media/digital-plus-technology.svg",
+        "dataPath": "props.pageProps.page.technologies[2]",
+        "inHtml": false
+      }
+    ],
+    "settings": {
+      "settings": [
+        {
+          "name": "Bathroom",
+          "dataPath": "props.pageProps.page.setting[0].title",
+          "inHtml": false
+        },
+        {
+          "name": "Living",
+          "dataPath": "props.pageProps.page.setting[1].title",
+          "inHtml": false
+        },
+        {
+          "name": "Kitchen",
+          "dataPath": "props.pageProps.page.setting[2].title",
+          "inHtml": false
+        },
+        {
+          "name": "Bars & shops",
+          "dataPath": "props.pageProps.page.setting[3].title",
+          "inHtml": false
+        }
+      ],
+      "photographs": [
+        {
+          "settings": [
+            "Kitchen"
+          ],
+          "url": "https://www.ceramicasantagostino.it/oven/media/CSA_LUNARIS_Ocean90180%20Kry-Pearl90180%20Kry_kitchen.jpg",
+          "dataPath": "props.pageProps.page.medias[0]"
+        },
+        {
+          "settings": [
+            "Bars & shops"
+          ],
+          "url": "https://www.ceramicasantagostino.it/oven/media/CSA_LUNARIS_Pearl90180_restaurant.jpg",
+          "dataPath": "props.pageProps.page.medias[1]"
+        },
+        {
+          "settings": [
+            "Living"
+          ],
+          "url": "https://www.ceramicasantagostino.it/oven/media/CSA_LUNARIS_Ivory90180%20Kry_living-1.jpg",
+          "dataPath": "props.pageProps.page.medias[2]"
+        },
+        {
+          "settings": [
+            "Bathroom"
+          ],
+          "url": "https://www.ceramicasantagostino.it/oven/media/CSA_LUNARIS_Pearl3060-Pixel%20White%20Luc-Pixel%20Black%20Luc_bathroom.jpg",
+          "dataPath": "props.pageProps.page.medias[3]"
+        }
+      ]
+    },
+    "structuredData": {
+      "type": "ProductGroup",
+      "name": "Collection Lunaris - Ceramica Sant'Agostino",
+      "brand": "Ceramica Sant'Agostino",
+      "category": "Floors and Wall Coverings",
+      "material": "Porcelain Stoneware",
+      "sourceUrl": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+      "where": "the page's JSON-LD block (<script type=\"application/ld+json\">), which search engines read; not drawn on the page",
+      "pages": [
+        {
+          "page": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory",
+          "type": "Product",
+          "name": "Lunaris ivory - Stoneware tile Ceramica Sant'Agostino",
+          "color": "Lunaris ivory"
+        },
+        {
+          "page": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-white",
+          "type": "Product",
+          "name": "Lunaris white - Stoneware tile Ceramica Sant'Agostino",
+          "color": "Lunaris white"
+        },
+        {
+          "page": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-pearl",
+          "type": "Product",
+          "name": "Lunaris pearl - Stoneware tile Ceramica Sant'Agostino",
+          "color": "Lunaris pearl"
+        },
+        {
+          "page": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ocean",
+          "type": "Product",
+          "name": "Lunaris ocean - Stoneware tile Ceramica Sant'Agostino",
+          "color": "Lunaris ocean"
+        },
+        {
+          "page": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-deco-01",
+          "type": "Product",
+          "name": "Lunaris deco 01 - Stoneware tile Ceramica Sant'Agostino",
+          "color": "Lunaris deco 01"
+        },
+        {
+          "page": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-deco-02",
+          "type": "Product",
+          "name": "Lunaris deco 02 - Stoneware tile Ceramica Sant'Agostino",
+          "color": "Lunaris deco 02"
+        }
+      ]
+    },
+    "similarCollections": [
+      {
+        "name": "Astral",
+        "url": "https://www.ceramicasantagostino.it/en/collections/astral",
+        "counts": {
+          "colors": 5,
+          "formats": 3,
+          "surfaces": 3,
+          "thicknesses": 1
+        },
+        "dataPath": "props.pageProps.page.components[12].items[0]",
+        "inHtml": true
+      },
+      {
+        "name": "Paradiso",
+        "url": "https://www.ceramicasantagostino.it/en/collections/paradiso",
+        "counts": {
+          "colors": 5,
+          "formats": 3,
+          "surfaces": 2,
+          "thicknesses": 1
+        },
+        "dataPath": "props.pageProps.page.components[12].items[1]",
+        "inHtml": true
+      },
+      {
+        "name": "Extra",
+        "url": "https://www.ceramicasantagostino.it/en/collections/extra",
+        "counts": {
+          "colors": 28,
+          "formats": 0,
+          "surfaces": 3,
+          "thicknesses": 0
+        },
+        "dataPath": "props.pageProps.page.components[12].items[2]",
+        "inHtml": true
+      },
+      {
+        "name": "Star",
+        "url": "https://www.ceramicasantagostino.it/en/collections/star",
+        "counts": {
+          "colors": 6,
+          "formats": 3,
+          "surfaces": 2,
+          "thicknesses": 1
+        },
+        "dataPath": "props.pageProps.page.components[12].items[3]",
+        "inHtml": true
+      }
+    ],
+    "otherCollectionsInCaptions": [
+      {
+        "name": "Tetris Forest Luc",
+        "caption": "Lunaris Deco 02 Kry, Lunaris Plissè Pearl, Tetris Forest Luc",
+        "picture": "images/CSA_LUNARIS_Deco02-60120-Kry-Plisse-Pearl60120-Tetris-Forest-Luc_hall-1.jpg",
+        "line": "Tetris",
+        "lineUrl": "https://www.ceramicasantagostino.it/en/collections/tetris",
+        "proof": "the name begins with «Tetris», a collection the site's Collections menu prints: by name only",
+        "dataPath": "props.pageProps.page.components[4].gallery[3].title",
+        "inHtml": true
+      },
+      {
+        "name": "Pixel White Luc",
+        "caption": "Lunaris Pearl, Pixel White Luc, Pixel Black Luc",
+        "picture": "images/CSA_LUNARIS_Pearl3060-Pixel-White-Luc-Pixel-Black-Luc_bathroom-1.jpg",
+        "line": "Pixel",
+        "lineUrl": "https://www.ceramicasantagostino.it/en/collections/pixel",
+        "proof": "the name begins with «Pixel», a collection the site's Collections menu prints: by name only",
+        "dataPath": "props.pageProps.page.components[4].gallery[14].title",
+        "inHtml": true
+      },
+      {
+        "name": "Pixel Black Luc",
+        "caption": "Lunaris Pearl, Pixel White Luc, Pixel Black Luc",
+        "picture": "images/CSA_LUNARIS_Pearl3060-Pixel-White-Luc-Pixel-Black-Luc_bathroom-1.jpg",
+        "line": "Pixel",
+        "lineUrl": "https://www.ceramicasantagostino.it/en/collections/pixel",
+        "proof": "the name begins with «Pixel», a collection the site's Collections menu prints: by name only",
+        "dataPath": "props.pageProps.page.components[4].gallery[14].title",
+        "inHtml": true
+      }
+    ],
+    "held": [
+      {
+        "url": "https://www.ceramicasantagostino.it/oven/media/APERTURA%20MOBILE%20LUNARIS.jpg",
+        "filename": "APERTURA MOBILE LUNARIS.jpg",
+        "slot": "opening for phones",
+        "filesize": 1181844,
+        "width": 3125,
+        "height": 4700,
+        "dataPath": "props.pageProps.page.mediaMobile",
+        "reason": "The desktop original of the opening photograph is listed; this portrait crop is for phones. Held for the owner's choice."
+      },
+      {
+        "url": "https://www.ceramicasantagostino.it/oven/media/1080x1080-2.jpg",
+        "filename": "1080x1080-2.jpg",
+        "slot": "concept",
+        "filesize": 1474885,
+        "width": 4500,
+        "height": 4500,
+        "dataPath": "props.pageProps.page.components[1].media",
+        "reason": "Not on this import's list. Held for the owner's choice."
+      },
+      {
+        "url": "https://www.ceramicasantagostino.it/oven/media/PARALLASSE%20PC%20LUNARIS.jpg",
+        "filename": "PARALLASSE PC LUNARIS.jpg",
+        "slot": "parallax",
+        "filesize": 3066795,
+        "width": 7680,
+        "height": 4500,
+        "dataPath": "props.pageProps.page.components[3].media",
+        "reason": "Not on this import's list (the opening photograph, the gallery, the colour and decor pages' carousels, one picture per article, the surfaces' and decors' pictures and the two PDFs). A candidate for the record's wide picture once seen: the owner's choice."
+      },
+      {
+        "url": "https://www.ceramicasantagostino.it/oven/media/PARALLASSE%20MOBILE%20LUNARIS.jpg",
+        "filename": "PARALLASSE MOBILE LUNARIS.jpg",
+        "slot": "parallax for phones",
+        "filesize": 2425936,
+        "width": 3125,
+        "height": 4700,
+        "dataPath": "props.pageProps.page.components[3].mediaMobile",
+        "reason": "The phone crop of a photograph that is itself held."
+      },
+      {
+        "url": "https://www.ceramicasantagostino.it/oven/media/CSA_LUNARIS_Ocean90180%20Kry-Pearl90180%20Kry_kitchen.jpg",
+        "filename": "CSA_LUNARIS_Ocean90180 Kry-Pearl90180 Kry_kitchen.jpg",
+        "slot": "setting photograph",
+        "filesize": 2720470,
+        "width": 6000,
+        "height": 3750,
+        "dataPath": "props.pageProps.page.medias[0].media",
+        "reason": "Probably the same photograph as gallery picture 13 «Lunaris Ocean Kry, Lunaris Pearl Kry», listed, which has the same pixel and byte size. Held so that it is not downloaded twice."
+      },
+      {
+        "url": "https://www.ceramicasantagostino.it/oven/media/CSA_LUNARIS_Pearl90180_restaurant.jpg",
+        "filename": "CSA_LUNARIS_Pearl90180_restaurant.jpg",
+        "slot": "setting photograph",
+        "filesize": 3925995,
+        "width": 6000,
+        "height": 6000,
+        "dataPath": "props.pageProps.page.medias[1].media",
+        "reason": "Probably the same photograph as gallery picture 17 «Lunaris Pearl», listed, which has the same pixel and byte size. Held so that it is not downloaded twice."
+      },
+      {
+        "url": "https://www.ceramicasantagostino.it/oven/media/CSA_LUNARIS_Ivory90180%20Kry_living-1.jpg",
+        "filename": "CSA_LUNARIS_Ivory90180 Kry_living-1.jpg",
+        "slot": "setting photograph",
+        "filesize": 2081737,
+        "width": 5942,
+        "height": 3750,
+        "dataPath": "props.pageProps.page.medias[2].media",
+        "reason": "Probably the same photograph as gallery picture 8 «Lunaris Ivory Kry», listed, which has the same pixel and byte size. Held so that it is not downloaded twice."
+      },
+      {
+        "url": "https://www.ceramicasantagostino.it/oven/media/CSA_LUNARIS_Pearl3060-Pixel%20White%20Luc-Pixel%20Black%20Luc_bathroom.jpg",
+        "filename": "CSA_LUNARIS_Pearl3060-Pixel White Luc-Pixel Black Luc_bathroom.jpg",
+        "slot": "setting photograph",
+        "filesize": 3910784,
+        "width": 4800,
+        "height": 6000,
+        "dataPath": "props.pageProps.page.medias[3].media",
+        "reason": "Probably the same photograph as gallery picture 15 «Lunaris Pearl, Pixel White Luc, Pixel Black Luc», listed, which has the same pixel and byte size. Held so that it is not downloaded twice."
+      },
+      {
+        "url": "https://www.ceramicasantagostino.it/oven/media/CARVE%203D_bianco.svg",
+        "filename": "CARVE 3D_bianco.svg",
+        "slot": "technology mark",
+        "filesize": 5772,
+        "width": 190,
+        "height": 90,
+        "dataPath": "props.pageProps.page.technologies[0].media",
+        "reason": "A brand-wide mark of one of the maker's proprietary technologies (white artwork, by its stored name); the site offers no filter or fact for proprietary technologies (CLAUDE.md, filters). Recorded by address in collected.json (collection.technologies)."
+      },
+      {
+        "url": "https://www.ceramicasantagostino.it/oven/media/KRYSTAL_bianco.svg",
+        "filename": "KRYSTAL_bianco.svg",
+        "slot": "technology mark",
+        "filesize": 5475,
+        "width": 158,
+        "height": 90,
+        "dataPath": "props.pageProps.page.technologies[1].media",
+        "reason": "A brand-wide mark of one of the maker's proprietary technologies (white artwork, by its stored name); the site offers no filter or fact for proprietary technologies (CLAUDE.md, filters). Recorded by address in collected.json (collection.technologies)."
+      },
+      {
+        "url": "https://www.ceramicasantagostino.it/oven/media/digital-plus-technology.svg",
+        "filename": "digital-plus-technology.svg",
+        "slot": "technology mark",
+        "filesize": 6525,
+        "width": null,
+        "height": null,
+        "dataPath": "props.pageProps.page.technologies[2].media",
+        "reason": "A brand-wide mark of one of the maker's proprietary technologies (white artwork, by its stored name); the site offers no filter or fact for proprietary technologies (CLAUDE.md, filters). Recorded by address in collected.json (collection.technologies)."
+      },
+      {
+        "url": "https://www.ceramicasantagostino.it/oven/media/APERTURA%20ASTRAL.jpg",
+        "filename": "APERTURA ASTRAL.jpg",
+        "slot": "similar collection",
+        "filesize": 327098,
+        "width": 1920,
+        "height": 1080,
+        "dataPath": "props.pageProps.page.components[12].items[0].media",
+        "reason": "Another collection's picture, not this collection's: the card links that collection's own page."
+      },
+      {
+        "url": "https://www.ceramicasantagostino.it/oven/media/CSA_PARADISO_Ivory90180%20Kry-Ivory90180-Green90180%20Kry-Maxi%20Class%20Paradiso%20Ivory%20Kry_shop%201920x1080.jpg",
+        "filename": "CSA_PARADISO_Ivory90180 Kry-Ivory90180-Green90180 Kry-Maxi Class Paradiso Ivory Kry_shop 1920x1080.jpg",
+        "slot": "similar collection",
+        "filesize": 264464,
+        "width": 1920,
+        "height": 1080,
+        "dataPath": "props.pageProps.page.components[12].items[1].media",
+        "reason": "Another collection's picture, not this collection's: the card links that collection's own page."
+      },
+      {
+        "url": "https://www.ceramicasantagostino.it/oven/media/lc1077__ok-1.jpg",
+        "filename": "lc1077__ok-1.jpg",
+        "slot": "similar collection",
+        "filesize": 116201,
+        "width": 1920,
+        "height": 1080,
+        "dataPath": "props.pageProps.page.components[12].items[2].media",
+        "reason": "Another collection's picture, not this collection's: the card links that collection's own page."
+      },
+      {
+        "url": "https://www.ceramicasantagostino.it/oven/media/CSA_ST~1.jpg",
+        "filename": "CSA_ST~1.jpg",
+        "slot": "similar collection",
+        "filesize": 382754,
+        "width": 1920,
+        "height": 1080,
+        "dataPath": "props.pageProps.page.components[12].items[3].media",
+        "reason": "Another collection's picture, not this collection's: the card links that collection's own page."
+      }
+    ]
+  },
+  "products": [],
+  "notes": [
+    "Read on 2026-11-28: the collection page and its 4 colour and 2 decor pages, through the scrape tool (saved by save_page.py, parsed by next_data.py); 1 of them (https://www.ceramicasantagostino.it/en/collections/lunaris) served from Firecrawl's cache, filled at 2026-11-28T12:30:54.809Z. This file is written by /home/claude/imports/tools/build_lunaris.py from those files alone.",
+    "Where a value stands: sourceUrl is the page; where.dataPath its place in the page's embedded data (__NEXT_DATA__, props.pageProps.page); where.inHtml whether the page's server-rendered HTML prints it (false: only the embedded data holds it, and the page's script draws it); where.alsoOn, where.printedOn and where.linkedOn the other pages that print it. stored holds a file's name, byte size and type as the data stores them. Printed in the collection page's HTML: the opening photograph (yes), the introduction (yes), the «Concept» text (yes), the «Style & personality» text (no), «Gallery» (yes), the content of the tab «Colors» (yes), the content of the tab «Decors & patterns» (no), the content of the tab «Surfaces» (no), the content of the tab «Sizes, thicknesses & technologies» (no, judged by its technologies), the full-width photograph (no), the setting photographs (no).",
+    "Nobody has seen a picture or a PDF. Every file path here is a target of scraping/_fetch/manifest-imp1-lunaris.jsonl, not yet on disk; width, height and filesize are the data's own (media.width, media.height, media.filesize). kind is null until each picture is seen; slot says where the page shows it.",
+    "collection.sizes is empty in phase 1: no page prints a thickness or an article code, only counts («4 formats», «3 surfaces», «1 thicknesses»). The articles are recorded as printed in collection.articles (one entry per article per page: title, format, picture). Phase 2 builds the size rows from the «Collection sheet» (documents/CSA_LUNARIS_Scheda-Tecnica_2026-1.pdf): one row per format and surface, with its thickness and the code of each colour, each checked against collection.articles.",
+    "The colour pages print the same articles in every colour but where said: tiles «Lunaris … 90180 kry» (900x1800), «Lunaris … 90180» (900x1800), «Lunaris plissè … 60120» (600x1200), «Lunaris … 60120 kry» (600x1200), «Lunaris … 60120» (600x1200), «Lunaris … 6060 kry» (600x600), «Lunaris … 6060» (600x600), «Lunaris … 3060 kry» (300x600), «Lunaris … 3060» (300x600); pieces whose titles do not begin with the collection's name: «Maxi class lunaris …» (300x345), «Mosaico lunaris …» (300x300), «Maxi rete lunaris … kry» (300x300). The tiles' formats, «900x1800», «600x1200», «600x600», «300x600», are the colour pages' «4 formats».",
+    "Article codes: none is printed. Phase 2 reads them from the «Collection sheet» (documents/CSA_LUNARIS_Scheda-Tecnica_2026-1.pdf), then compares the «Collection catalogue» (documents/CSA_LUNARIS_Catalogo_2026.pdf).",
+    "Thickness: the colour pages print «1 thicknesses», the decor pages print no thickness line, the collection's data counts 1; the value is printed nowhere. Phase 2 reads it from the «Collection sheet» (documents/CSA_LUNARIS_Scheda-Tecnica_2026-1.pdf).",
+    "Technical values (water absorption, breaking strength, slip resistance and the rest), real sizes, edges, shade variation and uses: none is printed. Phase 2 reads them from the «Collection sheet» (documents/CSA_LUNARIS_Scheda-Tecnica_2026-1.pdf); collection.technical and collection.applications stay empty until then.",
+    "Decors: «Lunaris deco 01»: «Lunaris deco 01 60120 kry» (600x1200), «Lunaris deco 01 60120» (600x1200); «Lunaris deco 02»: «Lunaris deco 02 60120 kry» (600x1200), «Lunaris deco 02 60120» (600x1200). The decor pages print no colour; the data names one for each (colourInData). Their codes, real sizes and thickness, and the pieces' codes and real sizes: phase 2 reads them from the «Collection sheet» (documents/CSA_LUNARIS_Scheda-Tecnica_2026-1.pdf) and the «Collection catalogue» (documents/CSA_LUNARIS_Catalogo_2026.pdf).",
+    "Surfaces: the data names 3, «Natural (NAT)», «Krystal (KRY)», «PLISSE’», each with a text and a picture; the collection page's HTML prints none of them. A text printed in another language than the page's is kept as printed, with descriptionLang. Printed forms of each surface's word: Natural (NAT): «NAT», «Nat»; Krystal (KRY): «KRY», «Kry», «kry»; PLISSE’: «PLISSE», «PLISSE’», «Plissè», «Plissé», «plissè». 26 article titles carry no surface word: 18 have pictures whose alt texts or stored names carry «NAT»; 7 have pictures whose names carry no surface word («Maxi class lunaris ivory», «Mosaico lunaris ivory», «Maxi class lunaris white», «Mosaico lunaris white», «Maxi class lunaris pearl», «Maxi class lunaris ocean», «Mosaico lunaris ocean»); 1 has no picture («Mosaico lunaris pearl») (surfaceWords). Which surface those articles are rests on their pictures' names at most, to be confirmed by the «Collection sheet» (documents/CSA_LUNARIS_Scheda-Tecnica_2026-1.pdf).",
+    "Colour names: the colour pages' h1 and the collection page's headings print «Lunaris ivory», «Lunaris white», «Lunaris pearl», «Lunaris ocean» (name); the data's colour titles are «Ivory», «White», «Pearl», «Ocean» (colour.name); the gallery captions print «Lunaris Ivory», «Lunaris Ocean », «Lunaris Pearl», «Lunaris White». Which the record shows is the owner's question.",
+    "Pictures by role: the opening photograph (the desktop original), the gallery, each colour's and decor's own picture, the colour and decor pages' carousels, one picture per article, the surfaces' pictures; the two PDFs; the footer's logo (a candidate, in the manifest only). Held, each with its reason, in scraping/_fetch/held-imp1-lunaris.jsonl and collection.held.",
+    "Same byte and pixel size, possibly one file under several names: «CSA_LUNARIS IVORY_detail.jpg» = «NATURALE_LUNARIS.jpg» = «CSA_LUNARIS IVORY_detail-1.jpg»; «CSA_LUNARIS__White60120 Kry-Maxi Rete Kry_detail.jpg» = «CSA_LUNARIS__White60120 Kry-Maxi Rete Kry_detail-1.jpg»; «CSA_LUNARIS_Deco02 60120 Kry-PlissÃ¨ Pearl60120_detail-1.jpg» = «CSA_LUNARIS_Deco02 60120 Kry-PlissÃ¨ Pearl60120_detail-2.jpg»; «CSA_LUNARIS_Deco02 60120 Kry-PlissÃ¨ Pearl60120-Tetris Forest Luc_hall-1.jpg» = «CSA_LUNARIS_Deco02 60120 Kry-PlissÃ¨ Pearl60120-Tetris Forest Luc_hall-2.jpg»; «CSA_LUNARIS_Ivory_Still life.jpg» = «KRYSTAL_LUNARIS.jpg» = «CSA_LUNARIS_Ivory_Still life-1.jpg»; «CSA_LUNARIS_Ivory90180 Kry_detail 1.jpg» = «CSA_LUNARIS_Ivory90180 Kry_detail 1-1.jpg»; «CSA_LUNARIS_Ivory90180 Kry_detail 2.jpg» = «CSA_LUNARIS_Ivory90180 Kry_detail 2-1.jpg»; «CSA_LUNARIS_Ivory90180 Kry_living-2.jpg» = «CSA_LUNARIS_Ivory90180 Kry_living-1.jpg» (held) = «CSA_LUNARIS_Ivory90180 Kry_living-3.jpg»; «CSA_LUNARIS_Maxiclass Pearl_detail.jpg» = «CSA_LUNARIS_Maxiclass Pearl_detail-1.jpg»; «CSA_LUNARIS_Ocean_Still life.jpg» = «CSA_LUNARIS_Ocean_Still life-1.jpg»; «CSA_LUNARIS_Ocean90180 Kry_detail.jpg» = «CSA_LUNARIS_Ocean90180 Kry_detail-1.jpg»; «CSA_LUNARIS_Ocean90180 Kry_Ivory90180_living.jpg» = «CSA_LUNARIS_Ocean90180 Kry_Ivory90180_living-1.jpg» = «CSA_LUNARIS_Ocean90180 Kry_Ivory90180_living-2.jpg»; «CSA_LUNARIS_Ocean90180 Kry-Pearl90180 Kry_kitchen-1.jpg» = «CSA_LUNARIS_Ocean90180 Kry-Pearl90180 Kry_kitchen.jpg» (held) = «CSA_LUNARIS_Ocean90180 Kry-Pearl90180 Kry_kitchen-2.jpg» = «CSA_LUNARIS_Ocean90180 Kry-Pearl90180 Kry_kitchen-3.jpg»; «CSA_LUNARIS_Pearl_Still life.jpg» = «CSA_LUNARIS_Pearl_Still life-1.jpg»; «CSA_LUNARIS_Pearl3060-Pixel White Luc-Pixel Black Luc_bathroom-1.jpg» = «CSA_LUNARIS_Pearl3060-Pixel White Luc-Pixel Black Luc_bathroom.jpg» (held) = «CSA_LUNARIS_Pearl3060-Pixel White Luc-Pixel Black Luc_bathroom-2.jpg» = «CSA_LUNARIS_Pearl3060-Pixel White Luc-Pixel Black Luc_bathroom-3.jpg»; «CSA_LUNARIS_Pearl90180_detail.jpg» = «CSA_LUNARIS_Pearl90180_detail-1.jpg»; «CSA_LUNARIS_Pearl90180_restaurant-1.jpg» = «CSA_LUNARIS_Pearl90180_restaurant.jpg» (held) = «CSA_LUNARIS_Pearl90180_restaurant-2.jpg»; «CSA_LUNARIS_White_Still life.jpg» = «CSA_LUNARIS_White_Still life-1.jpg»; «CSA_LUNARIS_White60120 Kry-Lunaris Deco01 60120 Kry _bathroom.jpg» = «CSA_LUNARIS_White60120 Kry-Lunaris Deco01 60120 Kry _bathroom-1.jpg» = «CSA_LUNARIS_White60120 Kry-Lunaris Deco01 60120 Kry _bathroom-2.jpg»; «CSA_LUNARIS_White60120-Maxi Rete Pearl Kry_detail.jpg» = «CSA_LUNARIS_White60120-Maxi Rete Pearl Kry_detail-1.jpg»; «CSA_LUNARIS_White60120-PlissÃ¨ White60120_store.jpg» = «CSA_LUNARIS_White60120-PlissÃ¨ White60120_store-1.jpg»; «LUNARIS_IVORY_NAT_6060_S11_SCT1_04.jpg» = «LUNARIS_IVORY_KRY_60120_S11_SCT1_04.jpg» = «LUNARIS_IVORY_NAT_60120_S11_SCT1_04.jpg» = «LUNARIS_IVORY_KRY_6060_S11_SCT1_04.jpg»; «LUNARIS_WHITE_NAT_60120_S11_SCT1_02.jpg» = «LUNARIS_WHITE_KRY_6060_S11_SCT1_02.jpg» = «LUNARIS_WHITE_KRY_3060_S11_SCT1_02.jpg»; «LUNARIS_PEARL_NAT_60120_S11_SCT1_03-1.jpg» = «LUNARIS_PEARL_NAT_60120_S11_SCT1_03.jpg»; «LUNARIS_DECO_01_NAT_60120_S11_TD2_02-1.jpg» = «LUNARIS_DECO_01_NAT_60120_S11_TD2_02.jpg»; «LUNARIS_WHITE_KRY_60120_S11_SCT1_03.jpg» = «LUNARIS_WHITE_NAT_60120_S11_SCT1_03.jpg» = «LUNARIS_WHITE_NAT_6060_S11_SCT1_03.jpg»; «LUNARIS_PEARL_NAT_6060_S11_SCT1_05.jpg» = «LUNARIS_PEARL_NAT_3060_S11_SCT1_05.jpg»; «LUNARIS_OCEAN_KRY_60120_S11_SCT1_09.jpg» = «LUNARIS_OCEAN_NAT_3060_S11_SCT1_09.jpg»; «LUNARIS_OCEAN_NAT_6060_S11_SCT1_05.jpg» = «LUNARIS_OCEAN_KRY_3060_S11_SCT1_05.jpg». Every listed picture in such a group names the others (sameSizeAs); phase 2 compares these files first and ties nothing by file name before they are seen.",
+    "Conflicts between two places of the maker's pages: gallery picture 10 is captioned «Lunaris Ocean » but its alt text is «Lunaris Maxiclass Pearl» (stored as «CSA_LUNARIS_Ocean_Still life.jpg»); the page «Lunaris white» shows in its carousel «CSA_LUNARIS_Pearl3060-Pixel White Luc-Pixel Black Luc_bathroom-2.jpg» (alt «CSA_LUNARIS_Pearl3060-Pixel White Luc-Pixel Black Luc»), whose names name «Pearl». Alt texts repeated across a carousel: «CSA_LUNARIS IVORY» on 5 of the 6 carousel pictures of «Lunaris ivory»; «CSA_LUNARIS_Maxiclass Pearl_» on 5 of the 6 carousel pictures of «Lunaris pearl»; «CSA_LUNARIS_Ocean_Still life.» on 4 of the 4 carousel pictures of «Lunaris ocean»; «CSA_LUNARIS_Deco02 » on 2 of the 2 carousel pictures of «Lunaris deco 02».",
+    "Articles printed without a picture: «Mosaico lunaris pearl» (Lunaris pearl).",
+    "Release year, data only: the collection's 2026; its colour and decor pages' 2025.",
+    "The maker's texts (the introduction, «Concept», «Style & personality», the surfaces' texts) use prestige wording; they are kept here as printed and are never the record's copy.",
+    "Not recorded as Lunaris facts: the «Similar collections» cards (collection.similarCollections) and the tiles of other lines that gallery captions name (collection.otherCollectionsInCaptions); the blocks «Sales network», «Do you need more information?» (the site's standard text); the roomvo block (a visualiser, no file); the technologies (collection.technologies) and settings (collection.settings), kept for reference only.",
+    "No price, stock or delivery value is printed on the pages read. No page text is addressed to an AI or asks for an action.",
+    "No designer is printed."
+  ]
+}
