@@ -4,7 +4,7 @@
 // publishing stays the owner's decision.
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import { clearImageRights, OWNER_CATEGORY_PHOTOS_STATEMENT, OWNER_DRAWINGS_STATEMENT, OWNER_RIGHTS_CONFIRMATION, OWNER_RIGHTS_STATEMENT, photoRights } from "../../scripts/lib/rights.ts";
+import { clearImageRights, OWNER_CATEGORY_PHOTOS_STATEMENT, OWNER_DRAWINGS_STATEMENT, OWNER_RIGHTS_CONFIRMATION, OWNER_RIGHTS_CONFIRMATION_2026_11_28, OWNER_RIGHTS_STATEMENT, photoRights } from "../../scripts/lib/rights.ts";
 
 const image = (src: string | null, rights = "review") => ({ src, width: src === null ? null : 800, height: src === null ? null : 600, alt: { el: "α", en: "a" }, rights });
 
@@ -40,6 +40,14 @@ describe("clearImageRights", () => {
     expect(OWNER_RIGHTS_CONFIRMATION).toContain("photographs and logos");
   });
 
+  it("states the owner's dated confirmation that his statement covers the two makers new to the site on 2026-11-28, his answer in his words", () => {
+    expect(OWNER_RIGHTS_CONFIRMATION_2026_11_28).toMatch(/2026-11-28/);
+    expect(OWNER_RIGHTS_CONFIRMATION_2026_11_28).toMatch(/2026-11-20/);
+    for (const maker of ["Ceramica Sant'Agostino", "Provenza (Emilceramica)"]) expect(OWNER_RIGHTS_CONFIRMATION_2026_11_28).toContain(maker);
+    expect(OWNER_RIGHTS_CONFIRMATION_2026_11_28).toContain("he answered «Yes, both»");
+    expect(OWNER_RIGHTS_CONFIRMATION_2026_11_28).toContain("photographs and logos");
+  });
+
   it("states the owner's answer, with its date and the statement's, that his statement covers the drawings cut from the makers' data sheets", () => {
     expect(OWNER_DRAWINGS_STATEMENT).toMatch(/2026-11-20/);
     expect(OWNER_DRAWINGS_STATEMENT).toMatch(/2026-11-22/);
@@ -70,22 +78,35 @@ describe("photoRights", () => {
 });
 
 /**
- * The three makers collected after the owner's statement, which he confirmed it covers, so their brand files name that
- * confirmation (OWNER_RIGHTS_CONFIRMATION). No maker's rights await his word.
+ * The makers the owner was asked about after his statement, by the day he confirmed that it covers them: their brand
+ * files name that confirmation (OWNER_RIGHTS_CONFIRMATION, OWNER_RIGHTS_CONFIRMATION_2026_11_28), and every other brand
+ * file names the statement itself. No maker's rights await his word.
  */
 const CONFIRMED_ON_2026_11_21 = ["4DESIGN", "OPIFICIO-CERAMICO", "ZEBIS"];
+const CONFIRMED_ON_2026_11_28 = ["CERAMICA-SANT-AGOSTINO", "PROVENZA"];
+
+/** The source a brand folder's brand file names: the owner's confirmation for a maker he confirmed, else his statement. */
+const statedFor = (brand: string): string =>
+  CONFIRMED_ON_2026_11_21.includes(brand) ? OWNER_RIGHTS_CONFIRMATION : CONFIRMED_ON_2026_11_28.includes(brand) ? OWNER_RIGHTS_CONFIRMATION_2026_11_28 : OWNER_RIGHTS_STATEMENT;
 
 describe("the brand files", () => {
-  it("each state the makers' permission in the owner's words, so a digest writes its pictures cleared: the statement, or for the three makers collected since, his confirmation", async () => {
+  it("each state the makers' permission in the owner's words, so a digest writes its pictures cleared: the statement, or for the makers he confirmed it covers since, his confirmation", async () => {
     const { readdirSync, readFileSync, existsSync } = await import("node:fs");
     const brands = readdirSync("scraping").filter((name) => existsSync(`scraping/${name}/brand.json`));
     expect(brands.length).toBeGreaterThan(5);
     for (const brand of brands) {
       const file = JSON.parse(readFileSync(`scraping/${brand}/brand.json`, "utf8")) as { rights?: { source: string } };
-      expect([OWNER_RIGHTS_STATEMENT, OWNER_RIGHTS_CONFIRMATION], brand).toContain(file.rights?.source);
-      expect(file.rights?.source, brand).toBe(CONFIRMED_ON_2026_11_21.includes(brand) ? OWNER_RIGHTS_CONFIRMATION : OWNER_RIGHTS_STATEMENT);
+      expect([OWNER_RIGHTS_STATEMENT, OWNER_RIGHTS_CONFIRMATION, OWNER_RIGHTS_CONFIRMATION_2026_11_28], brand).toContain(file.rights?.source);
+      expect(file.rights?.source, brand).toBe(statedFor(brand));
     }
-    for (const brand of CONFIRMED_ON_2026_11_21) expect(brands, brand).toContain(brand);
+    for (const brand of [...CONFIRMED_ON_2026_11_21, ...CONFIRMED_ON_2026_11_28]) expect(brands, brand).toContain(brand);
+  });
+
+  // Zucchetti's brand file is new with Veloce, but the maker is not: its records (Octo X and its products) were on the
+  // site when the owner made his statement, and their pictures were cleared on it.
+  it("name the statement itself for Zucchetti, whose records were on the site when the owner made it", () => {
+    const file = JSON.parse(readFileSync("scraping/ZUCCHETTI/brand.json", "utf8")) as { rights?: { source: string } };
+    expect(file.rights?.source).toBe(OWNER_RIGHTS_STATEMENT);
   });
 
   // The owner extended his statement to the drawings cut from the makers' data sheets. The brand file of a maker whose
@@ -130,6 +151,12 @@ function recordPictures(): readonly { readonly src: string; readonly rightsSourc
     for (const name of readdirSync(`content/${folder}`).filter((file) => file.endsWith(".json"))) walk(JSON.parse(readFileSync(`content/${folder}/${name}`, "utf8")) as Json);
   }
   return pictures;
+}
+
+/** What each brand file states as its pictures' source, by the brand's slug: undefined where it states none. */
+function statedByBrand(): ReadonlyMap<string, string | undefined> {
+  const files = readdirSync("scraping").filter((name) => existsSync(`scraping/${name}/brand.json`));
+  return new Map(files.map((name) => JSON.parse(readFileSync(`scraping/${name}/brand.json`, "utf8")) as { slug: string; rights?: { source: string } }).map((file) => [file.slug, file.rights?.source]));
 }
 
 /** A collected picture's file name as the digest names its copy: lower case, hyphens, .webp (scripts/lib/digest/context.ts). */
@@ -180,9 +207,16 @@ describe("the pictures the owner's answer on drawings clears", () => {
     expect([...files].filter((src) => /^\/media\/treemme\/treemme-aurelia-[a-z0-9-]+\/drawing-[a-z0-9-]+\.webp$/u.test(src))).toHaveLength(12);
   });
 
-  it("leaves every other picture under the statement or the confirmation, as its brand file states", () => {
+  // A picture lies in its brand's folder (/media/<brand>/…, scripts/lib/digest/context.ts) and names what that brand's
+  // file states; a maker kept by hand with no brand file was cleared on the statement (scripts/clear-image-rights.ts).
+  it("leaves every other picture under the statement or a confirmation, as its brand file states", () => {
     const others = recordPictures().filter((picture) => picture.rightsSource !== undefined && picture.rightsSource !== OWNER_DRAWINGS_STATEMENT);
     expect(others.length).toBeGreaterThan(1000);
-    for (const picture of others) expect([OWNER_RIGHTS_STATEMENT, OWNER_RIGHTS_CONFIRMATION], picture.src).toContain(picture.rightsSource);
+    const stated = statedByBrand();
+    for (const picture of others) {
+      expect([OWNER_RIGHTS_STATEMENT, OWNER_RIGHTS_CONFIRMATION, OWNER_RIGHTS_CONFIRMATION_2026_11_28], picture.src).toContain(picture.rightsSource);
+      const brand = picture.src.split("/")[2] ?? "";
+      expect(picture.rightsSource, picture.src).toBe(stated.has(brand) ? stated.get(brand) : OWNER_RIGHTS_STATEMENT);
+    }
   });
 });

@@ -1,10 +1,11 @@
 // Image rights: the owner states that every maker has given permission to publish its photographs and logos, and the
 // records' images are cleared on that statement. Pure: an image with a file in a record moves from review to cleared and
 // names the statement as its source; an empty frame, an image whose rights are already decided, and every other value
-// stay as they are. The owner confirmed that the statement covers three makers collected after it (Zebis, Opificio
-// Ceramico, 4Design), whose brand files name that confirmation, and the drawings cut from the makers' data sheets: the
-// brand file of a maker whose records show such a drawing names that answer (rights.drawings), and the digest writes it
-// on those drawings. No record's status changes: publishing stays the owner's decision.
+// stay as they are. The owner confirmed that the statement covers five makers collected after it (Zebis, Opificio
+// Ceramico and 4Design on 2026-11-21, Ceramica Sant'Agostino and Provenza on 2026-11-28), whose brand files name his
+// confirmation of that day, and the drawings cut from the makers' data sheets: the brand file of a maker whose records
+// show such a drawing names that answer (rights.drawings), and the digest writes it on those drawings. No record's
+// status changes: publishing stays the owner's decision.
 
 /** The source every image cleared on the owner's statement names. */
 export const OWNER_RIGHTS_STATEMENT =
@@ -16,6 +17,13 @@ export const OWNER_RIGHTS_STATEMENT =
  */
 export const OWNER_RIGHTS_CONFIRMATION =
   "The owner's confirmation of 2026-11-21 (round 17, wave 5; asked whether his statement covers Zebis, Opificio Ceramico and 4Design, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these three.";
+
+/**
+ * The source the two makers first collected on 2026-11-28 name (Ceramica Sant'Agostino, Provenza): the owner's
+ * confirmation that his statement covers them too.
+ */
+export const OWNER_RIGHTS_CONFIRMATION_2026_11_28 =
+  "The owner's confirmation of 2026-11-28 (asked whether his statement covers Ceramica Sant'Agostino and Provenza (Emilceramica), he answered «Yes, both»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these two.";
 
 /**
  * The source a drawing cut from a maker's data sheet names (Aurelia's products show their data sheets' drawings): the
