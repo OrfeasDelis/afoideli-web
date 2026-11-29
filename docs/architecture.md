@@ -59,9 +59,9 @@ The stylesheets are imported once, in order, through `styles/index.css` (`docs/s
 
 | Folder | Today | What a record is |
 | --- | --- | --- |
-| `content/brands/` | 18 | a maker: name, legal name, web site, summary, logo |
-| `content/collections/` | 34 | a collection: facts, colours, surfaces, formats, technical table, media, downloads |
-| `content/products/` | 371 | a product: type, finishes, formats, key facts, technical table, gallery, downloads |
+| `content/brands/` | 20 | a maker: name, legal name, web site, summary, logo |
+| `content/collections/` | 37 | a collection: facts, colours, surfaces, formats, technical table, media, downloads |
+| `content/products/` | 425 | a product: type, finishes, formats, key facts, technical table, gallery, downloads |
 | `content/showrooms/` | 2 | Peristeri and Kolonaki: address, phones, hours, photographs |
 | `content/site/` | 4 files | `settings.json` (company, footer, help block, consent, SEO), `navigation.json`, `redirects.json`, `synonyms.json` |
 | `content/taxonomy/` | 1 file | `categories.json`: the 14 categories and their sub-categories |
@@ -100,8 +100,8 @@ Today every record is `review`; `content/` holds no placeholder record (those ar
   `null` in a declared row and references no hidden record, and the site record is published.
 
 `npm run content:check` runs the schemas and these checks without a build, prints the problems by file and field, and
-exits 1 on any; it also refuses a placeholder record. Today it passes (430 files). With `-- --stage=production` it stops
-at the unpublished site record; with every record marked published, it finds the 13 problems the launch list names.
+exits 1 on any; it also refuses a placeholder record. Today it passes (489 files). With `-- --stage=production` it stops
+at the unpublished site record; with every record marked published, it finds the 18 problems the launch list names.
 
 ### What the templates receive
 
@@ -123,7 +123,7 @@ system. `tests/lint/boundaries.test.ts` proves each form of import is refused.
 
 ## How content gets in
 
-**The digest**, for 30 of the 34 collections. A collector reads a maker's pages and documents into
+**The digest**, for 33 of the 37 collections. A collector reads a maker's pages and documents into
 `scraping/<BRAND>/<COLLECTION>/data/collected.json`, exactly as printed. A hand-written sidecar, `data/site.json`, says
 what only words can: the slug, the category, the copy in both languages, which image shows which option (with proof),
 the request types, what stays unknown. `npm run digest -- scraping/<BRAND>/<COLLECTION>` maps the two with the brand's
@@ -192,7 +192,7 @@ const FAMILIES: Readonly<Partial<Record<string, Family>>> = {
 A `Family` says how a family shows what its records hold: the layout, cards or a kitchen's compositions, colours or
 finishes or door types, the request the main action prefers, how products are grouped, whether a photograph opens the
 page, and a few framing choices, each explained in `model.ts`. A category with no entry takes `DEFAULT_FAMILY` and the
-standard layout. Today 20 collections take the tile layout, 13 the fittings layout and one the kitchen layout.
+standard layout. Today 22 collections take the tile layout, 14 the fittings layout and one the kitchen layout.
 
 A section renders only when the record has data for it, in its layout's order (`TILE_SECTION_ORDER`,
 `FITTINGS_SECTION_ORDER` and `KITCHEN_SECTION_ORDER` in the layouts' own `model.ts`; the standard layout's is `SECTION_ORDER`: range, sizes, products,
