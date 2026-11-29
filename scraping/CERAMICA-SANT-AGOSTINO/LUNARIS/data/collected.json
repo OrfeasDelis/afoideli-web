@@ -5989,6 +5989,7 @@
           "sha256": "22c0b6c67f14f1bddbb1f19c75f187d91684e64af7dcbf0ec2d295cb95abd652",
           "bytes": 2923241
         },
+        "retrieved": "2026-11-29",
         "reprintedIn": {
           "document": "documents/CSA_LUNARIS_Catalogo_2026.pdf",
           "pages": {
@@ -6021,7 +6022,8 @@
         "checksum": {
           "sha256": "ca2715f220d45dedb23e9dd00aa5ff668daceb1fd2278a3aa44998c310894099",
           "bytes": 16654552
-        }
+        },
+        "retrieved": "2026-11-29"
       }
     ],
     "counts": {
