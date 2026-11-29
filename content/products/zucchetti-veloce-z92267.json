@@ -1,0 +1,266 @@
+{
+  "id": "zucchetti-veloce-z92267",
+  "slug": "zucchetti-veloce-z92267",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Zucchetti, website",
+      "file": null,
+      "url": "https://www.zucchettidesign.it/en/products/z92267",
+      "retrieved": "2026-11-28"
+    },
+    {
+      "label": "Zucchetti, Technical sheet, technical-sheet (PDF)",
+      "file": "scraping/ZUCCHETTI/VELOCE/documents/Z92267.pdf",
+      "page": "PDF page 4",
+      "retrieved": "2026-11-28"
+    }
+  ],
+  "unknown": [
+    "On the Greek page the printed finish names «Chrome», «Brushed Nickel», «PVD Brushed British Gold», «PVD Brushed Total Black» and «PVD Brushed Copper» read «Χρώμιο», «Βουρτσισμένο νικέλιο», «Βουρτσισμένο British Gold PVD», «Βουρτσισμένο Total Black PVD» and «Βουρτσισμένο Copper PVD» (data/site.json, optionNames); colour names stay as printed, and the English page shows every name as printed.",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "Z92267",
+  "brand": "zucchetti",
+  "collection": "zucchetti-veloce",
+  "category": "taps",
+  "type": {
+    "el": "Στόμιο τοίχου",
+    "en": "Wall spout"
+  },
+  "summary": {
+    "el": "Στόμιο τοίχου L 200 mm.",
+    "en": "Wall spout L 200 mm."
+  },
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "chrome",
+      "name": {
+        "el": "Χρώμιο",
+        "en": "Chrome"
+      },
+      "swatch": "/media/zucchetti/veloce/finiture-cromo.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z92267",
+        "en": "Z92267"
+      },
+      "image": 0
+    },
+    {
+      "id": "brushed-nickel",
+      "name": {
+        "el": "Βουρτσισμένο νικέλιο",
+        "en": "Brushed Nickel"
+      },
+      "swatch": "/media/zucchetti/veloce/finiture-c3.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z92267.C3",
+        "en": "Z92267.C3"
+      }
+    },
+    {
+      "id": "pvd-british-gold",
+      "name": "PVD British Gold",
+      "swatch": "/media/zucchetti/veloce/p30-2025-12-15-140944-wwzc.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z92267.P30",
+        "en": "Z92267.P30"
+      }
+    },
+    {
+      "id": "pvd-brushed-british-gold",
+      "name": {
+        "el": "Βουρτσισμένο British Gold PVD",
+        "en": "PVD Brushed British Gold"
+      },
+      "swatch": "/media/zucchetti/veloce/p31.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z92267.P31",
+        "en": "Z92267.P31"
+      }
+    },
+    {
+      "id": "platinum-pvd",
+      "name": "Platinum PVD",
+      "swatch": "/media/zucchetti/veloce/p60.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z92267.P60",
+        "en": "Z92267.P60"
+      }
+    },
+    {
+      "id": "pvd-total-black",
+      "name": "PVD Total black",
+      "swatch": "/media/zucchetti/veloce/p80.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z92267.P80",
+        "en": "Z92267.P80"
+      }
+    },
+    {
+      "id": "pvd-brushed-total-black",
+      "name": {
+        "el": "Βουρτσισμένο Total Black PVD",
+        "en": "PVD Brushed Total Black"
+      },
+      "swatch": "/media/zucchetti/veloce/p81.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z92267.P81",
+        "en": "Z92267.P81"
+      }
+    },
+    {
+      "id": "pvd-copper",
+      "name": "PVD Copper",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "Z92267.P90",
+        "en": "Z92267.P90"
+      }
+    },
+    {
+      "id": "pvd-brushed-copper",
+      "name": {
+        "el": "Βουρτσισμένο Copper PVD",
+        "en": "PVD Brushed Copper"
+      },
+      "swatch": "/media/zucchetti/veloce/p91.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z92267.P91",
+        "en": "Z92267.P91"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Κωδικός",
+        "en": "Code"
+      },
+      "value": "Z92267"
+    }
+  ],
+  "technical": {
+    "columns": [
+      "1 BAR",
+      "2 BAR",
+      "3 BAR",
+      "4 BAR",
+      "5 BAR"
+    ],
+    "source": {
+      "el": "Το τεχνικό φύλλο του προϊόντος (PDF), η σελίδα του «Portate / Flowrates (lt/min)»: η παροχή σε lt/min σε κάθε πίεση, μία γραμμή ανά έξοδο",
+      "en": "The product's technical sheet (PDF), its page «Portate / Flowrates (lt/min)»: the flow rate in lt/min at each pressure, a row per outlet"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Στόμιο τοίχου",
+          "en": "WALL SPOUT"
+        },
+        "norm": "",
+        "values": [
+          "9,4",
+          "13",
+          "15",
+          "18",
+          "20"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό φύλλο",
+        "en": "Technical sheet"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Zucchetti Rubinetteria S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Εγχειρίδιο εγκατάστασης / Προειδοποιήσεις",
+        "en": "Installation manual / Warnings"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Zucchetti Rubinetteria S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Σχέδιο 2D",
+        "en": "2D drawing"
+      },
+      "type": "DXF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Zucchetti Rubinetteria S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Σχέδιο 3D",
+        "en": "3D drawing"
+      },
+      "type": "3DS",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Zucchetti Rubinetteria S.p.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/zucchetti/zucchetti-veloce-z92267/z92267.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Z92267, στόμιο τοίχου, σε χρώμιο, σε λευκό φόντο",
+        "en": "Z92267, wall spout, in chrome, on a white ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/zucchetti/zucchetti-veloce-z92267/z92267.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Z92267, στόμιο τοίχου, σε χρώμιο, σε λευκό φόντο",
+        "en": "Z92267, wall spout, in chrome, on a white ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

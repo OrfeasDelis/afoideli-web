@@ -4,6 +4,8 @@ The download list is `scraping/_fetch/manifest-imp1-veloce.jsonl` (132 lines; on
 
 **Nobody has seen these files.** The pages were read with Firecrawl on 2026-11-28 and saved; no file listed here was downloaded or viewed. Each tie rests on what the page or its embedded data prints beside the file (an og:image, an alt text that is the picture's title, a link's label, the data field that names it), written in the row. Pixel sizes are the data's; no byte size is stated anywhere. View every file before it reaches a page, and keep the placeholder where a picture does not show what its row says. Supplier pictures stay `rights: "review"`.
 
+**Phase 2 (2026-11-29):** the owner's computer has downloaded the files of this list; each was measured and seen, and each PDF read (collected.json, `files` and the notes). The paragraph above describes the list as phase 1 wrote it.
+
 robots.txt, as the scout read it and as fetch.py will read it:
 
 | Host | robots.txt | Effect |

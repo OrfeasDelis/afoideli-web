@@ -1,0 +1,530 @@
+{
+  "id": "zucchetti-veloce-z94633",
+  "slug": "zucchetti-veloce-z94633",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Zucchetti, website",
+      "file": null,
+      "url": "https://www.zucchettidesign.it/en/products/z94633",
+      "retrieved": "2026-11-28"
+    },
+    {
+      "label": "Zucchetti, Technical sheet, technical-sheet (PDF)",
+      "file": "scraping/ZUCCHETTI/VELOCE/documents/Z94633.pdf",
+      "page": "PDF page 4",
+      "retrieved": "2026-11-28"
+    }
+  ],
+  "unknown": [
+    "Its technical sheet (Z94633.pdf, page 1) names a built-in part, R96737 («Built-in part - 2 way diverter.»), which the page does not show yet: whether it comes with the article is not printed there.",
+    "Its technical sheet (Z94633.pdf, page 1) names a built-in part, R96738 («Built-in part - 3 way diverter.»), which the page does not show yet: whether it comes with the article is not printed there.",
+    "On the Greek page the printed finish names «Chrome», «Vertical Decoration», «Cross Decoration», «Brushed Nickel», «Brushed Nickel - Vertical Decoration», «Brushed Nickel - Cross Decoration», «British Gold PVD - Vertical Decoration», «British Gold PVD - Cross Decoration», «PVD Brushed British Gold», «Brushed British Gold PVD - Vertical Decoration», «Brushed British Gold PVD - Cross Decoration», «Platinum PVD- Vertical Decoration», «Platinum PVD - Cross Decoration», «Total Black PVD - Vertical Decoration», «Total Black PVD - Cross Decoration», «PVD Brushed Total Black», «Brushed Total Black PVD - Vertical Decoration», «Brushed Total Black PVD - Cross Decoration», «Copper PVD - Vertical Decoration», «Copper PVD - Cross Decoration», «PVD Brushed Copper», «Brushed Copper Spazzolato PVD - Vertical Decoration» and «Brushed Copper PVD - Cross Decoration» read «Χρώμιο», «Κάθετη διακόσμηση», «Σταυρωτή διακόσμηση», «Βουρτσισμένο νικέλιο», «Βουρτσισμένο νικέλιο - Κάθετη διακόσμηση», «Βουρτσισμένο νικέλιο - Σταυρωτή διακόσμηση», «British Gold PVD - Κάθετη διακόσμηση», «British Gold PVD - Σταυρωτή διακόσμηση», «Βουρτσισμένο British Gold PVD», «Βουρτσισμένο British Gold PVD - Κάθετη διακόσμηση», «Βουρτσισμένο British Gold PVD - Σταυρωτή διακόσμηση», «Platinum PVD - Κάθετη διακόσμηση», «Platinum PVD - Σταυρωτή διακόσμηση», «Total Black PVD - Κάθετη διακόσμηση», «Total Black PVD - Σταυρωτή διακόσμηση», «Βουρτσισμένο Total Black PVD», «Βουρτσισμένο Total Black PVD - Κάθετη διακόσμηση», «Βουρτσισμένο Total Black PVD - Σταυρωτή διακόσμηση», «Copper PVD - Κάθετη διακόσμηση», «Copper PVD - Σταυρωτή διακόσμηση», «Βουρτσισμένο Copper PVD», «Βουρτσισμένο Copper PVD - Κάθετη διακόσμηση» and «Βουρτσισμένο Copper PVD - Σταυρωτή διακόσμηση» (data/site.json, optionNames); colour names stay as printed, and the English page shows every name as printed.",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "Z94633",
+  "brand": "zucchetti",
+  "collection": "zucchetti-veloce",
+  "category": "taps",
+  "type": {
+    "el": "Διακόπτης εκτροπής 2 / 3 οδών",
+    "en": "2 / 3 way diverter"
+  },
+  "summary": {
+    "el": "Διακόπτης εκτροπής 2 ή 3 οδών, χωρίς λειτουργία ανοίγματος/κλεισίματος του νερού, έξοδοι 1/2''.\nΣυνδυάζεται με χωνευτή μπαταρία ντους με μία λαβή.",
+    "en": "2 or 3 way diverter without water on/off function, 1/2'' outlets.\nTo be combined to a built-in single lever shower mixer."
+  },
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "chrome",
+      "name": {
+        "el": "Χρώμιο",
+        "en": "Chrome"
+      },
+      "swatch": "/media/zucchetti/veloce/finiture-cromo.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94633",
+        "en": "Z94633"
+      },
+      "image": 0
+    },
+    {
+      "id": "brushed-nickel",
+      "name": {
+        "el": "Βουρτσισμένο νικέλιο",
+        "en": "Brushed Nickel"
+      },
+      "swatch": "/media/zucchetti/veloce/finiture-c3.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94633.C3",
+        "en": "Z94633.C3"
+      }
+    },
+    {
+      "id": "brushed-nickel-vertical-decoration",
+      "name": {
+        "el": "Βουρτσισμένο νικέλιο - Κάθετη διακόσμηση",
+        "en": "Brushed Nickel - Vertical Decoration"
+      },
+      "swatch": "/media/zucchetti/veloce/c3g4.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94633.C3G4",
+        "en": "Z94633.C3G4"
+      }
+    },
+    {
+      "id": "brushed-nickel-cross-decoration",
+      "name": {
+        "el": "Βουρτσισμένο νικέλιο - Σταυρωτή διακόσμηση",
+        "en": "Brushed Nickel - Cross Decoration"
+      },
+      "swatch": "/media/zucchetti/veloce/c3g5.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94633.C3G5",
+        "en": "Z94633.C3G5"
+      }
+    },
+    {
+      "id": "vertical-decoration",
+      "name": {
+        "el": "Κάθετη διακόσμηση",
+        "en": "Vertical Decoration"
+      },
+      "swatch": "/media/zucchetti/veloce/g4.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94633.G4",
+        "en": "Z94633.G4"
+      }
+    },
+    {
+      "id": "cross-decoration",
+      "name": {
+        "el": "Σταυρωτή διακόσμηση",
+        "en": "Cross Decoration"
+      },
+      "swatch": "/media/zucchetti/veloce/g5.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94633.G5",
+        "en": "Z94633.G5"
+      }
+    },
+    {
+      "id": "pvd-british-gold",
+      "name": "PVD British Gold",
+      "swatch": "/media/zucchetti/veloce/p30-2025-12-15-140944-wwzc.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94633.P30",
+        "en": "Z94633.P30"
+      }
+    },
+    {
+      "id": "british-gold-pvd-vertical-decoration",
+      "name": {
+        "el": "British Gold PVD - Κάθετη διακόσμηση",
+        "en": "British Gold PVD - Vertical Decoration"
+      },
+      "swatch": "/media/zucchetti/veloce/p30g4-2026-01-19-143255-rwcb.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94633.P30G4",
+        "en": "Z94633.P30G4"
+      }
+    },
+    {
+      "id": "british-gold-pvd-cross-decoration",
+      "name": {
+        "el": "British Gold PVD - Σταυρωτή διακόσμηση",
+        "en": "British Gold PVD - Cross Decoration"
+      },
+      "swatch": "/media/zucchetti/veloce/p30g5-2026-01-19-143208-msap.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94633.P30G5",
+        "en": "Z94633.P30G5"
+      }
+    },
+    {
+      "id": "pvd-brushed-british-gold",
+      "name": {
+        "el": "Βουρτσισμένο British Gold PVD",
+        "en": "PVD Brushed British Gold"
+      },
+      "swatch": "/media/zucchetti/veloce/p31.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94633.P31",
+        "en": "Z94633.P31"
+      }
+    },
+    {
+      "id": "brushed-british-gold-pvd-vertical-decoration",
+      "name": {
+        "el": "Βουρτσισμένο British Gold PVD - Κάθετη διακόσμηση",
+        "en": "Brushed British Gold PVD - Vertical Decoration"
+      },
+      "swatch": "/media/zucchetti/veloce/p31g4.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94633.P31G4",
+        "en": "Z94633.P31G4"
+      }
+    },
+    {
+      "id": "brushed-british-gold-pvd-cross-decoration",
+      "name": {
+        "el": "Βουρτσισμένο British Gold PVD - Σταυρωτή διακόσμηση",
+        "en": "Brushed British Gold PVD - Cross Decoration"
+      },
+      "swatch": "/media/zucchetti/veloce/p31g5.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94633.P31G5",
+        "en": "Z94633.P31G5"
+      }
+    },
+    {
+      "id": "platinum-pvd",
+      "name": "Platinum PVD",
+      "swatch": "/media/zucchetti/veloce/p60.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94633.P60",
+        "en": "Z94633.P60"
+      }
+    },
+    {
+      "id": "platinum-pvd-vertical-decoration",
+      "name": {
+        "el": "Platinum PVD - Κάθετη διακόσμηση",
+        "en": "Platinum PVD- Vertical Decoration"
+      },
+      "swatch": "/media/zucchetti/veloce/p60g4.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94633.P60G4",
+        "en": "Z94633.P60G4"
+      }
+    },
+    {
+      "id": "platinum-pvd-cross-decoration",
+      "name": {
+        "el": "Platinum PVD - Σταυρωτή διακόσμηση",
+        "en": "Platinum PVD - Cross Decoration"
+      },
+      "swatch": "/media/zucchetti/veloce/p60g5.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94633.P60G5",
+        "en": "Z94633.P60G5"
+      }
+    },
+    {
+      "id": "pvd-total-black",
+      "name": "PVD Total black",
+      "swatch": "/media/zucchetti/veloce/p80.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94633.P80",
+        "en": "Z94633.P80"
+      }
+    },
+    {
+      "id": "total-black-pvd-vertical-decoration",
+      "name": {
+        "el": "Total Black PVD - Κάθετη διακόσμηση",
+        "en": "Total Black PVD - Vertical Decoration"
+      },
+      "swatch": "/media/zucchetti/veloce/p80g4.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94633.P80G4",
+        "en": "Z94633.P80G4"
+      }
+    },
+    {
+      "id": "total-black-pvd-cross-decoration",
+      "name": {
+        "el": "Total Black PVD - Σταυρωτή διακόσμηση",
+        "en": "Total Black PVD - Cross Decoration"
+      },
+      "swatch": "/media/zucchetti/veloce/p80g5.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94633.P80G5",
+        "en": "Z94633.P80G5"
+      }
+    },
+    {
+      "id": "pvd-brushed-total-black",
+      "name": {
+        "el": "Βουρτσισμένο Total Black PVD",
+        "en": "PVD Brushed Total Black"
+      },
+      "swatch": "/media/zucchetti/veloce/p81.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94633.P81",
+        "en": "Z94633.P81"
+      }
+    },
+    {
+      "id": "brushed-total-black-pvd-vertical-decoration",
+      "name": {
+        "el": "Βουρτσισμένο Total Black PVD - Κάθετη διακόσμηση",
+        "en": "Brushed Total Black PVD - Vertical Decoration"
+      },
+      "swatch": "/media/zucchetti/veloce/p80g4.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94633.P81G4",
+        "en": "Z94633.P81G4"
+      }
+    },
+    {
+      "id": "brushed-total-black-pvd-cross-decoration",
+      "name": {
+        "el": "Βουρτσισμένο Total Black PVD - Σταυρωτή διακόσμηση",
+        "en": "Brushed Total Black PVD - Cross Decoration"
+      },
+      "swatch": "/media/zucchetti/veloce/p80g5.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94633.P81G5",
+        "en": "Z94633.P81G5"
+      }
+    },
+    {
+      "id": "pvd-copper",
+      "name": "PVD Copper",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "Z94633.P90",
+        "en": "Z94633.P90"
+      }
+    },
+    {
+      "id": "copper-pvd-vertical-decoration",
+      "name": {
+        "el": "Copper PVD - Κάθετη διακόσμηση",
+        "en": "Copper PVD - Vertical Decoration"
+      },
+      "swatch": "/media/zucchetti/veloce/p90g4.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94633.P90G4",
+        "en": "Z94633.P90G4"
+      }
+    },
+    {
+      "id": "copper-pvd-cross-decoration",
+      "name": {
+        "el": "Copper PVD - Σταυρωτή διακόσμηση",
+        "en": "Copper PVD - Cross Decoration"
+      },
+      "swatch": "/media/zucchetti/veloce/p90g5.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94633.P90G5",
+        "en": "Z94633.P90G5"
+      }
+    },
+    {
+      "id": "pvd-brushed-copper",
+      "name": {
+        "el": "Βουρτσισμένο Copper PVD",
+        "en": "PVD Brushed Copper"
+      },
+      "swatch": "/media/zucchetti/veloce/p91.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94633.P91",
+        "en": "Z94633.P91"
+      }
+    },
+    {
+      "id": "brushed-copper-spazzolato-pvd-vertical-decoration",
+      "name": {
+        "el": "Βουρτσισμένο Copper PVD - Κάθετη διακόσμηση",
+        "en": "Brushed Copper Spazzolato PVD - Vertical Decoration"
+      },
+      "swatch": "/media/zucchetti/veloce/p91g4.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94633.P91G4",
+        "en": "Z94633.P91G4"
+      }
+    },
+    {
+      "id": "brushed-copper-pvd-cross-decoration",
+      "name": {
+        "el": "Βουρτσισμένο Copper PVD - Σταυρωτή διακόσμηση",
+        "en": "Brushed Copper PVD - Cross Decoration"
+      },
+      "swatch": "/media/zucchetti/veloce/p91g5.webp",
+      "status": "documented",
+      "note": {
+        "el": "Z94633.P91G5",
+        "en": "Z94633.P91G5"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Κωδικός",
+        "en": "Code"
+      },
+      "value": "Z94633"
+    }
+  ],
+  "technical": {
+    "columns": [
+      "1 BAR",
+      "2 BAR",
+      "3 BAR",
+      "4 BAR",
+      "5 BAR"
+    ],
+    "source": {
+      "el": "Το τεχνικό φύλλο του προϊόντος (PDF), η σελίδα του «Portate / Flowrates (lt/min)»: η παροχή σε lt/min σε κάθε πίεση, μία γραμμή ανά έξοδο",
+      "en": "The product's technical sheet (PDF), its page «Portate / Flowrates (lt/min)»: the flow rate in lt/min at each pressure, a row per outlet"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Διακόπτης εκτροπής, έξοδος 1",
+          "en": "DIV. OUTLET 1"
+        },
+        "norm": "",
+        "values": [
+          "13,5",
+          "19,4",
+          "23,8",
+          "27,5",
+          "31"
+        ]
+      },
+      {
+        "label": {
+          "el": "Διακόπτης εκτροπής, έξοδος 2",
+          "en": "DIV. OUTLET 2"
+        },
+        "norm": "",
+        "values": [
+          "13,5",
+          "19,4",
+          "23,8",
+          "27,5",
+          "31"
+        ]
+      },
+      {
+        "label": {
+          "el": "Διακόπτης εκτροπής, έξοδος 3",
+          "en": "DIV. OUTLET 3"
+        },
+        "norm": "",
+        "values": [
+          "13,5",
+          "19,4",
+          "23,8",
+          "27,5",
+          "31"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό φύλλο",
+        "en": "Technical sheet"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Zucchetti Rubinetteria S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Εγχειρίδιο εγκατάστασης / Προειδοποιήσεις",
+        "en": "Installation manual / Warnings"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Zucchetti Rubinetteria S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Σχέδιο 2D",
+        "en": "2D drawing"
+      },
+      "type": "DXF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Zucchetti Rubinetteria S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Σχέδιο 3D",
+        "en": "3D drawing"
+      },
+      "type": "3DS",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Zucchetti Rubinetteria S.p.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/zucchetti/zucchetti-veloce-z94633/z94633.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Z94633, διακόπτης εκτροπής 2 / 3 οδών, σε χρώμιο, σε λευκό φόντο",
+        "en": "Z94633, 2 / 3 way diverter, in chrome, on a white ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/zucchetti/zucchetti-veloce-z94633/z94633.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Z94633, διακόπτης εκτροπής 2 / 3 οδών, σε χρώμιο, σε λευκό φόντο",
+        "en": "Z94633, 2 / 3 way diverter, in chrome, on a white ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}
