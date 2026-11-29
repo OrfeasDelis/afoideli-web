@@ -12,7 +12,7 @@
       "el": "Το Lunaris είναι πορσελανάτο εμπνευσμένο από το μάρμαρο Taj Mahal, για δάπεδα και τοίχους, σε τέσσερα χρώματα: White, Ivory, Pearl και Ocean. Η ματ επιφάνεια Nat και η γυαλισμένη Kry καλύπτουν όλα τα μεγέθη, από 30x60 έως 90x180· η ριγέ Plissè και το γεωμετρικό διακοσμητικό Lunaris Deco έχουν διάσταση 60x120.",
       "en": "Lunaris is porcelain stoneware inspired by Taj Mahal marble, for floors and walls, in four colours: White, Ivory, Pearl and Ocean. The matt Nat and polished Kry surfaces come in every size from 30x60 to 90x180; the striped Plissè and the geometric Lunaris Deco are 60x120."
     },
-    "source": "Ceramica Sant'Agostino, Lunaris collection page (en), the introduction («Lunaris is a porcelain stoneware collection inspired by … Taj Mahal marble»); catalogue CSA_LUNARIS_Catalogo_2026.pdf, PDF page 7 (the three surfaces), PDF page 14 («inspired by the refined beauty of Taj Mahal marble») and PDF page 18 (the sizes in both surfaces, Lunaris Deco, Plissè at 60x120); uses from the catalogue's captions; shortened",
+    "source": "Ceramica Sant'Agostino, Lunaris collection page (en), the introduction («Lunaris is a porcelain stoneware collection inspired by … Taj Mahal marble»); catalogue CSA_LUNARIS_Catalogo_2026.pdf, PDF page 7 (the three surfaces), PDF page 12 (Krystal: «Special polishing for a crystal-clear, hard surface»), PDF page 14 («inspired by the refined beauty of Taj Mahal marble») and PDF page 18 (the sizes in both surfaces, Lunaris Deco, Plissè at 60x120); uses from the catalogue's captions; shortened",
     "greek": "translated"
   },
   "facts": [
@@ -64,8 +64,8 @@
       "name": "Plissè",
       "id": "plisse",
       "desc": {
-        "el": "Ριγέ δομή που δίνει κίνηση και κατεύθυνση",
-        "en": "A striped structure that gives movement and direction"
+        "el": "Ριγέ δομή",
+        "en": "A striped structure"
       },
       "codeKey": "{colour}"
     }
@@ -389,10 +389,10 @@
     "variants": {
       "Lunaris Deco": {
         "names": [
-          "Deco 01",
-          "Deco 02"
+          "01",
+          "02"
         ],
-        "proof": "The sheet's page 2 prints «Lunaris Deco 01 60120» and «Lunaris Deco 02 60120» and their Kry rows, each code in one cell across two colour rows, with two colours under each picture in light type (Deco 01: «Lunaris White», «Lunaris Ivory»; Deco 02: «Lunaris Pearl», «Lunaris Ocean»); the catalogue's Abstract page (PDF page 3) lists «Deco 01» and «Deco 02» under «Decors». The web pages' data give Deco 01 the colour Ivory and Deco 02 the colour Ocean. No source names either decor by one colour of the collection, so each finish is named by its variant."
+        "proof": "The sheet's page 2 prints «Lunaris Deco 01 60120» and «Lunaris Deco 02 60120» and their Kry rows: after the decor's name, «01» and «02» name its two variants, each code in one cell across two colour rows, with two colours under each picture in light type (01: «Lunaris White», «Lunaris Ivory»; 02: «Lunaris Pearl», «Lunaris Ocean»); the catalogue's Abstract page (PDF page 3) lists them as «Deco 01» and «Deco 02» under «Decors». The web pages' data give Deco 01 the colour Ivory and Deco 02 the colour Ocean. No source names either decor by one colour of the collection, so each finish is named by its variant, as the sheet prints it."
       }
     }
   },
@@ -424,7 +424,7 @@
     "collection.colours[].swatchProof": "The collector's proof of the swatch; the sidecar's optionImages proves it again, after the picture was seen.",
     "collection.colours[].webWhere": "Where the web pages print the colour, kept for checking.",
     "collection.surfaces[].longName": "The surface's long name («Natural», «Krystal», «Plissè»), printed under its short one on the sheet; each surface's description begins with it.",
-    "collection.surfaces[].descriptionLang": "The language of the description the page data prints for each surface (Plissè's is Italian); the descriptions are not shown, and each surface's short description is drawn from the catalogue's English (PDF page 7) and the page's English.",
+    "collection.surfaces[].descriptionLang": "The language of the description the page data prints for each surface (Plissè's is Italian); the descriptions are not shown, and each surface's short description uses only words the catalogue's English (PDF pages 7, 8, 12 and 18) and the page's English print about that surface.",
     "collection.surfaces[].printedForms": "Every form of the surface's name the sources print; the record names each as the sheet's table does, and its unknown says so.",
     "collection.surfaces[].webWhere": "Where the page data holds the surface, kept for checking.",
     "collection.sizes[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size as printed.",
@@ -470,7 +470,7 @@
     "The sheet prints no slip resistance for the Kry and Plissè surfaces: their cells are empty, as printed.",
     "The trims' type lines translate the sheet's Italian names (Battiscopa: skirting board; Gradone: step; Ang. … Sx and Dx: corner, left and right), printed under «Special Trims • Pezzi Speciali»; the sheet prints no English name for them, and no source prints a picture of them.",
     "The code of «Batt 60 Lunaris Pearl Kry» is printed «CSABLPEHK60» (the sheet's page 2, the catalogue's PDF page 29), with an H that the three other Kry skirting codes lack (CSABLWHK60, CSABLIVK60, CSABLOCK60); it is shown as printed, to be confirmed with the maker.",
-    "The Deco's colours: the web pages' data give Deco 01 the colour Ivory and Deco 02 the colour Ocean; the sheet prints each Deco code across two colour rows, with two colours under its picture (Deco 01: White and Ivory; Deco 02: Pearl and Ocean). The record names the finishes «Deco 01» and «Deco 02», which both sources print, and states no colour for them.",
+    "The Deco's colours: the web pages' data give Deco 01 the colour Ivory and Deco 02 the colour Ocean; the sheet prints each Deco code across two colour rows, with two colours under its picture (Deco 01: White and Ivory; Deco 02: Pearl and Ocean). The record names the finishes «01» and «02», as the sheet prints them after the decor's name («Lunaris Deco 01 60120»; the catalogue's Abstract page lists «Deco 01» and «Deco 02»), and states no colour for them.",
     "The sheet prints the packing (pieces, square metres and kilograms per box, boxes per pallet) and a «Suggestion for laying»; they were not collected, so the record does not show them.",
     "No price, stock or delivery data is shown."
   ],
@@ -482,8 +482,8 @@
     "Uses: from the catalogue's captions («Floor /», «Wall /», «Counter /»). «Counter» captions the kitchen island in Lunaris Pearl 90180 Kry (PDF page 19) and maps to no use: the sheet declares nothing for worktops.",
     "formatGroups: tile only. 90x180 is grouped with the tiles, as the other records group 60x120 and keep «slab» for 120x120 and larger; the mosaics are decor products and add no group, as Pierre Vive's do not.",
     "sub «marble»: the page data's effect «MARMO» and effect group «Marble and Travertine», and the catalogue's «inspired by the refined beauty of Taj Mahal marble» (PDF page 14).",
-    "Copy: the maker's wording («precious», «prestigious and refined», «exclusive character», «timeless charm», «ideal») is left out. Plissè's web description is printed in Italian and is not used; the surfaces' short descriptions come from the page's English (Nat, Kry) and the catalogue's (PDF page 7).",
+    "Copy: the maker's wording («precious», «prestigious and refined», «exclusive character», «timeless charm», «ideal») is left out. Plissè's web description is printed in Italian and is not used. Each surface's short description holds only words a source prints about that surface: Nat «matte», «free of reflections» (the page's English); Kry «polishing» (the catalogue's PDF page 12, under the Krystal Technology mark, which the page prints dark among Lunaris's three technologies: «Special polishing for a crystal-clear, hard surface»), «“mirrored”» (the page's English) and «shine» (PDF page 7: «The Kry surface then embellishes the marble effect with shine»); Plissè «striped structure» (PDF pages 7, 8 and 18), without the maker's «that confers movement and directionality».",
     "Technical: one column per surface from the sheet's page 1, each symbol read through the legend of page 3 by its PDF object, the letters drawn in the stencils read by eye; the slip values stand on the Nat row only. Frost resistance is a fact line, as its symbol prints no value.",
-    "Decors: the Deco's finishes are named by their variant (decorProducts.variants); the mosaics are «on net» by the sheet's asterisk («* On net»), printed by Maxi Rete, Maxi Class and Mosaico."
+    "Decors: the Deco's finishes are named by their variant, «01» and «02», as the sheet prints them after the decor's name (decorProducts.variants); the mosaics are «on net» by the sheet's asterisk («* On net»), printed by Maxi Rete, Maxi Class and Mosaico."
   ]
 }

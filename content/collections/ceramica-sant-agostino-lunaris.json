@@ -32,10 +32,10 @@
     "The sheet prints no slip resistance for the Kry and Plissè surfaces: their cells are empty, as printed.",
     "The trims' type lines translate the sheet's Italian names (Battiscopa: skirting board; Gradone: step; Ang. … Sx and Dx: corner, left and right), printed under «Special Trims • Pezzi Speciali»; the sheet prints no English name for them, and no source prints a picture of them.",
     "The code of «Batt 60 Lunaris Pearl Kry» is printed «CSABLPEHK60» (the sheet's page 2, the catalogue's PDF page 29), with an H that the three other Kry skirting codes lack (CSABLWHK60, CSABLIVK60, CSABLOCK60); it is shown as printed, to be confirmed with the maker.",
-    "The Deco's colours: the web pages' data give Deco 01 the colour Ivory and Deco 02 the colour Ocean; the sheet prints each Deco code across two colour rows, with two colours under its picture (Deco 01: White and Ivory; Deco 02: Pearl and Ocean). The record names the finishes «Deco 01» and «Deco 02», which both sources print, and states no colour for them.",
+    "The Deco's colours: the web pages' data give Deco 01 the colour Ivory and Deco 02 the colour Ocean; the sheet prints each Deco code across two colour rows, with two colours under its picture (Deco 01: White and Ivory; Deco 02: Pearl and Ocean). The record names the finishes «01» and «02», as the sheet prints them after the decor's name («Lunaris Deco 01 60120»; the catalogue's Abstract page lists «Deco 01» and «Deco 02»), and states no colour for them.",
     "The sheet prints the packing (pieces, square metres and kilograms per box, boxes per pallet) and a «Suggestion for laying»; they were not collected, so the record does not show them.",
     "No price, stock or delivery data is shown.",
-    "The source prints no Greek: the Greek copy of this record translates its English text (Ceramica Sant'Agostino, Lunaris collection page (en), the introduction («Lunaris is a porcelain stoneware collection inspired by … Taj Mahal marble»); catalogue CSA_LUNARIS_Catalogo_2026.pdf, PDF page 7 (the three surfaces), PDF page 14 («inspired by the refined beauty of Taj Mahal marble») and PDF page 18 (the sizes in both surfaces, Lunaris Deco, Plissè at 60x120); uses from the catalogue's captions; shortened) and awaits the owner's review."
+    "The source prints no Greek: the Greek copy of this record translates its English text (Ceramica Sant'Agostino, Lunaris collection page (en), the introduction («Lunaris is a porcelain stoneware collection inspired by … Taj Mahal marble»); catalogue CSA_LUNARIS_Catalogo_2026.pdf, PDF page 7 (the three surfaces), PDF page 12 (Krystal: «Special polishing for a crystal-clear, hard surface»), PDF page 14 («inspired by the refined beauty of Taj Mahal marble») and PDF page 18 (the sizes in both surfaces, Lunaris Deco, Plissè at 60x120); uses from the catalogue's captions; shortened) and awaits the owner's review."
   ],
   "name": "Lunaris",
   "brand": "ceramica-sant-agostino",
@@ -125,8 +125,8 @@
       "id": "plisse",
       "name": "Plissè",
       "desc": {
-        "el": "Ριγέ δομή που δίνει κίνηση και κατεύθυνση",
-        "en": "A striped structure that gives movement and direction"
+        "el": "Ριγέ δομή",
+        "en": "A striped structure"
       },
       "thickness": [
         9

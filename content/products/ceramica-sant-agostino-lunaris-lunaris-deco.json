@@ -26,7 +26,7 @@
   ],
   "unknown": [
     "The maker prints no description of this product, so it has no summary line (S-03).",
-    "Its rows name no colour of the collection: each finish is named by the variant its row prints («Deco 01», «Deco 02»). The sheet's page 2 prints «Lunaris Deco 01 60120» and «Lunaris Deco 02 60120» and their Kry rows, each code in one cell across two colour rows, with two colours under each picture in light type (Deco 01: «Lunaris White», «Lunaris Ivory»; Deco 02: «Lunaris Pearl», «Lunaris Ocean»); the catalogue's Abstract page (PDF page 3) lists «Deco 01» and «Deco 02» under «Decors». The web pages' data give Deco 01 the colour Ivory and Deco 02 the colour Ocean. No source names either decor by one colour of the collection, so each finish is named by its variant.",
+    "Its rows name no colour of the collection: each finish is named by the variant its row prints («01», «02»). The sheet's page 2 prints «Lunaris Deco 01 60120» and «Lunaris Deco 02 60120» and their Kry rows: after the decor's name, «01» and «02» name its two variants, each code in one cell across two colour rows, with two colours under each picture in light type (01: «Lunaris White», «Lunaris Ivory»; 02: «Lunaris Pearl», «Lunaris Ocean»); the catalogue's Abstract page (PDF page 3) lists them as «Deco 01» and «Deco 02» under «Decors». The web pages' data give Deco 01 the colour Ivory and Deco 02 the colour Ocean. No source names either decor by one colour of the collection, so each finish is named by its variant, as the sheet prints it.",
     "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
   ],
   "name": "Lunaris Deco",
@@ -43,18 +43,18 @@
       "format": "60x120",
       "thickness": 9,
       "codes": {
-        "deco-01-nat": "CSALUDN112",
-        "deco-01-kry": "CSALUDK112",
-        "deco-02-nat": "CSALUDN212",
-        "deco-02-kry": "CSALUDK212"
+        "01-nat": "CSALUDN112",
+        "01-kry": "CSALUDK112",
+        "02-nat": "CSALUDN212",
+        "02-kry": "CSALUDK212"
       }
     }
   ],
   "formatLegend": [],
   "finishes": [
     {
-      "id": "deco-01-nat",
-      "name": "Deco 01",
+      "id": "01-nat",
+      "name": "01",
       "swatch": null,
       "status": "documented",
       "note": {
@@ -68,8 +68,8 @@
       "image": 0
     },
     {
-      "id": "deco-01-kry",
-      "name": "Deco 01",
+      "id": "01-kry",
+      "name": "01",
       "swatch": null,
       "status": "documented",
       "note": {
@@ -83,8 +83,8 @@
       "image": 1
     },
     {
-      "id": "deco-02-nat",
-      "name": "Deco 02",
+      "id": "02-nat",
+      "name": "02",
       "swatch": null,
       "status": "documented",
       "note": {
@@ -98,8 +98,8 @@
       "image": 2
     },
     {
-      "id": "deco-02-kry",
-      "name": "Deco 02",
+      "id": "02-kry",
+      "name": "02",
       "swatch": null,
       "status": "documented",
       "note": {
@@ -135,8 +135,8 @@
       "width": 800,
       "height": 1600,
       "alt": {
-        "el": "Lunaris Deco Deco 01 Nat, διακοσμητικό",
-        "en": "Lunaris Deco Deco 01 Nat, decor"
+        "el": "Lunaris Deco 01 Nat, διακοσμητικό",
+        "en": "Lunaris Deco 01 Nat, decor"
       },
       "rights": "cleared",
       "rightsSource": "The owner's confirmation of 2026-11-28 (asked whether his statement covers Ceramica Sant'Agostino and Provenza (Emilceramica), he answered «Yes, both»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these two."
@@ -146,8 +146,8 @@
       "width": 800,
       "height": 1600,
       "alt": {
-        "el": "Lunaris Deco Deco 01 Kry, διακοσμητικό",
-        "en": "Lunaris Deco Deco 01 Kry, decor"
+        "el": "Lunaris Deco 01 Kry, διακοσμητικό",
+        "en": "Lunaris Deco 01 Kry, decor"
       },
       "rights": "cleared",
       "rightsSource": "The owner's confirmation of 2026-11-28 (asked whether his statement covers Ceramica Sant'Agostino and Provenza (Emilceramica), he answered «Yes, both»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these two."
@@ -157,8 +157,8 @@
       "width": 800,
       "height": 1600,
       "alt": {
-        "el": "Lunaris Deco Deco 02 Nat, διακοσμητικό",
-        "en": "Lunaris Deco Deco 02 Nat, decor"
+        "el": "Lunaris Deco 02 Nat, διακοσμητικό",
+        "en": "Lunaris Deco 02 Nat, decor"
       },
       "rights": "cleared",
       "rightsSource": "The owner's confirmation of 2026-11-28 (asked whether his statement covers Ceramica Sant'Agostino and Provenza (Emilceramica), he answered «Yes, both»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these two."
@@ -168,8 +168,8 @@
       "width": 800,
       "height": 1600,
       "alt": {
-        "el": "Lunaris Deco Deco 02 Kry, διακοσμητικό",
-        "en": "Lunaris Deco Deco 02 Kry, decor"
+        "el": "Lunaris Deco 02 Kry, διακοσμητικό",
+        "en": "Lunaris Deco 02 Kry, decor"
       },
       "rights": "cleared",
       "rightsSource": "The owner's confirmation of 2026-11-28 (asked whether his statement covers Ceramica Sant'Agostino and Provenza (Emilceramica), he answered «Yes, both»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these two."
@@ -181,8 +181,8 @@
       "width": 800,
       "height": 1600,
       "alt": {
-        "el": "Lunaris Deco Deco 01 Nat, διακοσμητικό",
-        "en": "Lunaris Deco Deco 01 Nat, decor"
+        "el": "Lunaris Deco 01 Nat, διακοσμητικό",
+        "en": "Lunaris Deco 01 Nat, decor"
       },
       "rights": "cleared",
       "rightsSource": "The owner's confirmation of 2026-11-28 (asked whether his statement covers Ceramica Sant'Agostino and Provenza (Emilceramica), he answered «Yes, both»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these two."
