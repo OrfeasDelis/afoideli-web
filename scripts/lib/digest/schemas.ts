@@ -192,6 +192,22 @@ const DecorProducts = z.strictObject({
   proof: NonEmpty,
   /** Families whose rows all print one drawing, which shows the piece and no colour: no finish is tied to it (the reason, in the product's unknown). */
   shared: z.record(z.string(), NonEmpty).default({}),
+  /**
+   * Families whose rows name no colour of the collection but one of the family's own variants (a decor in two colourways,
+   * «… Deco 01 60120», «… Deco 02 60120 Kry»): each family's variant names and where the source names them (decor-variants.ts).
+   */
+  variants: z
+    .record(
+      z.string(),
+      z.strictObject({
+        names: z
+          .array(NonEmpty)
+          .min(1, { error: "names at least one variant" })
+          .refine((names) => new Set(names).size === names.length, { error: "names each variant once" }),
+        proof: NonEmpty,
+      }),
+    )
+    .default({}),
 });
 
 /**
