@@ -1,0 +1,3611 @@
+{
+  "retrieved": "2026-11-29",
+  "robots": "https://www.ceramicacielo.it/robots.txt (read 2026-11-29) prints «User-Agent: *» and nothing else: nothing is disallowed; https://img.ceramicacielo.it/robots.txt (read 2026-11-29) answered HTTP 404: no robots.txt, which fetch.py reads as no rules (RobotFileParser.parse([])), so every picture and PDF there is allowed.",
+  "brand": {
+    "name": "Ceramica Cielo",
+    "site": "https://www.ceramicacielo.it/",
+    "footerLine": "IT01622510566 | Ceramica Cielo is part of the Mittel Group through its subsidiary Italian Bathroom Design S.r.l., which owns the company and reinforces its presence in the designer bathroom furnishings sector.; italianbathroomdesign.com",
+    "sourceUrl": "https://www.ceramicacielo.it/en/collections/teseo/46"
+  },
+  "collection": {
+    "name": "Teseo",
+    "category": "sanitary",
+    "categoryNote": "The builder's recommendation for the owner, not a printed value: «sanitary», the site's family the maker's own words support. The sheets' products menu and breadcrumbs place 8 sheets: 4 under «washbasins» › «wall-hung washbasins»; 2 under «furnitures» › «cabinets with washbasin»; 2 under «washbasins» › «washbasins with cabinets/frameworks». The sidecar decides (data/site.json).",
+    "pageUrl": "https://www.ceramicacielo.it/en/collections/teseo/46",
+    "designer": "Andrea Parisio - Giuseppe Pezzano",
+    "designerLine": "design Andrea Parisio - Giuseppe Pezzano",
+    "designerBlock": {
+      "name": "Andrea Parisio - Giuseppe Pezzano",
+      "link": "https://www.ceramicacielo.it/en/company/the+designers/andrea+parisio+giuseppe+pezzano/1",
+      "picture": "https://img.ceramicacielo.it/designer/20181003-2417-Parisio-Pezzano2.jpg"
+    },
+    "year": null,
+    "intro": [
+      {
+        "lang": "en",
+        "text": "In the Teseo collection, the shaping of the material explores the boundary between design and sculptural research. The washbasin is distinguished by a welcoming basin with rounded edges, created to combine reassuring forms with a strong material presence.",
+        "sourceUrl": "https://www.ceramicacielo.it/en/collections/teseo/46"
+      }
+    ],
+    "features": [
+      {
+        "text": "design and sculptural research.",
+        "sourceUrl": "https://www.ceramicacielo.it/en/collections/teseo/46",
+        "printedAs": "the quote under the heading «BE ICONIC»"
+      },
+      {
+        "text": "The project unfolds through a harmonious dialogue among different elements: the integrated countertop, the cantilever shelf, the towel rail, and the cabinet.",
+        "sourceUrl": "https://www.ceramicacielo.it/en/collections/teseo/46",
+        "printedAs": "the paragraph under the heading «BE ICONIC»"
+      }
+    ],
+    "productGroups": [
+      {
+        "heading": "wall-hung washbasins",
+        "cards": [
+          {
+            "name": "Teseo 75 Wall-Hung Single-Hole Washbasin",
+            "address": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin/405",
+            "ofThisCollection": true
+          },
+          {
+            "name": "Teseo 140 Wall-Hung Single-Hole Washbasin",
+            "address": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+140+wall-hung+single-hole+washbasin/406",
+            "ofThisCollection": true
+          },
+          {
+            "name": "Teseo 75 Wall-Hung Single-Hole Washbasin with Shelf",
+            "address": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin+with+shelf/422",
+            "ofThisCollection": true
+          },
+          {
+            "name": "Teseo 140 Wall-Hung Single-Hole Washbasin with Shelf",
+            "address": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+140+wall-hung+single-hole+washbasin+with+shelf/423",
+            "ofThisCollection": true
+          }
+        ]
+      },
+      {
+        "heading": "cabinets with washbasin",
+        "cards": [
+          {
+            "name": "Teseo 140 Ceramic Shelf with Basins",
+            "address": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/teseo+140+ceramic+shelf+with+basins/424",
+            "ofThisCollection": true
+          },
+          {
+            "name": "Teseo 75 Ceramic Shelf with Basins",
+            "address": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/teseo+75+ceramic+shelf+with+basins/425",
+            "ofThisCollection": true
+          }
+        ]
+      },
+      {
+        "heading": "mirror without storage",
+        "cards": [
+          {
+            "name": "Orfeo mirror with LED light",
+            "address": "https://www.ceramicacielo.it/en/products/mirrors/mirror+without+storage/orfeo+mirror+with+led+light/415",
+            "ofThisCollection": false
+          }
+        ]
+      },
+      {
+        "heading": "washbasins with cabinets/frameworks",
+        "cards": [
+          {
+            "name": "Teseo 75 with Wall-Mounted Cabinet",
+            "address": "https://www.ceramicacielo.it/en/products/washbasins/washbasins+with+cabinets%7C%7Cframeworks/teseo+75+with+wall-mounted+cabinet/426",
+            "ofThisCollection": true
+          },
+          {
+            "name": "Teseo 140 with Floor-Standing Cabinet",
+            "address": "https://www.ceramicacielo.it/en/products/washbasins/washbasins+with+cabinets%7C%7Cframeworks/teseo+140+with+floor-standing+cabinet/427",
+            "ofThisCollection": true
+          }
+        ]
+      },
+      {
+        "heading": "mirror with storage",
+        "cards": [
+          {
+            "name": "Orfeo mirror cabinet with LED light",
+            "address": "https://www.ceramicacielo.it/en/products/mirrors/mirror+with+storage/orfeo+mirror+cabinet+with+led+light/416",
+            "ofThisCollection": false
+          }
+        ]
+      }
+    ],
+    "configurator": {
+      "label": "configure",
+      "url": "https://configuratore.ceramicacielo.it/en/prodotto/configuratore/1147"
+    },
+    "finishes": [
+      {
+        "name": "gloss white",
+        "code": null,
+        "swatch": "images/20231124-7293-BL.jpg",
+        "sourceUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin/405",
+        "printedUnder": [
+          "Essential colors",
+          "Finishes of the basins and ceramic shelf",
+          "Ceramic washbasin finishes"
+        ]
+      },
+      {
+        "name": "gloss black",
+        "code": null,
+        "swatch": "images/20231124-7316-N.jpg",
+        "sourceUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin/405",
+        "printedUnder": [
+          "Essential colors",
+          "Finishes of the basins and ceramic shelf",
+          "Ceramic washbasin finishes"
+        ]
+      },
+      {
+        "name": "Fumo",
+        "code": null,
+        "swatch": "images/20240930-7498-FU.jpg",
+        "sourceUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin/405",
+        "printedUnder": [
+          "Essential colors",
+          "Finishes of the basins and ceramic shelf",
+          "Brass towel rail finishes",
+          "Ceramic washbasin finishes",
+          "Laquered cabinet finishes"
+        ]
+      },
+      {
+        "name": "Talpa",
+        "code": null,
+        "swatch": "images/20240930-7500-TP.jpg",
+        "sourceUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin/405",
+        "printedUnder": [
+          "Essential colors",
+          "Finishes of the basins and ceramic shelf",
+          "Brass towel rail finishes",
+          "Ceramic washbasin finishes",
+          "Laquered cabinet finishes"
+        ]
+      },
+      {
+        "name": "Cioccolato",
+        "code": null,
+        "swatch": "images/20260604-9132-CL.webp",
+        "sourceUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin/405",
+        "printedUnder": [
+          "Essential colors",
+          "Finishes of the basins and ceramic shelf",
+          "Ceramic washbasin finishes"
+        ]
+      },
+      {
+        "name": "oltremare",
+        "code": null,
+        "swatch": "images/20231124-7315-OL.jpg",
+        "sourceUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin/405",
+        "printedUnder": [
+          "LE ACQUE DI CIELO",
+          "Finishes of the basins and ceramic shelf",
+          "Brass towel rail finishes",
+          "Ceramic washbasin finishes",
+          "Laquered cabinet finishes"
+        ]
+      },
+      {
+        "name": "smeraldo",
+        "code": null,
+        "swatch": "images/20231124-7314-SM.jpg",
+        "sourceUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin/405",
+        "printedUnder": [
+          "LE ACQUE DI CIELO",
+          "Finishes of the basins and ceramic shelf",
+          "Brass towel rail finishes",
+          "Ceramic washbasin finishes",
+          "Laquered cabinet finishes"
+        ]
+      },
+      {
+        "name": "alga",
+        "code": null,
+        "swatch": "images/20231124-7310-AL.jpg",
+        "sourceUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin/405",
+        "printedUnder": [
+          "LE ACQUE DI CIELO",
+          "Finishes of the basins and ceramic shelf",
+          "Brass towel rail finishes",
+          "Ceramic washbasin finishes",
+          "Laquered cabinet finishes"
+        ]
+      },
+      {
+        "name": "anemone",
+        "code": null,
+        "swatch": "images/20231124-7311-AM.jpg",
+        "sourceUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin/405",
+        "printedUnder": [
+          "LE ACQUE DI CIELO",
+          "Finishes of the basins and ceramic shelf",
+          "Brass towel rail finishes",
+          "Ceramic washbasin finishes",
+          "Laquered cabinet finishes"
+        ]
+      },
+      {
+        "name": "ninfea",
+        "code": null,
+        "swatch": "images/20231124-7312-NI.jpg",
+        "sourceUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin/405",
+        "printedUnder": [
+          "LE ACQUE DI CIELO",
+          "Finishes of the basins and ceramic shelf",
+          "Brass towel rail finishes",
+          "Ceramic washbasin finishes",
+          "Laquered cabinet finishes"
+        ]
+      },
+      {
+        "name": "corallo",
+        "code": null,
+        "swatch": "images/20231124-7313-CO.jpg",
+        "sourceUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin/405",
+        "printedUnder": [
+          "LE ACQUE DI CIELO",
+          "Finishes of the basins and ceramic shelf",
+          "Brass towel rail finishes",
+          "Ceramic washbasin finishes",
+          "Laquered cabinet finishes"
+        ]
+      },
+      {
+        "name": "talco",
+        "code": null,
+        "swatch": "images/20231124-7294-TL.jpg",
+        "sourceUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin/405",
+        "printedUnder": [
+          "LE TERRE DI CIELO",
+          "Finishes of the basins and ceramic shelf",
+          "Ceramic washbasin finishes",
+          "Laquered cabinet finishes"
+        ]
+      },
+      {
+        "name": "pomice",
+        "code": null,
+        "swatch": "images/20231124-7295-PM.jpg",
+        "sourceUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin/405",
+        "printedUnder": [
+          "LE TERRE DI CIELO",
+          "Finishes of the basins and ceramic shelf",
+          "Ceramic washbasin finishes",
+          "Laquered cabinet finishes"
+        ]
+      },
+      {
+        "name": "brina",
+        "code": null,
+        "swatch": "images/20231124-7296-BR.jpg",
+        "sourceUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin/405",
+        "printedUnder": [
+          "LE TERRE DI CIELO",
+          "Finishes of the basins and ceramic shelf",
+          "Ceramic washbasin finishes",
+          "Laquered cabinet finishes"
+        ]
+      },
+      {
+        "name": "cemento",
+        "code": null,
+        "swatch": "images/20231124-7297-CM.jpg",
+        "sourceUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin/405",
+        "printedUnder": [
+          "LE TERRE DI CIELO",
+          "Finishes of the basins and ceramic shelf",
+          "Brass towel rail finishes",
+          "Ceramic washbasin finishes",
+          "Laquered cabinet finishes"
+        ]
+      },
+      {
+        "name": "basalto",
+        "code": null,
+        "swatch": "images/20231124-7298-BA.jpg",
+        "sourceUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin/405",
+        "printedUnder": [
+          "LE TERRE DI CIELO",
+          "Finishes of the basins and ceramic shelf",
+          "Ceramic washbasin finishes",
+          "Laquered cabinet finishes"
+        ]
+      },
+      {
+        "name": "lavagna",
+        "code": null,
+        "swatch": "images/20231124-7299-LV.jpg",
+        "sourceUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin/405",
+        "printedUnder": [
+          "LE TERRE DI CIELO",
+          "Finishes of the basins and ceramic shelf",
+          "Ceramic washbasin finishes"
+        ]
+      },
+      {
+        "name": "fango",
+        "code": null,
+        "swatch": "images/20231124-7300-FN.jpg",
+        "sourceUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin/405",
+        "printedUnder": [
+          "LE TERRE DI CIELO",
+          "Finishes of the basins and ceramic shelf",
+          "Ceramic washbasin finishes"
+        ]
+      },
+      {
+        "name": "cacao",
+        "code": null,
+        "swatch": "images/20231124-7301-CA.jpg",
+        "sourceUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin/405",
+        "printedUnder": [
+          "LE TERRE DI CIELO",
+          "Finishes of the basins and ceramic shelf",
+          "Ceramic washbasin finishes"
+        ]
+      },
+      {
+        "name": "arenaria",
+        "code": null,
+        "swatch": "images/20231124-7302-AN.jpg",
+        "sourceUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin/405",
+        "printedUnder": [
+          "LE TERRE DI CIELO",
+          "Finishes of the basins and ceramic shelf",
+          "Ceramic washbasin finishes",
+          "Laquered cabinet finishes"
+        ]
+      },
+      {
+        "name": "avena",
+        "code": null,
+        "swatch": "images/20231124-7303-AV.jpg",
+        "sourceUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin/405",
+        "printedUnder": [
+          "LE TERRE DI CIELO",
+          "Finishes of the basins and ceramic shelf",
+          "Ceramic washbasin finishes",
+          "Laquered cabinet finishes"
+        ]
+      },
+      {
+        "name": "muschio",
+        "code": null,
+        "swatch": "images/20231124-7304-MU.jpg",
+        "sourceUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin/405",
+        "printedUnder": [
+          "LE TERRE DI CIELO",
+          "Finishes of the basins and ceramic shelf",
+          "Ceramic washbasin finishes",
+          "Laquered cabinet finishes"
+        ]
+      },
+      {
+        "name": "agave",
+        "code": null,
+        "swatch": "images/20231124-7305-AG.jpg",
+        "sourceUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin/405",
+        "printedUnder": [
+          "LE TERRE DI CIELO",
+          "Finishes of the basins and ceramic shelf",
+          "Ceramic washbasin finishes",
+          "Laquered cabinet finishes"
+        ]
+      },
+      {
+        "name": "lino",
+        "code": null,
+        "swatch": "images/20231124-7306-LN.jpg",
+        "sourceUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin/405",
+        "printedUnder": [
+          "LE TERRE DI CIELO",
+          "Finishes of the basins and ceramic shelf",
+          "Ceramic washbasin finishes",
+          "Laquered cabinet finishes"
+        ]
+      },
+      {
+        "name": "canapa",
+        "code": null,
+        "swatch": "images/20231124-7307-CN.jpg",
+        "sourceUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin/405",
+        "printedUnder": [
+          "LE TERRE DI CIELO",
+          "Finishes of the basins and ceramic shelf",
+          "Ceramic washbasin finishes"
+        ]
+      },
+      {
+        "name": "cipria",
+        "code": null,
+        "swatch": "images/20231124-7308-CP.jpg",
+        "sourceUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin/405",
+        "printedUnder": [
+          "LE TERRE DI CIELO",
+          "Finishes of the basins and ceramic shelf",
+          "Ceramic washbasin finishes"
+        ]
+      },
+      {
+        "name": "polvere",
+        "code": null,
+        "swatch": "images/20231124-7309-PL.jpg",
+        "sourceUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin/405",
+        "printedUnder": [
+          "LE TERRE DI CIELO",
+          "Finishes of the basins and ceramic shelf",
+          "Ceramic washbasin finishes"
+        ]
+      },
+      {
+        "name": "matt black",
+        "code": null,
+        "swatch": "images/20231127-7336-NM.jpg",
+        "sourceUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/teseo+140+ceramic+shelf+with+basins/424",
+        "printedUnder": [
+          "Brass towel rail finishes"
+        ]
+      },
+      {
+        "name": "rovere nero",
+        "code": null,
+        "swatch": "images/20231124-7328-RO.jpg",
+        "sourceUrl": "https://www.ceramicacielo.it/en/products/washbasins/washbasins+with+cabinets%7C%7Cframeworks/teseo+75+with+wall-mounted+cabinet/426",
+        "printedUnder": [
+          "Wooden cabinet finishes"
+        ]
+      },
+      {
+        "name": "ROVERE TINTO NOCE",
+        "code": null,
+        "swatch": "images/20240930-7502-RT.jpg",
+        "sourceUrl": "https://www.ceramicacielo.it/en/products/washbasins/washbasins+with+cabinets%7C%7Cframeworks/teseo+75+with+wall-mounted+cabinet/426",
+        "printedUnder": [
+          "Wooden cabinet finishes"
+        ]
+      },
+      {
+        "name": "rovere sbiancato",
+        "code": null,
+        "swatch": "images/20231124-7324-RS.jpg",
+        "sourceUrl": "https://www.ceramicacielo.it/en/products/washbasins/washbasins+with+cabinets%7C%7Cframeworks/teseo+75+with+wall-mounted+cabinet/426",
+        "printedUnder": [
+          "Wooden cabinet finishes"
+        ]
+      },
+      {
+        "name": "rovere naturale",
+        "code": null,
+        "swatch": "images/20231124-7325-RN.jpg",
+        "sourceUrl": "https://www.ceramicacielo.it/en/products/washbasins/washbasins+with+cabinets%7C%7Cframeworks/teseo+75+with+wall-mounted+cabinet/426",
+        "printedUnder": [
+          "Wooden cabinet finishes"
+        ]
+      },
+      {
+        "name": "eucalipto",
+        "code": null,
+        "swatch": "images/20231124-7329-EU.jpg",
+        "sourceUrl": "https://www.ceramicacielo.it/en/products/washbasins/washbasins+with+cabinets%7C%7Cframeworks/teseo+75+with+wall-mounted+cabinet/426",
+        "printedUnder": [
+          "Wooden cabinet finishes"
+        ]
+      }
+    ],
+    "images": [
+      {
+        "file": "images/20260604-9124-teseo-oriz.webp",
+        "url": "https://img.ceramicacielo.it/prodotti/20260604-9124-teseo-oriz.webp",
+        "pageUrl": "https://www.ceramicacielo.it/en/collections/teseo/46",
+        "kind": null,
+        "caption": null,
+        "width": null,
+        "height": null,
+        "placement": "the opening photograph: the first picture of the page, beside the name «Teseo» and the introduction (saved HTML line 703)"
+      },
+      {
+        "file": "images/20260604-9144-teseo-vert-1.webp",
+        "url": "https://img.ceramicacielo.it/prodotti/20260604-9144-teseo-vert-1.webp",
+        "pageUrl": "https://www.ceramicacielo.it/en/collections/teseo/46",
+        "kind": null,
+        "caption": null,
+        "width": null,
+        "height": null,
+        "placement": "picture 2 of the page's first section, in the rows of two beside the statement «BE ICONIC» and its texts (saved HTML line 715)"
+      },
+      {
+        "file": "images/20260611-9270-teseo-vert-2.webp",
+        "url": "https://img.ceramicacielo.it/prodotti/20260611-9270-teseo-vert-2.webp",
+        "pageUrl": "https://www.ceramicacielo.it/en/collections/teseo/46",
+        "kind": null,
+        "caption": null,
+        "width": null,
+        "height": null,
+        "placement": "picture 3 of the page's first section, in the rows of two beside the statement «BE ICONIC» and its texts (saved HTML line 722)"
+      },
+      {
+        "file": "images/20260611-9271-teseo75-vert-2.webp",
+        "url": "https://img.ceramicacielo.it/prodotti/20260611-9271-teseo75-vert-2.webp",
+        "pageUrl": "https://www.ceramicacielo.it/en/collections/teseo/46",
+        "kind": null,
+        "caption": null,
+        "width": null,
+        "height": null,
+        "placement": "picture 4 of the page's first section, in the rows of two beside the statement «BE ICONIC» and its texts (saved HTML line 747)"
+      },
+      {
+        "file": "images/20260611-9272-teseo75-vert-3.webp",
+        "url": "https://img.ceramicacielo.it/prodotti/20260611-9272-teseo75-vert-3.webp",
+        "pageUrl": "https://www.ceramicacielo.it/en/collections/teseo/46",
+        "kind": null,
+        "caption": null,
+        "width": null,
+        "height": null,
+        "placement": "picture 5 of the page's first section, in the rows of two beside the statement «BE ICONIC» and its texts (saved HTML line 754)"
+      },
+      {
+        "file": "images/20260611-9263-teseo-vert-1.webp",
+        "url": "https://img.ceramicacielo.it/prodotti/20260611-9263-teseo-vert-1.webp",
+        "pageUrl": "https://www.ceramicacielo.it/en/collections/teseo/46",
+        "kind": null,
+        "caption": null,
+        "width": null,
+        "height": null,
+        "placement": "slide 1 / 7 of the slider that follows the page's first section (saved HTML line 776)"
+      },
+      {
+        "file": "images/20260611-9264-teseo-oriz.webp",
+        "url": "https://img.ceramicacielo.it/prodotti/20260611-9264-teseo-oriz.webp",
+        "pageUrl": "https://www.ceramicacielo.it/en/collections/teseo/46",
+        "kind": null,
+        "caption": null,
+        "width": null,
+        "height": null,
+        "placement": "slide 2 / 7 of the slider that follows the page's first section (saved HTML line 783)"
+      },
+      {
+        "file": "images/20260611-9265-teseo-vert-2.webp",
+        "url": "https://img.ceramicacielo.it/prodotti/20260611-9265-teseo-vert-2.webp",
+        "pageUrl": "https://www.ceramicacielo.it/en/collections/teseo/46",
+        "kind": null,
+        "caption": null,
+        "width": null,
+        "height": null,
+        "placement": "slide 3 / 7 of the slider that follows the page's first section (saved HTML line 790)"
+      },
+      {
+        "file": "images/20260611-9266-teseo-oriz-2.webp",
+        "url": "https://img.ceramicacielo.it/prodotti/20260611-9266-teseo-oriz-2.webp",
+        "pageUrl": "https://www.ceramicacielo.it/en/collections/teseo/46",
+        "kind": null,
+        "caption": null,
+        "width": null,
+        "height": null,
+        "placement": "slide 4 / 7 of the slider that follows the page's first section (saved HTML line 797)"
+      },
+      {
+        "file": "images/20260611-9267-teseo75-vert-2.webp",
+        "url": "https://img.ceramicacielo.it/prodotti/20260611-9267-teseo75-vert-2.webp",
+        "pageUrl": "https://www.ceramicacielo.it/en/collections/teseo/46",
+        "kind": null,
+        "caption": null,
+        "width": null,
+        "height": null,
+        "placement": "slide 5 / 7 of the slider that follows the page's first section (saved HTML line 804)"
+      },
+      {
+        "file": "images/20260611-9268-teseo75-vert-3.webp",
+        "url": "https://img.ceramicacielo.it/prodotti/20260611-9268-teseo75-vert-3.webp",
+        "pageUrl": "https://www.ceramicacielo.it/en/collections/teseo/46",
+        "kind": null,
+        "caption": null,
+        "width": null,
+        "height": null,
+        "placement": "slide 6 / 7 of the slider that follows the page's first section (saved HTML line 811)"
+      },
+      {
+        "file": "images/20260611-9269-teseo75-vert-1.webp",
+        "url": "https://img.ceramicacielo.it/prodotti/20260611-9269-teseo75-vert-1.webp",
+        "pageUrl": "https://www.ceramicacielo.it/en/collections/teseo/46",
+        "kind": null,
+        "caption": null,
+        "width": null,
+        "height": null,
+        "placement": "slide 7 / 7 of the slider that follows the page's first section (saved HTML line 818)"
+      },
+      {
+        "file": "images/20231124-7293-BL.jpg",
+        "url": "https://img.ceramicacielo.it/finiture/20231124-7293-BL.jpg",
+        "pageUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin/405",
+        "kind": "swatch",
+        "caption": "gloss white",
+        "width": null,
+        "height": null,
+        "localCopyFrom": "scraping/CERAMICA-CIELO/ENJOY/images/finish-gloss-white.jpg"
+      },
+      {
+        "file": "images/20231124-7316-N.jpg",
+        "url": "https://img.ceramicacielo.it/finiture/20231124-7316-N.jpg",
+        "pageUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin/405",
+        "kind": "swatch",
+        "caption": "gloss black",
+        "width": null,
+        "height": null,
+        "localCopyFrom": "scraping/CERAMICA-CIELO/ARES/images/20231124-7316-N.jpg"
+      },
+      {
+        "file": "images/20240930-7498-FU.jpg",
+        "url": "https://img.ceramicacielo.it/finiture/20240930-7498-FU.jpg",
+        "pageUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin/405",
+        "kind": "swatch",
+        "caption": "Fumo",
+        "width": null,
+        "height": null,
+        "localCopyFrom": "scraping/CERAMICA-CIELO/ENJOY/images/finish-fumo.jpg"
+      },
+      {
+        "file": "images/20240930-7500-TP.jpg",
+        "url": "https://img.ceramicacielo.it/finiture/20240930-7500-TP.jpg",
+        "pageUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin/405",
+        "kind": "swatch",
+        "caption": "Talpa",
+        "width": null,
+        "height": null,
+        "localCopyFrom": "scraping/CERAMICA-CIELO/ENJOY/images/finish-talpa.jpg"
+      },
+      {
+        "file": "images/20260604-9132-CL.webp",
+        "url": "https://img.ceramicacielo.it/finiture/20260604-9132-CL.webp",
+        "pageUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin/405",
+        "kind": "swatch",
+        "caption": "Cioccolato",
+        "width": null,
+        "height": null,
+        "localCopyFrom": "scraping/CERAMICA-CIELO/ARES/images/20260604-9132-CL.webp"
+      },
+      {
+        "file": "images/20231124-7315-OL.jpg",
+        "url": "https://img.ceramicacielo.it/finiture/20231124-7315-OL.jpg",
+        "pageUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin/405",
+        "kind": "swatch",
+        "caption": "oltremare",
+        "width": null,
+        "height": null,
+        "localCopyFrom": "scraping/CERAMICA-CIELO/ENJOY/images/finish-oltremare.jpg"
+      },
+      {
+        "file": "images/20231124-7314-SM.jpg",
+        "url": "https://img.ceramicacielo.it/finiture/20231124-7314-SM.jpg",
+        "pageUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin/405",
+        "kind": "swatch",
+        "caption": "smeraldo",
+        "width": null,
+        "height": null,
+        "localCopyFrom": "scraping/CERAMICA-CIELO/ENJOY/images/finish-smeraldo.jpg"
+      },
+      {
+        "file": "images/20231124-7310-AL.jpg",
+        "url": "https://img.ceramicacielo.it/finiture/20231124-7310-AL.jpg",
+        "pageUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin/405",
+        "kind": "swatch",
+        "caption": "alga",
+        "width": null,
+        "height": null,
+        "localCopyFrom": "scraping/CERAMICA-CIELO/ENJOY/images/finish-alga.jpg"
+      },
+      {
+        "file": "images/20231124-7311-AM.jpg",
+        "url": "https://img.ceramicacielo.it/finiture/20231124-7311-AM.jpg",
+        "pageUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin/405",
+        "kind": "swatch",
+        "caption": "anemone",
+        "width": null,
+        "height": null,
+        "localCopyFrom": "scraping/CERAMICA-CIELO/ENJOY/images/finish-anemone.jpg"
+      },
+      {
+        "file": "images/20231124-7312-NI.jpg",
+        "url": "https://img.ceramicacielo.it/finiture/20231124-7312-NI.jpg",
+        "pageUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin/405",
+        "kind": "swatch",
+        "caption": "ninfea",
+        "width": null,
+        "height": null,
+        "localCopyFrom": "scraping/CERAMICA-CIELO/ENJOY/images/finish-ninfea.jpg"
+      },
+      {
+        "file": "images/20231124-7313-CO.jpg",
+        "url": "https://img.ceramicacielo.it/finiture/20231124-7313-CO.jpg",
+        "pageUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin/405",
+        "kind": "swatch",
+        "caption": "corallo",
+        "width": null,
+        "height": null,
+        "localCopyFrom": "scraping/CERAMICA-CIELO/ENJOY/images/finish-corallo.jpg"
+      },
+      {
+        "file": "images/20231124-7294-TL.jpg",
+        "url": "https://img.ceramicacielo.it/finiture/20231124-7294-TL.jpg",
+        "pageUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin/405",
+        "kind": "swatch",
+        "caption": "talco",
+        "width": null,
+        "height": null,
+        "localCopyFrom": "scraping/CERAMICA-CIELO/ENJOY/images/finish-talco.jpg"
+      },
+      {
+        "file": "images/20231124-7295-PM.jpg",
+        "url": "https://img.ceramicacielo.it/finiture/20231124-7295-PM.jpg",
+        "pageUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin/405",
+        "kind": "swatch",
+        "caption": "pomice",
+        "width": null,
+        "height": null,
+        "localCopyFrom": "scraping/CERAMICA-CIELO/ENJOY/images/finish-pomice.jpg"
+      },
+      {
+        "file": "images/20231124-7296-BR.jpg",
+        "url": "https://img.ceramicacielo.it/finiture/20231124-7296-BR.jpg",
+        "pageUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin/405",
+        "kind": "swatch",
+        "caption": "brina",
+        "width": null,
+        "height": null,
+        "localCopyFrom": "scraping/CERAMICA-CIELO/ENJOY/images/finish-brina.jpg"
+      },
+      {
+        "file": "images/20231124-7297-CM.jpg",
+        "url": "https://img.ceramicacielo.it/finiture/20231124-7297-CM.jpg",
+        "pageUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin/405",
+        "kind": "swatch",
+        "caption": "cemento",
+        "width": null,
+        "height": null,
+        "localCopyFrom": "scraping/CERAMICA-CIELO/ENJOY/images/finish-cemento.jpg"
+      },
+      {
+        "file": "images/20231124-7298-BA.jpg",
+        "url": "https://img.ceramicacielo.it/finiture/20231124-7298-BA.jpg",
+        "pageUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin/405",
+        "kind": "swatch",
+        "caption": "basalto",
+        "width": null,
+        "height": null,
+        "localCopyFrom": "scraping/CERAMICA-CIELO/ENJOY/images/finish-basalto.jpg"
+      },
+      {
+        "file": "images/20231124-7299-LV.jpg",
+        "url": "https://img.ceramicacielo.it/finiture/20231124-7299-LV.jpg",
+        "pageUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin/405",
+        "kind": "swatch",
+        "caption": "lavagna",
+        "width": null,
+        "height": null,
+        "localCopyFrom": "scraping/CERAMICA-CIELO/ENJOY/images/finish-lavagna.jpg"
+      },
+      {
+        "file": "images/20231124-7300-FN.jpg",
+        "url": "https://img.ceramicacielo.it/finiture/20231124-7300-FN.jpg",
+        "pageUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin/405",
+        "kind": "swatch",
+        "caption": "fango",
+        "width": null,
+        "height": null,
+        "localCopyFrom": "scraping/CERAMICA-CIELO/ENJOY/images/finish-fango.jpg"
+      },
+      {
+        "file": "images/20231124-7301-CA.jpg",
+        "url": "https://img.ceramicacielo.it/finiture/20231124-7301-CA.jpg",
+        "pageUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin/405",
+        "kind": "swatch",
+        "caption": "cacao",
+        "width": null,
+        "height": null,
+        "localCopyFrom": "scraping/CERAMICA-CIELO/ENJOY/images/finish-cacao.jpg"
+      },
+      {
+        "file": "images/20231124-7302-AN.jpg",
+        "url": "https://img.ceramicacielo.it/finiture/20231124-7302-AN.jpg",
+        "pageUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin/405",
+        "kind": "swatch",
+        "caption": "arenaria",
+        "width": null,
+        "height": null,
+        "localCopyFrom": "scraping/CERAMICA-CIELO/ENJOY/images/finish-arenaria.jpg"
+      },
+      {
+        "file": "images/20231124-7303-AV.jpg",
+        "url": "https://img.ceramicacielo.it/finiture/20231124-7303-AV.jpg",
+        "pageUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin/405",
+        "kind": "swatch",
+        "caption": "avena",
+        "width": null,
+        "height": null,
+        "localCopyFrom": "scraping/CERAMICA-CIELO/ENJOY/images/finish-avena.jpg"
+      },
+      {
+        "file": "images/20231124-7304-MU.jpg",
+        "url": "https://img.ceramicacielo.it/finiture/20231124-7304-MU.jpg",
+        "pageUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin/405",
+        "kind": "swatch",
+        "caption": "muschio",
+        "width": null,
+        "height": null,
+        "localCopyFrom": "scraping/CERAMICA-CIELO/ENJOY/images/finish-muschio.jpg"
+      },
+      {
+        "file": "images/20231124-7305-AG.jpg",
+        "url": "https://img.ceramicacielo.it/finiture/20231124-7305-AG.jpg",
+        "pageUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin/405",
+        "kind": "swatch",
+        "caption": "agave",
+        "width": null,
+        "height": null,
+        "localCopyFrom": "scraping/CERAMICA-CIELO/ENJOY/images/finish-agave.jpg"
+      },
+      {
+        "file": "images/20231124-7306-LN.jpg",
+        "url": "https://img.ceramicacielo.it/finiture/20231124-7306-LN.jpg",
+        "pageUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin/405",
+        "kind": "swatch",
+        "caption": "lino",
+        "width": null,
+        "height": null,
+        "localCopyFrom": "scraping/CERAMICA-CIELO/ENJOY/images/finish-lino.jpg"
+      },
+      {
+        "file": "images/20231124-7307-CN.jpg",
+        "url": "https://img.ceramicacielo.it/finiture/20231124-7307-CN.jpg",
+        "pageUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin/405",
+        "kind": "swatch",
+        "caption": "canapa",
+        "width": null,
+        "height": null,
+        "localCopyFrom": "scraping/CERAMICA-CIELO/ENJOY/images/finish-canapa.jpg"
+      },
+      {
+        "file": "images/20231124-7308-CP.jpg",
+        "url": "https://img.ceramicacielo.it/finiture/20231124-7308-CP.jpg",
+        "pageUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin/405",
+        "kind": "swatch",
+        "caption": "cipria",
+        "width": null,
+        "height": null,
+        "localCopyFrom": "scraping/CERAMICA-CIELO/ENJOY/images/finish-cipria.jpg"
+      },
+      {
+        "file": "images/20231124-7309-PL.jpg",
+        "url": "https://img.ceramicacielo.it/finiture/20231124-7309-PL.jpg",
+        "pageUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin/405",
+        "kind": "swatch",
+        "caption": "polvere",
+        "width": null,
+        "height": null,
+        "localCopyFrom": "scraping/CERAMICA-CIELO/ENJOY/images/finish-polvere.jpg"
+      },
+      {
+        "file": "images/20231127-7336-NM.jpg",
+        "url": "https://img.ceramicacielo.it/finiture/20231127-7336-NM.jpg",
+        "pageUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/teseo+140+ceramic+shelf+with+basins/424",
+        "kind": "swatch",
+        "caption": "matt black",
+        "width": null,
+        "height": null
+      },
+      {
+        "file": "images/20231124-7328-RO.jpg",
+        "url": "https://img.ceramicacielo.it/finiture/20231124-7328-RO.jpg",
+        "pageUrl": "https://www.ceramicacielo.it/en/products/washbasins/washbasins+with+cabinets%7C%7Cframeworks/teseo+75+with+wall-mounted+cabinet/426",
+        "kind": "swatch",
+        "caption": "rovere nero",
+        "width": null,
+        "height": null,
+        "localCopyFrom": "scraping/CERAMICA-CIELO/ARES/images/20231124-7328-RO.jpg"
+      },
+      {
+        "file": "images/20240930-7502-RT.jpg",
+        "url": "https://img.ceramicacielo.it/finiture/20240930-7502-RT.jpg",
+        "pageUrl": "https://www.ceramicacielo.it/en/products/washbasins/washbasins+with+cabinets%7C%7Cframeworks/teseo+75+with+wall-mounted+cabinet/426",
+        "kind": "swatch",
+        "caption": "ROVERE TINTO NOCE",
+        "width": null,
+        "height": null,
+        "localCopyFrom": "scraping/CERAMICA-CIELO/ARES/images/20240930-7502-RT.jpg"
+      },
+      {
+        "file": "images/20231124-7324-RS.jpg",
+        "url": "https://img.ceramicacielo.it/finiture/20231124-7324-RS.jpg",
+        "pageUrl": "https://www.ceramicacielo.it/en/products/washbasins/washbasins+with+cabinets%7C%7Cframeworks/teseo+75+with+wall-mounted+cabinet/426",
+        "kind": "swatch",
+        "caption": "rovere sbiancato",
+        "width": null,
+        "height": null,
+        "localCopyFrom": "scraping/CERAMICA-CIELO/ARES/images/20231124-7324-RS.jpg"
+      },
+      {
+        "file": "images/20231124-7325-RN.jpg",
+        "url": "https://img.ceramicacielo.it/finiture/20231124-7325-RN.jpg",
+        "pageUrl": "https://www.ceramicacielo.it/en/products/washbasins/washbasins+with+cabinets%7C%7Cframeworks/teseo+75+with+wall-mounted+cabinet/426",
+        "kind": "swatch",
+        "caption": "rovere naturale",
+        "width": null,
+        "height": null,
+        "localCopyFrom": "scraping/CERAMICA-CIELO/ARES/images/20231124-7325-RN.jpg"
+      },
+      {
+        "file": "images/20231124-7329-EU.jpg",
+        "url": "https://img.ceramicacielo.it/finiture/20231124-7329-EU.jpg",
+        "pageUrl": "https://www.ceramicacielo.it/en/products/washbasins/washbasins+with+cabinets%7C%7Cframeworks/teseo+75+with+wall-mounted+cabinet/426",
+        "kind": "swatch",
+        "caption": "eucalipto",
+        "width": null,
+        "height": null,
+        "localCopyFrom": "scraping/CERAMICA-CIELO/ARES/images/20231124-7329-EU.jpg"
+      }
+    ],
+    "documents": [],
+    "metaTexts": {
+      "title": "Teseo | Ceramica Cielo S.p.A.",
+      "description": "Discover the Teseo collection by Ceramica Cielo S.p.A.: bathroom sanitaryware with essential geometric lines and luxury Italian design.",
+      "keywords": "Teseo Ceramica Cielo, Teseo collection, luxury ceramic sanitaryware, modern bathroom design, Italian bathroom furniture",
+      "ogTitle": "Ceramica Cielo | Teseo",
+      "ogDescription": "Geometric precision, formal simplicity, and unique color palettes. Explore the Teseo bathroom collection designed by Ceramica Cielo.",
+      "ogImages": [
+        "https://www.ceramicacielo.it/UPLOAD/prodotti/20260611-9263-teseo-vert-1.webp",
+        "https://www.ceramicacielo.it/UPLOAD/prodotti/20260611-9264-teseo-oriz.webp",
+        "https://www.ceramicacielo.it/UPLOAD/prodotti/20260611-9265-teseo-vert-2.webp",
+        "https://www.ceramicacielo.it/UPLOAD/prodotti/20260611-9266-teseo-oriz-2.webp",
+        "https://www.ceramicacielo.it/UPLOAD/prodotti/20260611-9267-teseo75-vert-2.webp",
+        "https://www.ceramicacielo.it/UPLOAD/prodotti/20260611-9268-teseo75-vert-3.webp",
+        "https://www.ceramicacielo.it/UPLOAD/prodotti/20260611-9269-teseo75-vert-1.webp"
+      ]
+    }
+  },
+  "products": [
+    {
+      "name": "Teseo 75 Wall-Hung Single-Hole Washbasin",
+      "code": null,
+      "pageUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin/405",
+      "type": "wall-hung washbasins",
+      "makerCategory": {
+        "category": "washbasins",
+        "sub": "wall-hung washbasins",
+        "subUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins"
+      },
+      "typeLine": "Wall-Hung Single-Hole Washbasin",
+      "description": null,
+      "specs": [
+        {
+          "label": "Dimensions",
+          "value": "cm 75 x 53 x 19 h",
+          "sourceUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin/405"
+        }
+      ],
+      "parts": [
+        {
+          "name": "Washbasin",
+          "nameStands": "on its own line above the codes",
+          "dimension": null,
+          "articles": [
+            {
+              "code": "TSLS75",
+              "note": null,
+              "line": "art. TSLS75"
+            },
+            {
+              "code": "TSLS75SF",
+              "note": "(without tap hole)",
+              "line": "art. TSLS75SF (without tap hole)"
+            }
+          ]
+        },
+        {
+          "name": "Towel Rail",
+          "nameStands": "on its own line above the codes",
+          "dimension": null,
+          "articles": [
+            {
+              "code": "TSPS75",
+              "note": null,
+              "line": "art. TSPS75"
+            }
+          ]
+        }
+      ],
+      "detailLines": [
+        "Wall-Hung Single-Hole Washbasin",
+        "cm 75 x 53 x 19 h",
+        "Washbasin",
+        "art. TSLS75",
+        "art. TSLS75SF (without tap hole)",
+        "Towel Rail",
+        "art. TSPS75"
+      ],
+      "finishes": [
+        {
+          "name": "gloss white",
+          "code": null
+        },
+        {
+          "name": "gloss black",
+          "code": null
+        },
+        {
+          "name": "Fumo",
+          "code": null
+        },
+        {
+          "name": "Talpa",
+          "code": null
+        },
+        {
+          "name": "Cioccolato",
+          "code": null
+        },
+        {
+          "name": "oltremare",
+          "code": null
+        },
+        {
+          "name": "smeraldo",
+          "code": null
+        },
+        {
+          "name": "alga",
+          "code": null
+        },
+        {
+          "name": "anemone",
+          "code": null
+        },
+        {
+          "name": "ninfea",
+          "code": null
+        },
+        {
+          "name": "corallo",
+          "code": null
+        },
+        {
+          "name": "talco",
+          "code": null
+        },
+        {
+          "name": "pomice",
+          "code": null
+        },
+        {
+          "name": "brina",
+          "code": null
+        },
+        {
+          "name": "cemento",
+          "code": null
+        },
+        {
+          "name": "basalto",
+          "code": null
+        },
+        {
+          "name": "lavagna",
+          "code": null
+        },
+        {
+          "name": "fango",
+          "code": null
+        },
+        {
+          "name": "cacao",
+          "code": null
+        },
+        {
+          "name": "arenaria",
+          "code": null
+        },
+        {
+          "name": "avena",
+          "code": null
+        },
+        {
+          "name": "muschio",
+          "code": null
+        },
+        {
+          "name": "agave",
+          "code": null
+        },
+        {
+          "name": "lino",
+          "code": null
+        },
+        {
+          "name": "canapa",
+          "code": null
+        },
+        {
+          "name": "cipria",
+          "code": null
+        },
+        {
+          "name": "polvere",
+          "code": null
+        }
+      ],
+      "finishGroups": [
+        {
+          "heading": "Essential colors",
+          "finishes": [
+            "gloss white",
+            "gloss black",
+            "Fumo",
+            "Talpa",
+            "Cioccolato"
+          ]
+        },
+        {
+          "heading": "LE ACQUE DI CIELO",
+          "finishes": [
+            "oltremare",
+            "smeraldo",
+            "alga",
+            "anemone",
+            "ninfea",
+            "corallo"
+          ]
+        },
+        {
+          "heading": "LE TERRE DI CIELO",
+          "finishes": [
+            "talco",
+            "pomice",
+            "brina",
+            "cemento",
+            "basalto",
+            "lavagna",
+            "fango",
+            "cacao",
+            "arenaria",
+            "avena",
+            "muschio",
+            "agave",
+            "lino",
+            "canapa",
+            "cipria",
+            "polvere"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "file": "images/20260731-9365-teseo75-sololavabo.webp",
+          "url": "https://img.ceramicacielo.it/prodotti/20260731-9365-teseo75-sololavabo.webp",
+          "pageUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin/405",
+          "kind": null,
+          "caption": null,
+          "width": null,
+          "height": null,
+          "placement": "the opening picture, beside the name «Teseo 75 Wall-Hung Single-Hole Washbasin» (saved HTML line 704); the «technical area» panel shows the same file"
+        },
+        {
+          "file": "images/20260604-9142-teseo75-vert-1.webp",
+          "url": "https://img.ceramicacielo.it/prodotti/20260604-9142-teseo75-vert-1.webp",
+          "pageUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin/405",
+          "kind": null,
+          "caption": null,
+          "width": null,
+          "height": null,
+          "placement": "slide 1 / 2 of the sheet's slider (saved HTML line 718), its lightbox caption attribute empty"
+        },
+        {
+          "file": "images/20260611-9278-teseo75-vert-2.webp",
+          "url": "https://img.ceramicacielo.it/prodotti/20260611-9278-teseo75-vert-2.webp",
+          "pageUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin/405",
+          "kind": null,
+          "caption": "Lavabo suspendu Teseo 75, Blanc Brillant",
+          "width": null,
+          "height": null,
+          "placement": "slide 2 / 2 of the sheet's slider (saved HTML line 725), its lightbox caption «Lavabo suspendu Teseo 75, Blanc Brillant»",
+          "captionLang": "fr",
+          "captionReading": [
+            {
+              "item": "Lavabo suspendu Teseo 75",
+              "reads": "this sheet's product, named in words other than its printed name"
+            },
+            {
+              "item": "Blanc Brillant",
+              "reads": "a finish, named in words the sheet's finish list does not print"
+            }
+          ]
+        },
+        {
+          "file": "images/20260731-9364-teseo75-sololavabo.webp",
+          "url": "https://img.ceramicacielo.it/prodotti/20260731-9364-teseo75-sololavabo.webp",
+          "pageUrl": "https://www.ceramicacielo.it/en/collections/teseo/46",
+          "kind": null,
+          "caption": null,
+          "width": null,
+          "height": null,
+          "placement": "the card picture of this product on the collection page, under the heading «wall-hung washbasins», in the card leading to https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin/405 whose name reads «Teseo 75 Wall-Hung Single-Hole Washbasin»"
+        }
+      ],
+      "documents": [
+        {
+          "file": "documents/TSLS75_TSLS75SF_TSPS75.pdf",
+          "url": "https://img.ceramicacielo.it/prodotti-pdf/TSLS75_TSLS75SF_TSPS75.pdf",
+          "title": "technical sheet",
+          "kind": "technical",
+          "pages": null,
+          "textFile": null
+        },
+        {
+          "file": "documents/manutenzione_ceramica.pdf",
+          "url": "https://img.ceramicacielo.it/prodotti-pdf/manutenzione_ceramica.pdf",
+          "title": "Cleaning and Maintenance",
+          "kind": "other",
+          "pages": null,
+          "textFile": null,
+          "localCopyFrom": "scraping/CERAMICA-CIELO/ENJOY/documents/manutenzione_ceramica.pdf"
+        },
+        {
+          "file": "documents/istr_lavabo_sospeso.pdf",
+          "url": "https://img.ceramicacielo.it/prodotti-pdf/istr_lavabo_sospeso.pdf",
+          "title": "assembly instructions",
+          "kind": "instructions",
+          "pages": null,
+          "textFile": null
+        }
+      ],
+      "byAddressOnly": [
+        {
+          "label": "2D / 3D",
+          "url": "https://img.ceramicacielo.it/prodotti-3d/TSLS75.zip",
+          "format": "ZIP",
+          "note": "«2D / 3D» in the technical area: an archive (.zip), recorded by address; fetch.py saves no archive"
+        }
+      ],
+      "configurator": {
+        "label": "configure",
+        "url": "https://configuratore.ceramicacielo.it/en/prodotto/configuratore/1146"
+      },
+      "metaTexts": {
+        "title": null,
+        "description": null,
+        "ogImages": [
+          "https://www.ceramicacielo.it/UPLOAD/prodotti/20260604-9142-teseo75-vert-1.webp",
+          "https://www.ceramicacielo.it/UPLOAD/prodotti/20260611-9278-teseo75-vert-2.webp"
+        ]
+      }
+    },
+    {
+      "name": "Teseo 140 Wall-Hung Single-Hole Washbasin",
+      "code": null,
+      "pageUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+140+wall-hung+single-hole+washbasin/406",
+      "type": "wall-hung washbasins",
+      "makerCategory": {
+        "category": "washbasins",
+        "sub": "wall-hung washbasins",
+        "subUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins"
+      },
+      "typeLine": "Wall-Hung Single-Hole Washbasin",
+      "description": null,
+      "specs": [
+        {
+          "label": "Dimensions",
+          "value": "cm 143 x 54 x 19 h",
+          "sourceUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+140+wall-hung+single-hole+washbasin/406"
+        }
+      ],
+      "parts": [
+        {
+          "name": "Washbasin",
+          "nameStands": "on its own line above the codes",
+          "dimension": null,
+          "articles": [
+            {
+              "code": "TSLS140",
+              "note": null,
+              "line": "art. TSLS140"
+            },
+            {
+              "code": "TSLS140SF",
+              "note": "(without tap hole)",
+              "line": "art. TSLS140SF (without tap hole)"
+            }
+          ]
+        },
+        {
+          "name": "Towel Rail",
+          "nameStands": "on its own line above the codes",
+          "dimension": null,
+          "articles": [
+            {
+              "code": "TSPS140",
+              "note": null,
+              "line": "art. TSPS140"
+            }
+          ]
+        }
+      ],
+      "detailLines": [
+        "Wall-Hung Single-Hole Washbasin",
+        "cm 143 x 54 x 19 h",
+        "Washbasin",
+        "art. TSLS140",
+        "art. TSLS140SF (without tap hole)",
+        "Towel Rail",
+        "art. TSPS140"
+      ],
+      "finishes": [
+        {
+          "name": "gloss white",
+          "code": null
+        },
+        {
+          "name": "gloss black",
+          "code": null
+        },
+        {
+          "name": "Fumo",
+          "code": null
+        },
+        {
+          "name": "Talpa",
+          "code": null
+        },
+        {
+          "name": "Cioccolato",
+          "code": null
+        },
+        {
+          "name": "oltremare",
+          "code": null
+        },
+        {
+          "name": "smeraldo",
+          "code": null
+        },
+        {
+          "name": "alga",
+          "code": null
+        },
+        {
+          "name": "anemone",
+          "code": null
+        },
+        {
+          "name": "ninfea",
+          "code": null
+        },
+        {
+          "name": "corallo",
+          "code": null
+        },
+        {
+          "name": "talco",
+          "code": null
+        },
+        {
+          "name": "pomice",
+          "code": null
+        },
+        {
+          "name": "brina",
+          "code": null
+        },
+        {
+          "name": "cemento",
+          "code": null
+        },
+        {
+          "name": "basalto",
+          "code": null
+        },
+        {
+          "name": "lavagna",
+          "code": null
+        },
+        {
+          "name": "fango",
+          "code": null
+        },
+        {
+          "name": "cacao",
+          "code": null
+        },
+        {
+          "name": "arenaria",
+          "code": null
+        },
+        {
+          "name": "avena",
+          "code": null
+        },
+        {
+          "name": "muschio",
+          "code": null
+        },
+        {
+          "name": "agave",
+          "code": null
+        },
+        {
+          "name": "lino",
+          "code": null
+        },
+        {
+          "name": "canapa",
+          "code": null
+        },
+        {
+          "name": "cipria",
+          "code": null
+        },
+        {
+          "name": "polvere",
+          "code": null
+        }
+      ],
+      "finishGroups": [
+        {
+          "heading": "Essential colors",
+          "finishes": [
+            "gloss white",
+            "gloss black",
+            "Fumo",
+            "Talpa",
+            "Cioccolato"
+          ]
+        },
+        {
+          "heading": "LE ACQUE DI CIELO",
+          "finishes": [
+            "oltremare",
+            "smeraldo",
+            "alga",
+            "anemone",
+            "ninfea",
+            "corallo"
+          ]
+        },
+        {
+          "heading": "LE TERRE DI CIELO",
+          "finishes": [
+            "talco",
+            "pomice",
+            "brina",
+            "cemento",
+            "basalto",
+            "lavagna",
+            "fango",
+            "cacao",
+            "arenaria",
+            "avena",
+            "muschio",
+            "agave",
+            "lino",
+            "canapa",
+            "cipria",
+            "polvere"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "file": "images/20260604-9139-teseo-lav140.webp",
+          "url": "https://img.ceramicacielo.it/prodotti/20260604-9139-teseo-lav140.webp",
+          "pageUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+140+wall-hung+single-hole+washbasin/406",
+          "kind": null,
+          "caption": null,
+          "width": null,
+          "height": null,
+          "placement": "the opening picture, beside the name «Teseo 140 Wall-Hung Single-Hole Washbasin» (saved HTML line 704); the «technical area» panel shows the same file"
+        },
+        {
+          "file": "images/20260604-9140-teseo-vert-1.webp",
+          "url": "https://img.ceramicacielo.it/prodotti/20260604-9140-teseo-vert-1.webp",
+          "pageUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+140+wall-hung+single-hole+washbasin/406",
+          "kind": null,
+          "caption": null,
+          "width": null,
+          "height": null,
+          "placement": "slide 1 / 2 of the sheet's slider (saved HTML line 718), its lightbox caption attribute empty"
+        },
+        {
+          "file": "images/20260604-9141-teseo-vert-2.webp",
+          "url": "https://img.ceramicacielo.it/prodotti/20260604-9141-teseo-vert-2.webp",
+          "pageUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+140+wall-hung+single-hole+washbasin/406",
+          "kind": null,
+          "caption": null,
+          "width": null,
+          "height": null,
+          "placement": "slide 2 / 2 of the sheet's slider (saved HTML line 725), its lightbox caption attribute empty"
+        },
+        {
+          "file": "images/20260604-9137-teseo140-lavabo.webp",
+          "url": "https://img.ceramicacielo.it/prodotti/20260604-9137-teseo140-lavabo.webp",
+          "pageUrl": "https://www.ceramicacielo.it/en/collections/teseo/46",
+          "kind": null,
+          "caption": null,
+          "width": null,
+          "height": null,
+          "placement": "the card picture of this product on the collection page, under the heading «wall-hung washbasins», in the card leading to https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+140+wall-hung+single-hole+washbasin/406 whose name reads «Teseo 140 Wall-Hung Single-Hole Washbasin»"
+        }
+      ],
+      "documents": [
+        {
+          "file": "documents/TSLS140_TSLS140SF_TSPS140.pdf",
+          "url": "https://img.ceramicacielo.it/prodotti-pdf/TSLS140_TSLS140SF_TSPS140.pdf",
+          "title": "technical sheet",
+          "kind": "technical",
+          "pages": null,
+          "textFile": null
+        },
+        {
+          "file": "documents/manutenzione_ceramica.pdf",
+          "url": "https://img.ceramicacielo.it/prodotti-pdf/manutenzione_ceramica.pdf",
+          "title": "Cleaning and Maintenance",
+          "kind": "other",
+          "pages": null,
+          "textFile": null,
+          "localCopyFrom": "scraping/CERAMICA-CIELO/ENJOY/documents/manutenzione_ceramica.pdf"
+        },
+        {
+          "file": "documents/istr_lavabo_sospeso.pdf",
+          "url": "https://img.ceramicacielo.it/prodotti-pdf/istr_lavabo_sospeso.pdf",
+          "title": "assembly instructions",
+          "kind": "instructions",
+          "pages": null,
+          "textFile": null
+        }
+      ],
+      "byAddressOnly": [
+        {
+          "label": "2D / 3D",
+          "url": "https://img.ceramicacielo.it/prodotti-3d/TSLS140.zip",
+          "format": "ZIP",
+          "note": "«2D / 3D» in the technical area: an archive (.zip), recorded by address; fetch.py saves no archive"
+        }
+      ],
+      "configurator": {
+        "label": "configure",
+        "url": "https://configuratore.ceramicacielo.it/en/prodotto/configuratore/1147"
+      },
+      "metaTexts": {
+        "title": null,
+        "description": null,
+        "ogImages": [
+          "https://www.ceramicacielo.it/UPLOAD/prodotti/20260604-9140-teseo-vert-1.webp",
+          "https://www.ceramicacielo.it/UPLOAD/prodotti/20260604-9141-teseo-vert-2.webp"
+        ]
+      }
+    },
+    {
+      "name": "Teseo 75 Wall-Hung Single-Hole Washbasin with Shelf",
+      "code": null,
+      "pageUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin+with+shelf/422",
+      "type": "wall-hung washbasins",
+      "makerCategory": {
+        "category": "washbasins",
+        "sub": "wall-hung washbasins",
+        "subUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins"
+      },
+      "typeLine": null,
+      "description": null,
+      "specs": [
+        {
+          "label": "Washbasin",
+          "value": "75 × 53 × 19 cm h",
+          "sourceUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin+with+shelf/422"
+        },
+        {
+          "label": "Ceramic shelf",
+          "value": "69 × 48 × 15 cm h",
+          "sourceUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin+with+shelf/422"
+        }
+      ],
+      "parts": [
+        {
+          "name": "Washbasin",
+          "nameStands": "on its own line above the codes",
+          "dimension": "75 × 53 × 19 cm h",
+          "articles": [
+            {
+              "code": "TSLS75",
+              "note": null,
+              "line": "art. TSLS75"
+            },
+            {
+              "code": "TSLS75SF",
+              "note": "(without tap hole)",
+              "line": "art. TSLS75SF (without tap hole)"
+            }
+          ]
+        },
+        {
+          "name": "Ceramic shelf",
+          "nameStands": "on its own line above the codes",
+          "dimension": "69 × 48 × 15 cm h",
+          "articles": [
+            {
+              "code": "TSM75",
+              "note": null,
+              "line": "art. TSM75"
+            }
+          ]
+        },
+        {
+          "name": "Brass towel rail",
+          "nameStands": "on its own line above the codes",
+          "dimension": null,
+          "articles": [
+            {
+              "code": "TSPS75",
+              "note": null,
+              "line": "art. TSPS75"
+            }
+          ]
+        }
+      ],
+      "detailLines": [
+        "Washbasin",
+        "75 × 53 × 19 cm h",
+        "art. TSLS75",
+        "art. TSLS75SF (without tap hole)",
+        "Ceramic shelf",
+        "69 × 48 × 15 cm h",
+        "art. TSM75",
+        "Brass towel rail",
+        "art. TSPS75"
+      ],
+      "finishes": [
+        {
+          "name": "gloss white",
+          "code": null
+        },
+        {
+          "name": "gloss black",
+          "code": null
+        },
+        {
+          "name": "Fumo",
+          "code": null
+        },
+        {
+          "name": "Talpa",
+          "code": null
+        },
+        {
+          "name": "Cioccolato",
+          "code": null
+        },
+        {
+          "name": "oltremare",
+          "code": null
+        },
+        {
+          "name": "smeraldo",
+          "code": null
+        },
+        {
+          "name": "alga",
+          "code": null
+        },
+        {
+          "name": "anemone",
+          "code": null
+        },
+        {
+          "name": "ninfea",
+          "code": null
+        },
+        {
+          "name": "corallo",
+          "code": null
+        },
+        {
+          "name": "talco",
+          "code": null
+        },
+        {
+          "name": "pomice",
+          "code": null
+        },
+        {
+          "name": "brina",
+          "code": null
+        },
+        {
+          "name": "cemento",
+          "code": null
+        },
+        {
+          "name": "basalto",
+          "code": null
+        },
+        {
+          "name": "lavagna",
+          "code": null
+        },
+        {
+          "name": "fango",
+          "code": null
+        },
+        {
+          "name": "cacao",
+          "code": null
+        },
+        {
+          "name": "arenaria",
+          "code": null
+        },
+        {
+          "name": "avena",
+          "code": null
+        },
+        {
+          "name": "muschio",
+          "code": null
+        },
+        {
+          "name": "agave",
+          "code": null
+        },
+        {
+          "name": "lino",
+          "code": null
+        },
+        {
+          "name": "canapa",
+          "code": null
+        },
+        {
+          "name": "cipria",
+          "code": null
+        },
+        {
+          "name": "polvere",
+          "code": null
+        }
+      ],
+      "finishGroups": [
+        {
+          "heading": "Essential colors",
+          "finishes": [
+            "gloss white",
+            "gloss black",
+            "Fumo",
+            "Talpa",
+            "Cioccolato"
+          ]
+        },
+        {
+          "heading": "LE ACQUE DI CIELO",
+          "finishes": [
+            "oltremare",
+            "smeraldo",
+            "alga",
+            "anemone",
+            "ninfea",
+            "corallo"
+          ]
+        },
+        {
+          "heading": "LE TERRE DI CIELO",
+          "finishes": [
+            "talco",
+            "pomice",
+            "brina",
+            "cemento",
+            "basalto",
+            "lavagna",
+            "fango",
+            "cacao",
+            "arenaria",
+            "avena",
+            "muschio",
+            "agave",
+            "lino",
+            "canapa",
+            "cipria",
+            "polvere"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "file": "images/20260731-9367-teseo75-lav-mensola.webp",
+          "url": "https://img.ceramicacielo.it/prodotti/20260731-9367-teseo75-lav-mensola.webp",
+          "pageUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin+with+shelf/422",
+          "kind": null,
+          "caption": null,
+          "width": null,
+          "height": null,
+          "placement": "the opening picture, beside the name «Teseo 75 Wall-Hung Single-Hole Washbasin with Shelf» (saved HTML line 702); the «technical area» panel shows the same file"
+        },
+        {
+          "file": "images/20260616-9323-teseo75-vert-2.webp",
+          "url": "https://img.ceramicacielo.it/prodotti/20260616-9323-teseo75-vert-2.webp",
+          "pageUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin+with+shelf/422",
+          "kind": null,
+          "caption": "Teseo 75, Bianco Lucido",
+          "width": null,
+          "height": null,
+          "placement": "slide 1 / 2 of the sheet's slider (saved HTML line 716), its lightbox caption «Teseo 75, Bianco Lucido»",
+          "captionLang": "it",
+          "captionReading": [
+            {
+              "item": "Teseo 75",
+              "reads": "this collection's product"
+            },
+            {
+              "item": "Bianco Lucido",
+              "reads": "a finish, named in words the sheet's finish list does not print"
+            }
+          ]
+        },
+        {
+          "file": "images/20260616-9324-teseo75-vert-3.webp",
+          "url": "https://img.ceramicacielo.it/prodotti/20260616-9324-teseo75-vert-3.webp",
+          "pageUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin+with+shelf/422",
+          "kind": null,
+          "caption": "Teseo 75, Bianco Lucido",
+          "width": null,
+          "height": null,
+          "placement": "slide 2 / 2 of the sheet's slider (saved HTML line 723), its lightbox caption «Teseo 75, Bianco Lucido»",
+          "captionLang": "it",
+          "captionReading": [
+            {
+              "item": "Teseo 75",
+              "reads": "this collection's product"
+            },
+            {
+              "item": "Bianco Lucido",
+              "reads": "a finish, named in words the sheet's finish list does not print"
+            }
+          ]
+        },
+        {
+          "file": "images/20260731-9366-teseo75-lav-mensola.webp",
+          "url": "https://img.ceramicacielo.it/prodotti/20260731-9366-teseo75-lav-mensola.webp",
+          "pageUrl": "https://www.ceramicacielo.it/en/collections/teseo/46",
+          "kind": null,
+          "caption": null,
+          "width": null,
+          "height": null,
+          "placement": "the card picture of this product on the collection page, under the heading «wall-hung washbasins», in the card leading to https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin+with+shelf/422 whose name reads «Teseo 75 Wall-Hung Single-Hole Washbasin with Shelf»"
+        }
+      ],
+      "documents": [
+        {
+          "file": "documents/TESEO75_MOBILE.pdf",
+          "url": "https://img.ceramicacielo.it/prodotti-pdf/TESEO75_MOBILE.pdf",
+          "title": "technical sheet",
+          "kind": "technical",
+          "pages": null,
+          "textFile": null
+        }
+      ],
+      "byAddressOnly": [
+        {
+          "label": "2D / 3D",
+          "url": "https://img.ceramicacielo.it/prodotti-3d/0",
+          "format": null,
+          "note": "«2D / 3D» in the technical area leads to https://img.ceramicacielo.it/prodotti-3d/0, an address with no file name or extension: probably no file is attached (not fetched)"
+        }
+      ],
+      "configurator": null,
+      "metaTexts": {
+        "title": null,
+        "description": null,
+        "ogImages": [
+          "https://www.ceramicacielo.it/UPLOAD/prodotti/20260616-9323-teseo75-vert-2.webp",
+          "https://www.ceramicacielo.it/UPLOAD/prodotti/20260616-9324-teseo75-vert-3.webp"
+        ]
+      }
+    },
+    {
+      "name": "Teseo 140 Wall-Hung Single-Hole Washbasin with Shelf",
+      "code": null,
+      "pageUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+140+wall-hung+single-hole+washbasin+with+shelf/423",
+      "type": "wall-hung washbasins",
+      "makerCategory": {
+        "category": "washbasins",
+        "sub": "wall-hung washbasins",
+        "subUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins"
+      },
+      "typeLine": null,
+      "description": null,
+      "specs": [
+        {
+          "label": "Washbasin",
+          "value": "cm 143 x 54 x 19 h",
+          "sourceUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+140+wall-hung+single-hole+washbasin+with+shelf/423"
+        },
+        {
+          "label": "Ceramic shelf",
+          "value": "140 × 48 × 15 cm h",
+          "sourceUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+140+wall-hung+single-hole+washbasin+with+shelf/423"
+        }
+      ],
+      "parts": [
+        {
+          "name": "Washbasin",
+          "nameStands": "on its own line above the codes",
+          "dimension": "cm 143 x 54 x 19 h",
+          "articles": [
+            {
+              "code": "TSLS140",
+              "note": null,
+              "line": "art. TSLS140"
+            },
+            {
+              "code": "TSLS140SF",
+              "note": "(without tap hole)",
+              "line": "art. TSLS140SF (without tap hole)"
+            }
+          ]
+        },
+        {
+          "name": "Ceramic shelf",
+          "nameStands": "on its own line above the codes",
+          "dimension": "140 × 48 × 15 cm h",
+          "articles": [
+            {
+              "code": "TSM140",
+              "note": null,
+              "line": "art. TSM140"
+            }
+          ]
+        },
+        {
+          "name": "Brass towel rail",
+          "nameStands": "on its own line above the codes",
+          "dimension": null,
+          "articles": [
+            {
+              "code": "TSPS140",
+              "note": null,
+              "line": "art. TSPS140"
+            }
+          ]
+        }
+      ],
+      "detailLines": [
+        "Washbasin",
+        "cm 143 x 54 x 19 h",
+        "art. TSLS140",
+        "art. TSLS140SF (without tap hole)",
+        "Ceramic shelf",
+        "140 × 48 × 15 cm h",
+        "art. TSM140",
+        "Brass towel rail",
+        "art. TSPS140"
+      ],
+      "finishes": [
+        {
+          "name": "gloss white",
+          "code": null
+        },
+        {
+          "name": "gloss black",
+          "code": null
+        },
+        {
+          "name": "Fumo",
+          "code": null
+        },
+        {
+          "name": "Talpa",
+          "code": null
+        },
+        {
+          "name": "Cioccolato",
+          "code": null
+        },
+        {
+          "name": "talco",
+          "code": null
+        },
+        {
+          "name": "pomice",
+          "code": null
+        },
+        {
+          "name": "brina",
+          "code": null
+        },
+        {
+          "name": "cemento",
+          "code": null
+        },
+        {
+          "name": "basalto",
+          "code": null
+        },
+        {
+          "name": "lavagna",
+          "code": null
+        },
+        {
+          "name": "fango",
+          "code": null
+        },
+        {
+          "name": "cacao",
+          "code": null
+        },
+        {
+          "name": "arenaria",
+          "code": null
+        },
+        {
+          "name": "avena",
+          "code": null
+        },
+        {
+          "name": "muschio",
+          "code": null
+        },
+        {
+          "name": "agave",
+          "code": null
+        },
+        {
+          "name": "lino",
+          "code": null
+        },
+        {
+          "name": "canapa",
+          "code": null
+        },
+        {
+          "name": "cipria",
+          "code": null
+        },
+        {
+          "name": "polvere",
+          "code": null
+        },
+        {
+          "name": "oltremare",
+          "code": null
+        },
+        {
+          "name": "smeraldo",
+          "code": null
+        },
+        {
+          "name": "alga",
+          "code": null
+        },
+        {
+          "name": "anemone",
+          "code": null
+        },
+        {
+          "name": "ninfea",
+          "code": null
+        },
+        {
+          "name": "corallo",
+          "code": null
+        }
+      ],
+      "finishGroups": [
+        {
+          "heading": "Essential colors",
+          "finishes": [
+            "gloss white",
+            "gloss black",
+            "Fumo",
+            "Talpa",
+            "Cioccolato"
+          ]
+        },
+        {
+          "heading": "LE TERRE DI CIELO",
+          "finishes": [
+            "talco",
+            "pomice",
+            "brina",
+            "cemento",
+            "basalto",
+            "lavagna",
+            "fango",
+            "cacao",
+            "arenaria",
+            "avena",
+            "muschio",
+            "agave",
+            "lino",
+            "canapa",
+            "cipria",
+            "polvere"
+          ]
+        },
+        {
+          "heading": "LE ACQUE DI CIELO",
+          "finishes": [
+            "oltremare",
+            "smeraldo",
+            "alga",
+            "anemone",
+            "ninfea",
+            "corallo"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "file": "images/20260612-9321-teseo140-mensola.webp",
+          "url": "https://img.ceramicacielo.it/prodotti/20260612-9321-teseo140-mensola.webp",
+          "pageUrl": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+140+wall-hung+single-hole+washbasin+with+shelf/423",
+          "kind": null,
+          "caption": null,
+          "width": null,
+          "height": null,
+          "placement": "the opening picture, beside the name «Teseo 140 Wall-Hung Single-Hole Washbasin with Shelf» (saved HTML line 702); the «technical area» panel shows the same file"
+        },
+        {
+          "file": "images/20260612-9320-teseo140-mensola.webp",
+          "url": "https://img.ceramicacielo.it/prodotti/20260612-9320-teseo140-mensola.webp",
+          "pageUrl": "https://www.ceramicacielo.it/en/collections/teseo/46",
+          "kind": null,
+          "caption": null,
+          "width": null,
+          "height": null,
+          "placement": "the card picture of this product on the collection page, under the heading «wall-hung washbasins», in the card leading to https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+140+wall-hung+single-hole+washbasin+with+shelf/423 whose name reads «Teseo 140 Wall-Hung Single-Hole Washbasin with Shelf»"
+        }
+      ],
+      "documents": [
+        {
+          "file": "documents/TESEO140_MOBILE.pdf",
+          "url": "https://img.ceramicacielo.it/prodotti-pdf/TESEO140_MOBILE.pdf",
+          "title": "technical sheet",
+          "kind": "technical",
+          "pages": null,
+          "textFile": null
+        }
+      ],
+      "byAddressOnly": [
+        {
+          "label": "2D / 3D",
+          "url": "https://img.ceramicacielo.it/prodotti-3d/0",
+          "format": null,
+          "note": "«2D / 3D» in the technical area leads to https://img.ceramicacielo.it/prodotti-3d/0, an address with no file name or extension: probably no file is attached (not fetched)"
+        }
+      ],
+      "configurator": null,
+      "metaTexts": {
+        "title": null,
+        "description": null,
+        "ogImages": []
+      }
+    },
+    {
+      "name": "Teseo 140 Ceramic Shelf with Basins",
+      "code": null,
+      "pageUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/teseo+140+ceramic+shelf+with+basins/424",
+      "type": "cabinets with washbasin",
+      "makerCategory": {
+        "category": "furnitures",
+        "sub": "cabinets with washbasin",
+        "subUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin"
+      },
+      "typeLine": "Ceramic shelf with basins Era Small / Tino / Shui 40",
+      "description": null,
+      "specs": [
+        {
+          "label": "Era Small basin",
+          "value": "Ø 40 x 15 h cm",
+          "sourceUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/teseo+140+ceramic+shelf+with+basins/424"
+        },
+        {
+          "label": "Tino basin",
+          "value": "Ø 43 x 19 h cm",
+          "sourceUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/teseo+140+ceramic+shelf+with+basins/424"
+        },
+        {
+          "label": "Shui 40 basin",
+          "value": "Ø 40 x 18.5 h cm",
+          "sourceUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/teseo+140+ceramic+shelf+with+basins/424"
+        },
+        {
+          "label": "Shelf",
+          "value": "140 x 48 x 15 h cm",
+          "sourceUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/teseo+140+ceramic+shelf+with+basins/424"
+        }
+      ],
+      "parts": [
+        {
+          "name": "Era Small basin",
+          "nameStands": "in the article line, before the mark",
+          "dimension": "Ø 40 x 15 h cm",
+          "articles": [
+            {
+              "code": "BAERA40",
+              "note": null,
+              "line": "Era Small basin: Ø 40 x 15 h cm – art. BAERA40"
+            }
+          ]
+        },
+        {
+          "name": "Tino basin",
+          "nameStands": "in the article line, before the mark",
+          "dimension": "Ø 43 x 19 h cm",
+          "articles": [
+            {
+              "code": "BATO",
+              "note": null,
+              "line": "Tino basin: Ø 43 x 19 h cm – art. BATO"
+            }
+          ]
+        },
+        {
+          "name": "Shui 40 basin",
+          "nameStands": "in the article line, before the mark",
+          "dimension": "Ø 40 x 18.5 h cm",
+          "articles": [
+            {
+              "code": "SHBA40",
+              "note": null,
+              "line": "Shui 40 basin: Ø 40 x 18.5 h cm – art. SHBA40"
+            }
+          ]
+        },
+        {
+          "name": "Shelf",
+          "nameStands": "in the article line, before the mark",
+          "dimension": "140 x 48 x 15 h cm",
+          "articles": [
+            {
+              "code": "TSM140",
+              "note": null,
+              "line": "Shelf: 140 x 48 x 15 h cm – art. TSM140"
+            }
+          ]
+        },
+        {
+          "name": "Towel rail",
+          "nameStands": "in the article line, before the mark",
+          "dimension": null,
+          "articles": [
+            {
+              "code": "TSPS140",
+              "note": null,
+              "line": "Towel rail: art. TSPS140"
+            }
+          ]
+        }
+      ],
+      "detailLines": [
+        "Ceramic shelf with basins Era Small / Tino / Shui 40",
+        "Era Small basin: Ø 40 x 15 h cm – art. BAERA40",
+        "Tino basin: Ø 43 x 19 h cm – art. BATO",
+        "Shui 40 basin: Ø 40 x 18.5 h cm – art. SHBA40",
+        "Shelf: 140 x 48 x 15 h cm – art. TSM140",
+        "Towel rail: art. TSPS140"
+      ],
+      "finishes": [
+        {
+          "name": "gloss white",
+          "code": null
+        },
+        {
+          "name": "gloss black",
+          "code": null
+        },
+        {
+          "name": "Fumo",
+          "code": null
+        },
+        {
+          "name": "Talpa",
+          "code": null
+        },
+        {
+          "name": "Cioccolato",
+          "code": null
+        },
+        {
+          "name": "oltremare",
+          "code": null
+        },
+        {
+          "name": "smeraldo",
+          "code": null
+        },
+        {
+          "name": "alga",
+          "code": null
+        },
+        {
+          "name": "anemone",
+          "code": null
+        },
+        {
+          "name": "ninfea",
+          "code": null
+        },
+        {
+          "name": "corallo",
+          "code": null
+        },
+        {
+          "name": "talco",
+          "code": null
+        },
+        {
+          "name": "pomice",
+          "code": null
+        },
+        {
+          "name": "brina",
+          "code": null
+        },
+        {
+          "name": "cemento",
+          "code": null
+        },
+        {
+          "name": "basalto",
+          "code": null
+        },
+        {
+          "name": "lavagna",
+          "code": null
+        },
+        {
+          "name": "fango",
+          "code": null
+        },
+        {
+          "name": "cacao",
+          "code": null
+        },
+        {
+          "name": "arenaria",
+          "code": null
+        },
+        {
+          "name": "avena",
+          "code": null
+        },
+        {
+          "name": "muschio",
+          "code": null
+        },
+        {
+          "name": "agave",
+          "code": null
+        },
+        {
+          "name": "lino",
+          "code": null
+        },
+        {
+          "name": "canapa",
+          "code": null
+        },
+        {
+          "name": "cipria",
+          "code": null
+        },
+        {
+          "name": "polvere",
+          "code": null
+        },
+        {
+          "name": "matt black",
+          "code": null
+        }
+      ],
+      "finishGroups": [
+        {
+          "heading": "Finishes of the basins and ceramic shelf",
+          "finishes": [
+            "gloss white",
+            "gloss black",
+            "Fumo",
+            "Talpa",
+            "Cioccolato",
+            "oltremare",
+            "smeraldo",
+            "alga",
+            "anemone",
+            "ninfea",
+            "corallo",
+            "talco",
+            "pomice",
+            "brina",
+            "cemento",
+            "basalto",
+            "lavagna",
+            "fango",
+            "cacao",
+            "arenaria",
+            "avena",
+            "muschio",
+            "agave",
+            "lino",
+            "canapa",
+            "cipria",
+            "polvere"
+          ]
+        },
+        {
+          "heading": "Brass towel rail finishes",
+          "finishes": [
+            "matt black",
+            "cemento",
+            "Fumo",
+            "Talpa",
+            "oltremare",
+            "alga",
+            "smeraldo",
+            "ninfea",
+            "corallo",
+            "anemone"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "file": "images/20260714-9358-mensolateseo-140.webp",
+          "url": "https://img.ceramicacielo.it/prodotti/20260714-9358-mensolateseo-140.webp",
+          "pageUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/teseo+140+ceramic+shelf+with+basins/424",
+          "kind": null,
+          "caption": null,
+          "width": null,
+          "height": null,
+          "placement": "the opening picture, beside the name «Teseo 140 Ceramic Shelf with Basins» (saved HTML line 702); the «technical area» panel shows the same file"
+        },
+        {
+          "file": "images/20260713-9349-mensola-vert-1.webp",
+          "url": "https://img.ceramicacielo.it/prodotti/20260713-9349-mensola-vert-1.webp",
+          "pageUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/teseo+140+ceramic+shelf+with+basins/424",
+          "kind": null,
+          "caption": "Teseo 140 shelf with Tino basins in Ninfea finish.",
+          "width": null,
+          "height": null,
+          "placement": "slide 1 / 1 of the sheet's slider (saved HTML line 716), its lightbox caption «Teseo 140 shelf with Tino basins in Ninfea finish.»",
+          "captionLang": "en",
+          "captionReading": [
+            {
+              "item": "Teseo 140 shelf with Tino basins in Ninfea finish.",
+              "reads": "this collection's product",
+              "finishesNamed": [
+                "ninfea"
+              ]
+            }
+          ]
+        },
+        {
+          "file": "images/20260714-9357-mensolateseo-140.webp",
+          "url": "https://img.ceramicacielo.it/prodotti/20260714-9357-mensolateseo-140.webp",
+          "pageUrl": "https://www.ceramicacielo.it/en/collections/teseo/46",
+          "kind": null,
+          "caption": null,
+          "width": null,
+          "height": null,
+          "placement": "the card picture of this product on the collection page, under the heading «cabinets with washbasin», in the card leading to https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/teseo+140+ceramic+shelf+with+basins/424 whose name reads «Teseo 140 Ceramic Shelf with Basins»"
+        }
+      ],
+      "documents": [
+        {
+          "file": "documents/TESEO140_MENSOLA.pdf",
+          "url": "https://img.ceramicacielo.it/prodotti-pdf/TESEO140_MENSOLA.pdf",
+          "title": "technical sheet",
+          "kind": "technical",
+          "pages": null,
+          "textFile": null
+        }
+      ],
+      "byAddressOnly": [
+        {
+          "label": "2D / 3D",
+          "url": "https://img.ceramicacielo.it/prodotti-3d/0",
+          "format": null,
+          "note": "«2D / 3D» in the technical area leads to https://img.ceramicacielo.it/prodotti-3d/0, an address with no file name or extension: probably no file is attached (not fetched)"
+        }
+      ],
+      "configurator": null,
+      "metaTexts": {
+        "title": null,
+        "description": null,
+        "ogImages": [
+          "https://www.ceramicacielo.it/UPLOAD/prodotti/20260713-9349-mensola-vert-1.webp"
+        ]
+      }
+    },
+    {
+      "name": "Teseo 75 Ceramic Shelf with Basins",
+      "code": null,
+      "pageUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/teseo+75+ceramic+shelf+with+basins/425",
+      "type": "cabinets with washbasin",
+      "makerCategory": {
+        "category": "furnitures",
+        "sub": "cabinets with washbasin",
+        "subUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin"
+      },
+      "typeLine": "Ceramic shelf with basins Era Small / Tino / Shui 40",
+      "description": null,
+      "specs": [
+        {
+          "label": "Era Small basin",
+          "value": "Ø 40 x 15 h cm",
+          "sourceUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/teseo+75+ceramic+shelf+with+basins/425"
+        },
+        {
+          "label": "Tino basin",
+          "value": "Ø 43 x 19 h cm",
+          "sourceUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/teseo+75+ceramic+shelf+with+basins/425"
+        },
+        {
+          "label": "Shui 40 basin",
+          "value": "Ø 40 x 18.5 h cm",
+          "sourceUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/teseo+75+ceramic+shelf+with+basins/425"
+        },
+        {
+          "label": "Shelf",
+          "value": "69 x 48 x 15 h cm",
+          "sourceUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/teseo+75+ceramic+shelf+with+basins/425"
+        }
+      ],
+      "parts": [
+        {
+          "name": "Era Small basin",
+          "nameStands": "in the article line, before the mark",
+          "dimension": "Ø 40 x 15 h cm",
+          "articles": [
+            {
+              "code": "BAERA40",
+              "note": null,
+              "line": "Era Small basin: Ø 40 x 15 h cm – art. BAERA40"
+            }
+          ]
+        },
+        {
+          "name": "Tino basin",
+          "nameStands": "in the article line, before the mark",
+          "dimension": "Ø 43 x 19 h cm",
+          "articles": [
+            {
+              "code": "BATO",
+              "note": null,
+              "line": "Tino basin: Ø 43 x 19 h cm – art. BATO"
+            }
+          ]
+        },
+        {
+          "name": "Shui 40 basin",
+          "nameStands": "in the article line, before the mark",
+          "dimension": "Ø 40 x 18.5 h cm",
+          "articles": [
+            {
+              "code": "SHBA40",
+              "note": null,
+              "line": "Shui 40 basin: Ø 40 x 18.5 h cm – art. SHBA40"
+            }
+          ]
+        },
+        {
+          "name": "Shelf",
+          "nameStands": "in the article line, before the mark",
+          "dimension": "69 x 48 x 15 h cm",
+          "articles": [
+            {
+              "code": "TSM75",
+              "note": null,
+              "line": "Shelf: 69 x 48 x 15 h cm – art. TSM75"
+            }
+          ]
+        },
+        {
+          "name": "Towel rail",
+          "nameStands": "in the article line, before the mark",
+          "dimension": null,
+          "articles": [
+            {
+              "code": "TSPS75",
+              "note": null,
+              "line": "Towel rail: art. TSPS75"
+            }
+          ]
+        }
+      ],
+      "detailLines": [
+        "Ceramic shelf with basins Era Small / Tino / Shui 40",
+        "Era Small basin: Ø 40 x 15 h cm – art. BAERA40",
+        "Tino basin: Ø 43 x 19 h cm – art. BATO",
+        "Shui 40 basin: Ø 40 x 18.5 h cm – art. SHBA40",
+        "Shelf: 69 x 48 x 15 h cm – art. TSM75",
+        "Towel rail: art. TSPS75"
+      ],
+      "finishes": [
+        {
+          "name": "gloss white",
+          "code": null
+        },
+        {
+          "name": "gloss black",
+          "code": null
+        },
+        {
+          "name": "Fumo",
+          "code": null
+        },
+        {
+          "name": "Talpa",
+          "code": null
+        },
+        {
+          "name": "Cioccolato",
+          "code": null
+        },
+        {
+          "name": "oltremare",
+          "code": null
+        },
+        {
+          "name": "smeraldo",
+          "code": null
+        },
+        {
+          "name": "alga",
+          "code": null
+        },
+        {
+          "name": "anemone",
+          "code": null
+        },
+        {
+          "name": "ninfea",
+          "code": null
+        },
+        {
+          "name": "corallo",
+          "code": null
+        },
+        {
+          "name": "talco",
+          "code": null
+        },
+        {
+          "name": "pomice",
+          "code": null
+        },
+        {
+          "name": "brina",
+          "code": null
+        },
+        {
+          "name": "cemento",
+          "code": null
+        },
+        {
+          "name": "basalto",
+          "code": null
+        },
+        {
+          "name": "lavagna",
+          "code": null
+        },
+        {
+          "name": "fango",
+          "code": null
+        },
+        {
+          "name": "cacao",
+          "code": null
+        },
+        {
+          "name": "arenaria",
+          "code": null
+        },
+        {
+          "name": "avena",
+          "code": null
+        },
+        {
+          "name": "muschio",
+          "code": null
+        },
+        {
+          "name": "agave",
+          "code": null
+        },
+        {
+          "name": "lino",
+          "code": null
+        },
+        {
+          "name": "canapa",
+          "code": null
+        },
+        {
+          "name": "cipria",
+          "code": null
+        },
+        {
+          "name": "polvere",
+          "code": null
+        },
+        {
+          "name": "matt black",
+          "code": null
+        }
+      ],
+      "finishGroups": [
+        {
+          "heading": "Finishes of the basins and ceramic shelf",
+          "finishes": [
+            "gloss white",
+            "gloss black",
+            "Fumo",
+            "Talpa",
+            "Cioccolato",
+            "oltremare",
+            "smeraldo",
+            "alga",
+            "anemone",
+            "ninfea",
+            "corallo",
+            "talco",
+            "pomice",
+            "brina",
+            "cemento",
+            "basalto",
+            "lavagna",
+            "fango",
+            "cacao",
+            "arenaria",
+            "avena",
+            "muschio",
+            "agave",
+            "lino",
+            "canapa",
+            "cipria",
+            "polvere"
+          ]
+        },
+        {
+          "heading": "Brass towel rail finishes",
+          "finishes": [
+            "matt black",
+            "cemento",
+            "Fumo",
+            "Talpa",
+            "oltremare",
+            "alga",
+            "smeraldo",
+            "ninfea",
+            "corallo",
+            "anemone"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "file": "images/20260731-9369-mensolaateseo_75.webp",
+          "url": "https://img.ceramicacielo.it/prodotti/20260731-9369-mensolaateseo_75.webp",
+          "pageUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/teseo+75+ceramic+shelf+with+basins/425",
+          "kind": null,
+          "caption": null,
+          "width": null,
+          "height": null,
+          "placement": "the opening picture, beside the name «Teseo 75 Ceramic Shelf with Basins» (saved HTML line 702); the «technical area» panel shows the same file"
+        },
+        {
+          "file": "images/20260731-9368-mensolaateseo_75.webp",
+          "url": "https://img.ceramicacielo.it/prodotti/20260731-9368-mensolaateseo_75.webp",
+          "pageUrl": "https://www.ceramicacielo.it/en/collections/teseo/46",
+          "kind": null,
+          "caption": null,
+          "width": null,
+          "height": null,
+          "placement": "the card picture of this product on the collection page, under the heading «cabinets with washbasin», in the card leading to https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/teseo+75+ceramic+shelf+with+basins/425 whose name reads «Teseo 75 Ceramic Shelf with Basins»"
+        }
+      ],
+      "documents": [
+        {
+          "file": "documents/TESEO75_MENSOLA.pdf",
+          "url": "https://img.ceramicacielo.it/prodotti-pdf/TESEO75_MENSOLA.pdf",
+          "title": "technical sheet",
+          "kind": "technical",
+          "pages": null,
+          "textFile": null
+        }
+      ],
+      "byAddressOnly": [
+        {
+          "label": "2D / 3D",
+          "url": "https://img.ceramicacielo.it/prodotti-3d/0",
+          "format": null,
+          "note": "«2D / 3D» in the technical area leads to https://img.ceramicacielo.it/prodotti-3d/0, an address with no file name or extension: probably no file is attached (not fetched)"
+        }
+      ],
+      "configurator": null,
+      "metaTexts": {
+        "title": null,
+        "description": null,
+        "ogImages": []
+      }
+    },
+    {
+      "name": "Teseo 75 with Wall-Mounted Cabinet",
+      "code": null,
+      "pageUrl": "https://www.ceramicacielo.it/en/products/washbasins/washbasins+with+cabinets%7C%7Cframeworks/teseo+75+with+wall-mounted+cabinet/426",
+      "type": "washbasins with cabinets/frameworks",
+      "makerCategory": {
+        "category": "washbasins",
+        "sub": "washbasins with cabinets/frameworks",
+        "subUrl": "https://www.ceramicacielo.it/en/products/washbasins/washbasins+with+cabinets%7C%7Cframeworks"
+      },
+      "typeLine": "Teseo 75 Washbasin with Wall-Mounted Cabinet",
+      "description": null,
+      "specs": [
+        {
+          "label": "Washbasin",
+          "value": "75 × 53 × 19 h cm",
+          "sourceUrl": "https://www.ceramicacielo.it/en/products/washbasins/washbasins+with+cabinets%7C%7Cframeworks/teseo+75+with+wall-mounted+cabinet/426"
+        },
+        {
+          "label": "Cabinet",
+          "value": "75 × 53 × 40 h cm",
+          "sourceUrl": "https://www.ceramicacielo.it/en/products/washbasins/washbasins+with+cabinets%7C%7Cframeworks/teseo+75+with+wall-mounted+cabinet/426"
+        }
+      ],
+      "parts": [
+        {
+          "name": "Washbasin",
+          "nameStands": "on its own line above the codes",
+          "dimension": "75 × 53 × 19 h cm",
+          "articles": [
+            {
+              "code": "TSLS75",
+              "note": null,
+              "line": "Art. TSLS75 / TSLS75 (without tap hole) – 75 × 53 × 19 h cm"
+            },
+            {
+              "code": "TSLS75",
+              "note": "(without tap hole)",
+              "line": "Art. TSLS75 / TSLS75 (without tap hole) – 75 × 53 × 19 h cm"
+            }
+          ]
+        },
+        {
+          "name": "Cabinet",
+          "nameStands": "on its own line above the codes",
+          "dimension": "75 × 53 × 40 h cm",
+          "articles": [
+            {
+              "code": "TSMS75L",
+              "note": null,
+              "line": "Art. TSMS75L / TSMS75E – 75 × 53 × 40 h cm"
+            },
+            {
+              "code": "TSMS75E",
+              "note": null,
+              "line": "Art. TSMS75L / TSMS75E – 75 × 53 × 40 h cm"
+            }
+          ]
+        }
+      ],
+      "detailLines": [
+        "Teseo 75 Washbasin with Wall-Mounted Cabinet",
+        "Washbasin",
+        "Art. TSLS75 / TSLS75 (without tap hole) – 75 × 53 × 19 h cm",
+        "Cabinet",
+        "Art. TSMS75L / TSMS75E – 75 × 53 × 40 h cm"
+      ],
+      "finishes": [
+        {
+          "name": "gloss white",
+          "code": null
+        },
+        {
+          "name": "gloss black",
+          "code": null
+        },
+        {
+          "name": "Talpa",
+          "code": null
+        },
+        {
+          "name": "Fumo",
+          "code": null
+        },
+        {
+          "name": "Cioccolato",
+          "code": null
+        },
+        {
+          "name": "talco",
+          "code": null
+        },
+        {
+          "name": "pomice",
+          "code": null
+        },
+        {
+          "name": "brina",
+          "code": null
+        },
+        {
+          "name": "cemento",
+          "code": null
+        },
+        {
+          "name": "basalto",
+          "code": null
+        },
+        {
+          "name": "lavagna",
+          "code": null
+        },
+        {
+          "name": "fango",
+          "code": null
+        },
+        {
+          "name": "cacao",
+          "code": null
+        },
+        {
+          "name": "arenaria",
+          "code": null
+        },
+        {
+          "name": "avena",
+          "code": null
+        },
+        {
+          "name": "muschio",
+          "code": null
+        },
+        {
+          "name": "agave",
+          "code": null
+        },
+        {
+          "name": "lino",
+          "code": null
+        },
+        {
+          "name": "canapa",
+          "code": null
+        },
+        {
+          "name": "cipria",
+          "code": null
+        },
+        {
+          "name": "polvere",
+          "code": null
+        },
+        {
+          "name": "oltremare",
+          "code": null
+        },
+        {
+          "name": "smeraldo",
+          "code": null
+        },
+        {
+          "name": "alga",
+          "code": null
+        },
+        {
+          "name": "anemone",
+          "code": null
+        },
+        {
+          "name": "corallo",
+          "code": null
+        },
+        {
+          "name": "ninfea",
+          "code": null
+        },
+        {
+          "name": "rovere nero",
+          "code": null
+        },
+        {
+          "name": "ROVERE TINTO NOCE",
+          "code": null
+        },
+        {
+          "name": "rovere sbiancato",
+          "code": null
+        },
+        {
+          "name": "rovere naturale",
+          "code": null
+        },
+        {
+          "name": "eucalipto",
+          "code": null
+        }
+      ],
+      "finishGroups": [
+        {
+          "heading": "Ceramic washbasin finishes",
+          "finishes": [
+            "gloss white",
+            "gloss black",
+            "Talpa",
+            "Fumo",
+            "Cioccolato",
+            "talco",
+            "pomice",
+            "brina",
+            "cemento",
+            "basalto",
+            "lavagna",
+            "fango",
+            "cacao",
+            "arenaria",
+            "avena",
+            "muschio",
+            "agave",
+            "lino",
+            "canapa",
+            "cipria",
+            "polvere",
+            "oltremare",
+            "smeraldo",
+            "alga",
+            "anemone",
+            "corallo",
+            "ninfea"
+          ]
+        },
+        {
+          "heading": "Laquered cabinet finishes",
+          "finishes": [
+            "Fumo",
+            "Talpa",
+            "oltremare",
+            "smeraldo",
+            "alga",
+            "ninfea",
+            "corallo",
+            "anemone",
+            "talco",
+            "pomice",
+            "brina",
+            "arenaria",
+            "avena",
+            "cemento",
+            "basalto",
+            "muschio",
+            "agave",
+            "lino"
+          ]
+        },
+        {
+          "heading": "Wooden cabinet finishes",
+          "finishes": [
+            "rovere nero",
+            "ROVERE TINTO NOCE",
+            "rovere sbiancato",
+            "rovere naturale",
+            "eucalipto"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "file": "images/20261021-9578-tese.webp",
+          "url": "https://img.ceramicacielo.it/prodotti/20261021-9578-tese.webp",
+          "pageUrl": "https://www.ceramicacielo.it/en/products/washbasins/washbasins+with+cabinets%7C%7Cframeworks/teseo+75+with+wall-mounted+cabinet/426",
+          "kind": null,
+          "caption": null,
+          "width": null,
+          "height": null,
+          "placement": "the opening picture, beside the name «Teseo 75 with Wall-Mounted Cabinet» (saved HTML line 702); the «technical area» panel shows the same file"
+        },
+        {
+          "file": "images/20261021-9582-teseo75-vert-mobile.webp",
+          "url": "https://img.ceramicacielo.it/prodotti/20261021-9582-teseo75-vert-mobile.webp",
+          "pageUrl": "https://www.ceramicacielo.it/en/products/washbasins/washbasins+with+cabinets%7C%7Cframeworks/teseo+75+with+wall-mounted+cabinet/426",
+          "kind": null,
+          "caption": "Teseo 75, Talco - Rovere Naturale",
+          "width": null,
+          "height": null,
+          "placement": "slide 1 / 1 of the sheet's slider (saved HTML line 716), its lightbox caption «Teseo 75, Talco - Rovere Naturale»",
+          "captionLang": null,
+          "captionReading": [
+            {
+              "item": "Teseo 75",
+              "reads": "this collection's product"
+            },
+            {
+              "item": "Talco - Rovere Naturale",
+              "reads": "finishes this sheet prints",
+              "finishesNamed": [
+                "talco",
+                "rovere naturale"
+              ]
+            }
+          ]
+        },
+        {
+          "file": "images/20261021-9577-tese.webp",
+          "url": "https://img.ceramicacielo.it/prodotti/20261021-9577-tese.webp",
+          "pageUrl": "https://www.ceramicacielo.it/en/collections/teseo/46",
+          "kind": null,
+          "caption": null,
+          "width": null,
+          "height": null,
+          "placement": "the card picture of this product on the collection page, under the heading «washbasins with cabinets/frameworks», in the card leading to https://www.ceramicacielo.it/en/products/washbasins/washbasins+with+cabinets%7C%7Cframeworks/teseo+75+with+wall-mounted+cabinet/426 whose name reads «Teseo 75 with Wall-Mounted Cabinet»"
+        }
+      ],
+      "documents": [
+        {
+          "file": "documents/TESEO75_MOBILE.pdf",
+          "url": "https://img.ceramicacielo.it/prodotti-pdf/TESEO75_MOBILE.pdf",
+          "title": "technical sheet",
+          "kind": "technical",
+          "pages": null,
+          "textFile": null
+        },
+        {
+          "file": "documents/Istr_Teseo_mobili_lavabo_mensole.pdf",
+          "url": "https://img.ceramicacielo.it/prodotti-pdf/Istr_Teseo_mobili_lavabo_mensole.pdf",
+          "title": "assembly instructions",
+          "kind": "instructions",
+          "pages": null,
+          "textFile": null
+        }
+      ],
+      "byAddressOnly": [
+        {
+          "label": "2D / 3D",
+          "url": "https://img.ceramicacielo.it/prodotti-3d/0",
+          "format": null,
+          "note": "«2D / 3D» in the technical area leads to https://img.ceramicacielo.it/prodotti-3d/0, an address with no file name or extension: probably no file is attached (not fetched)"
+        }
+      ],
+      "configurator": null,
+      "metaTexts": {
+        "title": null,
+        "description": null,
+        "ogImages": [
+          "https://www.ceramicacielo.it/UPLOAD/prodotti/20261021-9582-teseo75-vert-mobile.webp"
+        ]
+      }
+    },
+    {
+      "name": "Teseo 140 with Floor-Standing Cabinet",
+      "code": null,
+      "pageUrl": "https://www.ceramicacielo.it/en/products/washbasins/washbasins+with+cabinets%7C%7Cframeworks/teseo+140+with+floor-standing+cabinet/427",
+      "type": "washbasins with cabinets/frameworks",
+      "makerCategory": {
+        "category": "washbasins",
+        "sub": "washbasins with cabinets/frameworks",
+        "subUrl": "https://www.ceramicacielo.it/en/products/washbasins/washbasins+with+cabinets%7C%7Cframeworks"
+      },
+      "typeLine": "Teseo 140 Washbasin with Floor-Standing Cabinet",
+      "description": null,
+      "specs": [
+        {
+          "label": "Washbasin",
+          "value": "143 × 54 × 19 h cm",
+          "sourceUrl": "https://www.ceramicacielo.it/en/products/washbasins/washbasins+with+cabinets%7C%7Cframeworks/teseo+140+with+floor-standing+cabinet/427"
+        },
+        {
+          "label": "Cabinet",
+          "value": "143 × 54 × 68 h cm",
+          "sourceUrl": "https://www.ceramicacielo.it/en/products/washbasins/washbasins+with+cabinets%7C%7Cframeworks/teseo+140+with+floor-standing+cabinet/427"
+        }
+      ],
+      "parts": [
+        {
+          "name": "Washbasin",
+          "nameStands": "in the article line, before the mark",
+          "dimension": "143 × 54 × 19 h cm",
+          "articles": [
+            {
+              "code": "TSLS140",
+              "note": null,
+              "line": "Washbasin Art. TSLS140 / TSLS140 (without tap hole) – 143 × 54 × 19 h cm"
+            },
+            {
+              "code": "TSLS140",
+              "note": "(without tap hole)",
+              "line": "Washbasin Art. TSLS140 / TSLS140 (without tap hole) – 143 × 54 × 19 h cm"
+            }
+          ]
+        },
+        {
+          "name": "Cabinet",
+          "nameStands": "in the article line, before the mark",
+          "dimension": "143 × 54 × 68 h cm",
+          "articles": [
+            {
+              "code": "TSMT140L",
+              "note": null,
+              "line": "Cabinet Art. TSMT140L / TSMT140E – 143 × 54 × 68 h cm"
+            },
+            {
+              "code": "TSMT140E",
+              "note": null,
+              "line": "Cabinet Art. TSMT140L / TSMT140E – 143 × 54 × 68 h cm"
+            }
+          ]
+        }
+      ],
+      "detailLines": [
+        "Teseo 140 Washbasin with Floor-Standing Cabinet",
+        "Washbasin Art. TSLS140 / TSLS140 (without tap hole) – 143 × 54 × 19 h cm",
+        "Cabinet Art. TSMT140L / TSMT140E – 143 × 54 × 68 h cm"
+      ],
+      "finishes": [
+        {
+          "name": "gloss white",
+          "code": null
+        },
+        {
+          "name": "gloss black",
+          "code": null
+        },
+        {
+          "name": "Talpa",
+          "code": null
+        },
+        {
+          "name": "Fumo",
+          "code": null
+        },
+        {
+          "name": "Cioccolato",
+          "code": null
+        },
+        {
+          "name": "talco",
+          "code": null
+        },
+        {
+          "name": "pomice",
+          "code": null
+        },
+        {
+          "name": "brina",
+          "code": null
+        },
+        {
+          "name": "cemento",
+          "code": null
+        },
+        {
+          "name": "basalto",
+          "code": null
+        },
+        {
+          "name": "lavagna",
+          "code": null
+        },
+        {
+          "name": "fango",
+          "code": null
+        },
+        {
+          "name": "cacao",
+          "code": null
+        },
+        {
+          "name": "arenaria",
+          "code": null
+        },
+        {
+          "name": "avena",
+          "code": null
+        },
+        {
+          "name": "muschio",
+          "code": null
+        },
+        {
+          "name": "agave",
+          "code": null
+        },
+        {
+          "name": "lino",
+          "code": null
+        },
+        {
+          "name": "canapa",
+          "code": null
+        },
+        {
+          "name": "cipria",
+          "code": null
+        },
+        {
+          "name": "polvere",
+          "code": null
+        },
+        {
+          "name": "oltremare",
+          "code": null
+        },
+        {
+          "name": "smeraldo",
+          "code": null
+        },
+        {
+          "name": "alga",
+          "code": null
+        },
+        {
+          "name": "anemone",
+          "code": null
+        },
+        {
+          "name": "corallo",
+          "code": null
+        },
+        {
+          "name": "ninfea",
+          "code": null
+        },
+        {
+          "name": "rovere nero",
+          "code": null
+        },
+        {
+          "name": "ROVERE TINTO NOCE",
+          "code": null
+        },
+        {
+          "name": "rovere sbiancato",
+          "code": null
+        },
+        {
+          "name": "rovere naturale",
+          "code": null
+        },
+        {
+          "name": "eucalipto",
+          "code": null
+        }
+      ],
+      "finishGroups": [
+        {
+          "heading": "Ceramic washbasin finishes",
+          "finishes": [
+            "gloss white",
+            "gloss black",
+            "Talpa",
+            "Fumo",
+            "Cioccolato",
+            "talco",
+            "pomice",
+            "brina",
+            "cemento",
+            "basalto",
+            "lavagna",
+            "fango",
+            "cacao",
+            "arenaria",
+            "avena",
+            "muschio",
+            "agave",
+            "lino",
+            "canapa",
+            "cipria",
+            "polvere",
+            "oltremare",
+            "smeraldo",
+            "alga",
+            "anemone",
+            "corallo",
+            "ninfea"
+          ]
+        },
+        {
+          "heading": "Laquered cabinet finishes",
+          "finishes": [
+            "Fumo",
+            "Talpa",
+            "oltremare",
+            "smeraldo",
+            "alga",
+            "ninfea",
+            "corallo",
+            "anemone",
+            "talco",
+            "pomice",
+            "brina",
+            "arenaria",
+            "avena",
+            "cemento",
+            "basalto",
+            "muschio",
+            "agave",
+            "lino"
+          ]
+        },
+        {
+          "heading": "Wooden cabinet finishes",
+          "finishes": [
+            "rovere nero",
+            "ROVERE TINTO NOCE",
+            "rovere sbiancato",
+            "rovere naturale",
+            "eucalipto"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "file": "images/20261021-9580-teseo_140_mobile.webp",
+          "url": "https://img.ceramicacielo.it/prodotti/20261021-9580-teseo_140_mobile.webp",
+          "pageUrl": "https://www.ceramicacielo.it/en/products/washbasins/washbasins+with+cabinets%7C%7Cframeworks/teseo+140+with+floor-standing+cabinet/427",
+          "kind": null,
+          "caption": null,
+          "width": null,
+          "height": null,
+          "placement": "the opening picture, beside the name «Teseo 140 with Floor-Standing Cabinet» (saved HTML line 702); the «technical area» panel shows the same file"
+        },
+        {
+          "file": "images/20261021-9581-teseo140-mobile.webp",
+          "url": "https://img.ceramicacielo.it/prodotti/20261021-9581-teseo140-mobile.webp",
+          "pageUrl": "https://www.ceramicacielo.it/en/products/washbasins/washbasins+with+cabinets%7C%7Cframeworks/teseo+140+with+floor-standing+cabinet/427",
+          "kind": null,
+          "caption": "Teseo 140, Talpa",
+          "width": null,
+          "height": null,
+          "placement": "slide 1 / 1 of the sheet's slider (saved HTML line 716), its lightbox caption «Teseo 140, Talpa»",
+          "captionLang": null,
+          "captionReading": [
+            {
+              "item": "Teseo 140",
+              "reads": "this collection's product"
+            },
+            {
+              "item": "Talpa",
+              "reads": "finishes this sheet prints",
+              "finishesNamed": [
+                "Talpa"
+              ]
+            }
+          ]
+        },
+        {
+          "file": "images/20261021-9579-teseo_140_mobile.webp",
+          "url": "https://img.ceramicacielo.it/prodotti/20261021-9579-teseo_140_mobile.webp",
+          "pageUrl": "https://www.ceramicacielo.it/en/collections/teseo/46",
+          "kind": null,
+          "caption": null,
+          "width": null,
+          "height": null,
+          "placement": "the card picture of this product on the collection page, under the heading «washbasins with cabinets/frameworks», in the card leading to https://www.ceramicacielo.it/en/products/washbasins/washbasins+with+cabinets%7C%7Cframeworks/teseo+140+with+floor-standing+cabinet/427 whose name reads «Teseo 140 with Floor-Standing Cabinet»"
+        }
+      ],
+      "documents": [
+        {
+          "file": "documents/TESEO140_MOBILE.pdf",
+          "url": "https://img.ceramicacielo.it/prodotti-pdf/TESEO140_MOBILE.pdf",
+          "title": "technical sheet",
+          "kind": "technical",
+          "pages": null,
+          "textFile": null
+        },
+        {
+          "file": "documents/Istr_Teseo_mobili_lavabo_mensole.pdf",
+          "url": "https://img.ceramicacielo.it/prodotti-pdf/Istr_Teseo_mobili_lavabo_mensole.pdf",
+          "title": "assembly instructions",
+          "kind": "instructions",
+          "pages": null,
+          "textFile": null
+        }
+      ],
+      "byAddressOnly": [
+        {
+          "label": "2D / 3D",
+          "url": "https://img.ceramicacielo.it/prodotti-3d/0",
+          "format": null,
+          "note": "«2D / 3D» in the technical area leads to https://img.ceramicacielo.it/prodotti-3d/0, an address with no file name or extension: probably no file is attached (not fetched)"
+        }
+      ],
+      "configurator": null,
+      "metaTexts": {
+        "title": null,
+        "description": null,
+        "ogImages": [
+          "https://www.ceramicacielo.it/UPLOAD/prodotti/20261021-9581-teseo140-mobile.webp"
+        ]
+      }
+    }
+  ],
+  "productsOfOtherLines": [
+    {
+      "name": "Orfeo mirror with LED light",
+      "code": null,
+      "line": null,
+      "group": "mirror without storage",
+      "address": "https://www.ceramicacielo.it/en/products/mirrors/mirror+without+storage/orfeo+mirror+with+led+light/415",
+      "picture": "https://img.ceramicacielo.it/prodotti/20260609-9193-orfeo-nero.webp",
+      "printedOn": [
+        "https://www.ceramicacielo.it/en/collections/teseo/46",
+        "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin/405",
+        "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+140+wall-hung+single-hole+washbasin/406",
+        "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin+with+shelf/422",
+        "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+140+wall-hung+single-hole+washbasin+with+shelf/423",
+        "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/teseo+140+ceramic+shelf+with+basins/424",
+        "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/teseo+75+ceramic+shelf+with+basins/425",
+        "https://www.ceramicacielo.it/en/products/washbasins/washbasins+with+cabinets%7C%7Cframeworks/teseo+75+with+wall-mounted+cabinet/426",
+        "https://www.ceramicacielo.it/en/products/washbasins/washbasins+with+cabinets%7C%7Cframeworks/teseo+140+with+floor-standing+cabinet/427"
+      ],
+      "why": "Its card stands on the collection page under «mirror without storage» beside Teseo's own products; by the orchestrator's limit of 2026-11-29 (the reading list's priority 4: product, printed under «mirror without storage»; another line («Orfeo») shown beside the collection) it is another line's product, not read, and not a product of this collection. Its code and line are not printed on the pages read."
+    },
+    {
+      "name": "Orfeo mirror cabinet with LED light",
+      "code": null,
+      "line": null,
+      "group": "mirror with storage",
+      "address": "https://www.ceramicacielo.it/en/products/mirrors/mirror+with+storage/orfeo+mirror+cabinet+with+led+light/416",
+      "picture": "https://img.ceramicacielo.it/prodotti/20260609-9195-orfeo-contenitore-nero.webp",
+      "printedOn": [
+        "https://www.ceramicacielo.it/en/collections/teseo/46",
+        "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin/405",
+        "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+140+wall-hung+single-hole+washbasin/406",
+        "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin+with+shelf/422",
+        "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+140+wall-hung+single-hole+washbasin+with+shelf/423",
+        "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/teseo+140+ceramic+shelf+with+basins/424",
+        "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/teseo+75+ceramic+shelf+with+basins/425",
+        "https://www.ceramicacielo.it/en/products/washbasins/washbasins+with+cabinets%7C%7Cframeworks/teseo+75+with+wall-mounted+cabinet/426",
+        "https://www.ceramicacielo.it/en/products/washbasins/washbasins+with+cabinets%7C%7Cframeworks/teseo+140+with+floor-standing+cabinet/427"
+      ],
+      "why": "Its card stands on the collection page under «mirror with storage» beside Teseo's own products; by the orchestrator's limit of 2026-11-29 (the reading list's priority 4: product, printed under «mirror with storage»; another line («Orfeo») shown beside the collection) it is another line's product, not read, and not a product of this collection. Its code and line are not printed on the pages read."
+    }
+  ],
+  "notes": [
+    "Read with the Firecrawl connector on 2026-11-29 (9 pages, each status 200, cache miss, never redirected; raw/pages/*.meta.json) and parsed by /home/claude/imports2/tools/cielo_parse.py version 2 (raw/parsed/*.json; 0 failed checks, every printed string found in Firecrawl's markdown of the same page). Built by /home/claude/imports2/tools/build_cielo.py from those files alone; rerun it, never edit this file.",
+    "Parser version 2 (2026-11-29): version 1 read an article only where a detail line began with «art.» in small letters, so it read none on four Teseo sheets (/424, /425, /426, /427), which print the mark inside the part's own line («<part>: <measure> – art. <code>») or as «Art.» before codes split by « / » and followed by «– <measure>». It now reads the mark wherever it stands; the nine sheets that passed before read the same articles, and new checks hold that every mark is read and every code stands in its line.",
+    "Names are printed in mixed case and shown in capitals by the site's CSS (class text-uppercase); collected.json keeps the HTML's case. Card names on the collection page end in tabs, which a browser does not show.",
+    "`type` is each sheet's sub-category as its breadcrumb prints it above the name (Enjoy's form: «the category line printed above each name»); `makerCategory` adds the products menu's category heading above that sub-category, which the breadcrumb leaves out. `typeLine` is the sheet's own first detail line where it names the piece and no article takes it as a part's label; `description` is null: no sheet prints a sentence describing the product, as Enjoy's did under its dimension line.",
+    "`specs`: a dimension line that stands under no part is labelled «Dimensions», the label Enjoy's collector gave the one dimension line (the page prints none); a measure printed for a part (in the part's own line, or on the line under the part's name) is labelled with the part's name as printed. Values as printed: units, «×» or «x», «h» before or after «cm», decimal points.",
+    "`code` is null: each sheet prints several article codes by part and names none as the sheet's own. `parts` holds them as printed: the part's name, where it stands, the measure printed for it, and each code with its note in brackets and the line it stands in. The digest shows one `code`; phase 2 must decide how the parts' codes are shown (a question for the owner).",
+    "No finish code is printed anywhere: the swatch files' names end in letters (BL, TL …), a file name, not a printed code. `finishes` (each product's and the collection's) holds each printed name once, as Enjoy's does; `finishGroups` keeps each sheet's groups as printed: the heading, then the names in the page's order. Which part a group is for is printed only by its heading.",
+    "No document or picture carries `retrieved` yet: none is downloaded. Phase 2 sets each document's `retrieved` (the digest's field since commit 0be6ac6) to the day the owner's computer downloaded it (the download log's `at`), and each picture's once the digest takes the same field; pixel sizes (`width`, `height`), a PDF's `pages` and `textFile` are null until then.",
+    "`localCopyFrom`: a file this collection needs that is not downloaded into its folder, because the owner's computer already holds the same address (Enjoy's) or another of the three collections lists it: phase 2 copies that file to this collection's path before the digest (held-imp2 lists each, with the reason).",
+    "`metaTexts` are the pages' head texts (title, description, keywords, og: texts), not page copy: they use prestige words and are kept here as printed only; never reuse them.",
+    "Not printed on the pages read: the year; any finish code; a description sentence; material, mounting, drainage, overflow, weight or any technical value beyond the dimension lines; pixel or byte sizes. Phase 2 reads them where the technical sheets print them.",
+    "The Italian, French, Spanish and Russian pages are not read: the English pages print every fact the records need (RECIPE.md, section 10).",
+    "Phase 2 reads the 6 technical sheets (TSLS75_TSLS75SF_TSPS75.pdf, TSLS140_TSLS140SF_TSPS140.pdf, TESEO75_MOBILE.pdf, TESEO140_MOBILE.pdf, TESEO140_MENSOLA.pdf, TESEO75_MENSOLA.pdf) for each part's codes, measures and any technical value, and to settle the contradictions below; the instructions (istr_lavabo_sospeso.pdf, Istr_Teseo_mobili_lavabo_mensole.pdf) for what they print of the pieces; and every picture once seen: its size and what it shows (the captions name finishes).",
+    "Pictures whose file names differ only in their upload number (the same name after «date-number-»), perhaps one picture uploaded twice, perhaps not (nobody has seen them; the digest writes two files of the same bytes once): 20260604-9124-teseo-oriz.webp, 20260611-9264-teseo-oriz.webp; 20260604-9144-teseo-vert-1.webp, 20260611-9263-teseo-vert-1.webp, 20260604-9140-teseo-vert-1.webp; 20260611-9270-teseo-vert-2.webp, 20260611-9265-teseo-vert-2.webp, 20260604-9141-teseo-vert-2.webp; 20260611-9271-teseo75-vert-2.webp, 20260611-9267-teseo75-vert-2.webp, 20260611-9278-teseo75-vert-2.webp, 20260616-9323-teseo75-vert-2.webp; 20260611-9272-teseo75-vert-3.webp, 20260611-9268-teseo75-vert-3.webp, 20260616-9324-teseo75-vert-3.webp; 20260611-9269-teseo75-vert-1.webp, 20260604-9142-teseo75-vert-1.webp; 20260731-9365-teseo75-sololavabo.webp, 20260731-9364-teseo75-sololavabo.webp; 20260731-9367-teseo75-lav-mensola.webp, 20260731-9366-teseo75-lav-mensola.webp; 20260612-9321-teseo140-mensola.webp, 20260612-9320-teseo140-mensola.webp; 20260714-9358-mensolateseo-140.webp, 20260714-9357-mensolateseo-140.webp; 20260731-9369-mensolaateseo_75.webp, 20260731-9368-mensolaateseo_75.webp; 20261021-9578-tese.webp, 20261021-9577-tese.webp; 20261021-9580-teseo_140_mobile.webp, 20261021-9579-teseo_140_mobile.webp.",
+    "The Cleaning and Maintenance file manutenzione_ceramica.pdf is offered on 2 sheets: «Teseo 75 Wall-Hung Single-Hole Washbasin», «Teseo 140 Wall-Hung Single-Hole Washbasin».",
+    "The assembly instructions file istr_lavabo_sospeso.pdf is offered on 2 sheets: «Teseo 75 Wall-Hung Single-Hole Washbasin», «Teseo 140 Wall-Hung Single-Hole Washbasin».",
+    "The technical sheet TESEO75_MOBILE.pdf is offered on 2 sheets: «Teseo 75 Wall-Hung Single-Hole Washbasin with Shelf», «Teseo 75 with Wall-Mounted Cabinet»; whether it describes each of them is for phase 2 to read.",
+    "The technical sheet TESEO140_MOBILE.pdf is offered on 2 sheets: «Teseo 140 Wall-Hung Single-Hole Washbasin with Shelf», «Teseo 140 with Floor-Standing Cabinet»; whether it describes each of them is for phase 2 to read.",
+    "The assembly instructions file Istr_Teseo_mobili_lavabo_mensole.pdf is offered on 2 sheets: «Teseo 75 with Wall-Mounted Cabinet», «Teseo 140 with Floor-Standing Cabinet».",
+    "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin+with+shelf/422: «2D / 3D» in the technical area leads to https://img.ceramicacielo.it/prodotti-3d/0, an address with no file name or extension: probably no file is attached (not fetched).",
+    "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+140+wall-hung+single-hole+washbasin+with+shelf/423: «2D / 3D» in the technical area leads to https://img.ceramicacielo.it/prodotti-3d/0, an address with no file name or extension: probably no file is attached (not fetched).",
+    "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/teseo+140+ceramic+shelf+with+basins/424: «2D / 3D» in the technical area leads to https://img.ceramicacielo.it/prodotti-3d/0, an address with no file name or extension: probably no file is attached (not fetched).",
+    "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/teseo+75+ceramic+shelf+with+basins/425: «2D / 3D» in the technical area leads to https://img.ceramicacielo.it/prodotti-3d/0, an address with no file name or extension: probably no file is attached (not fetched).",
+    "https://www.ceramicacielo.it/en/products/washbasins/washbasins+with+cabinets%7C%7Cframeworks/teseo+75+with+wall-mounted+cabinet/426: «2D / 3D» in the technical area leads to https://img.ceramicacielo.it/prodotti-3d/0, an address with no file name or extension: probably no file is attached (not fetched).",
+    "https://www.ceramicacielo.it/en/products/washbasins/washbasins+with+cabinets%7C%7Cframeworks/teseo+140+with+floor-standing+cabinet/427: «2D / 3D» in the technical area leads to https://img.ceramicacielo.it/prodotti-3d/0, an address with no file name or extension: probably no file is attached (not fetched).",
+    "The caption of 20260611-9278-teseo75-vert-2.webp (Teseo 75 Wall-Hung Single-Hole Washbasin) is French on the English page: «Lavabo suspendu Teseo 75, Blanc Brillant», kept as printed; «Lavabo suspendu Teseo 75» reads as this sheet's product, named in words other than its printed name, «Blanc Brillant» reads as a finish, named in words the sheet's finish list does not print: no picture is tied to a finish by it.",
+    "The caption of 20260616-9323-teseo75-vert-2.webp (Teseo 75 Wall-Hung Single-Hole Washbasin with Shelf) is Italian on the English page: «Teseo 75, Bianco Lucido», kept as printed; «Bianco Lucido» reads as a finish, named in words the sheet's finish list does not print: no picture is tied to a finish by it.",
+    "The caption of 20260616-9324-teseo75-vert-3.webp (Teseo 75 Wall-Hung Single-Hole Washbasin with Shelf) is Italian on the English page: «Teseo 75, Bianco Lucido», kept as printed; «Bianco Lucido» reads as a finish, named in words the sheet's finish list does not print: no picture is tied to a finish by it.",
+    "The part with the code TSLS75 prints the same figures in different forms: «75 × 53 × 19 cm h» on 422; «75 × 53 × 19 h cm» on 426.",
+    "The part with the code TSLS140 prints the same figures in different forms: «cm 143 x 54 x 19 h» on 423; «143 × 54 × 19 h cm» on 427.",
+    "The part with the code TSM75 prints the same figures in different forms: «69 × 48 × 15 cm h» on 422; «69 x 48 x 15 h cm» on 425.",
+    "The part with the code TSM140 prints the same figures in different forms: «140 × 48 × 15 cm h» on 423; «140 x 48 x 15 h cm» on 424.",
+    "Contradiction in the maker's own pages, recorded and not resolved: the code TSLS75: 426 prints it twice in one line, the second time with the note «(without tap hole)»: «Art. TSLS75 / TSLS75 (without tap hole) – 75 × 53 × 19 h cm»; 405 prints it without a note, and gives the note «(without tap hole)» to another code of the same part «Washbasin»: «art. TSLS75SF (without tap hole)»; 422 prints it without a note, and gives the note «(without tap hole)» to another code of the same part «Washbasin»: «art. TSLS75SF (without tap hole)».",
+    "Contradiction in the maker's own pages, recorded and not resolved: the code TSLS140: 427 prints it twice in one line, the second time with the note «(without tap hole)»: «Washbasin Art. TSLS140 / TSLS140 (without tap hole) – 143 × 54 × 19 h cm»; 406 prints it without a note, and gives the note «(without tap hole)» to another code of the same part «Washbasin»: «art. TSLS140SF (without tap hole)»; 423 prints it without a note, and gives the note «(without tap hole)» to another code of the same part «Washbasin»: «art. TSLS140SF (without tap hole)»."
+  ]
+}

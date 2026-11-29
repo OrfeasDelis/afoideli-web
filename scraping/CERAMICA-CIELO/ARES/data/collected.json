@@ -1,0 +1,1247 @@
+{
+  "retrieved": "2026-11-29",
+  "robots": "https://www.ceramicacielo.it/robots.txt (read 2026-11-29) prints «User-Agent: *» and nothing else: nothing is disallowed; https://img.ceramicacielo.it/robots.txt (read 2026-11-29) answered HTTP 404: no robots.txt, which fetch.py reads as no rules (RobotFileParser.parse([])), so every picture and PDF there is allowed.",
+  "brand": {
+    "name": "Ceramica Cielo",
+    "site": "https://www.ceramicacielo.it/",
+    "footerLine": "IT01622510566 | Ceramica Cielo is part of the Mittel Group through its subsidiary Italian Bathroom Design S.r.l., which owns the company and reinforces its presence in the designer bathroom furnishings sector.; italianbathroomdesign.com",
+    "sourceUrl": "https://www.ceramicacielo.it/en/collections/ares/47"
+  },
+  "collection": {
+    "name": "Ares",
+    "category": "furniture",
+    "categoryNote": "The builder's recommendation for the owner, not a printed value: «furniture», the site's family the maker's own words support. The sheets' products menu and breadcrumbs place 1 sheet: 1 under «furnitures» › «cabinets with washbasin». The sidecar decides (data/site.json).",
+    "pageUrl": "https://www.ceramicacielo.it/en/collections/ares/47",
+    "designer": "Andrea Parisio - Giuseppe Pezzano",
+    "designerLine": "design Andrea Parisio - Giuseppe Pezzano",
+    "designerBlock": {
+      "name": "Andrea Parisio - Giuseppe Pezzano",
+      "link": "https://www.ceramicacielo.it/en/company/the+designers/andrea+parisio+giuseppe+pezzano/1",
+      "picture": "https://img.ceramicacielo.it/designer/20181003-2417-Parisio-Pezzano2.jpg"
+    },
+    "year": null,
+    "intro": [
+      {
+        "lang": "en",
+        "text": "Ares explores the aesthetics of the elliptical shape, a form rooted in classical tradition that conveys an innate sense of harmony. The washbasin presents itself as a solid element that inhabits the space with elegance, where the soft curve replaces the sharp edge to create a perception of visual fluidity.",
+        "sourceUrl": "https://www.ceramicacielo.it/en/collections/ares/47"
+      }
+    ],
+    "features": [
+      {
+        "text": "a form rooted in classical tradition that conveys an innate sense of harmony.",
+        "sourceUrl": "https://www.ceramicacielo.it/en/collections/ares/47",
+        "printedAs": "the quote under the heading «BE ICONIC»"
+      },
+      {
+        "text": "The cabinet body faithfully follows the profile of the countertop, concealing within it a single-door compartment with an internal shelf. Thanks to Cielo’s color finishes, Ares proves to be a versatile piece, capable of integrating seamlessly into both historic and contemporary architectural settings.",
+        "sourceUrl": "https://www.ceramicacielo.it/en/collections/ares/47",
+        "printedAs": "the paragraph under the heading «BE ICONIC»"
+      }
+    ],
+    "productGroups": [
+      {
+        "heading": "cabinets with washbasin",
+        "cards": [
+          {
+            "name": "Ares cabinet unit with washbasin",
+            "address": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+            "ofThisCollection": true
+          }
+        ]
+      },
+      {
+        "heading": "mirror without storage",
+        "cards": [
+          {
+            "name": "Ettore ceramic mirror with LED light",
+            "address": "https://www.ceramicacielo.it/en/products/mirrors/mirror+without+storage/ettore+ceramic+mirror+with+led+light/414",
+            "ofThisCollection": false
+          }
+        ]
+      }
+    ],
+    "configurator": {
+      "label": "configure",
+      "url": "https://configuratore.ceramicacielo.it/en/prodotto/configuratore/1142"
+    },
+    "finishes": [
+      {
+        "name": "gloss white",
+        "code": null,
+        "swatch": "images/20231124-7293-BL.jpg",
+        "sourceUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+        "printedUnder": [
+          "Ceramic washbasin finishes"
+        ]
+      },
+      {
+        "name": "gloss black",
+        "code": null,
+        "swatch": "images/20231124-7316-N.jpg",
+        "sourceUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+        "printedUnder": [
+          "Ceramic washbasin finishes"
+        ]
+      },
+      {
+        "name": "Talpa",
+        "code": null,
+        "swatch": "images/20240930-7500-TP.jpg",
+        "sourceUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+        "printedUnder": [
+          "Ceramic washbasin finishes",
+          "Laquered cabinet finishes"
+        ]
+      },
+      {
+        "name": "Fumo",
+        "code": null,
+        "swatch": "images/20240930-7498-FU.jpg",
+        "sourceUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+        "printedUnder": [
+          "Ceramic washbasin finishes",
+          "Laquered cabinet finishes"
+        ]
+      },
+      {
+        "name": "Cioccolato",
+        "code": null,
+        "swatch": "images/20260604-9132-CL.webp",
+        "sourceUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+        "printedUnder": [
+          "Ceramic washbasin finishes",
+          "Laquered cabinet finishes"
+        ]
+      },
+      {
+        "name": "talco",
+        "code": null,
+        "swatch": "images/20231124-7294-TL.jpg",
+        "sourceUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+        "printedUnder": [
+          "Ceramic washbasin finishes",
+          "Laquered cabinet finishes"
+        ]
+      },
+      {
+        "name": "pomice",
+        "code": null,
+        "swatch": "images/20231124-7295-PM.jpg",
+        "sourceUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+        "printedUnder": [
+          "Ceramic washbasin finishes",
+          "Laquered cabinet finishes"
+        ]
+      },
+      {
+        "name": "brina",
+        "code": null,
+        "swatch": "images/20231124-7296-BR.jpg",
+        "sourceUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+        "printedUnder": [
+          "Ceramic washbasin finishes",
+          "Laquered cabinet finishes"
+        ]
+      },
+      {
+        "name": "cemento",
+        "code": null,
+        "swatch": "images/20231124-7297-CM.jpg",
+        "sourceUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+        "printedUnder": [
+          "Ceramic washbasin finishes",
+          "Laquered cabinet finishes"
+        ]
+      },
+      {
+        "name": "basalto",
+        "code": null,
+        "swatch": "images/20231124-7298-BA.jpg",
+        "sourceUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+        "printedUnder": [
+          "Ceramic washbasin finishes",
+          "Laquered cabinet finishes"
+        ]
+      },
+      {
+        "name": "lavagna",
+        "code": null,
+        "swatch": "images/20231124-7299-LV.jpg",
+        "sourceUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+        "printedUnder": [
+          "Ceramic washbasin finishes"
+        ]
+      },
+      {
+        "name": "fango",
+        "code": null,
+        "swatch": "images/20231124-7300-FN.jpg",
+        "sourceUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+        "printedUnder": [
+          "Ceramic washbasin finishes"
+        ]
+      },
+      {
+        "name": "cacao",
+        "code": null,
+        "swatch": "images/20231124-7301-CA.jpg",
+        "sourceUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+        "printedUnder": [
+          "Ceramic washbasin finishes"
+        ]
+      },
+      {
+        "name": "arenaria",
+        "code": null,
+        "swatch": "images/20231124-7302-AN.jpg",
+        "sourceUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+        "printedUnder": [
+          "Ceramic washbasin finishes",
+          "Laquered cabinet finishes"
+        ]
+      },
+      {
+        "name": "avena",
+        "code": null,
+        "swatch": "images/20231124-7303-AV.jpg",
+        "sourceUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+        "printedUnder": [
+          "Ceramic washbasin finishes",
+          "Laquered cabinet finishes"
+        ]
+      },
+      {
+        "name": "muschio",
+        "code": null,
+        "swatch": "images/20231124-7304-MU.jpg",
+        "sourceUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+        "printedUnder": [
+          "Ceramic washbasin finishes",
+          "Laquered cabinet finishes"
+        ]
+      },
+      {
+        "name": "agave",
+        "code": null,
+        "swatch": "images/20231124-7305-AG.jpg",
+        "sourceUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+        "printedUnder": [
+          "Ceramic washbasin finishes",
+          "Laquered cabinet finishes"
+        ]
+      },
+      {
+        "name": "lino",
+        "code": null,
+        "swatch": "images/20231124-7306-LN.jpg",
+        "sourceUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+        "printedUnder": [
+          "Ceramic washbasin finishes",
+          "Laquered cabinet finishes"
+        ]
+      },
+      {
+        "name": "canapa",
+        "code": null,
+        "swatch": "images/20231124-7307-CN.jpg",
+        "sourceUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+        "printedUnder": [
+          "Ceramic washbasin finishes"
+        ]
+      },
+      {
+        "name": "cipria",
+        "code": null,
+        "swatch": "images/20231124-7308-CP.jpg",
+        "sourceUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+        "printedUnder": [
+          "Ceramic washbasin finishes"
+        ]
+      },
+      {
+        "name": "polvere",
+        "code": null,
+        "swatch": "images/20231124-7309-PL.jpg",
+        "sourceUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+        "printedUnder": [
+          "Ceramic washbasin finishes"
+        ]
+      },
+      {
+        "name": "oltremare",
+        "code": null,
+        "swatch": "images/20231124-7315-OL.jpg",
+        "sourceUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+        "printedUnder": [
+          "Ceramic washbasin finishes",
+          "Laquered cabinet finishes"
+        ]
+      },
+      {
+        "name": "smeraldo",
+        "code": null,
+        "swatch": "images/20231124-7314-SM.jpg",
+        "sourceUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+        "printedUnder": [
+          "Ceramic washbasin finishes",
+          "Laquered cabinet finishes"
+        ]
+      },
+      {
+        "name": "alga",
+        "code": null,
+        "swatch": "images/20231124-7310-AL.jpg",
+        "sourceUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+        "printedUnder": [
+          "Ceramic washbasin finishes",
+          "Laquered cabinet finishes"
+        ]
+      },
+      {
+        "name": "anemone",
+        "code": null,
+        "swatch": "images/20231124-7311-AM.jpg",
+        "sourceUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+        "printedUnder": [
+          "Ceramic washbasin finishes",
+          "Laquered cabinet finishes"
+        ]
+      },
+      {
+        "name": "corallo",
+        "code": null,
+        "swatch": "images/20231124-7313-CO.jpg",
+        "sourceUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+        "printedUnder": [
+          "Ceramic washbasin finishes",
+          "Laquered cabinet finishes"
+        ]
+      },
+      {
+        "name": "ninfea",
+        "code": null,
+        "swatch": "images/20231124-7312-NI.jpg",
+        "sourceUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+        "printedUnder": [
+          "Ceramic washbasin finishes",
+          "Laquered cabinet finishes"
+        ]
+      },
+      {
+        "name": "rovere nero",
+        "code": null,
+        "swatch": "images/20231124-7328-RO.jpg",
+        "sourceUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+        "printedUnder": [
+          "Wooden cabinet finishes"
+        ]
+      },
+      {
+        "name": "ROVERE TINTO NOCE",
+        "code": null,
+        "swatch": "images/20240930-7502-RT.jpg",
+        "sourceUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+        "printedUnder": [
+          "Wooden cabinet finishes"
+        ]
+      },
+      {
+        "name": "rovere sbiancato",
+        "code": null,
+        "swatch": "images/20231124-7324-RS.jpg",
+        "sourceUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+        "printedUnder": [
+          "Wooden cabinet finishes"
+        ]
+      },
+      {
+        "name": "rovere naturale",
+        "code": null,
+        "swatch": "images/20231124-7325-RN.jpg",
+        "sourceUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+        "printedUnder": [
+          "Wooden cabinet finishes"
+        ]
+      },
+      {
+        "name": "eucalipto",
+        "code": null,
+        "swatch": "images/20231124-7329-EU.jpg",
+        "sourceUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+        "printedUnder": [
+          "Wooden cabinet finishes"
+        ]
+      }
+    ],
+    "images": [
+      {
+        "file": "images/20261009-9527-orizz1-v2.webp",
+        "url": "https://img.ceramicacielo.it/prodotti/20261009-9527-orizz1-v2.webp",
+        "pageUrl": "https://www.ceramicacielo.it/en/collections/ares/47",
+        "kind": null,
+        "caption": null,
+        "width": null,
+        "height": null,
+        "placement": "the opening photograph: the first picture of the page, beside the name «Ares» and the introduction (saved HTML line 703)"
+      },
+      {
+        "file": "images/20261009-9528-vert1-v2.webp",
+        "url": "https://img.ceramicacielo.it/prodotti/20261009-9528-vert1-v2.webp",
+        "pageUrl": "https://www.ceramicacielo.it/en/collections/ares/47",
+        "kind": null,
+        "caption": null,
+        "width": null,
+        "height": null,
+        "placement": "picture 2 of the page's first section, in the rows of two beside the statement «BE ICONIC» and its texts (saved HTML line 715)"
+      },
+      {
+        "file": "images/20261009-9529-vert2-v2.webp",
+        "url": "https://img.ceramicacielo.it/prodotti/20261009-9529-vert2-v2.webp",
+        "pageUrl": "https://www.ceramicacielo.it/en/collections/ares/47",
+        "kind": null,
+        "caption": null,
+        "width": null,
+        "height": null,
+        "placement": "picture 3 of the page's first section, in the rows of two beside the statement «BE ICONIC» and its texts (saved HTML line 722)"
+      },
+      {
+        "file": "images/20260612-9315-ares-vert-3.webp",
+        "url": "https://img.ceramicacielo.it/prodotti/20260612-9315-ares-vert-3.webp",
+        "pageUrl": "https://www.ceramicacielo.it/en/collections/ares/47",
+        "kind": null,
+        "caption": null,
+        "width": null,
+        "height": null,
+        "placement": "picture 4 of the page's first section, in the rows of two beside the statement «BE ICONIC» and its texts (saved HTML line 747)"
+      },
+      {
+        "file": "images/20260612-9316-ares-vert-4.webp",
+        "url": "https://img.ceramicacielo.it/prodotti/20260612-9316-ares-vert-4.webp",
+        "pageUrl": "https://www.ceramicacielo.it/en/collections/ares/47",
+        "kind": null,
+        "caption": null,
+        "width": null,
+        "height": null,
+        "placement": "picture 5 of the page's first section, in the rows of two beside the statement «BE ICONIC» and its texts (saved HTML line 754)"
+      },
+      {
+        "file": "images/20261009-9524-orizz1-v2.webp",
+        "url": "https://img.ceramicacielo.it/prodotti/20261009-9524-orizz1-v2.webp",
+        "pageUrl": "https://www.ceramicacielo.it/en/collections/ares/47",
+        "kind": null,
+        "caption": null,
+        "width": null,
+        "height": null,
+        "placement": "slide 1 / 5 of the slider that follows the page's first section (saved HTML line 776)"
+      },
+      {
+        "file": "images/20261009-9523-260420_OMAR-CIELO-627_A.webp",
+        "url": "https://img.ceramicacielo.it/prodotti/20261009-9523-260420_OMAR-CIELO-627_A.webp",
+        "pageUrl": "https://www.ceramicacielo.it/en/collections/ares/47",
+        "kind": null,
+        "caption": null,
+        "width": null,
+        "height": null,
+        "placement": "slide 2 / 5 of the slider that follows the page's first section (saved HTML line 783)"
+      },
+      {
+        "file": "images/20261009-9522-260420_OMAR-CIELO-593_B.webp",
+        "url": "https://img.ceramicacielo.it/prodotti/20261009-9522-260420_OMAR-CIELO-593_B.webp",
+        "pageUrl": "https://www.ceramicacielo.it/en/collections/ares/47",
+        "kind": null,
+        "caption": null,
+        "width": null,
+        "height": null,
+        "placement": "slide 3 / 5 of the slider that follows the page's first section (saved HTML line 790)"
+      },
+      {
+        "file": "images/20261009-9525-260420_OMAR-CIELO-632_A-MOD-MARTY.webp",
+        "url": "https://img.ceramicacielo.it/prodotti/20261009-9525-260420_OMAR-CIELO-632_A-MOD-MARTY.webp",
+        "pageUrl": "https://www.ceramicacielo.it/en/collections/ares/47",
+        "kind": null,
+        "caption": null,
+        "width": null,
+        "height": null,
+        "placement": "slide 4 / 5 of the slider that follows the page's first section (saved HTML line 797)"
+      },
+      {
+        "file": "images/20261009-9526-260420_OMAR-CIELO-634_A-MOD-MARTY.webp",
+        "url": "https://img.ceramicacielo.it/prodotti/20261009-9526-260420_OMAR-CIELO-634_A-MOD-MARTY.webp",
+        "pageUrl": "https://www.ceramicacielo.it/en/collections/ares/47",
+        "kind": null,
+        "caption": null,
+        "width": null,
+        "height": null,
+        "placement": "slide 5 / 5 of the slider that follows the page's first section (saved HTML line 804)"
+      },
+      {
+        "file": "images/20231124-7293-BL.jpg",
+        "url": "https://img.ceramicacielo.it/finiture/20231124-7293-BL.jpg",
+        "pageUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+        "kind": "swatch",
+        "caption": "gloss white",
+        "width": null,
+        "height": null,
+        "localCopyFrom": "scraping/CERAMICA-CIELO/ENJOY/images/finish-gloss-white.jpg"
+      },
+      {
+        "file": "images/20231124-7316-N.jpg",
+        "url": "https://img.ceramicacielo.it/finiture/20231124-7316-N.jpg",
+        "pageUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+        "kind": "swatch",
+        "caption": "gloss black",
+        "width": null,
+        "height": null
+      },
+      {
+        "file": "images/20240930-7500-TP.jpg",
+        "url": "https://img.ceramicacielo.it/finiture/20240930-7500-TP.jpg",
+        "pageUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+        "kind": "swatch",
+        "caption": "Talpa",
+        "width": null,
+        "height": null,
+        "localCopyFrom": "scraping/CERAMICA-CIELO/ENJOY/images/finish-talpa.jpg"
+      },
+      {
+        "file": "images/20240930-7498-FU.jpg",
+        "url": "https://img.ceramicacielo.it/finiture/20240930-7498-FU.jpg",
+        "pageUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+        "kind": "swatch",
+        "caption": "Fumo",
+        "width": null,
+        "height": null,
+        "localCopyFrom": "scraping/CERAMICA-CIELO/ENJOY/images/finish-fumo.jpg"
+      },
+      {
+        "file": "images/20260604-9132-CL.webp",
+        "url": "https://img.ceramicacielo.it/finiture/20260604-9132-CL.webp",
+        "pageUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+        "kind": "swatch",
+        "caption": "Cioccolato",
+        "width": null,
+        "height": null
+      },
+      {
+        "file": "images/20231124-7294-TL.jpg",
+        "url": "https://img.ceramicacielo.it/finiture/20231124-7294-TL.jpg",
+        "pageUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+        "kind": "swatch",
+        "caption": "talco",
+        "width": null,
+        "height": null,
+        "localCopyFrom": "scraping/CERAMICA-CIELO/ENJOY/images/finish-talco.jpg"
+      },
+      {
+        "file": "images/20231124-7295-PM.jpg",
+        "url": "https://img.ceramicacielo.it/finiture/20231124-7295-PM.jpg",
+        "pageUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+        "kind": "swatch",
+        "caption": "pomice",
+        "width": null,
+        "height": null,
+        "localCopyFrom": "scraping/CERAMICA-CIELO/ENJOY/images/finish-pomice.jpg"
+      },
+      {
+        "file": "images/20231124-7296-BR.jpg",
+        "url": "https://img.ceramicacielo.it/finiture/20231124-7296-BR.jpg",
+        "pageUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+        "kind": "swatch",
+        "caption": "brina",
+        "width": null,
+        "height": null,
+        "localCopyFrom": "scraping/CERAMICA-CIELO/ENJOY/images/finish-brina.jpg"
+      },
+      {
+        "file": "images/20231124-7297-CM.jpg",
+        "url": "https://img.ceramicacielo.it/finiture/20231124-7297-CM.jpg",
+        "pageUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+        "kind": "swatch",
+        "caption": "cemento",
+        "width": null,
+        "height": null,
+        "localCopyFrom": "scraping/CERAMICA-CIELO/ENJOY/images/finish-cemento.jpg"
+      },
+      {
+        "file": "images/20231124-7298-BA.jpg",
+        "url": "https://img.ceramicacielo.it/finiture/20231124-7298-BA.jpg",
+        "pageUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+        "kind": "swatch",
+        "caption": "basalto",
+        "width": null,
+        "height": null,
+        "localCopyFrom": "scraping/CERAMICA-CIELO/ENJOY/images/finish-basalto.jpg"
+      },
+      {
+        "file": "images/20231124-7299-LV.jpg",
+        "url": "https://img.ceramicacielo.it/finiture/20231124-7299-LV.jpg",
+        "pageUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+        "kind": "swatch",
+        "caption": "lavagna",
+        "width": null,
+        "height": null,
+        "localCopyFrom": "scraping/CERAMICA-CIELO/ENJOY/images/finish-lavagna.jpg"
+      },
+      {
+        "file": "images/20231124-7300-FN.jpg",
+        "url": "https://img.ceramicacielo.it/finiture/20231124-7300-FN.jpg",
+        "pageUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+        "kind": "swatch",
+        "caption": "fango",
+        "width": null,
+        "height": null,
+        "localCopyFrom": "scraping/CERAMICA-CIELO/ENJOY/images/finish-fango.jpg"
+      },
+      {
+        "file": "images/20231124-7301-CA.jpg",
+        "url": "https://img.ceramicacielo.it/finiture/20231124-7301-CA.jpg",
+        "pageUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+        "kind": "swatch",
+        "caption": "cacao",
+        "width": null,
+        "height": null,
+        "localCopyFrom": "scraping/CERAMICA-CIELO/ENJOY/images/finish-cacao.jpg"
+      },
+      {
+        "file": "images/20231124-7302-AN.jpg",
+        "url": "https://img.ceramicacielo.it/finiture/20231124-7302-AN.jpg",
+        "pageUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+        "kind": "swatch",
+        "caption": "arenaria",
+        "width": null,
+        "height": null,
+        "localCopyFrom": "scraping/CERAMICA-CIELO/ENJOY/images/finish-arenaria.jpg"
+      },
+      {
+        "file": "images/20231124-7303-AV.jpg",
+        "url": "https://img.ceramicacielo.it/finiture/20231124-7303-AV.jpg",
+        "pageUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+        "kind": "swatch",
+        "caption": "avena",
+        "width": null,
+        "height": null,
+        "localCopyFrom": "scraping/CERAMICA-CIELO/ENJOY/images/finish-avena.jpg"
+      },
+      {
+        "file": "images/20231124-7304-MU.jpg",
+        "url": "https://img.ceramicacielo.it/finiture/20231124-7304-MU.jpg",
+        "pageUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+        "kind": "swatch",
+        "caption": "muschio",
+        "width": null,
+        "height": null,
+        "localCopyFrom": "scraping/CERAMICA-CIELO/ENJOY/images/finish-muschio.jpg"
+      },
+      {
+        "file": "images/20231124-7305-AG.jpg",
+        "url": "https://img.ceramicacielo.it/finiture/20231124-7305-AG.jpg",
+        "pageUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+        "kind": "swatch",
+        "caption": "agave",
+        "width": null,
+        "height": null,
+        "localCopyFrom": "scraping/CERAMICA-CIELO/ENJOY/images/finish-agave.jpg"
+      },
+      {
+        "file": "images/20231124-7306-LN.jpg",
+        "url": "https://img.ceramicacielo.it/finiture/20231124-7306-LN.jpg",
+        "pageUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+        "kind": "swatch",
+        "caption": "lino",
+        "width": null,
+        "height": null,
+        "localCopyFrom": "scraping/CERAMICA-CIELO/ENJOY/images/finish-lino.jpg"
+      },
+      {
+        "file": "images/20231124-7307-CN.jpg",
+        "url": "https://img.ceramicacielo.it/finiture/20231124-7307-CN.jpg",
+        "pageUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+        "kind": "swatch",
+        "caption": "canapa",
+        "width": null,
+        "height": null,
+        "localCopyFrom": "scraping/CERAMICA-CIELO/ENJOY/images/finish-canapa.jpg"
+      },
+      {
+        "file": "images/20231124-7308-CP.jpg",
+        "url": "https://img.ceramicacielo.it/finiture/20231124-7308-CP.jpg",
+        "pageUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+        "kind": "swatch",
+        "caption": "cipria",
+        "width": null,
+        "height": null,
+        "localCopyFrom": "scraping/CERAMICA-CIELO/ENJOY/images/finish-cipria.jpg"
+      },
+      {
+        "file": "images/20231124-7309-PL.jpg",
+        "url": "https://img.ceramicacielo.it/finiture/20231124-7309-PL.jpg",
+        "pageUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+        "kind": "swatch",
+        "caption": "polvere",
+        "width": null,
+        "height": null,
+        "localCopyFrom": "scraping/CERAMICA-CIELO/ENJOY/images/finish-polvere.jpg"
+      },
+      {
+        "file": "images/20231124-7315-OL.jpg",
+        "url": "https://img.ceramicacielo.it/finiture/20231124-7315-OL.jpg",
+        "pageUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+        "kind": "swatch",
+        "caption": "oltremare",
+        "width": null,
+        "height": null,
+        "localCopyFrom": "scraping/CERAMICA-CIELO/ENJOY/images/finish-oltremare.jpg"
+      },
+      {
+        "file": "images/20231124-7314-SM.jpg",
+        "url": "https://img.ceramicacielo.it/finiture/20231124-7314-SM.jpg",
+        "pageUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+        "kind": "swatch",
+        "caption": "smeraldo",
+        "width": null,
+        "height": null,
+        "localCopyFrom": "scraping/CERAMICA-CIELO/ENJOY/images/finish-smeraldo.jpg"
+      },
+      {
+        "file": "images/20231124-7310-AL.jpg",
+        "url": "https://img.ceramicacielo.it/finiture/20231124-7310-AL.jpg",
+        "pageUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+        "kind": "swatch",
+        "caption": "alga",
+        "width": null,
+        "height": null,
+        "localCopyFrom": "scraping/CERAMICA-CIELO/ENJOY/images/finish-alga.jpg"
+      },
+      {
+        "file": "images/20231124-7311-AM.jpg",
+        "url": "https://img.ceramicacielo.it/finiture/20231124-7311-AM.jpg",
+        "pageUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+        "kind": "swatch",
+        "caption": "anemone",
+        "width": null,
+        "height": null,
+        "localCopyFrom": "scraping/CERAMICA-CIELO/ENJOY/images/finish-anemone.jpg"
+      },
+      {
+        "file": "images/20231124-7313-CO.jpg",
+        "url": "https://img.ceramicacielo.it/finiture/20231124-7313-CO.jpg",
+        "pageUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+        "kind": "swatch",
+        "caption": "corallo",
+        "width": null,
+        "height": null,
+        "localCopyFrom": "scraping/CERAMICA-CIELO/ENJOY/images/finish-corallo.jpg"
+      },
+      {
+        "file": "images/20231124-7312-NI.jpg",
+        "url": "https://img.ceramicacielo.it/finiture/20231124-7312-NI.jpg",
+        "pageUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+        "kind": "swatch",
+        "caption": "ninfea",
+        "width": null,
+        "height": null,
+        "localCopyFrom": "scraping/CERAMICA-CIELO/ENJOY/images/finish-ninfea.jpg"
+      },
+      {
+        "file": "images/20231124-7328-RO.jpg",
+        "url": "https://img.ceramicacielo.it/finiture/20231124-7328-RO.jpg",
+        "pageUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+        "kind": "swatch",
+        "caption": "rovere nero",
+        "width": null,
+        "height": null
+      },
+      {
+        "file": "images/20240930-7502-RT.jpg",
+        "url": "https://img.ceramicacielo.it/finiture/20240930-7502-RT.jpg",
+        "pageUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+        "kind": "swatch",
+        "caption": "ROVERE TINTO NOCE",
+        "width": null,
+        "height": null
+      },
+      {
+        "file": "images/20231124-7324-RS.jpg",
+        "url": "https://img.ceramicacielo.it/finiture/20231124-7324-RS.jpg",
+        "pageUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+        "kind": "swatch",
+        "caption": "rovere sbiancato",
+        "width": null,
+        "height": null
+      },
+      {
+        "file": "images/20231124-7325-RN.jpg",
+        "url": "https://img.ceramicacielo.it/finiture/20231124-7325-RN.jpg",
+        "pageUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+        "kind": "swatch",
+        "caption": "rovere naturale",
+        "width": null,
+        "height": null
+      },
+      {
+        "file": "images/20231124-7329-EU.jpg",
+        "url": "https://img.ceramicacielo.it/finiture/20231124-7329-EU.jpg",
+        "pageUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+        "kind": "swatch",
+        "caption": "eucalipto",
+        "width": null,
+        "height": null
+      }
+    ],
+    "documents": [],
+    "metaTexts": {
+      "title": "Ares | Ceramica Cielo S.p.A.",
+      "description": "Discover the Ares collection by Ceramica Cielo S.p.A.: luxury ceramic sanitaryware featuring soft lines and fine Italian bathroom design.",
+      "keywords": "Ares Ceramica Cielo, Ares collection, luxury ceramic sanitaryware, soft design bathroom, Italian bathroom furniture",
+      "ogTitle": "Ceramica Cielo | Ares",
+      "ogDescription": "Soft contours, formal harmony, and exclusive color palettes. Explore the Ares bathroom collection designed by Ceramica Cielo.",
+      "ogImages": [
+        "https://www.ceramicacielo.it/UPLOAD/prodotti/20261009-9524-orizz1-v2.webp",
+        "https://www.ceramicacielo.it/UPLOAD/prodotti/20261009-9523-260420_OMAR-CIELO-627_A.webp",
+        "https://www.ceramicacielo.it/UPLOAD/prodotti/20261009-9522-260420_OMAR-CIELO-593_B.webp",
+        "https://www.ceramicacielo.it/UPLOAD/prodotti/20261009-9525-260420_OMAR-CIELO-632_A-MOD-MARTY.webp",
+        "https://www.ceramicacielo.it/UPLOAD/prodotti/20261009-9526-260420_OMAR-CIELO-634_A-MOD-MARTY.webp"
+      ]
+    }
+  },
+  "products": [
+    {
+      "name": "Ares cabinet unit with washbasin",
+      "code": null,
+      "pageUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+      "type": "cabinets with washbasin",
+      "makerCategory": {
+        "category": "furnitures",
+        "sub": "cabinets with washbasin",
+        "subUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin"
+      },
+      "typeLine": "Single-hole built-in washbasin with floor-standing cabinet",
+      "description": null,
+      "specs": [
+        {
+          "label": "Dimensions",
+          "value": "cm 80 x 55 x 88 h",
+          "sourceUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411"
+        }
+      ],
+      "parts": [
+        {
+          "name": "Washbasin",
+          "nameStands": "on its own line above the codes",
+          "dimension": null,
+          "articles": [
+            {
+              "code": "ASLAI",
+              "note": null,
+              "line": "art. ASLAI"
+            },
+            {
+              "code": "ASLAISF",
+              "note": "(without tap hole)",
+              "line": "art. ASLAISF (without tap hole)"
+            }
+          ]
+        },
+        {
+          "name": "Cabinet",
+          "nameStands": "on its own line above the codes",
+          "dimension": null,
+          "articles": [
+            {
+              "code": "ASMTL",
+              "note": "(lacquered)",
+              "line": "art. ASMTL (lacquered)"
+            },
+            {
+              "code": "ASMTE",
+              "note": "(wood essences)",
+              "line": "art. ASMTE (wood essences)"
+            }
+          ]
+        }
+      ],
+      "detailLines": [
+        "cm 80 x 55 x 88 h",
+        "Single-hole built-in washbasin with floor-standing cabinet",
+        "Washbasin",
+        "art. ASLAI",
+        "art. ASLAISF (without tap hole)",
+        "Cabinet",
+        "art. ASMTL (lacquered)",
+        "art. ASMTE (wood essences)"
+      ],
+      "finishes": [
+        {
+          "name": "gloss white",
+          "code": null
+        },
+        {
+          "name": "gloss black",
+          "code": null
+        },
+        {
+          "name": "Talpa",
+          "code": null
+        },
+        {
+          "name": "Fumo",
+          "code": null
+        },
+        {
+          "name": "Cioccolato",
+          "code": null
+        },
+        {
+          "name": "talco",
+          "code": null
+        },
+        {
+          "name": "pomice",
+          "code": null
+        },
+        {
+          "name": "brina",
+          "code": null
+        },
+        {
+          "name": "cemento",
+          "code": null
+        },
+        {
+          "name": "basalto",
+          "code": null
+        },
+        {
+          "name": "lavagna",
+          "code": null
+        },
+        {
+          "name": "fango",
+          "code": null
+        },
+        {
+          "name": "cacao",
+          "code": null
+        },
+        {
+          "name": "arenaria",
+          "code": null
+        },
+        {
+          "name": "avena",
+          "code": null
+        },
+        {
+          "name": "muschio",
+          "code": null
+        },
+        {
+          "name": "agave",
+          "code": null
+        },
+        {
+          "name": "lino",
+          "code": null
+        },
+        {
+          "name": "canapa",
+          "code": null
+        },
+        {
+          "name": "cipria",
+          "code": null
+        },
+        {
+          "name": "polvere",
+          "code": null
+        },
+        {
+          "name": "oltremare",
+          "code": null
+        },
+        {
+          "name": "smeraldo",
+          "code": null
+        },
+        {
+          "name": "alga",
+          "code": null
+        },
+        {
+          "name": "anemone",
+          "code": null
+        },
+        {
+          "name": "corallo",
+          "code": null
+        },
+        {
+          "name": "ninfea",
+          "code": null
+        },
+        {
+          "name": "rovere nero",
+          "code": null
+        },
+        {
+          "name": "ROVERE TINTO NOCE",
+          "code": null
+        },
+        {
+          "name": "rovere sbiancato",
+          "code": null
+        },
+        {
+          "name": "rovere naturale",
+          "code": null
+        },
+        {
+          "name": "eucalipto",
+          "code": null
+        }
+      ],
+      "finishGroups": [
+        {
+          "heading": "Ceramic washbasin finishes",
+          "finishes": [
+            "gloss white",
+            "gloss black",
+            "Talpa",
+            "Fumo",
+            "Cioccolato",
+            "talco",
+            "pomice",
+            "brina",
+            "cemento",
+            "basalto",
+            "lavagna",
+            "fango",
+            "cacao",
+            "arenaria",
+            "avena",
+            "muschio",
+            "agave",
+            "lino",
+            "canapa",
+            "cipria",
+            "polvere",
+            "oltremare",
+            "smeraldo",
+            "alga",
+            "anemone",
+            "corallo",
+            "ninfea"
+          ]
+        },
+        {
+          "heading": "Laquered cabinet finishes",
+          "finishes": [
+            "Fumo",
+            "Talpa",
+            "Cioccolato",
+            "oltremare",
+            "smeraldo",
+            "alga",
+            "ninfea",
+            "corallo",
+            "anemone",
+            "talco",
+            "pomice",
+            "brina",
+            "arenaria",
+            "avena",
+            "cemento",
+            "basalto",
+            "muschio",
+            "agave",
+            "lino"
+          ]
+        },
+        {
+          "heading": "Wooden cabinet finishes",
+          "finishes": [
+            "rovere nero",
+            "ROVERE TINTO NOCE",
+            "rovere sbiancato",
+            "rovere naturale",
+            "eucalipto"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "file": "images/20261009-9531-orizz1-v2.webp",
+          "url": "https://img.ceramicacielo.it/prodotti/20261009-9531-orizz1-v2.webp",
+          "pageUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+          "kind": null,
+          "caption": null,
+          "width": null,
+          "height": null,
+          "placement": "the opening picture, beside the name «Ares cabinet unit with washbasin» (saved HTML line 704); the «technical area» panel shows the same file"
+        },
+        {
+          "file": "images/20261009-9536-ares-vert-3.webp",
+          "url": "https://img.ceramicacielo.it/prodotti/20261009-9536-ares-vert-3.webp",
+          "pageUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+          "kind": null,
+          "caption": "Ares Corallo cabinet with washbasin, Ettore mirror in ceramic Corallo",
+          "width": null,
+          "height": null,
+          "placement": "slide 1 / 3 of the sheet's slider (saved HTML line 718), its lightbox caption «Ares Corallo cabinet with washbasin, Ettore mirror in ceramic Corallo»",
+          "captionLang": "en",
+          "captionReading": [
+            {
+              "item": "Ares Corallo cabinet with washbasin",
+              "reads": "this collection's product",
+              "finishesNamed": [
+                "corallo"
+              ]
+            },
+            {
+              "item": "Ettore mirror in ceramic Corallo",
+              "reads": "another line's product: not a product of this collection",
+              "finishesNamed": [
+                "corallo"
+              ]
+            }
+          ]
+        },
+        {
+          "file": "images/20261009-9533-orizz1-v2.webp",
+          "url": "https://img.ceramicacielo.it/prodotti/20261009-9533-orizz1-v2.webp",
+          "pageUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+          "kind": null,
+          "caption": "Ares Lino cabinet with washbasin, Ettore mirror in ceramic Lino finish, Catino Lino toilet and bidet",
+          "width": null,
+          "height": null,
+          "placement": "slide 2 / 3 of the sheet's slider (saved HTML line 725), its lightbox caption «Ares Lino cabinet with washbasin, Ettore mirror in ceramic Lino finish, Catino Lino toilet and bidet»",
+          "captionLang": "en",
+          "captionReading": [
+            {
+              "item": "Ares Lino cabinet with washbasin",
+              "reads": "this collection's product",
+              "finishesNamed": [
+                "lino"
+              ]
+            },
+            {
+              "item": "Ettore mirror in ceramic Lino finish",
+              "reads": "another line's product: not a product of this collection",
+              "finishesNamed": [
+                "lino"
+              ]
+            },
+            {
+              "item": "Catino Lino toilet and bidet",
+              "reads": "another line's product: not a product of this collection",
+              "finishesNamed": [
+                "lino"
+              ]
+            }
+          ]
+        },
+        {
+          "file": "images/20261009-9535-vert2-v2.webp",
+          "url": "https://img.ceramicacielo.it/prodotti/20261009-9535-vert2-v2.webp",
+          "pageUrl": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411",
+          "kind": null,
+          "caption": "Ares Lino cabinet with washbasin, Ettore mirror in ceramic Lino finish",
+          "width": null,
+          "height": null,
+          "placement": "slide 3 / 3 of the sheet's slider (saved HTML line 732), its lightbox caption «Ares Lino cabinet with washbasin, Ettore mirror in ceramic Lino finish»",
+          "captionLang": "en",
+          "captionReading": [
+            {
+              "item": "Ares Lino cabinet with washbasin",
+              "reads": "this collection's product",
+              "finishesNamed": [
+                "lino"
+              ]
+            },
+            {
+              "item": "Ettore mirror in ceramic Lino finish",
+              "reads": "another line's product: not a product of this collection",
+              "finishesNamed": [
+                "lino"
+              ]
+            }
+          ]
+        },
+        {
+          "file": "images/20260610-9219-ares.webp",
+          "url": "https://img.ceramicacielo.it/prodotti/20260610-9219-ares.webp",
+          "pageUrl": "https://www.ceramicacielo.it/en/collections/ares/47",
+          "kind": null,
+          "caption": null,
+          "width": null,
+          "height": null,
+          "placement": "the card picture of this product on the collection page, under the heading «cabinets with washbasin», in the card leading to https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411 whose name reads «Ares cabinet unit with washbasin»"
+        }
+      ],
+      "documents": [
+        {
+          "file": "documents/ASLAI_ASLAISF_ASMTL_ASMTE.pdf",
+          "url": "https://img.ceramicacielo.it/prodotti-pdf/ASLAI_ASLAISF_ASMTL_ASMTE.pdf",
+          "title": "technical sheet",
+          "kind": "technical",
+          "pages": null,
+          "textFile": null
+        }
+      ],
+      "byAddressOnly": [
+        {
+          "label": "2D / 3D",
+          "url": "https://img.ceramicacielo.it/prodotti-3d/ARES.zip",
+          "format": "ZIP",
+          "note": "«2D / 3D» in the technical area: an archive (.zip), recorded by address; fetch.py saves no archive"
+        }
+      ],
+      "configurator": {
+        "label": "configure",
+        "url": "https://configuratore.ceramicacielo.it/en/prodotto/configuratore/1142"
+      },
+      "metaTexts": {
+        "title": "Ares cabinet unit with washbasin | Ceramica Cielo S.p.A.",
+        "description": "Discover Ares cabinet unit with washbasin by Ceramica Cielo S.p.A.: floor-standing semi-oval vanity with integrated basin and storage.",
+        "ogImages": [
+          "https://www.ceramicacielo.it/UPLOAD/prodotti/20261009-9536-ares-vert-3.webp",
+          "https://www.ceramicacielo.it/UPLOAD/prodotti/20261009-9533-orizz1-v2.webp",
+          "https://www.ceramicacielo.it/UPLOAD/prodotti/20261009-9535-vert2-v2.webp"
+        ]
+      }
+    }
+  ],
+  "productsOfOtherLines": [
+    {
+      "name": "Ettore ceramic mirror with LED light",
+      "code": null,
+      "line": null,
+      "group": "mirror without storage",
+      "address": "https://www.ceramicacielo.it/en/products/mirrors/mirror+without+storage/ettore+ceramic+mirror+with+led+light/414",
+      "picture": "https://img.ceramicacielo.it/prodotti/20260609-9192-ettore.webp",
+      "printedOn": [
+        "https://www.ceramicacielo.it/en/collections/ares/47",
+        "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ares+cabinet+unit+with+washbasin/411"
+      ],
+      "why": "Its card stands on the collection page under «mirror without storage» beside Ares's own products; by the orchestrator's limit of 2026-11-29 (the reading list's priority 4: product, printed under «mirror without storage»; another line («Ettore») shown beside the collection) it is another line's product, not read, and not a product of this collection. Its code and line are not printed on the pages read."
+    }
+  ],
+  "notes": [
+    "Read with the Firecrawl connector on 2026-11-29 (2 pages, each status 200, cache miss, never redirected; raw/pages/*.meta.json) and parsed by /home/claude/imports2/tools/cielo_parse.py version 2 (raw/parsed/*.json; 0 failed checks, every printed string found in Firecrawl's markdown of the same page). Built by /home/claude/imports2/tools/build_cielo.py from those files alone; rerun it, never edit this file.",
+    "Parser version 2 (2026-11-29): version 1 read an article only where a detail line began with «art.» in small letters, so it read none on four Teseo sheets (/424, /425, /426, /427), which print the mark inside the part's own line («<part>: <measure> – art. <code>») or as «Art.» before codes split by « / » and followed by «– <measure>». It now reads the mark wherever it stands; the nine sheets that passed before read the same articles, and new checks hold that every mark is read and every code stands in its line.",
+    "Names are printed in mixed case and shown in capitals by the site's CSS (class text-uppercase); collected.json keeps the HTML's case. Card names on the collection page end in tabs, which a browser does not show.",
+    "`type` is each sheet's sub-category as its breadcrumb prints it above the name (Enjoy's form: «the category line printed above each name»); `makerCategory` adds the products menu's category heading above that sub-category, which the breadcrumb leaves out. `typeLine` is the sheet's own first detail line where it names the piece and no article takes it as a part's label; `description` is null: no sheet prints a sentence describing the product, as Enjoy's did under its dimension line.",
+    "`specs`: a dimension line that stands under no part is labelled «Dimensions», the label Enjoy's collector gave the one dimension line (the page prints none); a measure printed for a part (in the part's own line, or on the line under the part's name) is labelled with the part's name as printed. Values as printed: units, «×» or «x», «h» before or after «cm», decimal points.",
+    "`code` is null: each sheet prints several article codes by part and names none as the sheet's own. `parts` holds them as printed: the part's name, where it stands, the measure printed for it, and each code with its note in brackets and the line it stands in. The digest shows one `code`; phase 2 must decide how the parts' codes are shown (a question for the owner).",
+    "No finish code is printed anywhere: the swatch files' names end in letters (BL, TL …), a file name, not a printed code. `finishes` (each product's and the collection's) holds each printed name once, as Enjoy's does; `finishGroups` keeps each sheet's groups as printed: the heading, then the names in the page's order. Which part a group is for is printed only by its heading.",
+    "No document or picture carries `retrieved` yet: none is downloaded. Phase 2 sets each document's `retrieved` (the digest's field since commit 0be6ac6) to the day the owner's computer downloaded it (the download log's `at`), and each picture's once the digest takes the same field; pixel sizes (`width`, `height`), a PDF's `pages` and `textFile` are null until then.",
+    "`localCopyFrom`: a file this collection needs that is not downloaded into its folder, because the owner's computer already holds the same address (Enjoy's) or another of the three collections lists it: phase 2 copies that file to this collection's path before the digest (held-imp2 lists each, with the reason).",
+    "`metaTexts` are the pages' head texts (title, description, keywords, og: texts), not page copy: they use prestige words and are kept here as printed only; never reuse them.",
+    "Not printed on the pages read: the year; any finish code; a description sentence; material, mounting, drainage, overflow, weight or any technical value beyond the dimension lines; pixel or byte sizes. Phase 2 reads them where the technical sheets print them.",
+    "The Italian, French, Spanish and Russian pages are not read: the English pages print every fact the records need (RECIPE.md, section 10).",
+    "Phase 2 reads its technical sheet, ASLAI_ASLAISF_ASMTL_ASMTE.pdf, for each part's codes, measures and any technical value; and every picture once seen: its size and what it shows (the captions name finishes and other lines' products).",
+    "Pictures whose file names differ only in their upload number (the same name after «date-number-»), perhaps one picture uploaded twice, perhaps not (nobody has seen them; the digest writes two files of the same bytes once): 20261009-9527-orizz1-v2.webp, 20261009-9524-orizz1-v2.webp, 20261009-9531-orizz1-v2.webp, 20261009-9533-orizz1-v2.webp; 20261009-9529-vert2-v2.webp, 20261009-9535-vert2-v2.webp; 20260612-9315-ares-vert-3.webp, 20261009-9536-ares-vert-3.webp.",
+    "Pictures that show other lines' products, by their captions: 20261009-9536-ares-vert-3.webp (Ares cabinet unit with washbasin): «Ettore mirror in ceramic Corallo»; 20261009-9533-orizz1-v2.webp (Ares cabinet unit with washbasin): «Ettore mirror in ceramic Lino finish», «Catino Lino toilet and bidet»; 20261009-9535-vert2-v2.webp (Ares cabinet unit with washbasin): «Ettore mirror in ceramic Lino finish». The captions are kept as printed; `captionReading` is the builder's reading."
+  ]
+}
