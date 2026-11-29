@@ -1,0 +1,170 @@
+{
+  "id": "ceramica-sant-agostino-lunaris-mosaico",
+  "slug": "ceramica-sant-agostino-lunaris-mosaico",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Ceramica Sant'Agostino, Collection sheet, technical-sheet (PDF)",
+      "file": "scraping/CERAMICA-SANT-AGOSTINO/LUNARIS/documents/CSA_LUNARIS_Scheda-Tecnica_2026-1.pdf",
+      "url": "https://www.ceramicasantagostino.it/oven/attachment/CSA_LUNARIS_Scheda%20Tecnica_2026-1.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-11-28"
+    },
+    {
+      "label": "Ceramica Sant'Agostino, Collection catalogue, catalogue (PDF)",
+      "file": "scraping/CERAMICA-SANT-AGOSTINO/LUNARIS/documents/CSA_LUNARIS_Catalogo_2026.pdf",
+      "url": "https://www.ceramicasantagostino.it/oven/attachment/CSA_LUNARIS_Catalogo_2026.pdf",
+      "page": "PDF pages 3, 19",
+      "retrieved": "2026-11-28"
+    },
+    {
+      "label": "Ceramica Sant'Agostino, website",
+      "file": null,
+      "url": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+      "retrieved": "2026-11-28"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Mosaico",
+  "brand": "ceramica-sant-agostino",
+  "collection": "ceramica-sant-agostino-lunaris",
+  "category": "tiles",
+  "type": {
+    "el": "Ψηφιδωτό σε πλέγμα",
+    "en": "Mosaic on net"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "30x30",
+      "thickness": 9,
+      "codes": {
+        "white": "CSAMLUWH30",
+        "ivory": "CSAMLUIV30",
+        "pearl": "CSAMLUPE30",
+        "ocean": "CSAMLUOC30"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "white",
+      "name": "White",
+      "swatch": "/media/ceramica-sant-agostino/lunaris/lunaris-white-nat-60120-s11-sct1-02.webp",
+      "status": "documented",
+      "note": {
+        "el": "CSAMLUWH30",
+        "en": "CSAMLUWH30"
+      },
+      "image": 0
+    },
+    {
+      "id": "ivory",
+      "name": "Ivory",
+      "swatch": "/media/ceramica-sant-agostino/lunaris/lunaris-ivory-nat-6060-s11-sct1-04.webp",
+      "status": "documented",
+      "note": {
+        "el": "CSAMLUIV30",
+        "en": "CSAMLUIV30"
+      },
+      "image": 1
+    },
+    {
+      "id": "pearl",
+      "name": "Pearl",
+      "swatch": "/media/ceramica-sant-agostino/lunaris/lunaris-pearl-nat-60120-s11-sct1-03-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "CSAMLUPE30",
+        "en": "CSAMLUPE30"
+      }
+    },
+    {
+      "id": "ocean",
+      "name": "Ocean",
+      "swatch": "/media/ceramica-sant-agostino/lunaris/lunaris-ocean-nat-60120-s11-sct1-02.webp",
+      "status": "documented",
+      "note": {
+        "el": "CSAMLUOC30",
+        "en": "CSAMLUOC30"
+      },
+      "image": 2
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "30x30"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": "Nat"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/ceramica-sant-agostino/ceramica-sant-agostino-lunaris-mosaico/mosaico-lunaris-white4.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaico White, ψηφιδωτό σε πλέγμα",
+        "en": "Mosaico White, mosaic on net"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-28 (asked whether his statement covers Ceramica Sant'Agostino and Provenza (Emilceramica), he answered «Yes, both»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these two."
+    },
+    {
+      "src": "/media/ceramica-sant-agostino/ceramica-sant-agostino-lunaris-mosaico/mosaico-lunaris-ivory2.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaico Ivory, ψηφιδωτό σε πλέγμα",
+        "en": "Mosaico Ivory, mosaic on net"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-28 (asked whether his statement covers Ceramica Sant'Agostino and Provenza (Emilceramica), he answered «Yes, both»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these two."
+    },
+    {
+      "src": "/media/ceramica-sant-agostino/ceramica-sant-agostino-lunaris-mosaico/mosaico-lunaris-ocean3.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaico Ocean, ψηφιδωτό σε πλέγμα",
+        "en": "Mosaico Ocean, mosaic on net"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-28 (asked whether his statement covers Ceramica Sant'Agostino and Provenza (Emilceramica), he answered «Yes, both»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these two."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/ceramica-sant-agostino/ceramica-sant-agostino-lunaris-mosaico/mosaico-lunaris-white4.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaico White, ψηφιδωτό σε πλέγμα",
+        "en": "Mosaico White, mosaic on net"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-28 (asked whether his statement covers Ceramica Sant'Agostino and Provenza (Emilceramica), he answered «Yes, both»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these two."
+    }
+  },
+  "imageMode": "isolated"
+}

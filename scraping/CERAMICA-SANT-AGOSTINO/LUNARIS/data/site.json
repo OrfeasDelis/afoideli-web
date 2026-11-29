@@ -1,0 +1,489 @@
+{
+  "slug": "ceramica-sant-agostino-lunaris",
+  "category": "tiles",
+  "sub": "marble",
+  "options": "colours",
+  "copy": {
+    "summary": {
+      "el": "Πορσελανάτο όψης μαρμάρου σε τέσσερα χρώματα και τρεις επιφάνειες, πάχους 9 mm, με διακοσμητικό, ψηφιδωτά και ειδικά τεμάχια.",
+      "en": "Marble-look porcelain stoneware in four colours and three surfaces, 9 mm thick, with a decor, mosaics and special trims."
+    },
+    "intro": {
+      "el": "Το Lunaris είναι πορσελανάτο εμπνευσμένο από το μάρμαρο Taj Mahal, για δάπεδα και τοίχους, σε τέσσερα χρώματα: White, Ivory, Pearl και Ocean. Η ματ επιφάνεια Nat και η γυαλισμένη Kry καλύπτουν όλα τα μεγέθη, από 30x60 έως 90x180· η ριγέ Plissè και το γεωμετρικό διακοσμητικό Lunaris Deco έχουν διάσταση 60x120.",
+      "en": "Lunaris is porcelain stoneware inspired by Taj Mahal marble, for floors and walls, in four colours: White, Ivory, Pearl and Ocean. The matt Nat and polished Kry surfaces come in every size from 30x60 to 90x180; the striped Plissè and the geometric Lunaris Deco are 60x120."
+    },
+    "source": "Ceramica Sant'Agostino, Lunaris collection page (en), the introduction («Lunaris is a porcelain stoneware collection inspired by … Taj Mahal marble»); catalogue CSA_LUNARIS_Catalogo_2026.pdf, PDF page 7 (the three surfaces), PDF page 14 («inspired by the refined beauty of Taj Mahal marble») and PDF page 18 (the sizes in both surfaces, Lunaris Deco, Plissè at 60x120); uses from the catalogue's captions; shortened",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "4 χρώματα",
+      "en": "4 colours"
+    },
+    {
+      "el": "3 επιφάνειες",
+      "en": "3 surfaces"
+    },
+    {
+      "el": "Ανθεκτικό στον παγετό σε όλες τις επιφάνειες",
+      "en": "Frost-resistant in every surface"
+    }
+  ],
+  "glossary": {
+    "Rectified": "Ρεκτιφιέ",
+    "Tiles with slight shade and aspect variation": "Πλακίδια με ελαφριά διαφοροποίηση απόχρωσης και όψης",
+    "Surface abrasion group": "Ομάδα αντοχής επιφάνειας σε τριβή",
+    "Anti-Slip Grading": "Βαθμός αντιολισθητικότητας",
+    "Coefficent of friction": "Συντελεστής τριβής",
+    "Dynamic coefficent of friction": "Δυναμικός συντελεστής τριβής",
+    "Dry › 0,4 Wet › 0,4": "Στεγνό › 0,4 Υγρό › 0,4",
+    "WET ≥ 0,42": "ΥΓΡΟ ≥ 0,42",
+    "Nat": "Nat",
+    "Kry": "Kry"
+  },
+  "surfaces": [
+    {
+      "name": "Nat",
+      "id": "nat",
+      "desc": {
+        "el": "Natural: ματ, χωρίς αντανακλάσεις",
+        "en": "Natural: matt, free of reflections"
+      },
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Kry",
+      "id": "kry",
+      "desc": {
+        "el": "Krystal: γυαλισμένη, με λάμψη καθρέφτη",
+        "en": "Krystal: polished, with a mirrored shine"
+      },
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Plissè",
+      "id": "plisse",
+      "desc": {
+        "el": "Ριγέ δομή που δίνει κίνηση και κατεύθυνση",
+        "en": "A striped structure that gives movement and direction"
+      },
+      "codeKey": "{colour}"
+    }
+  ],
+  "optionImages": [
+    {
+      "option": "White",
+      "image": "images/LUNARIS_WHITE_NAT_60120_S11_SCT1_02.jpg",
+      "proof": "The collection page prints this picture in its «Colors» tab above the heading «Lunaris white» and the link «Discover Lunaris white» (props.pageProps.page.components[5].colors[1].media, alt «LUNARIS_WHITE_NAT_60120»), and the page «Lunaris white» prints it above its h1. The same bytes are the articles «Lunaris white 6060 kry» and «Lunaris white 3060 kry» (sameFileAs), so the picture proves the colour and no surface. Seen: a flat render of a very light marble look with pale beige veins."
+    },
+    {
+      "option": "White",
+      "image": "images/LUNARIS_WHITE_NAT_90180_S11_SCT2_M1_03.jpg",
+      "surfaces": [
+        "Nat"
+      ],
+      "proof": "The page «Lunaris white» prints this picture against its article «Lunaris white 90180» (props.pageProps.page.components[2].formats[1].media), which the sheet prints under its NAT column as «Lunaris White 90180», code CSALUNWH18; no other article's file holds these bytes. Seen: a flat 1:2 render of a very light marble look with pale beige veins."
+    },
+    {
+      "option": "White",
+      "image": "images/LUNARIS_WHITE_KRY_90180_S11_SCT2_M1_04.jpg",
+      "surfaces": [
+        "Kry"
+      ],
+      "proof": "The page «Lunaris white» prints this picture against its article «Lunaris white 90180 kry» (props.pageProps.page.components[2].formats[0].media), which the sheet prints under its KRY column as «Lunaris White 90180 Kry», code CSALUNWK18; no other article's file holds these bytes. Seen: a flat 1:2 render of a very light marble look with pale beige veins."
+    },
+    {
+      "option": "White",
+      "image": "images/LUNARIS_WHITE_PLISSE_60120_S11_SCT1_05.jpg",
+      "surfaces": [
+        "Plissè"
+      ],
+      "proof": "The page «Lunaris white» prints this picture against its article «Lunaris plissè white 60120» (props.pageProps.page.components[2].formats[4].media), which the sheet prints under its PLISSÈ column as «Lunaris Plissè White 60120», code CSALUPWH12; no other article's file holds these bytes. Seen: a flat 1:2 render of a very light marble look ribbed with fine lines along its length."
+    },
+    {
+      "option": "Ivory",
+      "image": "images/LUNARIS_IVORY_NAT_6060_S11_SCT1_04.jpg",
+      "proof": "The collection page prints this picture in its «Colors» tab above the heading «Lunaris ivory» and the link «Discover Lunaris ivory» (props.pageProps.page.components[5].colors[0].media, alt «LUNARIS_IVORY_NAT»), and the page «Lunaris ivory» prints it above its h1. The same bytes are the articles «Lunaris ivory 60120», «Lunaris ivory 60120 kry» and «Lunaris ivory 6060 kry» (sameFileAs), so the picture proves the colour and no surface. Seen: a flat render of a cream marble look with soft beige veins."
+    },
+    {
+      "option": "Ivory",
+      "image": "images/LUNARIS_IVORY_NAT_90180_S11_SCT2_M1_07.jpg",
+      "surfaces": [
+        "Nat"
+      ],
+      "proof": "The page «Lunaris ivory» prints this picture against its article «Lunaris ivory 90180» (props.pageProps.page.components[2].formats[1].media), which the sheet prints under its NAT column as «Lunaris Ivory 90180», code CSALUNIV18; no other article's file holds these bytes. Seen: a flat 1:2 render of a cream marble look with soft beige veins."
+    },
+    {
+      "option": "Ivory",
+      "image": "images/LUNARIS_IVORY_KRY_90180_S11_SCT2_M1_04.jpg",
+      "surfaces": [
+        "Kry"
+      ],
+      "proof": "The page «Lunaris ivory» prints this picture against its article «Lunaris ivory 90180 kry» (props.pageProps.page.components[2].formats[0].media), which the sheet prints under its KRY column as «Lunaris Ivory 90180 Kry», code CSALUNIK18; no other article's file holds these bytes. Seen: a flat 1:2 render of a cream marble look with soft beige veins."
+    },
+    {
+      "option": "Ivory",
+      "image": "images/LUNARIS_IVORY_PLISSE_60120_S11_SCT1_01.jpg",
+      "surfaces": [
+        "Plissè"
+      ],
+      "proof": "The page «Lunaris ivory» prints this picture against its article «Lunaris plissè ivory 60120» (props.pageProps.page.components[2].formats[2].media), which the sheet prints under its PLISSÈ column as «Lunaris Plissè Ivory 60120», code CSALUPIV12; no other article's file holds these bytes. Seen: a flat 1:2 render of a cream marble look ribbed with fine lines along its length."
+    },
+    {
+      "option": "Pearl",
+      "image": "images/LUNARIS_PEARL_NAT_60120_S11_SCT1_03-1.jpg",
+      "proof": "The collection page prints this picture in its «Colors» tab above the heading «Lunaris pearl» and the link «Discover Lunaris pearl» (props.pageProps.page.components[5].colors[2].media, alt «LUNARIS_PEARL_NAT_60120»), and the page «Lunaris pearl» prints it above its h1. The same bytes are the article «Lunaris pearl 60120» (sameFileAs); tied to the colour only, as the other swatches are. Seen: a flat render of a light grey-beige marble look with diagonal taupe veins."
+    },
+    {
+      "option": "Pearl",
+      "image": "images/LUNARIS_PEARL_NAT_90180_S11_SCT2_M1_07.jpg",
+      "surfaces": [
+        "Nat"
+      ],
+      "proof": "The page «Lunaris pearl» prints this picture against its article «Lunaris pearl 90180» (props.pageProps.page.components[2].formats[1].media), which the sheet prints under its NAT column as «Lunaris Pearl 90180», code CSALUNPE18; no other article's file holds these bytes. Seen: a flat 1:2 render of a light grey-beige marble look with taupe veins."
+    },
+    {
+      "option": "Pearl",
+      "image": "images/LUNARIS_PEARL_KRY_90180_S11_SCT2_M1_02.jpg",
+      "surfaces": [
+        "Kry"
+      ],
+      "proof": "The page «Lunaris pearl» prints this picture against its article «Lunaris pearl 90180 kry» (props.pageProps.page.components[2].formats[0].media), which the sheet prints under its KRY column as «Lunaris Pearl 90180 Kry», code CSALUNPK18; no other article's file holds these bytes. Seen: a flat 1:2 render of a light grey-beige marble look with taupe veins."
+    },
+    {
+      "option": "Pearl",
+      "image": "images/LUNARIS_PEARL_PLISSE_60120_S11_SCT1_04.jpg",
+      "surfaces": [
+        "Plissè"
+      ],
+      "proof": "The page «Lunaris pearl» prints this picture against its article «Lunaris plissè pearl 60120» (props.pageProps.page.components[2].formats[2].media), which the sheet prints under its PLISSÈ column as «Lunaris Plissè Pearl 60120», code CSALUPPE12; no other article's file holds these bytes. Seen: a flat 1:2 render of a light grey-beige marble look ribbed with fine lines along its length."
+    },
+    {
+      "option": "Ocean",
+      "image": "images/LUNARIS_OCEAN_NAT_60120_S11_SCT1_02.jpg",
+      "proof": "The collection page prints this picture in its «Colors» tab above the heading «Lunaris ocean» and the link «Discover Lunaris ocean» (props.pageProps.page.components[5].colors[3].media, alt «LUNARIS_OCEAN_NAT_60120»), and the page «Lunaris ocean» prints it above its h1; no article's file holds the same bytes. Tied to the colour only, as the other swatches are. Seen: a flat render of a blue-grey and olive-green marble look with dark veins."
+    },
+    {
+      "option": "Ocean",
+      "image": "images/LUNARIS_OCEAN_NAT_90180_S11_SCT2_M1_05.jpg",
+      "surfaces": [
+        "Nat"
+      ],
+      "proof": "The page «Lunaris ocean» prints this picture against its article «Lunaris ocean 90180» (props.pageProps.page.components[2].formats[1].media), which the sheet prints under its NAT column as «Lunaris Ocean 90180», code CSALUNOC18; no other article's file holds these bytes. Seen: a flat 1:2 render of a blue-grey and olive-green marble look with dark veins."
+    },
+    {
+      "option": "Ocean",
+      "image": "images/LUNARIS_OCEAN_KRY_90180_S11_SCT2_M1_02.jpg",
+      "surfaces": [
+        "Kry"
+      ],
+      "proof": "The page «Lunaris ocean» prints this picture against its article «Lunaris ocean 90180 kry» (props.pageProps.page.components[2].formats[0].media), which the sheet prints under its KRY column as «Lunaris Ocean 90180 Kry», code CSALUNOK18; no other article's file holds these bytes. Seen: a flat 1:2 render of a blue-grey and olive-green marble look with dark diagonal veins."
+    },
+    {
+      "option": "Ocean",
+      "image": "images/LUNARIS_OCEAN_PLISSE_60120_S11_SCT1_07.jpg",
+      "surfaces": [
+        "Plissè"
+      ],
+      "proof": "The page «Lunaris ocean» prints this picture against its article «Lunaris plissè ocean 60120» (props.pageProps.page.components[2].formats[2].media), which the sheet prints under its PLISSÈ column as «Lunaris Plissè Ocean 60120», code CSALUPOC12; no other article's file holds these bytes. Seen: a flat 1:2 render of a blue-grey and olive-green marble look ribbed with fine lines along its length."
+    }
+  ],
+  "applications": [
+    {
+      "from": "Floor (catalogue captions)",
+      "as": [
+        "floor"
+      ]
+    },
+    {
+      "from": "Wall (catalogue captions)",
+      "as": [
+        "wall"
+      ]
+    },
+    {
+      "from": "Counter (catalogue captions)",
+      "as": []
+    }
+  ],
+  "formatGroups": [
+    "tile"
+  ],
+  "media": {
+    "card": {
+      "file": "images/CSA_LUNARIS_Ocean90180-Kry_Ivory90180_living.jpg",
+      "alt": {
+        "el": "Καθιστικό σε Lunaris Ocean Kry και Lunaris Ivory: τοίχος από μεγάλες πλάκες όψης μαρμάρου σε γκριζογάλαζους και πράσινους τόνους πίσω από γκρι καναπέ, κρεμ δάπεδο όψης μαρμάρου σε υπερυψωμένο επίπεδο και ξύλινα ράφια",
+        "en": "A living room in Lunaris Ocean Kry and Lunaris Ivory: a wall of large blue-grey and green marble-look tiles behind a grey sofa, a cream marble-look floor on a raised level and wooden shelves"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "images/APERTURA-PC-LUNARIS.jpg",
+      "alt": {
+        "el": "Στρογγυλό σαλόνι με ψηλές μπαλκονόπορτες και γυαλιστερό δάπεδο Lunaris από μεγάλες πλάκες όψης κρεμ μαρμάρου, με δύο πράσινες βελούδινες και δύο μπεζ πολυθρόνες γύρω από στρογγυλό μεταλλικό τραπέζι",
+        "en": "A rounded living room with tall French windows and a polished Lunaris floor of large cream marble-look tiles, with two green velvet and two beige armchairs around a round metal table"
+      },
+      "caption": "none"
+    },
+    "portraits": [
+      {
+        "file": "images/CSA_LUNARIS_White60120-Plisse-White60120_store.jpg",
+        "alt": {
+          "el": "Δοκιμαστήρια καταστήματος σε Lunaris White και Lunaris Plissè White: τοίχοι από ανοιχτόχρωμες πλάκες όψης μαρμάρου με λεπτές ραβδώσεις, ανοιχτόχρωμο δάπεδο, λινές κουρτίνες, ξύλινο σκαμπό και λευκό φόρεμα σε κρεμάστρα",
+          "en": "A shop's fitting rooms in Lunaris White and Lunaris Plissè White: walls of light marble-look tiles with fine ribs, a light floor, linen curtains, a wooden stool and a white dress on a rail"
+        },
+        "caption": "none"
+      },
+      {
+        "file": "images/CSA_LUNARIS_Pearl90180_detail.jpg",
+        "alt": {
+          "el": "Τοίχος εστιατορίου σε Lunaris Pearl, από μεγάλες πλάκες όψης μαρμάρου σε ανοιχτό γκρι-μπεζ, με απλίκα, καρέκλα από λυγισμένο ξύλο με ψάθινη πλάτη και στρωμένο στρογγυλό τραπέζι",
+          "en": "A restaurant wall in Lunaris Pearl, of large light grey-beige marble-look tiles, with a wall light, a bentwood chair with a cane back and a laid round table"
+        },
+        "caption": "none"
+      }
+    ],
+    "wide": {
+      "file": "images/CSA_LUNARIS_White60120-Kry-Lunaris-Deco01-60120-Kry-_bathroom.jpg",
+      "alt": {
+        "el": "Μπάνιο με τοίχους Lunaris White Kry και δάπεδο Lunaris Deco 01 Kry σε γεωμετρικό σχέδιο κρεμ και μπεζ· στο βάθος διπλός πάγκος νιπτήρων, μπροστά πράσινη βελούδινη πολυθρόνα με υποπόδιο και ελεύθερη μπανιέρα",
+        "en": "A bathroom with Lunaris White Kry walls and a Lunaris Deco 01 Kry floor in a cream and beige geometric pattern; a double vanity beyond, a green velvet wing chair with a footstool and a freestanding bath in front"
+      },
+      "position": "50% 85%",
+      "caption": "none"
+    }
+  },
+  "downloads": [
+    {
+      "document": "documents/CSA_LUNARIS_Scheda-Tecnica_2026-1.pdf",
+      "label": {
+        "el": "Φύλλο συλλογής Lunaris",
+        "en": "Lunaris collection sheet"
+      }
+    },
+    {
+      "document": "documents/CSA_LUNARIS_Catalogo_2026.pdf",
+      "label": {
+        "el": "Κατάλογος Lunaris",
+        "en": "Lunaris catalogue"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "Ceramica Sant'Agostino, φύλλο συλλογής Lunaris, σελίδα 1: τα σύμβολα της γραμμής κάθε επιφάνειας, με τη σημασία που τους δίνει το υπόμνημα της σελίδας 3 (το ίδιο φύλλο στις σελίδες PDF 28 έως 30 του καταλόγου)",
+      "en": "Ceramica Sant'Agostino, Lunaris collection sheet, page 1: the symbols of each surface's row, read through the legend on page 3 (the same sheet on the catalogue's PDF pages 28 to 30)"
+    },
+    "columns": [
+      {
+        "heading": "Nat",
+        "value": "value",
+        "rows": {
+          "surface": [
+            "Nat"
+          ]
+        }
+      },
+      {
+        "heading": "Kry",
+        "value": "value",
+        "rows": {
+          "surface": [
+            "Kry"
+          ]
+        }
+      },
+      {
+        "heading": "Plissè",
+        "value": "value",
+        "rows": {
+          "surface": [
+            "Plissè"
+          ]
+        }
+      }
+    ],
+    "leaveOut": [
+      {
+        "label": "Frost-resistant",
+        "note": "Each surface's row prints the snowflake symbol, whose legend (page 3) reads «Frost-resistant», and no value: the table holds values, so a fact line states it for the three surfaces."
+      }
+    ],
+    "blanks": [
+      {
+        "label": "Surface abrasion group",
+        "column": "Plissè",
+        "note": "The sheet's Plissè row prints no abrasion-group symbol (page 1; catalogue PDF page 28)."
+      },
+      {
+        "label": "Anti-Slip Grading",
+        "column": "Kry",
+        "note": "The sheet prints the slip block's marks (R10, B.C.R.A., DCOF) on the Nat row only; the Kry row prints none (page 1)."
+      },
+      {
+        "label": "Anti-Slip Grading",
+        "column": "Plissè",
+        "note": "The sheet prints the slip block's marks (R10, B.C.R.A., DCOF) on the Nat row only; the Plissè row prints none (page 1)."
+      },
+      {
+        "label": "Coefficent of friction",
+        "column": "Kry",
+        "note": "The sheet prints the B.C.R.A. mark on the Nat row only; the Kry row prints none (page 1)."
+      },
+      {
+        "label": "Coefficent of friction",
+        "column": "Plissè",
+        "note": "The sheet prints the B.C.R.A. mark on the Nat row only; the Plissè row prints none (page 1)."
+      },
+      {
+        "label": "Dynamic coefficent of friction",
+        "column": "Kry",
+        "note": "The sheet prints the DCOF mark on the Nat row only; the Kry row prints none (page 1)."
+      },
+      {
+        "label": "Dynamic coefficent of friction",
+        "column": "Plissè",
+        "note": "The sheet prints the DCOF mark on the Nat row only; the Plissè row prints none (page 1)."
+      }
+    ]
+  },
+  "decorProducts": {
+    "by": "family",
+    "types": {
+      "Lunaris Deco": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Maxi Rete Kry": {
+        "el": "Ψηφιδωτό σε πλέγμα",
+        "en": "Mosaic on net"
+      },
+      "Maxi Class": {
+        "el": "Ψηφιδωτό σε πλέγμα",
+        "en": "Mosaic on net"
+      },
+      "Mosaico": {
+        "el": "Ψηφιδωτό σε πλέγμα",
+        "en": "Mosaic on net"
+      },
+      "Battiscopa 60": {
+        "el": "Σοβατεπί",
+        "en": "Skirting board"
+      },
+      "Gradone 120": {
+        "el": "Σκαλοπάτι",
+        "en": "Step"
+      },
+      "Ang. Gradone 120 Sx": {
+        "el": "Γωνιακό σκαλοπάτι, αριστερό",
+        "en": "Corner step, left"
+      },
+      "Ang. Gradone 120 Dx": {
+        "el": "Γωνιακό σκαλοπάτι, δεξί",
+        "en": "Corner step, right"
+      }
+    },
+    "imageMode": "isolated",
+    "proof": "Each decor and mosaic row's picture is the picture a web page prints against the article whose title is the row's name, letter case apart («Lunaris deco 01 60120» on the page «Lunaris deco 01», «Maxi rete lunaris white kry», «Maxi class lunaris ivory», «Mosaico lunaris ocean» on the colour pages); seen, each shows that piece in that colour and surface. The sheet's special trims (Battiscopa 60, Gradone 120, Ang. Gradone 120 Sx and Dx) have no picture on any source, and «Mosaico lunaris pearl» is printed without one.",
+    "variants": {
+      "Lunaris Deco": {
+        "names": [
+          "Deco 01",
+          "Deco 02"
+        ],
+        "proof": "The sheet's page 2 prints «Lunaris Deco 01 60120» and «Lunaris Deco 02 60120» and their Kry rows, each code in one cell across two colour rows, with two colours under each picture in light type (Deco 01: «Lunaris White», «Lunaris Ivory»; Deco 02: «Lunaris Pearl», «Lunaris Ocean»); the catalogue's Abstract page (PDF page 3) lists «Deco 01» and «Deco 02» under «Decors». The web pages' data give Deco 01 the colour Ivory and Deco 02 the colour Ocean. No source names either decor by one colour of the collection, so each finish is named by its variant."
+      }
+    }
+  },
+  "leftOut": {
+    "collection.articles": "One entry per article the web pages print (title, format, picture), kept for checking; the size and decor rows carry the codes.",
+    "collection.counts": "The page's counts (4 colours, 2 decors, 3 surfaces, 4 formats, 1 thickness), kept for checking; the record counts its own options.",
+    "collection.effect": "The page data's look («MARMO», «Marble and Travertine»); the record's sub-category, marble, states it.",
+    "collection.releaseYear": "The page data's release year (2026 for the collection, 2025 for its colour and decor pages), printed in the data only; the record has no field for it.",
+    "collection.technologies": "The maker's technology marks (Carve3d, Krystal, Digital Plus Technology), printed in the page data only; kept for reference.",
+    "collection.settings": "The page's room filters (Bathroom, Living, Kitchen, Bars & shops) and the photographs tagged with them, in the data only; the photographs used carry their own alt texts.",
+    "collection.structuredData": "The page's JSON-LD block, which search engines read and the page does not draw; its words are among the brand file's sources.",
+    "collection.similarCollections": "Other collections of the maker that the page suggests; not facts of Lunaris.",
+    "collection.otherCollectionsInCaptions": "Tiles of other lines (Tetris, Pixel) that gallery captions name; no photograph that shows them is used.",
+    "collection.held": "Files the collector did not list for download (page furniture and copies), each with its reason; none is shown.",
+    "collection.properties": "Each surface's row of symbols on the sheet's page 1, as read; the technical table shows their values (collection.technical). The row's classification «EN 14411 APPENDICE G BIa GL» names the standard group the tiles are classed in, not a test result.",
+    "collection.symbolsLegend": "The sheet's legend (page 3) by PDF object, read to name each symbol; the technical rows carry the names.",
+    "collection.slipFootnotes": "The two footnotes of the sheet's slip block (the test's scope; that the slip performance is guaranteed at delivery); the table shows the values and norms only.",
+    "collection.patterns": "The number of different faces printed for each size (30 for 90x180, 40 for 60x120, 55 for 60x60, 110 for 30x60, 40 for Plissè and for Deco); the record has no field for it.",
+    "collection.catalogueCaptions": "The catalogue's captions of its photographs («Floor / …», «Wall / …», «Counter / …»); the uses come from them, and the alt texts of the photographs used name the same products.",
+    "collection.captionsNameOtherCollections": "The catalogue's captions that name tiles of other collections (Tetris, Pixel); no photograph showing them is used.",
+    "collection.decorVariants": "The decor's two variants as the sources print them; the sidecar's decorProducts.variants names them, with the proof.",
+    "collection.intro[].where": "Where each text stands in the page's data and whether its HTML prints it, kept for checking.",
+    "collection.intro[].heading": "The heading a text stands under on the page («Concept», «Style & personality»); the record's introduction is its own.",
+    "collection.features[].where": "Where each count stands in the page's data, kept for checking.",
+    "collection.colours[].printedForms": "Every form of the colour's name the sources print («White», «Lunaris white», «Lunaris White»); the record names each colour as the sheet does, and its unknown says so.",
+    "collection.colours[].pageUrl": "The maker's page for the colour; the record cites the collection page and the sheet.",
+    "collection.colours[].colour": "The page data's colour title and colour group (White, Beige, Grey, Blue), kept for checking.",
+    "collection.colours[].belongsTo": "The collection the colour's page names («Lunaris»), kept for checking.",
+    "collection.colours[].swatchProof": "The collector's proof of the swatch; the sidecar's optionImages proves it again, after the picture was seen.",
+    "collection.colours[].webWhere": "Where the web pages print the colour, kept for checking.",
+    "collection.surfaces[].longName": "The surface's long name («Natural», «Krystal», «Plissè»), printed under its short one on the sheet; each surface's description begins with it.",
+    "collection.surfaces[].descriptionLang": "The language of the description the page data prints for each surface (Plissè's is Italian); the descriptions are not shown, and each surface's short description is drawn from the catalogue's English (PDF page 7) and the page's English.",
+    "collection.surfaces[].printedForms": "Every form of the surface's name the sources print; the record names each as the sheet's table does, and its unknown says so.",
+    "collection.surfaces[].webWhere": "Where the page data holds the surface, kept for checking.",
+    "collection.sizes[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size as printed.",
+    "collection.sizes[].names": "The article name the sheet prints over each code («Lunaris White 90180»); the size row shows the codes.",
+    "collection.sizes[].webArticles": "The web pages' article titles for the row, kept for checking.",
+    "collection.sizes[].where": "Where the sheet prints the row, kept for checking.",
+    "collection.decors[].head": "The column head the row stands under («Deco», «Maxi Rete Kry»); the family names the product.",
+    "collection.decors[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size as printed.",
+    "collection.decors[].rowsSpanned": "The colour rows a Deco cell spans on the sheet (Deco 01: White and Ivory; Deco 02: Pearl and Ocean); the decor product's unknown gives them with the variants' proof.",
+    "collection.decors[].webArticle": "The web page's article for the row, whose picture is the row's image, kept for checking.",
+    "collection.decors[].where": "Where the sheet prints the row, kept for checking.",
+    "collection.decors[].printedColours": "The colours the sheet prints in light type under a Deco's or a Maxi Rete's picture (Maxi Rete Lunaris White Kry: «Lunaris White Kry», «Lunaris Ocean Kry»): the colours the piece combines. Each finish is named by the colour its row's name prints, and its picture shows the piece.",
+    "collection.decors[].row": "The colour row a decor's cell stands in on the sheet, kept for checking; the name the cell prints gives the finish.",
+    "collection.technical[].symbol": "The stencil or mark each value is read from, by PDF object, and its legend, kept for checking.",
+    "collection.technical[].marks": "The footnote marks (*, **) of the slip rows; the footnotes are collection.slipFootnotes.",
+    "collection.technical[].test": "The test's name printed over the slip values (B.C.R.A. test, DCOF AcuTest®); the row shows its norm.",
+    "collection.technical[].appliesTo": "The surface type the sheet prints under a slip value («Natural Surface - Antislip», «Natural Surface»); the value stands in the Nat column, the one row the slip block's marks stand on.",
+    "collection.technical[].notApplied": "The DCOF value the sheet prints for an antislip surface («WET ≥ 0,55 Antislip Surface»), which Lunaris does not have.",
+    "collection.applications[].pages": "The catalogue pages whose captions print the use, kept for checking.",
+    "collection.applications[].printed": "How the captions print the use («Floor /», «Wall /», «Counter /»), kept for checking.",
+    "collection.images[].slot": "Where the page shows the picture (opening, gallery, carousel, article), kept for checking.",
+    "collection.images[].alt": "The alt text the maker's page gives the picture; the record writes its own after looking at the picture.",
+    "collection.images[].stored": "The file's name, size and type in the maker's media library, kept for checking.",
+    "collection.images[].where": "Where the page prints the picture, kept for checking.",
+    "collection.images[].sha256": "The file's checksum, used to find files that hold the same picture.",
+    "collection.images[].seen": "What the picture shows, written after looking at it; the alt texts of the pictures used are written from it.",
+    "collection.images[].sameFileAs": "The other collected files that hold the same picture byte for byte.",
+    "collection.images[].sameSizeAsHeld": "Held files of the same byte size, kept for checking.",
+    "collection.documents[].stored": "The file's name, size and type in the maker's media library, kept for checking.",
+    "collection.documents[].where": "Where the pages link the document, kept for checking.",
+    "collection.documents[].checksum": "The file's checksum and size, equal to the download log's.",
+    "collection.documents[].reprintedIn": "The catalogue's PDF pages that reprint the sheet's three pages (28, 29, 30), the same words and pixels."
+  },
+  "enquiry": [
+    "samples",
+    "info"
+  ],
+  "unknown": [
+    "No designer is printed.",
+    "Colour names: the sheet prints White, Ivory, Pearl and Ocean (its colour samples and code tables), the names shown; the web pages' headings print «Lunaris white», «Lunaris ivory», «Lunaris pearl» and «Lunaris ocean», their data «White», «Ivory», «Pearl» and «Ocean», and the gallery captions «Lunaris White», «Lunaris Ivory», «Lunaris Pearl» and «Lunaris Ocean ». Which form the site shows awaits the owner.",
+    "Surface names: the sheet prints «Nat», «Kry» and «Plissè» (with «Natural» and «Krystal» under the first two), the names shown, as its code tables and the decors' names print them; the web page's data prints «Natural (NAT)», «Krystal (KRY)» and «PLISSE’», the catalogue «NATURAL SURFACE», «KRYSTAL SURFACE» and «PLISSÈ SURFACE». Which form the site shows awaits the owner.",
+    "Plissè's use: the catalogue's English says the surface is «A texture specifically designed for upholstery applications» (PDF page 7) and «designed exclusively for cladding applications» (PDF page 18); the Italian of both reads «applicazioni a rivestimento». The record states no use for Plissè apart from the collection's; the catalogue's photographs show it on walls only.",
+    "The sheet prints no slip resistance for the Kry and Plissè surfaces: their cells are empty, as printed.",
+    "The trims' type lines translate the sheet's Italian names (Battiscopa: skirting board; Gradone: step; Ang. … Sx and Dx: corner, left and right), printed under «Special Trims • Pezzi Speciali»; the sheet prints no English name for them, and no source prints a picture of them.",
+    "The code of «Batt 60 Lunaris Pearl Kry» is printed «CSABLPEHK60» (the sheet's page 2, the catalogue's PDF page 29), with an H that the three other Kry skirting codes lack (CSABLWHK60, CSABLIVK60, CSABLOCK60); it is shown as printed, to be confirmed with the maker.",
+    "The Deco's colours: the web pages' data give Deco 01 the colour Ivory and Deco 02 the colour Ocean; the sheet prints each Deco code across two colour rows, with two colours under its picture (Deco 01: White and Ivory; Deco 02: Pearl and Ocean). The record names the finishes «Deco 01» and «Deco 02», which both sources print, and states no colour for them.",
+    "The sheet prints the packing (pieces, square metres and kilograms per box, boxes per pallet) and a «Suggestion for laying»; they were not collected, so the record does not show them.",
+    "No price, stock or delivery data is shown."
+  ],
+  "notes": [
+    "data/collected.json is written by /home/claude/imports/tools/build_lunaris.py (phase 1, 2026-11-28; phase 2, 2026-11-29, from the files the owner's computer downloaded); this sidecar is hand-written.",
+    "Swatches: each colour's swatch is the picture the collection page's «Colors» tab prints above the colour's heading; its bytes are also articles of other surfaces and sizes, so it is tied to the colour only. Material images: the 90x180 Nat and Kry and the 60x120 Plissè article pictures, each printed against its article on the colour's page and held by no other article's file. The surfaces' own pictures (NATURALE_LUNARIS.jpg, KRYSTAL_LUNARIS.jpg, PLISSE_LUNARIS.jpg) are not used: the range ties its pictures to a colour in a surface, the first two are the gallery's Ivory pictures byte for byte, and no source names the third one's colour.",
+    "Photographs, after looking at each: the hero is the page's opening photograph (7680x4500, kept at its own ratio), named only «APERTURA PC LUNARIS», so its alt names the collection alone; the card is the living room in Ocean Kry and Ivory (4:5); the portraits the shop's fitting rooms in White and Plissè White and the restaurant wall in Pearl; the wide band the bathroom in White Kry with the Deco 01 Kry floor (7200x4000), at 50% 85% so the 21:9 crop keeps the patterned floor and the bath's feet. The alt texts name the products as the gallery captions and file names print them; which is floor and which wall is the catalogue's caption of the same photograph (PDF pages 3, 7, 14 and 15).",
+    "Not used: the two photographs whose captions name tiles of other collections (CSA_LUNARIS_Deco02-60120-Kry-Plisse-Pearl60120-Tetris-Forest-Luc_hall-1.jpg, «Lunaris Deco 02 Kry, Lunaris Plissè Pearl, Tetris Forest Luc»; CSA_LUNARIS_Pearl3060-Pixel-White-Luc-Pixel-Black-Luc_bathroom-1.jpg, «Lunaris Pearl, Pixel White Luc, Pixel Black Luc»), and the still life captioned «Lunaris Ocean » whose alt text reads «Lunaris Maxiclass Pearl».",
+    "Uses: from the catalogue's captions («Floor /», «Wall /», «Counter /»). «Counter» captions the kitchen island in Lunaris Pearl 90180 Kry (PDF page 19) and maps to no use: the sheet declares nothing for worktops.",
+    "formatGroups: tile only. 90x180 is grouped with the tiles, as the other records group 60x120 and keep «slab» for 120x120 and larger; the mosaics are decor products and add no group, as Pierre Vive's do not.",
+    "sub «marble»: the page data's effect «MARMO» and effect group «Marble and Travertine», and the catalogue's «inspired by the refined beauty of Taj Mahal marble» (PDF page 14).",
+    "Copy: the maker's wording («precious», «prestigious and refined», «exclusive character», «timeless charm», «ideal») is left out. Plissè's web description is printed in Italian and is not used; the surfaces' short descriptions come from the page's English (Nat, Kry) and the catalogue's (PDF page 7).",
+    "Technical: one column per surface from the sheet's page 1, each symbol read through the legend of page 3 by its PDF object, the letters drawn in the stencils read by eye; the slip values stand on the Nat row only. Frost resistance is a fact line, as its symbol prints no value.",
+    "Decors: the Deco's finishes are named by their variant (decorProducts.variants); the mosaics are «on net» by the sheet's asterisk («* On net»), printed by Maxi Rete, Maxi Class and Mosaico."
+  ]
+}

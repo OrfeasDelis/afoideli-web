@@ -1,0 +1,488 @@
+{
+  "id": "ceramica-sant-agostino-lunaris",
+  "slug": "ceramica-sant-agostino-lunaris",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Ceramica Sant'Agostino, Collection sheet, technical-sheet (PDF)",
+      "file": "scraping/CERAMICA-SANT-AGOSTINO/LUNARIS/documents/CSA_LUNARIS_Scheda-Tecnica_2026-1.pdf",
+      "url": "https://www.ceramicasantagostino.it/oven/attachment/CSA_LUNARIS_Scheda%20Tecnica_2026-1.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-11-28"
+    },
+    {
+      "label": "Ceramica Sant'Agostino, Collection catalogue, catalogue (PDF)",
+      "file": "scraping/CERAMICA-SANT-AGOSTINO/LUNARIS/documents/CSA_LUNARIS_Catalogo_2026.pdf",
+      "url": "https://www.ceramicasantagostino.it/oven/attachment/CSA_LUNARIS_Catalogo_2026.pdf",
+      "page": "PDF pages 3, 19",
+      "retrieved": "2026-11-28"
+    },
+    {
+      "label": "Ceramica Sant'Agostino, website",
+      "file": null,
+      "url": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+      "retrieved": "2026-11-28"
+    }
+  ],
+  "unknown": [
+    "No designer is printed.",
+    "Colour names: the sheet prints White, Ivory, Pearl and Ocean (its colour samples and code tables), the names shown; the web pages' headings print «Lunaris white», «Lunaris ivory», «Lunaris pearl» and «Lunaris ocean», their data «White», «Ivory», «Pearl» and «Ocean», and the gallery captions «Lunaris White», «Lunaris Ivory», «Lunaris Pearl» and «Lunaris Ocean ». Which form the site shows awaits the owner.",
+    "Surface names: the sheet prints «Nat», «Kry» and «Plissè» (with «Natural» and «Krystal» under the first two), the names shown, as its code tables and the decors' names print them; the web page's data prints «Natural (NAT)», «Krystal (KRY)» and «PLISSE’», the catalogue «NATURAL SURFACE», «KRYSTAL SURFACE» and «PLISSÈ SURFACE». Which form the site shows awaits the owner.",
+    "Plissè's use: the catalogue's English says the surface is «A texture specifically designed for upholstery applications» (PDF page 7) and «designed exclusively for cladding applications» (PDF page 18); the Italian of both reads «applicazioni a rivestimento». The record states no use for Plissè apart from the collection's; the catalogue's photographs show it on walls only.",
+    "The sheet prints no slip resistance for the Kry and Plissè surfaces: their cells are empty, as printed.",
+    "The trims' type lines translate the sheet's Italian names (Battiscopa: skirting board; Gradone: step; Ang. … Sx and Dx: corner, left and right), printed under «Special Trims • Pezzi Speciali»; the sheet prints no English name for them, and no source prints a picture of them.",
+    "The code of «Batt 60 Lunaris Pearl Kry» is printed «CSABLPEHK60» (the sheet's page 2, the catalogue's PDF page 29), with an H that the three other Kry skirting codes lack (CSABLWHK60, CSABLIVK60, CSABLOCK60); it is shown as printed, to be confirmed with the maker.",
+    "The Deco's colours: the web pages' data give Deco 01 the colour Ivory and Deco 02 the colour Ocean; the sheet prints each Deco code across two colour rows, with two colours under its picture (Deco 01: White and Ivory; Deco 02: Pearl and Ocean). The record names the finishes «Deco 01» and «Deco 02», which both sources print, and states no colour for them.",
+    "The sheet prints the packing (pieces, square metres and kilograms per box, boxes per pallet) and a «Suggestion for laying»; they were not collected, so the record does not show them.",
+    "No price, stock or delivery data is shown.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Ceramica Sant'Agostino, Lunaris collection page (en), the introduction («Lunaris is a porcelain stoneware collection inspired by … Taj Mahal marble»); catalogue CSA_LUNARIS_Catalogo_2026.pdf, PDF page 7 (the three surfaces), PDF page 14 («inspired by the refined beauty of Taj Mahal marble») and PDF page 18 (the sizes in both surfaces, Lunaris Deco, Plissè at 60x120); uses from the catalogue's captions; shortened) and awaits the owner's review."
+  ],
+  "name": "Lunaris",
+  "brand": "ceramica-sant-agostino",
+  "category": "tiles",
+  "sub": "marble",
+  "summary": {
+    "el": "Πορσελανάτο όψης μαρμάρου σε τέσσερα χρώματα και τρεις επιφάνειες, πάχους 9 mm, με διακοσμητικό, ψηφιδωτά και ειδικά τεμάχια.",
+    "en": "Marble-look porcelain stoneware in four colours and three surfaces, 9 mm thick, with a decor, mosaics and special trims."
+  },
+  "intro": {
+    "el": "Το Lunaris είναι πορσελανάτο εμπνευσμένο από το μάρμαρο Taj Mahal, για δάπεδα και τοίχους, σε τέσσερα χρώματα: White, Ivory, Pearl και Ocean. Η ματ επιφάνεια Nat και η γυαλισμένη Kry καλύπτουν όλα τα μεγέθη, από 30x60 έως 90x180· η ριγέ Plissè και το γεωμετρικό διακοσμητικό Lunaris Deco έχουν διάσταση 60x120.",
+    "en": "Lunaris is porcelain stoneware inspired by Taj Mahal marble, for floors and walls, in four colours: White, Ivory, Pearl and Ocean. The matt Nat and polished Kry surfaces come in every size from 30x60 to 90x180; the striped Plissè and the geometric Lunaris Deco are 60x120."
+  },
+  "facts": [
+    {
+      "el": "4 χρώματα",
+      "en": "4 colours"
+    },
+    {
+      "el": "3 επιφάνειες",
+      "en": "3 surfaces"
+    },
+    {
+      "el": "Ανθεκτικό στον παγετό σε όλες τις επιφάνειες",
+      "en": "Frost-resistant in every surface"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "90x180 · 60x120 · 60x60 · 30x60"
+    }
+  ],
+  "colours": [
+    {
+      "id": "white",
+      "name": "White",
+      "swatch": "/media/ceramica-sant-agostino/lunaris/lunaris-white-nat-60120-s11-sct1-02.webp",
+      "status": "documented"
+    },
+    {
+      "id": "ivory",
+      "name": "Ivory",
+      "swatch": "/media/ceramica-sant-agostino/lunaris/lunaris-ivory-nat-6060-s11-sct1-04.webp",
+      "status": "documented"
+    },
+    {
+      "id": "pearl",
+      "name": "Pearl",
+      "swatch": "/media/ceramica-sant-agostino/lunaris/lunaris-pearl-nat-60120-s11-sct1-03-1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "ocean",
+      "name": "Ocean",
+      "swatch": "/media/ceramica-sant-agostino/lunaris/lunaris-ocean-nat-60120-s11-sct1-02.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "nat",
+      "name": "Nat",
+      "desc": {
+        "el": "Natural: ματ, χωρίς αντανακλάσεις",
+        "en": "Natural: matt, free of reflections"
+      },
+      "thickness": [
+        9
+      ]
+    },
+    {
+      "id": "kry",
+      "name": "Kry",
+      "desc": {
+        "el": "Krystal: γυαλισμένη, με λάμψη καθρέφτη",
+        "en": "Krystal: polished, with a mirrored shine"
+      },
+      "thickness": [
+        9
+      ]
+    },
+    {
+      "id": "plisse",
+      "name": "Plissè",
+      "desc": {
+        "el": "Ριγέ δομή που δίνει κίνηση και κατεύθυνση",
+        "en": "A striped structure that gives movement and direction"
+      },
+      "thickness": [
+        9
+      ]
+    }
+  ],
+  "formats": {
+    "nat": [
+      {
+        "format": "90x180",
+        "thickness": 9,
+        "codes": {
+          "white": "CSALUNWH18",
+          "ivory": "CSALUNIV18",
+          "pearl": "CSALUNPE18",
+          "ocean": "CSALUNOC18"
+        }
+      },
+      {
+        "format": "60x120",
+        "thickness": 9,
+        "codes": {
+          "white": "CSALUNWH12",
+          "ivory": "CSALUNIV12",
+          "pearl": "CSALUNPE12",
+          "ocean": "CSALUNOC12"
+        }
+      },
+      {
+        "format": "60x60",
+        "thickness": 9,
+        "codes": {
+          "white": "CSALUNWH60",
+          "ivory": "CSALUNIV60",
+          "pearl": "CSALUNPE60",
+          "ocean": "CSALUNOC60"
+        }
+      },
+      {
+        "format": "30x60",
+        "thickness": 9,
+        "codes": {
+          "white": "CSALUNWH30",
+          "ivory": "CSALUNIV30",
+          "pearl": "CSALUNPE30",
+          "ocean": "CSALUNOC30"
+        }
+      }
+    ],
+    "kry": [
+      {
+        "format": "90x180",
+        "thickness": 9,
+        "codes": {
+          "white": "CSALUNWK18",
+          "ivory": "CSALUNIK18",
+          "pearl": "CSALUNPK18",
+          "ocean": "CSALUNOK18"
+        }
+      },
+      {
+        "format": "60x120",
+        "thickness": 9,
+        "codes": {
+          "white": "CSALUNWK12",
+          "ivory": "CSALUNIK12",
+          "pearl": "CSALUNPK12",
+          "ocean": "CSALUNOK12"
+        }
+      },
+      {
+        "format": "60x60",
+        "thickness": 9,
+        "codes": {
+          "white": "CSALUNWK60",
+          "ivory": "CSALUNIK60",
+          "pearl": "CSALUNPK60",
+          "ocean": "CSALUNOK60"
+        }
+      },
+      {
+        "format": "30x60",
+        "thickness": 9,
+        "codes": {
+          "white": "CSALUNWK30",
+          "ivory": "CSALUNIK30",
+          "pearl": "CSALUNPK30",
+          "ocean": "CSALUNOK30"
+        }
+      }
+    ],
+    "plisse": [
+      {
+        "format": "60x120",
+        "thickness": 9,
+        "codes": {
+          "white": "CSALUPWH12",
+          "ivory": "CSALUPIV12",
+          "pearl": "CSALUPPE12",
+          "ocean": "CSALUPOC12"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {
+    "white": {
+      "nat": {
+        "src": "/media/ceramica-sant-agostino/lunaris/lunaris-white-nat-90180-s11-sct2-m1-03.webp",
+        "swatch": "/media/ceramica-sant-agostino/lunaris/lunaris-white-nat-90180-s11-sct2-m1-03.webp"
+      },
+      "kry": {
+        "src": "/media/ceramica-sant-agostino/lunaris/lunaris-white-kry-90180-s11-sct2-m1-04.webp",
+        "swatch": "/media/ceramica-sant-agostino/lunaris/lunaris-white-kry-90180-s11-sct2-m1-04.webp"
+      },
+      "plisse": {
+        "src": "/media/ceramica-sant-agostino/lunaris/lunaris-white-plisse-60120-s11-sct1-05.webp",
+        "swatch": "/media/ceramica-sant-agostino/lunaris/lunaris-white-plisse-60120-s11-sct1-05.webp"
+      }
+    },
+    "ivory": {
+      "nat": {
+        "src": "/media/ceramica-sant-agostino/lunaris/lunaris-ivory-nat-90180-s11-sct2-m1-07.webp",
+        "swatch": "/media/ceramica-sant-agostino/lunaris/lunaris-ivory-nat-90180-s11-sct2-m1-07.webp"
+      },
+      "kry": {
+        "src": "/media/ceramica-sant-agostino/lunaris/lunaris-ivory-kry-90180-s11-sct2-m1-04.webp",
+        "swatch": "/media/ceramica-sant-agostino/lunaris/lunaris-ivory-kry-90180-s11-sct2-m1-04.webp"
+      },
+      "plisse": {
+        "src": "/media/ceramica-sant-agostino/lunaris/lunaris-ivory-plisse-60120-s11-sct1-01.webp",
+        "swatch": "/media/ceramica-sant-agostino/lunaris/lunaris-ivory-plisse-60120-s11-sct1-01.webp"
+      }
+    },
+    "pearl": {
+      "nat": {
+        "src": "/media/ceramica-sant-agostino/lunaris/lunaris-pearl-nat-90180-s11-sct2-m1-07.webp",
+        "swatch": "/media/ceramica-sant-agostino/lunaris/lunaris-pearl-nat-90180-s11-sct2-m1-07.webp"
+      },
+      "kry": {
+        "src": "/media/ceramica-sant-agostino/lunaris/lunaris-pearl-kry-90180-s11-sct2-m1-02.webp",
+        "swatch": "/media/ceramica-sant-agostino/lunaris/lunaris-pearl-kry-90180-s11-sct2-m1-02.webp"
+      },
+      "plisse": {
+        "src": "/media/ceramica-sant-agostino/lunaris/lunaris-pearl-plisse-60120-s11-sct1-04.webp",
+        "swatch": "/media/ceramica-sant-agostino/lunaris/lunaris-pearl-plisse-60120-s11-sct1-04.webp"
+      }
+    },
+    "ocean": {
+      "nat": {
+        "src": "/media/ceramica-sant-agostino/lunaris/lunaris-ocean-nat-90180-s11-sct2-m1-05.webp",
+        "swatch": "/media/ceramica-sant-agostino/lunaris/lunaris-ocean-nat-90180-s11-sct2-m1-05.webp"
+      },
+      "kry": {
+        "src": "/media/ceramica-sant-agostino/lunaris/lunaris-ocean-kry-90180-s11-sct2-m1-02.webp",
+        "swatch": "/media/ceramica-sant-agostino/lunaris/lunaris-ocean-kry-90180-s11-sct2-m1-02.webp"
+      },
+      "plisse": {
+        "src": "/media/ceramica-sant-agostino/lunaris/lunaris-ocean-plisse-60120-s11-sct1-07.webp",
+        "swatch": "/media/ceramica-sant-agostino/lunaris/lunaris-ocean-plisse-60120-s11-sct1-07.webp"
+      }
+    }
+  },
+  "applications": [
+    "floor",
+    "wall"
+  ],
+  "thickness": [
+    9
+  ],
+  "formatGroups": [
+    "tile"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/ceramica-sant-agostino/lunaris/csa-lunaris-ocean90180-kry-ivory90180-living.webp",
+      "width": 1280,
+      "height": 1600,
+      "alt": {
+        "el": "Καθιστικό σε Lunaris Ocean Kry και Lunaris Ivory: τοίχος από μεγάλες πλάκες όψης μαρμάρου σε γκριζογάλαζους και πράσινους τόνους πίσω από γκρι καναπέ, κρεμ δάπεδο όψης μαρμάρου σε υπερυψωμένο επίπεδο και ξύλινα ράφια",
+        "en": "A living room in Lunaris Ocean Kry and Lunaris Ivory: a wall of large blue-grey and green marble-look tiles behind a grey sofa, a cream marble-look floor on a raised level and wooden shelves"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-28 (asked whether his statement covers Ceramica Sant'Agostino and Provenza (Emilceramica), he answered «Yes, both»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these two."
+    },
+    "hero": {
+      "src": "/media/ceramica-sant-agostino/lunaris/apertura-pc-lunaris.webp",
+      "width": 1600,
+      "height": 938,
+      "alt": {
+        "el": "Στρογγυλό σαλόνι με ψηλές μπαλκονόπορτες και γυαλιστερό δάπεδο Lunaris από μεγάλες πλάκες όψης κρεμ μαρμάρου, με δύο πράσινες βελούδινες και δύο μπεζ πολυθρόνες γύρω από στρογγυλό μεταλλικό τραπέζι",
+        "en": "A rounded living room with tall French windows and a polished Lunaris floor of large cream marble-look tiles, with two green velvet and two beige armchairs around a round metal table"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-28 (asked whether his statement covers Ceramica Sant'Agostino and Provenza (Emilceramica), he answered «Yes, both»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these two."
+    },
+    "portraits": [
+      {
+        "src": "/media/ceramica-sant-agostino/lunaris/csa-lunaris-white60120-plisse-white60120-store.webp",
+        "width": 1280,
+        "height": 1600,
+        "alt": {
+          "el": "Δοκιμαστήρια καταστήματος σε Lunaris White και Lunaris Plissè White: τοίχοι από ανοιχτόχρωμες πλάκες όψης μαρμάρου με λεπτές ραβδώσεις, ανοιχτόχρωμο δάπεδο, λινές κουρτίνες, ξύλινο σκαμπό και λευκό φόρεμα σε κρεμάστρα",
+          "en": "A shop's fitting rooms in Lunaris White and Lunaris Plissè White: walls of light marble-look tiles with fine ribs, a light floor, linen curtains, a wooden stool and a white dress on a rail"
+        },
+        "rights": "cleared",
+        "rightsSource": "The owner's confirmation of 2026-11-28 (asked whether his statement covers Ceramica Sant'Agostino and Provenza (Emilceramica), he answered «Yes, both»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these two."
+      },
+      {
+        "src": "/media/ceramica-sant-agostino/lunaris/csa-lunaris-pearl90180-detail.webp",
+        "width": 1280,
+        "height": 1600,
+        "alt": {
+          "el": "Τοίχος εστιατορίου σε Lunaris Pearl, από μεγάλες πλάκες όψης μαρμάρου σε ανοιχτό γκρι-μπεζ, με απλίκα, καρέκλα από λυγισμένο ξύλο με ψάθινη πλάτη και στρωμένο στρογγυλό τραπέζι",
+          "en": "A restaurant wall in Lunaris Pearl, of large light grey-beige marble-look tiles, with a wall light, a bentwood chair with a cane back and a laid round table"
+        },
+        "rights": "cleared",
+        "rightsSource": "The owner's confirmation of 2026-11-28 (asked whether his statement covers Ceramica Sant'Agostino and Provenza (Emilceramica), he answered «Yes, both»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these two."
+      }
+    ],
+    "wide": {
+      "src": "/media/ceramica-sant-agostino/lunaris/csa-lunaris-white60120-kry-lunaris-deco01-60120-kry-bathroom.webp",
+      "width": 1600,
+      "height": 889,
+      "alt": {
+        "el": "Μπάνιο με τοίχους Lunaris White Kry και δάπεδο Lunaris Deco 01 Kry σε γεωμετρικό σχέδιο κρεμ και μπεζ· στο βάθος διπλός πάγκος νιπτήρων, μπροστά πράσινη βελούδινη πολυθρόνα με υποπόδιο και ελεύθερη μπανιέρα",
+        "en": "A bathroom with Lunaris White Kry walls and a Lunaris Deco 01 Kry floor in a cream and beige geometric pattern; a double vanity beyond, a green velvet wing chair with a footstool and a freestanding bath in front"
+      },
+      "position": "50% 85%",
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-28 (asked whether his statement covers Ceramica Sant'Agostino and Provenza (Emilceramica), he answered «Yes, both»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these two."
+    }
+  },
+  "technical": {
+    "columns": [
+      "Nat",
+      "Kry",
+      "Plissè"
+    ],
+    "source": {
+      "el": "Ceramica Sant'Agostino, φύλλο συλλογής Lunaris, σελίδα 1: τα σύμβολα της γραμμής κάθε επιφάνειας, με τη σημασία που τους δίνει το υπόμνημα της σελίδας 3 (το ίδιο φύλλο στις σελίδες PDF 28 έως 30 του καταλόγου)",
+      "en": "Ceramica Sant'Agostino, Lunaris collection sheet, page 1: the symbols of each surface's row, read through the legend on page 3 (the same sheet on the catalogue's PDF pages 28 to 30)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Ρεκτιφιέ",
+          "en": "Rectified"
+        },
+        "norm": "",
+        "values": [
+          "RET",
+          "RET",
+          "RET"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Πλακίδια με ελαφριά διαφοροποίηση απόχρωσης και όψης",
+          "en": "Tiles with slight shade and aspect variation"
+        },
+        "norm": "",
+        "values": [
+          "V2",
+          "V2",
+          "V2"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ομάδα αντοχής επιφάνειας σε τριβή",
+          "en": "Surface abrasion group"
+        },
+        "norm": "",
+        "values": [
+          "5",
+          "4",
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Βαθμός αντιολισθητικότητας",
+          "en": "Anti-Slip Grading"
+        },
+        "norm": "DIN EN 16165:2021 ANNEX B (EX DIN 51130)",
+        "values": [
+          "R10",
+          "",
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Συντελεστής τριβής",
+          "en": "Coefficent of friction"
+        },
+        "norm": "D.M. 236 14/06/89",
+        "values": [
+          {
+            "el": "Στεγνό › 0,4 Υγρό › 0,4",
+            "en": "Dry › 0,4 Wet › 0,4"
+          },
+          "",
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficent of friction"
+        },
+        "norm": "ANSI A326.3",
+        "values": [
+          {
+            "el": "ΥΓΡΟ ≥ 0,42",
+            "en": "WET ≥ 0,42"
+          },
+          "",
+          ""
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Φύλλο συλλογής Lunaris",
+        "en": "Lunaris collection sheet"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Sant'Agostino S.p.A",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Κατάλογος Lunaris",
+        "en": "Lunaris catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Sant'Agostino S.p.A",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

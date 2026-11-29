@@ -1,0 +1,132 @@
+{
+  "id": "ceramica-sant-agostino-lunaris-gradone-120",
+  "slug": "ceramica-sant-agostino-lunaris-gradone-120",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Ceramica Sant'Agostino, Collection sheet, technical-sheet (PDF)",
+      "file": "scraping/CERAMICA-SANT-AGOSTINO/LUNARIS/documents/CSA_LUNARIS_Scheda-Tecnica_2026-1.pdf",
+      "url": "https://www.ceramicasantagostino.it/oven/attachment/CSA_LUNARIS_Scheda%20Tecnica_2026-1.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-11-28"
+    },
+    {
+      "label": "Ceramica Sant'Agostino, Collection catalogue, catalogue (PDF)",
+      "file": "scraping/CERAMICA-SANT-AGOSTINO/LUNARIS/documents/CSA_LUNARIS_Catalogo_2026.pdf",
+      "url": "https://www.ceramicasantagostino.it/oven/attachment/CSA_LUNARIS_Catalogo_2026.pdf",
+      "page": "PDF pages 3, 19",
+      "retrieved": "2026-11-28"
+    },
+    {
+      "label": "Ceramica Sant'Agostino, website",
+      "file": null,
+      "url": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+      "retrieved": "2026-11-28"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Gradone 120",
+  "brand": "ceramica-sant-agostino",
+  "collection": "ceramica-sant-agostino-lunaris",
+  "category": "tiles",
+  "type": {
+    "el": "Σκαλοπάτι",
+    "en": "Step"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "33x120",
+      "thickness": 9,
+      "codes": {
+        "white": "CSAGLUWH12",
+        "ivory": "CSAGLUIV12",
+        "pearl": "CSAGLUPE12",
+        "ocean": "CSAGLUOC12"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "white",
+      "name": "White",
+      "swatch": "/media/ceramica-sant-agostino/lunaris/lunaris-white-nat-60120-s11-sct1-02.webp",
+      "status": "documented",
+      "note": {
+        "el": "CSAGLUWH12",
+        "en": "CSAGLUWH12"
+      }
+    },
+    {
+      "id": "ivory",
+      "name": "Ivory",
+      "swatch": "/media/ceramica-sant-agostino/lunaris/lunaris-ivory-nat-6060-s11-sct1-04.webp",
+      "status": "documented",
+      "note": {
+        "el": "CSAGLUIV12",
+        "en": "CSAGLUIV12"
+      }
+    },
+    {
+      "id": "pearl",
+      "name": "Pearl",
+      "swatch": "/media/ceramica-sant-agostino/lunaris/lunaris-pearl-nat-60120-s11-sct1-03-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "CSAGLUPE12",
+        "en": "CSAGLUPE12"
+      }
+    },
+    {
+      "id": "ocean",
+      "name": "Ocean",
+      "swatch": "/media/ceramica-sant-agostino/lunaris/lunaris-ocean-nat-60120-s11-sct1-02.webp",
+      "status": "documented",
+      "note": {
+        "el": "CSAGLUOC12",
+        "en": "CSAGLUOC12"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "33x120"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": "Nat"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [],
+  "media": {
+    "card": {
+      "src": null,
+      "width": null,
+      "height": null,
+      "alt": {
+        "el": "Gradone 120, σκαλοπάτι",
+        "en": "Gradone 120, step"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "isolated"
+}

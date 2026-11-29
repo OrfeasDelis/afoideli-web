@@ -1,0 +1,201 @@
+{
+  "id": "ceramica-sant-agostino-lunaris-battiscopa-60",
+  "slug": "ceramica-sant-agostino-lunaris-battiscopa-60",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Ceramica Sant'Agostino, Collection sheet, technical-sheet (PDF)",
+      "file": "scraping/CERAMICA-SANT-AGOSTINO/LUNARIS/documents/CSA_LUNARIS_Scheda-Tecnica_2026-1.pdf",
+      "url": "https://www.ceramicasantagostino.it/oven/attachment/CSA_LUNARIS_Scheda%20Tecnica_2026-1.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-11-28"
+    },
+    {
+      "label": "Ceramica Sant'Agostino, Collection catalogue, catalogue (PDF)",
+      "file": "scraping/CERAMICA-SANT-AGOSTINO/LUNARIS/documents/CSA_LUNARIS_Catalogo_2026.pdf",
+      "url": "https://www.ceramicasantagostino.it/oven/attachment/CSA_LUNARIS_Catalogo_2026.pdf",
+      "page": "PDF pages 3, 19",
+      "retrieved": "2026-11-28"
+    },
+    {
+      "label": "Ceramica Sant'Agostino, website",
+      "file": null,
+      "url": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+      "retrieved": "2026-11-28"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Battiscopa 60",
+  "brand": "ceramica-sant-agostino",
+  "collection": "ceramica-sant-agostino-lunaris",
+  "category": "tiles",
+  "type": {
+    "el": "Σοβατεπί",
+    "en": "Skirting board"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "7,3x60",
+      "thickness": 9,
+      "codes": {
+        "white-nat": "CSABLUWH60",
+        "white-kry": "CSABLWHK60",
+        "ivory-nat": "CSABLUIV60",
+        "ivory-kry": "CSABLIVK60",
+        "pearl-nat": "CSABLUPE60",
+        "pearl-kry": "CSABLPEHK60",
+        "ocean-nat": "CSABLUOC60",
+        "ocean-kry": "CSABLOCK60"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "white-nat",
+      "name": "White",
+      "swatch": "/media/ceramica-sant-agostino/lunaris/lunaris-white-nat-60120-s11-sct1-02.webp",
+      "status": "documented",
+      "note": {
+        "el": "CSABLUWH60",
+        "en": "CSABLUWH60"
+      },
+      "group": {
+        "el": "Nat",
+        "en": "Nat"
+      }
+    },
+    {
+      "id": "white-kry",
+      "name": "White",
+      "swatch": "/media/ceramica-sant-agostino/lunaris/lunaris-white-nat-60120-s11-sct1-02.webp",
+      "status": "documented",
+      "note": {
+        "el": "CSABLWHK60",
+        "en": "CSABLWHK60"
+      },
+      "group": {
+        "el": "Kry",
+        "en": "Kry"
+      }
+    },
+    {
+      "id": "ivory-nat",
+      "name": "Ivory",
+      "swatch": "/media/ceramica-sant-agostino/lunaris/lunaris-ivory-nat-6060-s11-sct1-04.webp",
+      "status": "documented",
+      "note": {
+        "el": "CSABLUIV60",
+        "en": "CSABLUIV60"
+      },
+      "group": {
+        "el": "Nat",
+        "en": "Nat"
+      }
+    },
+    {
+      "id": "ivory-kry",
+      "name": "Ivory",
+      "swatch": "/media/ceramica-sant-agostino/lunaris/lunaris-ivory-nat-6060-s11-sct1-04.webp",
+      "status": "documented",
+      "note": {
+        "el": "CSABLIVK60",
+        "en": "CSABLIVK60"
+      },
+      "group": {
+        "el": "Kry",
+        "en": "Kry"
+      }
+    },
+    {
+      "id": "pearl-nat",
+      "name": "Pearl",
+      "swatch": "/media/ceramica-sant-agostino/lunaris/lunaris-pearl-nat-60120-s11-sct1-03-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "CSABLUPE60",
+        "en": "CSABLUPE60"
+      },
+      "group": {
+        "el": "Nat",
+        "en": "Nat"
+      }
+    },
+    {
+      "id": "pearl-kry",
+      "name": "Pearl",
+      "swatch": "/media/ceramica-sant-agostino/lunaris/lunaris-pearl-nat-60120-s11-sct1-03-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "CSABLPEHK60",
+        "en": "CSABLPEHK60"
+      },
+      "group": {
+        "el": "Kry",
+        "en": "Kry"
+      }
+    },
+    {
+      "id": "ocean-nat",
+      "name": "Ocean",
+      "swatch": "/media/ceramica-sant-agostino/lunaris/lunaris-ocean-nat-60120-s11-sct1-02.webp",
+      "status": "documented",
+      "note": {
+        "el": "CSABLUOC60",
+        "en": "CSABLUOC60"
+      },
+      "group": {
+        "el": "Nat",
+        "en": "Nat"
+      }
+    },
+    {
+      "id": "ocean-kry",
+      "name": "Ocean",
+      "swatch": "/media/ceramica-sant-agostino/lunaris/lunaris-ocean-nat-60120-s11-sct1-02.webp",
+      "status": "documented",
+      "note": {
+        "el": "CSABLOCK60",
+        "en": "CSABLOCK60"
+      },
+      "group": {
+        "el": "Kry",
+        "en": "Kry"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "7,3x60"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [],
+  "media": {
+    "card": {
+      "src": null,
+      "width": null,
+      "height": null,
+      "alt": {
+        "el": "Battiscopa 60, σοβατεπί",
+        "en": "Battiscopa 60, skirting board"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "isolated"
+}
