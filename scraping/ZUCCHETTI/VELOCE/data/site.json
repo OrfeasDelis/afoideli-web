@@ -1349,7 +1349,7 @@
     "collection.line": "The maker's line for Veloce («Waterwords»): the site has no level for a maker's lines.",
     "collection.sourcePath": "Where in the page's data the value stands: for the person checking it against the saved page.",
     "collection.video": "The page's video, a streamed file: the site shows no video.",
-    "files": "The downloaded files' bytes, checksums and measured pixel sizes or page counts: for checking the files against the download log.",
+    "files": "The downloaded files' bytes, checksums, measured pixel sizes or page counts, and the day each was downloaded (the owner's download log's): for checking the files against the download log.",
     "productsOfOtherCollections": "Parts and accessories of other Zucchetti lines that stand on the Veloce page (Shower, Miscellaneous, On, Jingle): the record takes the 52 Veloce articles, by the owner's decision of 2026-11-28.",
     "products[].breadcrumb": "The trail the product's page prints (line, collection, title): the proof that the article is Veloce's.",
     "products[].collectionPlacedBy": "How the article's collection was read (its breadcrumb, or its page's data): a note for the person checking it.",

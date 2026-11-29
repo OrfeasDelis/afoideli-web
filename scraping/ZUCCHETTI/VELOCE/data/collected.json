@@ -32860,6 +32860,7 @@
         "sourcePath": "data.archive-products-q2NnqGsgNZ.data.entries[20]"
       },
       "sourcePath": "data.products-zve5802-l4hO2kNv5m.data.product",
+      "retrieved": "2026-11-29",
       "sheet": {
         "document": "documents/ZVE5802.pdf",
         "codePrinted": [
@@ -33520,6 +33521,7 @@
         "sourcePath": "data.archive-products-q2NnqGsgNZ.data.entries[30]"
       },
       "sourcePath": "data.products-zve803-aK1VTuMeQQ.data.product",
+      "retrieved": "2026-11-29",
       "sheet": {
         "document": "documents/ZVE803.pdf",
         "codePrinted": [
@@ -34338,6 +34340,7 @@
         "sourcePath": "data.archive-products-q2NnqGsgNZ.data.entries[21]"
       },
       "sourcePath": "data.products-zve5803-nsUSotEr3g.data.product",
+      "retrieved": "2026-11-29",
       "sheet": {
         "document": "documents/ZVE5803.pdf",
         "codePrinted": [
@@ -34953,6 +34956,7 @@
         "sourcePath": "data.archive-products-q2NnqGsgNZ.data.entries[31]"
       },
       "sourcePath": "data.products-zve804-xrbUKph86p.data.product",
+      "retrieved": "2026-11-29",
       "sheet": {
         "document": "documents/ZVE804.pdf",
         "codePrinted": [
@@ -35782,6 +35786,7 @@
         "sourcePath": "data.archive-products-q2NnqGsgNZ.data.entries[22]"
       },
       "sourcePath": "data.products-zve5804-V2GKK0xViN.data.product",
+      "retrieved": "2026-11-29",
       "sheet": {
         "document": "documents/ZVE5804.pdf",
         "codePrinted": [
@@ -36464,6 +36469,7 @@
         "sourcePath": "data.archive-products-q2NnqGsgNZ.data.entries[32]"
       },
       "sourcePath": "data.products-zve806-B88faGxqVy.data.product",
+      "retrieved": "2026-11-29",
       "sheet": {
         "document": "documents/ZVE806.pdf",
         "codePrinted": [
@@ -40979,6 +40985,7 @@
         "sourcePath": "data.archive-products-q2NnqGsgNZ.data.entries[61]"
       },
       "sourcePath": "data.products-zaf230-ANGkcQ8lgF.data.product",
+      "retrieved": "2026-11-29",
       "sheet": {
         "document": "documents/ZAF230.pdf",
         "codePrinted": [
@@ -41401,6 +41408,7 @@
         "sourcePath": "data.archive-products-q2NnqGsgNZ.data.entries[60]"
       },
       "sourcePath": "data.products-zaf232-ptaXdVSWl2.data.product",
+      "retrieved": "2026-11-29",
       "sheet": {
         "document": "documents/ZAF232.pdf",
         "codePrinted": [
@@ -41823,6 +41831,7 @@
         "sourcePath": "data.archive-products-q2NnqGsgNZ.data.entries[58]"
       },
       "sourcePath": "data.products-zaf231-4RkaVcYHPs.data.product",
+      "retrieved": "2026-11-29",
       "sheet": {
         "document": "documents/ZAF231.pdf",
         "codePrinted": [
@@ -42245,6 +42254,7 @@
         "sourcePath": "data.archive-products-q2NnqGsgNZ.data.entries[59]"
       },
       "sourcePath": "data.products-zaf233-C2NjHKpgFv.data.product",
+      "retrieved": "2026-11-29",
       "sheet": {
         "document": "documents/ZAF233.pdf",
         "codePrinted": [
@@ -42665,6 +42675,7 @@
         "sourcePath": "data.archive-products-q2NnqGsgNZ.data.entries[76]"
       },
       "sourcePath": "data.products-zaf225-7eccFSUc3u.data.product",
+      "retrieved": "2026-11-29",
       "sheet": {
         "document": "documents/ZAF225.pdf",
         "codePrinted": [
@@ -43087,6 +43098,7 @@
         "sourcePath": "data.archive-products-q2NnqGsgNZ.data.entries[75]"
       },
       "sourcePath": "data.products-zaf226-eVnqvOFVmo.data.product",
+      "retrieved": "2026-11-29",
       "sheet": {
         "document": "documents/ZAF226.pdf",
         "codePrinted": [
@@ -43947,7 +43959,8 @@
         "Accessories"
       ],
       "sourceUrl": "https://www.zucchettidesign.it/en/zucchetti/veloce",
-      "sourcePath": "data.archive-products-q2NnqGsgNZ.data.entries[62]"
+      "sourcePath": "data.archive-products-q2NnqGsgNZ.data.entries[62]",
+      "retrieved": "2026-11-29"
     },
     {
       "name": "WC brush set, wall mounted",
@@ -43967,294 +43980,352 @@
         "Accessories"
       ],
       "sourceUrl": "https://www.zucchettidesign.it/en/zucchetti/veloce",
-      "sourcePath": "data.archive-products-q2NnqGsgNZ.data.entries[63]"
+      "sourcePath": "data.archive-products-q2NnqGsgNZ.data.entries[63]",
+      "retrieved": "2026-11-29"
     }
   ],
   "files": {
     "documents/A30843_R03_TERMOSTATICI-INCASSO-2025_PARTI-ESTERNE.pdf": {
       "bytes": 8664694,
       "sha256": "5abef6f8c9296be93b8594f045f252b6e2d46a933251ccb6c49a23ec9475e0f5",
-      "pages": 40
+      "pages": 40,
+      "downloaded": "2026-11-29"
     },
     "documents/A30861_R01_VELOCE_MONOCOMANDI.pdf": {
       "bytes": 6257616,
       "sha256": "de080301405621bcaa6a34a045aca83998cd406bbee67499c11456ee8d0ec274",
-      "pages": 24
+      "pages": 24,
+      "downloaded": "2026-11-29"
     },
     "documents/A30862_R01_VELOCE_TRADIZIONALI.pdf": {
       "bytes": 7677509,
       "sha256": "90c82746da5504ffb3e2a8bdac4b9a55aae54fe7985a231fdc085ad099704379",
-      "pages": 20
+      "pages": 20,
+      "downloaded": "2026-11-29"
     },
     "documents/A30865_R00_VELOCE_BORDO-VASCA_F.S._LAVABO-MIX-2-FORI.pdf": {
       "bytes": 4983288,
       "sha256": "ba36b3e503c4e5684ddb7f257436e9a107d0bd20aa28faf787c08f44630163db",
-      "pages": 24
+      "pages": 24,
+      "downloaded": "2026-11-29"
     },
     "documents/A30879_R00-FREESTANDING-TRADIZIONALI_VELOCE_PAN-S_ISY22.pdf": {
       "bytes": 1741548,
       "sha256": "953bc3314b08d52589b4e8f5cdfabfb2185f7fd217833ed8cf04db9f1958d1a7",
-      "pages": 12
+      "pages": 12,
+      "downloaded": "2026-11-29"
     },
     "documents/Z92266.pdf": {
       "bytes": 4226270,
       "sha256": "276acd0fe68bbc60c511966818991942aba2fe5beb573775fec76d8c0cea02a2",
-      "pages": 4
+      "pages": 4,
+      "downloaded": "2026-11-29"
     },
     "documents/Z92267.pdf": {
       "bytes": 4234563,
       "sha256": "dd41eb0cf9b6003dd28cb95ea1c6f39d6d910559124e30d807db1978a15c09f2",
-      "pages": 4
+      "pages": 4,
+      "downloaded": "2026-11-29"
     },
     "documents/Z92268.pdf": {
       "bytes": 4238769,
       "sha256": "389b74c632edaffb4a835fb8e06d743305a8cd1709665e55814036941fb3f721",
-      "pages": 4
+      "pages": 4,
+      "downloaded": "2026-11-29"
     },
     "documents/Z94633.pdf": {
       "bytes": 6370485,
       "sha256": "4056a40bd8c93ae9828e60e9775956671399b071f6bb79b8cf21cd22f4cf9323",
-      "pages": 4
+      "pages": 4,
+      "downloaded": "2026-11-29"
     },
     "documents/Z94634.pdf": {
       "bytes": 5925587,
       "sha256": "803779f08bbb5b4a5f7c448d8453895cd1a6b99519adae98f3d3553367f8ff06",
-      "pages": 5
+      "pages": 5,
+      "downloaded": "2026-11-29"
     },
     "documents/ZAF220.pdf": {
       "bytes": 5654515,
       "sha256": "26d50bcfc98d8a497b48859399544ed34fee4d6eb70db9bb0f2f273a16b0bd5d",
-      "pages": 4
+      "pages": 4,
+      "downloaded": "2026-11-29"
     },
     "documents/ZAF221.pdf": {
       "bytes": 5695832,
       "sha256": "32a772eece58f9480f29bc8ab6f366ea39e7d50d1c056a8939476f192e4dff96",
-      "pages": 4
+      "pages": 4,
+      "downloaded": "2026-11-29"
     },
     "documents/ZAF222.pdf": {
       "bytes": 5762681,
       "sha256": "1378855ea51eac595b22ba0d7b6bc8012d9b32050990aec31c9131688fab8e67",
-      "pages": 4
+      "pages": 4,
+      "downloaded": "2026-11-29"
     },
     "documents/ZAF225.pdf": {
       "bytes": 5918565,
       "sha256": "0e906c295b333c6b33d772f3e0fa408327e25ea88c719e1e5989d0a93f1fd0de",
-      "pages": 4
+      "pages": 4,
+      "downloaded": "2026-11-29"
     },
     "documents/ZAF226.pdf": {
       "bytes": 5757390,
       "sha256": "e11086cb751bdde020e54fca312fcbdb11c1c8bf2e4768bdf620ad0078bfbb60",
-      "pages": 4
+      "pages": 4,
+      "downloaded": "2026-11-29"
     },
     "documents/ZAF230.pdf": {
       "bytes": 5560669,
       "sha256": "08298b2528b76c5506078b0d77ab689ef1875496d6afd662cb9b2dd782f950bb",
-      "pages": 4
+      "pages": 4,
+      "downloaded": "2026-11-29"
     },
     "documents/ZAF231.pdf": {
       "bytes": 5575312,
       "sha256": "aba27f7f1c900e74a630945b8d7e928535b9ef7a1cfef7ad47cc579706e2fa46",
-      "pages": 4
+      "pages": 4,
+      "downloaded": "2026-11-29"
     },
     "documents/ZAF232.pdf": {
       "bytes": 5653575,
       "sha256": "7849444e20f83b25d8ebd14406325d8852a9edfce4ce9d57fd5f5ac0e7d14316",
-      "pages": 4
+      "pages": 4,
+      "downloaded": "2026-11-29"
     },
     "documents/ZAF233.pdf": {
       "bytes": 5707876,
       "sha256": "b80af22b9ce1718e248f8e210bb20716fccab69d4eb809aa3c9f2ebab6c2e172",
-      "pages": 4
+      "pages": 4,
+      "downloaded": "2026-11-29"
     },
     "documents/ZAF250.pdf": {
       "bytes": 5438370,
       "sha256": "0c5ce6f9502856d85c9deed421c212c4750aeac9bc988ddd08ca2d8da8db8e15",
-      "pages": 4
+      "pages": 4,
+      "downloaded": "2026-11-29"
     },
     "documents/ZVE417.pdf": {
       "bytes": 6574297,
       "sha256": "93e0333361957eb72585a39f0c627541139e9f521df073cd02d12306c31d3dc7",
-      "pages": 5
+      "pages": 5,
+      "downloaded": "2026-11-29"
     },
     "documents/ZVE425.pdf": {
       "bytes": 6531607,
       "sha256": "c2e1e95c5e759b58aeaba19780f676a6c597ad287ce940d8c3c25a09e68e80de",
-      "pages": 5
+      "pages": 5,
+      "downloaded": "2026-11-29"
     },
     "documents/ZVE426.pdf": {
       "bytes": 6710373,
       "sha256": "75a95a7d6b7d53b1fd492ec520b6cb42452dd69e11ec112d1a53d5bc7ee8365a",
-      "pages": 5
+      "pages": 5,
+      "downloaded": "2026-11-29"
     },
     "documents/ZVE435.pdf": {
       "bytes": 7656708,
       "sha256": "6c0588c6d717a3195fa2251ad6e11cfdb9a7a5e87e7be9f06f8a31b83f903067",
-      "pages": 5
+      "pages": 5,
+      "downloaded": "2026-11-29"
     },
     "documents/ZVE436.pdf": {
       "bytes": 7595639,
       "sha256": "2e95cf6fedbe592a4a43969df366b92480928863a66788f36bb747a063dc1a18",
-      "pages": 5
+      "pages": 5,
+      "downloaded": "2026-11-29"
     },
     "documents/ZVE437.pdf": {
       "bytes": 7601199,
       "sha256": "00aea0a161d841f32384ea578f8777e9fcfb18be7218de07755f2ccf50b60b11",
-      "pages": 5
+      "pages": 5,
+      "downloaded": "2026-11-29"
     },
     "documents/ZVE523.pdf": {
       "bytes": 7115778,
       "sha256": "d81148c8c131f9c508373026645107454ce4880efae38d1a57a6fe296f9129d2",
-      "pages": 5
+      "pages": 5,
+      "downloaded": "2026-11-29"
     },
     "documents/ZVE5278.pdf": {
       "bytes": 9068714,
       "sha256": "2b2721c29fb75c1ba748158b0e32045c0b004610b2af2056f3cea87bc901cc1d",
-      "pages": 5
+      "pages": 5,
+      "downloaded": "2026-11-29"
     },
     "documents/ZVE5347.pdf": {
       "bytes": 6496442,
       "sha256": "1f9e73ed49ef1d50407c8f25ec9d61c2adb396213ab9cb021e4488c0c0fe96b8",
-      "pages": 5
+      "pages": 5,
+      "downloaded": "2026-11-29"
     },
     "documents/ZVE5348.pdf": {
       "bytes": 6627201,
       "sha256": "5064d70c092480d9e6323e88f95272dd7c7482e44f161b87aac12becf1a0cc36",
-      "pages": 5
+      "pages": 5,
+      "downloaded": "2026-11-29"
     },
     "documents/ZVE5349.pdf": {
       "bytes": 7949142,
       "sha256": "ac1216405f70894019580f36b9a0195a32c9d561904930687ec90b56d34862ac",
-      "pages": 5
+      "pages": 5,
+      "downloaded": "2026-11-29"
     },
     "documents/ZVE546.pdf": {
       "bytes": 5805272,
       "sha256": "83d47fabf085fc3e1b718ca7282f189b3b4c46688b5a5043f202c3efbdb46062",
-      "pages": 5
+      "pages": 5,
+      "downloaded": "2026-11-29"
     },
     "documents/ZVE547.pdf": {
       "bytes": 5949675,
       "sha256": "5395bb0911461ad97b3df1767aec82af1b5e54405b823bf5af42ef851ba6c22f",
-      "pages": 5
+      "pages": 5,
+      "downloaded": "2026-11-29"
     },
     "documents/ZVE548.pdf": {
       "bytes": 6024654,
       "sha256": "01e9579415eb3083803bbdf5a0a6d8f2dedd6e24450757851cdaa5d116cb6333",
-      "pages": 5
+      "pages": 5,
+      "downloaded": "2026-11-29"
     },
     "documents/ZVE549.pdf": {
       "bytes": 5133611,
       "sha256": "4e4e59c1b8e25444db8044b46e990ffa77031458ac78b37fe7fc4d024d78702b",
-      "pages": 4
+      "pages": 4,
+      "downloaded": "2026-11-29"
     },
     "documents/ZVE5524.pdf": {
       "bytes": 7093560,
       "sha256": "a1e58e46c4701a9b14854ca2c31cb4e6f0b3ebb0a629d0621e958d8bb7767741",
-      "pages": 5
+      "pages": 5,
+      "downloaded": "2026-11-29"
     },
     "documents/ZVE5695.pdf": {
       "bytes": 7105475,
       "sha256": "45f401627b229b405189e434e75bbf2b9ae7f7bfcd2eb0d28605dd9408c6e414",
-      "pages": 5
+      "pages": 5,
+      "downloaded": "2026-11-29"
     },
     "documents/ZVE5729.pdf": {
       "bytes": 5682159,
       "sha256": "d599d4dde57c30312aa4cd7115ad6e8f5a4b789f0644ff8de101f9c2181f81ae",
-      "pages": 5
+      "pages": 5,
+      "downloaded": "2026-11-29"
     },
     "documents/ZVE5751.pdf": {
       "bytes": 5333169,
       "sha256": "6b0e9b3ba6a83457cd1b2250dbfc07728f08522402871eebf8c2f51da4b7a015",
-      "pages": 4
+      "pages": 4,
+      "downloaded": "2026-11-29"
     },
     "documents/ZVE5783.pdf": {
       "bytes": 6845504,
       "sha256": "e406ec4d9d4ba1e680a7868636f7a1dfae4a7470a025bd41ce814cfca9bd582b",
-      "pages": 5
+      "pages": 5,
+      "downloaded": "2026-11-29"
     },
     "documents/ZVE5784.pdf": {
       "bytes": 6797791,
       "sha256": "477cfaa323bdae922b705df81d474cbfa389bbc751b4a0f95ce499323cee9e89",
-      "pages": 5
+      "pages": 5,
+      "downloaded": "2026-11-29"
     },
     "documents/ZVE5785.pdf": {
       "bytes": 6821897,
       "sha256": "58e7aab97d01cd5aa273a20ecccff74a9384efe45c855fad679f6f5329c2a049",
-      "pages": 5
+      "pages": 5,
+      "downloaded": "2026-11-29"
     },
     "documents/ZVE5801.pdf": {
       "bytes": 6836261,
       "sha256": "80468bfdf86247b144cc2a979654381bdfda96b0f3583e53ba21340c6ace532a",
-      "pages": 5
+      "pages": 5,
+      "downloaded": "2026-11-29"
     },
     "documents/ZVE5802.pdf": {
       "bytes": 7769046,
       "sha256": "b98823b1d674d735bc72384d383b13819cec4ff4c712a07eafbec5231e14b9f4",
-      "pages": 5
+      "pages": 5,
+      "downloaded": "2026-11-29"
     },
     "documents/ZVE5803.pdf": {
       "bytes": 7938034,
       "sha256": "a5da2176412143f466406322ca93f8b4358a9562d0cd2624b2e45f05fb05e4e0",
-      "pages": 5
+      "pages": 5,
+      "downloaded": "2026-11-29"
     },
     "documents/ZVE5804.pdf": {
       "bytes": 8109333,
       "sha256": "f1d330d6b87f869f1c48b6284a8e6aa671326e277c6bc0c22a1a8b37b590a128",
-      "pages": 5
+      "pages": 5,
+      "downloaded": "2026-11-29"
     },
     "documents/ZVE5806.pdf": {
       "bytes": 8507223,
       "sha256": "8c44610e1955957608f145c9bda4c812d835c76455b31f1843082c0f49503d69",
-      "pages": 5
+      "pages": 5,
+      "downloaded": "2026-11-29"
     },
     "documents/ZVE748.pdf": {
       "bytes": 7259931,
       "sha256": "1bfc5957020a911c0144153c2287d38c90475399816328880ca8200bc93fe13e",
-      "pages": 5
+      "pages": 5,
+      "downloaded": "2026-11-29"
     },
     "documents/ZVE775.pdf": {
       "bytes": 8677888,
       "sha256": "398f17edd2aeb9afae4c268ce2a611194cda4bd7cf4d5f54bca54171b313474b",
-      "pages": 5
+      "pages": 5,
+      "downloaded": "2026-11-29"
     },
     "documents/ZVE776.pdf": {
       "bytes": 8608411,
       "sha256": "b8e255c38313748f4867b0435b3ea6d418ab4018c96e3c8feec21703833d3341",
-      "pages": 5
+      "pages": 5,
+      "downloaded": "2026-11-29"
     },
     "documents/ZVE778.pdf": {
       "bytes": 7806846,
       "sha256": "1e6ae9f7fb093c3d264619f65346823493a6067d262543793297b26d12fead45",
-      "pages": 5
+      "pages": 5,
+      "downloaded": "2026-11-29"
     },
     "documents/ZVE780.pdf": {
       "bytes": 6531779,
       "sha256": "61dd32eb398371691a50e26d6ddbc21f93200b2320d4fa55466d912e64c7c912",
-      "pages": 5
+      "pages": 5,
+      "downloaded": "2026-11-29"
     },
     "documents/ZVE801.pdf": {
       "bytes": 6822639,
       "sha256": "e190bc340b69fd2c9bc705a705f551baed7eb81fcd844d9bd5605b77bd908200",
-      "pages": 5
+      "pages": 5,
+      "downloaded": "2026-11-29"
     },
     "documents/ZVE802.pdf": {
       "bytes": 7162602,
       "sha256": "29ca2df3b0be1962ecb6fd6e3c55be6367edcdeeff4199f1ee6ba645f0961124",
-      "pages": 5
+      "pages": 5,
+      "downloaded": "2026-11-29"
     },
     "documents/ZVE803.pdf": {
       "bytes": 7398113,
       "sha256": "cb020f9ec68d37ee80fbbae20953780aa927a0ee7e335c1835000621f294b211",
-      "pages": 5
+      "pages": 5,
+      "downloaded": "2026-11-29"
     },
     "documents/ZVE804.pdf": {
       "bytes": 7529624,
       "sha256": "b010f0b08b1f93a197dc77293b8f17cd96320447b2994672b860220d0cc06281",
-      "pages": 5
+      "pages": 5,
+      "downloaded": "2026-11-29"
     },
     "documents/ZVE806.pdf": {
       "bytes": 7865158,
       "sha256": "cd5bb210ff125cd0d78ad6c5972cabfb49a52921cc26fa12ce163f39a60a5ff2",
-      "pages": 5
+      "pages": 5,
+      "downloaded": "2026-11-29"
     },
     "images/C3G4.jpg": {
       "bytes": 286421,
@@ -44262,7 +44333,8 @@
       "width": 1635,
       "height": 1635,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/C3G5.jpg": {
       "bytes": 292612,
@@ -44270,7 +44342,8 @@
       "width": 1635,
       "height": 1635,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/Finiture-C3.png": {
       "bytes": 165843,
@@ -44278,7 +44351,8 @@
       "width": 280,
       "height": 280,
       "format": "PNG",
-      "mode": "RGBA"
+      "mode": "RGBA",
+      "downloaded": "2026-11-29"
     },
     "images/Finiture-CROMO.png": {
       "bytes": 92368,
@@ -44286,7 +44360,8 @@
       "width": 290,
       "height": 290,
       "format": "PNG",
-      "mode": "RGBA"
+      "mode": "RGBA",
+      "downloaded": "2026-11-29"
     },
     "images/G4.jpg": {
       "bytes": 208256,
@@ -44294,7 +44369,8 @@
       "width": 1963,
       "height": 1963,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/G5.jpg": {
       "bytes": 238616,
@@ -44302,7 +44378,8 @@
       "width": 1963,
       "height": 1963,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/P30G4_2026-01-19-143255_rwcb.jpg": {
       "bytes": 34830,
@@ -44310,7 +44387,8 @@
       "width": 200,
       "height": 200,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/P30G5_2026-01-19-143208_msap.jpg": {
       "bytes": 42118,
@@ -44318,7 +44396,8 @@
       "width": 200,
       "height": 200,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/P30_2025-12-15-140944_wwzc.jpg": {
       "bytes": 26692,
@@ -44326,7 +44405,8 @@
       "width": 1000,
       "height": 1000,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/P31.jpg": {
       "bytes": 123748,
@@ -44334,7 +44414,8 @@
       "width": 300,
       "height": 300,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/P31G4.jpg": {
       "bytes": 455055,
@@ -44342,7 +44423,8 @@
       "width": 1861,
       "height": 1861,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/P31G5.jpg": {
       "bytes": 459663,
@@ -44350,7 +44432,8 @@
       "width": 1861,
       "height": 1861,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/P60.png": {
       "bytes": 17431,
@@ -44358,7 +44441,8 @@
       "width": 280,
       "height": 280,
       "format": "PNG",
-      "mode": "RGBA"
+      "mode": "RGBA",
+      "downloaded": "2026-11-29"
     },
     "images/P60G4.jpg": {
       "bytes": 92567,
@@ -44366,7 +44450,8 @@
       "width": 991,
       "height": 991,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/P60G5.jpg": {
       "bytes": 99367,
@@ -44374,7 +44459,8 @@
       "width": 991,
       "height": 991,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/P70.jpg": {
       "bytes": 387895,
@@ -44382,7 +44468,8 @@
       "width": 1839,
       "height": 1839,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/P80.png": {
       "bytes": 7459,
@@ -44390,7 +44477,8 @@
       "width": 600,
       "height": 600,
       "format": "PNG",
-      "mode": "RGBA"
+      "mode": "RGBA",
+      "downloaded": "2026-11-29"
     },
     "images/P80G4.jpg": {
       "bytes": 331445,
@@ -44398,7 +44486,8 @@
       "width": 1879,
       "height": 1879,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/P80G5.jpg": {
       "bytes": 340887,
@@ -44406,7 +44495,8 @@
       "width": 1879,
       "height": 1879,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/P81.jpg": {
       "bytes": 1875666,
@@ -44414,7 +44504,8 @@
       "width": 2818,
       "height": 1879,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/P81G4.jpg": {
       "bytes": 331445,
@@ -44422,7 +44513,8 @@
       "width": 1879,
       "height": 1879,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/P81G5.jpg": {
       "bytes": 340887,
@@ -44430,7 +44522,8 @@
       "width": 1879,
       "height": 1879,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/P90G4.png": {
       "bytes": 277314,
@@ -44438,7 +44531,8 @@
       "width": 600,
       "height": 600,
       "format": "PNG",
-      "mode": "RGBA"
+      "mode": "RGBA",
+      "downloaded": "2026-11-29"
     },
     "images/P90G5.png": {
       "bytes": 336390,
@@ -44446,7 +44540,8 @@
       "width": 600,
       "height": 600,
       "format": "PNG",
-      "mode": "RGBA"
+      "mode": "RGBA",
+      "downloaded": "2026-11-29"
     },
     "images/P91.jpg": {
       "bytes": 88401,
@@ -44454,7 +44549,8 @@
       "width": 300,
       "height": 300,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/P91G4.jpg": {
       "bytes": 272949,
@@ -44462,7 +44558,8 @@
       "width": 1811,
       "height": 1811,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/P91G5.jpg": {
       "bytes": 301978,
@@ -44470,7 +44567,8 @@
       "width": 1811,
       "height": 1811,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/Z92266.jpeg": {
       "bytes": 190710,
@@ -44478,7 +44576,8 @@
       "width": 2160,
       "height": 2160,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/Z92267.jpeg": {
       "bytes": 188282,
@@ -44486,7 +44585,8 @@
       "width": 2160,
       "height": 2160,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/Z92268.jpeg": {
       "bytes": 186613,
@@ -44494,7 +44594,8 @@
       "width": 2160,
       "height": 2160,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/Z94633.jpeg": {
       "bytes": 184133,
@@ -44502,7 +44603,8 @@
       "width": 2160,
       "height": 2160,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/Z94634.jpeg": {
       "bytes": 172347,
@@ -44510,7 +44612,8 @@
       "width": 2160,
       "height": 2160,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/ZAF220.jpeg": {
       "bytes": 159870,
@@ -44518,7 +44621,8 @@
       "width": 2160,
       "height": 2160,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/ZAF221.jpeg": {
       "bytes": 153725,
@@ -44526,7 +44630,8 @@
       "width": 2160,
       "height": 2160,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/ZAF222.jpeg": {
       "bytes": 150072,
@@ -44534,7 +44639,8 @@
       "width": 2160,
       "height": 2160,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/ZAF225.jpeg": {
       "bytes": 172664,
@@ -44542,7 +44648,8 @@
       "width": 2160,
       "height": 2160,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/ZAF226.jpeg": {
       "bytes": 157949,
@@ -44550,7 +44657,8 @@
       "width": 2160,
       "height": 2160,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/ZAF230.jpeg": {
       "bytes": 161924,
@@ -44558,7 +44666,8 @@
       "width": 2160,
       "height": 2160,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/ZAF231.jpeg": {
       "bytes": 155407,
@@ -44566,7 +44675,8 @@
       "width": 2160,
       "height": 2160,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/ZAF232.jpeg": {
       "bytes": 190519,
@@ -44574,7 +44684,8 @@
       "width": 2160,
       "height": 2160,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/ZAF233.jpeg": {
       "bytes": 177932,
@@ -44582,7 +44693,8 @@
       "width": 2160,
       "height": 2160,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/ZAF250.jpeg": {
       "bytes": 160115,
@@ -44590,7 +44702,8 @@
       "width": 2160,
       "height": 2160,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/ZUCCHETTI-Veloce-ZVE5348.P30G4_LARGE.jpg": {
       "bytes": 717249,
@@ -44598,7 +44711,8 @@
       "width": 3000,
       "height": 1500,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/ZVE417.jpeg": {
       "bytes": 182581,
@@ -44606,7 +44720,8 @@
       "width": 2160,
       "height": 2160,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/ZVE425.jpeg": {
       "bytes": 195407,
@@ -44614,7 +44729,8 @@
       "width": 2160,
       "height": 2160,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/ZVE426.jpeg": {
       "bytes": 191981,
@@ -44622,7 +44738,8 @@
       "width": 2160,
       "height": 2160,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/ZVE435.jpeg": {
       "bytes": 252204,
@@ -44630,7 +44747,8 @@
       "width": 2160,
       "height": 2160,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/ZVE436.jpeg": {
       "bytes": 246740,
@@ -44638,7 +44756,8 @@
       "width": 2160,
       "height": 2160,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/ZVE437.jpeg": {
       "bytes": 197977,
@@ -44646,7 +44765,8 @@
       "width": 2160,
       "height": 2160,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/ZVE523.jpeg": {
       "bytes": 185984,
@@ -44654,7 +44774,8 @@
       "width": 2160,
       "height": 2160,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/ZVE5278.jpeg": {
       "bytes": 190308,
@@ -44662,7 +44783,8 @@
       "width": 2160,
       "height": 2160,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/ZVE5347.jpeg": {
       "bytes": 180944,
@@ -44670,7 +44792,8 @@
       "width": 2160,
       "height": 2160,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/ZVE5348.jpeg": {
       "bytes": 183722,
@@ -44678,7 +44801,8 @@
       "width": 2160,
       "height": 2160,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/ZVE5349.jpeg": {
       "bytes": 166445,
@@ -44686,7 +44810,8 @@
       "width": 2160,
       "height": 2160,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/ZVE546.jpeg": {
       "bytes": 199823,
@@ -44694,7 +44819,8 @@
       "width": 2160,
       "height": 2160,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/ZVE547.jpeg": {
       "bytes": 191496,
@@ -44702,7 +44828,8 @@
       "width": 2160,
       "height": 2160,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/ZVE548.jpeg": {
       "bytes": 189625,
@@ -44710,7 +44837,8 @@
       "width": 2160,
       "height": 2160,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/ZVE549.jpeg": {
       "bytes": 209763,
@@ -44718,7 +44846,8 @@
       "width": 2160,
       "height": 2160,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/ZVE5524.jpeg": {
       "bytes": 180717,
@@ -44726,7 +44855,8 @@
       "width": 2160,
       "height": 2160,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/ZVE5695.jpeg": {
       "bytes": 173543,
@@ -44734,7 +44864,8 @@
       "width": 2160,
       "height": 2160,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/ZVE5729.jpeg": {
       "bytes": 171639,
@@ -44742,7 +44873,8 @@
       "width": 2160,
       "height": 2160,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/ZVE5751.jpeg": {
       "bytes": 171266,
@@ -44750,7 +44882,8 @@
       "width": 2160,
       "height": 2160,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/ZVE5783.jpeg": {
       "bytes": 182066,
@@ -44758,7 +44891,8 @@
       "width": 2160,
       "height": 2160,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/ZVE5784.jpeg": {
       "bytes": 183082,
@@ -44766,7 +44900,8 @@
       "width": 2160,
       "height": 2160,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/ZVE5785.jpeg": {
       "bytes": 183388,
@@ -44774,7 +44909,8 @@
       "width": 2160,
       "height": 2160,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/ZVE5801.jpeg": {
       "bytes": 198972,
@@ -44782,7 +44918,8 @@
       "width": 2160,
       "height": 2160,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/ZVE5802.jpeg": {
       "bytes": 195316,
@@ -44790,7 +44927,8 @@
       "width": 2160,
       "height": 2160,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/ZVE5803.jpeg": {
       "bytes": 192669,
@@ -44798,7 +44936,8 @@
       "width": 2160,
       "height": 2160,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/ZVE5804.jpeg": {
       "bytes": 189574,
@@ -44806,7 +44945,8 @@
       "width": 2160,
       "height": 2160,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/ZVE5806.jpeg": {
       "bytes": 235145,
@@ -44814,7 +44954,8 @@
       "width": 2160,
       "height": 2160,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/ZVE748.jpeg": {
       "bytes": 185142,
@@ -44822,7 +44963,8 @@
       "width": 2160,
       "height": 2160,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/ZVE775.jpeg": {
       "bytes": 192020,
@@ -44830,7 +44972,8 @@
       "width": 2160,
       "height": 2160,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/ZVE776.jpeg": {
       "bytes": 189716,
@@ -44838,7 +44981,8 @@
       "width": 2160,
       "height": 2160,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/ZVE778.jpeg": {
       "bytes": 204935,
@@ -44846,7 +44990,8 @@
       "width": 2160,
       "height": 2160,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/ZVE780.jpeg": {
       "bytes": 186131,
@@ -44854,7 +44999,8 @@
       "width": 2160,
       "height": 2160,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/ZVE801.jpeg": {
       "bytes": 194258,
@@ -44862,7 +45008,8 @@
       "width": 2160,
       "height": 2160,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/ZVE802.jpeg": {
       "bytes": 193242,
@@ -44870,7 +45017,8 @@
       "width": 2160,
       "height": 2160,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/ZVE803.jpeg": {
       "bytes": 193652,
@@ -44878,7 +45026,8 @@
       "width": 2160,
       "height": 2160,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/ZVE804.jpeg": {
       "bytes": 190313,
@@ -44886,7 +45035,8 @@
       "width": 2160,
       "height": 2160,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/ZVE806.jpeg": {
       "bytes": 198627,
@@ -44894,7 +45044,8 @@
       "width": 2160,
       "height": 2160,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/Zucchett-VELOCE-ZVE547.P80-ZVE548.P60.jpg": {
       "bytes": 2473644,
@@ -44902,7 +45053,8 @@
       "width": 2000,
       "height": 1500,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/Zucchetti-VELOCE-1.jpg": {
       "bytes": 2456226,
@@ -44910,7 +45062,8 @@
       "width": 2000,
       "height": 1500,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/Zucchetti-VELOCE-ZVE435.C3G4_ZVE426.P60.jpg": {
       "bytes": 2451079,
@@ -44918,7 +45071,8 @@
       "width": 1600,
       "height": 2000,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/Zucchetti-VELOCE-ZVE5348.P91G4.jpg": {
       "bytes": 2722024,
@@ -44926,7 +45080,8 @@
       "width": 2000,
       "height": 1500,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/Zucchetti-VELOCE-ZVE546.P30G4.jpg": {
       "bytes": 2083525,
@@ -44934,7 +45089,8 @@
       "width": 1600,
       "height": 2000,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/Zucchetti-VELOCE-ZVE5785.G5.jpg": {
       "bytes": 2621943,
@@ -44942,7 +45098,8 @@
       "width": 1600,
       "height": 2000,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     },
     "images/Zucchetti-VELOCE-ZVE776.P91G5_ZVE775.P31.jpg": {
       "bytes": 2630771,
@@ -44950,7 +45107,8 @@
       "width": 1600,
       "height": 2000,
       "format": "JPEG",
-      "mode": "RGB"
+      "mode": "RGB",
+      "downloaded": "2026-11-29"
     }
   },
   "notes": [
@@ -44963,7 +45121,7 @@
     "products[].otherParts: the parts of a product's variants that are not its swatch, as the data names them, where they are the same in each of its finishes (25 products: «Aeratore» «PLAGO» «Matt Grey»); where they change with the finish (ZVE417, ZVE748, ZVE5278), each finish carries its own (products[].finishes[].otherParts). The data's part names are Italian, some of its finish names too; nothing on the visible page prints them.",
     "products[].documents are the download links each page prints, in its order and with its labels: the «Technical sheet» and «Installation manual / Warnings» PDFs are on the download list (file); the «2D drawing» (DXF) and «3D drawing» (3DS), which fetch.py cannot save, are recorded by address only (file null). 12 decorated variants hold a drawing of their own besides the product's (ZVE417.G4, ZVE417.G5, ZVE5524.G4, ZVE5524.G5, ZVE5695.G4, ZVE5695.G5, ZVE5729.G4, ZVE5729.G5, ZVE5785.G4, ZVE5785.G5, ZVE5801.G5, ZVE5802.G5): products[].finishes[].files, by address. Each page's data also gives the product a .glb model for its 3D viewer (and its variants more), and a field code «OC_…» that the page does not print: neither is collected.",
     "No product page prints a labelled specification: each prints a name, a code, attributes (products[].features, as printed under «Attributes») and a description sentence (products[].description, kept whole, never split into fields). products[].specs is therefore empty; what each product's technical sheet prints is read in phase 2 (below).",
-    "Pages read through Firecrawl on 2026-11-28; 2 pages were served from its cache (en_products_zve546 cached 2026-11-28T12:32:24.553Z, en_zucchetti_veloce cached 2026-11-28T12:31:32.407Z). The images and documents named here were downloaded later by the owner's computer from the download list (phase 2, below).",
+    "Pages read through Firecrawl on 2026-11-28 (74 pages) and 2026-11-29 (14 pages), each product or part read on another day than the collection page carrying that day as its own retrieved; 2 pages were served from its cache (en_products_zve546 cached 2026-11-28T12:32:24.553Z, en_zucchetti_veloce cached 2026-11-28T12:31:32.407Z). The images and documents named here were downloaded later by the owner's computer from the download list (phase 2, below).",
     "Contradiction (recorded, not resolved): finish «Chrome»: every product page that offers it prints its code «C» (the swatch button's label and, on pages that open on it, «Finishing» «C Chrome»); the collection page's own data codes it «CROMO», marks that code hidden (hideCode true: the collection page prints no code for it) and names its swatch file Finiture-CROMO.png, titled «Finiture CROMO»; the collection page's card data codes it «C». collected.json gives the printed code, with the data's as dataCode.",
     "Contradiction (recorded, not resolved): finish «PVD Copper», code «P90»: its swatch file is P70.jpg, titled «P70» (the page prints that title as the picture's alt text, inside the link «PVD Copper»); neither the title nor the file's name spells P90. The data ties the file to this finish on the collection page (path data.collections-veloce-Pfz21HgP7H.data.entry.finishings[21].swatch[0]) and on all 52 of the 52 product pages read that offer it. Recorded as the pages tie it; not resolved.",
     "Contradiction (recorded, not resolved): ZVE547: the page's data gives 2 finishes the picture named for another of its variants (ZVE547.P80G5 → ZVE547.G5.jpeg, ZVE547.P81G5 → ZVE547.G5.jpeg): each such picture's file name and title name that other variant's article code, not the finish's own; kept as the data ties it (finishes[].image.namedForThisCode false) and held, not shown, until the pictures are seen.",
@@ -44994,7 +45152,7 @@
     "Contradiction (recorded, not resolved): ZVE5804: the page's data gives 3 finishes the picture named for another of its variants (ZVE5804.P60G5 → ZVE5804.G5.jpeg, ZVE5804.P80G5 → ZVE5804.G5.jpeg, ZVE5804.P81G5 → ZVE5804.G5.jpeg): each such picture's file name and title name that other variant's article code, not the finish's own; kept as the data ties it (finishes[].image.namedForThisCode false) and held, not shown, until the pictures are seen.",
     "Contradiction (recorded, not resolved): ZVE5806: the page's data gives 1 finish the picture named for another of its variants (ZVE5806.P80G4 → ZVE5806.G4.jpeg): each such picture's file name and title name that other variant's article code, not the finish's own; kept as the data ties it (finishes[].image.namedForThisCode false) and held, not shown, until the pictures are seen.",
     "ZVE775 (https://www.zucchettidesign.it/en/products/zve775): the saved copy of its page holds the product's box with its labels, name and description empty, and no breadcrumb (zucchetti_parse.py: fieldsPrinted false); only its swatch buttons, its download links and its buttons are printed. Its name, code, description and attributes are therefore the page's data (path data.products-zve775-VMvFxtPNPB.data.product: title, variants[0].sku, description, attributes), which its JSON-LD Product repeats for the name and the description; its collection «Veloce» and line «Waterwords» are the data's (collections[0], collections[0].lines[0]). A second reading of the page would show whether a visitor sees them printed.",
-    "Phase 2 (2026-11-29): the owner's computer downloaded the download list (scraping/_fetch/manifest-imp1-veloce.jsonl, 144 lines); 87 pictures and 57 PDFs are on disk. Each was measured by veloce_pdf.py (files: bytes, sha256, the pixel size and format Pillow reads from the file, a PDF's page count by pdfinfo) and each PDF's text layer extracted page by page with pdftotext -layout to documents/text/ (textFile). Every picture was seen, first on labelled contact sheets, then at full size for every picture given a role in the sidecar.",
+    "Phase 2 (2026-11-29): the owner's computer downloaded the download list (scraping/_fetch/manifest-imp1-veloce.jsonl, 144 lines); 87 pictures and 57 PDFs are on disk. Each was measured by veloce_pdf.py (files: bytes, sha256, the pixel size and format Pillow reads from the file, a PDF's page count by pdfinfo, and downloaded, the day his download log records for it) and each PDF's text layer extracted page by page with pdftotext -layout to documents/text/ (textFile). His download log (results-imp1.jsonl, results-imp1-sheets2.jsonl), matched to each file by its path and sha256, saved 132 files on 2026-11-29 from 10:43:49 to 10:47:07 and 12 files on 2026-11-29 from 14:12:48 to 14:13:05, Athens time. Every picture was seen, first on labelled contact sheets, then at full size for every picture given a role in the sidecar.",
     "The pixel sizes in collected.json are the measured ones; every one equals the size the page's data states.",
     "The 52 technical sheets (documents/<code>.pdf, the PDF behind each page's link «Technical sheet») were read page by page by veloce_pdf.read_sheet, by the words' positions (pdfplumber), and each reading was proved against the rendered page (pdftoppm): the flow-rate tables row by row, label for label and value for value, on contact sheets that print the reading under each table's picture. Every sheet prints the same pages: page 1 the line «VELOCE», the code, the title (Italian / English), a picture, the description in Italian then English and, on 27 sheets (ZVE435, ZVE436, ZVE437, ZVE5783, ZVE5784, ZVE5785, ZVE5751, ZVE417, ZVE748, ZVE775, ZVE776, ZVE778, ZVE780, Z94633, ZVE5695, ZVE5729, Z94634, ZVE801, ZVE5801, ZVE802, ZVE5802, ZVE803, ZVE5803, ZVE804, ZVE5804, ZVE806, ZVE5806), the built-in parts with their codes and roles (products[].components); page 2 «Finiture / Finishes», a swatch per finish with its code beside it and its name under it (Italian / English), then «Note / Notes», which prints nothing on any sheet (its box is empty on the rendered page too); then «Disegno Complessivo / Overall Drawing» and, on most, «Esplosi / Exploded», drawings whose numbers and part codes name no dimension (the exploded view's codes are drawn, with no text layer): none is taken; and «Portate / Flowrates (lt/min)» (42 sheets: a row per outlet, its Italian label above the values and its English one under them, a value per pressure, 1 BAR to 5 BAR, beside a chart of the same values: products[].technical, the English label as label and the Italian as labelIt) and «Pesi e Misure / Weights and Sizes» (weight in kg and lb, «Volume test» in dc3 and in3, and h, L1, L2 in mm and in, beside a drawing of a box labelled h, L1 and L2; on 10 sheets (ZAF220, ZAF221, ZAF222, ZAF250, ZAF230, ZAF232, ZAF231, ZAF233, ZAF225, ZAF226) the weight prints «0,00 ( Kg )»). Each page's header prints «Classe / Class»: «WW» on 42, «ACC» on 10; the footers print the revisions «1/2025» (33), «1/2026» (13), «2/2025» (1), «2/2026» (5). What a sheet prints is its product's sheet, components and technical, each with the document and page. The sheets print none of the taps family's fields under a label (mounting, holes, spout projection or height, handle, cartridge, flow restrictor, waste, supply lines, material, hose length, connections): what the descriptions say of them in words is the description, which the page prints too.",
     "Sheet against page, for each of the 52: the code each page of the sheet prints, the title (the sheet's English title less its full stop) and the description (the sheet's English paragraph, its lines joined, against the page's, spaces squashed) agree on 52 of 52.",
