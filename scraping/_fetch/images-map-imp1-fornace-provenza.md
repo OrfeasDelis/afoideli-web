@@ -74,7 +74,7 @@ Supplier pictures stay `rights: "review"`: the brand file has no `rights` line u
 |---|---|---|---|---|
 | Fornace Provenza (the collection's mark) | `scraping/PROVENZA/FORNACE-PROVENZA/images/Fornace_Provenza_Logo.jpg` | the collection's logo (not seen) | not stated | Fornace Provenza: the collection's logo picture, printed 2 times at the top of the collection page, alt text empty. Data: props.pageProps.collezione.logo. It is the collection's mark, not the brand's (no Provenza logo is on the pages read). Pixel size not stated. |
 
-No logo of the brand Provenza is on the pages read (the header draws the site's own mark; the page metadata's og:image is the site's logo), so no `scraping/_logos/` line is listed. The brand's page, not read today, may hold one.
+No logo of the brand Provenza is on the collection's pages (the header draws the site's own mark; the page metadata's og:image is the site's logo). The brand's page, read on 2026-11-29, draws the brand's name in its heading in white, an inline drawing and no file, and its data holds one logo file of the brand, white on a clear ground by its name («Provenza_Bianco_Logo Brand Stiky Menu_365x122_Fondo Trasparente-1.png»): no `scraping/_logos/` line is listed.
 
 ## Documents
 
@@ -104,7 +104,7 @@ No logo of the brand Provenza is on the pages read (the header draws the site's 
 - The colour pages' gallery and banner pictures: each is one of the collection page's 8 gallery pictures, listed once.
 - The site's own furniture: the menu cards, the section «Terracotta Effect» and its picture (the effect category's), the blog banner, the contact and newsletter banners, the partner icons and the marks in the menus.
 - The pages in other languages and the site for the United States (the pages' hreflang links): not read.
-- The brand's page https://www.emilgroup.com/collections/brand/provenza/: not read (the scrape allowance was spent on 2026-11-28); to read after the reset for the brand's description and logo.
+- The brand's page https://www.emilgroup.com/collections/brand/provenza/, read on 2026-11-29 for the brand file, which cites what it prints of the brand: its pictures are not added to this list, and its logos are white (above).
 
 ## Phase 2: the files, measured and seen (2026-11-29)
 

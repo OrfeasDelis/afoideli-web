@@ -32,6 +32,13 @@
       "retrieved": "2026-11-28"
     },
     {
+      "label": "Provenza, website www.emilgroup.com, Provenza brand page: breadcrumb, title, collection cards, header menu and footer",
+      "file": null,
+      "url": "https://www.emilgroup.com/collections/brand/provenza/",
+      "page": "breadcrumb «Homepage» › «Collections» › «Provenza»; the title «Provenza Porcelain Stoneware Collections | Emilgroup»; 18 collection cards whose alt texts are of the form «Porcelain Stoneware Provenza Unique Concrete Concrete Kitchen Grigio Cemento Colato,grigio Cemento Seminato Gallery Image | Emilceramica»; menu «Our brands»: «Emilceramica», «Ergon», «Provenza», «Viva», «Level»; the footer's «© Emilceramica Srl a socio unico»",
+      "retrieved": "2026-11-29"
+    },
+    {
       "label": "Provenza, Fornace Provenza Catalogue 2026.07 (PDF): back cover and technical page",
       "file": null,
       "url": "https://www.emilgroup.it/emil/prodotti/documenticollezioni_emil/FornaceProvenza%20Catalogo%202026.07%20Web.pdf",
@@ -40,11 +47,11 @@
     }
   ],
   "unknown": [
-    "The pages read print nothing about Provenza itself beyond its name, its place in the menu «Our brands» beside Emilceramica, Ergon, Viva and Level, and the collections linked to it; the collection's catalogue adds only that Provenza is a brand of the company. Its own page, https://www.emilgroup.com/collections/brand/provenza/ (linked by the breadcrumb), was not read: the scrape tool's allowance was spent on 2026-11-28, and phase 2 read only the downloaded files. It is the one page to read for the brand's own description and logo.",
+    "The pages read print about Provenza itself its name, its place in the menu «Our brands» beside Emilceramica, Ergon, Viva and Level, its 18 collections and their material, and, on its own page, https://www.emilgroup.com/collections/brand/provenza/ (linked by the breadcrumb, read on 2026-11-29), a description in words of prestige («exclusive» and «luxury»), which is not used; the collection's catalogue adds only that Provenza is a brand of the company. That page's heading draws the brand's name in white, an inline drawing and no file, and the one logo of the brand its data holds is white on a clear ground by its file name («Provenza_Bianco_Logo Brand Stiky Menu_365x122_Fondo Trasparente-1.png»).",
     "The company is printed as «Emilceramica Srl a socio unico» (the footer's copyright line), «EMILCERAMICA S.r.l.» (in the address of the «Greenguard» link) and «Emilceramica» (the page metadata's site name and the end of every gallery alt text); the collection's catalogue prints «00000Q7R Rev. 0 - © Emilceramica Srl - Luglio 2026», «Provenza is a brand of Emilceramica S.r.l. a socio unico» and «A Brand of Emilceramica S.r.l. a socio unico». The legal name follows the web page's footer, whole; which printed form the site should use awaits the owner's word.",
     "The footer prints «Company subject to the management and coordination of Mohawk Industries Inc Fiorano Modenese (MO), Via Ghiarola Nuova n. 29 Share Capital: €10,000,000 fully paid up», with no punctuation between the parent company's name and the address, so the pages do not say plainly whose address it is; the summary names no place.",
     "The site also calls itself «Emilgroup» in its own lines (the newsletter banner, the magazine, the international site); the brand file names the company, not the group.",
-    "The summary keeps to the material the pages print for the brand's collection: «Porcelain Stoneware» (the gallery alt texts) and «Terracotta-effect porcelain stoneware tiles» (a heading of the collection page). The brand's other collections were not read.",
+    "The summary keeps to the material the pages print for the brand's collections: «Porcelain Stoneware» (the collection page's gallery alt texts, and the brand page's title and its 18 collection cards' alt texts) and «Terracotta-effect porcelain stoneware tiles» (a heading of the collection page). The pages of the brand's other collections were not read.",
     "No logo file of the brand is on disk: the pages' header draws the site's own mark, the collection's logo picture is the collection's, and the catalogue's cover draws a PROVENZA wordmark (seen) that is part of the cover, not a file of its own.",
     "The Greek summary translates the English and awaits the owner's review."
   ],
