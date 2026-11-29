@@ -746,7 +746,7 @@ field's path from the collected file to the page.
   measure in the copy that the collected file does not print, a picture tied to an option without proof, and a printed
   field the record leaves out without a reason.
 - **Unknown and contradicted facts.** A value no source gives is `null`, with a sentence in `unknown`. Where two sources
-  disagree, the conflict goes in `flags` or the value is withheld, and a flagged record is not published: eighteen
+  disagree, the conflict goes in `flags` or the value is withheld, and a flagged record is not published: nine
   products are flagged today.
 - **Rights to pictures.** Each brand file states who cleared the maker's pictures and when (the owner's statement); a
   picture without that statement stays `review`. Downloaded photographs and documents are never committed; only the
@@ -1130,7 +1130,7 @@ and of `docs/styling.md`. In short:
   ΓΕΜΗ); where the Home, showroom and wordmark photographs come from, and the logo as vector files; the mail account
   that sends the enquiries and the address that receives them; the privacy notice and the consent sentence; the server,
   domain, DNS and mail facts and the current site's addresses; the Google and Meta tag ids for tracking.
-- **Still to build:** publishing the records once what stops it is cleared (eighteen records whose sources contradict
+- **Still to build:** publishing the records once what stops it is cleared (nine records whose sources contradict
   themselves, two empty technical cells, a skirting whose catalogue prints no thickness, the placeholder texts of the
   site record and the two showroom records), then
   rewriting `/credits`; moving the facts that still sit in components into content records; redirects from the current
