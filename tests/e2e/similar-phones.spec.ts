@@ -1,20 +1,19 @@
 // In the browser, by the owner's decision: the similar collections at a collection page's foot stand two across on a
-// phone, on every collection page. At 390px and 320px, on a tile collection, a wall-panel line, a taps and a furniture
-// collection, in Greek and in English: the cards stand in two equal columns, row by row; each name shows whole; each
-// card has one link, on its name; each save toggle keeps the site's touch size; the line under the name is left to the
-// collection's page; nothing scrolls sideways. A card alone in its row (one similar collection, or the last of three)
-// spans the row with its words beside its photograph: since the content need not hold a collection with one or three
-// similar collections, the test removes cards from a page's foot, which is what the server's page for fewer collections
-// differs by (the same cards, the same grid; its class changes only at two,
+// phone, on every collection page. At 390px and 320px, on a tile collection, a wall-panel line, a sanitary and a
+// furniture collection, in Greek and in English: the cards stand in two equal columns, row by row; each name shows
+// whole; each card has one link, on its name; each save toggle keeps the site's touch size; the line under the name is
+// left to the collection's page; nothing scrolls sideways. A card alone in its row (one similar collection, or the last
+// of three) spans the row with its words beside its photograph: since the content need not hold a collection with one
+// or three similar collections, the test removes cards from a page's foot, which is what the server's page for fewer
+// collections differs by (the same cards, the same grid; its class changes only at two,
 // tests/templates/collection-similar-phones.test.tsx). Keyboard focus rings the card where nothing cuts the ring off.
 // From the first breakpoint up the foot keeps its wider layout: two across at 761px and 1024px with the line, four at
-// 1440px, one or two as horizontal cards. No colour literal appears in
-// this file (npm run verify scans it).
+// 1440px, one or two as horizontal cards. No colour literal appears in this file (npm run verify scans it).
 import { expect, test, type Page } from "@playwright/test";
 import { openHydrated } from "./hydration.ts";
 
-/** A tile collection and a wall-panel line (four similar each), a taps and a furniture collection (two each). */
-const PAGES: readonly string[] = ["/collections/kronos-kore", "/collections/4design-arch", "/collections/fantini-nostromo", "/collections/inda-testadura", "/en/collections/kronos-kore", "/en/collections/inda-testadura"];
+/** A tile collection and a wall-panel line (four similar each), a sanitary and a furniture collection (two each). */
+const PAGES: readonly string[] = ["/collections/kronos-kore", "/collections/4design-arch", "/collections/ceramica-cielo-enjoy", "/collections/inda-testadura", "/en/collections/kronos-kore", "/en/collections/inda-testadura"];
 
 /** What a similar card measures: its box, its photograph's, its words', its name's, its save toggle's. */
 interface CardBox {
@@ -200,7 +199,7 @@ for (const width of [761, 1024]) {
     const four = await measure(page);
     expect(new Set(four.cards.map((card) => Math.round(card.card.left))).size).toBe(2);
     expect(four.cards.every((card) => card.lineShown && card.body.top >= card.media.top + card.media.height - 1)).toBe(true);
-    await openHydrated(page, "/collections/fantini-nostromo");
+    await openHydrated(page, "/collections/ceramica-cielo-enjoy");
     const two = await measure(page);
     for (const card of two.cards) {
       // Two similar collections stand as horizontal cards: the photograph 160px wide beside the words, which keep their
