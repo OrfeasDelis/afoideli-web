@@ -420,6 +420,17 @@ export const SiteSidecarSchema = z.strictObject({
       englishDescription: NonEmpty.optional(),
       /** A file's collected title that carries the collector's remark, and the part of it the source prints, which the file is offered under. */
       documentTitles: z.record(z.string(), NonEmpty).default({}),
+      /**
+       * Each product's own technical table, from the rows its entry prints under `technical` (a tap's flow rate at each
+       * pressure, from its technical sheet): the collection table's columns, source line and rules (technical.ts), read
+       * for each product that prints rows (product-extras.ts).
+       */
+      technical: TechnicalMap.optional(),
+      /**
+       * Each product's printed features (the attributes its page prints, «Water Saving»), shown as its features in Greek
+       * through the glossary, but one its printed description already states (product-extras.ts). Opt-in.
+       */
+      features: z.literal(true).optional(),
     })
     .optional(),
   /**

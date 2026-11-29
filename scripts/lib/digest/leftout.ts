@@ -40,9 +40,8 @@ function extraIn(list: unknown, known: readonly string[], at: string): readonly 
   return Array.isArray(list) ? list.flatMap((entry) => extra(entry, known, `${at}[].`)) : [];
 }
 
-/** The row keys the sidecar's technical table reads: each column's value key and every key its matches name. */
-function technicalKeys(ctx: Context): readonly string[] {
-  const map = ctx.site.technical;
+/** The row keys a technical table of the sidecar reads: each column's value key and every key its matches name. */
+function technicalKeys(map: Context["site"]["technical"]): readonly string[] {
   if (map === undefined) return [];
   const matches = [...map.columns, ...map.fixes, ...map.leaveOut].flatMap((entry) => Object.keys(entry.rows ?? {}));
   return [...map.columns.map((column) => column.value), ...matches];
@@ -58,6 +57,9 @@ export function unmappedFields(ctx: Context): readonly string[] {
   const option = ["name", "codes", "swatch", "sourceUrl", ...(ctx.site.coloursBySurface ? [] : ["code"]), ...(charts ? ["group"] : [])];
   const decor = [...DECOR, ...(ctx.site.decorProducts === undefined ? [] : [ctx.site.decorProducts.by])];
   const products = Array.isArray(raw.products) ? raw.products : [];
+  // A product's own technical table and its printed features, shown where the sidecar says so (product-extras.ts).
+  const productTable = ctx.site.products?.technical;
+  const productKeys = [...PRODUCT, ...(productTable === undefined ? [] : ["technical"]), ...(ctx.site.products?.features === true ? ["features"] : [])];
   const paths = [
     ...extra(raw, TOP, ""),
     // Street's configurations and Collage's codes and builds, when the sidecar maps them (tables.ts).
@@ -73,11 +75,11 @@ export function unmappedFields(ctx: Context): readonly string[] {
     ...extraIn(collection.surfaces, SURFACE, "collection.surfaces"),
     ...extraIn(collection.sizes, SIZE, "collection.sizes"),
     ...extraIn(collection.decors, decor, "collection.decors"),
-    ...extraIn(collection.technical, ["label", "norm", "sourceUrl", ...technicalKeys(ctx)], "collection.technical"),
+    ...extraIn(collection.technical, ["label", "norm", "sourceUrl", ...technicalKeys(ctx.site.technical)], "collection.technical"),
     ...extraIn(collection.applications, APPLICATION, "collection.applications"),
     ...extraIn(collection.images, IMAGE, "collection.images"),
     ...extraIn(collection.documents, DOCUMENT, "collection.documents"),
-    ...extraIn(products, PRODUCT, "products"),
+    ...extraIn(products, productKeys, "products"),
     ...products.flatMap((product) =>
       isRecord(product)
         ? [
@@ -85,6 +87,7 @@ export function unmappedFields(ctx: Context): readonly string[] {
             ...extraIn(product.finishes, PRODUCT_FINISH, "products[].finishes"),
             ...extraIn(product.images, IMAGE, "products[].images"),
             ...extraIn(product.documents, DOCUMENT, "products[].documents"),
+            ...(productTable === undefined ? [] : extraIn(product.technical, ["label", "norm", "sourceUrl", ...technicalKeys(productTable)], "products[].technical")),
           ]
         : [],
     ),

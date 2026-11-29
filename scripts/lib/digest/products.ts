@@ -16,6 +16,7 @@ import { lowerFirst, slugify } from "./names.ts";
 import { documentPath, greek, listed, picturePath, type Context, type FamilyField } from "./context.ts";
 import { imageRights, MAX_SIDE, pictureJob, type PictureJob } from "./media.ts";
 import { optionName, optionNamesNote, provedImage } from "./range.ts";
+import { checkProductExtras, productExtras } from "./product-extras.ts";
 import type { CollectedDocumentEntry, CollectedProductEntry, ProductItemSidecar } from "./schemas.ts";
 import { refuse } from "./schemas.ts";
 import { lookAlikeNote, lookAlikesOf, sentenceCaseProblem, transcriptionNote, type LookAlike } from "./sentence-case.ts";
@@ -478,6 +479,8 @@ function mapProduct(
   const cardAt = cardFile === undefined ? 0 : shown.findIndex((image) => image.file === cardFile);
   if (cardAt === -1) refuse(ctx.files.site, `products.items["${item.key}"].card`, `"${cardFile}" is not a photograph this product shows`);
   const keyed = specFacts(ctx, product, index, item);
+  // A product's own technical table and printed features, where the sidecar shows them (product-extras.ts).
+  const extras = productExtras(ctx, product, index);
   const unknown = [
     ...(product.description == null && item.item?.summary === undefined ? [NO_DESCRIPTION] : []),
     ...(unlabelled.length === 0 ? [] : [`${unlabelled.length} printed ${unlabelled.length === 1 ? "value has" : "values have"} no label and ${unlabelled.length === 1 ? "is" : "are"} not shown: ${unlabelled.join(", ")}`]),
@@ -488,6 +491,7 @@ function mapProduct(
     ...optionNamesNote(ctx, product.finishes.map((finish) => finish.name)),
     ...transcriptionNotes(typeLine, summary),
     ...wordsNote("its facts give", [...new Set(keyed.flatMap((entry) => entry.words))]),
+    ...extras.unknown,
     ...(ctx.site.variantProducts?.unknown ?? []),
     ...(ctx.site.copy.greek === "translated" ? [printsGreek(product) ? REVIEW_GREEK_DESCRIPTION : REVIEW] : []),
   ];
@@ -529,6 +533,7 @@ function mapProduct(
     }),
     keyFacts: [...(code === null ? [] : [{ label: { ...CODE }, value: code }]), ...keyed.map((entry) => entry.fact)],
     ...(cardFacts.length === 0 ? {} : { cardFacts: [...cardFacts] }),
+    ...extras.fields,
     downloads: product.documents.map((document, at) => {
       const title = documentTitle(ctx, document.title);
       return requestDownload(ctx, document, { el: greek(ctx, title), en: title }, `${field}.documents[${at}]`);
@@ -552,6 +557,7 @@ export function mapProducts(ctx: Context, sources: readonly Source[]): ProductPa
   if (products.length === 0) return { products: [], jobs: [] };
   if (ctx.site.products === undefined) refuse(ctx.files.site, "products", `collected.json holds ${products.length} products; give products.imageMode`);
   const keys = new Set(products.flatMap((product) => [product.name, ...(product.code == null ? [] : [product.code])]));
+  checkProductExtras(ctx);
   const stray = Object.keys(ctx.site.products.items).find((key) => !keys.has(key));
   if (stray !== undefined) refuse(ctx.files.site, `products.items["${stray}"]`, "no product of collected.json has this code or name");
   const titles = new Set(products.flatMap((product) => product.documents.map((document) => document.title)));
