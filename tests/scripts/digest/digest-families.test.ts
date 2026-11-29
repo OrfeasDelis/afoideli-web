@@ -472,6 +472,12 @@ describe("decors printed with codes", () => {
 
   it.each([
     ["a row that names no colour of the collection", edited(DECOR_COLLECTED, (c) => Object.assign((c.collection.decors as object[])[0]!, { name: "Groove Rosa - Rigata" })), DECOR_SIDECAR, /collected\.json: collection\.decors\[0\]\.name: "Groove Rosa - Rigata" names no colour of the collection/],
+    [
+      "a row that prints a colour's name only inside a longer word",
+      edited(DECOR_COLLECTED, (c) => Object.assign((c.collection.decors as object[])[0]!, { name: "Groove Albatros - Rigata" })),
+      DECOR_SIDECAR,
+      /collected\.json: collection\.decors\[0\]\.name: "Groove Albatros - Rigata" names no colour of the collection/,
+    ],
     ["a row with no code", edited(DECOR_COLLECTED, (c) => Object.assign((c.collection.decors as object[])[1]!, { code: null })), DECOR_SIDECAR, /collected\.json: collection\.decors\[1\]\.code: a decor product's row prints a code/],
     ["a family with no type", DECOR_COLLECTED, edited(DECOR_SIDECAR, (s) => delete (s as unknown as { decorProducts: { types: Record<string, unknown> } }).decorProducts.types.Step), /site\.json: decorProducts\.types: no type for "Step"/],
   ])("refuse %s", (_, collected, site, message) => {

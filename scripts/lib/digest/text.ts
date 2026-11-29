@@ -11,6 +11,16 @@ export function escapeRegExp(text: string): string {
 }
 
 /**
+ * Whether a text prints a phrase as whole words: not as part of a longer word or figure («01» is printed in «Deco 01
+ * 60120», not in its «60120»; «Motivo 1» is not printed in «Motivo 12»), each space of the phrase any space (the
+ * non-breaking space copy keeps before a unit, too), and letter case aside only where asked.
+ */
+export function printsWords(text: string, phrase: string, { anyCase = false }: { readonly anyCase?: boolean } = {}): boolean {
+  const words = phrase.trim().split(/\s+/u).map(escapeRegExp).join("\\s+");
+  return new RegExp(`(?<![\\p{L}\\p{N}])${words}(?![\\p{L}\\p{N}])`, anyCase ? "iu" : "u").test(text);
+}
+
+/**
  * A non-breaking space between a number and its unit, nowhere else; every character the reader sees stays as it was. The
  * site's one definition, lib/format.ts's joinUnits, which the content layer also draws every record's values with, so
  * that a record digested and a record kept by hand read alike.

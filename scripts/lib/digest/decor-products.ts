@@ -1,23 +1,24 @@
 // Decors printed with codes: each is a product of the collection, as the site's model has it (a decor has a
 // page of its own; a colour of it never does). The decor rows are grouped by the key the sidecar names (`by`, a family such
 // as Groove or Step); each group is one product record. Each row is one finish of it: the collection's colour whose name
-// the row prints (or, for a family the sidecar gives variants, the variant it prints: decor-variants.ts), grouped by
-// surface when the family prints more than one, coded as printed in the one size row of its
-// size and thickness, its photograph the row's own. A row printed in two or three colours with one code is one finish,
-// named by them as printed («Amaranto-Rosato»). Nothing is combined that the rows do not print. A family whose rows all
-// print one drawing of the piece (the sidecar's `shared`, with the reason) shows it as the product's picture, tied to no finish.
+// the row prints as whole words (or, for a family the sidecar gives variants, the variant it prints: decor-variants.ts),
+// grouped by surface when the family prints more than one, coded as printed in the one size row of its size and
+// thickness, its photograph the row's own; two rows that land on one finish are refused. A row printed in two or three
+// colours with one code is one finish, named by them as printed («Amaranto-Rosato»). Nothing is combined that the rows
+// do not print. A family whose rows all print one drawing of the piece (the sidecar's `shared`, with the reason) shows it
+// as the product's picture, tied to no finish.
 import type { z } from "zod";
 import type { ProductSchema } from "../../../lib/content/schemas/records.ts";
 import { fitInside } from "./measure.ts";
 import { lowerFirst, slugify } from "./names.ts";
 import { collectedImage, greek, listed, picturePath, type Context } from "./context.ts";
-import { checkVariants, variantNames, variantsNote } from "./decor-variants.ts";
+import { checkVariants, variantsNote, variantsPrinted } from "./decor-variants.ts";
 import { imageRights, MAX_SIDE, pictureJob, type PictureJob } from "./media.ts";
 import { NO_DESCRIPTION } from "./products.ts";
 import { printedThickness, provedImage } from "./range.ts";
 import type { CollectedDecorEntry } from "./schemas.ts";
 import { refuse } from "./schemas.ts";
-import { nbsp, textValue, typeset } from "./text.ts";
+import { nbsp, printsWords, textValue, typeset } from "./text.ts";
 
 type SiteProduct = z.output<typeof ProductSchema>;
 type Source = SiteProduct["sources"][number];
@@ -38,7 +39,8 @@ function readRow(ctx: Context, by: string, colours: readonly string[], decor: Co
   if (typeof group !== "string" || group.trim() === "") refuse(ctx.files.collected, `${field}.${by}`, `a decor product's row prints its ${by}`);
   const code = decor.code ?? null;
   if (code === null || Object.keys(decor.codes).length > 0) refuse(ctx.files.collected, `${field}.code`, "a decor product's row prints a code, one, in code");
-  const named = [...colours, ...variantNames(ctx, group)].filter((colour) => decor.name.includes(colour));
+  // A colour, as a variant, is read in the row's name as whole words: «Alba» is not printed in «Albatros».
+  const named = [...colours.filter((colour) => printsWords(decor.name, colour)), ...variantsPrinted(ctx, group, decor.name)];
   const longest = named.filter((colour) => !named.some((other) => other !== colour && other.includes(colour)));
   if (longest.length === 0) refuse(ctx.files.collected, `${field}.name`, `"${decor.name}" names no colour of the collection`);
   return { index, decor, group, colour: printedColours(ctx, field, decor.name, longest), code };
@@ -68,6 +70,14 @@ function decorProduct(ctx: Context, name: string, rows: readonly DecorRow[], sou
   const surfaces = unique(rows.map((row) => row.decor.surface ?? ""));
   const several = surfaces.length > 1;
   const finishId = (row: DecorRow): string => slugify(several ? `${row.colour} ${row.decor.surface ?? ""}` : row.colour);
+  // A finish takes one row: two rows that land on one finish (one colour or variant in one surface, printed twice or in
+  // two sizes) would give it two codes, and its size rows would keep one of them.
+  rows.forEach((row) => {
+    const first = rows.find((other) => finishId(other) === finishId(row));
+    if (first !== undefined && first !== row) {
+      refuse(ctx.files.collected, `collection.decors[${row.index}].name`, `"${row.decor.name}" lands on the finish "${finishId(row)}" of "${name}", as collection.decors[${first.index}] ("${first.decor.name}") does: a finish takes one row`);
+    }
+  });
   const rowImages = unique(rows.flatMap((row) => (row.decor.image == null ? [] : [row.decor.image])));
   const shared = spec.shared[name];
   // One drawing may be collected once per row under different file names: the address it came from is the picture.
@@ -159,9 +169,10 @@ export function mapDecorProducts(ctx: Context, sources: readonly Source[]): Deco
   const { decors, colours } = ctx.collected.collection;
   if (decors.length === 0) return refuse(ctx.files.site, "decorProducts", "collected.json prints no decors");
   const names = colours.map((colour) => colour.name);
-  checkVariants(ctx, spec.by, decors);
   const withheld = new Set(ctx.site.withheld.map((entry) => entry.code));
-  const rows = decors.flatMap((decor, index) => (decor.code != null && withheld.has(decor.code) ? [] : [readRow(ctx, spec.by, names, decor, index)]));
+  const shown = decors.flatMap((decor, index) => (decor.code != null && withheld.has(decor.code) ? [] : [{ decor, index }]));
+  checkVariants(ctx, spec.by, decors, shown.map(({ decor }) => decor));
+  const rows = shown.map(({ decor, index }) => readRow(ctx, spec.by, names, decor, index));
   const groups = unique(rows.map((row) => row.group));
   const stray = Object.keys(spec.shared).find((family) => !groups.includes(family));
   if (stray !== undefined) refuse(ctx.files.site, `decorProducts.shared["${stray}"]`, `no decor row prints this family (${listed(groups)})`);

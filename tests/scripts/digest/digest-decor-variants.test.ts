@@ -38,6 +38,18 @@ const SIDECAR = edited(TILE_SIDECAR, (s) => {
 const variants = (change: (entry: { names: string[]; proof: string }) => void) =>
   edited(SIDECAR, (s) => change((s as unknown as { decorProducts: { variants: Record<string, { names: string[]; proof: string }> } }).decorProducts.variants["Tessera Motivo"]!));
 
+/** One matte row of the family per printed name, coded in order. */
+const rowsNamed = (names: readonly string[]) =>
+  names.map((name, at) => ({ name, size: "60x120", thickness: "9 mm", surface: "Matte", code: `TV${at + 1}`, image: null, family: "Tessera Motivo", sourceUrl: "Journal.pdf#page=7" }));
+const withRows = (rows: readonly unknown[]) => edited(TILE_COLLECTED, (c) => Object.assign(c.collection, { decors: rows }));
+const naming = (names: string[], change: (s: Record<string, unknown>) => void = () => undefined) =>
+  edited(
+    variants((entry) => {
+      entry.names = names;
+    }),
+    (s) => change(s as unknown as Record<string, unknown>),
+  );
+
 describe("decor rows that name their family's variants, not the collection's colours", () => {
   it("become one product whose finishes are named by the variants, grouped by surface, each coded in the one size row", () => {
     const [motivo] = tile(COLLECTED, SIDECAR).products;
@@ -78,5 +90,53 @@ describe("decor rows that name their family's variants, not the collection's col
     ["a variant named twice", variants((entry) => entry.names.push("Motivo 01")), /site\.json: decorProducts\.variants\.Tessera Motivo\.names: names each variant once/],
   ])("refuse %s", (_, site, message) => {
     expect(() => tile(COLLECTED, site)).toThrow(message);
+  });
+});
+
+describe("a variant is read in its rows' names as whole words", () => {
+  it("so a variant printed as figures stands apart from the figures of the size beside it («01» beside «60120»)", () => {
+    const [motivo] = tile(withRows(rowsNamed(["Tessera Motivo 01 60120", "Tessera Motivo 02 60120"])), naming(["01", "02"])).products;
+
+    expect(motivo?.finishes).toEqual([
+      { id: "01", name: "01", swatch: null, status: "documented", note: { el: "TV1", en: "TV1" } },
+      { id: "02", name: "02", swatch: null, status: "documented", note: { el: "TV2", en: "TV2" } },
+    ]);
+    expect(motivo?.formats[0]?.codes).toEqual({ "01": "TV1", "02": "TV2" });
+  });
+
+  it("so a row whose variant the sidecar does not list is refused, though a listed one is part of its name («Motivo 1» in «Motivo 12»)", () => {
+    const rows = withRows(rowsNamed(["Tessera Motivo 1 60x120", "Tessera Motivo 12 60x120"]));
+
+    expect(() => tile(rows, naming(["Motivo 1"]))).toThrow(/collected\.json: collection\.decors\[1\]\.name: "Tessera Motivo 12 60x120" names no colour of the collection/);
+  });
+
+  it("refuse two rows that land on one finish of the product, so that no code takes another's place", () => {
+    const rows = withRows([...rowsNamed(["Tessera Motivo 01 60x120"]), { ...rowsNamed(["Tessera Motivo 01 30x60"])[0], size: "30x60", code: "TV9" }]);
+
+    expect(() => tile(rows, naming(["01"]))).toThrow(
+      /collected\.json: collection\.decors\[1\]\.name: "Tessera Motivo 01 30x60" lands on the finish "01" of "Tessera Motivo", as collection\.decors\[0\] \("Tessera Motivo 01 60x120"\) does/,
+    );
+  });
+
+  it.each([
+    [
+      "a variant printed only in a row the record withholds",
+      naming(["01", "02"], (s) => Object.assign(s, { withheld: [{ code: "TV2", note: "The journal and the sheet print two codes." }] })),
+      /site\.json: decorProducts\.variants\["Tessera Motivo"\]\.names: "02" is printed in no row of the family the record shows \(Tessera Motivo 01 60x120\)/,
+    ],
+    [
+      "a family whose every row the record withholds",
+      naming(["01", "02"], (s) =>
+        Object.assign(s, {
+          withheld: [
+            { code: "TV1", note: "The journal and the sheet print two codes." },
+            { code: "TV2", note: "The journal and the sheet print two codes." },
+          ],
+        }),
+      ),
+      /site\.json: decorProducts\.variants\["Tessera Motivo"\]: every row of this family is withheld/,
+    ],
+  ])("refuse %s", (_, site, message) => {
+    expect(() => tile(withRows(rowsNamed(["Tessera Motivo 01 60x120", "Tessera Motivo 02 60x120"])), site)).toThrow(message);
   });
 });
