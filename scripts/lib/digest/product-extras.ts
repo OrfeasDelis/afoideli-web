@@ -92,8 +92,9 @@ function productFeatures(ctx: Context, product: CollectedProductEntry, summary: 
 
 /**
  * The product's documents its table's rows are printed on, each with the pages, as the collection's sources name a
- * collected document: by its title and kind, its file, its address and «PDF page n». A row that cites a document the
- * product does not hold stops the digest.
+ * collected document: by its title and kind, its file, its address and «PDF page n», dated by the day the file was
+ * retrieved where collected.json gives one, else by its product's page or the collection's. A row that cites a
+ * document the product does not hold stops the digest.
  */
 function tableSources(ctx: Context, product: CollectedProductEntry, index: number): SiteProduct["sources"] {
   const held = new Map(product.documents.flatMap((document) => (document.file == null ? [] : [[fileName(document.file), { ...document, file: document.file }] as const])));
@@ -111,7 +112,7 @@ function tableSources(ctx: Context, product: CollectedProductEntry, index: numbe
     file: documentPath(ctx, document.file),
     ...(isWeb(document.url) ? { url: document.url } : {}),
     page: `PDF ${pages.length === 1 ? "page" : "pages"} ${pages.join(", ")}`,
-    retrieved: product.retrieved ?? ctx.collected.retrieved,
+    retrieved: document.retrieved ?? product.retrieved ?? ctx.collected.retrieved,
   }));
 }
 

@@ -109,7 +109,9 @@ again into `data/collected.json` with a sidecar, a collection is digested like a
   written as an absolute path through the collection folder (a collector's other machine) is read as the part after the
   folder; any other absolute path is refused. An application may be a plain string (`"wall/table top"`) or `{ text, sourceUrl }`,
   and so may a product's printed feature (`"Low lead"`); a product's own table, `technical`, is a list of rows. Any other
-  form of the two is refused.
+  form of the two is refused. A document, the collection's or a product's, may carry `retrieved`, the day its file was
+  downloaded and read, written YYYY-MM-DD (any other form is refused): every source written for it takes that day before
+  its product's and the collection's.
 - `data/site.json`, the sidecar, hand-written: only what the facts cannot give.
 - `<BRAND>/brand.json`, once per brand folder: the brand's slug, its name as the maker writes it, its legal name, web
   site, the `status` of every record of the brand (`review` until rights and copy are confirmed), its summary in both

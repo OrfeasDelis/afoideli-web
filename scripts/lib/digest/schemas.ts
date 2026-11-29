@@ -41,7 +41,17 @@ const Pixels = z.number().int().positive().nullable().optional();
 /** A printed paragraph or statement, with its language when the collector names it (features often come without). */
 const PrintedText = z.looseObject({ lang: z.string().nullable().optional(), text: z.string(), sourceUrl: Reference });
 const CollectedImage = z.looseObject({ file: NonEmpty, kind: Maybe, caption: Maybe, width: Pixels, height: Pixels, sourceUrl: Reference, url: Maybe });
-const CollectedDocument = z.looseObject({ file: Maybe, url: Maybe, title: NonEmpty, kind: Maybe });
+const CollectedDocument = z.looseObject({
+  file: Maybe,
+  url: Maybe,
+  title: NonEmpty,
+  kind: Maybe,
+  /**
+   * The day its file was downloaded and read, when that is not its page's (a file fetched after the pages were read):
+   * every source written for the document takes it before its product's and the collection's day.
+   */
+  retrieved: z.iso.date({ error: "must be a date written YYYY-MM-DD" }).optional(),
+});
 const CollectedOption = z.looseObject({ name: NonEmpty, code: Maybe, codes: Codes.optional(), swatch: Maybe, sourceUrl: Reference });
 const CollectedSurface = z.looseObject({ name: NonEmpty, description: Maybe, swatch: Maybe, sourceUrl: Reference });
 const CollectedSize = z.looseObject({

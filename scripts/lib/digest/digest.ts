@@ -100,7 +100,10 @@ function documentExtension(document: { readonly file?: string | null; readonly u
   return extension === "" ? "" : ` (${extension})`;
 }
 
-/** The collection's sources: each collected document with the pages read, and the collection's web page. */
+/**
+ * The collection's sources: each collected document with the pages read, and the collection's web page. A document is
+ * dated by the day its file was retrieved where collected.json gives one, else by the collection's.
+ */
 function collectionSources(ctx: Context): readonly Source[] {
   const { collected } = ctx;
   const pages = pagesRead(ctx);
@@ -114,7 +117,7 @@ function collectionSources(ctx: Context): readonly Source[] {
       file: document.file == null ? null : documentPath(ctx, document.file),
       ...(isWeb(document.url) ? { url: document.url } : {}),
       ...(where === null ? {} : { page: where }),
-      retrieved: collected.retrieved,
+      retrieved: document.retrieved ?? collected.retrieved,
     };
   });
   const page = collected.collection.pageUrl;
@@ -129,7 +132,7 @@ function collectionSources(ctx: Context): readonly Source[] {
             file: documentPath(ctx, ctx.site.printedFinishes.document),
             ...(isWeb(finishes.document.url) ? { url: finishes.document.url } : {}),
             page: ctx.site.printedFinishes.page,
-            retrieved: collected.retrieved,
+            retrieved: finishes.document.retrieved ?? collected.retrieved,
           },
         ];
   const sources = [...documents, ...web, ...finishSource];
