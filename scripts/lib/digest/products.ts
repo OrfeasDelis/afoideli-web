@@ -506,6 +506,7 @@ function mapProduct(
     sources: [
       ...(isWeb(product.pageUrl) ? [{ label: `${ctx.collected.brand.name}, website`, file: null, url: product.pageUrl, retrieved: product.retrieved ?? ctx.collected.retrieved }] : sources),
       ...(confirmation === null ? [] : [confirmation.source]),
+      ...extras.sources,
     ],
     ...(unknown.length === 0 ? {} : { unknown }),
     ...(flags.length === 0 ? {} : { flags: [...flags] }),

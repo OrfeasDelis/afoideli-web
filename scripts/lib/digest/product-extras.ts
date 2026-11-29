@@ -3,11 +3,12 @@
 // is read by the collection table's rules (technical.ts) with the sidecar's products.technical: the same columns, source
 // line, corrections and rows left out, each product's rows on their own. Its printed features (the attributes its page
 // prints, «Water Saving», «Low lead») are its features, each with the glossary's Greek, but one whose words its printed
-// description already prints, which its summary shows: the page does not say it twice. A sidecar that asks for either
-// where no product prints it stops the digest, so the word never outlives its need.
+// description already prints, which its summary shows: the page does not say it twice. The document and pages a table's
+// rows are printed on («ZVE546.pdf#page=5») join the product's sources. A sidecar that asks for either where no product
+// prints it stops the digest, so the word never outlives its need.
 import type { z } from "zod";
 import type { ProductSchema } from "../../../lib/content/schemas/records.ts";
-import { greek, type Context } from "./context.ts";
+import { documentPath, greek, pageReference, type Context } from "./context.ts";
 import type { CollectedProductEntry } from "./schemas.ts";
 import { DigestError, refuse } from "./schemas.ts";
 import { mapTechnical, technicalNote } from "./technical.ts";
@@ -15,10 +16,11 @@ import { escapeRegExp, typeset } from "./text.ts";
 
 type SiteProduct = z.output<typeof ProductSchema>;
 
-/** The fields a product gains, and the sentences its unknown gains with them. */
+/** The fields a product gains, the sentences its unknown gains with them, and the documents they are printed in. */
 export interface ProductExtras {
   readonly fields: Pick<SiteProduct, "technical" | "features">;
   readonly unknown: readonly string[];
+  readonly sources: SiteProduct["sources"];
 }
 
 const isRecord = (value: unknown): value is Readonly<Record<string, unknown>> => typeof value === "object" && value !== null && !Array.isArray(value);
@@ -68,6 +70,31 @@ function productFeatures(ctx: Context, product: CollectedProductEntry): SiteProd
   return shown.length === 0 ? undefined : shown.map((feature) => typeset({ el: greek(ctx, feature), en: feature }));
 }
 
+/**
+ * The product's documents its table's rows are printed on, each with the pages, as the collection's sources name a
+ * collected document: by its title and kind, its file and «PDF page n».
+ */
+function tableSources(ctx: Context, product: CollectedProductEntry): SiteProduct["sources"] {
+  const pages = printedRows(product).reduce((byFile, row) => {
+    const found = pageReference(typeof row.sourceUrl === "string" ? row.sourceUrl : null);
+    if (found === null) return byFile;
+    const known = byFile.get(found.file) ?? [];
+    return new Map([...byFile, [found.file, known.includes(found.page) ? known : [...known, found.page].sort((a, b) => a - b)]]);
+  }, new Map<string, readonly number[]>());
+  return [...pages].flatMap(([file, read]) => {
+    const document = product.documents.find((candidate) => (candidate.file ?? "").split("/").pop() === file);
+    if (document?.file == null) return [];
+    return [
+      {
+        label: `${ctx.collected.brand.name}, ${document.title}${document.kind ? `, ${document.kind}` : ""} (PDF)`,
+        file: documentPath(ctx, document.file),
+        page: `PDF ${read.length === 1 ? "page" : "pages"} ${read.join(", ")}`,
+        retrieved: product.retrieved ?? ctx.collected.retrieved,
+      },
+    ];
+  });
+}
+
 /** What the product gains beyond its specs, where the sidecar shows it. */
 export function productExtras(ctx: Context, product: CollectedProductEntry, index: number): ProductExtras {
   const technical = productTechnical(ctx, product, index);
@@ -75,6 +102,7 @@ export function productExtras(ctx: Context, product: CollectedProductEntry, inde
   return {
     fields: { ...(technical === undefined ? {} : { technical: technical.table }), ...(features === undefined ? {} : { features: [...features] }) },
     unknown: technicalNote(technical?.words ?? []),
+    sources: technical === undefined ? [] : tableSources(ctx, product),
   };
 }
 

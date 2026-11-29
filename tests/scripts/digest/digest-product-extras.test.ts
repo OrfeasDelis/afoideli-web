@@ -22,8 +22,8 @@ const setLeftOut = (copy: unknown, leftOut: Loose): void => {
 /** The mixer prints its flow rate at two pressures for two outlets, on its sheet's page 5. */
 const WITH_TABLE = edited(FAMILY_COLLECTED, (copy) => {
   firstProduct(copy).technical = [
-    { label: "BASIN", labelIt: "LAVABO", norm: null, "1 BAR": "3,6", "3 BAR": "4,6", sourceUrl: "documents/rv100-sheet.pdf#page=5" },
-    { label: "HANDSHOWER", labelIt: "DOCCETTA", norm: null, "1 BAR": "6,2", "3 BAR": "8,3", sourceUrl: "documents/rv100-sheet.pdf#page=5" },
+    { label: "BASIN", labelIt: "LAVABO", norm: null, "1 BAR": "3,6", "3 BAR": "4,6", sourceUrl: "rv100-sheet.pdf#page=5" },
+    { label: "HANDSHOWER", labelIt: "DOCCETTA", norm: null, "1 BAR": "6,2", "3 BAR": "8,3", sourceUrl: "rv100-sheet.pdf#page=5" },
   ];
 });
 
@@ -71,6 +71,16 @@ describe("a product's own technical table", () => {
       ],
     });
     expect(spout?.technical).toBeUndefined();
+  });
+
+  it("names the document and page its rows are printed on among the product's sources", () => {
+    const [mixer, spout] = family(WITH_TABLE, SHOWS_TABLE).products;
+
+    expect(mixer?.sources).toEqual([
+      { label: "Tap Test, website", file: null, url: "https://www.example.org/rivo/rv100", retrieved: "2026-11-15" },
+      { label: "Tap Test, Data sheet, technical (PDF)", file: `${FOLDER}/documents/rv100-sheet.pdf`, page: "PDF page 5", retrieved: "2026-11-15" },
+    ]);
+    expect(spout?.sources).toHaveLength(1);
   });
 
   it("stops the digest on a printed table the sidecar gives no columns for, until leftOut names it", () => {
