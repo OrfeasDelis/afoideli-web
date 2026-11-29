@@ -53,12 +53,12 @@ the developer who works on it: how to run it, where things are, and what will su
 | Topic | In short |
 | --- | --- |
 | **What it is** | A catalogue of the makers the business carries, with each collection's and product's technical data and files, the two showrooms, and enquiry forms that send one email to the shop. |
-| **Stage** | Built and browsable in both languages; in review, not launched. All 484 records have the status `review`; none is `published`. |
+| **Stage** | Built and browsable in both languages; in review, not launched. All 496 records have the status `review`; none is `published`. |
 | **Languages** | Greek at the root, English under `/en`. Every text exists in both. |
 | **What a visitor does** | Browses by category, by space (bathroom, kitchen, floors and walls, outdoors), by brand or by collection; searches; keeps a list; asks for information, samples, help with a project or a showroom visit. |
 | **What it does not do** | No prices, no cart, no stock, no delivery times, no discounts, no ratings. Nothing a visitor sends is kept on the server: an enquiry is one email. |
-| **The catalogue** | 20 brands, 37 collections and 425 products, filed in 14 categories; 2 showrooms. |
-| **Pages** | 1,018 pages, 509 in each language, as the site check (`npm run verify`) crawls a build. |
+| **The catalogue** | 20 brands, 37 collections and 437 products, filed in 14 categories; 2 showrooms. |
+| **Pages** | 1,042 pages, 521 in each language, as the site check (`npm run verify`) crawls a build. |
 | **Tests** | 5,608 unit tests in 414 files, 27 browser test files (Playwright), and the crawl of the build. |
 | **Stack** | Next.js 16 (App Router), React 19 and TypeScript; next-intl; Zod; plain CSS; the content as JSON files, with no database and no CMS; eight runtime dependencies. |
 | **Where it will run** | On the owner's own server, behind a site password first and open on launch day. Today it runs on his computer; the server is not set up yet. |
@@ -92,12 +92,12 @@ Screens of a production build of this repository, in Greek, at the review stage.
 
 ### Scope
 
-**Built**, in Greek and in English, 509 pages each:
+**Built**, in Greek and in English, 521 pages each:
 
 - **Home**: the opener with five product worlds, the categories by kind and by space, the company band with its line of
   brands, the services, the two showrooms.
 - **The catalogue**: 14 category pages and the 7 sub-category pages that hold something; 4 spaces; the Collections
-  index and 37 collection pages, each in the layout of its product family; 416 product sheets; the Brands index and 20
+  index and 37 collection pages, each in the layout of its product family; 428 product sheets; the Brands index and 20
   brand pages. Two configurators stand inside their collection pages: Ceramica Cielo Itaca and Zucchetti Octo X.
 - **Visiting and asking**: the Showrooms index and a page for each showroom; Contact, with four kinds of request
   (information, samples, a project, a showroom visit); the request band on every collection and product page; the
@@ -280,14 +280,14 @@ should build one.
 
 ### The catalogue
 
-20 brands, 37 collections and 425 products. Every figure below is counted from the records in `content/`.
+20 brands, 37 collections and 437 products. Every figure below is counted from the records in `content/`.
 
 | Category | Κατηγορία | Collection layout | Collections | Products |
 | --- | --- | --- | ---: | ---: |
 | Tiles | Πλακάκια | tile | 10 | 43 |
 | Natural materials | Φυσικά υλικά | tile | 1 | 0 |
 | Sanitary ware | Είδη υγιεινής | fittings | 3 | 39 |
-| Taps | Μπαταρίες | fittings | 4 | 156 |
+| Taps | Μπαταρίες | fittings | 4 | 168 |
 | Bathroom furniture | Έπιπλα μπάνιου | fittings | 3 | 41 |
 | Mirrors | Καθρέπτες | fittings | 1 | 0 |
 | Shower enclosures | Καμπίνες | standard | 0 | 0 |
@@ -298,10 +298,10 @@ should build one.
 | Wall panels | Πάνελ τοίχου | tile | 7 | 88 |
 | Sunbreaks | Σκίαστρα | tile | 1 | 1 |
 | Accessories | Αξεσουάρ | fittings | 3 | 29 |
-| **14 categories** | | | **37** | **421** |
+| **14 categories** | | | **37** | **433** |
 
 The categories stand in the menu's order. A product is counted under its own category: four of Itaca's fittings name
-none, which makes 425, and 50 of Zucchetti's taps and accessories belong to no collection. Eight collections have no
+none, which makes 437, and 50 of Zucchetti's taps and accessories belong to no collection. Eight collections have no
 product records of their own; their pages show the range, sizes and codes the collection record holds. The 9 kitchen
 products are Poetica's compositions, which have no page of their own. The labels «Φυσικά υλικά» and «Πάνελ τοίχου», and
 14 of the 27 sub-category labels, await the owner's confirmation.
@@ -385,8 +385,8 @@ name, without a page.
 | Treemme | Aurelia | 12 |
 | Tubes | TERRE | 11 |
 | Zebis | Smile | 20 |
-| Zucchetti | Octo X, Veloce | 121 |
-| **20 brands** | **37 collections** | **425** |
+| Zucchetti | Octo X, Veloce | 133 |
+| **20 brands** | **37 collections** | **437** |
 
 ### Architecture
 
@@ -724,7 +724,7 @@ until they are collected again; 3 folders have no record yet.
 | `TREEMME/AURELIA/` | Treemme Aurelia | Taps | 12 | digested |
 | `TUBES/TERRE/` | Tubes TERRE | Radiators | 11 | digested |
 | `ZEBIS/SMILE/` | Zebis Smile | Bathroom furniture | 20 | digested |
-| `ZUCCHETTI/VELOCE/` | Zucchetti Veloce | Taps | 40 | digested; 12 more of its articles wait for their technical sheets |
+| `ZUCCHETTI/VELOCE/` | Zucchetti Veloce | Taps | 52 | digested |
 | none | Ceramica Cielo Itaca | Sanitary ware | 18 | kept by hand, with its configurator's data |
 | none | Zucchetti Octo X, and 50 products in no collection | Taps, accessories | 81 | kept by hand, with its configurator's data |
 
@@ -746,7 +746,7 @@ field's path from the collected file to the page.
   measure in the copy that the collected file does not print, a picture tied to an option without proof, and a printed
   field the record leaves out without a reason.
 - **Unknown and contradicted facts.** A value no source gives is `null`, with a sentence in `unknown`. Where two sources
-  disagree, the conflict goes in `flags` or the value is withheld, and a flagged record is not published: twelve
+  disagree, the conflict goes in `flags` or the value is withheld, and a flagged record is not published: eighteen
   products are flagged today.
 - **Rights to pictures.** Each brand file states who cleared the maker's pictures and when (the owner's statement); a
   picture without that statement stays `review`. Downloaded photographs and documents are never committed; only the
@@ -1130,7 +1130,7 @@ and of `docs/styling.md`. In short:
   ΓΕΜΗ); where the Home, showroom and wordmark photographs come from, and the logo as vector files; the mail account
   that sends the enquiries and the address that receives them; the privacy notice and the consent sentence; the server,
   domain, DNS and mail facts and the current site's addresses; the Google and Meta tag ids for tracking.
-- **Still to build:** publishing the records once what stops it is cleared (twelve records whose sources contradict
+- **Still to build:** publishing the records once what stops it is cleared (eighteen records whose sources contradict
   themselves, two empty technical cells, a skirting whose catalogue prints no thickness, the placeholder texts of the
   site record and the two showroom records), then
   rewriting `/credits`; moving the facts that still sit in components into content records; redirects from the current
