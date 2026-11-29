@@ -1,0 +1,42 @@
+{
+  "id": "ceramica-sant-agostino",
+  "slug": "ceramica-sant-agostino",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Ceramica Sant'Agostino, website, Lunaris collection page: footer",
+      "file": null,
+      "url": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+      "page": "«Ceramica Sant'Agostino S.p.A»; «Sede legale in Località Sant’Agostino, Via Statale, 247, 44047 Terre del Reno (FE), Italy»; «©2026 Ceramica Sant'Agostino - Capitale Sociale € 10.000.000 int. vers. - Codice Fiscale/Registro delle Imprese di Ferrara 00443010376 - R.E.A. Ferrara 111298 - Partita I.V.A. IT 00531230381»",
+      "retrieved": "2026-11-28"
+    },
+    {
+      "label": "Ceramica Sant'Agostino, website, Lunaris collection page: structured data",
+      "file": null,
+      "url": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+      "page": "JSON-LD «brand»: «Ceramica Sant'Agostino»; «category»: «Floors and Wall Coverings»; «material»: «Porcelain Stoneware»",
+      "retrieved": "2026-11-28"
+    },
+    {
+      "label": "Ceramica Sant'Agostino, website, Lunaris ivory page: title and meta tag",
+      "file": null,
+      "url": "https://www.ceramicasantagostino.it/en/collections/lunaris/lunaris-ivory",
+      "page": "«Lunaris ivory - Stoneware tile Ceramica Sant'Agostino»; twitter:image:alt «Ceramica Sant'Agostino S.P.A»",
+      "retrieved": "2026-11-28"
+    }
+  ],
+  "unknown": [
+    "The brand's own description is not collected: only the Lunaris pages were read, and they print no sentence about the company.",
+    "The footer prints the company as «Ceramica Sant'Agostino S.p.A», the meta tag twitter:image:alt as «Ceramica Sant'Agostino S.P.A»; the legal name follows the footer.",
+    "The pages write the name with a straight apostrophe in the site name, the structured data and the footer, and with «’» in running text («Subscribe to the newsletter to stay updated on new products, collections, and events from the world of Ceramica Sant’Agostino», «The Lunaris collection can be purchased through the Ceramica Sant’Agostino network of distributors and authorized dealers.»); the brand file follows the straight form.",
+    "The summary's words are the structured data's «Porcelain Stoneware» and «Floors and Wall Coverings» and the footer's company and town («Sede legale in Località Sant’Agostino, Via Statale, 247, 44047 Terre del Reno (FE), Italy»); the colour and decor pages' titles read «Lunaris ivory - Stoneware tile Ceramica Sant'Agostino» and the like.",
+    "The Greek summary translates the English and awaits the owner's review."
+  ],
+  "name": "Ceramica Sant'Agostino",
+  "legal": "Ceramica Sant'Agostino S.p.A",
+  "website": "https://www.ceramicasantagostino.it",
+  "summary": {
+    "el": "Επενδύσεις δαπέδου και τοίχου από γρες πορσελανάτο, της Ceramica Sant'Agostino S.p.A από το Terre del Reno της Ιταλίας.",
+    "en": "Porcelain stoneware floor and wall coverings by Ceramica Sant'Agostino S.p.A of Terre del Reno, Italy."
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "id": "ceramica-sant-agostino-lunaris-lunaris-deco",
+  "slug": "ceramica-sant-agostino-lunaris-lunaris-deco",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Ceramica Sant'Agostino, Collection sheet, technical-sheet (PDF)",
+      "file": "scraping/CERAMICA-SANT-AGOSTINO/LUNARIS/documents/CSA_LUNARIS_Scheda-Tecnica_2026-1.pdf",
+      "url": "https://www.ceramicasantagostino.it/oven/attachment/CSA_LUNARIS_Scheda%20Tecnica_2026-1.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-11-28"
+    },
+    {
+      "label": "Ceramica Sant'Agostino, Collection catalogue, catalogue (PDF)",
+      "file": "scraping/CERAMICA-SANT-AGOSTINO/LUNARIS/documents/CSA_LUNARIS_Catalogo_2026.pdf",
+      "url": "https://www.ceramicasantagostino.it/oven/attachment/CSA_LUNARIS_Catalogo_2026.pdf",
+      "page": "PDF pages 3, 19",
+      "retrieved": "2026-11-28"
+    },
+    {
+      "label": "Ceramica Sant'Agostino, website",
+      "file": null,
+      "url": "https://www.ceramicasantagostino.it/en/collections/lunaris",
+      "retrieved": "2026-11-28"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Its rows name no colour of the collection: each finish is named by the variant its row prints («Deco 01», «Deco 02»). The sheet's page 2 prints «Lunaris Deco 01 60120» and «Lunaris Deco 02 60120» and their Kry rows, each code in one cell across two colour rows, with two colours under each picture in light type (Deco 01: «Lunaris White», «Lunaris Ivory»; Deco 02: «Lunaris Pearl», «Lunaris Ocean»); the catalogue's Abstract page (PDF page 3) lists «Deco 01» and «Deco 02» under «Decors». The web pages' data give Deco 01 the colour Ivory and Deco 02 the colour Ocean. No source names either decor by one colour of the collection, so each finish is named by its variant.",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Lunaris Deco",
+  "brand": "ceramica-sant-agostino",
+  "collection": "ceramica-sant-agostino-lunaris",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "60x120",
+      "thickness": 9,
+      "codes": {
+        "deco-01-nat": "CSALUDN112",
+        "deco-01-kry": "CSALUDK112",
+        "deco-02-nat": "CSALUDN212",
+        "deco-02-kry": "CSALUDK212"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "deco-01-nat",
+      "name": "Deco 01",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "CSALUDN112",
+        "en": "CSALUDN112"
+      },
+      "group": {
+        "el": "Nat",
+        "en": "Nat"
+      },
+      "image": 0
+    },
+    {
+      "id": "deco-01-kry",
+      "name": "Deco 01",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "CSALUDK112",
+        "en": "CSALUDK112"
+      },
+      "group": {
+        "el": "Kry",
+        "en": "Kry"
+      },
+      "image": 1
+    },
+    {
+      "id": "deco-02-nat",
+      "name": "Deco 02",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "CSALUDN212",
+        "en": "CSALUDN212"
+      },
+      "group": {
+        "el": "Nat",
+        "en": "Nat"
+      },
+      "image": 2
+    },
+    {
+      "id": "deco-02-kry",
+      "name": "Deco 02",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "CSALUDK212",
+        "en": "CSALUDK212"
+      },
+      "group": {
+        "el": "Kry",
+        "en": "Kry"
+      },
+      "image": 3
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "60x120"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/ceramica-sant-agostino/ceramica-sant-agostino-lunaris-lunaris-deco/lunaris-deco-01-nat-60120-s11-td2-02.webp",
+      "width": 800,
+      "height": 1600,
+      "alt": {
+        "el": "Lunaris Deco Deco 01 Nat, διακοσμητικό",
+        "en": "Lunaris Deco Deco 01 Nat, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-28 (asked whether his statement covers Ceramica Sant'Agostino and Provenza (Emilceramica), he answered «Yes, both»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these two."
+    },
+    {
+      "src": "/media/ceramica-sant-agostino/ceramica-sant-agostino-lunaris-lunaris-deco/lunaris-deco-01-kry-60120-s11-td2-04.webp",
+      "width": 800,
+      "height": 1600,
+      "alt": {
+        "el": "Lunaris Deco Deco 01 Kry, διακοσμητικό",
+        "en": "Lunaris Deco Deco 01 Kry, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-28 (asked whether his statement covers Ceramica Sant'Agostino and Provenza (Emilceramica), he answered «Yes, both»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these two."
+    },
+    {
+      "src": "/media/ceramica-sant-agostino/ceramica-sant-agostino-lunaris-lunaris-deco/lunaris-deco-nat-02-60120-s11-td2-04.webp",
+      "width": 800,
+      "height": 1600,
+      "alt": {
+        "el": "Lunaris Deco Deco 02 Nat, διακοσμητικό",
+        "en": "Lunaris Deco Deco 02 Nat, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-28 (asked whether his statement covers Ceramica Sant'Agostino and Provenza (Emilceramica), he answered «Yes, both»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these two."
+    },
+    {
+      "src": "/media/ceramica-sant-agostino/ceramica-sant-agostino-lunaris-lunaris-deco/lunaris-deco-kry-02-60120-s11-td2-02.webp",
+      "width": 800,
+      "height": 1600,
+      "alt": {
+        "el": "Lunaris Deco Deco 02 Kry, διακοσμητικό",
+        "en": "Lunaris Deco Deco 02 Kry, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-28 (asked whether his statement covers Ceramica Sant'Agostino and Provenza (Emilceramica), he answered «Yes, both»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these two."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/ceramica-sant-agostino/ceramica-sant-agostino-lunaris-lunaris-deco/lunaris-deco-01-nat-60120-s11-td2-02.webp",
+      "width": 800,
+      "height": 1600,
+      "alt": {
+        "el": "Lunaris Deco Deco 01 Nat, διακοσμητικό",
+        "en": "Lunaris Deco Deco 01 Nat, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-28 (asked whether his statement covers Ceramica Sant'Agostino and Provenza (Emilceramica), he answered «Yes, both»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these two."
+    }
+  },
+  "imageMode": "isolated"
+}
