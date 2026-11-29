@@ -1981,88 +1981,45 @@
         ],
         "fromDocuments": {
           "matchedBy": "its address begins with the code, as every page read writes it (to be confirmed by its page)",
-          "priceList": [
-            {
-              "document": "fima-slide-price-list-2026",
-              "page": 36,
-              "printedPage": "39",
-              "y": 22.8,
-              "code": "F1427R1",
-              "name": {
-                "en": "Rosette Ø48 Ivory resin",
-                "it": "Rosone Ø48 Resina avorio"
-              },
-              "labels": [],
-              "headingLabel": null,
-              "features": {
-                "en": [],
-                "it": []
-              },
-              "technical": [],
-              "finishRows": [
-                {
-                  "pattern": "F1427_ _",
-                  "printed": "R1",
-                  "codes": [
-                    "R1"
-                  ],
-                  "y": 62.4
-                }
-              ],
-              "variants": [],
-              "orderSeparately": [],
-              "ties": [],
-              "sparePartsLeftOut": 0,
-              "material": {
-                "code": "R1",
-                "pattern": "F1427_ _",
-                "y": 62.4,
-                "status": "documented"
-              },
-              "completeCode": "F1427R1"
+          "priceList": {
+            "document": "fima-slide-price-list-2026",
+            "page": 36,
+            "printedPage": "39",
+            "y": 22.8,
+            "code": "F1427R1",
+            "name": {
+              "en": "Rosette Ø48 Ivory resin",
+              "it": "Rosone Ø48 Resina avorio"
             },
-            {
-              "document": "fima-slide-price-list-2026",
-              "page": 36,
-              "printedPage": "39",
-              "y": 227.5,
-              "code": "F1427R1",
-              "name": {
-                "en": "Rosette Ø48 Tortoise resin",
-                "it": "Rosone Ø48 Resina tartaruga"
-              },
-              "labels": [],
-              "headingLabel": null,
-              "features": {
-                "en": [],
-                "it": []
-              },
-              "technical": [],
-              "finishRows": [
-                {
-                  "pattern": "F1427_ _",
-                  "printed": "R2",
-                  "codes": [
-                    "R2"
-                  ],
-                  "y": 267.1,
-                  "misprint": "the block's code «F1427R1» is printed twice on the page; this second block names «Rosette Ø48 Tortoise resin» and its row prints the code «R2»"
-                }
-              ],
-              "variants": [],
-              "orderSeparately": [],
-              "ties": [],
-              "sparePartsLeftOut": 0,
-              "material": {
-                "code": "R2",
+            "labels": [],
+            "headingLabel": null,
+            "features": {
+              "en": [],
+              "it": []
+            },
+            "technical": [],
+            "finishRows": [
+              {
                 "pattern": "F1427_ _",
-                "y": 267.1,
-                "status": "printed with a misprint",
-                "misprint": "the block's code «F1427R1» is printed twice on the page; this second block names «Rosette Ø48 Tortoise resin» and its row prints the code «R2»"
-              },
-              "completeCode": "F1427R1"
-            }
-          ],
+                "printed": "R1",
+                "codes": [
+                  "R1"
+                ],
+                "y": 62.4
+              }
+            ],
+            "variants": [],
+            "orderSeparately": [],
+            "ties": [],
+            "sparePartsLeftOut": 0,
+            "material": {
+              "code": "R1",
+              "pattern": "F1427_ _",
+              "y": 62.4,
+              "status": "documented"
+            },
+            "completeCode": "F1427R1"
+          },
           "namesBySource": [
             {
               "source": "site",
@@ -2081,29 +2038,6 @@
               "en": "IVORY RESIN",
               "it": "RESINA AVORIO",
               "where": "PDF page 3"
-            },
-            {
-              "source": "site",
-              "printed": "Rosette  Ø48 Harz elfenbein",
-              "where": "the series list (title.rendered)"
-            },
-            {
-              "source": "block",
-              "en": "Rosette Ø48 Tortoise resin",
-              "it": "Rosone Ø48 Resina tartaruga",
-              "where": "PDF page 36"
-            },
-            {
-              "source": "materials",
-              "code": "R1",
-              "en": "IVORY RESIN",
-              "it": "RESINA AVORIO",
-              "where": "PDF page 3"
-            },
-            {
-              "source": "row",
-              "code": "R2",
-              "where": "PDF page 36: the row prints «R2»"
             }
           ]
         }
@@ -2983,128 +2917,864 @@
       ],
       "articlesOnlyInDocuments": [
         {
+          "document": "fima-slide-price-list-2026",
+          "page": 28,
+          "printedPage": "31",
+          "y": 22.8,
           "code": "F2948/2",
           "name": {
             "en": "Stainless steel showerhead",
             "it": "Soffione in acciaio inox"
           },
-          "finishRows": [
-            "INOX",
-            "CS",
-            "ZS - HS - KS - OS"
+          "labels": [],
+          "headingLabel": null,
+          "features": {
+            "en": [
+              "• Ø 300 mm"
+            ],
+            "it": [
+              "• Ø 300 mm"
+            ]
+          },
+          "technical": [
+            {
+              "kind": "diameter",
+              "en": "• Ø 300 mm",
+              "it": "• Ø 300 mm",
+              "what": "Ø",
+              "value": "300 mm",
+              "at": null,
+              "familyField": null
+            }
           ],
+          "finishRows": [
+            {
+              "pattern": "F2948/2_ _",
+              "printed": "INOX",
+              "codes": [
+                "INOX"
+              ],
+              "y": 61.0
+            },
+            {
+              "pattern": "F2948/2_ _",
+              "printed": "CS",
+              "codes": [
+                "CS"
+              ],
+              "y": 73.7
+            },
+            {
+              "pattern": "F2948/2_ _",
+              "printed": "ZS - HS - KS - OS",
+              "codes": [
+                "ZS",
+                "HS",
+                "KS",
+                "OS"
+              ],
+              "y": 86.5
+            }
+          ],
+          "finishes": [
+            {
+              "code": "INOX",
+              "pattern": "F2948/2_ _",
+              "row": "INOX",
+              "y": 61.0,
+              "status": "documented",
+              "completeCode": null,
+              "completeCodePrintedBy": []
+            },
+            {
+              "code": "CS",
+              "pattern": "F2948/2_ _",
+              "row": "CS",
+              "y": 73.7,
+              "status": "documented",
+              "completeCode": null,
+              "completeCodePrintedBy": []
+            },
+            {
+              "code": "ZS",
+              "pattern": "F2948/2_ _",
+              "row": "ZS - HS - KS - OS",
+              "y": 86.5,
+              "status": "documented",
+              "completeCode": null,
+              "completeCodePrintedBy": []
+            },
+            {
+              "code": "HS",
+              "pattern": "F2948/2_ _",
+              "row": "ZS - HS - KS - OS",
+              "y": 86.5,
+              "status": "documented",
+              "completeCode": null,
+              "completeCodePrintedBy": []
+            },
+            {
+              "code": "KS",
+              "pattern": "F2948/2_ _",
+              "row": "ZS - HS - KS - OS",
+              "y": 86.5,
+              "status": "documented",
+              "completeCode": null,
+              "completeCodePrintedBy": []
+            },
+            {
+              "code": "OS",
+              "pattern": "F2948/2_ _",
+              "row": "ZS - HS - KS - OS",
+              "y": 86.5,
+              "status": "documented",
+              "completeCode": null,
+              "completeCodePrintedBy": []
+            }
+          ],
+          "variants": [],
+          "orderSeparately": [],
+          "ties": [],
+          "sparePartsLeftOut": 0
+        },
+        {
           "document": "fima-slide-price-list-2026",
           "page": 28,
           "printedPage": "31",
-          "y": 22.8
-        },
-        {
+          "y": 636.9,
           "code": "F2945",
           "name": {
             "en": "Wall mounted bracket 350 mm - 1/2”",
             "it": "Braccio a parete 350 mm - 1/2”"
           },
+          "labels": [],
+          "headingLabel": null,
+          "features": {
+            "en": [],
+            "it": []
+          },
+          "technical": [],
           "finishRows": [
-            "INOX",
-            "CS",
-            "HS - ZS - KS - OS"
+            {
+              "pattern": "F2945_ _",
+              "printed": "INOX",
+              "codes": [
+                "INOX"
+              ],
+              "y": 676.4
+            },
+            {
+              "pattern": "F2945_ _",
+              "printed": "CS",
+              "codes": [
+                "CS"
+              ],
+              "y": 689.2
+            },
+            {
+              "pattern": "F2945_ _",
+              "printed": "HS - ZS - KS - OS",
+              "codes": [
+                "HS",
+                "ZS",
+                "KS",
+                "OS"
+              ],
+              "y": 701.9
+            }
           ],
-          "document": "fima-slide-price-list-2026",
-          "page": 28,
-          "printedPage": "31",
-          "y": 636.9
+          "finishes": [
+            {
+              "code": "INOX",
+              "pattern": "F2945_ _",
+              "row": "INOX",
+              "y": 676.4,
+              "status": "documented",
+              "completeCode": null,
+              "completeCodePrintedBy": []
+            },
+            {
+              "code": "CS",
+              "pattern": "F2945_ _",
+              "row": "CS",
+              "y": 689.2,
+              "status": "documented",
+              "completeCode": null,
+              "completeCodePrintedBy": []
+            },
+            {
+              "code": "HS",
+              "pattern": "F2945_ _",
+              "row": "HS - ZS - KS - OS",
+              "y": 701.9,
+              "status": "documented",
+              "completeCode": null,
+              "completeCodePrintedBy": []
+            },
+            {
+              "code": "ZS",
+              "pattern": "F2945_ _",
+              "row": "HS - ZS - KS - OS",
+              "y": 701.9,
+              "status": "documented",
+              "completeCode": null,
+              "completeCodePrintedBy": []
+            },
+            {
+              "code": "KS",
+              "pattern": "F2945_ _",
+              "row": "HS - ZS - KS - OS",
+              "y": 701.9,
+              "status": "documented",
+              "completeCode": null,
+              "completeCodePrintedBy": []
+            },
+            {
+              "code": "OS",
+              "pattern": "F2945_ _",
+              "row": "HS - ZS - KS - OS",
+              "y": 701.9,
+              "status": "documented",
+              "completeCode": null,
+              "completeCodePrintedBy": []
+            }
+          ],
+          "variants": [],
+          "orderSeparately": [],
+          "ties": [],
+          "sparePartsLeftOut": 0
         },
         {
+          "document": "fima-slide-price-list-2026",
+          "page": 29,
+          "printedPage": "32",
+          "y": 22.8,
           "code": "F2946",
           "name": {
             "en": "Ceiling mounted bracket mm 250 - 1/2”",
             "it": "Attacco a soffitto mm 250 - 1/2”"
           },
+          "labels": [],
+          "headingLabel": null,
+          "features": {
+            "en": [],
+            "it": []
+          },
+          "technical": [],
           "finishRows": [
-            "INOX",
-            "CS",
-            "HS - ZS - KS - OS"
+            {
+              "pattern": "F2946_ _",
+              "printed": "INOX",
+              "codes": [
+                "INOX"
+              ],
+              "y": 62.4
+            },
+            {
+              "pattern": "F2946_ _",
+              "printed": "CS",
+              "codes": [
+                "CS"
+              ],
+              "y": 75.1
+            },
+            {
+              "pattern": "F2946_ _",
+              "printed": "HS - ZS - KS - OS",
+              "codes": [
+                "HS",
+                "ZS",
+                "KS",
+                "OS"
+              ],
+              "y": 87.9
+            }
           ],
+          "finishes": [
+            {
+              "code": "INOX",
+              "pattern": "F2946_ _",
+              "row": "INOX",
+              "y": 62.4,
+              "status": "documented",
+              "completeCode": null,
+              "completeCodePrintedBy": []
+            },
+            {
+              "code": "CS",
+              "pattern": "F2946_ _",
+              "row": "CS",
+              "y": 75.1,
+              "status": "documented",
+              "completeCode": null,
+              "completeCodePrintedBy": []
+            },
+            {
+              "code": "HS",
+              "pattern": "F2946_ _",
+              "row": "HS - ZS - KS - OS",
+              "y": 87.9,
+              "status": "documented",
+              "completeCode": null,
+              "completeCodePrintedBy": []
+            },
+            {
+              "code": "ZS",
+              "pattern": "F2946_ _",
+              "row": "HS - ZS - KS - OS",
+              "y": 87.9,
+              "status": "documented",
+              "completeCode": null,
+              "completeCodePrintedBy": []
+            },
+            {
+              "code": "KS",
+              "pattern": "F2946_ _",
+              "row": "HS - ZS - KS - OS",
+              "y": 87.9,
+              "status": "documented",
+              "completeCode": null,
+              "completeCodePrintedBy": []
+            },
+            {
+              "code": "OS",
+              "pattern": "F2946_ _",
+              "row": "HS - ZS - KS - OS",
+              "y": 87.9,
+              "status": "documented",
+              "completeCode": null,
+              "completeCodePrintedBy": []
+            }
+          ],
+          "variants": [],
+          "orderSeparately": [],
+          "ties": [],
+          "sparePartsLeftOut": 0
+        },
+        {
           "document": "fima-slide-price-list-2026",
           "page": 29,
           "printedPage": "32",
-          "y": 22.8
-        },
-        {
+          "y": 571.7,
           "code": "F5897",
           "name": {
             "en": "Sliding rail",
             "it": "Saliscendi"
           },
-          "finishRows": [
-            "INOX",
-            "CS",
-            "ZS - HS - KS - OS"
+          "labels": [],
+          "headingLabel": null,
+          "features": {
+            "en": [
+              "• chromalux flexible hose 1500 mm",
+              "• stainless steel handshower"
+            ],
+            "it": [
+              "• flessibile chromalux 1500 mm",
+              "• doccetta in acciaio inox"
+            ]
+          },
+          "technical": [
+            {
+              "kind": "hose",
+              "en": "• chromalux flexible hose 1500 mm",
+              "it": "• flessibile chromalux 1500 mm",
+              "what": "chromalux flexible hose",
+              "value": "1500 mm",
+              "at": null,
+              "familyField": null
+            }
           ],
-          "document": "fima-slide-price-list-2026",
-          "page": 29,
-          "printedPage": "32",
-          "y": 571.7
+          "finishRows": [
+            {
+              "pattern": "F5897_ _",
+              "printed": "INOX",
+              "codes": [
+                "INOX"
+              ],
+              "y": 609.8
+            },
+            {
+              "pattern": "F5897_ _",
+              "printed": "CS",
+              "codes": [
+                "CS"
+              ],
+              "y": 622.6
+            },
+            {
+              "pattern": "F5897_ _",
+              "printed": "ZS - HS - KS - OS",
+              "codes": [
+                "ZS",
+                "HS",
+                "KS",
+                "OS"
+              ],
+              "y": 635.3
+            }
+          ],
+          "finishes": [
+            {
+              "code": "INOX",
+              "pattern": "F5897_ _",
+              "row": "INOX",
+              "y": 609.8,
+              "status": "documented",
+              "completeCode": null,
+              "completeCodePrintedBy": []
+            },
+            {
+              "code": "CS",
+              "pattern": "F5897_ _",
+              "row": "CS",
+              "y": 622.6,
+              "status": "documented",
+              "completeCode": null,
+              "completeCodePrintedBy": []
+            },
+            {
+              "code": "ZS",
+              "pattern": "F5897_ _",
+              "row": "ZS - HS - KS - OS",
+              "y": 635.3,
+              "status": "documented",
+              "completeCode": null,
+              "completeCodePrintedBy": []
+            },
+            {
+              "code": "HS",
+              "pattern": "F5897_ _",
+              "row": "ZS - HS - KS - OS",
+              "y": 635.3,
+              "status": "documented",
+              "completeCode": null,
+              "completeCodePrintedBy": []
+            },
+            {
+              "code": "KS",
+              "pattern": "F5897_ _",
+              "row": "ZS - HS - KS - OS",
+              "y": 635.3,
+              "status": "documented",
+              "completeCode": null,
+              "completeCodePrintedBy": []
+            },
+            {
+              "code": "OS",
+              "pattern": "F5897_ _",
+              "row": "ZS - HS - KS - OS",
+              "y": 635.3,
+              "status": "documented",
+              "completeCode": null,
+              "completeCodePrintedBy": []
+            }
+          ],
+          "variants": [],
+          "orderSeparately": [],
+          "ties": [
+            {
+              "family": "F1420",
+              "familyIs": "the option articles F1420… (collection.optionArticles): 8 blocks of the list, such as «Black Portoro marble handle», «Green guatemala marble handle»",
+              "printed": {
+                "en": "To have a different wall handle order separately article F1420_ _",
+                "it": "E' possibile personalizzare la maniglia ordinando separatamente il codice F1420_ _"
+              },
+              "codeIn": {
+                "en": "F1420_ _",
+                "it": "F1420_ _"
+              },
+              "y": 597.5
+            }
+          ],
+          "sparePartsLeftOut": 0
         },
         {
+          "document": "fima-slide-price-list-2026",
+          "page": 30,
+          "printedPage": "33",
+          "y": 22.8,
           "code": "F2954",
           "name": {
             "en": "Water connection 1/2”",
             "it": "Presa acqua 1/2”"
           },
+          "labels": [],
+          "headingLabel": null,
+          "features": {
+            "en": [],
+            "it": []
+          },
+          "technical": [],
           "finishRows": [
-            "INOX",
-            "CS",
-            "HS - ZS - KS - OS"
+            {
+              "pattern": "F2954_ _",
+              "printed": "INOX",
+              "codes": [
+                "INOX"
+              ],
+              "y": 62.4
+            },
+            {
+              "pattern": "F2954_ _",
+              "printed": "CS",
+              "codes": [
+                "CS"
+              ],
+              "y": 75.1
+            },
+            {
+              "pattern": "F2954_ _",
+              "printed": "HS - ZS - KS - OS",
+              "codes": [
+                "HS",
+                "ZS",
+                "KS",
+                "OS"
+              ],
+              "y": 87.9
+            }
           ],
+          "finishes": [
+            {
+              "code": "INOX",
+              "pattern": "F2954_ _",
+              "row": "INOX",
+              "y": 62.4,
+              "status": "documented",
+              "completeCode": null,
+              "completeCodePrintedBy": []
+            },
+            {
+              "code": "CS",
+              "pattern": "F2954_ _",
+              "row": "CS",
+              "y": 75.1,
+              "status": "documented",
+              "completeCode": null,
+              "completeCodePrintedBy": []
+            },
+            {
+              "code": "HS",
+              "pattern": "F2954_ _",
+              "row": "HS - ZS - KS - OS",
+              "y": 87.9,
+              "status": "documented",
+              "completeCode": null,
+              "completeCodePrintedBy": []
+            },
+            {
+              "code": "ZS",
+              "pattern": "F2954_ _",
+              "row": "HS - ZS - KS - OS",
+              "y": 87.9,
+              "status": "documented",
+              "completeCode": null,
+              "completeCodePrintedBy": []
+            },
+            {
+              "code": "KS",
+              "pattern": "F2954_ _",
+              "row": "HS - ZS - KS - OS",
+              "y": 87.9,
+              "status": "documented",
+              "completeCode": null,
+              "completeCodePrintedBy": []
+            },
+            {
+              "code": "OS",
+              "pattern": "F2954_ _",
+              "row": "HS - ZS - KS - OS",
+              "y": 87.9,
+              "status": "documented",
+              "completeCode": null,
+              "completeCodePrintedBy": []
+            }
+          ],
+          "variants": [],
+          "orderSeparately": [],
+          "ties": [],
+          "sparePartsLeftOut": 0
+        },
+        {
           "document": "fima-slide-price-list-2026",
           "page": 30,
           "printedPage": "33",
-          "y": 22.8
-        },
-        {
+          "y": 297.3,
           "code": "F2957",
           "name": {
             "en": "Flexible hose in stainless braided covered with transparent rubber film",
             "it": "Flessibile in treccia d'acciaio rivestito con gomma trasparente"
           },
-          "finishRows": [
-            "INOX"
+          "labels": [],
+          "headingLabel": null,
+          "features": {
+            "en": [
+              "• 1500 mm lenght"
+            ],
+            "it": [
+              "• lunghezza 1500 mm"
+            ]
+          },
+          "technical": [
+            {
+              "kind": "hose",
+              "en": "• 1500 mm lenght",
+              "it": "• lunghezza 1500 mm",
+              "what": "lenght",
+              "value": "1500 mm",
+              "at": null,
+              "familyField": null
+            }
           ],
+          "finishRows": [
+            {
+              "pattern": "F2957_ _",
+              "printed": "INOX",
+              "codes": [
+                "INOX"
+              ],
+              "y": 336.8
+            }
+          ],
+          "finishes": [
+            {
+              "code": "INOX",
+              "pattern": "F2957_ _",
+              "row": "INOX",
+              "y": 336.8,
+              "status": "documented",
+              "completeCode": null,
+              "completeCodePrintedBy": []
+            }
+          ],
+          "finishesUnknown": [
+            "CS",
+            "HS",
+            "OS",
+            "ZS",
+            "KS"
+          ],
+          "variants": [],
+          "orderSeparately": [],
+          "ties": [],
+          "sparePartsLeftOut": 0
+        },
+        {
           "document": "fima-slide-price-list-2026",
           "page": 30,
           "printedPage": "33",
-          "y": 297.3
-        },
-        {
+          "y": 571.7,
           "code": "F2955",
           "name": {
             "en": "Click Clack pop-up waste Stainless steel and ABS",
             "it": "Scarico click clack in acciaio inox e ABS"
           },
+          "labels": [],
+          "headingLabel": null,
+          "features": {
+            "en": [],
+            "it": []
+          },
+          "technical": [],
           "finishRows": [
-            "INOX"
+            {
+              "pattern": "F2955_ _",
+              "printed": "INOX",
+              "codes": [
+                "INOX"
+              ],
+              "y": 611.2
+            }
           ],
-          "document": "fima-slide-price-list-2026",
-          "page": 30,
-          "printedPage": "33",
-          "y": 571.7
+          "finishes": [
+            {
+              "code": "INOX",
+              "pattern": "F2955_ _",
+              "row": "INOX",
+              "y": 611.2,
+              "status": "documented",
+              "completeCode": null,
+              "completeCodePrintedBy": []
+            }
+          ],
+          "finishesUnknown": [
+            "CS",
+            "HS",
+            "OS",
+            "ZS",
+            "KS"
+          ],
+          "variants": [],
+          "orderSeparately": [],
+          "ties": [],
+          "sparePartsLeftOut": 0
         },
         {
+          "document": "fima-slide-price-list-2026",
+          "page": 34,
+          "printedPage": "37",
+          "y": 432.2,
           "code": "F6896/2",
           "name": {
             "en": "Wall mounted brush holder",
             "it": "Portascopino a parete"
           },
+          "labels": [],
+          "headingLabel": null,
+          "features": {
+            "en": [],
+            "it": []
+          },
+          "technical": [],
           "finishRows": [
-            "INOX",
-            "CS",
-            "HS - ZS - KS - OS"
+            {
+              "pattern": "F6896/2_ _",
+              "printed": "INOX",
+              "codes": [
+                "INOX"
+              ],
+              "y": 471.7
+            },
+            {
+              "pattern": "F6896/2_ _",
+              "printed": "CS",
+              "codes": [
+                "CS"
+              ],
+              "y": 484.5
+            },
+            {
+              "pattern": "F6896/2_ _",
+              "printed": "HS - ZS - KS - OS",
+              "codes": [
+                "HS",
+                "ZS",
+                "KS",
+                "OS"
+              ],
+              "y": 497.3
+            }
           ],
+          "finishes": [
+            {
+              "code": "INOX",
+              "pattern": "F6896/2_ _",
+              "row": "INOX",
+              "y": 471.7,
+              "status": "documented",
+              "completeCode": null,
+              "completeCodePrintedBy": []
+            },
+            {
+              "code": "CS",
+              "pattern": "F6896/2_ _",
+              "row": "CS",
+              "y": 484.5,
+              "status": "documented",
+              "completeCode": null,
+              "completeCodePrintedBy": []
+            },
+            {
+              "code": "HS",
+              "pattern": "F6896/2_ _",
+              "row": "HS - ZS - KS - OS",
+              "y": 497.3,
+              "status": "documented",
+              "completeCode": null,
+              "completeCodePrintedBy": []
+            },
+            {
+              "code": "ZS",
+              "pattern": "F6896/2_ _",
+              "row": "HS - ZS - KS - OS",
+              "y": 497.3,
+              "status": "documented",
+              "completeCode": null,
+              "completeCodePrintedBy": []
+            },
+            {
+              "code": "KS",
+              "pattern": "F6896/2_ _",
+              "row": "HS - ZS - KS - OS",
+              "y": 497.3,
+              "status": "documented",
+              "completeCode": null,
+              "completeCodePrintedBy": []
+            },
+            {
+              "code": "OS",
+              "pattern": "F6896/2_ _",
+              "row": "HS - ZS - KS - OS",
+              "y": 497.3,
+              "status": "documented",
+              "completeCode": null,
+              "completeCodePrintedBy": []
+            }
+          ],
+          "variants": [],
+          "orderSeparately": [],
+          "ties": [
+            {
+              "family": "F1427",
+              "familyIs": "the option articles F1427… (collection.optionArticles): 8 blocks of the list, such as «Rosette Ø48 Black Portoro marble», «Rosette Ø48 Green guatemala marble»",
+              "printed": {
+                "en": "To have a different wall rosette order separately article F1427_ _",
+                "it": "E' possibile personalizzare il rosone a muro ordinando separatamente il codice F1427_ _"
+              },
+              "codeIn": {
+                "en": "F1427_ _",
+                "it": "F1427_ _"
+              },
+              "y": 458.0
+            }
+          ],
+          "sparePartsLeftOut": 0
+        },
+        {
           "document": "fima-slide-price-list-2026",
-          "page": 34,
-          "printedPage": "37",
-          "y": 432.2
+          "page": 36,
+          "printedPage": "39",
+          "y": 227.5,
+          "code": "F1427R1",
+          "name": {
+            "en": "Rosette Ø48 Tortoise resin",
+            "it": "Rosone Ø48 Resina tartaruga"
+          },
+          "labels": [],
+          "headingLabel": null,
+          "features": {
+            "en": [],
+            "it": []
+          },
+          "technical": [],
+          "finishRows": [
+            {
+              "pattern": "F1427_ _",
+              "printed": "R2",
+              "codes": [
+                "R2"
+              ],
+              "y": 267.1,
+              "misprint": "the block's code «F1427R1» is printed twice on the page; this second block names «Rosette Ø48 Tortoise resin» and its row prints the code «R2»"
+            }
+          ],
+          "variants": [],
+          "orderSeparately": [],
+          "ties": [],
+          "sparePartsLeftOut": 0,
+          "material": {
+            "code": "R2",
+            "pattern": "F1427_ _",
+            "y": 267.1,
+            "status": "documented"
+          },
+          "completeCode": null,
+          "heading": {
+            "printed": "F1427R1",
+            "proven": false,
+            "why": "its row prints «F1427_ _» and the code «R2», not the heading's last characters «R1», and its names «Rosette Ø48 Tortoise resin» / «Rosone Ø48 Resina tartaruga»; the block headed «F1427R1» before it names «Rosette Ø48 Ivory resin»: the heading is kept as printed and proves no code",
+            "misprint": "the block's code «F1427R1» is printed twice on the page; this second block names «Rosette Ø48 Tortoise resin» and its row prints the code «R2»"
+          }
         }
       ],
       "websiteArticlesNotInDocuments": [
@@ -3212,27 +3882,17 @@
             "size": 16.0,
             "lang": null,
             "langEvidence": "Italian words none; English words none",
-            "text": "WWW FIMACF COM"
+            "text": "WWW.FIMACF.COM"
           },
           {
             "page": 2,
             "y": 228.3,
             "x": 214.1,
-            "face": "Book",
-            "size": 121.0,
-            "lang": null,
-            "langEvidence": "Italian words none; English words none",
-            "text": "S"
-          },
-          {
-            "page": 2,
-            "y": 228.3,
-            "x": 274.4,
             "face": "Light",
             "size": 121.0,
             "lang": null,
             "langEvidence": "Italian words none; English words none",
-            "text": "LIDE"
+            "text": "SLIDE"
           },
           {
             "page": 2,
@@ -3242,17 +3902,7 @@
             "size": 15.0,
             "lang": null,
             "langEvidence": "Italian words none; English words none",
-            "text": "DAVIDE VERCELLI"
-          },
-          {
-            "page": 2,
-            "y": 370.4,
-            "x": 368.6,
-            "face": "Light",
-            "size": 15.0,
-            "lang": null,
-            "langEvidence": "Italian words none; English words none",
-            "text": "DESIGN"
+            "text": "DAVIDE VERCELLI DESIGN"
           },
           {
             "page": 2,
@@ -3568,21 +4218,11 @@
             "page": 12,
             "y": 278.8,
             "x": 253.0,
-            "face": "Book",
-            "size": 121.0,
-            "lang": null,
-            "langEvidence": "Italian words none; English words none",
-            "text": "S"
-          },
-          {
-            "page": 12,
-            "y": 278.8,
-            "x": 313.2,
             "face": "Light",
             "size": 121.0,
             "lang": null,
             "langEvidence": "Italian words none; English words none",
-            "text": "LIDE"
+            "text": "SLIDE"
           },
           {
             "page": 15,
@@ -4960,10 +5600,10 @@
                     "y": 622.4
                   }
                 ],
-                "it": "Miscelatore termostatico incasso doccia 2-4 uscite e set doccia",
+                "it": "Miscelatore termostatico incasso doccia 2 - 4 uscite e set doccia",
                 "en": "Built-in thermostatic shower mixer with 2-4 outlets and shower set",
                 "lines": [
-                  "Miscelatore termostatico incasso doccia 2-4 uscite e set doccia",
+                  "Miscelatore termostatico incasso doccia 2 - 4 uscite e set doccia",
                   "Built-in thermostatic shower mixer with 2-4 outlets and shower set"
                 ],
                 "page": 34,
@@ -5059,11 +5699,11 @@
                     "y": 451.4
                   }
                 ],
-                "it": "Miscelatore termostatico incasso doccia 1-4 uscite",
+                "it": "Miscelatore termostatico incasso doccia 1- 4 uscite",
                 "en": "Built-in thermostatic shower mixer with 1-4 outlets",
                 "lines": [
                   "Miscelatore termostatico",
-                  "incasso doccia 1-4 uscite",
+                  "incasso doccia 1- 4 uscite",
                   "Built-in thermostatic shower",
                   "mixer with 1-4 outlets"
                 ],
@@ -5529,7 +6169,7 @@
         {
           "code": "F5828X2",
           "magazine": {
-            "it": "Miscelatore termostatico incasso doccia 2-4 uscite e set doccia",
+            "it": "Miscelatore termostatico incasso doccia 2 - 4 uscite e set doccia",
             "en": "Built-in thermostatic shower mixer with 2-4 outlets and shower set",
             "page": 34,
             "y": 603.2
@@ -5546,7 +6186,7 @@
         {
           "code": "F5828X3",
           "magazine": {
-            "it": "Miscelatore termostatico incasso doccia 2-4 uscite e set doccia",
+            "it": "Miscelatore termostatico incasso doccia 2 - 4 uscite e set doccia",
             "en": "Built-in thermostatic shower mixer with 2-4 outlets and shower set",
             "page": 34,
             "y": 603.2
@@ -5563,7 +6203,7 @@
         {
           "code": "F5828X4",
           "magazine": {
-            "it": "Miscelatore termostatico incasso doccia 2-4 uscite e set doccia",
+            "it": "Miscelatore termostatico incasso doccia 2 - 4 uscite e set doccia",
             "en": "Built-in thermostatic shower mixer with 2-4 outlets and shower set",
             "page": 34,
             "y": 603.2
@@ -5665,7 +6305,7 @@
         {
           "code": "F5823X1",
           "magazine": {
-            "it": "Miscelatore termostatico incasso doccia 1-4 uscite",
+            "it": "Miscelatore termostatico incasso doccia 1- 4 uscite",
             "en": "Built-in thermostatic shower mixer with 1-4 outlets",
             "page": 34,
             "y": 422.6
@@ -5682,7 +6322,7 @@
         {
           "code": "F5823X2",
           "magazine": {
-            "it": "Miscelatore termostatico incasso doccia 1-4 uscite",
+            "it": "Miscelatore termostatico incasso doccia 1- 4 uscite",
             "en": "Built-in thermostatic shower mixer with 1-4 outlets",
             "page": 34,
             "y": 422.6
@@ -5699,7 +6339,7 @@
         {
           "code": "F5823X3",
           "magazine": {
-            "it": "Miscelatore termostatico incasso doccia 1-4 uscite",
+            "it": "Miscelatore termostatico incasso doccia 1- 4 uscite",
             "en": "Built-in thermostatic shower mixer with 1-4 outlets",
             "page": 34,
             "y": 422.6
@@ -5716,7 +6356,7 @@
         {
           "code": "F5823X4",
           "magazine": {
-            "it": "Miscelatore termostatico incasso doccia 1-4 uscite",
+            "it": "Miscelatore termostatico incasso doccia 1- 4 uscite",
             "en": "Built-in thermostatic shower mixer with 1-4 outlets",
             "page": 34,
             "y": 422.6
@@ -5762,6 +6402,8 @@
         "F1420LS: its English name is printed in Italian, «Maniglia Legno noce» (ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf, PDF page 27 (printed «30»))",
         "F1427MR: the row prints the complete code «F1427MR» where the other rosettes print the pattern «F1427_ _», and the code «MN» where the block is F1427MR, «Rosette Ø48 Red lepanto marble» (ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf, PDF page 35 (printed «38»), y 676.4)",
         "F1427R1: the block's code «F1427R1» is printed twice on the page; this second block names «Rosette Ø48 Tortoise resin» and its row prints the code «R2» (ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf, PDF page 36 (printed «39»), y 267.1)",
+        "F2957: its technical line prints «lenght», «• 1500 mm lenght» (the Italian «• lunghezza 1500 mm»), kept as printed (ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf, PDF page 30 (printed «33»), y 330.0)",
+        "F5804/6: its technical line prints «hight», «• hight floor/aerator 809 mm» (the Italian «• altezza pavimento/aeratore 809 mm»), kept as printed (ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf, PDF page 15 (printed «18»), y 48.6)",
         "F1427R1: the code heads 2 blocks (PDF page 36), named «Rosette Ø48 Ivory resin», «Rosette Ø48 Tortoise resin»",
         "F5821WX5: the magazine prints «150 mm» after the code (PDF page 32), «ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf» «spout 160 mm» (ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf, PDF page 11 (printed «14»))",
         "F5821WX8: the magazine prints «150 mm» after the code (PDF page 32), «ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf» «spout 160 mm» (ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf, PDF page 13 (printed «16»))",
@@ -5782,13 +6424,13 @@
         "F5813: the magazine's list of articles (PDF page 34) names it «Braccio a parete 460 mm» / «Showerhead Ø 325 mm», «ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf» «Braccio a parete mm 460 - 1/2”» / «Wall mounted bracket mm 460 - 1/2”» (ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf, PDF page 28 (printed «31»)): «Showerhead Ø 325 mm» against «Wall mounted bracket mm 460»",
         "F5819WX3: the magazine's list of articles (PDF page 34) names it «Miscelatore incasso doccia a 2 uscite con set doccia» / «Built-in shower mixer with 2 outlets and shower set», «ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf» «Miscelatore termostatico incasso 2 uscite con set doccia» / «Thermostatic bath and shower mixer for concealed installation 2 outlets with shower set» (ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf, PDF page 19 (printed «22»)): «Built-in shower mixer with 2 outlets and shower set» against «Thermostatic»",
         "F5819WX9: the magazine's list of articles (PDF page 34) names it «Miscelatore incasso doccia a 2 uscite con set doccia» / «Built-in shower mixer with 2 outlets and shower set», «ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf» «Miscelatore termostatico incasso 2 uscite con set doccia» / «Thermostatic bath and shower mixer for concealed installation 2 outlets with shower set» (ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf, PDF page 19 (printed «22»)): «Built-in shower mixer with 2 outlets and shower set» against «Thermostatic»",
-        "F5823X1: the magazine's list of articles (PDF page 34) names it «Miscelatore termostatico incasso doccia 1-4 uscite» / «Built-in thermostatic shower mixer with 1-4 outlets», «ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf» «Gruppo incasso vasca/doccia una uscita» / «Built-in single lever bath/shower mixer with one outlet» (ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf, PDF page 21 (printed «24»)): «thermostatic» against «single lever»",
-        "F5823X2: the magazine's list of articles (PDF page 34) names it «Miscelatore termostatico incasso doccia 1-4 uscite» / «Built-in thermostatic shower mixer with 1-4 outlets», «ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf» «Gruppo incasso vasca/doccia due uscite» / «Built-in single lever bath/shower mixer with two outlets» (ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf, PDF page 21 (printed «24»)): «thermostatic» against «single lever»",
-        "F5823X3: the magazine's list of articles (PDF page 34) names it «Miscelatore termostatico incasso doccia 1-4 uscite» / «Built-in thermostatic shower mixer with 1-4 outlets», «ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf» «Gruppo incasso vasca/doccia 3 uscite» / «Built-in single lever bath/shower mixer with three outlets» (ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf, PDF page 22 (printed «25»)): «thermostatic» against «single lever»",
-        "F5823X4: the magazine's list of articles (PDF page 34) names it «Miscelatore termostatico incasso doccia 1-4 uscite» / «Built-in thermostatic shower mixer with 1-4 outlets», «ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf» «Gruppo incasso vasca/doccia 4 uscite» / «Built-in single lever bath/shower mixer with four outlets» (ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf, PDF page 22 (printed «25»)): «thermostatic» against «single lever»",
-        "F5828X2: the magazine's list of articles (PDF page 34) names it «Miscelatore termostatico incasso doccia 2-4 uscite e set doccia» / «Built-in thermostatic shower mixer with 2-4 outlets and shower set», «ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf» «Gruppo incasso vasca/doccia due uscite» / «Built-in single lever bath/shower mixer with two outlets» (ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf, PDF page 23 (printed «26»)): «thermostatic» against «single lever»",
-        "F5828X3: the magazine's list of articles (PDF page 34) names it «Miscelatore termostatico incasso doccia 2-4 uscite e set doccia» / «Built-in thermostatic shower mixer with 2-4 outlets and shower set», «ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf» «Gruppo incasso vasca/doccia 3 uscite» / «Built-in single lever bath/shower mixer with three outlets» (ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf, PDF page 23 (printed «26»)): «thermostatic» against «single lever»",
-        "F5828X4: the magazine's list of articles (PDF page 34) names it «Miscelatore termostatico incasso doccia 2-4 uscite e set doccia» / «Built-in thermostatic shower mixer with 2-4 outlets and shower set», «ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf» «Gruppo incasso vasca/doccia 4 uscite» / «Built-in single lever bath/shower mixer with four outlets» (ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf, PDF page 24 (printed «27»)): «thermostatic» against «single lever»",
+        "F5823X1: the magazine's list of articles (PDF page 34) names it «Miscelatore termostatico incasso doccia 1- 4 uscite» / «Built-in thermostatic shower mixer with 1-4 outlets», «ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf» «Gruppo incasso vasca/doccia una uscita» / «Built-in single lever bath/shower mixer with one outlet» (ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf, PDF page 21 (printed «24»)): «thermostatic» against «single lever»",
+        "F5823X2: the magazine's list of articles (PDF page 34) names it «Miscelatore termostatico incasso doccia 1- 4 uscite» / «Built-in thermostatic shower mixer with 1-4 outlets», «ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf» «Gruppo incasso vasca/doccia due uscite» / «Built-in single lever bath/shower mixer with two outlets» (ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf, PDF page 21 (printed «24»)): «thermostatic» against «single lever»",
+        "F5823X3: the magazine's list of articles (PDF page 34) names it «Miscelatore termostatico incasso doccia 1- 4 uscite» / «Built-in thermostatic shower mixer with 1-4 outlets», «ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf» «Gruppo incasso vasca/doccia 3 uscite» / «Built-in single lever bath/shower mixer with three outlets» (ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf, PDF page 22 (printed «25»)): «thermostatic» against «single lever»",
+        "F5823X4: the magazine's list of articles (PDF page 34) names it «Miscelatore termostatico incasso doccia 1- 4 uscite» / «Built-in thermostatic shower mixer with 1-4 outlets», «ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf» «Gruppo incasso vasca/doccia 4 uscite» / «Built-in single lever bath/shower mixer with four outlets» (ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf, PDF page 22 (printed «25»)): «thermostatic» against «single lever»",
+        "F5828X2: the magazine's list of articles (PDF page 34) names it «Miscelatore termostatico incasso doccia 2 - 4 uscite e set doccia» / «Built-in thermostatic shower mixer with 2-4 outlets and shower set», «ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf» «Gruppo incasso vasca/doccia due uscite» / «Built-in single lever bath/shower mixer with two outlets» (ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf, PDF page 23 (printed «26»)): «thermostatic» against «single lever»",
+        "F5828X3: the magazine's list of articles (PDF page 34) names it «Miscelatore termostatico incasso doccia 2 - 4 uscite e set doccia» / «Built-in thermostatic shower mixer with 2-4 outlets and shower set», «ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf» «Gruppo incasso vasca/doccia 3 uscite» / «Built-in single lever bath/shower mixer with three outlets» (ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf, PDF page 23 (printed «26»)): «thermostatic» against «single lever»",
+        "F5828X4: the magazine's list of articles (PDF page 34) names it «Miscelatore termostatico incasso doccia 2 - 4 uscite e set doccia» / «Built-in thermostatic shower mixer with 2-4 outlets and shower set», «ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf» «Gruppo incasso vasca/doccia 4 uscite» / «Built-in single lever bath/shower mixer with four outlets» (ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf, PDF page 24 (printed «27»)): «thermostatic» against «single lever»",
         "F1420MN: «Portoro» (the price list, the magazine) against «marquina» (the site) (each source's wording in its fromDocuments.namesBySource)",
         "F1427MN: «Portoro» (the price list) against «marquina» (the site) (each source's wording in its fromDocuments.namesBySource)",
         "F1420MB: white («White calacatta marble», «Marmo bianco calacatta», the price list's block; «Weisser calacatta», the site) against gold («Gold Calacatta marble», «Marmo Calacatta Oro», the magazine's PDF page 35); the list's materials page prints no MB, but «MC GOLD CALACATTA MARBLE» (each source's wording in its fromDocuments.namesBySource)",
@@ -8058,7 +8700,7 @@
               "what": "chromalux flexible hose",
               "value": "1500 mm",
               "at": null,
-              "familyField": "hoseLength"
+              "familyField": null
             }
           ],
           "finishRows": [
@@ -9316,7 +9958,7 @@
                 "F5823X3",
                 "F5823X4"
               ],
-              "it": "Miscelatore termostatico incasso doccia 1-4 uscite",
+              "it": "Miscelatore termostatico incasso doccia 1- 4 uscite",
               "en": "Built-in thermostatic shower mixer with 1-4 outlets"
             }
           ]
@@ -9866,7 +10508,7 @@
               "what": "chromalux flexible hose",
               "value": "1500 mm",
               "at": null,
-              "familyField": "hoseLength"
+              "familyField": null
             }
           ],
           "finishRows": [
@@ -10058,7 +10700,7 @@
                 "F5828X3",
                 "F5828X4"
               ],
-              "it": "Miscelatore termostatico incasso doccia 2-4 uscite e set doccia",
+              "it": "Miscelatore termostatico incasso doccia 2 - 4 uscite e set doccia",
               "en": "Built-in thermostatic shower mixer with 2-4 outlets and shower set"
             }
           ],
@@ -11910,7 +12552,7 @@
               "what": "thread",
               "value": "1/2”",
               "at": null,
-              "familyField": "connections"
+              "familyField": null
             }
           ],
           "finishRows": [
@@ -14349,7 +14991,7 @@
               "what": "chromalux flexible hose",
               "value": "1500 mm",
               "at": null,
-              "familyField": "hoseLength"
+              "familyField": null
             }
           ],
           "finishRows": [
@@ -14492,7 +15134,7 @@
                 "F5828X3",
                 "F5828X4"
               ],
-              "it": "Miscelatore termostatico incasso doccia 2-4 uscite e set doccia",
+              "it": "Miscelatore termostatico incasso doccia 2 - 4 uscite e set doccia",
               "en": "Built-in thermostatic shower mixer with 2-4 outlets and shower set"
             }
           ]
@@ -14870,7 +15512,7 @@
               "what": "chromalux flexible hose",
               "value": "1500 mm",
               "at": null,
-              "familyField": "hoseLength"
+              "familyField": null
             }
           ],
           "finishRows": [
@@ -15013,7 +15655,7 @@
                 "F5828X3",
                 "F5828X4"
               ],
-              "it": "Miscelatore termostatico incasso doccia 2-4 uscite e set doccia",
+              "it": "Miscelatore termostatico incasso doccia 2 - 4 uscite e set doccia",
               "en": "Built-in thermostatic shower mixer with 2-4 outlets and shower set"
             }
           ]
@@ -15520,7 +16162,7 @@
                 "F5823X3",
                 "F5823X4"
               ],
-              "it": "Miscelatore termostatico incasso doccia 1-4 uscite",
+              "it": "Miscelatore termostatico incasso doccia 1- 4 uscite",
               "en": "Built-in thermostatic shower mixer with 1-4 outlets"
             }
           ]
@@ -17464,7 +18106,7 @@
               "what": "chromalux flexible hose",
               "value": "1500 mm",
               "at": null,
-              "familyField": "hoseLength"
+              "familyField": null
             }
           ],
           "finishRows": [
@@ -17967,7 +18609,7 @@
               "what": "chromalux flexible hose",
               "value": "1500 mm",
               "at": null,
-              "familyField": "hoseLength"
+              "familyField": null
             }
           ],
           "finishRows": [
@@ -18456,7 +19098,7 @@
               "what": "chromalux flexible hose",
               "value": "1500 mm",
               "at": null,
-              "familyField": "hoseLength"
+              "familyField": null
             }
           ],
           "finishRows": [
@@ -20836,7 +21478,7 @@
               "what": "nylon flexible hose",
               "value": "1500 mm",
               "at": null,
-              "familyField": "hoseLength"
+              "familyField": null
             }
           ],
           "finishRows": [
@@ -21283,7 +21925,7 @@
               "what": "nylon flexible hose",
               "value": "1500 mm",
               "at": null,
-              "familyField": "hoseLength"
+              "familyField": null
             }
           ],
           "finishRows": [
@@ -21709,7 +22351,7 @@
               "what": "chromalux flexible hose",
               "value": "1500 mm",
               "at": null,
-              "familyField": "hoseLength"
+              "familyField": null
             },
             {
               "kind": "height",
@@ -29132,7 +29774,7 @@
                 "F5823X3",
                 "F5823X4"
               ],
-              "it": "Miscelatore termostatico incasso doccia 1-4 uscite",
+              "it": "Miscelatore termostatico incasso doccia 1- 4 uscite",
               "en": "Built-in thermostatic shower mixer with 1-4 outlets"
             }
           ]
@@ -29329,7 +29971,7 @@
                 "F5823X3",
                 "F5823X4"
               ],
-              "it": "Miscelatore termostatico incasso doccia 1-4 uscite",
+              "it": "Miscelatore termostatico incasso doccia 1- 4 uscite",
               "en": "Built-in thermostatic shower mixer with 1-4 outlets"
             }
           ]
@@ -29396,7 +30038,7 @@
               "what": "chromalux flexible hose",
               "value": "1500 mm",
               "at": null,
-              "familyField": "hoseLength"
+              "familyField": null
             }
           ],
           "finishRows": [
@@ -30309,8 +30951,8 @@
     "No product page prints a finish as a field: no finish name, finish code or swatch in its own markup; the finishes stand in the maker's configurator (config.fimacf.com), whose document the saved copies hold loaded on 3 pages (products[].configuratorAsSaved), not used. The pages' words name finishes only in the lines notes quote («What the pages print about finishes»), and no finish is derived from them. The owner's documents print the finishes (collection.documentFacts.bodyFinishes) and, for each article, the finishes its rows name (fromDocuments.priceList.finishes): kept there, mapped to no field the digest reads yet (notes, «Documents read»).",
     "None of the documents the product pages offer was read: technical drawings, DWG drawings, 3D models, spare-parts sheets, assembly instructions and flow-rate sheets stand on dam.fimacf.com/filestore/, which its robots.txt disallows. The owner's own documents are read (collection.documents).",
     "The product pages print no flow rate, cartridge, connection, spout projection or hose length under a label of the taps family's fields; their descriptions state some in words. The price list's bullet lines print some with their meaning (fromDocuments.priceList.technical), kept there.",
-    "On the pages, which handle or rosette goes with which article is printed only where a page lists «Optional items» (products[].optionalItems). The price list's tie sentences tie the website's articles to a family of options: 45 to F1420, 8 to F1427 (fromDocuments.priceList.ties, each sentence as printed in both languages); a tie names the family, never one handle or rosette.",
-    "The documents print no figure's meaning inside a drawing: the drawings' dimensions, threads and the flow-rate chart (rotated, in Arial) are not read; the technical lines kept are those a bullet prints with its meaning in words (fromDocuments.priceList.technical), mapped to the taps family only where the line's own words name the field («flexible hose» to hoseLength, «thread» to connections).",
+    "On the pages, which handle or rosette goes with which article is printed only where a page lists «Optional items» (products[].optionalItems). The price list's tie sentences tie the website's articles to a family of options: 45 to F1420, 8 to F1427 (fromDocuments.priceList.ties, each sentence as printed in both languages), and 2 articles the website does not list, F5897 to F1420, F6896/2 to F1427 (collection.documentFacts.articlesOnlyInDocuments[].ties); a tie names the family, never one handle or rosette.",
+    "The documents print no figure's meaning inside a drawing: the drawings' dimensions, threads and the flow-rate chart (rotated, in Arial) are not read; the technical lines kept are those a bullet prints with its meaning in words (43 lines: fromDocuments.priceList.technical, and collection.documentFacts.articlesOnlyInDocuments[].technical), each as printed in both languages and mapped to no field of the taps family (familyField null): no line prints a field's label (scraping/schemas/FIELDS.md: «Flexible hose length», «Connections»), and a hose or a thread named with a figure does not say which quantity the figure is.",
     "4 articles of the series list are in no document read: F5081/5N, f1427-rosette-o48, f1427r2-rosette-o48-harz-schildpatt, f1429-rosette-o48."
   ],
   "notes": [
@@ -30330,9 +30972,11 @@
     "Contradiction (recorded, not resolved): F5809E2 (https://fimacf.com/en/product/f5809e2-single-lever-bath-and-shower-mixer-for_x000d_concealed-installation-with-2-outlets-diverter/): its <h1> (as its <title>, JSON-LD and the series list) prints «Single lever bath and shower mixer for_x000D_ concealed installation with 2 outlets diverter», its description's bold title «Single lever bath and shower mixer for concealed installation with 2 outlets diverter» (the parser's check «the description's bold title is the <h1>»); both recorded, neither chosen.",
     "Documents read (collection.documents; none is in the repository, none has a file or an address, so the digest can neither copy nor offer one): «MAGAZINE_SLIDE_2026.pdf» (magazine, 36 PDF pages, sha256 4efc47ba0b64…, attached by the owner to his message of 2026-11-29, 21:43 («1. Yes, 2. Attached 3. The handles are configuratable on top of the mixers actually»)); «ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf» (price list, 36 PDF pages, sha256 20631195c8bd…, taken from the owner's Google Drive on his yes of 2026-11-29, 21:53 («Yes do your thing»), for codes, names, finishes per article, features and technical values only). The source of record for this collection's articles is «ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf»; the general price list 2026 is not on disk, so nothing is compared.",
     "Prices: none is read. The parsers (fima_pricelist.py, fima_magazine.py) receive each word through fima_prices.read_words, which replaces at the reading step every word holding the euro sign, a figure with a decimal comma or with thousands grouped by a point, every word in the font the list keeps for its spare parts' prices, and the glyph printed before each row's price, by one fixed word; a row keeps only the count of its masked words (910 masked in «ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf»). fima_proof.py fails on any euro sign, price-shaped figure or printed price in collected.json, the lists and the working files.",
+    "Spaces and the byte check: every string read from a document is spaced as pdftotext prints it, by pdftotext's own words («1- 4 uscite» and «2 - 4 uscite» where the text layer holds no space character, only gaps; the magazine's PDF page 34), and checked against pdftotext's text of its page before anything is written, or the run stops: «MAGAZINE_SLIDE_2026.pdf» 636 strings; «ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf» 1160 strings. In «MAGAZINE_SLIDE_2026.pdf»'s letter-spaced running text (PDF page 4, 5) pdftotext also cuts words 16 times between two letters set a little wider than the others («purit y»), where nothing is printed but the spacing: those cuts are not read as spaces (fima_pricelist.py, BREAK).",
     "«ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf», as read: 83 blocks (82 codes): 67 articles and 16 handles and rosettes (the families F1420, F1427); 264 finish rows, 17 variants «WITHOUT POP WASTE / SENZA SCARICO», 41 parts ordered separately (by code only), ties F1420 46, F1427 9; the spare parts it lists (80 codes) are not ours and are left out. A row proves that its article is made in the finishes it names (fromDocuments.priceList.finishes, «documented»); a finish no row names is «unknown» for that article (finishesUnknown), never «unavailable».",
-    "Matched to the website's articles: 74 codes (collection.optionArticles 15, products 33, productsAwaitingPages 26): by the code its own page prints, else the code a card prints, else its address, which begins with the code as the maker writes codes in addresses (lowercase, «/» as «-», then «-»: true of all 34 pages read). 8 blocks of the list match no article of the website's series list (collection.documentFacts.articlesOnlyInDocuments: no product); 4 articles of the series list match no block (collection.documentFacts.websiteArticlesNotInDocuments).",
+    "Matched to the website's articles: 74 codes (collection.optionArticles 15, products 33, productsAwaitingPages 26): by the code its own page prints, else the code a card prints, else its address, which begins with the code as the maker writes codes in addresses (lowercase, «/» as «-», then «-»: true of all 34 pages read). 9 blocks of the list match no article of the website's series list (collection.documentFacts.articlesOnlyInDocuments, each with all the list prints for it, as a matched article's fromDocuments.priceList: no product; F2948/2, F2945, F2946, F5897, F2954, F2957, F2955, F6896/2, F1427R1); 4 articles of the series list match no block (collection.documentFacts.websiteArticlesNotInDocuments).",
+    "Handles and rosettes: a block's heading is its complete code only where its row proves it (the row prints the heading, or the family's pattern with the heading's last characters as its code): 15 of 16 do. The block headed «F1427R1» on ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf, PDF page 36 (printed «39»), y 227.5, does not: its row prints «F1427_ _» and the code «R2», not the heading's last characters «R1», and its names «Rosette Ø48 Tortoise resin» / «Rosone Ø48 Resina tartaruga»; the block headed «F1427R1» before it names «Rosette Ø48 Ivory resin»: the heading is kept as printed and proves no code. So it has no complete code (completeCode null, heading.proven false), is matched to no article of the website, and stands in collection.documentFacts.articlesOnlyInDocuments; the series list's «Rosette  Ø48 Harz schildpatt» (its address begins «f1427r2-») matches no block, the list printing no heading «F1427R2»: a question for the owner.",
     "Complete codes: the list prints a pattern («F5801_ _») and a finish code in each row, never the two joined, and no page of it prints the rule that joins them (its pages before the articles are the finishes, the handles' materials, two covers and two photographs). A complete code is written (completeCode) only where a source prints that very string: a caption of the list or of the magazine, or the configurator's codes by finish saved inside a page, each named (completeCodePrintedBy): 34 of 355 documented finishes; the others keep the pattern and the finish code.",
-    "The documents disagree with themselves, with each other or with the website in 44 places, each with its pages (collection.documentFacts.contradictions), recorded and resolved by nobody; an article's facts stay as its source of record prints them."
+    "The documents disagree with themselves, with each other or with the website in 46 places, each with its pages (collection.documentFacts.contradictions), recorded and resolved by nobody; an article's facts stay as its source of record prints them."
   ]
 }
