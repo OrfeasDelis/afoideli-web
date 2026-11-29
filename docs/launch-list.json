@@ -5,7 +5,7 @@
     "group": "inputs",
     "status": "replaced",
     "blocksLaunch": false,
-    "evidence": "Replaced by the owner's statement (D-02, I-01, 2026-11-20; Zebis, Opificio Ceramico, 4Design 2026-11-21; drawings 2026-11-22). All 1,796 image references with a file in content/ are rights \"cleared\" with a rightsSource (python count over content/). The written permissions themselves never reached the repository (DECISIONS wave 1: \"None of the items he has was typed or attached\").",
+    "evidence": "Replaced by the owner's statement (D-02, I-01, 2026-11-20; Zebis, Opificio Ceramico, 4Design 2026-11-21; drawings 2026-11-22). All 1,796 image references with a file in content/ are rights \"cleared\" with a rightsSource (python count over content/). The written permissions themselves never reached the repository (DECISIONS wave 1: \"None of the items he has was typed or attached\"). Round 20 (2026-11-29): the owner's confirmation of 2026-11-28 covers Ceramica Sant'Agostino and Provenza, the two brands new to the site (\"Yes, both (Recommended)\"), and their brand files name it (OWNER_RIGHTS_CONFIRMATION_2026_11_28 in scripts/lib/rights.ts, e440d4f). All 1,944 image references with a file in content/ are rights \"cleared\" with a rightsSource (python count over content/).",
     "from": [
       "R-01",
       "I-01"
@@ -110,7 +110,7 @@
     "group": "inputs",
     "status": "open",
     "blocksLaunch": false,
-    "evidence": "I-09: \"He has it (the answers were not typed)\". Now nine flagged records, not two: Cielo 347, Decor Walther BROWNIE AWB, Inda Creta, Kona, Panarea 45 and 50, Treemme RWIT 2C03 CC 50, Zebis SMILE 120, Zucchetti ZOX379 (simulated production gate refuses each: prod-sim/result.txt). Wave 8 (2026-11-23): eight flagged records now; SMILE 120 is no longer flagged, its lacquer code left off the page until Zebis answers (CN-08, awaiting the owner's confirmation).",
+    "evidence": "I-09: \"He has it (the answers were not typed)\". Now nine flagged records, not two: Cielo 347, Decor Walther BROWNIE AWB, Inda Creta, Kona, Panarea 45 and 50, Treemme RWIT 2C03 CC 50, Zebis SMILE 120, Zucchetti ZOX379 (simulated production gate refuses each: prod-sim/result.txt). Wave 8 (2026-11-23): eight flagged records now; SMILE 120 is no longer flagged, its lacquer code left off the page until Zebis answers (CN-08, awaiting the owner's confirmation). Round 20 (2026-11-29): twelve flagged records now: the eight, and Zucchetti Veloce ZVE801, ZVE802, ZVE5801 and ZVE5806, whose pages and technical sheets print «3/4\"» where the cover of their installation manual prints «1/2”»; ZVE5801 is also offered in P90 on its page and not on its sheet (DECISIONS.md, round 20).",
     "from": [
       "R-09",
       "I-09",
@@ -1057,12 +1057,12 @@
     "group": "build",
     "status": "open",
     "blocksLaunch": true,
-    "evidence": "Every record marked published in a scratch copy, then content:check --stage=production: 33 problems in 14 files (prod-sim/result.txt): the site record (12 placeholders) and the two showrooms (22 each), the nine flagged records (R-09), Florim SensiTerre's technical table with 16 null cells and Glam Luxe's with 2 null cells and 3 unread norms. SensiTerre's 16 nulls are on no wave's Open list (wave 6 names only Glam Luxe's three norms). Wave 8 (2026-11-23): 26 problems now stop publication, down from 33: 15 Florim technical cells, 8 flagged records, and the site and showroom texts (CN-02, w8-records.md). Wave 9 (2026-11-23): 13 problems now stop publication, down from 26: Florim's 20 mm cell on SensiTerre, Glam Luxe's 6 mm staining cell (the owner's decision), the eight flagged records, and the site and showroom texts (w9-records.md).",
+    "evidence": "Every record marked published in a scratch copy, then content:check --stage=production: 33 problems in 14 files (prod-sim/result.txt): the site record (12 placeholders) and the two showrooms (22 each), the nine flagged records (R-09), Florim SensiTerre's technical table with 16 null cells and Glam Luxe's with 2 null cells and 3 unread norms. SensiTerre's 16 nulls are on no wave's Open list (wave 6 names only Glam Luxe's three norms). Wave 8 (2026-11-23): 26 problems now stop publication, down from 33: 15 Florim technical cells, 8 flagged records, and the site and showroom texts (CN-02, w8-records.md). Wave 9 (2026-11-23): 13 problems now stop publication, down from 26: Florim's 20 mm cell on SensiTerre, Glam Luxe's 6 mm staining cell (the owner's decision), the eight flagged records, and the site and showroom texts (w9-records.md). Round 20 (2026-11-29): 18 problems now stop publication, up from 13: the thirteen, the four flagged Veloce records (R-09), and Fornace Provenza's skirting, whose size row has no thickness because the catalogue prints none (DECISIONS.md, round 20).",
     "from": [
       "wave 6 Open (Glam Luxe's norms)",
       "R-17"
     ],
-    "next": "Records: read SensiTerre's and Glam Luxe's sheets for those cells; owner: R-03, R-04, R-09, R-34."
+    "next": "Records: read SensiTerre's and Glam Luxe's sheets for those cells; owner: R-03, R-04, R-09, R-34. Round 20: the skirting's thickness, from Provenza or by the owner's decision."
   },
   {
     "id": "N-02",
