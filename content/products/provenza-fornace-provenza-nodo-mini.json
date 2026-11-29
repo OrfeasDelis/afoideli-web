@@ -1,0 +1,175 @@
+{
+  "id": "provenza-fornace-provenza-nodo-mini",
+  "slug": "provenza-fornace-provenza-nodo-mini",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Provenza, Fornace Provenza Catalogue 2026.07, catalogue (PDF)",
+      "file": "scraping/PROVENZA/FORNACE-PROVENZA/documents/FornaceProvenza_Catalogo_2026.07_Web.pdf",
+      "url": "https://www.emilgroup.it/emil/prodotti/documenticollezioni_emil/FornaceProvenza%20Catalogo%202026.07%20Web.pdf",
+      "page": "PDF pages 3, 23, 24, 25, 29",
+      "retrieved": "2026-11-28"
+    },
+    {
+      "label": "Provenza, website",
+      "file": null,
+      "url": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+      "retrieved": "2026-11-28"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Nodo Mini",
+  "brand": "provenza",
+  "collection": "provenza-fornace-provenza",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό Intarsi",
+    "en": "Intarsi decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "36,2x36,2",
+      "thickness": "9 mm.",
+      "codes": {
+        "calce": "ENZA",
+        "paglia": "ENZD",
+        "terra": "ENZ9",
+        "moka": "ENZC"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "calce",
+      "name": "Calce",
+      "swatch": "/media/provenza/fornace-provenza/enxr-fornace-provenza-calce.webp",
+      "status": "documented",
+      "note": {
+        "el": "ENZA",
+        "en": "ENZA"
+      },
+      "image": 0
+    },
+    {
+      "id": "paglia",
+      "name": "Paglia",
+      "swatch": "/media/provenza/fornace-provenza/enxq-fornace-provenza-paglia.webp",
+      "status": "documented",
+      "note": {
+        "el": "ENZD",
+        "en": "ENZD"
+      },
+      "image": 1
+    },
+    {
+      "id": "terra",
+      "name": "Terra",
+      "swatch": "/media/provenza/fornace-provenza/enxs-fornace-provenza-terra.webp",
+      "status": "documented",
+      "note": {
+        "el": "ENZ9",
+        "en": "ENZ9"
+      },
+      "image": 2
+    },
+    {
+      "id": "moka",
+      "name": "Moka",
+      "swatch": "/media/provenza/fornace-provenza/enxt-fornace-provenza-moka.webp",
+      "status": "documented",
+      "note": {
+        "el": "ENZC",
+        "en": "ENZC"
+      },
+      "image": 3
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "36,2x36,2"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": "Silktech"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/provenza/provenza-fornace-provenza-nodo-mini/enza-fornace-provenza-calce-mosaico-nodo-midi.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Nodo Mini Calce, διακοσμητικό Intarsi",
+        "en": "Nodo Mini Calce, intarsi decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-28 (asked whether his statement covers Ceramica Sant'Agostino and Provenza (Emilceramica), he answered «Yes, both»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these two."
+    },
+    {
+      "src": "/media/provenza/provenza-fornace-provenza-nodo-mini/enzd-fornace-provenza-paglia-mosaico-nodo-midi.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Nodo Mini Paglia, διακοσμητικό Intarsi",
+        "en": "Nodo Mini Paglia, intarsi decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-28 (asked whether his statement covers Ceramica Sant'Agostino and Provenza (Emilceramica), he answered «Yes, both»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these two."
+    },
+    {
+      "src": "/media/provenza/provenza-fornace-provenza-nodo-mini/enz9-fornace-provenza-terra-mosaico-nodo-midi.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Nodo Mini Terra, διακοσμητικό Intarsi",
+        "en": "Nodo Mini Terra, intarsi decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-28 (asked whether his statement covers Ceramica Sant'Agostino and Provenza (Emilceramica), he answered «Yes, both»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these two."
+    },
+    {
+      "src": "/media/provenza/provenza-fornace-provenza-nodo-mini/enzc-fornace-provenza-moka-mosaico-nodo-midi.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Nodo Mini Moka, διακοσμητικό Intarsi",
+        "en": "Nodo Mini Moka, intarsi decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-28 (asked whether his statement covers Ceramica Sant'Agostino and Provenza (Emilceramica), he answered «Yes, both»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these two."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/provenza/provenza-fornace-provenza-nodo-mini/enza-fornace-provenza-calce-mosaico-nodo-midi.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Nodo Mini Calce, διακοσμητικό Intarsi",
+        "en": "Nodo Mini Calce, intarsi decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-28 (asked whether his statement covers Ceramica Sant'Agostino and Provenza (Emilceramica), he answered «Yes, both»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these two."
+    }
+  },
+  "imageMode": "isolated"
+}

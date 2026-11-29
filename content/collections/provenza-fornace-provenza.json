@@ -1,0 +1,581 @@
+{
+  "id": "provenza-fornace-provenza",
+  "slug": "provenza-fornace-provenza",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Provenza, Fornace Provenza Catalogue 2026.07, catalogue (PDF)",
+      "file": "scraping/PROVENZA/FORNACE-PROVENZA/documents/FornaceProvenza_Catalogo_2026.07_Web.pdf",
+      "url": "https://www.emilgroup.it/emil/prodotti/documenticollezioni_emil/FornaceProvenza%20Catalogo%202026.07%20Web.pdf",
+      "page": "PDF pages 3, 23, 24, 25, 29",
+      "retrieved": "2026-11-28"
+    },
+    {
+      "label": "Provenza, website",
+      "file": null,
+      "url": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+      "retrieved": "2026-11-28"
+    }
+  ],
+  "unknown": [
+    "The intended use: the maker's data name the class «HEAVY COMMERCIAL», «Heavy pedestrian traffic (e.g. railway stations, airports, retail malls)», and the catalogue draws its pictogram; neither source prints floor, wall or outdoor use, so the record states no application.",
+    "No real (calibrated) size is printed for any size.",
+    "The catalogue prints no thickness for the skirting (Battiscopa).",
+    "The catalogue's «15% 9 mm» and «valori medi - average values» stand beside a recycling symbol and do not say in words what they measure.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Fornace Provenza catalogue 2026.07 (PDF): its English introduction (page 3: the four colours, the 37,5 cm module, Tegolo «the three-dimensional piece»), its code tables (pages 23 to 26) and «The extruded ceramic module.» (page 26); the collection page's heading «Terracotta-effect porcelain stoneware tiles» and alt texts «Porcelain Stoneware») and awaits the owner's review."
+  ],
+  "name": "Fornace Provenza",
+  "brand": "provenza",
+  "category": "tiles",
+  "sub": "terracotta",
+  "summary": {
+    "el": "Πορσελανάτο με όψη τερακότας σε Calce, Paglia, Terra και Moka, με επιφάνειες Silktech και Silktech Plus.",
+    "en": "Terracotta-effect porcelain stoneware in Calce, Paglia, Terra and Moka, with Silktech and Silktech Plus surfaces."
+  },
+  "intro": {
+    "el": "Πορσελανάτο με όψη τερακότας σε τέσσερα χρώματα, με βάση μονάδα 37,5 cm: 37,5x37,5, 18,6x37,5 και 9,1x37,5 cm, μαζί με 120x120 cm, 9,1x9,1 cm και το Tegolo, ένα τρισδιάστατο κομμάτι 18,6x37,5 cm με πάχος 13 mm. Τα Intarsi Armonia, Nodo Mini και Nodo Maxi, το ψηφιδωτό Mosaico Tessere, ένα σοβατεπί και το Parentesi, ένα στοιχείο από κεραμικό διέλασης, υπάρχουν στα ίδια τέσσερα χρώματα.",
+    "en": "Terracotta-effect porcelain stoneware in four colours, on a 37,5 cm module: 37,5x37,5, 18,6x37,5 and 9,1x37,5 cm, with 120x120 cm, 9,1x9,1 cm and Tegolo, a three-dimensional 18,6x37,5 cm piece, 13 mm thick. The Intarsi Armonia, Nodo Mini and Nodo Maxi, the Mosaico Tessere mosaic, a skirting and Parentesi, an extruded ceramic module, come in the same four colours."
+  },
+  "facts": [
+    {
+      "el": "4 χρώματα",
+      "en": "4 colours"
+    },
+    {
+      "el": "Το 9,1x9,1 cm προκύπτει από κοπή.",
+      "en": "The 9,1x9,1 cm size is produced by cutting."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "120x120 cm · 37,5x37,5 cm · 18,6x37,5 cm · 9,1x37,5 cm · 9,1x9,1 cm"
+    },
+    {
+      "label": {
+        "el": "Διαφοροποίηση απόχρωσης",
+        "en": "Shade variation"
+      },
+      "value": {
+        "el": "V3 Υψηλή",
+        "en": "V3 High"
+      }
+    },
+    {
+      "label": {
+        "el": "Κατάταξη",
+        "en": "Classification"
+      },
+      "value": "ISO 13006 Annex G - UNI EN 14411 Annex G - BIa GL · ANSI A137.1 - CLASS P1"
+    }
+  ],
+  "colours": [
+    {
+      "id": "calce",
+      "name": "Calce",
+      "swatch": "/media/provenza/fornace-provenza/enxr-fornace-provenza-calce.webp",
+      "status": "documented"
+    },
+    {
+      "id": "paglia",
+      "name": "Paglia",
+      "swatch": "/media/provenza/fornace-provenza/enxq-fornace-provenza-paglia.webp",
+      "status": "documented"
+    },
+    {
+      "id": "terra",
+      "name": "Terra",
+      "swatch": "/media/provenza/fornace-provenza/enxs-fornace-provenza-terra.webp",
+      "status": "documented"
+    },
+    {
+      "id": "moka",
+      "name": "Moka",
+      "swatch": "/media/provenza/fornace-provenza/enxt-fornace-provenza-moka.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "silktech",
+      "name": "Silktech",
+      "thickness": [
+        9,
+        13
+      ]
+    },
+    {
+      "id": "silktech-plus",
+      "name": "Silktech Plus",
+      "thickness": [
+        9
+      ]
+    }
+  ],
+  "formats": {
+    "silktech": [
+      {
+        "format": "120x120 cm",
+        "thickness": 9,
+        "codes": {
+          "calce": "ENY9",
+          "paglia": "ENY7",
+          "terra": "ENY8",
+          "moka": "ENY6"
+        }
+      },
+      {
+        "format": "37,5x37,5 cm",
+        "thickness": 9,
+        "codes": {
+          "calce": "ENXR",
+          "paglia": "ENXQ",
+          "terra": "ENXS",
+          "moka": "ENXT"
+        }
+      },
+      {
+        "format": "18,6x37,5 cm",
+        "thickness": 9,
+        "codes": {
+          "calce": "ENXU",
+          "paglia": "ENXX",
+          "terra": "ENXV",
+          "moka": "ENXW"
+        }
+      },
+      {
+        "format": "9,1x37,5 cm",
+        "thickness": 9,
+        "codes": {
+          "calce": "ENXY",
+          "paglia": "ENY0",
+          "terra": "ENY1",
+          "moka": "ENXZ"
+        }
+      },
+      {
+        "format": "9,1x9,1 cm",
+        "thickness": 9,
+        "codes": {
+          "calce": "ENYW",
+          "paglia": "ENYV",
+          "terra": "ENYX",
+          "moka": "ENYY"
+        }
+      },
+      {
+        "format": "Tegolo: 18,6x37,5 cm",
+        "thickness": 13,
+        "codes": {
+          "calce": "ENY3",
+          "paglia": "ENY4",
+          "terra": "ENY5",
+          "moka": "ENY2"
+        }
+      }
+    ],
+    "silktech-plus": [
+      {
+        "format": "120x120 cm",
+        "thickness": 9,
+        "codes": {
+          "calce": "ENZW",
+          "paglia": "EP02",
+          "terra": "ENZX"
+        }
+      },
+      {
+        "format": "37,5x37,5 cm",
+        "thickness": 9,
+        "codes": {
+          "terra": "ENZT"
+        }
+      },
+      {
+        "format": "18,6x37,5 cm",
+        "thickness": 9,
+        "codes": {
+          "terra": "ENZU"
+        }
+      },
+      {
+        "format": "9,1x37,5 cm",
+        "thickness": 9,
+        "codes": {
+          "terra": "ENZV"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {},
+  "applications": [],
+  "thickness": [
+    9,
+    13
+  ],
+  "formatGroups": [
+    "slab",
+    "tile",
+    "brick",
+    "small"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/provenza/fornace-provenza/fornaceprovenza-terra-37-5x37-5-9-1x9-1-moka-9-1x37-5-parentesi-terra-amb-negozio.webp",
+      "width": 1240,
+      "height": 600,
+      "alt": {
+        "el": "Κατάστημα ρούχων με δάπεδο Fornace Provenza: τετράγωνα Terra 37,5x37,5 και 9,1x9,1 πλαισιωμένα από λωρίδες Moka 9,1x37,5, με διαχωριστικά από στοιχεία Parentesi σε Terra",
+        "en": "A clothing shop floored with Fornace Provenza: Terra 37,5x37,5 and 9,1x9,1 squares framed by Moka 9,1x37,5 strips, with screens of Parentesi modules in Terra"
+      },
+      "position": "62% 50%",
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-28 (asked whether his statement covers Ceramica Sant'Agostino and Provenza (Emilceramica), he answered «Yes, both»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these two."
+    },
+    "hero": {
+      "src": "/media/provenza/fornace-provenza/fornaceprovenza-terra-120x120-parentesi-terra-amb-living.webp",
+      "width": 1240,
+      "height": 600,
+      "alt": {
+        "el": "Σαλόνι με δάπεδο Fornace Provenza Terra 120x120 και διαχωριστικό από στοιχεία Parentesi σε Terra, με δερμάτινο καναπέ και πολυθρόνα και παράθυρο προς κήπο",
+        "en": "A living room with a Fornace Provenza Terra 120x120 floor and a screen of Parentesi modules in Terra, a leather sofa and armchair, and a window onto a garden"
+      },
+      "position": "60% 50%",
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-28 (asked whether his statement covers Ceramica Sant'Agostino and Provenza (Emilceramica), he answered «Yes, both»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these two."
+    },
+    "portraits": [
+      {
+        "src": "/media/provenza/fornace-provenza/fornaceprovenza-terra-37-5x37-5-9-1x9-1-moka-9-1x37-5-part-amb-negozio.webp",
+        "width": 400,
+        "height": 529,
+        "alt": {
+          "el": "Δάπεδο Fornace Provenza σε τοποθέτηση Palazza, από ψηλά: τετράγωνα Terra 37,5x37,5 πλαισιωμένα από λωρίδες Moka 9,1x37,5, με κομμάτια Terra 9,1x9,1 στις διασταυρώσεις",
+          "en": "A Fornace Provenza floor laid as Palazza, seen from above: Terra 37,5x37,5 squares framed by Moka 9,1x37,5 strips, with Terra 9,1x9,1 pieces where the strips cross"
+        },
+        "rights": "cleared",
+        "rightsSource": "The owner's confirmation of 2026-11-28 (asked whether his statement covers Ceramica Sant'Agostino and Provenza (Emilceramica), he answered «Yes, both»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these two."
+      },
+      {
+        "src": "/media/provenza/fornace-provenza/fornaceprovenza-moka-paglia-armonia-32-3x35-8-amb-ristorante.webp",
+        "width": 1240,
+        "height": 600,
+        "alt": {
+          "el": "Τοίχος εστιατορίου ντυμένος με Intarsi Armonia της Fornace Provenza σε Moka και Paglia, πίσω από στρωμένο τραπέζι",
+          "en": "A restaurant wall clad with Fornace Provenza Intarsi Armonia in Moka and Paglia, behind a laid table"
+        },
+        "position": "35% 50%",
+        "rights": "cleared",
+        "rightsSource": "The owner's confirmation of 2026-11-28 (asked whether his statement covers Ceramica Sant'Agostino and Provenza (Emilceramica), he answered «Yes, both»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these two."
+      }
+    ],
+    "wide": {
+      "src": "/media/provenza/fornace-provenza/fornaceprovenza-paglia-9-1x37-5-tegolo-18-6x37-5-amb-studio.webp",
+      "width": 1240,
+      "height": 600,
+      "alt": {
+        "el": "Γραφείο με τον πίσω τοίχο ντυμένο με Tegolo της Fornace Provenza σε Paglia και δάπεδο από λωρίδες Paglia 9,1x37,5, με ξύλινο τραπέζι και καρέκλες",
+        "en": "A study whose back wall is clad with Fornace Provenza Tegolo in Paglia and whose floor is laid with Paglia 9,1x37,5 strips, with a wooden table and chairs"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-28 (asked whether his statement covers Ceramica Sant'Agostino and Provenza (Emilceramica), he answered «Yes, both»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these two."
+    }
+  },
+  "technical": {
+    "columns": [
+      "Silktech",
+      "Silktech Plus"
+    ],
+    "source": {
+      "el": "Κατάλογος Fornace Provenza 2026.07 (PDF), σελίδα 29. Η αντοχή σε κάμψη τυπώνεται για πάχος 9 mm.",
+      "en": "Fornace Provenza catalogue 2026.07 (PDF), page 29. The modulus of rupture is printed for a thickness of 9 mm."
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Απορρόφηση νερού",
+          "en": "Water absorption"
+        },
+        "norm": "UNI EN ISO 10545/3",
+        "values": [
+          {
+            "el": "Σύμφωνο",
+            "en": "Conforme"
+          },
+          {
+            "el": "Σύμφωνο",
+            "en": "Conforme"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Απορρόφηση νερού",
+          "en": "Water absorption"
+        },
+        "norm": "ASTM C373",
+        "values": [
+          {
+            "el": "Σύμφωνο",
+            "en": "Compliant"
+          },
+          {
+            "el": "Σύμφωνο",
+            "en": "Compliant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη",
+          "en": "Modulus of rupture"
+        },
+        "norm": "UNI EN ISO 10545/4",
+        "values": [
+          "≥ 45 N/mm2",
+          "≥ 45 N/mm2"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Δύναμη θραύσης",
+          "en": "Breaking strength"
+        },
+        "norm": "UNI EN ISO 10545/4",
+        "values": [
+          "≥ 2000 N",
+          "≥ 2000 N"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Δύναμη θραύσης",
+          "en": "Breaking strength"
+        },
+        "norm": "ASTM C648",
+        "values": [
+          "≥ 400 lbf",
+          "≥ 400 lbf"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "UNI EN ISO 10545/12",
+        "values": [
+          {
+            "el": "Σύμφωνο",
+            "en": "Conforme"
+          },
+          {
+            "el": "Σύμφωνο",
+            "en": "Conforme"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "ASTM C1026",
+        "values": [
+          {
+            "el": "Ανεπηρέαστο",
+            "en": "Unaffected"
+          },
+          {
+            "el": "Ανεπηρέαστο",
+            "en": "Unaffected"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Χημική αντοχή σε υψηλές και χαμηλές συγκεντρώσεις οξέων και βάσεων",
+          "en": "Chemical resistance to high and low acid and basic concentrations"
+        },
+        "norm": "UNI EN ISO 10545/13",
+        "values": [
+          "A - LA - HA",
+          "A - LA - HA"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Χημική αντοχή σε υψηλές και χαμηλές συγκεντρώσεις οξέων και βάσεων",
+          "en": "Chemical resistance to high and low acid and basic concentrations"
+        },
+        "norm": "ASTM C650",
+        "values": [
+          {
+            "el": "Ανεπηρέαστο",
+            "en": "Unaffected"
+          },
+          {
+            "el": "Ανεπηρέαστο",
+            "en": "Unaffected"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Stain resistance"
+        },
+        "norm": "UNI EN ISO 10545/14",
+        "values": [
+          "5",
+          "5"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Stain resistance"
+        },
+        "norm": "ASTM C1378",
+        "values": [
+          {
+            "el": "Κατηγορία A",
+            "en": "Class A"
+          },
+          {
+            "el": "Κατηγορία A",
+            "en": "Class A"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντιολισθητικότητα",
+          "en": "Slip resistance"
+        },
+        "norm": "DIN EN 16165 Annex B",
+        "values": [
+          "R10",
+          "R11"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντιολισθητικότητα",
+          "en": "Slip resistance"
+        },
+        "norm": "DIN EN 16165 Annex A",
+        "values": [
+          "B (A+B)",
+          "B (A+B)"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντιολισθητικότητα",
+          "en": "Slip resistance"
+        },
+        "norm": "ANSI A326.3:2017 DCOF",
+        "values": [
+          {
+            "el": "Σε υγρή επιφάνεια ≥ 0,50",
+            "en": "WET ≥ 0,50"
+          },
+          {
+            "el": "Σε υγρή επιφάνεια ≥ 0,65",
+            "en": "WET ≥ 0,65"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντιολισθητικότητα",
+          "en": "Slip resistance"
+        },
+        "norm": "B.C.R.A. D.M. N. 236 14/6/89",
+        "values": [
+          "> 0,40",
+          "> 0,40"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντιολισθητικότητα",
+          "en": "Slip resistance"
+        },
+        "norm": "AS 4586-2013 Anexo A",
+        "values": [
+          "P3",
+          "P4"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντιολισθητικότητα",
+          "en": "Slip resistance"
+        },
+        "norm": "BS 7976-2: 2002 BSEN 13036-4:2011 Pendulum testers",
+        "values": [
+          {
+            "el": "> 36, χαμηλή πιθανότητα ολίσθησης, και με τους δύο ολισθητήρες",
+            "en": "> 36 Low Slip potential Both Sliders"
+          },
+          {
+            "el": "> 36, χαμηλή πιθανότητα ολίσθησης, και με τους δύο ολισθητήρες",
+            "en": "> 36 Low Slip potential Both Sliders"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντιολισθητικότητα",
+          "en": "Slip resistance"
+        },
+        "norm": "UNE 41901:2017 EX DB SUA (actual)",
+        "values": [
+          "2",
+          "3"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Fornace Provenza",
+        "en": "Fornace Provenza catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Emilceramica Srl a socio unico",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

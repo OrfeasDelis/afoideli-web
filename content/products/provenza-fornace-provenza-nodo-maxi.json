@@ -1,0 +1,175 @@
+{
+  "id": "provenza-fornace-provenza-nodo-maxi",
+  "slug": "provenza-fornace-provenza-nodo-maxi",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Provenza, Fornace Provenza Catalogue 2026.07, catalogue (PDF)",
+      "file": "scraping/PROVENZA/FORNACE-PROVENZA/documents/FornaceProvenza_Catalogo_2026.07_Web.pdf",
+      "url": "https://www.emilgroup.it/emil/prodotti/documenticollezioni_emil/FornaceProvenza%20Catalogo%202026.07%20Web.pdf",
+      "page": "PDF pages 3, 23, 24, 25, 29",
+      "retrieved": "2026-11-28"
+    },
+    {
+      "label": "Provenza, website",
+      "file": null,
+      "url": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+      "retrieved": "2026-11-28"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Nodo Maxi",
+  "brand": "provenza",
+  "collection": "provenza-fornace-provenza",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό Intarsi",
+    "en": "Intarsi decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "35,4x57",
+      "thickness": "9 mm.",
+      "codes": {
+        "calce": "ENZG",
+        "paglia": "ENZF",
+        "terra": "ENZH",
+        "moka": "ENZE"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "calce",
+      "name": "Calce",
+      "swatch": "/media/provenza/fornace-provenza/enxr-fornace-provenza-calce.webp",
+      "status": "documented",
+      "note": {
+        "el": "ENZG",
+        "en": "ENZG"
+      },
+      "image": 0
+    },
+    {
+      "id": "paglia",
+      "name": "Paglia",
+      "swatch": "/media/provenza/fornace-provenza/enxq-fornace-provenza-paglia.webp",
+      "status": "documented",
+      "note": {
+        "el": "ENZF",
+        "en": "ENZF"
+      },
+      "image": 1
+    },
+    {
+      "id": "terra",
+      "name": "Terra",
+      "swatch": "/media/provenza/fornace-provenza/enxs-fornace-provenza-terra.webp",
+      "status": "documented",
+      "note": {
+        "el": "ENZH",
+        "en": "ENZH"
+      },
+      "image": 2
+    },
+    {
+      "id": "moka",
+      "name": "Moka",
+      "swatch": "/media/provenza/fornace-provenza/enxt-fornace-provenza-moka.webp",
+      "status": "documented",
+      "note": {
+        "el": "ENZE",
+        "en": "ENZE"
+      },
+      "image": 3
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "35,4x57"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": "Silktech"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/provenza/provenza-fornace-provenza-nodo-maxi/enzg-fornace-provenza-calce-mosaico-nodo-maxi.webp",
+      "width": 1600,
+      "height": 994,
+      "alt": {
+        "el": "Nodo Maxi Calce, διακοσμητικό Intarsi",
+        "en": "Nodo Maxi Calce, intarsi decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-28 (asked whether his statement covers Ceramica Sant'Agostino and Provenza (Emilceramica), he answered «Yes, both»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these two."
+    },
+    {
+      "src": "/media/provenza/provenza-fornace-provenza-nodo-maxi/enzf-fornace-provenza-paglia-mosaico-nodo-maxi.webp",
+      "width": 1600,
+      "height": 994,
+      "alt": {
+        "el": "Nodo Maxi Paglia, διακοσμητικό Intarsi",
+        "en": "Nodo Maxi Paglia, intarsi decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-28 (asked whether his statement covers Ceramica Sant'Agostino and Provenza (Emilceramica), he answered «Yes, both»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these two."
+    },
+    {
+      "src": "/media/provenza/provenza-fornace-provenza-nodo-maxi/enzh-fornace-provenza-terra-mosaico-nodo-maxi.webp",
+      "width": 1600,
+      "height": 994,
+      "alt": {
+        "el": "Nodo Maxi Terra, διακοσμητικό Intarsi",
+        "en": "Nodo Maxi Terra, intarsi decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-28 (asked whether his statement covers Ceramica Sant'Agostino and Provenza (Emilceramica), he answered «Yes, both»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these two."
+    },
+    {
+      "src": "/media/provenza/provenza-fornace-provenza-nodo-maxi/enze-fornace-provenza-moka-mosaico-nodo-maxi.webp",
+      "width": 1600,
+      "height": 994,
+      "alt": {
+        "el": "Nodo Maxi Moka, διακοσμητικό Intarsi",
+        "en": "Nodo Maxi Moka, intarsi decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-28 (asked whether his statement covers Ceramica Sant'Agostino and Provenza (Emilceramica), he answered «Yes, both»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these two."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/provenza/provenza-fornace-provenza-nodo-maxi/enzg-fornace-provenza-calce-mosaico-nodo-maxi.webp",
+      "width": 1600,
+      "height": 994,
+      "alt": {
+        "el": "Nodo Maxi Calce, διακοσμητικό Intarsi",
+        "en": "Nodo Maxi Calce, intarsi decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-28 (asked whether his statement covers Ceramica Sant'Agostino and Provenza (Emilceramica), he answered «Yes, both»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these two."
+    }
+  },
+  "imageMode": "isolated"
+}

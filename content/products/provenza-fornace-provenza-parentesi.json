@@ -1,0 +1,202 @@
+{
+  "id": "provenza-fornace-provenza-parentesi",
+  "slug": "provenza-fornace-provenza-parentesi",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Provenza, Fornace Provenza Catalogue 2026.07, catalogue (PDF)",
+      "file": "scraping/PROVENZA/FORNACE-PROVENZA/documents/FornaceProvenza_Catalogo_2026.07_Web.pdf",
+      "url": "https://www.emilgroup.it/emil/prodotti/documenticollezioni_emil/FornaceProvenza%20Catalogo%202026.07%20Web.pdf",
+      "page": "PDF pages 3, 23, 24, 25, 29",
+      "retrieved": "2026-11-28"
+    },
+    {
+      "label": "Provenza, website",
+      "file": null,
+      "url": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+      "retrieved": "2026-11-28"
+    }
+  ],
+  "unknown": [
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "Parentesi",
+  "brand": "provenza",
+  "collection": "provenza-fornace-provenza",
+  "category": "tiles",
+  "type": {
+    "el": "Στοιχείο από κεραμικό διέλασης",
+    "en": "extruded ceramic module"
+  },
+  "summary": {
+    "el": "Το Parentesi είναι ένα τρισδιάστατο στοιχείο από κεραμικό διέλασης. Παράγεται εξ ολοκλήρου με χειροτεχνική διέλαση.",
+    "en": "Parentesi is a three-dimensional extruded ceramic module. It is manufactured entirely by an artisanal extrusion process."
+  },
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "calce",
+      "name": "Calce",
+      "swatch": "/media/provenza/fornace-provenza/enxr-fornace-provenza-calce.webp",
+      "status": "documented",
+      "note": {
+        "el": "ENZ2",
+        "en": "ENZ2"
+      },
+      "image": 0
+    },
+    {
+      "id": "paglia",
+      "name": "Paglia",
+      "swatch": "/media/provenza/fornace-provenza/enxq-fornace-provenza-paglia.webp",
+      "status": "documented",
+      "note": {
+        "el": "ENZ4",
+        "en": "ENZ4"
+      },
+      "image": 1
+    },
+    {
+      "id": "terra",
+      "name": "Terra",
+      "swatch": "/media/provenza/fornace-provenza/enxs-fornace-provenza-terra.webp",
+      "status": "documented",
+      "note": {
+        "el": "ENZ3",
+        "en": "ENZ3"
+      },
+      "image": 2
+    },
+    {
+      "id": "moka",
+      "name": "Moka",
+      "swatch": "/media/provenza/fornace-provenza/enxt-fornace-provenza-moka.webp",
+      "status": "documented",
+      "note": {
+        "el": "ENZ1",
+        "en": "ENZ1"
+      },
+      "image": 3
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "κεραμικό διέλασης με λευκό σώμα.",
+        "en": "white body extruded ceramic."
+      }
+    },
+    {
+      "label": {
+        "el": "Φινίρισμα",
+        "en": "Finish"
+      },
+      "value": {
+        "el": "με επικάλυψη από ματ υάλωμα, σε τέσσερις χρωματικές εκδοχές, τις ίδιες με εκείνες της συλλογής. Οι διαφορές χρώματος από τεμάχιο σε τεμάχιο βρίσκονται μέσα στο φυσικό εύρος της χειροτεχνικής παραγωγής.",
+        "en": "coated with a matt glaze, in four colour variants, the same as those of the collection itself. The variations in colour between individual pieces are within the natural range for artisanal production."
+      }
+    },
+    {
+      "label": {
+        "el": "Διαδικασία",
+        "en": "Process"
+      },
+      "value": {
+        "el": "χειροτεχνική διέλαση, χωρίς βιομηχανικές μήτρες.",
+        "en": "artisanal extrusion, without using industrial dies."
+      }
+    },
+    {
+      "label": {
+        "el": "Διαστάσεις",
+        "en": "Dimensions"
+      },
+      "value": {
+        "el": "10.5 cm x 23 cm x 10.5 cm· ανοχή διαστάσεων έως ±3 mm.",
+        "en": "10.5 cm x 23 cm x 10.5 cm; dimensional tolerance up to ±3 mm."
+      }
+    },
+    {
+      "label": {
+        "el": "Προβλεπόμενη χρήση",
+        "en": "Intended use"
+      },
+      "value": {
+        "el": "Τα Parentesi προορίζονται μόνο για διακοσμητικές εφαρμογές σε εσωτερικούς χώρους: διαχωριστικά εσωτερικής διακόσμησης, μη φέροντα διαχωριστικά στοιχεία. Δεν προορίζονται για κανενός είδους δομική χρήση. Τα Parentesi δεν πρέπει να χρησιμοποιούνται για την κατασκευή φερόντων τοίχων ή σε εφαρμογές που δέχονται μηχανικές καταπονήσεις.",
+        "en": "Parentesi tiles are intended only for indoor decorative applications: interior design partitions, non load-bearing dividing features. They are not intended for structural uses of any kind. Parentesi must not be used for the construction of load-bearing walls or for applications subject to mechanical stresses."
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/provenza/provenza-fornace-provenza-parentesi/gelosia-parentes-calce.webp",
+      "width": 1600,
+      "height": 1136,
+      "alt": {
+        "el": "Parentesi σε Calce: στοιχείο από κεραμικό διέλασης με καμπύλα πτερύγια στην ανοιχτή του πλευρά, σε λευκό φόντο",
+        "en": "Parentesi in Calce: an extruded ceramic module with curved fins on its open side, on white"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-28 (asked whether his statement covers Ceramica Sant'Agostino and Provenza (Emilceramica), he answered «Yes, both»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these two."
+    },
+    {
+      "src": "/media/provenza/provenza-fornace-provenza-parentesi/gelosia-parentesi-paglia.webp",
+      "width": 1600,
+      "height": 1136,
+      "alt": {
+        "el": "Parentesi σε Paglia: στοιχείο από κεραμικό διέλασης με καμπύλα πτερύγια στην ανοιχτή του πλευρά, σε λευκό φόντο",
+        "en": "Parentesi in Paglia: an extruded ceramic module with curved fins on its open side, on white"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-28 (asked whether his statement covers Ceramica Sant'Agostino and Provenza (Emilceramica), he answered «Yes, both»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these two."
+    },
+    {
+      "src": "/media/provenza/provenza-fornace-provenza-parentesi/gelosia-parentesi-terra.webp",
+      "width": 1600,
+      "height": 1136,
+      "alt": {
+        "el": "Parentesi σε Terra: στοιχείο από κεραμικό διέλασης με καμπύλα πτερύγια στην ανοιχτή του πλευρά, σε λευκό φόντο",
+        "en": "Parentesi in Terra: an extruded ceramic module with curved fins on its open side, on white"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-28 (asked whether his statement covers Ceramica Sant'Agostino and Provenza (Emilceramica), he answered «Yes, both»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these two."
+    },
+    {
+      "src": "/media/provenza/provenza-fornace-provenza-parentesi/gelosia-parentesi-moka.webp",
+      "width": 1600,
+      "height": 1136,
+      "alt": {
+        "el": "Parentesi σε Moka: στοιχείο από κεραμικό διέλασης με καμπύλα πτερύγια στην ανοιχτή του πλευρά, σε λευκό φόντο",
+        "en": "Parentesi in Moka: an extruded ceramic module with curved fins on its open side, on white"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-28 (asked whether his statement covers Ceramica Sant'Agostino and Provenza (Emilceramica), he answered «Yes, both»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these two."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/provenza/provenza-fornace-provenza-parentesi/gelosia-parentesi-terra.webp",
+      "width": 1600,
+      "height": 1136,
+      "alt": {
+        "el": "Parentesi σε Terra: στοιχείο από κεραμικό διέλασης με καμπύλα πτερύγια στην ανοιχτή του πλευρά, σε λευκό φόντο",
+        "en": "Parentesi in Terra: an extruded ceramic module with curved fins on its open side, on white"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-28 (asked whether his statement covers Ceramica Sant'Agostino and Provenza (Emilceramica), he answered «Yes, both»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these two."
+    }
+  },
+  "imageMode": "isolated"
+}
