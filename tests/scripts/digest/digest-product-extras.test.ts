@@ -204,7 +204,15 @@ describe("the corrections of a product's own table", () => {
   });
 });
 
-describe("the sources of a product's table", () => {
+describe("a product's table as collected.json prints it", () => {
+  it("is a list of rows: any other form is refused, not passed over", () => {
+    const notAList = edited(WITH_TABLE, (copy) => {
+      firstProduct(copy).technical = { label: "BASIN", norm: null, "1 BAR": "3,6", "3 BAR": "4,6", sourceUrl: "rv100-sheet.pdf#page=5" };
+    });
+
+    expect(() => family(notAList, SHOWS_TABLE)).toThrow(/collected\.json: products\[0\]\.technical: /);
+  });
+
   it("names among the product's sources each document its rows cite, with its address and every page, each once", () => {
     const twoPages = edited(WITH_TABLE, (copy) => {
       const mixer = firstProduct(copy);
@@ -233,5 +241,52 @@ describe("the sources of a product's table", () => {
     expect(() => family(elsewhere, SHOWS_TABLE)).toThrow(
       /collected\.json: products\[0\]\.technical\[1\]\.sourceUrl: "other-sheet\.pdf#page=2" cites other-sheet\.pdf, which is not one of this product's documents \(rv100-sheet\.pdf\)/,
     );
+  });
+});
+
+describe("a product's printed features, read against what the page shows", () => {
+  it("show a feature its printed description names only in a sentence its summary leaves out", () => {
+    const summarised = edited(SHOWS_FEATURES, (copy) => {
+      productsOf(copy).items = { "RV 100": { summary: { el: "Μπαταρία νιπτήρα μονής λαβής.", en: "Single-lever basin mixer." } } };
+    });
+    const [mixer] = family(WITH_FEATURES, summarised).products;
+
+    expect(mixer?.features).toEqual([
+      { el: "Εξοικονόμηση νερού", en: "Water Saving" },
+      { el: "Χαμηλή περιεκτικότητα σε μόλυβδο", en: "Low lead" },
+    ]);
+  });
+
+  it("show a feature printed twice once", () => {
+    const twice = edited(WITH_FEATURES, (copy) => {
+      firstProduct(copy).features = ["Low lead", "Low lead"];
+    });
+
+    expect(family(twice, SHOWS_FEATURES).products[0]?.features).toEqual([{ el: "Χαμηλή περιεκτικότητα σε μόλυβδο", en: "Low lead" }]);
+  });
+
+  it("read a feature written as a printed text by its words, and refuse a feature of any other form", () => {
+    const asText = edited(WITH_FEATURES, (copy) => {
+      firstProduct(copy).features = [{ text: "Low lead", sourceUrl: "https://www.example.org/rivo/rv100" }];
+    });
+    const asNumber = edited(WITH_FEATURES, (copy) => {
+      firstProduct(copy).features = ["Low lead", 6];
+    });
+
+    expect(family(asText, SHOWS_FEATURES).products[0]?.features).toEqual([{ el: "Χαμηλή περιεκτικότητα σε μόλυβδο", en: "Low lead" }]);
+    expect(() => family(asNumber, SHOWS_FEATURES)).toThrow(/collected\.json: products\[0\]\.features\[1\]: /);
+  });
+});
+
+describe("the sidecar's word for a table or features where collected.json holds no products", () => {
+  const NO_PRODUCTS = edited(FAMILY_COLLECTED, (copy) => {
+    (copy as { products: unknown[] }).products = [];
+  });
+
+  it.each([
+    ["a product table", edited(SHOWS_TABLE, (copy) => setLeftOut(copy, {})), /site\.json: products\.technical: no product of collected\.json prints a technical table/],
+    ["features", SHOWS_FEATURES, /site\.json: products\.features: no product of collected\.json prints a feature/],
+  ])("stops the digest for %s", (_, site, message) => {
+    expect(() => family(NO_PRODUCTS, site)).toThrow(message);
   });
 });

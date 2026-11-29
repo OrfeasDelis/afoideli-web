@@ -480,7 +480,7 @@ function mapProduct(
   if (cardAt === -1) refuse(ctx.files.site, `products.items["${item.key}"].card`, `"${cardFile}" is not a photograph this product shows`);
   const keyed = specFacts(ctx, product, index, item);
   // A product's own technical table and printed features, where the sidecar shows them (product-extras.ts).
-  const extras = productExtras(ctx, product, index);
+  const extras = productExtras(ctx, product, index, summary.value?.en ?? "");
   const unknown = [
     ...(product.description == null && item.item?.summary === undefined ? [NO_DESCRIPTION] : []),
     ...(unlabelled.length === 0 ? [] : [`${unlabelled.length} printed ${unlabelled.length === 1 ? "value has" : "values have"} no label and ${unlabelled.length === 1 ? "is" : "are"} not shown: ${unlabelled.join(", ")}`]),
@@ -555,10 +555,11 @@ export interface ProductParts {
 
 export function mapProducts(ctx: Context, sources: readonly Source[]): ProductParts {
   const { products } = ctx.collected;
+  // Before the early return, so that a sidecar asking for a product table or features where no product is collected stops.
+  checkProductExtras(ctx);
   if (products.length === 0) return { products: [], jobs: [] };
   if (ctx.site.products === undefined) refuse(ctx.files.site, "products", `collected.json holds ${products.length} products; give products.imageMode`);
   const keys = new Set(products.flatMap((product) => [product.name, ...(product.code == null ? [] : [product.code])]));
-  checkProductExtras(ctx);
   const stray = Object.keys(ctx.site.products.items).find((key) => !keys.has(key));
   if (stray !== undefined) refuse(ctx.files.site, `products.items["${stray}"]`, "no product of collected.json has this code or name");
   const titles = new Set(products.flatMap((product) => product.documents.map((document) => document.title)));

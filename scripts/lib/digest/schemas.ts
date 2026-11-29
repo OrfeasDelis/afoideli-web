@@ -95,6 +95,10 @@ const CollectedProduct = z.looseObject({
   finishes: z.array(z.looseObject({ name: NonEmpty, code: Maybe })).default([]),
   images: z.array(CollectedImage).default([]),
   documents: z.array(CollectedDocument).default([]),
+  /** The table its own sheet prints (a tap's flow rate at each pressure), row by row: shown where the sidecar's products.technical maps it. */
+  technical: z.array(CollectedTechnicalRow).optional(),
+  /** The attributes its page prints («Water Saving»), each its printed words or a printed text with its source: shown where the sidecar's products.features asks. */
+  features: z.array(z.union([NonEmpty, z.looseObject({ text: NonEmpty, sourceUrl: Reference })])).optional(),
 });
 
 export const CollectedSchema = z.looseObject({
@@ -460,8 +464,8 @@ export const SiteSidecarSchema = z.strictObject({
        */
       technical: ProductTechnicalMap.optional(),
       /**
-       * Each product's printed features (the attributes its page prints, «Water Saving»), shown as its features in Greek
-       * through the glossary, but one its printed description already states (product-extras.ts). Opt-in.
+       * Each product's printed features (the attributes its page prints, «Water Saving»), each once, shown as its
+       * features in Greek through the glossary, but one its summary already states (product-extras.ts). Opt-in.
        */
       features: z.literal(true).optional(),
     })
