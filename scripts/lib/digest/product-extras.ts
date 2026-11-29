@@ -1,18 +1,20 @@
 // What a product prints beyond its labelled specs, shown where the sidecar says so (scraping/README.md, products.technical
 // and products.features). A product's own technical table (a tap's flow rate at each pressure, from its technical sheet)
-// is read by the collection table's rules (technical.ts) with the sidecar's products.technical: the same columns, source
-// line, corrections and rows left out, each product's rows on their own. Its printed features (the attributes its page
-// prints, «Water Saving», «Low lead») are its features, each with the glossary's Greek, but one whose words its printed
-// description already prints, which its summary shows: the page does not say it twice. The document and pages a table's
-// rows are printed on («ZVE546.pdf#page=5») join the product's sources. A sidecar that asks for either where no product
-// prints it stops the digest, so the word never outlives its need.
+// is read by the collection table's rules (technical.ts) with the sidecar's products.technical: the same columns and source
+// line for every product, and each correction, row left out, blank cell and unread norm for the products it names, since
+// each sheet is a product's own; a product whose rows are all left out shows no table. The document and pages its rows
+// are printed on («ZVE546.pdf#page=5») join the product's sources, with the document's address; a row that cites a
+// document the product does not hold stops the digest. Its printed features (the attributes its page prints, «Water
+// Saving», «Low lead») are its features, each with the glossary's Greek, but one whose words its printed description
+// already prints, which its summary shows: the page does not say it twice. A sidecar that asks for either where no
+// product prints it, or names a product that prints no table, stops the digest, so the word never outlives its need.
 import type { z } from "zod";
 import type { ProductSchema } from "../../../lib/content/schemas/records.ts";
-import { documentPath, greek, pageReference, type Context } from "./context.ts";
-import type { CollectedProductEntry } from "./schemas.ts";
+import { documentPath, greek, listed, pageReference, type Context } from "./context.ts";
+import type { CollectedDocumentEntry, CollectedProductEntry, CollectedTechnicalEntry, ProductTechnicalMapping, TechnicalMapping } from "./schemas.ts";
 import { DigestError, refuse } from "./schemas.ts";
 import { mapTechnical, technicalNote } from "./technical.ts";
-import { escapeRegExp, typeset } from "./text.ts";
+import { printsWords, typeset } from "./text.ts";
 
 type SiteProduct = z.output<typeof ProductSchema>;
 
@@ -23,12 +25,22 @@ export interface ProductExtras {
   readonly sources: SiteProduct["sources"];
 }
 
+/** The lists of a product table whose entries each name the products they are for. */
+const ENTRY_LISTS = ["fixes", "leaveOut", "blanks", "unreadNorms"] as const;
+type EntryList = (typeof ENTRY_LISTS)[number];
+
+const isWeb = (address: string | null | undefined): address is string => /^https?:\/\//.test(address ?? "");
+const fileName = (file: string | null | undefined): string => (file ?? "").split("/").pop() ?? "";
+
+/** Whether a sidecar's key names the product: its printed code, else its name. */
+const isProduct = (product: CollectedProductEntry, key: string): boolean => key === product.code || key === product.name;
+
 const isRecord = (value: unknown): value is Readonly<Record<string, unknown>> => typeof value === "object" && value !== null && !Array.isArray(value);
 
 /** The rows a product prints under `technical`, each with its label and norm as the collection's rows carry them. */
-function printedRows(product: CollectedProductEntry): readonly Readonly<Record<string, unknown>>[] {
+function printedRows(product: CollectedProductEntry): readonly CollectedTechnicalEntry[] {
   const rows = (product as Readonly<Record<string, unknown>>).technical;
-  return Array.isArray(rows) ? rows.filter(isRecord).map((row) => ({ ...row, label: row.label ?? null, norm: row.norm ?? null })) : [];
+  return Array.isArray(rows) ? rows.filter(isRecord).map((row) => ({ ...row, label: (row.label as string | null | undefined) ?? null, norm: (row.norm as string | null | undefined) ?? null, sourceUrl: row.sourceUrl as string | null | undefined })) : [];
 }
 
 /** The features a product prints: its page's attributes, as printed. */
@@ -37,62 +49,79 @@ function printedFeatures(product: CollectedProductEntry): readonly string[] {
   return Array.isArray(features) ? features.filter((feature): feature is string => typeof feature === "string" && feature.trim() !== "") : [];
 }
 
-/** A refusal of the collection table's rules, named for the product: its sidecar field and its own rows. */
-function asProducts(error: unknown, index: number): never {
-  if (!(error instanceof DigestError)) throw error;
-  throw new DigestError(error.message.replace(/: technical\b/gu, ": products.technical").replace(/collection\.technical\[/gu, `products[${index}].technical[`));
+interface Named {
+  readonly products: readonly string[];
 }
 
-/** The product's table, read by technical.ts as if its rows were the collection's; none where it prints no row. */
+/** The sidecar's table for one product: the columns and source line, and the entries that name it, with each one's place in the sidecar. */
+function tableFor(map: ProductTechnicalMapping, product: CollectedProductEntry): { readonly map: TechnicalMapping; readonly places: Readonly<Record<EntryList, readonly number[]>> } {
+  const named = (entry: Named): boolean => entry.products.some((key) => isProduct(product, key));
+  const placesOf = (entries: readonly Named[]): readonly number[] => entries.flatMap((entry, at) => (named(entry) ? [at] : []));
+  return {
+    map: { source: map.source, columns: map.columns, fixes: map.fixes.filter(named), leaveOut: map.leaveOut.filter(named), blanks: map.blanks.filter(named), unreadNorms: map.unreadNorms.filter(named) },
+    places: { fixes: placesOf(map.fixes), leaveOut: placesOf(map.leaveOut), blanks: placesOf(map.blanks), unreadNorms: placesOf(map.unreadNorms) },
+  };
+}
+
+/** A refusal of the collection table's rules, named for the product: its sidecar field, each entry by its own place, and its own rows. */
+function asProducts(error: unknown, index: number, places: Readonly<Record<EntryList, readonly number[]>>): never {
+  if (!(error instanceof DigestError)) throw error;
+  const message = error.message
+    .replace(/: technical\.(fixes|leaveOut|blanks|unreadNorms)\[(\d+)\]/gu, (_, list: EntryList, at: string) => `: products.technical.${list}[${places[list][Number(at)]}]`)
+    .replace(/: technical\b/gu, ": products.technical")
+    .replace(/collection\.technical\[/gu, `products[${index}].technical[`);
+  throw new DigestError(message);
+}
+
+/** The product's table, read by technical.ts as if its rows were the collection's; none where it prints no row or shows none. */
 function productTechnical(ctx: Context, product: CollectedProductEntry, index: number): ReturnType<typeof mapTechnical> {
   const map = ctx.site.products?.technical;
   const rows = printedRows(product);
   if (map === undefined || rows.length === 0) return undefined;
-  const own: Context = {
+  const own = tableFor(map, product);
+  const context: Context = {
     ...ctx,
-    site: { ...ctx.site, technical: map },
-    collected: { ...ctx.collected, collection: { ...ctx.collected.collection, technical: rows as Context["collected"]["collection"]["technical"] } },
+    site: { ...ctx.site, technical: own.map },
+    collected: { ...ctx.collected, collection: { ...ctx.collected.collection, technical: [...rows] } },
   };
   try {
-    return mapTechnical(own);
+    const parts = mapTechnical(context);
+    return parts === undefined || parts.table.rows.length === 0 ? undefined : parts;
   } catch (error) {
-    return asProducts(error, index);
+    return asProducts(error, index, own.places);
   }
 }
-
-/** A text's words, whole, case aside: whether `text` prints the phrase `words`. */
-const prints = (text: string, words: string): boolean => new RegExp(`(?<![\\p{L}\\p{N}])${escapeRegExp(words)}(?![\\p{L}\\p{N}])`, "iu").test(text);
 
 /** The product's printed features in Greek, but those its printed description states; none without the sidecar's word. */
 function productFeatures(ctx: Context, product: CollectedProductEntry): SiteProduct["features"] {
   if (ctx.site.products?.features !== true) return undefined;
-  const shown = printedFeatures(product).filter((feature) => !prints(product.description ?? "", feature));
+  const shown = printedFeatures(product).filter((feature) => !printsWords(product.description ?? "", feature, { anyCase: true }));
   return shown.length === 0 ? undefined : shown.map((feature) => typeset({ el: greek(ctx, feature), en: feature }));
 }
 
 /**
  * The product's documents its table's rows are printed on, each with the pages, as the collection's sources name a
- * collected document: by its title and kind, its file and «PDF page n».
+ * collected document: by its title and kind, its file, its address and «PDF page n». A row that cites a document the
+ * product does not hold stops the digest.
  */
-function tableSources(ctx: Context, product: CollectedProductEntry): SiteProduct["sources"] {
-  const pages = printedRows(product).reduce((byFile, row) => {
-    const found = pageReference(typeof row.sourceUrl === "string" ? row.sourceUrl : null);
+function tableSources(ctx: Context, product: CollectedProductEntry, index: number): SiteProduct["sources"] {
+  const held = new Map(product.documents.flatMap((document) => (document.file == null ? [] : [[fileName(document.file), { ...document, file: document.file }] as const])));
+  const cited = printedRows(product).reduce((byFile, row, at) => {
+    const found = pageReference(row.sourceUrl);
     if (found === null) return byFile;
-    const known = byFile.get(found.file) ?? [];
-    return new Map([...byFile, [found.file, known.includes(found.page) ? known : [...known, found.page].sort((a, b) => a - b)]]);
-  }, new Map<string, readonly number[]>());
-  return [...pages].flatMap(([file, read]) => {
-    const document = product.documents.find((candidate) => (candidate.file ?? "").split("/").pop() === file);
-    if (document?.file == null) return [];
-    return [
-      {
-        label: `${ctx.collected.brand.name}, ${document.title}${document.kind ? `, ${document.kind}` : ""} (PDF)`,
-        file: documentPath(ctx, document.file),
-        page: `PDF ${read.length === 1 ? "page" : "pages"} ${read.join(", ")}`,
-        retrieved: product.retrieved ?? ctx.collected.retrieved,
-      },
-    ];
-  });
+    const document =
+      held.get(found.file) ??
+      refuse(ctx.files.collected, `products[${index}].technical[${at}].sourceUrl`, `"${row.sourceUrl ?? ""}" cites ${found.file}, which is not one of this product's documents (${listed([...held.keys()])})`);
+    const known = byFile.get(found.file)?.pages ?? [];
+    return new Map([...byFile, [found.file, { document, pages: known.includes(found.page) ? known : [...known, found.page].sort((a, b) => a - b) }]]);
+  }, new Map<string, { readonly document: CollectedDocumentEntry & { readonly file: string }; readonly pages: readonly number[] }>());
+  return [...cited.values()].map(({ document, pages }) => ({
+    label: `${ctx.collected.brand.name}, ${document.title}${document.kind ? `, ${document.kind}` : ""} (PDF)`,
+    file: documentPath(ctx, document.file),
+    ...(isWeb(document.url) ? { url: document.url } : {}),
+    page: `PDF ${pages.length === 1 ? "page" : "pages"} ${pages.join(", ")}`,
+    retrieved: product.retrieved ?? ctx.collected.retrieved,
+  }));
 }
 
 /** What the product gains beyond its specs, where the sidecar shows it. */
@@ -102,17 +131,29 @@ export function productExtras(ctx: Context, product: CollectedProductEntry, inde
   return {
     fields: { ...(technical === undefined ? {} : { technical: technical.table }), ...(features === undefined ? {} : { features: [...features] }) },
     unknown: technicalNote(technical?.words ?? []),
-    sources: technical === undefined ? [] : tableSources(ctx, product),
+    sources: technical === undefined ? [] : tableSources(ctx, product, index),
   };
 }
 
-/** The sidecar asks for a product table or features only where a product of collected.json prints them. */
+/**
+ * The sidecar asks for a product table or features only where a product of collected.json prints them, and each entry
+ * of its product table names products that print a table.
+ */
 export function checkProductExtras(ctx: Context): void {
   const { products } = ctx.collected;
-  if (ctx.site.products?.technical !== undefined && !products.some((product) => printedRows(product).length > 0)) {
-    refuse(ctx.files.site, "products.technical", "no product of collected.json prints a technical table");
-  }
+  const table = ctx.site.products?.technical;
+  const printsTable = (product: CollectedProductEntry): boolean => printedRows(product).length > 0;
+  if (table !== undefined && !products.some(printsTable)) refuse(ctx.files.site, "products.technical", "no product of collected.json prints a technical table");
   if (ctx.site.products?.features === true && !products.some((product) => printedFeatures(product).length > 0)) {
     refuse(ctx.files.site, "products.features", "no product of collected.json prints a feature");
+  }
+  for (const list of ENTRY_LISTS) {
+    (table?.[list] ?? []).forEach((entry, at) => {
+      entry.products.forEach((key, place) => {
+        if (!products.some((product) => isProduct(product, key) && printsTable(product))) {
+          refuse(ctx.files.site, `products.technical.${list}[${at}].products[${place}]`, `"${key}" is no product of collected.json that prints a technical table`);
+        }
+      });
+    });
   }
 }

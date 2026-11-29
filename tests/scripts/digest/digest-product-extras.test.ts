@@ -9,7 +9,8 @@ import { digestCollection } from "../../../scripts/lib/digest/digest.ts";
 import { edited, FAMILY_BRAND_SIDECAR, FAMILY_COLLECTED, FAMILY_SIDECAR, input } from "./fixtures.ts";
 
 const FOLDER = "scraping/TAP-TEST/RIVO";
-const family = (collected: unknown, site: unknown) => digestCollection(input(collected, site, FAMILY_BRAND_SIDECAR, FOLDER));
+const family = (collected: unknown, site: unknown, documentTexts: Readonly<Record<string, string>> = {}) =>
+  digestCollection(input(collected, site, FAMILY_BRAND_SIDECAR, FOLDER, documentTexts));
 
 type Loose = Record<string, unknown>;
 const firstProduct = (copy: unknown): Loose => ((copy as { products: Loose[] }).products[0] as Loose);
@@ -128,5 +129,109 @@ describe("a product's printed features", () => {
 
   it("stops the digest on the sidecar's word where no product prints a feature", () => {
     expect(() => family(FAMILY_COLLECTED, SHOWS_FEATURES)).toThrow(/products\.features: no product of collected\.json prints a feature/);
+  });
+});
+
+const secondProduct = (copy: unknown): Loose => (copy as { products: Loose[] }).products[1] as Loose;
+const NOTE = "Where the sheet prints it so.";
+
+/** The spout prints a table of its own too: one outlet, on its own sheet's page 2. */
+const BOTH_TABLES = edited(WITH_TABLE, (copy) => {
+  const spout = secondProduct(copy);
+  spout.documents = [{ file: "documents/spout-sheet.pdf", url: null, title: "Spout sheet", kind: "technical", pages: 2, textFile: null }];
+  spout.technical = [{ label: "BASIN", labelIt: "LAVABO", norm: null, "1 BAR": "2,0", "3 BAR": "2,9", sourceUrl: "spout-sheet.pdf#page=2" }];
+});
+
+/** The sidecar's product table with entries for some products' sheets. */
+const tableWith = (entries: Loose) =>
+  edited(SHOWS_TABLE, (copy) => {
+    Object.assign(productsOf(copy).technical as Loose, entries);
+    Object.assign(glossaryOf(copy), { "Spout sheet": "Φύλλο στομίου" });
+  });
+
+const BASIN = { el: "Νιπτήρας", en: "BASIN" };
+
+describe("the corrections of a product's own table", () => {
+  it("each name the products whose sheets they correct, and only those products' tables take them", () => {
+    const spoutPrintsNoThreeBar = edited(BOTH_TABLES, (copy) => {
+      delete ((secondProduct(copy).technical as Loose[])[0] as Loose)["3 BAR"];
+    });
+    const site = tableWith({
+      fixes: [{ label: "BASIN", field: "1 BAR", printed: "2,0", use: "2,1", note: NOTE, products: ["Rivo spout"] }],
+      leaveOut: [{ label: "HANDSHOWER", note: NOTE, products: ["RV 100"] }],
+      blanks: [{ label: "BASIN", column: "3 BAR", note: NOTE, products: ["Rivo spout"] }],
+      unreadNorms: [{ label: "BASIN", note: NOTE, products: ["RV 100"] }],
+    });
+    const [mixer, spout] = family(spoutPrintsNoThreeBar, site, { "documents/text/spout-sheet.txt": "LAVABO BASIN 2,1" }).products;
+
+    expect(mixer?.technical?.rows).toEqual([{ label: BASIN, norm: null, values: ["3,6", "4,6"] }]);
+    expect(spout?.technical?.rows).toEqual([{ label: BASIN, norm: "", values: ["2,1", ""] }]);
+  });
+
+  it("leave a product whose rows are all left out no table, and its sheet no place among its sources", () => {
+    const [mixer, spout] = family(BOTH_TABLES, tableWith({ leaveOut: [{ label: "BASIN", note: NOTE, products: ["Rivo spout"] }] })).products;
+
+    expect(mixer?.technical?.rows).toHaveLength(2);
+    expect(spout?.technical).toBeUndefined();
+    expect(spout?.sources).toEqual([{ label: "Tap Test, website", file: null, url: "https://www.example.org/rivo/spout", retrieved: "2026-11-15" }]);
+  });
+
+  it("are named by their own place in the sidecar when a product's table refuses one", () => {
+    const site = tableWith({
+      leaveOut: [
+        { label: "BASIN", note: NOTE, products: ["Rivo spout"] },
+        { label: "SHOWER", note: NOTE, products: ["RV 100"] },
+      ],
+    });
+
+    expect(() => family(BOTH_TABLES, site)).toThrow(/site\.json: products\.technical\.leaveOut\[1\]: no row "SHOWER" matches/);
+  });
+
+  it.each([
+    ["one that names no product", tableWith({ leaveOut: [{ label: "HANDSHOWER", note: NOTE }] }), /site\.json: products\.technical\.leaveOut\[0\]\.products: /],
+    [
+      "one that names a product printing no table",
+      tableWith({ leaveOut: [{ label: "BASIN", note: NOTE, products: ["Rivo spout"] }] }),
+      /site\.json: products\.technical\.leaveOut\[0\]\.products\[0\]: "Rivo spout" is no product of collected\.json that prints a technical table/,
+    ],
+    [
+      "one that names no product of collected.json",
+      tableWith({ blanks: [{ label: "BASIN", column: "3 BAR", note: NOTE, products: ["RV 100", "RV 999"] }] }),
+      /site\.json: products\.technical\.blanks\[0\]\.products\[1\]: "RV 999" is no product of collected\.json that prints a technical table/,
+    ],
+  ])("refuse %s", (_, site, message) => {
+    expect(() => family(WITH_TABLE, site)).toThrow(message);
+  });
+});
+
+describe("the sources of a product's table", () => {
+  it("names among the product's sources each document its rows cite, with its address and every page, each once", () => {
+    const twoPages = edited(WITH_TABLE, (copy) => {
+      const mixer = firstProduct(copy);
+      (mixer.documents as Loose[])[0]!.url = "https://www.example.org/rivo/rv100-sheet.pdf";
+      const rows = mixer.technical as Loose[];
+      rows[1]!.sourceUrl = "rv100-sheet.pdf#page=6";
+      rows.push({ ...rows[0], label: "SHOWER", sourceUrl: "rv100-sheet.pdf#page=5" });
+    });
+    const site = edited(SHOWS_TABLE, (copy) => Object.assign(glossaryOf(copy), { SHOWER: "Ντους" }));
+    const [mixer] = family(twoPages, site).products;
+
+    expect(mixer?.sources[1]).toEqual({
+      label: "Tap Test, Data sheet, technical (PDF)",
+      file: `${FOLDER}/documents/rv100-sheet.pdf`,
+      url: "https://www.example.org/rivo/rv100-sheet.pdf",
+      page: "PDF pages 5, 6",
+      retrieved: "2026-11-15",
+    });
+  });
+
+  it("refuses a row that cites a document the product does not hold", () => {
+    const elsewhere = edited(WITH_TABLE, (copy) => {
+      ((firstProduct(copy).technical as Loose[])[1] as Loose).sourceUrl = "other-sheet.pdf#page=2";
+    });
+
+    expect(() => family(elsewhere, SHOWS_TABLE)).toThrow(
+      /collected\.json: products\[0\]\.technical\[1\]\.sourceUrl: "other-sheet\.pdf#page=2" cites other-sheet\.pdf, which is not one of this product's documents \(rv100-sheet\.pdf\)/,
+    );
   });
 });

@@ -157,29 +157,46 @@ const Picture = z.strictObject({
 /** Which rows of a technical table an entry means: those whose value under each named key is one of the listed ones. */
 const RowMatch = z.record(z.string(), z.array(z.string()).min(1));
 
+/** A value the collector read wrong: `printed` is what the row holds, `use` what the source prints (proved by its text). */
+const TechnicalFix = z.strictObject({ label: NonEmpty, rows: RowMatch.optional(), field: NonEmpty, printed: NonEmpty, use: NonEmpty, note: NonEmpty });
+/** Rows the record does not show, with the reason. */
+const TechnicalLeaveOut = z.strictObject({ label: NonEmpty, rows: RowMatch.optional(), note: NonEmpty });
+/**
+ * Cells the source prints blank, by row label and column heading, with where it prints them so: kept blank (""), not
+ * unknown (null), which is a cell no one has read.
+ */
+const TechnicalBlank = z.strictObject({ label: NonEmpty, norm: NonEmpty.optional(), column: NonEmpty, note: NonEmpty });
+/**
+ * Rows whose norm the source prints and no one has read into collected.json, by label (and which rows), with where it is
+ * printed: the norm stays null, unknown. Every other row collected.json prints without a norm prints none, and holds ""
+ * (as Glam Luxe's sheets print ISO 10545-2, -4 and -6 beside three rows collected.json does not tie).
+ */
+const TechnicalUnreadNorm = z.strictObject({ label: NonEmpty, rows: RowMatch.optional(), note: NonEmpty });
+
 /** A technical table: the column each printed value goes to, corrections proved by a source text, and rows left out. */
 const TechnicalMap = z.strictObject({
   /** The line under the table: the document and pages the values come from, in both languages. */
   source: Copy,
   /** Each column's heading as printed, the row key holding its value, and which rows it takes (all when `rows` is absent). */
   columns: z.array(z.strictObject({ heading: NonEmpty, value: NonEmpty, rows: RowMatch.optional() })).min(1, { error: "names at least one column" }),
-  /** A value the collector read wrong: `printed` is what the row holds, `use` what the source prints (proved by its text). */
-  fixes: z
-    .array(z.strictObject({ label: NonEmpty, rows: RowMatch.optional(), field: NonEmpty, printed: NonEmpty, use: NonEmpty, note: NonEmpty }))
-    .default([]),
-  /** Rows the record does not show, with the reason. */
-  leaveOut: z.array(z.strictObject({ label: NonEmpty, rows: RowMatch.optional(), note: NonEmpty })).default([]),
-  /**
-   * Cells the source prints blank, by row label and column heading, with where it prints them so: kept blank (""), not
-   * unknown (null), which is a cell no one has read.
-   */
-  blanks: z.array(z.strictObject({ label: NonEmpty, norm: NonEmpty.optional(), column: NonEmpty, note: NonEmpty })).default([]),
-  /**
-   * Rows whose norm the source prints and no one has read into collected.json, by label (and which rows), with where it is
-   * printed: the norm stays null, unknown. Every other row collected.json prints without a norm prints none, and holds ""
-   * (as Glam Luxe's sheets print ISO 10545-2, -4 and -6 beside three rows collected.json does not tie).
-   */
-  unreadNorms: z.array(z.strictObject({ label: NonEmpty, rows: RowMatch.optional(), note: NonEmpty })).default([]),
+  fixes: z.array(TechnicalFix).default([]),
+  leaveOut: z.array(TechnicalLeaveOut).default([]),
+  blanks: z.array(TechnicalBlank).default([]),
+  unreadNorms: z.array(TechnicalUnreadNorm).default([]),
+});
+
+/** The products an entry of a product's own table is for, each by its printed code (else its name): each sheet is a product's own. */
+const ForProducts = { products: z.array(NonEmpty).min(1, { error: "names at least one product" }) };
+
+/**
+ * Each product's own technical table: the collection table's columns and source line, the same for every product; its
+ * corrections, rows left out, blank cells and unread norms, each for the products it names (product-extras.ts).
+ */
+const ProductTechnicalMap = TechnicalMap.extend({
+  fixes: z.array(TechnicalFix.extend(ForProducts)).default([]),
+  leaveOut: z.array(TechnicalLeaveOut.extend(ForProducts)).default([]),
+  blanks: z.array(TechnicalBlank.extend(ForProducts)).default([]),
+  unreadNorms: z.array(TechnicalUnreadNorm.extend(ForProducts)).default([]),
 });
 
 /** Decors printed with codes: one product of the collection per value of the decor rows' key `by` (a family of decors). */
@@ -439,9 +456,9 @@ export const SiteSidecarSchema = z.strictObject({
       /**
        * Each product's own technical table, from the rows its entry prints under `technical` (a tap's flow rate at each
        * pressure, from its technical sheet): the collection table's columns, source line and rules (technical.ts), read
-       * for each product that prints rows (product-extras.ts).
+       * for each product that prints rows, each correction for the products it names (product-extras.ts).
        */
-      technical: TechnicalMap.optional(),
+      technical: ProductTechnicalMap.optional(),
       /**
        * Each product's printed features (the attributes its page prints, «Water Saving»), shown as its features in Greek
        * through the glossary, but one its printed description already states (product-extras.ts). Opt-in.
@@ -527,6 +544,7 @@ export const SiteSidecarSchema = z.strictObject({
 export type SiteSidecar = z.output<typeof SiteSidecarSchema>;
 export type PictureChoice = z.output<typeof Picture>;
 export type TechnicalMapping = z.output<typeof TechnicalMap>;
+export type ProductTechnicalMapping = z.output<typeof ProductTechnicalMap>;
 export type RowMatcher = z.output<typeof RowMatch>;
 export type ProductItemSidecar = z.output<typeof ProductItem>;
 
