@@ -1,0 +1,219 @@
+{
+  "id": "zucchetti-veloce-zaf233",
+  "slug": "zucchetti-veloce-zaf233",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Zucchetti, website",
+      "file": null,
+      "url": "https://www.zucchettidesign.it/en/products/zaf233",
+      "retrieved": "2026-11-28"
+    }
+  ],
+  "unknown": [
+    "On the Greek page the printed finish names «Chrome», «Brushed Nickel», «PVD Brushed British Gold», «PVD Brushed Total Black» and «PVD Brushed Copper» read «Χρώμιο», «Βουρτσισμένο νικέλιο», «Βουρτσισμένο British Gold PVD», «Βουρτσισμένο Total Black PVD» and «Βουρτσισμένο Copper PVD» (data/site.json, optionNames); colour names stay as printed, and the English page shows every name as printed.",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "ZAF233",
+  "brand": "zucchetti",
+  "collection": "zucchetti-veloce",
+  "category": "taps",
+  "type": {
+    "el": "Χαρτοθήκη με ράφι",
+    "en": "Toilet paper holder with shelf"
+  },
+  "summary": {
+    "el": "Διπλή χαρτοθήκη με ράφι.",
+    "en": "Double toilet paper holder with shelf."
+  },
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "chrome",
+      "name": {
+        "el": "Χρώμιο",
+        "en": "Chrome"
+      },
+      "swatch": "/media/zucchetti/veloce/finiture-cromo.webp",
+      "status": "documented",
+      "note": {
+        "el": "ZAF233",
+        "en": "ZAF233"
+      },
+      "image": 0
+    },
+    {
+      "id": "brushed-nickel",
+      "name": {
+        "el": "Βουρτσισμένο νικέλιο",
+        "en": "Brushed Nickel"
+      },
+      "swatch": "/media/zucchetti/veloce/finiture-c3.webp",
+      "status": "documented",
+      "note": {
+        "el": "ZAF233.C3",
+        "en": "ZAF233.C3"
+      }
+    },
+    {
+      "id": "pvd-british-gold",
+      "name": "PVD British Gold",
+      "swatch": "/media/zucchetti/veloce/p30-2025-12-15-140944-wwzc.webp",
+      "status": "documented",
+      "note": {
+        "el": "ZAF233.P30",
+        "en": "ZAF233.P30"
+      }
+    },
+    {
+      "id": "pvd-brushed-british-gold",
+      "name": {
+        "el": "Βουρτσισμένο British Gold PVD",
+        "en": "PVD Brushed British Gold"
+      },
+      "swatch": "/media/zucchetti/veloce/p31.webp",
+      "status": "documented",
+      "note": {
+        "el": "ZAF233.P31",
+        "en": "ZAF233.P31"
+      }
+    },
+    {
+      "id": "platinum-pvd",
+      "name": "Platinum PVD",
+      "swatch": "/media/zucchetti/veloce/p60.webp",
+      "status": "documented",
+      "note": {
+        "el": "ZAF233.P60",
+        "en": "ZAF233.P60"
+      }
+    },
+    {
+      "id": "pvd-total-black",
+      "name": "PVD Total black",
+      "swatch": "/media/zucchetti/veloce/p80.webp",
+      "status": "documented",
+      "note": {
+        "el": "ZAF233.P80",
+        "en": "ZAF233.P80"
+      }
+    },
+    {
+      "id": "pvd-brushed-total-black",
+      "name": {
+        "el": "Βουρτσισμένο Total Black PVD",
+        "en": "PVD Brushed Total Black"
+      },
+      "swatch": "/media/zucchetti/veloce/p81.webp",
+      "status": "documented",
+      "note": {
+        "el": "ZAF233.P81",
+        "en": "ZAF233.P81"
+      }
+    },
+    {
+      "id": "pvd-copper",
+      "name": "PVD Copper",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "ZAF233.P90",
+        "en": "ZAF233.P90"
+      }
+    },
+    {
+      "id": "pvd-brushed-copper",
+      "name": {
+        "el": "Βουρτσισμένο Copper PVD",
+        "en": "PVD Brushed Copper"
+      },
+      "swatch": "/media/zucchetti/veloce/p91.webp",
+      "status": "documented",
+      "note": {
+        "el": "ZAF233.P91",
+        "en": "ZAF233.P91"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Κωδικός",
+        "en": "Code"
+      },
+      "value": "ZAF233"
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό φύλλο",
+        "en": "Technical sheet"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Zucchetti Rubinetteria S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Σχέδιο 2D",
+        "en": "2D drawing"
+      },
+      "type": "DXF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Zucchetti Rubinetteria S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Σχέδιο 3D",
+        "en": "3D drawing"
+      },
+      "type": "3DS",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Zucchetti Rubinetteria S.p.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/zucchetti/zucchetti-veloce-zaf233/zaf233.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "ZAF233, χαρτοθήκη με ράφι, σε χρώμιο, σε λευκό φόντο",
+        "en": "ZAF233, toilet paper holder with shelf, in chrome, on a white ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/zucchetti/zucchetti-veloce-zaf233/zaf233.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "ZAF233, χαρτοθήκη με ράφι, σε χρώμιο, σε λευκό φόντο",
+        "en": "ZAF233, toilet paper holder with shelf, in chrome, on a white ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}
