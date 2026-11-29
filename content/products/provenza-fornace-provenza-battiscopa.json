@@ -19,6 +19,7 @@
   ],
   "unknown": [
     "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no thickness for the size «6x37,5»: the thickness stays null, unknown (the site's placeholder in review), and the record cannot be published until a source prints it.",
     "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
   ],
   "name": "Battiscopa",
