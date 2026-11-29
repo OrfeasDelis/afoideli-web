@@ -193,7 +193,8 @@ the source does not code is not written); the material images the sidecar proves
 the decors printed without codes as one printed line each (names, shared size line, real size, colours, surface); the
 decors printed with codes as products of the collection (one per family, a finish per row named by the collection's colour
 the row prints, or by the variant it prints where the sidecar gives the family `variants`, its code in the one size row,
-its photograph the row's own); the technical table, in the sidecar's
+its photograph the row's own; a size whose rows print no thickness keeps it `null`, unknown, «[PLACEHOLDER]» in review,
+which keeps the product from being published, and the product's `unknown` says so); the technical table, in the sidecar's
 columns, one row per printed label with its norm (`""` where it prints none, `null` where `unreadNorms` names it), equal
 values spanning the columns, the words its cells and headings print
 («Value required», «and», «Matt», «su rete / on net», «prof.» …) in Greek on the Greek page through the site's one word list,

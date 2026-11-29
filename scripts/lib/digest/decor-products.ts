@@ -3,10 +3,11 @@
 // as Groove or Step); each group is one product record. Each row is one finish of it: the collection's colour whose name
 // the row prints as whole words (or, for a family the sidecar gives variants, the variant it prints: decor-variants.ts),
 // grouped by surface when the family prints more than one, coded as printed in the one size row of its size and
-// thickness, its photograph the row's own; two rows that land on one finish are refused. A row printed in two or three
-// colours with one code is one finish, named by them as printed («Amaranto-Rosato»). Nothing is combined that the rows
-// do not print. A family whose rows all print one drawing of the piece (the sidecar's `shared`, with the reason) shows it
-// as the product's picture, tied to no finish.
+// thickness, its photograph the row's own; two rows that land on one finish are refused. A size whose rows print no
+// thickness keeps it null, unknown, and the product's unknown says so. A row printed in two or three colours with one
+// code is one finish, named by them as printed («Amaranto-Rosato»). Nothing is combined that the rows do not print. A
+// family whose rows all print one drawing of the piece (the sidecar's `shared`, with the reason) shows it as the
+// product's picture, tied to no finish.
 import type { z } from "zod";
 import type { ProductSchema } from "../../../lib/content/schemas/records.ts";
 import { fitInside } from "./measure.ts";
@@ -122,10 +123,15 @@ function decorProduct(ctx: Context, name: string, rows: readonly DecorRow[], sou
     };
   });
   const sizeLabel = sizes.length === 1 ? { el: "Μέγεθος", en: "Size" } : { el: "Μεγέθη", en: "Sizes" };
+  // A size whose rows print no thickness keeps it null, unknown, as a value no source gives: the record says so.
+  const unthick = formats.filter((row) => row.thickness === null).map((row) => `«${row.format}»`);
   const unknown = [
     NO_DESCRIPTION,
     ...(shared === undefined ? [] : [shared]),
     ...variantsNote(ctx, name),
+    ...(unthick.length === 0
+      ? []
+      : [`The source prints no thickness for the ${unthick.length === 1 ? "size" : "sizes"} ${unthick.join(", ")}: the thickness stays null, unknown (the site's placeholder in review), and the record cannot be published until a source prints it.`]),
     ...(ctx.site.copy.greek === "translated" ? [`The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review.`] : []),
   ];
   const surface = surfaces.length === 1 && surfaces[0] !== "" ? (surfaces[0] ?? null) : null;
