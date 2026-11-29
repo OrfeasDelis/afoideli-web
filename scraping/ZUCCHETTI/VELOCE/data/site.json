@@ -1158,7 +1158,7 @@
     "products[].sourcePath": "Where in the page's data the value stands: for the person checking it against the saved page.",
     "products[].technical[].labelIt": "The row's Italian label, printed above its values; the English one, printed under them, is the row's label.",
     "products[].variants": "Counts of the page's variants (in its data, shown, offered): a note on how the page was read.",
-    "productsAwaitingPages": "The 12 Veloce articles whose own page is not read yet (ZVE5802, ZVE803, ZVE5803, ZVE804, ZVE5804, ZVE806, ZAF230, ZAF232, ZAF231, ZAF233, ZAF225, ZAF226): none is shown as a half-record; a rerun of build_veloce.py moves each into products once its page is read and its technical sheet downloaded, and this entry goes when the list is empty."
+    "productsAwaitingPages": "The 12 Veloce articles not read whole yet, each waiting for its own page, not read yet (ZVE5802, ZVE803, ZVE5803, ZVE804, ZVE5804, ZVE806, ZAF230, ZAF232, ZAF231, ZAF233, ZAF225, ZAF226): none is shown as a half-record; a rerun of build_veloce.py moves each into products once its page is read and its technical sheet downloaded, and this entry goes when the list is empty."
   },
   "enquiry": [
     "info",
@@ -1167,7 +1167,7 @@
   "unknown": [
     "The Veloce page groups its products under headings its HTML leaves empty; this page groups them by the uses their type lines name, and the diverters, the wall valve, the wall spouts and the accessories, whose lines name no use, under «Άλλα είδη».",
     "The Veloce page also shows 35 parts and accessories of other Zucchetti lines (Shower 23, Miscellaneous 7, On 4, Jingle 1); they are not part of this collection.",
-    "12 Veloce articles are not shown until their own pages are read: ZVE5802 (Built-in thermostatic shower mixer 2 stop valves), ZVE803 (Built-in thermostatic shower mixer 3 stop valves), ZVE5803 (Built-in thermostatic shower mixer 3 stop valves), ZVE804 (Built-in thermostatic shower mixer 4 stop valves), ZVE5804 (Built-in thermostatic shower mixer 4 stop valves), ZVE806 (Built-in thermostatic shower mixer, 2/3 way diverter), ZAF230 (Toilet paper holder), ZAF232 (Toilet paper holder with shelf), ZAF231 (Toilet paper holder), ZAF233 (Toilet paper holder with shelf), ZAF225 (Handle for shower box), ZAF226 (Handle for shower box).",
+    "12 Veloce articles are not shown until their own pages and technical sheets are read: ZVE5802 (Built-in thermostatic shower mixer 2 stop valves), ZVE803 (Built-in thermostatic shower mixer 3 stop valves), ZVE5803 (Built-in thermostatic shower mixer 3 stop valves), ZVE804 (Built-in thermostatic shower mixer 4 stop valves), ZVE5804 (Built-in thermostatic shower mixer 4 stop valves), ZVE806 (Built-in thermostatic shower mixer, 2/3 way diverter), ZAF230 (Toilet paper holder), ZAF232 (Toilet paper holder with shelf), ZAF231 (Toilet paper holder), ZAF233 (Toilet paper holder with shelf), ZAF225 (Handle for shower box), ZAF226 (Handle for shower box).",
     "3 of the Veloce page's 8 photographs are not shown, as the record has 5 photograph slots: Zucchetti-VELOCE-1.jpg, Zucchetti-VELOCE-ZVE5785.G5.jpg, Zucchett-VELOCE-ZVE547.P80-ZVE548.P60.jpg.",
     "The 2D and 3D drawings (DXF, 3DS) are offered on request; the Veloce catalogue is an issuu page, recorded by its address and not offered.",
     "The finish «PVD Copper» shows no swatch: the swatch the page gives it, P70.jpg, is titled with another finish's code.",
