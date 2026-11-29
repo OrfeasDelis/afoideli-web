@@ -102,28 +102,28 @@ Basis: grounded in collected or uploaded records.
 - Mutina Faces & Figures, collected 2026-11-21 (scraping/MUTINA/FACES-FIGURES): eight products (Figure, five figurative elements, Face, Body) whose technical pages print «PRODUCTION», «Nominal Sizes», «THICKNESS» (Body: «9 cm»), «calibers (real size)», «USE» and «category» (UNI EN 14411), the fields added in wave 5
 - Mutina DIN, collected 2026-11-14 (scraping/MUTINA/DIN): 8 colours printed per finish (16 colour-finish swatches), 2 surfaces, 4 sizes with thickness and real size and no article codes, 6 special pieces printed without codes, a technical table of norm, value required and result, rows named only by their norm, and one application phrase
 
-Collections digested from a sidecar: florim-glam-luxe, florim-sensiterre, kronos-crush, kronos-giant, kronos-kore, kronos-pierre-vive, mutina-din, mutina-faces-figures.
+Collections digested from a sidecar: ceramica-sant-agostino-lunaris, florim-glam-luxe, florim-sensiterre, kronos-crush, kronos-giant, kronos-kore, kronos-pierre-vive, mutina-din, mutina-faces-figures, provenza-fornace-provenza.
 
 Beyond the facts: `formats` (size rows with a code per finish: the sizes table); `technical` (a norm or measurement table: the technical table).
 
 | Field | English · Greek label | As printed | Required | Sidecars mapping it |
 |---|---|---|---|---|
-| `material` | Material · Υλικό | As printed, e.g. porcelain stoneware | optional | mutina-faces-figures |
+| `material` | Material · Υλικό | As printed, e.g. porcelain stoneware | optional | mutina-faces-figures, provenza-fornace-provenza |
 | `look` | Look · Όψη | As printed, e.g. concrete, wood, marble | optional | none yet |
-| `surface` | Surface · Επιφάνεια | As printed, e.g. matt, polished, structured | optional | none yet |
+| `surface` | Surface · Επιφάνεια | As printed, e.g. matt, polished, structured | optional | provenza-fornace-provenza |
 | `edge` | Edge · Ακμή | As printed, e.g. rectified | optional | none yet |
 | `shadeVariation` | Shade variation · Διαφοροποίηση απόχρωσης | As printed, e.g. V2 | optional | none yet |
 | `slipResistance` | Slip resistance · Αντιολισθητικότητα | As printed with its norm, e.g. R10 | optional | none yet |
 | `waterAbsorption` | Water absorption · Απορρόφηση νερού | As printed with its norm | optional | none yet |
 | `applications` | Applications · Χρήσεις | One entry per use as printed: floor, wall, outdoor, pool, worktop | optional | none yet |
-| `production` | Production · Παραγωγή | As printed, e.g. Industrial, Artisanal | optional | mutina-faces-figures |
-| `nominalSize` | Nominal size · Ονομαστικό μέγεθος | As printed with its units, e.g. «15·15 cm (7”·7”)» | optional | mutina-faces-figures |
+| `production` | Production · Παραγωγή | As printed, e.g. Industrial, Artisanal | optional | mutina-faces-figures, provenza-fornace-provenza |
+| `nominalSize` | Nominal size · Ονομαστικό μέγεθος | As printed with its units, e.g. «15·15 cm (7”·7”)» | optional | mutina-faces-figures, provenza-fornace-provenza |
 | `thickness` | Thickness · Πάχος | As printed with its unit; never converted | optional | mutina-faces-figures |
 | `realSize` | Real size · Πραγματικό μέγεθος | As printed, with its tolerance | optional | mutina-faces-figures |
-| `use` | Use · Χρήση | As printed, as one line, e.g. «Wall - indoor and outdoor» | optional | mutina-faces-figures |
+| `use` | Use · Χρήση | As printed, as one line, e.g. «Wall - indoor and outdoor» | optional | mutina-faces-figures, provenza-fornace-provenza |
 | `classification` | Classification · Κατάταξη | As printed with its norm, e.g. «UNI EN 14411 App G (Bla group) UGL» | optional | mutina-faces-figures |
 
-Open: no sidecar maps `look`, `surface`, `edge`, `shadeVariation`, `slipResistance`, `waterAbsorption`, `applications` yet; the evidence above says which of them an earlier record prints.
+Open: no sidecar maps `look`, `edge`, `shadeVariation`, `slipResistance`, `waterAbsorption`, `applications` yet; the evidence above says which of them an earlier record prints.
 
 ### Bathroom furniture · Έπιπλα μπάνιου (`furniture`)
 
