@@ -19,11 +19,9 @@
   ],
   "unknown": [
     "Its technical sheet (ZVE803.pdf, page 1) names a built-in part, R96732 («Built-in part»), which the page does not show yet: whether it comes with the article is not printed there.",
+    "Resolved 2026-11-29, by the owner, who confirmed the page's and the sheet's «3/4\"» («Take 3/4\" on my word»): its page and its technical sheet (ZVE803.pdf, page 1) describe it as «3/4\"» («3/4\" built-in thermostatic shower mixer…»); the cover of its installation manual (A30843_R03_TERMOSTATICI-INCASSO-2025_PARTI-ESTERNE.pdf, page 1) prints «1/2” built-in thermostatic shower mixer with stop valve.» for the models «Z**801», «Z**802», «Z**803» and «Z**804», and «1/2’’ built-in thermostatic shower mixer and 2/3 way diverter with water on/off function.» for the model «Z**806».",
     "On the Greek page the printed finish names «Chrome», «Brushed Nickel», «PVD Brushed British Gold», «PVD Brushed Total Black» and «PVD Brushed Copper» read «Χρώμιο», «Βουρτσισμένο νικέλιο», «Βουρτσισμένο British Gold PVD», «Βουρτσισμένο Total Black PVD» and «Βουρτσισμένο Copper PVD» (data/site.json, optionNames); colour names stay as printed, and the English page shows every name as printed.",
     "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
-  ],
-  "flags": [
-    "Its page and its technical sheet describe it as «3/4\"» («3/4\" built-in thermostatic shower mixer…»); its installation manual (A30843_R03_TERMOSTATICI-INCASSO-2025_PARTI-ESTERNE.pdf) prints «1/2’’», «1/2”» on its cover, for the models «Z**801» to «Z**804» and «Z**806». Confirm the size with Zucchetti before publishing."
   ],
   "name": "ZVE803",
   "brand": "zucchetti",
