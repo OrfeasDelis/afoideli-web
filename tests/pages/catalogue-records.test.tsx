@@ -109,11 +109,11 @@ describe("the tile listing's filters", () => {
     const frame = element.type as (props: Record<string, unknown>) => Promise<ReactElement>;
     const { container } = renderClient(await frame(element.props));
     const facets = facetOptions(container);
-    expect(facets.Brand).toEqual(["Kronos", "Mutina", "Florim"]);
-    expect(facets["Όψη"]).toEqual(["Όψη μαρμάρου", "Bricklane", "Όψη πέτρας", "Όψη terracotta"]);
+    expect(facets.Brand).toEqual(["Kronos", "Mutina", "Provenza", "Florim", "Ceramica Sant'Agostino"]);
+    expect(facets["Όψη"]).toEqual(["Όψη terracotta", "Όψη μαρμάρου", "Bricklane", "Όψη πέτρας"]);
     const items = await tileItems("el");
     const brands = new Set(items.flatMap((item) => item.values?.brand ?? []));
-    expect([...brands].sort()).toEqual(["florim", "kronos", "mutina"]);
+    expect([...brands].sort()).toEqual(["ceramica-sant-agostino", "florim", "kronos", "mutina", "provenza"]);
     const looks = new Set(items.flatMap((item) => item.values?.look ?? []));
     expect([...looks].sort()).toEqual(["bricklane", "marble", "stone", "terracotta"]);
   });
