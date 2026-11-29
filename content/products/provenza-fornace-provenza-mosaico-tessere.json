@@ -1,0 +1,175 @@
+{
+  "id": "provenza-fornace-provenza-mosaico-tessere",
+  "slug": "provenza-fornace-provenza-mosaico-tessere",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Provenza, Fornace Provenza Catalogue 2026.07, catalogue (PDF)",
+      "file": "scraping/PROVENZA/FORNACE-PROVENZA/documents/FornaceProvenza_Catalogo_2026.07_Web.pdf",
+      "url": "https://www.emilgroup.it/emil/prodotti/documenticollezioni_emil/FornaceProvenza%20Catalogo%202026.07%20Web.pdf",
+      "page": "PDF pages 3, 23, 24, 25, 29",
+      "retrieved": "2026-11-28"
+    },
+    {
+      "label": "Provenza, website",
+      "file": null,
+      "url": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+      "retrieved": "2026-11-28"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Mosaico Tessere",
+  "brand": "provenza",
+  "collection": "provenza-fornace-provenza",
+  "category": "tiles",
+  "type": {
+    "el": "Ψηφιδωτό",
+    "en": "Mosaic"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "28x28",
+      "thickness": "9 mm.",
+      "codes": {
+        "calce": "ENZ8",
+        "paglia": "ENZ6",
+        "terra": "ENZ5",
+        "moka": "ENZ7"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "calce",
+      "name": "Calce",
+      "swatch": "/media/provenza/fornace-provenza/enxr-fornace-provenza-calce.webp",
+      "status": "documented",
+      "note": {
+        "el": "ENZ8",
+        "en": "ENZ8"
+      },
+      "image": 0
+    },
+    {
+      "id": "paglia",
+      "name": "Paglia",
+      "swatch": "/media/provenza/fornace-provenza/enxq-fornace-provenza-paglia.webp",
+      "status": "documented",
+      "note": {
+        "el": "ENZ6",
+        "en": "ENZ6"
+      },
+      "image": 1
+    },
+    {
+      "id": "terra",
+      "name": "Terra",
+      "swatch": "/media/provenza/fornace-provenza/enxs-fornace-provenza-terra.webp",
+      "status": "documented",
+      "note": {
+        "el": "ENZ5",
+        "en": "ENZ5"
+      },
+      "image": 2
+    },
+    {
+      "id": "moka",
+      "name": "Moka",
+      "swatch": "/media/provenza/fornace-provenza/enxt-fornace-provenza-moka.webp",
+      "status": "documented",
+      "note": {
+        "el": "ENZ7",
+        "en": "ENZ7"
+      },
+      "image": 3
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "28x28"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": "Silktech"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/provenza/provenza-fornace-provenza-mosaico-tessere/enz8-fornace-provenza-calce-mosaico-tessere-28x28.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaico Tessere Calce, ψηφιδωτό",
+        "en": "Mosaico Tessere Calce, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-28 (asked whether his statement covers Ceramica Sant'Agostino and Provenza (Emilceramica), he answered «Yes, both»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these two."
+    },
+    {
+      "src": "/media/provenza/provenza-fornace-provenza-mosaico-tessere/enz6-fornace-provenza-paglia-mosaico-tessere-28x28.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaico Tessere Paglia, ψηφιδωτό",
+        "en": "Mosaico Tessere Paglia, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-28 (asked whether his statement covers Ceramica Sant'Agostino and Provenza (Emilceramica), he answered «Yes, both»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these two."
+    },
+    {
+      "src": "/media/provenza/provenza-fornace-provenza-mosaico-tessere/enz5-fornace-provenza-terra-mosaico-tessere-28x28.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaico Tessere Terra, ψηφιδωτό",
+        "en": "Mosaico Tessere Terra, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-28 (asked whether his statement covers Ceramica Sant'Agostino and Provenza (Emilceramica), he answered «Yes, both»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these two."
+    },
+    {
+      "src": "/media/provenza/provenza-fornace-provenza-mosaico-tessere/enz7-fornace-provenza-moka-mosaico-tessere-28x28.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaico Tessere Moka, ψηφιδωτό",
+        "en": "Mosaico Tessere Moka, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-28 (asked whether his statement covers Ceramica Sant'Agostino and Provenza (Emilceramica), he answered «Yes, both»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these two."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/provenza/provenza-fornace-provenza-mosaico-tessere/enz8-fornace-provenza-calce-mosaico-tessere-28x28.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaico Tessere Calce, ψηφιδωτό",
+        "en": "Mosaico Tessere Calce, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-28 (asked whether his statement covers Ceramica Sant'Agostino and Provenza (Emilceramica), he answered «Yes, both»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers these two."
+    }
+  },
+  "imageMode": "isolated"
+}

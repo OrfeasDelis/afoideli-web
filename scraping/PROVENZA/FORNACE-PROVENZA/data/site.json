@@ -1,0 +1,323 @@
+{
+  "slug": "provenza-fornace-provenza",
+  "category": "tiles",
+  "sub": "terracotta",
+  "options": "colours",
+  "copy": {
+    "summary": {
+      "el": "Πορσελανάτο με όψη τερακότας σε Calce, Paglia, Terra και Moka, με επιφάνειες Silktech και Silktech Plus.",
+      "en": "Terracotta-effect porcelain stoneware in Calce, Paglia, Terra and Moka, with Silktech and Silktech Plus surfaces."
+    },
+    "intro": {
+      "el": "Πορσελανάτο με όψη τερακότας σε τέσσερα χρώματα, με βάση μονάδα 37,5 cm: 37,5x37,5, 18,6x37,5 και 9,1x37,5 cm, μαζί με 120x120 cm, 9,1x9,1 cm και το Tegolo, ένα τρισδιάστατο κομμάτι 18,6x37,5 cm με πάχος 13 mm. Τα Intarsi Armonia, Nodo Mini και Nodo Maxi, το ψηφιδωτό Mosaico Tessere, ένα σοβατεπί και το Parentesi, ένα στοιχείο από κεραμικό διέλασης, υπάρχουν στα ίδια τέσσερα χρώματα.",
+      "en": "Terracotta-effect porcelain stoneware in four colours, on a 37,5 cm module: 37,5x37,5, 18,6x37,5 and 9,1x37,5 cm, with 120x120 cm, 9,1x9,1 cm and Tegolo, a three-dimensional 18,6x37,5 cm piece, 13 mm thick. The Intarsi Armonia, Nodo Mini and Nodo Maxi, the Mosaico Tessere mosaic, a skirting and Parentesi, an extruded ceramic module, come in the same four colours."
+    },
+    "source": "Fornace Provenza catalogue 2026.07 (PDF): its English introduction (page 3: the four colours, the 37,5 cm module, Tegolo «the three-dimensional piece»), its code tables (pages 23 to 26) and «The extruded ceramic module.» (page 26); the collection page's heading «Terracotta-effect porcelain stoneware tiles» and alt texts «Porcelain Stoneware»",
+    "greek": "translated"
+  },
+  "facts": [
+    { "el": "4 χρώματα", "en": "4 colours" },
+    { "el": "Το 9,1x9,1 cm προκύπτει από κοπή.", "en": "The 9,1x9,1 cm size is produced by cutting." }
+  ],
+  "keyFacts": [
+    {
+      "label": { "el": "Διαφοροποίηση απόχρωσης", "en": "Shade variation" },
+      "value": { "el": "V3 Υψηλή", "en": "V3 High" }
+    },
+    {
+      "label": { "el": "Κατάταξη", "en": "Classification" },
+      "value": "ISO 13006 Annex G - UNI EN 14411 Annex G - BIa GL · ANSI A137.1 - CLASS P1"
+    }
+  ],
+  "glossary": {
+    "Water absorption": "Απορρόφηση νερού",
+    "Modulus of rupture": "Αντοχή σε κάμψη",
+    "Breaking strength": "Δύναμη θραύσης",
+    "Frost resistance": "Αντοχή στον παγετό",
+    "Chemical resistance to high and low acid and basic concentrations": "Χημική αντοχή σε υψηλές και χαμηλές συγκεντρώσεις οξέων και βάσεων",
+    "Stain resistance": "Αντοχή στους λεκέδες",
+    "Slip resistance": "Αντιολισθητικότητα",
+    "Conforme": "Σύμφωνο",
+    "Compliant": "Σύμφωνο",
+    "Unaffected": "Ανεπηρέαστο",
+    "Class A": "Κατηγορία A",
+    "WET ≥ 0,50": "Σε υγρή επιφάνεια ≥ 0,50",
+    "WET ≥ 0,65": "Σε υγρή επιφάνεια ≥ 0,65",
+    "> 36 Low Slip potential Both Sliders": "> 36, χαμηλή πιθανότητα ολίσθησης, και με τους δύο ολισθητήρες",
+    "Silktech": "Silktech",
+    "extruded ceramic module": "Στοιχείο από κεραμικό διέλασης",
+    "white body extruded ceramic.": "κεραμικό διέλασης με λευκό σώμα.",
+    "artisanal extrusion, without using industrial dies.": "χειροτεχνική διέλαση, χωρίς βιομηχανικές μήτρες.",
+    "10.5 cm x 23 cm x 10.5 cm; dimensional tolerance up to ±3 mm.": "10.5 cm x 23 cm x 10.5 cm· ανοχή διαστάσεων έως ±3 mm.",
+    "coated with a matt glaze, in four colour variants, the same as those of the collection itself. The variations in colour between individual pieces are within the natural range for artisanal production.": "με επικάλυψη από ματ υάλωμα, σε τέσσερις χρωματικές εκδοχές, τις ίδιες με εκείνες της συλλογής. Οι διαφορές χρώματος από τεμάχιο σε τεμάχιο βρίσκονται μέσα στο φυσικό εύρος της χειροτεχνικής παραγωγής.",
+    "Parentesi tiles are intended only for indoor decorative applications: interior design partitions, non load-bearing dividing features. They are not intended for structural uses of any kind. Parentesi must not be used for the construction of load-bearing walls or for applications subject to mechanical stresses.": "Τα Parentesi προορίζονται μόνο για διακοσμητικές εφαρμογές σε εσωτερικούς χώρους: διαχωριστικά εσωτερικής διακόσμησης, μη φέροντα διαχωριστικά στοιχεία. Δεν προορίζονται για κανενός είδους δομική χρήση. Τα Parentesi δεν πρέπει να χρησιμοποιούνται για την κατασκευή φερόντων τοίχων ή σε εφαρμογές που δέχονται μηχανικές καταπονήσεις."
+  },
+  "surfaces": [
+    { "name": "Silktech", "id": "silktech" },
+    { "name": "Silktech Plus", "id": "silktech-plus" }
+  ],
+  "optionImages": [
+    {
+      "option": "Calce",
+      "image": "images/ENXR_FORNACE_PROVENZA_CALCE.jpg",
+      "surfaces": [],
+      "proof": "Collection page, section «Formats and colors»: the card above the caption «Calce» under the heading «Fondo», linking the page «Fondo - Calce», which opens with the same picture; seen: one square tile of the material in that colour. The pages do not say which surface it shows, so it is tied to none."
+    },
+    {
+      "option": "Paglia",
+      "image": "images/ENXQ_FORNACE_PROVENZA_PAGLIA.jpg",
+      "surfaces": [],
+      "proof": "Collection page, section «Formats and colors»: the card above the caption «Paglia» under the heading «Fondo», linking the page «Fondo - Paglia», which opens with the same picture; seen: one square tile of the material in that colour. The pages do not say which surface it shows, so it is tied to none."
+    },
+    {
+      "option": "Terra",
+      "image": "images/ENXS_FORNACE_PROVENZA_TERRA.jpg",
+      "surfaces": [],
+      "proof": "Collection page, section «Formats and colors»: the card above the caption «Terra» under the heading «Fondo», linking the page «Fondo - Terra», which opens with the same picture; seen: one square tile of the material in that colour. The pages do not say which surface it shows, so it is tied to none."
+    },
+    {
+      "option": "Moka",
+      "image": "images/ENXT_FORNACE_PROVENZA_MOKA.jpg",
+      "surfaces": [],
+      "proof": "Collection page, section «Formats and colors»: the card above the caption «Moka» under the heading «Fondo», linking the page «Fondo - Moka», which opens with the same picture; seen: one square tile of the material in that colour. The pages do not say which surface it shows, so it is tied to none."
+    }
+  ],
+  "applications": [
+    { "from": "Heavy pedestrian traffic (e.g. railway stations, airports, retail malls)", "as": [] }
+  ],
+  "formatGroups": ["slab", "tile", "brick", "small"],
+  "media": {
+    "card": {
+      "file": "images/Fornaceprovenza_Terra_37_5x37_5-9_1x9_1_Moka_9_1x37_5_Parentesi_Terra_Amb_Negozio.jpg",
+      "alt": {
+        "el": "Κατάστημα ρούχων με δάπεδο Fornace Provenza: τετράγωνα Terra 37,5x37,5 και 9,1x9,1 πλαισιωμένα από λωρίδες Moka 9,1x37,5, με διαχωριστικά από στοιχεία Parentesi σε Terra",
+        "en": "A clothing shop floored with Fornace Provenza: Terra 37,5x37,5 and 9,1x9,1 squares framed by Moka 9,1x37,5 strips, with screens of Parentesi modules in Terra"
+      },
+      "position": "62% 50%",
+      "caption": "none"
+    },
+    "hero": {
+      "file": "images/Fornaceprovenza_Terra_120x120_Parentesi_Terra_Amb_Living.jpg",
+      "alt": {
+        "el": "Σαλόνι με δάπεδο Fornace Provenza Terra 120x120 και διαχωριστικό από στοιχεία Parentesi σε Terra, με δερμάτινο καναπέ και πολυθρόνα και παράθυρο προς κήπο",
+        "en": "A living room with a Fornace Provenza Terra 120x120 floor and a screen of Parentesi modules in Terra, a leather sofa and armchair, and a window onto a garden"
+      },
+      "position": "60% 50%",
+      "caption": "none"
+    },
+    "portraits": [
+      {
+        "file": "images/Fornaceprovenza_Terra_37_5x37_5-9_1x9_1_Moka_9_1x37_5_Part_Amb_Negozio.jpg",
+        "alt": {
+          "el": "Δάπεδο Fornace Provenza σε τοποθέτηση Palazza, από ψηλά: τετράγωνα Terra 37,5x37,5 πλαισιωμένα από λωρίδες Moka 9,1x37,5, με κομμάτια Terra 9,1x9,1 στις διασταυρώσεις",
+          "en": "A Fornace Provenza floor laid as Palazza, seen from above: Terra 37,5x37,5 squares framed by Moka 9,1x37,5 strips, with Terra 9,1x9,1 pieces where the strips cross"
+        }
+      },
+      {
+        "file": "images/Fornaceprovenza_Moka-Paglia_Armonia_32_3x35_8_Amb_Ristorante.jpg",
+        "alt": {
+          "el": "Τοίχος εστιατορίου ντυμένος με Intarsi Armonia της Fornace Provenza σε Moka και Paglia, πίσω από στρωμένο τραπέζι",
+          "en": "A restaurant wall clad with Fornace Provenza Intarsi Armonia in Moka and Paglia, behind a laid table"
+        },
+        "position": "35% 50%",
+        "caption": "none"
+      }
+    ],
+    "wide": {
+      "file": "images/Fornaceprovenza_Paglia_9_1x37_5_Tegolo_18_6x37_5_Amb_Studio.jpg",
+      "alt": {
+        "el": "Γραφείο με τον πίσω τοίχο ντυμένο με Tegolo της Fornace Provenza σε Paglia και δάπεδο από λωρίδες Paglia 9,1x37,5, με ξύλινο τραπέζι και καρέκλες",
+        "en": "A study whose back wall is clad with Fornace Provenza Tegolo in Paglia and whose floor is laid with Paglia 9,1x37,5 strips, with a wooden table and chairs"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [
+    {
+      "document": "documents/FornaceProvenza_Catalogo_2026.07_Web.pdf",
+      "label": { "el": "Κατάλογος Fornace Provenza", "en": "Fornace Provenza catalogue" }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "Κατάλογος Fornace Provenza 2026.07 (PDF), σελίδα 29. Η αντοχή σε κάμψη τυπώνεται για πάχος 9 mm.",
+      "en": "Fornace Provenza catalogue 2026.07 (PDF), page 29. The modulus of rupture is printed for a thickness of 9 mm."
+    },
+    "columns": [
+      { "heading": "Silktech", "value": "value", "rows": { "column": ["SILKTECH", ""] } },
+      { "heading": "Silktech Plus", "value": "value", "rows": { "column": ["SILKTECH PLUS", ""] } }
+    ],
+    "leaveOut": [
+      {
+        "label": "Modulus of rupture",
+        "rows": { "norm": ["SPESSORE"] },
+        "note": "«SPESSORE» «9 mm» heads the block's rows: the thickness the values are printed for, not a norm and its value; the table's source line says it."
+      },
+      {
+        "label": "DIN EN 16165 Annex B",
+        "note": "A colour page's value: the catalogue's slip block prints the same value under the same norm, and the table shows the catalogue's (collected technical[].catalogue)."
+      },
+      {
+        "label": "DIN EN 16165 Annex A",
+        "note": "A colour page's value: the catalogue's slip block prints the same value under the same norm, and the table shows the catalogue's (collected technical[].catalogue)."
+      },
+      {
+        "label": "DCOF",
+        "note": "A colour page's value («Wet ≥ 0.50», «Wet ≥ 0.65»): the catalogue prints the same values as «WET ≥ 0,50» and «WET ≥ 0,65» under «ANSI A326.3:2017 DCOF», and the table shows the catalogue's."
+      },
+      {
+        "label": "BCRA",
+        "note": "A colour page's value («> 0.40»): the catalogue prints «> 0,40» under «B.C.R.A. D.M. N. 236 14/6/89», and the table shows the catalogue's."
+      },
+      {
+        "label": "AS 4586",
+        "note": "A colour page's value: the catalogue prints the same values under «AS 4586-2013 Anexo A», and the table shows the catalogue's."
+      },
+      {
+        "label": "BS 7976",
+        "note": "A colour page's value («>36 Low Slip Potential Both Sliders»): the catalogue prints «> 36 Low Slip potential Both Sliders» under «BS 7976-2: 2002 BSEN 13036-4:2011 Pendulum testers», and the table shows the catalogue's."
+      },
+      {
+        "label": "UNE 41901",
+        "note": "A colour page's value: the catalogue prints the same values under «UNE 41901:2017 EX DB SUA (actual)», and the table shows the catalogue's."
+      }
+    ]
+  },
+  "decorProducts": {
+    "by": "family",
+    "types": {
+      "Armonia": { "el": "Διακοσμητικό Intarsi", "en": "Intarsi decor" },
+      "Nodo Mini": { "el": "Διακοσμητικό Intarsi", "en": "Intarsi decor" },
+      "Nodo Maxi": { "el": "Διακοσμητικό Intarsi", "en": "Intarsi decor" },
+      "Mosaico Tessere": { "el": "Ψηφιδωτό", "en": "Mosaic" },
+      "Battiscopa": { "el": "Σοβατεπί", "en": "Skirting" }
+    },
+    "imageMode": "isolated",
+    "proof": "Each decor row's picture is the one the collection page prints above that colour's caption under the family's heading (collected decors[].web), seen to show the piece in that colour; the catalogue's decor table (PDF page 25) prints the row's code. The skirting's rows (PDF page 23) have no picture in either source."
+  },
+  "products": {
+    "imageMode": "isolated",
+    "specs": {
+      "MATERIAL": { "key": "material" },
+      "PROCESS": { "key": "production", "label": { "el": "Διαδικασία", "en": "Process" } },
+      "DIMENSIONS": { "key": "nominalSize", "label": { "el": "Διαστάσεις", "en": "Dimensions" } },
+      "FINISH": { "key": "surface", "label": { "el": "Φινίρισμα", "en": "Finish" } },
+      "INTENDED USE": { "key": "use", "label": { "el": "Προβλεπόμενη χρήση", "en": "Intended use" } },
+      "INSTALLATION INSTRUCTIONS": { "leaveOut": "The maker's installation instructions (catalogue, PDF page 28), which the site does not restate; the catalogue is offered on request." },
+      "SUPPORTING STRUCTURE": { "leaveOut": "The maker's installation instructions (catalogue, PDF page 28), which the site does not restate; the catalogue is offered on request." },
+      "FIXING SYSTEMS": { "leaveOut": "The maker's installation instructions (catalogue, PDF page 28), which the site does not restate; the catalogue is offered on request." },
+      "RECOMMENDED ADHESIVES": { "leaveOut": "The maker's installation instructions, naming other makers' products (catalogue, PDF page 28), which the site does not restate." },
+      "INSTALLATION AND GROUT LAYOUTS": { "leaveOut": "The maker's installation instructions (catalogue, PDF page 28), which the site does not restate; the catalogue is offered on request." },
+      "CLEANING AND CARE": { "leaveOut": "The maker's care instructions (catalogue, PDF page 28), which the site does not restate; the catalogue is offered on request." }
+    },
+    "items": {
+      "Parentesi": {
+        "type": "extruded ceramic module",
+        "summary": {
+          "el": "Το Parentesi είναι ένα τρισδιάστατο στοιχείο από κεραμικό διέλασης. Παράγεται εξ ολοκλήρου με χειροτεχνική διέλαση.",
+          "en": "Parentesi is a three-dimensional extruded ceramic module. It is manufactured entirely by an artisanal extrusion process."
+        },
+        "finishImages": [
+          {
+            "finish": "Calce",
+            "image": "images/gelosia_Parentes_calce.jpg",
+            "proof": "Collection page: the picture above the caption «Calce» under the heading «PARENTESI - 10,5X23 MATT»; seen: the module in that colour. The catalogue codes Parentesi Calce Matt ENZ2 (PDF page 26)."
+          },
+          {
+            "finish": "Paglia",
+            "image": "images/gelosia_Parentesi_paglia.jpg",
+            "proof": "Collection page: the picture above the caption «Paglia» under the heading «PARENTESI - 10,5X23 MATT»; seen: the module in that colour. The catalogue codes Parentesi Paglia Matt ENZ4 (PDF page 26)."
+          },
+          {
+            "finish": "Terra",
+            "image": "images/gelosia_Parentesi_terra.jpg",
+            "proof": "Collection page: the picture above the caption «Terra» under the heading «PARENTESI - 10,5X23 MATT»; seen: the module in that colour. The catalogue codes Parentesi Terra Matt ENZ3 (PDF page 26)."
+          },
+          {
+            "finish": "Moka",
+            "image": "images/gelosia_Parentesi_moka.jpg",
+            "proof": "Collection page: the picture above the caption «Moka» under the heading «PARENTESI - 10,5X23 MATT»; seen: the module in that colour. The catalogue codes Parentesi Moka Matt ENZ1 (PDF page 26)."
+          }
+        ],
+        "alts": {
+          "images/gelosia_Parentes_calce.jpg": {
+            "el": "Parentesi σε Calce: στοιχείο από κεραμικό διέλασης με καμπύλα πτερύγια στην ανοιχτή του πλευρά, σε λευκό φόντο",
+            "en": "Parentesi in Calce: an extruded ceramic module with curved fins on its open side, on white"
+          },
+          "images/gelosia_Parentesi_paglia.jpg": {
+            "el": "Parentesi σε Paglia: στοιχείο από κεραμικό διέλασης με καμπύλα πτερύγια στην ανοιχτή του πλευρά, σε λευκό φόντο",
+            "en": "Parentesi in Paglia: an extruded ceramic module with curved fins on its open side, on white"
+          },
+          "images/gelosia_Parentesi_terra.jpg": {
+            "el": "Parentesi σε Terra: στοιχείο από κεραμικό διέλασης με καμπύλα πτερύγια στην ανοιχτή του πλευρά, σε λευκό φόντο",
+            "en": "Parentesi in Terra: an extruded ceramic module with curved fins on its open side, on white"
+          },
+          "images/gelosia_Parentesi_moka.jpg": {
+            "el": "Parentesi σε Moka: στοιχείο από κεραμικό διέλασης με καμπύλα πτερύγια στην ανοιχτή του πλευρά, σε λευκό φόντο",
+            "en": "Parentesi in Moka: an extruded ceramic module with curved fins on its open side, on white"
+          }
+        },
+        "card": "images/gelosia_Parentesi_terra.jpg"
+      }
+    }
+  },
+  "enquiry": ["samples", "info"],
+  "leftOut": {
+    "collection.brandLine": "«By Provenza», the line under the page's name: the record names its brand by its brand field.",
+    "collection.look": "The effect words the gallery's alt texts and a section of the collection page print («Terracotta,brick», «Terracotta Effect»): the record's sub-category, terracotta, rests on them.",
+    "collection.material": "«Porcelain Stoneware», the first words of the gallery's alt texts: the summary and the introduction say it.",
+    "collection.formatsByThickness": "The collection page's formats by thickness: the same formats and thicknesses the size rows show (checked by the collector).",
+    "collection.certifications": "Brand-wide documents and outside links (CE DoP, Greenguard, CCC and others), recorded by address and held: not this collection's own facts.",
+    "collection.onRequest": "Two-colour Nodo Mini and Nodo Maxi, printed as examples on request («Ordine minimo 500 pezzi» / «Minimum order 500 pieces») without codes: a condition of sale the business has not confirmed, and no coded row; asked of the owner.",
+    "collection.layouts": "The laying suggestion Palazza (module, colour pairs and calibre note): the record has no place for a laying pattern; the about photograph shows it, and its alt text names it.",
+    "collection.laying": "The catalogue's laying advice (a 2 mm joint, checking the colour match between sizes), which the site does not restate.",
+    "collection.technicalSheet": "The technical page's own lines: the classification and the shade variation are the record's key facts (data/site.json keyFacts); «Porcelain Tiles» is said by the summary; the recycling pictogram's «15% 9 mm» does not say in words what it measures; the packing table's size lines name the decor families only; the brand line is in the brand file.",
+    "collection.colours[].printed": "Where each colour is printed (the cards' captions and the catalogue's code tables): the proof of the colour, not a fact to show.",
+    "collection.colours[].pages": "Each colour's two pages on the maker's site, «Fondo» and «Tegolo», and their pictures: by the owner's decision Tegolo is a format of the four colours (the size row «Tegolo»); the Tegolo pictures have no place in the record, asked of the owner.",
+    "collection.surfaces[].printedOn": "The colour pages that print each surface: the proof of the surface.",
+    "collection.surfaces[].catalogue": "The catalogue's surface headings, with the slip class (shown in the technical table) and the edge («Rett.», «Non Rett.»), which the format rows have no place for; asked of the owner.",
+    "collection.sizes[].catalogue": "The catalogue's print of each row: its size without a unit, its inches, its thickness «9 mm.» or «13 mm.», its heading with the edge and the mark «*» (the 9,1x9,1 row, stated as a fact). The row shows the colour pages' size and thickness and the catalogue's codes; inches are not shown.",
+    "collection.sizes[].web": "The colour pages' print of each row (the size and thickness the row shows, the pages that print it) and the data's thickness code and inch fractions, printed nowhere.",
+    "collection.decors[].catalogue": "The catalogue's print of each decor row: its family heading in capitals, its section, inches, the mesh note «Su rete in fibra - On fibre mesh backing» (Nodo Mini, Nodo Maxi, Mosaico Tessere), the tessera's size, the packing line and, for the skirting, its box line and footnote. The decor products show the code, size, thickness and surface; a decor product has no place for the mesh note, asked of the owner.",
+    "collection.decors[].web": "The collection page's heading and caption over each decor picture: the proof that ties the picture to its row.",
+    "collection.technical[].block": "Each feature's Italian heading as the catalogue prints it; the table shows the feature's English label.",
+    "collection.technical[].surface": "The surface of the colour pages' slip rows, which the table leaves out (technical.leaveOut): the catalogue prints the same values.",
+    "collection.technical[].printedOn": "The colour pages that print each slip row, which the table leaves out.",
+    "collection.technical[].catalogue": "Each colour page's slip row compared with the catalogue's row of its norm and surface: the same value, printed otherwise.",
+    "collection.applications[].name": "The data's name of the use class, «HEAVY COMMERCIAL»: no source prints floor, wall or outdoor, so the record states no application; asked of the owner.",
+    "collection.applications[].dataPath": "Where the page's data holds the use class.",
+    "collection.applications[].printed": "How the page prints the use class: a pictogram with an empty alt text.",
+    "collection.images[].dataPath": "Where the page's data holds each picture.",
+    "collection.images[].shows": "The colour pages each gallery picture is tied to by the page's data, and the colour and format of each Tegolo picture: the proof, not a caption.",
+    "collection.images[].measured": "Each file's bytes and sha-256, measured on download.",
+    "collection.images[].seen": "What each picture shows, written by the builder on seeing it: the alt texts rest on it.",
+    "collection.images[].catalogue": "The catalogue photograph each room picture is a crop of, with that photograph's caption as printed: the caption names products by colour, surface and size but prints no role, so no «Στη φωτογραφία» rows are shown; the alt texts name the products.",
+    "collection.documents[].dataPath": "Where the page's data holds the catalogue's address.",
+    "collection.documents[].measured": "The catalogue file's bytes and sha-256.",
+    "collection.documents[].colophon": "The back cover's copyright and brand lines: in the brand file's sources.",
+    "collection.documents[].read": "The day the downloaded catalogue was read.",
+    "products[].catalogue": "Parentesi's code rows, its type line in both languages, the pages of its description and specifications, and its packing line: the codes are its finishes' codes; the rest is where they are printed.",
+    "products[].descriptionMore": "The second paragraph of Parentesi's English description, «COMPOSITIONAL VERSATILITY …», which the summary does not quote.",
+    "products[].web": "The collection page's heading, captions and pictures for Parentesi: the proof of its pictures.",
+    "products[].images[].dataPath": "Where the page's data holds each Parentesi picture.",
+    "products[].images[].measured": "Each Parentesi picture's bytes and sha-256.",
+    "products[].images[].seen": "What each Parentesi picture shows, written by the builder on seeing it."
+  },
+  "unknown": [
+    "The intended use: the maker's data name the class «HEAVY COMMERCIAL», «Heavy pedestrian traffic (e.g. railway stations, airports, retail malls)», and the catalogue draws its pictogram; neither source prints floor, wall or outdoor use, so the record states no application.",
+    "No real (calibrated) size is printed for any size.",
+    "The catalogue prints no thickness for the skirting (Battiscopa).",
+    "The catalogue's «15% 9 mm» and «valori medi - average values» stand beside a recycling symbol and do not say in words what they measure."
+  ],
+  "notes": [
+    "Tegolo, by the owner's decision of 2026-11-28 («A format of the 4 colours»): a size row named «Tegolo», 18,6x37,5 cm, 13 mm, in the four colours, with the catalogue's codes ENY3, ENY4, ENY5 and ENY2; not eight options, and not a decor line. The build script writes it so (collected.json colours[] holds the four colours, each with its «Fondo» and «Tegolo» pages under pages[]); the digest needed no change.",
+    "The four Tegolo pictures (…_DEC_TEGOLO.jpg) are in collected.json, each tied to its colour and the Tegolo row (images[].shows), but the record shows none of them: a format row takes no picture, and the option's one picture is the plain tile's. The record shows Tegolo in the wide photograph (the study, Tegolo Paglia on the wall). Asked of the owner as a design gap.",
+    "The collection page's description prints «the Tegolo decor»; the catalogue prints «Tegolo, the three-dimensional piece …» and codes it in its own section. The maker's sentence stays as printed in collected.json (intro[]); the record's copy says «piece», as the catalogue does.",
+    "Decors: decorProducts, because the catalogue prints a code per family and colour (PDF page 25): Armonia, Nodo Mini, Nodo Maxi (Intarsi), Mosaico Tessere (Mosaici); the skirting «Battiscopa - Skirting» (PDF page 23) as the family «Battiscopa», as Pierre Vive's. Parentesi, the web's fifth decor heading, is a product with its own specifications (products).",
+    "Media: the hero is the living room (Terra 120x120, Parentesi Terra; catalogue PDF page 4); the card the shop (Terra 37,5x37,5 and 9,1x9,1, Moka 9,1x37,5, Parentesi Terra; page 14); the portraits the Palazza floor (page 24) and the restaurant (Armonia Moka and Paglia; page 20); the wide the study (Tegolo Paglia, Paglia 9,1x37,5; page 7). The kitchen, the washbasin wall, the Nodo Maxi wall, the living room's detail and the abaco have no slot: the tile layout frames its photographs at 4:5 and the abaco is a chart that would be cut.",
+    "The alt texts name the products as the catalogue's captions of the same photographs print them (collected images[].catalogue), sizes as printed; caption «none», as those captions print no role.",
+    "Applications: «HEAVY COMMERCIAL» mapped to none until the owner's word; floor is the reading the class suggests (heavy pedestrian traffic).",
+    "The Silktech line the catalogue prints («… excellent anti-slip performances …») is kept as the surface's description in collected.json and not shown: the surfaces have no desc.",
+    "Facts: no thickness line, as the page's head states the thicknesses already («Πάχος 9 / 13 mm»); «4 colours» becomes the head's count."
+  ]
+}

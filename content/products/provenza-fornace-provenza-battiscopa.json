@@ -1,0 +1,125 @@
+{
+  "id": "provenza-fornace-provenza-battiscopa",
+  "slug": "provenza-fornace-provenza-battiscopa",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Provenza, Fornace Provenza Catalogue 2026.07, catalogue (PDF)",
+      "file": "scraping/PROVENZA/FORNACE-PROVENZA/documents/FornaceProvenza_Catalogo_2026.07_Web.pdf",
+      "url": "https://www.emilgroup.it/emil/prodotti/documenticollezioni_emil/FornaceProvenza%20Catalogo%202026.07%20Web.pdf",
+      "page": "PDF pages 3, 23, 24, 25, 29",
+      "retrieved": "2026-11-28"
+    },
+    {
+      "label": "Provenza, website",
+      "file": null,
+      "url": "https://www.emilgroup.com/collections/brand/provenza/fornace-provenza/",
+      "retrieved": "2026-11-28"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Battiscopa",
+  "brand": "provenza",
+  "collection": "provenza-fornace-provenza",
+  "category": "tiles",
+  "type": {
+    "el": "Σοβατεπί",
+    "en": "Skirting"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "6x37,5",
+      "thickness": null,
+      "codes": {
+        "calce": "EP00",
+        "paglia": "ENZY",
+        "terra": "ENZZ",
+        "moka": "EP01"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "calce",
+      "name": "Calce",
+      "swatch": "/media/provenza/fornace-provenza/enxr-fornace-provenza-calce.webp",
+      "status": "documented",
+      "note": {
+        "el": "EP00",
+        "en": "EP00"
+      }
+    },
+    {
+      "id": "paglia",
+      "name": "Paglia",
+      "swatch": "/media/provenza/fornace-provenza/enxq-fornace-provenza-paglia.webp",
+      "status": "documented",
+      "note": {
+        "el": "ENZY",
+        "en": "ENZY"
+      }
+    },
+    {
+      "id": "terra",
+      "name": "Terra",
+      "swatch": "/media/provenza/fornace-provenza/enxs-fornace-provenza-terra.webp",
+      "status": "documented",
+      "note": {
+        "el": "ENZZ",
+        "en": "ENZZ"
+      }
+    },
+    {
+      "id": "moka",
+      "name": "Moka",
+      "swatch": "/media/provenza/fornace-provenza/enxt-fornace-provenza-moka.webp",
+      "status": "documented",
+      "note": {
+        "el": "EP01",
+        "en": "EP01"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "6x37,5"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": "Silktech"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [],
+  "media": {
+    "card": {
+      "src": null,
+      "width": null,
+      "height": null,
+      "alt": {
+        "el": "Battiscopa, σοβατεπί",
+        "en": "Battiscopa, skirting"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "isolated"
+}
