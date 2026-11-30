@@ -1,0 +1,668 @@
+{
+  "id": "ceramica-cielo-ermes-cabinet-with-washbasin",
+  "slug": "ceramica-cielo-ermes-cabinet-with-washbasin",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Ceramica Cielo, website",
+      "file": null,
+      "url": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ermes+cabinet+with+washbasin/421",
+      "retrieved": "2026-11-29"
+    },
+    {
+      "label": "Ceramica Cielo, technical sheet, technical (PDF)",
+      "file": "scraping/CERAMICA-CIELO/ERMES/documents/EMLAI_EMLAISF_EMMTL_EMMTE.pdf",
+      "url": "https://img.ceramicacielo.it/prodotti-pdf/EMLAI_EMLAISF_EMMTL_EMMTE.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The page prints the article codes by part (basin EMLAI, EMLAISF (without tap hole); cabinet EMMTL (lacquered), EMMTE (wood finish)); the record shows one code per product, as Enjoy's do, so these are not shown (collected.json, parts).",
+    "Its technical sheet EMLAI_EMLAISF_EMMTL_EMMTE.pdf (page 2) prints the label of the net weight of «lavabo / washbasin art. EMLAI / EMLAISF (senza foro/no tap hole)» with no value: no weight is shown for it.",
+    "Its technical sheet EMLAI_EMLAISF_EMMTL_EMMTE.pdf (page 2) prints the label of the net weight of «mobile / cabinet art. EMMTL / EMMTE» with no value: no weight is shown for it.",
+    "Its technical sheet EMLAI_EMLAISF_EMMTL_EMMTE.pdf (page 1) lists accessories («Pilette / click-clack drains» PIL01, PIL01NM, PIL01BR, PIL01CM; «Sifoni / siphons» SISP, SIFN, SIFBR, SIFCM); the record does not show them.",
+    "The page prints «Dimensions» «cm 101 x 54 x 88 h»; the drawing of its technical sheet EMLAI_EMLAISF_EMMTL_EMMTE.pdf (page 2, read by eye on the rendered page; figures printed without a unit) prints 1010, 540, 875: 875 rounds to 88, so the page's value stands as printed.",
+    "The collection page's introduction prints «(100 × 50 cm)»; the sheet /421 prints «cm 101 x 54 x 88 h», whose figures its drawing gives (1010, 540, 875). The record shows the sheet's line; the site's copy does not state «100 × 50».",
+    "The page's «2D / 3D» file is an archive (ERMES.zip), not downloaded: it is not offered.",
+    "On the Greek page the printed finish names «gloss white» and «gloss black» read «Λευκό γυαλιστερό» and «Μαύρο γυαλιστερό» (data/site.json, optionNames); colour names stay as printed, and the English page shows every name as printed.",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "Ermes cabinet with washbasin",
+  "brand": "ceramica-cielo",
+  "collection": "ceramica-cielo-ermes",
+  "category": "furniture",
+  "type": {
+    "el": "Έπιπλα με νιπτήρα",
+    "en": "cabinets with washbasin"
+  },
+  "summary": null,
+  "features": [
+    {
+      "el": "Το έπιπλο σε καπλαμά ξύλου έχει τετραγωνισμένη άνω ακμή. Η έκδοση με στρογγυλεμένη ακμή διατίθεται μόνο για το λακαριστό έπιπλο.",
+      "en": "The cabinet in the wood veneer finish has a square-edged top. The version with a rounded edge is available only for the lacquered cabinet."
+    }
+  ],
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "ceramic-gloss-white",
+      "name": {
+        "el": "Λευκό γυαλιστερό",
+        "en": "gloss white"
+      },
+      "swatch": "/media/ceramica-cielo/ermes/20231124-7293-bl.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-gloss-black",
+      "name": {
+        "el": "Μαύρο γυαλιστερό",
+        "en": "gloss black"
+      },
+      "swatch": "/media/ceramica-cielo/ermes/20231124-7316-n.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-talpa",
+      "name": "Talpa",
+      "swatch": "/media/ceramica-cielo/ermes/20240930-7500-tp.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-fumo",
+      "name": "Fumo",
+      "swatch": "/media/ceramica-cielo/ermes/20240930-7498-fu.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-cioccolato",
+      "name": "Cioccolato",
+      "swatch": "/media/ceramica-cielo/ermes/20260604-9132-cl.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-talco",
+      "name": "talco",
+      "swatch": "/media/ceramica-cielo/ermes/20231124-7294-tl.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-pomice",
+      "name": "pomice",
+      "swatch": "/media/ceramica-cielo/ermes/20231124-7295-pm.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-brina",
+      "name": "brina",
+      "swatch": "/media/ceramica-cielo/ermes/20231124-7296-br.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-cemento",
+      "name": "cemento",
+      "swatch": "/media/ceramica-cielo/ermes/20231124-7297-cm.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-basalto",
+      "name": "basalto",
+      "swatch": "/media/ceramica-cielo/ermes/20231124-7298-ba.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-lavagna",
+      "name": "lavagna",
+      "swatch": "/media/ceramica-cielo/ermes/20231124-7299-lv.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-fango",
+      "name": "fango",
+      "swatch": "/media/ceramica-cielo/ermes/20231124-7300-fn.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-cacao",
+      "name": "cacao",
+      "swatch": "/media/ceramica-cielo/ermes/20231124-7301-ca.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-arenaria",
+      "name": "arenaria",
+      "swatch": "/media/ceramica-cielo/ermes/20231124-7302-an.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-avena",
+      "name": "avena",
+      "swatch": "/media/ceramica-cielo/ermes/20231124-7303-av.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-muschio",
+      "name": "muschio",
+      "swatch": "/media/ceramica-cielo/ermes/20231124-7304-mu.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-agave",
+      "name": "agave",
+      "swatch": "/media/ceramica-cielo/ermes/20231124-7305-ag.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-lino",
+      "name": "lino",
+      "swatch": "/media/ceramica-cielo/ermes/20231124-7306-ln.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-canapa",
+      "name": "canapa",
+      "swatch": "/media/ceramica-cielo/ermes/20231124-7307-cn.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-cipria",
+      "name": "cipria",
+      "swatch": "/media/ceramica-cielo/ermes/20231124-7308-cp.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-polvere",
+      "name": "polvere",
+      "swatch": "/media/ceramica-cielo/ermes/20231124-7309-pl.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-oltremare",
+      "name": "oltremare",
+      "swatch": "/media/ceramica-cielo/ermes/20231124-7315-ol.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-smeraldo",
+      "name": "smeraldo",
+      "swatch": "/media/ceramica-cielo/ermes/20231124-7314-sm.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-alga",
+      "name": "alga",
+      "swatch": "/media/ceramica-cielo/ermes/20231124-7310-al.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-anemone",
+      "name": "anemone",
+      "swatch": "/media/ceramica-cielo/ermes/20231124-7311-am.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-corallo",
+      "name": "corallo",
+      "swatch": "/media/ceramica-cielo/ermes/20231124-7313-co.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-ninfea",
+      "name": "ninfea",
+      "swatch": "/media/ceramica-cielo/ermes/20231124-7312-ni.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "lacquered-fumo",
+      "name": "Fumo",
+      "swatch": "/media/ceramica-cielo/ermes/20240930-7498-fu.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα λακαριστού επίπλου",
+        "en": "Laquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-talpa",
+      "name": "Talpa",
+      "swatch": "/media/ceramica-cielo/ermes/20240930-7500-tp.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα λακαριστού επίπλου",
+        "en": "Laquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-gloss-black",
+      "name": {
+        "el": "Μαύρο γυαλιστερό",
+        "en": "gloss black"
+      },
+      "swatch": "/media/ceramica-cielo/ermes/20231124-7316-n.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα λακαριστού επίπλου",
+        "en": "Laquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-cioccolato",
+      "name": "Cioccolato",
+      "swatch": "/media/ceramica-cielo/ermes/20260604-9132-cl.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα λακαριστού επίπλου",
+        "en": "Laquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-oltremare",
+      "name": "oltremare",
+      "swatch": "/media/ceramica-cielo/ermes/20231124-7315-ol.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα λακαριστού επίπλου",
+        "en": "Laquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-smeraldo",
+      "name": "smeraldo",
+      "swatch": "/media/ceramica-cielo/ermes/20231124-7314-sm.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα λακαριστού επίπλου",
+        "en": "Laquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-alga",
+      "name": "alga",
+      "swatch": "/media/ceramica-cielo/ermes/20231124-7310-al.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα λακαριστού επίπλου",
+        "en": "Laquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-ninfea",
+      "name": "ninfea",
+      "swatch": "/media/ceramica-cielo/ermes/20231124-7312-ni.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα λακαριστού επίπλου",
+        "en": "Laquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-corallo",
+      "name": "corallo",
+      "swatch": "/media/ceramica-cielo/ermes/20231124-7313-co.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα λακαριστού επίπλου",
+        "en": "Laquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-anemone",
+      "name": "anemone",
+      "swatch": "/media/ceramica-cielo/ermes/20231124-7311-am.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα λακαριστού επίπλου",
+        "en": "Laquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-talco",
+      "name": "talco",
+      "swatch": "/media/ceramica-cielo/ermes/20231124-7294-tl.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα λακαριστού επίπλου",
+        "en": "Laquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-pomice",
+      "name": "pomice",
+      "swatch": "/media/ceramica-cielo/ermes/20231124-7295-pm.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα λακαριστού επίπλου",
+        "en": "Laquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-brina",
+      "name": "brina",
+      "swatch": "/media/ceramica-cielo/ermes/20231124-7296-br.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα λακαριστού επίπλου",
+        "en": "Laquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-arenaria",
+      "name": "arenaria",
+      "swatch": "/media/ceramica-cielo/ermes/20231124-7302-an.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα λακαριστού επίπλου",
+        "en": "Laquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-avena",
+      "name": "avena",
+      "swatch": "/media/ceramica-cielo/ermes/20231124-7303-av.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα λακαριστού επίπλου",
+        "en": "Laquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-cemento",
+      "name": "cemento",
+      "swatch": "/media/ceramica-cielo/ermes/20231124-7297-cm.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα λακαριστού επίπλου",
+        "en": "Laquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-basalto",
+      "name": "basalto",
+      "swatch": "/media/ceramica-cielo/ermes/20231124-7298-ba.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα λακαριστού επίπλου",
+        "en": "Laquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-muschio",
+      "name": "muschio",
+      "swatch": "/media/ceramica-cielo/ermes/20231124-7304-mu.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα λακαριστού επίπλου",
+        "en": "Laquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-agave",
+      "name": "agave",
+      "swatch": "/media/ceramica-cielo/ermes/20231124-7305-ag.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα λακαριστού επίπλου",
+        "en": "Laquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-lino",
+      "name": "lino",
+      "swatch": "/media/ceramica-cielo/ermes/20231124-7306-ln.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα λακαριστού επίπλου",
+        "en": "Laquered cabinet finishes"
+      }
+    },
+    {
+      "id": "wood-rovere-nero",
+      "name": "rovere nero",
+      "swatch": "/media/ceramica-cielo/ermes/20231124-7328-ro.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα ξύλινου επίπλου",
+        "en": "Wooden cabinet finishes"
+      }
+    },
+    {
+      "id": "wood-rovere-tinto-noce",
+      "name": "ROVERE TINTO NOCE",
+      "swatch": "/media/ceramica-cielo/ermes/20240930-7502-rt.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα ξύλινου επίπλου",
+        "en": "Wooden cabinet finishes"
+      }
+    },
+    {
+      "id": "wood-rovere-sbiancato",
+      "name": "rovere sbiancato",
+      "swatch": "/media/ceramica-cielo/ermes/20231124-7324-rs.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα ξύλινου επίπλου",
+        "en": "Wooden cabinet finishes"
+      }
+    },
+    {
+      "id": "wood-rovere-naturale",
+      "name": "rovere naturale",
+      "swatch": "/media/ceramica-cielo/ermes/20231124-7325-rn.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα ξύλινου επίπλου",
+        "en": "Wooden cabinet finishes"
+      }
+    },
+    {
+      "id": "wood-eucalipto",
+      "name": "eucalipto",
+      "swatch": "/media/ceramica-cielo/ermes/20231124-7329-eu.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα ξύλινου επίπλου",
+        "en": "Wooden cabinet finishes"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Διαστάσεις",
+        "en": "Dimensions"
+      },
+      "value": "cm 101 x 54 x 88 h"
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό φύλλο",
+        "en": "technical sheet"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Cielo S.p.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/ceramica-cielo/ermes/20261009-9551-orizz1-v2.webp",
+      "width": 1600,
+      "height": 1086,
+      "alt": {
+        "el": "Το Ermes σε σκούρο καφέ γυαλιστερό φινίρισμα σε σκοτεινό μπάνιο, με πετσέτα δίπλα του",
+        "en": "The Ermes cabinet with washbasin in a dark brown glossy finish in a dark bathroom, a towel beside it"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/ceramica-cielo/ermes/20261009-9557-260420-omar-cielo-469-c.webp",
+      "width": 1191,
+      "height": 1600,
+      "alt": {
+        "el": "Το Ermes σε Cioccolato κάτω από ψηλό καθρέπτη και κρεμαστό φωτιστικό, με πετσέτα δίπλα του",
+        "en": "The Ermes cabinet with washbasin in Cioccolato under a tall mirror and a hanging lamp, a towel beside it"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/ceramica-cielo/ceramica-cielo-ermes-cabinet-with-washbasin/20261009-9564-260420-omar-cielo-524-a.webp",
+      "width": 1200,
+      "height": 1600,
+      "alt": {
+        "el": "Κοντινό στη λεκάνη και στο περιμετρικό χείλος του Ermes σε Cioccolato, με σαπούνι και μεταλλικό βάζο",
+        "en": "Close view of the Ermes basin and its raised edge in Cioccolato, with a soap and a metal jar"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/ceramica-cielo/ceramica-cielo-ermes-cabinet-with-washbasin/20260610-9237-ermes.webp",
+      "width": 1000,
+      "height": 750,
+      "alt": {
+        "el": "Το Ermes σε λευκό, με μαύρη μπαταρία, σε γκρι φόντο",
+        "en": "The Ermes cabinet with washbasin in white, with a black tap, on a grey ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/ceramica-cielo/ceramica-cielo-ermes-cabinet-with-washbasin/20260610-9237-ermes.webp",
+      "width": 1000,
+      "height": 750,
+      "alt": {
+        "el": "Το Ermes σε λευκό, με μαύρη μπαταρία, σε γκρι φόντο",
+        "en": "The Ermes cabinet with washbasin in white, with a black tap, on a grey ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

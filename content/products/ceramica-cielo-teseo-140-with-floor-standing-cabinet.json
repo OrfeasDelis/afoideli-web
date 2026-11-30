@@ -1,0 +1,629 @@
+{
+  "id": "ceramica-cielo-teseo-140-with-floor-standing-cabinet",
+  "slug": "ceramica-cielo-teseo-140-with-floor-standing-cabinet",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Ceramica Cielo, website",
+      "file": null,
+      "url": "https://www.ceramicacielo.it/en/products/washbasins/washbasins+with+cabinets%7C%7Cframeworks/teseo+140+with+floor-standing+cabinet/427",
+      "retrieved": "2026-11-29"
+    },
+    {
+      "label": "Ceramica Cielo, technical sheet, technical (PDF)",
+      "file": "scraping/CERAMICA-CIELO/TESEO/documents/TESEO140_MOBILE.pdf",
+      "url": "https://img.ceramicacielo.it/prodotti-pdf/TESEO140_MOBILE.pdf",
+      "page": "PDF page 3",
+      "retrieved": "2026-11-30"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The page prints the article codes by part (Washbasin TSLS140, TSLS140 (without tap hole); Cabinet TSMT140L, TSMT140E); the record shows one code per product, as Enjoy's do, so these are not shown (collected.json, parts).",
+    "Its technical sheet TESEO140_MOBILE.pdf (page 1) prints «Cioccolato» in «FINITURE MOBILE / CABINET FINISHES» outside its column «Essenze / wood essences», where the page's «Laquered cabinet finishes» do not; nothing contradicts it, and it is not shown only because the page does not print it.",
+    "The page prints «TSLS140» twice, the second time «(without tap hole)»; its own technical sheet TESEO140_MOBILE.pdf (page 3) prints «lavabo / washbasin art. TSLS140/TSLS140SF (senza foro/no tap hole)», and the pages of «Teseo 140 Wall-Hung Single-Hole Washbasin» and «Teseo 140 Wall-Hung Single-Hole Washbasin with Shelf» print «TSLS140SF»: the sheet settles the code without tap hole as «TSLS140SF». No code is shown.",
+    "Its technical sheet TESEO140_MOBILE.pdf (page 1) lists accessories («Pilette / click-clack drains» PIL01, PIL01NM, PIL01BR, PIL01CM; «Sifoni / siphons» SISP, SIFN, SIFBR, SIFCM); the record does not show them.",
+    "The page prints «Washbasin» «143 × 54 × 19 h cm»; the drawing of its technical sheet TESEO140_MOBILE.pdf (page 3, read by eye on the rendered page; figures printed without a unit) prints 1423, 540, 190: 1423 is not 143 cm rounded. The measure is not shown until Cielo says which holds.",
+    "The page prints «Cabinet» «143 × 54 × 68 h cm»; the drawing of its technical sheet TESEO140_MOBILE.pdf (page 3, read by eye on the rendered page; figures printed without a unit) prints 1320, 540, 680 (the cabinet's body 1320 wide under the washbasin's 1423, and 470 deep, 540 with the top): 1320 is not 143 cm rounded. The measure is not shown until Cielo says which holds.",
+    "The page's «2D / 3D» link leads to an address with no file (https://img.ceramicacielo.it/prodotti-3d/0): nothing is offered.",
+    "On the Greek page the printed finish names «gloss white» and «gloss black» read «Λευκό γυαλιστερό» and «Μαύρο γυαλιστερό» (data/site.json, optionNames); colour names stay as printed, and the English page shows every name as printed.",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "Teseo 140 with Floor-Standing Cabinet",
+  "brand": "ceramica-cielo",
+  "collection": "ceramica-cielo-teseo",
+  "category": "sanitary",
+  "type": {
+    "el": "Νιπτήρες με έπιπλο ή σκελετό",
+    "en": "washbasins with cabinets/frameworks"
+  },
+  "summary": null,
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "ceramic-gloss-white",
+      "name": {
+        "el": "Λευκό γυαλιστερό",
+        "en": "gloss white"
+      },
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7293-bl.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-gloss-black",
+      "name": {
+        "el": "Μαύρο γυαλιστερό",
+        "en": "gloss black"
+      },
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7316-n.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-talpa",
+      "name": "Talpa",
+      "swatch": "/media/ceramica-cielo/teseo/20240930-7500-tp.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-fumo",
+      "name": "Fumo",
+      "swatch": "/media/ceramica-cielo/teseo/20240930-7498-fu.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-cioccolato",
+      "name": "Cioccolato",
+      "swatch": "/media/ceramica-cielo/teseo/20260604-9132-cl.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-talco",
+      "name": "talco",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7294-tl.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-pomice",
+      "name": "pomice",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7295-pm.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-brina",
+      "name": "brina",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7296-br.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-cemento",
+      "name": "cemento",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7297-cm.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-basalto",
+      "name": "basalto",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7298-ba.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-lavagna",
+      "name": "lavagna",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7299-lv.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-fango",
+      "name": "fango",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7300-fn.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-cacao",
+      "name": "cacao",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7301-ca.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-arenaria",
+      "name": "arenaria",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7302-an.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-avena",
+      "name": "avena",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7303-av.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-muschio",
+      "name": "muschio",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7304-mu.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-agave",
+      "name": "agave",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7305-ag.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-lino",
+      "name": "lino",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7306-ln.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-canapa",
+      "name": "canapa",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7307-cn.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-cipria",
+      "name": "cipria",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7308-cp.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-polvere",
+      "name": "polvere",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7309-pl.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-oltremare",
+      "name": "oltremare",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7315-ol.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-smeraldo",
+      "name": "smeraldo",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7314-sm.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-alga",
+      "name": "alga",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7310-al.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-anemone",
+      "name": "anemone",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7311-am.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-corallo",
+      "name": "corallo",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7313-co.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "ceramic-ninfea",
+      "name": "ninfea",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7312-ni.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα κεραμικού νιπτήρα",
+        "en": "Ceramic washbasin finishes"
+      }
+    },
+    {
+      "id": "lacquered-fumo",
+      "name": "Fumo",
+      "swatch": "/media/ceramica-cielo/teseo/20240930-7498-fu.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα λακαριστού επίπλου",
+        "en": "Laquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-talpa",
+      "name": "Talpa",
+      "swatch": "/media/ceramica-cielo/teseo/20240930-7500-tp.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα λακαριστού επίπλου",
+        "en": "Laquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-oltremare",
+      "name": "oltremare",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7315-ol.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα λακαριστού επίπλου",
+        "en": "Laquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-smeraldo",
+      "name": "smeraldo",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7314-sm.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα λακαριστού επίπλου",
+        "en": "Laquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-alga",
+      "name": "alga",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7310-al.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα λακαριστού επίπλου",
+        "en": "Laquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-ninfea",
+      "name": "ninfea",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7312-ni.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα λακαριστού επίπλου",
+        "en": "Laquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-corallo",
+      "name": "corallo",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7313-co.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα λακαριστού επίπλου",
+        "en": "Laquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-anemone",
+      "name": "anemone",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7311-am.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα λακαριστού επίπλου",
+        "en": "Laquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-talco",
+      "name": "talco",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7294-tl.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα λακαριστού επίπλου",
+        "en": "Laquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-pomice",
+      "name": "pomice",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7295-pm.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα λακαριστού επίπλου",
+        "en": "Laquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-brina",
+      "name": "brina",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7296-br.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα λακαριστού επίπλου",
+        "en": "Laquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-arenaria",
+      "name": "arenaria",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7302-an.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα λακαριστού επίπλου",
+        "en": "Laquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-avena",
+      "name": "avena",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7303-av.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα λακαριστού επίπλου",
+        "en": "Laquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-cemento",
+      "name": "cemento",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7297-cm.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα λακαριστού επίπλου",
+        "en": "Laquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-basalto",
+      "name": "basalto",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7298-ba.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα λακαριστού επίπλου",
+        "en": "Laquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-muschio",
+      "name": "muschio",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7304-mu.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα λακαριστού επίπλου",
+        "en": "Laquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-agave",
+      "name": "agave",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7305-ag.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα λακαριστού επίπλου",
+        "en": "Laquered cabinet finishes"
+      }
+    },
+    {
+      "id": "lacquered-lino",
+      "name": "lino",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7306-ln.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα λακαριστού επίπλου",
+        "en": "Laquered cabinet finishes"
+      }
+    },
+    {
+      "id": "wood-rovere-nero",
+      "name": "rovere nero",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7328-ro.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα ξύλινου επίπλου",
+        "en": "Wooden cabinet finishes"
+      }
+    },
+    {
+      "id": "wood-rovere-tinto-noce",
+      "name": "ROVERE TINTO NOCE",
+      "swatch": "/media/ceramica-cielo/teseo/20240930-7502-rt.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα ξύλινου επίπλου",
+        "en": "Wooden cabinet finishes"
+      }
+    },
+    {
+      "id": "wood-rovere-sbiancato",
+      "name": "rovere sbiancato",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7324-rs.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα ξύλινου επίπλου",
+        "en": "Wooden cabinet finishes"
+      }
+    },
+    {
+      "id": "wood-rovere-naturale",
+      "name": "rovere naturale",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7325-rn.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα ξύλινου επίπλου",
+        "en": "Wooden cabinet finishes"
+      }
+    },
+    {
+      "id": "wood-eucalipto",
+      "name": "eucalipto",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7329-eu.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα ξύλινου επίπλου",
+        "en": "Wooden cabinet finishes"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Καθαρό βάρος νιπτήρα",
+        "en": "Washbasin net weight"
+      },
+      "value": "55,00 Kg"
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό φύλλο",
+        "en": "technical sheet"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Cielo S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Οδηγίες συναρμολόγησης",
+        "en": "assembly instructions"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Cielo S.p.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/ceramica-cielo/ceramica-cielo-teseo-140-with-floor-standing-cabinet/20261021-9580-teseo-140-mobile.webp",
+      "width": 1333,
+      "height": 1000,
+      "alt": {
+        "el": "Ο λευκός νιπτήρας Teseo 140 με δύο μαύρες μπαταρίες πάνω στο λευκό επιδαπέδιο έπιπλό του με τρεις πόρτες, σε ανοιχτό γκρι φόντο",
+        "en": "The white Teseo 140 washbasin with two black taps on its white floor-standing cabinet with three doors, on a light grey ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/ceramica-cielo/ceramica-cielo-teseo-140-with-floor-standing-cabinet/20261021-9581-teseo140-mobile.webp",
+      "width": 954,
+      "height": 1394,
+      "alt": {
+        "el": "Ο νιπτήρας Teseo 140 και το επιδαπέδιο έπιπλό του σε Talpa, κάτω από δύο ψηλούς καθρέπτες, σε μπεζ τοίχο",
+        "en": "The Teseo 140 washbasin and its floor-standing cabinet in Talpa, under two tall mirrors, on a beige wall"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/ceramica-cielo/ceramica-cielo-teseo-140-with-floor-standing-cabinet/20261021-9580-teseo-140-mobile.webp",
+      "width": 1333,
+      "height": 1000,
+      "alt": {
+        "el": "Ο λευκός νιπτήρας Teseo 140 με δύο μαύρες μπαταρίες πάνω στο λευκό επιδαπέδιο έπιπλό του με τρεις πόρτες, σε ανοιχτό γκρι φόντο",
+        "en": "The white Teseo 140 washbasin with two black taps on its white floor-standing cabinet with three doors, on a light grey ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

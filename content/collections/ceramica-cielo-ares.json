@@ -1,0 +1,304 @@
+{
+  "id": "ceramica-cielo-ares",
+  "slug": "ceramica-cielo-ares",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Ceramica Cielo, website",
+      "file": null,
+      "url": "https://www.ceramicacielo.it/en/collections/ares/47",
+      "retrieved": "2026-11-29"
+    }
+  ],
+  "unknown": [
+    "Year and finish codes are not printed.",
+    "The pages print each product's finishes in groups, by part or by the maker's palette; the head lists every name once (32), and each product's page shows them in its groups (products.finishGroups).",
+    "The collection page shows «Ettore ceramic mirror with LED light» beside the collection: another line's product, not a product here; the photographs that show it name it in their alt text only where a caption prints the name.",
+    "On the Greek page the printed finish names «gloss white» and «gloss black» read «Λευκό γυαλιστερό» and «Μαύρο γυαλιστερό» (data/site.json, optionNames); colour names stay as printed, and the English page shows every name as printed.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Ceramica Cielo, Ares collection page (en): its introduction and the paragraph under «BE ICONIC»; the sheet's line «Single-hole built-in washbasin with floor-standing cabinet» and its finish groups) and awaits the owner's review."
+  ],
+  "name": "Ares",
+  "brand": "ceramica-cielo",
+  "category": "furniture",
+  "sub": null,
+  "summary": {
+    "el": "Επιδαπέδιο έπιπλο με ενσωματωμένο κεραμικό νιπτήρα: ο νιπτήρας σε κεραμικά φινιρίσματα, το έπιπλο σε λακαριστά ή ξύλινα φινιρίσματα.",
+    "en": "A floor-standing cabinet with a built-in ceramic washbasin: the washbasin in ceramic finishes, the cabinet in lacquered or wooden finishes."
+  },
+  "intro": {
+    "el": "Το Ares έχει θέμα του το ελλειπτικό σχήμα: στον νιπτήρα μια απαλή καμπύλη αντικαθιστά την κοφτή ακμή. Το σώμα του επίπλου ακολουθεί το περίγραμμα του πάγκου και κρύβει ένα ντουλάπι με μία πόρτα και εσωτερικό ράφι.",
+    "en": "Ares takes the elliptical shape as its theme: in the washbasin a soft curve replaces the sharp edge. The cabinet body follows the profile of the countertop and holds a single-door compartment with an internal shelf."
+  },
+  "facts": [],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Σχεδιαστής",
+        "en": "Designer"
+      },
+      "value": "Andrea Parisio - Giuseppe Pezzano"
+    }
+  ],
+  "colours": [
+    {
+      "id": "gloss-white",
+      "name": {
+        "el": "Λευκό γυαλιστερό",
+        "en": "gloss white"
+      },
+      "swatch": "/media/ceramica-cielo/ares/20231124-7293-bl.webp",
+      "status": "documented"
+    },
+    {
+      "id": "gloss-black",
+      "name": {
+        "el": "Μαύρο γυαλιστερό",
+        "en": "gloss black"
+      },
+      "swatch": "/media/ceramica-cielo/ares/20231124-7316-n.webp",
+      "status": "documented"
+    },
+    {
+      "id": "talpa",
+      "name": "Talpa",
+      "swatch": "/media/ceramica-cielo/ares/20240930-7500-tp.webp",
+      "status": "documented"
+    },
+    {
+      "id": "fumo",
+      "name": "Fumo",
+      "swatch": "/media/ceramica-cielo/ares/20240930-7498-fu.webp",
+      "status": "documented"
+    },
+    {
+      "id": "cioccolato",
+      "name": "Cioccolato",
+      "swatch": "/media/ceramica-cielo/ares/20260604-9132-cl.webp",
+      "status": "documented"
+    },
+    {
+      "id": "talco",
+      "name": "talco",
+      "swatch": "/media/ceramica-cielo/ares/20231124-7294-tl.webp",
+      "status": "documented"
+    },
+    {
+      "id": "pomice",
+      "name": "pomice",
+      "swatch": "/media/ceramica-cielo/ares/20231124-7295-pm.webp",
+      "status": "documented"
+    },
+    {
+      "id": "brina",
+      "name": "brina",
+      "swatch": "/media/ceramica-cielo/ares/20231124-7296-br.webp",
+      "status": "documented"
+    },
+    {
+      "id": "cemento",
+      "name": "cemento",
+      "swatch": "/media/ceramica-cielo/ares/20231124-7297-cm.webp",
+      "status": "documented"
+    },
+    {
+      "id": "basalto",
+      "name": "basalto",
+      "swatch": "/media/ceramica-cielo/ares/20231124-7298-ba.webp",
+      "status": "documented"
+    },
+    {
+      "id": "lavagna",
+      "name": "lavagna",
+      "swatch": "/media/ceramica-cielo/ares/20231124-7299-lv.webp",
+      "status": "documented"
+    },
+    {
+      "id": "fango",
+      "name": "fango",
+      "swatch": "/media/ceramica-cielo/ares/20231124-7300-fn.webp",
+      "status": "documented"
+    },
+    {
+      "id": "cacao",
+      "name": "cacao",
+      "swatch": "/media/ceramica-cielo/ares/20231124-7301-ca.webp",
+      "status": "documented"
+    },
+    {
+      "id": "arenaria",
+      "name": "arenaria",
+      "swatch": "/media/ceramica-cielo/ares/20231124-7302-an.webp",
+      "status": "documented"
+    },
+    {
+      "id": "avena",
+      "name": "avena",
+      "swatch": "/media/ceramica-cielo/ares/20231124-7303-av.webp",
+      "status": "documented"
+    },
+    {
+      "id": "muschio",
+      "name": "muschio",
+      "swatch": "/media/ceramica-cielo/ares/20231124-7304-mu.webp",
+      "status": "documented"
+    },
+    {
+      "id": "agave",
+      "name": "agave",
+      "swatch": "/media/ceramica-cielo/ares/20231124-7305-ag.webp",
+      "status": "documented"
+    },
+    {
+      "id": "lino",
+      "name": "lino",
+      "swatch": "/media/ceramica-cielo/ares/20231124-7306-ln.webp",
+      "status": "documented"
+    },
+    {
+      "id": "canapa",
+      "name": "canapa",
+      "swatch": "/media/ceramica-cielo/ares/20231124-7307-cn.webp",
+      "status": "documented"
+    },
+    {
+      "id": "cipria",
+      "name": "cipria",
+      "swatch": "/media/ceramica-cielo/ares/20231124-7308-cp.webp",
+      "status": "documented"
+    },
+    {
+      "id": "polvere",
+      "name": "polvere",
+      "swatch": "/media/ceramica-cielo/ares/20231124-7309-pl.webp",
+      "status": "documented"
+    },
+    {
+      "id": "oltremare",
+      "name": "oltremare",
+      "swatch": "/media/ceramica-cielo/ares/20231124-7315-ol.webp",
+      "status": "documented"
+    },
+    {
+      "id": "smeraldo",
+      "name": "smeraldo",
+      "swatch": "/media/ceramica-cielo/ares/20231124-7314-sm.webp",
+      "status": "documented"
+    },
+    {
+      "id": "alga",
+      "name": "alga",
+      "swatch": "/media/ceramica-cielo/ares/20231124-7310-al.webp",
+      "status": "documented"
+    },
+    {
+      "id": "anemone",
+      "name": "anemone",
+      "swatch": "/media/ceramica-cielo/ares/20231124-7311-am.webp",
+      "status": "documented"
+    },
+    {
+      "id": "corallo",
+      "name": "corallo",
+      "swatch": "/media/ceramica-cielo/ares/20231124-7313-co.webp",
+      "status": "documented"
+    },
+    {
+      "id": "ninfea",
+      "name": "ninfea",
+      "swatch": "/media/ceramica-cielo/ares/20231124-7312-ni.webp",
+      "status": "documented"
+    },
+    {
+      "id": "rovere-nero",
+      "name": "rovere nero",
+      "swatch": "/media/ceramica-cielo/ares/20231124-7328-ro.webp",
+      "status": "documented"
+    },
+    {
+      "id": "rovere-tinto-noce",
+      "name": "ROVERE TINTO NOCE",
+      "swatch": "/media/ceramica-cielo/ares/20240930-7502-rt.webp",
+      "status": "documented"
+    },
+    {
+      "id": "rovere-sbiancato",
+      "name": "rovere sbiancato",
+      "swatch": "/media/ceramica-cielo/ares/20231124-7324-rs.webp",
+      "status": "documented"
+    },
+    {
+      "id": "rovere-naturale",
+      "name": "rovere naturale",
+      "swatch": "/media/ceramica-cielo/ares/20231124-7325-rn.webp",
+      "status": "documented"
+    },
+    {
+      "id": "eucalipto",
+      "name": "eucalipto",
+      "swatch": "/media/ceramica-cielo/ares/20231124-7329-eu.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [],
+  "formats": {},
+  "formatLegend": [],
+  "material": {},
+  "applications": [],
+  "thickness": [],
+  "formatGroups": [],
+  "media": {
+    "card": {
+      "src": "/media/ceramica-cielo/ares/20260612-9315-ares-vert-3.webp",
+      "width": 954,
+      "height": 1394,
+      "alt": {
+        "el": "Το έπιπλο με νιπτήρα Ares σε Corallo μπροστά σε τοίχο με ξύλινη επένδυση, κάτω από τον στρογγυλό καθρέπτη Ettore σε Corallo, δίπλα σε σκαμπό και πετσέτα",
+        "en": "The Ares cabinet with washbasin in Corallo against a wood-panelled wall, under the round Ettore mirror in Corallo, beside a stool and a towel"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/ceramica-cielo/ares/20261009-9527-orizz1-v2.webp",
+      "width": 1600,
+      "height": 1086,
+      "alt": {
+        "el": "Το έπιπλο με νιπτήρα Ares σε Lino κάτω από τον στρογγυλό φωτιζόμενο καθρέπτη Ettore, ανάμεσα σε δύο κολόνες· δεξιά ένα τραπεζάκι με λουλούδια και η λεκάνη και ο μπιντές Catino σε Lino",
+        "en": "The Ares cabinet with washbasin in Lino under the round backlit Ettore mirror, between two columns; to its right a side table with flowers and the Catino toilet and bidet in Lino"
+      },
+      "position": "50% 30%",
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "portraits": [
+      {
+        "src": "/media/ceramica-cielo/ares/20261009-9526-260420-omar-cielo-634-a-mod-marty.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": {
+          "el": "Το Ares σε ανοιχτόχρωμο φινίρισμα, με χρωμέ μπαταρία, κάτω από στρογγυλό φωτιζόμενο καθρέπτη",
+          "en": "The Ares cabinet with washbasin in a light finish, with a chrome tap, under a round backlit mirror"
+        },
+        "rights": "cleared",
+        "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+      },
+      {
+        "src": "/media/ceramica-cielo/ares/20261009-9523-260420-omar-cielo-627-a.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": {
+          "el": "Κοντινό στο στρογγυλεμένο χείλος του νιπτήρα Ares, στη μπαταρία και στο στρογγυλό πόμολο του επίπλου",
+          "en": "Close view of the Ares washbasin's rounded rim, its tap and the cabinet's round knob"
+        },
+        "rights": "cleared",
+        "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+      }
+    ]
+  },
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "info"
+    ]
+  }
+}

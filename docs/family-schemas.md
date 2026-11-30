@@ -73,13 +73,13 @@ Basis: grounded in collected or uploaded records.
 - Ceramica Cielo Enjoy, collected 2026-11-14 (scraping/CERAMICA-CIELO/ENJOY): twelve washbasins, toilets and bidets whose pages print one unlabelled dimension line (cm 50 x 48 x 12,5 h), an article code, the category line as type, a sentence naming overflow and tap hole, the finishes with swatches, a technical sheet and instructions (PDF); no flush, drainage, tap-hole count or weight as a field
 - Ceramica Flaminia App, collected 2026-11-14 (scraping/FLAMINIA/APP): eleven WCs, a bidet, washbasins and a urinal cover whose data sheets print the weight, pieces per pallet, the standard (UNI EN 997, 14528, 14688 with its class), the DoP number, overflow and tap holes, the drain range, a maker's note, complements and technical accessories with codes, and sizes only on drawings; the pages print a sentence, codes per finish and the finishes with swatches
 
-Collections digested from a sidecar: ceramica-cielo-enjoy, ceramica-flaminia-app.
+Collections digested from a sidecar: ceramica-cielo-enjoy, ceramica-cielo-teseo, ceramica-flaminia-app.
 
 Beyond the facts: `scope` (what a set includes: the product's set block).
 
 | Field | English · Greek label | As printed | Required | Sidecars mapping it |
 |---|---|---|---|---|
-| `dimensions` | Dimensions · Διαστάσεις | As printed with its unit and order, e.g. cm 53 x 37 x 26 h | optional | ceramica-cielo-enjoy |
+| `dimensions` | Dimensions · Διαστάσεις | As printed with its unit and order, e.g. cm 53 x 37 x 26 h | optional | ceramica-cielo-enjoy, ceramica-cielo-teseo |
 | `articleCodes` | Article codes · Κωδικοί άρθρων | As printed; several codes joined as the supplier joins them | optional | none yet |
 | `material` | Material · Υλικό | As printed, e.g. ceramic | optional | none yet |
 | `mounting` | Mounting · Τοποθέτηση | As printed: wall-hung, floor-standing, back-to-wall, countertop, semi-recessed | optional | none yet |
@@ -87,7 +87,7 @@ Beyond the facts: `scope` (what a set includes: the product's set block).
 | `tapHoles` | Tap holes · Οπές μπαταρίας | As printed, e.g. 1 hole, no hole | optional | ceramica-flaminia-app |
 | `overflow` | Overflow · Υπερχείλιση | As printed | optional | none yet |
 | `capacity` | Capacity · Χωρητικότητα | As printed with its unit (baths) | optional | none yet |
-| `weight` | Weight · Βάρος | As printed with its unit | optional | ceramica-flaminia-app |
+| `weight` | Weight · Βάρος | As printed with its unit | optional | ceramica-cielo-teseo, ceramica-flaminia-app |
 | `standard` | Standard · Πρότυπο | As printed: the European standard the piece is declared to, with its class, e.g. UNI EN 14688 - CL20 | optional | ceramica-flaminia-app |
 | `note` | Note · Σημείωση | As printed: the maker's installation or use note, e.g. what the piece must not be combined with | optional | ceramica-flaminia-app |
 
@@ -132,14 +132,16 @@ Basis: grounded in collected or uploaded records.
 - Inda Testadura, collected 2026-11-21 (scraping/INDA/TESTADURA): 21 washbasin pages, each a name, a type line in capitals («INTEGRATED WASHBASIN GLOSSY OR MATTE CERAMIC») and finishes with swatches; the series prints 56 finishes, two types («Integrated washbasin tops», «FREE CONSOLE») and an optional cladding; no code, size, drawer, door, handle or top thickness
 - Zebis Smile, collected 2026-11-21 (scraping/ZEBIS/SMILE): 20 models, each one Greek description of the composition photographed («ΒΑΣΗ ME ΣΥΡΤΑΡΙ PUSH OPEN ΣΕ ΧΡΩΜΑ ΛΑΚΑΣ 7036 ΜΑΤ ΑΠO MDF ΚΑΙ ΕΠΙΦΑΝΕΙΑ SOLID 12mm-ΝΙΠΤΗΡΑΣ ΠΟΡΣΕΛΑΝΗΣ TOP 046 …»), four material charts and, in the catalogue, the washbasin's sizes; no code per model and no furniture size in words
 - Antonio Lupi Street, collected 2026-11-21 (scraping/ANTONIO-LUPI/STREET): 40 configurations on its technical sheet, each a console code with its depth («prof. 40»), one or two sink modules, the sink's place («OFF CENTER SINK»), the fitting («IN NICCHIA / WITHIN WALLS», «Versione sinistra - Left version»), the material («Marble as per our samples or Moodlight.») and the overflow («NO»); drawing strings without a unit
+- Ceramica Cielo Ares (scraping/CERAMICA-CIELO/ARES) and Ermes (scraping/CERAMICA-CIELO/ERMES), collected 2026-11-29: a cabinet with washbasin each, whose page prints one dimension line without a label («cm 80 x 55 x 88 h», «cm 101 x 54 x 88 h»), the article codes of the washbasin and of the cabinet, and the finishes in three groups (ceramic washbasin, lacquered cabinet, wooden cabinet); their technical sheets print the finishes by part and leave the net weight blank. The dimension line brought back the field dimensions
 - Removed in wave 5, as none of the three prints them: dimensions in words, carcass, front, doors and drawers, handle and weight. A first maker that prints one adds it back
 
-Collections digested from a sidecar: antonio-lupi-street, inda-testadura, zebis-smile.
+Collections digested from a sidecar: antonio-lupi-street, ceramica-cielo-ares, ceramica-cielo-ermes, inda-testadura, zebis-smile.
 
 Beyond the facts: `formats` (size rows with a code per finish: the sizes table); `scope` (what a set includes: the product's set block).
 
 | Field | English · Greek label | As printed | Required | Sidecars mapping it |
 |---|---|---|---|---|
+| `dimensions` | Dimensions · Διαστάσεις | As printed with its unit and order, e.g. «cm 80 x 55 x 88 h»; never converted | optional | ceramica-cielo-ares, ceramica-cielo-ermes |
 | `composition` | Composition · Σύνθεση | As printed: the composition a page describes, whole (Zebis «Περιγραφή επίπλου») | optional | none yet |
 | `material` | Material · Υλικό | As printed, e.g. «Marble as per our samples or Moodlight.», MDF | optional | none yet |
 | `top` | Top · Επιφάνεια | As printed, e.g. «SOLID 12mm», «Integrated washbasin tops» | optional | none yet |

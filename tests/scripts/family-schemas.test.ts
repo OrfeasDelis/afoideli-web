@@ -75,8 +75,8 @@ describe("familySchemas", () => {
 });
 
 // Each category of the taxonomy has its field list, grounded in what its collected makers print: furniture, mirrors,
-// shading and parquet in what Inda, Zebis, Antonio Lupi, Mutina and Original Parquet print, natural materials and wall
-// panels in what Euval, Opificio Ceramico and 4Design print. Every label is in both languages.
+// shading and parquet in what Inda, Zebis, Antonio Lupi, Ceramica Cielo, Mutina and Original Parquet print, natural
+// materials and wall panels in what Euval, Opificio Ceramico and 4Design print. Every label is in both languages.
 describe("the family field lists (scraping/schemas/categories.json)", () => {
   const read = (path: string) => JSON.parse(readFileSync(path, "utf8")) as { id: string; basis: string; evidence: string[]; specs: { key: string; el: string; en: string }[] }[];
   const families = read("scraping/schemas/categories.json");
@@ -88,7 +88,7 @@ describe("the family field lists (scraping/schemas/categories.json)", () => {
   });
 
   it.each([
-    ["furniture", ["TESTADURA", "SMILE", "STREET"], ["composition", "material", "top", "washbasin", "washbasinSize", "sinkPosition", "depth", "installation", "opening", "overflow"]],
+    ["furniture", ["TESTADURA", "SMILE", "STREET", "ARES", "ERMES"], ["dimensions", "composition", "material", "top", "washbasin", "washbasinSize", "sinkPosition", "depth", "installation", "opening", "overflow"]],
     ["mirrors", ["COLLAGE"], ["layers", "frame", "frameThickness", "glass", "material"]],
     ["shading", ["EMISFERI"], ["production", "material", "nominalSize", "thickness", "realSize", "use", "mounting", "complementaryPieces"]],
     ["parquet", ["IMPREGNATI"], ["species", "grade", "topLayer"]],

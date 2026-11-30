@@ -139,12 +139,14 @@ Also uses: `formats` (size rows with a code per finish), `technical` (norm table
 - Inda Testadura, collected 2026-11-21 (scraping/INDA/TESTADURA): 21 washbasin pages, each a name, a type line in capitals («INTEGRATED WASHBASIN GLOSSY OR MATTE CERAMIC») and finishes with swatches; the series prints 56 finishes, two types («Integrated washbasin tops», «FREE CONSOLE») and an optional cladding; no code, size, drawer, door, handle or top thickness
 - Zebis Smile, collected 2026-11-21 (scraping/ZEBIS/SMILE): 20 models, each one Greek description of the composition photographed («ΒΑΣΗ ME ΣΥΡΤΑΡΙ PUSH OPEN ΣΕ ΧΡΩΜΑ ΛΑΚΑΣ 7036 ΜΑΤ ΑΠO MDF ΚΑΙ ΕΠΙΦΑΝΕΙΑ SOLID 12mm-ΝΙΠΤΗΡΑΣ ΠΟΡΣΕΛΑΝΗΣ TOP 046 …»), four material charts and, in the catalogue, the washbasin's sizes; no code per model and no furniture size in words
 - Antonio Lupi Street, collected 2026-11-21 (scraping/ANTONIO-LUPI/STREET): 40 configurations on its technical sheet, each a console code with its depth («prof. 40»), one or two sink modules, the sink's place («OFF CENTER SINK»), the fitting («IN NICCHIA / WITHIN WALLS», «Versione sinistra - Left version»), the material («Marble as per our samples or Moodlight.») and the overflow («NO»); drawing strings without a unit
+- Ceramica Cielo Ares (scraping/CERAMICA-CIELO/ARES) and Ermes (scraping/CERAMICA-CIELO/ERMES), collected 2026-11-29: a cabinet with washbasin each, whose page prints one dimension line without a label («cm 80 x 55 x 88 h», «cm 101 x 54 x 88 h»), the article codes of the washbasin and of the cabinet, and the finishes in three groups (ceramic washbasin, lacquered cabinet, wooden cabinet); their technical sheets print the finishes by part and leave the net weight blank. The dimension line brought back the field dimensions
 - Removed in wave 5, as none of the three prints them: dimensions in words, carcass, front, doors and drawers, handle and weight. A first maker that prints one adds it back
 
 Also uses: `formats` (size rows with a code per finish), `scope` (what is included, sold separately, shown).
 
 | Key | English label | Greek label | Value | As printed |
 |---|---|---|---|---|
+| `dimensions` | Dimensions | Διαστάσεις | text | As printed with its unit and order, e.g. «cm 80 x 55 x 88 h»; never converted |
 | `composition` | Composition | Σύνθεση | text | As printed: the composition a page describes, whole (Zebis «Περιγραφή επίπλου») |
 | `material` | Material | Υλικό | text | As printed, e.g. «Marble as per our samples or Moodlight.», MDF |
 | `top` | Top | Επιφάνεια | text | As printed, e.g. «SOLID 12mm», «Integrated washbasin tops» |
