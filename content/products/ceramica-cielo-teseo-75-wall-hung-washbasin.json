@@ -13,8 +13,9 @@
   "unknown": [
     "The maker prints no description of this product, so it has no summary line (S-03).",
     "The page prints the article codes by part (Washbasin TSLS75, TSLS75SF (without tap hole); Towel Rail TSPS75); the record shows one code per product, as Enjoy's do, so these are not shown (collected.json, parts).",
-    "Its technical sheet TSLS75_TSLS75SF_TSPS75.pdf (page 1) prints «FINITURE PORTASCIUGAMANI / TOWEL RAIL FINISHES», 10 finishes, which the page does not print: not shown.",
+    "Its technical sheet TSLS75_TSLS75SF_TSPS75.pdf (page 1) prints «FINITURE PORTASCIUGAMANI / TOWEL RAIL FINISHES», 10 finishes, which the page does not print; nothing contradicts them, and they are not shown only because the page does not print them.",
     "Its technical sheet TSLS75_TSLS75SF_TSPS75.pdf (page 1) lists accessories («Pilette / click-clack drains» PIL01, PIL01NM, PIL01BR, PIL01CM; «Sifoni / siphons» SISP, SIFN, SIFBR, SIFCM); the record does not show them.",
+    "The page prints «Dimensions» «cm 75 x 53 x 19 h»; the drawing of its technical sheet TSLS75_TSLS75SF_TSPS75.pdf (page 2, read by eye on the rendered page; figures printed without a unit) prints 750, 526, 190: 526 rounds to 53, so the page's value stands as printed.",
     "The page's «2D / 3D» file is an archive (TSLS75.zip), not downloaded: it is not offered.",
     "On the Greek page the printed finish names «gloss white» and «gloss black» read «Λευκό γυαλιστερό» and «Μαύρο γυαλιστερό» (data/site.json, optionNames); colour names stay as printed, and the English page shows every name as printed.",
     "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."

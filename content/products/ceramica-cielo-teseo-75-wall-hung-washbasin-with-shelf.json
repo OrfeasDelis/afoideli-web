@@ -8,15 +8,23 @@
       "file": null,
       "url": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin+with+shelf/422",
       "retrieved": "2026-11-29"
+    },
+    {
+      "label": "Ceramica Cielo, technical sheet, technical (PDF)",
+      "file": "scraping/CERAMICA-CIELO/TESEO/documents/TESEO75_MOBILE.pdf",
+      "url": "https://img.ceramicacielo.it/prodotti-pdf/TESEO75_MOBILE.pdf",
+      "page": "PDF page 2",
+      "retrieved": "2026-11-30"
     }
   ],
   "unknown": [
     "The maker prints no description of this product, so it has no summary line (S-03).",
     "The page prints the article codes by part (Washbasin TSLS75, TSLS75SF (without tap hole); Ceramic shelf TSM75; Brass towel rail TSPS75); the record shows one code per product, as Enjoy's do, so these are not shown (collected.json, parts).",
-    "Its technical sheet TESEO75_MOBILE.pdf (page 1) prints «FINITURE MENSOLA / SHELF FINISHES», 27 finishes, which the page does not print: not shown.",
-    "Its technical sheet TESEO75_MOBILE.pdf (page 1) prints «FINITURE PORTASCIUGAMANI / TOWEL RAIL FINISHES», 10 finishes, which the page does not print: not shown.",
+    "Its technical sheet TESEO75_MOBILE.pdf (page 1) prints «FINITURE MENSOLA / SHELF FINISHES», 27 finishes, which the page does not print; nothing contradicts them, and they are not shown only because the page does not print them.",
+    "Its technical sheet TESEO75_MOBILE.pdf (page 1) prints «FINITURE PORTASCIUGAMANI / TOWEL RAIL FINISHES», 10 finishes, which the page does not print; nothing contradicts them, and they are not shown only because the page does not print them.",
     "The page prints «TSLS75SF» where its own technical sheet TESEO75_MOBILE.pdf (page 2) prints «TSLS80SF» («lavabo / washbasin art. TSLS75/TSLS80SF (senza foro/no tap hole)»); the pages of «Teseo 75 Wall-Hung Single-Hole Washbasin» print «TSLS75SF». Not settled; no code is shown, so the record states neither.",
     "Its technical sheet TESEO75_MOBILE.pdf (page 1) lists accessories («Pilette / click-clack drains» PIL01, PIL01NM, PIL01BR, PIL01CM; «Sifoni / siphons» SISP, SIFN, SIFBR, SIFCM); the record does not show them.",
+    "The page prints «Washbasin» «75 × 53 × 19 cm h»; the drawing of its technical sheet TESEO75_MOBILE.pdf (page 2, read by eye on the rendered page; figures printed without a unit) prints 750, 526, 190: 526 rounds to 53, so the page's value stands as printed.",
     "The page's «2D / 3D» link leads to an address with no file (https://img.ceramicacielo.it/prodotti-3d/0): nothing is offered.",
     "On the Greek page the printed finish names «gloss white» and «gloss black» read «Λευκό γυαλιστερό» and «Μαύρο γυαλιστερό» (data/site.json, optionNames); colour names stay as printed, and the English page shows every name as printed.",
     "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."

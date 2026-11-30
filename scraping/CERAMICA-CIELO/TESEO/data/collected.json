@@ -1928,7 +1928,10 @@
           "https://www.ceramicacielo.it/UPLOAD/prodotti/20260616-9323-teseo75-vert-2.webp",
           "https://www.ceramicacielo.it/UPLOAD/prodotti/20260616-9324-teseo75-vert-3.webp"
         ]
-      }
+      },
+      "cites": [
+        "TESEO75_MOBILE.pdf#page=2"
+      ]
     },
     {
       "name": "Teseo 140 Wall-Hung Single-Hole Washbasin with Shelf",
@@ -2219,7 +2222,10 @@
         "title": null,
         "description": null,
         "ogImages": []
-      }
+      },
+      "cites": [
+        "TESEO140_MOBILE.pdf#page=2"
+      ]
     },
     {
       "name": "Teseo 140 Ceramic Shelf with Basins",
@@ -2609,7 +2615,12 @@
         "ogImages": [
           "https://www.ceramicacielo.it/UPLOAD/prodotti/20260713-9349-mensola-vert-1.webp"
         ]
-      }
+      },
+      "cites": [
+        "TESEO140_MENSOLA.pdf#page=2",
+        "TESEO140_MENSOLA.pdf#page=6",
+        "TESEO140_MENSOLA.pdf#page=10"
+      ]
     },
     {
       "name": "Teseo 75 Ceramic Shelf with Basins",
@@ -2950,7 +2961,12 @@
         "title": null,
         "description": null,
         "ogImages": []
-      }
+      },
+      "cites": [
+        "TESEO75_MENSOLA.pdf#page=2",
+        "TESEO75_MENSOLA.pdf#page=3",
+        "TESEO75_MENSOLA.pdf#page=4"
+      ]
     },
     {
       "name": "Teseo 75 with Wall-Mounted Cabinet",
@@ -3304,7 +3320,10 @@
         "ogImages": [
           "https://www.ceramicacielo.it/UPLOAD/prodotti/20261021-9582-teseo75-vert-mobile.webp"
         ]
-      }
+      },
+      "cites": [
+        "TESEO75_MOBILE.pdf#page=3"
+      ]
     },
     {
       "name": "Teseo 140 with Floor-Standing Cabinet",
@@ -3655,7 +3674,10 @@
         "ogImages": [
           "https://www.ceramicacielo.it/UPLOAD/prodotti/20261021-9581-teseo140-mobile.webp"
         ]
-      }
+      },
+      "cites": [
+        "TESEO140_MOBILE.pdf#page=3"
+      ]
     }
   ],
   "productsOfOtherLines": [
@@ -6464,6 +6486,7 @@
     "Teseo 140 Wall-Hung Single-Hole Washbasin with Shelf: its sheet TESEO140_MOBILE.pdf prints «FINITURE MENSOLA / SHELF FINISHES» (27 names: Bianco / white - glossy, Nero / black - glossy, Fumo - glossy, Talpa - glossy, Cioccolato - glossy, Talco, Lavagna, Arenaria, Muschio, Pomice, Cemento, Avena, Polvere, Brina, Fango, Lino, Cipria, Basalto, Cacao, Agave, Canapa, Oltremare, Corallo, Smeraldo, Ninfea, Alga, Anemone), which the page does not print: not shown.",
     "Teseo 140 Wall-Hung Single-Hole Washbasin with Shelf: its sheet TESEO140_MOBILE.pdf prints «FINITURE PORTASCIUGAMANI / TOWEL RAIL FINISHES» (10 names: Nero Matt - matt black, Cemento, Fumo - glossy, Talpa - glossy, Oltremare, Corallo, Smeraldo, Ninfea, Alga, Anemone), which the page does not print: not shown.",
     "TESEO140_MOBILE.pdf prints «cioccolato» twice among the «CABINET FINISHES» (Essenze / wood essences excepted).",
+    "`cites`: the sheet pages each product's net weights and technical note are read from, as their `sourceUrl` names them; the digest names those sheets among the product's sources, each with the day its file was downloaded.",
     "Not turned into fields, read only: Istr_Teseo_mobili_lavabo_mensole.pdf, istr_lavabo_sospeso.pdf, manutenzione_ceramica.pdf (instructions for assembly and care, and the maker's cleaning sheet; their text is in documents/text/).",
     "The part with the code TSLS75 prints the same figures in different forms: «75 × 53 × 19 cm h» on 422; «75 × 53 × 19 h cm» on 426.",
     "The part with the code TSLS140 prints the same figures in different forms: «cm 143 x 54 x 19 h» on 423; «143 × 54 × 19 h cm» on 427.",

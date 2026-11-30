@@ -8,14 +8,23 @@
       "file": null,
       "url": "https://www.ceramicacielo.it/en/products/washbasins/washbasins+with+cabinets%7C%7Cframeworks/teseo+75+with+wall-mounted+cabinet/426",
       "retrieved": "2026-11-29"
+    },
+    {
+      "label": "Ceramica Cielo, technical sheet, technical (PDF)",
+      "file": "scraping/CERAMICA-CIELO/TESEO/documents/TESEO75_MOBILE.pdf",
+      "url": "https://img.ceramicacielo.it/prodotti-pdf/TESEO75_MOBILE.pdf",
+      "page": "PDF page 3",
+      "retrieved": "2026-11-30"
     }
   ],
   "unknown": [
     "The maker prints no description of this product, so it has no summary line (S-03).",
     "The page prints the article codes by part (Washbasin TSLS75, TSLS75 (without tap hole); Cabinet TSMS75L, TSMS75E); the record shows one code per product, as Enjoy's do, so these are not shown (collected.json, parts).",
-    "Its technical sheet TESEO75_MOBILE.pdf (page 1) prints «Cioccolato - glossy» in «FINITURE MOBILE / CABINET FINISHES» outside its column «Essenze / wood essences», where the page's «Laquered cabinet finishes» do not: not shown.",
+    "Its technical sheet TESEO75_MOBILE.pdf (page 1) prints «Cioccolato - glossy» in «FINITURE MOBILE / CABINET FINISHES» outside its column «Essenze / wood essences», where the page's «Laquered cabinet finishes» do not; nothing contradicts it, and it is not shown only because the page does not print it.",
     "The page prints «TSLS75» twice, the second time «(without tap hole)»; its own technical sheet TESEO75_MOBILE.pdf (page 3) prints «lavabo / washbasin art. TSLS75/TSLS75SF (senza foro/no tap hole)», and the pages of «Teseo 75 Wall-Hung Single-Hole Washbasin» and «Teseo 75 Wall-Hung Single-Hole Washbasin with Shelf» print «TSLS75SF»: the sheet settles the code without tap hole as «TSLS75SF». No code is shown.",
     "Its technical sheet TESEO75_MOBILE.pdf (page 1) lists accessories («Pilette / click-clack drains» PIL01, PIL01NM, PIL01BR, PIL01CM; «Sifoni / siphons» SISP, SIFN, SIFBR, SIFCM); the record does not show them.",
+    "The page prints «Washbasin» «75 × 53 × 19 h cm»; the drawing of its technical sheet TESEO75_MOBILE.pdf (page 3, read by eye on the rendered page; figures printed without a unit) prints 750, 526, 190: 526 rounds to 53, so the page's value stands as printed.",
+    "The page prints «Cabinet» «75 × 53 × 40 h cm»; the drawing of its technical sheet TESEO75_MOBILE.pdf (page 3, read by eye on the rendered page; figures printed without a unit) prints 750, 526, 400: 526 rounds to 53, so the page's value stands as printed.",
     "The page's «2D / 3D» link leads to an address with no file (https://img.ceramicacielo.it/prodotti-3d/0): nothing is offered.",
     "On the Greek page the printed finish names «gloss white» and «gloss black» read «Λευκό γυαλιστερό» and «Μαύρο γυαλιστερό» (data/site.json, optionNames); colour names stay as printed, and the English page shows every name as printed.",
     "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."

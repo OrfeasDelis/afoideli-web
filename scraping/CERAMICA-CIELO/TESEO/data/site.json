@@ -206,16 +206,16 @@
     "hero": {
       "file": "images/20260604-9124-teseo-oriz.webp",
       "alt": {
-        "el": "Μπλε νιπτήρας Teseo 140 με δύο μπαταρίες και την πετσετοκρεμάστρα του σε τοίχο με ξύλινη επένδυση, κάτω από δύο ψηλούς καθρέπτες με φως· αριστερά μπλε συρταριέρα, δεξιά μπλε λεκάνη και μπιντέ",
-        "en": "A blue Teseo 140 washbasin with two taps and its towel rail on a wood-panelled wall, under two tall lit mirrors; a blue chest of drawers on the left, a blue toilet and bidet on the right"
+        "el": "Μπλε νιπτήρας Teseo με δύο μπαταρίες και την πετσετοκρεμάστρα του σε τοίχο με ξύλινη επένδυση, κάτω από δύο ψηλούς καθρέπτες με φως· αριστερά μπλε συρταριέρα, δεξιά μπλε λεκάνη και μπιντέ",
+        "en": "A blue Teseo washbasin with two taps and its towel rail on a wood-panelled wall, under two tall lit mirrors; a blue chest of drawers on the left, a blue toilet and bidet on the right"
       },
       "position": "50% 60%"
     },
     "wide": {
       "file": "images/20260611-9266-teseo-oriz-2.webp",
       "alt": {
-        "el": "Δύο λευκοί νιπτήρες Teseo 75 με κεραμικά ράφια από κάτω, ο καθένας κάτω από καθρέπτη με φωτιστικό, δεξιά και αριστερά από μια εσοχή",
-        "en": "Two white Teseo 75 washbasins with ceramic shelves below, each under a mirror with a lamp, on either side of a recess"
+        "el": "Δύο λευκοί νιπτήρες Teseo με κεραμικά ράφια από κάτω, ο καθένας κάτω από καθρέπτη με φωτιστικό, δεξιά και αριστερά από μια εσοχή",
+        "en": "Two white Teseo washbasins with ceramic shelves below, each under a mirror with a lamp, on either side of a recess"
       },
       "position": "50% 45%"
     },
@@ -373,8 +373,9 @@
         "imageMode": "isolated",
         "unknown": [
           "The page prints the article codes by part (Washbasin TSLS75, TSLS75SF (without tap hole); Towel Rail TSPS75); the record shows one code per product, as Enjoy's do, so these are not shown (collected.json, parts).",
-          "Its technical sheet TSLS75_TSLS75SF_TSPS75.pdf (page 1) prints «FINITURE PORTASCIUGAMANI / TOWEL RAIL FINISHES», 10 finishes, which the page does not print: not shown.",
+          "Its technical sheet TSLS75_TSLS75SF_TSPS75.pdf (page 1) prints «FINITURE PORTASCIUGAMANI / TOWEL RAIL FINISHES», 10 finishes, which the page does not print; nothing contradicts them, and they are not shown only because the page does not print them.",
           "Its technical sheet TSLS75_TSLS75SF_TSPS75.pdf (page 1) lists accessories («Pilette / click-clack drains» PIL01, PIL01NM, PIL01BR, PIL01CM; «Sifoni / siphons» SISP, SIFN, SIFBR, SIFCM); the record does not show them.",
+          "The page prints «Dimensions» «cm 75 x 53 x 19 h»; the drawing of its technical sheet TSLS75_TSLS75SF_TSPS75.pdf (page 2, read by eye on the rendered page; figures printed without a unit) prints 750, 526, 190: 526 rounds to 53, so the page's value stands as printed.",
           "The page's «2D / 3D» file is an archive (TSLS75.zip), not downloaded: it is not offered."
         ]
       },
@@ -399,12 +400,16 @@
           }
         },
         "imageMode": "isolated",
+        "leaveOut": [
+          "Dimensions"
+        ],
         "unknown": [
           "The page prints the article codes by part (Washbasin TSLS140, TSLS140SF (without tap hole); Towel Rail TSPS140); the record shows one code per product, as Enjoy's do, so these are not shown (collected.json, parts).",
-          "Its technical sheet TSLS140_TSLS140SF_TSPS140.pdf (page 1) prints «FINITURE PORTASCIUGAMANI / TOWEL RAIL FINISHES», 10 finishes, which the page does not print: not shown.",
+          "Its technical sheet TSLS140_TSLS140SF_TSPS140.pdf (page 1) prints «FINITURE PORTASCIUGAMANI / TOWEL RAIL FINISHES», 10 finishes, which the page does not print; nothing contradicts them, and they are not shown only because the page does not print them.",
           "Its technical sheet TSLS140_TSLS140SF_TSPS140.pdf (page 2) prints the label of the net weight of «lavabo / washbasin art. TSLS140/TSLS140SF (senza foro/no tap hole)» with no value: no weight is shown for it.",
           "Its technical sheet TSLS140_TSLS140SF_TSPS140.pdf (page 2) prints the label of the net weight of «portasciugamani / towel rail art. TSPS140» with no value: no weight is shown for it.",
           "Its technical sheet TSLS140_TSLS140SF_TSPS140.pdf (page 1) lists accessories («Pilette / click-clack drains» PIL01, PIL01NM, PIL01BR, PIL01CM; «Sifoni / siphons» SISP, SIFN, SIFBR, SIFCM); the record does not show them.",
+          "The page prints «Dimensions» «cm 143 x 54 x 19 h»; the drawing of its technical sheet TSLS140_TSLS140SF_TSPS140.pdf (page 2, read by eye on the rendered page; figures printed without a unit) prints 1423, 540, 190: 1423 is not 143 cm rounded. The measure is not shown until Cielo says which holds.",
           "The page's «2D / 3D» file is an archive (TSLS140.zip), not downloaded: it is not offered."
         ]
       },
@@ -427,10 +432,11 @@
         "imageMode": "isolated",
         "unknown": [
           "The page prints the article codes by part (Washbasin TSLS75, TSLS75SF (without tap hole); Ceramic shelf TSM75; Brass towel rail TSPS75); the record shows one code per product, as Enjoy's do, so these are not shown (collected.json, parts).",
-          "Its technical sheet TESEO75_MOBILE.pdf (page 1) prints «FINITURE MENSOLA / SHELF FINISHES», 27 finishes, which the page does not print: not shown.",
-          "Its technical sheet TESEO75_MOBILE.pdf (page 1) prints «FINITURE PORTASCIUGAMANI / TOWEL RAIL FINISHES», 10 finishes, which the page does not print: not shown.",
+          "Its technical sheet TESEO75_MOBILE.pdf (page 1) prints «FINITURE MENSOLA / SHELF FINISHES», 27 finishes, which the page does not print; nothing contradicts them, and they are not shown only because the page does not print them.",
+          "Its technical sheet TESEO75_MOBILE.pdf (page 1) prints «FINITURE PORTASCIUGAMANI / TOWEL RAIL FINISHES», 10 finishes, which the page does not print; nothing contradicts them, and they are not shown only because the page does not print them.",
           "The page prints «TSLS75SF» where its own technical sheet TESEO75_MOBILE.pdf (page 2) prints «TSLS80SF» («lavabo / washbasin art. TSLS75/TSLS80SF (senza foro/no tap hole)»); the pages of «Teseo 75 Wall-Hung Single-Hole Washbasin» print «TSLS75SF». Not settled; no code is shown, so the record states neither.",
           "Its technical sheet TESEO75_MOBILE.pdf (page 1) lists accessories («Pilette / click-clack drains» PIL01, PIL01NM, PIL01BR, PIL01CM; «Sifoni / siphons» SISP, SIFN, SIFBR, SIFCM); the record does not show them.",
+          "The page prints «Washbasin» «75 × 53 × 19 cm h»; the drawing of its technical sheet TESEO75_MOBILE.pdf (page 2, read by eye on the rendered page; figures printed without a unit) prints 750, 526, 190: 526 rounds to 53, so the page's value stands as printed.",
           "The page's «2D / 3D» link leads to an address with no file (https://img.ceramicacielo.it/prodotti-3d/0): nothing is offered."
         ]
       },
@@ -444,14 +450,16 @@
         },
         "imageMode": "isolated",
         "leaveOut": [
+          "Washbasin",
           "Ceramic shelf"
         ],
         "unknown": [
           "The page prints the article codes by part (Washbasin TSLS140, TSLS140SF (without tap hole); Ceramic shelf TSM140; Brass towel rail TSPS140); the record shows one code per product, as Enjoy's do, so these are not shown (collected.json, parts).",
-          "Its technical sheet TESEO140_MOBILE.pdf (page 1) prints «FINITURE MENSOLA / SHELF FINISHES», 27 finishes, which the page does not print: not shown.",
-          "Its technical sheet TESEO140_MOBILE.pdf (page 1) prints «FINITURE PORTASCIUGAMANI / TOWEL RAIL FINISHES», 10 finishes, which the page does not print: not shown.",
+          "Its technical sheet TESEO140_MOBILE.pdf (page 1) prints «FINITURE MENSOLA / SHELF FINISHES», 27 finishes, which the page does not print; nothing contradicts them, and they are not shown only because the page does not print them.",
+          "Its technical sheet TESEO140_MOBILE.pdf (page 1) prints «FINITURE PORTASCIUGAMANI / TOWEL RAIL FINISHES», 10 finishes, which the page does not print; nothing contradicts them, and they are not shown only because the page does not print them.",
           "Its technical sheet TESEO140_MOBILE.pdf (page 1) lists accessories («Pilette / click-clack drains» PIL01, PIL01NM, PIL01BR, PIL01CM; «Sifoni / siphons» SISP, SIFN, SIFBR, SIFCM); the record does not show them.",
-          "The page prints the ceramic shelf as «140 × 48 × 15 cm h»; the drawing of its technical sheet (TESEO140_MOBILE.pdf, page 2, read by eye on the rendered page) prints the shelf 1390 wide, 480 deep and 150 high, without a unit, as the drawings of TESEO140_MENSOLA.pdf (pages 2 to 13) do. Its drawings print the 75 shelf 690 wide where the pages print 69: the shelf's measure is not shown until Cielo says whether it is 140 or 139 cm wide.",
+          "The page prints «Washbasin» «cm 143 x 54 x 19 h»; the drawing of its technical sheet TESEO140_MOBILE.pdf (page 2, read by eye on the rendered page; figures printed without a unit) prints 1423, 540, 190 (the depth 540 in its top view and 526 in its lateral view): 1423 is not 143 cm rounded. The measure is not shown until Cielo says which holds.",
+          "The page prints «Ceramic shelf» «140 × 48 × 15 cm h»; the drawing of its technical sheet TESEO140_MOBILE.pdf (page 2, read by eye on the rendered page; figures printed without a unit) prints 1390, 480, 150: 1390 is not 140 cm rounded. The measure is not shown until Cielo says which holds.",
           "The page's «2D / 3D» link leads to an address with no file (https://img.ceramicacielo.it/prodotti-3d/0): nothing is offered."
         ]
       },
@@ -469,12 +477,16 @@
         },
         "imageMode": "isolated",
         "leaveOut": [
+          "Shui 40 basin",
           "Shelf"
         ],
         "unknown": [
           "The page prints the article codes by part (Era Small basin BAERA40; Tino basin BATO; Shui 40 basin SHBA40; Shelf TSM140; Towel rail TSPS140); the record shows one code per product, as Enjoy's do, so these are not shown (collected.json, parts).",
           "Its technical sheet TESEO140_MENSOLA.pdf (page 1) lists accessories («Pilette / click-clack drains» PIL01, PIL01NM, PIL01BR, PIL01CM; «Sifoni / siphons» SISP, SIFN, SIFBR, SIFCM); the record does not show them.",
-          "The page prints the shelf as «140 x 48 x 15 h cm»; the drawings of its technical sheet (TESEO140_MENSOLA.pdf, pages 2 to 13, read by eye on the rendered pages) print it 1390 wide, 480 deep and 150 high, without a unit. Its drawings print the 75 shelf 690 wide where the pages print 69: the shelf's measure is not shown until Cielo says whether it is 140 or 139 cm wide.",
+          "The page prints «Era Small basin» «Ø 40 x 15 h cm»; the drawing of its technical sheet TESEO140_MENSOLA.pdf (page 2, read by eye on the rendered page; figures printed without a unit) prints 150, as the page does. It prints no diameter: the diameter stands as the page prints it.",
+          "The page prints «Tino basin» «Ø 43 x 19 h cm»; the drawing of its technical sheet TESEO140_MENSOLA.pdf (page 6, read by eye on the rendered page; figures printed without a unit) prints 190, as the page does. It prints no diameter: the diameter stands as the page prints it.",
+          "The page prints «Shui 40 basin» «Ø 40 x 18.5 h cm»; the drawing of its technical sheet TESEO140_MENSOLA.pdf (page 10, read by eye on the rendered page; figures printed without a unit) prints 180: 180 is not 18.5 cm rounded. The measure is not shown until Cielo says which holds.",
+          "The page prints «Shelf» «140 x 48 x 15 h cm»; the drawing of its technical sheet TESEO140_MENSOLA.pdf (page 2, read by eye on the rendered page; figures printed without a unit) prints 1390, 480, 150: 1390 is not 140 cm rounded. The measure is not shown until Cielo says which holds.",
           "The page's «2D / 3D» link leads to an address with no file (https://img.ceramicacielo.it/prodotti-3d/0): nothing is offered."
         ]
       },
@@ -487,9 +499,15 @@
           }
         },
         "imageMode": "isolated",
+        "leaveOut": [
+          "Shui 40 basin"
+        ],
         "unknown": [
           "The page prints the article codes by part (Era Small basin BAERA40; Tino basin BATO; Shui 40 basin SHBA40; Shelf TSM75; Towel rail TSPS75); the record shows one code per product, as Enjoy's do, so these are not shown (collected.json, parts).",
           "Its technical sheet TESEO75_MENSOLA.pdf (page 1) lists accessories («Pilette / click-clack drains» PIL01, PIL01NM, PIL01BR, PIL01CM; «Sifoni / siphons» SISP, SIFN, SIFBR, SIFCM); the record does not show them.",
+          "The page prints «Era Small basin» «Ø 40 x 15 h cm»; the drawing of its technical sheet TESEO75_MENSOLA.pdf (page 2, read by eye on the rendered page; figures printed without a unit) prints 150, as the page does. It prints no diameter: the diameter stands as the page prints it.",
+          "The page prints «Tino basin» «Ø 43 x 19 h cm»; the drawing of its technical sheet TESEO75_MENSOLA.pdf (page 3, read by eye on the rendered page; figures printed without a unit) prints 190, as the page does. It prints no diameter: the diameter stands as the page prints it.",
+          "The page prints «Shui 40 basin» «Ø 40 x 18.5 h cm»; the drawing of its technical sheet TESEO75_MENSOLA.pdf (page 4, read by eye on the rendered page; figures printed without a unit) prints 180: 180 is not 18.5 cm rounded. The measure is not shown until Cielo says which holds.",
           "The page's «2D / 3D» link leads to an address with no file (https://img.ceramicacielo.it/prodotti-3d/0): nothing is offered."
         ]
       },
@@ -508,9 +526,11 @@
         "imageMode": "isolated",
         "unknown": [
           "The page prints the article codes by part (Washbasin TSLS75, TSLS75 (without tap hole); Cabinet TSMS75L, TSMS75E); the record shows one code per product, as Enjoy's do, so these are not shown (collected.json, parts).",
-          "Its technical sheet TESEO75_MOBILE.pdf (page 1) prints «Cioccolato - glossy» in «FINITURE MOBILE / CABINET FINISHES» outside its column «Essenze / wood essences», where the page's «Laquered cabinet finishes» do not: not shown.",
+          "Its technical sheet TESEO75_MOBILE.pdf (page 1) prints «Cioccolato - glossy» in «FINITURE MOBILE / CABINET FINISHES» outside its column «Essenze / wood essences», where the page's «Laquered cabinet finishes» do not; nothing contradicts it, and it is not shown only because the page does not print it.",
           "The page prints «TSLS75» twice, the second time «(without tap hole)»; its own technical sheet TESEO75_MOBILE.pdf (page 3) prints «lavabo / washbasin art. TSLS75/TSLS75SF (senza foro/no tap hole)», and the pages of «Teseo 75 Wall-Hung Single-Hole Washbasin» and «Teseo 75 Wall-Hung Single-Hole Washbasin with Shelf» print «TSLS75SF»: the sheet settles the code without tap hole as «TSLS75SF». No code is shown.",
           "Its technical sheet TESEO75_MOBILE.pdf (page 1) lists accessories («Pilette / click-clack drains» PIL01, PIL01NM, PIL01BR, PIL01CM; «Sifoni / siphons» SISP, SIFN, SIFBR, SIFCM); the record does not show them.",
+          "The page prints «Washbasin» «75 × 53 × 19 h cm»; the drawing of its technical sheet TESEO75_MOBILE.pdf (page 3, read by eye on the rendered page; figures printed without a unit) prints 750, 526, 190: 526 rounds to 53, so the page's value stands as printed.",
+          "The page prints «Cabinet» «75 × 53 × 40 h cm»; the drawing of its technical sheet TESEO75_MOBILE.pdf (page 3, read by eye on the rendered page; figures printed without a unit) prints 750, 526, 400: 526 rounds to 53, so the page's value stands as printed.",
           "The page's «2D / 3D» link leads to an address with no file (https://img.ceramicacielo.it/prodotti-3d/0): nothing is offered."
         ]
       },
@@ -527,11 +547,17 @@
           }
         },
         "imageMode": "isolated",
+        "leaveOut": [
+          "Washbasin",
+          "Cabinet"
+        ],
         "unknown": [
           "The page prints the article codes by part (Washbasin TSLS140, TSLS140 (without tap hole); Cabinet TSMT140L, TSMT140E); the record shows one code per product, as Enjoy's do, so these are not shown (collected.json, parts).",
-          "Its technical sheet TESEO140_MOBILE.pdf (page 1) prints «Cioccolato» in «FINITURE MOBILE / CABINET FINISHES» outside its column «Essenze / wood essences», where the page's «Laquered cabinet finishes» do not: not shown.",
+          "Its technical sheet TESEO140_MOBILE.pdf (page 1) prints «Cioccolato» in «FINITURE MOBILE / CABINET FINISHES» outside its column «Essenze / wood essences», where the page's «Laquered cabinet finishes» do not; nothing contradicts it, and it is not shown only because the page does not print it.",
           "The page prints «TSLS140» twice, the second time «(without tap hole)»; its own technical sheet TESEO140_MOBILE.pdf (page 3) prints «lavabo / washbasin art. TSLS140/TSLS140SF (senza foro/no tap hole)», and the pages of «Teseo 140 Wall-Hung Single-Hole Washbasin» and «Teseo 140 Wall-Hung Single-Hole Washbasin with Shelf» print «TSLS140SF»: the sheet settles the code without tap hole as «TSLS140SF». No code is shown.",
           "Its technical sheet TESEO140_MOBILE.pdf (page 1) lists accessories («Pilette / click-clack drains» PIL01, PIL01NM, PIL01BR, PIL01CM; «Sifoni / siphons» SISP, SIFN, SIFBR, SIFCM); the record does not show them.",
+          "The page prints «Washbasin» «143 × 54 × 19 h cm»; the drawing of its technical sheet TESEO140_MOBILE.pdf (page 3, read by eye on the rendered page; figures printed without a unit) prints 1423, 540, 190: 1423 is not 143 cm rounded. The measure is not shown until Cielo says which holds.",
+          "The page prints «Cabinet» «143 × 54 × 68 h cm»; the drawing of its technical sheet TESEO140_MOBILE.pdf (page 3, read by eye on the rendered page; figures printed without a unit) prints 1320, 540, 680 (the cabinet's body 1320 wide under the washbasin's 1423, and 470 deep, 540 with the top): 1320 is not 143 cm rounded. The measure is not shown until Cielo says which holds.",
           "The page's «2D / 3D» link leads to an address with no file (https://img.ceramicacielo.it/prodotti-3d/0): nothing is offered."
         ]
       }
@@ -614,6 +640,7 @@
     "Written by /home/claude/imports2/tools/cielo_sidecar.py from collected.json and the builder's choices it holds (copy, alt texts, Greek, slots); rerun it, never edit this file.",
     "Swatches: each finish's swatch is the file its box prints with the finish's name as alt text, checked by the script; every one seen (a glossy, matt or wood chip of the named colour). The 25 Enjoy shares and the 8 downloaded now equal Itaca's files of the same names in public/media/ceramica-cielo/finishes/, byte for byte.",
     "Pictures: every picture seen at full size before it was given a slot. A product's picture that repeats one it shows before it (the same file, or the collection page's 1000×750 card of the sheet's 1333×1000 render) is a «copy» (collected.json) and is shown once.",
+    "Measures: every dimension the pages print was compared with the drawing of the product's technical sheet, read by eye on the rendered page (cielo_sidecar.SHEETS). Where each figure is the drawing's, or the drawing's rounded to the centimetre (526 is 53, 875 is 88), the page's value stands as printed and unknown records the drawing's finer figure; where one is not (1423 against 143), the measure is not shown and unknown records both readings.",
     "Captions: the collection's photographs carry none; a slot's alt text names a finish or another line only where a caption printed on a byte-identical file names it (media_proof in the script)."
   ]
 }

@@ -13,10 +13,11 @@
   "unknown": [
     "The maker prints no description of this product, so it has no summary line (S-03).",
     "The page prints the article codes by part (Washbasin TSLS140, TSLS140SF (without tap hole); Towel Rail TSPS140); the record shows one code per product, as Enjoy's do, so these are not shown (collected.json, parts).",
-    "Its technical sheet TSLS140_TSLS140SF_TSPS140.pdf (page 1) prints «FINITURE PORTASCIUGAMANI / TOWEL RAIL FINISHES», 10 finishes, which the page does not print: not shown.",
+    "Its technical sheet TSLS140_TSLS140SF_TSPS140.pdf (page 1) prints «FINITURE PORTASCIUGAMANI / TOWEL RAIL FINISHES», 10 finishes, which the page does not print; nothing contradicts them, and they are not shown only because the page does not print them.",
     "Its technical sheet TSLS140_TSLS140SF_TSPS140.pdf (page 2) prints the label of the net weight of «lavabo / washbasin art. TSLS140/TSLS140SF (senza foro/no tap hole)» with no value: no weight is shown for it.",
     "Its technical sheet TSLS140_TSLS140SF_TSPS140.pdf (page 2) prints the label of the net weight of «portasciugamani / towel rail art. TSPS140» with no value: no weight is shown for it.",
     "Its technical sheet TSLS140_TSLS140SF_TSPS140.pdf (page 1) lists accessories («Pilette / click-clack drains» PIL01, PIL01NM, PIL01BR, PIL01CM; «Sifoni / siphons» SISP, SIFN, SIFBR, SIFCM); the record does not show them.",
+    "The page prints «Dimensions» «cm 143 x 54 x 19 h»; the drawing of its technical sheet TSLS140_TSLS140SF_TSPS140.pdf (page 2, read by eye on the rendered page; figures printed without a unit) prints 1423, 540, 190: 1423 is not 143 cm rounded. The measure is not shown until Cielo says which holds.",
     "The page's «2D / 3D» file is an archive (TSLS140.zip), not downloaded: it is not offered.",
     "On the Greek page the printed finish names «gloss white» and «gloss black» read «Λευκό γυαλιστερό» and «Μαύρο γυαλιστερό» (data/site.json, optionNames); colour names stay as printed, and the English page shows every name as printed.",
     "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
@@ -310,15 +311,7 @@
       }
     }
   ],
-  "keyFacts": [
-    {
-      "label": {
-        "el": "Διαστάσεις",
-        "en": "Dimensions"
-      },
-      "value": "cm 143 x 54 x 19 h"
-    }
-  ],
+  "keyFacts": [],
   "downloads": [
     {
       "label": {

@@ -8,13 +8,23 @@
       "file": null,
       "url": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/teseo+140+ceramic+shelf+with+basins/424",
       "retrieved": "2026-11-29"
+    },
+    {
+      "label": "Ceramica Cielo, technical sheet, technical (PDF)",
+      "file": "scraping/CERAMICA-CIELO/TESEO/documents/TESEO140_MENSOLA.pdf",
+      "url": "https://img.ceramicacielo.it/prodotti-pdf/TESEO140_MENSOLA.pdf",
+      "page": "PDF pages 2, 6, 10",
+      "retrieved": "2026-11-30"
     }
   ],
   "unknown": [
     "The maker prints no description of this product, so it has no summary line (S-03).",
     "The page prints the article codes by part (Era Small basin BAERA40; Tino basin BATO; Shui 40 basin SHBA40; Shelf TSM140; Towel rail TSPS140); the record shows one code per product, as Enjoy's do, so these are not shown (collected.json, parts).",
     "Its technical sheet TESEO140_MENSOLA.pdf (page 1) lists accessories («Pilette / click-clack drains» PIL01, PIL01NM, PIL01BR, PIL01CM; «Sifoni / siphons» SISP, SIFN, SIFBR, SIFCM); the record does not show them.",
-    "The page prints the shelf as «140 x 48 x 15 h cm»; the drawings of its technical sheet (TESEO140_MENSOLA.pdf, pages 2 to 13, read by eye on the rendered pages) print it 1390 wide, 480 deep and 150 high, without a unit. Its drawings print the 75 shelf 690 wide where the pages print 69: the shelf's measure is not shown until Cielo says whether it is 140 or 139 cm wide.",
+    "The page prints «Era Small basin» «Ø 40 x 15 h cm»; the drawing of its technical sheet TESEO140_MENSOLA.pdf (page 2, read by eye on the rendered page; figures printed without a unit) prints 150, as the page does. It prints no diameter: the diameter stands as the page prints it.",
+    "The page prints «Tino basin» «Ø 43 x 19 h cm»; the drawing of its technical sheet TESEO140_MENSOLA.pdf (page 6, read by eye on the rendered page; figures printed without a unit) prints 190, as the page does. It prints no diameter: the diameter stands as the page prints it.",
+    "The page prints «Shui 40 basin» «Ø 40 x 18.5 h cm»; the drawing of its technical sheet TESEO140_MENSOLA.pdf (page 10, read by eye on the rendered page; figures printed without a unit) prints 180: 180 is not 18.5 cm rounded. The measure is not shown until Cielo says which holds.",
+    "The page prints «Shelf» «140 x 48 x 15 h cm»; the drawing of its technical sheet TESEO140_MENSOLA.pdf (page 2, read by eye on the rendered page; figures printed without a unit) prints 1390, 480, 150: 1390 is not 140 cm rounded. The measure is not shown until Cielo says which holds.",
     "The page's «2D / 3D» link leads to an address with no file (https://img.ceramicacielo.it/prodotti-3d/0): nothing is offered.",
     "On the Greek page the printed finish names «gloss white», «gloss black» and «matt black» read «Λευκό γυαλιστερό», «Μαύρο γυαλιστερό» and «Μαύρο ματ» (data/site.json, optionNames); colour names stay as printed, and the English page shows every name as printed.",
     "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
@@ -425,13 +435,6 @@
         "en": "Tino basin"
       },
       "value": "Ø 43 x 19 h cm"
-    },
-    {
-      "label": {
-        "el": "Νιπτήρας Shui 40",
-        "en": "Shui 40 basin"
-      },
-      "value": "Ø 40 x 18.5 h cm"
     },
     {
       "label": {
