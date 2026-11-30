@@ -8,7 +8,8 @@
 // product, and each finish is printed in a group. Without the sidecar's word nothing changes. Pure.
 import type { Context } from "./context.ts";
 import { listed } from "./context.ts";
-import type { CollectedProductEntry } from "./schemas.ts";
+import { slugify } from "./names.ts";
+import type { CollectedProductEntry, SiteSidecar } from "./schemas.ts";
 import { refuse } from "./schemas.ts";
 import type { Words } from "./text.ts";
 
@@ -18,6 +19,11 @@ interface Finish {
   readonly group?: Words;
 }
 
+type Headings = NonNullable<NonNullable<SiteSidecar["products"]>["finishGroups"]>["headings"];
+
+/** The sidecar's entry for a printed heading: its own, never one an object inherits («constructor»). */
+const entryOf = (headings: Headings, heading: string): Headings[string] | undefined => (Object.hasOwn(headings, heading) ? headings[heading] : undefined);
+
 /** Whether a product is the one an entry names: by its printed code, else its name. */
 const named = (product: CollectedProductEntry, key: string): boolean => product.code === key || product.name === key;
 
@@ -26,11 +32,14 @@ function checkProduct(ctx: Context, product: CollectedProductEntry, index: numbe
   const field = `products[${index}].finishGroups`;
   const groups = product.finishGroups ?? [];
   const names = product.finishes.map((finish) => finish.name);
+  const repeated = names.findIndex((name, position) => names.indexOf(name) !== position);
+  if (repeated !== -1) refuse(ctx.files.collected, `products[${index}].finishes[${repeated}]`, `"${names[repeated] ?? ""}" is printed twice in the finishes of "${product.name}"`);
   if (groups.length === 0) {
     if (names.length > 0) refuse(ctx.files.collected, field, `"${product.name}" prints its finishes in no group`);
     return;
   }
   groups.forEach((group, at) => {
+    if (groups.findIndex((other) => other.heading === group.heading) !== at) refuse(ctx.files.collected, `${field}[${at}]`, `"${product.name}" prints the heading "${group.heading}" twice`);
     const twice = group.finishes.find((name, position) => group.finishes.indexOf(name) !== position);
     if (twice !== undefined) refuse(ctx.files.collected, `${field}[${at}]`, `"${twice}" is printed twice under "${group.heading}"`);
     const stray = group.finishes.find((name) => !names.includes(name));
@@ -38,6 +47,32 @@ function checkProduct(ctx: Context, product: CollectedProductEntry, index: numbe
   });
   const ungrouped = names.find((name) => !groups.some((group) => group.finishes.includes(name)));
   if (ungrouped !== undefined) refuse(ctx.files.collected, field, `"${product.name}" prints "${ungrouped}" in no group`);
+}
+
+/**
+ * Each product's groups have Greek headings of their own (the Greek page would merge two), and its finishes ids of their
+ * own: a group's id and a finish's can join to another pair's («body» + «matt-black», «body-matt» + «black»).
+ */
+function checkIds(ctx: Context, product: CollectedProductEntry, headings: Headings): void {
+  const field = "products.finishGroups.headings";
+  const groups = product.finishGroups ?? [];
+  groups.forEach((group, at) => {
+    const entry = entryOf(headings, group.heading);
+    const other = groups.slice(0, at).find((earlier) => entryOf(headings, earlier.heading)?.el === entry?.el);
+    if (entry !== undefined && other !== undefined) {
+      refuse(ctx.files.site, `${field}["${group.heading}"].el`, `"${entry.el}" is also the Greek of "${other.heading}", which "${product.name}" prints too`);
+    }
+  });
+  const seen = new Map<string, string>();
+  for (const group of groups) {
+    const entry = entryOf(headings, group.heading);
+    for (const name of group.finishes) {
+      const id = `${entry?.id ?? ""}-${slugify(name)}`;
+      const earlier = seen.get(id);
+      if (earlier !== undefined) refuse(ctx.files.site, field, `the ids of ${earlier} and "${name}" under "${group.heading}" join to one, "${id}", in "${product.name}"`);
+      seen.set(id, `"${name}" under "${group.heading}"`);
+    }
+  }
 }
 
 /** Stops on a sidecar entry that names nothing printed, a heading printed without an entry, or one id for two headings. */
@@ -48,7 +83,7 @@ export function checkFinishGroups(ctx: Context): void {
   products.forEach((product, index) => checkProduct(ctx, product, index));
   const field = "products.finishGroups";
   for (const product of products) {
-    const missing = (product.finishGroups ?? []).find((group) => given.headings[group.heading] === undefined);
+    const missing = (product.finishGroups ?? []).find((group) => entryOf(given.headings, group.heading) === undefined);
     if (missing !== undefined) refuse(ctx.files.site, `${field}.headings`, `no entry for the heading "${missing.heading}" that "${product.name}" prints`);
   }
   const entries = Object.entries(given.headings);
@@ -58,6 +93,7 @@ export function checkFinishGroups(ctx: Context): void {
     }
     if (entries.findIndex(([, other]) => other.id === entry.id) !== at) refuse(ctx.files.site, `${field}.headings["${heading}"].id`, `"${entry.id}" is the id of another heading`);
   });
+  products.forEach((product) => checkIds(ctx, product, given.headings));
   given.withheld.forEach((entry, at) => {
     const place = `${field}.withheld[${at}]`;
     const product = products.find((candidate) => named(candidate, entry.product));
@@ -79,7 +115,7 @@ export function inGroups<T extends Finish>(ctx: Context, product: CollectedProdu
   const finishes = new Map(byName);
   const withheld = given.withheld.filter((entry) => named(product, entry.product));
   return (product.finishGroups ?? []).flatMap((group) => {
-    const entry = given.headings[group.heading];
+    const entry = entryOf(given.headings, group.heading);
     if (entry === undefined) return [];
     return group.finishes.flatMap((name) => {
       const finish = finishes.get(name);

@@ -128,6 +128,66 @@ describe("a product's finishes in the groups its page prints", () => {
       SHOWS,
       /collected\.json: products\[0\]\.finishGroups\[0\]: "Chrome" is printed twice under "Body finishes"/u,
     ],
+    [
+      "two groups of one product with one Greek heading",
+      GROUPED,
+      showing({ headings: { ...HEADINGS, "Handle finishes": { id: "handle", el: "Φινιρίσματα σώματος" } } }),
+      /site\.json: products\.finishGroups\.headings\["Handle finishes"\]\.el: "Φινιρίσματα σώματος" is also the Greek of "Body finishes", which "Rivo basin mixer" prints too/u,
+    ],
+    [
+      "a name printed twice in a product's finishes",
+      edited(GROUPED, (copy) => {
+        firstProduct(copy).finishes = [
+          { name: "Chrome", code: "RV 100 CR" },
+          { name: "Matt Black", code: null },
+          { name: "Chrome", code: "RV 100 CR2" },
+        ];
+      }),
+      SHOWS,
+      /collected\.json: products\[0\]\.finishes\[2\]: "Chrome" is printed twice in the finishes of "Rivo basin mixer"/u,
+    ],
+    [
+      "a printed heading that is only an inherited property's name",
+      edited(GROUPED, (copy) => {
+        firstProduct(copy).finishGroups = [{ heading: "Body finishes", finishes: ["Chrome", "Matt Black"] }, { heading: "constructor", finishes: ["Chrome"] }];
+      }),
+      SHOWS,
+      /site\.json: products\.finishGroups\.headings: no entry for the heading "constructor" that "Rivo basin mixer" prints/u,
+    ],
+    [
+      "a withheld finish under a heading its product does not print",
+      GROUPED,
+      showing({ headings: HEADINGS, withheld: [{ product: "RV 100", heading: "Spout finishes", finish: "Chrome", note: "A note." }] }),
+      /site\.json: products\.finishGroups\.withheld\[0\]\.heading: "Rivo basin mixer" prints no heading "Spout finishes"/u,
+    ],
+    [
+      "a heading printed twice by one product",
+      edited(GROUPED, (copy) => {
+        firstProduct(copy).finishGroups = [
+          { heading: "Body finishes", finishes: ["Chrome"] },
+          { heading: "Body finishes", finishes: ["Matt Black"] },
+          { heading: "Handle finishes", finishes: ["Chrome"] },
+        ];
+      }),
+      SHOWS,
+      /collected\.json: products\[0\]\.finishGroups\[1\]: "Rivo basin mixer" prints the heading "Body finishes" twice/u,
+    ],
+    [
+      "two finishes of one product whose ids join to one",
+      edited(GROUPED, (copy) => {
+        firstProduct(copy).finishes = [
+          { name: "Chrome", code: null },
+          { name: "Matt Black", code: null },
+          { name: "Black", code: null },
+        ];
+        firstProduct(copy).finishGroups = [
+          { heading: "Body finishes", finishes: ["Matt Black", "Chrome"] },
+          { heading: "Handle finishes", finishes: ["Black"] },
+        ];
+      }),
+      showing({ headings: { "Body finishes": { id: "body", el: "Φινιρίσματα σώματος" }, "Handle finishes": { id: "body-matt", el: "Φινιρίσματα λαβής" } } }),
+      /site\.json: products\.finishGroups\.headings: the ids of "Matt Black" under "Body finishes" and "Black" under "Handle finishes" join to one, "body-matt-black", in "Rivo basin mixer"/u,
+    ],
   ])("refuses %s", (_name, collected, site, message) => {
     expect(() => family(collected, site)).toThrow(message);
   });
