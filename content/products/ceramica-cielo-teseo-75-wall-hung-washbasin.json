@@ -1,0 +1,412 @@
+{
+  "id": "ceramica-cielo-teseo-75-wall-hung-washbasin",
+  "slug": "ceramica-cielo-teseo-75-wall-hung-washbasin",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Ceramica Cielo, website",
+      "file": null,
+      "url": "https://www.ceramicacielo.it/en/products/washbasins/wall-hung+washbasins/teseo+75+wall-hung+single-hole+washbasin/405",
+      "retrieved": "2026-11-29"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The page prints the article codes by part (Washbasin TSLS75, TSLS75SF (without tap hole); Towel Rail TSPS75); the record shows one code per product, as Enjoy's do, so these are not shown (collected.json, parts).",
+    "Its technical sheet TSLS75_TSLS75SF_TSPS75.pdf (page 1) prints «FINITURE PORTASCIUGAMANI / TOWEL RAIL FINISHES», 10 finishes, which the page does not print: not shown.",
+    "Its technical sheet TSLS75_TSLS75SF_TSPS75.pdf (page 1) lists accessories («Pilette / click-clack drains» PIL01, PIL01NM, PIL01BR, PIL01CM; «Sifoni / siphons» SISP, SIFN, SIFBR, SIFCM); the record does not show them.",
+    "The page's «2D / 3D» file is an archive (TSLS75.zip), not downloaded: it is not offered.",
+    "On the Greek page the printed finish names «gloss white» and «gloss black» read «Λευκό γυαλιστερό» and «Μαύρο γυαλιστερό» (data/site.json, optionNames); colour names stay as printed, and the English page shows every name as printed.",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "Teseo 75 Wall-Hung Single-Hole Washbasin",
+  "brand": "ceramica-cielo",
+  "collection": "ceramica-cielo-teseo",
+  "category": "sanitary",
+  "type": {
+    "el": "Κρεμαστοί νιπτήρες",
+    "en": "wall-hung washbasins"
+  },
+  "summary": null,
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "essential-gloss-white",
+      "name": {
+        "el": "Λευκό γυαλιστερό",
+        "en": "gloss white"
+      },
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7293-bl.webp",
+      "status": "documented",
+      "group": {
+        "el": "Βασικά χρώματα",
+        "en": "Essential colors"
+      }
+    },
+    {
+      "id": "essential-gloss-black",
+      "name": {
+        "el": "Μαύρο γυαλιστερό",
+        "en": "gloss black"
+      },
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7316-n.webp",
+      "status": "documented",
+      "group": {
+        "el": "Βασικά χρώματα",
+        "en": "Essential colors"
+      }
+    },
+    {
+      "id": "essential-fumo",
+      "name": "Fumo",
+      "swatch": "/media/ceramica-cielo/teseo/20240930-7498-fu.webp",
+      "status": "documented",
+      "group": {
+        "el": "Βασικά χρώματα",
+        "en": "Essential colors"
+      }
+    },
+    {
+      "id": "essential-talpa",
+      "name": "Talpa",
+      "swatch": "/media/ceramica-cielo/teseo/20240930-7500-tp.webp",
+      "status": "documented",
+      "group": {
+        "el": "Βασικά χρώματα",
+        "en": "Essential colors"
+      }
+    },
+    {
+      "id": "essential-cioccolato",
+      "name": "Cioccolato",
+      "swatch": "/media/ceramica-cielo/teseo/20260604-9132-cl.webp",
+      "status": "documented",
+      "group": {
+        "el": "Βασικά χρώματα",
+        "en": "Essential colors"
+      }
+    },
+    {
+      "id": "acque-oltremare",
+      "name": "oltremare",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7315-ol.webp",
+      "status": "documented",
+      "group": {
+        "el": "LE ACQUE DI CIELO",
+        "en": "LE ACQUE DI CIELO"
+      }
+    },
+    {
+      "id": "acque-smeraldo",
+      "name": "smeraldo",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7314-sm.webp",
+      "status": "documented",
+      "group": {
+        "el": "LE ACQUE DI CIELO",
+        "en": "LE ACQUE DI CIELO"
+      }
+    },
+    {
+      "id": "acque-alga",
+      "name": "alga",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7310-al.webp",
+      "status": "documented",
+      "group": {
+        "el": "LE ACQUE DI CIELO",
+        "en": "LE ACQUE DI CIELO"
+      }
+    },
+    {
+      "id": "acque-anemone",
+      "name": "anemone",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7311-am.webp",
+      "status": "documented",
+      "group": {
+        "el": "LE ACQUE DI CIELO",
+        "en": "LE ACQUE DI CIELO"
+      }
+    },
+    {
+      "id": "acque-ninfea",
+      "name": "ninfea",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7312-ni.webp",
+      "status": "documented",
+      "group": {
+        "el": "LE ACQUE DI CIELO",
+        "en": "LE ACQUE DI CIELO"
+      }
+    },
+    {
+      "id": "acque-corallo",
+      "name": "corallo",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7313-co.webp",
+      "status": "documented",
+      "group": {
+        "el": "LE ACQUE DI CIELO",
+        "en": "LE ACQUE DI CIELO"
+      }
+    },
+    {
+      "id": "terre-talco",
+      "name": "talco",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7294-tl.webp",
+      "status": "documented",
+      "group": {
+        "el": "LE TERRE DI CIELO",
+        "en": "LE TERRE DI CIELO"
+      }
+    },
+    {
+      "id": "terre-pomice",
+      "name": "pomice",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7295-pm.webp",
+      "status": "documented",
+      "group": {
+        "el": "LE TERRE DI CIELO",
+        "en": "LE TERRE DI CIELO"
+      }
+    },
+    {
+      "id": "terre-brina",
+      "name": "brina",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7296-br.webp",
+      "status": "documented",
+      "group": {
+        "el": "LE TERRE DI CIELO",
+        "en": "LE TERRE DI CIELO"
+      }
+    },
+    {
+      "id": "terre-cemento",
+      "name": "cemento",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7297-cm.webp",
+      "status": "documented",
+      "group": {
+        "el": "LE TERRE DI CIELO",
+        "en": "LE TERRE DI CIELO"
+      }
+    },
+    {
+      "id": "terre-basalto",
+      "name": "basalto",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7298-ba.webp",
+      "status": "documented",
+      "group": {
+        "el": "LE TERRE DI CIELO",
+        "en": "LE TERRE DI CIELO"
+      }
+    },
+    {
+      "id": "terre-lavagna",
+      "name": "lavagna",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7299-lv.webp",
+      "status": "documented",
+      "group": {
+        "el": "LE TERRE DI CIELO",
+        "en": "LE TERRE DI CIELO"
+      }
+    },
+    {
+      "id": "terre-fango",
+      "name": "fango",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7300-fn.webp",
+      "status": "documented",
+      "group": {
+        "el": "LE TERRE DI CIELO",
+        "en": "LE TERRE DI CIELO"
+      }
+    },
+    {
+      "id": "terre-cacao",
+      "name": "cacao",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7301-ca.webp",
+      "status": "documented",
+      "group": {
+        "el": "LE TERRE DI CIELO",
+        "en": "LE TERRE DI CIELO"
+      }
+    },
+    {
+      "id": "terre-arenaria",
+      "name": "arenaria",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7302-an.webp",
+      "status": "documented",
+      "group": {
+        "el": "LE TERRE DI CIELO",
+        "en": "LE TERRE DI CIELO"
+      }
+    },
+    {
+      "id": "terre-avena",
+      "name": "avena",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7303-av.webp",
+      "status": "documented",
+      "group": {
+        "el": "LE TERRE DI CIELO",
+        "en": "LE TERRE DI CIELO"
+      }
+    },
+    {
+      "id": "terre-muschio",
+      "name": "muschio",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7304-mu.webp",
+      "status": "documented",
+      "group": {
+        "el": "LE TERRE DI CIELO",
+        "en": "LE TERRE DI CIELO"
+      }
+    },
+    {
+      "id": "terre-agave",
+      "name": "agave",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7305-ag.webp",
+      "status": "documented",
+      "group": {
+        "el": "LE TERRE DI CIELO",
+        "en": "LE TERRE DI CIELO"
+      }
+    },
+    {
+      "id": "terre-lino",
+      "name": "lino",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7306-ln.webp",
+      "status": "documented",
+      "group": {
+        "el": "LE TERRE DI CIELO",
+        "en": "LE TERRE DI CIELO"
+      }
+    },
+    {
+      "id": "terre-canapa",
+      "name": "canapa",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7307-cn.webp",
+      "status": "documented",
+      "group": {
+        "el": "LE TERRE DI CIELO",
+        "en": "LE TERRE DI CIELO"
+      }
+    },
+    {
+      "id": "terre-cipria",
+      "name": "cipria",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7308-cp.webp",
+      "status": "documented",
+      "group": {
+        "el": "LE TERRE DI CIELO",
+        "en": "LE TERRE DI CIELO"
+      }
+    },
+    {
+      "id": "terre-polvere",
+      "name": "polvere",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7309-pl.webp",
+      "status": "documented",
+      "group": {
+        "el": "LE TERRE DI CIELO",
+        "en": "LE TERRE DI CIELO"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Διαστάσεις",
+        "en": "Dimensions"
+      },
+      "value": "cm 75 x 53 x 19 h"
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό φύλλο",
+        "en": "technical sheet"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Cielo S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Καθαρισμός και συντήρηση",
+        "en": "Cleaning and Maintenance"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Cielo S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Οδηγίες συναρμολόγησης",
+        "en": "assembly instructions"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Cielo S.p.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/ceramica-cielo/ceramica-cielo-teseo-75-wall-hung-washbasin/20260731-9365-teseo75-sololavabo.webp",
+      "width": 1333,
+      "height": 1000,
+      "alt": {
+        "el": "Ο λευκός κρεμαστός νιπτήρας Teseo 75 με μαύρη μπαταρία και την πετσετοκρεμάστρα από κάτω, σε ανοιχτό γκρι φόντο",
+        "en": "The white Teseo 75 wall-hung washbasin with a black tap and its towel rail below, on a light grey ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/ceramica-cielo/ceramica-cielo-teseo-75-wall-hung-washbasin/20260604-9142-teseo75-vert-1.webp",
+      "width": 954,
+      "height": 1394,
+      "alt": {
+        "el": "Κοντινό σε λευκό νιπτήρα Teseo 75 με χρωμέ μπαταρία· από κάτω ράφι με πετσέτα και μπουκάλι",
+        "en": "Close view of a white Teseo 75 washbasin with a chrome tap; below it a shelf with a towel and a bottle"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/ceramica-cielo/teseo/20260611-9271-teseo75-vert-2.webp",
+      "width": 954,
+      "height": 1394,
+      "alt": {
+        "el": "Λευκός νιπτήρας Teseo 75 με κεραμικό ράφι από κάτω, κάτω από καθρέπτη με φωτιστικό, σε τοίχο με πλακάκια",
+        "en": "A white Teseo 75 washbasin with a ceramic shelf below it, under a mirror with a lamp, on a tiled wall"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/ceramica-cielo/ceramica-cielo-teseo-75-wall-hung-washbasin/20260731-9365-teseo75-sololavabo.webp",
+      "width": 1333,
+      "height": 1000,
+      "alt": {
+        "el": "Ο λευκός κρεμαστός νιπτήρας Teseo 75 με μαύρη μπαταρία και την πετσετοκρεμάστρα από κάτω, σε ανοιχτό γκρι φόντο",
+        "en": "The white Teseo 75 wall-hung washbasin with a black tap and its towel rail below, on a light grey ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

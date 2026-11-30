@@ -1,0 +1,325 @@
+{
+  "id": "ceramica-cielo-teseo",
+  "slug": "ceramica-cielo-teseo",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Ceramica Cielo, website",
+      "file": null,
+      "url": "https://www.ceramicacielo.it/en/collections/teseo/46",
+      "retrieved": "2026-11-29"
+    }
+  ],
+  "unknown": [
+    "Year and finish codes are not printed.",
+    "The pages print each product's finishes in groups, by part or by the maker's palette; the head lists every name once (33), and each product's page shows them in its groups (products.finishGroups).",
+    "The collection page shows «Orfeo mirror with LED light» and «Orfeo mirror cabinet with LED light» beside the collection: another line's products, not a product here; the photographs that show them name them in their alt text only where a caption prints the name.",
+    "On the Greek page the printed finish names «gloss white», «gloss black» and «matt black» read «Λευκό γυαλιστερό», «Μαύρο γυαλιστερό» and «Μαύρο ματ» (data/site.json, optionNames); colour names stay as printed, and the English page shows every name as printed.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Ceramica Cielo, Teseo collection page (en): its introduction and the paragraph under «BE ICONIC»; the names and parts its eight sheets print) and awaits the owner's review."
+  ],
+  "name": "Teseo",
+  "brand": "ceramica-cielo",
+  "category": "sanitary",
+  "sub": "washbasins",
+  "summary": {
+    "el": "Κρεμαστοί κεραμικοί νιπτήρες σε δύο μεγέθη, Teseo 75 και Teseo 140, μόνοι τους, με κεραμικό ράφι ή με έπιπλο, και κεραμικά ράφια για επικαθήμενους νιπτήρες.",
+    "en": "Wall-hung ceramic washbasins in two sizes, Teseo 75 and Teseo 140, on their own, with a ceramic shelf or with a cabinet, and ceramic shelves that carry on-top basins."
+  },
+  "intro": {
+    "el": "Στο Teseo η λεκάνη του νιπτήρα έχει στρογγυλεμένες ακμές. Η συλλογή συνθέτει τέσσερα στοιχεία: τον ενσωματωμένο πάγκο, το ράφι σε πρόβολο, την πετσετοκρεμάστρα και το έπιπλο.",
+    "en": "In Teseo the washbasin's basin has rounded edges. The collection is built from four elements: the integrated countertop, the cantilever shelf, the towel rail and the cabinet."
+  },
+  "facts": [],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Σχεδιαστής",
+        "en": "Designer"
+      },
+      "value": "Andrea Parisio - Giuseppe Pezzano"
+    }
+  ],
+  "colours": [
+    {
+      "id": "gloss-white",
+      "name": {
+        "el": "Λευκό γυαλιστερό",
+        "en": "gloss white"
+      },
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7293-bl.webp",
+      "status": "documented"
+    },
+    {
+      "id": "gloss-black",
+      "name": {
+        "el": "Μαύρο γυαλιστερό",
+        "en": "gloss black"
+      },
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7316-n.webp",
+      "status": "documented"
+    },
+    {
+      "id": "fumo",
+      "name": "Fumo",
+      "swatch": "/media/ceramica-cielo/teseo/20240930-7498-fu.webp",
+      "status": "documented"
+    },
+    {
+      "id": "talpa",
+      "name": "Talpa",
+      "swatch": "/media/ceramica-cielo/teseo/20240930-7500-tp.webp",
+      "status": "documented"
+    },
+    {
+      "id": "cioccolato",
+      "name": "Cioccolato",
+      "swatch": "/media/ceramica-cielo/teseo/20260604-9132-cl.webp",
+      "status": "documented"
+    },
+    {
+      "id": "oltremare",
+      "name": "oltremare",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7315-ol.webp",
+      "status": "documented"
+    },
+    {
+      "id": "smeraldo",
+      "name": "smeraldo",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7314-sm.webp",
+      "status": "documented"
+    },
+    {
+      "id": "alga",
+      "name": "alga",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7310-al.webp",
+      "status": "documented"
+    },
+    {
+      "id": "anemone",
+      "name": "anemone",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7311-am.webp",
+      "status": "documented"
+    },
+    {
+      "id": "ninfea",
+      "name": "ninfea",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7312-ni.webp",
+      "status": "documented"
+    },
+    {
+      "id": "corallo",
+      "name": "corallo",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7313-co.webp",
+      "status": "documented"
+    },
+    {
+      "id": "talco",
+      "name": "talco",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7294-tl.webp",
+      "status": "documented"
+    },
+    {
+      "id": "pomice",
+      "name": "pomice",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7295-pm.webp",
+      "status": "documented"
+    },
+    {
+      "id": "brina",
+      "name": "brina",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7296-br.webp",
+      "status": "documented"
+    },
+    {
+      "id": "cemento",
+      "name": "cemento",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7297-cm.webp",
+      "status": "documented"
+    },
+    {
+      "id": "basalto",
+      "name": "basalto",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7298-ba.webp",
+      "status": "documented"
+    },
+    {
+      "id": "lavagna",
+      "name": "lavagna",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7299-lv.webp",
+      "status": "documented"
+    },
+    {
+      "id": "fango",
+      "name": "fango",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7300-fn.webp",
+      "status": "documented"
+    },
+    {
+      "id": "cacao",
+      "name": "cacao",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7301-ca.webp",
+      "status": "documented"
+    },
+    {
+      "id": "arenaria",
+      "name": "arenaria",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7302-an.webp",
+      "status": "documented"
+    },
+    {
+      "id": "avena",
+      "name": "avena",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7303-av.webp",
+      "status": "documented"
+    },
+    {
+      "id": "muschio",
+      "name": "muschio",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7304-mu.webp",
+      "status": "documented"
+    },
+    {
+      "id": "agave",
+      "name": "agave",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7305-ag.webp",
+      "status": "documented"
+    },
+    {
+      "id": "lino",
+      "name": "lino",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7306-ln.webp",
+      "status": "documented"
+    },
+    {
+      "id": "canapa",
+      "name": "canapa",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7307-cn.webp",
+      "status": "documented"
+    },
+    {
+      "id": "cipria",
+      "name": "cipria",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7308-cp.webp",
+      "status": "documented"
+    },
+    {
+      "id": "polvere",
+      "name": "polvere",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7309-pl.webp",
+      "status": "documented"
+    },
+    {
+      "id": "matt-black",
+      "name": {
+        "el": "Μαύρο ματ",
+        "en": "matt black"
+      },
+      "swatch": "/media/ceramica-cielo/teseo/20231127-7336-nm.webp",
+      "status": "documented"
+    },
+    {
+      "id": "rovere-nero",
+      "name": "rovere nero",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7328-ro.webp",
+      "status": "documented"
+    },
+    {
+      "id": "rovere-tinto-noce",
+      "name": "ROVERE TINTO NOCE",
+      "swatch": "/media/ceramica-cielo/teseo/20240930-7502-rt.webp",
+      "status": "documented"
+    },
+    {
+      "id": "rovere-sbiancato",
+      "name": "rovere sbiancato",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7324-rs.webp",
+      "status": "documented"
+    },
+    {
+      "id": "rovere-naturale",
+      "name": "rovere naturale",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7325-rn.webp",
+      "status": "documented"
+    },
+    {
+      "id": "eucalipto",
+      "name": "eucalipto",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7329-eu.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [],
+  "formats": {},
+  "formatLegend": [],
+  "material": {},
+  "applications": [],
+  "thickness": [],
+  "formatGroups": [],
+  "media": {
+    "card": {
+      "src": "/media/ceramica-cielo/teseo/20260611-9271-teseo75-vert-2.webp",
+      "width": 954,
+      "height": 1394,
+      "alt": {
+        "el": "Λευκός κρεμαστός νιπτήρας Teseo 75 με το κεραμικό ράφι από κάτω, κάτω από καθρέπτη με φωτιστικό, σε τοίχο με πλακάκια",
+        "en": "A white wall-hung Teseo 75 washbasin with the ceramic shelf below it, under a mirror with a lamp, on a tiled wall"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/ceramica-cielo/teseo/20260604-9124-teseo-oriz.webp",
+      "width": 1600,
+      "height": 1132,
+      "alt": {
+        "el": "Μπλε νιπτήρας Teseo 140 με δύο μπαταρίες και την πετσετοκρεμάστρα του σε τοίχο με ξύλινη επένδυση, κάτω από δύο ψηλούς καθρέπτες με φως· αριστερά μπλε συρταριέρα, δεξιά μπλε λεκάνη και μπιντέ",
+        "en": "A blue Teseo 140 washbasin with two taps and its towel rail on a wood-panelled wall, under two tall lit mirrors; a blue chest of drawers on the left, a blue toilet and bidet on the right"
+      },
+      "position": "50% 60%",
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "portraits": [
+      {
+        "src": "/media/ceramica-cielo/teseo/20260611-9263-teseo-vert-1.webp",
+        "width": 954,
+        "height": 1394,
+        "alt": {
+          "el": "Μπλε νιπτήρας Teseo 140 με την πετσετοκρεμάστρα και πετσέτες, κάτω από δύο ψηλούς καθρέπτες με φως",
+          "en": "A blue Teseo 140 washbasin with its towel rail and towels, under two tall lit mirrors"
+        },
+        "rights": "cleared",
+        "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+      },
+      {
+        "src": "/media/ceramica-cielo/teseo/20260611-9265-teseo-vert-2.webp",
+        "width": 954,
+        "height": 1394,
+        "alt": {
+          "el": "Κοντινό στη μπλε λεκάνη Teseo με ατσάλινη μπαταρία και πετσέτα στην πετσετοκρεμάστρα",
+          "en": "Close view of a blue Teseo basin with a steel tap and a towel on its rail"
+        },
+        "rights": "cleared",
+        "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+      }
+    ],
+    "wide": {
+      "src": "/media/ceramica-cielo/teseo/20260611-9266-teseo-oriz-2.webp",
+      "width": 1600,
+      "height": 1132,
+      "alt": {
+        "el": "Δύο λευκοί νιπτήρες Teseo 75 με κεραμικά ράφια από κάτω, ο καθένας κάτω από καθρέπτη με φωτιστικό, δεξιά και αριστερά από μια εσοχή",
+        "en": "Two white Teseo 75 washbasins with ceramic shelves below, each under a mirror with a lamp, on either side of a recess"
+      },
+      "position": "50% 45%",
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "info"
+    ]
+  }
+}

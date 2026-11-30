@@ -1,0 +1,522 @@
+{
+  "id": "ceramica-cielo-teseo-140-ceramic-shelf-with-basins",
+  "slug": "ceramica-cielo-teseo-140-ceramic-shelf-with-basins",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Ceramica Cielo, website",
+      "file": null,
+      "url": "https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/teseo+140+ceramic+shelf+with+basins/424",
+      "retrieved": "2026-11-29"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The page prints the article codes by part (Era Small basin BAERA40; Tino basin BATO; Shui 40 basin SHBA40; Shelf TSM140; Towel rail TSPS140); the record shows one code per product, as Enjoy's do, so these are not shown (collected.json, parts).",
+    "Its technical sheet TESEO140_MENSOLA.pdf (page 1) lists accessories («Pilette / click-clack drains» PIL01, PIL01NM, PIL01BR, PIL01CM; «Sifoni / siphons» SISP, SIFN, SIFBR, SIFCM); the record does not show them.",
+    "The page prints the shelf as «140 x 48 x 15 h cm»; the drawings of its technical sheet (TESEO140_MENSOLA.pdf, pages 2 to 13, read by eye on the rendered pages) print it 1390 wide, 480 deep and 150 high, without a unit. Its drawings print the 75 shelf 690 wide where the pages print 69: the shelf's measure is not shown until Cielo says whether it is 140 or 139 cm wide.",
+    "The page's «2D / 3D» link leads to an address with no file (https://img.ceramicacielo.it/prodotti-3d/0): nothing is offered.",
+    "On the Greek page the printed finish names «gloss white», «gloss black» and «matt black» read «Λευκό γυαλιστερό», «Μαύρο γυαλιστερό» and «Μαύρο ματ» (data/site.json, optionNames); colour names stay as printed, and the English page shows every name as printed.",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "Teseo 140 Ceramic Shelf with Basins",
+  "brand": "ceramica-cielo",
+  "collection": "ceramica-cielo-teseo",
+  "category": "sanitary",
+  "type": {
+    "el": "Έπιπλα με νιπτήρα",
+    "en": "cabinets with washbasin"
+  },
+  "summary": null,
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "basins-shelf-gloss-white",
+      "name": {
+        "el": "Λευκό γυαλιστερό",
+        "en": "gloss white"
+      },
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7293-bl.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα νιπτήρων και κεραμικού ραφιού",
+        "en": "Finishes of the basins and ceramic shelf"
+      }
+    },
+    {
+      "id": "basins-shelf-gloss-black",
+      "name": {
+        "el": "Μαύρο γυαλιστερό",
+        "en": "gloss black"
+      },
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7316-n.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα νιπτήρων και κεραμικού ραφιού",
+        "en": "Finishes of the basins and ceramic shelf"
+      }
+    },
+    {
+      "id": "basins-shelf-fumo",
+      "name": "Fumo",
+      "swatch": "/media/ceramica-cielo/teseo/20240930-7498-fu.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα νιπτήρων και κεραμικού ραφιού",
+        "en": "Finishes of the basins and ceramic shelf"
+      }
+    },
+    {
+      "id": "basins-shelf-talpa",
+      "name": "Talpa",
+      "swatch": "/media/ceramica-cielo/teseo/20240930-7500-tp.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα νιπτήρων και κεραμικού ραφιού",
+        "en": "Finishes of the basins and ceramic shelf"
+      }
+    },
+    {
+      "id": "basins-shelf-cioccolato",
+      "name": "Cioccolato",
+      "swatch": "/media/ceramica-cielo/teseo/20260604-9132-cl.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα νιπτήρων και κεραμικού ραφιού",
+        "en": "Finishes of the basins and ceramic shelf"
+      }
+    },
+    {
+      "id": "basins-shelf-oltremare",
+      "name": "oltremare",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7315-ol.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα νιπτήρων και κεραμικού ραφιού",
+        "en": "Finishes of the basins and ceramic shelf"
+      }
+    },
+    {
+      "id": "basins-shelf-smeraldo",
+      "name": "smeraldo",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7314-sm.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα νιπτήρων και κεραμικού ραφιού",
+        "en": "Finishes of the basins and ceramic shelf"
+      }
+    },
+    {
+      "id": "basins-shelf-alga",
+      "name": "alga",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7310-al.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα νιπτήρων και κεραμικού ραφιού",
+        "en": "Finishes of the basins and ceramic shelf"
+      }
+    },
+    {
+      "id": "basins-shelf-anemone",
+      "name": "anemone",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7311-am.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα νιπτήρων και κεραμικού ραφιού",
+        "en": "Finishes of the basins and ceramic shelf"
+      }
+    },
+    {
+      "id": "basins-shelf-ninfea",
+      "name": "ninfea",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7312-ni.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα νιπτήρων και κεραμικού ραφιού",
+        "en": "Finishes of the basins and ceramic shelf"
+      }
+    },
+    {
+      "id": "basins-shelf-corallo",
+      "name": "corallo",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7313-co.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα νιπτήρων και κεραμικού ραφιού",
+        "en": "Finishes of the basins and ceramic shelf"
+      }
+    },
+    {
+      "id": "basins-shelf-talco",
+      "name": "talco",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7294-tl.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα νιπτήρων και κεραμικού ραφιού",
+        "en": "Finishes of the basins and ceramic shelf"
+      }
+    },
+    {
+      "id": "basins-shelf-pomice",
+      "name": "pomice",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7295-pm.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα νιπτήρων και κεραμικού ραφιού",
+        "en": "Finishes of the basins and ceramic shelf"
+      }
+    },
+    {
+      "id": "basins-shelf-brina",
+      "name": "brina",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7296-br.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα νιπτήρων και κεραμικού ραφιού",
+        "en": "Finishes of the basins and ceramic shelf"
+      }
+    },
+    {
+      "id": "basins-shelf-cemento",
+      "name": "cemento",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7297-cm.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα νιπτήρων και κεραμικού ραφιού",
+        "en": "Finishes of the basins and ceramic shelf"
+      }
+    },
+    {
+      "id": "basins-shelf-basalto",
+      "name": "basalto",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7298-ba.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα νιπτήρων και κεραμικού ραφιού",
+        "en": "Finishes of the basins and ceramic shelf"
+      }
+    },
+    {
+      "id": "basins-shelf-lavagna",
+      "name": "lavagna",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7299-lv.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα νιπτήρων και κεραμικού ραφιού",
+        "en": "Finishes of the basins and ceramic shelf"
+      }
+    },
+    {
+      "id": "basins-shelf-fango",
+      "name": "fango",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7300-fn.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα νιπτήρων και κεραμικού ραφιού",
+        "en": "Finishes of the basins and ceramic shelf"
+      }
+    },
+    {
+      "id": "basins-shelf-cacao",
+      "name": "cacao",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7301-ca.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα νιπτήρων και κεραμικού ραφιού",
+        "en": "Finishes of the basins and ceramic shelf"
+      }
+    },
+    {
+      "id": "basins-shelf-arenaria",
+      "name": "arenaria",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7302-an.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα νιπτήρων και κεραμικού ραφιού",
+        "en": "Finishes of the basins and ceramic shelf"
+      }
+    },
+    {
+      "id": "basins-shelf-avena",
+      "name": "avena",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7303-av.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα νιπτήρων και κεραμικού ραφιού",
+        "en": "Finishes of the basins and ceramic shelf"
+      }
+    },
+    {
+      "id": "basins-shelf-muschio",
+      "name": "muschio",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7304-mu.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα νιπτήρων και κεραμικού ραφιού",
+        "en": "Finishes of the basins and ceramic shelf"
+      }
+    },
+    {
+      "id": "basins-shelf-agave",
+      "name": "agave",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7305-ag.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα νιπτήρων και κεραμικού ραφιού",
+        "en": "Finishes of the basins and ceramic shelf"
+      }
+    },
+    {
+      "id": "basins-shelf-lino",
+      "name": "lino",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7306-ln.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα νιπτήρων και κεραμικού ραφιού",
+        "en": "Finishes of the basins and ceramic shelf"
+      }
+    },
+    {
+      "id": "basins-shelf-canapa",
+      "name": "canapa",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7307-cn.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα νιπτήρων και κεραμικού ραφιού",
+        "en": "Finishes of the basins and ceramic shelf"
+      }
+    },
+    {
+      "id": "basins-shelf-cipria",
+      "name": "cipria",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7308-cp.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα νιπτήρων και κεραμικού ραφιού",
+        "en": "Finishes of the basins and ceramic shelf"
+      }
+    },
+    {
+      "id": "basins-shelf-polvere",
+      "name": "polvere",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7309-pl.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα νιπτήρων και κεραμικού ραφιού",
+        "en": "Finishes of the basins and ceramic shelf"
+      }
+    },
+    {
+      "id": "towel-rail-matt-black",
+      "name": {
+        "el": "Μαύρο ματ",
+        "en": "matt black"
+      },
+      "swatch": "/media/ceramica-cielo/teseo/20231127-7336-nm.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα ορειχάλκινης πετσετοκρεμάστρας",
+        "en": "Brass towel rail finishes"
+      }
+    },
+    {
+      "id": "towel-rail-cemento",
+      "name": "cemento",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7297-cm.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα ορειχάλκινης πετσετοκρεμάστρας",
+        "en": "Brass towel rail finishes"
+      }
+    },
+    {
+      "id": "towel-rail-fumo",
+      "name": "Fumo",
+      "swatch": "/media/ceramica-cielo/teseo/20240930-7498-fu.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα ορειχάλκινης πετσετοκρεμάστρας",
+        "en": "Brass towel rail finishes"
+      }
+    },
+    {
+      "id": "towel-rail-talpa",
+      "name": "Talpa",
+      "swatch": "/media/ceramica-cielo/teseo/20240930-7500-tp.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα ορειχάλκινης πετσετοκρεμάστρας",
+        "en": "Brass towel rail finishes"
+      }
+    },
+    {
+      "id": "towel-rail-oltremare",
+      "name": "oltremare",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7315-ol.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα ορειχάλκινης πετσετοκρεμάστρας",
+        "en": "Brass towel rail finishes"
+      }
+    },
+    {
+      "id": "towel-rail-alga",
+      "name": "alga",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7310-al.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα ορειχάλκινης πετσετοκρεμάστρας",
+        "en": "Brass towel rail finishes"
+      }
+    },
+    {
+      "id": "towel-rail-smeraldo",
+      "name": "smeraldo",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7314-sm.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα ορειχάλκινης πετσετοκρεμάστρας",
+        "en": "Brass towel rail finishes"
+      }
+    },
+    {
+      "id": "towel-rail-ninfea",
+      "name": "ninfea",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7312-ni.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα ορειχάλκινης πετσετοκρεμάστρας",
+        "en": "Brass towel rail finishes"
+      }
+    },
+    {
+      "id": "towel-rail-corallo",
+      "name": "corallo",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7313-co.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα ορειχάλκινης πετσετοκρεμάστρας",
+        "en": "Brass towel rail finishes"
+      }
+    },
+    {
+      "id": "towel-rail-anemone",
+      "name": "anemone",
+      "swatch": "/media/ceramica-cielo/teseo/20231124-7311-am.webp",
+      "status": "documented",
+      "group": {
+        "el": "Φινιρίσματα ορειχάλκινης πετσετοκρεμάστρας",
+        "en": "Brass towel rail finishes"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Νιπτήρας Era Small",
+        "en": "Era Small basin"
+      },
+      "value": "Ø 40 x 15 h cm"
+    },
+    {
+      "label": {
+        "el": "Νιπτήρας Tino",
+        "en": "Tino basin"
+      },
+      "value": "Ø 43 x 19 h cm"
+    },
+    {
+      "label": {
+        "el": "Νιπτήρας Shui 40",
+        "en": "Shui 40 basin"
+      },
+      "value": "Ø 40 x 18.5 h cm"
+    },
+    {
+      "label": {
+        "el": "Καθαρό βάρος νιπτήρα Era Small",
+        "en": "Era Small basin net weight"
+      },
+      "value": "8,00 Kg"
+    },
+    {
+      "label": {
+        "el": "Καθαρό βάρος ραφιού",
+        "en": "Shelf net weight"
+      },
+      "value": "29,00 Kg"
+    },
+    {
+      "label": {
+        "el": "Καθαρό βάρος νιπτήρα Tino",
+        "en": "Tino basin net weight"
+      },
+      "value": "10,30 Kg"
+    },
+    {
+      "label": {
+        "el": "Καθαρό βάρος νιπτήρα Shui 40",
+        "en": "Shui 40 basin net weight"
+      },
+      "value": "8,55 Kg"
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό φύλλο",
+        "en": "technical sheet"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Ceramica Cielo S.p.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/ceramica-cielo/ceramica-cielo-teseo-140-ceramic-shelf-with-basins/20260714-9358-mensolateseo-140.webp",
+      "width": 1333,
+      "height": 1000,
+      "alt": {
+        "el": "Δύο λευκοί στρογγυλοί επικαθήμενοι νιπτήρες με ψηλές μαύρες μπαταρίες στο λευκό κεραμικό ράφι Teseo 140, με μαύρη πετσετοκρεμάστρα από κάτω, σε ανοιχτό γκρι φόντο",
+        "en": "Two white round on-top basins with tall black taps on the white Teseo 140 ceramic shelf, a black towel rail below, on a light grey ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/ceramica-cielo/ceramica-cielo-teseo-140-ceramic-shelf-with-basins/20260713-9349-mensola-vert-1.webp",
+      "width": 954,
+      "height": 1394,
+      "alt": {
+        "el": "Το ράφι Teseo 140 με δύο νιπτήρες Tino σε Ninfea, μπαταρίες τοίχου από πάνω και δύο στρογγυλούς καθρέπτες, με πουφ από κάτω",
+        "en": "The Teseo 140 shelf with two Tino basins in Ninfea, wall-mounted taps above and two round mirrors, a pouf below"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/ceramica-cielo/ceramica-cielo-teseo-140-ceramic-shelf-with-basins/20260714-9358-mensolateseo-140.webp",
+      "width": 1333,
+      "height": 1000,
+      "alt": {
+        "el": "Δύο λευκοί στρογγυλοί επικαθήμενοι νιπτήρες με ψηλές μαύρες μπαταρίες στο λευκό κεραμικό ράφι Teseo 140, με μαύρη πετσετοκρεμάστρα από κάτω, σε ανοιχτό γκρι φόντο",
+        "en": "Two white round on-top basins with tall black taps on the white Teseo 140 ceramic shelf, a black towel rail below, on a light grey ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}
