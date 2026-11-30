@@ -132,6 +132,7 @@ Basis: grounded in collected or uploaded records.
 - Inda Testadura, collected 2026-11-21 (scraping/INDA/TESTADURA): 21 washbasin pages, each a name, a type line in capitals («INTEGRATED WASHBASIN GLOSSY OR MATTE CERAMIC») and finishes with swatches; the series prints 56 finishes, two types («Integrated washbasin tops», «FREE CONSOLE») and an optional cladding; no code, size, drawer, door, handle or top thickness
 - Zebis Smile, collected 2026-11-21 (scraping/ZEBIS/SMILE): 20 models, each one Greek description of the composition photographed («ΒΑΣΗ ME ΣΥΡΤΑΡΙ PUSH OPEN ΣΕ ΧΡΩΜΑ ΛΑΚΑΣ 7036 ΜΑΤ ΑΠO MDF ΚΑΙ ΕΠΙΦΑΝΕΙΑ SOLID 12mm-ΝΙΠΤΗΡΑΣ ΠΟΡΣΕΛΑΝΗΣ TOP 046 …»), four material charts and, in the catalogue, the washbasin's sizes; no code per model and no furniture size in words
 - Antonio Lupi Street, collected 2026-11-21 (scraping/ANTONIO-LUPI/STREET): 40 configurations on its technical sheet, each a console code with its depth («prof. 40»), one or two sink modules, the sink's place («OFF CENTER SINK»), the fitting («IN NICCHIA / WITHIN WALLS», «Versione sinistra - Left version»), the material («Marble as per our samples or Moodlight.») and the overflow («NO»); drawing strings without a unit
+- Ceramica Cielo Ares (scraping/CERAMICA-CIELO/ARES) and Ermes (scraping/CERAMICA-CIELO/ERMES), collected 2026-11-29: a cabinet with washbasin each, whose page prints one dimension line without a label («cm 80 x 55 x 88 h», «cm 101 x 54 x 88 h»), the article codes of the washbasin and of the cabinet, and the finishes in three groups (ceramic washbasin, lacquered cabinet, wooden cabinet); their technical sheets print the finishes by part and leave the net weight blank. The dimension line brought back the field dimensions
 - Removed in wave 5, as none of the three prints them: dimensions in words, carcass, front, doors and drawers, handle and weight. A first maker that prints one adds it back
 
 Collections digested from a sidecar: antonio-lupi-street, inda-testadura, zebis-smile.
@@ -140,6 +141,7 @@ Beyond the facts: `formats` (size rows with a code per finish: the sizes table);
 
 | Field | English · Greek label | As printed | Required | Sidecars mapping it |
 |---|---|---|---|---|
+| `dimensions` | Dimensions · Διαστάσεις | As printed with its unit and order, e.g. «cm 80 x 55 x 88 h»; never converted | optional | none yet |
 | `composition` | Composition · Σύνθεση | As printed: the composition a page describes, whole (Zebis «Περιγραφή επίπλου») | optional | none yet |
 | `material` | Material · Υλικό | As printed, e.g. «Marble as per our samples or Moodlight.», MDF | optional | none yet |
 | `top` | Top · Επιφάνεια | As printed, e.g. «SOLID 12mm», «Integrated washbasin tops» | optional | none yet |
@@ -151,7 +153,7 @@ Beyond the facts: `formats` (size rows with a code per finish: the sizes table);
 | `opening` | Opening · Άνοιγμα | As printed, e.g. «PUSH OPEN» | optional | none yet |
 | `overflow` | Overflow · Υπερχείλιση | As printed, e.g. «NO» | optional | none yet |
 
-Open: no sidecar maps `composition`, `material`, `top`, `washbasin`, `washbasinSize`, `sinkPosition`, `depth`, `installation`, `opening`, `overflow` yet; the evidence above says which of them an earlier record prints.
+Open: no sidecar maps `dimensions`, `composition`, `material`, `top`, `washbasin`, `washbasinSize`, `sinkPosition`, `depth`, `installation`, `opening`, `overflow` yet; the evidence above says which of them an earlier record prints.
 
 ### Mirrors · Καθρέπτες (`mirrors`)
 

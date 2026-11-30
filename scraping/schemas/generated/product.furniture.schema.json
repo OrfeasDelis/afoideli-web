@@ -172,6 +172,21 @@
     "specs": {
       "type": "object",
       "properties": {
+        "dimensions": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Dimensions",
+          "description": "As printed with its unit and order, e.g. «cm 80 x 55 x 88 h»; never converted",
+          "x-label-el": "Διαστάσεις",
+          "x-site": "keyFacts"
+        },
         "composition": {
           "anyOf": [
             {
@@ -324,6 +339,7 @@
         }
       },
       "required": [
+        "dimensions",
         "composition",
         "material",
         "top",
