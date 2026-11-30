@@ -47,6 +47,20 @@ export function collectionsWithCharts(): readonly string[] {
     .map((record) => `/collections/${record.slug}`);
 }
 
+/**
+ * One collection page of each category that holds more than one collection, its first record's: a page whose foot
+ * offers the other collections of its category, up to four, as every page of that category does. Between them the
+ * pages show each number of similar collections the records give.
+ */
+export function onePagePerSharedCategory(): readonly string[] {
+  const records = collectionRecords();
+  const categories = [...new Set(records.flatMap((record) => (typeof record.category === "string" ? [record.category] : [])))];
+  return categories.flatMap((category) => {
+    const members = records.filter((record) => record.category === category);
+    return members.length > 1 && members[0] !== undefined ? [`/collections/${members[0].slug}`] : [];
+  });
+}
+
 /** What a test reads of a product record. */
 const Product = z.object({ slug: z.string(), technical: z.unknown().optional() });
 
