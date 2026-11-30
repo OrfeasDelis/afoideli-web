@@ -1,0 +1,322 @@
+{
+  "slug": "ceramica-cielo-ermes",
+  "category": "furniture",
+  "sub": null,
+  "options": "finishes",
+  "copy": {
+    "summary": {
+      "el": "Πολυγωνικό έπιπλο με νιπτήρα: ο κεραμικός νιπτήρας σε κεραμικά φινιρίσματα, το έπιπλο σε λακαριστά ή ξύλινα φινιρίσματα.",
+      "en": "A polygonal cabinet with washbasin: the ceramic washbasin in ceramic finishes, the cabinet in lacquered or wooden finishes."
+    },
+    "intro": {
+      "el": "Το Ermes είναι ένας πολυγωνικός όγκος με καθαρές, κοφτές γραμμές. Η λεκάνη του ενώνεται με τον πάγκο και πλαισιώνεται από ένα συνεχές περιμετρικό χείλος, που προστατεύει την κατασκευή.",
+      "en": "Ermes is a polygonal volume with clean, sharp lines. Its basin merges into the top, framed by a continuous upstand around the edge that protects the structure."
+    },
+    "source": "Ceramica Cielo, Ermes collection page (en): its introduction and the texts under «BE ICONIC»; the sheet's finish groups",
+    "greek": "translated"
+  },
+  "glossary": {
+    "cabinets with washbasin": "Έπιπλα με νιπτήρα",
+    "technical sheet": "Τεχνικό φύλλο",
+    "The cabinet in the wood veneer finish has a square-edged top. The version with a rounded edge is available only for the lacquered cabinet.": "Το έπιπλο σε καπλαμά ξύλου έχει τετραγωνισμένη άνω ακμή. Η έκδοση με στρογγυλεμένη ακμή διατίθεται μόνο για το λακαριστό έπιπλο."
+  },
+  "optionNames": {
+    "gloss white": "Λευκό γυαλιστερό",
+    "gloss black": "Μαύρο γυαλιστερό"
+  },
+  "optionImages": [
+    {
+      "option": "gloss white",
+      "image": "images/20231124-7293-BL.jpg",
+      "proof": "Product page https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ermes+cabinet+with+washbasin/421, finishes accordion under «Ceramic washbasin finishes»: the box whose name reads «gloss white» holds the image 20231124-7293-BL.jpg with alt «gloss white», the file collected as images/20231124-7293-BL.jpg (a copy of scraping/CERAMICA-CIELO/ENJOY/images/finish-gloss-white.jpg, the same address, checked byte for byte); matched by this sidecar's build script and the picture seen."
+    },
+    {
+      "option": "gloss black",
+      "image": "images/20231124-7316-N.jpg",
+      "proof": "Product page https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ermes+cabinet+with+washbasin/421, finishes accordion under «Ceramic washbasin finishes» and «Laquered cabinet finishes»: the box whose name reads «gloss black» holds the image 20231124-7316-N.jpg with alt «gloss black», the file collected as images/20231124-7316-N.jpg (a copy of scraping/CERAMICA-CIELO/ARES/images/20231124-7316-N.jpg, the same address, checked byte for byte); matched by this sidecar's build script and the picture seen."
+    },
+    {
+      "option": "Talpa",
+      "image": "images/20240930-7500-TP.jpg",
+      "proof": "Product page https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ermes+cabinet+with+washbasin/421, finishes accordion under «Ceramic washbasin finishes» and «Laquered cabinet finishes»: the box whose name reads «Talpa» holds the image 20240930-7500-TP.jpg with alt «Talpa», the file collected as images/20240930-7500-TP.jpg (a copy of scraping/CERAMICA-CIELO/ENJOY/images/finish-talpa.jpg, the same address, checked byte for byte); matched by this sidecar's build script and the picture seen."
+    },
+    {
+      "option": "Fumo",
+      "image": "images/20240930-7498-FU.jpg",
+      "proof": "Product page https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ermes+cabinet+with+washbasin/421, finishes accordion under «Ceramic washbasin finishes» and «Laquered cabinet finishes»: the box whose name reads «Fumo» holds the image 20240930-7498-FU.jpg with alt «Fumo», the file collected as images/20240930-7498-FU.jpg (a copy of scraping/CERAMICA-CIELO/ENJOY/images/finish-fumo.jpg, the same address, checked byte for byte); matched by this sidecar's build script and the picture seen."
+    },
+    {
+      "option": "Cioccolato",
+      "image": "images/20260604-9132-CL.webp",
+      "proof": "Product page https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ermes+cabinet+with+washbasin/421, finishes accordion under «Ceramic washbasin finishes» and «Laquered cabinet finishes»: the box whose name reads «Cioccolato» holds the image 20260604-9132-CL.webp with alt «Cioccolato», the file collected as images/20260604-9132-CL.webp (a copy of scraping/CERAMICA-CIELO/ARES/images/20260604-9132-CL.webp, the same address, checked byte for byte); matched by this sidecar's build script and the picture seen."
+    },
+    {
+      "option": "talco",
+      "image": "images/20231124-7294-TL.jpg",
+      "proof": "Product page https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ermes+cabinet+with+washbasin/421, finishes accordion under «Ceramic washbasin finishes» and «Laquered cabinet finishes»: the box whose name reads «talco» holds the image 20231124-7294-TL.jpg with alt «talco», the file collected as images/20231124-7294-TL.jpg (a copy of scraping/CERAMICA-CIELO/ENJOY/images/finish-talco.jpg, the same address, checked byte for byte); matched by this sidecar's build script and the picture seen."
+    },
+    {
+      "option": "pomice",
+      "image": "images/20231124-7295-PM.jpg",
+      "proof": "Product page https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ermes+cabinet+with+washbasin/421, finishes accordion under «Ceramic washbasin finishes» and «Laquered cabinet finishes»: the box whose name reads «pomice» holds the image 20231124-7295-PM.jpg with alt «pomice», the file collected as images/20231124-7295-PM.jpg (a copy of scraping/CERAMICA-CIELO/ENJOY/images/finish-pomice.jpg, the same address, checked byte for byte); matched by this sidecar's build script and the picture seen."
+    },
+    {
+      "option": "brina",
+      "image": "images/20231124-7296-BR.jpg",
+      "proof": "Product page https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ermes+cabinet+with+washbasin/421, finishes accordion under «Ceramic washbasin finishes» and «Laquered cabinet finishes»: the box whose name reads «brina» holds the image 20231124-7296-BR.jpg with alt «brina», the file collected as images/20231124-7296-BR.jpg (a copy of scraping/CERAMICA-CIELO/ENJOY/images/finish-brina.jpg, the same address, checked byte for byte); matched by this sidecar's build script and the picture seen."
+    },
+    {
+      "option": "cemento",
+      "image": "images/20231124-7297-CM.jpg",
+      "proof": "Product page https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ermes+cabinet+with+washbasin/421, finishes accordion under «Ceramic washbasin finishes» and «Laquered cabinet finishes»: the box whose name reads «cemento» holds the image 20231124-7297-CM.jpg with alt «cemento», the file collected as images/20231124-7297-CM.jpg (a copy of scraping/CERAMICA-CIELO/ENJOY/images/finish-cemento.jpg, the same address, checked byte for byte); matched by this sidecar's build script and the picture seen."
+    },
+    {
+      "option": "basalto",
+      "image": "images/20231124-7298-BA.jpg",
+      "proof": "Product page https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ermes+cabinet+with+washbasin/421, finishes accordion under «Ceramic washbasin finishes» and «Laquered cabinet finishes»: the box whose name reads «basalto» holds the image 20231124-7298-BA.jpg with alt «basalto», the file collected as images/20231124-7298-BA.jpg (a copy of scraping/CERAMICA-CIELO/ENJOY/images/finish-basalto.jpg, the same address, checked byte for byte); matched by this sidecar's build script and the picture seen."
+    },
+    {
+      "option": "lavagna",
+      "image": "images/20231124-7299-LV.jpg",
+      "proof": "Product page https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ermes+cabinet+with+washbasin/421, finishes accordion under «Ceramic washbasin finishes»: the box whose name reads «lavagna» holds the image 20231124-7299-LV.jpg with alt «lavagna», the file collected as images/20231124-7299-LV.jpg (a copy of scraping/CERAMICA-CIELO/ENJOY/images/finish-lavagna.jpg, the same address, checked byte for byte); matched by this sidecar's build script and the picture seen."
+    },
+    {
+      "option": "fango",
+      "image": "images/20231124-7300-FN.jpg",
+      "proof": "Product page https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ermes+cabinet+with+washbasin/421, finishes accordion under «Ceramic washbasin finishes»: the box whose name reads «fango» holds the image 20231124-7300-FN.jpg with alt «fango», the file collected as images/20231124-7300-FN.jpg (a copy of scraping/CERAMICA-CIELO/ENJOY/images/finish-fango.jpg, the same address, checked byte for byte); matched by this sidecar's build script and the picture seen."
+    },
+    {
+      "option": "cacao",
+      "image": "images/20231124-7301-CA.jpg",
+      "proof": "Product page https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ermes+cabinet+with+washbasin/421, finishes accordion under «Ceramic washbasin finishes»: the box whose name reads «cacao» holds the image 20231124-7301-CA.jpg with alt «cacao», the file collected as images/20231124-7301-CA.jpg (a copy of scraping/CERAMICA-CIELO/ENJOY/images/finish-cacao.jpg, the same address, checked byte for byte); matched by this sidecar's build script and the picture seen."
+    },
+    {
+      "option": "arenaria",
+      "image": "images/20231124-7302-AN.jpg",
+      "proof": "Product page https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ermes+cabinet+with+washbasin/421, finishes accordion under «Ceramic washbasin finishes» and «Laquered cabinet finishes»: the box whose name reads «arenaria» holds the image 20231124-7302-AN.jpg with alt «arenaria», the file collected as images/20231124-7302-AN.jpg (a copy of scraping/CERAMICA-CIELO/ENJOY/images/finish-arenaria.jpg, the same address, checked byte for byte); matched by this sidecar's build script and the picture seen."
+    },
+    {
+      "option": "avena",
+      "image": "images/20231124-7303-AV.jpg",
+      "proof": "Product page https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ermes+cabinet+with+washbasin/421, finishes accordion under «Ceramic washbasin finishes» and «Laquered cabinet finishes»: the box whose name reads «avena» holds the image 20231124-7303-AV.jpg with alt «avena», the file collected as images/20231124-7303-AV.jpg (a copy of scraping/CERAMICA-CIELO/ENJOY/images/finish-avena.jpg, the same address, checked byte for byte); matched by this sidecar's build script and the picture seen."
+    },
+    {
+      "option": "muschio",
+      "image": "images/20231124-7304-MU.jpg",
+      "proof": "Product page https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ermes+cabinet+with+washbasin/421, finishes accordion under «Ceramic washbasin finishes» and «Laquered cabinet finishes»: the box whose name reads «muschio» holds the image 20231124-7304-MU.jpg with alt «muschio», the file collected as images/20231124-7304-MU.jpg (a copy of scraping/CERAMICA-CIELO/ENJOY/images/finish-muschio.jpg, the same address, checked byte for byte); matched by this sidecar's build script and the picture seen."
+    },
+    {
+      "option": "agave",
+      "image": "images/20231124-7305-AG.jpg",
+      "proof": "Product page https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ermes+cabinet+with+washbasin/421, finishes accordion under «Ceramic washbasin finishes» and «Laquered cabinet finishes»: the box whose name reads «agave» holds the image 20231124-7305-AG.jpg with alt «agave», the file collected as images/20231124-7305-AG.jpg (a copy of scraping/CERAMICA-CIELO/ENJOY/images/finish-agave.jpg, the same address, checked byte for byte); matched by this sidecar's build script and the picture seen."
+    },
+    {
+      "option": "lino",
+      "image": "images/20231124-7306-LN.jpg",
+      "proof": "Product page https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ermes+cabinet+with+washbasin/421, finishes accordion under «Ceramic washbasin finishes» and «Laquered cabinet finishes»: the box whose name reads «lino» holds the image 20231124-7306-LN.jpg with alt «lino», the file collected as images/20231124-7306-LN.jpg (a copy of scraping/CERAMICA-CIELO/ENJOY/images/finish-lino.jpg, the same address, checked byte for byte); matched by this sidecar's build script and the picture seen."
+    },
+    {
+      "option": "canapa",
+      "image": "images/20231124-7307-CN.jpg",
+      "proof": "Product page https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ermes+cabinet+with+washbasin/421, finishes accordion under «Ceramic washbasin finishes»: the box whose name reads «canapa» holds the image 20231124-7307-CN.jpg with alt «canapa», the file collected as images/20231124-7307-CN.jpg (a copy of scraping/CERAMICA-CIELO/ENJOY/images/finish-canapa.jpg, the same address, checked byte for byte); matched by this sidecar's build script and the picture seen."
+    },
+    {
+      "option": "cipria",
+      "image": "images/20231124-7308-CP.jpg",
+      "proof": "Product page https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ermes+cabinet+with+washbasin/421, finishes accordion under «Ceramic washbasin finishes»: the box whose name reads «cipria» holds the image 20231124-7308-CP.jpg with alt «cipria», the file collected as images/20231124-7308-CP.jpg (a copy of scraping/CERAMICA-CIELO/ENJOY/images/finish-cipria.jpg, the same address, checked byte for byte); matched by this sidecar's build script and the picture seen."
+    },
+    {
+      "option": "polvere",
+      "image": "images/20231124-7309-PL.jpg",
+      "proof": "Product page https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ermes+cabinet+with+washbasin/421, finishes accordion under «Ceramic washbasin finishes»: the box whose name reads «polvere» holds the image 20231124-7309-PL.jpg with alt «polvere», the file collected as images/20231124-7309-PL.jpg (a copy of scraping/CERAMICA-CIELO/ENJOY/images/finish-polvere.jpg, the same address, checked byte for byte); matched by this sidecar's build script and the picture seen."
+    },
+    {
+      "option": "oltremare",
+      "image": "images/20231124-7315-OL.jpg",
+      "proof": "Product page https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ermes+cabinet+with+washbasin/421, finishes accordion under «Ceramic washbasin finishes» and «Laquered cabinet finishes»: the box whose name reads «oltremare» holds the image 20231124-7315-OL.jpg with alt «oltremare», the file collected as images/20231124-7315-OL.jpg (a copy of scraping/CERAMICA-CIELO/ENJOY/images/finish-oltremare.jpg, the same address, checked byte for byte); matched by this sidecar's build script and the picture seen."
+    },
+    {
+      "option": "smeraldo",
+      "image": "images/20231124-7314-SM.jpg",
+      "proof": "Product page https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ermes+cabinet+with+washbasin/421, finishes accordion under «Ceramic washbasin finishes» and «Laquered cabinet finishes»: the box whose name reads «smeraldo» holds the image 20231124-7314-SM.jpg with alt «smeraldo», the file collected as images/20231124-7314-SM.jpg (a copy of scraping/CERAMICA-CIELO/ENJOY/images/finish-smeraldo.jpg, the same address, checked byte for byte); matched by this sidecar's build script and the picture seen."
+    },
+    {
+      "option": "alga",
+      "image": "images/20231124-7310-AL.jpg",
+      "proof": "Product page https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ermes+cabinet+with+washbasin/421, finishes accordion under «Ceramic washbasin finishes» and «Laquered cabinet finishes»: the box whose name reads «alga» holds the image 20231124-7310-AL.jpg with alt «alga», the file collected as images/20231124-7310-AL.jpg (a copy of scraping/CERAMICA-CIELO/ENJOY/images/finish-alga.jpg, the same address, checked byte for byte); matched by this sidecar's build script and the picture seen."
+    },
+    {
+      "option": "anemone",
+      "image": "images/20231124-7311-AM.jpg",
+      "proof": "Product page https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ermes+cabinet+with+washbasin/421, finishes accordion under «Ceramic washbasin finishes» and «Laquered cabinet finishes»: the box whose name reads «anemone» holds the image 20231124-7311-AM.jpg with alt «anemone», the file collected as images/20231124-7311-AM.jpg (a copy of scraping/CERAMICA-CIELO/ENJOY/images/finish-anemone.jpg, the same address, checked byte for byte); matched by this sidecar's build script and the picture seen."
+    },
+    {
+      "option": "corallo",
+      "image": "images/20231124-7313-CO.jpg",
+      "proof": "Product page https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ermes+cabinet+with+washbasin/421, finishes accordion under «Ceramic washbasin finishes» and «Laquered cabinet finishes»: the box whose name reads «corallo» holds the image 20231124-7313-CO.jpg with alt «corallo», the file collected as images/20231124-7313-CO.jpg (a copy of scraping/CERAMICA-CIELO/ENJOY/images/finish-corallo.jpg, the same address, checked byte for byte); matched by this sidecar's build script and the picture seen."
+    },
+    {
+      "option": "ninfea",
+      "image": "images/20231124-7312-NI.jpg",
+      "proof": "Product page https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ermes+cabinet+with+washbasin/421, finishes accordion under «Ceramic washbasin finishes» and «Laquered cabinet finishes»: the box whose name reads «ninfea» holds the image 20231124-7312-NI.jpg with alt «ninfea», the file collected as images/20231124-7312-NI.jpg (a copy of scraping/CERAMICA-CIELO/ENJOY/images/finish-ninfea.jpg, the same address, checked byte for byte); matched by this sidecar's build script and the picture seen."
+    },
+    {
+      "option": "rovere nero",
+      "image": "images/20231124-7328-RO.jpg",
+      "proof": "Product page https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ermes+cabinet+with+washbasin/421, finishes accordion under «Wooden cabinet finishes»: the box whose name reads «rovere nero» holds the image 20231124-7328-RO.jpg with alt «rovere nero», the file collected as images/20231124-7328-RO.jpg (a copy of scraping/CERAMICA-CIELO/ARES/images/20231124-7328-RO.jpg, the same address, checked byte for byte); matched by this sidecar's build script and the picture seen."
+    },
+    {
+      "option": "ROVERE TINTO NOCE",
+      "image": "images/20240930-7502-RT.jpg",
+      "proof": "Product page https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ermes+cabinet+with+washbasin/421, finishes accordion under «Wooden cabinet finishes»: the box whose name reads «ROVERE TINTO NOCE» holds the image 20240930-7502-RT.jpg with alt «ROVERE TINTO NOCE», the file collected as images/20240930-7502-RT.jpg (a copy of scraping/CERAMICA-CIELO/ARES/images/20240930-7502-RT.jpg, the same address, checked byte for byte); matched by this sidecar's build script and the picture seen."
+    },
+    {
+      "option": "rovere sbiancato",
+      "image": "images/20231124-7324-RS.jpg",
+      "proof": "Product page https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ermes+cabinet+with+washbasin/421, finishes accordion under «Wooden cabinet finishes»: the box whose name reads «rovere sbiancato» holds the image 20231124-7324-RS.jpg with alt «rovere sbiancato», the file collected as images/20231124-7324-RS.jpg (a copy of scraping/CERAMICA-CIELO/ARES/images/20231124-7324-RS.jpg, the same address, checked byte for byte); matched by this sidecar's build script and the picture seen."
+    },
+    {
+      "option": "rovere naturale",
+      "image": "images/20231124-7325-RN.jpg",
+      "proof": "Product page https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ermes+cabinet+with+washbasin/421, finishes accordion under «Wooden cabinet finishes»: the box whose name reads «rovere naturale» holds the image 20231124-7325-RN.jpg with alt «rovere naturale», the file collected as images/20231124-7325-RN.jpg (a copy of scraping/CERAMICA-CIELO/ARES/images/20231124-7325-RN.jpg, the same address, checked byte for byte); matched by this sidecar's build script and the picture seen."
+    },
+    {
+      "option": "eucalipto",
+      "image": "images/20231124-7329-EU.jpg",
+      "proof": "Product page https://www.ceramicacielo.it/en/products/furnitures/cabinets+with+washbasin/ermes+cabinet+with+washbasin/421, finishes accordion under «Wooden cabinet finishes»: the box whose name reads «eucalipto» holds the image 20231124-7329-EU.jpg with alt «eucalipto», the file collected as images/20231124-7329-EU.jpg (a copy of scraping/CERAMICA-CIELO/ARES/images/20231124-7329-EU.jpg, the same address, checked byte for byte); matched by this sidecar's build script and the picture seen."
+    }
+  ],
+  "media": {
+    "card": {
+      "file": "images/20261009-9557-260420_OMAR-CIELO-469_C.webp",
+      "alt": {
+        "el": "Το Ermes σε Cioccolato σε σκοτεινό μπάνιο, κάτω από ψηλό καθρέπτη και κρεμαστό φωτιστικό, με πετσέτα δίπλα του",
+        "en": "Ermes in Cioccolato in a dark bathroom, under a tall mirror and a hanging lamp, a towel beside it"
+      }
+    },
+    "hero": {
+      "file": "images/20261009-9551-orizz1-v2.webp",
+      "alt": {
+        "el": "Το Ermes σε σκούρο καφέ γυαλιστερό φινίρισμα σε σκοτεινό μπάνιο, με πετσέτα δίπλα του και λευκή μπανιέρα στην άκρη",
+        "en": "Ermes in a dark brown glossy finish in a dark bathroom, a towel beside it and a white bath at the edge"
+      },
+      "position": "50% 0%"
+    },
+    "portraits": [
+      {
+        "file": "images/20261009-9552-vert1-v2.webp",
+        "alt": {
+          "el": "Το Ermes σε σκούρο καφέ γυαλιστερό φινίρισμα κάτω από ψηλό καθρέπτη, με πετσέτα δίπλα του",
+          "en": "Ermes in a dark brown glossy finish under a tall mirror, a towel beside it"
+        }
+      },
+      {
+        "file": "images/20261009-9559-260420_OMAR-CIELO-521_A.webp",
+        "alt": {
+          "el": "Κοντινό στη λεκάνη του Ermes με χρωμέ μπαταρία, σαπούνι και μεταλλικό βάζο στον πάγκο",
+          "en": "Close view of the Ermes basin with a chrome tap, a soap and a metal jar on the top"
+        }
+      }
+    ]
+  },
+  "products": {
+    "imageMode": "isolated",
+    "imageKinds": [
+      "product",
+      "ambient",
+      "detail"
+    ],
+    "specs": {
+      "Dimensions": {
+        "key": "dimensions"
+      }
+    },
+    "items": {
+      "Ermes cabinet with washbasin": {
+        "slug": "cabinet-with-washbasin",
+        "card": "images/20260610-9237-ermes.webp",
+        "alts": {
+          "images/20261009-9562-orizz1-v2.webp": {
+            "el": "Το Ermes σε σκούρο καφέ γυαλιστερό φινίρισμα σε σκοτεινό μπάνιο, με πετσέτα δίπλα του",
+            "en": "The Ermes cabinet with washbasin in a dark brown glossy finish in a dark bathroom, a towel beside it"
+          },
+          "images/20261009-9563-260420_OMAR-CIELO-469_C.webp": {
+            "el": "Το Ermes σε Cioccolato κάτω από ψηλό καθρέπτη και κρεμαστό φωτιστικό, με πετσέτα δίπλα του",
+            "en": "The Ermes cabinet with washbasin in Cioccolato under a tall mirror and a hanging lamp, a towel beside it"
+          },
+          "images/20261009-9564-260420_OMAR-CIELO-524_A.webp": {
+            "el": "Κοντινό στη λεκάνη και στο περιμετρικό χείλος του Ermes σε Cioccolato, με σαπούνι και μεταλλικό βάζο",
+            "en": "Close view of the Ermes basin and its raised edge in Cioccolato, with a soap and a metal jar"
+          },
+          "images/20260610-9237-ermes.webp": {
+            "el": "Το Ermes σε λευκό, με μαύρη μπαταρία, σε γκρι φόντο",
+            "en": "The Ermes cabinet with washbasin in white, with a black tap, on a grey ground"
+          }
+        },
+        "imageMode": "isolated",
+        "unknown": [
+          "The page prints the article codes by part (basin EMLAI, EMLAISF (without tap hole); cabinet EMMTL (lacquered), EMMTE (wood finish)); the record shows one code per product, as Enjoy's do, so these are not shown (collected.json, parts).",
+          "Its technical sheet EMLAI_EMLAISF_EMMTL_EMMTE.pdf (page 2) prints the label of the net weight of «lavabo / washbasin art. EMLAI / EMLAISF (senza foro/no tap hole)» with no value: no weight is shown for it.",
+          "Its technical sheet EMLAI_EMLAISF_EMMTL_EMMTE.pdf (page 2) prints the label of the net weight of «mobile / cabinet art. EMMTL / EMMTE» with no value: no weight is shown for it.",
+          "Its technical sheet EMLAI_EMLAISF_EMMTL_EMMTE.pdf (page 1) lists accessories («Pilette / click-clack drains» PIL01, PIL01NM, PIL01BR, PIL01CM; «Sifoni / siphons» SISP, SIFN, SIFBR, SIFCM); the record does not show them.",
+          "The collection page's introduction prints «(100 × 50 cm)»; the sheet /421 prints «cm 101 x 54 x 88 h». The drawing of its technical sheet (EMLAI_EMLAISF_EMMTL_EMMTE.pdf, page 2, read by eye on the rendered page) prints, without a unit, 1010 for the width, 540 for the depth and 875 for the height: the figures of the sheet's «101 x 54», none of the collection page's «100 × 50». The record shows the sheet's line as printed; the site's copy does not state «100 × 50».",
+          "The page's «2D / 3D» file is an archive (ERMES.zip), not downloaded: it is not offered."
+        ]
+      }
+    },
+    "features": true,
+    "finishGroups": {
+      "headings": {
+        "Ceramic washbasin finishes": {
+          "id": "ceramic",
+          "el": "Φινιρίσματα κεραμικού νιπτήρα"
+        },
+        "Laquered cabinet finishes": {
+          "id": "lacquered",
+          "el": "Φινιρίσματα λακαριστού επίπλου"
+        },
+        "Wooden cabinet finishes": {
+          "id": "wood",
+          "el": "Φινιρίσματα ξύλινου επίπλου"
+        }
+      },
+      "withheld": []
+    }
+  },
+  "leftOut": {
+    "documentReadings": "What the technical sheets print, page by page: the finishes by part (compared with the pages: a finish the page prints and its sheet does not is withheld from its group), the article lines and net weights by part (the weights are shown through products[].specs), the accessories, the edition month and a technical note (shown through products[].features).",
+    "files": "The files' bytes, checksums, pixel sizes or page counts and the day each reached the owner's computer: for checking the files against the download log.",
+    "collection.categoryNote": "The builder's note on the family, not printed: the sidecar names the category.",
+    "collection.designerBlock": "The page's designers' block (name, link, portrait): the record states the name; the portrait is not a picture of the collection.",
+    "collection.productGroups": "The collection page's groups of cards; the record lists its own products, and another line's card is not one.",
+    "collection.configurator": "The page's link to Cielo's configurator: the site does not link to the maker's tools.",
+    "collection.metaTexts": "The pages' head texts, which use prestige words: never shown.",
+    "collection.features[].printedAs": "Where the page prints each feature (the quote and the paragraph under «BE ICONIC»): the introduction draws on them.",
+    "collection.finishes[].printedUnder": "The groups each finish is printed under: each product's page shows its finishes in those groups (products.finishGroups); the head lists each name once.",
+    "collection.images[].placement": "Where the maker's page shows each picture: a note for choosing the slots.",
+    "collection.images[].localCopyFrom": "The file each local copy was made from (files[].copyOf).",
+    "products[].makerCategory": "The products menu's heading above the sub-category: the record's category is the sidecar's.",
+    "products[].parts": "The article codes by part, as printed: the record shows one code per product, so none is shown (each product's unknown).",
+    "products[].detailLines": "The sheet's detail lines as printed, from which the specs and parts are read.",
+    "products[].byAddressOnly": "The «2D / 3D» link, recorded by its address: an archive, or an address with no file; not offered.",
+    "products[].configurator": "The page's link to Cielo's configurator: the site does not link to the maker's tools.",
+    "products[].metaTexts": "The pages' head texts, which use prestige words: never shown.",
+    "products[].images[].placement": "Where the maker's page shows each picture.",
+    "products[].images[].captionReading": "The builder's reading of each caption item (this product, another line's, a finish): the alt texts name what the captions print."
+  },
+  "enquiry": [
+    "info"
+  ],
+  "unknown": [
+    "Year and finish codes are not printed.",
+    "The pages print each product's finishes in groups, by part or by the maker's palette; the head lists every name once (32), and each product's page shows them in its groups (products.finishGroups).",
+    "No designer is printed for Ermes: its page's designers' block is empty."
+  ],
+  "notes": [
+    "Written by /home/claude/imports2/tools/cielo_sidecar.py from collected.json and the builder's choices it holds (copy, alt texts, Greek, slots); rerun it, never edit this file.",
+    "Swatches: each finish's swatch is the file its box prints with the finish's name as alt text, checked by the script; every one seen (a glossy, matt or wood chip of the named colour). The 25 Enjoy shares and the 8 downloaded now equal Itaca's files of the same names in public/media/ceramica-cielo/finishes/, byte for byte.",
+    "Pictures: every picture seen at full size before it was given a slot. A product's picture that repeats one it shows before it (the same file, or the collection page's 1000×750 card of the sheet's 1333×1000 render) is a «copy» (collected.json) and is shown once.",
+    "Captions: the collection's photographs carry none; a slot's alt text names a finish or another line only where a caption printed on a byte-identical file names it (media_proof in the script).",
+    "images/20261009-9557-260420_OMAR-CIELO-469_C.webp: The same file, byte for byte, as images/20261009-9563-260420_OMAR-CIELO-469_C.webp, which the sheet /421 captions «Ermes, Cioccolato»."
+  ]
+}
