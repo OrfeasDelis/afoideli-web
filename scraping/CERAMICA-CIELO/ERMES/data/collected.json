@@ -1174,6 +1174,9 @@
           "sourceUrl": "EMLAI_EMLAISF_EMMTL_EMMTE.pdf#page=1",
           "printedAs": "NOTA TECNICA / TECHNICAL NOTE, the English after the Italian «Il mobile nella finitura in essenza ha il bordo superiore squadrato. La versione con bordo stondato è prevista solo nel mobile laccato.»"
         }
+      ],
+      "cites": [
+        "EMLAI_EMLAISF_EMMTL_EMMTE.pdf#page=1"
       ]
     }
   ],
@@ -1904,6 +1907,7 @@
     "`kind`, set in phase 2 once each picture was seen (cielo_phase2.SEEN, the builder's reading): «product», the product alone, rendered on a plain ground; «ambient», a room photograph; «detail», a close view of a part; «copy», a product's picture that repeats one it shows before it (`sameAs` names it).",
     "Ermes cabinet with washbasin: its sheet EMLAI_EMLAISF_EMMTL_EMMTE.pdf (page 2) prints «peso netto / net weight:» for «lavabo / washbasin art. EMLAI / EMLAISF (senza foro/no tap hole)» with no value.",
     "Ermes cabinet with washbasin: its sheet EMLAI_EMLAISF_EMMTL_EMMTE.pdf (page 2) prints «peso netto / net weight:» for «mobile / cabinet art. EMMTL / EMMTE» with no value.",
+    "`cites`: the sheet pages each product's net weights and technical note are read from, as their `sourceUrl` names them; the digest names those sheets among the product's sources, each with the day its file was downloaded.",
     "The collection page prints «(100 × 50 cm)» in the sentence «The polygonal silhouette (100 × 50 cm) is inspired by the formal purity of Italian design, enhancing the depth of the ceramic finish.», and the sheet «Ermes cabinet with washbasin» prints the dimension line «cm 101 x 54 x 88 h»: two measures in different figures, neither saying what it measures; both are kept as printed, and whether the site's copy states the first is for the owner."
   ]
 }

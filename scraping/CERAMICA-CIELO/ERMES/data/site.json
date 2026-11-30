@@ -259,7 +259,8 @@
           "Its technical sheet EMLAI_EMLAISF_EMMTL_EMMTE.pdf (page 2) prints the label of the net weight of «lavabo / washbasin art. EMLAI / EMLAISF (senza foro/no tap hole)» with no value: no weight is shown for it.",
           "Its technical sheet EMLAI_EMLAISF_EMMTL_EMMTE.pdf (page 2) prints the label of the net weight of «mobile / cabinet art. EMMTL / EMMTE» with no value: no weight is shown for it.",
           "Its technical sheet EMLAI_EMLAISF_EMMTL_EMMTE.pdf (page 1) lists accessories («Pilette / click-clack drains» PIL01, PIL01NM, PIL01BR, PIL01CM; «Sifoni / siphons» SISP, SIFN, SIFBR, SIFCM); the record does not show them.",
-          "The collection page's introduction prints «(100 × 50 cm)»; the sheet /421 prints «cm 101 x 54 x 88 h». The drawing of its technical sheet (EMLAI_EMLAISF_EMMTL_EMMTE.pdf, page 2, read by eye on the rendered page) prints, without a unit, 1010 for the width, 540 for the depth and 875 for the height: the figures of the sheet's «101 x 54», none of the collection page's «100 × 50». The record shows the sheet's line as printed; the site's copy does not state «100 × 50».",
+          "The page prints «Dimensions» «cm 101 x 54 x 88 h»; the drawing of its technical sheet EMLAI_EMLAISF_EMMTL_EMMTE.pdf (page 2, read by eye on the rendered page; figures printed without a unit) prints 1010, 540, 875: 875 rounds to 88, so the page's value stands as printed.",
+          "The collection page's introduction prints «(100 × 50 cm)»; the sheet /421 prints «cm 101 x 54 x 88 h», whose figures its drawing gives (1010, 540, 875). The record shows the sheet's line; the site's copy does not state «100 × 50».",
           "The page's «2D / 3D» file is an archive (ERMES.zip), not downloaded: it is not offered."
         ]
       }
@@ -316,6 +317,7 @@
     "Written by /home/claude/imports2/tools/cielo_sidecar.py from collected.json and the builder's choices it holds (copy, alt texts, Greek, slots); rerun it, never edit this file.",
     "Swatches: each finish's swatch is the file its box prints with the finish's name as alt text, checked by the script; every one seen (a glossy, matt or wood chip of the named colour). The 25 Enjoy shares and the 8 downloaded now equal Itaca's files of the same names in public/media/ceramica-cielo/finishes/, byte for byte.",
     "Pictures: every picture seen at full size before it was given a slot. A product's picture that repeats one it shows before it (the same file, or the collection page's 1000×750 card of the sheet's 1333×1000 render) is a «copy» (collected.json) and is shown once.",
+    "Measures: every dimension the pages print was compared with the drawing of the product's technical sheet, read by eye on the rendered page (cielo_sidecar.SHEETS). Where each figure is the drawing's, or the drawing's rounded to the centimetre (526 is 53, 875 is 88), the page's value stands as printed and unknown records the drawing's finer figure; where one is not (1423 against 143), the measure is not shown and unknown records both readings.",
     "Captions: the collection's photographs carry none; a slot's alt text names a finish or another line only where a caption printed on a byte-identical file names it (media_proof in the script).",
     "images/20261009-9557-260420_OMAR-CIELO-469_C.webp: The same file, byte for byte, as images/20261009-9563-260420_OMAR-CIELO-469_C.webp, which the sheet /421 captions «Ermes, Cioccolato»."
   ]
