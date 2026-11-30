@@ -43,6 +43,19 @@ describe("a product citing the documents its facts come from", () => {
     expect(family(FROM_SHEET).products[0]?.sources).toEqual([{ label: "Tap Test, website", file: null, url: "https://www.example.org/rivo/rv100", retrieved: "2026-11-15" }]);
   });
 
+  it("asks a shown feature printed on a document page to be cited too", () => {
+    const NOTE = "The spout turns through 120 degrees.";
+    const collected = edited(citing(["rv100-sheet.pdf#page=2"]), (copy) => Object.assign(firstProduct(copy), { features: [{ text: NOTE, sourceUrl: "rv100-sheet.pdf#page=1" }] }));
+    const site = edited(FAMILY_SIDECAR, (copy) => {
+      const sidecar = copy as { products: Loose; glossary: Loose };
+      Object.assign(sidecar.products, { features: true });
+      Object.assign(sidecar.glossary, { [NOTE]: "Το στόμιο περιστρέφεται κατά 120 μοίρες." });
+    });
+    expect(() => family(collected, site)).toThrow(/collected\.json: products\[0\]\.features\[0\]\.sourceUrl: "rv100-sheet\.pdf#page=1" is shown and is not among the product's cites/u);
+    const cited = edited(collected, (copy) => Object.assign(firstProduct(copy), { cites: ["rv100-sheet.pdf#page=2", "rv100-sheet.pdf#page=1"] }));
+    expect(family(cited, site).products[0]?.sources[1]?.page).toBe("PDF pages 1, 2");
+  });
+
   it.each([
     ["a cite that is not a document page", citing(["rv100-sheet.pdf"]), /collected\.json: products\[0\]\.cites\[0\]: "rv100-sheet\.pdf" is not a document page \(«file\.pdf#page=n»\)/u],
     [
