@@ -17,6 +17,7 @@ import { documentPath, greek, listed, picturePath, type Context, type FamilyFiel
 import { imageRights, MAX_SIDE, pictureJob, type PictureJob } from "./media.ts";
 import { optionName, optionNamesNote, provedImage } from "./range.ts";
 import { checkProductExtras, productExtras } from "./product-extras.ts";
+import { citedSources } from "./cites.ts";
 import { checkFinishGroups, inGroups, withheldFinishNotes } from "./finish-groups.ts";
 import type { CollectedDocumentEntry, CollectedProductEntry, ProductItemSidecar } from "./schemas.ts";
 import { refuse } from "./schemas.ts";
@@ -89,6 +90,8 @@ interface Fact {
 
 /** A key fact with the family field it stands on. */
 interface KeyedFact {
+  /** Its place among the product's printed specs. */
+  readonly at: number;
   readonly words: readonly string[];
   readonly key: string;
   readonly fact: KeyFact;
@@ -120,7 +123,7 @@ function specFacts(ctx: Context, product: CollectedProductEntry, index: number, 
     if (values.length > 1) refuse(ctx.files.site, `${field}.specs`, `"${label}" shows two values: ${listed(values)}; leave one out in products.items, or flag the conflict`);
   }
   const once = facts.filter((fact) => byLabel.get(fact.fact.label.en)?.[0] === fact);
-  return [...once].sort((a, b) => a.order - b.order || a.at - b.at).map(({ key, fact, words }) => ({ key, fact, words }));
+  return [...once].sort((a, b) => a.order - b.order || a.at - b.at).map(({ at, key, fact, words }) => ({ at, key, fact, words }));
 }
 
 type CardFact = NonNullable<SiteProduct["cardFacts"]>[number];
@@ -509,6 +512,7 @@ function mapProduct(
       ...(isWeb(product.pageUrl) ? [{ label: `${ctx.collected.brand.name}, website`, file: null, url: product.pageUrl, retrieved: product.retrieved ?? ctx.collected.retrieved }] : sources),
       ...(confirmation === null ? [] : [confirmation.source]),
       ...extras.sources,
+      ...citedSources(ctx, product, index, { specs: keyed.map((entry) => entry.at), features: (extras.fields.features ?? []).map((feature) => feature.en) }),
     ],
     ...(unknown.length === 0 ? {} : { unknown }),
     ...(flags.length === 0 ? {} : { flags: [...flags] }),

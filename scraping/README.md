@@ -112,6 +112,14 @@ again into `data/collected.json` with a sidecar, a collection is digested like a
   form of the two is refused. A document, the collection's or a product's, may carry `retrieved`, the day its file was
   downloaded and read, written YYYY-MM-DD (any other form is refused): every source written for it takes that day before
   its product's and the collection's.
+- A product whose shown facts are read from a document (a net weight from its technical sheet, a note printed on it)
+  names the pages in `cites`: `["ASLAI_ASLAISF_ASMTL_ASMTE.pdf#page=2"]`, each a document page of one of the product's
+  own documents or, failing that, of the collection's (Ceramica Cielo Teseo's sheets; Fima's PDFs, held as collection
+  documents so that they are not offered for download). Each document cited joins the product's sources once, with
+  its title, file, address, the pages cited and its `retrieved` day (`scripts/lib/digest/cites.ts`). Once a product
+  cites, each spec or feature it shows whose `sourceUrl` is a document page («file.pdf#page=n») must be among its
+  cites; a cite that is not a document page, or names a document neither holds, is refused. Without `cites` nothing
+  changes.
 - `data/site.json`, the sidecar, hand-written: only what the facts cannot give.
 - `<BRAND>/brand.json`, once per brand folder: the brand's slug, its name as the maker writes it, its legal name, web
   site, the `status` of every record of the brand (`review` until rights and copy are confirmed), its summary in both

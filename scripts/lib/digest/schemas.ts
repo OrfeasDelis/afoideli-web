@@ -109,6 +109,8 @@ const CollectedProduct = z.looseObject({
   technical: z.array(CollectedTechnicalRow).optional(),
   /** The attributes its page prints («Water Saving»), each its printed words or a printed text with its source: shown where the sidecar's products.features asks. */
   features: z.array(z.union([NonEmpty, z.looseObject({ text: NonEmpty, sourceUrl: Reference })])).optional(),
+  /** The document pages its shown facts are printed on («ASLAI.pdf#page=2»), each one of its documents or the collection's: they join its sources (cites.ts). */
+  cites: z.array(NonEmpty).optional(),
   /** The groups its page prints its finishes in, each its heading and the names under it, in order: shown where the sidecar's products.finishGroups asks. */
   finishGroups: z.array(z.looseObject({ heading: NonEmpty, finishes: z.array(NonEmpty) })).optional(),
 });
