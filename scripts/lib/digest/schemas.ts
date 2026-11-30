@@ -109,6 +109,8 @@ const CollectedProduct = z.looseObject({
   technical: z.array(CollectedTechnicalRow).optional(),
   /** The attributes its page prints («Water Saving»), each its printed words or a printed text with its source: shown where the sidecar's products.features asks. */
   features: z.array(z.union([NonEmpty, z.looseObject({ text: NonEmpty, sourceUrl: Reference })])).optional(),
+  /** The groups its page prints its finishes in, each its heading and the names under it, in order: shown where the sidecar's products.finishGroups asks. */
+  finishGroups: z.array(z.looseObject({ heading: NonEmpty, finishes: z.array(NonEmpty) })).optional(),
 });
 
 export const CollectedSchema = z.looseObject({
@@ -478,6 +480,17 @@ export const SiteSidecarSchema = z.strictObject({
        * features in Greek through the glossary, but one its summary already states (product-extras.ts). Opt-in.
        */
       features: z.literal(true).optional(),
+      /**
+       * The groups each product's page prints its finishes in (Ceramica Cielo's washbasin colours, cabinet lacquers and
+       * woods): each printed heading with its Greek and the id its finishes take after it, and the finishes of one group
+       * the record withholds while the maker's sources disagree, each with the note (finish-groups.ts). Opt-in.
+       */
+      finishGroups: z
+        .strictObject({
+          headings: z.record(z.string(), z.strictObject({ id: Slug, el: NonEmpty })),
+          withheld: z.array(z.strictObject({ product: NonEmpty, heading: NonEmpty, finish: NonEmpty, note: NonEmpty })).default([]),
+        })
+        .optional(),
     })
     .optional(),
   /**

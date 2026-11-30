@@ -59,7 +59,13 @@ export function unmappedFields(ctx: Context): readonly string[] {
   const products = Array.isArray(raw.products) ? raw.products : [];
   // A product's own technical table and its printed features, shown where the sidecar says so (product-extras.ts).
   const productTable = ctx.site.products?.technical;
-  const productKeys = [...PRODUCT, ...(productTable === undefined ? [] : ["technical"]), ...(ctx.site.products?.features === true ? ["features"] : [])];
+  // And the groups its page prints its finishes in, when the sidecar shows them (finish-groups.ts).
+  const productKeys = [
+    ...PRODUCT,
+    ...(productTable === undefined ? [] : ["technical"]),
+    ...(ctx.site.products?.features === true ? ["features"] : []),
+    ...(ctx.site.products?.finishGroups === undefined ? [] : ["finishGroups"]),
+  ];
   const paths = [
     ...extra(raw, TOP, ""),
     // Street's configurations and Collage's codes and builds, when the sidecar maps them (tables.ts).

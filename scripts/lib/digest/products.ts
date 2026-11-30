@@ -17,6 +17,7 @@ import { documentPath, greek, listed, picturePath, type Context, type FamilyFiel
 import { imageRights, MAX_SIDE, pictureJob, type PictureJob } from "./media.ts";
 import { optionName, optionNamesNote, provedImage } from "./range.ts";
 import { checkProductExtras, productExtras } from "./product-extras.ts";
+import { checkFinishGroups, inGroups, withheldFinishNotes } from "./finish-groups.ts";
 import type { CollectedDocumentEntry, CollectedProductEntry, ProductItemSidecar } from "./schemas.ts";
 import { refuse } from "./schemas.ts";
 import { lookAlikeNote, lookAlikesOf, sentenceCaseProblem, transcriptionNote, type LookAlike } from "./sentence-case.ts";
@@ -487,6 +488,7 @@ function mapProduct(
     ...(codeLeftOut === undefined ? [] : [codeLeftOut]),
     ...(item.item?.unknown ?? []),
     ...(item.item?.untied ?? []).map((entry) => entry.note),
+    ...withheldFinishNotes(ctx, product),
     ...[...new Set((item.item?.withheldCodes ?? []).map((entry) => entry.note))],
     ...optionNamesNote(ctx, product.finishes.map((finish) => finish.name)),
     ...transcriptionNotes(typeLine, summary),
@@ -520,18 +522,26 @@ function mapProduct(
     ...(parts === undefined ? {} : { finishParts: parts }),
     formats: [],
     formatLegend: [],
-    finishes: product.finishes.map((finish) => {
-      const sample = samples.get(finish.name);
-      const proved = ownFinishes ? null : provedImage(ctx, finish.name);
-      return {
-        id: slugify(finish.name),
-        name: optionName(ctx, finish.name),
-        swatch: sample !== undefined ? picturePath(ctx, sample, slug) : proved === null ? null : picturePath(ctx, proved),
-        status: "documented" as const,
-        ...(finish.code == null || finish.code === finish.name ? {} : { note: { el: finish.code, en: finish.code } }),
-        ...(finishImages.has(finish.name) ? { image: finishImages.get(finish.name) } : {}),
-      };
-    }),
+    // Each finish once, or once in every group its page prints it in where the sidecar asks (finish-groups.ts).
+    finishes: [
+      ...inGroups(
+        ctx,
+        product,
+        product.finishes.map((finish) => {
+          const sample = samples.get(finish.name);
+          const proved = ownFinishes ? null : provedImage(ctx, finish.name);
+          const option = {
+            id: slugify(finish.name),
+            name: optionName(ctx, finish.name),
+            swatch: sample !== undefined ? picturePath(ctx, sample, slug) : proved === null ? null : picturePath(ctx, proved),
+            status: "documented" as const,
+            ...(finish.code == null || finish.code === finish.name ? {} : { note: { el: finish.code, en: finish.code } }),
+            ...(finishImages.has(finish.name) ? { image: finishImages.get(finish.name) } : {}),
+          };
+          return [finish.name, option] as const;
+        }),
+      ),
+    ],
     keyFacts: [...(code === null ? [] : [{ label: { ...CODE }, value: code }]), ...keyed.map((entry) => entry.fact)],
     ...(cardFacts.length === 0 ? {} : { cardFacts: [...cardFacts] }),
     ...extras.fields,
@@ -557,6 +567,7 @@ export function mapProducts(ctx: Context, sources: readonly Source[]): ProductPa
   const { products } = ctx.collected;
   // Before the early return, so that a sidecar asking for a product table or features where no product is collected stops.
   checkProductExtras(ctx);
+  checkFinishGroups(ctx);
   if (products.length === 0) return { products: [], jobs: [] };
   if (ctx.site.products === undefined) refuse(ctx.files.site, "products", `collected.json holds ${products.length} products; give products.imageMode`);
   const keys = new Set(products.flatMap((product) => [product.name, ...(product.code == null ? [] : [product.code])]));
