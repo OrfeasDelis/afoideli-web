@@ -309,6 +309,12 @@ const ProductItem = z.strictObject({
    * must be the printed text less it, and the note goes to the product's unknown.
    */
   withheldCodes: z.array(z.strictObject({ code: NonEmpty, note: NonEmpty })).default([]),
+  /**
+   * Printed features the record does not show while the maker's sources disagree about them (a spout's length printed
+   * one way in a price list and another in a magazine), each as printed, with the conflict, which goes to the
+   * product's unknown (product-extras.ts).
+   */
+  withheldFeatures: z.array(z.strictObject({ feature: NonEmpty, note: NonEmpty })).default([]),
   /** The product's slug after the collection's, when its code would make a poor one. */
   slug: Slug.optional(),
   /** The photograph its card shows, one of its own. */
