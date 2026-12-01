@@ -19,6 +19,7 @@ import { optionName, optionNamesNote, provedImage } from "./range.ts";
 import { checkProductExtras, productExtras } from "./product-extras.ts";
 import { citedSources } from "./cites.ts";
 import { checkFinishGroups, inGroups, withheldFinishNotes } from "./finish-groups.ts";
+import { checkFinishSwatches, finishSwatch, finishSwatchJobs } from "./finish-swatches.ts";
 import type { CollectedDocumentEntry, CollectedProductEntry, ProductItemSidecar } from "./schemas.ts";
 import { refuse } from "./schemas.ts";
 import { lookAlikeNote, lookAlikesOf, sentenceCaseProblem, transcriptionNote, type LookAlike } from "./sentence-case.ts";
@@ -534,10 +535,12 @@ function mapProduct(
         product.finishes.map((finish) => {
           const sample = samples.get(finish.name);
           const proved = ownFinishes ? null : provedImage(ctx, finish.name);
+          // A finish no option of the collection names may take the sidecar's picture (finish-swatches.ts).
+          const own = finishSwatch(ctx, finish.name);
           const option = {
             id: slugify(finish.name),
             name: optionName(ctx, finish.name),
-            swatch: sample !== undefined ? picturePath(ctx, sample, slug) : proved === null ? null : picturePath(ctx, proved),
+            swatch: sample !== undefined ? picturePath(ctx, sample, slug) : own ?? (proved === null ? null : picturePath(ctx, proved)),
             status: "documented" as const,
             ...(finish.code == null || finish.code === finish.name ? {} : { note: { el: finish.code, en: finish.code } }),
             ...(finishImages.has(finish.name) ? { image: finishImages.get(finish.name) } : {}),
@@ -572,6 +575,7 @@ export function mapProducts(ctx: Context, sources: readonly Source[]): ProductPa
   // Before the early return, so that a sidecar asking for a product table or features where no product is collected stops.
   checkProductExtras(ctx);
   checkFinishGroups(ctx);
+  checkFinishSwatches(ctx);
   if (products.length === 0) return { products: [], jobs: [] };
   if (ctx.site.products === undefined) refuse(ctx.files.site, "products", `collected.json holds ${products.length} products; give products.imageMode`);
   const keys = new Set(products.flatMap((product) => [product.name, ...(product.code == null ? [] : [product.code])]));
@@ -592,5 +596,5 @@ export function mapProducts(ctx: Context, sources: readonly Source[]): ProductPa
   const slugs = mapped.map(({ record }) => record.slug);
   const twice = slugs.find((slug, index) => slugs.indexOf(slug) !== index);
   if (twice !== undefined) refuse(ctx.files.collected, "products", `two products would both be ${twice}: their codes or names are the same`);
-  return { products: mapped.map(({ record }) => record), jobs: mapped.flatMap(({ jobs }) => jobs) };
+  return { products: mapped.map(({ record }) => record), jobs: [...mapped.flatMap(({ jobs }) => jobs), ...finishSwatchJobs(ctx)] };
 }

@@ -489,6 +489,12 @@ export const SiteSidecarSchema = z.strictObject({
        */
       features: z.literal(true).optional(),
       /**
+       * The picture of a product finish that is no option of the collection (Fima's handles and rosettes, ordered
+       * separately), by its printed name: an image collected.json lists, with the proof that ties it; every product
+       * finish of that name takes it as its swatch (finish-swatches.ts).
+       */
+      finishSwatches: z.array(z.strictObject({ finish: NonEmpty, image: NonEmpty, proof: NonEmpty })).default([]),
+      /**
        * The groups each product's page prints its finishes in (Ceramica Cielo's washbasin colours, cabinet lacquers and
        * woods): each printed heading with its Greek and the id its finishes take after it, and the finishes of one group
        * the record withholds while the maker's sources disagree, each with the note (finish-groups.ts). Opt-in.
