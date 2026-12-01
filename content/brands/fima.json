@@ -1,0 +1,34 @@
+{
+  "id": "fima",
+  "slug": "fima",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FIMA Carlo Frattini, website, Slide collection page: footer and logo",
+      "file": null,
+      "url": "https://fimacf.com/en/collezione/slide/",
+      "page": "footer: «FIMA CARLO FRATTINI S.P.A.» / «Via Borgomanero, 105» / «28010 Briga Novarese (NO) – Italia» / «Tel. + 39 03229549 ra» / «Fax +39 0322956149» / «C.F. / P.IVA vat n. it 00581 420031» / «Reg. imp. 6718 Novara – rea 133931» / «Mecc. no005923» / «Tradurre in Inglese» (and the share capital, not quoted); the logo's alt text «FIMA Carlo Frattini» (header, menu and footer)",
+      "retrieved": "2026-11-29"
+    },
+    {
+      "label": "FIMA Carlo Frattini, website, Slide collection page: structured data",
+      "file": null,
+      "url": "https://fimacf.com/en/collezione/slide/",
+      "page": "JSON-LD Organization name «FIMA CARLO FRATTINI S.P.A.», url https://fimacf.com/en/; JSON-LD WebSite name «Fima - Carlo Frattini - Taps and Accessories made in Italy», url https://fimacf.com/en/",
+      "retrieved": "2026-11-29"
+    }
+  ],
+  "unknown": [
+    "The brand's history and description are not collected: only the Slide and Snap pages were read.",
+    "The name is the owner's list's («Fima», components/pages/brands.ts), awaiting his word: the maker writes «FIMA CARLO FRATTINI S.P.A.» (footer, JSON-LD), «FIMA Carlo Frattini» (its logo's alt text) and «Fima - Carlo Frattini - Taps and Accessories made in Italy» (its site's name, which every page title ends with).",
+    "The summary rests on the site's own name, which calls the range taps and accessories.",
+    "The brand's logo is already on the site (public/brands/fima.svg): no logo line on this import's lists."
+  ],
+  "name": "Fima",
+  "legal": "FIMA CARLO FRATTINI S.P.A.",
+  "website": "https://fimacf.com/en/",
+  "summary": {
+    "el": "Μπαταρίες και αξεσουάρ της Fima.",
+    "en": "Taps and accessories by Fima."
+  }
+}
