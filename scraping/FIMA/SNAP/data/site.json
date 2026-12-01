@@ -640,7 +640,8 @@
     "products[].images[].printedAs": "How the page names the picture (og:image, JSON-LD): its proof.",
     "products[].documents[].type": "The file type the page prints beside the link; the record's type is read from the file's address.",
     "products[].documents[].read": "Whether the file was read: none was (dam.fimacf.com, closed by its robots.txt); each is offered on request.",
-    "products[].documents[].line": "The line of the saved page that prints the file's link: where it was read."
+    "products[].documents[].line": "The line of the saved page that prints the file's link: where it was read.",
+    "products[].separate[].printed": "What each part's text joins, as printed: the tie sentence's source, an option's block name and code, a part's label and code; the text shows it."
   },
   "unknown": [
     "Each article's finishes are the ones its own rows in «ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf», the source of record, document (29 of 29 articles); a finish no row of an article names is unknown for it, never unavailable. Every one documents all 13 finishes of the body.",
