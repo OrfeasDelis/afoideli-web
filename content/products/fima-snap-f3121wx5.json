@@ -57,10 +57,6 @@
     {
       "el": "το εντοιχιζόμενο τμήμα παραγγέλνεται χωριστά",
       "en": "built-in part to be ordered separately"
-    },
-    {
-      "el": "Παραγγέλνεται χωριστά: F3600W",
-      "en": "ITEM TO BE ORDERED SEPARATELY: F3600W"
     }
   ],
   "formats": [],
@@ -245,6 +241,16 @@
       "value": "F3121WX5"
     }
   ],
+  "scope": {
+    "included": [],
+    "separate": [
+      {
+        "el": "Παραγγέλνεται χωριστά: F3600W",
+        "en": "ITEM TO BE ORDERED SEPARATELY: F3600W"
+      }
+    ],
+    "shown": []
+  },
   "downloads": [
     {
       "label": {

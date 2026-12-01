@@ -45,10 +45,6 @@
     {
       "el": "το εντοιχιζόμενο τμήμα παραγγέλνεται χωριστά",
       "en": "built-in part to be ordered separately"
-    },
-    {
-      "el": "Παραγγέλνεται χωριστά: F3000",
-      "en": "ITEM TO BE ORDERED SEPARATELY: F3000"
     }
   ],
   "formats": [],
@@ -233,6 +229,16 @@
       "value": "F3119X2"
     }
   ],
+  "scope": {
+    "included": [],
+    "separate": [
+      {
+        "el": "Παραγγέλνεται χωριστά: F3000",
+        "en": "ITEM TO BE ORDERED SEPARATELY: F3000"
+      }
+    ],
+    "shown": []
+  },
   "downloads": [
     {
       "label": {

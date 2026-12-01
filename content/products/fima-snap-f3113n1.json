@@ -45,10 +45,6 @@
     {
       "el": "το εντοιχιζόμενο τμήμα παραγγέλνεται χωριστά",
       "en": "built-in part to be ordered separately"
-    },
-    {
-      "el": "Παραγγέλνεται χωριστά: F3050",
-      "en": "ITEM TO BE ORDERED SEPARATELY: F3050"
     }
   ],
   "formats": [],
@@ -233,6 +229,16 @@
       "value": "F3113N1"
     }
   ],
+  "scope": {
+    "included": [],
+    "separate": [
+      {
+        "el": "Παραγγέλνεται χωριστά: F3050",
+        "en": "ITEM TO BE ORDERED SEPARATELY: F3050"
+      }
+    ],
+    "shown": []
+  },
   "downloads": [
     {
       "label": {

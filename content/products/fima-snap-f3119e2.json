@@ -49,10 +49,6 @@
     {
       "el": "το εντοιχιζόμενο τμήμα παραγγέλνεται χωριστά",
       "en": "built-in part to be ordered separately"
-    },
-    {
-      "el": "Παραγγέλνεται χωριστά: F3800",
-      "en": "ITEM TO BE ORDERED SEPARATELY: F3800"
     }
   ],
   "formats": [],
@@ -237,6 +233,16 @@
       "value": "F3119E2"
     }
   ],
+  "scope": {
+    "included": [],
+    "separate": [
+      {
+        "el": "Παραγγέλνεται χωριστά: F3800",
+        "en": "ITEM TO BE ORDERED SEPARATELY: F3800"
+      }
+    ],
+    "shown": []
+  },
   "downloads": [
     {
       "label": {

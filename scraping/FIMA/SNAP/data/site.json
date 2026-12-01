@@ -580,7 +580,8 @@
         }
       }
     },
-    "features": true
+    "features": true,
+    "separate": true
   },
   "enquiry": [
     "info",
@@ -625,12 +626,12 @@
     "products[].awards": "The «Awards» tab prints none for any article.",
     "products[].spareParts": "The «Spare parts» tab: spare parts are not part of the catalogue.",
     "products[].relatedProducts": "The page's «Related products» cards: the maker's suggestions, not shown.",
-    "products[].configuratorAsSaved": "The maker's configurator saved inside some pages (another host's document, config.fimacf.com): not used, but for the complete codes it prints, which phase 2 shows as finish codes where the source of record documents the finish.",
+    "products[].configuratorAsSaved": "The maker's configurator saved inside some pages (another host's document, config.fimacf.com, whose robots.txt answered 404 on 2026-12-01): not used, but for the complete codes it prints, which phase 2 shows as finish codes where the source of record documents the finish, and the swatch file its panel names for each body finish, on the download list.",
     "products[].inSeriesList": "The article's entry in the maker's series list: how it was found.",
     "products[].onCollectionPage": "The article's card on the collection page: how it was found.",
     "products[].fromDocuments": "Everything the documents print for the article, as read: mapped to its finishes, groups, features and cites; the rest (Italian names and lines, the variants without waste, the other price list's reading and the differences, the magazine's captions) kept and named in its unknown.",
-    "products[].mandatoryProducts": "The built-in part the page names under an empty heading: shown from the price list as the part ordered separately, by its code.",
-    "products[].orderSeparately": "The page's dialog «Product to be ordered separately»: shown from the price list as the part ordered separately, by its code.",
+    "products[].mandatoryProducts": "The built-in part the page names under an empty heading: shown from the price list among the parts sold separately, by its code.",
+    "products[].orderSeparately": "The page's dialog «Product to be ordered separately»: shown from the price list among the parts sold separately, by its code.",
     "products[].specs[].printed": "The line as printed, before it was split at its colon.",
     "products[].specs[].iconAlt": "The icon's alt text.",
     "products[].specs[].icon": "The icon the «Features» tab draws beside a line: the site draws its own icons.",
@@ -645,6 +646,7 @@
     "Each article's finishes are the ones its own rows in «ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf», the source of record, document (29 of 29 articles); a finish no row of an article names is unknown for it, never unavailable. Every one documents all 13 finishes of the body.",
     "A complete code (the article's code and the finish's joined, «F3111CS») is shown only where a source prints that exact string: 28 finishes of 3 articles (the captions of «ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» and the configurator's codes by finish saved inside 2 product pages); every other finish shows its finish code as the list's row prints it (CR, HL…). No source prints how an article code and a finish code make an order code, and the owner, asked on 2026-11-29, has not said.",
     "Every product page's «Features» tab prints «Weight: 0.8 kg» or «Pieces: 1» on articles of many types (and some pages a measure with no label): a default of the maker's site by our reading, which no document confirms; not shown.",
+    "The body finishes' swatches (CR, HL, CN, OR, ZL, BS, HS, NS, SN, OS, CS, ZS, KS) are not shown yet: the download list names each file the maker's configurator draws for it on config.fimacf.com (its lines after the ones the owner has run), and a finish takes its swatch once its file is downloaded, logged and checked; until then the finishes are names.",
     "The files each article's page offers (technical drawings, DWG drawings, 3D models, spare-parts sheets, assembly instructions) stand on dam.fimacf.com, whose robots.txt this import obeys: none was downloaded or read, each is offered on request.",
     "13 articles are also printed without the pop-up waste («WITHOUT POP WASTE»): not shown, as the record has no field for an article's version (each product's unknown names its pattern).",
     "«ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» prints 40 articles in its section of Snap that the maker's website does not list (F3061/2, F3051WX4, F2320/4, F2454/7NOT, F4274/1, F4284/R253, F4275/1, F4285/R256, F4925/R2512, F3233N2, F3149WX3, F3149WX9, F3233N7, F3229X7, F3253X1, F3253X2, F3253X3, F3253X4, F3188X2, F3188X3, F3188X4, F3199X2, F3243/1, F2224/2, F2621/2, F2138, F2586, F1558, F1598, F2172, F2287/4NOT, F2287/4N, F2287/12N, F2940, F2158N, F2929, F1604, F2848/2, F1681 and F1237): not products of the record; the owner's question.",
@@ -657,6 +659,8 @@
     "Every type line is shown as its page prints it.",
     "Summaries: the type line the record shows, which the page prints (S-03: a page with no description has none); where that line is printed in capitals or shown in part, the block's tie sentence, which the page prints in its description.",
     "Features: the block's bullet lines of the source of record, as printed less the list's marker «•» (the product sheet draws its own); each part to be ordered separately by its printed label and code (the price is never read). The Greek is ours.",
-    "Pictures: every one seen, first on contact sheets (/home/claude/imports2/scratch/fima-phase2/sheets/), then at full size where it takes a slot. The product pictures are each article alone, rendered on a white ground (imageMode isolated)."
+    "Pictures: every one seen, first on contact sheets (/home/claude/imports2/scratch/fima-phase2/sheets/), then at full size where it takes a slot. The product pictures are each article alone, rendered on a white ground (imageMode isolated).",
+    "Parts sold separately or required (products.separate, the record's scope.separate): the block's tie sentence, then the materials of the option family it names, each by its block's English name and its code (a code alone where the sources print its colour two ways or its row misprints it), then each part the block says to order separately, by its printed label and code (the price is never read). A product's finishes are its body finishes only. Where the summary is the tie sentence, the digest does not repeat it.",
+    "The complete codes read only from the maker's configurator, saved inside the product pages (products[].configuratorAsSaved), stand: config.fimacf.com's robots.txt answered 404 on 2026-12-01 (https://config.fimacf.com/robots.txt, saved in /home/claude/imports2/scratch/robots/), which fetch.py reads as no rules. The same host's swatch files for the body finishes are on the download list."
   ]
 }

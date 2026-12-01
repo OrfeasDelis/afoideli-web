@@ -448,6 +448,27 @@
         "use": "a source only: never a download, never copied into the repository; no price of it is read"
       }
     ],
+    "cites": [
+      "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=366",
+      "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=368",
+      "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=369",
+      "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=370",
+      "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=371",
+      "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=372",
+      "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=373",
+      "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=374",
+      "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=375",
+      "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=376",
+      "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=377",
+      "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=378",
+      "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=380",
+      "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=381",
+      "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=383",
+      "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=384",
+      "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=385",
+      "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=386",
+      "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=396"
+    ],
     "headings": [
       {
         "tag": "h2",
@@ -13312,7 +13333,9 @@
           "text": "built-in part to be ordered separately",
           "printed": "• built-in part to be ordered separately",
           "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=372"
-        },
+        }
+      ],
+      "separate": [
         {
           "text": "ITEM TO BE ORDERED SEPARATELY: F3020",
           "printed": {
@@ -14287,7 +14310,9 @@
           "text": "built-in part to be ordered separately",
           "printed": "• built-in part to be ordered separately",
           "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=372"
-        },
+        }
+      ],
+      "separate": [
         {
           "text": "ITEM TO BE ORDERED SEPARATELY: F3600W",
           "printed": {
@@ -14786,7 +14811,7 @@
         "state": "loaded",
         "title": "Configurator - Fima - Carlo Frattini F3121WLX5",
         "note": "the configurator's document as the renderer saved it, inlined in the page: its sidebar's panels and script data stand here exactly as saved",
-        "printedBy": "the configurator's own document (config.fimacf.com), which the renderer loaded inside the page's frame and saved; config.fimacf.com's robots.txt was not read",
+        "printedBy": "the configurator's own document (config.fimacf.com), which the renderer loaded inside the page's frame and saved; config.fimacf.com's robots.txt answered 404 on 2026-12-01: no rules",
         "currentCode": "F3121WLX5",
         "currentCodePrinted": "var CURRENT_CODE = \"F3121WLX5\";",
         "finishesPanel": {
@@ -15665,7 +15690,9 @@
           "text": "built-in part to be ordered separately",
           "printed": "• built-in part to be ordered separately",
           "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=373"
-        },
+        }
+      ],
+      "separate": [
         {
           "text": "ITEM TO BE ORDERED SEPARATELY: F3600W",
           "printed": {
@@ -16648,7 +16675,9 @@
           "text": "built-in part to be ordered separately",
           "printed": "• built-in part to be ordered separately",
           "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=373"
-        },
+        }
+      ],
+      "separate": [
         {
           "text": "ITEM TO BE ORDERED SEPARATELY: F3600W",
           "printed": {
@@ -17631,7 +17660,9 @@
           "text": "built-in part to be ordered separately",
           "printed": "• built-in part to be ordered separately",
           "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=374"
-        },
+        }
+      ],
+      "separate": [
         {
           "text": "ITEM TO BE ORDERED SEPARATELY: F3600W",
           "printed": {
@@ -18614,7 +18645,9 @@
           "text": "built-in part to be ordered separately",
           "printed": "• built-in part to be ordered separately",
           "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=374"
-        },
+        }
+      ],
+      "separate": [
         {
           "text": "ITEM TO BE ORDERED SEPARATELY: F3600W",
           "printed": {
@@ -19577,7 +19610,9 @@
           "text": "built-in part to be ordered separately",
           "printed": "• built-in part to be ordered separately",
           "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=375"
-        },
+        }
+      ],
+      "separate": [
         {
           "text": "ITEM TO BE ORDERED SEPARATELY: F3600W",
           "printed": {
@@ -20560,7 +20595,9 @@
           "text": "built-in part to be ordered separately",
           "printed": "• built-in part to be ordered separately",
           "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=375"
-        },
+        }
+      ],
+      "separate": [
         {
           "text": "ITEM TO BE ORDERED SEPARATELY: F3600W",
           "printed": {
@@ -21543,7 +21580,9 @@
           "text": "built-in part to be ordered separately",
           "printed": "• built-in part to be ordered separately",
           "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=376"
-        },
+        }
+      ],
+      "separate": [
         {
           "text": "ITEM TO BE ORDERED SEPARATELY: F3600W",
           "printed": {
@@ -24385,7 +24424,9 @@
           "text": "built-in part to be ordered separately",
           "printed": "• built-in part to be ordered separately",
           "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=385"
-        },
+        }
+      ],
+      "separate": [
         {
           "text": "ITEM TO BE ORDERED SEPARATELY: F3400W",
           "printed": {
@@ -25208,7 +25249,9 @@
           "text": "built-in part to be ordered separately",
           "printed": "• built-in part to be ordered separately",
           "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=385"
-        },
+        }
+      ],
+      "separate": [
         {
           "text": "ITEM TO BE ORDERED SEPARATELY: F3400W",
           "printed": {
@@ -27261,7 +27304,9 @@
           "text": "built-in part to be ordered separately",
           "printed": "• built-in part to be ordered separately",
           "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=386"
-        },
+        }
+      ],
+      "separate": [
         {
           "text": "ITEM TO BE ORDERED SEPARATELY: F4000",
           "printed": {
@@ -27985,7 +28030,9 @@
           "text": "built-in part to be ordered separately",
           "printed": "• built-in part to be ordered separately",
           "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=384"
-        },
+        }
+      ],
+      "separate": [
         {
           "text": "ITEM TO BE ORDERED SEPARATELY: F3000",
           "printed": {
@@ -28440,7 +28487,7 @@
         "state": "loaded",
         "title": "Configurator - Fima - Carlo Frattini F3119X1",
         "note": "the configurator's document as the renderer saved it, inlined in the page: its sidebar's panels and script data stand here exactly as saved",
-        "printedBy": "the configurator's own document (config.fimacf.com), which the renderer loaded inside the page's frame and saved; config.fimacf.com's robots.txt was not read",
+        "printedBy": "the configurator's own document (config.fimacf.com), which the renderer loaded inside the page's frame and saved; config.fimacf.com's robots.txt answered 404 on 2026-12-01: no rules",
         "currentCode": "F3119X1",
         "currentCodePrinted": "var CURRENT_CODE = \"F3119X1\";",
         "finishesPanel": {
@@ -29025,7 +29072,9 @@
           "text": "built-in part to be ordered separately",
           "printed": "• built-in part to be ordered separately",
           "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=383"
-        },
+        }
+      ],
+      "separate": [
         {
           "text": "ITEM TO BE ORDERED SEPARATELY: F3000",
           "printed": {
@@ -29737,7 +29786,9 @@
           "text": "built-in part to be ordered separately",
           "printed": "• built-in part to be ordered separately",
           "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=384"
-        },
+        }
+      ],
+      "separate": [
         {
           "text": "ITEM TO BE ORDERED SEPARATELY: F3800",
           "printed": {
@@ -30423,7 +30474,9 @@
           "text": "built-in part to be ordered separately",
           "printed": "• built-in part to be ordered separately",
           "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=384"
-        },
+        }
+      ],
+      "separate": [
         {
           "text": "ITEM TO BE ORDERED SEPARATELY: F3800",
           "printed": {
@@ -31709,7 +31762,9 @@
           "text": "built-in part to be ordered separately",
           "printed": "• built-in part to be ordered separately",
           "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=380"
-        },
+        }
+      ],
+      "separate": [
         {
           "text": "ITEM TO BE ORDERED SEPARATELY: F3020",
           "printed": {
@@ -32988,7 +33043,9 @@
           "text": "built-in part to be ordered separately",
           "printed": "• built-in part to be ordered separately",
           "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=383"
-        },
+        }
+      ],
+      "separate": [
         {
           "text": "ITEM TO BE ORDERED SEPARATELY: F3050",
           "printed": {
@@ -33020,7 +33077,7 @@
     "Pages read through Firecrawl on 2026-11-29 (31 pages): the collection page (https://fimacf.com/en/collezione/snap/), the maker's public series list (https://fimacf.com/en/wp-json/wp/v2/product?product_serie=117&per_page=100, 29 articles, the only complete list: the page prints 15 cards and loads the rest on request) and 29 article pages; every page answered 200 from no cache, each read by fima_parse.py version 4. Nothing on any page is addressed to an AI. retrieved, at the top of this file, is the day the collection page and its series list were read, 2026-11-29 (the digest dates the collection page's own source by it); every product carries the day its own page was read (products[].retrieved): 2026-11-29, 29 products.",
     "Which articles are whose: the series list places 29 articles in «Snap». None of them is filed under the handles' categories (maniglie-op_en, handle_en). products holds the 29 articles whose own page is read (29 taps and shower pieces). An option's tie to an article is recorded only where a page prints it: products[].optionalItems, and each option's offeredAsOptionalItemOn; a description line that names a family of articles by a code with blanks stays in that description and ties nothing. Each product's categories are the maker's slugs (products[].categories), with their names where the page's meta description prints them.",
     "products[].name is the article's code and products[].type its title (the <h1>), as the site names Zucchetti's products; the page prints the code in its model line (<h3 class=\"js-model\">) and in its <title> («<series> - <code> - <title> - …»), and the maker's cards print the code above the title.",
-    "The configurator. Each article page draws the article in the maker's 3D configurator, a frame from config.fimacf.com, which the renderer saved inside the page. On 25 pages its document was still loading (its head only); on 2 pages (F3121WX8, F3129WX2) the frame is saved by an MHTML content id, with no address; on 2 pages (F3121WLX5, F3119X1) it had loaded: its sidebar prints a panel headed «Finishes» with the finishes' names (and, as attributes, their codes and swatches on config.fimacf.com), and the page's model line reads the article's code with the selected finish's code after it («F3121WLX5CR», «F3119X1CR»), where the configurator's address, its CURRENT_CODE, the <title> and the JSON-LD name print the base code. That panel is the configurator's document, not the product page's own markup, it stands on 2 pages of 29, and config.fimacf.com's robots.txt was not read: it is recorded as saved (products[].configuratorAsSaved, with its lines) and not used as finishes.",
+    "The configurator. Each article page draws the article in the maker's 3D configurator, a frame from config.fimacf.com, which the renderer saved inside the page. On 25 pages its document was still loading (its head only); on 2 pages (F3121WX8, F3129WX2) the frame is saved by an MHTML content id, with no address; on 2 pages (F3121WLX5, F3119X1) it had loaded: its sidebar prints a panel headed «Finishes» with the finishes' names (and, as attributes, their codes and swatches on config.fimacf.com), and the page's model line reads the article's code with the selected finish's code after it («F3121WLX5CR», «F3119X1CR»), where the configurator's address, its CURRENT_CODE, the <title> and the JSON-LD name print the base code. That panel is the configurator's document, not the product page's own markup, it stands on 2 pages of 29, and config.fimacf.com's robots.txt answered 404 on 2026-12-01 (https://config.fimacf.com/robots.txt, saved; no rules, as fetch.py reads it): it is recorded as saved (products[].configuratorAsSaved, with its lines) and not used as finishes; phase 2 uses it only for the complete codes it prints and for the swatch file its panel names for each body finish of the source of record, by the code attribute its panel prints (on the download list, shown once downloaded).",
     "What the pages print about finishes, exactly: no product page's own markup prints a finish as a field (no finish name, finish code or swatch; only the configurator's document does, products[].configuratorAsSaved), so products[].finishes and collection.finishes hold nothing from the pages. The word «finish» stands only in these printed lines, and no finish is derived from them: «• white and black finishes use click clack pop up waste» (F3111M, F3111, F3112: each description).",
     "White space, one rule for everything the maker prints, pages and series list alike (fima_parse.py version 3): a run of white space that holds a line break or a tab (a <br>, a new line of the page's source) is written as one space, as the page's <title> writes the same names; every other character is as printed, two spaces where two are printed and no-break spaces as no-break spaces; the ends are trimmed. Strings printed with two spaces: «CARTRIDGE WITHOUT DISTRIBUTOR  Ø 35», «FLOW STRAIGHTENER  M28X1», «HIGH FLOW CARTRIDGE WITHOUT DISTRIBUTOR  Ø35».",
     "Figures printed alike on many different articles, kept as printed: «1» on 29 of the 29 articles that print a «Pieces» line (29 products), of 15 different types; «0.8 kg» on 29 of the 29 articles that print a «Weight» line (29 products), of 15 different types; «W 0.9 x D 19 x H 38 cm» on 11 of the 20 articles that print an unlabelled line beside the icon «Dimensions icon» (11 products), of 4 different types. The same figure on the articles of 3 or more types is unlikely to be each article's own (a default of the maker's site, maybe): phase 2 leaves them off the page unless a document confirms them for the article.",
@@ -33037,7 +33094,7 @@
     "Matched to the website's articles: 29 codes (products 29): by the code its own page prints, else the code a card prints, else its address, which begins with the code as the maker writes codes in addresses (lowercase, «/» as «-», then «-»: true of all 29 pages read); matched by «its own page prints the code»: 29. 40 blocks of «ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» match no article of the website's series list (collection.documentFacts.articlesOnlyInDocuments, each with all the list prints for it and a key that no code can equal: no product; F3061/2, F3051WX4, F2320/4, F2454/7NOT, F4274/1, F4284/R253, F4275/1, F4285/R256, F4925/R2512, F3233N2, F3149WX3, F3149WX9, F3233N7, F3229X7, F3253X1, F3253X2, F3253X3, F3253X4, F3188X2, F3188X3, F3188X4, F3199X2, F3243/1, F2224/2, F2621/2, F2138, F2586, F1558, F1598, F2172, F2287/4NOT, F2287/4N, F2287/12N, F2940, F2158N, F2929, F1604, F2848/2, F1681, F1237); 0 articles of the series list match no block (collection.documentFacts.websiteArticlesNotInDocuments).",
     "Complete codes: a list prints in each row a pattern (the block's code with two blanks, «_ _») and one or more finish codes, never the two joined, and no page read prints the rule that joins them (collection.documentFacts.joinRule: «ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf»: its finishes page (PDF 366) and 3 pages without articles, covers and photographs (PDF 367, 368, 369; 2 captions); the general list's opening pages before its first section (PDF 1 to 85) were searched once, line by line in memory, for a line holding a word about codes or articles with a word about finishes or ordering, or a word «example», «esempio», «legend» or «legenda»: the only lines found head examples of installation on pages that present other lines (PDF 51, 60 and 61), which were not read further; none states how a code and a finish code are joined). A complete code is written (completeCode) only where a source prints that very string: a caption of a list or of the magazine, or the configurator's codes by finish saved inside a page, each named (completeCodePrintedBy): 28 of 377 documented finishes; the others keep the pattern and the finish code.",
     "Phase 2, the files (fima_phase2.py): each of the 44 pictures on disk (scraping/FIMA/SNAP/images, git-ignored) equals its one line of the owner's download log (/home/claude/imports2/results-imp2.jsonl: status «saved», byte size and sha256; downloaded 44 on 2026-11-30), and its pixel size, measured with Pillow after its EXIF orientation, is the one the page prints on all 44 entries that name a picture. Every picture was seen, first on contact sheets, then at full size where the sidecar gives it a role (data/site.json, notes).",
-    "Phase 2, what the documents print, mapped onto the fields the digest reads (fima_phase2.py), from «ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf», the source of record, each with its PDF page: collection.finishes, the 13 body finishes of its finishes page (PDF 366), English name as printed and code; for 29 articles its block prints, products[].finishes, the 377 finishes its own rows document, each named as the finishes page prints it, its code the complete code where a source prints that exact string (28) and else the finish code as the row prints it (no code is joined: no source prints the rule); products[].features, the block's bullet lines in English as printed, less the list's marker «•», and each part it says to order separately by its printed label and code; products[].cites, the pages all of these are printed on. The facts stay in fromDocuments and documentFacts as the documents builder read them.",
+    "Phase 2, what the documents print, mapped onto the fields the digest reads (fima_phase2.py), from «ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf», the source of record, each with its PDF page: collection.finishes, the 13 body finishes of its finishes page (PDF 366), English name as printed and code; for 29 articles its block prints, products[].finishes, the 377 body finishes its own rows document, each named as the finishes page prints it, its code the complete code where a source prints that exact string (28) and else the finish code as the row prints it (no code is joined: no source prints the rule); products[].separate, the parts sold separately or required: the 18 parts the blocks say to order separately, by their printed label and code; products[].features, the block's bullet lines in English as printed, less the list's marker «•»; products[].cites, the pages all of these are printed on, and collection.cites, every such page of the source of record with its materials page, which the collection's copy counts from. The body finishes' swatches: the download list names 13 files on config.fimacf.com, each the swatch its configurator panel draws for the body finish whose code attribute it prints; 0 are downloaded and shown (collection.finishes[].swatch). The facts stay in fromDocuments and documentFacts as the documents builder read them.",
     "The documents disagree with themselves, with each other or with the website in 9 places, each with its pages (collection.documentFacts.contradictions), recorded and resolved by nobody; an article's facts stay as its source of record prints them."
   ]
 }

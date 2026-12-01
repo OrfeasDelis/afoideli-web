@@ -48,10 +48,6 @@
     {
       "el": "το εντοιχιζόμενο τμήμα παραγγέλνεται χωριστά",
       "en": "built-in part to be ordered separately"
-    },
-    {
-      "el": "Παραγγέλνεται χωριστά: F3020",
-      "en": "ITEM TO BE ORDERED SEPARATELY: F3020"
     }
   ],
   "formats": [],
@@ -236,6 +232,16 @@
       "value": "F3114/6N"
     }
   ],
+  "scope": {
+    "included": [],
+    "separate": [
+      {
+        "el": "Παραγγέλνεται χωριστά: F3020",
+        "en": "ITEM TO BE ORDERED SEPARATELY: F3020"
+      }
+    ],
+    "shown": []
+  },
   "downloads": [
     {
       "label": {

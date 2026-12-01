@@ -40,10 +40,6 @@
     {
       "el": "το εντοιχιζόμενο τμήμα παραγγέλνεται χωριστά",
       "en": "built-in part to be ordered separately"
-    },
-    {
-      "el": "Παραγγέλνεται χωριστά: F4000",
-      "en": "ITEM TO BE ORDERED SEPARATELY: F4000"
     }
   ],
   "formats": [],
@@ -228,6 +224,16 @@
       "value": "F3119X6"
     }
   ],
+  "scope": {
+    "included": [],
+    "separate": [
+      {
+        "el": "Παραγγέλνεται χωριστά: F4000",
+        "en": "ITEM TO BE ORDERED SEPARATELY: F4000"
+      }
+    ],
+    "shown": []
+  },
   "downloads": [
     {
       "label": {
