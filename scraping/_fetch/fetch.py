@@ -4,15 +4,17 @@
 Run from the repository's root:  python scraping/_fetch/fetch.py
 
 Reads every scraping/_fetch/manifest-*.jsonl (one JSON object per line: url, to, page, what) and saves each url at
-`to`. Standard library only. It never overwrites a file, honours each site's robots.txt, waits between requests to
+`to`. Standard library only. It never overwrites a file, honours each site's robots.txt (a line whose site's robots.txt
+cannot be read at all is held, never fetched; a 404 or 410 means no rules), waits between requests to
 one site, accepts images, PDFs and SVGs only, and writes only under scraping/. What happened to each line is appended
 to scraping/_fetch/results.jsonl, with `final`, the address the file was read from.
 
 A redirect is followed only on the line's own origin (https, the same host and port), or to an origin the line names
 in an optional `redirect_to` field (one origin or a list, such as "https://cdn.example.com"), and in both cases only
 where that origin's robots.txt allows the new address. Any other redirect refuses the line, and nothing is asked of
-the new address (CD-11). Tests, with no network: npm run test:fetch (python3 scraping/_fetch/test_fetch.py), whenever
-this file changes; they are no step of npm run check.
+the new address (CD-11). A redirect to an address that passes another one through (a query value that is an absolute
+address, as scrapedcontent.php?url=…) is refused even on the line's own origin. Tests, with no network: npm run
+test:fetch (python3 scraping/_fetch/test_fetch.py), whenever this file changes; they are no step of npm run check.
 
 A file is saved only where its first bytes are the format its target's extension names: PNG (.png), JPEG (.jpg,
 .jpeg), WebP (.webp), SVG (.svg) or PDF (.pdf). An SVG, a page or anything else that comes for a .jpg is refused, as
@@ -58,7 +60,17 @@ SVG_OPENING = re.compile(
 )
 
 
-def allowed_by_robots(url):
+class RobotsUnread:
+    """A robots.txt that could not be read (no answer came: a network error, a timeout): nothing of its site is asked for
+    (RFC 9309 assumes full disallow), and the line says why."""
+
+    def __init__(self, reason):
+        self.reason = reason
+
+
+def robots_of(url):
+    """The parsed robots.txt of a url's origin, read once: a 404 or 410 is no rules, any other error answer disallows
+    everything, and no answer at all is RobotsUnread."""
     parts = urllib.parse.urlsplit(url)
     origin = f"{parts.scheme}://{parts.netloc}"
     if origin not in _robots:
@@ -69,10 +81,28 @@ def allowed_by_robots(url):
                 parser.parse(answer.read().decode("utf-8", "replace").splitlines())
         except urllib.error.HTTPError as error:
             parser.parse([] if error.code in (404, 410) else ["User-agent: *", "Disallow: /"])
-        except Exception:
-            parser.parse([])
+        except Exception as error:
+            parser = RobotsUnread(f"{origin}/robots.txt could not be read ({type(error).__name__}: {error})")
         _robots[origin] = parser
-    return _robots[origin].can_fetch(AGENT, url)
+    return _robots[origin]
+
+
+def allowed_by_robots(url):
+    robots = robots_of(url)
+    return not isinstance(robots, RobotsUnread) and robots.can_fetch(AGENT, url)
+
+
+def robots_unread(url):
+    """Why a url's robots.txt is unread, or None where it was read."""
+    robots = robots_of(url)
+    return robots.reason if isinstance(robots, RobotsUnread) else None
+
+
+def passes_through(url):
+    """Whether an address serves another one: a query value that is itself an absolute address
+    (scrapedcontent.php?url=https://…)."""
+    values = urllib.parse.parse_qsl(urllib.parse.urlsplit(url).query, keep_blank_values=True)
+    return any(re.match(r"(?:[a-z][a-z0-9+.-]*:)?//", value.strip(), re.I) for _, value in values)
 
 
 def target_of(entry):
@@ -137,9 +167,14 @@ def redirect_refusal(entry, address):
     """Why a line may not follow a redirect to `address`, or None where it may: the address must be on the line's own
     origin or on one its redirect_to names, and that origin's robots.txt must allow it."""
     origin = origin_of(address)
+    if passes_through(address):
+        return f"redirected to an address that passes another one through: {address}"
     if origin != origin_of(entry["url"]) and origin not in named_origins(entry):
         where = "another site" if origin[0] == "https" else f"an {origin[0]} address"
         return f"redirected to {where}, which the line does not name in redirect_to: {address}"
+    unread = robots_unread(address)
+    if unread:
+        return f"redirected to an address whose site's robots.txt is unread: {unread}"
     if not allowed_by_robots(address):
         return f"redirected to an address robots.txt disallows: {address}"
     return None
@@ -176,6 +211,9 @@ def fetch(entry):
     if os.path.splitext(target)[1].lower() not in FORMATS:
         name = os.path.basename(target)
         return "refused", f"the target's extension names none of the formats the downloader checks ({CHECKED}): {name}", None
+    unread = robots_unread(url)
+    if unread:
+        return "held", f"not fetched: {unread}; robots.txt is honoured, so the line waits for a run that reads it", None
     if not allowed_by_robots(url):
         return "refused", "robots.txt disallows it", None
     host = urllib.parse.urlsplit(url).netloc
