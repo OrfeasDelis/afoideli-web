@@ -85,4 +85,39 @@ describe("a printed feature withheld while the maker's sources disagree", () => 
   ])("refuses %s", (_name, site, message) => {
     expect(() => family(WITH_FEATURES, site)).toThrow(message);
   });
+
+  it.each([
+    ["printed again with other white space", ["Low lead", "spout 160 mm", "spout  160 mm"], null, /its feature "spout {2}160 mm"/u],
+    ["printed again in another case", ["Low lead", "spout 160 mm", "Spout 160 mm"], null, /its feature "Spout 160 mm"/u],
+    ["printed in its summary", ["Low lead", "spout 160 mm"], "Single-lever basin mixer, spout 160 mm.", /its summary/u],
+  ])("refuses a withheld feature the product still shows, %s", (_name, features, description, shown) => {
+    const collected = edited(FAMILY_COLLECTED, (copy) => {
+      const mixer = firstProduct(copy);
+      mixer.features = features;
+      if (description !== null) mixer.description = description;
+    });
+    const site = edited(withholding([{ feature: "spout 160 mm", note: NOTE }]), (copy) => {
+      Object.assign((copy as { glossary: Loose }).glossary, {
+        "spout  160 mm": "στόμιο 160 mm",
+        "Spout 160 mm": "Στόμιο 160 mm",
+        "Single-lever basin mixer, spout 160 mm.": "Μπαταρία νιπτήρα μονής λαβής, στόμιο 160 mm.",
+      });
+    });
+    expect(() => family(collected, site)).toThrow(/site\.json: products\.items\["RV 100"\]\.withheldFeatures\[0\]\.feature: "spout 160 mm" is withheld, but the product still shows its words in /u);
+    expect(() => family(collected, site)).toThrow(shown);
+  });
+
+  it("asks no cite of a withheld feature printed on a document page, on a product that cites", () => {
+    const collected = edited(FAMILY_COLLECTED, (copy) => {
+      const mixer = firstProduct(copy);
+      mixer.features = [
+        { text: "Low lead", sourceUrl: "rv100-sheet.pdf#page=1" },
+        { text: "spout 160 mm", sourceUrl: "rv100-sheet.pdf#page=2" },
+      ];
+      mixer.cites = ["rv100-sheet.pdf#page=1"];
+    });
+    const mixer = family(collected, withholding([{ feature: "spout 160 mm", note: NOTE }])).products[0];
+    expect(mixer?.features).toEqual([{ el: "Χαμηλή περιεκτικότητα σε μόλυβδο", en: "Low lead" }]);
+    expect(mixer?.sources.at(-1)).toMatchObject({ label: "Tap Test, Data sheet, technical (PDF)", page: "PDF page 1" });
+  });
 });

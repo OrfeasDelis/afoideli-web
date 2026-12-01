@@ -58,7 +58,7 @@ export function contextOf(input: DigestInput): Context {
 
 /** The Greek the sidecar's glossary gives a printed English string; the digest stops on a string it has none for. */
 export function greek(ctx: Context, english: string): string {
-  const found = ctx.site.glossary[english];
+  const found = ownEntry(ctx.site.glossary, english);
   return found ?? refuse(ctx.files.site, "glossary", `no Greek for "${english}"; add it to the glossary`);
 }
 
@@ -108,6 +108,11 @@ export function isCollectedFile(ctx: Context, file: string): boolean {
   const { collection } = ctx.collected;
   const swatches = [...collection.colours, ...collection.finishes, ...collection.surfaces].map((option) => option.swatch);
   return allImages(ctx).some((image) => image.file === file) || swatches.includes(file);
+}
+
+/** A record's own entry for a key, never one every object inherits («constructor», «toString»). */
+export function ownEntry<T>(record: Readonly<Record<string, T>>, key: string): T | undefined {
+  return Object.hasOwn(record, key) ? record[key] : undefined;
 }
 
 /** A list for a message: the names, or «none». */

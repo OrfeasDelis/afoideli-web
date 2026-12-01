@@ -13,7 +13,7 @@ import type { ProductUse } from "../../../lib/content/constants.ts";
 import type { ProductSchema } from "../../../lib/content/schemas/records.ts";
 import { fitInside } from "./measure.ts";
 import { lowerFirst, slugify } from "./names.ts";
-import { documentPath, greek, listed, picturePath, type Context, type FamilyField } from "./context.ts";
+import { documentPath, greek, listed, ownEntry, picturePath, type Context, type FamilyField } from "./context.ts";
 import { imageRights, MAX_SIDE, pictureJob, type PictureJob } from "./media.ts";
 import { optionName, optionNamesNote, provedImage } from "./range.ts";
 import { checkProductExtras, productExtras } from "./product-extras.ts";
@@ -60,13 +60,13 @@ interface ItemMatch {
 
 function itemOf(ctx: Context, product: CollectedProductEntry): ItemMatch {
   const items = ctx.site.products?.items ?? {};
-  const key = product.code != null && items[product.code] !== undefined ? product.code : product.name;
-  return { key, item: items[key] };
+  const key = product.code != null && ownEntry(items, product.code) !== undefined ? product.code : product.name;
+  return { key, item: ownEntry(items, key) };
 }
 
 /** A printed value as a key fact keeps it: the glossary's Greek when the glossary has it exactly, else as printed. */
 function valueOf(ctx: Context, value: string): KeyFact["value"] {
-  const own = ctx.site.glossary[value];
+  const own = ownEntry(ctx.site.glossary, value);
   return own === undefined ? nbsp(value) : textValue({ el: nbsp(own), en: nbsp(value) });
 }
 
@@ -75,7 +75,7 @@ function valueOf(ctx: Context, value: string): KeyFact["value"] {
  * the site's word list's Greek for the words it prints; and the forms translated, for the unknown.
  */
 function wordedValueOf(ctx: Context, value: string): { readonly value: KeyFact["value"]; readonly words: readonly string[] } {
-  if (ctx.site.glossary[value] !== undefined) return { value: valueOf(ctx, value), words: [] };
+  if (ownEntry(ctx.site.glossary, value) !== undefined) return { value: valueOf(ctx, value), words: [] };
   const glossed = greekWords(value);
   return { value: textValue({ el: nbsp(glossed.el), en: nbsp(value) }), words: glossed.words };
 }
@@ -513,7 +513,11 @@ function mapProduct(
       ...(isWeb(product.pageUrl) ? [{ label: `${ctx.collected.brand.name}, website`, file: null, url: product.pageUrl, retrieved: product.retrieved ?? ctx.collected.retrieved }] : sources),
       ...(confirmation === null ? [] : [confirmation.source]),
       ...extras.sources,
-      ...citedSources(ctx, product, index, { specs: keyed.map((entry) => entry.at), features: (extras.fields.features ?? []).map((feature) => feature.en) }),
+      ...citedSources(ctx, product, index, {
+        specs: keyed.map((entry) => entry.at),
+        features: (extras.fields.features ?? []).map((feature) => feature.en),
+        separate: (extras.fields.scope?.separate ?? []).map((part) => part.en),
+      }),
     ],
     ...(unknown.length === 0 ? {} : { unknown }),
     ...(flags.length === 0 ? {} : { flags: [...flags] }),

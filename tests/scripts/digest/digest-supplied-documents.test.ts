@@ -57,4 +57,39 @@ describe("a document supplied by hand, held with no file and no address", () => 
       /collected\.json: products\[0\]\.cites\[0\]: "LISTINO 2026\.pdf#page=12" cites LISTINO 2026\.pdf, which is not a document of this product or of the collection \(rv100-sheet\.pdf, rivo-catalogue\.pdf\)/u,
     );
   });
+
+  it.each([
+    ["two documents supplied by hand under one title", { ...LIST, retrieved: "2026-12-02" }, "LISTINO 2026.pdf"],
+    ["a document supplied by hand whose title is a product file's name", { ...LIST, title: "rv100-sheet.pdf" }, "rv100-sheet.pdf"],
+  ])("refuses %s: a cite could find either", (_name, other, name) => {
+    const twice = edited(SUPPLIED, (copy) => {
+      const collection = collectionOf(copy);
+      collection.documents = [...(collection.documents as unknown[]), other];
+      firstProduct(copy).cites = [...(firstProduct(copy).cites as string[]), `${name}#page=1`];
+    });
+    expect(() => family(twice)).toThrow(new RegExp(`collected\\.json: products\\[0\\]\\.cites: two documents answer to the name ${name.replace(/\./gu, "\\.")}`, "u"));
+  });
+});
+
+describe("the document pages the collection's copy draws on (collection.cites)", () => {
+  const citing = (cites: readonly string[]) =>
+    edited(SUPPLIED, (copy) => {
+      collectionOf(copy).cites = cites;
+    });
+
+  it("join the pages its source line names", () => {
+    expect(family(citing(["LISTINO 2026.pdf#page=9", "LISTINO 2026.pdf#page=3"])).collection.sources).toContainEqual({
+      label: "Tap Test, LISTINO 2026.pdf, price list (PDF)",
+      file: null,
+      page: "PDF pages 3, 9",
+      retrieved: "2026-12-01",
+    });
+  });
+
+  it.each([
+    ["a reference that is no document page", "LISTINO 2026.pdf", /collected\.json: collection\.cites\[0\]: "LISTINO 2026\.pdf" is not a document page/u],
+    ["a page of no document of the collection", "rv100-sheet.pdf#page=1", /collected\.json: collection\.cites\[0\]: "rv100-sheet\.pdf#page=1" cites rv100-sheet\.pdf, which is not a document of the collection \(rivo-catalogue\.pdf, LISTINO 2026\.pdf\)/u],
+  ])("refuses %s", (_name, cite, message) => {
+    expect(() => family(citing([cite]))).toThrow(message);
+  });
 });

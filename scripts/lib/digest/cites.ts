@@ -21,6 +21,8 @@ const isWeb = (address: string | null | undefined): address is string => /^https
 export interface ShownFacts {
   readonly specs: readonly number[];
   readonly features: readonly string[];
+  /** Its parts sold separately or required, by text (products[].separate). */
+  readonly separate: readonly string[];
 }
 
 /** Each shown fact that points at a document page is cited. */
@@ -34,6 +36,10 @@ function checkShown(ctx: Context, product: CollectedProductEntry, index: number,
     if (typeof feature === "string" || !shown.features.includes(feature.text)) return;
     if (uncited(feature.sourceUrl)) refuse(ctx.files.collected, `products[${index}].features[${at}].sourceUrl`, `"${feature.sourceUrl ?? ""}" is shown and is not among the product's cites`);
   });
+  (product.separate ?? []).forEach((part, at) => {
+    if (!shown.separate.includes(part.text)) return;
+    if (uncited(part.sourceUrl)) refuse(ctx.files.collected, `products[${index}].separate[${at}].sourceUrl`, `"${part.sourceUrl ?? ""}" is shown and is not among the product's cites`);
+  });
 }
 
 /** The product's cited documents as sources, each once, in the order first cited; none where it cites nothing. */
@@ -45,10 +51,17 @@ export function citedSources(ctx: Context, product: CollectedProductEntry, index
     const name = documentName(document);
     return name === null ? [] : [[name, document] as const];
   });
-  const byName = new Map(held.slice().reverse());
+  const byName = new Map(held);
   const cited = cites.reduce((byFile, cite, at) => {
     const field = `products[${index}].cites[${at}]`;
     const found = pageReference(cite) ?? refuse(ctx.files.collected, field, `"${cite}" is not a document page («file.pdf#page=n»)`);
+    // Two documents that answer to one name (two hand-supplied lists of one title, a title that is another's file name)
+    // would bind the cite to whichever comes first: the digest stops, naming both.
+    const answering = held.filter(([name]) => name === found.file).map(([, document]) => document);
+    if (answering.length > 1) {
+      const both = answering.map((document) => `«${document.title}»${document.file == null ? " (supplied by hand)" : ` (${document.file})`}`);
+      refuse(ctx.files.collected, `products[${index}].cites`, `two documents answer to the name ${found.file}: ${both.join(" and ")}; give one another title`);
+    }
     const document =
       byName.get(found.file) ??
       refuse(ctx.files.collected, field, `"${cite}" cites ${found.file}, which is not a document of this product or of the collection (${listed([...new Set(held.map(([name]) => name))])})`);

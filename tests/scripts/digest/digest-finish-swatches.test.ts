@@ -73,4 +73,68 @@ describe("the picture of a product's finish that is no option of the collection"
   ])("refuses %s", (_name, entries, message) => {
     expect(() => family(WITH_HANDLE, tying(entries))).toThrow(message);
   });
+
+  it("takes its picture in a product whose finishes stand in printed groups (products.finishGroups)", () => {
+    const grouped = edited(WITH_HANDLE, (copy) => {
+      firstProduct(copy).finishGroups = [
+        { heading: "Finishes", finishes: ["Chrome"] },
+        { heading: "Handles", finishes: ["Walnut handle"] },
+      ];
+    });
+    const site = edited(tying([{ finish: "Walnut handle", image: "images/handle-walnut.jpg", proof: PROOF }]), (copy) => {
+      productsOf(copy).finishGroups = { headings: { Finishes: { id: "body", el: "Φινιρίσματα" }, Handles: { id: "handle", el: "Λαβές" } } };
+    });
+    const finishes = family(grouped, site).products[0]?.finishes ?? [];
+    expect(finishes.map((finish) => [finish.id, finish.swatch])).toEqual([
+      ["body-chrome", "/media/tap-test/rivo/swatch-chrome.webp"],
+      ["handle-walnut-handle", "/media/tap-test/rivo/handle-walnut.webp"],
+    ]);
+  });
+
+  it("refuses a finish named with white space at its ends, naming the printed one", () => {
+    const spaced = edited(WITH_HANDLE, (copy) => {
+      (firstProduct(copy).finishes as Loose[])[1] = { name: "Walnut handle ", code: "RH 10 LS" };
+    });
+    expect(() => family(spaced, tying([{ finish: "Walnut handle ", image: "images/handle-walnut.jpg", proof: PROOF }]))).toThrow(
+      /site\.json: products\.finishSwatches\[0\]\.finish: "Walnut handle " has white space at its ends/u,
+    );
+    expect(() => family(spaced, tying([{ finish: "Walnut handle", image: "images/handle-walnut.jpg", proof: PROOF }]))).toThrow(
+      /site\.json: products\.finishSwatches\[0\]\.finish: "Walnut handle" is a finish of no product \(one prints "Walnut handle ", with other white space\)/u,
+    );
+  });
+
+  it("refuses any entry while the collection's own options are withheld: a withheld option could take another picture", () => {
+    const withheld = edited(tying([{ finish: "Chrome", image: "images/handle-walnut.jpg", proof: PROOF }]), (copy) => {
+      (copy as Loose).withheldLists = { finishes: "The finish list is printed two ways." };
+      (copy as Loose).optionImages = [];
+    });
+    expect(() => family(WITH_HANDLE, withheld)).toThrow(/site\.json: products\.finishSwatches: the collection's finishes are withheld \(withheldLists\.finishes\)/u);
+  });
+
+  it("names the pictures, not the collection's, when two would be written under one name", () => {
+    const clash = edited(WITH_HANDLE, (copy) => {
+      const collection = collectionOf(copy);
+      collection.images = [...(collection.images as unknown[]), { ...HANDLE, file: "images/handle_walnut.jpg" }];
+      firstProduct(copy).finishes = [...(firstProduct(copy).finishes as unknown[]), { name: "Oak handle", code: "RH 10 RO" }];
+    });
+    const both = tying([
+      { finish: "Walnut handle", image: "images/handle-walnut.jpg", proof: PROOF },
+      { finish: "Oak handle", image: "images/handle_walnut.jpg", proof: PROOF },
+    ]);
+    expect(() => family(clash, both)).toThrow(/collected\.json: images: images\/handle-walnut\.jpg and images\/handle_walnut\.jpg would both be written to \/media\/tap-test\/rivo\/handle-walnut\.webp/u);
+  });
+});
+
+describe("a product whose code or name is a property every object inherits", () => {
+  it("is digested as any other («constructor»)", () => {
+    const odd = edited(FAMILY_COLLECTED, (copy) => {
+      firstProduct(copy).code = "constructor";
+      firstProduct(copy).features = ["Low lead"];
+    });
+    const site = edited(FAMILY_SIDECAR, (copy) => {
+      productsOf(copy).features = true;
+      Object.assign((copy as { glossary: Loose }).glossary, { "Low lead": "Χαμηλή περιεκτικότητα σε μόλυβδο" });
+    });
+    expect(family(odd, site).products[0]?.slug).toBe("tap-test-rivo-constructor");
+  });
 });

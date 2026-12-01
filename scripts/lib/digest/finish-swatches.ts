@@ -1,6 +1,5 @@
-// The picture of a product's finish that is no option of the collection (products.finishSwatches): the materials of a
-// part ordered separately for some of the collection's products, Fima's handles and rosettes, each shown by its own
-// page's picture. A finish the collection lists takes its picture from optionImages, as the collection's own option;
+// The picture of a product's finish that is no option of the collection (products.finishSwatches): a finish some
+// products print and the collection's list does not, shown by a picture of its own. A finish the collection lists takes its picture from optionImages, as the collection's own option;
 // one it does not list takes it from here, by its printed name, with the proof: every product finish of that name
 // shows the picture as its swatch, and the picture is written once, in the collection's folder. Each entry names a
 // finish some product prints and the collection does not list, once, and a picture collected.json lists; the digest
@@ -26,12 +25,22 @@ function optionNames(ctx: Context): ReadonlySet<string> {
 export function checkFinishSwatches(ctx: Context): void {
   const entries = entriesOf(ctx);
   if (entries.length === 0) return;
+  // The withheld list was emptied before this reads it (digest.ts, withoutBrandWide): a finish of it could pass for a part.
+  const mode = optionsMode(ctx);
+  if (mode !== "colours" && ctx.site.withheldLists?.[mode] !== undefined) {
+    refuse(ctx.files.site, "products.finishSwatches", `the collection's ${mode} are withheld (withheldLists.${mode}): no finish takes a picture here while its own list is unread`);
+  }
   const printed = new Set(ctx.collected.products.flatMap((product) => product.finishes.map((finish) => finish.name)));
   const options = optionNames(ctx);
   const images = new Set(allImages(ctx).map((image) => image.file));
+  const spaced = (name: string): string => name.trim().replace(/\s+/gu, " ");
   entries.forEach((entry, at) => {
     const field = `products.finishSwatches[${at}]`;
-    if (!printed.has(entry.finish)) refuse(ctx.files.site, `${field}.finish`, `"${entry.finish}" is a finish of no product`);
+    if (entry.finish !== entry.finish.trim()) refuse(ctx.files.site, `${field}.finish`, `"${entry.finish}" has white space at its ends: name the finish as printed, without it`);
+    if (!printed.has(entry.finish)) {
+      const near = [...printed].find((name) => spaced(name) === spaced(entry.finish));
+      refuse(ctx.files.site, `${field}.finish`, `"${entry.finish}" is a finish of no product${near === undefined ? "" : ` (one prints "${near}", with other white space)`}`);
+    }
     if (options.has(entry.finish)) refuse(ctx.files.site, `${field}.finish`, `"${entry.finish}" is an option of the collection: prove its picture in optionImages`);
     if (entries.findIndex((other) => other.finish === entry.finish) !== at) refuse(ctx.files.site, `${field}.finish`, `"${entry.finish}" is named twice`);
     if (!images.has(entry.image)) refuse(ctx.files.site, `${field}.image`, `"${entry.image}" is not an image of collected.json`);
