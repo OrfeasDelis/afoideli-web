@@ -102,13 +102,15 @@ function documentExtension(document: { readonly file?: string | null; readonly u
 
 /**
  * The collection's sources: each collected document with the pages read, and the collection's web page. A document is
- * dated by the day its file was retrieved where collected.json gives one, else by the collection's.
+ * dated by the day its file was retrieved where collected.json gives one, else by the collection's. A document supplied
+ * by hand, with no file and no address, is read by its title.
  */
 function collectionSources(ctx: Context): readonly Source[] {
   const { collected } = ctx;
   const pages = pagesRead(ctx);
   const documents = collected.collection.documents.map((document): Source => {
-    const address = document.file ?? document.url ?? "";
+    // A document supplied by hand, with no file and no address, is named by its title, as the facts cite it (documentName).
+    const address = document.file ?? document.url ?? document.title;
     const extension = extensionOf(address.split(/[?#]/)[0] ?? "");
     const read = pages.get(address.split("/").pop() ?? address) ?? [];
     const where = read.length === 0 ? null : `${extension === "PDF" ? "PDF " : ""}${read.length === 1 ? "page" : "pages"} ${read.join(", ")}`;

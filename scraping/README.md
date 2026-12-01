@@ -115,7 +115,10 @@ again into `data/collected.json` with a sidecar, a collection is digested like a
 - A product whose shown facts are read from a document (a net weight from its technical sheet, a note printed on it)
   names the pages in `cites`: `["ASLAI_ASLAISF_ASMTL_ASMTE.pdf#page=2"]`, each a document page of one of the product's
   own documents or, failing that, of the collection's (Ceramica Cielo Teseo's sheets; Fima's PDFs, held as collection
-  documents so that they are not offered for download). Each document cited joins the product's sources once, with
+  documents so that they are not offered for download). A document supplied by hand, which `collected.json` holds with
+  no file and no address so that it is neither copied nor offered (the owner's price lists of Fima), is cited by its
+  title (`"ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=92"`), and its source line, the product's and the collection's, names
+  no file. Each document cited joins the product's sources once, with
   its title, file, address, the pages cited and its `retrieved` day (`scripts/lib/digest/cites.ts`). Once a product
   cites, each spec or feature it shows whose `sourceUrl` is a document page («file.pdf#page=n») must be among its
   cites; a cite that is not a document page, or names a document neither holds, is refused. Without `cites` nothing

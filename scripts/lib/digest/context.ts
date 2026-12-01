@@ -71,6 +71,16 @@ export function documentPath(ctx: Context, file: string): string {
   return mapped === undefined ? `${ctx.input.folder}/${file}` : `${ctx.input.brandFolder}/${mapped}`;
 }
 
+/**
+ * The name a page reference («file.pdf#page=n») finds a collected document by: its file's name; for a document supplied
+ * by hand, which collected.json holds with no file and no address so that it is never copied or offered (the owner's
+ * price lists), its title; none for a document with an address and no file, which no one has read.
+ */
+export function documentName(document: { readonly file?: string | null; readonly url?: string | null; readonly title: string }): string | null {
+  if (document.file != null) return fileName(document.file);
+  return document.url == null ? document.title : null;
+}
+
 /** The document file name a "<file>#page=<n>" reference points at, and the page; null for any other reference. */
 export function pageReference(reference: string | null | undefined): { readonly file: string; readonly page: number } | null {
   const match = /^([^#/]+)#page=(\d+)$/.exec(reference ?? "");

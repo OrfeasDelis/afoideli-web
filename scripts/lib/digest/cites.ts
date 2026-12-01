@@ -2,19 +2,20 @@
 // read from a technical sheet, a note printed on it. Each cite is a document page («ASLAI.pdf#page=2») of one of the
 // product's own documents, else of the collection's; each document cited gives one source line, with its title and
 // kind, its file, its address, the pages cited and the day its file was retrieved (else its product's, else the
-// collection's), as tableSources gives a technical table's. Once a product cites, each fact it shows that points at a
-// document page (a spec's or a feature's sourceUrl) must be among its cites, so that no such fact enters the site
-// without its document. Without cites nothing changes. Pure.
+// collection's), as tableSources gives a technical table's. A document supplied by hand, which collected.json holds
+// with no file and no address so that it is never copied or offered (the owner's price lists), is cited by its title,
+// and its line names no file. Once a product cites, each fact it shows that points at a document page (a spec's or a
+// feature's sourceUrl) must be among its cites, so that no such fact enters the site without its document. Without
+// cites nothing changes. Pure.
 import type { z } from "zod";
 import type { ProductSchema } from "../../../lib/content/schemas/records.ts";
-import { documentPath, listed, pageReference, type Context } from "./context.ts";
+import { documentName, documentPath, listed, pageReference, type Context } from "./context.ts";
 import type { CollectedDocumentEntry, CollectedProductEntry } from "./schemas.ts";
 import { refuse } from "./schemas.ts";
 
 type Sources = z.output<typeof ProductSchema>["sources"];
 
 const isWeb = (address: string | null | undefined): address is string => /^https?:\/\//.test(address ?? "");
-const fileName = (file: string): string => file.split("/").pop() ?? file;
 
 /** What the product shows that may point at a document page: its specs by place, its features by text. */
 export interface ShownFacts {
@@ -39,7 +40,11 @@ function checkShown(ctx: Context, product: CollectedProductEntry, index: number,
 export function citedSources(ctx: Context, product: CollectedProductEntry, index: number, shown: ShownFacts): Sources {
   const cites = product.cites ?? [];
   if (cites.length === 0) return [];
-  const held = [...product.documents, ...ctx.collected.collection.documents].flatMap((document) => (document.file == null ? [] : [[fileName(document.file), { ...document, file: document.file }] as const]));
+  // A document is held by its file's name, or, supplied by hand with no file and no address, by its title (documentName).
+  const held = [...product.documents, ...ctx.collected.collection.documents].flatMap((document) => {
+    const name = documentName(document);
+    return name === null ? [] : [[name, document] as const];
+  });
   const byName = new Map(held.slice().reverse());
   const cited = cites.reduce((byFile, cite, at) => {
     const field = `products[${index}].cites[${at}]`;
@@ -49,11 +54,11 @@ export function citedSources(ctx: Context, product: CollectedProductEntry, index
       refuse(ctx.files.collected, field, `"${cite}" cites ${found.file}, which is not a document of this product or of the collection (${listed([...new Set(held.map(([name]) => name))])})`);
     const known = byFile.get(found.file)?.pages ?? [];
     return new Map([...byFile, [found.file, { document, pages: known.includes(found.page) ? known : [...known, found.page].sort((a, b) => a - b) }]]);
-  }, new Map<string, { readonly document: CollectedDocumentEntry & { readonly file: string }; readonly pages: readonly number[] }>());
+  }, new Map<string, { readonly document: CollectedDocumentEntry; readonly pages: readonly number[] }>());
   checkShown(ctx, product, index, cites, shown);
   return [...cited.values()].map(({ document, pages }) => ({
     label: `${ctx.collected.brand.name}, ${document.title}${document.kind ? `, ${document.kind}` : ""} (PDF)`,
-    file: documentPath(ctx, document.file),
+    file: document.file == null ? null : documentPath(ctx, document.file),
     ...(isWeb(document.url) ? { url: document.url } : {}),
     page: `PDF ${pages.length === 1 ? "page" : "pages"} ${pages.join(", ")}`,
     retrieved: document.retrieved ?? product.retrieved ?? ctx.collected.retrieved,
