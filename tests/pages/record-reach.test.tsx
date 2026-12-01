@@ -115,7 +115,17 @@ describe("the brand list's links", () => {
     expect(page("fantini", "el")).toBe("/brands/fantini");
     expect(page("tubes", "el")).toBe("/brands/tubes");
     expect(page("tubes", "en")).toBe("/en/brands/tubes");
-    expect(page("fima", "en")).toBeUndefined();
+    // A brand of his list that has no record yet has no page, in either language, while there is one. It is found in
+    // the records, not named: the one named here before got its record, and its page with it.
+    const unrecorded = BRANDS.filter((brand) => !records.has(brand.id));
+    for (const brand of unrecorded) {
+      expect(page(brand.id, "el")).toBeUndefined();
+      expect(page(brand.id, "en")).toBeUndefined();
+    }
+    for (const brand of BRANDS.filter((entry) => records.has(entry.id))) {
+      expect(page(brand.id, "el")).toBe(`/brands/${brand.id}`);
+      expect(page(brand.id, "en")).toBe(`/en/brands/${brand.id}`);
+    }
   });
 });
 
