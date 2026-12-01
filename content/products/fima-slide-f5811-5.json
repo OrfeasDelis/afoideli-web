@@ -23,7 +23,7 @@
     "«ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf» (PDF page 10), the earlier price list, lacks «• rotary movement for opening/closing»; the general list, the later one, is the source of record.",
     "«ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf» (PDF page 10) prints its Italian lines otherwise; the general list's are the record's.",
     "«ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf» (PDF page 10) prints the tie sentence «To have a different wall handle order separately article F1420_ _» where «ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» prints «To have a different handle order separately article F1420_ _»; the general list's is shown.",
-    "On the Greek page the printed finish names «BRUSHED AMBER BRONZE PVD», «BRUSHED BLACK CHROME», «BRUSHED CHAMPAGNE PVD», «BRUSHED GOLD PVD», «BRUSHED MOKA BRONZE PVD», «Black Portoro marble handle», «Green Guatemala marble handle», «Horn resin handle», «Ivory resin handle», «Red Lepanto marble», «STAINLESS STEEL», «Tortoise resin handle» and «Walnut Wood handle» read «Βουρτσισμένο μπρονζέ κεχριμπαρί PVD», «Βουρτσισμένο μαύρο χρώμιο», «Βουρτσισμένο σαμπανί PVD», «Βουρτσισμένο χρυσό PVD», «Βουρτσισμένο μπρονζέ μόκα PVD», «Λαβή από μαύρο μάρμαρο Portoro», «Λαβή από πράσινο μάρμαρο Guatemala», «Λαβή από ρητίνη σε όψη κέρατου», «Λαβή από ρητίνη σε απόχρωση ελεφαντόδοντου», «Κόκκινο μάρμαρο Lepanto», «Ανοξείδωτος χάλυβας», «Λαβή από ρητίνη ταρταρούγα» and «Λαβή από ξύλο καρυδιάς» (data/site.json, optionNames); colour names stay as printed, and the English page shows every name as printed.",
+    "On the Greek page the printed finish names «BRUSHED AMBER BRONZE PVD», «BRUSHED BLACK CHROME», «BRUSHED CHAMPAGNE PVD», «BRUSHED GOLD PVD», «BRUSHED MOKA BRONZE PVD» and «STAINLESS STEEL» read «Βουρτσισμένο μπρονζέ κεχριμπαρί PVD», «Βουρτσισμένο μαύρο χρώμιο», «Βουρτσισμένο σαμπανί PVD», «Βουρτσισμένο χρυσό PVD», «Βουρτσισμένο μπρονζέ μόκα PVD» and «Ανοξείδωτος χάλυβας» (data/site.json, optionNames); colour names stay as printed, and the English page shows every name as printed.",
     "Its spout is printed two ways: «spout 160 mm» in «ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» (PDF page 95) and «150 mm» after its code in the magazine's list of articles (MAGAZINE_SLIDE_2026.pdf, PDF page 32): the line is withheld until Fima settles it.",
     "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
   ],
@@ -59,17 +59,13 @@
     {
       "el": "το εντοιχιζόμενο τμήμα παραγγέλνεται χωριστά",
       "en": "built-in part to be ordered separately"
-    },
-    {
-      "el": "Παραγγέλνεται χωριστά: F3700",
-      "en": "ITEM TO BE ORDERED SEPARATELY: F3700"
     }
   ],
   "formats": [],
   "formatLegend": [],
   "finishes": [
     {
-      "id": "body-stainless-steel",
+      "id": "stainless-steel",
       "name": {
         "el": "Ανοξείδωτος χάλυβας",
         "en": "STAINLESS STEEL"
@@ -79,14 +75,10 @@
       "note": {
         "el": "INOX",
         "en": "INOX"
-      },
-      "group": {
-        "el": "Φινιρίσματα",
-        "en": "FINISHES - FINITURE"
       }
     },
     {
-      "id": "body-brushed-black-chrome",
+      "id": "brushed-black-chrome",
       "name": {
         "el": "Βουρτσισμένο μαύρο χρώμιο",
         "en": "BRUSHED BLACK CHROME"
@@ -96,14 +88,10 @@
       "note": {
         "el": "CS",
         "en": "CS"
-      },
-      "group": {
-        "el": "Φινιρίσματα",
-        "en": "FINISHES - FINITURE"
       }
     },
     {
-      "id": "body-brushed-amber-bronze-pvd",
+      "id": "brushed-amber-bronze-pvd",
       "name": {
         "el": "Βουρτσισμένο μπρονζέ κεχριμπαρί PVD",
         "en": "BRUSHED AMBER BRONZE PVD"
@@ -113,14 +101,10 @@
       "note": {
         "el": "ZS",
         "en": "ZS"
-      },
-      "group": {
-        "el": "Φινιρίσματα",
-        "en": "FINISHES - FINITURE"
       }
     },
     {
-      "id": "body-brushed-champagne-pvd",
+      "id": "brushed-champagne-pvd",
       "name": {
         "el": "Βουρτσισμένο σαμπανί PVD",
         "en": "BRUSHED CHAMPAGNE PVD"
@@ -130,14 +114,10 @@
       "note": {
         "el": "HS",
         "en": "HS"
-      },
-      "group": {
-        "el": "Φινιρίσματα",
-        "en": "FINISHES - FINITURE"
       }
     },
     {
-      "id": "body-brushed-moka-bronze-pvd",
+      "id": "brushed-moka-bronze-pvd",
       "name": {
         "el": "Βουρτσισμένο μπρονζέ μόκα PVD",
         "en": "BRUSHED MOKA BRONZE PVD"
@@ -147,14 +127,10 @@
       "note": {
         "el": "KS",
         "en": "KS"
-      },
-      "group": {
-        "el": "Φινιρίσματα",
-        "en": "FINISHES - FINITURE"
       }
     },
     {
-      "id": "body-brushed-gold-pvd",
+      "id": "brushed-gold-pvd",
       "name": {
         "el": "Βουρτσισμένο χρυσό PVD",
         "en": "BRUSHED GOLD PVD"
@@ -164,139 +140,6 @@
       "note": {
         "el": "OS",
         "en": "OS"
-      },
-      "group": {
-        "el": "Φινιρίσματα",
-        "en": "FINISHES - FINITURE"
-      }
-    },
-    {
-      "id": "handle-black-portoro-marble-handle",
-      "name": {
-        "el": "Λαβή από μαύρο μάρμαρο Portoro",
-        "en": "Black Portoro marble handle"
-      },
-      "swatch": "/media/fima/slide/33665-05be374663a9e56.webp",
-      "status": "documented",
-      "note": {
-        "el": "F1420MN",
-        "en": "F1420MN"
-      },
-      "group": {
-        "el": "Για άλλη λαβή, παραγγέλνεται χωριστά ο κωδικός F1420_ _",
-        "en": "To have a different handle order separately article F1420_ _"
-      }
-    },
-    {
-      "id": "handle-f1420mb",
-      "name": "F1420MB",
-      "swatch": "/media/fima/slide/33668-45fc13944996c9b.webp",
-      "status": "documented",
-      "group": {
-        "el": "Για άλλη λαβή, παραγγέλνεται χωριστά ο κωδικός F1420_ _",
-        "en": "To have a different handle order separately article F1420_ _"
-      }
-    },
-    {
-      "id": "handle-green-guatemala-marble-handle",
-      "name": {
-        "el": "Λαβή από πράσινο μάρμαρο Guatemala",
-        "en": "Green Guatemala marble handle"
-      },
-      "swatch": "/media/fima/slide/33666-b80b47b95a0759e.webp",
-      "status": "documented",
-      "note": {
-        "el": "F1420MV",
-        "en": "F1420MV"
-      },
-      "group": {
-        "el": "Για άλλη λαβή, παραγγέλνεται χωριστά ο κωδικός F1420_ _",
-        "en": "To have a different handle order separately article F1420_ _"
-      }
-    },
-    {
-      "id": "handle-red-lepanto-marble",
-      "name": {
-        "el": "Κόκκινο μάρμαρο Lepanto",
-        "en": "Red Lepanto marble"
-      },
-      "swatch": "/media/fima/slide/33667-ea181352d4a5bde.webp",
-      "status": "documented",
-      "note": {
-        "el": "F1420MR",
-        "en": "F1420MR"
-      },
-      "group": {
-        "el": "Για άλλη λαβή, παραγγέλνεται χωριστά ο κωδικός F1420_ _",
-        "en": "To have a different handle order separately article F1420_ _"
-      }
-    },
-    {
-      "id": "handle-ivory-resin-handle",
-      "name": {
-        "el": "Λαβή από ρητίνη σε απόχρωση ελεφαντόδοντου",
-        "en": "Ivory resin handle"
-      },
-      "swatch": "/media/fima/slide/33669-1a6d648cf9fae4b.webp",
-      "status": "documented",
-      "note": {
-        "el": "F1420R1",
-        "en": "F1420R1"
-      },
-      "group": {
-        "el": "Για άλλη λαβή, παραγγέλνεται χωριστά ο κωδικός F1420_ _",
-        "en": "To have a different handle order separately article F1420_ _"
-      }
-    },
-    {
-      "id": "handle-tortoise-resin-handle",
-      "name": {
-        "el": "Λαβή από ρητίνη ταρταρούγα",
-        "en": "Tortoise resin handle"
-      },
-      "swatch": "/media/fima/slide/33672-9f247665b2ff179.webp",
-      "status": "documented",
-      "note": {
-        "el": "F1420R2",
-        "en": "F1420R2"
-      },
-      "group": {
-        "el": "Για άλλη λαβή, παραγγέλνεται χωριστά ο κωδικός F1420_ _",
-        "en": "To have a different handle order separately article F1420_ _"
-      }
-    },
-    {
-      "id": "handle-horn-resin-handle",
-      "name": {
-        "el": "Λαβή από ρητίνη σε όψη κέρατου",
-        "en": "Horn resin handle"
-      },
-      "swatch": "/media/fima/slide/33670-f7793870b5c6a43.webp",
-      "status": "documented",
-      "note": {
-        "el": "F1420R3",
-        "en": "F1420R3"
-      },
-      "group": {
-        "el": "Για άλλη λαβή, παραγγέλνεται χωριστά ο κωδικός F1420_ _",
-        "en": "To have a different handle order separately article F1420_ _"
-      }
-    },
-    {
-      "id": "handle-walnut-wood-handle",
-      "name": {
-        "el": "Λαβή από ξύλο καρυδιάς",
-        "en": "Walnut Wood handle"
-      },
-      "swatch": "/media/fima/slide/33671-b890b34a69cf212.webp",
-      "status": "documented",
-      "note": {
-        "el": "F1420LS",
-        "en": "F1420LS"
-      },
-      "group": {
-        "el": "Για άλλη λαβή, παραγγέλνεται χωριστά ο κωδικός F1420_ _",
-        "en": "To have a different handle order separately article F1420_ _"
       }
     }
   ],
@@ -309,6 +152,52 @@
       "value": "F5811/5"
     }
   ],
+  "scope": {
+    "included": [],
+    "separate": [
+      {
+        "el": "Για άλλη λαβή, παραγγέλνεται χωριστά ο κωδικός F1420_ _",
+        "en": "To have a different handle order separately article F1420_ _"
+      },
+      {
+        "el": "Λαβή από μαύρο μάρμαρο Portoro: F1420MN",
+        "en": "Black Portoro marble handle: F1420MN"
+      },
+      {
+        "el": "F1420MB",
+        "en": "F1420MB"
+      },
+      {
+        "el": "Λαβή από πράσινο μάρμαρο Guatemala: F1420MV",
+        "en": "Green Guatemala marble handle: F1420MV"
+      },
+      {
+        "el": "Κόκκινο μάρμαρο Lepanto: F1420MR",
+        "en": "Red Lepanto marble: F1420MR"
+      },
+      {
+        "el": "Λαβή από ρητίνη σε απόχρωση ελεφαντόδοντου: F1420R1",
+        "en": "Ivory resin handle: F1420R1"
+      },
+      {
+        "el": "Λαβή από ρητίνη ταρταρούγα: F1420R2",
+        "en": "Tortoise resin handle: F1420R2"
+      },
+      {
+        "el": "Λαβή από ρητίνη σε όψη κέρατου: F1420R3",
+        "en": "Horn resin handle: F1420R3"
+      },
+      {
+        "el": "Λαβή από ξύλο καρυδιάς: F1420LS",
+        "en": "Walnut Wood handle: F1420LS"
+      },
+      {
+        "el": "Παραγγέλνεται χωριστά: F3700",
+        "en": "ITEM TO BE ORDERED SEPARATELY: F3700"
+      }
+    ],
+    "shown": []
+  },
   "downloads": [
     {
       "label": {

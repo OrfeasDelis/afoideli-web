@@ -18,10 +18,10 @@
   ],
   "unknown": [
     "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Its row in «ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» (PDF page 111) prints «SN - CS», and no finishes page of Slide prints «SN»: withheld from its finishes until Fima settles it.",
     "Its type line shows «washbasin spout», the part of its page's title «Wall mounted washbasin spout» no source contradicts: ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf (PDF page 111) names it «Deck mounted washbasin spout» and ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf (PDF page 25) «Deck mounted spout for washbasin mixer», so the way it is mounted is not shown until Fima settles it.",
     "«ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf» (PDF page 25) names it «Deck mounted spout for washbasin mixer» where «ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» names it «Deck mounted washbasin spout» (English); the record's type line is the part of its page's no source contradicts (above).",
     "«ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf» (PDF page 25) names it «Bocca da appoggio per lavabo completa» where «ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» names it «Bocca da appoggio per lavabo» (Italian); the record's type line is the part of its page's no source contradicts (above).",
-    "Its row in «ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» (PDF page 111) prints «SN - CS», and no finishes page of Slide prints «SN»: withheld from its finishes until Fima settles it.",
     "On the Greek page the printed finish names «BRUSHED AMBER BRONZE PVD», «BRUSHED BLACK CHROME», «BRUSHED CHAMPAGNE PVD», «BRUSHED GOLD PVD», «BRUSHED MOKA BRONZE PVD» and «STAINLESS STEEL» read «Βουρτσισμένο μπρονζέ κεχριμπαρί PVD», «Βουρτσισμένο μαύρο χρώμιο», «Βουρτσισμένο σαμπανί PVD», «Βουρτσισμένο χρυσό PVD», «Βουρτσισμένο μπρονζέ μόκα PVD» and «Ανοξείδωτος χάλυβας» (data/site.json, optionNames); colour names stay as printed, and the English page shows every name as printed.",
     "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
   ],
@@ -41,7 +41,7 @@
   "formatLegend": [],
   "finishes": [
     {
-      "id": "body-stainless-steel",
+      "id": "stainless-steel",
       "name": {
         "el": "Ανοξείδωτος χάλυβας",
         "en": "STAINLESS STEEL"
@@ -51,14 +51,10 @@
       "note": {
         "el": "INOX",
         "en": "INOX"
-      },
-      "group": {
-        "el": "Φινιρίσματα",
-        "en": "FINISHES - FINITURE"
       }
     },
     {
-      "id": "body-brushed-black-chrome",
+      "id": "brushed-black-chrome",
       "name": {
         "el": "Βουρτσισμένο μαύρο χρώμιο",
         "en": "BRUSHED BLACK CHROME"
@@ -68,14 +64,10 @@
       "note": {
         "el": "CS",
         "en": "CS"
-      },
-      "group": {
-        "el": "Φινιρίσματα",
-        "en": "FINISHES - FINITURE"
       }
     },
     {
-      "id": "body-brushed-champagne-pvd",
+      "id": "brushed-champagne-pvd",
       "name": {
         "el": "Βουρτσισμένο σαμπανί PVD",
         "en": "BRUSHED CHAMPAGNE PVD"
@@ -85,14 +77,10 @@
       "note": {
         "el": "HS",
         "en": "HS"
-      },
-      "group": {
-        "el": "Φινιρίσματα",
-        "en": "FINISHES - FINITURE"
       }
     },
     {
-      "id": "body-brushed-amber-bronze-pvd",
+      "id": "brushed-amber-bronze-pvd",
       "name": {
         "el": "Βουρτσισμένο μπρονζέ κεχριμπαρί PVD",
         "en": "BRUSHED AMBER BRONZE PVD"
@@ -102,14 +90,10 @@
       "note": {
         "el": "ZS",
         "en": "ZS"
-      },
-      "group": {
-        "el": "Φινιρίσματα",
-        "en": "FINISHES - FINITURE"
       }
     },
     {
-      "id": "body-brushed-moka-bronze-pvd",
+      "id": "brushed-moka-bronze-pvd",
       "name": {
         "el": "Βουρτσισμένο μπρονζέ μόκα PVD",
         "en": "BRUSHED MOKA BRONZE PVD"
@@ -119,14 +103,10 @@
       "note": {
         "el": "KS",
         "en": "KS"
-      },
-      "group": {
-        "el": "Φινιρίσματα",
-        "en": "FINISHES - FINITURE"
       }
     },
     {
-      "id": "body-brushed-gold-pvd",
+      "id": "brushed-gold-pvd",
       "name": {
         "el": "Βουρτσισμένο χρυσό PVD",
         "en": "BRUSHED GOLD PVD"
@@ -136,10 +116,6 @@
       "note": {
         "el": "OS",
         "en": "OS"
-      },
-      "group": {
-        "el": "Φινιρίσματα",
-        "en": "FINISHES - FINITURE"
       }
     }
   ],

@@ -17,7 +17,7 @@
     }
   ],
   "unknown": [
-    "On the Greek page the printed finish names «BRUSHED AMBER BRONZE PVD», «BRUSHED BLACK CHROME», «BRUSHED CHAMPAGNE PVD», «BRUSHED GOLD PVD», «BRUSHED MOKA BRONZE PVD», «Rosette Ø48 Black Portoro marble», «Rosette Ø48 Green Guatemala marble», «Rosette Ø48 Horn resin», «Rosette Ø48 Ivory resin», «Rosette Ø48 Tortoise resin», «Rosette Ø48 Walnut wood» and «STAINLESS STEEL» read «Βουρτσισμένο μπρονζέ κεχριμπαρί PVD», «Βουρτσισμένο μαύρο χρώμιο», «Βουρτσισμένο σαμπανί PVD», «Βουρτσισμένο χρυσό PVD», «Βουρτσισμένο μπρονζέ μόκα PVD», «Ροζέτα Ø48 από μαύρο μάρμαρο Portoro», «Ροζέτα Ø48 από πράσινο μάρμαρο Guatemala», «Ροζέτα Ø48 από ρητίνη σε όψη κέρατου», «Ροζέτα Ø48 από ρητίνη σε απόχρωση ελεφαντόδοντου», «Ροζέτα Ø48 από ρητίνη ταρταρούγα», «Ροζέτα Ø48 από ξύλο καρυδιάς» and «Ανοξείδωτος χάλυβας» (data/site.json, optionNames); colour names stay as printed, and the English page shows every name as printed.",
+    "On the Greek page the printed finish names «BRUSHED AMBER BRONZE PVD», «BRUSHED BLACK CHROME», «BRUSHED CHAMPAGNE PVD», «BRUSHED GOLD PVD», «BRUSHED MOKA BRONZE PVD» and «STAINLESS STEEL» read «Βουρτσισμένο μπρονζέ κεχριμπαρί PVD», «Βουρτσισμένο μαύρο χρώμιο», «Βουρτσισμένο σαμπανί PVD», «Βουρτσισμένο χρυσό PVD», «Βουρτσισμένο μπρονζέ μόκα PVD» and «Ανοξείδωτος χάλυβας» (data/site.json, optionNames); colour names stay as printed, and the English page shows every name as printed.",
     "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
   ],
   "name": "F6893N/1",
@@ -36,7 +36,7 @@
   "formatLegend": [],
   "finishes": [
     {
-      "id": "body-stainless-steel",
+      "id": "stainless-steel",
       "name": {
         "el": "Ανοξείδωτος χάλυβας",
         "en": "STAINLESS STEEL"
@@ -46,14 +46,10 @@
       "note": {
         "el": "INOX",
         "en": "INOX"
-      },
-      "group": {
-        "el": "Φινιρίσματα",
-        "en": "FINISHES - FINITURE"
       }
     },
     {
-      "id": "body-brushed-black-chrome",
+      "id": "brushed-black-chrome",
       "name": {
         "el": "Βουρτσισμένο μαύρο χρώμιο",
         "en": "BRUSHED BLACK CHROME"
@@ -63,14 +59,10 @@
       "note": {
         "el": "CS",
         "en": "CS"
-      },
-      "group": {
-        "el": "Φινιρίσματα",
-        "en": "FINISHES - FINITURE"
       }
     },
     {
-      "id": "body-brushed-champagne-pvd",
+      "id": "brushed-champagne-pvd",
       "name": {
         "el": "Βουρτσισμένο σαμπανί PVD",
         "en": "BRUSHED CHAMPAGNE PVD"
@@ -80,14 +72,10 @@
       "note": {
         "el": "HS",
         "en": "HS"
-      },
-      "group": {
-        "el": "Φινιρίσματα",
-        "en": "FINISHES - FINITURE"
       }
     },
     {
-      "id": "body-brushed-amber-bronze-pvd",
+      "id": "brushed-amber-bronze-pvd",
       "name": {
         "el": "Βουρτσισμένο μπρονζέ κεχριμπαρί PVD",
         "en": "BRUSHED AMBER BRONZE PVD"
@@ -97,14 +85,10 @@
       "note": {
         "el": "ZS",
         "en": "ZS"
-      },
-      "group": {
-        "el": "Φινιρίσματα",
-        "en": "FINISHES - FINITURE"
       }
     },
     {
-      "id": "body-brushed-moka-bronze-pvd",
+      "id": "brushed-moka-bronze-pvd",
       "name": {
         "el": "Βουρτσισμένο μπρονζέ μόκα PVD",
         "en": "BRUSHED MOKA BRONZE PVD"
@@ -114,14 +98,10 @@
       "note": {
         "el": "KS",
         "en": "KS"
-      },
-      "group": {
-        "el": "Φινιρίσματα",
-        "en": "FINISHES - FINITURE"
       }
     },
     {
-      "id": "body-brushed-gold-pvd",
+      "id": "brushed-gold-pvd",
       "name": {
         "el": "Βουρτσισμένο χρυσό PVD",
         "en": "BRUSHED GOLD PVD"
@@ -131,132 +111,6 @@
       "note": {
         "el": "OS",
         "en": "OS"
-      },
-      "group": {
-        "el": "Φινιρίσματα",
-        "en": "FINISHES - FINITURE"
-      }
-    },
-    {
-      "id": "rosette-rosette-48-black-portoro-marble",
-      "name": {
-        "el": "Ροζέτα Ø48 από μαύρο μάρμαρο Portoro",
-        "en": "Rosette Ø48 Black Portoro marble"
-      },
-      "swatch": "/media/fima/slide/33898-e885b0f15af0cae.webp",
-      "status": "documented",
-      "note": {
-        "el": "F1427MN",
-        "en": "F1427MN"
-      },
-      "group": {
-        "el": "Για άλλη ροζέτα τοίχου, παραγγέλνεται χωριστά ο κωδικός F1427_ _",
-        "en": "To have a different wall rosette order separately article F1427_ _"
-      }
-    },
-    {
-      "id": "rosette-f1427mb",
-      "name": "F1427MB",
-      "swatch": "/media/fima/slide/33900-fbdb5105b21b97f.webp",
-      "status": "documented",
-      "group": {
-        "el": "Για άλλη ροζέτα τοίχου, παραγγέλνεται χωριστά ο κωδικός F1427_ _",
-        "en": "To have a different wall rosette order separately article F1427_ _"
-      }
-    },
-    {
-      "id": "rosette-rosette-48-green-guatemala-marble",
-      "name": {
-        "el": "Ροζέτα Ø48 από πράσινο μάρμαρο Guatemala",
-        "en": "Rosette Ø48 Green Guatemala marble"
-      },
-      "swatch": "/media/fima/slide/33899-2fd297987977fd8.webp",
-      "status": "documented",
-      "note": {
-        "el": "F1427MV",
-        "en": "F1427MV"
-      },
-      "group": {
-        "el": "Για άλλη ροζέτα τοίχου, παραγγέλνεται χωριστά ο κωδικός F1427_ _",
-        "en": "To have a different wall rosette order separately article F1427_ _"
-      }
-    },
-    {
-      "id": "rosette-f1427mr",
-      "name": "F1427MR",
-      "swatch": "/media/fima/slide/33901-4d74d58a5abc654.webp",
-      "status": "documented",
-      "group": {
-        "el": "Για άλλη ροζέτα τοίχου, παραγγέλνεται χωριστά ο κωδικός F1427_ _",
-        "en": "To have a different wall rosette order separately article F1427_ _"
-      }
-    },
-    {
-      "id": "rosette-rosette-48-ivory-resin",
-      "name": {
-        "el": "Ροζέτα Ø48 από ρητίνη σε απόχρωση ελεφαντόδοντου",
-        "en": "Rosette Ø48 Ivory resin"
-      },
-      "swatch": "/media/fima/slide/33902-9902f497a0bfa00.webp",
-      "status": "documented",
-      "note": {
-        "el": "F1427R1",
-        "en": "F1427R1"
-      },
-      "group": {
-        "el": "Για άλλη ροζέτα τοίχου, παραγγέλνεται χωριστά ο κωδικός F1427_ _",
-        "en": "To have a different wall rosette order separately article F1427_ _"
-      }
-    },
-    {
-      "id": "rosette-rosette-48-tortoise-resin",
-      "name": {
-        "el": "Ροζέτα Ø48 από ρητίνη ταρταρούγα",
-        "en": "Rosette Ø48 Tortoise resin"
-      },
-      "swatch": "/media/fima/slide/33904-66a963fcbbaee13.webp",
-      "status": "documented",
-      "note": {
-        "el": "F1427R2",
-        "en": "F1427R2"
-      },
-      "group": {
-        "el": "Για άλλη ροζέτα τοίχου, παραγγέλνεται χωριστά ο κωδικός F1427_ _",
-        "en": "To have a different wall rosette order separately article F1427_ _"
-      }
-    },
-    {
-      "id": "rosette-rosette-48-horn-resin",
-      "name": {
-        "el": "Ροζέτα Ø48 από ρητίνη σε όψη κέρατου",
-        "en": "Rosette Ø48 Horn resin"
-      },
-      "swatch": "/media/fima/slide/33903-0f77e7eb3763fdc.webp",
-      "status": "documented",
-      "note": {
-        "el": "F1427R3",
-        "en": "F1427R3"
-      },
-      "group": {
-        "el": "Για άλλη ροζέτα τοίχου, παραγγέλνεται χωριστά ο κωδικός F1427_ _",
-        "en": "To have a different wall rosette order separately article F1427_ _"
-      }
-    },
-    {
-      "id": "rosette-rosette-48-walnut-wood",
-      "name": {
-        "el": "Ροζέτα Ø48 από ξύλο καρυδιάς",
-        "en": "Rosette Ø48 Walnut wood"
-      },
-      "swatch": "/media/fima/slide/33897-9d88a499cf2cf19.webp",
-      "status": "documented",
-      "note": {
-        "el": "F1427LS",
-        "en": "F1427LS"
-      },
-      "group": {
-        "el": "Για άλλη ροζέτα τοίχου, παραγγέλνεται χωριστά ο κωδικός F1427_ _",
-        "en": "To have a different wall rosette order separately article F1427_ _"
       }
     }
   ],
@@ -269,6 +123,48 @@
       "value": "F6893N/1"
     }
   ],
+  "scope": {
+    "included": [],
+    "separate": [
+      {
+        "el": "Για άλλη ροζέτα τοίχου, παραγγέλνεται χωριστά ο κωδικός F1427_ _",
+        "en": "To have a different wall rosette order separately article F1427_ _"
+      },
+      {
+        "el": "Ροζέτα Ø48 από μαύρο μάρμαρο Portoro: F1427MN",
+        "en": "Rosette Ø48 Black Portoro marble: F1427MN"
+      },
+      {
+        "el": "F1427MB",
+        "en": "F1427MB"
+      },
+      {
+        "el": "Ροζέτα Ø48 από πράσινο μάρμαρο Guatemala: F1427MV",
+        "en": "Rosette Ø48 Green Guatemala marble: F1427MV"
+      },
+      {
+        "el": "F1427MR",
+        "en": "F1427MR"
+      },
+      {
+        "el": "Ροζέτα Ø48 από ρητίνη σε απόχρωση ελεφαντόδοντου: F1427R1",
+        "en": "Rosette Ø48 Ivory resin: F1427R1"
+      },
+      {
+        "el": "Ροζέτα Ø48 από ρητίνη ταρταρούγα: F1427R2",
+        "en": "Rosette Ø48 Tortoise resin: F1427R2"
+      },
+      {
+        "el": "Ροζέτα Ø48 από ρητίνη σε όψη κέρατου: F1427R3",
+        "en": "Rosette Ø48 Horn resin: F1427R3"
+      },
+      {
+        "el": "Ροζέτα Ø48 από ξύλο καρυδιάς: F1427LS",
+        "en": "Rosette Ø48 Walnut wood: F1427LS"
+      }
+    ],
+    "shown": []
+  },
   "downloads": [
     {
       "label": {
