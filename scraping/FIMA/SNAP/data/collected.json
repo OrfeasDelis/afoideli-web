@@ -62,7 +62,99 @@
     ],
     "features": [],
     "colours": [],
-    "finishes": [],
+    "finishes": [
+      {
+        "name": "CHROME",
+        "code": "CR",
+        "swatch": null,
+        "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=366",
+        "it": "CROMO"
+      },
+      {
+        "name": "CHAMPAGNE PVD",
+        "code": "HL",
+        "swatch": null,
+        "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=366",
+        "it": "CHAMPAGNE PVD"
+      },
+      {
+        "name": "BLACK CHROME",
+        "code": "CN",
+        "swatch": null,
+        "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=366",
+        "it": "CROMO NERO"
+      },
+      {
+        "name": "GOLD PVD",
+        "code": "OR",
+        "swatch": null,
+        "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=366",
+        "it": "ORO PVD"
+      },
+      {
+        "name": "AMBER BRONZE PVD",
+        "code": "ZL",
+        "swatch": null,
+        "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=366",
+        "it": "BRONZO AMBRATO PVD"
+      },
+      {
+        "name": "WHITE MATT",
+        "code": "BS",
+        "swatch": null,
+        "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=366",
+        "it": "BIANCO OPACO"
+      },
+      {
+        "name": "BRUSHED CHAMPAGNE PVD",
+        "code": "HS",
+        "swatch": null,
+        "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=366",
+        "it": "CHAMPAGNE SPAZZOLATO PVD"
+      },
+      {
+        "name": "BLACK MATT",
+        "code": "NS",
+        "swatch": null,
+        "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=366",
+        "it": "NERO OPACO"
+      },
+      {
+        "name": "BRUSHED NICKEL",
+        "code": "SN",
+        "swatch": null,
+        "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=366",
+        "it": "NICKEL SPAZZOLATO"
+      },
+      {
+        "name": "BRUSHED GOLD PVD",
+        "code": "OS",
+        "swatch": null,
+        "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=366",
+        "it": "ORO SPAZZOLATO PVD"
+      },
+      {
+        "name": "BRUSHED BLACK CHROME",
+        "code": "CS",
+        "swatch": null,
+        "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=366",
+        "it": "CROMO NERO SPAZZOLATO"
+      },
+      {
+        "name": "BRUSHED AMBER BRONZE PVD",
+        "code": "ZS",
+        "swatch": null,
+        "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=366",
+        "it": "BRONZO AMBRATO SPAZZOLATO PVD"
+      },
+      {
+        "name": "BRUSHED MOKA BRONZE PVD",
+        "code": "KS",
+        "swatch": null,
+        "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=366",
+        "it": "BRONZO MOKA SPAZZOLATO PV D"
+      }
+    ],
     "surfaces": [],
     "sizes": [],
     "decors": [],
@@ -256,7 +348,7 @@
         "file": null,
         "url": null,
         "title": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf",
-        "kind": "other",
+        "kind": "price list",
         "documentType": "price list",
         "describedAs": "the maker's general price list 2026, a dealer price list of every line the maker sells, read for its sections of Slide and Snap only (found by their own side tabs and headings, the PDF's outline agreeing); nothing of another line is read or kept; its prices are not read (masked at the reading step, never written)",
         "maker": {
@@ -9247,7 +9339,60 @@
           "line": 2006
         }
       ],
-      "finishes": [],
+      "finishes": [
+        {
+          "name": "CHROME",
+          "code": "CR"
+        },
+        {
+          "name": "BLACK CHROME",
+          "code": "CN"
+        },
+        {
+          "name": "WHITE MATT",
+          "code": "BS"
+        },
+        {
+          "name": "BLACK MATT",
+          "code": "NS"
+        },
+        {
+          "name": "BRUSHED NICKEL",
+          "code": "SN"
+        },
+        {
+          "name": "BRUSHED BLACK CHROME",
+          "code": "CS"
+        },
+        {
+          "name": "AMBER BRONZE PVD",
+          "code": "ZL"
+        },
+        {
+          "name": "CHAMPAGNE PVD",
+          "code": "HL"
+        },
+        {
+          "name": "GOLD PVD",
+          "code": "OR"
+        },
+        {
+          "name": "BRUSHED AMBER BRONZE PVD",
+          "code": "ZS"
+        },
+        {
+          "name": "BRUSHED CHAMPAGNE PVD",
+          "code": "HS"
+        },
+        {
+          "name": "BRUSHED MOKA BRONZE PVD",
+          "code": "KS"
+        },
+        {
+          "name": "BRUSHED GOLD PVD",
+          "code": "OS"
+        }
+      ],
       "images": [
         {
           "file": "images/33602_f29d5c0a977edd2-scaled.jpg",
@@ -9956,7 +10101,33 @@
             }
           ]
         }
-      }
+      },
+      "features": [
+        {
+          "text": "n. 2 flexible hoses",
+          "printed": "• n. 2 flexible hoses",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=370"
+        },
+        {
+          "text": "pop-up waste 1”1/4",
+          "printed": "• pop-up waste 1”1/4",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=370"
+        },
+        {
+          "text": "white and black finishes use click clack pop up waste",
+          "printed": "• white and black finishes use click clack pop up waste",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=370"
+        },
+        {
+          "text": "maximum flow rate at 3 bar: 5 l/m",
+          "printed": "• maximum flow rate at 3 bar: 5 l/m",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=370"
+        }
+      ],
+      "cites": [
+        "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=366",
+        "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=370"
+      ]
     },
     {
       "name": "F3111",
@@ -9997,7 +10168,60 @@
           "line": 2005
         }
       ],
-      "finishes": [],
+      "finishes": [
+        {
+          "name": "CHROME",
+          "code": "CR"
+        },
+        {
+          "name": "BLACK CHROME",
+          "code": "CN"
+        },
+        {
+          "name": "WHITE MATT",
+          "code": "BS"
+        },
+        {
+          "name": "BLACK MATT",
+          "code": "NS"
+        },
+        {
+          "name": "BRUSHED NICKEL",
+          "code": "SN"
+        },
+        {
+          "name": "BRUSHED BLACK CHROME",
+          "code": "F3111CS"
+        },
+        {
+          "name": "AMBER BRONZE PVD",
+          "code": "ZL"
+        },
+        {
+          "name": "CHAMPAGNE PVD",
+          "code": "HL"
+        },
+        {
+          "name": "GOLD PVD",
+          "code": "OR"
+        },
+        {
+          "name": "BRUSHED AMBER BRONZE PVD",
+          "code": "ZS"
+        },
+        {
+          "name": "BRUSHED CHAMPAGNE PVD",
+          "code": "HS"
+        },
+        {
+          "name": "BRUSHED MOKA BRONZE PVD",
+          "code": "F3111KS"
+        },
+        {
+          "name": "BRUSHED GOLD PVD",
+          "code": "OS"
+        }
+      ],
       "images": [
         {
           "file": "images/22778_0c11f96a92f03e2.jpg",
@@ -10748,7 +10972,35 @@
             }
           ]
         }
-      }
+      },
+      "features": [
+        {
+          "text": "n. 2 flexible hoses",
+          "printed": "• n. 2 flexible hoses",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=370"
+        },
+        {
+          "text": "pop-up waste 1”1/4",
+          "printed": "• pop-up waste 1”1/4",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=370"
+        },
+        {
+          "text": "white and black finishes use click clack pop up waste",
+          "printed": "• white and black finishes use click clack pop up waste",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=370"
+        },
+        {
+          "text": "maximum flow rate at 3 bar: 5 l/m",
+          "printed": "• maximum flow rate at 3 bar: 5 l/m",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=370"
+        }
+      ],
+      "cites": [
+        "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=366",
+        "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=368",
+        "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=369",
+        "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=370"
+      ]
     },
     {
       "name": "F3111L",
@@ -10789,7 +11041,60 @@
           "line": 2004
         }
       ],
-      "finishes": [],
+      "finishes": [
+        {
+          "name": "CHROME",
+          "code": "CR"
+        },
+        {
+          "name": "BLACK CHROME",
+          "code": "CN"
+        },
+        {
+          "name": "WHITE MATT",
+          "code": "BS"
+        },
+        {
+          "name": "BLACK MATT",
+          "code": "NS"
+        },
+        {
+          "name": "BRUSHED NICKEL",
+          "code": "SN"
+        },
+        {
+          "name": "BRUSHED BLACK CHROME",
+          "code": "CS"
+        },
+        {
+          "name": "AMBER BRONZE PVD",
+          "code": "ZL"
+        },
+        {
+          "name": "CHAMPAGNE PVD",
+          "code": "HL"
+        },
+        {
+          "name": "GOLD PVD",
+          "code": "OR"
+        },
+        {
+          "name": "BRUSHED AMBER BRONZE PVD",
+          "code": "ZS"
+        },
+        {
+          "name": "BRUSHED CHAMPAGNE PVD",
+          "code": "HS"
+        },
+        {
+          "name": "BRUSHED MOKA BRONZE PVD",
+          "code": "KS"
+        },
+        {
+          "name": "BRUSHED GOLD PVD",
+          "code": "OS"
+        }
+      ],
       "images": [
         {
           "file": "images/22779_fca60e4a2705cfc.jpg",
@@ -11498,7 +11803,28 @@
           "ties": [],
           "sparePartsLeftOut": 3
         }
-      }
+      },
+      "features": [
+        {
+          "text": "n. 2 flexible hoses",
+          "printed": "• n. 2 flexible hoses",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=371"
+        },
+        {
+          "text": "1”1/4 brass click clack waste",
+          "printed": "• 1”1/4 brass click clack waste",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=371"
+        },
+        {
+          "text": "maximum flow rate at 3 bar: 5 l/m",
+          "printed": "• maximum flow rate at 3 bar: 5 l/m",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=371"
+        }
+      ],
+      "cites": [
+        "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=366",
+        "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=371"
+      ]
     },
     {
       "name": "F3111/H",
@@ -11529,7 +11855,60 @@
           "line": 2008
         }
       ],
-      "finishes": [],
+      "finishes": [
+        {
+          "name": "CHROME",
+          "code": "CR"
+        },
+        {
+          "name": "BLACK CHROME",
+          "code": "CN"
+        },
+        {
+          "name": "WHITE MATT",
+          "code": "BS"
+        },
+        {
+          "name": "BLACK MATT",
+          "code": "NS"
+        },
+        {
+          "name": "BRUSHED NICKEL",
+          "code": "SN"
+        },
+        {
+          "name": "BRUSHED BLACK CHROME",
+          "code": "CS"
+        },
+        {
+          "name": "AMBER BRONZE PVD",
+          "code": "ZL"
+        },
+        {
+          "name": "CHAMPAGNE PVD",
+          "code": "HL"
+        },
+        {
+          "name": "GOLD PVD",
+          "code": "OR"
+        },
+        {
+          "name": "BRUSHED AMBER BRONZE PVD",
+          "code": "ZS"
+        },
+        {
+          "name": "BRUSHED CHAMPAGNE PVD",
+          "code": "HS"
+        },
+        {
+          "name": "BRUSHED MOKA BRONZE PVD",
+          "code": "KS"
+        },
+        {
+          "name": "BRUSHED GOLD PVD",
+          "code": "OS"
+        }
+      ],
       "images": [
         {
           "file": "images/22776_9ddd13ed035c12a.jpg",
@@ -12238,7 +12617,28 @@
           "ties": [],
           "sparePartsLeftOut": 3
         }
-      }
+      },
+      "features": [
+        {
+          "text": "n. 2 flexible hoses",
+          "printed": "• n. 2 flexible hoses",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=371"
+        },
+        {
+          "text": "1”1/4 brass click clack waste",
+          "printed": "• 1”1/4 brass click clack waste",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=371"
+        },
+        {
+          "text": "maximum flow rate at 3 bar: 5 l/m",
+          "printed": "• maximum flow rate at 3 bar: 5 l/m",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=371"
+        }
+      ],
+      "cites": [
+        "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=366",
+        "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=371"
+      ]
     },
     {
       "name": "F3111/PN",
@@ -12269,7 +12669,60 @@
           "line": 2008
         }
       ],
-      "finishes": [],
+      "finishes": [
+        {
+          "name": "CHROME",
+          "code": "CR"
+        },
+        {
+          "name": "BLACK CHROME",
+          "code": "CN"
+        },
+        {
+          "name": "WHITE MATT",
+          "code": "BS"
+        },
+        {
+          "name": "BLACK MATT",
+          "code": "NS"
+        },
+        {
+          "name": "BRUSHED NICKEL",
+          "code": "SN"
+        },
+        {
+          "name": "BRUSHED BLACK CHROME",
+          "code": "CS"
+        },
+        {
+          "name": "AMBER BRONZE PVD",
+          "code": "ZL"
+        },
+        {
+          "name": "CHAMPAGNE PVD",
+          "code": "HL"
+        },
+        {
+          "name": "GOLD PVD",
+          "code": "OR"
+        },
+        {
+          "name": "BRUSHED CHAMPAGNE PVD",
+          "code": "HS"
+        },
+        {
+          "name": "BRUSHED AMBER BRONZE PVD",
+          "code": "ZS"
+        },
+        {
+          "name": "BRUSHED MOKA BRONZE PVD",
+          "code": "KS"
+        },
+        {
+          "name": "BRUSHED GOLD PVD",
+          "code": "OS"
+        }
+      ],
       "images": [
         {
           "file": "images/22777_500e2850c31ca66.jpg",
@@ -12843,7 +13296,39 @@
           "ties": [],
           "sparePartsLeftOut": 2
         }
-      }
+      },
+      "features": [
+        {
+          "text": "height floor/aerator 1041 mm",
+          "printed": "• height floor/aerator 1041 mm",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=372"
+        },
+        {
+          "text": "maximum flow rate at 3 bar: 5 l/m",
+          "printed": "• maximum flow rate at 3 bar: 5 l/m",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=372"
+        },
+        {
+          "text": "built-in part to be ordered separately",
+          "printed": "• built-in part to be ordered separately",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=372"
+        },
+        {
+          "text": "ITEM TO BE ORDERED SEPARATELY: F3020",
+          "printed": {
+            "code": "F3020",
+            "label": {
+              "en": "ITEM TO BE ORDERED SEPARATELY",
+              "it": "ORDINARE SEPARATAMENTE"
+            }
+          },
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=372"
+        }
+      ],
+      "cites": [
+        "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=366",
+        "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=372"
+      ]
     },
     {
       "name": "F3121WX5",
@@ -12884,7 +13369,60 @@
           "line": 2006
         }
       ],
-      "finishes": [],
+      "finishes": [
+        {
+          "name": "CHROME",
+          "code": "CR"
+        },
+        {
+          "name": "BLACK CHROME",
+          "code": "CN"
+        },
+        {
+          "name": "WHITE MATT",
+          "code": "BS"
+        },
+        {
+          "name": "BLACK MATT",
+          "code": "NS"
+        },
+        {
+          "name": "BRUSHED NICKEL",
+          "code": "SN"
+        },
+        {
+          "name": "BRUSHED BLACK CHROME",
+          "code": "CS"
+        },
+        {
+          "name": "AMBER BRONZE PVD",
+          "code": "ZL"
+        },
+        {
+          "name": "CHAMPAGNE PVD",
+          "code": "HL"
+        },
+        {
+          "name": "GOLD PVD",
+          "code": "OR"
+        },
+        {
+          "name": "BRUSHED AMBER BRONZE PVD",
+          "code": "ZS"
+        },
+        {
+          "name": "BRUSHED CHAMPAGNE PVD",
+          "code": "HS"
+        },
+        {
+          "name": "BRUSHED MOKA BRONZE PVD",
+          "code": "KS"
+        },
+        {
+          "name": "BRUSHED GOLD PVD",
+          "code": "OS"
+        }
+      ],
       "images": [
         {
           "file": "images/22795_291164dbc0fa39d.jpg",
@@ -13723,7 +14261,49 @@
           "ties": [],
           "sparePartsLeftOut": 2
         }
-      }
+      },
+      "features": [
+        {
+          "text": "exposed part only",
+          "printed": "• exposed part only",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=372"
+        },
+        {
+          "text": "spout 150 mm",
+          "printed": "• spout 150 mm",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=372"
+        },
+        {
+          "text": "1”1/4 brass click clack waste",
+          "printed": "• 1”1/4 brass click clack waste",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=372"
+        },
+        {
+          "text": "maximum flow rate at 3 bar: 5 l/m",
+          "printed": "• maximum flow rate at 3 bar: 5 l/m",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=372"
+        },
+        {
+          "text": "built-in part to be ordered separately",
+          "printed": "• built-in part to be ordered separately",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=372"
+        },
+        {
+          "text": "ITEM TO BE ORDERED SEPARATELY: F3600W",
+          "printed": {
+            "code": "F3600W",
+            "label": {
+              "en": "ITEM TO BE ORDERED SEPARATELY",
+              "it": "ORDINARE SEPARATAMENTE"
+            }
+          },
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=372"
+        }
+      ],
+      "cites": [
+        "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=366",
+        "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=372"
+      ]
     },
     {
       "name": "F3121WLX5",
@@ -13764,7 +14344,60 @@
           "line": 4958
         }
       ],
-      "finishes": [],
+      "finishes": [
+        {
+          "name": "CHROME",
+          "code": "F3121WLX5CR"
+        },
+        {
+          "name": "BLACK CHROME",
+          "code": "F3121WLX5CN"
+        },
+        {
+          "name": "WHITE MATT",
+          "code": "F3121WLX5BS"
+        },
+        {
+          "name": "BLACK MATT",
+          "code": "F3121WLX5NS"
+        },
+        {
+          "name": "BRUSHED NICKEL",
+          "code": "F3121WLX5SN"
+        },
+        {
+          "name": "BRUSHED BLACK CHROME",
+          "code": "F3121WLX5CS"
+        },
+        {
+          "name": "AMBER BRONZE PVD",
+          "code": "F3121WLX5ZL"
+        },
+        {
+          "name": "CHAMPAGNE PVD",
+          "code": "F3121WLX5HL"
+        },
+        {
+          "name": "GOLD PVD",
+          "code": "F3121WLX5OR"
+        },
+        {
+          "name": "BRUSHED AMBER BRONZE PVD",
+          "code": "F3121WLX5ZS"
+        },
+        {
+          "name": "BRUSHED CHAMPAGNE PVD",
+          "code": "F3121WLX5HS"
+        },
+        {
+          "name": "BRUSHED MOKA BRONZE PVD",
+          "code": "F3121WLX5KS"
+        },
+        {
+          "name": "BRUSHED GOLD PVD",
+          "code": "F3121WLX5OS"
+        }
+      ],
       "images": [
         {
           "file": "images/22791_c4ed96c62eb717b.jpg",
@@ -15006,7 +15639,49 @@
           "ties": [],
           "sparePartsLeftOut": 2
         }
-      }
+      },
+      "features": [
+        {
+          "text": "exposed part only",
+          "printed": "• exposed part only",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=373"
+        },
+        {
+          "text": "spout 200 mm",
+          "printed": "• spout 200 mm",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=373"
+        },
+        {
+          "text": "1”1/4 brass click clack waste",
+          "printed": "• 1”1/4 brass click clack waste",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=373"
+        },
+        {
+          "text": "maximum flow rate at 3 bar: 5 l/m",
+          "printed": "• maximum flow rate at 3 bar: 5 l/m",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=373"
+        },
+        {
+          "text": "built-in part to be ordered separately",
+          "printed": "• built-in part to be ordered separately",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=373"
+        },
+        {
+          "text": "ITEM TO BE ORDERED SEPARATELY: F3600W",
+          "printed": {
+            "code": "F3600W",
+            "label": {
+              "en": "ITEM TO BE ORDERED SEPARATELY",
+              "it": "ORDINARE SEPARATAMENTE"
+            }
+          },
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=373"
+        }
+      ],
+      "cites": [
+        "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=366",
+        "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=373"
+      ]
     },
     {
       "name": "F3121WX8",
@@ -15047,7 +15722,60 @@
           "line": 1968
         }
       ],
-      "finishes": [],
+      "finishes": [
+        {
+          "name": "CHROME",
+          "code": "CR"
+        },
+        {
+          "name": "BLACK CHROME",
+          "code": "CN"
+        },
+        {
+          "name": "WHITE MATT",
+          "code": "BS"
+        },
+        {
+          "name": "BLACK MATT",
+          "code": "NS"
+        },
+        {
+          "name": "BRUSHED NICKEL",
+          "code": "SN"
+        },
+        {
+          "name": "BRUSHED BLACK CHROME",
+          "code": "CS"
+        },
+        {
+          "name": "AMBER BRONZE PVD",
+          "code": "ZL"
+        },
+        {
+          "name": "CHAMPAGNE PVD",
+          "code": "HL"
+        },
+        {
+          "name": "GOLD PVD",
+          "code": "OR"
+        },
+        {
+          "name": "BRUSHED AMBER BRONZE PVD",
+          "code": "ZS"
+        },
+        {
+          "name": "BRUSHED CHAMPAGNE PVD",
+          "code": "HS"
+        },
+        {
+          "name": "BRUSHED MOKA BRONZE PVD",
+          "code": "KS"
+        },
+        {
+          "name": "BRUSHED GOLD PVD",
+          "code": "OS"
+        }
+      ],
       "images": [
         {
           "file": "images/22796_662ad3db878f2ef.jpg",
@@ -15889,7 +16617,54 @@
           "ties": [],
           "sparePartsLeftOut": 2
         }
-      }
+      },
+      "features": [
+        {
+          "text": "exposed part only",
+          "printed": "• exposed part only",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=373"
+        },
+        {
+          "text": "spout 150 mm",
+          "printed": "• spout 150 mm",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=373"
+        },
+        {
+          "text": "1”1/4 brass click clack waste",
+          "printed": "• 1”1/4 brass click clack waste",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=373"
+        },
+        {
+          "text": "metal plates",
+          "printed": "• metal plates",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=373"
+        },
+        {
+          "text": "maximum flow rate at 3 bar: 5 l/m",
+          "printed": "• maximum flow rate at 3 bar: 5 l/m",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=373"
+        },
+        {
+          "text": "built-in part to be ordered separately",
+          "printed": "• built-in part to be ordered separately",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=373"
+        },
+        {
+          "text": "ITEM TO BE ORDERED SEPARATELY: F3600W",
+          "printed": {
+            "code": "F3600W",
+            "label": {
+              "en": "ITEM TO BE ORDERED SEPARATELY",
+              "it": "ORDINARE SEPARATAMENTE"
+            }
+          },
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=373"
+        }
+      ],
+      "cites": [
+        "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=366",
+        "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=373"
+      ]
     },
     {
       "name": "F3121WLX8",
@@ -15930,7 +16705,60 @@
           "line": 2007
         }
       ],
-      "finishes": [],
+      "finishes": [
+        {
+          "name": "CHROME",
+          "code": "CR"
+        },
+        {
+          "name": "BLACK CHROME",
+          "code": "CN"
+        },
+        {
+          "name": "WHITE MATT",
+          "code": "BS"
+        },
+        {
+          "name": "BLACK MATT",
+          "code": "NS"
+        },
+        {
+          "name": "BRUSHED NICKEL",
+          "code": "SN"
+        },
+        {
+          "name": "BRUSHED BLACK CHROME",
+          "code": "CS"
+        },
+        {
+          "name": "AMBER BRONZE PVD",
+          "code": "ZL"
+        },
+        {
+          "name": "CHAMPAGNE PVD",
+          "code": "HL"
+        },
+        {
+          "name": "GOLD PVD",
+          "code": "OR"
+        },
+        {
+          "name": "BRUSHED AMBER BRONZE PVD",
+          "code": "ZS"
+        },
+        {
+          "name": "BRUSHED CHAMPAGNE PVD",
+          "code": "HS"
+        },
+        {
+          "name": "BRUSHED MOKA BRONZE PVD",
+          "code": "KS"
+        },
+        {
+          "name": "BRUSHED GOLD PVD",
+          "code": "OS"
+        }
+      ],
       "images": [
         {
           "file": "images/22792_b09fce6cd1c61f5.jpg",
@@ -16772,7 +17600,54 @@
           "ties": [],
           "sparePartsLeftOut": 2
         }
-      }
+      },
+      "features": [
+        {
+          "text": "exposed part only",
+          "printed": "• exposed part only",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=374"
+        },
+        {
+          "text": "spout 200 mm",
+          "printed": "• spout 200 mm",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=374"
+        },
+        {
+          "text": "1”1/4 brass click clack waste",
+          "printed": "• 1”1/4 brass click clack waste",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=374"
+        },
+        {
+          "text": "metal plates",
+          "printed": "• metal plates",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=374"
+        },
+        {
+          "text": "maximum flow rate at 3 bar: 5 l/m",
+          "printed": "• maximum flow rate at 3 bar: 5 l/m",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=374"
+        },
+        {
+          "text": "built-in part to be ordered separately",
+          "printed": "• built-in part to be ordered separately",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=374"
+        },
+        {
+          "text": "ITEM TO BE ORDERED SEPARATELY: F3600W",
+          "printed": {
+            "code": "F3600W",
+            "label": {
+              "en": "ITEM TO BE ORDERED SEPARATELY",
+              "it": "ORDINARE SEPARATAMENTE"
+            }
+          },
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=374"
+        }
+      ],
+      "cites": [
+        "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=366",
+        "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=374"
+      ]
     },
     {
       "name": "F3121WSX9",
@@ -16813,7 +17688,60 @@
           "line": 2007
         }
       ],
-      "finishes": [],
+      "finishes": [
+        {
+          "name": "CHROME",
+          "code": "CR"
+        },
+        {
+          "name": "BLACK CHROME",
+          "code": "CN"
+        },
+        {
+          "name": "WHITE MATT",
+          "code": "BS"
+        },
+        {
+          "name": "BLACK MATT",
+          "code": "NS"
+        },
+        {
+          "name": "BRUSHED NICKEL",
+          "code": "SN"
+        },
+        {
+          "name": "BRUSHED BLACK CHROME",
+          "code": "CS"
+        },
+        {
+          "name": "AMBER BRONZE PVD",
+          "code": "ZL"
+        },
+        {
+          "name": "CHAMPAGNE PVD",
+          "code": "HL"
+        },
+        {
+          "name": "GOLD PVD",
+          "code": "OR"
+        },
+        {
+          "name": "BRUSHED AMBER BRONZE PVD",
+          "code": "ZS"
+        },
+        {
+          "name": "BRUSHED CHAMPAGNE PVD",
+          "code": "HS"
+        },
+        {
+          "name": "BRUSHED MOKA BRONZE PVD",
+          "code": "KS"
+        },
+        {
+          "name": "BRUSHED GOLD PVD",
+          "code": "OS"
+        }
+      ],
       "images": [
         {
           "file": "images/22794_135ae54c2c48852.jpg",
@@ -17655,7 +18583,54 @@
           "ties": [],
           "sparePartsLeftOut": 2
         }
-      }
+      },
+      "features": [
+        {
+          "text": "exposed part only",
+          "printed": "• exposed part only",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=374"
+        },
+        {
+          "text": "spout 120 mm",
+          "printed": "• spout 120 mm",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=374"
+        },
+        {
+          "text": "1”1/4 brass click clack waste",
+          "printed": "• 1”1/4 brass click clack waste",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=374"
+        },
+        {
+          "text": "metal plates",
+          "printed": "• metal plates",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=374"
+        },
+        {
+          "text": "maximum flow rate at 3 bar: 5 l/m",
+          "printed": "• maximum flow rate at 3 bar: 5 l/m",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=374"
+        },
+        {
+          "text": "built-in part to be ordered separately",
+          "printed": "• built-in part to be ordered separately",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=374"
+        },
+        {
+          "text": "ITEM TO BE ORDERED SEPARATELY: F3600W",
+          "printed": {
+            "code": "F3600W",
+            "label": {
+              "en": "ITEM TO BE ORDERED SEPARATELY",
+              "it": "ORDINARE SEPARATAMENTE"
+            }
+          },
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=374"
+        }
+      ],
+      "cites": [
+        "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=366",
+        "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=374"
+      ]
     },
     {
       "name": "F3121WX9",
@@ -17696,7 +18671,60 @@
           "line": 2012
         }
       ],
-      "finishes": [],
+      "finishes": [
+        {
+          "name": "CHROME",
+          "code": "CR"
+        },
+        {
+          "name": "BLACK CHROME",
+          "code": "CN"
+        },
+        {
+          "name": "WHITE MATT",
+          "code": "BS"
+        },
+        {
+          "name": "BLACK MATT",
+          "code": "NS"
+        },
+        {
+          "name": "BRUSHED NICKEL",
+          "code": "SN"
+        },
+        {
+          "name": "BRUSHED BLACK CHROME",
+          "code": "CS"
+        },
+        {
+          "name": "AMBER BRONZE PVD",
+          "code": "ZL"
+        },
+        {
+          "name": "CHAMPAGNE PVD",
+          "code": "HL"
+        },
+        {
+          "name": "GOLD PVD",
+          "code": "OR"
+        },
+        {
+          "name": "BRUSHED AMBER BRONZE PVD",
+          "code": "ZS"
+        },
+        {
+          "name": "BRUSHED CHAMPAGNE PVD",
+          "code": "HS"
+        },
+        {
+          "name": "BRUSHED MOKA BRONZE PVD",
+          "code": "KS"
+        },
+        {
+          "name": "BRUSHED GOLD PVD",
+          "code": "OS"
+        }
+      ],
       "images": [
         {
           "file": "images/24669_b74dfc76c1017f6.jpg",
@@ -18523,7 +19551,49 @@
           "ties": [],
           "sparePartsLeftOut": 2
         }
-      }
+      },
+      "features": [
+        {
+          "text": "exposed part only",
+          "printed": "• exposed part only",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=375"
+        },
+        {
+          "text": "spout 150 mm",
+          "printed": "• spout 150 mm",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=375"
+        },
+        {
+          "text": "1”1/4 brass click clack waste",
+          "printed": "• 1”1/4 brass click clack waste",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=375"
+        },
+        {
+          "text": "maximum flow rate at 3 bar: 5 l/m",
+          "printed": "• maximum flow rate at 3 bar: 5 l/m",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=375"
+        },
+        {
+          "text": "built-in part to be ordered separately",
+          "printed": "• built-in part to be ordered separately",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=375"
+        },
+        {
+          "text": "ITEM TO BE ORDERED SEPARATELY: F3600W",
+          "printed": {
+            "code": "F3600W",
+            "label": {
+              "en": "ITEM TO BE ORDERED SEPARATELY",
+              "it": "ORDINARE SEPARATAMENTE"
+            }
+          },
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=375"
+        }
+      ],
+      "cites": [
+        "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=366",
+        "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=375"
+      ]
     },
     {
       "name": "F3121WLX9",
@@ -18564,7 +19634,60 @@
           "line": 2007
         }
       ],
-      "finishes": [],
+      "finishes": [
+        {
+          "name": "CHROME",
+          "code": "CR"
+        },
+        {
+          "name": "BLACK CHROME",
+          "code": "CN"
+        },
+        {
+          "name": "WHITE MATT",
+          "code": "BS"
+        },
+        {
+          "name": "BLACK MATT",
+          "code": "NS"
+        },
+        {
+          "name": "BRUSHED NICKEL",
+          "code": "SN"
+        },
+        {
+          "name": "BRUSHED BLACK CHROME",
+          "code": "CS"
+        },
+        {
+          "name": "AMBER BRONZE PVD",
+          "code": "ZL"
+        },
+        {
+          "name": "CHAMPAGNE PVD",
+          "code": "HL"
+        },
+        {
+          "name": "GOLD PVD",
+          "code": "OR"
+        },
+        {
+          "name": "BRUSHED AMBER BRONZE PVD",
+          "code": "ZS"
+        },
+        {
+          "name": "BRUSHED CHAMPAGNE PVD",
+          "code": "HS"
+        },
+        {
+          "name": "BRUSHED MOKA BRONZE PVD",
+          "code": "KS"
+        },
+        {
+          "name": "BRUSHED GOLD PVD",
+          "code": "OS"
+        }
+      ],
       "images": [
         {
           "file": "images/22793_aedb0dba0215af7.jpg",
@@ -19406,7 +20529,54 @@
           "ties": [],
           "sparePartsLeftOut": 2
         }
-      }
+      },
+      "features": [
+        {
+          "text": "exposed part only",
+          "printed": "• exposed part only",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=375"
+        },
+        {
+          "text": "spout 200 mm",
+          "printed": "• spout 200 mm",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=375"
+        },
+        {
+          "text": "1”1/4 brass click clack waste",
+          "printed": "• 1”1/4 brass click clack waste",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=375"
+        },
+        {
+          "text": "metal plates",
+          "printed": "• metal plates",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=375"
+        },
+        {
+          "text": "maximum flow rate at 3 bar: 5 l/m",
+          "printed": "• maximum flow rate at 3 bar: 5 l/m",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=375"
+        },
+        {
+          "text": "built-in part to be ordered separately",
+          "printed": "• built-in part to be ordered separately",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=375"
+        },
+        {
+          "text": "ITEM TO BE ORDERED SEPARATELY: F3600W",
+          "printed": {
+            "code": "F3600W",
+            "label": {
+              "en": "ITEM TO BE ORDERED SEPARATELY",
+              "it": "ORDINARE SEPARATAMENTE"
+            }
+          },
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=375"
+        }
+      ],
+      "cites": [
+        "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=366",
+        "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=375"
+      ]
     },
     {
       "name": "F3121WZX9",
@@ -19447,7 +20617,60 @@
           "line": 2007
         }
       ],
-      "finishes": [],
+      "finishes": [
+        {
+          "name": "CHROME",
+          "code": "CR"
+        },
+        {
+          "name": "BLACK CHROME",
+          "code": "CN"
+        },
+        {
+          "name": "WHITE MATT",
+          "code": "BS"
+        },
+        {
+          "name": "BLACK MATT",
+          "code": "NS"
+        },
+        {
+          "name": "BRUSHED NICKEL",
+          "code": "SN"
+        },
+        {
+          "name": "BRUSHED BLACK CHROME",
+          "code": "CS"
+        },
+        {
+          "name": "AMBER BRONZE PVD",
+          "code": "ZL"
+        },
+        {
+          "name": "CHAMPAGNE PVD",
+          "code": "HL"
+        },
+        {
+          "name": "GOLD PVD",
+          "code": "OR"
+        },
+        {
+          "name": "BRUSHED AMBER BRONZE PVD",
+          "code": "ZS"
+        },
+        {
+          "name": "BRUSHED CHAMPAGNE PVD",
+          "code": "HS"
+        },
+        {
+          "name": "BRUSHED MOKA BRONZE PVD",
+          "code": "KS"
+        },
+        {
+          "name": "BRUSHED GOLD PVD",
+          "code": "OS"
+        }
+      ],
       "images": [
         {
           "file": "images/22797_9830411d20ab0fd.jpg",
@@ -20289,7 +21512,54 @@
           "ties": [],
           "sparePartsLeftOut": 2
         }
-      }
+      },
+      "features": [
+        {
+          "text": "exposed part only",
+          "printed": "• exposed part only",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=376"
+        },
+        {
+          "text": "spout 250 mm",
+          "printed": "• spout 250 mm",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=376"
+        },
+        {
+          "text": "1”1/4 brass click clack waste",
+          "printed": "• 1”1/4 brass click clack waste",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=376"
+        },
+        {
+          "text": "metal plates",
+          "printed": "• metal plates",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=376"
+        },
+        {
+          "text": "maximum flow rate at 3 bar: 5 l/m",
+          "printed": "• maximum flow rate at 3 bar: 5 l/m",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=376"
+        },
+        {
+          "text": "built-in part to be ordered separately",
+          "printed": "• built-in part to be ordered separately",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=376"
+        },
+        {
+          "text": "ITEM TO BE ORDERED SEPARATELY: F3600W",
+          "printed": {
+            "code": "F3600W",
+            "label": {
+              "en": "ITEM TO BE ORDERED SEPARATELY",
+              "it": "ORDINARE SEPARATAMENTE"
+            }
+          },
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=376"
+        }
+      ],
+      "cites": [
+        "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=366",
+        "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=376"
+      ]
     },
     {
       "name": "F3112",
@@ -20330,7 +21600,60 @@
           "line": 2011
         }
       ],
-      "finishes": [],
+      "finishes": [
+        {
+          "name": "CHROME",
+          "code": "CR"
+        },
+        {
+          "name": "BLACK CHROME",
+          "code": "CN"
+        },
+        {
+          "name": "WHITE MATT",
+          "code": "BS"
+        },
+        {
+          "name": "BLACK MATT",
+          "code": "NS"
+        },
+        {
+          "name": "BRUSHED NICKEL",
+          "code": "SN"
+        },
+        {
+          "name": "BRUSHED BLACK CHROME",
+          "code": "CS"
+        },
+        {
+          "name": "AMBER BRONZE PVD",
+          "code": "ZL"
+        },
+        {
+          "name": "CHAMPAGNE PVD",
+          "code": "HL"
+        },
+        {
+          "name": "GOLD PVD",
+          "code": "OR"
+        },
+        {
+          "name": "BRUSHED AMBER BRONZE PVD",
+          "code": "ZS"
+        },
+        {
+          "name": "BRUSHED CHAMPAGNE PVD",
+          "code": "HS"
+        },
+        {
+          "name": "BRUSHED MOKA BRONZE PVD",
+          "code": "KS"
+        },
+        {
+          "name": "BRUSHED GOLD PVD",
+          "code": "OS"
+        }
+      ],
       "images": [
         {
           "file": "images/22780_317a68bfa80142d.jpg",
@@ -21047,7 +22370,33 @@
           "ties": [],
           "sparePartsLeftOut": 2
         }
-      }
+      },
+      "features": [
+        {
+          "text": "n. 2 flexible hoses",
+          "printed": "• n. 2 flexible hoses",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=377"
+        },
+        {
+          "text": "pop-up waste 1”1/4",
+          "printed": "• pop-up waste 1”1/4",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=377"
+        },
+        {
+          "text": "white and black finishes use click clack pop up waste",
+          "printed": "• white and black finishes use click clack pop up waste",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=377"
+        },
+        {
+          "text": "maximum flow rate at 3 bar: 5 l/m",
+          "printed": "• maximum flow rate at 3 bar: 5 l/m",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=377"
+        }
+      ],
+      "cites": [
+        "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=366",
+        "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=377"
+      ]
     },
     {
       "name": "F3114",
@@ -21088,7 +22437,60 @@
           "line": 2006
         }
       ],
-      "finishes": [],
+      "finishes": [
+        {
+          "name": "CHROME",
+          "code": "CR"
+        },
+        {
+          "name": "BLACK CHROME",
+          "code": "CN"
+        },
+        {
+          "name": "WHITE MATT",
+          "code": "BS"
+        },
+        {
+          "name": "BLACK MATT",
+          "code": "NS"
+        },
+        {
+          "name": "BRUSHED NICKEL",
+          "code": "SN"
+        },
+        {
+          "name": "BRUSHED BLACK CHROME",
+          "code": "CS"
+        },
+        {
+          "name": "AMBER BRONZE PVD",
+          "code": "ZL"
+        },
+        {
+          "name": "CHAMPAGNE PVD",
+          "code": "HL"
+        },
+        {
+          "name": "GOLD PVD",
+          "code": "OR"
+        },
+        {
+          "name": "BRUSHED AMBER BRONZE PVD",
+          "code": "ZS"
+        },
+        {
+          "name": "BRUSHED CHAMPAGNE PVD",
+          "code": "HS"
+        },
+        {
+          "name": "BRUSHED MOKA BRONZE PVD",
+          "code": "KS"
+        },
+        {
+          "name": "BRUSHED GOLD PVD",
+          "code": "OS"
+        }
+      ],
       "images": [
         {
           "file": "images/22784_822791573774247.jpg",
@@ -21614,7 +23016,38 @@
           "ties": [],
           "sparePartsLeftOut": 3
         }
-      }
+      },
+      "features": [
+        {
+          "text": "n. 2 eccentric couplings 1/2”",
+          "printed": "• n. 2 eccentric couplings 1/2”",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=378"
+        },
+        {
+          "text": "push-button diverter",
+          "printed": "• push-button diverter",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=378"
+        },
+        {
+          "text": "shower holder",
+          "printed": "• shower holder",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=378"
+        },
+        {
+          "text": "handshower with antilimestone nozzles",
+          "printed": "• handshower with antilimestone nozzles",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=378"
+        },
+        {
+          "text": "chromalux flexible hose 1500 mm",
+          "printed": "• chromalux flexible hose 1500 mm",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=378"
+        }
+      ],
+      "cites": [
+        "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=366",
+        "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=378"
+      ]
     },
     {
       "name": "F3124/3N",
@@ -21645,7 +23078,60 @@
           "line": 1990
         }
       ],
-      "finishes": [],
+      "finishes": [
+        {
+          "name": "CHROME",
+          "code": "CR"
+        },
+        {
+          "name": "BLACK CHROME",
+          "code": "CN"
+        },
+        {
+          "name": "WHITE MATT",
+          "code": "BS"
+        },
+        {
+          "name": "BLACK MATT",
+          "code": "NS"
+        },
+        {
+          "name": "BRUSHED NICKEL",
+          "code": "SN"
+        },
+        {
+          "name": "BRUSHED BLACK CHROME",
+          "code": "CS"
+        },
+        {
+          "name": "AMBER BRONZE PVD",
+          "code": "ZL"
+        },
+        {
+          "name": "CHAMPAGNE PVD",
+          "code": "HL"
+        },
+        {
+          "name": "GOLD PVD",
+          "code": "OR"
+        },
+        {
+          "name": "BRUSHED CHAMPAGNE PVD",
+          "code": "HS"
+        },
+        {
+          "name": "BRUSHED AMBER BRONZE PVD",
+          "code": "ZS"
+        },
+        {
+          "name": "BRUSHED MOKA BRONZE PVD",
+          "code": "KS"
+        },
+        {
+          "name": "BRUSHED GOLD PVD",
+          "code": "OS"
+        }
+      ],
       "images": [
         {
           "file": "images/38125_30da8263cbee7d1.jpg",
@@ -22099,7 +23585,12 @@
           "ties": [],
           "sparePartsLeftOut": 1
         }
-      }
+      },
+      "features": [],
+      "cites": [
+        "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=366",
+        "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=396"
+      ]
     },
     {
       "name": "F3129WX8",
@@ -22140,7 +23631,60 @@
           "line": 2007
         }
       ],
-      "finishes": [],
+      "finishes": [
+        {
+          "name": "CHROME",
+          "code": "CR"
+        },
+        {
+          "name": "BLACK CHROME",
+          "code": "CN"
+        },
+        {
+          "name": "WHITE MATT",
+          "code": "BS"
+        },
+        {
+          "name": "BLACK MATT",
+          "code": "NS"
+        },
+        {
+          "name": "BRUSHED NICKEL",
+          "code": "SN"
+        },
+        {
+          "name": "BRUSHED BLACK CHROME",
+          "code": "CS"
+        },
+        {
+          "name": "AMBER BRONZE PVD",
+          "code": "ZL"
+        },
+        {
+          "name": "CHAMPAGNE PVD",
+          "code": "HL"
+        },
+        {
+          "name": "GOLD PVD",
+          "code": "OR"
+        },
+        {
+          "name": "BRUSHED CHAMPAGNE PVD",
+          "code": "HS"
+        },
+        {
+          "name": "BRUSHED AMBER BRONZE PVD",
+          "code": "ZS"
+        },
+        {
+          "name": "BRUSHED MOKA BRONZE PVD",
+          "code": "KS"
+        },
+        {
+          "name": "BRUSHED GOLD PVD",
+          "code": "OS"
+        }
+      ],
       "images": [
         {
           "file": "images/22801_9c1435db8edca37.jpg",
@@ -22810,7 +24354,54 @@
           "ties": [],
           "sparePartsLeftOut": 2
         }
-      }
+      },
+      "features": [
+        {
+          "text": "exposed part only",
+          "printed": "• exposed part only",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=385"
+        },
+        {
+          "text": "diverter",
+          "printed": "• diverter",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=385"
+        },
+        {
+          "text": "shower holder with water connection",
+          "printed": "• shower holder with water connection",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=385"
+        },
+        {
+          "text": "handshower with antilimestone nozzles",
+          "printed": "• handshower with antilimestone nozzles",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=385"
+        },
+        {
+          "text": "chromalux flexible hose 1500 mm",
+          "printed": "• chromalux flexible hose 1500 mm",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=385"
+        },
+        {
+          "text": "built-in part to be ordered separately",
+          "printed": "• built-in part to be ordered separately",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=385"
+        },
+        {
+          "text": "ITEM TO BE ORDERED SEPARATELY: F3400W",
+          "printed": {
+            "code": "F3400W",
+            "label": {
+              "en": "ITEM TO BE ORDERED SEPARATELY",
+              "it": "ORDINARE SEPARATAMENTE"
+            }
+          },
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=385"
+        }
+      ],
+      "cites": [
+        "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=366",
+        "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=385"
+      ]
     },
     {
       "name": "F3129WX2",
@@ -22851,7 +24442,60 @@
           "line": 1968
         }
       ],
-      "finishes": [],
+      "finishes": [
+        {
+          "name": "CHROME",
+          "code": "CR"
+        },
+        {
+          "name": "BLACK CHROME",
+          "code": "CN"
+        },
+        {
+          "name": "WHITE MATT",
+          "code": "BS"
+        },
+        {
+          "name": "BLACK MATT",
+          "code": "NS"
+        },
+        {
+          "name": "BRUSHED NICKEL",
+          "code": "SN"
+        },
+        {
+          "name": "BRUSHED BLACK CHROME",
+          "code": "CS"
+        },
+        {
+          "name": "AMBER BRONZE PVD",
+          "code": "ZL"
+        },
+        {
+          "name": "CHAMPAGNE PVD",
+          "code": "HL"
+        },
+        {
+          "name": "GOLD PVD",
+          "code": "OR"
+        },
+        {
+          "name": "BRUSHED CHAMPAGNE PVD",
+          "code": "HS"
+        },
+        {
+          "name": "BRUSHED AMBER BRONZE PVD",
+          "code": "ZS"
+        },
+        {
+          "name": "BRUSHED MOKA BRONZE PVD",
+          "code": "KS"
+        },
+        {
+          "name": "BRUSHED GOLD PVD",
+          "code": "OS"
+        }
+      ],
       "images": [
         {
           "file": "images/22800_0c243cdb04761b7.jpg",
@@ -23533,7 +25177,54 @@
           "ties": [],
           "sparePartsLeftOut": 2
         }
-      }
+      },
+      "features": [
+        {
+          "text": "exposed part only",
+          "printed": "• exposed part only",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=385"
+        },
+        {
+          "text": "diverter",
+          "printed": "• diverter",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=385"
+        },
+        {
+          "text": "shower holder with water connection",
+          "printed": "• shower holder with water connection",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=385"
+        },
+        {
+          "text": "handshower with antilimestone nozzles",
+          "printed": "• handshower with antilimestone nozzles",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=385"
+        },
+        {
+          "text": "chromalux flexible hose 1500 mm",
+          "printed": "• chromalux flexible hose 1500 mm",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=385"
+        },
+        {
+          "text": "built-in part to be ordered separately",
+          "printed": "• built-in part to be ordered separately",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=385"
+        },
+        {
+          "text": "ITEM TO BE ORDERED SEPARATELY: F3400W",
+          "printed": {
+            "code": "F3400W",
+            "label": {
+              "en": "ITEM TO BE ORDERED SEPARATELY",
+              "it": "ORDINARE SEPARATAMENTE"
+            }
+          },
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=385"
+        }
+      ],
+      "cites": [
+        "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=366",
+        "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=385"
+      ]
     },
     {
       "name": "F3124N",
@@ -23574,7 +25265,60 @@
           "line": 2012
         }
       ],
-      "finishes": [],
+      "finishes": [
+        {
+          "name": "CHROME",
+          "code": "CR"
+        },
+        {
+          "name": "BLACK CHROME",
+          "code": "CN"
+        },
+        {
+          "name": "WHITE MATT",
+          "code": "BS"
+        },
+        {
+          "name": "BLACK MATT",
+          "code": "NS"
+        },
+        {
+          "name": "BRUSHED NICKEL",
+          "code": "SN"
+        },
+        {
+          "name": "BRUSHED BLACK CHROME",
+          "code": "CS"
+        },
+        {
+          "name": "AMBER BRONZE PVD",
+          "code": "ZL"
+        },
+        {
+          "name": "CHAMPAGNE PVD",
+          "code": "HL"
+        },
+        {
+          "name": "GOLD PVD",
+          "code": "OR"
+        },
+        {
+          "name": "BRUSHED CHAMPAGNE PVD",
+          "code": "HS"
+        },
+        {
+          "name": "BRUSHED AMBER BRONZE PVD",
+          "code": "ZS"
+        },
+        {
+          "name": "BRUSHED MOKA BRONZE PVD",
+          "code": "KS"
+        },
+        {
+          "name": "BRUSHED GOLD PVD",
+          "code": "OS"
+        }
+      ],
       "images": [
         {
           "file": "images/22799_d797a5fda8c0176.jpg",
@@ -24106,7 +25850,38 @@
           "ties": [],
           "sparePartsLeftOut": 2
         }
-      }
+      },
+      "features": [
+        {
+          "text": "double mixer",
+          "printed": "• double mixer",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=380"
+        },
+        {
+          "text": "spout 232 mm",
+          "printed": "• spout 232 mm",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=380"
+        },
+        {
+          "text": "1500 mm nylon flexible hose",
+          "printed": "•1500 mm nylon flexible hose",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=380"
+        },
+        {
+          "text": "shower holder",
+          "printed": "• shower holder",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=380"
+        },
+        {
+          "text": "handshower with antilimestone nozzles",
+          "printed": "• handshower with antilimestone nozzles",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=380"
+        }
+      ],
+      "cites": [
+        "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=366",
+        "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=380"
+      ]
     },
     {
       "name": "F3124/1N",
@@ -24137,7 +25912,60 @@
           "line": 2009
         }
       ],
-      "finishes": [],
+      "finishes": [
+        {
+          "name": "CHROME",
+          "code": "CR"
+        },
+        {
+          "name": "BLACK CHROME",
+          "code": "CN"
+        },
+        {
+          "name": "WHITE MATT",
+          "code": "BS"
+        },
+        {
+          "name": "BLACK MATT",
+          "code": "NS"
+        },
+        {
+          "name": "BRUSHED NICKEL",
+          "code": "SN"
+        },
+        {
+          "name": "BRUSHED BLACK CHROME",
+          "code": "CS"
+        },
+        {
+          "name": "AMBER BRONZE PVD",
+          "code": "ZL"
+        },
+        {
+          "name": "CHAMPAGNE PVD",
+          "code": "HL"
+        },
+        {
+          "name": "GOLD PVD",
+          "code": "OR"
+        },
+        {
+          "name": "BRUSHED CHAMPAGNE PVD",
+          "code": "HS"
+        },
+        {
+          "name": "BRUSHED AMBER BRONZE PVD",
+          "code": "ZS"
+        },
+        {
+          "name": "BRUSHED MOKA BRONZE PVD",
+          "code": "KS"
+        },
+        {
+          "name": "BRUSHED GOLD PVD",
+          "code": "OS"
+        }
+      ],
       "images": [
         {
           "file": "images/22798_2f2070fad578c39.jpg",
@@ -24644,7 +26472,33 @@
           "ties": [],
           "sparePartsLeftOut": 1
         }
-      }
+      },
+      "features": [
+        {
+          "text": "double mixer",
+          "printed": "• double mixer",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=381"
+        },
+        {
+          "text": "shower holder",
+          "printed": "• shower holder",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=381"
+        },
+        {
+          "text": "handshower with antilimestone nozzles",
+          "printed": "• handshower with antilimestone nozzles",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=381"
+        },
+        {
+          "text": "1500 mm nylon flexible hose",
+          "printed": "•1500 mm nylon flexible hose",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=381"
+        }
+      ],
+      "cites": [
+        "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=366",
+        "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=381"
+      ]
     },
     {
       "name": "F3119X6",
@@ -24675,7 +26529,60 @@
           "line": 2008
         }
       ],
-      "finishes": [],
+      "finishes": [
+        {
+          "name": "CHROME",
+          "code": "CR"
+        },
+        {
+          "name": "BLACK CHROME",
+          "code": "CN"
+        },
+        {
+          "name": "WHITE MATT",
+          "code": "BS"
+        },
+        {
+          "name": "BLACK MATT",
+          "code": "NS"
+        },
+        {
+          "name": "BRUSHED NICKEL",
+          "code": "SN"
+        },
+        {
+          "name": "BRUSHED BLACK CHROME",
+          "code": "CS"
+        },
+        {
+          "name": "AMBER BRONZE PVD",
+          "code": "ZL"
+        },
+        {
+          "name": "CHAMPAGNE PVD",
+          "code": "HL"
+        },
+        {
+          "name": "GOLD PVD",
+          "code": "OR"
+        },
+        {
+          "name": "BRUSHED CHAMPAGNE PVD",
+          "code": "HS"
+        },
+        {
+          "name": "BRUSHED AMBER BRONZE PVD",
+          "code": "ZS"
+        },
+        {
+          "name": "BRUSHED MOKA BRONZE PVD",
+          "code": "KS"
+        },
+        {
+          "name": "BRUSHED GOLD PVD",
+          "code": "OS"
+        }
+      ],
       "images": [
         {
           "file": "images/22790_53b7abe2648de8e.jpg",
@@ -25338,7 +27245,39 @@
           "ties": [],
           "sparePartsLeftOut": 2
         }
-      }
+      },
+      "features": [
+        {
+          "text": "exposed part only",
+          "printed": "• exposed part only",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=386"
+        },
+        {
+          "text": "2/3 outlets diverter",
+          "printed": "• 2/3 outlets diverter",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=386"
+        },
+        {
+          "text": "built-in part to be ordered separately",
+          "printed": "• built-in part to be ordered separately",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=386"
+        },
+        {
+          "text": "ITEM TO BE ORDERED SEPARATELY: F4000",
+          "printed": {
+            "code": "F4000",
+            "label": {
+              "en": "ITEM TO BE ORDERED SEPARATELY",
+              "it": "ORDINARE SEPARATAMENTE"
+            }
+          },
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=386"
+        }
+      ],
+      "cites": [
+        "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=366",
+        "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=386"
+      ]
     },
     {
       "name": "F3119X2",
@@ -25379,7 +27318,60 @@
           "line": 2012
         }
       ],
-      "finishes": [],
+      "finishes": [
+        {
+          "name": "CHROME",
+          "code": "CR"
+        },
+        {
+          "name": "BLACK CHROME",
+          "code": "CN"
+        },
+        {
+          "name": "WHITE MATT",
+          "code": "BS"
+        },
+        {
+          "name": "BLACK MATT",
+          "code": "NS"
+        },
+        {
+          "name": "BRUSHED NICKEL",
+          "code": "SN"
+        },
+        {
+          "name": "BRUSHED BLACK CHROME",
+          "code": "CS"
+        },
+        {
+          "name": "AMBER BRONZE PVD",
+          "code": "ZL"
+        },
+        {
+          "name": "CHAMPAGNE PVD",
+          "code": "HL"
+        },
+        {
+          "name": "GOLD PVD",
+          "code": "OR"
+        },
+        {
+          "name": "BRUSHED AMBER BRONZE PVD",
+          "code": "ZS"
+        },
+        {
+          "name": "BRUSHED CHAMPAGNE PVD",
+          "code": "HS"
+        },
+        {
+          "name": "BRUSHED MOKA BRONZE PVD",
+          "code": "KS"
+        },
+        {
+          "name": "BRUSHED GOLD PVD",
+          "code": "OS"
+        }
+      ],
       "images": [
         {
           "file": "images/22789_c456ebae3b0880e.jpg",
@@ -25977,7 +27969,39 @@
           "ties": [],
           "sparePartsLeftOut": 1
         }
-      }
+      },
+      "features": [
+        {
+          "text": "exposed part only",
+          "printed": "• exposed part only",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=384"
+        },
+        {
+          "text": "diverter",
+          "printed": "• diverter",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=384"
+        },
+        {
+          "text": "built-in part to be ordered separately",
+          "printed": "• built-in part to be ordered separately",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=384"
+        },
+        {
+          "text": "ITEM TO BE ORDERED SEPARATELY: F3000",
+          "printed": {
+            "code": "F3000",
+            "label": {
+              "en": "ITEM TO BE ORDERED SEPARATELY",
+              "it": "ORDINARE SEPARATAMENTE"
+            }
+          },
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=384"
+        }
+      ],
+      "cites": [
+        "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=366",
+        "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=384"
+      ]
     },
     {
       "name": "F3119X1",
@@ -26018,7 +28042,60 @@
           "line": 4945
         }
       ],
-      "finishes": [],
+      "finishes": [
+        {
+          "name": "CHROME",
+          "code": "F3119X1CR"
+        },
+        {
+          "name": "BLACK CHROME",
+          "code": "F3119X1CN"
+        },
+        {
+          "name": "WHITE MATT",
+          "code": "F3119X1BS"
+        },
+        {
+          "name": "BLACK MATT",
+          "code": "F3119X1NS"
+        },
+        {
+          "name": "BRUSHED NICKEL",
+          "code": "F3119X1SN"
+        },
+        {
+          "name": "BRUSHED BLACK CHROME",
+          "code": "F3119X1CS"
+        },
+        {
+          "name": "AMBER BRONZE PVD",
+          "code": "F3119X1ZL"
+        },
+        {
+          "name": "CHAMPAGNE PVD",
+          "code": "F3119X1HL"
+        },
+        {
+          "name": "GOLD PVD",
+          "code": "F3119X1OR"
+        },
+        {
+          "name": "BRUSHED CHAMPAGNE PVD",
+          "code": "F3119X1HS"
+        },
+        {
+          "name": "BRUSHED AMBER BRONZE PVD",
+          "code": "F3119X1ZS"
+        },
+        {
+          "name": "BRUSHED MOKA BRONZE PVD",
+          "code": "F3119X1KS"
+        },
+        {
+          "name": "BRUSHED GOLD PVD",
+          "code": "F3119X1OS"
+        }
+      ],
       "images": [
         {
           "file": "images/22788_249ae95aad21787.jpg",
@@ -26937,7 +29014,34 @@
           "ties": [],
           "sparePartsLeftOut": 1
         }
-      }
+      },
+      "features": [
+        {
+          "text": "exposed part only",
+          "printed": "• exposed part only",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=383"
+        },
+        {
+          "text": "built-in part to be ordered separately",
+          "printed": "• built-in part to be ordered separately",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=383"
+        },
+        {
+          "text": "ITEM TO BE ORDERED SEPARATELY: F3000",
+          "printed": {
+            "code": "F3000",
+            "label": {
+              "en": "ITEM TO BE ORDERED SEPARATELY",
+              "it": "ORDINARE SEPARATAMENTE"
+            }
+          },
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=383"
+        }
+      ],
+      "cites": [
+        "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=366",
+        "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=383"
+      ]
     },
     {
       "name": "F3119E2",
@@ -26978,7 +29082,60 @@
           "line": 2012
         }
       ],
-      "finishes": [],
+      "finishes": [
+        {
+          "name": "CHROME",
+          "code": "CR"
+        },
+        {
+          "name": "BLACK CHROME",
+          "code": "CN"
+        },
+        {
+          "name": "WHITE MATT",
+          "code": "BS"
+        },
+        {
+          "name": "BLACK MATT",
+          "code": "NS"
+        },
+        {
+          "name": "BRUSHED NICKEL",
+          "code": "SN"
+        },
+        {
+          "name": "BRUSHED BLACK CHROME",
+          "code": "CS"
+        },
+        {
+          "name": "AMBER BRONZE PVD",
+          "code": "ZL"
+        },
+        {
+          "name": "CHAMPAGNE PVD",
+          "code": "HL"
+        },
+        {
+          "name": "GOLD PVD",
+          "code": "OR"
+        },
+        {
+          "name": "BRUSHED AMBER BRONZE PVD",
+          "code": "ZS"
+        },
+        {
+          "name": "BRUSHED CHAMPAGNE PVD",
+          "code": "HS"
+        },
+        {
+          "name": "BRUSHED MOKA BRONZE PVD",
+          "code": "KS"
+        },
+        {
+          "name": "BRUSHED GOLD PVD",
+          "code": "OS"
+        }
+      ],
       "images": [
         {
           "file": "images/22786_e4be6720ed43357.jpg",
@@ -27564,7 +29721,39 @@
           "ties": [],
           "sparePartsLeftOut": 2
         }
-      }
+      },
+      "features": [
+        {
+          "text": "exposed part only",
+          "printed": "• exposed part only",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=384"
+        },
+        {
+          "text": "push-button diverter",
+          "printed": "• push-button diverter",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=384"
+        },
+        {
+          "text": "built-in part to be ordered separately",
+          "printed": "• built-in part to be ordered separately",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=384"
+        },
+        {
+          "text": "ITEM TO BE ORDERED SEPARATELY: F3800",
+          "printed": {
+            "code": "F3800",
+            "label": {
+              "en": "ITEM TO BE ORDERED SEPARATELY",
+              "it": "ORDINARE SEPARATAMENTE"
+            }
+          },
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=384"
+        }
+      ],
+      "cites": [
+        "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=366",
+        "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=384"
+      ]
     },
     {
       "name": "F3119E1",
@@ -27605,7 +29794,60 @@
           "line": 2003
         }
       ],
-      "finishes": [],
+      "finishes": [
+        {
+          "name": "CHROME",
+          "code": "CR"
+        },
+        {
+          "name": "BLACK CHROME",
+          "code": "CN"
+        },
+        {
+          "name": "WHITE MATT",
+          "code": "BS"
+        },
+        {
+          "name": "BLACK MATT",
+          "code": "NS"
+        },
+        {
+          "name": "BRUSHED NICKEL",
+          "code": "SN"
+        },
+        {
+          "name": "BRUSHED BLACK CHROME",
+          "code": "CS"
+        },
+        {
+          "name": "AMBER BRONZE PVD",
+          "code": "ZL"
+        },
+        {
+          "name": "CHAMPAGNE PVD",
+          "code": "HL"
+        },
+        {
+          "name": "GOLD PVD",
+          "code": "OR"
+        },
+        {
+          "name": "BRUSHED CHAMPAGNE PVD",
+          "code": "HS"
+        },
+        {
+          "name": "BRUSHED AMBER BRONZE PVD",
+          "code": "ZS"
+        },
+        {
+          "name": "BRUSHED MOKA BRONZE PVD",
+          "code": "KS"
+        },
+        {
+          "name": "BRUSHED GOLD PVD",
+          "code": "OS"
+        }
+      ],
       "images": [
         {
           "file": "images/22785_a137cf0b7e68642.jpg",
@@ -28170,7 +30412,34 @@
           "ties": [],
           "sparePartsLeftOut": 1
         }
-      }
+      },
+      "features": [
+        {
+          "text": "exposed part only",
+          "printed": "• exposed part only",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=384"
+        },
+        {
+          "text": "built-in part to be ordered separately",
+          "printed": "• built-in part to be ordered separately",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=384"
+        },
+        {
+          "text": "ITEM TO BE ORDERED SEPARATELY: F3800",
+          "printed": {
+            "code": "F3800",
+            "label": {
+              "en": "ITEM TO BE ORDERED SEPARATELY",
+              "it": "ORDINARE SEPARATAMENTE"
+            }
+          },
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=384"
+        }
+      ],
+      "cites": [
+        "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=366",
+        "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=384"
+      ]
     },
     {
       "name": "F3115/1",
@@ -28201,7 +30470,60 @@
           "line": 2006
         }
       ],
-      "finishes": [],
+      "finishes": [
+        {
+          "name": "CHROME",
+          "code": "CR"
+        },
+        {
+          "name": "BLACK CHROME",
+          "code": "CN"
+        },
+        {
+          "name": "WHITE MATT",
+          "code": "BS"
+        },
+        {
+          "name": "BLACK MATT",
+          "code": "NS"
+        },
+        {
+          "name": "BRUSHED NICKEL",
+          "code": "SN"
+        },
+        {
+          "name": "BRUSHED BLACK CHROME",
+          "code": "CS"
+        },
+        {
+          "name": "AMBER BRONZE PVD",
+          "code": "ZL"
+        },
+        {
+          "name": "CHAMPAGNE PVD",
+          "code": "HL"
+        },
+        {
+          "name": "GOLD PVD",
+          "code": "OR"
+        },
+        {
+          "name": "BRUSHED AMBER BRONZE PVD",
+          "code": "ZS"
+        },
+        {
+          "name": "BRUSHED CHAMPAGNE PVD",
+          "code": "HS"
+        },
+        {
+          "name": "BRUSHED MOKA BRONZE PVD",
+          "code": "KS"
+        },
+        {
+          "name": "BRUSHED GOLD PVD",
+          "code": "OS"
+        }
+      ],
       "images": [
         {
           "file": "images/22531_d132fe3171b9a56.jpg",
@@ -28680,7 +31002,18 @@
           "ties": [],
           "sparePartsLeftOut": 1
         }
-      }
+      },
+      "features": [
+        {
+          "text": "n. 2 eccentric couplings 1/2”",
+          "printed": "• n. 2 eccentric couplings 1/2”",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=381"
+        }
+      ],
+      "cites": [
+        "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=366",
+        "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=381"
+      ]
     },
     {
       "name": "F3114/6N",
@@ -28711,7 +31044,60 @@
           "line": 2085
         }
       ],
-      "finishes": [],
+      "finishes": [
+        {
+          "name": "CHROME",
+          "code": "CR"
+        },
+        {
+          "name": "BLACK CHROME",
+          "code": "CN"
+        },
+        {
+          "name": "WHITE MATT",
+          "code": "BS"
+        },
+        {
+          "name": "BLACK MATT",
+          "code": "NS"
+        },
+        {
+          "name": "BRUSHED NICKEL",
+          "code": "SN"
+        },
+        {
+          "name": "BRUSHED BLACK CHROME",
+          "code": "CS"
+        },
+        {
+          "name": "AMBER BRONZE PVD",
+          "code": "ZL"
+        },
+        {
+          "name": "CHAMPAGNE PVD",
+          "code": "HL"
+        },
+        {
+          "name": "GOLD PVD",
+          "code": "OR"
+        },
+        {
+          "name": "BRUSHED CHAMPAGNE PVD",
+          "code": "HS"
+        },
+        {
+          "name": "BRUSHED AMBER BRONZE PVD",
+          "code": "ZS"
+        },
+        {
+          "name": "BRUSHED MOKA BRONZE PVD",
+          "code": "KS"
+        },
+        {
+          "name": "BRUSHED GOLD PVD",
+          "code": "OS"
+        }
+      ],
       "images": [
         {
           "file": "images/22783_a6ebe7095248c38.jpg",
@@ -29302,7 +31688,44 @@
           "ties": [],
           "sparePartsLeftOut": 2
         }
-      }
+      },
+      "features": [
+        {
+          "text": "hight floor/aerator 722 mm",
+          "printed": "• hight floor/aerator 722 mm",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=380"
+        },
+        {
+          "text": "handshower with antilimestone nozzles",
+          "printed": "• handshower with antilimestone nozzles",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=380"
+        },
+        {
+          "text": "chromalux flexible hose 1500 mm",
+          "printed": "• chromalux flexible hose 1500 mm",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=380"
+        },
+        {
+          "text": "built-in part to be ordered separately",
+          "printed": "• built-in part to be ordered separately",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=380"
+        },
+        {
+          "text": "ITEM TO BE ORDERED SEPARATELY: F3020",
+          "printed": {
+            "code": "F3020",
+            "label": {
+              "en": "ITEM TO BE ORDERED SEPARATELY",
+              "it": "ORDINARE SEPARATAMENTE"
+            }
+          },
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=380"
+        }
+      ],
+      "cites": [
+        "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=366",
+        "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=380"
+      ]
     },
     {
       "name": "F3114/1",
@@ -29333,7 +31756,60 @@
           "line": 2007
         }
       ],
-      "finishes": [],
+      "finishes": [
+        {
+          "name": "CHROME",
+          "code": "CR"
+        },
+        {
+          "name": "BLACK CHROME",
+          "code": "CN"
+        },
+        {
+          "name": "WHITE MATT",
+          "code": "BS"
+        },
+        {
+          "name": "BLACK MATT",
+          "code": "NS"
+        },
+        {
+          "name": "BRUSHED NICKEL",
+          "code": "SN"
+        },
+        {
+          "name": "BRUSHED BLACK CHROME",
+          "code": "CS"
+        },
+        {
+          "name": "AMBER BRONZE PVD",
+          "code": "ZL"
+        },
+        {
+          "name": "CHAMPAGNE PVD",
+          "code": "HL"
+        },
+        {
+          "name": "GOLD PVD",
+          "code": "OR"
+        },
+        {
+          "name": "BRUSHED AMBER BRONZE PVD",
+          "code": "ZS"
+        },
+        {
+          "name": "BRUSHED CHAMPAGNE PVD",
+          "code": "HS"
+        },
+        {
+          "name": "BRUSHED MOKA BRONZE PVD",
+          "code": "KS"
+        },
+        {
+          "name": "BRUSHED GOLD PVD",
+          "code": "OS"
+        }
+      ],
       "images": [
         {
           "file": "images/22782_681c2ea1b21b44b.jpg",
@@ -29828,7 +32304,23 @@
           "ties": [],
           "sparePartsLeftOut": 3
         }
-      }
+      },
+      "features": [
+        {
+          "text": "n. 2 eccentric couplings 1/2”",
+          "printed": "• n. 2 eccentric couplings 1/2”",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=378"
+        },
+        {
+          "text": "push-button diverter",
+          "printed": "• push-button diverter",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=378"
+        }
+      ],
+      "cites": [
+        "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=366",
+        "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=378"
+      ]
     },
     {
       "name": "F3113N1",
@@ -29869,7 +32361,60 @@
           "line": 2003
         }
       ],
-      "finishes": [],
+      "finishes": [
+        {
+          "name": "CHROME",
+          "code": "CR"
+        },
+        {
+          "name": "BLACK CHROME",
+          "code": "CN"
+        },
+        {
+          "name": "WHITE MATT",
+          "code": "BS"
+        },
+        {
+          "name": "BLACK MATT",
+          "code": "NS"
+        },
+        {
+          "name": "BRUSHED NICKEL",
+          "code": "SN"
+        },
+        {
+          "name": "BRUSHED BLACK CHROME",
+          "code": "CS"
+        },
+        {
+          "name": "AMBER BRONZE PVD",
+          "code": "ZL"
+        },
+        {
+          "name": "CHAMPAGNE PVD",
+          "code": "HL"
+        },
+        {
+          "name": "GOLD PVD",
+          "code": "OR"
+        },
+        {
+          "name": "BRUSHED CHAMPAGNE PVD",
+          "code": "HS"
+        },
+        {
+          "name": "BRUSHED AMBER BRONZE PVD",
+          "code": "ZS"
+        },
+        {
+          "name": "BRUSHED MOKA BRONZE PVD",
+          "code": "KS"
+        },
+        {
+          "name": "BRUSHED GOLD PVD",
+          "code": "OS"
+        }
+      ],
       "images": [
         {
           "file": "images/22781_8b1340cee9d7b5e.jpg",
@@ -30432,11 +32977,38 @@
           "ties": [],
           "sparePartsLeftOut": 1
         }
-      }
+      },
+      "features": [
+        {
+          "text": "exposed part only",
+          "printed": "• exposed part only",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=383"
+        },
+        {
+          "text": "built-in part to be ordered separately",
+          "printed": "• built-in part to be ordered separately",
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=383"
+        },
+        {
+          "text": "ITEM TO BE ORDERED SEPARATELY: F3050",
+          "printed": {
+            "code": "F3050",
+            "label": {
+              "en": "ITEM TO BE ORDERED SEPARATELY",
+              "it": "ORDINARE SEPARATAMENTE"
+            }
+          },
+          "sourceUrl": "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=383"
+        }
+      ],
+      "cites": [
+        "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=366",
+        "ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf#page=383"
+      ]
     }
   ],
   "unknown": [
-    "No product page prints a finish as a field: no finish name, finish code or swatch in its own markup; the finishes stand in the maker's configurator (config.fimacf.com), whose document the saved copies hold loaded on 2 pages (products[].configuratorAsSaved), not used. The pages' words name finishes only in the lines notes quote («What the pages print about finishes»), and no finish is derived from them. The owner's documents print the finishes (collection.documentFacts.bodyFinishes) and, for each article, the finishes its rows name (fromDocuments.priceList.finishes): kept there, mapped to no field the digest reads yet (notes, «Documents read»).",
+    "No product page prints a finish as a field: no finish name, finish code or swatch in its own markup; the finishes stand in the maker's configurator (config.fimacf.com), whose document the saved copies hold loaded on 2 pages (products[].configuratorAsSaved), not used. The pages' words name finishes only in the lines notes quote («What the pages print about finishes»), and no finish is derived from them. The owner's documents print the finishes (collection.documentFacts.bodyFinishes) and, for each article, the finishes its rows name (fromDocuments.priceList.finishes): kept there, and mapped by phase 2 onto collection.finishes and products[].finishes (notes, «Phase 2, what the documents print»).",
     "None of the documents the product pages offer was read: technical drawings, DWG drawings, 3D models, spare-parts sheets, assembly instructions and flow-rate sheets stand on dam.fimacf.com/filestore/, which its robots.txt disallows. The owner's own documents are read (collection.documents).",
     "The product pages print no flow rate, cartridge, connection, spout projection or hose length under a label of the taps family's fields; their descriptions state some in words. The price list's bullet lines print some with their meaning (fromDocuments.priceList.technical), kept there.",
     "On the pages, which handle or rosette goes with which article is printed only where a page lists «Optional items» (products[].optionalItems). The price list's section prints no sentence that ties an article to a family of options (no «To have a different …»): no other tie is known.",
@@ -30457,13 +33029,15 @@
     "Spare parts, built-in parts and the cards of other articles: each product records its «Spare parts» tab (cards or its line), the built-in part the page names twice (mandatoryProducts, under an empty heading, and orderSeparately, the dialog «Product to be ordered separately»), «Optional items» and «Related products» (the maker's ties, the README's `related`), each card as printed; none of them is a product.",
     "collection.designer is the designer block's heading as printed, «FIMALAB DESIGN»; its text (collection.designerText, language it by its own words: Italian words «che», «con», «dei», «di», «grazie», «il», «la», «le», «oggi», «più», «è»; English words none) is collected only and never the site's copy.",
     "collection.intro holds the page's paragraphs outside the designer block, each with its language by its own words; headings are collection.headings.",
-    "Pictures: the page's named picture (og:image), the opening and the gallery are listed (15 pictures), each article's own picture (its og:image) once. 1 picture is printed with http:// (http://fimacf.com/wp-content/uploads/2024/11/FIMA_Carlo_Frattini_SNAP_Lavabo_Washbasin_6-2.webp): recorded as printed, listed with https:// (listedAs), as fetch.py takes https only. Nobody has seen any of them; pixel sizes are the ones the page prints.",
+    "Pictures: the page's named picture (og:image), the opening and the gallery are listed (15 pictures), each article's own picture (its og:image) once. 1 picture is printed with http:// (http://fimacf.com/wp-content/uploads/2024/11/FIMA_Carlo_Frattini_SNAP_Lavabo_Washbasin_6-2.webp): recorded as printed, listed with https:// (listedAs), as fetch.py takes https only. Pixel sizes are the ones the page prints; phase 2 measured the files and saw every picture (below).",
     "Documents read (collection.documents; none is in the repository, none has a file or an address, so the digest can neither copy nor offer one): «ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» (price list, 848 PDF pages, read on PDF pages 366 to 397 only, its section of Snap, sha256 b14362cc20b8…, received 2026-12-01; the owner's file, his yes of 2026-11-29, 21:53 («Yes do your thing») given for codes, names, finishes per article, features and technical values only; the Drive connector refuses files over 10 MB, so he put it in his folder's owner-inputs, where it was found on 2026-12-01 after his message of 19:14 («all in progress now»), its size and modified time equal to his Drive's). The source of record for this collection's articles is «ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» (its section of Snap, found by its own side tab and heading, collection.documents[].section; the PDF's outline agrees); no other document of this collection was supplied, so nothing is compared. «ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» is a dealer price list of every line the maker sells: only this section is read, and nothing of another line is read or kept (the index that finds the section holds, for each page, only whether its side tab and its heading print Slide or Snap).",
     "Prices: none is read. The parsers (fima_pricelist.py, fima_magazine.py) receive each word through fima_prices.read_words, which replaces at the reading step every word holding the euro sign, a figure with a decimal comma or with thousands grouped by a point, every word in the font the list keeps for its spare parts' prices, and the glyph printed before each row's price, by one fixed word; a row keeps only the count of its masked words (1274 masked in «ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf»). Before any fact of «ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» was read, how it prints its prices was measured on the pages read, by shape only, and every price place found was caught by these rules (fima_prices.py). fima_proof.py fails on any euro sign, price-shaped figure or printed price in collected.json, the lists and the working files.",
     "Spaces and the byte check: every string read from a document is spaced as pdftotext prints it, by pdftotext's own words, and checked against pdftotext's text of its page before anything is written, or the run stops: «ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» 1343 strings. Characters drawn a second time exactly in place are read once, as pdftotext prints them (fima_prices.without_repeats): «F3111CS» (ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf, PDF page 368, y 775.6).",
     "«ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf», as read for Snap: 69 blocks (69 codes): 69 articles, none of them a handle or a rosette; 411 finish rows, 13 variants «WITHOUT POP WASTE / SENZA SCARICO», 44 parts ordered separately (by code only), no tie sentence (no block prints «To have a different …»), 2 blocks printing the heading «OTHER VERSIONS - ALTRE VERSIONI», under which the page draws a picture and prints no text (fromDocuments.priceList.otherVersions: the heading kept, the picture not read); the spare parts it lists (119 codes) are not ours and are left out. The finishes of the body are the 13 codes its finishes pages print (collection.documentFacts.bodyFinishes: CR, HL, CN, OR, ZL, BS, HS, NS, SN, OS, CS, ZS, KS). A row proves that its article is made in the finishes it names (fromDocuments.priceList.finishes, «documented»); a finish of the body no row names is «unknown» for that article (finishesUnknown), never «unavailable».",
     "Matched to the website's articles: 29 codes (products 29): by the code its own page prints, else the code a card prints, else its address, which begins with the code as the maker writes codes in addresses (lowercase, «/» as «-», then «-»: true of all 29 pages read); matched by «its own page prints the code»: 29. 40 blocks of «ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» match no article of the website's series list (collection.documentFacts.articlesOnlyInDocuments, each with all the list prints for it and a key that no code can equal: no product; F3061/2, F3051WX4, F2320/4, F2454/7NOT, F4274/1, F4284/R253, F4275/1, F4285/R256, F4925/R2512, F3233N2, F3149WX3, F3149WX9, F3233N7, F3229X7, F3253X1, F3253X2, F3253X3, F3253X4, F3188X2, F3188X3, F3188X4, F3199X2, F3243/1, F2224/2, F2621/2, F2138, F2586, F1558, F1598, F2172, F2287/4NOT, F2287/4N, F2287/12N, F2940, F2158N, F2929, F1604, F2848/2, F1681, F1237); 0 articles of the series list match no block (collection.documentFacts.websiteArticlesNotInDocuments).",
     "Complete codes: a list prints in each row a pattern (the block's code with two blanks, «_ _») and one or more finish codes, never the two joined, and no page read prints the rule that joins them (collection.documentFacts.joinRule: «ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf»: its finishes page (PDF 366) and 3 pages without articles, covers and photographs (PDF 367, 368, 369; 2 captions); the general list's opening pages before its first section (PDF 1 to 85) were searched once, line by line in memory, for a line holding a word about codes or articles with a word about finishes or ordering, or a word «example», «esempio», «legend» or «legenda»: the only lines found head examples of installation on pages that present other lines (PDF 51, 60 and 61), which were not read further; none states how a code and a finish code are joined). A complete code is written (completeCode) only where a source prints that very string: a caption of a list or of the magazine, or the configurator's codes by finish saved inside a page, each named (completeCodePrintedBy): 28 of 377 documented finishes; the others keep the pattern and the finish code.",
+    "Phase 2, the files (fima_phase2.py): each of the 44 pictures on disk (scraping/FIMA/SNAP/images, git-ignored) equals its one line of the owner's download log (/home/claude/imports2/results-imp2.jsonl: status «saved», byte size and sha256; downloaded 44 on 2026-11-30), and its pixel size, measured with Pillow after its EXIF orientation, is the one the page prints on all 44 entries that name a picture. Every picture was seen, first on contact sheets, then at full size where the sidecar gives it a role (data/site.json, notes).",
+    "Phase 2, what the documents print, mapped onto the fields the digest reads (fima_phase2.py), from «ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf», the source of record, each with its PDF page: collection.finishes, the 13 body finishes of its finishes page (PDF 366), English name as printed and code; for 29 articles its block prints, products[].finishes, the 377 finishes its own rows document, each named as the finishes page prints it, its code the complete code where a source prints that exact string (28) and else the finish code as the row prints it (no code is joined: no source prints the rule); products[].features, the block's bullet lines in English as printed, less the list's marker «•», and each part it says to order separately by its printed label and code; products[].cites, the pages all of these are printed on. The facts stay in fromDocuments and documentFacts as the documents builder read them.",
     "The documents disagree with themselves, with each other or with the website in 9 places, each with its pages (collection.documentFacts.contradictions), recorded and resolved by nobody; an article's facts stay as its source of record prints them."
   ]
 }

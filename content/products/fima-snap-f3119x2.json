@@ -1,0 +1,331 @@
+{
+  "id": "fima-snap-f3119x2",
+  "slug": "fima-snap-f3119x2",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FIMA Carlo Frattini, website",
+      "file": null,
+      "url": "https://fimacf.com/en/product/f3119x2-single-lever-bath-and-shower-mixer-forconcealed-installation-with-2-outlets-diverter/",
+      "retrieved": "2026-11-29"
+    },
+    {
+      "label": "FIMA Carlo Frattini, ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf, price list (PDF)",
+      "file": null,
+      "page": "PDF pages 366, 384",
+      "retrieved": "2026-12-01"
+    }
+  ],
+  "unknown": [
+    "1 printed value has no label and is not shown: W 1.05 x D 17 x H 19.5 cm",
+    "On the Greek page the printed finish names «AMBER BRONZE PVD», «BLACK CHROME», «BLACK MATT», «BRUSHED AMBER BRONZE PVD», «BRUSHED BLACK CHROME», «BRUSHED CHAMPAGNE PVD», «BRUSHED GOLD PVD», «BRUSHED MOKA BRONZE PVD», «BRUSHED NICKEL», «CHAMPAGNE PVD», «CHROME», «GOLD PVD» and «WHITE MATT» read «Μπρονζέ κεχριμπαρί PVD», «Μαύρο χρώμιο», «Μαύρο ματ», «Βουρτσισμένο μπρονζέ κεχριμπαρί PVD», «Βουρτσισμένο μαύρο χρώμιο», «Βουρτσισμένο σαμπανί PVD», «Βουρτσισμένο χρυσό PVD», «Βουρτσισμένο μπρονζέ μόκα PVD», «Βουρτσισμένο νικέλιο», «Σαμπανί PVD», «Χρώμιο», «Χρυσό PVD» and «Λευκό ματ» (data/site.json, optionNames); colour names stay as printed, and the English page shows every name as printed.",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "F3119X2",
+  "brand": "fima",
+  "collection": "fima-snap",
+  "category": "taps",
+  "type": {
+    "el": "Μπαταρία μπάνιου και ντους μονής λαβής εντοιχισμού με εκτροπέα 2 εξόδων",
+    "en": "Single lever bath and shower mixer for concealed installation with 2 outlets diverter"
+  },
+  "summary": {
+    "el": "Μπαταρία μπάνιου και ντους μονής λαβής εντοιχισμού με εκτροπέα 2 εξόδων",
+    "en": "Single lever bath and shower mixer for concealed installation with 2 outlets diverter"
+  },
+  "use": [
+    "shower",
+    "bath"
+  ],
+  "features": [
+    {
+      "el": "μόνο το εξωτερικό τμήμα",
+      "en": "exposed part only"
+    },
+    {
+      "el": "το εντοιχιζόμενο τμήμα παραγγέλνεται χωριστά",
+      "en": "built-in part to be ordered separately"
+    },
+    {
+      "el": "Παραγγέλνεται χωριστά: F3000",
+      "en": "ITEM TO BE ORDERED SEPARATELY: F3000"
+    }
+  ],
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "chrome",
+      "name": {
+        "el": "Χρώμιο",
+        "en": "CHROME"
+      },
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "CR",
+        "en": "CR"
+      }
+    },
+    {
+      "id": "black-chrome",
+      "name": {
+        "el": "Μαύρο χρώμιο",
+        "en": "BLACK CHROME"
+      },
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "CN",
+        "en": "CN"
+      }
+    },
+    {
+      "id": "white-matt",
+      "name": {
+        "el": "Λευκό ματ",
+        "en": "WHITE MATT"
+      },
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "BS",
+        "en": "BS"
+      }
+    },
+    {
+      "id": "black-matt",
+      "name": {
+        "el": "Μαύρο ματ",
+        "en": "BLACK MATT"
+      },
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "NS",
+        "en": "NS"
+      }
+    },
+    {
+      "id": "brushed-nickel",
+      "name": {
+        "el": "Βουρτσισμένο νικέλιο",
+        "en": "BRUSHED NICKEL"
+      },
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "SN",
+        "en": "SN"
+      }
+    },
+    {
+      "id": "brushed-black-chrome",
+      "name": {
+        "el": "Βουρτσισμένο μαύρο χρώμιο",
+        "en": "BRUSHED BLACK CHROME"
+      },
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "CS",
+        "en": "CS"
+      }
+    },
+    {
+      "id": "amber-bronze-pvd",
+      "name": {
+        "el": "Μπρονζέ κεχριμπαρί PVD",
+        "en": "AMBER BRONZE PVD"
+      },
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "ZL",
+        "en": "ZL"
+      }
+    },
+    {
+      "id": "champagne-pvd",
+      "name": {
+        "el": "Σαμπανί PVD",
+        "en": "CHAMPAGNE PVD"
+      },
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "HL",
+        "en": "HL"
+      }
+    },
+    {
+      "id": "gold-pvd",
+      "name": {
+        "el": "Χρυσό PVD",
+        "en": "GOLD PVD"
+      },
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "OR",
+        "en": "OR"
+      }
+    },
+    {
+      "id": "brushed-amber-bronze-pvd",
+      "name": {
+        "el": "Βουρτσισμένο μπρονζέ κεχριμπαρί PVD",
+        "en": "BRUSHED AMBER BRONZE PVD"
+      },
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "ZS",
+        "en": "ZS"
+      }
+    },
+    {
+      "id": "brushed-champagne-pvd",
+      "name": {
+        "el": "Βουρτσισμένο σαμπανί PVD",
+        "en": "BRUSHED CHAMPAGNE PVD"
+      },
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "HS",
+        "en": "HS"
+      }
+    },
+    {
+      "id": "brushed-moka-bronze-pvd",
+      "name": {
+        "el": "Βουρτσισμένο μπρονζέ μόκα PVD",
+        "en": "BRUSHED MOKA BRONZE PVD"
+      },
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "KS",
+        "en": "KS"
+      }
+    },
+    {
+      "id": "brushed-gold-pvd",
+      "name": {
+        "el": "Βουρτσισμένο χρυσό PVD",
+        "en": "BRUSHED GOLD PVD"
+      },
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "OS",
+        "en": "OS"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Κωδικός",
+        "en": "Code"
+      },
+      "value": "F3119X2"
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Οδηγίες εγκατάστασης",
+        "en": "Assembly instructions"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "FIMA CARLO FRATTINI S.P.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικό σχέδιο",
+        "en": "Technical Drawing"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "FIMA CARLO FRATTINI S.P.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικό σχέδιο DWG",
+        "en": "DWG technical drawing"
+      },
+      "type": "DWG",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "FIMA CARLO FRATTINI S.P.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τρισδιάστατο μοντέλο",
+        "en": "3D model"
+      },
+      "type": "ZIP",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "FIMA CARLO FRATTINI S.P.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Ανταλλακτικά",
+        "en": "Spare parts"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "FIMA CARLO FRATTINI S.P.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/fima/fima-snap-f3119x2/22789-c456ebae3b0880e.webp",
+      "width": 800,
+      "height": 800,
+      "alt": {
+        "el": "F3119X2, μπαταρία μπάνιου και ντους μονής λαβής εντοιχισμού με εκτροπέα 2 εξόδων, σε λευκό φόντο",
+        "en": "F3119X2, single lever bath and shower mixer for concealed installation with 2 outlets diverter, on a white ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-29 (asked whether his statement covers Fima, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers Fima."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/fima/fima-snap-f3119x2/22789-c456ebae3b0880e.webp",
+      "width": 800,
+      "height": 800,
+      "alt": {
+        "el": "F3119X2, μπαταρία μπάνιου και ντους μονής λαβής εντοιχισμού με εκτροπέα 2 εξόδων, σε λευκό φόντο",
+        "en": "F3119X2, single lever bath and shower mixer for concealed installation with 2 outlets diverter, on a white ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-29 (asked whether his statement covers Fima, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers Fima."
+    }
+  },
+  "imageMode": "isolated"
+}
