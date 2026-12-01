@@ -5,7 +5,7 @@
 // the file and the field, so a person fixes the sidecar or the collector's file instead of a page showing less or more.
 import type { z } from "zod";
 import type { BrandSchema, CollectionSchema, ProductSchema } from "../../../lib/content/schemas/records.ts";
-import { contextOf, documentPath, listed, pageReference, type Context, type DigestInput } from "./context.ts";
+import { contextOf, documentName, documentPath, listed, pageReference, type Context, type DigestInput } from "./context.ts";
 import { brandRecordOf } from "./brand.ts";
 import { CHART_CAPTIONS_NOTE, mapCharts } from "./charts.ts";
 import { mapDecorProducts } from "./decor-products.ts";
@@ -58,7 +58,24 @@ function recordName(ctx: Context): string {
   return chosen.use;
 }
 
-/** Every "<file>#page=<n>" reference the collection's facts make, by document file name. */
+/**
+ * The document pages the collection's copy draws on (collection.cites): each a page («file.pdf#page=n») of one of the
+ * collection's documents, by its file's name or, supplied by hand, its title (documentName); the digest stops on any other.
+ */
+function copyCites(ctx: Context): readonly { readonly file: string; readonly page: number }[] {
+  const names = ctx.collected.collection.documents.flatMap((document) => {
+    const name = documentName(document);
+    return name === null ? [] : [name];
+  });
+  return (ctx.collected.collection.cites ?? []).map((cite, at) => {
+    const field = `collection.cites[${at}]`;
+    const found = pageReference(cite) ?? refuse(ctx.files.collected, field, `"${cite}" is not a document page («file.pdf#page=n»)`);
+    if (!names.includes(found.file)) refuse(ctx.files.collected, field, `"${cite}" cites ${found.file}, which is not a document of the collection (${listed(names)})`);
+    return found;
+  });
+}
+
+/** Every "<file>#page=<n>" reference the collection's facts and copy make, by document file name. */
 function pagesRead(ctx: Context): ReadonlyMap<string, readonly number[]> {
   const { collection } = ctx.collected;
   const references = [
@@ -76,7 +93,7 @@ function pagesRead(ctx: Context): ReadonlyMap<string, readonly number[]> {
     const found = pageReference(entry.sourceUrl);
     return found === null ? [] : [found];
   });
-  return references.reduce((pages, { file, page }) => {
+  return [...references, ...copyCites(ctx)].reduce((pages, { file, page }) => {
     const known = pages.get(file) ?? [];
     return new Map([...pages, [file, known.includes(page) ? known : [...known, page].sort((a, b) => a - b)]]);
   }, new Map<string, readonly number[]>());
@@ -102,13 +119,15 @@ function documentExtension(document: { readonly file?: string | null; readonly u
 
 /**
  * The collection's sources: each collected document with the pages read, and the collection's web page. A document is
- * dated by the day its file was retrieved where collected.json gives one, else by the collection's.
+ * dated by the day its file was retrieved where collected.json gives one, else by the collection's. A document supplied
+ * by hand, with no file and no address, is read by its title.
  */
 function collectionSources(ctx: Context): readonly Source[] {
   const { collected } = ctx;
   const pages = pagesRead(ctx);
   const documents = collected.collection.documents.map((document): Source => {
-    const address = document.file ?? document.url ?? "";
+    // A document supplied by hand, with no file and no address, is named by its title, as the facts cite it (documentName).
+    const address = document.file ?? document.url ?? document.title;
     const extension = extensionOf(address.split(/[?#]/)[0] ?? "");
     const read = pages.get(address.split("/").pop() ?? address) ?? [];
     const where = read.length === 0 ? null : `${extension === "PDF" ? "PDF " : ""}${read.length === 1 ? "page" : "pages"} ${read.join(", ")}`;

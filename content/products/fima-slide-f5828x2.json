@@ -1,0 +1,295 @@
+{
+  "id": "fima-slide-f5828x2",
+  "slug": "fima-slide-f5828x2",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FIMA Carlo Frattini, website",
+      "file": null,
+      "url": "https://fimacf.com/en/product/f5828x2-built-in-single-lever-bath-shower-mixer-with-two-outlets/",
+      "retrieved": "2026-11-29"
+    },
+    {
+      "label": "FIMA Carlo Frattini, ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf, price list (PDF)",
+      "file": null,
+      "page": "PDF pages 86, 109, 112, 113",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "label": "FIMA Carlo Frattini, MAGAZINE_SLIDE_2026.pdf, magazine (PDF)",
+      "file": null,
+      "page": "PDF page 22",
+      "retrieved": "2026-11-29"
+    }
+  ],
+  "unknown": [
+    "Its type line shows «bath/shower mixer with two outlets», the part of its page's title «Built-in single lever bath/shower mixer with two outlets» that names no kind of mixer: the magazine's list of articles (MAGAZINE_SLIDE_2026.pdf, PDF page 34) names it «Built-in thermostatic shower mixer with 2-4 outlets and shower set», ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf «Built-in single lever bath/shower mixer with two outlets» and the source of record, ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf, «Built-in bath/shower mixer with two outlets», which names no kind; the built-in part it needs is printed in two versions, thermostatic and mechanical (its features). Which kind the page's «single lever» means is not shown until Fima settles it.",
+    "«ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf» (PDF page 23) names it «Built-in single lever bath/shower mixer with two outlets» where «ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» names it «Built-in bath/shower mixer with two outlets» (English); the record's type line is the part of its page's no source contradicts (above).",
+    "«ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf» (PDF page 23) names it «Gruppo incasso vasca/doccia due uscite» where «ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» names it «Miscelatore incasso vasca/doccia due uscite» (Italian); the record's type line is the part of its page's no source contradicts (above).",
+    "«ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf» (PDF page 23) prints the tie sentence «To have a different wall handle order separately article F1420_ _» where «ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» prints «To have a different handle order separately article F1420_ _»; the general list's is shown.",
+    "On the Greek page the printed finish names «BRUSHED AMBER BRONZE PVD», «BRUSHED BLACK CHROME», «BRUSHED CHAMPAGNE PVD», «BRUSHED GOLD PVD», «BRUSHED MOKA BRONZE PVD» and «STAINLESS STEEL» read «Βουρτσισμένο μπρονζέ κεχριμπαρί PVD», «Βουρτσισμένο μαύρο χρώμιο», «Βουρτσισμένο σαμπανί PVD», «Βουρτσισμένο χρυσό PVD», «Βουρτσισμένο μπρονζέ μόκα PVD» and «Ανοξείδωτος χάλυβας» (data/site.json, optionNames); colour names stay as printed, and the English page shows every name as printed.",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "F5828X2",
+  "brand": "fima",
+  "collection": "fima-slide",
+  "category": "taps",
+  "type": {
+    "el": "Μπαταρία μπάνιου/ντους με δύο εξόδους",
+    "en": "bath/shower mixer with two outlets"
+  },
+  "summary": {
+    "el": "Για άλλη λαβή, παραγγέλνεται χωριστά ο κωδικός F1420_ _.",
+    "en": "To have a different handle order separately article F1420_ _"
+  },
+  "use": [
+    "shower",
+    "bath"
+  ],
+  "features": [
+    {
+      "el": "τηλέφωνο ντους από ανοξείδωτο χάλυβα",
+      "en": "stainless steel handshower"
+    },
+    {
+      "el": "οριζόντια τοποθέτηση",
+      "en": "horizontal installation"
+    },
+    {
+      "el": "2 βαλβίδες ρύθμισης ροής",
+      "en": "2 volume control valves"
+    },
+    {
+      "el": "βάση τηλεφώνου με παροχή νερού",
+      "en": "shower holder with water connection"
+    },
+    {
+      "el": "εύκαμπτος σωλήνας chromalux 1500 mm",
+      "en": "chromalux flexible hose 1500 mm"
+    },
+    {
+      "el": "το εντοιχιζόμενο τμήμα παραγγέλνεται χωριστά",
+      "en": "built-in part to be ordered separately"
+    }
+  ],
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "stainless-steel",
+      "name": {
+        "el": "Ανοξείδωτος χάλυβας",
+        "en": "STAINLESS STEEL"
+      },
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "F5828X2INOX",
+        "en": "F5828X2INOX"
+      }
+    },
+    {
+      "id": "brushed-black-chrome",
+      "name": {
+        "el": "Βουρτσισμένο μαύρο χρώμιο",
+        "en": "BRUSHED BLACK CHROME"
+      },
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "F5828X2CS",
+        "en": "F5828X2CS"
+      }
+    },
+    {
+      "id": "brushed-champagne-pvd",
+      "name": {
+        "el": "Βουρτσισμένο σαμπανί PVD",
+        "en": "BRUSHED CHAMPAGNE PVD"
+      },
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "F5828X2HS",
+        "en": "F5828X2HS"
+      }
+    },
+    {
+      "id": "brushed-amber-bronze-pvd",
+      "name": {
+        "el": "Βουρτσισμένο μπρονζέ κεχριμπαρί PVD",
+        "en": "BRUSHED AMBER BRONZE PVD"
+      },
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "F5828X2ZS",
+        "en": "F5828X2ZS"
+      }
+    },
+    {
+      "id": "brushed-moka-bronze-pvd",
+      "name": {
+        "el": "Βουρτσισμένο μπρονζέ μόκα PVD",
+        "en": "BRUSHED MOKA BRONZE PVD"
+      },
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "F5828X2KS",
+        "en": "F5828X2KS"
+      }
+    },
+    {
+      "id": "brushed-gold-pvd",
+      "name": {
+        "el": "Βουρτσισμένο χρυσό PVD",
+        "en": "BRUSHED GOLD PVD"
+      },
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "F5828X2OS",
+        "en": "F5828X2OS"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Κωδικός",
+        "en": "Code"
+      },
+      "value": "F5828X2"
+    }
+  ],
+  "scope": {
+    "included": [],
+    "separate": [
+      {
+        "el": "Λαβή από μαύρο μάρμαρο Portoro: F1420MN",
+        "en": "Black Portoro marble handle: F1420MN"
+      },
+      {
+        "el": "F1420MB",
+        "en": "F1420MB"
+      },
+      {
+        "el": "Λαβή από πράσινο μάρμαρο Guatemala: F1420MV",
+        "en": "Green Guatemala marble handle: F1420MV"
+      },
+      {
+        "el": "Κόκκινο μάρμαρο Lepanto: F1420MR",
+        "en": "Red Lepanto marble: F1420MR"
+      },
+      {
+        "el": "Λαβή από ρητίνη σε απόχρωση ελεφαντόδοντου: F1420R1",
+        "en": "Ivory resin handle: F1420R1"
+      },
+      {
+        "el": "Λαβή από ρητίνη ταρταρούγα: F1420R2",
+        "en": "Tortoise resin handle: F1420R2"
+      },
+      {
+        "el": "Λαβή από ρητίνη σε όψη κέρατου: F1420R3",
+        "en": "Horn resin handle: F1420R3"
+      },
+      {
+        "el": "Λαβή από ξύλο καρυδιάς: F1420LS",
+        "en": "Walnut Wood handle: F1420LS"
+      },
+      {
+        "el": "Απαραίτητο εξάρτημα που παραγγέλνεται χωριστά / Εντοιχιζόμενο τμήμα: θερμοστατική έκδοση F2462/1",
+        "en": "Necessary item to be ordered separately / Built-in part: THERMOSTATIC VERSION F2462/1"
+      },
+      {
+        "el": "Απαραίτητο εξάρτημα που παραγγέλνεται χωριστά / Εντοιχιζόμενο τμήμα: μηχανική έκδοση F2462/1M",
+        "en": "Necessary item to be ordered separately / Built-in part: MECHANICAL VERSION F2462/1M"
+      }
+    ],
+    "shown": []
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό σχέδιο",
+        "en": "Technical Drawing"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "FIMA CARLO FRATTINI S.P.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικό σχέδιο DWG",
+        "en": "DWG technical drawing"
+      },
+      "type": "DWG",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "FIMA CARLO FRATTINI S.P.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τρισδιάστατο μοντέλο",
+        "en": "3D model"
+      },
+      "type": "ZIP",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "FIMA CARLO FRATTINI S.P.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Ανταλλακτικά",
+        "en": "Spare parts"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "FIMA CARLO FRATTINI S.P.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/fima/fima-slide-f5828x2/33327-4697c2b0f1760a2.webp",
+      "width": 800,
+      "height": 800,
+      "alt": {
+        "el": "F5828X2, μπαταρία μπάνιου/ντους με δύο εξόδους, σε λευκό φόντο",
+        "en": "F5828X2, bath/shower mixer with two outlets, on a white ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-29 (asked whether his statement covers Fima, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers Fima."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/fima/fima-slide-f5828x2/33327-4697c2b0f1760a2.webp",
+      "width": 800,
+      "height": 800,
+      "alt": {
+        "el": "F5828X2, μπαταρία μπάνιου/ντους με δύο εξόδους, σε λευκό φόντο",
+        "en": "F5828X2, bath/shower mixer with two outlets, on a white ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-29 (asked whether his statement covers Fima, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers Fima."
+    }
+  },
+  "imageMode": "isolated"
+}

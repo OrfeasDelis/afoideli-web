@@ -1,0 +1,279 @@
+{
+  "id": "fima-slide-f5814",
+  "slug": "fima-slide-f5814",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FIMA Carlo Frattini, website",
+      "file": null,
+      "url": "https://fimacf.com/en/product/f5814-deck-mounted-bath-mixer/",
+      "retrieved": "2026-11-29"
+    },
+    {
+      "label": "FIMA Carlo Frattini, ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf, price list (PDF)",
+      "file": null,
+      "page": "PDF pages 86, 101, 112, 113",
+      "retrieved": "2026-12-01"
+    }
+  ],
+  "unknown": [
+    "«ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf» (PDF page 15), the earlier price list, prints the same lines in another order; the general list, the later one, is the source of record.",
+    "«ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf» (PDF page 15) prints its Italian lines otherwise; the general list's are the record's.",
+    "«ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf» (PDF page 15) prints the tie sentence «To have a different wall handle order separately article F1420_ _» where «ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» prints «To have a different handle order separately article F1420_ _»; the general list's is shown.",
+    "On the Greek page the printed finish names «BRUSHED AMBER BRONZE PVD», «BRUSHED BLACK CHROME», «BRUSHED CHAMPAGNE PVD», «BRUSHED GOLD PVD», «BRUSHED MOKA BRONZE PVD» and «STAINLESS STEEL» read «Βουρτσισμένο μπρονζέ κεχριμπαρί PVD», «Βουρτσισμένο μαύρο χρώμιο», «Βουρτσισμένο σαμπανί PVD», «Βουρτσισμένο χρυσό PVD», «Βουρτσισμένο μπρονζέ μόκα PVD» and «Ανοξείδωτος χάλυβας» (data/site.json, optionNames); colour names stay as printed, and the English page shows every name as printed.",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "F5814",
+  "brand": "fima",
+  "collection": "fima-slide",
+  "category": "taps",
+  "type": {
+    "el": "Μπαταρία μπανιέρας επιχείλια",
+    "en": "Deck mounted bath mixer"
+  },
+  "summary": {
+    "el": "Μπαταρία μπανιέρας επιχείλια",
+    "en": "Deck mounted bath mixer"
+  },
+  "use": [
+    "bath"
+  ],
+  "features": [
+    {
+      "el": "διπλή μπαταρία",
+      "en": "double mixer"
+    },
+    {
+      "el": "στόμιο 165 mm",
+      "en": "spout 165 mm"
+    },
+    {
+      "el": "βάση τηλεφώνου ντους",
+      "en": "shower holder"
+    },
+    {
+      "el": "εύκαμπτος σωλήνας nylon 1500 mm",
+      "en": "1500 mm nylon flexible hose"
+    },
+    {
+      "el": "τηλέφωνο ντους από ανοξείδωτο χάλυβα",
+      "en": "stainless steel handshower"
+    }
+  ],
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "stainless-steel",
+      "name": {
+        "el": "Ανοξείδωτος χάλυβας",
+        "en": "STAINLESS STEEL"
+      },
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "INOX",
+        "en": "INOX"
+      }
+    },
+    {
+      "id": "brushed-black-chrome",
+      "name": {
+        "el": "Βουρτσισμένο μαύρο χρώμιο",
+        "en": "BRUSHED BLACK CHROME"
+      },
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "CS",
+        "en": "CS"
+      }
+    },
+    {
+      "id": "brushed-champagne-pvd",
+      "name": {
+        "el": "Βουρτσισμένο σαμπανί PVD",
+        "en": "BRUSHED CHAMPAGNE PVD"
+      },
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "HS",
+        "en": "HS"
+      }
+    },
+    {
+      "id": "brushed-amber-bronze-pvd",
+      "name": {
+        "el": "Βουρτσισμένο μπρονζέ κεχριμπαρί PVD",
+        "en": "BRUSHED AMBER BRONZE PVD"
+      },
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "ZS",
+        "en": "ZS"
+      }
+    },
+    {
+      "id": "brushed-moka-bronze-pvd",
+      "name": {
+        "el": "Βουρτσισμένο μπρονζέ μόκα PVD",
+        "en": "BRUSHED MOKA BRONZE PVD"
+      },
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "KS",
+        "en": "KS"
+      }
+    },
+    {
+      "id": "brushed-gold-pvd",
+      "name": {
+        "el": "Βουρτσισμένο χρυσό PVD",
+        "en": "BRUSHED GOLD PVD"
+      },
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "OS",
+        "en": "OS"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Κωδικός",
+        "en": "Code"
+      },
+      "value": "F5814"
+    }
+  ],
+  "scope": {
+    "included": [],
+    "separate": [
+      {
+        "el": "Για άλλη λαβή, παραγγέλνεται χωριστά ο κωδικός F1420_ _",
+        "en": "To have a different handle order separately article F1420_ _"
+      },
+      {
+        "el": "Λαβή από μαύρο μάρμαρο Portoro: F1420MN",
+        "en": "Black Portoro marble handle: F1420MN"
+      },
+      {
+        "el": "F1420MB",
+        "en": "F1420MB"
+      },
+      {
+        "el": "Λαβή από πράσινο μάρμαρο Guatemala: F1420MV",
+        "en": "Green Guatemala marble handle: F1420MV"
+      },
+      {
+        "el": "Κόκκινο μάρμαρο Lepanto: F1420MR",
+        "en": "Red Lepanto marble: F1420MR"
+      },
+      {
+        "el": "Λαβή από ρητίνη σε απόχρωση ελεφαντόδοντου: F1420R1",
+        "en": "Ivory resin handle: F1420R1"
+      },
+      {
+        "el": "Λαβή από ρητίνη ταρταρούγα: F1420R2",
+        "en": "Tortoise resin handle: F1420R2"
+      },
+      {
+        "el": "Λαβή από ρητίνη σε όψη κέρατου: F1420R3",
+        "en": "Horn resin handle: F1420R3"
+      },
+      {
+        "el": "Λαβή από ξύλο καρυδιάς: F1420LS",
+        "en": "Walnut Wood handle: F1420LS"
+      }
+    ],
+    "shown": []
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό σχέδιο",
+        "en": "Technical Drawing"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "FIMA CARLO FRATTINI S.P.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικό σχέδιο DWG",
+        "en": "DWG technical drawing"
+      },
+      "type": "DWG",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "FIMA CARLO FRATTINI S.P.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τρισδιάστατο μοντέλο",
+        "en": "3D model"
+      },
+      "type": "ZIP",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "FIMA CARLO FRATTINI S.P.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Ανταλλακτικά",
+        "en": "Spare parts"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "FIMA CARLO FRATTINI S.P.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/fima/fima-slide-f5814/33314-9c1d275e8e7e99a.webp",
+      "width": 800,
+      "height": 800,
+      "alt": {
+        "el": "F5814, μπαταρία μπανιέρας επιχείλια, σε λευκό φόντο",
+        "en": "F5814, deck mounted bath mixer, on a white ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-29 (asked whether his statement covers Fima, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers Fima."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/fima/fima-slide-f5814/33314-9c1d275e8e7e99a.webp",
+      "width": 800,
+      "height": 800,
+      "alt": {
+        "el": "F5814, μπαταρία μπανιέρας επιχείλια, σε λευκό φόντο",
+        "en": "F5814, deck mounted bath mixer, on a white ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-29 (asked whether his statement covers Fima, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers Fima."
+    }
+  },
+  "imageMode": "isolated"
+}

@@ -1,0 +1,221 @@
+{
+  "id": "fima-slide",
+  "slug": "fima-slide",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FIMA Carlo Frattini, MAGAZINE_SLIDE_2026.pdf, magazine (PDF)",
+      "file": null,
+      "retrieved": "2026-11-29"
+    },
+    {
+      "label": "FIMA Carlo Frattini, ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf, price list (PDF)",
+      "file": null,
+      "retrieved": "2026-11-29"
+    },
+    {
+      "label": "FIMA Carlo Frattini, ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf, price list (PDF)",
+      "file": null,
+      "page": "PDF pages 86, 88, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 118, 119, 120, 121, 122, 123",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "label": "FIMA Carlo Frattini, website",
+      "file": null,
+      "url": "https://fimacf.com/en/collezione/slide/",
+      "retrieved": "2026-11-29"
+    }
+  ],
+  "unknown": [
+    "Each article's finishes are the ones its own rows in «ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf», the source of record, document (59 of 60 articles); a finish no row of an article names is unknown for it, never unavailable. Every one documents all six finishes of the body; F5808's row also names «SN», which no finishes page of Slide prints: withheld from its finishes until Fima settles it.",
+    "A complete code (the article's code and the finish's joined, «F5801INOX») is shown only where a source prints that exact string: 52 finishes of 17 articles (the captions of «MAGAZINE_SLIDE_2026.pdf», the captions of «ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf», the captions of «ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf» and the configurator's codes by finish saved inside 6 product pages); every other finish shows its finish code as the list's row prints it (HS, INOX…). No source prints how an article code and a finish code make an order code, and the owner, asked on 2026-11-29, has not said.",
+    "Every product page's «Features» tab prints «Weight: 0.8 kg» or «Pieces: 1» on articles of many types (and some pages a measure with no label): a default of the maker's site by our reading, which no document confirms; not shown.",
+    "The body finishes' swatches (HS, INOX, CS, OS, ZS, KS) are not shown yet: the download list names each file the maker's configurator draws for it on config.fimacf.com (its lines after the ones the owner has run), and a finish takes its swatch once its file is downloaded, logged and checked; until then the finishes are names.",
+    "The files each article's page offers (technical drawings, DWG drawings, 3D models, spare-parts sheets, assembly instructions) stand on dam.fimacf.com, whose robots.txt this import obeys: none was downloaded or read, each is offered on request.",
+    "17 articles are also printed without the pop-up waste («WITHOUT POP WASTE»): not shown, as the record has no field for an article's version (each product's unknown names its pattern).",
+    "«ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» prints 9 articles in its section of Slide that the maker's website does not list (F2948/2, F2945, F2946, F5897, F2954, F2957, F2955, F1237 and F6896/2): not products of the record; the owner's question.",
+    "Handle F1420MB and rosette F1427MB are shown by their codes alone: «ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» (PDF pages 88, 112 and 122) and the magazine (PDF page 35) call the marble gold Calacatta, «ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf» (PDF pages 26 and 35) and the website («Weisser calacatta-marmor») white; no colour word is shown until Fima settles it.",
+    "Rosette F1427MR is shown by its code alone: its row in «ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» (PDF page 122) prints the material «MN», black Portoro, under the heading F1427MR, whose block is named «Rosette Ø48 Red Lepanto marble», as «ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf» (PDF page 35) does.",
+    "The handles' and rosettes' names are the general price list's English (our Greek beside them); the website names them in German («Schwarzer marquina-marmor Hebel»…), and calls the black marble «marquina» where both price lists say «Portoro»: the lists' word is shown.",
+    "F1427 and F1429, both «Rosette Ø48» on their pages, are in no document: not shown (F1427's page names F1427LS's picture, F1429's none).",
+    "The handle and rosette materials stand on the articles whose block prints the tie sentence, after that sentence, among the parts sold separately (scope.separate), each by its block's English name and its code: they are articles ordered separately (the owner's word of 2026-11-29, «The handles are configuratable on top of the mixers actually»), never products and never finishes of the article. Their pictures (each option article's own page's, downloaded and checked, collection.optionArticles) are not shown: the collection record has five photograph slots, its finish list would show them as the collection's finishes, and its colour charts are charts printed whole; a place for them on the collection page is the owner's choice.",
+    "18 of the collection page's 23 pictures are not shown: the record has five photograph slots. «FIMA_Carlo_Frattini_SLIDE_Slide_Lavabo_Washbasin_0.webp», seen, is a cut-out whose ground was not removed cleanly: not to be used.",
+    "On the Greek page the printed finish names «BRUSHED AMBER BRONZE PVD», «BRUSHED BLACK CHROME», «BRUSHED CHAMPAGNE PVD», «BRUSHED GOLD PVD», «BRUSHED MOKA BRONZE PVD» and «STAINLESS STEEL» read «Βουρτσισμένο μπρονζέ κεχριμπαρί PVD», «Βουρτσισμένο μαύρο χρώμιο», «Βουρτσισμένο σαμπανί PVD», «Βουρτσισμένο χρυσό PVD», «Βουρτσισμένο μπρονζέ μόκα PVD» and «Ανοξείδωτος χάλυβας» (data/site.json, optionNames); colour names stay as printed, and the English page shows every name as printed.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Fima's Slide collection page (https://fimacf.com/en/collezione/slide/); ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf, the source of record: its finishes pages (PDF 86, 118), its handles' materials page (PDF 88) and its article blocks with their tie sentences (PDF 92 to 123)) and awaits the owner's review."
+  ],
+  "name": "Slide",
+  "brand": "fima",
+  "category": "taps",
+  "sub": "fima",
+  "summary": {
+    "el": "Μπαταρίες, είδη ντους και αξεσουάρ μπάνιου σε έξι φινιρίσματα· άλλη λαβή ή ροζέτα τοίχου, από μάρμαρο, ρητίνη ή ξύλο καρυδιάς, είναι χωριστός κωδικός.",
+    "en": "Taps, shower pieces and bathroom accessories in six finishes; a different handle or wall rosette, in marble, resin or walnut wood, is a separate article."
+  },
+  "intro": {
+    "el": "Το Slide είναι σειρά μπαταριών νιπτήρα, μπιντέ, μπανιέρας και ντους και αξεσουάρ μπάνιου της Fima, σε ανοξείδωτο χάλυβα και πέντε βουρτσισμένα φινιρίσματα. Σε 43 κωδικούς της η λαβή περιλαμβάνεται, και στα 10 αξεσουάρ της η ροζέτα τοίχου· άλλη λαβή ή ροζέτα, σε ένα από οκτώ υλικά (τέσσερα μάρμαρα, τρεις ρητίνες και ξύλο καρυδιάς), είναι χωριστός κωδικός.",
+    "en": "Slide is a line of basin, bidet, bath and shower mixers and bathroom accessories by Fima, in stainless steel and five brushed finishes. 43 of its articles include their handle, and its 10 accessories their wall rosette; a different one, in one of eight materials (four marbles, three resins and walnut wood), is a separate article."
+  },
+  "facts": [],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Σχεδιαστής",
+        "en": "Designer"
+      },
+      "value": "DAVIDE VERCELLI DESIGN"
+    }
+  ],
+  "colours": [
+    {
+      "id": "brushed-champagne-pvd",
+      "name": {
+        "el": "Βουρτσισμένο σαμπανί PVD",
+        "en": "BRUSHED CHAMPAGNE PVD"
+      },
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "HS",
+        "en": "HS"
+      }
+    },
+    {
+      "id": "stainless-steel",
+      "name": {
+        "el": "Ανοξείδωτος χάλυβας",
+        "en": "STAINLESS STEEL"
+      },
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "INOX",
+        "en": "INOX"
+      }
+    },
+    {
+      "id": "brushed-black-chrome",
+      "name": {
+        "el": "Βουρτσισμένο μαύρο χρώμιο",
+        "en": "BRUSHED BLACK CHROME"
+      },
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "CS",
+        "en": "CS"
+      }
+    },
+    {
+      "id": "brushed-gold-pvd",
+      "name": {
+        "el": "Βουρτσισμένο χρυσό PVD",
+        "en": "BRUSHED GOLD PVD"
+      },
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "OS",
+        "en": "OS"
+      }
+    },
+    {
+      "id": "brushed-amber-bronze-pvd",
+      "name": {
+        "el": "Βουρτσισμένο μπρονζέ κεχριμπαρί PVD",
+        "en": "BRUSHED AMBER BRONZE PVD"
+      },
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "ZS",
+        "en": "ZS"
+      }
+    },
+    {
+      "id": "brushed-moka-bronze-pvd",
+      "name": {
+        "el": "Βουρτσισμένο μπρονζέ μόκα PVD",
+        "en": "BRUSHED MOKA BRONZE PVD"
+      },
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "KS",
+        "en": "KS"
+      }
+    }
+  ],
+  "surfaces": [],
+  "formats": {},
+  "formatLegend": [],
+  "material": {},
+  "applications": [],
+  "thickness": [],
+  "formatGroups": [],
+  "media": {
+    "card": {
+      "src": "/media/fima/slide/slide-lavabo-washbasin-7.webp",
+      "width": 969,
+      "height": 1200,
+      "alt": {
+        "el": "Μπαταρία νιπτήρα Slide σε μεταλλικό φινίρισμα, με νερό να τρέχει από το στόμιο, σε ανοιχτόχρωμο φόντο",
+        "en": "A Slide basin mixer in a metal finish, water running from its spout, against a pale ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-29 (asked whether his statement covers Fima, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers Fima."
+    },
+    "hero": {
+      "src": "/media/fima/slide/slide-lavabo-washbasin-5.webp",
+      "width": 969,
+      "height": 1200,
+      "alt": {
+        "el": "Δύο μπαταρίες νιπτήρα Slide σε σκούρο βουρτσισμένο φινίρισμα, μία ψηλή με λαβή από κόκκινη πέτρα και μία χαμηλή με λαβή από πράσινη πέτρα",
+        "en": "Two Slide basin mixers in a dark brushed finish, a tall one with a red stone handle and a low one with a green stone handle"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-29 (asked whether his statement covers Fima, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers Fima."
+    },
+    "portraits": [
+      {
+        "src": "/media/fima/slide/slide-lavabo-washbasin-12.webp",
+        "width": 770,
+        "height": 1400,
+        "alt": {
+          "el": "Μπαταρία νιπτήρα Slide τριών οπών με λαβές από πράσινη πέτρα, δίπλα σε κομμάτι πέτρας",
+          "en": "A three-hole Slide basin mixer with green stone handles, beside a block of stone"
+        },
+        "rights": "cleared",
+        "rightsSource": "The owner's confirmation of 2026-11-29 (asked whether his statement covers Fima, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers Fima."
+      },
+      {
+        "src": "/media/fima/slide/slide-lavabo-washbasin-12b.webp",
+        "width": 770,
+        "height": 1400,
+        "alt": {
+          "el": "Δύο μπαταρίες νιπτήρα Slide, μία ψηλή σε χρυσαφί απόχρωση με λευκή πέτρινη λαβή και μία χαμηλή σε χάλκινη απόχρωση",
+          "en": "Two Slide basin mixers, a tall gold-coloured one with a white stone handle and a low copper-coloured one"
+        },
+        "rights": "cleared",
+        "rightsSource": "The owner's confirmation of 2026-11-29 (asked whether his statement covers Fima, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers Fima."
+      }
+    ],
+    "wide": {
+      "src": "/media/fima/slide/slide-maniglie-handles-14.webp",
+      "width": 1218,
+      "height": 850,
+      "alt": {
+        "el": "Τέσσερις πέτρινες λαβές Slide, λευκή, πράσινη, κόκκινη και μαύρη, σε γκρι επιφάνεια",
+        "en": "Four Slide stone handles, white, green, red and black, on a grey surface"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-29 (asked whether his statement covers Fima, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers Fima."
+    }
+  },
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom"
+    ]
+  }
+}

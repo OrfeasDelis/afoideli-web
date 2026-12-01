@@ -111,6 +111,12 @@ const CollectedProduct = z.looseObject({
   features: z.array(z.union([NonEmpty, z.looseObject({ text: NonEmpty, sourceUrl: Reference })])).optional(),
   /** The document pages its shown facts are printed on («ASLAI.pdf#page=2»), each one of its documents or the collection's: they join its sources (cites.ts). */
   cites: z.array(NonEmpty).optional(),
+  /**
+   * What its source says is sold separately or required (a different handle ordered as its own article, a built-in part
+   * with its code), each a printed text with its source: shown where the sidecar's products.separate asks, as the
+   * record's scope.separate.
+   */
+  separate: z.array(z.looseObject({ text: NonEmpty, sourceUrl: Reference })).optional(),
   /** The groups its page prints its finishes in, each its heading and the names under it, in order: shown where the sidecar's products.finishGroups asks. */
   finishGroups: z.array(z.looseObject({ heading: NonEmpty, finishes: z.array(NonEmpty) })).optional(),
 });
@@ -135,6 +141,8 @@ export const CollectedSchema = z.looseObject({
     images: z.array(CollectedImage).default([]),
     documents: z.array(CollectedDocument).default([]),
     materialCharts: z.array(CollectedChart).optional(),
+    /** The document pages the collection's copy draws on beyond its facts' own (a count of articles read off a price list's blocks): they join its sources. */
+    cites: z.array(NonEmpty).optional(),
   }),
   products: z.array(CollectedProduct).default([]),
   notes: z.array(z.string()).default([]),
@@ -309,6 +317,12 @@ const ProductItem = z.strictObject({
    * must be the printed text less it, and the note goes to the product's unknown.
    */
   withheldCodes: z.array(z.strictObject({ code: NonEmpty, note: NonEmpty })).default([]),
+  /**
+   * Printed features the record does not show while the maker's sources disagree about them (a spout's length printed
+   * one way in a price list and another in a magazine), each as printed, with the conflict, which goes to the
+   * product's unknown (product-extras.ts).
+   */
+  withheldFeatures: z.array(z.strictObject({ feature: NonEmpty, note: NonEmpty })).default([]),
   /** The product's slug after the collection's, when its code would make a poor one. */
   slug: Slug.optional(),
   /** The photograph its card shows, one of its own. */
@@ -482,6 +496,17 @@ export const SiteSidecarSchema = z.strictObject({
        * features in Greek through the glossary, but one its summary already states (product-extras.ts). Opt-in.
        */
       features: z.literal(true).optional(),
+      /**
+       * Each product's printed parts sold separately or required (products[].separate), each once, shown as its scope's
+       * separate list in Greek through the glossary, but one its summary already states (product-extras.ts). Opt-in.
+       */
+      separate: z.literal(true).optional(),
+      /**
+       * The picture of a product finish that is no option of the collection (Fima's handles and rosettes, ordered
+       * separately), by its printed name: an image collected.json lists, with the proof that ties it; every product
+       * finish of that name takes it as its swatch (finish-swatches.ts).
+       */
+      finishSwatches: z.array(z.strictObject({ finish: NonEmpty, image: NonEmpty, proof: NonEmpty })).default([]),
       /**
        * The groups each product's page prints its finishes in (Ceramica Cielo's washbasin colours, cabinet lacquers and
        * woods): each printed heading with its Greek and the id its finishes take after it, and the finishes of one group

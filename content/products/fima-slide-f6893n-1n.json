@@ -1,0 +1,215 @@
+{
+  "id": "fima-slide-f6893n-1n",
+  "slug": "fima-slide-f6893n-1n",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FIMA Carlo Frattini, website",
+      "file": null,
+      "url": "https://fimacf.com/en/product/f6893n-1n-toothbrush-holder/",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "label": "FIMA Carlo Frattini, ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf, price list (PDF)",
+      "file": null,
+      "page": "PDF pages 118, 120, 122, 123",
+      "retrieved": "2026-12-01"
+    }
+  ],
+  "unknown": [
+    "On the Greek page the printed finish names «BRUSHED AMBER BRONZE PVD», «BRUSHED BLACK CHROME», «BRUSHED CHAMPAGNE PVD», «BRUSHED GOLD PVD», «BRUSHED MOKA BRONZE PVD» and «STAINLESS STEEL» read «Βουρτσισμένο μπρονζέ κεχριμπαρί PVD», «Βουρτσισμένο μαύρο χρώμιο», «Βουρτσισμένο σαμπανί PVD», «Βουρτσισμένο χρυσό PVD», «Βουρτσισμένο μπρονζέ μόκα PVD» and «Ανοξείδωτος χάλυβας» (data/site.json, optionNames); colour names stay as printed, and the English page shows every name as printed.",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "F6893N/1N",
+  "brand": "fima",
+  "collection": "fima-slide",
+  "category": "taps",
+  "type": {
+    "el": "Θήκη οδοντόβουρτσας",
+    "en": "Toothbrush holder"
+  },
+  "summary": {
+    "el": "Θήκη οδοντόβουρτσας",
+    "en": "Toothbrush holder"
+  },
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "stainless-steel",
+      "name": {
+        "el": "Ανοξείδωτος χάλυβας",
+        "en": "STAINLESS STEEL"
+      },
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "INOX",
+        "en": "INOX"
+      }
+    },
+    {
+      "id": "brushed-black-chrome",
+      "name": {
+        "el": "Βουρτσισμένο μαύρο χρώμιο",
+        "en": "BRUSHED BLACK CHROME"
+      },
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "CS",
+        "en": "CS"
+      }
+    },
+    {
+      "id": "brushed-champagne-pvd",
+      "name": {
+        "el": "Βουρτσισμένο σαμπανί PVD",
+        "en": "BRUSHED CHAMPAGNE PVD"
+      },
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "HS",
+        "en": "HS"
+      }
+    },
+    {
+      "id": "brushed-amber-bronze-pvd",
+      "name": {
+        "el": "Βουρτσισμένο μπρονζέ κεχριμπαρί PVD",
+        "en": "BRUSHED AMBER BRONZE PVD"
+      },
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "ZS",
+        "en": "ZS"
+      }
+    },
+    {
+      "id": "brushed-moka-bronze-pvd",
+      "name": {
+        "el": "Βουρτσισμένο μπρονζέ μόκα PVD",
+        "en": "BRUSHED MOKA BRONZE PVD"
+      },
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "KS",
+        "en": "KS"
+      }
+    },
+    {
+      "id": "brushed-gold-pvd",
+      "name": {
+        "el": "Βουρτσισμένο χρυσό PVD",
+        "en": "BRUSHED GOLD PVD"
+      },
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "OS",
+        "en": "OS"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Κωδικός",
+        "en": "Code"
+      },
+      "value": "F6893N/1N"
+    }
+  ],
+  "scope": {
+    "included": [],
+    "separate": [
+      {
+        "el": "Για άλλη ροζέτα τοίχου, παραγγέλνεται χωριστά ο κωδικός F1427_ _",
+        "en": "To have a different wall rosette order separately article F1427_ _"
+      },
+      {
+        "el": "Ροζέτα Ø48 από μαύρο μάρμαρο Portoro: F1427MN",
+        "en": "Rosette Ø48 Black Portoro marble: F1427MN"
+      },
+      {
+        "el": "F1427MB",
+        "en": "F1427MB"
+      },
+      {
+        "el": "Ροζέτα Ø48 από πράσινο μάρμαρο Guatemala: F1427MV",
+        "en": "Rosette Ø48 Green Guatemala marble: F1427MV"
+      },
+      {
+        "el": "F1427MR",
+        "en": "F1427MR"
+      },
+      {
+        "el": "Ροζέτα Ø48 από ρητίνη σε απόχρωση ελεφαντόδοντου: F1427R1",
+        "en": "Rosette Ø48 Ivory resin: F1427R1"
+      },
+      {
+        "el": "Ροζέτα Ø48 από ρητίνη ταρταρούγα: F1427R2",
+        "en": "Rosette Ø48 Tortoise resin: F1427R2"
+      },
+      {
+        "el": "Ροζέτα Ø48 από ρητίνη σε όψη κέρατου: F1427R3",
+        "en": "Rosette Ø48 Horn resin: F1427R3"
+      },
+      {
+        "el": "Ροζέτα Ø48 από ξύλο καρυδιάς: F1427LS",
+        "en": "Rosette Ø48 Walnut wood: F1427LS"
+      }
+    ],
+    "shown": []
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Τρισδιάστατο μοντέλο",
+        "en": "3D model"
+      },
+      "type": "ZIP",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "FIMA CARLO FRATTINI S.P.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/fima/fima-slide-f6893n-1n/33833-2ca1fd5742b358c.webp",
+      "width": 800,
+      "height": 800,
+      "alt": {
+        "el": "F6893N/1N, θήκη οδοντόβουρτσας, σε λευκό φόντο",
+        "en": "F6893N/1N, toothbrush holder, on a white ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-29 (asked whether his statement covers Fima, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers Fima."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/fima/fima-slide-f6893n-1n/33833-2ca1fd5742b358c.webp",
+      "width": 800,
+      "height": 800,
+      "alt": {
+        "el": "F6893N/1N, θήκη οδοντόβουρτσας, σε λευκό φόντο",
+        "en": "F6893N/1N, toothbrush holder, on a white ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-29 (asked whether his statement covers Fima, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers Fima."
+    }
+  },
+  "imageMode": "isolated"
+}

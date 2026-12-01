@@ -1,0 +1,143 @@
+{
+  "id": "fima-slide-f5081-5n",
+  "slug": "fima-slide-f5081-5n",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FIMA Carlo Frattini, website",
+      "file": null,
+      "url": "https://fimacf.com/en/product/f5081-5n-3-hole-wall-mounted-basin-mixer/",
+      "retrieved": "2026-11-29"
+    }
+  ],
+  "unknown": [
+    "1 printed value has no label and is not shown: 5 Litri",
+    "No document of the owner's prints F5081/5N: its finishes, its features and its parts are unknown, known only from its own page, which prints none of them as a field.",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "flags": [
+    "No document prints F5081/5N; the price lists print F5811/5 under the same name, «3-hole wall mounted basin mixer», and F5811/5 has its own page in this collection; its picture, seen, shows a mixer with cross handles and a curved spout, unlike every other article of the collection. Whether it is an article of Slide is the owner's question to Fima: not published until it is answered."
+  ],
+  "name": "F5081/5N",
+  "brand": "fima",
+  "collection": "fima-slide",
+  "category": "taps",
+  "type": {
+    "el": "Μπαταρία νιπτήρα τοίχου τριών οπών",
+    "en": "3-hole wall mounted basin mixer"
+  },
+  "summary": {
+    "el": "Μπαταρία νιπτήρα τοίχου τριών οπών",
+    "en": "3-hole wall mounted basin mixer"
+  },
+  "use": [
+    "basin"
+  ],
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Κωδικός",
+        "en": "Code"
+      },
+      "value": "F5081/5N"
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Οδηγίες εγκατάστασης",
+        "en": "Assembly instructions"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "FIMA CARLO FRATTINI S.P.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικό σχέδιο",
+        "en": "Technical Drawing"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "FIMA CARLO FRATTINI S.P.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικό σχέδιο DWG",
+        "en": "DWG technical drawing"
+      },
+      "type": "DWG",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "FIMA CARLO FRATTINI S.P.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τρισδιάστατο μοντέλο",
+        "en": "3D model"
+      },
+      "type": "ZIP",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "FIMA CARLO FRATTINI S.P.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Ανταλλακτικά",
+        "en": "Spare parts"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "FIMA CARLO FRATTINI S.P.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/fima/fima-slide-f5081-5n/23243-4d6cf36b2b4fd4f.webp",
+      "width": 700,
+      "height": 700,
+      "alt": {
+        "el": "F5081/5N, μπαταρία νιπτήρα τοίχου τριών οπών με σταυρωτές λαβές και καμπύλο στόμιο, σε λευκό φόντο",
+        "en": "F5081/5N, a three-hole wall mounted basin mixer with cross handles and a curved spout, on a white ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-29 (asked whether his statement covers Fima, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers Fima."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/fima/fima-slide-f5081-5n/23243-4d6cf36b2b4fd4f.webp",
+      "width": 700,
+      "height": 700,
+      "alt": {
+        "el": "F5081/5N, μπαταρία νιπτήρα τοίχου τριών οπών με σταυρωτές λαβές και καμπύλο στόμιο, σε λευκό φόντο",
+        "en": "F5081/5N, a three-hole wall mounted basin mixer with cross handles and a curved spout, on a white ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-29 (asked whether his statement covers Fima, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers Fima."
+    }
+  },
+  "imageMode": "isolated"
+}

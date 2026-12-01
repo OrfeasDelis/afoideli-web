@@ -13,12 +13,13 @@ import type { ProductUse } from "../../../lib/content/constants.ts";
 import type { ProductSchema } from "../../../lib/content/schemas/records.ts";
 import { fitInside } from "./measure.ts";
 import { lowerFirst, slugify } from "./names.ts";
-import { documentPath, greek, listed, picturePath, type Context, type FamilyField } from "./context.ts";
+import { documentPath, greek, listed, ownEntry, picturePath, type Context, type FamilyField } from "./context.ts";
 import { imageRights, MAX_SIDE, pictureJob, type PictureJob } from "./media.ts";
 import { optionName, optionNamesNote, provedImage } from "./range.ts";
 import { checkProductExtras, productExtras } from "./product-extras.ts";
 import { citedSources } from "./cites.ts";
 import { checkFinishGroups, inGroups, withheldFinishNotes } from "./finish-groups.ts";
+import { checkFinishSwatches, finishSwatch, finishSwatchJobs } from "./finish-swatches.ts";
 import type { CollectedDocumentEntry, CollectedProductEntry, ProductItemSidecar } from "./schemas.ts";
 import { refuse } from "./schemas.ts";
 import { lookAlikeNote, lookAlikesOf, sentenceCaseProblem, transcriptionNote, type LookAlike } from "./sentence-case.ts";
@@ -59,13 +60,13 @@ interface ItemMatch {
 
 function itemOf(ctx: Context, product: CollectedProductEntry): ItemMatch {
   const items = ctx.site.products?.items ?? {};
-  const key = product.code != null && items[product.code] !== undefined ? product.code : product.name;
-  return { key, item: items[key] };
+  const key = product.code != null && ownEntry(items, product.code) !== undefined ? product.code : product.name;
+  return { key, item: ownEntry(items, key) };
 }
 
 /** A printed value as a key fact keeps it: the glossary's Greek when the glossary has it exactly, else as printed. */
 function valueOf(ctx: Context, value: string): KeyFact["value"] {
-  const own = ctx.site.glossary[value];
+  const own = ownEntry(ctx.site.glossary, value);
   return own === undefined ? nbsp(value) : textValue({ el: nbsp(own), en: nbsp(value) });
 }
 
@@ -74,7 +75,7 @@ function valueOf(ctx: Context, value: string): KeyFact["value"] {
  * the site's word list's Greek for the words it prints; and the forms translated, for the unknown.
  */
 function wordedValueOf(ctx: Context, value: string): { readonly value: KeyFact["value"]; readonly words: readonly string[] } {
-  if (ctx.site.glossary[value] !== undefined) return { value: valueOf(ctx, value), words: [] };
+  if (ownEntry(ctx.site.glossary, value) !== undefined) return { value: valueOf(ctx, value), words: [] };
   const glossed = greekWords(value);
   return { value: textValue({ el: nbsp(glossed.el), en: nbsp(value) }), words: glossed.words };
 }
@@ -512,7 +513,11 @@ function mapProduct(
       ...(isWeb(product.pageUrl) ? [{ label: `${ctx.collected.brand.name}, website`, file: null, url: product.pageUrl, retrieved: product.retrieved ?? ctx.collected.retrieved }] : sources),
       ...(confirmation === null ? [] : [confirmation.source]),
       ...extras.sources,
-      ...citedSources(ctx, product, index, { specs: keyed.map((entry) => entry.at), features: (extras.fields.features ?? []).map((feature) => feature.en) }),
+      ...citedSources(ctx, product, index, {
+        specs: keyed.map((entry) => entry.at),
+        features: (extras.fields.features ?? []).map((feature) => feature.en),
+        separate: (extras.fields.scope?.separate ?? []).map((part) => part.en),
+      }),
     ],
     ...(unknown.length === 0 ? {} : { unknown }),
     ...(flags.length === 0 ? {} : { flags: [...flags] }),
@@ -534,10 +539,12 @@ function mapProduct(
         product.finishes.map((finish) => {
           const sample = samples.get(finish.name);
           const proved = ownFinishes ? null : provedImage(ctx, finish.name);
+          // A finish no option of the collection names may take the sidecar's picture (finish-swatches.ts).
+          const own = finishSwatch(ctx, finish.name);
           const option = {
             id: slugify(finish.name),
             name: optionName(ctx, finish.name),
-            swatch: sample !== undefined ? picturePath(ctx, sample, slug) : proved === null ? null : picturePath(ctx, proved),
+            swatch: sample !== undefined ? picturePath(ctx, sample, slug) : own ?? (proved === null ? null : picturePath(ctx, proved)),
             status: "documented" as const,
             ...(finish.code == null || finish.code === finish.name ? {} : { note: { el: finish.code, en: finish.code } }),
             ...(finishImages.has(finish.name) ? { image: finishImages.get(finish.name) } : {}),
@@ -572,6 +579,7 @@ export function mapProducts(ctx: Context, sources: readonly Source[]): ProductPa
   // Before the early return, so that a sidecar asking for a product table or features where no product is collected stops.
   checkProductExtras(ctx);
   checkFinishGroups(ctx);
+  checkFinishSwatches(ctx);
   if (products.length === 0) return { products: [], jobs: [] };
   if (ctx.site.products === undefined) refuse(ctx.files.site, "products", `collected.json holds ${products.length} products; give products.imageMode`);
   const keys = new Set(products.flatMap((product) => [product.name, ...(product.code == null ? [] : [product.code])]));
@@ -592,5 +600,5 @@ export function mapProducts(ctx: Context, sources: readonly Source[]): ProductPa
   const slugs = mapped.map(({ record }) => record.slug);
   const twice = slugs.find((slug, index) => slugs.indexOf(slug) !== index);
   if (twice !== undefined) refuse(ctx.files.collected, "products", `two products would both be ${twice}: their codes or names are the same`);
-  return { products: mapped.map(({ record }) => record), jobs: mapped.flatMap(({ jobs }) => jobs) };
+  return { products: mapped.map(({ record }) => record), jobs: [...mapped.flatMap(({ jobs }) => jobs), ...finishSwatchJobs(ctx)] };
 }

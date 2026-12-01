@@ -42,7 +42,7 @@ export function uniqueJobs(ctx: Context, jobs: readonly PictureJob[]): readonly 
   const byPath = new Map<string, PictureJob>();
   for (const job of jobs) {
     const known = byPath.get(job.to);
-    if (known !== undefined && known.from !== job.from) refuse(ctx.files.collected, "collection.images", `${known.from} and ${job.from} would both be written to ${job.to}`);
+    if (known !== undefined && known.from !== job.from) refuse(ctx.files.collected, "images", `${known.from} and ${job.from} would both be written to ${job.to}: two pictures collected.json lists (the collection's, a product's, an option's) have one file name`);
     byPath.set(job.to, known ?? job);
   }
   return [...byPath.values()].sort((a, b) => a.to.localeCompare(b.to));

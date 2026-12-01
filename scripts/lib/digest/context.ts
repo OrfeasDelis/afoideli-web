@@ -58,7 +58,7 @@ export function contextOf(input: DigestInput): Context {
 
 /** The Greek the sidecar's glossary gives a printed English string; the digest stops on a string it has none for. */
 export function greek(ctx: Context, english: string): string {
-  const found = ctx.site.glossary[english];
+  const found = ownEntry(ctx.site.glossary, english);
   return found ?? refuse(ctx.files.site, "glossary", `no Greek for "${english}"; add it to the glossary`);
 }
 
@@ -69,6 +69,16 @@ const baseName = (file: string): string => fileName(file).replace(/\.[^.]+$/, ""
 export function documentPath(ctx: Context, file: string): string {
   const mapped = ctx.brand.documents[fileName(file)];
   return mapped === undefined ? `${ctx.input.folder}/${file}` : `${ctx.input.brandFolder}/${mapped}`;
+}
+
+/**
+ * The name a page reference («file.pdf#page=n») finds a collected document by: its file's name; for a document supplied
+ * by hand, which collected.json holds with no file and no address so that it is never copied or offered (the owner's
+ * price lists), its title; none for a document with an address and no file, which no one has read.
+ */
+export function documentName(document: { readonly file?: string | null; readonly url?: string | null; readonly title: string }): string | null {
+  if (document.file != null) return fileName(document.file);
+  return document.url == null ? document.title : null;
 }
 
 /** The document file name a "<file>#page=<n>" reference points at, and the page; null for any other reference. */
@@ -98,6 +108,11 @@ export function isCollectedFile(ctx: Context, file: string): boolean {
   const { collection } = ctx.collected;
   const swatches = [...collection.colours, ...collection.finishes, ...collection.surfaces].map((option) => option.swatch);
   return allImages(ctx).some((image) => image.file === file) || swatches.includes(file);
+}
+
+/** A record's own entry for a key, never one every object inherits («constructor», «toString»). */
+export function ownEntry<T>(record: Readonly<Record<string, T>>, key: string): T | undefined {
+  return Object.hasOwn(record, key) ? record[key] : undefined;
 }
 
 /** A list for a message: the names, or «none». */

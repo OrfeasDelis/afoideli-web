@@ -7,7 +7,7 @@
 // unknown. Every printed heading has an entry and every entry is printed; each group's names are finishes of the
 // product, and each finish is printed in a group. Without the sidecar's word nothing changes. Pure.
 import type { Context } from "./context.ts";
-import { listed } from "./context.ts";
+import { listed, ownEntry } from "./context.ts";
 import { slugify } from "./names.ts";
 import type { CollectedProductEntry, SiteSidecar } from "./schemas.ts";
 import { refuse } from "./schemas.ts";
@@ -22,7 +22,7 @@ interface Finish {
 type Headings = NonNullable<NonNullable<SiteSidecar["products"]>["finishGroups"]>["headings"];
 
 /** The sidecar's entry for a printed heading: its own, never one an object inherits («constructor»). */
-const entryOf = (headings: Headings, heading: string): Headings[string] | undefined => (Object.hasOwn(headings, heading) ? headings[heading] : undefined);
+const entryOf = (headings: Headings, heading: string): Headings[string] | undefined => ownEntry(headings, heading);
 
 /** Whether a product is the one an entry names: by its printed code, else its name. */
 const named = (product: CollectedProductEntry, key: string): boolean => product.code === key || product.name === key;

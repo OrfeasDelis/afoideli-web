@@ -1,0 +1,666 @@
+{
+  "slug": "fima-snap",
+  "category": "taps",
+  "sub": "fima",
+  "options": "finishes",
+  "optionNames": {
+    "AMBER BRONZE PVD": "Μπρονζέ κεχριμπαρί PVD",
+    "BLACK CHROME": "Μαύρο χρώμιο",
+    "BLACK MATT": "Μαύρο ματ",
+    "BRUSHED AMBER BRONZE PVD": "Βουρτσισμένο μπρονζέ κεχριμπαρί PVD",
+    "BRUSHED BLACK CHROME": "Βουρτσισμένο μαύρο χρώμιο",
+    "BRUSHED CHAMPAGNE PVD": "Βουρτσισμένο σαμπανί PVD",
+    "BRUSHED GOLD PVD": "Βουρτσισμένο χρυσό PVD",
+    "BRUSHED MOKA BRONZE PVD": "Βουρτσισμένο μπρονζέ μόκα PVD",
+    "BRUSHED NICKEL": "Βουρτσισμένο νικέλιο",
+    "CHAMPAGNE PVD": "Σαμπανί PVD",
+    "CHROME": "Χρώμιο",
+    "GOLD PVD": "Χρυσό PVD",
+    "WHITE MATT": "Λευκό ματ"
+  },
+  "copy": {
+    "summary": {
+      "el": "Μπαταρίες νιπτήρα, μπιντέ, μπανιέρας και ντους της Fima σε δεκατρία φινιρίσματα, ανάμεσά τους χρώμιο, λευκό και μαύρο ματ, βουρτσισμένο νικέλιο και PVD.",
+      "en": "Basin, bidet, bath and shower mixers by Fima in thirteen finishes, among them chrome, white and black matt, brushed nickel and PVD."
+    },
+    "intro": {
+      "el": "Το Snap είναι σειρά μπαταριών της Fima για νιπτήρα, μπιντέ, μπανιέρα και ντους: επιτραπέζιες, επίτοιχες, επιδαπέδιες και εντοιχιζόμενες. Τα δεκατρία φινιρίσματά της είναι χρώμιο και μαύρο χρώμιο, λευκό και μαύρο ματ, βουρτσισμένο νικέλιο και οκτώ φινιρίσματα PVD και βουρτσισμένα.",
+      "en": "Snap is a line of mixers by Fima for the basin, bidet, bath and shower: deck, wall and floor mounted, and for concealed installation. Its thirteen finishes are chrome and black chrome, white and black matt, brushed nickel and eight PVD and brushed finishes."
+    },
+    "source": "Fima's Snap collection page (https://fimacf.com/en/collezione/snap/); ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf, the source of record: its finishes page (PDF 366) and its article blocks (PDF 370 to 397)",
+    "greek": "translated"
+  },
+  "glossary": {
+    "1500 mm nylon flexible hose": "εύκαμπτος σωλήνας nylon 1500 mm",
+    "1”1/4 brass click clack waste": "βαλβίδα αποχέτευσης click clack 1”1/4 από ορείχαλκο",
+    "2/3 outlets diverter": "εκτροπέας 2/3 εξόδων",
+    "3D model": "Τρισδιάστατο μοντέλο",
+    "Assembly instructions": "Οδηγίες εγκατάστασης",
+    "Bidet mixer": "Μπαταρία μπιντέ",
+    "Built-in mixer with 2/3 outlets diverter": "Εντοιχιζόμενη μπαταρία με εκτροπέα 2/3 εξόδων",
+    "DWG technical drawing": "Τεχνικό σχέδιο DWG",
+    "Deck mounted bath mixer": "Μπαταρία μπανιέρας επιχείλια",
+    "Deck mounted washbasin mixer": "Επιτραπέζια μπαταρία νιπτήρα",
+    "Exposed bath mixer with shower set": "Μπαταρία μπανιέρας εξωτερικής τοποθέτησης με σετ ντους",
+    "Exposed bath mixer without shower set": "Μπαταρία μπανιέρας εξωτερικής τοποθέτησης χωρίς σετ ντους",
+    "Exposed shower mixer without shower set": "Μπαταρία ντους εξωτερικής τοποθέτησης χωρίς σετ ντους",
+    "Floor mounted basin mixer": "Επιδαπέδια μπαταρία νιπτήρα",
+    "Floor mounted bath mixer": "Επιδαπέδια μπαταρία μπανιέρας",
+    "Flow rate": "Παροχή νερού",
+    "ITEM TO BE ORDERED SEPARATELY: F3000": "Παραγγέλνεται χωριστά: F3000",
+    "ITEM TO BE ORDERED SEPARATELY: F3020": "Παραγγέλνεται χωριστά: F3020",
+    "ITEM TO BE ORDERED SEPARATELY: F3050": "Παραγγέλνεται χωριστά: F3050",
+    "ITEM TO BE ORDERED SEPARATELY: F3400W": "Παραγγέλνεται χωριστά: F3400W",
+    "ITEM TO BE ORDERED SEPARATELY: F3600W": "Παραγγέλνεται χωριστά: F3600W",
+    "ITEM TO BE ORDERED SEPARATELY: F3800": "Παραγγέλνεται χωριστά: F3800",
+    "ITEM TO BE ORDERED SEPARATELY: F4000": "Παραγγέλνεται χωριστά: F4000",
+    "Single lever bath and shower mixer for concealed installation": "Μπαταρία μπάνιου και ντους μονής λαβής εντοιχισμού",
+    "Single lever bath and shower mixer for concealed installation 2 outlets with shower set": "Μπαταρία μπάνιου και ντους μονής λαβής εντοιχισμού, 2 εξόδων, με σετ ντους",
+    "Single lever bath and shower mixer for concealed installation with 2 outlets diverter": "Μπαταρία μπάνιου και ντους μονής λαβής εντοιχισμού με εκτροπέα 2 εξόδων",
+    "Sleeve basin mixer": "Ψηλή μπαταρία νιπτήρα",
+    "Spare parts": "Ανταλλακτικά",
+    "Technical Drawing": "Τεχνικό σχέδιο",
+    "Wall mounted wash basin mixer": "Μπαταρία νιπτήρα τοίχου",
+    "Wash basin mixer": "Μπαταρία νιπτήρα",
+    "built-in part to be ordered separately": "το εντοιχιζόμενο τμήμα παραγγέλνεται χωριστά",
+    "chromalux flexible hose 1500 mm": "εύκαμπτος σωλήνας chromalux 1500 mm",
+    "diverter": "εκτροπέας",
+    "double mixer": "διπλή μπαταρία",
+    "exposed part only": "μόνο το εξωτερικό τμήμα",
+    "handshower with antilimestone nozzles": "τηλέφωνο ντους με ακροφύσια κατά των αλάτων",
+    "height floor/aerator 1041 mm": "ύψος από το δάπεδο ως τον αεριστήρα 1041 mm",
+    "hight floor/aerator 722 mm": "ύψος από το δάπεδο ως τον αεριστήρα 722 mm",
+    "maximum flow rate at 3 bar: 5 l/m": "μέγιστη παροχή στα 3 bar: 5 l/m",
+    "metal plates": "μεταλλικές πλάκες",
+    "n. 2 eccentric couplings 1/2”": "2 έκκεντρα ρακόρ 1/2”",
+    "n. 2 flexible hoses": "2 εύκαμπτοι σωλήνες σύνδεσης",
+    "pop-up waste 1”1/4": "βαλβίδα αποχέτευσης pop-up 1”1/4",
+    "push-button diverter": "εκτροπέας με μπουτόν",
+    "shower holder": "βάση τηλεφώνου ντους",
+    "shower holder with water connection": "βάση τηλεφώνου με παροχή νερού",
+    "spout 120 mm": "στόμιο 120 mm",
+    "spout 150 mm": "στόμιο 150 mm",
+    "spout 200 mm": "στόμιο 200 mm",
+    "spout 232 mm": "στόμιο 232 mm",
+    "spout 250 mm": "στόμιο 250 mm",
+    "white and black finishes use click clack pop up waste": "τα λευκά και τα μαύρα φινιρίσματα παίρνουν βαλβίδα αποχέτευσης click clack"
+  },
+  "media": {
+    "card": {
+      "file": "images/Lavabo_Washbasin_3.png",
+      "alt": {
+        "el": "Μπαταρία νιπτήρα Snap σε σκούρο μεταλλικό φινίρισμα, με νερό να τρέχει, στο χείλος ενός νιπτήρα",
+        "en": "A Snap basin mixer in a dark metal finish, water running, on the rim of a basin"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "images/FIMA_Carlo_Frattini_SNAP_Serie_-1.webp",
+      "alt": {
+        "el": "Μπάνιο με ψηλή λευκή μπαταρία Snap πάνω από νιπτήρα σε πάγκο που γράφει SNAP FIMALAB DESIGN",
+        "en": "A bathroom with a tall white Snap mixer over a basin on a counter lettered SNAP FIMALAB DESIGN"
+      },
+      "caption": "none"
+    },
+    "portraits": [
+      {
+        "file": "images/Lavabo_Washbasin_1.png",
+        "alt": {
+          "el": "Ψηλή μαύρη μπαταρία νιπτήρα Snap με νερό να τρέχει σε μαύρο νιπτήρα",
+          "en": "A tall black Snap basin mixer, water running into a black basin"
+        },
+        "caption": "none"
+      },
+      {
+        "file": "images/Lavabo_Washbasin_2.png",
+        "alt": {
+          "el": "Μαύρη μπαταρία νιπτήρα τοίχου Snap, από κοντά",
+          "en": "A black wall-mounted Snap basin mixer, close up"
+        },
+        "caption": "none"
+      }
+    ],
+    "wide": {
+      "file": "images/Vasca_Bath_1.png",
+      "alt": {
+        "el": "Μπάνιο με μπανιέρα, νιπτήρα σε πάγκο και λευκές μπαταρίες Snap, σε τοίχους από τερατσό",
+        "en": "A bathroom with a bath, a basin on a counter and white Snap mixers, against terrazzo walls"
+      },
+      "caption": "none"
+    }
+  },
+  "products": {
+    "imageMode": "isolated",
+    "specs": {
+      "Pieces": {
+        "leaveOut": "«Pieces: 1» on every article of every type: a default of the maker's site by our reading; no document confirms it."
+      },
+      "Weight": {
+        "leaveOut": "«Weight: 0.8 kg» on articles of many types: a default of the maker's site by our reading; no document confirms it."
+      }
+    },
+    "typeLines": {},
+    "uses": {
+      "Bidet mixer": [
+        "bidet"
+      ],
+      "Deck mounted bath mixer": [
+        "bath"
+      ],
+      "Deck mounted washbasin mixer": [
+        "basin"
+      ],
+      "Exposed bath mixer with shower set": [
+        "shower",
+        "bath"
+      ],
+      "Exposed bath mixer without shower set": [
+        "shower",
+        "bath"
+      ],
+      "Exposed shower mixer without shower set": [
+        "shower"
+      ],
+      "Floor mounted basin mixer": [
+        "basin"
+      ],
+      "Floor mounted bath mixer": [
+        "bath"
+      ],
+      "Single lever bath and shower mixer for concealed installation": [
+        "shower",
+        "bath"
+      ],
+      "Single lever bath and shower mixer for concealed installation 2 outlets with shower set": [
+        "shower",
+        "bath"
+      ],
+      "Single lever bath and shower mixer for concealed installation with 2 outlets diverter": [
+        "shower",
+        "bath"
+      ],
+      "Sleeve basin mixer": [
+        "basin"
+      ],
+      "Wall mounted wash basin mixer": [
+        "basin"
+      ],
+      "Wash basin mixer": [
+        "basin"
+      ]
+    },
+    "items": {
+      "F3111M": {
+        "summary": {
+          "el": "Μπαταρία νιπτήρα",
+          "en": "Wash basin mixer"
+        },
+        "alts": {
+          "images/33602_f29d5c0a977edd2-scaled.jpg": {
+            "el": "F3111M, μπαταρία νιπτήρα, σε λευκό φόντο",
+            "en": "F3111M, wash basin mixer, on a white ground"
+          }
+        },
+        "unknown": [
+          "«ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» (PDF page 370) also prints this article without its pop-up waste («WITHOUT POP WASTE», pattern «F3111M_ _.1») in 13 finishes; the record has no field for an article's version, so the page does not show it: it can be asked for in the enquiry."
+        ]
+      },
+      "F3111": {
+        "summary": {
+          "el": "Μπαταρία νιπτήρα",
+          "en": "Wash basin mixer"
+        },
+        "alts": {
+          "images/22778_0c11f96a92f03e2.jpg": {
+            "el": "F3111, μπαταρία νιπτήρα, σε λευκό φόντο",
+            "en": "F3111, wash basin mixer, on a white ground"
+          }
+        },
+        "unknown": [
+          "«ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» (PDF page 370) also prints this article without its pop-up waste («WITHOUT POP WASTE», pattern «F3111_ _.1») in 13 finishes; the record has no field for an article's version, so the page does not show it: it can be asked for in the enquiry."
+        ]
+      },
+      "F3111L": {
+        "summary": {
+          "el": "Ψηλή μπαταρία νιπτήρα",
+          "en": "Sleeve basin mixer"
+        },
+        "alts": {
+          "images/22779_fca60e4a2705cfc.jpg": {
+            "el": "F3111L, ψηλή μπαταρία νιπτήρα, σε λευκό φόντο",
+            "en": "F3111L, sleeve basin mixer, on a white ground"
+          }
+        },
+        "unknown": [
+          "«ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» (PDF page 371) also prints this article without its pop-up waste («WITHOUT POP WASTE», pattern «F3111L_ _.1») in 13 finishes; the record has no field for an article's version, so the page does not show it: it can be asked for in the enquiry."
+        ]
+      },
+      "F3111/H": {
+        "summary": {
+          "el": "Ψηλή μπαταρία νιπτήρα",
+          "en": "Sleeve basin mixer"
+        },
+        "alts": {
+          "images/22776_9ddd13ed035c12a.jpg": {
+            "el": "F3111/H, ψηλή μπαταρία νιπτήρα, σε λευκό φόντο",
+            "en": "F3111/H, sleeve basin mixer, on a white ground"
+          }
+        },
+        "unknown": [
+          "«ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» (PDF page 371) also prints this article without its pop-up waste («WITHOUT POP WASTE», pattern «F3111/H_ _.1») in 13 finishes; the record has no field for an article's version, so the page does not show it: it can be asked for in the enquiry."
+        ]
+      },
+      "F3111/PN": {
+        "summary": {
+          "el": "Επιδαπέδια μπαταρία νιπτήρα",
+          "en": "Floor mounted basin mixer"
+        },
+        "alts": {
+          "images/22777_500e2850c31ca66.jpg": {
+            "el": "F3111/PN, επιδαπέδια μπαταρία νιπτήρα, σε λευκό φόντο",
+            "en": "F3111/PN, floor mounted basin mixer, on a white ground"
+          }
+        }
+      },
+      "F3121WX5": {
+        "summary": {
+          "el": "Μπαταρία νιπτήρα τοίχου",
+          "en": "Wall mounted wash basin mixer"
+        },
+        "alts": {
+          "images/22795_291164dbc0fa39d.jpg": {
+            "el": "F3121WX5, μπαταρία νιπτήρα τοίχου, σε λευκό φόντο",
+            "en": "F3121WX5, wall mounted wash basin mixer, on a white ground"
+          }
+        },
+        "unknown": [
+          "«ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» (PDF page 372) also prints this article without its pop-up waste («WITHOUT POP WASTE», pattern «F3121WX5_ _.1») in 13 finishes; the record has no field for an article's version, so the page does not show it: it can be asked for in the enquiry."
+        ]
+      },
+      "F3121WLX5": {
+        "summary": {
+          "el": "Μπαταρία νιπτήρα τοίχου",
+          "en": "Wall mounted wash basin mixer"
+        },
+        "alts": {
+          "images/22791_c4ed96c62eb717b.jpg": {
+            "el": "F3121WLX5, μπαταρία νιπτήρα τοίχου, σε λευκό φόντο",
+            "en": "F3121WLX5, wall mounted wash basin mixer, on a white ground"
+          }
+        },
+        "unknown": [
+          "«ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» (PDF page 373) also prints this article without its pop-up waste («WITHOUT POP WASTE», pattern «F3121WLX5_ _.1») in 13 finishes; the record has no field for an article's version, so the page does not show it: it can be asked for in the enquiry."
+        ]
+      },
+      "F3121WX8": {
+        "summary": {
+          "el": "Μπαταρία νιπτήρα τοίχου",
+          "en": "Wall mounted wash basin mixer"
+        },
+        "alts": {
+          "images/22796_662ad3db878f2ef.jpg": {
+            "el": "F3121WX8, μπαταρία νιπτήρα τοίχου, σε λευκό φόντο",
+            "en": "F3121WX8, wall mounted wash basin mixer, on a white ground"
+          }
+        },
+        "unknown": [
+          "«ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» (PDF page 373) also prints this article without its pop-up waste («WITHOUT POP WASTE», pattern «F3121WX8_ _.1») in 13 finishes; the record has no field for an article's version, so the page does not show it: it can be asked for in the enquiry."
+        ]
+      },
+      "F3121WLX8": {
+        "summary": {
+          "el": "Μπαταρία νιπτήρα τοίχου",
+          "en": "Wall mounted wash basin mixer"
+        },
+        "alts": {
+          "images/22792_b09fce6cd1c61f5.jpg": {
+            "el": "F3121WLX8, μπαταρία νιπτήρα τοίχου, σε λευκό φόντο",
+            "en": "F3121WLX8, wall mounted wash basin mixer, on a white ground"
+          }
+        },
+        "unknown": [
+          "«ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» (PDF page 374) also prints this article without its pop-up waste («WITHOUT POP WASTE», pattern «F3121WLX8_ _.1») in 13 finishes; the record has no field for an article's version, so the page does not show it: it can be asked for in the enquiry."
+        ]
+      },
+      "F3121WSX9": {
+        "summary": {
+          "el": "Μπαταρία νιπτήρα τοίχου",
+          "en": "Wall mounted wash basin mixer"
+        },
+        "alts": {
+          "images/22794_135ae54c2c48852.jpg": {
+            "el": "F3121WSX9, μπαταρία νιπτήρα τοίχου, σε λευκό φόντο",
+            "en": "F3121WSX9, wall mounted wash basin mixer, on a white ground"
+          }
+        },
+        "unknown": [
+          "«ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» (PDF page 374) also prints this article without its pop-up waste («WITHOUT POP WASTE», pattern «F3121WSX9_ _.1») in 13 finishes; the record has no field for an article's version, so the page does not show it: it can be asked for in the enquiry."
+        ]
+      },
+      "F3121WX9": {
+        "summary": {
+          "el": "Μπαταρία νιπτήρα τοίχου",
+          "en": "Wall mounted wash basin mixer"
+        },
+        "alts": {
+          "images/24669_b74dfc76c1017f6.jpg": {
+            "el": "F3121WX9, μπαταρία νιπτήρα τοίχου, σε λευκό φόντο",
+            "en": "F3121WX9, wall mounted wash basin mixer, on a white ground"
+          }
+        },
+        "unknown": [
+          "«ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» (PDF page 375) also prints this article without its pop-up waste («WITHOUT POP WASTE», pattern «F3121WX9_ _.1») in 13 finishes; the record has no field for an article's version, so the page does not show it: it can be asked for in the enquiry."
+        ]
+      },
+      "F3121WLX9": {
+        "summary": {
+          "el": "Μπαταρία νιπτήρα τοίχου",
+          "en": "Wall mounted wash basin mixer"
+        },
+        "alts": {
+          "images/22793_aedb0dba0215af7.jpg": {
+            "el": "F3121WLX9, μπαταρία νιπτήρα τοίχου, σε λευκό φόντο",
+            "en": "F3121WLX9, wall mounted wash basin mixer, on a white ground"
+          }
+        },
+        "unknown": [
+          "«ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» (PDF page 375) also prints this article without its pop-up waste («WITHOUT POP WASTE», pattern «F3121WLX9_ _.1») in 13 finishes; the record has no field for an article's version, so the page does not show it: it can be asked for in the enquiry."
+        ]
+      },
+      "F3121WZX9": {
+        "summary": {
+          "el": "Μπαταρία νιπτήρα τοίχου",
+          "en": "Wall mounted wash basin mixer"
+        },
+        "alts": {
+          "images/22797_9830411d20ab0fd.jpg": {
+            "el": "F3121WZX9, μπαταρία νιπτήρα τοίχου, σε λευκό φόντο",
+            "en": "F3121WZX9, wall mounted wash basin mixer, on a white ground"
+          }
+        },
+        "unknown": [
+          "«ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» (PDF page 376) also prints this article without its pop-up waste («WITHOUT POP WASTE», pattern «F3121WZX9_ _.1») in 13 finishes; the record has no field for an article's version, so the page does not show it: it can be asked for in the enquiry."
+        ]
+      },
+      "F3112": {
+        "summary": {
+          "el": "Μπαταρία μπιντέ",
+          "en": "Bidet mixer"
+        },
+        "alts": {
+          "images/22780_317a68bfa80142d.jpg": {
+            "el": "F3112, μπαταρία μπιντέ, σε λευκό φόντο",
+            "en": "F3112, bidet mixer, on a white ground"
+          }
+        },
+        "unknown": [
+          "«ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» (PDF page 377) also prints this article without its pop-up waste («WITHOUT POP WASTE», pattern «F3112_ _.1») in 13 finishes; the record has no field for an article's version, so the page does not show it: it can be asked for in the enquiry."
+        ]
+      },
+      "F3114": {
+        "summary": {
+          "el": "Μπαταρία μπανιέρας εξωτερικής τοποθέτησης με σετ ντους",
+          "en": "Exposed bath mixer with shower set"
+        },
+        "alts": {
+          "images/22784_822791573774247.jpg": {
+            "el": "F3114, μπαταρία μπανιέρας εξωτερικής τοποθέτησης με σετ ντους, σε λευκό φόντο",
+            "en": "F3114, exposed bath mixer with shower set, on a white ground"
+          }
+        }
+      },
+      "F3124/3N": {
+        "alts": {
+          "images/38125_30da8263cbee7d1.jpg": {
+            "el": "F3124/3N, επιτραπέζια μπαταρία νιπτήρα, σε λευκό φόντο",
+            "en": "F3124/3N, deck mounted washbasin mixer, on a white ground"
+          }
+        }
+      },
+      "F3129WX8": {
+        "summary": {
+          "el": "Μπαταρία μπάνιου και ντους μονής λαβής εντοιχισμού, 2 εξόδων, με σετ ντους",
+          "en": "Single lever bath and shower mixer for concealed installation 2 outlets with shower set"
+        },
+        "alts": {
+          "images/22801_9c1435db8edca37.jpg": {
+            "el": "F3129WX8, μπαταρία μπάνιου και ντους μονής λαβής εντοιχισμού, 2 εξόδων, με σετ ντους, σε λευκό φόντο",
+            "en": "F3129WX8, single lever bath and shower mixer for concealed installation 2 outlets with shower set, on a white ground"
+          }
+        }
+      },
+      "F3129WX2": {
+        "summary": {
+          "el": "Μπαταρία μπάνιου και ντους μονής λαβής εντοιχισμού, 2 εξόδων, με σετ ντους",
+          "en": "Single lever bath and shower mixer for concealed installation 2 outlets with shower set"
+        },
+        "alts": {
+          "images/22800_0c243cdb04761b7.jpg": {
+            "el": "F3129WX2, μπαταρία μπάνιου και ντους μονής λαβής εντοιχισμού, 2 εξόδων, με σετ ντους, σε λευκό φόντο",
+            "en": "F3129WX2, single lever bath and shower mixer for concealed installation 2 outlets with shower set, on a white ground"
+          }
+        }
+      },
+      "F3124N": {
+        "summary": {
+          "el": "Μπαταρία μπανιέρας επιχείλια",
+          "en": "Deck mounted bath mixer"
+        },
+        "alts": {
+          "images/22799_d797a5fda8c0176.jpg": {
+            "el": "F3124N, μπαταρία μπανιέρας επιχείλια, σε λευκό φόντο",
+            "en": "F3124N, deck mounted bath mixer, on a white ground"
+          }
+        }
+      },
+      "F3124/1N": {
+        "summary": {
+          "el": "Μπαταρία μπανιέρας επιχείλια",
+          "en": "Deck mounted bath mixer"
+        },
+        "alts": {
+          "images/22798_2f2070fad578c39.jpg": {
+            "el": "F3124/1N, μπαταρία μπανιέρας επιχείλια, σε λευκό φόντο",
+            "en": "F3124/1N, deck mounted bath mixer, on a white ground"
+          }
+        }
+      },
+      "F3119X6": {
+        "summary": {
+          "el": "Εντοιχιζόμενη μπαταρία με εκτροπέα 2/3 εξόδων",
+          "en": "Built-in mixer with 2/3 outlets diverter"
+        },
+        "alts": {
+          "images/22790_53b7abe2648de8e.jpg": {
+            "el": "F3119X6, εντοιχιζόμενη μπαταρία με εκτροπέα 2/3 εξόδων, σε λευκό φόντο",
+            "en": "F3119X6, built-in mixer with 2/3 outlets diverter, on a white ground"
+          }
+        }
+      },
+      "F3119X2": {
+        "summary": {
+          "el": "Μπαταρία μπάνιου και ντους μονής λαβής εντοιχισμού με εκτροπέα 2 εξόδων",
+          "en": "Single lever bath and shower mixer for concealed installation with 2 outlets diverter"
+        },
+        "alts": {
+          "images/22789_c456ebae3b0880e.jpg": {
+            "el": "F3119X2, μπαταρία μπάνιου και ντους μονής λαβής εντοιχισμού με εκτροπέα 2 εξόδων, σε λευκό φόντο",
+            "en": "F3119X2, single lever bath and shower mixer for concealed installation with 2 outlets diverter, on a white ground"
+          }
+        }
+      },
+      "F3119X1": {
+        "summary": {
+          "el": "Μπαταρία μπάνιου και ντους μονής λαβής εντοιχισμού",
+          "en": "Single lever bath and shower mixer for concealed installation"
+        },
+        "alts": {
+          "images/22788_249ae95aad21787.jpg": {
+            "el": "F3119X1, μπαταρία μπάνιου και ντους μονής λαβής εντοιχισμού, σε λευκό φόντο",
+            "en": "F3119X1, single lever bath and shower mixer for concealed installation, on a white ground"
+          }
+        }
+      },
+      "F3119E2": {
+        "summary": {
+          "el": "Μπαταρία μπάνιου και ντους μονής λαβής εντοιχισμού με εκτροπέα 2 εξόδων",
+          "en": "Single lever bath and shower mixer for concealed installation with 2 outlets diverter"
+        },
+        "alts": {
+          "images/22786_e4be6720ed43357.jpg": {
+            "el": "F3119E2, μπαταρία μπάνιου και ντους μονής λαβής εντοιχισμού με εκτροπέα 2 εξόδων, σε λευκό φόντο",
+            "en": "F3119E2, single lever bath and shower mixer for concealed installation with 2 outlets diverter, on a white ground"
+          }
+        }
+      },
+      "F3119E1": {
+        "summary": {
+          "el": "Μπαταρία μπάνιου και ντους μονής λαβής εντοιχισμού",
+          "en": "Single lever bath and shower mixer for concealed installation"
+        },
+        "alts": {
+          "images/22785_a137cf0b7e68642.jpg": {
+            "el": "F3119E1, μπαταρία μπάνιου και ντους μονής λαβής εντοιχισμού, σε λευκό φόντο",
+            "en": "F3119E1, single lever bath and shower mixer for concealed installation, on a white ground"
+          }
+        }
+      },
+      "F3115/1": {
+        "summary": {
+          "el": "Μπαταρία ντους εξωτερικής τοποθέτησης χωρίς σετ ντους",
+          "en": "Exposed shower mixer without shower set"
+        },
+        "alts": {
+          "images/22531_d132fe3171b9a56.jpg": {
+            "el": "F3115/1, μπαταρία ντους εξωτερικής τοποθέτησης χωρίς σετ ντους, σε λευκό φόντο",
+            "en": "F3115/1, exposed shower mixer without shower set, on a white ground"
+          }
+        }
+      },
+      "F3114/6N": {
+        "summary": {
+          "el": "Επιδαπέδια μπαταρία μπανιέρας",
+          "en": "Floor mounted bath mixer"
+        },
+        "alts": {
+          "images/22783_a6ebe7095248c38.jpg": {
+            "el": "F3114/6N, επιδαπέδια μπαταρία μπανιέρας, σε λευκό φόντο",
+            "en": "F3114/6N, floor mounted bath mixer, on a white ground"
+          }
+        },
+        "withheldFeatures": [
+          {
+            "feature": "hight floor/aerator 722 mm",
+            "note": "The height is printed two ways: «hight floor/aerator 722 mm» in «ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» (PDF page 380) and «hight floor/aerator 769 mm» on the article's own page: the line is withheld until Fima settles it."
+          }
+        ]
+      },
+      "F3114/1": {
+        "summary": {
+          "el": "Μπαταρία μπανιέρας εξωτερικής τοποθέτησης χωρίς σετ ντους",
+          "en": "Exposed bath mixer without shower set"
+        },
+        "alts": {
+          "images/22782_681c2ea1b21b44b.jpg": {
+            "el": "F3114/1, μπαταρία μπανιέρας εξωτερικής τοποθέτησης χωρίς σετ ντους, σε λευκό φόντο",
+            "en": "F3114/1, exposed bath mixer without shower set, on a white ground"
+          }
+        }
+      },
+      "F3113N1": {
+        "summary": {
+          "el": "Μπαταρία μπάνιου και ντους μονής λαβής εντοιχισμού",
+          "en": "Single lever bath and shower mixer for concealed installation"
+        },
+        "alts": {
+          "images/22781_8b1340cee9d7b5e.jpg": {
+            "el": "F3113N1, μπαταρία μπάνιου και ντους μονής λαβής εντοιχισμού, σε λευκό φόντο",
+            "en": "F3113N1, single lever bath and shower mixer for concealed installation, on a white ground"
+          }
+        }
+      }
+    },
+    "features": true,
+    "separate": true
+  },
+  "enquiry": [
+    "info",
+    "showroom"
+  ],
+  "leftOut": {
+    "unknown": "The collector's sentences on what the pages and documents do not print: their substance is in this sidecar's unknown and in each product's.",
+    "collection.designerText": "The designer block's text on the collection page: collected only, never the site's copy (it lists awards).",
+    "collection.headings": "The collection page's headings: its own layout, not facts of the collection.",
+    "collection.nameAsPrinted": "The collection's name in each place the page prints it: the record's name is the cards' («Slide», «Snap»).",
+    "collection.seriesList": "The maker's series list read to find every article: how the products were found.",
+    "collection.cardsOnPage": "How many cards the collection page prints and whether it loads more: a fact about the page, not the collection.",
+    "collection.documentFacts": "Everything the owner's documents print, as read (finishes, materials, article lists, differences between the two price lists, contradictions): mapped where a record shows it (finishes, features, groups), the rest kept for the next person and named in unknown.",
+    "collection.intro[].line": "The line of the saved page that prints the paragraph: where it was read.",
+    "collection.intro[].section": "The page's section that prints the paragraph: where it was read.",
+    "collection.intro[].langEvidence": "The words that tell each paragraph's language: how it was read.",
+    "collection.finishes[].it": "The Italian name the price list prints under each finish's English: the site's pages are Greek and English.",
+    "collection.images[].placement": "Where the page places the picture (the og:image, a gallery section): the record gives each picture shown its own slot.",
+    "collection.images[].line": "The line of the saved page that prints the picture: where it was read.",
+    "collection.images[].listedAs": "The address the download list gives a picture printed with http://: where it was fetched from.",
+    "collection.documents[].id": "The document's id, by which documentFacts and each article's fromDocuments name it.",
+    "collection.documents[].documentType": "The document's type, which its kind repeats for its source line.",
+    "collection.documents[].describedAs": "What the document is, in our words: for the next person.",
+    "collection.documents[].maker": "Who the document says made it, as printed, and where.",
+    "collection.documents[].dates": "The document's own dates (its PDF's information): when it was made, not when it was read.",
+    "collection.documents[].pagesRead": "The pages read: the facts cite each page they come from.",
+    "collection.documents[].section": "Where the collection's section stands in the general price list and how it was found.",
+    "collection.documents[].sha256": "The file's checksum: which file was read.",
+    "collection.documents[].bytes": "The file's size: which file was read.",
+    "collection.documents[].origin": "Who supplied the document: the owner; it stays outside the repository, never offered.",
+    "collection.documents[].supplied": "How the owner supplied it, in his words.",
+    "collection.documents[].use": "What the document may be used for: a source only, never a download, no price read.",
+    "products[].pageRead": "Whether the article's own page was read: every one was.",
+    "products[].kind": "The collector's sorting of the article (tap or accessory).",
+    "products[].series": "The series the page names: the collection itself.",
+    "products[].pageTitle": "The page's <title>: the name and type it prints are the record's.",
+    "products[].modelLine": "The page's model line, as saved: the code, which the record shows as the name.",
+    "products[].categories": "The maker's category slugs and names of each article: the record groups its products by the uses their type lines name.",
+    "products[].downloadsInHtmlComments": "Two more files in HTML comments of every page, not printed.",
+    "products[].tabs": "The tabs each page prints: its layout.",
+    "products[].certifications": "The «Certifications» tab prints none for any article.",
+    "products[].awards": "The «Awards» tab prints none for any article.",
+    "products[].spareParts": "The «Spare parts» tab: spare parts are not part of the catalogue.",
+    "products[].relatedProducts": "The page's «Related products» cards: the maker's suggestions, not shown.",
+    "products[].configuratorAsSaved": "The maker's configurator saved inside some pages (another host's document, config.fimacf.com, whose robots.txt answered 404 on 2026-12-01): not used, but for the complete codes it prints, which phase 2 shows as finish codes where the source of record documents the finish, and the swatch file its panel names for each body finish, on the download list.",
+    "products[].inSeriesList": "The article's entry in the maker's series list: how it was found.",
+    "products[].onCollectionPage": "The article's card on the collection page: how it was found.",
+    "products[].fromDocuments": "Everything the documents print for the article, as read: mapped to its finishes, groups, features and cites; the rest (Italian names and lines, the variants without waste, the other price list's reading and the differences, the magazine's captions) kept and named in its unknown.",
+    "products[].mandatoryProducts": "The built-in part the page names under an empty heading: shown from the price list among the parts sold separately, by its code.",
+    "products[].orderSeparately": "The page's dialog «Product to be ordered separately»: shown from the price list among the parts sold separately, by its code.",
+    "products[].specs[].printed": "The line as printed, before it was split at its colon.",
+    "products[].specs[].iconAlt": "The icon's alt text.",
+    "products[].specs[].icon": "The icon the «Features» tab draws beside a line: the site draws its own icons.",
+    "products[].specs[].tab": "The tab that prints the value («Features»).",
+    "products[].specs[].line": "The line of the saved page that prints the value: where it was read.",
+    "products[].images[].printedAs": "How the page names the picture (og:image, JSON-LD): its proof.",
+    "products[].documents[].type": "The file type the page prints beside the link; the record's type is read from the file's address.",
+    "products[].documents[].read": "Whether the file was read: none was (dam.fimacf.com, closed by its robots.txt); each is offered on request.",
+    "products[].documents[].line": "The line of the saved page that prints the file's link: where it was read."
+  },
+  "unknown": [
+    "Each article's finishes are the ones its own rows in «ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf», the source of record, document (29 of 29 articles); a finish no row of an article names is unknown for it, never unavailable. Every one documents all 13 finishes of the body.",
+    "A complete code (the article's code and the finish's joined, «F3111CS») is shown only where a source prints that exact string: 28 finishes of 3 articles (the captions of «ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» and the configurator's codes by finish saved inside 2 product pages); every other finish shows its finish code as the list's row prints it (CR, HL…). No source prints how an article code and a finish code make an order code, and the owner, asked on 2026-11-29, has not said.",
+    "Every product page's «Features» tab prints «Weight: 0.8 kg» or «Pieces: 1» on articles of many types (and some pages a measure with no label): a default of the maker's site by our reading, which no document confirms; not shown.",
+    "The body finishes' swatches (CR, HL, CN, OR, ZL, BS, HS, NS, SN, OS, CS, ZS, KS) are not shown yet: the download list names each file the maker's configurator draws for it on config.fimacf.com (its lines after the ones the owner has run), and a finish takes its swatch once its file is downloaded, logged and checked; until then the finishes are names.",
+    "The files each article's page offers (technical drawings, DWG drawings, 3D models, spare-parts sheets, assembly instructions) stand on dam.fimacf.com, whose robots.txt this import obeys: none was downloaded or read, each is offered on request.",
+    "13 articles are also printed without the pop-up waste («WITHOUT POP WASTE»): not shown, as the record has no field for an article's version (each product's unknown names its pattern).",
+    "«ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» prints 40 articles in its section of Snap that the maker's website does not list (F3061/2, F3051WX4, F2320/4, F2454/7NOT, F4274/1, F4284/R253, F4275/1, F4285/R256, F4925/R2512, F3233N2, F3149WX3, F3149WX9, F3233N7, F3229X7, F3253X1, F3253X2, F3253X3, F3253X4, F3188X2, F3188X3, F3188X4, F3199X2, F3243/1, F2224/2, F2621/2, F2138, F2586, F1558, F1598, F2172, F2287/4NOT, F2287/4N, F2287/12N, F2940, F2158N, F2929, F1604, F2848/2, F1681 and F1237): not products of the record; the owner's question.",
+    "F3111 and F3111M print «OTHER VERSIONS» over a picture in «ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» (PDF page 370), which no one has read: what other versions it shows is unknown.",
+    "10 of the collection page's 15 pictures are not shown: the record has five photograph slots. «FIMA_Carlo_Frattini_SNAP_Lavabo_Washbasin_6-2.webp» and «Doccia_Shower_2-2.png», seen, are cut-outs whose ground was not removed cleanly: not to be used."
+  ],
+  "notes": [
+    "Written by /home/claude/imports2/tools/fima_sidecar.py from collected.json (phase 2, 2026-12-01); rerun it, never edit this file.",
+    "Names: a product is named by its code and typed by its page's title (<h1>), as Zucchetti's tap records are; the title repeats across articles (six «Wall mounted wash basin mixer»), the code does not.",
+    "Every type line is shown as its page prints it.",
+    "Summaries: the type line the record shows, which the page prints (S-03: a page with no description has none); where that line is printed in capitals or shown in part, the block's tie sentence, which the page prints in its description.",
+    "Features: the block's bullet lines of the source of record, as printed less the list's marker «•» (the product sheet draws its own); each part to be ordered separately by its printed label and code (the price is never read). The Greek is ours.",
+    "Pictures: every one seen, first on contact sheets (/home/claude/imports2/scratch/fima-phase2/sheets/), then at full size where it takes a slot. The product pictures are each article alone, rendered on a white ground (imageMode isolated).",
+    "Parts sold separately or required (products.separate, the record's scope.separate): the block's tie sentence, then the materials of the option family it names, each by its block's English name and its code (a code alone where the sources print its colour two ways or its row misprints it), then each part the block says to order separately, by its printed label and code (the price is never read). A product's finishes are its body finishes only. Where the summary is the tie sentence, the digest does not repeat it.",
+    "The complete codes read only from the maker's configurator, saved inside the product pages (products[].configuratorAsSaved), stand: config.fimacf.com's robots.txt answered 404 on 2026-12-01 (https://config.fimacf.com/robots.txt, saved in /home/claude/imports2/scratch/robots/), which fetch.py reads as no rules. The same host's swatch files for the body finishes are on the download list."
+  ]
+}

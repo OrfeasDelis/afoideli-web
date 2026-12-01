@@ -6,11 +6,15 @@
 // are printed on («ZVE546.pdf#page=5») join the product's sources, with the document's address; a row that cites a
 // document the product does not hold stops the digest. Its printed features (the attributes its page prints, «Water
 // Saving», «Low lead») are its features, each once, with the glossary's Greek, but one whose words its summary already
-// shows: the page does not say it twice. A sidecar that asks for either where no product prints it, or names a product
-// that prints no table, stops the digest, so the word never outlives its need.
+// shows: the page does not say it twice, and one the sidecar withholds while the maker's sources disagree about it
+// (products.items[].withheldFeatures), whose note goes to the product's unknown. A sidecar that asks for either where no
+// product prints it, or names a product that prints no table, or withholds a feature the product does not print, stops
+// the digest, so the word never outlives its need; so does a withheld feature whose words another shown feature or the
+// summary still prints. What its source says is sold separately or required (products[].separate) is its scope's
+// separate list where the sidecar's products.separate asks, by the features' rules.
 import type { z } from "zod";
 import type { ProductSchema } from "../../../lib/content/schemas/records.ts";
-import { documentPath, greek, listed, pageReference, type Context } from "./context.ts";
+import { documentPath, greek, listed, ownEntry, pageReference, type Context } from "./context.ts";
 import type { CollectedDocumentEntry, CollectedProductEntry, ProductTechnicalMapping, TechnicalMapping } from "./schemas.ts";
 import { DigestError, refuse } from "./schemas.ts";
 import { mapTechnical, technicalNote } from "./technical.ts";
@@ -20,7 +24,7 @@ type SiteProduct = z.output<typeof ProductSchema>;
 
 /** The fields a product gains, the sentences its unknown gains with them, and the documents they are printed in. */
 export interface ProductExtras {
-  readonly fields: Pick<SiteProduct, "technical" | "features">;
+  readonly fields: Pick<SiteProduct, "technical" | "features" | "scope">;
   readonly unknown: readonly string[];
   readonly sources: SiteProduct["sources"];
 }
@@ -83,10 +87,48 @@ function productTechnical(ctx: Context, product: CollectedProductEntry, index: n
   }
 }
 
-/** The product's printed features in Greek, but those its summary shows; none without the sidecar's word. */
-function productFeatures(ctx: Context, product: CollectedProductEntry, summary: string): SiteProduct["features"] {
+/** The sidecar's entry for a product: by its printed code, else its name (as products.ts finds it). */
+function itemOf(ctx: Context, product: CollectedProductEntry): { readonly key: string; readonly withheld: readonly { readonly feature: string; readonly note: string }[] } {
+  const items = ctx.site.products?.items ?? {};
+  const key = product.code != null && ownEntry(items, product.code) !== undefined ? product.code : product.name;
+  return { key, withheld: ownEntry(items, key)?.withheldFeatures ?? [] };
+}
+
+/**
+ * The features the sidecar withholds from a product while the maker's sources disagree, each a feature it prints, named
+ * once, and only where the sidecar shows the features; the digest stops on any other.
+ */
+function withheldFeatures(ctx: Context, product: CollectedProductEntry): ReturnType<typeof itemOf> {
+  const item = itemOf(ctx, product);
+  const field = `products.items["${item.key}"].withheldFeatures`;
+  if (item.withheld.length > 0 && ctx.site.products?.features !== true) refuse(ctx.files.site, field, "a feature is withheld only where products.features shows the features");
+  const printed = printedFeatures(product);
+  item.withheld.forEach(({ feature }, at) => {
+    if (!printed.includes(feature)) refuse(ctx.files.site, `${field}[${at}].feature`, `"${feature}" is not a printed feature of this product (${listed(printed)})`);
+    if (item.withheld.findIndex((other) => other.feature === feature) !== at) refuse(ctx.files.site, `${field}[${at}].feature`, `"${feature}" is withheld twice`);
+  });
+  return item;
+}
+
+/** The parts a product's source says are sold separately or required, as printed, each once (products[].separate). */
+function printedParts(product: CollectedProductEntry): readonly string[] {
+  return [...new Set((product.separate ?? []).map((part) => part.text))];
+}
+
+/**
+ * The parts in Greek, as the scope's separate list, but one whose words its summary shows; none without the sidecar's
+ * word (products.separate) or where the product prints none.
+ */
+function separateParts(ctx: Context, product: CollectedProductEntry, summary: string): readonly { readonly el: string; readonly en: string }[] | undefined {
+  if (ctx.site.products?.separate !== true) return undefined;
+  const shown = printedParts(product).filter((part) => !printsWords(summary, part, { anyCase: true }));
+  return shown.length === 0 ? undefined : shown.map((part) => typeset({ el: greek(ctx, part), en: part }));
+}
+
+/** The product's printed features in Greek, but those its summary shows and those withheld; none without the sidecar's word. */
+function productFeatures(ctx: Context, product: CollectedProductEntry, summary: string, withheld: readonly string[]): SiteProduct["features"] {
   if (ctx.site.products?.features !== true) return undefined;
-  const shown = printedFeatures(product).filter((feature) => !printsWords(summary, feature, { anyCase: true }));
+  const shown = printedFeatures(product).filter((feature) => !withheld.includes(feature) && !printsWords(summary, feature, { anyCase: true }));
   return shown.length === 0 ? undefined : shown.map((feature) => typeset({ el: greek(ctx, feature), en: feature }));
 }
 
@@ -116,13 +158,42 @@ function tableSources(ctx: Context, product: CollectedProductEntry, index: numbe
   }));
 }
 
+/**
+ * A withheld feature's words still reach the page where another shown feature or the summary prints them (white space,
+ * letter case and Unicode form aside): the digest stops, naming where, so that withholding is never half done.
+ */
+function checkWithheldWords(ctx: Context, key: string, withheld: readonly { readonly feature: string }[], shown: readonly string[], summary: string): void {
+  const nfc = (text: string): string => text.normalize("NFC");
+  withheld.forEach(({ feature }, at) => {
+    const prints = (text: string): boolean => printsWords(nfc(text), nfc(feature), { anyCase: true });
+    const where = shown.find(prints);
+    const place = where !== undefined ? `its feature "${where}"` : prints(summary) ? "its summary" : null;
+    if (place !== null) refuse(ctx.files.site, `products.items["${key}"].withheldFeatures[${at}].feature`, `"${feature}" is withheld, but the product still shows its words in ${place}`);
+  });
+}
+
 /** What the product gains beyond its specs, where the sidecar shows it; `summary` is the English its page shows as its summary. */
 export function productExtras(ctx: Context, product: CollectedProductEntry, index: number, summary: string): ProductExtras {
   const technical = productTechnical(ctx, product, index);
-  const features = productFeatures(ctx, product, summary);
+  const item = withheldFeatures(ctx, product);
+  const withheld = item.withheld;
+  const features = productFeatures(
+    ctx,
+    product,
+    summary,
+    withheld.map((entry) => entry.feature),
+  );
+  const withheldTexts = withheld.map((entry) => entry.feature);
+  const shownPrinted = features === undefined ? [] : printedFeatures(product).filter((feature) => !withheldTexts.includes(feature) && !printsWords(summary, feature, { anyCase: true }));
+  checkWithheldWords(ctx, item.key, withheld, shownPrinted, summary);
+  const separate = separateParts(ctx, product, summary);
   return {
-    fields: { ...(technical === undefined ? {} : { technical: technical.table }), ...(features === undefined ? {} : { features: [...features] }) },
-    unknown: technicalNote(technical?.words ?? []),
+    fields: {
+      ...(technical === undefined ? {} : { technical: technical.table }),
+      ...(features === undefined ? {} : { features: [...features] }),
+      ...(separate === undefined ? {} : { scope: { included: [], separate: [...separate], shown: [] } }),
+    },
+    unknown: [...technicalNote(technical?.words ?? []), ...new Set(withheld.map((entry) => entry.note))],
     sources: technical === undefined ? [] : tableSources(ctx, product, index),
   };
 }
@@ -138,6 +209,9 @@ export function checkProductExtras(ctx: Context): void {
   if (table !== undefined && !products.some(printsTable)) refuse(ctx.files.site, "products.technical", "no product of collected.json prints a technical table");
   if (ctx.site.products?.features === true && !products.some((product) => printedFeatures(product).length > 0)) {
     refuse(ctx.files.site, "products.features", "no product of collected.json prints a feature");
+  }
+  if (ctx.site.products?.separate === true && !products.some((product) => printedParts(product).length > 0)) {
+    refuse(ctx.files.site, "products.separate", "no product of collected.json prints a part sold separately");
   }
   for (const list of ENTRY_LISTS) {
     (table?.[list] ?? []).forEach((entry, at) => {

@@ -6,7 +6,7 @@ import type { Context } from "./context.ts";
 import { refuse } from "./schemas.ts";
 
 const TOP = ["retrieved", "robots", "brand", "collection", "products", "notes", "variantLines"];
-const COLLECTION = ["name", "category", "pageUrl", "designer", "intro", "features", "colours", "finishes", "surfaces", "sizes", "decors", "technical", "applications", "images", "documents"];
+const COLLECTION = ["name", "category", "pageUrl", "designer", "intro", "features", "colours", "finishes", "surfaces", "sizes", "decors", "technical", "applications", "images", "documents", "cites"];
 const TEXT = ["lang", "text", "sourceUrl"];
 const SURFACE = ["name", "printed", "description", "swatch", "sourceUrl"];
 const SIZE = ["name", "size", "thickness", "realSize", "surfaces", "colours", "codes", "sourceUrl"];
@@ -64,6 +64,7 @@ export function unmappedFields(ctx: Context): readonly string[] {
     ...PRODUCT,
     ...(productTable === undefined ? [] : ["technical"]),
     ...(ctx.site.products?.features === true ? ["features"] : []),
+    ...(ctx.site.products?.separate === true ? ["separate"] : []),
     ...(ctx.site.products?.finishGroups === undefined ? [] : ["finishGroups"]),
   ];
   const paths = [
