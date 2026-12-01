@@ -8,7 +8,7 @@
 import type { z } from "zod";
 import type { CollectionSchema } from "../../../lib/content/schemas/records.ts";
 import { slugify } from "./names.ts";
-import { greek, isCollectedFile, listed, picturePath, type Context } from "./context.ts";
+import { greek, isCollectedFile, listed, ownEntry, picturePath, type Context } from "./context.ts";
 import { pictureJob, type PictureJob } from "./media.ts";
 import type { Collected } from "./schemas.ts";
 import { refuse } from "./schemas.ts";
@@ -218,7 +218,7 @@ function rowsOf(rc: RowContext, row: Row, index: number): readonly (readonly [st
     if (printed && Object.keys(codes).length === 0) dropped.add(name);
     // The printed real size; its Greek is the sidecar glossary's where the glossary gives the whole printed text
     // (Emisferi's «… with a tolerance of 5 mm (artisanal product)», which its product's facts already give in Greek).
-    const note = row.realSize == null ? {} : { note: typeset({ el: `Πραγματικό μέγεθος ${ctx.site.glossary[row.realSize] ?? row.realSize}`, en: `Real size ${row.realSize}` }) };
+    const note = row.realSize == null ? {} : { note: typeset({ el: `Πραγματικό μέγεθος ${ownEntry(ctx.site.glossary, row.realSize) ?? row.realSize}`, en: `Real size ${row.realSize}` }) };
     // A row's label is a badge of the format legend (integrity rule 3); the maker's name for the format is none, so it
     // leads the size as printed («DOGHE TOSCANE 190: width 190 mm. – length 1.900 mm**»), and the size's English words
     // read in Greek on Greek pages where the sidecar opts in (sizeWords, size-words.ts; the Greek is the site's one word

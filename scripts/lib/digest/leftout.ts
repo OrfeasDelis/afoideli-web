@@ -94,6 +94,8 @@ export function unmappedFields(ctx: Context): readonly string[] {
             ...extraIn(product.finishes, PRODUCT_FINISH, "products[].finishes"),
             ...extraIn(product.images, IMAGE, "products[].images"),
             ...extraIn(product.documents, DOCUMENT, "products[].documents"),
+            // A part's keys beside its text and source (a name and code it joins), named in leftOut like any printed field.
+            ...(ctx.site.products?.separate === true ? extraIn(product.separate, ["text", "sourceUrl"], "products[].separate") : []),
             ...(productTable === undefined ? [] : extraIn(product.technical, ["label", "norm", "sourceUrl", ...technicalKeys(productTable)], "products[].technical")),
           ]
         : [],

@@ -7,6 +7,7 @@ import type { z } from "zod";
 import type { BrandSchema, CollectionSchema, ProductSchema } from "../../../lib/content/schemas/records.ts";
 import { contextOf, documentName, documentPath, listed, pageReference, type Context, type DigestInput } from "./context.ts";
 import { brandRecordOf } from "./brand.ts";
+import { distinct, sharedName } from "./cites.ts";
 import { CHART_CAPTIONS_NOTE, mapCharts } from "./charts.ts";
 import { mapDecorProducts } from "./decor-products.ts";
 import { checkLeftOut } from "./leftout.ts";
@@ -58,11 +59,18 @@ function recordName(ctx: Context): string {
   return chosen.use;
 }
 
+interface PageRead {
+  readonly file: string;
+  readonly page: number;
+  /** The field that makes the reference, for a refusal. */
+  readonly field: string;
+}
+
 /**
  * The document pages the collection's copy draws on (collection.cites): each a page («file.pdf#page=n») of one of the
  * collection's documents, by its file's name or, supplied by hand, its title (documentName); the digest stops on any other.
  */
-function copyCites(ctx: Context): readonly { readonly file: string; readonly page: number }[] {
+function copyCites(ctx: Context): readonly PageRead[] {
   const names = ctx.collected.collection.documents.flatMap((document) => {
     const name = documentName(document);
     return name === null ? [] : [name];
@@ -71,29 +79,29 @@ function copyCites(ctx: Context): readonly { readonly file: string; readonly pag
     const field = `collection.cites[${at}]`;
     const found = pageReference(cite) ?? refuse(ctx.files.collected, field, `"${cite}" is not a document page («file.pdf#page=n»)`);
     if (!names.includes(found.file)) refuse(ctx.files.collected, field, `"${cite}" cites ${found.file}, which is not a document of the collection (${listed(names)})`);
-    return found;
+    return { ...found, field };
   });
 }
 
-/** Every "<file>#page=<n>" reference the collection's facts and copy make, by document file name. */
+/**
+ * Every "<file>#page=<n>" reference the collection's facts and copy make, by the name a document answers to
+ * (documentName). A name two of the collection's documents answer to would give both its pages: the digest stops.
+ */
 function pagesRead(ctx: Context): ReadonlyMap<string, readonly number[]> {
   const { collection } = ctx.collected;
-  const references = [
-    ...collection.intro,
-    ...collection.features,
-    ...collection.colours,
-    ...collection.finishes,
-    ...collection.surfaces,
-    ...collection.sizes,
-    ...collection.decors,
-    ...collection.technical,
-    ...collection.applications,
-    ...collection.images,
-  ].flatMap((entry) => {
-    const found = pageReference(entry.sourceUrl);
-    return found === null ? [] : [found];
+  const lists = { intro: collection.intro, features: collection.features, colours: collection.colours, finishes: collection.finishes, surfaces: collection.surfaces, sizes: collection.sizes, decors: collection.decors, technical: collection.technical, applications: collection.applications, images: collection.images };
+  const references = Object.entries(lists).flatMap(([list, entries]) =>
+    (entries as readonly { readonly sourceUrl?: string | null }[]).flatMap((entry, at) => {
+      const found = pageReference(entry.sourceUrl);
+      return found === null ? [] : [{ ...found, field: `collection.${list}[${at}].sourceUrl` }];
+    }),
+  );
+  const all = [...references, ...copyCites(ctx)];
+  all.forEach(({ file, field }) => {
+    const answering = distinct(collection.documents.filter((document) => documentName(document) === file));
+    if (answering.length > 1) refuse(ctx.files.collected, field, sharedName(file, answering));
   });
-  return [...references, ...copyCites(ctx)].reduce((pages, { file, page }) => {
+  return all.reduce((pages, { file, page }) => {
     const known = pages.get(file) ?? [];
     return new Map([...pages, [file, known.includes(page) ? known : [...known, page].sort((a, b) => a - b)]]);
   }, new Map<string, readonly number[]>());
@@ -129,7 +137,9 @@ function collectionSources(ctx: Context): readonly Source[] {
     // A document supplied by hand, with no file and no address, is named by its title, as the facts cite it (documentName).
     const address = document.file ?? document.url ?? document.title;
     const extension = extensionOf(address.split(/[?#]/)[0] ?? "");
-    const read = pages.get(address.split("/").pop() ?? address) ?? [];
+    // Its pages by the one name a cite finds it by; a document with an address and no file, which no one read, has none.
+    const name = documentName(document);
+    const read = name === null ? [] : (pages.get(name) ?? []);
     const where = read.length === 0 ? null : `${extension === "PDF" ? "PDF " : ""}${read.length === 1 ? "page" : "pages"} ${read.join(", ")}`;
     return {
       label: `${collected.brand.name}, ${document.title}${document.kind ? `, ${document.kind}` : ""}${extension === "" ? "" : ` (${extension})`}`,

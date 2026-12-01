@@ -42,6 +42,25 @@ function checkShown(ctx: Context, product: CollectedProductEntry, index: number,
   });
 }
 
+/** A document's identity: its file; one with no file (supplied by hand) is itself, every field alike. */
+const identity = (document: CollectedDocumentEntry): string => (document.file == null ? `entry:${JSON.stringify(document)}` : `file:${document.file}`);
+
+/** The documents, each once by its identity. */
+export function distinct(documents: readonly CollectedDocumentEntry[]): readonly CollectedDocumentEntry[] {
+  return documents.filter((document, at) => documents.findIndex((other) => identity(other) === identity(document)) === at);
+}
+
+const COUNTS = ["no", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine"];
+
+/** Why a name two documents or more answer to is refused: how many, each named, and the advice that fits them. */
+export function sharedName(name: string, documents: readonly CollectedDocumentEntry[]): string {
+  const each = documents.map((document) => `«${document.title}»${document.file == null ? " (supplied by hand)" : ` (${document.file})`}`);
+  const files = documents.every((document) => document.file != null);
+  return `${COUNTS[documents.length] ?? String(documents.length)} documents answer to the name ${name}: ${each.join(", ")}; ${
+    files ? "rename the files so that each has a name of its own" : "give each a title of its own"
+  }`;
+}
+
 /** The product's cited documents as sources, each once, in the order first cited; none where it cites nothing. */
 export function citedSources(ctx: Context, product: CollectedProductEntry, index: number, shown: ShownFacts): Sources {
   const cites = product.cites ?? [];
@@ -51,17 +70,15 @@ export function citedSources(ctx: Context, product: CollectedProductEntry, index
     const name = documentName(document);
     return name === null ? [] : [[name, document] as const];
   });
-  const byName = new Map(held);
+  const byName = new Map(held.slice().reverse());
   const cited = cites.reduce((byFile, cite, at) => {
     const field = `products[${index}].cites[${at}]`;
     const found = pageReference(cite) ?? refuse(ctx.files.collected, field, `"${cite}" is not a document page («file.pdf#page=n»)`);
-    // Two documents that answer to one name (two hand-supplied lists of one title, a title that is another's file name)
-    // would bind the cite to whichever comes first: the digest stops, naming both.
-    const answering = held.filter(([name]) => name === found.file).map(([, document]) => document);
-    if (answering.length > 1) {
-      const both = answering.map((document) => `«${document.title}»${document.file == null ? " (supplied by hand)" : ` (${document.file})`}`);
-      refuse(ctx.files.collected, `products[${index}].cites`, `two documents answer to the name ${found.file}: ${both.join(" and ")}; give one another title`);
-    }
+    // Two documents that answer to one name (two hand-supplied lists of one title, a title that is another's file name,
+    // two files of one name in other folders) would bind the cite to whichever comes first: the digest stops, naming
+    // them. One document listed twice (a product's file also among the collection's) is one.
+    const answering = distinct(held.filter(([name]) => name === found.file).map(([, document]) => document));
+    if (answering.length > 1) refuse(ctx.files.collected, `products[${index}].cites`, sharedName(found.file, answering));
     const document =
       byName.get(found.file) ??
       refuse(ctx.files.collected, field, `"${cite}" cites ${found.file}, which is not a document of this product or of the collection (${listed([...new Set(held.map(([name]) => name))])})`);
