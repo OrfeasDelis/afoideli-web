@@ -53,13 +53,13 @@ the developer who works on it: how to run it, where things are, and what will su
 | Topic | In short |
 | --- | --- |
 | **What it is** | A catalogue of the makers the business carries, with each collection's and product's technical data and files, the two showrooms, and enquiry forms that send one email to the shop. |
-| **Stage** | Built and browsable in both languages; in review, not launched. All 496 records have the status `review`; none is `published`. |
+| **Stage** | Built and browsable in both languages; in review, not launched. All 601 records have the status `review`; none is `published`. |
 | **Languages** | Greek at the root, English under `/en`. Every text exists in both. |
 | **What a visitor does** | Browses by category, by space (bathroom, kitchen, floors and walls, outdoors), by brand or by collection; searches; keeps a list; asks for information, samples, help with a project or a showroom visit. |
 | **What it does not do** | No prices, no cart, no stock, no delivery times, no discounts, no ratings. Nothing a visitor sends is kept on the server: an enquiry is one email. |
-| **The catalogue** | 20 brands, 37 collections and 437 products, filed in 14 categories; 2 showrooms. |
-| **Pages** | 1,042 pages, 521 in each language, as the site check (`npm run verify`) crawls a build. |
-| **Tests** | 5,608 unit tests in 414 files, 27 browser test files (Playwright), and the crawl of the build. |
+| **The catalogue** | 21 brands, 42 collections and 536 products, filed in 14 categories; 2 showrooms. |
+| **Pages** | 1,252 pages, 626 in each language, as the site check (`npm run verify`) crawls a build. |
+| **Tests** | 5,719 unit tests in 423 files, 27 browser test files (Playwright), and the crawl of the build. |
 | **Stack** | Next.js 16 (App Router), React 19 and TypeScript; next-intl; Zod; plain CSS; the content as JSON files, with no database and no CMS; eight runtime dependencies. |
 | **Where it will run** | On the owner's own server, behind a site password first and open on launch day. Today it runs on his computer; the server is not set up yet. |
 
@@ -92,12 +92,12 @@ Screens of a production build of this repository, in Greek, at the review stage.
 
 ### Scope
 
-**Built**, in Greek and in English, 521 pages each:
+**Built**, in Greek and in English, 626 pages each:
 
 - **Home**: the opener with five product worlds, the categories by kind and by space, the company band with its line of
   brands, the services, the two showrooms.
 - **The catalogue**: 14 category pages and the 7 sub-category pages that hold something; 4 spaces; the Collections
-  index and 37 collection pages, each in the layout of its product family; 428 product sheets; the Brands index and 20
+  index and 42 collection pages, each in the layout of its product family; 527 product sheets; the Brands index and 21
   brand pages. Two configurators stand inside their collection pages: Ceramica Cielo Itaca and Zucchetti Octo X.
 - **Visiting and asking**: the Showrooms index and a page for each showroom; Contact, with four kinds of request
   (information, samples, a project, a showroom visit); the request band on every collection and product page; the
@@ -280,15 +280,15 @@ should build one.
 
 ### The catalogue
 
-20 brands, 37 collections and 437 products. Every figure below is counted from the records in `content/`.
+21 brands, 42 collections and 536 products. Every figure below is counted from the records in `content/`.
 
 | Category | Κατηγορία | Collection layout | Collections | Products |
 | --- | --- | --- | ---: | ---: |
 | Tiles | Πλακάκια | tile | 10 | 43 |
 | Natural materials | Φυσικά υλικά | tile | 1 | 0 |
-| Sanitary ware | Είδη υγιεινής | fittings | 3 | 39 |
-| Taps | Μπαταρίες | fittings | 4 | 168 |
-| Bathroom furniture | Έπιπλα μπάνιου | fittings | 3 | 41 |
+| Sanitary ware | Είδη υγιεινής | fittings | 4 | 47 |
+| Taps | Μπαταρίες | fittings | 6 | 257 |
+| Bathroom furniture | Έπιπλα μπάνιου | fittings | 5 | 43 |
 | Mirrors | Καθρέπτες | fittings | 1 | 0 |
 | Shower enclosures | Καμπίνες | standard | 0 | 0 |
 | Wellness | Wellness | tile | 1 | 4 |
@@ -298,10 +298,10 @@ should build one.
 | Wall panels | Πάνελ τοίχου | tile | 7 | 88 |
 | Sunbreaks | Σκίαστρα | tile | 1 | 1 |
 | Accessories | Αξεσουάρ | fittings | 3 | 29 |
-| **14 categories** | | | **37** | **433** |
+| **14 categories** | | | **42** | **532** |
 
 The categories stand in the menu's order. A product is counted under its own category: four of Itaca's fittings name
-none, which makes 437, and 50 of Zucchetti's taps and accessories belong to no collection. Eight collections have no
+none, which makes 536, and 50 of Zucchetti's taps and accessories belong to no collection. Eight collections have no
 product records of their own; their pages show the range, sizes and codes the collection record holds. The 9 kitchen
 products are Poetica's compositions, which have no page of their own. The labels «Φυσικά υλικά» and «Πάνελ τοίχου», and
 14 of the 27 sub-category labels, await the owner's confirmation.
@@ -326,11 +326,11 @@ products are Poetica's compositions, which have no page of their own. The labels
 | Natural materials | Natural terrazzo | Φυσικό terrazzo | 1 | |
 | Natural materials | Surfaces | Επιφάνειες | 0 | |
 | Sanitary ware | Toilets and bidets | Λεκάνες – Μπιντέ | 0 | 17 |
-| Sanitary ware | Washbasins | Νιπτήρες | 0 | 19 |
+| Sanitary ware | Washbasins | Νιπτήρες | 1 | 27 |
 | Sanitary ware | Bathtubs | Μπανιέρες | 0 | 0 |
 | Taps | Antonio Lupi | Antonio Lupi | 0 | |
 | Taps | Fantini | Fantini | 1 | |
-| Taps | Fima | Fima | 0 | |
+| Taps | Fima | Fima | 2 | |
 | Taps | Quadro | Quadro | 0 | |
 | Taps | Treemme | Treemme | 1 | |
 | Taps | Zucchetti | Zucchetti | 2 | |
@@ -351,7 +351,7 @@ brand.
 | Layout | Families | Collections | What leads the page |
 | --- | --- | ---: | --- |
 | tile | tiles, natural materials, wellness, radiators, parquet, wall panels, sunbreaks | 22 | The material. An opener photograph (natural materials open on their name), a sideways row of photographs, the options as 4:5 slabs on the range band (parquet: whole planks in the widest frame), then the products. |
-| fittings | taps, sanitary ware, bathroom furniture, mirrors, accessories | 14 | The products. A head with the designer and the finishes, then product cells four across, grouped by use (taps) or by piece (sanitary ware), each group showing its first eight, then «Εμφάνιση όλων (n)». |
+| fittings | taps, sanitary ware, bathroom furniture, mirrors, accessories | 19 | The products. A head with the designer and the finishes, then product cells four across, grouped by use (taps) or by piece (sanitary ware), each group showing its first eight, then «Εμφάνιση όλων (n)». |
 | kitchen | kitchens | 1 | The compositions, two across, then the door types and the words. Kitchens are made to measure, so nothing is picked on the page, and the action books a design appointment. |
 | standard | any category without a family; today only shower enclosures, which holds nothing | 0 | The standard sections in one order: range, sizes, products, configurations, codes, configurator, editorial, documents. |
 
@@ -361,20 +361,21 @@ tiles, natural materials, parquet, sunbreaks and wall panels, a design appointme
 rest. A section shows only when the record has data for it.
 
 **Brands with records.** The Brands index lists 24 makers: the owner's seventeen in his order, then the seven others that
-have records. Four of the seventeen (Fima, Quadro, Nicolazzi, Ceràmica Ferrés) have no record yet and are written by
-name, without a page.
+have records. Three of the seventeen (Quadro, Nicolazzi, Ceràmica Ferrés) have no record yet and are written by name,
+without a page.
 
 | Brand | Collections, as the records name them | Products |
 | --- | --- | ---: |
 | 4Design | Arch, Bark, Deco laser, Geometric cover, Milled, Quadra, Wave | 88 |
 | Antonio Lupi | Collage, Street | 0 |
-| Ceramica Cielo | Enjoy, Itaca | 30 |
+| Ceramica Cielo | Ares, Enjoy, Ermes, Itaca, Teseo | 40 |
 | Ceramica Flaminia | APP - APPLIGHT | 13 |
 | Ceramica Sant'Agostino | Lunaris | 8 |
 | Decor Walther | BROWNIE, CRYSTAL, STONE | 10 |
 | Effe | Yoku | 4 |
 | Euval | Matheria | 0 |
 | Fantini | Nostromo | 42 |
+| Fima | Slide, Snap | 89 |
 | Florim | Glam Luxe, SensiTerre | 15 |
 | Inda | Testadura | 21 |
 | Kronos | Crush, Giant, Kore, Pierre Vive | 6 |
@@ -386,7 +387,7 @@ name, without a page.
 | Tubes | TERRE | 11 |
 | Zebis | Smile | 20 |
 | Zucchetti | Octo X, Veloce | 133 |
-| **20 brands** | **37 collections** | **437** |
+| **21 brands** | **42 collections** | **536** |
 
 ### Architecture
 
@@ -691,7 +692,7 @@ scraping/
   _fetch/fetch.py          downloads the files the collectors list, politely
 ```
 
-**Collected so far.** 30 collection folders under 21 brand folders. 33 collections are digested; 4 are kept by hand
+**Collected so far.** 35 collection folders under 22 brand folders. 38 collections are digested; 4 are kept by hand
 until they are collected again; 3 folders have no record yet.
 
 | Folder under `scraping/` | Collections | Family | Products | How it is kept |
@@ -699,12 +700,17 @@ until they are collected again; 3 folders have no record yet.
 | `4DESIGN/DECORATIVES/` | 4Design Arch, Bark, Deco laser, Geometric cover, Milled, Quadra, Wave | Wall panels | 88 | digested, one sidecar per collection |
 | `ANTONIO-LUPI/COLLAGE/` | Antonio Lupi Collage | Mirrors | 0 | digested |
 | `ANTONIO-LUPI/STREET/` | Antonio Lupi Street | Bathroom furniture | 0 | digested |
+| `CERAMICA-CIELO/ARES/` | Ceramica Cielo Ares | Bathroom furniture | 1 | digested |
 | `CERAMICA-CIELO/ENJOY/` | Ceramica Cielo Enjoy | Sanitary ware | 12 | digested |
+| `CERAMICA-CIELO/ERMES/` | Ceramica Cielo Ermes | Bathroom furniture | 1 | digested |
+| `CERAMICA-CIELO/TESEO/` | Ceramica Cielo Teseo | Sanitary ware | 8 | digested |
 | `CERAMICA-SANT-AGOSTINO/LUNARIS/` | Ceramica Sant'Agostino Lunaris | Tiles | 8 | digested |
 | `DECOR-WALTHER/ACCESSORIES/` | Decor Walther BROWNIE, CRYSTAL, STONE | Accessories | 10 | digested, one sidecar per collection |
 | `EFFE/YOKU/` | Effe Yoku | Wellness | 4 | digested |
 | `EUVAL/MATHERIA/` | Euval Matheria | Natural materials | 0 | digested |
 | `FANTINI/NOSTROMO/` | Fantini Nostromo | Taps | 42 | kept by hand: an older collector's files |
+| `FIMA/SLIDE/` | Fima Slide | Taps | 60 | digested |
+| `FIMA/SNAP/` | Fima Snap | Taps | 29 | digested |
 | `FLAMINIA/APP/` | Ceramica Flaminia APP - APPLIGHT | Sanitary ware | 13 | digested |
 | `FLORIM/GLAM-LUXE/` | Florim Glam Luxe | Tiles | 4 | digested |
 | `FLORIM/SENSITERRE/` | Florim SensiTerre | Tiles | 11 | digested |
@@ -746,7 +752,7 @@ field's path from the collected file to the page.
   measure in the copy that the collected file does not print, a picture tied to an option without proof, and a printed
   field the record leaves out without a reason.
 - **Unknown and contradicted facts.** A value no source gives is `null`, with a sentence in `unknown`. Where two sources
-  disagree, the conflict goes in `flags` or the value is withheld, and a flagged record is not published: nine
+  disagree, the conflict goes in `flags` or the value is withheld, and a flagged record is not published: eleven
   products are flagged today.
 - **Rights to pictures.** Each brand file states who cleared the maker's pictures and when (the owner's statement); a
   picture without that statement stays `review`. Downloaded photographs and documents are never committed; only the
@@ -1130,7 +1136,7 @@ and of `docs/styling.md`. In short:
   ΓΕΜΗ); where the Home, showroom and wordmark photographs come from, and the logo as vector files; the mail account
   that sends the enquiries and the address that receives them; the privacy notice and the consent sentence; the server,
   domain, DNS and mail facts and the current site's addresses; the Google and Meta tag ids for tracking.
-- **Still to build:** publishing the records once what stops it is cleared (nine records whose sources contradict
+- **Still to build:** publishing the records once what stops it is cleared (eleven records whose sources contradict
   themselves, two empty technical cells, a skirting whose catalogue prints no thickness, the placeholder texts of the
   site record and the two showroom records), then
   rewriting `/credits`; moving the facts that still sit in components into content records; redirects from the current
