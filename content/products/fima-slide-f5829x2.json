@@ -1,0 +1,400 @@
+{
+  "id": "fima-slide-f5829x2",
+  "slug": "fima-slide-f5829x2",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FIMA Carlo Frattini, website",
+      "file": null,
+      "url": "https://fimacf.com/en/product/f5829x2-built-in-shower-mixer/",
+      "retrieved": "2026-11-29"
+    },
+    {
+      "label": "FIMA Carlo Frattini, ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf, price list (PDF)",
+      "file": null,
+      "page": "PDF pages 86, 110, 112, 113",
+      "retrieved": "2026-12-01"
+    }
+  ],
+  "unknown": [
+    "«ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf» (PDF page 24) names it «Built-in single lever bath/shower mixer with two outlets» where «ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» names it «Built-in bath/shower mixer with two outlets» (English); the record's type line is its page's.",
+    "«ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf» (PDF page 24) names it «Gruppo incasso vasca/doccia due uscite» where «ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» names it «Miscelatore incasso vasca/doccia due uscite» (Italian); the record's type line is its page's.",
+    "«ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf» (PDF page 24), the earlier price list, lacks «• stainless steel handshower» and «• spout 260 mm»; the general list, the later one, is the source of record.",
+    "«ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf» (PDF page 24) prints its Italian lines otherwise; the general list's are the record's.",
+    "«ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf» (PDF page 24) prints the tie sentence «To have a different wall handle order separately article F1420_ _» where «ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» prints «To have a different handle order separately article F1420_ _»; the general list's is shown.",
+    "On the Greek page the printed finish names «BRUSHED AMBER BRONZE PVD», «BRUSHED BLACK CHROME», «BRUSHED CHAMPAGNE PVD», «BRUSHED GOLD PVD», «BRUSHED MOKA BRONZE PVD», «Black Portoro marble handle», «Green Guatemala marble handle», «Horn resin handle», «Ivory resin handle», «Red Lepanto marble», «STAINLESS STEEL», «Tortoise resin handle» and «Walnut Wood handle» read «Βουρτσισμένο μπρονζέ κεχριμπαρί PVD», «Βουρτσισμένο μαύρο χρώμιο», «Βουρτσισμένο σαμπανί PVD», «Βουρτσισμένο χρυσό PVD», «Βουρτσισμένο μπρονζέ μόκα PVD», «Λαβή από μαύρο μάρμαρο Portoro», «Λαβή από πράσινο μάρμαρο Guatemala», «Λαβή από ρητίνη σε όψη κέρατου», «Λαβή από ρητίνη σε απόχρωση ελεφαντόδοντου», «Κόκκινο μάρμαρο Lepanto», «Ανοξείδωτος χάλυβας», «Λαβή από ρητίνη ταρταρούγα» and «Λαβή από ξύλο καρυδιάς» (data/site.json, optionNames); colour names stay as printed, and the English page shows every name as printed.",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "F5829X2",
+  "brand": "fima",
+  "collection": "fima-slide",
+  "category": "taps",
+  "type": {
+    "el": "Εντοιχιζόμενη μπαταρία ντους",
+    "en": "Built-in shower mixer"
+  },
+  "summary": {
+    "el": "Εντοιχιζόμενη μπαταρία ντους",
+    "en": "Built-in shower mixer"
+  },
+  "use": [
+    "shower"
+  ],
+  "features": [
+    {
+      "el": "μόνο το εξωτερικό τμήμα",
+      "en": "exposed part only"
+    },
+    {
+      "el": "2 βαλβίδες ρύθμισης ροής",
+      "en": "2 volume control valves"
+    },
+    {
+      "el": "τηλέφωνο ντους από ανοξείδωτο χάλυβα",
+      "en": "stainless steel handshower"
+    },
+    {
+      "el": "το εντοιχιζόμενο τμήμα παραγγέλνεται χωριστά",
+      "en": "built-in part to be ordered separately"
+    },
+    {
+      "el": "στόμιο 260 mm",
+      "en": "spout 260 mm"
+    },
+    {
+      "el": "Απαραίτητο εξάρτημα που παραγγέλνεται χωριστά / Εντοιχιζόμενο τμήμα: θερμοστατική έκδοση F2462/2",
+      "en": "Necessary item to be ordered separately / Built-in part: THERMOSTATIC VERSION F2462/2"
+    },
+    {
+      "el": "Απαραίτητο εξάρτημα που παραγγέλνεται χωριστά / Εντοιχιζόμενο τμήμα: μηχανική έκδοση F2462/2M",
+      "en": "Necessary item to be ordered separately / Built-in part: MECHANICAL VERSION F2462/2M"
+    }
+  ],
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "body-stainless-steel",
+      "name": {
+        "el": "Ανοξείδωτος χάλυβας",
+        "en": "STAINLESS STEEL"
+      },
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "INOX",
+        "en": "INOX"
+      },
+      "group": {
+        "el": "Φινιρίσματα",
+        "en": "FINISHES - FINITURE"
+      }
+    },
+    {
+      "id": "body-brushed-black-chrome",
+      "name": {
+        "el": "Βουρτσισμένο μαύρο χρώμιο",
+        "en": "BRUSHED BLACK CHROME"
+      },
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "CS",
+        "en": "CS"
+      },
+      "group": {
+        "el": "Φινιρίσματα",
+        "en": "FINISHES - FINITURE"
+      }
+    },
+    {
+      "id": "body-brushed-champagne-pvd",
+      "name": {
+        "el": "Βουρτσισμένο σαμπανί PVD",
+        "en": "BRUSHED CHAMPAGNE PVD"
+      },
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "HS",
+        "en": "HS"
+      },
+      "group": {
+        "el": "Φινιρίσματα",
+        "en": "FINISHES - FINITURE"
+      }
+    },
+    {
+      "id": "body-brushed-amber-bronze-pvd",
+      "name": {
+        "el": "Βουρτσισμένο μπρονζέ κεχριμπαρί PVD",
+        "en": "BRUSHED AMBER BRONZE PVD"
+      },
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "ZS",
+        "en": "ZS"
+      },
+      "group": {
+        "el": "Φινιρίσματα",
+        "en": "FINISHES - FINITURE"
+      }
+    },
+    {
+      "id": "body-brushed-moka-bronze-pvd",
+      "name": {
+        "el": "Βουρτσισμένο μπρονζέ μόκα PVD",
+        "en": "BRUSHED MOKA BRONZE PVD"
+      },
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "KS",
+        "en": "KS"
+      },
+      "group": {
+        "el": "Φινιρίσματα",
+        "en": "FINISHES - FINITURE"
+      }
+    },
+    {
+      "id": "body-brushed-gold-pvd",
+      "name": {
+        "el": "Βουρτσισμένο χρυσό PVD",
+        "en": "BRUSHED GOLD PVD"
+      },
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "OS",
+        "en": "OS"
+      },
+      "group": {
+        "el": "Φινιρίσματα",
+        "en": "FINISHES - FINITURE"
+      }
+    },
+    {
+      "id": "handle-black-portoro-marble-handle",
+      "name": {
+        "el": "Λαβή από μαύρο μάρμαρο Portoro",
+        "en": "Black Portoro marble handle"
+      },
+      "swatch": "/media/fima/slide/33665-05be374663a9e56.webp",
+      "status": "documented",
+      "note": {
+        "el": "F1420MN",
+        "en": "F1420MN"
+      },
+      "group": {
+        "el": "Για άλλη λαβή, παραγγέλνεται χωριστά ο κωδικός F1420_ _",
+        "en": "To have a different handle order separately article F1420_ _"
+      }
+    },
+    {
+      "id": "handle-f1420mb",
+      "name": "F1420MB",
+      "swatch": "/media/fima/slide/33668-45fc13944996c9b.webp",
+      "status": "documented",
+      "group": {
+        "el": "Για άλλη λαβή, παραγγέλνεται χωριστά ο κωδικός F1420_ _",
+        "en": "To have a different handle order separately article F1420_ _"
+      }
+    },
+    {
+      "id": "handle-green-guatemala-marble-handle",
+      "name": {
+        "el": "Λαβή από πράσινο μάρμαρο Guatemala",
+        "en": "Green Guatemala marble handle"
+      },
+      "swatch": "/media/fima/slide/33666-b80b47b95a0759e.webp",
+      "status": "documented",
+      "note": {
+        "el": "F1420MV",
+        "en": "F1420MV"
+      },
+      "group": {
+        "el": "Για άλλη λαβή, παραγγέλνεται χωριστά ο κωδικός F1420_ _",
+        "en": "To have a different handle order separately article F1420_ _"
+      }
+    },
+    {
+      "id": "handle-red-lepanto-marble",
+      "name": {
+        "el": "Κόκκινο μάρμαρο Lepanto",
+        "en": "Red Lepanto marble"
+      },
+      "swatch": "/media/fima/slide/33667-ea181352d4a5bde.webp",
+      "status": "documented",
+      "note": {
+        "el": "F1420MR",
+        "en": "F1420MR"
+      },
+      "group": {
+        "el": "Για άλλη λαβή, παραγγέλνεται χωριστά ο κωδικός F1420_ _",
+        "en": "To have a different handle order separately article F1420_ _"
+      }
+    },
+    {
+      "id": "handle-ivory-resin-handle",
+      "name": {
+        "el": "Λαβή από ρητίνη σε απόχρωση ελεφαντόδοντου",
+        "en": "Ivory resin handle"
+      },
+      "swatch": "/media/fima/slide/33669-1a6d648cf9fae4b.webp",
+      "status": "documented",
+      "note": {
+        "el": "F1420R1",
+        "en": "F1420R1"
+      },
+      "group": {
+        "el": "Για άλλη λαβή, παραγγέλνεται χωριστά ο κωδικός F1420_ _",
+        "en": "To have a different handle order separately article F1420_ _"
+      }
+    },
+    {
+      "id": "handle-tortoise-resin-handle",
+      "name": {
+        "el": "Λαβή από ρητίνη ταρταρούγα",
+        "en": "Tortoise resin handle"
+      },
+      "swatch": "/media/fima/slide/33672-9f247665b2ff179.webp",
+      "status": "documented",
+      "note": {
+        "el": "F1420R2",
+        "en": "F1420R2"
+      },
+      "group": {
+        "el": "Για άλλη λαβή, παραγγέλνεται χωριστά ο κωδικός F1420_ _",
+        "en": "To have a different handle order separately article F1420_ _"
+      }
+    },
+    {
+      "id": "handle-horn-resin-handle",
+      "name": {
+        "el": "Λαβή από ρητίνη σε όψη κέρατου",
+        "en": "Horn resin handle"
+      },
+      "swatch": "/media/fima/slide/33670-f7793870b5c6a43.webp",
+      "status": "documented",
+      "note": {
+        "el": "F1420R3",
+        "en": "F1420R3"
+      },
+      "group": {
+        "el": "Για άλλη λαβή, παραγγέλνεται χωριστά ο κωδικός F1420_ _",
+        "en": "To have a different handle order separately article F1420_ _"
+      }
+    },
+    {
+      "id": "handle-walnut-wood-handle",
+      "name": {
+        "el": "Λαβή από ξύλο καρυδιάς",
+        "en": "Walnut Wood handle"
+      },
+      "swatch": "/media/fima/slide/33671-b890b34a69cf212.webp",
+      "status": "documented",
+      "note": {
+        "el": "F1420LS",
+        "en": "F1420LS"
+      },
+      "group": {
+        "el": "Για άλλη λαβή, παραγγέλνεται χωριστά ο κωδικός F1420_ _",
+        "en": "To have a different handle order separately article F1420_ _"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Κωδικός",
+        "en": "Code"
+      },
+      "value": "F5829X2"
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό σχέδιο",
+        "en": "Technical Drawing"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "FIMA CARLO FRATTINI S.P.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικό σχέδιο DWG",
+        "en": "DWG technical drawing"
+      },
+      "type": "DWG",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "FIMA CARLO FRATTINI S.P.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τρισδιάστατο μοντέλο",
+        "en": "3D model"
+      },
+      "type": "ZIP",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "FIMA CARLO FRATTINI S.P.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Ανταλλακτικά",
+        "en": "Spare parts"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "FIMA CARLO FRATTINI S.P.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/fima/fima-slide-f5829x2/33338-b63e7ef3c7cc60a.webp",
+      "width": 800,
+      "height": 800,
+      "alt": {
+        "el": "F5829X2, εντοιχιζόμενη μπαταρία ντους, σε λευκό φόντο",
+        "en": "F5829X2, built-in shower mixer, on a white ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-29 (asked whether his statement covers Fima, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers Fima."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/fima/fima-slide-f5829x2/33338-b63e7ef3c7cc60a.webp",
+      "width": 800,
+      "height": 800,
+      "alt": {
+        "el": "F5829X2, εντοιχιζόμενη μπαταρία ντους, σε λευκό φόντο",
+        "en": "F5829X2, built-in shower mixer, on a white ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-29 (asked whether his statement covers Fima, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers Fima."
+    }
+  },
+  "imageMode": "isolated"
+}

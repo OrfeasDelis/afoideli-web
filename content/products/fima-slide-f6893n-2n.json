@@ -1,0 +1,319 @@
+{
+  "id": "fima-slide-f6893n-2n",
+  "slug": "fima-slide-f6893n-2n",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FIMA Carlo Frattini, website",
+      "file": null,
+      "url": "https://fimacf.com/en/product/f6893n-2n-soap-holder/",
+      "retrieved": "2026-11-30"
+    },
+    {
+      "label": "FIMA Carlo Frattini, ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf, price list (PDF)",
+      "file": null,
+      "page": "PDF pages 118, 119, 122, 123",
+      "retrieved": "2026-12-01"
+    }
+  ],
+  "unknown": [
+    "On the Greek page the printed finish names «BRUSHED AMBER BRONZE PVD», «BRUSHED BLACK CHROME», «BRUSHED CHAMPAGNE PVD», «BRUSHED GOLD PVD», «BRUSHED MOKA BRONZE PVD», «Rosette Ø48 Black Portoro marble», «Rosette Ø48 Green Guatemala marble», «Rosette Ø48 Horn resin», «Rosette Ø48 Ivory resin», «Rosette Ø48 Tortoise resin», «Rosette Ø48 Walnut wood» and «STAINLESS STEEL» read «Βουρτσισμένο μπρονζέ κεχριμπαρί PVD», «Βουρτσισμένο μαύρο χρώμιο», «Βουρτσισμένο σαμπανί PVD», «Βουρτσισμένο χρυσό PVD», «Βουρτσισμένο μπρονζέ μόκα PVD», «Ροζέτα Ø48 από μαύρο μάρμαρο Portoro», «Ροζέτα Ø48 από πράσινο μάρμαρο Guatemala», «Ροζέτα Ø48 από ρητίνη σε όψη κέρατου», «Ροζέτα Ø48 από ρητίνη σε απόχρωση ελεφαντόδοντου», «Ροζέτα Ø48 από ρητίνη ταρταρούγα», «Ροζέτα Ø48 από ξύλο καρυδιάς» and «Ανοξείδωτος χάλυβας» (data/site.json, optionNames); colour names stay as printed, and the English page shows every name as printed.",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "F6893N/2N",
+  "brand": "fima",
+  "collection": "fima-slide",
+  "category": "taps",
+  "type": {
+    "el": "Σαπουνοθήκη",
+    "en": "Soap holder"
+  },
+  "summary": {
+    "el": "Σαπουνοθήκη",
+    "en": "Soap holder"
+  },
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "body-stainless-steel",
+      "name": {
+        "el": "Ανοξείδωτος χάλυβας",
+        "en": "STAINLESS STEEL"
+      },
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "F6893N/2NINOX",
+        "en": "F6893N/2NINOX"
+      },
+      "group": {
+        "el": "Φινιρίσματα",
+        "en": "FINISHES - FINITURE"
+      }
+    },
+    {
+      "id": "body-brushed-black-chrome",
+      "name": {
+        "el": "Βουρτσισμένο μαύρο χρώμιο",
+        "en": "BRUSHED BLACK CHROME"
+      },
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "F6893N/2NCS",
+        "en": "F6893N/2NCS"
+      },
+      "group": {
+        "el": "Φινιρίσματα",
+        "en": "FINISHES - FINITURE"
+      }
+    },
+    {
+      "id": "body-brushed-champagne-pvd",
+      "name": {
+        "el": "Βουρτσισμένο σαμπανί PVD",
+        "en": "BRUSHED CHAMPAGNE PVD"
+      },
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "F6893N/2NHS",
+        "en": "F6893N/2NHS"
+      },
+      "group": {
+        "el": "Φινιρίσματα",
+        "en": "FINISHES - FINITURE"
+      }
+    },
+    {
+      "id": "body-brushed-amber-bronze-pvd",
+      "name": {
+        "el": "Βουρτσισμένο μπρονζέ κεχριμπαρί PVD",
+        "en": "BRUSHED AMBER BRONZE PVD"
+      },
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "F6893N/2NZS",
+        "en": "F6893N/2NZS"
+      },
+      "group": {
+        "el": "Φινιρίσματα",
+        "en": "FINISHES - FINITURE"
+      }
+    },
+    {
+      "id": "body-brushed-moka-bronze-pvd",
+      "name": {
+        "el": "Βουρτσισμένο μπρονζέ μόκα PVD",
+        "en": "BRUSHED MOKA BRONZE PVD"
+      },
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "F6893N/2NKS",
+        "en": "F6893N/2NKS"
+      },
+      "group": {
+        "el": "Φινιρίσματα",
+        "en": "FINISHES - FINITURE"
+      }
+    },
+    {
+      "id": "body-brushed-gold-pvd",
+      "name": {
+        "el": "Βουρτσισμένο χρυσό PVD",
+        "en": "BRUSHED GOLD PVD"
+      },
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "F6893N/2NOS",
+        "en": "F6893N/2NOS"
+      },
+      "group": {
+        "el": "Φινιρίσματα",
+        "en": "FINISHES - FINITURE"
+      }
+    },
+    {
+      "id": "rosette-rosette-48-black-portoro-marble",
+      "name": {
+        "el": "Ροζέτα Ø48 από μαύρο μάρμαρο Portoro",
+        "en": "Rosette Ø48 Black Portoro marble"
+      },
+      "swatch": "/media/fima/slide/33898-e885b0f15af0cae.webp",
+      "status": "documented",
+      "note": {
+        "el": "F1427MN",
+        "en": "F1427MN"
+      },
+      "group": {
+        "el": "Για άλλη ροζέτα τοίχου, παραγγέλνεται χωριστά ο κωδικός F1427_ _",
+        "en": "To have a different wall rosette order separately article F1427_ _"
+      }
+    },
+    {
+      "id": "rosette-f1427mb",
+      "name": "F1427MB",
+      "swatch": "/media/fima/slide/33900-fbdb5105b21b97f.webp",
+      "status": "documented",
+      "group": {
+        "el": "Για άλλη ροζέτα τοίχου, παραγγέλνεται χωριστά ο κωδικός F1427_ _",
+        "en": "To have a different wall rosette order separately article F1427_ _"
+      }
+    },
+    {
+      "id": "rosette-rosette-48-green-guatemala-marble",
+      "name": {
+        "el": "Ροζέτα Ø48 από πράσινο μάρμαρο Guatemala",
+        "en": "Rosette Ø48 Green Guatemala marble"
+      },
+      "swatch": "/media/fima/slide/33899-2fd297987977fd8.webp",
+      "status": "documented",
+      "note": {
+        "el": "F1427MV",
+        "en": "F1427MV"
+      },
+      "group": {
+        "el": "Για άλλη ροζέτα τοίχου, παραγγέλνεται χωριστά ο κωδικός F1427_ _",
+        "en": "To have a different wall rosette order separately article F1427_ _"
+      }
+    },
+    {
+      "id": "rosette-f1427mr",
+      "name": "F1427MR",
+      "swatch": "/media/fima/slide/33901-4d74d58a5abc654.webp",
+      "status": "documented",
+      "group": {
+        "el": "Για άλλη ροζέτα τοίχου, παραγγέλνεται χωριστά ο κωδικός F1427_ _",
+        "en": "To have a different wall rosette order separately article F1427_ _"
+      }
+    },
+    {
+      "id": "rosette-rosette-48-ivory-resin",
+      "name": {
+        "el": "Ροζέτα Ø48 από ρητίνη σε απόχρωση ελεφαντόδοντου",
+        "en": "Rosette Ø48 Ivory resin"
+      },
+      "swatch": "/media/fima/slide/33902-9902f497a0bfa00.webp",
+      "status": "documented",
+      "note": {
+        "el": "F1427R1",
+        "en": "F1427R1"
+      },
+      "group": {
+        "el": "Για άλλη ροζέτα τοίχου, παραγγέλνεται χωριστά ο κωδικός F1427_ _",
+        "en": "To have a different wall rosette order separately article F1427_ _"
+      }
+    },
+    {
+      "id": "rosette-rosette-48-tortoise-resin",
+      "name": {
+        "el": "Ροζέτα Ø48 από ρητίνη ταρταρούγα",
+        "en": "Rosette Ø48 Tortoise resin"
+      },
+      "swatch": "/media/fima/slide/33904-66a963fcbbaee13.webp",
+      "status": "documented",
+      "note": {
+        "el": "F1427R2",
+        "en": "F1427R2"
+      },
+      "group": {
+        "el": "Για άλλη ροζέτα τοίχου, παραγγέλνεται χωριστά ο κωδικός F1427_ _",
+        "en": "To have a different wall rosette order separately article F1427_ _"
+      }
+    },
+    {
+      "id": "rosette-rosette-48-horn-resin",
+      "name": {
+        "el": "Ροζέτα Ø48 από ρητίνη σε όψη κέρατου",
+        "en": "Rosette Ø48 Horn resin"
+      },
+      "swatch": "/media/fima/slide/33903-0f77e7eb3763fdc.webp",
+      "status": "documented",
+      "note": {
+        "el": "F1427R3",
+        "en": "F1427R3"
+      },
+      "group": {
+        "el": "Για άλλη ροζέτα τοίχου, παραγγέλνεται χωριστά ο κωδικός F1427_ _",
+        "en": "To have a different wall rosette order separately article F1427_ _"
+      }
+    },
+    {
+      "id": "rosette-rosette-48-walnut-wood",
+      "name": {
+        "el": "Ροζέτα Ø48 από ξύλο καρυδιάς",
+        "en": "Rosette Ø48 Walnut wood"
+      },
+      "swatch": "/media/fima/slide/33897-9d88a499cf2cf19.webp",
+      "status": "documented",
+      "note": {
+        "el": "F1427LS",
+        "en": "F1427LS"
+      },
+      "group": {
+        "el": "Για άλλη ροζέτα τοίχου, παραγγέλνεται χωριστά ο κωδικός F1427_ _",
+        "en": "To have a different wall rosette order separately article F1427_ _"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Κωδικός",
+        "en": "Code"
+      },
+      "value": "F6893N/2N"
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Τρισδιάστατο μοντέλο",
+        "en": "3D model"
+      },
+      "type": "ZIP",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "FIMA CARLO FRATTINI S.P.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/fima/fima-slide-f6893n-2n/33831-8e688a979fcad32.webp",
+      "width": 800,
+      "height": 800,
+      "alt": {
+        "el": "F6893N/2N, σαπουνοθήκη, σε λευκό φόντο",
+        "en": "F6893N/2N, soap holder, on a white ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-29 (asked whether his statement covers Fima, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers Fima."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/fima/fima-slide-f6893n-2n/33831-8e688a979fcad32.webp",
+      "width": 800,
+      "height": 800,
+      "alt": {
+        "el": "F6893N/2N, σαπουνοθήκη, σε λευκό φόντο",
+        "en": "F6893N/2N, soap holder, on a white ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-29 (asked whether his statement covers Fima, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers Fima."
+    }
+  },
+  "imageMode": "isolated"
+}

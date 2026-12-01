@@ -1,0 +1,238 @@
+{
+  "id": "fima-slide-f5808",
+  "slug": "fima-slide-f5808",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FIMA Carlo Frattini, website",
+      "file": null,
+      "url": "https://fimacf.com/en/product/f5808-wall-mounted-washbasin-spout/",
+      "retrieved": "2026-11-29"
+    },
+    {
+      "label": "FIMA Carlo Frattini, ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf, price list (PDF)",
+      "file": null,
+      "page": "PDF pages 86, 111",
+      "retrieved": "2026-12-01"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Its type line shows «washbasin spout», the part of its page's title «Wall mounted washbasin spout» no source contradicts: ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf (PDF page 111) names it «Deck mounted washbasin spout» and ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf (PDF page 25) «Deck mounted spout for washbasin mixer», so the way it is mounted is not shown until Fima settles it.",
+    "«ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf» (PDF page 25) names it «Deck mounted spout for washbasin mixer» where «ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» names it «Deck mounted washbasin spout» (English); the record's type line is the part of its page's no source contradicts (above).",
+    "«ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf» (PDF page 25) names it «Bocca da appoggio per lavabo completa» where «ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» names it «Bocca da appoggio per lavabo» (Italian); the record's type line is the part of its page's no source contradicts (above).",
+    "Its row in «ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» (PDF page 111) prints «SN - CS», and no finishes page of Slide prints «SN»: withheld from its finishes until Fima settles it.",
+    "On the Greek page the printed finish names «BRUSHED AMBER BRONZE PVD», «BRUSHED BLACK CHROME», «BRUSHED CHAMPAGNE PVD», «BRUSHED GOLD PVD», «BRUSHED MOKA BRONZE PVD» and «STAINLESS STEEL» read «Βουρτσισμένο μπρονζέ κεχριμπαρί PVD», «Βουρτσισμένο μαύρο χρώμιο», «Βουρτσισμένο σαμπανί PVD», «Βουρτσισμένο χρυσό PVD», «Βουρτσισμένο μπρονζέ μόκα PVD» and «Ανοξείδωτος χάλυβας» (data/site.json, optionNames); colour names stay as printed, and the English page shows every name as printed.",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "F5808",
+  "brand": "fima",
+  "collection": "fima-slide",
+  "category": "taps",
+  "type": {
+    "el": "Στόμιο νιπτήρα",
+    "en": "washbasin spout"
+  },
+  "summary": null,
+  "use": [
+    "basin"
+  ],
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "body-stainless-steel",
+      "name": {
+        "el": "Ανοξείδωτος χάλυβας",
+        "en": "STAINLESS STEEL"
+      },
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "INOX",
+        "en": "INOX"
+      },
+      "group": {
+        "el": "Φινιρίσματα",
+        "en": "FINISHES - FINITURE"
+      }
+    },
+    {
+      "id": "body-brushed-black-chrome",
+      "name": {
+        "el": "Βουρτσισμένο μαύρο χρώμιο",
+        "en": "BRUSHED BLACK CHROME"
+      },
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "CS",
+        "en": "CS"
+      },
+      "group": {
+        "el": "Φινιρίσματα",
+        "en": "FINISHES - FINITURE"
+      }
+    },
+    {
+      "id": "body-brushed-champagne-pvd",
+      "name": {
+        "el": "Βουρτσισμένο σαμπανί PVD",
+        "en": "BRUSHED CHAMPAGNE PVD"
+      },
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "HS",
+        "en": "HS"
+      },
+      "group": {
+        "el": "Φινιρίσματα",
+        "en": "FINISHES - FINITURE"
+      }
+    },
+    {
+      "id": "body-brushed-amber-bronze-pvd",
+      "name": {
+        "el": "Βουρτσισμένο μπρονζέ κεχριμπαρί PVD",
+        "en": "BRUSHED AMBER BRONZE PVD"
+      },
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "ZS",
+        "en": "ZS"
+      },
+      "group": {
+        "el": "Φινιρίσματα",
+        "en": "FINISHES - FINITURE"
+      }
+    },
+    {
+      "id": "body-brushed-moka-bronze-pvd",
+      "name": {
+        "el": "Βουρτσισμένο μπρονζέ μόκα PVD",
+        "en": "BRUSHED MOKA BRONZE PVD"
+      },
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "KS",
+        "en": "KS"
+      },
+      "group": {
+        "el": "Φινιρίσματα",
+        "en": "FINISHES - FINITURE"
+      }
+    },
+    {
+      "id": "body-brushed-gold-pvd",
+      "name": {
+        "el": "Βουρτσισμένο χρυσό PVD",
+        "en": "BRUSHED GOLD PVD"
+      },
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "OS",
+        "en": "OS"
+      },
+      "group": {
+        "el": "Φινιρίσματα",
+        "en": "FINISHES - FINITURE"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Κωδικός",
+        "en": "Code"
+      },
+      "value": "F5808"
+    }
+  ],
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικό σχέδιο",
+        "en": "Technical Drawing"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "FIMA CARLO FRATTINI S.P.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικό σχέδιο DWG",
+        "en": "DWG technical drawing"
+      },
+      "type": "DWG",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "FIMA CARLO FRATTINI S.P.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τρισδιάστατο μοντέλο",
+        "en": "3D model"
+      },
+      "type": "ZIP",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "FIMA CARLO FRATTINI S.P.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Ανταλλακτικά",
+        "en": "Spare parts"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "FIMA CARLO FRATTINI S.P.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "info",
+      "showroom"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/fima/fima-slide-f5808/33295-d7031f005bcd5db.webp",
+      "width": 800,
+      "height": 800,
+      "alt": {
+        "el": "F5808, στόμιο νιπτήρα, σε λευκό φόντο",
+        "en": "F5808, washbasin spout, on a white ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-29 (asked whether his statement covers Fima, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers Fima."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/fima/fima-slide-f5808/33295-d7031f005bcd5db.webp",
+      "width": 800,
+      "height": 800,
+      "alt": {
+        "el": "F5808, στόμιο νιπτήρα, σε λευκό φόντο",
+        "en": "F5808, washbasin spout, on a white ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-11-29 (asked whether his statement covers Fima, he answered «Yes»): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers Fima."
+    }
+  },
+  "imageMode": "isolated"
+}
