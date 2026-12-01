@@ -16,6 +16,7 @@ import os
 import tempfile
 import time
 import unittest
+import urllib.error
 import urllib.request
 import urllib.response
 from unittest import mock
@@ -73,7 +74,10 @@ class Web(urllib.request.BaseHandler):
     def http_open(self, request):
         url = request.full_url
         Web.asked.append(url)
-        code, headers, body = Web.answers.get(url, (404, {}, b""))
+        answer = Web.answers.get(url, (404, {}, b""))
+        if isinstance(answer, Exception):  # no answer at all: a network error, a timeout
+            raise answer
+        code, headers, body = answer
         head = "".join(f"{name}: {value}\r\n" for name, value in headers.items()) + "\r\n"
         answer = urllib.response.addinfourl(io.BytesIO(body), http.client.parse_headers(io.BytesIO(head.encode())), url, code)
         answer.msg = http.client.responses.get(code, "")
@@ -206,6 +210,48 @@ class RedirectsOnTheSite(Downloader):
         self.serve({MAKER + "/photo.jpg": image()})
         [result] = self.run_manifest(line())
         self.assertEqual(result["final"], MAKER + "/photo.jpg")
+
+
+class RobotsUnreadAndPassthroughs(Downloader):
+    """The second code review of the Fima import (L7): robots.txt is honoured, so a site whose robots.txt cannot be read
+    at all is asked for nothing, and a redirect into an address that passes another one through is refused, even on the
+    line's own origin. A 404 or 410 still means no rules."""
+
+    def test_a_network_error_on_robots_txt_holds_the_line_and_asks_for_nothing_else(self):
+        self.serve({MAKER + "/robots.txt": urllib.error.URLError("connection reset"), MAKER + "/photo.jpg": image()})
+        [result] = self.run_manifest(line())
+        self.assertEqual(result["status"], "held")
+        self.assertIn("robots.txt could not be read (URLError", result["detail"])
+        self.assertNotIn(MAKER + "/photo.jpg", Web.asked)
+        self.assertFalse(os.path.exists(self.path()))
+
+    def test_a_redirect_to_a_site_whose_robots_txt_is_unread_is_refused(self):
+        self.serve({CDN + "/robots.txt": TimeoutError("timed out"), MAKER + "/photo.jpg": moved(CDN + "/photo.png"), CDN + "/photo.png": image()})
+        status, detail = fetch.fetch(line(redirect_to=CDN))[:2]
+        self.assertEqual(status, "refused")
+        self.assertIn("robots.txt is unread", detail)
+        self.assertNotIn(CDN + "/photo.png", Web.asked)
+
+    def test_a_robots_txt_that_answers_404_or_410_is_no_rules(self):
+        for code in (404, 410):
+            with self.subTest(code=code):
+                fetch._robots.clear()
+                if os.path.exists(self.path()):
+                    os.remove(self.path())
+                self.serve({MAKER + "/robots.txt": (code, {}, b""), MAKER + "/photo.jpg": image()})
+                self.assertEqual(self.status(), "saved")
+
+    def test_a_redirect_on_the_same_origin_into_a_passthrough_is_refused_and_not_asked_for(self):
+        through = MAKER + "/scrapedcontent.php?url=https://dam.other.test/filestore/1.jpg"
+        self.serve({MAKER + "/photo.jpg": moved(through), through: image()})
+        status, detail = fetch.fetch(line())[:2]
+        self.assertEqual(status, "refused")
+        self.assertIn("passes another one through", detail)
+        self.assertNotIn(through, Web.asked)
+
+    def test_a_query_without_an_address_is_no_passthrough(self):
+        self.assertFalse(fetch.passes_through(MAKER + "/photo.png?width=800&v=2"))
+        self.assertTrue(fetch.passes_through(MAKER + "/s.php?url=%2F%2Fdam.other.test%2F1.jpg"))
 
 
 class UnchangedBehaviour(Downloader):

@@ -27,6 +27,8 @@ export interface ProductExtras {
   readonly fields: Pick<SiteProduct, "technical" | "features" | "scope">;
   readonly unknown: readonly string[];
   readonly sources: SiteProduct["sources"];
+  /** The features and parts shown, as printed (before typesetting): what the cites check compares with the printed entries. */
+  readonly printed: { readonly features: readonly string[]; readonly separate: readonly string[] };
 }
 
 /** The lists of a product table whose entries each name the products they are for. */
@@ -110,27 +112,38 @@ function withheldFeatures(ctx: Context, product: CollectedProductEntry): ReturnT
   return item;
 }
 
-/** The parts a product's source says are sold separately or required, as printed, each once (products[].separate). */
-function printedParts(product: CollectedProductEntry): readonly string[] {
-  return [...new Set((product.separate ?? []).map((part) => part.text))];
+/** A printed text with its white space made one plain space and its ends trimmed: two spellings of one line compare equal. */
+const spaced = (text: string): string => text.normalize("NFC").replace(/\s+/gu, " ").trim();
+
+/** The parts a product's source says are sold separately or required, as printed, each once, white space aside (products[].separate). */
+function printedParts(product: CollectedProductEntry): readonly { readonly text: string; readonly at: number }[] {
+  const parts = (product.separate ?? []).map((part, at) => ({ text: part.text, at }));
+  return parts.filter((part, place) => parts.findIndex((other) => spaced(other.text) === spaced(part.text)) === place);
 }
 
 /**
- * The parts in Greek, as the scope's separate list, but one whose words its summary shows; none without the sidecar's
- * word (products.separate) or where the product prints none.
+ * The parts shown, as printed: none without the sidecar's word (products.separate); but one whose words the summary
+ * shows. A part a shown feature prints stops the digest, so that neither list hides it behind the other.
  */
-function separateParts(ctx: Context, product: CollectedProductEntry, summary: string): readonly { readonly el: string; readonly en: string }[] | undefined {
-  if (ctx.site.products?.separate !== true) return undefined;
-  const shown = printedParts(product).filter((part) => !printsWords(summary, part, { anyCase: true }));
-  return shown.length === 0 ? undefined : shown.map((part) => typeset({ el: greek(ctx, part), en: part }));
+function shownParts(ctx: Context, product: CollectedProductEntry, index: number, summary: string, features: readonly string[]): readonly string[] {
+  if (ctx.site.products?.separate !== true) return [];
+  const shown = printedParts(product).filter((part) => !printsWords(summary, part.text, { anyCase: true }));
+  shown.forEach((part) => {
+    const feature = features.find((text) => printsWords(spaced(text), spaced(part.text), { anyCase: true }));
+    if (feature !== undefined) refuse(ctx.files.collected, `products[${index}].separate[${part.at}]`, `"${part.text}" is printed in the shown feature "${feature}": show it in one list`);
+  });
+  return shown.map((part) => part.text);
 }
 
-/** The product's printed features in Greek, but those its summary shows and those withheld; none without the sidecar's word. */
-function productFeatures(ctx: Context, product: CollectedProductEntry, summary: string, withheld: readonly string[]): SiteProduct["features"] {
-  if (ctx.site.products?.features !== true) return undefined;
-  const shown = printedFeatures(product).filter((feature) => !withheld.includes(feature) && !printsWords(summary, feature, { anyCase: true }));
-  return shown.length === 0 ? undefined : shown.map((feature) => typeset({ el: greek(ctx, feature), en: feature }));
+/** The product's printed features shown, as printed: none without the sidecar's word; but those withheld and those its summary shows. */
+function shownFeatures(ctx: Context, product: CollectedProductEntry, summary: string, withheld: readonly string[]): readonly string[] {
+  if (ctx.site.products?.features !== true) return [];
+  return printedFeatures(product).filter((feature) => !withheld.includes(feature) && !printsWords(summary, feature, { anyCase: true }));
 }
+
+/** Printed English lines with the glossary's Greek; none for none. */
+const inGreek = (ctx: Context, texts: readonly string[]): readonly { readonly el: string; readonly en: string }[] | undefined =>
+  texts.length === 0 ? undefined : texts.map((text) => typeset({ el: greek(ctx, text), en: text }));
 
 /**
  * The product's documents its table's rows are printed on, each with the pages, as the collection's sources name a
@@ -158,41 +171,59 @@ function tableSources(ctx: Context, product: CollectedProductEntry, index: numbe
   }));
 }
 
+/** What else the product shows, beside its features and parts, that a withheld feature's words must not reach. */
+export interface OtherShown {
+  /** The English type line shown. */
+  readonly type: string;
+  /** The English of each key fact shown, by its label. */
+  readonly facts: readonly { readonly label: string; readonly value: string }[];
+}
+
 /**
- * A withheld feature's words still reach the page where another shown feature or the summary prints them (white space,
- * letter case and Unicode form aside): the digest stops, naming where, so that withholding is never half done.
+ * A withheld feature's words still reach the page where a shown feature, a part sold separately, the summary, the type
+ * line or a key fact prints them: letter case, Unicode form and the amount of white space aside, and also with all white
+ * space removed («160mm» prints «160 mm»). The digest stops, naming where, so that withholding is never half done.
  */
-function checkWithheldWords(ctx: Context, key: string, withheld: readonly { readonly feature: string }[], shown: readonly string[], summary: string): void {
-  const nfc = (text: string): string => text.normalize("NFC");
+function checkWithheldWords(ctx: Context, key: string, withheld: readonly { readonly feature: string }[], places: readonly { readonly where: string; readonly text: string }[]): void {
+  const bare = (text: string): string => text.normalize("NFC").replace(/\s+/gu, "").toLowerCase();
   withheld.forEach(({ feature }, at) => {
-    const prints = (text: string): boolean => printsWords(nfc(text), nfc(feature), { anyCase: true });
-    const where = shown.find(prints);
-    const place = where !== undefined ? `its feature "${where}"` : prints(summary) ? "its summary" : null;
-    if (place !== null) refuse(ctx.files.site, `products.items["${key}"].withheldFeatures[${at}].feature`, `"${feature}" is withheld, but the product still shows its words in ${place}`);
+    const prints = (text: string): boolean => printsWords(text.normalize("NFC"), feature.normalize("NFC"), { anyCase: true }) || bare(text).includes(bare(feature));
+    const place = places.find((candidate) => prints(candidate.text));
+    if (place !== undefined) refuse(ctx.files.site, `products.items["${key}"].withheldFeatures[${at}].feature`, `"${feature}" is withheld, but the product still shows its words in ${place.where}`);
   });
 }
 
-/** What the product gains beyond its specs, where the sidecar shows it; `summary` is the English its page shows as its summary. */
-export function productExtras(ctx: Context, product: CollectedProductEntry, index: number, summary: string): ProductExtras {
+/**
+ * What the product gains beyond its specs, where the sidecar shows it; `summary` is the English its page shows as its
+ * summary, `others` the rest it shows. `printed` gives the features and parts shown as printed, which the cites check reads.
+ */
+export function productExtras(ctx: Context, product: CollectedProductEntry, index: number, summary: string, others: OtherShown): ProductExtras {
   const technical = productTechnical(ctx, product, index);
   const item = withheldFeatures(ctx, product);
   const withheld = item.withheld;
-  const features = productFeatures(
+  const features = shownFeatures(
     ctx,
     product,
     summary,
     withheld.map((entry) => entry.feature),
   );
-  const withheldTexts = withheld.map((entry) => entry.feature);
-  const shownPrinted = features === undefined ? [] : printedFeatures(product).filter((feature) => !withheldTexts.includes(feature) && !printsWords(summary, feature, { anyCase: true }));
-  checkWithheldWords(ctx, item.key, withheld, shownPrinted, summary);
-  const separate = separateParts(ctx, product, summary);
+  const parts = shownParts(ctx, product, index, summary, features);
+  checkWithheldWords(ctx, item.key, withheld, [
+    ...features.map((text) => ({ where: `its feature "${text}"`, text })),
+    ...parts.map((text) => ({ where: `its part sold separately "${text}"`, text })),
+    { where: "its summary", text: summary },
+    { where: "its type line", text: others.type },
+    ...others.facts.map((fact) => ({ where: `its fact "${fact.label}"`, text: fact.value })),
+  ]);
+  const featureLines = inGreek(ctx, features);
+  const partLines = inGreek(ctx, parts);
   return {
     fields: {
       ...(technical === undefined ? {} : { technical: technical.table }),
-      ...(features === undefined ? {} : { features: [...features] }),
-      ...(separate === undefined ? {} : { scope: { included: [], separate: [...separate], shown: [] } }),
+      ...(featureLines === undefined ? {} : { features: [...featureLines] }),
+      ...(partLines === undefined ? {} : { scope: { included: [], separate: [...partLines], shown: [] } }),
     },
+    printed: { features, separate: parts },
     unknown: [...technicalNote(technical?.words ?? []), ...new Set(withheld.map((entry) => entry.note))],
     sources: technical === undefined ? [] : tableSources(ctx, product, index),
   };

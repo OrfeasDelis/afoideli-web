@@ -67,7 +67,7 @@ describe("a document supplied by hand, held with no file and no address", () => 
       collection.documents = [...(collection.documents as unknown[]), other];
       firstProduct(copy).cites = [...(firstProduct(copy).cites as string[]), `${name}#page=1`];
     });
-    expect(() => family(twice)).toThrow(new RegExp(`collected\\.json: products\\[0\\]\\.cites: two documents answer to the name ${name.replace(/\./gu, "\\.")}`, "u"));
+    expect(() => family(twice)).toThrow(new RegExp(`collected\\.json: (products\\[0\\]\\.cites|collection\\.finishes\\[1\\]\\.sourceUrl): two documents answer to the name ${name.replace(/\./gu, "\\.")}`, "u"));
   });
 });
 

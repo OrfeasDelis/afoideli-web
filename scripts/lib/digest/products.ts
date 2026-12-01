@@ -110,7 +110,7 @@ function specFacts(ctx: Context, product: CollectedProductEntry, index: number, 
   });
   const facts = product.specs.flatMap((spec, at): readonly Fact[] => {
     if (spec.label === null || leaveOut.includes(spec.label)) return [];
-    const target = targets[spec.label] ?? refuse(ctx.files.site, "products.specs", `no entry for the printed label "${spec.label}" (${field}.specs[${at}]); give it a field of ${ctx.site.category}, or leaveOut with the reason`);
+    const target = ownEntry(targets, spec.label) ?? refuse(ctx.files.site, "products.specs", `no entry for the printed label "${spec.label}" (${field}.specs[${at}]); give it a field of ${ctx.site.category}, or leaveOut with the reason`);
     if ("leaveOut" in target) return [];
     const order = family.findIndex((entry) => entry.key === target.key);
     const own = family[order] ?? refuse(ctx.files.site, `products.specs["${spec.label}"].key`, `"${target.key}" is not a field of ${ctx.site.category} (${listed(family.map((entry) => entry.key))})`);
@@ -158,7 +158,7 @@ function checkCardFacts(ctx: Context, keyed: readonly (readonly KeyedFact[])[]):
 
 /** A file's title: the part of the collected title the sidecar names (the collector's remark left off), else the collected title. */
 function documentTitle(ctx: Context, collected: string): string {
-  const shown = ctx.site.products?.documentTitles[collected];
+  const shown = ownEntry(ctx.site.products?.documentTitles ?? {}, collected);
   if (shown === undefined) return collected;
   if (!collected.includes(shown)) refuse(ctx.files.site, `products.documentTitles["${collected}"]`, `"${shown}" is not part of the collected title`);
   return shown;
@@ -224,7 +224,7 @@ interface Shown<T> {
 /** The type line: the printed English with the glossary's Greek, or the sidecar's sentence case of both (products.typeLines). */
 function typeLineOf(ctx: Context, typeEn: string): Shown<Words> {
   const printed = { el: greek(ctx, typeEn), en: typeEn };
-  const cased = ctx.site.products?.typeLines[typeEn];
+  const cased = ownEntry(ctx.site.products?.typeLines ?? {}, typeEn);
   if (cased === undefined) return { value: printed, cased: false, lookAlikes: [] };
   checkCased(ctx, `products.typeLines["${typeEn}"]`, printed, cased);
   return { value: cased, cased: true, lookAlikes: lookAlikesOf(printed, cased) };
@@ -300,7 +300,7 @@ function finishPartsOf(ctx: Context, product: CollectedProductEntry, item: ItemM
 /** The uses a product lists: its item's own, else its printed type line's; each a use that line names. */
 function usesOf(ctx: Context, product: CollectedProductEntry, item: ItemMatch): readonly ProductUse[] | undefined {
   const own = item.item?.use;
-  const uses = own ?? ctx.site.products?.uses[product.type];
+  const uses = own ?? ownEntry(ctx.site.products?.uses ?? {}, product.type);
   const field = own === undefined ? `products.uses["${product.type}"]` : `products.items["${item.key}"].use`;
   const unnamed = uses?.find((use) => !USE_WORDS[use].test(product.type));
   if (unnamed !== undefined) refuse(ctx.files.site, field, `the printed type "${product.type}" names no ${unnamed}`);
@@ -369,7 +369,7 @@ function checkCaptioned(ctx: Context, item: ItemMatch, shown: CollectedProductEn
  * prestige. The digest stops on any other.
  */
 function captionOf(ctx: Context, item: ItemMatch, file: string): Pick<GalleryImage, "caption"> {
-  const given = item.item?.captions[file];
+  const given = ownEntry(item.item?.captions ?? {}, file);
   if (given === undefined) return {};
   const field = `products.items["${item.key}"].captions["${file}"]`;
   const rows = given.shows.map((row, at) => {
@@ -460,7 +460,7 @@ function mapProduct(
     // A dimensioned drawing (cut from the maker's data sheet) says so, so that no one reads it as a photograph.
     const drawing = image.kind === "drawing" ? { el: `${alt.el}: διαστασιολογημένο σχέδιο`, en: `${alt.en}: dimensioned drawing` } : alt;
     // The sidecar's own words for a picture it has seen, where the generic line would not say what it shows.
-    const own = item.item?.alts[image.file];
+    const own = ownEntry(item.item?.alts ?? {}, image.file);
     return {
       src: picturePath(ctx, image.file, slug),
       ...fitInside(image.width, image.height, MAX_SIDE),
@@ -485,7 +485,10 @@ function mapProduct(
   if (cardAt === -1) refuse(ctx.files.site, `products.items["${item.key}"].card`, `"${cardFile}" is not a photograph this product shows`);
   const keyed = specFacts(ctx, product, index, item);
   // A product's own technical table and printed features, where the sidecar shows them (product-extras.ts).
-  const extras = productExtras(ctx, product, index, summary.value?.en ?? "");
+  const extras = productExtras(ctx, product, index, summary.value?.en ?? "", {
+    type: type.en,
+    facts: keyed.map(({ fact }) => ({ label: fact.label.en, value: fact.value === null ? "" : typeof fact.value === "string" ? fact.value : fact.value.en })),
+  });
   const unknown = [
     ...(product.description == null && item.item?.summary === undefined ? [NO_DESCRIPTION] : []),
     ...(unlabelled.length === 0 ? [] : [`${unlabelled.length} printed ${unlabelled.length === 1 ? "value has" : "values have"} no label and ${unlabelled.length === 1 ? "is" : "are"} not shown: ${unlabelled.join(", ")}`]),
@@ -515,8 +518,8 @@ function mapProduct(
       ...extras.sources,
       ...citedSources(ctx, product, index, {
         specs: keyed.map((entry) => entry.at),
-        features: (extras.fields.features ?? []).map((feature) => feature.en),
-        separate: (extras.fields.scope?.separate ?? []).map((part) => part.en),
+        features: extras.printed.features,
+        separate: extras.printed.separate,
       }),
     ],
     ...(unknown.length === 0 ? {} : { unknown }),

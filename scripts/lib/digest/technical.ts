@@ -13,7 +13,7 @@
 // value with no such word stays a plain string.
 import type { z } from "zod";
 import type { CollectionSchema } from "../../../lib/content/schemas/records.ts";
-import { greek, listed, type Context } from "./context.ts";
+import { greek, listed, ownEntry, type Context } from "./context.ts";
 import type { CollectedTechnicalEntry, RowMatcher } from "./schemas.ts";
 import { refuse } from "./schemas.ts";
 import { textValue, typeset } from "./text.ts";
@@ -152,7 +152,7 @@ function unreadGroups(ctx: Context, rows: readonly Row[], groups: readonly Group
  * word list's Greek for the words it prints; a plain string when the Greek is the printed text.
  */
 function valueOf(ctx: Context, value: string): Glossed<TechRow["values"][number]> {
-  const own = ctx.site.glossary[value];
+  const own = ownEntry(ctx.site.glossary, value);
   if (own !== undefined) return { value: textValue(typeset({ el: own, en: value })), words: [] };
   const glossed = greekWords(value);
   return { value: textValue(typeset({ el: glossed.el, en: value })), words: glossed.words };

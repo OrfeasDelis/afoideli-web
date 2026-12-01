@@ -1392,6 +1392,8 @@
     "products[].mandatoryProducts": "The built-in part the page names under an empty heading: shown from the price list among the parts sold separately, by its code.",
     "products[].orderSeparately": "The page's dialog «Product to be ordered separately»: shown from the price list among the parts sold separately, by its code.",
     "products[].typeElsewhere": "Where the <h1> carries «_x000D_» (F5809E2): the <h1> as saved and the description's bold title, which is the type shown; the product's unknown says so.",
+    "products[].separate[].printed": "What each part's text joins, as printed: the tie sentence's source, an option's block name and code, a part's label and code; the text shows it.",
+    "products[].separate[].option": "The option article's code, by which the part names its block (collection.optionArticles): the text shows its name and code.",
     "products[].specs[].printed": "The line as printed, before it was split at its colon.",
     "products[].specs[].iconAlt": "The icon's alt text.",
     "products[].specs[].icon": "The icon the «Features» tab draws beside a line: the site draws its own icons.",

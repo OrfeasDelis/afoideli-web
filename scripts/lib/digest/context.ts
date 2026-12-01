@@ -67,7 +67,7 @@ const baseName = (file: string): string => fileName(file).replace(/\.[^.]+$/, ""
 
 /** A document's path from the repository: its one copy in the brand folder when brand.json names it, else beside the collection. */
 export function documentPath(ctx: Context, file: string): string {
-  const mapped = ctx.brand.documents[fileName(file)];
+  const mapped = ownEntry(ctx.brand.documents, fileName(file));
   return mapped === undefined ? `${ctx.input.folder}/${file}` : `${ctx.input.brandFolder}/${mapped}`;
 }
 
