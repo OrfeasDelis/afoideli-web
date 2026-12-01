@@ -270,6 +270,13 @@ class RobotsUnreadAndPassthroughs(Downloader):
         self.assertTrue(fetch.passes_through(MAKER + "/s.php?u=https%2525253A%2525252F%2525252Fdam.other.test"))
         self.assertTrue(fetch.passes_through(MAKER + "/s.php?u=%25252525"))
 
+    def test_a_plus_sign_before_the_address_hides_no_passthrough(self):
+        # A form-encoded query writes a space as «+»: «?url=+https://…» serves that address all the same.
+        self.assertTrue(fetch.passes_through(MAKER + "/scrapedcontent.php?url=+https://dam.other.test/1.jpg"))
+        self.assertTrue(fetch.passes_through(MAKER + "/scrapedcontent.php?url=%2B+%20//dam.other.test/1.jpg"))
+        self.assertTrue(fetch.passes_through(MAKER + "/proxy.php?+https://dam.other.test/1.jpg"))
+        self.assertFalse(fetch.passes_through(MAKER + "/photo.png?size=1+2&name=a+b"))
+
     def test_a_query_without_an_address_is_no_passthrough(self):
         self.assertFalse(fetch.passes_through(MAKER + "/photo.png?width=800&v=2"))
         self.assertTrue(fetch.passes_through(MAKER + "/s.php?url=%2F%2Fdam.other.test%2F1.jpg"))
