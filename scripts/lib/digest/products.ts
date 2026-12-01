@@ -486,7 +486,9 @@ function mapProduct(
   const keyed = specFacts(ctx, product, index, item);
   // A product's own technical table and printed features, where the sidecar shows them (product-extras.ts).
   const extras = productExtras(ctx, product, index, summary.value?.en ?? "", {
+    name: product.name,
     type: type.en,
+    alts: shown.map((image, at) => ({ file: image.file, text: gallery[at]?.alt.en ?? "" })),
     facts: keyed.map(({ fact }) => ({ label: fact.label.en, value: fact.value === null ? "" : typeof fact.value === "string" ? fact.value : fact.value.en })),
   });
   const unknown = [

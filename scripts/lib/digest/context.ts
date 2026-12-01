@@ -110,7 +110,13 @@ export function isCollectedFile(ctx: Context, file: string): boolean {
   return allImages(ctx).some((image) => image.file === file) || swatches.includes(file);
 }
 
-/** A record's own entry for a key, never one every object inherits («constructor», «toString»). */
+/**
+ * A record's own entry for a key, never one every object inherits («constructor», «toString»). The sidecar lookups by a
+ * product's code, name, type, labels, file titles, captions and alts, the glossary, the brand's documents, the finish
+ * groups' headings and the decor variants read through it; some other lookups keyed by printed data still index plain
+ * objects (in brand.ts, decor-products.ts, digest.ts, measure.ts, media.ts, range.ts, share.ts, tables.ts and
+ * technical.ts: the third code review of the Fima import lists them), which no plausible key reaches.
+ */
 export function ownEntry<T>(record: Readonly<Record<string, T>>, key: string): T | undefined {
   return Object.hasOwn(record, key) ? record[key] : undefined;
 }
