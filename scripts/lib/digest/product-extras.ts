@@ -123,13 +123,14 @@ function printedParts(product: CollectedProductEntry): readonly { readonly text:
 
 /**
  * The parts shown, as printed: none without the sidecar's word (products.separate); but one whose words the summary
- * shows. A part a shown feature prints stops the digest, so that neither list hides it behind the other.
+ * shows. A part that is a shown feature's very line (white space and letter case aside) stops the digest, so that
+ * neither list hides it behind the other; a feature that only mentions a part («Supplied without RB 20») does not.
  */
 function shownParts(ctx: Context, product: CollectedProductEntry, index: number, summary: string, features: readonly string[]): readonly string[] {
   if (ctx.site.products?.separate !== true) return [];
   const shown = printedParts(product).filter((part) => !printsWords(summary, part.text, { anyCase: true }));
   shown.forEach((part) => {
-    const feature = features.find((text) => printsWords(spaced(text), spaced(part.text), { anyCase: true }));
+    const feature = features.find((text) => spaced(text).toLowerCase() === spaced(part.text).toLowerCase());
     if (feature !== undefined) refuse(ctx.files.collected, `products[${index}].separate[${part.at}]`, `"${part.text}" is printed in the shown feature "${feature}": show it in one list`);
   });
   return shown.map((part) => part.text);
@@ -173,22 +174,42 @@ function tableSources(ctx: Context, product: CollectedProductEntry, index: numbe
 
 /** What else the product shows, beside its features and parts, that a withheld feature's words must not reach. */
 export interface OtherShown {
+  /** The product's name. */
+  readonly name: string;
   /** The English type line shown. */
   readonly type: string;
-  /** The English of each key fact shown, by its label. */
+  /** The English of each key fact shown, its label and its value. */
   readonly facts: readonly { readonly label: string; readonly value: string }[];
+  /** The English alt text of each picture the product shows, by file. */
+  readonly alts: readonly { readonly file: string; readonly text: string }[];
 }
 
 /**
- * A withheld feature's words still reach the page where a shown feature, a part sold separately, the summary, the type
- * line or a key fact prints them: letter case, Unicode form and the amount of white space aside, and also with all white
- * space removed («160mm» prints «160 mm»). The digest stops, naming where, so that withholding is never half done.
+ * A text as the runs the withheld-words check compares: compatibility forms folded (NFKC: «１６０» is «160»), invisible
+ * format characters removed (\p{Cf}: a zero-width space, a soft hyphen, a word joiner), letter case aside, then each
+ * run of letters and each run of digits, in order; spaces, punctuation and symbols only separate them.
+ */
+export function runsOf(text: string): readonly string[] {
+  return text.normalize("NFKC").replace(/\p{Cf}/gu, "").toLowerCase().match(/\p{L}+|\p{N}+/gu) ?? [];
+}
+
+/** Whether `runs` holds `phrase`'s runs side by side, in its order: «spout 160 mm» in «Spout: 160 mm», not «60 mm» in «160 mm». */
+function holdsRuns(runs: readonly string[], phrase: readonly string[]): boolean {
+  if (phrase.length === 0) return false;
+  return runs.some((_, start) => phrase.every((run, at) => runs[start + at] === run));
+}
+
+/**
+ * A withheld feature's words still reach the page where a shown feature, a part sold separately, the summary, the name,
+ * the type line, a key fact (its label and value read as one line) or an alt text prints them: each compared as runs of
+ * letters and of digits (runsOf), the withheld feature's runs side by side in the place's. The same words in another
+ * order («160 mm spout») are not caught. The digest stops, naming where, so that withholding is never half done.
  */
 function checkWithheldWords(ctx: Context, key: string, withheld: readonly { readonly feature: string }[], places: readonly { readonly where: string; readonly text: string }[]): void {
-  const bare = (text: string): string => text.normalize("NFC").replace(/\s+/gu, "").toLowerCase();
+  const read = places.map((place) => ({ ...place, runs: runsOf(place.text) }));
   withheld.forEach(({ feature }, at) => {
-    const prints = (text: string): boolean => printsWords(text.normalize("NFC"), feature.normalize("NFC"), { anyCase: true }) || bare(text).includes(bare(feature));
-    const place = places.find((candidate) => prints(candidate.text));
+    const phrase = runsOf(feature);
+    const place = read.find((candidate) => holdsRuns(candidate.runs, phrase));
     if (place !== undefined) refuse(ctx.files.site, `products.items["${key}"].withheldFeatures[${at}].feature`, `"${feature}" is withheld, but the product still shows its words in ${place.where}`);
   });
 }
@@ -212,8 +233,10 @@ export function productExtras(ctx: Context, product: CollectedProductEntry, inde
     ...features.map((text) => ({ where: `its feature "${text}"`, text })),
     ...parts.map((text) => ({ where: `its part sold separately "${text}"`, text })),
     { where: "its summary", text: summary },
+    { where: "its name", text: others.name },
     { where: "its type line", text: others.type },
-    ...others.facts.map((fact) => ({ where: `its fact "${fact.label}"`, text: fact.value })),
+    ...others.facts.map((fact) => ({ where: `its fact "${fact.label}"`, text: `${fact.label} ${fact.value}` })),
+    ...others.alts.map((alt) => ({ where: `the alt text of ${alt.file}`, text: alt.text })),
   ]);
   const featureLines = inGreek(ctx, features);
   const partLines = inGreek(ctx, parts);

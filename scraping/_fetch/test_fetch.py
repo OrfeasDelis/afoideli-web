@@ -249,6 +249,27 @@ class RobotsUnreadAndPassthroughs(Downloader):
         self.assertIn("passes another one through", detail)
         self.assertNotIn(through, Web.asked)
 
+    def test_a_doubly_encoded_passthrough_is_refused_and_not_asked_for(self):
+        through = MAKER + "/scrapedcontent.php?url=https%253A%252F%252Fdam.other.test%252F1.jpg"
+        self.serve({MAKER + "/photo.jpg": moved(through), through: image()})
+        status, detail = fetch.fetch(line())[:2]
+        self.assertEqual(status, "refused")
+        self.assertIn("passes another one through", detail)
+        self.assertNotIn(through, Web.asked)
+
+    def test_a_passthrough_that_takes_the_whole_query_is_refused_and_not_asked_for(self):
+        for through in (MAKER + "/proxy.php?https://dam.other.test/1.jpg", MAKER + "/proxy.php?https:/dam.other.test/1.jpg&w=1",
+                        MAKER + "/proxy.php?\\\\dam.other.test\\1.jpg"):
+            with self.subTest(through=through):
+                Web.asked = []
+                self.serve({MAKER + "/photo.jpg": moved(through), through: image()})
+                self.assertEqual(fetch.fetch(line())[0], "refused")
+                self.assertNotIn(through, Web.asked)
+
+    def test_a_query_still_encoded_after_three_rounds_is_taken_for_a_passthrough(self):
+        self.assertTrue(fetch.passes_through(MAKER + "/s.php?u=https%2525253A%2525252F%2525252Fdam.other.test"))
+        self.assertTrue(fetch.passes_through(MAKER + "/s.php?u=%25252525"))
+
     def test_a_query_without_an_address_is_no_passthrough(self):
         self.assertFalse(fetch.passes_through(MAKER + "/photo.png?width=800&v=2"))
         self.assertTrue(fetch.passes_through(MAKER + "/s.php?url=%2F%2Fdam.other.test%2F1.jpg"))

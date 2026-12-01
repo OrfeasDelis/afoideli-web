@@ -59,15 +59,16 @@ describe("a document supplied by hand, held with no file and no address", () => 
   });
 
   it.each([
-    ["two documents supplied by hand under one title", { ...LIST, retrieved: "2026-12-02" }, "LISTINO 2026.pdf"],
-    ["a document supplied by hand whose title is a product file's name", { ...LIST, title: "rv100-sheet.pdf" }, "rv100-sheet.pdf"],
-  ])("refuses %s: a cite could find either", (_name, other, name) => {
+    // The collection's own fact (its finish on page 3) names the list first; the product's cite names the sheet.
+    ["two documents supplied by hand under one title", { ...LIST, retrieved: "2026-12-02" }, "LISTINO 2026.pdf", "collection\\.finishes\\[1\\]\\.sourceUrl"],
+    ["a document supplied by hand whose title is a product file's name", { ...LIST, title: "rv100-sheet.pdf" }, "rv100-sheet.pdf", "products\\[0\\]\\.cites"],
+  ])("refuses %s: a cite could find either", (_name, other, name, field) => {
     const twice = edited(SUPPLIED, (copy) => {
       const collection = collectionOf(copy);
       collection.documents = [...(collection.documents as unknown[]), other];
       firstProduct(copy).cites = [...(firstProduct(copy).cites as string[]), `${name}#page=1`];
     });
-    expect(() => family(twice)).toThrow(new RegExp(`collected\\.json: (products\\[0\\]\\.cites|collection\\.finishes\\[1\\]\\.sourceUrl): two documents answer to the name ${name.replace(/\./gu, "\\.")}`, "u"));
+    expect(() => family(twice)).toThrow(new RegExp(`collected\\.json: ${field}: two documents answer to the name ${name.replace(/\./gu, "\\.")}`, "u"));
   });
 });
 

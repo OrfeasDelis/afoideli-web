@@ -43,7 +43,19 @@ function checkShown(ctx: Context, product: CollectedProductEntry, index: number,
 }
 
 /** A document's identity: its file; one with no file (supplied by hand) is itself, every field alike. */
-const identity = (document: CollectedDocumentEntry): string => (document.file == null ? `entry:${JSON.stringify(document)}` : `file:${document.file}`);
+const identity = (document: CollectedDocumentEntry): string => (document.file == null ? `entry:${sortedJson(document)}` : `file:${document.file}`);
+
+/** A value as JSON with every object's keys in sorted order, so that the order a collector wrote them in counts for nothing. */
+function sortedJson(value: unknown): string {
+  if (Array.isArray(value)) return `[${value.map(sortedJson).join(",")}]`;
+  if (value !== null && typeof value === "object") {
+    return `{${Object.keys(value)
+      .sort()
+      .map((key) => `${JSON.stringify(key)}:${sortedJson((value as Readonly<Record<string, unknown>>)[key])}`)
+      .join(",")}}`;
+  }
+  return JSON.stringify(value) ?? "null";
+}
 
 /** The documents, each once by its identity. */
 export function distinct(documents: readonly CollectedDocumentEntry[]): readonly CollectedDocumentEntry[] {
@@ -55,10 +67,14 @@ const COUNTS = ["no", "one", "two", "three", "four", "five", "six", "seven", "ei
 /** Why a name two documents or more answer to is refused: how many, each named, and the advice that fits them. */
 export function sharedName(name: string, documents: readonly CollectedDocumentEntry[]): string {
   const each = documents.map((document) => `«${document.title}»${document.file == null ? " (supplied by hand)" : ` (${document.file})`}`);
-  const files = documents.every((document) => document.file != null);
-  return `${COUNTS[documents.length] ?? String(documents.length)} documents answer to the name ${name}: ${each.join(", ")}; ${
-    files ? "rename the files so that each has a name of its own" : "give each a title of its own"
-  }`;
+  const files = documents.filter((document) => document.file != null).length;
+  const advice =
+    files === documents.length
+      ? "rename the files so that each has a name of its own"
+      : files === 0
+        ? "give each a title of its own"
+        : `rename the file${files === 1 ? "" : "s"}, or give the document${documents.length - files === 1 ? "" : "s"} supplied by hand another title`;
+  return `${COUNTS[documents.length] ?? String(documents.length)} documents answer to the name ${name}: ${each.join(", ")}; ${advice}`;
 }
 
 /** The product's cited documents as sources, each once, in the order first cited; none where it cites nothing. */
