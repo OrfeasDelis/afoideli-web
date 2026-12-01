@@ -100,7 +100,8 @@ def robots_unread(url):
 
 # An address at the start of a text: a scheme and two slashes or backslashes, two alone (scheme-relative), or http(s)
 # with one, as browsers read «https:/host».
-ADDRESS_START = re.compile(r"^\s*(?:[a-z][a-z0-9+.-]*:)?[\\/]{2}|^\s*https?:[\\/]", re.I)
+# White space before the address, or the «+» a form-encoded query writes for a space, hides nothing.
+ADDRESS_START = re.compile(r"^[\s+]*(?:[a-z][a-z0-9+.-]*:)?[\\/]{2}|^[\s+]*https?:[\\/]", re.I)
 
 
 def passes_through(url):
