@@ -98,11 +98,28 @@ def robots_unread(url):
     return robots.reason if isinstance(robots, RobotsUnread) else None
 
 
+# An address at the start of a text: a scheme and two slashes or backslashes, two alone (scheme-relative), or http(s)
+# with one, as browsers read «https:/host».
+ADDRESS_START = re.compile(r"^\s*(?:[a-z][a-z0-9+.-]*:)?[\\/]{2}|^\s*https?:[\\/]", re.I)
+
+
 def passes_through(url):
-    """Whether an address serves another one: a query value that is itself an absolute address
-    (scrapedcontent.php?url=https://…)."""
-    values = urllib.parse.parse_qsl(urllib.parse.urlsplit(url).query, keep_blank_values=True)
-    return any(re.match(r"(?:[a-z][a-z0-9+.-]*:)?//", value.strip(), re.I) for _, value in values)
+    """Whether an address serves another one: its query, or a key or a value of it, is itself an address
+    (scrapedcontent.php?url=https://…, proxy.php?https://…), read raw and unquoted up to three times; a query still
+    percent-encoded after three rounds is taken for one, since it cannot be read."""
+    query = urllib.parse.urlsplit(url).query
+    if not query:
+        return False
+    readings = [query]
+    for _ in range(3):
+        readings.append(urllib.parse.unquote(readings[-1]))
+    if re.search(r"%[0-9a-f]{2}", readings[-1], re.I):
+        return True
+    for text in dict.fromkeys(readings):
+        parts = [text] + [side for pair in re.split(r"[&;]", text) for side in pair.split("=", 1)]
+        if any(ADDRESS_START.match(part) for part in parts):
+            return True
+    return False
 
 
 def target_of(entry):
