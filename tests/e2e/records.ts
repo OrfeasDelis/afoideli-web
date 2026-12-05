@@ -5,6 +5,7 @@
 import { readdirSync, readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import * as z from "zod";
+import { joinUnits } from "../../lib/format.ts";
 
 const CONTENT = fileURLToPath(new URL("../../content/", import.meta.url));
 
@@ -94,7 +95,18 @@ const ProductOptions = z.object({
 const CollectionId = z.object({ id: z.string(), slug: z.string() });
 
 type OptionOf = z.infer<typeof OptionRecord>;
-const greek = (option: OptionOf): string => (typeof option.name === "string" ? option.name : option.name.el);
+
+/**
+ * A record's words as the page shows them, for comparing with the page's text: the page joins a figure to its unit with
+ * a non-breaking space (joinUnits, lib/format.ts), and any run of white space reads as one space, so a record's words and
+ * the page's agree whatever the typesetting does to them (a name such as «Λαβή 120 mm», a maker's sentence such as «…ο
+ * κωδικός F1420_ _»). A test passes the page's text through it too.
+ */
+export function shown(text: string): string {
+  return joinUnits(text).replace(/\s+/gu, " ").trim();
+}
+
+const greek = (option: OptionOf): string => shown(typeof option.name === "string" ? option.name : option.name.el);
 
 /** A product whose record takes articles sold separately (a handle, a rosette: a finish option with separate: true). */
 export interface SeparateCase {
@@ -106,11 +118,11 @@ export interface SeparateCase {
   readonly listing: string | null;
   /** Whether its card has a photograph: a cell without one is a line of its name, with no finishes. */
   readonly photographed: boolean;
-  /** Its own documented finishes, as its cards take them: Greek names, and whether each has a material image. */
+  /** Its own documented finishes, as its cards take them: Greek names as shown, and whether each has a material image. */
   readonly own: readonly { readonly name: string; readonly swatch: boolean }[];
-  /** Its groups of articles sold separately, in order: the legend and each article's Greek name and state. */
+  /** Its groups of articles sold separately, in order: the legend and each article's Greek name, as shown, and state. */
   readonly groups: readonly { readonly legend: string; readonly articles: readonly { readonly name: string; readonly status: string }[] }[];
-  /** The Greek names of its articles that no product of its category has for a finish of its own. */
+  /** The Greek names of its articles, as shown, that no product of its category has for a finish of its own. */
   readonly articlesOnly: readonly string[];
 }
 
@@ -122,7 +134,8 @@ export function productsWithSeparateOptions(): readonly SeparateCase[] {
     .filter((record) => record.finishes.some((option) => option.separate === true))
     .map((record) => {
       const articles = record.finishes.filter((option) => option.separate === true);
-      const legends = [...new Set(articles.map((option) => option.group?.el ?? ""))];
+      const legendOf = (option: OptionOf): string => shown(option.group?.el ?? "");
+      const legends = [...new Set(articles.map(legendOf))];
       const ownNames = new Set(
         products.filter((other) => other.category === record.category).flatMap((other) => other.finishes.filter((option) => option.separate !== true).map(greek)),
       );
@@ -136,7 +149,7 @@ export function productsWithSeparateOptions(): readonly SeparateCase[] {
         own: record.finishes.filter((option) => option.separate !== true && option.status === "documented").map((option) => ({ name: greek(option), swatch: option.swatch !== null })),
         groups: legends.map((legend) => ({
           legend,
-          articles: articles.filter((option) => (option.group?.el ?? "") === legend).map((option) => ({ name: greek(option), status: option.status })),
+          articles: articles.filter((option) => legendOf(option) === legend).map((option) => ({ name: greek(option), status: option.status })),
         })),
         articlesOnly: [...new Set(articles.map(greek))].filter((name) => !ownNames.has(name)),
       };
