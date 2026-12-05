@@ -8,6 +8,7 @@ import { problem } from "../problems.ts";
 import type { PathSegment, Problem } from "../problems.ts";
 import type { Collection, FormatLegend, FormatRow, Product, TechTable } from "../schemas/index.ts";
 import type { ContentSet } from "../source.ts";
+import { checkSeparate } from "./separate.ts";
 
 function list(ids: Iterable<string>): string {
   const all = [...ids];
@@ -121,6 +122,8 @@ function checkProduct(file: string, data: Product): Problem[] {
     ...data.finishes.flatMap((finish, i) =>
       finish.chart === undefined ? [] : [problem(file, ["finishes", i, "chart"], "rule-3", `"${finish.chart}" names a colour chart, but a product holds none`)],
     ),
+    // The articles sold separately that the product takes: what a group, a size's code and a photograph may say of them.
+    ...checkSeparate(file, data),
   ];
 }
 

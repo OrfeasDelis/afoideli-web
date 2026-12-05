@@ -376,7 +376,14 @@ export interface ProductView extends PageCommon {
   readonly features: readonly string[];
   readonly formats: readonly FormatRowView[];
   readonly formatLegend: readonly FormatLegendView[];
+  /** The product's own finishes, never an article sold separately that it takes. */
   readonly finishes: readonly OptionView[];
+  /**
+   * The articles sold separately that the product takes (a handle, a rosette: ProductOption.separate), in the record's
+   * order, each with its group, the list the sheet draws it in; never among `finishes`, so that nothing that counts,
+   * lists, filters or searches a product's finishes reads them. Left out when the product takes none.
+   */
+  readonly separateOptions?: readonly OptionView[];
   /** The name of each part of a combined finish, in the page's language; left out when the record names none. */
   readonly finishParts?: readonly string[];
   readonly keyFacts: readonly SpecRowView[];

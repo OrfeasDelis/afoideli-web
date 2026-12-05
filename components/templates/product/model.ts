@@ -190,6 +190,15 @@ export function finishGroups(finishes: readonly OptionView[], t: Translate): rea
   return [{ legend, options: finishes.map(swatchOption) }];
 }
 
+/**
+ * The articles sold separately that the product takes (a handle, a rosette: ProductView.separateOptions), as option
+ * groups by their record's group, in the order the groups first appear: lists of their own, drawn after the finishes,
+ * each holding its own choice (SheetOptions); each article keeps its note, its code. None for a product that takes none.
+ */
+export function separateGroups(view: Pick<ProductView, "separateOptions">): readonly FinishGroup[] {
+  return grouped(view.separateOptions ?? [], (article) => article.group ?? "", true);
+}
+
 /** How many options each of several groups shows before «Εμφάνιση όλων (n)». */
 export const GROUP_SHOWN = 4;
 
@@ -333,7 +342,7 @@ export function sheetPlan(view: ProductView, t: Translate): SheetPlan {
   const facts = sheetFacts(view, t);
   const panel: Readonly<Record<PanelBlock, boolean>> = {
     facts: facts.facts.length > 0 || facts.notes.length > 0 || facts.scope !== undefined || facts.versions !== undefined,
-    options: view.finishes.length > 0 || view.formats.length > 0,
+    options: view.finishes.length > 0 || view.formats.length > 0 || (view.separateOptions ?? []).length > 0,
     action: true,
   };
   const sections: Readonly<Record<SheetSection, boolean>> = {
