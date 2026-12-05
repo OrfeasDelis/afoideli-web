@@ -5,6 +5,8 @@
 // collection and product the content layer serves, in both languages. The demo's pages join in the review stage only
 // (tests/pages/production-stage.test.tsx runs the production stage).
 import "@testing-library/jest-dom/vitest";
+import { readdirSync, readFileSync } from "node:fs";
+import { join } from "node:path";
 import { cleanup } from "@testing-library/react";
 import type { ReactElement } from "react";
 import { afterEach, describe, expect, it, vi } from "vitest";
@@ -26,6 +28,36 @@ import { renderClient } from "../behaviour/render-client.tsx";
 afterEach(cleanup);
 
 const LOCALES = ["el", "en"] as const;
+
+/** The tile sub-categories the collection records are filed under, read from content/, each once. */
+function tileSubs(): readonly string[] {
+  const dir = join(process.cwd(), "content", "collections");
+  const subs = readdirSync(dir)
+    .filter((file) => file.endsWith(".json"))
+    .map((file) => JSON.parse(readFileSync(join(dir, file), "utf8")) as { category?: string; sub?: string | null })
+    .filter((record) => record.category === "tiles" && typeof record.sub === "string")
+    .map((record) => record.sub as string);
+  return [...new Set(subs)];
+}
+
+interface TaxonomyCategory {
+  readonly id: string;
+  readonly subs?: readonly { readonly id: string; readonly label: { readonly el: string } }[];
+}
+
+function taxonomy(): readonly TaxonomyCategory[] {
+  return JSON.parse(readFileSync(join(process.cwd(), "content", "taxonomy", "categories.json"), "utf8")) as readonly TaxonomyCategory[];
+}
+
+/** A category's sub-category ids, as the taxonomy lists them. */
+function taxonomySubs(category: string): readonly string[] {
+  return (taxonomy().find((entry) => entry.id === category)?.subs ?? []).map((sub) => sub.id);
+}
+
+/** A tile sub-category's Greek label, as the taxonomy writes it. */
+function subLabel(sub: string): string {
+  return taxonomy().find((entry) => entry.id === "tiles")?.subs?.find((entry) => entry.id === sub)?.label.el ?? sub;
+}
 
 async function listing(category: string, locale: "el" | "en", sub?: string): Promise<HTMLElement> {
   const element = await ProductListing({ category, locale, ...(sub === undefined ? {} : { sub }) });
@@ -110,12 +142,15 @@ describe("the tile listing's filters", () => {
     const { container } = renderClient(await frame(element.props));
     const facets = facetOptions(container);
     expect(facets.Brand).toEqual(["Kronos", "Mutina", "Provenza", "Florim", "Ceramica Sant'Agostino"]);
-    expect(facets["Όψη"]).toEqual(["Όψη terracotta", "Όψη μαρμάρου", "Bricklane", "Όψη πέτρας"]);
+    // The looks are read from the tile records, so that a new import that files a tile under another look needs no edit here.
+    const filed = tileSubs();
+    expect([...(facets["Όψη"] ?? [])].sort()).toEqual(filed.map((sub) => subLabel(sub)).sort());
     const items = await tileItems("el");
     const brands = new Set(items.flatMap((item) => item.values?.brand ?? []));
     expect([...brands].sort()).toEqual(["ceramica-sant-agostino", "florim", "kronos", "mutina", "provenza"]);
     const looks = new Set(items.flatMap((item) => item.values?.look ?? []));
-    expect([...looks].sort()).toEqual(["bricklane", "marble", "stone", "terracotta"]);
+    expect([...looks].sort()).toEqual([...filed].sort());
+    expect(filed).toEqual(expect.arrayContaining(["bricklane", "marble", "stone", "terracotta"]));
   });
 
   it("hold the same option ids in both languages", async () => {
@@ -130,7 +165,10 @@ describe("what each category holds", () => {
     expect(holds(presence.get("mirrors"))).toBe(true);
     expect(holds(presence.get("enclosures"))).toBe(false);
     expect(holds(presence.get("tiles"), "bricklane")).toBe(true);
-    expect(holds(presence.get("tiles"), "wood")).toBe(false);
+    // Every tile sub-category of the taxonomy is held exactly when a tile record is filed under it.
+    const filed = tileSubs();
+    for (const sub of taxonomySubs("tiles")) expect(holds(presence.get("tiles"), sub)).toBe(filed.includes(sub));
+    expect(taxonomySubs("tiles").some((sub) => !filed.includes(sub))).toBe(true);
     expect(holds(presence.get("sanitary"), "washbasins")).toBe(true);
     expect(holds(presence.get("sanitary"), "baths")).toBe(false);
     expect(presence.get("accessories")?.collections).toBe((await categoryCollections("accessories", "el")).length);
