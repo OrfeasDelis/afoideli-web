@@ -11,6 +11,7 @@ import { distinct, sharedName } from "./cites.ts";
 import { CHART_CAPTIONS_NOTE, mapCharts } from "./charts.ts";
 import { mapDecorProducts } from "./decor-products.ts";
 import { checkLeftOut } from "./leftout.ts";
+import { checkUnnamed, leftOutProducts, withoutLeftOut } from "./left-out-products.ts";
 import { mapMedia, uniqueJobs, type PictureJob } from "./media.ts";
 import { relativePaths } from "./paths.ts";
 import { mapProducts, requestDownload } from "./products.ts";
@@ -340,7 +341,9 @@ function sidecarKeyFact(ctx: Context, fact: SidecarKeyFact, at: number): { reado
 
 export function digestCollection(input: DigestInput): Digest {
   const chosen = selected(input, relativePaths(input.collected, input.folder, `${input.folder}/data/collected.json`));
-  const ctx = contextOf({ ...input, collected: variantsAsProducts(input, withoutWithheldFormats(input, withoutBrandWide(input, chosen))) });
+  // The products the sidecar leaves out are dropped whole before the record is made (left-out-products.ts).
+  const left = leftOutProducts(input, chosen);
+  const ctx = contextOf({ ...input, collected: variantsAsProducts(input, withoutWithheldFormats(input, withoutBrandWide(input, withoutLeftOut(chosen, left)))) });
   checkPlace(ctx);
   const name = recordName(ctx);
   checkSizeWords(ctx);
@@ -371,6 +374,7 @@ export function digestCollection(input: DigestInput): Digest {
     ...wide,
     ...ctx.site.withheld.map((entry) => entry.note),
     ...ctx.site.withheldFormats.map((entry) => entry.note),
+    ...left.map((entry) => entry.note),
     ...(site.thickness === undefined ? [] : [site.thickness.note]),
     ...(site.configurations?.fixes ?? []).map((fix) => fix.note),
     ...sizeWordsNote(ctx),
@@ -417,5 +421,7 @@ export function digestCollection(input: DigestInput): Digest {
     downloads: downloads(ctx),
     enquiry: { types: [...site.enquiry] },
   };
-  return { collection, brand: brandRecord(ctx), products: allProducts, pictures: uniqueJobs(ctx, [...media.jobs, ...range.jobs, ...charts.jobs, ...products.jobs, ...decorProducts.jobs]) };
+  const digest: Digest = { collection, brand: brandRecord(ctx), products: allProducts, pictures: uniqueJobs(ctx, [...media.jobs, ...range.jobs, ...charts.jobs, ...products.jobs, ...decorProducts.jobs]) };
+  checkUnnamed(ctx.files.site, left, digest);
+  return digest;
 }
