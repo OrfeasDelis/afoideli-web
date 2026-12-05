@@ -1,0 +1,122 @@
+{
+  "id": "kronos-wood-side-sticks",
+  "slug": "kronos-wood-side-sticks",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Kronos Ceramiche, WOOD side, technical sheet (PDF)",
+      "file": "scraping/KRONOS/WOOD-SIDE/documents/technical-features.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/09/Woodside.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, website",
+      "file": null,
+      "url": "https://kronosceramiche.com/collections/wood-side/",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Sticks",
+  "brand": "kronos",
+  "collection": "kronos-wood-side",
+  "category": "tiles",
+  "type": {
+    "el": "Ψηφιδωτό",
+    "en": "Mosaic"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "30x30 - 12\"x12\"",
+      "thickness": 9,
+      "codes": {
+        "oak": "6606",
+        "nut": "6608"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "oak",
+      "name": "Oak",
+      "swatch": "/media/kronos/wood-side/oak-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "6606",
+        "en": "6606"
+      },
+      "image": 0
+    },
+    {
+      "id": "nut",
+      "name": "Nut",
+      "swatch": "/media/kronos/wood-side/nut-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "6608",
+        "en": "6608"
+      },
+      "image": 1
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "30x30 - 12\"x12\""
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/kronos/kronos-wood-side-sticks/6606-3.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Sticks Oak, ψηφιδωτό",
+        "en": "Sticks Oak, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-wood-side-sticks/6608-3.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Sticks Nut, ψηφιδωτό",
+        "en": "Sticks Nut, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/kronos/kronos-wood-side-sticks/6606-3.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Sticks Oak, ψηφιδωτό",
+        "en": "Sticks Oak, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

@@ -1,0 +1,100 @@
+{
+  "id": "kronos-wood-side-wood-medium",
+  "slug": "kronos-wood-side-wood-medium",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Kronos Ceramiche, WOOD side, technical sheet (PDF)",
+      "file": "scraping/KRONOS/WOOD-SIDE/documents/technical-features.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/09/Woodside.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, website",
+      "file": null,
+      "url": "https://kronosceramiche.com/collections/wood-side/",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Its rows name no colour of the collection: each finish is named by the variant its row prints («Medium»). The row «wood medium» (6617) names no colour of the collection: its colourway is «Medium».",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Wood Medium",
+  "brand": "kronos",
+  "collection": "kronos-wood-side",
+  "category": "tiles",
+  "type": {
+    "el": "Ψηφιδωτό",
+    "en": "Mosaic"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "30x30 - 12\"x12\"",
+      "thickness": 9,
+      "codes": {
+        "medium": "6617"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "medium",
+      "name": "Medium",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "6617",
+        "en": "6617"
+      },
+      "image": 0
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "30x30 - 12\"x12\""
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/kronos/kronos-wood-side-wood-medium/6617-3.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Wood Medium Medium, ψηφιδωτό",
+        "en": "Wood Medium Medium, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/kronos/kronos-wood-side-wood-medium/6617-3.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Wood Medium Medium, ψηφιδωτό",
+        "en": "Wood Medium Medium, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}
