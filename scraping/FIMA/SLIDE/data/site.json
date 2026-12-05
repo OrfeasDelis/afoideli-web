@@ -33,7 +33,6 @@
     "2/3 outlets diverter": "εκτροπέας 2/3 εξόδων",
     "3 rain jets": "3 εκροές βροχής",
     "3 volume control valves": "3 βαλβίδες ρύθμισης ροής",
-    "3-hole wall mounted basin mixer": "Μπαταρία νιπτήρα τοίχου τριών οπών",
     "3D model": "Τρισδιάστατο μοντέλο",
     "4 volume control valves": "4 βαλβίδες ρύθμισης ροής",
     "Assembly instructions": "Οδηγίες εγκατάστασης",
@@ -213,9 +212,6 @@
       }
     },
     "uses": {
-      "3-hole wall mounted basin mixer": [
-        "basin"
-      ],
       "Bidet mixer": [
         "bidet"
       ],
@@ -446,24 +442,6 @@
         "unknown": [
           "Resolved 2026-12-05, by the owner, who confirmed that a Fima order code is the article's code and the finish code joined («3. correct», to «Is a Fima order code the article plus the finish code (F5801 + CS = F5801CS)?»): every complete code on this page stands on his word but those a source prints: F5851/4INOX («MAGAZINE_SLIDE_2026.pdf», PDF page 27).",
           "«ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf» (PDF page 29) prints the tie sentence «To have a different wall handle order separately article F1420_ _» where «ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» prints none; the general list's is shown."
-        ]
-      },
-      "F5081/5N": {
-        "summary": {
-          "el": "Μπαταρία νιπτήρα τοίχου τριών οπών",
-          "en": "3-hole wall mounted basin mixer"
-        },
-        "alts": {
-          "images/23243_4d6cf36b2b4fd4f.jpg": {
-            "el": "F5081/5N, μπαταρία νιπτήρα τοίχου τριών οπών με σταυρωτές λαβές και καμπύλο στόμιο, σε λευκό φόντο",
-            "en": "F5081/5N, a three-hole wall mounted basin mixer with cross handles and a curved spout, on a white ground"
-          }
-        },
-        "unknown": [
-          "No document of the owner's prints F5081/5N: its finishes, its features and its parts are unknown, known only from its own page, which prints none of them as a field."
-        ],
-        "flags": [
-          "No document prints F5081/5N; the price lists print F5811/5 under the same name, «3-hole wall mounted basin mixer», and F5811/5 has its own page in this collection; its picture, seen, shows a mixer with cross handles and a curved spout, unlike every other article of the collection. Whether it is an article of Slide is the owner's question to Fima: not published until it is answered."
         ]
       },
       "F6893N/1": {
@@ -1413,6 +1391,12 @@
         ]
       }
     },
+    "leaveOut": [
+      {
+        "product": "F5081/5N",
+        "note": "Left out 2026-12-05, by the owner («http://localhost:3000/products/fima-slide-f5081-5n this doesnt belong to slide, remove it.»): F5081/5N, «3-hole wall mounted basin mixer» on its page, is printed in no document of the owner's; «ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» prints that name for F5811/5 (PDF page 95), F5811L/5 (PDF page 95) and F5811Z/5 (PDF page 96), each with its own page in this collection; its picture, seen, shows a mixer with cross handles and a curved spout, unlike every other article of the collection. Fima's website still lists it under Slide: its page, read 2026-11-29, is titled «Slide - F5081/5N - 3-hole wall mounted basin mixer - …», and the maker's series list of Slide holds it; collected.json keeps it as read."
+      }
+    ],
     "features": true,
     "separate": true
   },
@@ -1482,7 +1466,7 @@
     "products[].documents[].line": "The line of the saved page that prints the file's link: where it was read."
   },
   "unknown": [
-    "Each article's finishes are the ones its own rows in «ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf», the source of record, document (59 of 60 articles); a finish no row of an article names is unknown for it, never unavailable. Every one documents all six finishes of the body; F5808's row also names «SN», which no finishes page of Slide prints: withheld from its finishes until Fima settles it.",
+    "Each article's finishes are the ones its own rows in «ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf», the source of record, document (59 of 59 articles); a finish no row of an article names is unknown for it, never unavailable. Every one documents all six finishes of the body; F5808's row also names «SN», which no finishes page of Slide prints: withheld from its finishes until Fima settles it.",
     "Every documented finish shows its complete order code, the article's code and the finish code joined («F5801INOX»): 354 finishes of 59 articles. 52 codes of them a source prints as that very string (the captions of «MAGAZINE_SLIDE_2026.pdf», the captions of «ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf», the captions of «ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf» and the configurator's codes by finish saved inside 6 product pages); the other 302 stand on the owner's word. Resolved 2026-12-05, by the owner, who confirmed that a Fima order code is the article's code and the finish code joined («3. correct», to «Is a Fima order code the article plus the finish code (F5801 + CS = F5801CS)?»); every complete code a source prints for these articles is that join, and each row of the price list prints the article's code with the blanks for the finish code at its end («F5801_ _»). No document of Fima prints the rule; each product's unknown names the codes on its page that a source prints.",
     "Every product page's «Features» tab prints «Weight: 0.8 kg» or «Pieces: 1» on articles of many types (and some pages a measure with no label): a default of the maker's site by our reading, which no document confirms; not shown.",
     "The body finishes' swatches (HS, INOX, CS, OS, ZS, KS) are not shown yet: the download list names each file the maker's configurator draws for it on config.fimacf.com (its lines after the ones the owner has run), and a finish takes its swatch once its file is downloaded, logged and checked; until then the finishes are names.",
@@ -1504,6 +1488,7 @@
     "Features: the block's bullet lines of the source of record, as printed less the list's marker «•» (the product sheet draws its own); each part to be ordered separately by its printed label and code (the price is never read). The Greek is ours.",
     "Pictures: every one seen, first on contact sheets (/home/claude/imports2/scratch/fima-phase2/sheets/), then at full size where it takes a slot. The product pictures are each article alone, rendered on a white ground (imageMode isolated).",
     "Parts sold separately or required (products.separate, the record's scope.separate): the block's tie sentence, then the materials of the option family it names, each by its block's English name and its code (a code alone where the sources print its colour two ways or its row misprints it), then each part the block says to order separately, by its printed label and code (the price is never read). A product's finishes are its body finishes only. Where the summary is the tie sentence, the digest does not repeat it.",
-    "The complete codes read only from the maker's configurator, saved inside the product pages (products[].configuratorAsSaved), stand: config.fimacf.com's robots.txt answered 404 on 2026-12-01 (https://config.fimacf.com/robots.txt, saved in /home/claude/imports2/scratch/robots/), which fetch.py reads as no rules. The same host's swatch files for the body finishes are on the download list."
+    "The complete codes read only from the maker's configurator, saved inside the product pages (products[].configuratorAsSaved), stand: config.fimacf.com's robots.txt answered 404 on 2026-12-01 (https://config.fimacf.com/robots.txt, saved in /home/claude/imports2/scratch/robots/), which fetch.py reads as no rules. The same host's swatch files for the body finishes are on the download list.",
+    "Left out (products.leaveOut): F5081/5N, on the owner's word of 2026-12-05; collected.json keeps each as Fima's pages print it and the download list its picture's line as run; the digest writes no record, picture or card of it, and its note stands in the collection's unknown. Every count, list and leftOut path here is read off the articles shown."
   ]
 }
