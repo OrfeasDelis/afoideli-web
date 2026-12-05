@@ -126,16 +126,16 @@ function printedParts(product: CollectedProductEntry): readonly { readonly text:
  * The parts shown, as printed: none without the sidecar's word (products.separate); but one whose words the summary
  * shows, and those a group of articles shows (`grouped`: its heading and articles, separate-groups.ts). A part that is a
  * shown feature's very line (white space and letter case aside) stops the digest, so that neither list hides it behind
- * the other; a feature that only mentions a part («Supplied without RB 20») does not.
+ * the other, a part a group shows as well; a feature that only mentions a part («Supplied without RB 20») does not.
  */
 function shownParts(ctx: Context, product: CollectedProductEntry, index: number, summary: string, features: readonly string[], grouped: readonly string[]): readonly string[] {
   if (ctx.site.products?.separate !== true) return [];
-  const shown = printedParts(product).filter((part) => !grouped.some((text) => spaced(text) === spaced(part.text)) && !printsWords(summary, part.text, { anyCase: true }));
-  shown.forEach((part) => {
+  const printed = printedParts(product).filter((part) => !printsWords(summary, part.text, { anyCase: true }));
+  printed.forEach((part) => {
     const feature = features.find((text) => spaced(text).toLowerCase() === spaced(part.text).toLowerCase());
     if (feature !== undefined) refuse(ctx.files.collected, `products[${index}].separate[${part.at}]`, `"${part.text}" is printed in the shown feature "${feature}": show it in one list`);
   });
-  return shown.map((part) => part.text);
+  return printed.filter((part) => !grouped.some((text) => spaced(text) === spaced(part.text))).map((part) => part.text);
 }
 
 /** The product's printed features shown, as printed: none without the sidecar's word; but those withheld and those its summary shows. */
@@ -230,14 +230,19 @@ export function productExtras(ctx: Context, product: CollectedProductEntry, inde
     summary,
     withheld.map((entry) => entry.feature),
   );
-  // The parts a group of articles shows, heading and articles: off the separate list, the heading stated once (by the
-  // group, not again by the summary), and each still read by the cites and withheld-words checks.
+  // The parts a group of articles shows, heading and articles: off the separate list, each stated once (by the group, not
+  // again by the summary), and each still read by the cites and withheld-words checks.
   const grouped = groupedParts(ctx, product, index);
-  const shownInGroups = [...grouped.headings, ...grouped.articles];
+  const shownInGroups = [...grouped.headings, ...grouped.articles.map((article) => article.text)];
   const parts = shownParts(ctx, product, index, summary, features, shownInGroups);
   grouped.headings.forEach((heading) => {
     if (printsWords(summary, heading, { anyCase: true })) {
       refuse(ctx.files.site, `products.separateGroups["${heading}"]`, `the summary of "${product.name}" states this heading of its group: the page would state it twice; give the product another summary`);
+    }
+  });
+  grouped.articles.forEach(({ text, heading }) => {
+    if (printsWords(summary, text, { anyCase: true })) {
+      refuse(ctx.files.site, `products.separateGroups["${heading}"]`, `the summary of "${product.name}" states its article "${text}": the page would state it twice; give the product another summary`);
     }
   });
   checkWithheldWords(ctx, item.key, withheld, [

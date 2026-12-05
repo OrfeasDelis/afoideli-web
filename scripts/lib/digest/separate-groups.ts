@@ -11,9 +11,11 @@
 // and gets no empty group. A name's Greek is the glossary's; a name that is the code stays the code. Refused: groups
 // where the sidecar shows no parts; a heading no product prints, named twice, or two groups with one id or one Greek; an
 // article no product prints, named twice, whose code another article has, whose name or code its part does not print, or
-// whose picture collected.json does not list; an article printed without its group's heading; an article that is a
-// finish of the product; a group labelled as the product's own finishes; an id two options of a product share; and
-// another part that still names an article the product shows. Without the sidecar's word nothing changes. Pure.
+// whose picture collected.json does not list or ties to another article or to none (an image entry's `option`, the code
+// of the article whose own page names it); an article printed without its group's heading; an article that is a finish
+// of the product; a group labelled as the product's own finishes; an id two options of a product share; and another
+// part that still names an article the product shows (a code with a slash or hyphen after it is another code). Without
+// the sidecar's word nothing changes. Pure.
 import { allImages, greek, picturePath, type Context } from "./context.ts";
 import { pictureJob, type PictureJob } from "./media.ts";
 import { slugify } from "./names.ts";
@@ -70,8 +72,8 @@ const entriesOf = (ctx: Context): readonly (readonly [string, Entry])[] => Objec
 /** A printed text with its white space made one plain space and its ends trimmed, as product-extras.ts compares parts. */
 const spaced = (text: string): string => text.normalize("NFC").replace(/\s+/gu, " ").trim();
 
-/** A code as a whole: no letter or digit right before or after it. */
-const wholeCode = (code: string): RegExp => new RegExp(`(?<![\\p{L}\\p{N}])${escapeRegExp(code)}(?![\\p{L}\\p{N}])`, "u");
+/** A code as a whole, as left-out-products.ts reads one: no letter, digit, slash or hyphen right before or after it («RH 10 LS/2» is another code). */
+const wholeCode = (code: string): RegExp => new RegExp(`(?<![\\p{L}\\p{N}/-])${escapeRegExp(code)}(?![\\p{L}\\p{N}/-])`, "u");
 
 const groupField = (heading: string): string => `products.separateGroups["${heading}"]`;
 
@@ -103,13 +105,17 @@ function shownOf(ctx: Context, product: CollectedProductEntry, index: number): S
 }
 
 /**
- * The printed texts of the product's parts that its groups show, headings and articles, which leave the scope's separate
- * list; none without the sidecar's word, or for a product that shows no group.
+ * The printed texts of the product's parts that its groups show, headings and articles (each with the heading that labels
+ * it), which leave the scope's separate list; none without the sidecar's word, or for a product that shows no group.
  */
-export function groupedParts(ctx: Context, product: CollectedProductEntry, index: number): { readonly headings: readonly string[]; readonly articles: readonly string[] } {
+export function groupedParts(
+  ctx: Context,
+  product: CollectedProductEntry,
+  index: number,
+): { readonly headings: readonly string[]; readonly articles: readonly { readonly text: string; readonly heading: string }[] } {
   if (entriesOf(ctx).length === 0) return { headings: [], articles: [] };
   const { articles, headings } = shownOf(ctx, product, index);
-  return { headings, articles: articles.map((found) => found.part.text) };
+  return { headings, articles: articles.map((found) => ({ text: found.part.text, heading: found.label.en })) };
 }
 
 /** The first of the entries before `at` that `same` finds, as refusals name it. */
@@ -133,6 +139,8 @@ export function checkSeparateGroups(ctx: Context): void {
     if (el !== undefined) refuse(file, `${field}.el`, `"${entry.el}" is the Greek of ${groupField(el[0])}`);
   });
   const images = new Set(allImages(ctx).map((image) => image.file));
+  // The articles a picture is of, as collected.json ties it: the code an entry of it names in `option` (Fima's option pictures).
+  const tiedTo = (file: string): readonly string[] => allImages(ctx).flatMap((image) => (image.file === file && typeof image.option === "string" ? [image.option] : []));
   const articles = entries.flatMap(([heading, entry]) => entry.articles.map((article, a) => ({ article, field: `${groupField(heading)}.articles[${a}]` })));
   articles.forEach(({ article, field }, at) => {
     if (!printed.has(spaced(article.part))) refuse(file, `${field}.part`, `no product of collected.json prints the part "${article.part}"`);
@@ -143,7 +151,12 @@ export function checkSeparateGroups(ctx: Context): void {
     if (headingOf(ctx, article.part) !== undefined) refuse(file, `${field}.part`, `"${article.part}" heads a group: it cannot be an article too`);
     if (!printsWords(article.part, article.name)) refuse(file, `${field}.name`, `"${article.name}" is not printed in its part "${article.part}"`);
     if (!wholeCode(article.code).test(article.part)) refuse(file, `${field}.code`, `"${article.code}" is not printed in its part "${article.part}"`);
-    if (article.picture !== undefined && !images.has(article.picture.image)) refuse(file, `${field}.picture.image`, `"${article.picture.image}" is not an image of collected.json`);
+    if (article.picture === undefined) return;
+    const { image } = article.picture;
+    if (!images.has(image)) refuse(file, `${field}.picture.image`, `"${image}" is not an image of collected.json`);
+    const tied = tiedTo(image);
+    if (tied.length === 0) refuse(file, `${field}.picture.image`, `"${image}" is a picture collected.json ties to no article: its entry names no option`);
+    if (!tied.includes(article.code)) refuse(file, `${field}.picture.image`, `"${image}" is the picture collected.json ties to ${tied.join(", ")}, not to ${article.code}`);
   });
 }
 

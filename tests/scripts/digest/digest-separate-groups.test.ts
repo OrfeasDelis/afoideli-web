@@ -29,7 +29,7 @@ const parts = (texts: readonly string[]) => texts.map((text) => ({ text, sourceU
 /** The mixer prints the tie sentence, two handles (one by its code alone) and the built-in part; the handle's own page names a picture. */
 const WITH_ARTICLES = edited(FAMILY_COLLECTED, (copy) => {
   mixerOf(copy).separate = parts([TIE, WALNUT, MB, BODY]);
-  ((copy as { collection: Loose }).collection.images as Loose[]).push({ file: "images/rh10-ls.jpg", url: null, pageUrl: null, sourceUrl: "https://www.example.org/rh10ls", kind: "option", caption: null, width: 800, height: 800 });
+  ((copy as { collection: Loose }).collection.images as Loose[]).push({ file: "images/rh10-ls.jpg", url: null, pageUrl: null, sourceUrl: "https://www.example.org/rh10ls", kind: "option", option: "RH 10 LS", caption: null, width: 800, height: 800 });
 });
 
 const WALNUT_ARTICLE = { part: WALNUT, name: "Walnut handle", code: "RH 10 LS", picture: { image: "images/rh10-ls.jpg", proof: "The handle's own page names this picture." } };
@@ -39,6 +39,8 @@ const HANDLES = { id: "handle", el: TIE_EL, articles: [WALNUT_ARTICLE, MB_ARTICL
 const showing = (groups: Loose, site: unknown = FAMILY_SIDECAR) =>
   edited(site, (copy) => {
     Object.assign(productsOf(copy), { separate: true, separateGroups: groups });
+    // The picture's tie to its article, which the digest checks and the record does not show.
+    (copy as Loose).leftOut = { ...((copy as Loose).leftOut as Loose | undefined), "collection.images[].option": "The article whose own page names the picture." };
     Object.assign(glossaryOf(copy), { [TIE]: TIE_EL, [WALNUT]: "Λαβή από ξύλο καρυδιάς: RH 10 LS", [MB]: MB, [BODY]: "Εντοιχιζόμενο τμήμα: RB 20", "Walnut handle": "Λαβή από ξύλο καρυδιάς" });
   });
 
@@ -122,7 +124,7 @@ describe("a group of parts sold separately shown as articles of their own", () =
       "articles where the sidecar shows no parts sold separately",
       edited(SHOWN, (copy) => {
         delete productsOf(copy).separate;
-        (copy as Loose).leftOut = { "products[].separate": "The parts, not shown." };
+        (copy as Loose).leftOut = { ...((copy as Loose).leftOut as Loose), "products[].separate": "The parts, not shown." };
       }),
       /site\.json: products\.separateGroups: its articles are parts sold separately, which products\.separate shows: give it/u,
     ],
@@ -154,6 +156,40 @@ describe("a group of parts sold separately shown as articles of their own", () =
       Object.assign(glossaryOf(copy), { Black: "Μαύρο" }),
     );
     expect(() => family(collected, site)).toThrow(/\.articles\[1\]: its id "matt-black" is the id of another option of "Rivo basin mixer"/u);
+  });
+
+  it("refuses an article's picture that collected.json ties to another article: two pictures swapped", () => {
+    const collected = edited(WITH_ARTICLES, (copy) =>
+      ((copy as { collection: Loose }).collection.images as Loose[]).push({ file: "images/rh10-mb.jpg", url: null, pageUrl: null, sourceUrl: "https://www.example.org/rh10mb", kind: "option", option: MB, caption: null, width: 800, height: 800 }),
+    );
+    const site = withGroup((group) => {
+      Object.assign(article(group, 0), { picture: { image: "images/rh10-mb.jpg", proof: "Swapped." } });
+      Object.assign(article(group, 1), { picture: { image: "images/rh10-ls.jpg", proof: "Swapped." } });
+    });
+    expect(() => family(collected, site)).toThrow(/\.articles\[0\]\.picture\.image: "images\/rh10-mb\.jpg" is the picture collected\.json ties to RH 10 MB, not to RH 10 LS/u);
+  });
+
+  it("refuses an article's picture that collected.json ties to no article", () => {
+    const site = withGroup((group) => Object.assign(article(group, 0), { picture: { image: "images/rv100.jpg", proof: "The mixer's own picture." } }));
+    expect(() => family(WITH_ARTICLES, site)).toThrow(/\.articles\[0\]\.picture\.image: "images\/rv100\.jpg" is a picture collected\.json ties to no article: its entry names no option/u);
+  });
+
+  it("refuses an article's part that a shown feature prints, as it refuses any part: show it in one list", () => {
+    const collected = edited(WITH_ARTICLES, (copy) => Object.assign(mixerOf(copy), { features: [WALNUT] }));
+    const site = edited(SHOWN, (copy) => Object.assign(productsOf(copy), { features: true }));
+    expect(() => family(collected, site)).toThrow(/collected\.json: products\[0\]\.separate\[1\]: "Walnut handle: RH 10 LS" is printed in the shown feature "Walnut handle: RH 10 LS": show it in one list/u);
+  });
+
+  it("refuses a summary that states one of its articles: the page would state it twice", () => {
+    const site = edited(SHOWN, (copy) => Object.assign(productsOf(copy), { items: { "RV 100": { summary: { el: "Λαβή από ξύλο καρυδιάς: RH 10 LS.", en: `${WALNUT}.` } } } }));
+    const collected = edited(WITH_ARTICLES, (copy) => Object.assign(mixerOf(copy), { description: `Single-lever basin mixer. ${WALNUT}.` }));
+    expect(() => family(collected, site)).toThrow(/products\.separateGroups\["For a different handle order article RH 10 separately"\]: the summary of "Rivo basin mixer" states its article "Walnut handle: RH 10 LS": the page would state it twice; give the product another summary/u);
+  });
+
+  it("reads a code with a slash or a hyphen after it as another code: «Spare screw: RH 10 LS/2» stays a part beside the group", () => {
+    const collected = edited(WITH_ARTICLES, (copy) => (mixerOf(copy).separate as Loose[]).push({ text: "Spare screw: RH 10 LS/2", sourceUrl: PAGE }));
+    const site = edited(SHOWN, (copy) => Object.assign(glossaryOf(copy), { "Spare screw: RH 10 LS/2": "Βίδα: RH 10 LS/2" }));
+    expect(family(collected, site).products[0]?.scope?.separate.map((line) => line.en)).toEqual([BODY, "Spare screw: RH 10 LS/2"]);
   });
 
   it("refuses two articles whose names make one id", () => {
