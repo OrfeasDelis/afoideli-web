@@ -23,7 +23,9 @@
     "The page links no catalogue: the codes, sizes and thicknesses are the website's alone and could not be checked against a printed code table.",
     "The introduction speaks of «Four essences», «Three planks» and «Three sizes to dress the outdoor spaces»; the website lists two colours, Oak and Nut, and the sizes shown.",
     "The settings photographs print no captions and name no colour, so no photograph is tied to a colour or a size.",
-    "The technical table was read on the rendered technical sheet; its rows printed «CONF» in every column and its SKE 2.0 raised-floor rows are not shown. The sheet prints no thickness.",
+    "The technical table's requirement column is not shown; the sheet prints no thickness.",
+    "The five rows the technical sheet prints under its «SKE2.0» heading, for SKE 2.0 alone, are not shown: static load (EN 12825) «CENTRE 9,6 KN CENTRE POINT OF SIDES 6,5 KN DIAGONAL 8,19 KN (CLASSE 3)»; dynamic load, hard-body impact test (EN 12825, printed «DYMANIC LAOD CAPACITY, HAND OBJECT IMPACT TEST») «TEST NOT PASSED»; dynamic load, soft-body impact test (EN 12825) «TEST PASSED»; bending strength, breaking force in N (EN 1339) «CLASSE U14»; breaking force in MPa (EN 1339) «MPA 46,5».",
+    "The technical sheet's two ASTM C 1028/07 BOT 3000 rows (Dry SCOF > 0,60 and Wet SCOF > 0,60) print the same label, norm and value («CONF»); the table shows them as one row.",
     "The source prints no Greek: the Greek copy of this record translates its English text (Kronos Ceramiche, Wood Side collection page (en): the first two sentences of its introduction, the second shortened («high» and «offering a durable, versatile, innovative and unique charm product» trimmed); the summary from the second) and awaits the owner's review."
   ],
   "name": "Wood Side",
@@ -165,8 +167,8 @@
       "SKE2.0"
     ],
     "source": {
-      "el": "Kronos, τεχνικό φύλλο WOOD side, μία σελίδα",
-      "en": "Kronos, technical sheet WOOD side, one page"
+      "el": "Kronos, WOOD side, τεχνικό φυλλάδιο (μία σελίδα)",
+      "en": "Kronos, WOOD side, technical sheet (one page)"
     },
     "rows": [
       {
@@ -415,7 +417,7 @@
       },
       {
         "label": {
-          "el": "Αντοχή στη φωτιά",
+          "el": "Αντίδραση στη φωτιά",
           "en": "FIRE RESISTANCE"
         },
         "norm": "EN 13501 - 1",
@@ -432,6 +434,45 @@
             "el": "Κλάση A1 - A1 FL",
             "en": "CLASSE A1 - A1 FL"
           }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "SLIP RESISTANCE"
+        },
+        "norm": "B.C.R. C.A. B.C.R. G.B D. M. 236 DEL 4.6 1989",
+        "values": [
+          "CONF",
+          "CONF",
+          "CONF"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "SLIP RESISTANCE"
+        },
+        "norm": "ASTM C 1028/07 BOT 3000",
+        "values": [
+          "CONF",
+          "CONF",
+          "CONF"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "SLIP RESISTANCE"
+        },
+        "norm": "ANSI A137.1 BOT 3000",
+        "values": [
+          "CONF",
+          "CONF",
+          "CONF"
         ],
         "span": true
       },
@@ -458,6 +499,32 @@
           "A+B+C",
           "A+B+C"
         ]
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "SLIP RESISTANCE"
+        },
+        "norm": "ENV 12633",
+        "values": [
+          "CONF",
+          "CONF",
+          "CONF"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "SLIP RESISTANCE"
+        },
+        "norm": "UNI EN 13036 - 4 2011",
+        "values": [
+          "CONF",
+          "CONF",
+          "CONF"
+        ],
+        "span": true
       },
       {
         "label": {

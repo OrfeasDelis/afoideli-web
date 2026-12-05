@@ -1218,8 +1218,7 @@
         "label": "MAXIMUM STRAIGHTNESS DEVIATION IN %",
         "norm": "ISO 10545-2",
         "requirement": "± 0,5 % ± 1,5 mm",
-        "value": "COMPLIES WITH STANDARD",
-        "testResult": "± 0,10%",
+        "value": "± 0,10%",
         "sourceUrl": "technical-features.pdf#page=1"
       },
       {
@@ -1227,8 +1226,7 @@
         "label": "ADMITTED DEVIATION, IN %, OF THE AVERAGE THICKNESS OF EACH TILE FROM THE PRODUCTION DIMENSIONS",
         "norm": "ISO 10545-2",
         "requirement": "± 0,5 % ± 0,5 mm",
-        "value": "COMPLIES WITH STANDARD",
-        "testResult": "± 5%",
+        "value": "± 5%",
         "sourceUrl": "technical-features.pdf#page=1"
       },
       {
@@ -1236,8 +1234,7 @@
         "label": "MAXIMUM RIGHT-ANGLE DEVIATION IN %",
         "norm": "ISO 10545-2",
         "requirement": "± 0,5 % ± 2,0 mm",
-        "value": "COMPLIES WITH STANDARD",
-        "testResult": "± 0,20%",
+        "value": "± 0,20%",
         "sourceUrl": "technical-features.pdf#page=1"
       },
       {
@@ -1245,8 +1242,7 @@
         "label": "FLATNESS",
         "norm": "ISO 10545-2",
         "requirement": "± 0,5 % ± 2,0 mm",
-        "value": "COMPLIES WITH STANDARD",
-        "testResult": "± 0,35%",
+        "value": "± 0,35%",
         "sourceUrl": "technical-features.pdf#page=1"
       },
       {
@@ -1254,8 +1250,7 @@
         "label": "LENGTH AND WIDTH",
         "norm": "ISO 10545-2",
         "requirement": "± 0,6 % ± 2,0 mm",
-        "value": "COMPLIES WITH STANDARD",
-        "testResult": "± 0,15%",
+        "value": "± 0,15%",
         "sourceUrl": "technical-features.pdf#page=1"
       },
       {
@@ -8787,6 +8782,7 @@
     "Technical table (phase 2, 2026-12-05): the rows were read from the rendered technical sheet (technical-features.pdf, page 1, at 110 and 220 dpi), not from its text layer. The sheet prints one value column for every row but the slip block, which prints four: «NATURALE ELEGANCE / ANTIQUE», «CARVED», «CARVED GRIP», «CARVED SKE2.0» («SKE» black, «2.0» red); a row printed once has sheet «all». Labels are the English part of each multilingual label, in its capitals; the sheet's misprints are kept («TILe», «DYMANIC LAOD», «HAND OBJECT», «BENDIND»). The five dimensional rows print, between the requirement and the declared value, a «RISULTATI TEST / TEST RESULTS» column (± 0,10% … ± 0,15%): kept as testResult. The two ASTM C 1028/07 BOT 3000 rows (Dry SCOF > 0,60, Wet SCOF > 0,60) print the same label and norm and the same values. The value of STATIC LOAD is the English part of its three printed lines. The five rows under the sheet's «SKE2.0» band (EN 12825, EN 1339) carry sheet «CARVED SKE2.0».",
     "Thickness (phase 2, 2026-12-05): the catalogue (LE REVERSE STONE PROJECT, InDesign file of May 2024) prints «10 mm - ⅜”» over every size the website prints at 9 mm (code tables, PDF pages 52 to 55; the summary of surfaces, PDF page 5) and «Spessore 10» for those sizes and the three mosaics in its packaging table (PDF page 61); the website's tables print «Thickness mm: 9» and its article data thickness 9. The 6 mm (120x280) and 20 mm (SKE 2.0) rows agree. sizes[] keeps the website's 9 mm; the sidecar withholds the 9 mm codes until Kronos answers.",
     "Applications (phase 2, 2026-12-05): five role captions of the catalogue, each with the first PDF page that prints it (pages 7, 9, 34, 45), read in documents/text/catalogue.txt.",
-    "cites: the copy's second sentence is the catalogue's own introduction (PDF page 3, rendered and read)."
+    "cites: the copy's second sentence is the catalogue's own introduction (PDF page 3, rendered and read).",
+    "2026-12-05, after the review (fixes 3): the five dimensional rows take as value the sheet's «RISULTATI TEST / TEST RESULTS» cell (± 0,10% … ± 0,15%), as Carrière du Kronos, Les Bois, Rocks and Wood Side do; the «COMPLIES WITH STANDARD» printed beside each in the next column is not recorded (key testResult removed)."
   ]
 }

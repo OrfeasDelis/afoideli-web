@@ -31,7 +31,9 @@
     "Twelve codes the catalogue prints are not on the website and are not shown: the multisize packs RS211 to RS214 and RS171 to RS174, and Carved SKE 2.0 80x80 (RS186 to RS189).",
     "The codes shown are printed in the website's colour tables; the catalogue's code tables print each with the same colour, the Modulo codes under their colour's page heading.",
     "The collection page's photographs print no captions and name no colour, so no photograph is tied to a colour or a size.",
-    "The technical table was read on the rendered one-page technical sheet; the five rows it prints for SKE 2.0 alone (EN 12825 loads, EN 1339), the requirement column and the dimensional rows' test results are not shown.",
+    "The technical table's requirement column is not shown.",
+    "The five rows the technical sheet prints under its «SKE2.0» heading, for SKE 2.0 alone, are not shown: static load (EN 12825) «CENTRE 9,6 KN; CENTRE POINT OF SIDES 6,5 KN; DIAGONAL 8,19 KN (CLASSE 3)»; dynamic load, hard-body impact test (EN 12825, printed «DYMANIC LAOD CAPACITY, HAND OBJECT IMPACT TEST») «TEST NOT PASSED»; dynamic load, soft-body impact test (EN 12825) «TEST PASSED»; bending strength, breaking force in N (EN 1339) «CLASSE U14»; breaking force in MPa (EN 1339) «MPA 46,5».",
+    "The technical sheet's two ASTM C 1028/07 BOT 3000 rows (Dry SCOF > 0,60 and Wet SCOF > 0,60) print the same label, norm and value («CONF»); the table shows them as one row.",
     "The shade variation (chromatic_variation in the page's article data; the catalogue prints V2 for Elegance and V3 for Antique and Carved) is not shown.",
     "The source prints no Greek: the Greek copy of this record translates its English text (Kronos Ceramiche, Le Reverse collection page (en): its one-sentence introduction, as printed; then the catalogue LE REVERSE STONE PROJECT, PDF page 3: its English introduction's second and third lines, joined into one sentence) and awaits the owner's review."
   ],
@@ -596,8 +598,8 @@
       "CARVED SKE2.0"
     ],
     "source": {
-      "el": "Kronos, τεχνικό φύλλο LE REVERSE (μία σελίδα), όπως διαβάστηκε στη σελίδα",
-      "en": "Kronos, technical sheet LE REVERSE (one page), read on the rendered page"
+      "el": "Kronos, LE REVERSE - CHARACTERISTICS OR PROPERTIES, τεχνικό φυλλάδιο (μία σελίδα)",
+      "en": "Kronos, LE REVERSE - CHARACTERISTICS OR PROPERTIES, technical sheet (one page)"
     },
     "rows": [
       {
@@ -647,22 +649,10 @@
         },
         "norm": "ISO 10545-2",
         "values": [
-          {
-            "el": "Συμμορφώνεται με το πρότυπο",
-            "en": "COMPLIES WITH STANDARD"
-          },
-          {
-            "el": "Συμμορφώνεται με το πρότυπο",
-            "en": "COMPLIES WITH STANDARD"
-          },
-          {
-            "el": "Συμμορφώνεται με το πρότυπο",
-            "en": "COMPLIES WITH STANDARD"
-          },
-          {
-            "el": "Συμμορφώνεται με το πρότυπο",
-            "en": "COMPLIES WITH STANDARD"
-          }
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%"
         ],
         "span": true
       },
@@ -673,48 +663,24 @@
         },
         "norm": "ISO 10545-2",
         "values": [
-          {
-            "el": "Συμμορφώνεται με το πρότυπο",
-            "en": "COMPLIES WITH STANDARD"
-          },
-          {
-            "el": "Συμμορφώνεται με το πρότυπο",
-            "en": "COMPLIES WITH STANDARD"
-          },
-          {
-            "el": "Συμμορφώνεται με το πρότυπο",
-            "en": "COMPLIES WITH STANDARD"
-          },
-          {
-            "el": "Συμμορφώνεται με το πρότυπο",
-            "en": "COMPLIES WITH STANDARD"
-          }
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%"
         ],
         "span": true
       },
       {
         "label": {
-          "el": "Μέγιστη απόκλιση ορθής γωνίας σε %",
+          "el": "Μέγιστη απόκλιση ορθογωνιότητας σε %",
           "en": "MAXIMUM RIGHT-ANGLE DEVIATION IN %"
         },
         "norm": "ISO 10545-2",
         "values": [
-          {
-            "el": "Συμμορφώνεται με το πρότυπο",
-            "en": "COMPLIES WITH STANDARD"
-          },
-          {
-            "el": "Συμμορφώνεται με το πρότυπο",
-            "en": "COMPLIES WITH STANDARD"
-          },
-          {
-            "el": "Συμμορφώνεται με το πρότυπο",
-            "en": "COMPLIES WITH STANDARD"
-          },
-          {
-            "el": "Συμμορφώνεται με το πρότυπο",
-            "en": "COMPLIES WITH STANDARD"
-          }
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%"
         ],
         "span": true
       },
@@ -725,22 +691,10 @@
         },
         "norm": "ISO 10545-2",
         "values": [
-          {
-            "el": "Συμμορφώνεται με το πρότυπο",
-            "en": "COMPLIES WITH STANDARD"
-          },
-          {
-            "el": "Συμμορφώνεται με το πρότυπο",
-            "en": "COMPLIES WITH STANDARD"
-          },
-          {
-            "el": "Συμμορφώνεται με το πρότυπο",
-            "en": "COMPLIES WITH STANDARD"
-          },
-          {
-            "el": "Συμμορφώνεται με το πρότυπο",
-            "en": "COMPLIES WITH STANDARD"
-          }
+          "± 0,35%",
+          "± 0,35%",
+          "± 0,35%",
+          "± 0,35%"
         ],
         "span": true
       },
@@ -751,22 +705,10 @@
         },
         "norm": "ISO 10545-2",
         "values": [
-          {
-            "el": "Συμμορφώνεται με το πρότυπο",
-            "en": "COMPLIES WITH STANDARD"
-          },
-          {
-            "el": "Συμμορφώνεται με το πρότυπο",
-            "en": "COMPLIES WITH STANDARD"
-          },
-          {
-            "el": "Συμμορφώνεται με το πρότυπο",
-            "en": "COMPLIES WITH STANDARD"
-          },
-          {
-            "el": "Συμμορφώνεται με το πρότυπο",
-            "en": "COMPLIES WITH STANDARD"
-          }
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%"
         ],
         "span": true
       },
@@ -934,7 +876,7 @@
       },
       {
         "label": {
-          "el": "Αντοχή στη φωτιά",
+          "el": "Αντίδραση στη φωτιά",
           "en": "FIRE RESISTANCE"
         },
         "norm": "EN 13501 - 1",
@@ -1116,7 +1058,7 @@
       },
       {
         "label": {
-          "el": "Σταθερότητα χρωμάτων στο φως και στις ακτίνες UV",
+          "el": "Σταθερότητα χρωμάτων στο φως και στην υπεριώδη ακτινοβολία",
           "en": "COLOUR STABILITY ON EXPOSURE TO LIGHT AND UV RAYS"
         },
         "norm": "DIN 51094",

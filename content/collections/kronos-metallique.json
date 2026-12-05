@@ -35,6 +35,8 @@
     "The catalogue also prints 120x120 and 80x80 Oxyde tiles, a Lame 60x120 (ME021), Battiscopa trims and the Asta Ottone and Asta Ferro profiles (ME055, ME056), which the website does not list; they are not shown.",
     "The collection page's photographs print no captions and name no colour, so no photograph is tied to a colour or a size; the settings photographs are all upright, so the opening photograph is upright too.",
     "The shade variation in the page's article data is not shown.",
+    "The technical table's requirement column is not shown.",
+    "The technical sheet's two ASTM C 1028/07 BOT 3000 rows (Dry SCOF > 0,60 and Wet SCOF > 0,60) print the same label, norm and value («CONF»); the table shows them as one row.",
     "The source prints no Greek: the Greek copy of this record translates its English text (Kronos Ceramiche, Metallique collection page (en): the first sentence of each of its two introduction paragraphs, shortened («new» and «exquisite» left out)) and awaits the owner's review."
   ],
   "name": "Metallique",
@@ -172,8 +174,8 @@
       "Métallique"
     ],
     "source": {
-      "el": "Kronos, τεχνικό φύλλο «Métallique», σελίδα PDF 1",
-      "en": "Kronos, technical sheet «Métallique», PDF page 1"
+      "el": "Kronos, Métallique, τεχνικό φυλλάδιο (μία σελίδα)",
+      "en": "Kronos, Métallique, technical sheet (one page)"
     },
     "rows": [
       {
@@ -346,7 +348,7 @@
       },
       {
         "label": {
-          "el": "Αντοχή στη φωτιά",
+          "el": "Αντίδραση στη φωτιά",
           "en": "FIRE RESISTANCE"
         },
         "norm": "EN 13501 - 1",
@@ -434,7 +436,7 @@
       },
       {
         "label": {
-          "el": "Σταθερότητα χρώματος στο φως και στην υπεριώδη ακτινοβολία",
+          "el": "Σταθερότητα χρωμάτων στο φως και στην υπεριώδη ακτινοβολία",
           "en": "COLOUR STABILITY ON EXPOSURE TO LIGHT AND UV RAYS"
         },
         "norm": "DIN 51094",

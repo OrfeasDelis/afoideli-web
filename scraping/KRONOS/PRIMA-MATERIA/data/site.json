@@ -22,7 +22,6 @@
     }
   ],
   "glossary": {
-    "COMPLIANCE WITH STANDARDS": "Συμμόρφωση με πρότυπα",
     "Length and width": "Μήκος και πλάτος",
     "Water absorption": "Υδαταπορρόφηση",
     "Bending strength": "Αντοχή σε κάμψη",
@@ -32,13 +31,12 @@
     "Frost resistance": "Αντοχή στον παγετό",
     "Chemical resistance": "Αντοχή σε χημικά",
     "Resistance to stain": "Αντοχή στους λεκέδες",
-    "Fire resistance": "Αντοχή στη φωτιά",
+    "Fire resistance": "Αντίδραση στη φωτιά",
     "Slip resistance": "Αντιολισθηρότητα",
     "Pendolum": "Εκκρεμές",
-    "Colour stability on exposure to light and UV rays": "Σταθερότητα χρώματος στο φως και στην υπεριώδη ακτινοβολία",
+    "Colour stability on exposure to light and UV rays": "Σταθερότητα χρωμάτων στο φως και στην υπεριώδη ακτινοβολία",
     "Complies with standard": "Συμμορφώνεται με το πρότυπο",
     "Complies with standard, no variation": "Συμμορφώνεται με το πρότυπο, χωρίς μεταβολή",
-    "Requested": "Κατόπιν αιτήματος",
     "Classe 5": "Κλάση 5",
     "Classe A1 - A1 FL": "Κλάση A1 - A1 FL"
   },
@@ -163,7 +161,8 @@
     "collection.images[].savedIn": "The collection folder that saved a photograph the page shares with another collection.",
     "collection.documents[].firstLines": "The document's first printed lines, kept to name it.",
     "collection.documents[].label": "The link's text on the page; the download is labelled by the sidecar.",
-    "collection.documents[].sha256": "The checksum of the downloaded file, kept for checking."
+    "collection.documents[].sha256": "The checksum of the downloaded file, kept for checking.",
+    "collection.technical[].requirement": "The requirement column (the standard's limit) is not shown: the table shows the declared values only."
   },
   "enquiry": [
     "samples",
@@ -176,27 +175,26 @@
     "Thickness: the website prints the 9 mm sizes (80x180, 80x80, 40x80, 60x120 and 60x60, natural and grip) and the 3x3 Mix mosaic at 9 mm, the catalogue's code and packaging tables (PDF pages 38 to 40, 42 and 43) and the technical sheet at 10 mm; the catalogue notes that some products are unavailable and that the updated range is on the website. The record shows the website's 9 mm on the owner's word of 2026-12-05 («Trust the website, 9 mm», his answer to whether the records should show the website's 9 mm, show it with a flag, or hide the codes until Kronos answers; the newest catalogues, Nativa's of 2024 and Materia's of 2025, print 9 mm as the website does).",
     "The catalogue prints no thickness for Esagono, Lisca, Muro 3D, Stick Mix and Sunset 3D; the record shows the website's.",
     "The collection page's photographs print no captions and name no colour, so no photograph is tied to a colour or a size.",
-    "The shade variation (V2 in the page's article data and on the technical sheet) is not shown."
+    "The shade variation (V2 in the page's article data and on the technical sheet) is not shown.",
+    "The technical table shows the sheet's product column alone (headed by the Kronos mark, here «PRIMA MATERIA»); its middle column, «SECONDO LE NORME / COMPLIANCE WITH STANDARDS / UNI EN 14411 G», is not shown, as in the other Kronos records.",
+    "Two rows of the technical sheet are not shown: «Thickness» (ISO 10545-2), whose middle column prints 10 mm where the website prints the 9 mm and 20 mm sizes the record shows, and «Length and width» (ISO 10545-2), whose middle column prints +/- 0,5 % where the catalogue's technical table (PDF page 43) prints +/- 0,3 %."
   ],
   "notes": [
     "Skeleton written by kronos-build/tools/skeleton.py (2026-12-05); the option images and the decor grouping come from build_kronos.py.",
     "Phase 2 (builder b, 2026-12-05): sub «concrete» from the article data (effect «concrete» on all 52 articles) and the introduction («concrete surfaces»).",
     "Cross-check (crosscheck.build.json): all 52 codes are printed in the catalogue with the same colour words. The thickness was compared by hand (see collected.json notes): 27 codes withheld for 9 mm against 10 mm.",
-    "Technical table: two columns, the sheet's middle column («COMPLIANCE WITH STANDARDS», which prints the product's own figures on this older sheet) and the product column, which prints no heading but the Kronos mark: it is headed «PRIMA MATERIA», the sheet's own logo.",
     "Media: the twenty settings photographs were looked at; card exterior-cement-effect-tiles (terrace with steps), hero concrete-look-exterior-floor-tiles (terrace over the sea). No caption is printed, so the alt names no colour.",
     "Decor types: Esagono and Lisca in the Decors tab (Decor); 3x3 Mix and Stick Mix in the Mosaics tab (Mosaic); Muro 3d and Sunset 3d named 3D (3D decor).",
-    "2026-12-05, after phase 2 (orchestrator): the 9 mm / 10 mm conflict settled on the owner's word («Trust the website, 9 mm»): the codes withheld for it are shown and the thickness flag removed; the unknown sentence says so."
+    "2026-12-05, after phase 2 (orchestrator): the 9 mm / 10 mm conflict settled on the owner's word («Trust the website, 9 mm»): the codes withheld for it are shown and the thickness flag removed; the unknown sentence says so.",
+    "2026-12-05, after the review (fixes 1): the technical table shows the product column alone, as the other Kronos records; the middle column («COMPLIANCE WITH STANDARDS») is left out with the shared reason and the glossary's «Requested» removed (on this sheet it means that the standard requires the test). Every shown row keeps a value.",
+    "2026-12-05, after the review (fixes 3, 4): one rule for the Kronos technical tables: the «CONF» slip rows are shown wherever a sheet prints them; the dimensional rows show the figures the sheet prints per row (its test results, where it prints them); the source line reads «Kronos, <sheet title>, technical sheet (one page)»; one Greek per label («Αντίδραση στη φωτιά» for FIRE RESISTANCE, as EN 13501-1 classes reaction to fire); the requirement column has one leftOut reason; unknown names the SKE 2.0 rows left out with what they print («TEST NOT PASSED» included) and the ASTM C 1028/07 dry/wet merge where the table makes it."
   ],
   "technical": {
     "source": {
-      "el": "Kronos, τεχνικό φύλλο «PRIMA MATERIA TECHNICAL CHARACTERISTICS», σελίδα PDF 1",
-      "en": "Kronos, technical sheet «PRIMA MATERIA TECHNICAL CHARACTERISTICS», PDF page 1"
+      "el": "Kronos, PRIMA MATERIA TECHNICAL CHARACTERISTICS, τεχνικό φυλλάδιο (μία σελίδα)",
+      "en": "Kronos, PRIMA MATERIA TECHNICAL CHARACTERISTICS, technical sheet (one page)"
     },
     "columns": [
-      {
-        "heading": "COMPLIANCE WITH STANDARDS",
-        "value": "requirement"
-      },
       {
         "heading": "PRIMA MATERIA",
         "value": "value"
@@ -205,11 +203,11 @@
     "leaveOut": [
       {
         "label": "Thickness",
-        "note": "The sheet prints 10 mm (as the catalogue's code and packaging tables do); the website's tables print 9 mm and 20 mm. Not shown until Kronos answers."
+        "note": "Its value column prints «Complies with standard» and its middle column 10 mm (as the catalogue's code and packaging tables do); the record shows the website's 9 mm and 20 mm on the owner's word of 2026-12-05, so the row is not shown."
       },
       {
         "label": "Length and width",
-        "note": "The sheet prints +/- 0,5 %, the catalogue's technical table (PDF page 43) +/- 0,3 %. Not shown until Kronos answers."
+        "note": "Its middle column prints +/- 0,5 %, the catalogue's technical table (PDF page 43) +/- 0,3 %; with the middle column not shown the row would say «Complies with standard» alone. Not shown until Kronos answers."
       }
     ]
   }

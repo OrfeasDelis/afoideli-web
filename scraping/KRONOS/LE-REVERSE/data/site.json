@@ -29,7 +29,7 @@
     "SURFACE QUALITY": "Ποιότητα επιφάνειας",
     "MAXIMUM STRAIGHTNESS DEVIATION IN %": "Μέγιστη απόκλιση ευθύτητας σε %",
     "ADMITTED DEVIATION, IN %, OF THE AVERAGE THICKNESS OF EACH TILE FROM THE PRODUCTION DIMENSIONS": "Επιτρεπόμενη απόκλιση, σε %, του μέσου πάχους κάθε πλακιδίου από τη διάσταση παραγωγής",
-    "MAXIMUM RIGHT-ANGLE DEVIATION IN %": "Μέγιστη απόκλιση ορθής γωνίας σε %",
+    "MAXIMUM RIGHT-ANGLE DEVIATION IN %": "Μέγιστη απόκλιση ορθογωνιότητας σε %",
     "FLATNESS": "Επιπεδότητα",
     "LENGTH AND WIDTH": "Μήκος και πλάτος",
     "WATER ABSORPTION": "Υδαταπορρόφηση",
@@ -41,9 +41,9 @@
     "FROST RESISTANCE": "Αντοχή στον παγετό",
     "CHEMICAL RESISTANCE": "Αντοχή σε χημικά",
     "RESISTANCE TO STAIN": "Αντοχή στους λεκέδες",
-    "FIRE RESISTANCE": "Αντοχή στη φωτιά",
+    "FIRE RESISTANCE": "Αντίδραση στη φωτιά",
     "SLIP RESISTANCE": "Αντιολισθηρότητα",
-    "COLOUR STABILITY ON EXPOSURE TO LIGHT AND UV RAYS": "Σταθερότητα χρωμάτων στο φως και στις ακτίνες UV",
+    "COLOUR STABILITY ON EXPOSURE TO LIGHT AND UV RAYS": "Σταθερότητα χρωμάτων στο φως και στην υπεριώδη ακτινοβολία",
     "COMPLIES WITH STANDARD": "Συμμορφώνεται με το πρότυπο",
     "COMPLIES WITH STANDARD, NO VARIATION": "Συμμορφώνεται με το πρότυπο, χωρίς μεταβολή",
     "NO DAMAGE": "Καμία φθορά",
@@ -281,8 +281,7 @@
     "collection.documents[].firstLines": "The document's first printed lines, kept to name it.",
     "collection.documents[].label": "The link's text on the page; the download is labelled by the sidecar.",
     "collection.documents[].sha256": "The checksum of the downloaded file, kept for checking.",
-    "collection.technical[].requirement": "The requirement column is not shown: the table shows the declared values only.",
-    "collection.technical[].testResult": "The test results the sheet prints for its five dimensional rows (± 0,10% … ± 0,15%) beside the requirement; the table shows the declared values only, as for the other rows."
+    "collection.technical[].requirement": "The requirement column (the standard's limit) is not shown: the table shows the declared values only."
   },
   "enquiry": [
     "samples",
@@ -295,7 +294,9 @@
     "Twelve codes the catalogue prints are not on the website and are not shown: the multisize packs RS211 to RS214 and RS171 to RS174, and Carved SKE 2.0 80x80 (RS186 to RS189).",
     "The codes shown are printed in the website's colour tables; the catalogue's code tables print each with the same colour, the Modulo codes under their colour's page heading.",
     "The collection page's photographs print no captions and name no colour, so no photograph is tied to a colour or a size.",
-    "The technical table was read on the rendered one-page technical sheet; the five rows it prints for SKE 2.0 alone (EN 12825 loads, EN 1339), the requirement column and the dimensional rows' test results are not shown.",
+    "The technical table's requirement column is not shown.",
+    "The five rows the technical sheet prints under its «SKE2.0» heading, for SKE 2.0 alone, are not shown: static load (EN 12825) «CENTRE 9,6 KN; CENTRE POINT OF SIDES 6,5 KN; DIAGONAL 8,19 KN (CLASSE 3)»; dynamic load, hard-body impact test (EN 12825, printed «DYMANIC LAOD CAPACITY, HAND OBJECT IMPACT TEST») «TEST NOT PASSED»; dynamic load, soft-body impact test (EN 12825) «TEST PASSED»; bending strength, breaking force in N (EN 1339) «CLASSE U14»; breaking force in MPa (EN 1339) «MPA 46,5».",
+    "The technical sheet's two ASTM C 1028/07 BOT 3000 rows (Dry SCOF > 0,60 and Wet SCOF > 0,60) print the same label, norm and value («CONF»); the table shows them as one row.",
     "The shade variation (chromatic_variation in the page's article data; the catalogue prints V2 for Elegance and V3 for Antique and Carved) is not shown."
   ],
   "notes": [
@@ -308,12 +309,13 @@
     "Media: card pavimento-rivestimento-effetto-pietra-1 (living room, 1200×731) and hero stone-look-porcelain-stoneware-for-staircases (hall and stair, 1200×731), chosen after looking at the twelve wide and portrait settings photographs; the alt names no colour.",
     "Decor types: Muro 3d is typed «3D decor» because its name says 3D; Mosaico and Broke «Mosaic».",
     "Option images: the four Antique circle pictures (images/colours/<colour>-antique/<colour>-antique_1.jpg, tied by the skeleton with the same proof as the others) are left out while every Antique code is withheld: the record then has no Antique surface, and content:check refuses a material image on a surface the record does not have (rule-3). Restore them from the skeleton (kronos-build/per/LE-REVERSE/site.skeleton.json) when the codes are shown.",
-    "2026-12-05, after phase 2 (orchestrator): the 9 mm / 10 mm conflict settled on the owner's word («Trust the website, 9 mm»): the codes withheld for it are shown and the thickness flag removed; the unknown sentence says so."
+    "2026-12-05, after phase 2 (orchestrator): the 9 mm / 10 mm conflict settled on the owner's word («Trust the website, 9 mm»): the codes withheld for it are shown and the thickness flag removed; the unknown sentence says so.",
+    "2026-12-05, after the review (fixes 3, 4): one rule for the Kronos technical tables: the «CONF» slip rows are shown wherever a sheet prints them; the dimensional rows show the figures the sheet prints per row (its test results, where it prints them); the source line reads «Kronos, <sheet title>, technical sheet (one page)»; one Greek per label («Αντίδραση στη φωτιά» for FIRE RESISTANCE, as EN 13501-1 classes reaction to fire); the requirement column has one leftOut reason; unknown names the SKE 2.0 rows left out with what they print («TEST NOT PASSED» included) and the ASTM C 1028/07 dry/wet merge where the table makes it."
   ],
   "technical": {
     "source": {
-      "el": "Kronos, τεχνικό φύλλο LE REVERSE (μία σελίδα), όπως διαβάστηκε στη σελίδα",
-      "en": "Kronos, technical sheet LE REVERSE (one page), read on the rendered page"
+      "el": "Kronos, LE REVERSE - CHARACTERISTICS OR PROPERTIES, τεχνικό φυλλάδιο (μία σελίδα)",
+      "en": "Kronos, LE REVERSE - CHARACTERISTICS OR PROPERTIES, technical sheet (one page)"
     },
     "columns": [
       {

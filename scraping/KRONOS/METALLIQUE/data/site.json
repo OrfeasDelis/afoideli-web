@@ -37,9 +37,9 @@
     "FROST RESISTANCE": "Αντοχή στον παγετό",
     "CHEMICAL RESISTANCE": "Αντοχή σε χημικά",
     "RESISTANCE TO STAIN": "Αντοχή στους λεκέδες",
-    "FIRE RESISTANCE": "Αντοχή στη φωτιά",
+    "FIRE RESISTANCE": "Αντίδραση στη φωτιά",
     "SLIP RESISTANCE": "Αντιολισθηρότητα",
-    "COLOUR STABILITY ON EXPOSURE TO LIGHT AND UV RAYS": "Σταθερότητα χρώματος στο φως και στην υπεριώδη ακτινοβολία",
+    "COLOUR STABILITY ON EXPOSURE TO LIGHT AND UV RAYS": "Σταθερότητα χρωμάτων στο φως και στην υπεριώδη ακτινοβολία",
     "COMPLIES WITH STANDARD": "Συμμορφώνεται με το πρότυπο",
     "COMPLIES WITH STANDARD, NO VARIATION": "Συμμορφώνεται με το πρότυπο, χωρίς μεταβολή",
     "NO DAMAGE": "Καμία φθορά",
@@ -210,21 +210,24 @@
     "Texture Mix Melange (ME044) is printed under every colour heading; the record shows it as a colourway of Texture Mix of its own, «Melange».",
     "The catalogue also prints 120x120 and 80x80 Oxyde tiles, a Lame 60x120 (ME021), Battiscopa trims and the Asta Ottone and Asta Ferro profiles (ME055, ME056), which the website does not list; they are not shown.",
     "The collection page's photographs print no captions and name no colour, so no photograph is tied to a colour or a size; the settings photographs are all upright, so the opening photograph is upright too.",
-    "The shade variation in the page's article data is not shown."
+    "The shade variation in the page's article data is not shown.",
+    "The technical table's requirement column is not shown.",
+    "The technical sheet's two ASTM C 1028/07 BOT 3000 rows (Dry SCOF > 0,60 and Wet SCOF > 0,60) print the same label, norm and value («CONF»); the table shows them as one row."
   ],
   "notes": [
     "Skeleton written by kronos-build/tools/skeleton.py (2026-12-05); the option images and the decor grouping come from build_kronos.py.",
     "Phase 2 (builder b, 2026-12-05): sub «metal» from the article data (effect «metal» on all 33 articles) and the introduction («metal look»).",
     "Cross-check (crosscheck.build.json): all 33 codes printed in the catalogue with the same colour words (ME066's «caltique» on the website is a misprint of the catalogue's «CELTIQUE»; the skeleton's family Celtique and variant Melange kept, as instructed). Sizes agree (Hexa printed 31,1x32,2 on the code page and 32,2x31,1 on the website and in the packaging table: one piece). Thickness compared by hand: 11 codes withheld.",
-    "Technical table: one column, the product column, headed by the Kronos mark alone: shown as «Métallique», the sheet's own heading. The two ASTM C 1028/07 rows (dry and wet SCOF) print CONF under one norm and are shown as one row.",
+    "Technical table: one column, the product column, headed by the Kronos mark alone: shown as «Métallique», the sheet's own heading. The two ASTM C 1028/07 rows (dry and wet SCOF) print CONF under one norm and are shown as one row; unknown says so.",
     "Media: the twenty-nine settings photographs were looked at; all are upright. Card rivestimento-camino-decoro-metallo (armchair by a fireplace), hero piastrelle-effetto-metallizzato (seating corner by a tall window). The floors in the catalogue's captions are often other collections', so the alt names only the walls.",
     "Decor types: Etnique, Celtique, Carre, Tranche and Texture Mix in the Decors tab (Decor); Mosaico Tessere 5x5 and Mosaico Hexa in the Mosaics tab (Mosaic).",
-    "2026-12-05, after phase 2 (orchestrator): the 9 mm / 10 mm conflict settled on the owner's word («Trust the website, 9 mm»): the codes withheld for it are shown and the thickness flag removed; the unknown sentence says so."
+    "2026-12-05, after phase 2 (orchestrator): the 9 mm / 10 mm conflict settled on the owner's word («Trust the website, 9 mm»): the codes withheld for it are shown and the thickness flag removed; the unknown sentence says so.",
+    "2026-12-05, after the review (fixes 3, 4): one rule for the Kronos technical tables: the «CONF» slip rows are shown wherever a sheet prints them; the dimensional rows show the figures the sheet prints per row (its test results, where it prints them); the source line reads «Kronos, <sheet title>, technical sheet (one page)»; one Greek per label («Αντίδραση στη φωτιά» for FIRE RESISTANCE, as EN 13501-1 classes reaction to fire); the requirement column has one leftOut reason; unknown names the SKE 2.0 rows left out with what they print («TEST NOT PASSED» included) and the ASTM C 1028/07 dry/wet merge where the table makes it."
   ],
   "technical": {
     "source": {
-      "el": "Kronos, τεχνικό φύλλο «Métallique», σελίδα PDF 1",
-      "en": "Kronos, technical sheet «Métallique», PDF page 1"
+      "el": "Kronos, Métallique, τεχνικό φυλλάδιο (μία σελίδα)",
+      "en": "Kronos, Métallique, technical sheet (one page)"
     },
     "columns": [
       {

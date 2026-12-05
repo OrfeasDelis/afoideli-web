@@ -34,7 +34,7 @@
     "The catalogue's trim codes (Battiscopa 4,6x60 and 4,6x120, Close 6x60: MA175 to MA180, MA184 to MA189, MA211 to MA219) are not on the website and are not shown.",
     "The technical sheet prints one column for «9mm GRIP SKE 2.0»; in it the bending and breaking strength each print two values, labelled 9mm and 20mm, and the deep abrasion row prints 102 and 123 without saying which thickness each is: the record shows them as printed.",
     "The sheet prints the bending strength and deep abrasion values without a unit; its requirement column, not shown, gives them in N/mm² and mm³.",
-    "The SKE 2.0 load and impact rows printed below the technical table (EN 12825, EN 1339) are not shown.",
+    "The five rows the technical sheet prints in a section headed «SKE2.0» below its table, for SKE 2.0 alone, are not shown: static load (EN 12825) «CENTRE 9,6 KN; CENTRE POINT OF SIDES 6,5 KN; DIAGONAL 8,19 KN (CLASSE 3)»; dynamic load, hard-body impact test (EN 12825, printed «DYMANIC LAOD CAPACITY, HAND OBJECT IMPACT TEST») «TEST NOT PASSED»; dynamic load, soft-body impact test (EN 12825) «TEST PASSED»; bending strength, breaking force in N (EN 1339) «CLASSE U KN 14,38»; breaking force in MPa (EN 1339) «MPA 46,5».",
     "The shade variation (V2 for every colour in the page's article data) is not shown.",
     "MA202 is not shown: the website prints Ecomateria 3x3 at 4 mm (its Mosaics table «Thickness mm: 4» and article data), the catalogue at 3 mm (code table, PDF page 51, and packaging table «Mosaico Eco Materia 30x30 - 12”x12” Tessere 3x3 … 3»); it waits for Kronos's answer.",
     "MA204 is not shown: the website prints Ecomateria 3x3 at 4 mm (its Mosaics table «Thickness mm: 4» and article data), the catalogue at 3 mm (code table, PDF page 51, and packaging table «Mosaico Eco Materia 30x30 - 12”x12” Tessere 3x3 … 3»); it waits for Kronos's answer.",
@@ -344,8 +344,8 @@
       "9mm GRIP SKE 2.0"
     ],
     "source": {
-      "el": "Kronos, τεχνικό φύλλο Materia «MATERIA ELEGANT . CONCRETE», σελίδα PDF 1",
-      "en": "Kronos, Materia technical sheet «MATERIA ELEGANT . CONCRETE», PDF page 1"
+      "el": "Kronos, MATERIA ELEGANT . CONCRETE, τεχνικό φυλλάδιο (μία σελίδα)",
+      "en": "Kronos, MATERIA ELEGANT . CONCRETE, technical sheet (one page)"
     },
     "rows": [
       {

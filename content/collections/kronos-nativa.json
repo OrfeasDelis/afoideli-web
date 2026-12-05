@@ -29,7 +29,8 @@
     "No price, stock or delivery data is shown.",
     "The codes are printed in the website's colour tables; the catalogue's code tables print each of the 111 with the same colour.",
     "The collection page's photographs print no captions and name no colour, so no photograph is tied to a colour or a size.",
-    "The technical table was read on the rendered one-page technical sheet; the five rows it prints for SKE 2.0 alone (EN 12825 loads, EN 1339) are not shown, nor the requirement column.",
+    "The technical table's requirement column is not shown.",
+    "The five rows the technical sheet prints under its «SKE2.0» heading, for SKE 2.0 alone, are not shown: static load (EN 12825) «CENTRE 9,6 KN; CENTRE POINT OF SIDES 6,5 KN; DIAGONAL 8,19 KN (CLASSE 3)»; dynamic load, hard-body impact test (EN 12825, printed «DYMANIC LAOD CAPACITY, HAND OBJECT IMPACT TEST») «TEST NOT PASSED»; dynamic load, soft-body impact test (EN 12825) «TEST PASSED»; bending strength, breaking force in N (EN 1339) «CLASSE U14»; breaking force in MPa (EN 1339) «MPA 46,5».",
     "The shade variation (V3 for every colour heading, in the page's article data) is not shown.",
     "The source prints no Greek: the Greek copy of this record translates its English text (Kronos Ceramiche, Nativa collection page (en): its introduction's two paragraphs, shortened (the first paragraph's closing clause and «visually striking» trimmed)) and awaits the owner's review.",
     "The source prints no Greek: on the Greek page the technical table gives the printed words «GRUPPO» as «ομάδα», through the site's word list (scripts/lib/digest/words.ts); figures, units, classes, codes, norms and names stay as printed, and the English page shows the table as printed. The Greek awaits the owner's review."
@@ -452,8 +453,8 @@
       "SKE 2.0 20MM"
     ],
     "source": {
-      "el": "Kronos, τεχνικό φύλλο NATIVA PURE STONE (μία σελίδα), όπως διαβάστηκε στη σελίδα",
-      "en": "Kronos, technical sheet NATIVA PURE STONE (one page), read on the rendered page"
+      "el": "Kronos, NATIVA PURE STONE - CHARACTERISTICS OR PROPERTIES, τεχνικό φυλλάδιο (μία σελίδα)",
+      "en": "Kronos, NATIVA PURE STONE - CHARACTERISTICS OR PROPERTIES, technical sheet (one page)"
     },
     "rows": [
       {
@@ -835,7 +836,7 @@
       },
       {
         "label": {
-          "el": "Μέγιστη απόκλιση ορθής γωνίας σε %",
+          "el": "Μέγιστη απόκλιση ορθογωνιότητας σε %",
           "en": "MAXIMUM RIGHT-ANGLE DEVIATION IN %"
         },
         "norm": "ISO 10545-2",

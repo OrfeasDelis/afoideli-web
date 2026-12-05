@@ -45,7 +45,7 @@
     "FROST RESISTANCE": "Αντοχή στον παγετό",
     "CHEMICAL RESISTANCE": "Αντοχή σε χημικά",
     "RESISTANCE TO STAIN": "Αντοχή στους λεκέδες",
-    "FIRE RESISTANCE": "Αντοχή στη φωτιά",
+    "FIRE RESISTANCE": "Αντίδραση στη φωτιά",
     "SLIP RESISTANCE": "Αντιολισθηρότητα",
     "COLOUR STABILITY ON EXPOSURE TO LIGHT AND UV RAYS": "Σταθερότητα χρωμάτων στο φως και στην υπεριώδη ακτινοβολία",
     "RELEASE OF HAZARDOUS SUBSTANCES": "Έκλυση επικίνδυνων ουσιών",
@@ -56,7 +56,8 @@
     "CLASSE A1 - A1 FL": "Κλάση A1 - A1 FL",
     "Mosaico 7,5x7,5": "Mosaico 7,5x7,5",
     "Mosaico 3,5x20": "Mosaico 3,5x20",
-    "Mosaico 1,5x1,5": "Mosaico 1,5x1,5"
+    "Mosaico 1,5x1,5": "Mosaico 1,5x1,5",
+    "DYNAMIC COEFFICIENT OF FRICTION": "Δυναμικός συντελεστής τριβής"
   },
   "optionImages": [
     {
@@ -161,7 +162,7 @@
     "collection.documents[].firstLines": "The document's first printed lines, kept to name it.",
     "collection.documents[].label": "The link's text on the page; the download is labelled by the sidecar.",
     "collection.documents[].sha256": "The checksum of the downloaded file, kept for checking.",
-    "collection.technical[].requirement": "The requirement column is not shown: the table shows the declared values only."
+    "collection.technical[].requirement": "The requirement column (the standard's limit) is not shown: the table shows the declared values only."
   },
   "enquiry": [
     "samples",
@@ -174,7 +175,8 @@
     "The codes are the website's; each was checked against the catalogue's code table (PDF page 53), which prints all 105 with the same colour.",
     "The catalogue also prints pieces the website does not list (Battiscopa, the «Elle» corner pieces, Block 2.0 and Battiscopa 2.0, SKE 2.0 80x80): the record shows only what the website lists.",
     "The settings photographs print no captions and name no colour, so no photograph is tied to a colour or a size.",
-    "The technical table was read on the rendered technical sheet; its rows printed «CONF» in every column and its SKE 2.0 raised-floor load rows are not shown."
+    "The technical table's requirement column is not shown.",
+    "The five rows the technical sheet prints under its «SKE2.0» heading, for SKE 2.0 alone, are not shown: static load (EN 12825) «CENTRE 9,6 KN CENTRE POINT OF SIDES 6,5 KN DIAGONAL 8,19 KN (CLASSE 3)»; dynamic load, hard-body impact test (EN 12825, printed «DYMANIC LAOD CAPACITY, HAND OBJECT IMPACT TEST») «TEST NOT PASSED»; dynamic load, soft-body impact test (EN 12825) «TEST PASSED»; bending strength, breaking force in N (EN 1339) «CLASSE U14»; breaking force in MPa (EN 1339) «MPA 46,5»."
   ],
   "notes": [
     "Skeleton written by kronos-build/tools/skeleton.py (2026-12-05); the option images and the decor grouping come from build_kronos.py.",
@@ -182,12 +184,14 @@
     "Cross-check: crosscheck.build.json found 105 codes ok, no mismatch, none missing. Beyond it, the rendered code table (PDF page 53) was compared row by row: all codes and colours agree; the 7,5x15 inch size and the 9/10 mm thickness differ (withheld and flags).",
     "Media seen 2026-12-05 in a contact sheet of the 23 settings and page pictures: card Terra-Crea_3 (bedroom), hero Terra-Crea_2 (pool terrace, 1200x740).",
     "Applications: the page prints none; the catalogue's captions (FLOOR, WALL, SWIMMING POOL…) describe its own photographs and were not collected.",
-    "2026-12-05, after phase 2 (orchestrator): the 9 mm / 10 mm conflict settled on the owner's word («Trust the website, 9 mm»): the codes withheld for it are shown and the thickness flag removed; the unknown sentence says so."
+    "2026-12-05, after phase 2 (orchestrator): the 9 mm / 10 mm conflict settled on the owner's word («Trust the website, 9 mm»): the codes withheld for it are shown and the thickness flag removed; the unknown sentence says so.",
+    "2026-12-05, after the review (fixes 3, 4): one rule for the Kronos technical tables: the «CONF» slip rows are shown wherever a sheet prints them; the dimensional rows show the figures the sheet prints per row (its test results, where it prints them); the source line reads «Kronos, <sheet title>, technical sheet (one page)»; one Greek per label («Αντίδραση στη φωτιά» for FIRE RESISTANCE, as EN 13501-1 classes reaction to fire); the requirement column has one leftOut reason; unknown names the SKE 2.0 rows left out with what they print («TEST NOT PASSED» included) and the ASTM C 1028/07 dry/wet merge where the table makes it.",
+    "The CONF slip rows left out in phase 2 are shown now (fixes 3), as Carrière du Kronos, Le Reverse, Metallique and Rocks show them."
   ],
   "technical": {
     "source": {
-      "el": "Kronos, τεχνικό φύλλο Terra Crea (CARATTERISTICHE E PROPRIETÀ - CHARACTERISTICS OR PROPERTIES), μία σελίδα",
-      "en": "Kronos, Terra Crea technical sheet (CARATTERISTICHE E PROPRIETÀ - CHARACTERISTICS OR PROPERTIES), one page"
+      "el": "Kronos, CARATTERISTICHE E PROPRIETÀ - CHARACTERISTICS OR PROPERTIES, τεχνικό φυλλάδιο (μία σελίδα)",
+      "en": "Kronos, CARATTERISTICHE E PROPRIETÀ - CHARACTERISTICS OR PROPERTIES, technical sheet (one page)"
     },
     "columns": [
       {
@@ -242,21 +246,6 @@
       }
     ],
     "leaveOut": [
-      {
-        "label": "SLIP RESISTANCE",
-        "rows": {
-          "norm": [
-            "B.C.R. C.A. B.C.R. G.B D. M. 236 DEL 4.6 1989",
-            "ENV 12633",
-            "UNI EN 13036 - 4 2011"
-          ]
-        },
-        "note": "Printed «CONF» in every column: with the requirement column not shown, the cell says nothing on its own."
-      },
-      {
-        "label": "DYNAMIC COEFFICIENT OF FRICTION",
-        "note": "Printed «CONF» in every column: with the requirement column not shown, the cell says nothing on its own."
-      },
       {
         "label": "STATIC LOAD",
         "note": "An SKE 2.0 raised-floor load row (EN 12825), printed for SKE 2.0 alone; not shown, as for Pierre Vive."

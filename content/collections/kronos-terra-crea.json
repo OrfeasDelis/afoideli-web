@@ -30,7 +30,8 @@
     "The codes are the website's; each was checked against the catalogue's code table (PDF page 53), which prints all 105 with the same colour.",
     "The catalogue also prints pieces the website does not list (Battiscopa, the «Elle» corner pieces, Block 2.0 and Battiscopa 2.0, SKE 2.0 80x80): the record shows only what the website lists.",
     "The settings photographs print no captions and name no colour, so no photograph is tied to a colour or a size.",
-    "The technical table was read on the rendered technical sheet; its rows printed «CONF» in every column and its SKE 2.0 raised-floor load rows are not shown.",
+    "The technical table's requirement column is not shown.",
+    "The five rows the technical sheet prints under its «SKE2.0» heading, for SKE 2.0 alone, are not shown: static load (EN 12825) «CENTRE 9,6 KN CENTRE POINT OF SIDES 6,5 KN DIAGONAL 8,19 KN (CLASSE 3)»; dynamic load, hard-body impact test (EN 12825, printed «DYMANIC LAOD CAPACITY, HAND OBJECT IMPACT TEST») «TEST NOT PASSED»; dynamic load, soft-body impact test (EN 12825) «TEST PASSED»; bending strength, breaking force in N (EN 1339) «CLASSE U14»; breaking force in MPa (EN 1339) «MPA 46,5».",
     "TE107 is not shown: the website prints it as 7,5x15 Spakko with the inch size «3\"x12\"» (the 7,5x30's), while TE106 of the same size is printed «3\"x6\"»; the catalogue's code table (PDF page 53, catalogue page 103) prints TE106 to TE110 together under «7,5x15 - 3\"x6\"», and its packaging table (PDF page 55) «SPAKKO 7,5x15 - 3\"x6\"». It waits for Kronos's correction of the website.",
     "TE108 is not shown: the website prints it as 7,5x15 Spakko with the inch size «3\"x12\"» (the 7,5x30's), while TE106 of the same size is printed «3\"x6\"»; the catalogue's code table (PDF page 53, catalogue page 103) prints TE106 to TE110 together under «7,5x15 - 3\"x6\"», and its packaging table (PDF page 55) «SPAKKO 7,5x15 - 3\"x6\"». It waits for Kronos's correction of the website.",
     "TE109 is not shown: the website prints it as 7,5x15 Spakko with the inch size «3\"x12\"» (the 7,5x30's), while TE106 of the same size is printed «3\"x6\"»; the catalogue's code table (PDF page 53, catalogue page 103) prints TE106 to TE110 together under «7,5x15 - 3\"x6\"», and its packaging table (PDF page 55) «SPAKKO 7,5x15 - 3\"x6\"». It waits for Kronos's correction of the website.",
@@ -344,8 +345,8 @@
       "SKE2.0 20MM"
     ],
     "source": {
-      "el": "Kronos, τεχνικό φύλλο Terra Crea (CARATTERISTICHE E PROPRIETÀ - CHARACTERISTICS OR PROPERTIES), μία σελίδα",
-      "en": "Kronos, Terra Crea technical sheet (CARATTERISTICHE E PROPRIETÀ - CHARACTERISTICS OR PROPERTIES), one page"
+      "el": "Kronos, CARATTERISTICHE E PROPRIETÀ - CHARACTERISTICS OR PROPERTIES, τεχνικό φυλλάδιο (μία σελίδα)",
+      "en": "Kronos, CARATTERISTICHE E PROPRIETÀ - CHARACTERISTICS OR PROPERTIES, technical sheet (one page)"
     },
     "rows": [
       {
@@ -677,7 +678,7 @@
       },
       {
         "label": {
-          "el": "Αντοχή στη φωτιά",
+          "el": "Αντίδραση στη φωτιά",
           "en": "FIRE RESISTANCE"
         },
         "norm": "EN 13501 - 1",
@@ -710,6 +711,21 @@
           "el": "Αντιολισθηρότητα",
           "en": "SLIP RESISTANCE"
         },
+        "norm": "B.C.R. C.A. B.C.R. G.B D. M. 236 DEL 4.6 1989",
+        "values": [
+          "CONF",
+          "CONF",
+          "CONF",
+          "CONF",
+          "CONF"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "SLIP RESISTANCE"
+        },
         "norm": "BS-7976 PENDULUM TEST",
         "values": [
           ">36 WET",
@@ -717,6 +733,21 @@
           ">36 WET",
           ">36 WET",
           ">36 WET"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "DYNAMIC COEFFICIENT OF FRICTION"
+        },
+        "norm": "ANSI A137.1 BOT 3000",
+        "values": [
+          "CONF",
+          "CONF",
+          "CONF",
+          "CONF",
+          "CONF"
         ],
         "span": true
       },
@@ -747,6 +778,36 @@
           "A+B",
           "A+B+C"
         ]
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "SLIP RESISTANCE"
+        },
+        "norm": "ENV 12633",
+        "values": [
+          "CONF",
+          "CONF",
+          "CONF",
+          "CONF",
+          "CONF"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "SLIP RESISTANCE"
+        },
+        "norm": "UNI EN 13036 - 4 2011",
+        "values": [
+          "CONF",
+          "CONF",
+          "CONF",
+          "CONF",
+          "CONF"
+        ],
+        "span": true
       },
       {
         "label": {

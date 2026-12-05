@@ -32,6 +32,8 @@
     "The catalogue prints no thickness for Esagono, Lisca, Muro 3D, Stick Mix and Sunset 3D; the record shows the website's.",
     "The collection page's photographs print no captions and name no colour, so no photograph is tied to a colour or a size.",
     "The shade variation (V2 in the page's article data and on the technical sheet) is not shown.",
+    "The technical table shows the sheet's product column alone (headed by the Kronos mark, here «PRIMA MATERIA»); its middle column, «SECONDO LE NORME / COMPLIANCE WITH STANDARDS / UNI EN 14411 G», is not shown, as in the other Kronos records.",
+    "Two rows of the technical sheet are not shown: «Thickness» (ISO 10545-2), whose middle column prints 10 mm where the website prints the 9 mm and 20 mm sizes the record shows, and «Length and width» (ISO 10545-2), whose middle column prints +/- 0,5 % where the catalogue's technical table (PDF page 43) prints +/- 0,3 %.",
     "The source prints no Greek: the Greek copy of this record translates its English text (Kronos Ceramiche, Prima Materia collection page (en): its one-sentence introduction (the summary shortened from it)) and awaits the owner's review."
   ],
   "name": "Prima Materia",
@@ -232,12 +234,11 @@
   },
   "technical": {
     "columns": [
-      "COMPLIANCE WITH STANDARDS",
       "PRIMA MATERIA"
     ],
     "source": {
-      "el": "Kronos, τεχνικό φύλλο «PRIMA MATERIA TECHNICAL CHARACTERISTICS», σελίδα PDF 1",
-      "en": "Kronos, technical sheet «PRIMA MATERIA TECHNICAL CHARACTERISTICS», PDF page 1"
+      "el": "Kronos, PRIMA MATERIA TECHNICAL CHARACTERISTICS, τεχνικό φυλλάδιο (μία σελίδα)",
+      "en": "Kronos, PRIMA MATERIA TECHNICAL CHARACTERISTICS, technical sheet (one page)"
     },
     "rows": [
       {
@@ -247,7 +248,6 @@
         },
         "norm": "ISO 10545-3",
         "values": [
-          "E < = 0,04 %",
           {
             "el": "Συμμορφώνεται με το πρότυπο",
             "en": "Complies with standard"
@@ -261,7 +261,6 @@
         },
         "norm": "ISO 10545-4",
         "values": [
-          "-",
           "53 N/mm²"
         ]
       },
@@ -272,7 +271,6 @@
         },
         "norm": "ISO 10545-6",
         "values": [
-          "<128 mm³",
           {
             "el": "Συμμορφώνεται με το πρότυπο",
             "en": "Complies with standard"
@@ -286,7 +284,6 @@
         },
         "norm": "ISO 10545-8",
         "values": [
-          "-",
           "α=7x10⁻⁶/°C⁻¹"
         ]
       },
@@ -297,10 +294,6 @@
         },
         "norm": "ISO 10545-9",
         "values": [
-          {
-            "el": "Κατόπιν αιτήματος",
-            "en": "Requested"
-          },
           {
             "el": "Συμμορφώνεται με το πρότυπο",
             "en": "Complies with standard"
@@ -315,10 +308,6 @@
         "norm": "ISO 10545-12",
         "values": [
           {
-            "el": "Κατόπιν αιτήματος",
-            "en": "Requested"
-          },
-          {
             "el": "Συμμορφώνεται με το πρότυπο",
             "en": "Complies with standard"
           }
@@ -331,7 +320,6 @@
         },
         "norm": "ISO 10545-13",
         "values": [
-          "-",
           "UA ULA UHA"
         ]
       },
@@ -342,7 +330,6 @@
         },
         "norm": "ISO 10545-14",
         "values": [
-          "-",
           {
             "el": "Κλάση 5",
             "en": "Classe 5"
@@ -351,12 +338,11 @@
       },
       {
         "label": {
-          "el": "Αντοχή στη φωτιά",
+          "el": "Αντίδραση στη φωτιά",
           "en": "Fire resistance"
         },
         "norm": "EN 13501 - 1",
         "values": [
-          "-",
           {
             "el": "Κλάση A1 - A1 FL",
             "en": "Classe A1 - A1 FL"
@@ -370,7 +356,6 @@
         },
         "norm": "DIN 51130",
         "values": [
-          "-",
           "R10 naturale; R11 grip"
         ]
       },
@@ -381,7 +366,6 @@
         },
         "norm": "DIN 51097",
         "values": [
-          "-",
           "A naturale; C grip"
         ]
       },
@@ -392,7 +376,6 @@
         },
         "norm": "B.C.R.A. C.A. B.C.R.A. G.B. D.M. 236 del 4.6.1989",
         "values": [
-          "Tortus Test",
           "60 DRY / 40 WET cenere - cemento naturale; 58 DRY / 30 WET sandalo naturale; 66 DRY / 60 WET grip (tutti i colori)"
         ]
       },
@@ -403,7 +386,6 @@
         },
         "norm": "ASTM C 1028/07",
         "values": [
-          "-",
           "0,88 DRY / 0,66 WET naturale; 0,76 DRY / 0,62 WET grip"
         ]
       },
@@ -414,18 +396,16 @@
         },
         "norm": "ENV 12633 BPN",
         "values": [
-          "-",
           "NATURALE: Pendolum con pattino 4S: 60 DRY / 40 WET; Pendolum con pattino TRL: 60 DRY / 40 WET; GRIP: Pendolum con pattino 4S: 68 DRY / 60 WET; Pendolum con pattino TRL: 87 DRY / 52 WET"
         ]
       },
       {
         "label": {
-          "el": "Σταθερότητα χρώματος στο φως και στην υπεριώδη ακτινοβολία",
+          "el": "Σταθερότητα χρωμάτων στο φως και στην υπεριώδη ακτινοβολία",
           "en": "Colour stability on exposure to light and UV rays"
         },
         "norm": "DIN 51094",
         "values": [
-          "-",
           {
             "el": "Συμμορφώνεται με το πρότυπο, χωρίς μεταβολή",
             "en": "Complies with standard, no variation"
