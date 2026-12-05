@@ -1,0 +1,301 @@
+{
+  "slug": "kronos-terra-crea",
+  "category": "tiles",
+  "sub": "concrete",
+  "options": "colours",
+  "copy": {
+    "summary": {
+      "el": "Πλακίδια από τη μελέτη του πηλού, σε 5 τόνους που αντλούν έμπνευση από το φυσικό στοιχείο της γης.",
+      "en": "Tiles from the study of clay, in 5 tones that draw inspiration from the natural element of earth."
+    },
+    "intro": {
+      "el": "Ανά τις χιλιετίες ο πηλός υπήρξε το υλικό των χειροποίητων δημιουργιών, και η μελέτη του οδήγησε στο TERRA CREA. Η χρωματική μελέτη αντλεί έμπνευση από το φυσικό στοιχείο της γης και δημιουργεί 5 τόνους, από το λευκό του ασβέστη και το μαύρο της ηφαιστειακής κίσσηρης έως το γκρι της λάσπης, το ζεστό χρώμα του σχοινιού και, τέλος, την ενέργεια του τούβλου.",
+      "en": "Down through the millennia, clay has been the chosen medium for handmade creations, and the study of this material has led to TERRA CREA. Chromatic study draws inspiration from the natural element of earth, creating 5 tones that range from lime white and volcanic pumice black, to loam grey, the warm colour of rope, and finally the energy of brick."
+    },
+    "source": "Kronos Ceramiche, Terra Crea collection page (en): its two introduction paragraphs, the first shortened (praise words trimmed), the summary drawn from both",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "5 χρώματα",
+      "en": "5 colours"
+    },
+    {
+      "el": "6 mm, 9 mm και 20 mm",
+      "en": "6 mm, 9 mm and 20 mm"
+    }
+  ],
+  "glossary": {
+    "TERRA CREA CLAY TEXTURE": "TERRA CREA CLAY TEXTURE",
+    "CARATTERISTICHE E PROPRIETÀ - CHARACTERISTICS OR PROPERTIES": "Χαρακτηριστικά και ιδιότητες",
+    "COMPLIANCE WITH STANDARDS": "Συμμόρφωση με πρότυπα",
+    "SURFACE QUALITY": "Ποιότητα επιφάνειας",
+    "MAXIMUM STRAIGHTNESS DEVIATION IN %": "Μέγιστη απόκλιση ευθύτητας σε %",
+    "ADMITTED DEVIATION, IN %, OF THE AVERAGE THICKNESS OF EACH TILE FROM THE PRODUCTION DIMENSIONS": "Επιτρεπόμενη απόκλιση, σε %, του μέσου πάχους κάθε πλακιδίου από τη διάσταση παραγωγής",
+    "MAXIMUM RIGHT-ANGLE DEVIATION IN %": "Μέγιστη απόκλιση ορθογωνιότητας σε %",
+    "FLATNESS": "Επιπεδότητα",
+    "LENGTH AND WIDTH": "Μήκος και πλάτος",
+    "WATER ABSORPTION": "Υδαταπορρόφηση",
+    "BENDING STRENGTH": "Αντοχή σε κάμψη",
+    "IMPACT RESISTANCE": "Αντοχή σε κρούση",
+    "BREAKING STRENGTH IN N": "Αντοχή στη θραύση σε N",
+    "RESISTANCE TO DEEP ABRASION": "Αντοχή σε βαθιά τριβή",
+    "COEFFICIENT OF LINEAR THERMAL-EXPANSION": "Συντελεστής γραμμικής θερμικής διαστολής",
+    "THERMAL SHOCK RESISTANCE": "Αντοχή σε θερμικό σοκ",
+    "FROST RESISTANCE": "Αντοχή στον παγετό",
+    "CHEMICAL RESISTANCE": "Αντοχή σε χημικά",
+    "RESISTANCE TO STAIN": "Αντοχή στους λεκέδες",
+    "FIRE RESISTANCE": "Αντοχή στη φωτιά",
+    "SLIP RESISTANCE": "Αντιολισθηρότητα",
+    "COLOUR STABILITY ON EXPOSURE TO LIGHT AND UV RAYS": "Σταθερότητα χρωμάτων στο φως και στην υπεριώδη ακτινοβολία",
+    "RELEASE OF HAZARDOUS SUBSTANCES": "Έκλυση επικίνδυνων ουσιών",
+    "COMPLIES WITH STANDARD": "Συμμορφώνεται με το πρότυπο",
+    "COMPLIES WITH STANDARD, NO VARIATION": "Συμμορφώνεται με το πρότυπο, χωρίς μεταβολή",
+    "NO DAMAGE": "Καμία φθορά",
+    "Classe 5": "Κλάση 5",
+    "CLASSE A1 - A1 FL": "Κλάση A1 - A1 FL",
+    "Mosaico 7,5x7,5": "Mosaico 7,5x7,5",
+    "Mosaico 3,5x20": "Mosaico 3,5x20",
+    "Mosaico 1,5x1,5": "Mosaico 1,5x1,5"
+  },
+  "optionImages": [
+    {
+      "option": "Calce",
+      "image": "images/colours/calce/calce_1.jpg",
+      "surfaces": [],
+      "proof": "Collection page: the circle picture beside the heading «calce» is «calce_1-600x600.jpg», a size of the same upload («calce_1») as this file, which its magnifier opens first in the heading's gallery («colore-gallery-calce»)."
+    },
+    {
+      "option": "Corda",
+      "image": "images/colours/corda/corda_1.jpg",
+      "surfaces": [],
+      "proof": "Collection page: the circle picture beside the heading «corda» is «corda_1-600x600.jpg», a size of the same upload («corda_1») as this file, which its magnifier opens first in the heading's gallery («colore-gallery-corda»)."
+    },
+    {
+      "option": "Limo",
+      "image": "images/colours/limo/limo_1.jpg",
+      "surfaces": [],
+      "proof": "Collection page: the circle picture beside the heading «limo» is «limo_1-600x600.jpg», a size of the same upload («limo_1») as this file, which its magnifier opens first in the heading's gallery («colore-gallery-limo»)."
+    },
+    {
+      "option": "Pomice",
+      "image": "images/colours/pomice/pomice_1.jpg",
+      "surfaces": [],
+      "proof": "Collection page: the circle picture beside the heading «pomice» is «pomice_1-600x600.jpg», a size of the same upload («pomice_1») as this file, which its magnifier opens first in the heading's gallery («colore-gallery-pomice»)."
+    },
+    {
+      "option": "Mattone",
+      "image": "images/colours/mattone/mattone_1.jpg",
+      "surfaces": [],
+      "proof": "Collection page: the circle picture beside the heading «mattone» is «mattone_1-600x600.jpg», a size of the same upload («mattone_1») as this file, which its magnifier opens first in the heading's gallery («colore-gallery-mattone»)."
+    }
+  ],
+  "applications": [],
+  "formatGroups": [
+    "tile"
+  ],
+  "roles": {},
+  "media": {
+    "card": {
+      "file": "images/settings/Terra-Crea_3.jpg",
+      "alt": {
+        "el": "Υπνοδωμάτιο με χαμηλό κρεβάτι, ξύλινο σκαμπό και ανοιχτό νιπτήρα πίσω από τοίχο, με δάπεδο Terra Crea σε μεγάλα ανοιχτόχρωμα πλακίδια και μικρά πλακίδια στο κεφαλάρι",
+        "en": "A bedroom with a low bed, a wooden stool and an open washbasin behind a wall, its floor in large light Terra Crea tiles and small tiles on the headboard wall"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "images/settings/Terra-Crea_2.jpg",
+      "alt": {
+        "el": "Υπαίθρια βεράντα με πισίνα, χτιστό καναπέ και ελαιόδεντρο, με δάπεδο Terra Crea σε μεγάλα ανοιχτόχρωμα πλακίδια μπροστά σε λευκά σπίτια με θέα στη θάλασσα",
+        "en": "An outdoor pool terrace with a built-in sofa and an olive tree, its floor in large light Terra Crea tiles, in front of white houses looking out to sea"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [
+    {
+      "document": "documents/catalogue.pdf",
+      "label": {
+        "el": "Κατάλογος Terra Crea",
+        "en": "Terra Crea catalogue"
+      }
+    },
+    {
+      "document": "documents/technical-features.pdf",
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Terra Crea",
+        "en": "Terra Crea technical characteristics"
+      }
+    }
+  ],
+  "decorProducts": {
+    "by": "family",
+    "types": {
+      "Mosaico 7,5x7,5": {
+        "el": "Ψηφιδωτό",
+        "en": "Mosaic"
+      },
+      "Mosaico 3,5x20": {
+        "el": "Ψηφιδωτό",
+        "en": "Mosaic"
+      },
+      "Mosaico 1,5x1,5": {
+        "el": "Ψηφιδωτό",
+        "en": "Mosaic"
+      }
+    },
+    "imageMode": "isolated",
+    "proof": "The website's Decors and Mosaics tables give each row a «View Image» file and a «Product details» link whose title is the row's article code; collected.json ties each decor row to that file (images/products/<heading>/<file>), checked by build_kronos.py."
+  },
+  "leftOut": {
+    "collection.shadeVariation": "The shade variation (chromatic_variation in the page's article data) per colour heading; the record has no field for it yet.",
+    "collection.articles": "One entry per code as the page and its article data print it (slip resistance, shade variation, inch sizes), kept for checking; the size rows and decor rows carry the codes.",
+    "collection.colours[].printed": "Where the page prints the option: its colour headings, as printed in lower case.",
+    "collection.sizes[].printed": "Each table row behind the size row, as printed, kept for checking.",
+    "collection.decors[].edge": "The row's edge where not rectified; the decor product does not state it.",
+    "collection.decors[].kind": "Whether the row is in the Decors or the Mosaics tab; each family's product names its type.",
+    "collection.decors[].printedWeb": "The website's row as printed, kept for checking.",
+    "collection.images[].code": "The article code a row's «View Image» file belongs to; the decor rows tie their own.",
+    "collection.images[].group": "The colour heading a photograph sits under; only each heading's first gallery file is tied, by its circle picture.",
+    "collection.documents[].firstLines": "The document's first printed lines, kept to name it.",
+    "collection.documents[].label": "The link's text on the page; the download is labelled by the sidecar.",
+    "collection.documents[].sha256": "The checksum of the downloaded file, kept for checking.",
+    "collection.technical[].requirement": "The requirement column is not shown: the table shows the declared values only."
+  },
+  "enquiry": [
+    "samples",
+    "info"
+  ],
+  "unknown": [
+    "No designer or year is printed.",
+    "No price, stock or delivery data is shown.",
+    "The codes are the website's; each was checked against the catalogue's code table (PDF page 53), which prints all 105 with the same colour.",
+    "The catalogue also prints pieces the website does not list (Battiscopa, the «Elle» corner pieces, Block 2.0 and Battiscopa 2.0, SKE 2.0 80x80): the record shows only what the website lists.",
+    "The settings photographs print no captions and name no colour, so no photograph is tied to a colour or a size.",
+    "The technical table was read on the rendered technical sheet; its rows printed «CONF» in every column and its SKE 2.0 raised-floor load rows are not shown."
+  ],
+  "notes": [
+    "Skeleton written by kronos-build/tools/skeleton.py (2026-12-05); the option images and the decor grouping come from build_kronos.py.",
+    "Phase 2 (builder d, 2026-12-05): sub «concrete» from the page's article data (effect «concrete» on all 105 articles); the copy speaks of clay and earth (the catalogue's «CLAY TEXTURE»), so «terracotta» is the other reading.",
+    "Cross-check: crosscheck.build.json found 105 codes ok, no mismatch, none missing. Beyond it, the rendered code table (PDF page 53) was compared row by row: all codes and colours agree; the 7,5x15 inch size and the 9/10 mm thickness differ (withheld and flags).",
+    "Media seen 2026-12-05 in a contact sheet of the 23 settings and page pictures: card Terra-Crea_3 (bedroom), hero Terra-Crea_2 (pool terrace, 1200x740).",
+    "Applications: the page prints none; the catalogue's captions (FLOOR, WALL, SWIMMING POOL…) describe its own photographs and were not collected."
+  ],
+  "technical": {
+    "source": {
+      "el": "Kronos, τεχνικό φύλλο Terra Crea (CARATTERISTICHE E PROPRIETÀ - CHARACTERISTICS OR PROPERTIES), μία σελίδα",
+      "en": "Kronos, Terra Crea technical sheet (CARATTERISTICHE E PROPRIETÀ - CHARACTERISTICS OR PROPERTIES), one page"
+    },
+    "columns": [
+      {
+        "heading": "NATURALE 6MM",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "NATURALE 6MM",
+            "all"
+          ]
+        }
+      },
+      {
+        "heading": "NATURALE 10MM",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "NATURALE 10MM",
+            "all"
+          ]
+        }
+      },
+      {
+        "heading": "RUDE 10MM",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "RUDE 10MM",
+            "all"
+          ]
+        }
+      },
+      {
+        "heading": "SPAKKO 10MM",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "SPAKKO 10MM",
+            "all"
+          ]
+        }
+      },
+      {
+        "heading": "SKE2.0 20MM",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "SKE2.0 20MM",
+            "all"
+          ]
+        }
+      }
+    ],
+    "leaveOut": [
+      {
+        "label": "SLIP RESISTANCE",
+        "rows": {
+          "norm": [
+            "B.C.R. C.A. B.C.R. G.B D. M. 236 DEL 4.6 1989",
+            "ENV 12633",
+            "UNI EN 13036 - 4 2011"
+          ]
+        },
+        "note": "Printed «CONF» in every column: with the requirement column not shown, the cell says nothing on its own."
+      },
+      {
+        "label": "DYNAMIC COEFFICIENT OF FRICTION",
+        "note": "Printed «CONF» in every column: with the requirement column not shown, the cell says nothing on its own."
+      },
+      {
+        "label": "STATIC LOAD",
+        "note": "An SKE 2.0 raised-floor load row (EN 12825), printed for SKE 2.0 alone; not shown, as for Pierre Vive."
+      },
+      {
+        "label": "DYMANIC LAOD CAPACITY, HAND OBJECT IMPACT TEST",
+        "note": "An SKE 2.0 raised-floor load row (EN 12825), printed for SKE 2.0 alone; not shown, as for Pierre Vive."
+      },
+      {
+        "label": "DYMANIC LAOD CAPACITY, SOFT OBJECT IMPACT TEST",
+        "note": "An SKE 2.0 raised-floor load row (EN 12825), printed for SKE 2.0 alone; not shown, as for Pierre Vive."
+      },
+      {
+        "label": "BENDIND STRENGTH, BREAKING FORCE IN N",
+        "note": "An SKE 2.0 raised-floor row (EN 1339), printed for SKE 2.0 alone; not shown, as for Pierre Vive."
+      },
+      {
+        "label": "BREAKING FORCE IN MPA",
+        "note": "An SKE 2.0 raised-floor row (EN 1339), printed for SKE 2.0 alone; not shown, as for Pierre Vive."
+      }
+    ]
+  },
+  "withheld": [
+    {
+      "code": "TE107",
+      "note": "TE107 is not shown: the website prints it as 7,5x15 Spakko with the inch size «3\"x12\"» (the 7,5x30's), while TE106 of the same size is printed «3\"x6\"»; the catalogue's code table (PDF page 53, catalogue page 103) prints TE106 to TE110 together under «7,5x15 - 3\"x6\"», and its packaging table (PDF page 55) «SPAKKO 7,5x15 - 3\"x6\"». It waits for Kronos's correction of the website."
+    },
+    {
+      "code": "TE108",
+      "note": "TE108 is not shown: the website prints it as 7,5x15 Spakko with the inch size «3\"x12\"» (the 7,5x30's), while TE106 of the same size is printed «3\"x6\"»; the catalogue's code table (PDF page 53, catalogue page 103) prints TE106 to TE110 together under «7,5x15 - 3\"x6\"», and its packaging table (PDF page 55) «SPAKKO 7,5x15 - 3\"x6\"». It waits for Kronos's correction of the website."
+    },
+    {
+      "code": "TE109",
+      "note": "TE109 is not shown: the website prints it as 7,5x15 Spakko with the inch size «3\"x12\"» (the 7,5x30's), while TE106 of the same size is printed «3\"x6\"»; the catalogue's code table (PDF page 53, catalogue page 103) prints TE106 to TE110 together under «7,5x15 - 3\"x6\"», and its packaging table (PDF page 55) «SPAKKO 7,5x15 - 3\"x6\"». It waits for Kronos's correction of the website."
+    },
+    {
+      "code": "TE110",
+      "note": "TE110 is not shown: the website prints it as 7,5x15 Spakko with the inch size «3\"x12\"» (the 7,5x30's), while TE106 of the same size is printed «3\"x6\"»; the catalogue's code table (PDF page 53, catalogue page 103) prints TE106 to TE110 together under «7,5x15 - 3\"x6\"», and its packaging table (PDF page 55) «SPAKKO 7,5x15 - 3\"x6\"». It waits for Kronos's correction of the website."
+    }
+  ],
+  "flags": [
+    "Thickness: the website's tables print every Terra Crea article but the 6 mm 120x280 and the 20 mm SKE 2.0 rows at «Thickness mm: 9»; the catalogue (TERRA CREA CLAY TEXTURE, code table PDF page 53 and packaging table PDF page 55: «10 mm NATURALE», «RUDE», «10 mm SPAKKO», thickness 10) and the technical sheet (columns «NATURALE 10MM», «RUDE 10MM», «SPAKKO 10MM») print 10 mm for the same articles. The record shows the website's 9 mm; Kronos should confirm which is current before it is published."
+  ]
+}

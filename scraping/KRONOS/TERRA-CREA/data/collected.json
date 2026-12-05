@@ -794,7 +794,744 @@
         "edge": "spakko"
       }
     ],
-    "technical": [],
+    "technical": [
+      {
+        "sheet": "all",
+        "label": "COMPLIANCE WITH STANDARDS",
+        "norm": null,
+        "requirement": null,
+        "value": "UNI EN 14411 G - GRUPPO BIA UGL",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "all",
+        "label": "SURFACE QUALITY",
+        "norm": "ISO 10545-2",
+        "requirement": "AT LEAST 95% OF THE TILe MUST BE FREE FROM VISIBLE FLAWS",
+        "value": "COMPLIES WITH STANDARD",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "NATURALE 6MM",
+        "label": "MAXIMUM STRAIGHTNESS DEVIATION IN %",
+        "norm": "ISO 10545-2",
+        "requirement": "± 0,5 % ± 1,5 mm",
+        "value": "± 0,1%",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "NATURALE 10MM",
+        "label": "MAXIMUM STRAIGHTNESS DEVIATION IN %",
+        "norm": "ISO 10545-2",
+        "requirement": "± 0,5 % ± 1,5 mm",
+        "value": "± 0,1%",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "RUDE 10MM",
+        "label": "MAXIMUM STRAIGHTNESS DEVIATION IN %",
+        "norm": "ISO 10545-2",
+        "requirement": "± 0,5 % ± 1,5 mm",
+        "value": "± 0,1%",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "SPAKKO 10MM",
+        "label": "MAXIMUM STRAIGHTNESS DEVIATION IN %",
+        "norm": "ISO 10545-2",
+        "requirement": "± 0,5 % ± 1,5 mm",
+        "value": "± 0,1%",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "SKE2.0 20MM",
+        "label": "MAXIMUM STRAIGHTNESS DEVIATION IN %",
+        "norm": "ISO 10545-2",
+        "requirement": "± 0,5 % ± 1,5 mm",
+        "value": "± 0,1%",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "NATURALE 6MM",
+        "label": "ADMITTED DEVIATION, IN %, OF THE AVERAGE THICKNESS OF EACH TILE FROM THE PRODUCTION DIMENSIONS",
+        "norm": "ISO 10545-2",
+        "requirement": "± 0,5 % ± 0,5 mm",
+        "value": "± 5%",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "NATURALE 10MM",
+        "label": "ADMITTED DEVIATION, IN %, OF THE AVERAGE THICKNESS OF EACH TILE FROM THE PRODUCTION DIMENSIONS",
+        "norm": "ISO 10545-2",
+        "requirement": "± 0,5 % ± 0,5 mm",
+        "value": "± 5%",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "RUDE 10MM",
+        "label": "ADMITTED DEVIATION, IN %, OF THE AVERAGE THICKNESS OF EACH TILE FROM THE PRODUCTION DIMENSIONS",
+        "norm": "ISO 10545-2",
+        "requirement": "± 0,5 % ± 0,5 mm",
+        "value": "± 5%",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "SPAKKO 10MM",
+        "label": "ADMITTED DEVIATION, IN %, OF THE AVERAGE THICKNESS OF EACH TILE FROM THE PRODUCTION DIMENSIONS",
+        "norm": "ISO 10545-2",
+        "requirement": "± 0,5 % ± 0,5 mm",
+        "value": "± 5%",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "SKE2.0 20MM",
+        "label": "ADMITTED DEVIATION, IN %, OF THE AVERAGE THICKNESS OF EACH TILE FROM THE PRODUCTION DIMENSIONS",
+        "norm": "ISO 10545-2",
+        "requirement": "± 0,5 % ± 0,5 mm",
+        "value": "± 5%",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "NATURALE 6MM",
+        "label": "MAXIMUM RIGHT-ANGLE DEVIATION IN %",
+        "norm": "ISO 10545-2",
+        "requirement": "± 0,5 % ± 2,0 mm",
+        "value": "± 0,2%",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "NATURALE 10MM",
+        "label": "MAXIMUM RIGHT-ANGLE DEVIATION IN %",
+        "norm": "ISO 10545-2",
+        "requirement": "± 0,5 % ± 2,0 mm",
+        "value": "± 0,2%",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "RUDE 10MM",
+        "label": "MAXIMUM RIGHT-ANGLE DEVIATION IN %",
+        "norm": "ISO 10545-2",
+        "requirement": "± 0,5 % ± 2,0 mm",
+        "value": "± 0,2%",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "SPAKKO 10MM",
+        "label": "MAXIMUM RIGHT-ANGLE DEVIATION IN %",
+        "norm": "ISO 10545-2",
+        "requirement": "± 0,5 % ± 2,0 mm",
+        "value": "± 0,2%",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "SKE2.0 20MM",
+        "label": "MAXIMUM RIGHT-ANGLE DEVIATION IN %",
+        "norm": "ISO 10545-2",
+        "requirement": "± 0,5 % ± 2,0 mm",
+        "value": "± 0,2%",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "NATURALE 6MM",
+        "label": "FLATNESS",
+        "norm": "ISO 10545-2",
+        "requirement": "± 0,5 % ± 2,0 mm",
+        "value": "± 0,2%",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "NATURALE 10MM",
+        "label": "FLATNESS",
+        "norm": "ISO 10545-2",
+        "requirement": "± 0,5 % ± 2,0 mm",
+        "value": "± 0,35%",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "RUDE 10MM",
+        "label": "FLATNESS",
+        "norm": "ISO 10545-2",
+        "requirement": "± 0,5 % ± 2,0 mm",
+        "value": "± 0,35%",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "SPAKKO 10MM",
+        "label": "FLATNESS",
+        "norm": "ISO 10545-2",
+        "requirement": "± 0,5 % ± 2,0 mm",
+        "value": "± 0,35%",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "SKE2.0 20MM",
+        "label": "FLATNESS",
+        "norm": "ISO 10545-2",
+        "requirement": "± 0,5 % ± 2,0 mm",
+        "value": "± 0,35%",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "NATURALE 6MM",
+        "label": "LENGTH AND WIDTH",
+        "norm": "ISO 10545-2",
+        "requirement": "± 0,6 % ± 2,0 mm",
+        "value": "± 0,15%",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "NATURALE 10MM",
+        "label": "LENGTH AND WIDTH",
+        "norm": "ISO 10545-2",
+        "requirement": "± 0,6 % ± 2,0 mm",
+        "value": "± 0,15%",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "RUDE 10MM",
+        "label": "LENGTH AND WIDTH",
+        "norm": "ISO 10545-2",
+        "requirement": "± 0,6 % ± 2,0 mm",
+        "value": "± 0,15%",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "SPAKKO 10MM",
+        "label": "LENGTH AND WIDTH",
+        "norm": "ISO 10545-2",
+        "requirement": "± 0,6 % ± 2,0 mm",
+        "value": "± 0,15%",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "SKE2.0 20MM",
+        "label": "LENGTH AND WIDTH",
+        "norm": "ISO 10545-2",
+        "requirement": "± 0,6 % ± 2,0 mm",
+        "value": "± 0,15%",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "all",
+        "label": "WATER ABSORPTION",
+        "norm": "ISO 10545-3",
+        "requirement": "≤ 0,5 %",
+        "value": "E < = 0,04 %",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "NATURALE 6MM",
+        "label": "BENDING STRENGTH",
+        "norm": "ISO 10545-4",
+        "requirement": "≥ 35 N/mm²",
+        "value": "52 N/mm²",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "NATURALE 10MM",
+        "label": "BENDING STRENGTH",
+        "norm": "ISO 10545-4",
+        "requirement": "≥ 35 N/mm²",
+        "value": "50 N/mm²",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "RUDE 10MM",
+        "label": "BENDING STRENGTH",
+        "norm": "ISO 10545-4",
+        "requirement": "≥ 35 N/mm²",
+        "value": "50 N/mm²",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "SPAKKO 10MM",
+        "label": "BENDING STRENGTH",
+        "norm": "ISO 10545-4",
+        "requirement": "≥ 35 N/mm²",
+        "value": "50 N/mm²",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "SKE2.0 20MM",
+        "label": "BENDING STRENGTH",
+        "norm": "ISO 10545-4",
+        "requirement": "≥ 35 N/mm²",
+        "value": "50 N/mm²",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "NATURALE 6MM",
+        "label": "IMPACT RESISTANCE",
+        "norm": "ISO 10545-5",
+        "requirement": "DECLARED VALUE",
+        "value": "0,88",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "NATURALE 10MM",
+        "label": "IMPACT RESISTANCE",
+        "norm": "ISO 10545-5",
+        "requirement": "DECLARED VALUE",
+        "value": "0,88",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "RUDE 10MM",
+        "label": "IMPACT RESISTANCE",
+        "norm": "ISO 10545-5",
+        "requirement": "DECLARED VALUE",
+        "value": "0,88",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "SPAKKO 10MM",
+        "label": "IMPACT RESISTANCE",
+        "norm": "ISO 10545-5",
+        "requirement": "DECLARED VALUE",
+        "value": "0,88",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "SKE2.0 20MM",
+        "label": "IMPACT RESISTANCE",
+        "norm": "ISO 10545-5",
+        "requirement": "DECLARED VALUE",
+        "value": "0,88",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "NATURALE 6MM",
+        "label": "BREAKING STRENGTH IN N",
+        "norm": "ISO 10545-4",
+        "requirement": "≥700 Newton (sp < 7,5mm) ≥1300 Newton (sp > 7,5mm)",
+        "value": "1350 N",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "NATURALE 10MM",
+        "label": "BREAKING STRENGTH IN N",
+        "norm": "ISO 10545-4",
+        "requirement": "≥700 Newton (sp < 7,5mm) ≥1300 Newton (sp > 7,5mm)",
+        "value": "3200 N",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "RUDE 10MM",
+        "label": "BREAKING STRENGTH IN N",
+        "norm": "ISO 10545-4",
+        "requirement": "≥700 Newton (sp < 7,5mm) ≥1300 Newton (sp > 7,5mm)",
+        "value": "3200 N",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "SPAKKO 10MM",
+        "label": "BREAKING STRENGTH IN N",
+        "norm": "ISO 10545-4",
+        "requirement": "≥700 Newton (sp < 7,5mm) ≥1300 Newton (sp > 7,5mm)",
+        "value": "3200 N",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "SKE2.0 20MM",
+        "label": "BREAKING STRENGTH IN N",
+        "norm": "ISO 10545-4",
+        "requirement": "≥700 Newton (sp < 7,5mm) ≥1300 Newton (sp > 7,5mm)",
+        "value": "3200 N",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "all",
+        "label": "RESISTANCE TO DEEP ABRASION",
+        "norm": "ISO 10545-6",
+        "requirement": "≤175 mm³",
+        "value": "<132 mm³",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "all",
+        "label": "COEFFICIENT OF LINEAR THERMAL-EXPANSION",
+        "norm": "ISO 10545-8",
+        "requirement": "-",
+        "value": "α=7x10⁻⁶/°C⁻¹",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "all",
+        "label": "THERMAL SHOCK RESISTANCE",
+        "norm": "ISO 10545-9",
+        "requirement": "PASS ACCORDING EN ISO 10545-1",
+        "value": "NO DAMAGE",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "all",
+        "label": "FROST RESISTANCE",
+        "norm": "ISO 10545-12",
+        "requirement": "PASS ACCORDING EN ISO 10545-1",
+        "value": "NO DAMAGE",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "all",
+        "label": "CHEMICAL RESISTANCE",
+        "norm": "ISO 10545-13",
+        "requirement": "UB MIN.",
+        "value": "UA ULA UHA",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "all",
+        "label": "RESISTANCE TO STAIN",
+        "norm": "ISO 10545-14",
+        "requirement": "DECLARED VALUE",
+        "value": "Classe 5",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "all",
+        "label": "FIRE RESISTANCE",
+        "norm": "EN 13501 - 1",
+        "requirement": "DECLARED VALUE",
+        "value": "CLASSE A1 - A1 FL",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "NATURALE 6MM",
+        "label": "SLIP RESISTANCE",
+        "norm": "B.C.R. C.A. B.C.R. G.B D. M. 236 DEL 4.6 1989",
+        "requirement": "> 0,40",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "NATURALE 10MM",
+        "label": "SLIP RESISTANCE",
+        "norm": "B.C.R. C.A. B.C.R. G.B D. M. 236 DEL 4.6 1989",
+        "requirement": "> 0,40",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "RUDE 10MM",
+        "label": "SLIP RESISTANCE",
+        "norm": "B.C.R. C.A. B.C.R. G.B D. M. 236 DEL 4.6 1989",
+        "requirement": "> 0,40",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "SPAKKO 10MM",
+        "label": "SLIP RESISTANCE",
+        "norm": "B.C.R. C.A. B.C.R. G.B D. M. 236 DEL 4.6 1989",
+        "requirement": "> 0,40",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "SKE2.0 20MM",
+        "label": "SLIP RESISTANCE",
+        "norm": "B.C.R. C.A. B.C.R. G.B D. M. 236 DEL 4.6 1989",
+        "requirement": "> 0,40",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "NATURALE 6MM",
+        "label": "SLIP RESISTANCE",
+        "norm": "BS-7976 PENDULUM TEST",
+        "requirement": "-",
+        "value": ">36 WET",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "NATURALE 10MM",
+        "label": "SLIP RESISTANCE",
+        "norm": "BS-7976 PENDULUM TEST",
+        "requirement": "-",
+        "value": ">36 WET",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "RUDE 10MM",
+        "label": "SLIP RESISTANCE",
+        "norm": "BS-7976 PENDULUM TEST",
+        "requirement": "-",
+        "value": ">36 WET",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "SPAKKO 10MM",
+        "label": "SLIP RESISTANCE",
+        "norm": "BS-7976 PENDULUM TEST",
+        "requirement": "-",
+        "value": ">36 WET",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "SKE2.0 20MM",
+        "label": "SLIP RESISTANCE",
+        "norm": "BS-7976 PENDULUM TEST",
+        "requirement": "-",
+        "value": ">36 WET",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "NATURALE 6MM",
+        "label": "DYNAMIC COEFFICIENT OF FRICTION",
+        "norm": "ANSI A137.1 BOT 3000",
+        "requirement": "Wet DCOF > 0,42",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "NATURALE 10MM",
+        "label": "DYNAMIC COEFFICIENT OF FRICTION",
+        "norm": "ANSI A137.1 BOT 3000",
+        "requirement": "Wet DCOF > 0,42",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "RUDE 10MM",
+        "label": "DYNAMIC COEFFICIENT OF FRICTION",
+        "norm": "ANSI A137.1 BOT 3000",
+        "requirement": "Wet DCOF > 0,42",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "SPAKKO 10MM",
+        "label": "DYNAMIC COEFFICIENT OF FRICTION",
+        "norm": "ANSI A137.1 BOT 3000",
+        "requirement": "Wet DCOF > 0,42",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "SKE2.0 20MM",
+        "label": "DYNAMIC COEFFICIENT OF FRICTION",
+        "norm": "ANSI A137.1 BOT 3000",
+        "requirement": "Wet DCOF > 0,42",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "NATURALE 6MM",
+        "label": "SLIP RESISTANCE",
+        "norm": "DIN 51130",
+        "requirement": "-",
+        "value": "R10",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "NATURALE 10MM",
+        "label": "SLIP RESISTANCE",
+        "norm": "DIN 51130",
+        "requirement": "-",
+        "value": "R10",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "RUDE 10MM",
+        "label": "SLIP RESISTANCE",
+        "norm": "DIN 51130",
+        "requirement": "-",
+        "value": "R11",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "SPAKKO 10MM",
+        "label": "SLIP RESISTANCE",
+        "norm": "DIN 51130",
+        "requirement": "-",
+        "value": "R10",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "SKE2.0 20MM",
+        "label": "SLIP RESISTANCE",
+        "norm": "DIN 51130",
+        "requirement": "-",
+        "value": "R11",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "NATURALE 6MM",
+        "label": "SLIP RESISTANCE",
+        "norm": "DIN 51097",
+        "requirement": "-",
+        "value": "A+B",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "NATURALE 10MM",
+        "label": "SLIP RESISTANCE",
+        "norm": "DIN 51097",
+        "requirement": "-",
+        "value": "A+B",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "RUDE 10MM",
+        "label": "SLIP RESISTANCE",
+        "norm": "DIN 51097",
+        "requirement": "-",
+        "value": "A+B+C",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "SPAKKO 10MM",
+        "label": "SLIP RESISTANCE",
+        "norm": "DIN 51097",
+        "requirement": "-",
+        "value": "A+B",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "SKE2.0 20MM",
+        "label": "SLIP RESISTANCE",
+        "norm": "DIN 51097",
+        "requirement": "-",
+        "value": "A+B+C",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "NATURALE 6MM",
+        "label": "SLIP RESISTANCE",
+        "norm": "ENV 12633",
+        "requirement": "≥ CL 1",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "NATURALE 10MM",
+        "label": "SLIP RESISTANCE",
+        "norm": "ENV 12633",
+        "requirement": "≥ CL 1",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "RUDE 10MM",
+        "label": "SLIP RESISTANCE",
+        "norm": "ENV 12633",
+        "requirement": "≥ CL 1",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "SPAKKO 10MM",
+        "label": "SLIP RESISTANCE",
+        "norm": "ENV 12633",
+        "requirement": "≥ CL 1",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "SKE2.0 20MM",
+        "label": "SLIP RESISTANCE",
+        "norm": "ENV 12633",
+        "requirement": "≥ CL 1",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "NATURALE 6MM",
+        "label": "SLIP RESISTANCE",
+        "norm": "UNI EN 13036 - 4 2011",
+        "requirement": "≥ 36",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "NATURALE 10MM",
+        "label": "SLIP RESISTANCE",
+        "norm": "UNI EN 13036 - 4 2011",
+        "requirement": "≥ 36",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "RUDE 10MM",
+        "label": "SLIP RESISTANCE",
+        "norm": "UNI EN 13036 - 4 2011",
+        "requirement": "≥ 36",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "SPAKKO 10MM",
+        "label": "SLIP RESISTANCE",
+        "norm": "UNI EN 13036 - 4 2011",
+        "requirement": "≥ 36",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "SKE2.0 20MM",
+        "label": "SLIP RESISTANCE",
+        "norm": "UNI EN 13036 - 4 2011",
+        "requirement": "≥ 36",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "all",
+        "label": "COLOUR STABILITY ON EXPOSURE TO LIGHT AND UV RAYS",
+        "norm": "DIN 51094",
+        "requirement": "DECLARED VALUE",
+        "value": "COMPLIES WITH STANDARD, NO VARIATION",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "all",
+        "label": "RELEASE OF HAZARDOUS SUBSTANCES",
+        "norm": "DM-1-2-2007-Reg-CE 193-2004",
+        "requirement": "DECLARED VALUE",
+        "value": "COMPLIES WITH STANDARD, NO VARIATION",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "SKE2.0 20MM",
+        "label": "STATIC LOAD",
+        "norm": "EN 12825",
+        "requirement": "DECLARED VALUE",
+        "value": "CENTRE 9,6 KN CENTRE POINT OF SIDES 6,5 KN DIAGONAL 8,19 KN (CLASSE 3)",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "SKE2.0 20MM",
+        "label": "DYMANIC LAOD CAPACITY, HAND OBJECT IMPACT TEST",
+        "norm": "EN 12825",
+        "requirement": "DECLARED VALUE",
+        "value": "TEST NOT PASSED",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "SKE2.0 20MM",
+        "label": "DYMANIC LAOD CAPACITY, SOFT OBJECT IMPACT TEST",
+        "norm": "EN 12825",
+        "requirement": "DECLARED VALUE",
+        "value": "TEST PASSED",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "SKE2.0 20MM",
+        "label": "BENDIND STRENGTH, BREAKING FORCE IN N",
+        "norm": "EN 1339",
+        "requirement": "Kn 14,38",
+        "value": "CLASSE U14",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "SKE2.0 20MM",
+        "label": "BREAKING FORCE IN MPA",
+        "norm": "EN 1339",
+        "requirement": "-",
+        "value": "MPA 46,5",
+        "sourceUrl": "technical-features.pdf#page=1"
+      }
+    ],
     "applications": [],
     "images": [
       {
@@ -2512,7 +3249,7 @@
       {
         "file": "documents/catalogue.pdf",
         "url": "https://kronosceramiche.com/src/uploads/sites/3/2021/09/Terra-Crea.pdf",
-        "title": null,
+        "title": "TERRA CREA CLAY TEXTURE",
         "kind": "catalogue",
         "pages": 57,
         "textFile": "documents/text/catalogue.txt",
@@ -2526,7 +3263,7 @@
       {
         "file": "documents/technical-features.pdf",
         "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/09/Terra-Crea.pdf",
-        "title": null,
+        "title": "CARATTERISTICHE E PROPRIETÀ - CHARACTERISTICS OR PROPERTIES",
         "kind": "technical sheet",
         "pages": 1,
         "textFile": "documents/text/technical-features.txt",
@@ -5526,6 +6263,8 @@
     "Sizes: one row per printed size, thickness, finishing and edge (and surface), with the code of each option the tables print; a finishing other than «Natural» and an edge other than «rectified» follow the size in the row's name, as the tables print them («grip», «heritage»). The thickness is the table's heading («Thickness mm: 9»), else the article data's.",
     "Decors: one row per code of the Decors and Mosaics tabs; a code printed under several headings is one row. The family is the product's printed name without its colour and surface words.",
     "Photographs: each heading's lightbox gallery (its first file is the full size of the circle beside the heading) and laying-pattern picture, each row's «View Image» file, the settings gallery and the pictures in the page's text, with their pixel sizes read from the files downloaded on 2026-12-05 (run-fetch.bat). A photo the page shares with another collection is saved once (savedIn).",
-    "Documents: the catalogue behind «Download Catalog» and the one-page technical sheet behind «Scarica la scheda tecnica» (it names no collection); the older catalogue editions behind the cover picture are not collected."
+    "Documents: the catalogue behind «Download Catalog» and the one-page technical sheet behind «Scarica la scheda tecnica» (it names no collection); the older catalogue editions behind the cover picture are not collected.",
+    "Technical table, read on 2026-12-05 from the rendered technical sheet (documents/technical-features.pdf, one page, pdftoppm at 110 and 220 dpi, looked at in four crops): five value columns headed «NATURALE 6MM», «NATURALE 10MM», «RUDE 10MM», the Spakko logo over «10MM» (written «SPAKKO 10MM») and «SKE2.0 20MM»; a value printed once across the five columns has sheet «all». The English part of each multilingual label is kept as printed, misprints included («TILe», «DYMANIC LAOD», «BENDIND»); the norm ISO 10545-2 is printed once beside the surface-quality and dimensional rows; the requirement of the dimensional rows is printed in two sub-columns (N ≥ 15cm % and mm), joined here. The five SKE 2.0 load rows (EN 12825, EN 1339) are printed under a «SKE2.0» band with one value each, recorded under the SKE2.0 column. Superscripts are written as Unicode (N/mm², mm³, 10⁻⁶/°C⁻¹).",
+    "Document titles, read 2026-12-05 on the rendered pages: the catalogue's cover prints «terra crea» over «CLAY TEXTURE» (written «TERRA CREA CLAY TEXTURE», as Pierre Vive's); the technical sheet prints no collection name, its top-left cell reads «CARATTERISTICHE E PROPRIETÀ / CHARACTERISTICS OR PROPERTIES», which is its title here."
   ]
 }

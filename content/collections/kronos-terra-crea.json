@@ -1,0 +1,847 @@
+{
+  "id": "kronos-terra-crea",
+  "slug": "kronos-terra-crea",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Kronos Ceramiche, TERRA CREA CLAY TEXTURE, catalogue (PDF)",
+      "file": "scraping/KRONOS/TERRA-CREA/documents/catalogue.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2021/09/Terra-Crea.pdf",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, CARATTERISTICHE E PROPRIETÀ - CHARACTERISTICS OR PROPERTIES, technical sheet (PDF)",
+      "file": "scraping/KRONOS/TERRA-CREA/documents/technical-features.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/09/Terra-Crea.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, website",
+      "file": null,
+      "url": "https://kronosceramiche.com/collections/terra-crea/",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "unknown": [
+    "No designer or year is printed.",
+    "No price, stock or delivery data is shown.",
+    "The codes are the website's; each was checked against the catalogue's code table (PDF page 53), which prints all 105 with the same colour.",
+    "The catalogue also prints pieces the website does not list (Battiscopa, the «Elle» corner pieces, Block 2.0 and Battiscopa 2.0, SKE 2.0 80x80): the record shows only what the website lists.",
+    "The settings photographs print no captions and name no colour, so no photograph is tied to a colour or a size.",
+    "The technical table was read on the rendered technical sheet; its rows printed «CONF» in every column and its SKE 2.0 raised-floor load rows are not shown.",
+    "TE107 is not shown: the website prints it as 7,5x15 Spakko with the inch size «3\"x12\"» (the 7,5x30's), while TE106 of the same size is printed «3\"x6\"»; the catalogue's code table (PDF page 53, catalogue page 103) prints TE106 to TE110 together under «7,5x15 - 3\"x6\"», and its packaging table (PDF page 55) «SPAKKO 7,5x15 - 3\"x6\"». It waits for Kronos's correction of the website.",
+    "TE108 is not shown: the website prints it as 7,5x15 Spakko with the inch size «3\"x12\"» (the 7,5x30's), while TE106 of the same size is printed «3\"x6\"»; the catalogue's code table (PDF page 53, catalogue page 103) prints TE106 to TE110 together under «7,5x15 - 3\"x6\"», and its packaging table (PDF page 55) «SPAKKO 7,5x15 - 3\"x6\"». It waits for Kronos's correction of the website.",
+    "TE109 is not shown: the website prints it as 7,5x15 Spakko with the inch size «3\"x12\"» (the 7,5x30's), while TE106 of the same size is printed «3\"x6\"»; the catalogue's code table (PDF page 53, catalogue page 103) prints TE106 to TE110 together under «7,5x15 - 3\"x6\"», and its packaging table (PDF page 55) «SPAKKO 7,5x15 - 3\"x6\"». It waits for Kronos's correction of the website.",
+    "TE110 is not shown: the website prints it as 7,5x15 Spakko with the inch size «3\"x12\"» (the 7,5x30's), while TE106 of the same size is printed «3\"x6\"»; the catalogue's code table (PDF page 53, catalogue page 103) prints TE106 to TE110 together under «7,5x15 - 3\"x6\"», and its packaging table (PDF page 55) «SPAKKO 7,5x15 - 3\"x6\"». It waits for Kronos's correction of the website.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Kronos Ceramiche, Terra Crea collection page (en): its two introduction paragraphs, the first shortened (praise words trimmed), the summary drawn from both) and awaits the owner's review.",
+    "The source prints no Greek: on the Greek page the technical table gives the printed words «GRUPPO» as «ομάδα», through the site's word list (scripts/lib/digest/words.ts); figures, units, classes, codes, norms and names stay as printed, and the English page shows the table as printed. The Greek awaits the owner's review."
+  ],
+  "flags": [
+    "Thickness: the website's tables print every Terra Crea article but the 6 mm 120x280 and the 20 mm SKE 2.0 rows at «Thickness mm: 9»; the catalogue (TERRA CREA CLAY TEXTURE, code table PDF page 53 and packaging table PDF page 55: «10 mm NATURALE», «RUDE», «10 mm SPAKKO», thickness 10) and the technical sheet (columns «NATURALE 10MM», «RUDE 10MM», «SPAKKO 10MM») print 10 mm for the same articles. The record shows the website's 9 mm; Kronos should confirm which is current before it is published."
+  ],
+  "name": "Terra Crea",
+  "brand": "kronos",
+  "category": "tiles",
+  "sub": "concrete",
+  "summary": {
+    "el": "Πλακίδια από τη μελέτη του πηλού, σε 5 τόνους που αντλούν έμπνευση από το φυσικό στοιχείο της γης.",
+    "en": "Tiles from the study of clay, in 5 tones that draw inspiration from the natural element of earth."
+  },
+  "intro": {
+    "el": "Ανά τις χιλιετίες ο πηλός υπήρξε το υλικό των χειροποίητων δημιουργιών, και η μελέτη του οδήγησε στο TERRA CREA. Η χρωματική μελέτη αντλεί έμπνευση από το φυσικό στοιχείο της γης και δημιουργεί 5 τόνους, από το λευκό του ασβέστη και το μαύρο της ηφαιστειακής κίσσηρης έως το γκρι της λάσπης, το ζεστό χρώμα του σχοινιού και, τέλος, την ενέργεια του τούβλου.",
+    "en": "Down through the millennia, clay has been the chosen medium for handmade creations, and the study of this material has led to TERRA CREA. Chromatic study draws inspiration from the natural element of earth, creating 5 tones that range from lime white and volcanic pumice black, to loam grey, the warm colour of rope, and finally the energy of brick."
+  },
+  "facts": [
+    {
+      "el": "5 χρώματα",
+      "en": "5 colours"
+    },
+    {
+      "el": "6 mm, 9 mm και 20 mm",
+      "en": "6 mm, 9 mm and 20 mm"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "120x280 - 48\"x112\" · 80x180 - 32\"x72\" · 80x180 - 32\"x72\" Grip · 80x80 - 32\"x32\" · 80x80 - 32\"x32\" Grip · 60x120 - 24\"x48\" · 60x120 - 24\"x48\" Grip · 60x60 - 24\"x24\" · 60x60 - 24\"x24\" Grip · 10x60 - 4\"x24\" Spakko · 30x30 - 12\"x12\" Spakko · 15x30 - 6\"x12\" Spakko · 7,5x30 - 3\"x12\" Spakko · 7,5x15 - 3\"x6\" Spakko · 120x120 - 48\"x48\" · 15x15 - 6\"x6\" Spakko"
+    }
+  ],
+  "colours": [
+    {
+      "id": "calce",
+      "name": "Calce",
+      "swatch": "/media/kronos/terra-crea/calce-1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "corda",
+      "name": "Corda",
+      "swatch": "/media/kronos/terra-crea/corda-1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "limo",
+      "name": "Limo",
+      "swatch": "/media/kronos/terra-crea/limo-1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "pomice",
+      "name": "Pomice",
+      "swatch": "/media/kronos/terra-crea/pomice-1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "mattone",
+      "name": "Mattone",
+      "swatch": "/media/kronos/terra-crea/mattone-1.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [],
+  "formats": {
+    "_": [
+      {
+        "format": "120x280 - 48\"x112\"",
+        "thickness": 6,
+        "codes": {
+          "calce": "TE001",
+          "corda": "TE003",
+          "limo": "TE002",
+          "pomice": "TE005",
+          "mattone": "TE004"
+        }
+      },
+      {
+        "format": "80x180 - 32\"x72\"",
+        "thickness": 9,
+        "codes": {
+          "calce": "TE011",
+          "corda": "TE013",
+          "limo": "TE012",
+          "pomice": "TE015",
+          "mattone": "TE014"
+        }
+      },
+      {
+        "format": "80x180 - 32\"x72\" Grip",
+        "thickness": 9,
+        "codes": {
+          "calce": "TE071",
+          "corda": "TE073",
+          "limo": "TE072",
+          "pomice": "TE075",
+          "mattone": "TE074"
+        }
+      },
+      {
+        "format": "80x80 - 32\"x32\"",
+        "thickness": 9,
+        "codes": {
+          "calce": "TE016",
+          "corda": "TE018",
+          "limo": "TE017",
+          "pomice": "TE020",
+          "mattone": "TE019"
+        }
+      },
+      {
+        "format": "80x80 - 32\"x32\" Grip",
+        "thickness": 9,
+        "codes": {
+          "calce": "TE061",
+          "corda": "TE063",
+          "limo": "TE062",
+          "pomice": "TE065",
+          "mattone": "TE064"
+        }
+      },
+      {
+        "format": "60x120 - 24\"x48\"",
+        "thickness": 9,
+        "codes": {
+          "calce": "TE021",
+          "corda": "TE023",
+          "limo": "TE022",
+          "pomice": "TE025",
+          "mattone": "TE024"
+        }
+      },
+      {
+        "format": "60x120 - 24\"x48\" Grip",
+        "thickness": 9,
+        "codes": {
+          "calce": "TE066",
+          "corda": "TE068",
+          "limo": "TE067",
+          "pomice": "TE070",
+          "mattone": "TE069"
+        }
+      },
+      {
+        "format": "60x60 - 24\"x24\"",
+        "thickness": 9,
+        "codes": {
+          "calce": "TE026",
+          "corda": "TE028",
+          "limo": "TE027",
+          "pomice": "TE030",
+          "mattone": "TE029"
+        }
+      },
+      {
+        "format": "60x60 - 24\"x24\" Grip",
+        "thickness": 9,
+        "codes": {
+          "calce": "TE031",
+          "corda": "TE033",
+          "limo": "TE032",
+          "pomice": "TE035",
+          "mattone": "TE034"
+        }
+      },
+      {
+        "format": "10x60 - 4\"x24\" Spakko",
+        "thickness": 9,
+        "codes": {
+          "calce": "TE091",
+          "corda": "TE093",
+          "limo": "TE092",
+          "pomice": "TE095",
+          "mattone": "TE094"
+        }
+      },
+      {
+        "format": "30x30 - 12\"x12\" Spakko",
+        "thickness": 9,
+        "codes": {
+          "calce": "TE096",
+          "corda": "TE098",
+          "limo": "TE097",
+          "pomice": "TE100",
+          "mattone": "TE099"
+        }
+      },
+      {
+        "format": "15x30 - 6\"x12\" Spakko",
+        "thickness": 9,
+        "codes": {
+          "calce": "TE086",
+          "corda": "TE088",
+          "limo": "TE087",
+          "pomice": "TE090",
+          "mattone": "TE089"
+        }
+      },
+      {
+        "format": "7,5x30 - 3\"x12\" Spakko",
+        "thickness": 9,
+        "codes": {
+          "calce": "TE101",
+          "corda": "TE103",
+          "limo": "TE102",
+          "pomice": "TE105",
+          "mattone": "TE104"
+        }
+      },
+      {
+        "format": "7,5x15 - 3\"x6\" Spakko",
+        "thickness": 9,
+        "codes": {
+          "calce": "TE106"
+        }
+      },
+      {
+        "format": "120x120 - 48\"x48\"",
+        "thickness": 9,
+        "codes": {
+          "calce": "TE006",
+          "corda": "TE008",
+          "limo": "TE007",
+          "pomice": "TE010",
+          "mattone": "TE009"
+        }
+      },
+      {
+        "format": "15x15 - 6\"x6\" Spakko",
+        "thickness": 9,
+        "codes": {
+          "calce": "TE140",
+          "corda": "TE142",
+          "limo": "TE141",
+          "pomice": "TE144",
+          "mattone": "TE143"
+        }
+      },
+      {
+        "format": "60x120 - 24\"x48\" Grip",
+        "thickness": 20,
+        "codes": {
+          "calce": "TE051",
+          "corda": "TE053",
+          "limo": "TE052",
+          "pomice": "TE055",
+          "mattone": "TE054"
+        }
+      },
+      {
+        "format": "60x60 - 24\"x24\" Grip",
+        "thickness": 20,
+        "codes": {
+          "calce": "TE046",
+          "corda": "TE048",
+          "limo": "TE047",
+          "pomice": "TE050",
+          "mattone": "TE049"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {},
+  "applications": [],
+  "thickness": [
+    6,
+    9,
+    20
+  ],
+  "formatGroups": [
+    "tile"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/kronos/terra-crea/terra-crea-3.webp",
+      "width": 1200,
+      "height": 800,
+      "alt": {
+        "el": "Υπνοδωμάτιο με χαμηλό κρεβάτι, ξύλινο σκαμπό και ανοιχτό νιπτήρα πίσω από τοίχο, με δάπεδο Terra Crea σε μεγάλα ανοιχτόχρωμα πλακίδια και μικρά πλακίδια στο κεφαλάρι",
+        "en": "A bedroom with a low bed, a wooden stool and an open washbasin behind a wall, its floor in large light Terra Crea tiles and small tiles on the headboard wall"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/kronos/terra-crea/terra-crea-2.webp",
+      "width": 1200,
+      "height": 740,
+      "alt": {
+        "el": "Υπαίθρια βεράντα με πισίνα, χτιστό καναπέ και ελαιόδεντρο, με δάπεδο Terra Crea σε μεγάλα ανοιχτόχρωμα πλακίδια μπροστά σε λευκά σπίτια με θέα στη θάλασσα",
+        "en": "An outdoor pool terrace with a built-in sofa and an olive tree, its floor in large light Terra Crea tiles, in front of white houses looking out to sea"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "NATURALE 6MM",
+      "NATURALE 10MM",
+      "RUDE 10MM",
+      "SPAKKO 10MM",
+      "SKE2.0 20MM"
+    ],
+    "source": {
+      "el": "Kronos, τεχνικό φύλλο Terra Crea (CARATTERISTICHE E PROPRIETÀ - CHARACTERISTICS OR PROPERTIES), μία σελίδα",
+      "en": "Kronos, Terra Crea technical sheet (CARATTERISTICHE E PROPRIETÀ - CHARACTERISTICS OR PROPERTIES), one page"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Συμμόρφωση με πρότυπα",
+          "en": "COMPLIANCE WITH STANDARDS"
+        },
+        "norm": "",
+        "values": [
+          {
+            "el": "UNI EN 14411 G - ομάδα BIA UGL",
+            "en": "UNI EN 14411 G - GRUPPO BIA UGL"
+          },
+          {
+            "el": "UNI EN 14411 G - ομάδα BIA UGL",
+            "en": "UNI EN 14411 G - GRUPPO BIA UGL"
+          },
+          {
+            "el": "UNI EN 14411 G - ομάδα BIA UGL",
+            "en": "UNI EN 14411 G - GRUPPO BIA UGL"
+          },
+          {
+            "el": "UNI EN 14411 G - ομάδα BIA UGL",
+            "en": "UNI EN 14411 G - GRUPPO BIA UGL"
+          },
+          {
+            "el": "UNI EN 14411 G - ομάδα BIA UGL",
+            "en": "UNI EN 14411 G - GRUPPO BIA UGL"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ποιότητα επιφάνειας",
+          "en": "SURFACE QUALITY"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Μέγιστη απόκλιση ευθύτητας σε %",
+          "en": "MAXIMUM STRAIGHTNESS DEVIATION IN %"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,1%",
+          "± 0,1%",
+          "± 0,1%",
+          "± 0,1%",
+          "± 0,1%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Επιτρεπόμενη απόκλιση, σε %, του μέσου πάχους κάθε πλακιδίου από τη διάσταση παραγωγής",
+          "en": "ADMITTED DEVIATION, IN %, OF THE AVERAGE THICKNESS OF EACH TILE FROM THE PRODUCTION DIMENSIONS"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Μέγιστη απόκλιση ορθογωνιότητας σε %",
+          "en": "MAXIMUM RIGHT-ANGLE DEVIATION IN %"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,2%",
+          "± 0,2%",
+          "± 0,2%",
+          "± 0,2%",
+          "± 0,2%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Επιπεδότητα",
+          "en": "FLATNESS"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,2%",
+          "± 0,35%",
+          "± 0,35%",
+          "± 0,35%",
+          "± 0,35%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Μήκος και πλάτος",
+          "en": "LENGTH AND WIDTH"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση",
+          "en": "WATER ABSORPTION"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          "E < = 0,04 %",
+          "E < = 0,04 %",
+          "E < = 0,04 %",
+          "E < = 0,04 %",
+          "E < = 0,04 %"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη",
+          "en": "BENDING STRENGTH"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          "52 N/mm²",
+          "50 N/mm²",
+          "50 N/mm²",
+          "50 N/mm²",
+          "50 N/mm²"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κρούση",
+          "en": "IMPACT RESISTANCE"
+        },
+        "norm": "ISO 10545-5",
+        "values": [
+          "0,88",
+          "0,88",
+          "0,88",
+          "0,88",
+          "0,88"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη θραύση σε N",
+          "en": "BREAKING STRENGTH IN N"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          "1350 N",
+          "3200 N",
+          "3200 N",
+          "3200 N",
+          "3200 N"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε βαθιά τριβή",
+          "en": "RESISTANCE TO DEEP ABRASION"
+        },
+        "norm": "ISO 10545-6",
+        "values": [
+          "<132 mm³",
+          "<132 mm³",
+          "<132 mm³",
+          "<132 mm³",
+          "<132 mm³"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Συντελεστής γραμμικής θερμικής διαστολής",
+          "en": "COEFFICIENT OF LINEAR THERMAL-EXPANSION"
+        },
+        "norm": "ISO 10545-8",
+        "values": [
+          "α=7x10⁻⁶/°C⁻¹",
+          "α=7x10⁻⁶/°C⁻¹",
+          "α=7x10⁻⁶/°C⁻¹",
+          "α=7x10⁻⁶/°C⁻¹",
+          "α=7x10⁻⁶/°C⁻¹"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "THERMAL SHOCK RESISTANCE"
+        },
+        "norm": "ISO 10545-9",
+        "values": [
+          {
+            "el": "Καμία φθορά",
+            "en": "NO DAMAGE"
+          },
+          {
+            "el": "Καμία φθορά",
+            "en": "NO DAMAGE"
+          },
+          {
+            "el": "Καμία φθορά",
+            "en": "NO DAMAGE"
+          },
+          {
+            "el": "Καμία φθορά",
+            "en": "NO DAMAGE"
+          },
+          {
+            "el": "Καμία φθορά",
+            "en": "NO DAMAGE"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "FROST RESISTANCE"
+        },
+        "norm": "ISO 10545-12",
+        "values": [
+          {
+            "el": "Καμία φθορά",
+            "en": "NO DAMAGE"
+          },
+          {
+            "el": "Καμία φθορά",
+            "en": "NO DAMAGE"
+          },
+          {
+            "el": "Καμία φθορά",
+            "en": "NO DAMAGE"
+          },
+          {
+            "el": "Καμία φθορά",
+            "en": "NO DAMAGE"
+          },
+          {
+            "el": "Καμία φθορά",
+            "en": "NO DAMAGE"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά",
+          "en": "CHEMICAL RESISTANCE"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "UA ULA UHA",
+          "UA ULA UHA",
+          "UA ULA UHA",
+          "UA ULA UHA",
+          "UA ULA UHA"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "RESISTANCE TO STAIN"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          {
+            "el": "Κλάση 5",
+            "en": "Classe 5"
+          },
+          {
+            "el": "Κλάση 5",
+            "en": "Classe 5"
+          },
+          {
+            "el": "Κλάση 5",
+            "en": "Classe 5"
+          },
+          {
+            "el": "Κλάση 5",
+            "en": "Classe 5"
+          },
+          {
+            "el": "Κλάση 5",
+            "en": "Classe 5"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη φωτιά",
+          "en": "FIRE RESISTANCE"
+        },
+        "norm": "EN 13501 - 1",
+        "values": [
+          {
+            "el": "Κλάση A1 - A1 FL",
+            "en": "CLASSE A1 - A1 FL"
+          },
+          {
+            "el": "Κλάση A1 - A1 FL",
+            "en": "CLASSE A1 - A1 FL"
+          },
+          {
+            "el": "Κλάση A1 - A1 FL",
+            "en": "CLASSE A1 - A1 FL"
+          },
+          {
+            "el": "Κλάση A1 - A1 FL",
+            "en": "CLASSE A1 - A1 FL"
+          },
+          {
+            "el": "Κλάση A1 - A1 FL",
+            "en": "CLASSE A1 - A1 FL"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "SLIP RESISTANCE"
+        },
+        "norm": "BS-7976 PENDULUM TEST",
+        "values": [
+          ">36 WET",
+          ">36 WET",
+          ">36 WET",
+          ">36 WET",
+          ">36 WET"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "SLIP RESISTANCE"
+        },
+        "norm": "DIN 51130",
+        "values": [
+          "R10",
+          "R10",
+          "R11",
+          "R10",
+          "R11"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "SLIP RESISTANCE"
+        },
+        "norm": "DIN 51097",
+        "values": [
+          "A+B",
+          "A+B",
+          "A+B+C",
+          "A+B",
+          "A+B+C"
+        ]
+      },
+      {
+        "label": {
+          "el": "Σταθερότητα χρωμάτων στο φως και στην υπεριώδη ακτινοβολία",
+          "en": "COLOUR STABILITY ON EXPOSURE TO LIGHT AND UV RAYS"
+        },
+        "norm": "DIN 51094",
+        "values": [
+          {
+            "el": "Συμμορφώνεται με το πρότυπο, χωρίς μεταβολή",
+            "en": "COMPLIES WITH STANDARD, NO VARIATION"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο, χωρίς μεταβολή",
+            "en": "COMPLIES WITH STANDARD, NO VARIATION"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο, χωρίς μεταβολή",
+            "en": "COMPLIES WITH STANDARD, NO VARIATION"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο, χωρίς μεταβολή",
+            "en": "COMPLIES WITH STANDARD, NO VARIATION"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο, χωρίς μεταβολή",
+            "en": "COMPLIES WITH STANDARD, NO VARIATION"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Έκλυση επικίνδυνων ουσιών",
+          "en": "RELEASE OF HAZARDOUS SUBSTANCES"
+        },
+        "norm": "DM-1-2-2007-Reg-CE 193-2004",
+        "values": [
+          {
+            "el": "Συμμορφώνεται με το πρότυπο, χωρίς μεταβολή",
+            "en": "COMPLIES WITH STANDARD, NO VARIATION"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο, χωρίς μεταβολή",
+            "en": "COMPLIES WITH STANDARD, NO VARIATION"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο, χωρίς μεταβολή",
+            "en": "COMPLIES WITH STANDARD, NO VARIATION"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο, χωρίς μεταβολή",
+            "en": "COMPLIES WITH STANDARD, NO VARIATION"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο, χωρίς μεταβολή",
+            "en": "COMPLIES WITH STANDARD, NO VARIATION"
+          }
+        ],
+        "span": true
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Terra Crea",
+        "en": "Terra Crea catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Kronos 2 ceramiche S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Terra Crea",
+        "en": "Terra Crea technical characteristics"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Kronos 2 ceramiche S.p.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}
