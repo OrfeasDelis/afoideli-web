@@ -1056,7 +1056,7 @@ next.config.ts        security headers, the image optimizer, next-intl
 .env.example          every setting the site reads, without values
 CLAUDE.md             the design, content and architecture rules, written for AI coding agents
 review-site.bat       the owner's double-click helper on Windows: build the site and open it at localhost:3000
-push-to-github.bat    the owner's double-click helper on Windows; it pushes his own folder's branches and fails in a fresh clone
+push-to-github.bat    the owner's double-click helper on Windows: send the folder's main to GitHub's main, never forcing
 ```
 
 ### How a page is built
@@ -1175,4 +1175,5 @@ and of `docs/styling.md`. In short:
 
 The site was built between October and November 2026 by AI coding agents (Claude) working under the owner's direction.
 That is why the repository carries rules for agents (`CLAUDE.md`) and a decision log kept as the work went
-(`docs/DECISIONS.md`). The first plan, the brief and the agents' reports are in `docs/history/`.
+(`docs/DECISIONS.md`). The first plan, the brief and the agents' reports are in `docs/history/`, or, for the round 17
+reports nothing cites any longer, in git (`docs/history/README.md`).
