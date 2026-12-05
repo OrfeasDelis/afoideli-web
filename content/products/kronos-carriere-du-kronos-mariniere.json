@@ -1,0 +1,151 @@
+{
+  "id": "kronos-carriere-du-kronos-mariniere",
+  "slug": "kronos-carriere-du-kronos-mariniere",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Kronos Ceramiche, CARRIERE DU KRONOS, catalogue (PDF)",
+      "file": "scraping/KRONOS/CARRIERE-DU-KRONOS/documents/catalogue.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/04/CARRIERE-DU-KRONOS.pdf",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, CARRIERE DU KRONOS - CHARACTERISTICS OR PROPERTIES, technical sheet (PDF)",
+      "file": "scraping/KRONOS/CARRIERE-DU-KRONOS/documents/technical-features.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/09/Carriere-du-kronos.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, website",
+      "file": null,
+      "url": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Mariniere",
+  "brand": "kronos",
+  "collection": "kronos-carriere-du-kronos",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "60x120 - 24\"x48\"",
+      "thickness": 9,
+      "codes": {
+        "namur": "8469",
+        "gent": "8495",
+        "bruges": "8499"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "namur",
+      "name": "Namur",
+      "swatch": "/media/kronos/carriere-du-kronos/namur-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "8469",
+        "en": "8469"
+      },
+      "image": 0
+    },
+    {
+      "id": "gent",
+      "name": "Gent",
+      "swatch": "/media/kronos/carriere-du-kronos/gent-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "8495",
+        "en": "8495"
+      },
+      "image": 1
+    },
+    {
+      "id": "bruges",
+      "name": "Bruges",
+      "swatch": "/media/kronos/carriere-du-kronos/bruges-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "8499",
+        "en": "8499"
+      },
+      "image": 2
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "60x120 - 24\"x48\""
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/kronos/kronos-carriere-du-kronos-mariniere/8469-1.webp",
+      "width": 450,
+      "height": 900,
+      "alt": {
+        "el": "Mariniere Namur, διακοσμητικό",
+        "en": "Mariniere Namur, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-carriere-du-kronos-mariniere/8495-1.webp",
+      "width": 450,
+      "height": 900,
+      "alt": {
+        "el": "Mariniere Gent, διακοσμητικό",
+        "en": "Mariniere Gent, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-carriere-du-kronos-mariniere/8499-1.webp",
+      "width": 450,
+      "height": 900,
+      "alt": {
+        "el": "Mariniere Bruges, διακοσμητικό",
+        "en": "Mariniere Bruges, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/kronos/kronos-carriere-du-kronos-mariniere/8469-1.webp",
+      "width": 450,
+      "height": 900,
+      "alt": {
+        "el": "Mariniere Namur, διακοσμητικό",
+        "en": "Mariniere Namur, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

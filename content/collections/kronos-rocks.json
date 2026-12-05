@@ -1,0 +1,664 @@
+{
+  "id": "kronos-rocks",
+  "slug": "kronos-rocks",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Kronos Ceramiche, ROCKS - CHARACTERISTICS OR PROPERTIES, technical sheet (PDF)",
+      "file": "scraping/KRONOS/ROCKS/documents/technical-features.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/09/Rocks.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, website",
+      "file": null,
+      "url": "https://kronosceramiche.com/collections/rocks/",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "unknown": [
+    "No designer or year is printed.",
+    "No price, stock or delivery data is shown.",
+    "The page links no catalogue: the codes, sizes and thicknesses are the website's, checked against no second source.",
+    "The collection page's photographs print no captions and name no colour, so no photograph is tied to a colour or a size.",
+    "The technical table was read on the rendered technical sheet; its LUX slip-resistance column (a finish the page does not list), its five SKE2.0 BLOCK load rows (EN 12825, EN 1339) and its requirement column are not shown. Its two ASTM C 1028/07 rows (dry and wet SCOF, «CONF» in every column shown) are shown as one row.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Kronos Ceramiche, Rocks collection page (en): its one-sentence introduction, shortened («offering exciting visual and tactile experiences» left out)) and awaits the owner's review."
+  ],
+  "name": "Rocks",
+  "brand": "kronos",
+  "category": "tiles",
+  "sub": "stone",
+  "summary": {
+    "el": "Η Rocks είναι μια επιλογή από πέτρες που εξερευνά τη σχέση ανάμεσα στη φύση και την αρχιτεκτονική.",
+    "en": "Rocks is a selection of stones that explores the relationship between nature and architecture."
+  },
+  "intro": {
+    "el": "Η Rocks είναι μια επιλογή από πέτρες που εξερευνά την πανάρχαια σχέση ανάμεσα στη φύση και την αρχιτεκτονική, ως έμπνευση για σύγχρονα έργα.",
+    "en": "Rocks is a selection of stones that explores the age-old relationship between nature and architecture, as the inspiration for contemporary projects."
+  },
+  "facts": [
+    {
+      "el": "2 χρώματα",
+      "en": "2 colours"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "80x180 - 32\"x72\" · 80x180 - 32\"x72\" Grip · 60x120 - 24\"x48\" · 60x120 - 24\"x48\" Grip · 40x80 - 16\"x32\" · 40x80 - 16\"x32\" Grip · 20,2x30,4 - 8\"x12\" Grip Block · 20,2x20,2 - 8\"x8\" Grip Block · 40x120 - 16\"x48\" Grip · 30x60 - 12\"x24\" · 30x60 - 12\"x24\" Grip · 60x60 - 24\"x24\" Grip"
+    }
+  ],
+  "colours": [
+    {
+      "id": "porfido",
+      "name": "Porfido",
+      "swatch": "/media/kronos/rocks/porfido-1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "silver-black",
+      "name": "Silver Black",
+      "swatch": "/media/kronos/rocks/silverblack-1.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [],
+  "formats": {
+    "_": [
+      {
+        "format": "80x180 - 32\"x72\"",
+        "thickness": 9,
+        "codes": {
+          "porfido": "7480"
+        }
+      },
+      {
+        "format": "80x180 - 32\"x72\" Grip",
+        "thickness": 9,
+        "codes": {
+          "porfido": "7481"
+        }
+      },
+      {
+        "format": "60x120 - 24\"x48\"",
+        "thickness": 9,
+        "codes": {
+          "porfido": "7482",
+          "silver-black": "7411"
+        }
+      },
+      {
+        "format": "60x120 - 24\"x48\" Grip",
+        "thickness": 9,
+        "codes": {
+          "porfido": "7483",
+          "silver-black": "7431"
+        }
+      },
+      {
+        "format": "40x80 - 16\"x32\"",
+        "thickness": 9,
+        "codes": {
+          "porfido": "7485"
+        }
+      },
+      {
+        "format": "40x80 - 16\"x32\" Grip",
+        "thickness": 9,
+        "codes": {
+          "porfido": "7486"
+        }
+      },
+      {
+        "format": "20,2x30,4 - 8\"x12\" Grip Block",
+        "thickness": 18,
+        "codes": {
+          "porfido": "BL055"
+        }
+      },
+      {
+        "format": "20,2x20,2 - 8\"x8\" Grip Block",
+        "thickness": 18,
+        "codes": {
+          "porfido": "BL005"
+        }
+      },
+      {
+        "format": "80x180 - 32\"x72\" Grip",
+        "thickness": 20,
+        "codes": {
+          "porfido": "8037"
+        }
+      },
+      {
+        "format": "40x120 - 16\"x48\" Grip",
+        "thickness": 20,
+        "codes": {
+          "porfido": "8097"
+        }
+      },
+      {
+        "format": "30x60 - 12\"x24\"",
+        "thickness": 9,
+        "codes": {
+          "silver-black": "7406"
+        }
+      },
+      {
+        "format": "30x60 - 12\"x24\" Grip",
+        "thickness": 9,
+        "codes": {
+          "silver-black": "7426"
+        }
+      },
+      {
+        "format": "60x120 - 24\"x48\" Grip",
+        "thickness": 20,
+        "codes": {
+          "silver-black": "7366"
+        }
+      },
+      {
+        "format": "60x60 - 24\"x24\" Grip",
+        "thickness": 20,
+        "codes": {
+          "silver-black": "7361"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {},
+  "applications": [],
+  "thickness": [
+    9,
+    18,
+    20
+  ],
+  "formatGroups": [
+    "tile"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/kronos/rocks/rocks-5.webp",
+      "width": 1116,
+      "height": 900,
+      "alt": {
+        "el": "Σαλόνι με χαμηλό καναπέ και τραπεζάκι σε δάπεδο Rocks όψης πέτρας από πλάκες μεγάλου μεγέθους",
+        "en": "A living room with a low sofa and coffee table on a Rocks stone-look floor of large slabs"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/kronos/rocks/rocks-2.webp",
+      "width": 1477,
+      "height": 900,
+      "alt": {
+        "el": "Αυλή με πέργκολα και καναπέδες εξωτερικού χώρου, δάπεδο και διάδρομο από πλάκες Rocks όψης πέτρας μέσα στο γκαζόν",
+        "en": "A courtyard with a pergola and outdoor sofas, its terrace and stepping path in Rocks stone-look slabs set in the lawn"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "NAT",
+      "GRIP",
+      "SKE2.0"
+    ],
+    "source": {
+      "el": "Kronos, τεχνικό φύλλο ROCKS - CHARACTERISTICS OR PROPERTIES, σελίδα 1",
+      "en": "Kronos, technical sheet ROCKS - CHARACTERISTICS OR PROPERTIES, page 1"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Συμμόρφωση με πρότυπα",
+          "en": "COMPLIANCE WITH STANDARDS"
+        },
+        "norm": "",
+        "values": [
+          "UNI EN 14411 G",
+          "UNI EN 14411 G",
+          "UNI EN 14411 G"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ποιότητα επιφάνειας",
+          "en": "SURFACE QUALITY"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Μέγιστη απόκλιση ευθύτητας σε %",
+          "en": "MAXIMUM STRAIGHTNESS DEVIATION IN %"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Επιτρεπόμενη απόκλιση, σε %, του μέσου πάχους κάθε πλακιδίου από τη διάσταση παραγωγής",
+          "en": "ADMITTED DEVIATION, IN %, OF THE AVERAGE THICKNESS OF EACH TILE FROM THE PRODUCTION DIMENSIONS"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 5%",
+          "± 5%",
+          "± 5%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Μέγιστη απόκλιση ορθογωνιότητας σε %",
+          "en": "MAXIMUM RIGHT-ANGLE DEVIATION IN %"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Επιπεδότητα",
+          "en": "FLATNESS"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,35%",
+          "± 0,35%",
+          "± 0,35%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Μήκος και πλάτος",
+          "en": "LENGTH AND WIDTH"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση",
+          "en": "WATER ABSORPTION"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          "E < = 0,04 %",
+          "E < = 0,04 %",
+          "E < = 0,04 %"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη",
+          "en": "BENDING STRENGTH"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          "54,6 N/mm²",
+          "54,6 N/mm²",
+          "54,6 N/mm²"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κρούση",
+          "en": "IMPACT RESISTANCE"
+        },
+        "norm": "ISO 10545-5",
+        "values": [
+          "0,88",
+          "0,88",
+          "0,88"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε βαθιά τριβή",
+          "en": "RESISTANCE TO DEEP ABRASION"
+        },
+        "norm": "ISO 10545-6",
+        "values": [
+          "<131 mm³",
+          "<131 mm³",
+          "<131 mm³"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Συντελεστής γραμμικής θερμικής διαστολής",
+          "en": "COEFFICIENT OF LINEAR THERMAL-EXPANSION"
+        },
+        "norm": "ISO 10545-8",
+        "values": [
+          "α=7x10⁻⁶/°C⁻¹",
+          "α=7x10⁻⁶/°C⁻¹",
+          "α=7x10⁻⁶/°C⁻¹"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "THERMAL SHOCK RESISTANCE"
+        },
+        "norm": "ISO 10545-9",
+        "values": [
+          {
+            "el": "Καμία φθορά",
+            "en": "NO DAMAGE"
+          },
+          {
+            "el": "Καμία φθορά",
+            "en": "NO DAMAGE"
+          },
+          {
+            "el": "Καμία φθορά",
+            "en": "NO DAMAGE"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "FROST RESISTANCE"
+        },
+        "norm": "ISO 10545-12",
+        "values": [
+          {
+            "el": "Καμία φθορά",
+            "en": "NO DAMAGE"
+          },
+          {
+            "el": "Καμία φθορά",
+            "en": "NO DAMAGE"
+          },
+          {
+            "el": "Καμία φθορά",
+            "en": "NO DAMAGE"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά",
+          "en": "CHEMICAL RESISTANCE"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "A LA",
+          "A LA",
+          "A LA"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "RESISTANCE TO STAIN"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          {
+            "el": "Κλάση 5",
+            "en": "Classe 5"
+          },
+          {
+            "el": "Κλάση 5",
+            "en": "Classe 5"
+          },
+          {
+            "el": "Κλάση 5",
+            "en": "Classe 5"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντίδραση στη φωτιά",
+          "en": "FIRE RESISTANCE"
+        },
+        "norm": "EN 13501-1",
+        "values": [
+          {
+            "el": "Κλάση A1 - A1 FL",
+            "en": "CLASSE A1 - A1 FL"
+          },
+          {
+            "el": "Κλάση A1 - A1 FL",
+            "en": "CLASSE A1 - A1 FL"
+          },
+          {
+            "el": "Κλάση A1 - A1 FL",
+            "en": "CLASSE A1 - A1 FL"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "SLIP RESISTANCE"
+        },
+        "norm": "B.C.R. C.A. B.C.R. G.B D. M. 236 DEL 4.6 1989",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "CONF"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "CONF"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "CONF"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "SLIP RESISTANCE"
+        },
+        "norm": "ASTM C 1028/07 BOT 3000",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "CONF"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "CONF"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "CONF"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "SLIP RESISTANCE"
+        },
+        "norm": "ANSI A137.1 BOT 3000",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "CONF"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "CONF"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "CONF"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "SLIP RESISTANCE"
+        },
+        "norm": "DIN 51130",
+        "values": [
+          "R10",
+          "R11",
+          "R11"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "SLIP RESISTANCE"
+        },
+        "norm": "DIN 51097",
+        "values": [
+          "B",
+          "C",
+          "A+B+C"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "SLIP RESISTANCE"
+        },
+        "norm": "ENV 12633",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "CONF"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "CONF"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "CONF"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "SLIP RESISTANCE"
+        },
+        "norm": "UNI EN 13036-4 2011",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "CONF"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "CONF"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "CONF"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Σταθερότητα χρωμάτων στο φως και στην υπεριώδη ακτινοβολία",
+          "en": "COLOUR STABILITY ON EXPOSURE TO LIGHT AND UV RAYS"
+        },
+        "norm": "DIN 51094",
+        "values": [
+          {
+            "el": "Συμμορφώνεται με το πρότυπο, χωρίς μεταβολή",
+            "en": "COMPLIES WITH STANDARD, NO VARIATION"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο, χωρίς μεταβολή",
+            "en": "COMPLIES WITH STANDARD, NO VARIATION"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο, χωρίς μεταβολή",
+            "en": "COMPLIES WITH STANDARD, NO VARIATION"
+          }
+        ],
+        "span": true
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Rocks",
+        "en": "Rocks technical characteristics"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Kronos 2 ceramiche S.p.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

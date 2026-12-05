@@ -738,7 +738,384 @@
         "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
       }
     ],
-    "technical": [],
+    "technical": [
+      {
+        "sheet": "all",
+        "label": "COMPLIANCE WITH STANDARDS",
+        "norm": null,
+        "requirement": null,
+        "value": "UNI EN 14411 G",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "all",
+        "label": "SURFACE QUALITY",
+        "norm": "ISO 10545-2",
+        "requirement": "AT LEAST 95% OF THE TILES MUST BE FREE FROM VISIBLE FLAWS",
+        "value": "COMPLIES WITH STANDARD",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "all",
+        "label": "MAXIMUM STRAIGHTNESS DEVIATION IN %",
+        "norm": "ISO 10545-2",
+        "requirement": "± 0,5 % ± 1,5 mm",
+        "value": "± 0,10%",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "all",
+        "label": "ADMITTED DEVIATION, IN %, OF THE AVERAGE THICKNESS OF EACH TILE FROM THE PRODUCTION DIMENSIONS",
+        "norm": "ISO 10545-2",
+        "requirement": "± 0,5 % ± 0,5 mm",
+        "value": "± 5%",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "all",
+        "label": "MAXIMUM RIGHT-ANGLE DEVIATION IN %",
+        "norm": "ISO 10545-2",
+        "requirement": "± 0,5 % ± 2,0 mm",
+        "value": "± 0,20%",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "all",
+        "label": "FLATNESS",
+        "norm": "ISO 10545-2",
+        "requirement": "± 0,5 % ± 2,0 mm",
+        "value": "± 0,35%",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "all",
+        "label": "LENGTH AND WIDTH",
+        "norm": "ISO 10545-2",
+        "requirement": "± 0,6 % ± 2,0 mm",
+        "value": "± 0,15%",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "all",
+        "label": "WATER ABSORPTION",
+        "norm": "ISO 10545-3",
+        "requirement": "≤ 0,5 %",
+        "value": "E < = 0,04 %",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "all",
+        "label": "BENDING STRENGTH",
+        "norm": "ISO 10545-4",
+        "requirement": "R ≥ 35 N/mm²",
+        "value": "53 N/mm²",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "all",
+        "label": "IMPACT RESISTANCE",
+        "norm": "ISO 10545-5",
+        "requirement": "DECLARED VALUE",
+        "value": "0,88",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "all",
+        "label": "RESISTANCE TO DEEP ABRASION",
+        "norm": "ISO 10545-6",
+        "requirement": "≤175 mm³",
+        "value": "<128 mm³",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "all",
+        "label": "COEFFICIENT OF LINEAR THERMAL-EXPANSION",
+        "norm": "ISO 10545-8",
+        "requirement": "-",
+        "value": "α=7x10⁻⁶/°C⁻¹",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "all",
+        "label": "THERMAL SHOCK RESISTANCE",
+        "norm": "ISO 10545-9",
+        "requirement": "PASS ACCORDING EN ISO 10545-1",
+        "value": "NO DAMAGE",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "all",
+        "label": "FROST RESISTANCE",
+        "norm": "ISO 10545-12",
+        "requirement": "PASS ACCORDING EN ISO 10545-1",
+        "value": "NO DAMAGE",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "all",
+        "label": "CHEMICAL RESISTANCE",
+        "norm": "ISO 10545-13",
+        "requirement": "UB MIN.",
+        "value": "UA ULA UHA",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "all",
+        "label": "RESISTANCE TO STAIN",
+        "norm": "ISO 10545-14",
+        "requirement": "DECLARED VALUE",
+        "value": "Classe 5",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "all",
+        "label": "FIRE RESISTANCE",
+        "norm": "EN 13501 - 1",
+        "requirement": "DECLARED VALUE",
+        "value": "CLASSE A1 - A1 FL",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "NAT",
+        "label": "SLIP RESISTANCE",
+        "norm": "B.C.R. C.A. B.C.R. G.B D. M. 236 DEL 4.6 1989",
+        "requirement": "> 0,40",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "GRIP",
+        "label": "SLIP RESISTANCE",
+        "norm": "B.C.R. C.A. B.C.R. G.B D. M. 236 DEL 4.6 1989",
+        "requirement": "> 0,40",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "SKE2.0",
+        "label": "SLIP RESISTANCE",
+        "norm": "B.C.R. C.A. B.C.R. G.B D. M. 236 DEL 4.6 1989",
+        "requirement": "> 0,40",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "NAT",
+        "label": "SLIP RESISTANCE",
+        "norm": "ASTM C 1028/07 BOT 3000",
+        "requirement": "Dry SCOF > 0,60",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "GRIP",
+        "label": "SLIP RESISTANCE",
+        "norm": "ASTM C 1028/07 BOT 3000",
+        "requirement": "Dry SCOF > 0,60",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "SKE2.0",
+        "label": "SLIP RESISTANCE",
+        "norm": "ASTM C 1028/07 BOT 3000",
+        "requirement": "Dry SCOF > 0,60",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "NAT",
+        "label": "SLIP RESISTANCE",
+        "norm": "ASTM C 1028/07 BOT 3000",
+        "requirement": "Wet SCOF > 0,60",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "GRIP",
+        "label": "SLIP RESISTANCE",
+        "norm": "ASTM C 1028/07 BOT 3000",
+        "requirement": "Wet SCOF > 0,60",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "SKE2.0",
+        "label": "SLIP RESISTANCE",
+        "norm": "ASTM C 1028/07 BOT 3000",
+        "requirement": "Wet SCOF > 0,60",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "NAT",
+        "label": "SLIP RESISTANCE",
+        "norm": "ANSI A137.1 BOT 3000",
+        "requirement": "Wet DCOF > 0,42",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "GRIP",
+        "label": "SLIP RESISTANCE",
+        "norm": "ANSI A137.1 BOT 3000",
+        "requirement": "Wet DCOF > 0,42",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "SKE2.0",
+        "label": "SLIP RESISTANCE",
+        "norm": "ANSI A137.1 BOT 3000",
+        "requirement": "Wet DCOF > 0,42",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "NAT",
+        "label": "SLIP RESISTANCE",
+        "norm": "DIN 51130",
+        "requirement": "-",
+        "value": "R10",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "GRIP",
+        "label": "SLIP RESISTANCE",
+        "norm": "DIN 51130",
+        "requirement": "-",
+        "value": "R11",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "SKE2.0",
+        "label": "SLIP RESISTANCE",
+        "norm": "DIN 51130",
+        "requirement": "-",
+        "value": "R11",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "NAT",
+        "label": "SLIP RESISTANCE",
+        "norm": "DIN 51097",
+        "requirement": "-",
+        "value": "A",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "GRIP",
+        "label": "SLIP RESISTANCE",
+        "norm": "DIN 51097",
+        "requirement": "-",
+        "value": "A+B+C",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "SKE2.0",
+        "label": "SLIP RESISTANCE",
+        "norm": "DIN 51097",
+        "requirement": "-",
+        "value": "A+B+C",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "NAT",
+        "label": "SLIP RESISTANCE",
+        "norm": "ENV 12633",
+        "requirement": "≥ CL 1",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "GRIP",
+        "label": "SLIP RESISTANCE",
+        "norm": "ENV 12633",
+        "requirement": "≥ CL 1",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "SKE2.0",
+        "label": "SLIP RESISTANCE",
+        "norm": "ENV 12633",
+        "requirement": "≥ CL 1",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "NAT",
+        "label": "SLIP RESISTANCE",
+        "norm": "UNI EN 13036 - 4 2011",
+        "requirement": "≥ 36",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "GRIP",
+        "label": "SLIP RESISTANCE",
+        "norm": "UNI EN 13036 - 4 2011",
+        "requirement": "≥ 36",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "SKE2.0",
+        "label": "SLIP RESISTANCE",
+        "norm": "UNI EN 13036 - 4 2011",
+        "requirement": "≥ 36",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "all",
+        "label": "COLOUR STABILITY ON EXPOSURE TO LIGHT AND UV RAYS",
+        "norm": "DIN 51094",
+        "requirement": "DECLARED VALUE",
+        "value": "COMPLIES WITH STANDARD, NO VARIATION",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "SKE2.0",
+        "label": "STATIC LOAD",
+        "norm": "EN 12825",
+        "requirement": "DECLARED VALUE",
+        "value": "CENTRE 9,6 KN CENTRE POINT OF SIDES 6,5 KN DIAGONAL 8,19 KN (CLASSE 3)",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "SKE2.0",
+        "label": "DYMANIC LAOD CAPACITY, HAND OBJECT IMPACT TEST",
+        "norm": "EN 12825",
+        "requirement": "DECLARED VALUE",
+        "value": "TEST NOT PASSED",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "SKE2.0",
+        "label": "DYMANIC LAOD CAPACITY, SOFT OBJECT IMPACT TEST",
+        "norm": "EN 12825",
+        "requirement": "DECLARED VALUE",
+        "value": "TEST PASSED",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "SKE2.0",
+        "label": "BENDIND STRENGTH, BREAKING FORCE IN N",
+        "norm": "EN 1339",
+        "requirement": "Kn 14,38",
+        "value": "CLASSE U14",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "SKE2.0",
+        "label": "BREAKING FORCE IN MPA",
+        "norm": "EN 1339",
+        "requirement": "-",
+        "value": "MPA 46,5",
+        "sourceUrl": "technical-features.pdf#page=1"
+      }
+    ],
     "applications": [],
     "images": [
       {
@@ -2266,7 +2643,7 @@
       {
         "file": "documents/catalogue.pdf",
         "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/04/CARRIERE-DU-KRONOS.pdf",
-        "title": null,
+        "title": "CARRIERE DU KRONOS",
         "kind": "catalogue",
         "pages": 47,
         "textFile": "documents/text/catalogue.txt",
@@ -2283,7 +2660,7 @@
       {
         "file": "documents/technical-features.pdf",
         "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/09/Carriere-du-kronos.pdf",
-        "title": null,
+        "title": "CARRIERE DU KRONOS - CHARACTERISTICS OR PROPERTIES",
         "kind": "technical sheet",
         "pages": 1,
         "textFile": "documents/text/technical-features.txt",
@@ -4365,6 +4742,12 @@
     "Sizes: one row per printed size, thickness, finishing and edge (and surface), with the code of each option the tables print; a finishing other than «Natural» and an edge other than «rectified» follow the size in the row's name, as the tables print them («grip», «heritage»). The thickness is the table's heading («Thickness mm: 9»), else the article data's.",
     "Decors: one row per code of the Decors and Mosaics tabs; a code printed under several headings is one row. The family is the product's printed name without its colour and surface words.",
     "Photographs: each heading's lightbox gallery (its first file is the full size of the circle beside the heading) and laying-pattern picture, each row's «View Image» file, the settings gallery and the pictures in the page's text, with their pixel sizes read from the files downloaded on 2026-12-05 (run-fetch.bat). A photo the page shares with another collection is saved once (savedIn).",
-    "Documents: the catalogue behind «Download Catalog» and the one-page technical sheet behind «Scarica la scheda tecnica» (it names no collection); the older catalogue editions behind the cover picture are not collected."
+    "Documents: the catalogue behind «Download Catalog» and the one-page technical sheet behind «Scarica la scheda tecnica» (it names no collection); the older catalogue editions behind the cover picture are not collected.",
+    "Document titles, 2026-12-05 (phase 2): the catalogue's cover (PDF page 1, rendered) prints «CARRIERE DU KRONOS» above the three colour names; the technical sheet's top prints the collection's name «CARRIERE DU KRONOS» over a table headed «CARATTERISTICHE E PROPRIETÀ / CHARACTERISTICS OR PROPERTIES / …», so its title joins the name and the English heading (the collector's note that it names no collection read only its text layer, which leaves the name out).",
+    "Technical rows, 2026-12-05 (phase 2): read from the rendered technical sheet (technical-features.pdf, page 1, at 110 and 220 dpi), not from its text layer. The English part of each multilingual label is kept as printed, with its misprints («DYMANIC LAOD», «BENDIND»). A value printed once across the sheet has sheet «all»; the slip-resistance rows print three columns headed «NAT», «GRIP» and «SKE2.0»; the five load rows printed under the heading «SKE2.0» have that sheet. The dimensional rows print three cells under «N ≥ 15cm %», «N ≥ 15cm mm» and «RISULTATI TEST / TEST RESULTS»: the first two are the requirement, the test result is the value, and the next column prints «COMPLIES WITH STANDARD» on each of them. The impact row prints «0,88» with no unit; the static-load value joins the English of its three printed lines; the EN 1339 bending row prints «Kn 14,38» in the requirement column and «CLASSE U14» in the value column.",
+    "Cross-check against the catalogue, 2026-12-05 (phase 2), on the rendered code tables (PDF pages 36, 39 and 42, one per colour, each holding the anticato, vintage, structure, mosaic and 20 mm codes; pages 35, 38 and 41 the nobile ones): the 66 mismatches of crosscheck.build.json are layout. The tables print each size and colour name on the line above its code and only the finishing beside it («8411 nat. rett.», «8413 lapp. rett.», «8508 grip. rett.», «8434 nat.», «8475 lapp.»), and print a mosaic's code on the line under its name, so the text check read the next code or nothing; every code sits under its own size and colour name, with the size the website prints. The catalogue prints the Antique colours under the plain colour names (NAMUR, GENT, BRUGES) in its «ASPETTO ANTICATO / ANCIENT APPEARANCE» pages; the website's headings «namur antique» etc. are the same tiles.",
+    "Cross-check, the six codes the catalogue does not print: BL001, BL002, BL003 (20,2x20,2 grip block, 18 mm) and BL051, BL052, BL053 (20,2x30,4 grip block, 18 mm). The catalogue prints these two sizes in its 20 mm «BLOCK2.0» blocks under other codes (9500 and 9505 for Namur, 9501 and 9506 for Gent, 9502 and 9507 for Bruges, PDF pages 36, 39 and 42) and at 20 mm; the website prints them under the BL codes at 18 mm. No code is printed by both, so nothing is withheld.",
+    "Cross-check, 8356 and 8357 (Gent and Bruges 2.0, 60x60, 20 mm): the website prints them «grip»; the catalogue's code lines print «8356 nat. rett.» and «8357 nat. rett.» (PDF pages 39 and 42), while its Namur line prints «8355 grip rett.», its summary table (PDF page 45) marks the 20 mm only as «GRIP ANTICATO / GRIP ANTIQUE» and the technical sheet's SKE2.0 column prints R11 and A+B+C as for grip. Read as a misprint of the two code lines; the website's «grip» is kept and the codes are shown.",
+    "Cross-check, thickness: the catalogue prints every non-20 mm code of this record under «10 mm - ⅜\"» (PDF pages 36, 39, 42 and the summary on page 45, «SPESSORE / THICKNESS 10 mm»), the website «Thickness mm: 9» and its article data thickness 9. This is a conflict for every 9 mm code of the record (63 codes); the record keeps the website's 9 mm and the sidecar flags the conflict instead of withholding the codes."
   ]
 }

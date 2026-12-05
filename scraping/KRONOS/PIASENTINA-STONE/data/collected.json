@@ -398,7 +398,16 @@
       }
     ],
     "technical": [],
-    "applications": [],
+    "applications": [
+      {
+        "text": "FLOOR (caption)",
+        "sourceUrl": "catalogue.pdf#page=6"
+      },
+      {
+        "text": "WALL (caption)",
+        "sourceUrl": "catalogue.pdf#page=6"
+      }
+    ],
     "images": [
       {
         "file": "images/products/velvet/PS001-3.jpg",
@@ -902,7 +911,7 @@
       {
         "file": "documents/catalogue.pdf",
         "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/11/PIASENTINA-STONE.pdf",
-        "title": null,
+        "title": "PIASENTINA STONE Noble material",
         "kind": "catalogue",
         "pages": 29,
         "textFile": "documents/text/catalogue.txt",
@@ -1613,6 +1622,9 @@
     "Sizes: one row per printed size, thickness, finishing and edge (and surface), with the code of each option the tables print; a finishing other than «Natural» and an edge other than «rectified» follow the size in the row's name, as the tables print them («grip», «heritage»). The thickness is the table's heading («Thickness mm: 9»), else the article data's.",
     "Decors: one row per code of the Decors and Mosaics tabs; a code printed under several headings is one row. The family is the product's printed name without its colour and surface words.",
     "Photographs: each heading's lightbox gallery (its first file is the full size of the circle beside the heading) and laying-pattern picture, each row's «View Image» file, the settings gallery and the pictures in the page's text, with their pixel sizes read from the files downloaded on 2026-12-05 (run-fetch.bat). A photo the page shares with another collection is saved once (savedIn).",
-    "Documents: the catalogue behind «Download Catalog» and the one-page technical sheet behind «Scarica la scheda tecnica» (it names no collection); the older catalogue editions behind the cover picture are not collected."
+    "Documents: the catalogue behind «Download Catalog» and the one-page technical sheet behind «Scarica la scheda tecnica» (it names no collection); the older catalogue editions behind the cover picture are not collected.",
+    "Document title, 2026-12-05 (phase 2): the catalogue's cover (PDF page 1, rendered) prints «PIASENTINA STONE» with «Noble material» under it. The page links no technical sheet; the catalogue prints a table «CARATTERISTICHE E PROPRIETÀ - CHARACTERISTICS OR PROPERTIES» on PDF page 27, not read in this phase (the brief gives Piasentina Stone no technical table).",
+    "Applications, 2026-12-05 (phase 2): the catalogue's photograph captions name the collection as «FLOOR: PIASENTINA STONE Velvet 60x120 - 24”x48”» and «WALL: PIASENTINA STONE Velvet 120x280 - 48”x112” …» (PDF page 6; the same roles on pages 5, 7, 8, 12 to 22).",
+    "Cross-check, 2026-12-05 (phase 2): every code the page prints is in the catalogue's code tables (PDF pages 24 to 26), under the same colour and size. One difference in inches: the catalogue prints Flamed Milled Mix PS021 «30x36 - 12”x14 3/ 16”», the website «30x36 - 12\"x14\"»; the centimetres agree, the record keeps the website's line. The catalogue calls Velvet, Flamed and Milled (and Block) «Superfici / Surfaces» (PDF page 21)."
   ]
 }

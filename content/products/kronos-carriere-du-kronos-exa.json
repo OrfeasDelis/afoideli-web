@@ -1,0 +1,151 @@
+{
+  "id": "kronos-carriere-du-kronos-exa",
+  "slug": "kronos-carriere-du-kronos-exa",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Kronos Ceramiche, CARRIERE DU KRONOS, catalogue (PDF)",
+      "file": "scraping/KRONOS/CARRIERE-DU-KRONOS/documents/catalogue.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/04/CARRIERE-DU-KRONOS.pdf",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, CARRIERE DU KRONOS - CHARACTERISTICS OR PROPERTIES, technical sheet (PDF)",
+      "file": "scraping/KRONOS/CARRIERE-DU-KRONOS/documents/technical-features.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/09/Carriere-du-kronos.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, website",
+      "file": null,
+      "url": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Exa",
+  "brand": "kronos",
+  "collection": "kronos-carriere-du-kronos",
+  "category": "tiles",
+  "type": {
+    "el": "Ψηφιδωτό",
+    "en": "Mosaic"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "25,5x29,5 - 10\"x11 5/8\"",
+      "thickness": 9,
+      "codes": {
+        "namur": "8518",
+        "gent": "8519",
+        "bruges": "8521"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "namur",
+      "name": "Namur",
+      "swatch": "/media/kronos/carriere-du-kronos/namur-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "8518",
+        "en": "8518"
+      },
+      "image": 0
+    },
+    {
+      "id": "gent",
+      "name": "Gent",
+      "swatch": "/media/kronos/carriere-du-kronos/gent-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "8519",
+        "en": "8519"
+      },
+      "image": 1
+    },
+    {
+      "id": "bruges",
+      "name": "Bruges",
+      "swatch": "/media/kronos/carriere-du-kronos/bruges-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "8521",
+        "en": "8521"
+      },
+      "image": 2
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "25,5x29,5 - 10\"x11 5/8\""
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/kronos/kronos-carriere-du-kronos-exa/8518-1.webp",
+      "width": 900,
+      "height": 778,
+      "alt": {
+        "el": "Exa Namur, ψηφιδωτό",
+        "en": "Exa Namur, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-carriere-du-kronos-exa/8519-1.webp",
+      "width": 1041,
+      "height": 900,
+      "alt": {
+        "el": "Exa Gent, ψηφιδωτό",
+        "en": "Exa Gent, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-carriere-du-kronos-exa/8521-1.webp",
+      "width": 900,
+      "height": 778,
+      "alt": {
+        "el": "Exa Bruges, ψηφιδωτό",
+        "en": "Exa Bruges, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/kronos/kronos-carriere-du-kronos-exa/8518-1.webp",
+      "width": 900,
+      "height": 778,
+      "alt": {
+        "el": "Exa Namur, ψηφιδωτό",
+        "en": "Exa Namur, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

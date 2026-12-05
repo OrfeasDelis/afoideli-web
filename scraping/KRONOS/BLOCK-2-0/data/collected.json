@@ -124,8 +124,210 @@
       }
     ],
     "decors": [],
-    "technical": [],
-    "applications": [],
+    "technical": [
+      {
+        "sheet": "all",
+        "label": "COMPLIANCE WITH STANDARDS",
+        "norm": null,
+        "requirement": null,
+        "value": "UNI EN 14411 G - GRUPPO BIA UGL",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "18MM",
+        "label": "RESISTANCE TO STAIN",
+        "norm": "ISO 10545-14",
+        "requirement": "DECLARED VALUE",
+        "value": "CLASSE 5",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "18MM",
+        "label": "CHEMICAL RESISTANCE",
+        "norm": "ISO 10545-13",
+        "requirement": "UB MIN.",
+        "value": "UA ULA UHA",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "18MM",
+        "label": "SLIP RESISTANCE",
+        "norm": "DIN EN 16165: 2021 ANNEX B",
+        "requirement": "-",
+        "value": "R11",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "18MM",
+        "label": "SLIP RESISTANCE",
+        "norm": "DIN EN 16165: 2021 ANNEX A",
+        "requirement": "-",
+        "value": "A+B+C",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "18MM",
+        "label": "SLIP RESISTANCE",
+        "norm": "BS-7976 PTV",
+        "requirement": "≥ 36",
+        "value": "COMPLIES WITH STANDARD",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "18MM",
+        "label": "DYNAMIC COEFFICIENT OF FRICTION",
+        "norm": "DCOF BOT 3000",
+        "requirement": "WET ≥ 0,42",
+        "value": "COMPLIES WITH STANDARD",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "18MM",
+        "label": "BENDING STRENGTH",
+        "norm": "ISO 10545-4",
+        "requirement": "≥ 35 N/mm²",
+        "value": "AVERAGE VALUE > 45 N/mm²",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "18MM",
+        "label": "BREAKING STRENGTH IN N",
+        "norm": "ISO 10545-4",
+        "requirement": "≥ 700 N (sp < 7,5mm) ≥ 1300 N (sp ≥ 7,5mm)",
+        "value": "COMPLIES WITH STANDARD",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "18MM",
+        "label": "WATER ABSORPTION",
+        "norm": "ISO 10545-3",
+        "requirement": "≤ 0,5 %",
+        "value": "< 0,10%",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "18MM",
+        "label": "RESISTANCE TO DEEP ABRASION",
+        "norm": "ISO 10545-6",
+        "requirement": "≤ 175 mm³",
+        "value": "140 mm³",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "18MM",
+        "label": "THERMAL SHOCK RESISTANCE",
+        "norm": "ISO 10545-9",
+        "requirement": "PASS ACCORDING EN ISO 10545-1",
+        "value": "NO DAMAGE",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "18MM",
+        "label": "SURFACE QUALITY",
+        "norm": "ISO 10545-2",
+        "requirement": "AT LEAST 95% OF THE TILE MUST BE FREE FROM VISIBLE FLAWS",
+        "value": "COMPLIES WITH STANDARD",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "18MM",
+        "label": "MAXIMUM STRAIGHTNESS DEVIATION IN %",
+        "norm": "ISO 10545-2",
+        "requirement": "± 0,5 % ± 1,5 mm",
+        "value": "COMPLIES WITH STANDARD",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "18MM",
+        "label": "ADMITTED DEVIATION, IN %, OF THE AVERAGE THICKNESS OF EACH TILE FROM THE PRODUCTION DIMENSIONS",
+        "norm": "ISO 10545-2",
+        "requirement": "± 0,5 % ± 0,5 mm",
+        "value": "COMPLIES WITH STANDARD",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "18MM",
+        "label": "MAXIMUM RIGHT-ANGLE DEVIATION IN %",
+        "norm": "ISO 10545-2",
+        "requirement": "± 0,5 % ± 2,0 mm",
+        "value": "COMPLIES WITH STANDARD",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "18MM",
+        "label": "FLATNESS",
+        "norm": "ISO 10545-2",
+        "requirement": "± 0,5 % ± 2,0 mm",
+        "value": "COMPLIES WITH STANDARD",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "18MM",
+        "label": "LENGTH AND WIDTH",
+        "norm": "ISO 10545-2",
+        "requirement": "± 0,6 % ± 2,0 mm",
+        "value": "COMPLIES WITH STANDARD",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "18MM",
+        "label": "FROST RESISTANCE",
+        "norm": "ISO 10545-12",
+        "requirement": "PASS ACCORDING EN ISO 10545-1",
+        "value": "NO DAMAGE",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "18MM",
+        "label": "RELEASE OF HAZARDOUS SUBSTANCES",
+        "norm": "DM-1-2-2007-Reg-CE 193-2004",
+        "requirement": "DECLARED VALUE",
+        "value": "COMPLIES WITH STANDARD, NO VARIATION",
+        "sourceUrl": "technical-features.pdf#page=1"
+      }
+    ],
+    "applications": [
+      {
+        "text": "IN&OUT FLOOR (technical sheet)",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "text": "DRIVEWAYS (technical sheet)",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "text": "STAIRWAY (technical sheet)",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "text": "INDUSTRY (technical sheet)",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "text": "URBAN LOCATIONS (technical sheet)",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "text": "POOL (technical sheet)",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "text": "HOSPITALITY AREAS (technical sheet)",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "text": "WALKWAYS (technical sheet)",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "text": "LANDSCAPING PROJECTS (technical sheet)",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "text": "GARDENS PATIO AREAS (technical sheet)",
+        "sourceUrl": "technical-features.pdf#page=1"
+      }
+    ],
     "images": [
       {
         "file": "images/products/namur-antique/BL001-1.webp",
@@ -689,7 +891,7 @@
       {
         "file": "documents/catalogue.pdf",
         "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/12/BLOCK.pdf",
-        "title": null,
+        "title": "BLOCK",
         "kind": "catalogue",
         "pages": 31,
         "textFile": "documents/text/catalogue.txt",
@@ -701,7 +903,7 @@
       {
         "file": "documents/technical-features.pdf",
         "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/12/Block-st.pdf",
-        "title": null,
+        "title": "BLOCK - CHARACTERISTICS OR PROPERTIES",
         "kind": "technical sheet",
         "pages": 1,
         "textFile": "documents/text/technical-features.txt",
@@ -1093,6 +1295,9 @@
         "image": "images/products/flamed/BL056-3.webp",
         "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/"
       }
+    ],
+    "cites": [
+      "catalogue.pdf#page=3"
     ]
   },
   "products": [],
@@ -1103,6 +1308,11 @@
     "Sizes: one row per printed size, thickness, finishing and edge (and surface), with the code of each option the tables print; a finishing other than «Natural» and an edge other than «rectified» follow the size in the row's name, as the tables print them («grip», «heritage»). The thickness is the table's heading («Thickness mm: 9»), else the article data's.",
     "Decors: one row per code of the Decors and Mosaics tabs; a code printed under several headings is one row. The family is the product's printed name without its colour and surface words.",
     "Photographs: each heading's lightbox gallery (its first file is the full size of the circle beside the heading) and laying-pattern picture, each row's «View Image» file, the settings gallery and the pictures in the page's text, with their pixel sizes read from the files downloaded on 2026-12-05 (run-fetch.bat). A photo the page shares with another collection is saved once (savedIn).",
-    "Documents: the catalogue behind «Download Catalog» and the one-page technical sheet behind «Scarica la scheda tecnica» (it names no collection); the older catalogue editions behind the cover picture are not collected."
+    "Documents: the catalogue behind «Download Catalog» and the one-page technical sheet behind «Scarica la scheda tecnica» (it names no collection); the older catalogue editions behind the cover picture are not collected.",
+    "Introduction, 2026-12-05 (phase 2): the page prints no introduction; the record's copy is taken from the catalogue's English text on PDF page 3 (printed page 2, «Block is a product that stands out …»), cited in collection.cites.",
+    "Document titles, 2026-12-05 (phase 2): the catalogue's cover (PDF page 1, rendered) prints the logotype and «BLOCK»; the technical sheet's top prints the same logotype and «BLOCK», beside a table headed «CARATTERISTICHE E PROPRIETÀ - CHARACTERISTICS OR PROPERTIES …»; its title joins the two.",
+    "Technical rows, 2026-12-05 (phase 2): read from the rendered technical sheet (technical-features.pdf, one landscape page, at 110 and 220 dpi), not from its text layer; one value column headed «18MM», the standards line («UNI EN 14411 G - GRUPPO BIA UGL») printed in the header with sheet «all». The sheet prints most compliance cells with the spaces squeezed out («CONFORMEALLENORME-COMPLIESWITHSTANDARD-…», «NESSUNDANNO-NODAMAGE-…»): their English is written as words («COMPLIES WITH STANDARD», «NO DAMAGE»). The slip rows print one label for «SLIP RESISTANCE» and «DYNAMIC COEFFICIENT OF FRICTION»: the DCOF BOT 3000 row takes the second, the DIN EN 16165 and BS-7976 PTV rows the first. The sheet's packaging table and shade-variation legend are not collected.",
+    "Applications, 2026-12-05 (phase 2): the ten use icons printed on the technical sheet, with their captions as printed.",
+    "Cross-check, 2026-12-05 (phase 2): the six mismatches are naming only: the catalogue's code tables (PDF pages 24 to 27) print «BL001 BLOCK NAMUR 1.8», «BL002 BLOCK GENT 1.8» … with the size and «18 mm» above, where the website's headings read «namur antique», «gent antique», «bruges antique»; codes, sizes and thickness agree. The catalogue names the Flamed option «PIASENTINA STONE FLAMED» / «PIASENTINA FLAMED»."
   ]
 }

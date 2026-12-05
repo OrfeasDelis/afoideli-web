@@ -1,0 +1,211 @@
+{
+  "slug": "kronos-rocks",
+  "category": "tiles",
+  "sub": "stone",
+  "options": "colours",
+  "copy": {
+    "summary": {
+      "en": "Rocks is a selection of stones that explores the relationship between nature and architecture.",
+      "el": "Η Rocks είναι μια επιλογή από πέτρες που εξερευνά τη σχέση ανάμεσα στη φύση και την αρχιτεκτονική."
+    },
+    "intro": {
+      "en": "Rocks is a selection of stones that explores the age-old relationship between nature and architecture, as the inspiration for contemporary projects.",
+      "el": "Η Rocks είναι μια επιλογή από πέτρες που εξερευνά την πανάρχαια σχέση ανάμεσα στη φύση και την αρχιτεκτονική, ως έμπνευση για σύγχρονα έργα."
+    },
+    "source": "Kronos Ceramiche, Rocks collection page (en): its one-sentence introduction, shortened («offering exciting visual and tactile experiences» left out)",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "2 χρώματα",
+      "en": "2 colours"
+    }
+  ],
+  "glossary": {
+    "COMPLIANCE WITH STANDARDS": "Συμμόρφωση με πρότυπα",
+    "SURFACE QUALITY": "Ποιότητα επιφάνειας",
+    "MAXIMUM STRAIGHTNESS DEVIATION IN %": "Μέγιστη απόκλιση ευθύτητας σε %",
+    "ADMITTED DEVIATION, IN %, OF THE AVERAGE THICKNESS OF EACH TILE FROM THE PRODUCTION DIMENSIONS": "Επιτρεπόμενη απόκλιση, σε %, του μέσου πάχους κάθε πλακιδίου από τη διάσταση παραγωγής",
+    "MAXIMUM RIGHT-ANGLE DEVIATION IN %": "Μέγιστη απόκλιση ορθογωνιότητας σε %",
+    "FLATNESS": "Επιπεδότητα",
+    "LENGTH AND WIDTH": "Μήκος και πλάτος",
+    "WATER ABSORPTION": "Υδαταπορρόφηση",
+    "BENDING STRENGTH": "Αντοχή σε κάμψη",
+    "IMPACT RESISTANCE": "Αντοχή σε κρούση",
+    "RESISTANCE TO DEEP ABRASION": "Αντοχή σε βαθιά τριβή",
+    "COEFFICIENT OF LINEAR THERMAL-EXPANSION": "Συντελεστής γραμμικής θερμικής διαστολής",
+    "THERMAL SHOCK RESISTANCE": "Αντοχή σε θερμικό σοκ",
+    "FROST RESISTANCE": "Αντοχή στον παγετό",
+    "CHEMICAL RESISTANCE": "Αντοχή σε χημικά",
+    "RESISTANCE TO STAIN": "Αντοχή στους λεκέδες",
+    "FIRE RESISTANCE": "Αντίδραση στη φωτιά",
+    "SLIP RESISTANCE": "Αντιολισθηρότητα",
+    "COLOUR STABILITY ON EXPOSURE TO LIGHT AND UV RAYS": "Σταθερότητα χρωμάτων στο φως και στην υπεριώδη ακτινοβολία",
+    "COMPLIES WITH STANDARD": "Συμμορφώνεται με το πρότυπο",
+    "COMPLIES WITH STANDARD, NO VARIATION": "Συμμορφώνεται με το πρότυπο, χωρίς μεταβολή",
+    "NO DAMAGE": "Καμία φθορά",
+    "Classe 5": "Κλάση 5",
+    "CONF": "Συμμορφώνεται",
+    "CLASSE A1 - A1 FL": "Κλάση A1 - A1 FL"
+  },
+  "optionImages": [
+    {
+      "option": "Porfido",
+      "image": "images/colours/porfido/porfido_1.jpg",
+      "surfaces": [],
+      "proof": "Collection page: the circle picture beside the heading «porfido» is «porfido_1-600x600.jpg», a size of the same upload («porfido_1») as this file, which its magnifier opens first in the heading's gallery («colore-gallery-porfido»)."
+    },
+    {
+      "option": "Silver Black",
+      "image": "images/colours/silver-black/silverblack_1.jpg",
+      "surfaces": [],
+      "proof": "Collection page: the circle picture beside the heading «silver black» is «silverblack_1-600x600.jpg», a size of the same upload («silverblack_1») as this file, which its magnifier opens first in the heading's gallery («colore-gallery-silver-black»)."
+    }
+  ],
+  "applications": [],
+  "formatGroups": [
+    "tile"
+  ],
+  "roles": {},
+  "media": {
+    "card": {
+      "file": "images/settings/Rocks_5.jpg",
+      "alt": {
+        "el": "Σαλόνι με χαμηλό καναπέ και τραπεζάκι σε δάπεδο Rocks όψης πέτρας από πλάκες μεγάλου μεγέθους",
+        "en": "A living room with a low sofa and coffee table on a Rocks stone-look floor of large slabs"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "images/settings/Rocks_2.jpg",
+      "alt": {
+        "el": "Αυλή με πέργκολα και καναπέδες εξωτερικού χώρου, δάπεδο και διάδρομο από πλάκες Rocks όψης πέτρας μέσα στο γκαζόν",
+        "en": "A courtyard with a pergola and outdoor sofas, its terrace and stepping path in Rocks stone-look slabs set in the lawn"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [
+    {
+      "document": "documents/technical-features.pdf",
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Rocks",
+        "en": "Rocks technical characteristics"
+      }
+    }
+  ],
+  "decorProducts": {
+    "by": "family",
+    "types": {
+      "Muro3d": {
+        "el": "Τρισδιάστατο διακοσμητικό",
+        "en": "3D decor"
+      },
+      "Mosaico Tessere 7,5x15": {
+        "el": "Ψηφιδωτό",
+        "en": "Mosaic"
+      }
+    },
+    "imageMode": "isolated",
+    "proof": "The website's Decors and Mosaics tables give each row a «View Image» file and a «Product details» link whose title is the row's article code; collected.json ties each decor row to that file (images/products/<heading>/<file>), checked by build_kronos.py."
+  },
+  "leftOut": {
+    "collection.shadeVariation": "The shade variation (chromatic_variation in the page's article data) per colour heading; the record has no field for it yet.",
+    "collection.articles": "One entry per code as the page and its article data print it (slip resistance, shade variation, inch sizes), kept for checking; the size rows and decor rows carry the codes.",
+    "collection.colours[].printed": "Where the page prints the option: its colour headings, as printed in lower case.",
+    "collection.sizes[].printed": "Each table row behind the size row, as printed, kept for checking.",
+    "collection.decors[].kind": "Whether the row is in the Decors or the Mosaics tab; each family's product names its type.",
+    "collection.decors[].printedWeb": "The website's row as printed, kept for checking.",
+    "collection.images[].code": "The article code a row's «View Image» file belongs to; the decor rows tie their own.",
+    "collection.images[].group": "The colour heading a photograph sits under; only each heading's first gallery file is tied, by its circle picture.",
+    "collection.images[].savedIn": "The collection folder that saved a photograph the page shares with another collection.",
+    "collection.documents[].firstLines": "The document's first printed lines, kept to name it.",
+    "collection.documents[].label": "The link's text on the page; the download is labelled by the sidecar.",
+    "collection.documents[].sha256": "The checksum of the downloaded file, kept for checking.",
+    "collection.technical[].requirement": "The requirement column (the standard's limit) is not shown: the table shows the declared values only."
+  },
+  "enquiry": [
+    "samples",
+    "info"
+  ],
+  "unknown": [
+    "No designer or year is printed.",
+    "No price, stock or delivery data is shown.",
+    "The page links no catalogue: the codes, sizes and thicknesses are the website's, checked against no second source.",
+    "The collection page's photographs print no captions and name no colour, so no photograph is tied to a colour or a size.",
+    "The technical table was read on the rendered technical sheet; its LUX slip-resistance column (a finish the page does not list), its five SKE2.0 BLOCK load rows (EN 12825, EN 1339) and its requirement column are not shown. Its two ASTM C 1028/07 rows (dry and wet SCOF, «CONF» in every column shown) are shown as one row."
+  ],
+  "notes": [
+    "Skeleton written by kronos-build/tools/skeleton.py (2026-12-05); the option images and the decor grouping come from build_kronos.py.",
+    "Phase 2, 2026-12-05 (builder c): copy selected from the page's one-sentence introduction; card and hero chosen after looking at the eleven settings photographs (Rocks_6 and Rocks_7 show a 3D wall, which no caption ties to Muro3d, so neither is used). Technical table and title readings are in collected.json's notes."
+  ],
+  "technical": {
+    "source": {
+      "el": "Kronos, τεχνικό φύλλο ROCKS - CHARACTERISTICS OR PROPERTIES, σελίδα 1",
+      "en": "Kronos, technical sheet ROCKS - CHARACTERISTICS OR PROPERTIES, page 1"
+    },
+    "columns": [
+      {
+        "heading": "NAT",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "NAT",
+            "all"
+          ]
+        }
+      },
+      {
+        "heading": "GRIP",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "GRIP",
+            "all"
+          ]
+        }
+      },
+      {
+        "heading": "SKE2.0",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "SKE2.0",
+            "all"
+          ]
+        }
+      }
+    ],
+    "leaveOut": [
+      {
+        "label": "SLIP RESISTANCE",
+        "rows": {
+          "sheet": [
+            "LUX"
+          ]
+        },
+        "note": "The sheet's LUX column: the page lists no lux (polished) finish for Rocks, only natural and grip; not shown."
+      },
+      {
+        "label": "STATIC LOAD",
+        "note": "A load row printed under «SKE2.0 BLOCK» alone (EN 12825 / EN 1339); not shown, as in Pierre Vive and Carrière du Kronos."
+      },
+      {
+        "label": "DYMANIC LAOD CAPACITY, HAND OBJECT IMPACT TEST",
+        "note": "A load row printed under «SKE2.0 BLOCK» alone (EN 12825 / EN 1339); not shown, as in Pierre Vive and Carrière du Kronos."
+      },
+      {
+        "label": "DYMANIC LAOD CAPACITY, SOFT OBJECT IMPACT TEST",
+        "note": "A load row printed under «SKE2.0 BLOCK» alone (EN 12825 / EN 1339); not shown, as in Pierre Vive and Carrière du Kronos."
+      },
+      {
+        "label": "BENDIND STRENGTH, BREAKING FORCE IN N",
+        "note": "A load row printed under «SKE2.0 BLOCK» alone (EN 12825 / EN 1339); not shown, as in Pierre Vive and Carrière du Kronos."
+      },
+      {
+        "label": "BREAKING FORCE IN MPA",
+        "note": "A load row printed under «SKE2.0 BLOCK» alone (EN 12825 / EN 1339); not shown, as in Pierre Vive and Carrière du Kronos."
+      }
+    ]
+  }
+}

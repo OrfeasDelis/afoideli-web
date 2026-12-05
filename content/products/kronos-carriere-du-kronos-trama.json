@@ -1,0 +1,151 @@
+{
+  "id": "kronos-carriere-du-kronos-trama",
+  "slug": "kronos-carriere-du-kronos-trama",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Kronos Ceramiche, CARRIERE DU KRONOS, catalogue (PDF)",
+      "file": "scraping/KRONOS/CARRIERE-DU-KRONOS/documents/catalogue.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/04/CARRIERE-DU-KRONOS.pdf",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, CARRIERE DU KRONOS - CHARACTERISTICS OR PROPERTIES, technical sheet (PDF)",
+      "file": "scraping/KRONOS/CARRIERE-DU-KRONOS/documents/technical-features.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/09/Carriere-du-kronos.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, website",
+      "file": null,
+      "url": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Trama",
+  "brand": "kronos",
+  "collection": "kronos-carriere-du-kronos",
+  "category": "tiles",
+  "type": {
+    "el": "Ψηφιδωτό",
+    "en": "Mosaic"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "30x30 - 12\"x12\"",
+      "thickness": 9,
+      "codes": {
+        "namur": "8487",
+        "gent": "8488",
+        "bruges": "8489"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "namur",
+      "name": "Namur",
+      "swatch": "/media/kronos/carriere-du-kronos/namur-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "8487",
+        "en": "8487"
+      },
+      "image": 0
+    },
+    {
+      "id": "gent",
+      "name": "Gent",
+      "swatch": "/media/kronos/carriere-du-kronos/gent-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "8488",
+        "en": "8488"
+      },
+      "image": 1
+    },
+    {
+      "id": "bruges",
+      "name": "Bruges",
+      "swatch": "/media/kronos/carriere-du-kronos/bruges-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "8489",
+        "en": "8489"
+      },
+      "image": 2
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "30x30 - 12\"x12\""
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/kronos/kronos-carriere-du-kronos-trama/8487-1.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Trama Namur, ψηφιδωτό",
+        "en": "Trama Namur, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-carriere-du-kronos-trama/8488-1.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Trama Gent, ψηφιδωτό",
+        "en": "Trama Gent, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-carriere-du-kronos-trama/8489-1.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Trama Bruges, ψηφιδωτό",
+        "en": "Trama Bruges, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/kronos/kronos-carriere-du-kronos-trama/8487-1.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Trama Namur, ψηφιδωτό",
+        "en": "Trama Namur, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

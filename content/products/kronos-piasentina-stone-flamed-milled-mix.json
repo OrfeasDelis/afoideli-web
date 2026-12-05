@@ -1,0 +1,100 @@
+{
+  "id": "kronos-piasentina-stone-flamed-milled-mix",
+  "slug": "kronos-piasentina-stone-flamed-milled-mix",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Kronos Ceramiche, PIASENTINA STONE Noble material, catalogue (PDF)",
+      "file": "scraping/KRONOS/PIASENTINA-STONE/documents/catalogue.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/11/PIASENTINA-STONE.pdf",
+      "page": "PDF page 6",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, website",
+      "file": null,
+      "url": "https://kronosceramiche.com/collections/piasentina-stone/",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Its rows name no colour of the collection: each finish is named by the variant its row prints («Flamed Milled»). The row «flamed milled mix» (PS021) names two colours together: its colourway is «Flamed Milled».",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Flamed Milled Mix",
+  "brand": "kronos",
+  "collection": "kronos-piasentina-stone",
+  "category": "tiles",
+  "type": {
+    "el": "Ψηφιδωτό",
+    "en": "Mosaic"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "30x36 - 12\"x14\"",
+      "thickness": 9,
+      "codes": {
+        "flamed-milled": "PS021"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "flamed-milled",
+      "name": "Flamed Milled",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "PS021",
+        "en": "PS021"
+      },
+      "image": 0
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "30x36 - 12\"x14\""
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/kronos/kronos-piasentina-stone-flamed-milled-mix/ps021-3.webp",
+      "width": 954,
+      "height": 900,
+      "alt": {
+        "el": "Flamed Milled Mix Flamed Milled, ψηφιδωτό",
+        "en": "Flamed Milled Mix Flamed Milled, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/kronos/kronos-piasentina-stone-flamed-milled-mix/ps021-3.webp",
+      "width": 954,
+      "height": 900,
+      "alt": {
+        "el": "Flamed Milled Mix Flamed Milled, ψηφιδωτό",
+        "en": "Flamed Milled Mix Flamed Milled, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

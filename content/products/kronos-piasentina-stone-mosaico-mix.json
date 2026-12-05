@@ -1,0 +1,86 @@
+{
+  "id": "kronos-piasentina-stone-mosaico-mix",
+  "slug": "kronos-piasentina-stone-mosaico-mix",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Kronos Ceramiche, PIASENTINA STONE Noble material, catalogue (PDF)",
+      "file": "scraping/KRONOS/PIASENTINA-STONE/documents/catalogue.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/11/PIASENTINA-STONE.pdf",
+      "page": "PDF page 6",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, website",
+      "file": null,
+      "url": "https://kronosceramiche.com/collections/piasentina-stone/",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Its rows name no colour of the collection: each finish is named by the variant its row prints («Mix»). The row «mosaico mix» (PS022) is printed under all three colour headings; the catalogue prints «PS022 FLAMED/VELVET/MILLED»: one mosaic mixing the colours, its colourway «Mix».",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Mosaico Mix",
+  "brand": "kronos",
+  "collection": "kronos-piasentina-stone",
+  "category": "tiles",
+  "type": {
+    "el": "Ψηφιδωτό",
+    "en": "Mosaic"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "7,5x40 - 3\"x16\"",
+      "thickness": 9,
+      "codes": {
+        "mix": "PS022"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "mix",
+      "name": "Mix",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "PS022",
+        "en": "PS022"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "7,5x40 - 3\"x16\""
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [],
+  "media": {
+    "card": {
+      "src": null,
+      "width": null,
+      "height": null,
+      "alt": {
+        "el": "Mosaico Mix, ψηφιδωτό",
+        "en": "Mosaico Mix, mosaic"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "isolated"
+}
