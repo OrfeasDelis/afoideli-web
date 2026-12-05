@@ -1,0 +1,425 @@
+{
+  "id": "kronos-prima-materia",
+  "slug": "kronos-prima-materia",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Kronos Ceramiche, PRIMA MATERIA CONCRETE . PATTERN . TEXTURE, catalogue (PDF)",
+      "file": "scraping/KRONOS/PRIMA-MATERIA/documents/catalogue.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/04/PRIMA-MATERIA.pdf",
+      "page": "PDF pages 6, 7",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, PRIMA MATERIA TECHNICAL CHARACTERISTICS, technical sheet (PDF)",
+      "file": "scraping/KRONOS/PRIMA-MATERIA/documents/technical-features.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/09/Prima-Materia.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, website",
+      "file": null,
+      "url": "https://kronosceramiche.com/collections/prima-materia/",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "unknown": [
+    "No designer or year is printed.",
+    "No price, stock or delivery data is shown.",
+    "The codes are printed on the website's colour tables; each was checked against the catalogue's code tables, which print every one of them with the same colour.",
+    "The 24 codes of the 9 mm sizes (80x180, 80x80, 40x80, 60x120 and 60x60, natural and grip) and the 3x3 Mix mosaic are not shown: the website prints them at 9 mm, the catalogue's code and packaging tables and the technical sheet at 10 mm. The catalogue notes that some products are unavailable and that the updated range is on the website; the thickness waits for Kronos's answer.",
+    "The catalogue prints a third finish, «cerato» (smooth, PDF page 3), 20x80 and 20x120 sizes at 10 mm, 6 mm MAXI sizes (120x240, 120x120), an 80x80 at 20 mm and Battiscopa trims that the website does not list; they are not shown.",
+    "The catalogue prints no thickness for Esagono, Lisca, Muro 3D, Stick Mix and Sunset 3D; the record shows the website's.",
+    "The technical sheet prints the product's figures for several rows in its column headed «COMPLIANCE WITH STANDARDS»; both its columns are shown as printed. Its thickness row (10 mm) and its length and width (+/- 0,5 %, against the catalogue's +/- 0,3 %) are not shown.",
+    "The collection page's photographs print no captions and name no colour, so no photograph is tied to a colour or a size.",
+    "The shade variation (V2 in the page's article data and on the technical sheet) is not shown.",
+    "8100 is not shown: the website prints Cemento 80x180 - 32\"x72\" at 9 mm, the catalogue's code table (PDF pages 38 to 40, «SPESSORE / THICKNESS 10 mm») and packaging table (page 43) at 10 mm, as the technical sheet's thickness row does; it waits for Kronos's answer.",
+    "8101 is not shown: the website prints Cenere 80x180 - 32\"x72\" at 9 mm, the catalogue's code table (PDF pages 38 to 40, «SPESSORE / THICKNESS 10 mm») and packaging table (page 43) at 10 mm, as the technical sheet's thickness row does; it waits for Kronos's answer.",
+    "8103 is not shown: the website prints Sandalo 80x180 - 32\"x72\" at 9 mm, the catalogue's code table (PDF pages 38 to 40, «SPESSORE / THICKNESS 10 mm») and packaging table (page 43) at 10 mm, as the technical sheet's thickness row does; it waits for Kronos's answer.",
+    "8110 is not shown: the website prints Cemento 80x80 - 32\"x32\" at 9 mm, the catalogue's code table (PDF pages 38 to 40, «SPESSORE / THICKNESS 10 mm») and packaging table (page 43) at 10 mm, as the technical sheet's thickness row does; it waits for Kronos's answer.",
+    "8111 is not shown: the website prints Cenere 80x80 - 32\"x32\" at 9 mm, the catalogue's code table (PDF pages 38 to 40, «SPESSORE / THICKNESS 10 mm») and packaging table (page 43) at 10 mm, as the technical sheet's thickness row does; it waits for Kronos's answer.",
+    "8113 is not shown: the website prints Sandalo 80x80 - 32\"x32\" at 9 mm, the catalogue's code table (PDF pages 38 to 40, «SPESSORE / THICKNESS 10 mm») and packaging table (page 43) at 10 mm, as the technical sheet's thickness row does; it waits for Kronos's answer.",
+    "8120 is not shown: the website prints Cemento 40x80 - 16\"x32\" at 9 mm, the catalogue's code table (PDF pages 38 to 40, «SPESSORE / THICKNESS 10 mm») and packaging table (page 43) at 10 mm, as the technical sheet's thickness row does; it waits for Kronos's answer.",
+    "8121 is not shown: the website prints Cenere 40x80 - 16\"x32\" at 9 mm, the catalogue's code table (PDF pages 38 to 40, «SPESSORE / THICKNESS 10 mm») and packaging table (page 43) at 10 mm, as the technical sheet's thickness row does; it waits for Kronos's answer.",
+    "8123 is not shown: the website prints Sandalo 40x80 - 16\"x32\" at 9 mm, the catalogue's code table (PDF pages 38 to 40, «SPESSORE / THICKNESS 10 mm») and packaging table (page 43) at 10 mm, as the technical sheet's thickness row does; it waits for Kronos's answer.",
+    "8135 is not shown: the website prints Cemento 40x80 - 16\"x32\" Grip at 9 mm, the catalogue's code table (PDF pages 38 to 40, «SPESSORE / THICKNESS 10 mm») and packaging table (page 43) at 10 mm, as the technical sheet's thickness row does; it waits for Kronos's answer.",
+    "8136 is not shown: the website prints Cenere 40x80 - 16\"x32\" Grip at 9 mm, the catalogue's code table (PDF pages 38 to 40, «SPESSORE / THICKNESS 10 mm») and packaging table (page 43) at 10 mm, as the technical sheet's thickness row does; it waits for Kronos's answer.",
+    "8138 is not shown: the website prints Sandalo 40x80 - 16\"x32\" Grip at 9 mm, the catalogue's code table (PDF pages 38 to 40, «SPESSORE / THICKNESS 10 mm») and packaging table (page 43) at 10 mm, as the technical sheet's thickness row does; it waits for Kronos's answer.",
+    "8140 is not shown: the website prints Cemento 60x120 - 24\"x48\" at 9 mm, the catalogue's code table (PDF pages 38 to 40, «SPESSORE / THICKNESS 10 mm») and packaging table (page 43) at 10 mm, as the technical sheet's thickness row does; it waits for Kronos's answer.",
+    "8141 is not shown: the website prints Cenere 60x120 - 24\"x48\" at 9 mm, the catalogue's code table (PDF pages 38 to 40, «SPESSORE / THICKNESS 10 mm») and packaging table (page 43) at 10 mm, as the technical sheet's thickness row does; it waits for Kronos's answer.",
+    "8143 is not shown: the website prints Sandalo 60x120 - 24\"x48\" at 9 mm, the catalogue's code table (PDF pages 38 to 40, «SPESSORE / THICKNESS 10 mm») and packaging table (page 43) at 10 mm, as the technical sheet's thickness row does; it waits for Kronos's answer.",
+    "8155 is not shown: the website prints Cemento 60x120 - 24\"x48\" Grip at 9 mm, the catalogue's code table (PDF pages 38 to 40, «SPESSORE / THICKNESS 10 mm») and packaging table (page 43) at 10 mm, as the technical sheet's thickness row does; it waits for Kronos's answer.",
+    "8156 is not shown: the website prints Cenere 60x120 - 24\"x48\" Grip at 9 mm, the catalogue's code table (PDF pages 38 to 40, «SPESSORE / THICKNESS 10 mm») and packaging table (page 43) at 10 mm, as the technical sheet's thickness row does; it waits for Kronos's answer.",
+    "8158 is not shown: the website prints Sandalo 60x120 - 24\"x48\" Grip at 9 mm, the catalogue's code table (PDF pages 38 to 40, «SPESSORE / THICKNESS 10 mm») and packaging table (page 43) at 10 mm, as the technical sheet's thickness row does; it waits for Kronos's answer.",
+    "8231 is not shown: the website prints Cemento 60x60 - 24\"x24\" at 9 mm, the catalogue's code table (PDF pages 38 to 40, «SPESSORE / THICKNESS 10 mm») and packaging table (page 43) at 10 mm, as the technical sheet's thickness row does; it waits for Kronos's answer.",
+    "8232 is not shown: the website prints Cenere 60x60 - 24\"x24\" at 9 mm, the catalogue's code table (PDF pages 38 to 40, «SPESSORE / THICKNESS 10 mm») and packaging table (page 43) at 10 mm, as the technical sheet's thickness row does; it waits for Kronos's answer.",
+    "8233 is not shown: the website prints Sandalo 60x60 - 24\"x24\" at 9 mm, the catalogue's code table (PDF pages 38 to 40, «SPESSORE / THICKNESS 10 mm») and packaging table (page 43) at 10 mm, as the technical sheet's thickness row does; it waits for Kronos's answer.",
+    "8241 is not shown: the website prints Cemento 60x60 - 24\"x24\" Grip at 9 mm, the catalogue's code table (PDF pages 38 to 40, «SPESSORE / THICKNESS 10 mm») and packaging table (page 43) at 10 mm, as the technical sheet's thickness row does; it waits for Kronos's answer.",
+    "8242 is not shown: the website prints Cenere 60x60 - 24\"x24\" Grip at 9 mm, the catalogue's code table (PDF pages 38 to 40, «SPESSORE / THICKNESS 10 mm») and packaging table (page 43) at 10 mm, as the technical sheet's thickness row does; it waits for Kronos's answer.",
+    "8243 is not shown: the website prints Sandalo 60x60 - 24\"x24\" Grip at 9 mm, the catalogue's code table (PDF pages 38 to 40, «SPESSORE / THICKNESS 10 mm») and packaging table (page 43) at 10 mm, as the technical sheet's thickness row does; it waits for Kronos's answer.",
+    "8195 is not shown: the website prints Cemento 3x3 Mix 30x30 at 9 mm, the catalogue's packaging table (PDF page 43, «30x30 - mosaico») at 10 mm; it waits for Kronos's answer.",
+    "8196 is not shown: the website prints Cenere 3x3 Mix 30x30 at 9 mm, the catalogue's packaging table (PDF page 43, «30x30 - mosaico») at 10 mm; it waits for Kronos's answer.",
+    "8198 is not shown: the website prints Sandalo 3x3 Mix 30x30 at 9 mm, the catalogue's packaging table (PDF page 43, «30x30 - mosaico») at 10 mm; it waits for Kronos's answer.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Kronos Ceramiche, Prima Materia collection page (en): its one-sentence introduction (the summary shortened from it)) and awaits the owner's review."
+  ],
+  "name": "Prima Materia",
+  "brand": "kronos",
+  "category": "tiles",
+  "sub": "concrete",
+  "summary": {
+    "el": "Επιφάνειες τσιμέντου για εσωτερικούς και εξωτερικούς, δημόσιους και οικιακούς χώρους.",
+    "en": "Concrete surfaces for indoor and outdoor, public and residential areas."
+  },
+  "intro": {
+    "el": "Το Prima Materia αναπτύσσει τους υλικούς συνειρμούς των επιφανειών τσιμέντου σε διαφοροποιημένες και δημιουργικές λύσεις για εσωτερικούς και εξωτερικούς, δημόσιους και οικιακούς χώρους.",
+    "en": "Prima Materia develops the material suggestions of the concrete surfaces for differentiated and creative solutions for indoor and outdoor, public and residential areas."
+  },
+  "facts": [
+    {
+      "el": "3 χρώματα",
+      "en": "3 colours"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "80x180 - 32\"x72\" Grip · 60x60 - 24\"x24\" Grip · 20x120 - 8\"x48\" Grip · 40x120 - 16\"x48\" Grip"
+    }
+  ],
+  "colours": [
+    {
+      "id": "cemento",
+      "name": "Cemento",
+      "swatch": "/media/kronos/prima-materia/cemento-1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "cenere",
+      "name": "Cenere",
+      "swatch": "/media/kronos/prima-materia/cenere-1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "sandalo",
+      "name": "Sandalo",
+      "swatch": "/media/kronos/prima-materia/sandalo-1.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [],
+  "formats": {
+    "_": [
+      {
+        "format": "80x180 - 32\"x72\" Grip",
+        "thickness": 20,
+        "codes": {
+          "cemento": "8038"
+        }
+      },
+      {
+        "format": "60x60 - 24\"x24\" Grip",
+        "thickness": 20,
+        "codes": {
+          "cemento": "8062",
+          "cenere": "8063",
+          "sandalo": "8064"
+        }
+      },
+      {
+        "format": "20x120 - 8\"x48\" Grip",
+        "thickness": 20,
+        "codes": {
+          "cemento": "8090",
+          "cenere": "8091",
+          "sandalo": "8093"
+        }
+      },
+      {
+        "format": "40x120 - 16\"x48\" Grip",
+        "thickness": 20,
+        "codes": {
+          "cemento": "8095",
+          "cenere": "8096",
+          "sandalo": "8098"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {},
+  "applications": [
+    "outdoor",
+    "wall",
+    "floor"
+  ],
+  "thickness": [
+    20
+  ],
+  "formatGroups": [
+    "tile"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/kronos/prima-materia/exterior-cement-effect-tiles.webp",
+      "width": 1200,
+      "height": 800,
+      "alt": {
+        "el": "Εξωτερικός χώρος με σκαλοπάτια και ξύλινο παγκάκι, με δάπεδο και τοίχο Prima Materia σε πλακίδια όψης τσιμέντου",
+        "en": "An outdoor space with steps and a wooden bench, its floor and wall in Prima Materia concrete-look tiles"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/kronos/prima-materia/concrete-look-exterior-floor-tiles.webp",
+      "width": 1200,
+      "height": 729,
+      "alt": {
+        "el": "Βεράντα με καναπέ και πολυθρόνες μπροστά σε κουζίνα με τζαμαρία, με δάπεδο Prima Materia όψης τσιμέντου και θέα στη θάλασσα",
+        "en": "A terrace with a sofa and armchairs beside a glazed kitchen, its floor in Prima Materia concrete-look tiles, with a view of the sea"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "COMPLIANCE WITH STANDARDS",
+      "PRIMA MATERIA"
+    ],
+    "source": {
+      "el": "Kronos, τεχνικό φύλλο «PRIMA MATERIA TECHNICAL CHARACTERISTICS», σελίδα PDF 1",
+      "en": "Kronos, technical sheet «PRIMA MATERIA TECHNICAL CHARACTERISTICS», PDF page 1"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση",
+          "en": "Water absorption"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          "E < = 0,04 %",
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "Complies with standard"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη",
+          "en": "Bending strength"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          "-",
+          "53 N/mm²"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε βαθιά τριβή",
+          "en": "Resistance to deep abrasion"
+        },
+        "norm": "ISO 10545-6",
+        "values": [
+          "<128 mm³",
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "Complies with standard"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Συντελεστής γραμμικής θερμικής διαστολής",
+          "en": "Coefficient of linear thermal expansion"
+        },
+        "norm": "ISO 10545-8",
+        "values": [
+          "-",
+          "α=7x10⁻⁶/°C⁻¹"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "Thermal shock resistance"
+        },
+        "norm": "ISO 10545-9",
+        "values": [
+          {
+            "el": "Κατόπιν αιτήματος",
+            "en": "Requested"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "Complies with standard"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "ISO 10545-12",
+        "values": [
+          {
+            "el": "Κατόπιν αιτήματος",
+            "en": "Requested"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "Complies with standard"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά",
+          "en": "Chemical resistance"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "-",
+          "UA ULA UHA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Resistance to stain"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          "-",
+          {
+            "el": "Κλάση 5",
+            "en": "Classe 5"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη φωτιά",
+          "en": "Fire resistance"
+        },
+        "norm": "EN 13501 - 1",
+        "values": [
+          "-",
+          {
+            "el": "Κλάση A1 - A1 FL",
+            "en": "Classe A1 - A1 FL"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "Slip resistance"
+        },
+        "norm": "DIN 51130",
+        "values": [
+          "-",
+          "R10 naturale; R11 grip"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "Slip resistance"
+        },
+        "norm": "DIN 51097",
+        "values": [
+          "-",
+          "A naturale; C grip"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "Slip resistance"
+        },
+        "norm": "B.C.R.A. C.A. B.C.R.A. G.B. D.M. 236 del 4.6.1989",
+        "values": [
+          "Tortus Test",
+          "60 DRY / 40 WET cenere - cemento naturale; 58 DRY / 30 WET sandalo naturale; 66 DRY / 60 WET grip (tutti i colori)"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "Slip resistance"
+        },
+        "norm": "ASTM C 1028/07",
+        "values": [
+          "-",
+          "0,88 DRY / 0,66 WET naturale; 0,76 DRY / 0,62 WET grip"
+        ]
+      },
+      {
+        "label": {
+          "el": "Εκκρεμές",
+          "en": "Pendolum"
+        },
+        "norm": "ENV 12633 BPN",
+        "values": [
+          "-",
+          "NATURALE: Pendolum con pattino 4S: 60 DRY / 40 WET; Pendolum con pattino TRL: 60 DRY / 40 WET; GRIP: Pendolum con pattino 4S: 68 DRY / 60 WET; Pendolum con pattino TRL: 87 DRY / 52 WET"
+        ]
+      },
+      {
+        "label": {
+          "el": "Σταθερότητα χρώματος στο φως και στην υπεριώδη ακτινοβολία",
+          "en": "Colour stability on exposure to light and UV rays"
+        },
+        "norm": "DIN 51094",
+        "values": [
+          "-",
+          {
+            "el": "Συμμορφώνεται με το πρότυπο, χωρίς μεταβολή",
+            "en": "Complies with standard, no variation"
+          }
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Prima Materia",
+        "en": "Prima Materia catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Kronos 2 ceramiche S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Prima Materia",
+        "en": "Prima Materia technical characteristics"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Kronos 2 ceramiche S.p.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

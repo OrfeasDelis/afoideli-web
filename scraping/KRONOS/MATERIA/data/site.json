@@ -1,0 +1,409 @@
+{
+  "slug": "kronos-materia",
+  "category": "tiles",
+  "sub": "concrete",
+  "options": "colours",
+  "copy": {
+    "summary": {
+      "el": "Μια μοντέρνα επανερμηνεία του τσιμέντου: σύγχρονες αποχρώσεις και υφές σε συνδυασμό με διακοσμητικές λεπτομέρειες.",
+      "en": "A modern reinterpretation of concrete: contemporary shades and textures combined with decorative details."
+    },
+    "intro": {
+      "el": "Το MATERIA προσφέρει μια μοντέρνα επανερμηνεία του τσιμέντου. Σύγχρονες αποχρώσεις και υφές συνδυάζονται με διακοσμητικές λεπτομέρειες, για δημιουργική ευελιξία σε κάθε χώρο.",
+      "en": "MATERIA offers a modern reinterpretation of concrete. Contemporary shades and textures combine with decorative details to provide creative flexibility in every context."
+    },
+    "source": "Kronos Ceramiche, Materia collection page (en): the two sentences of its introduction, shortened («elegant», «boundless» and «a unique personality» left out)",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "9 χρώματα",
+      "en": "9 colours"
+    },
+    {
+      "el": "6 mm, 9 mm και 20 mm",
+      "en": "6 mm, 9 mm and 20 mm"
+    }
+  ],
+  "glossary": {
+    "COMPLIANCE WITH STANDARDS": "Συμμόρφωση με πρότυπα",
+    "RESISTANCE TO STAIN": "Αντοχή στους λεκέδες",
+    "CHEMICAL RESISTANCE": "Αντοχή σε χημικά",
+    "SLIP RESISTANCE": "Αντιολισθηρότητα",
+    "DYNAMIC COEFFICIENT OF FRICTION": "Δυναμικός συντελεστής τριβής",
+    "BENDING STRENGTH": "Αντοχή σε κάμψη",
+    "BREAKING STRENGTH IN N": "Αντοχή στη θραύση σε N",
+    "WATER ABSORPTION": "Υδαταπορρόφηση",
+    "RESISTANCE TO DEEP ABRASION": "Αντοχή σε βαθιά τριβή",
+    "THERMAL SHOCK RESISTANCE": "Αντοχή σε θερμικό σοκ",
+    "SURFACE QUALITY": "Ποιότητα επιφάνειας",
+    "MAXIMUM STRAIGHTNESS DEVIATION IN %": "Μέγιστη απόκλιση ευθύτητας σε %",
+    "ADMITTED DEVIATION, IN %, OF THE AVERAGE THICKNESS OF EACH TILE FROM THE PRODUCTION DIMENSIONS": "Επιτρεπόμενη απόκλιση, σε %, του μέσου πάχους κάθε πλακιδίου από τη διάσταση παραγωγής",
+    "MAXIMUM RIGHT-ANGLE DEVIATION IN %": "Μέγιστη απόκλιση ορθογωνιότητας σε %",
+    "FLATNESS": "Επιπεδότητα",
+    "LENGTH AND WIDTH": "Μήκος και πλάτος",
+    "FROST RESISTANCE": "Αντοχή στον παγετό",
+    "RELEASE OF HAZARDOUS SUBSTANCES": "Έκλυση επικίνδυνων ουσιών",
+    "NO DAMAGE": "Καμία φθορά",
+    "COMPLIES WITH STANDARD": "Συμμορφώνεται με το πρότυπο",
+    "COMPLIES WITH STANDARD, NO VARIATION": "Συμμορφώνεται με το πρότυπο, χωρίς μεταβολή",
+    "COMPLIANT": "Συμμορφώνεται",
+    "CLASSE 4": "Κλάση 4",
+    "CLASSE 5": "Κλάση 5",
+    "AVERAGE VALUE 0,08%": "Μέση τιμή 0,08%"
+  },
+  "optionImages": [
+    {
+      "option": "Gesso",
+      "image": "images/colours/gesso/gesso_1.jpg",
+      "surfaces": [],
+      "proof": "Collection page: the circle picture beside the heading «gesso» is «gesso_1-450x600.jpg», a size of the same upload («gesso_1») as this file, which its magnifier opens first in the heading's gallery («colore-gallery-gesso»)."
+    },
+    {
+      "option": "Cemento",
+      "image": "images/colours/cemento/cementom_1.jpg",
+      "surfaces": [],
+      "proof": "Collection page: the circle picture beside the heading «cemento» is «cementom_1-450x600.jpg», a size of the same upload («cementom_1») as this file, which its magnifier opens first in the heading's gallery («colore-gallery-cemento»)."
+    },
+    {
+      "option": "Sandalo",
+      "image": "images/colours/sandalo/sandalom_1.jpg",
+      "surfaces": [],
+      "proof": "Collection page: the circle picture beside the heading «sandalo» is «sandalom_1-450x600.jpg», a size of the same upload («sandalom_1») as this file, which its magnifier opens first in the heading's gallery («colore-gallery-sandalo»)."
+    },
+    {
+      "option": "Seta",
+      "image": "images/colours/seta/seta_1.jpg",
+      "surfaces": [],
+      "proof": "Collection page: the circle picture beside the heading «seta» is «seta_1-450x600.jpg», a size of the same upload («seta_1») as this file, which its magnifier opens first in the heading's gallery («colore-gallery-seta»)."
+    },
+    {
+      "option": "Cenere",
+      "image": "images/colours/cenere/cenerem_1.jpg",
+      "surfaces": [],
+      "proof": "Collection page: the circle picture beside the heading «cenere» is «cenerem_1-450x600.jpg», a size of the same upload («cenerem_1») as this file, which its magnifier opens first in the heading's gallery («colore-gallery-cenere»)."
+    },
+    {
+      "option": "Tortora",
+      "image": "images/colours/tortora/tortora_1.jpg",
+      "surfaces": [],
+      "proof": "Collection page: the circle picture beside the heading «tortora» is «tortora_1-450x600.jpg», a size of the same upload («tortora_1») as this file, which its magnifier opens first in the heading's gallery («colore-gallery-tortora»)."
+    },
+    {
+      "option": "Incenso",
+      "image": "images/colours/incenso/incenso_1.jpg",
+      "surfaces": [],
+      "proof": "Collection page: the circle picture beside the heading «incenso» is «incenso_1-450x600.jpg», a size of the same upload («incenso_1») as this file, which its magnifier opens first in the heading's gallery («colore-gallery-incenso»)."
+    },
+    {
+      "option": "Pesca",
+      "image": "images/colours/pesca/pesca_1.jpg",
+      "surfaces": [],
+      "proof": "Collection page: the circle picture beside the heading «pesca» is «pesca_1-450x600.jpg», a size of the same upload («pesca_1») as this file, which its magnifier opens first in the heading's gallery («colore-gallery-pesca»)."
+    },
+    {
+      "option": "Oliva",
+      "image": "images/colours/oliva/oliva_1.jpg",
+      "surfaces": [],
+      "proof": "Collection page: the circle picture beside the heading «oliva» is «oliva_1-450x600.jpg», a size of the same upload («oliva_1») as this file, which its magnifier opens first in the heading's gallery («colore-gallery-oliva»)."
+    }
+  ],
+  "applications": [
+    {
+      "from": "FLOOR (caption)",
+      "as": [
+        "floor"
+      ]
+    },
+    {
+      "from": "WALL (caption)",
+      "as": [
+        "wall"
+      ]
+    },
+    {
+      "from": "POOL (caption)",
+      "as": [
+        "pool"
+      ]
+    },
+    {
+      "from": "OUTDOOR FLOOR (caption)",
+      "as": [
+        "floor",
+        "outdoor"
+      ]
+    }
+  ],
+  "formatGroups": [
+    "tile"
+  ],
+  "roles": {},
+  "media": {
+    "card": {
+      "file": "images/settings/Materia_10.jpg",
+      "alt": {
+        "el": "Σαλόνι με τζάκι, πολυθρόνες και χαμηλό ξύλινο τραπέζι, με δάπεδο και τοίχους Materia σε μεγάλες πλάκες όψης τσιμέντου",
+        "en": "A living room with a fireplace, armchairs and a low wooden table, its floor and walls in Materia large concrete-look slabs"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "images/settings/Materia_4-1.jpg",
+      "alt": {
+        "el": "Ευρύχωρο σαλόνι με καναπέδες και πουφ, δάπεδο Materia όψης τσιμέντου, διακοσμητικό τοίχο και τζαμαρία προς τον κήπο",
+        "en": "A wide living room with sofas and poufs, a Materia concrete-look floor, a decorated wall and glazing onto the garden"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [
+    {
+      "document": "documents/catalogue.pdf",
+      "label": {
+        "el": "Κατάλογος Materia",
+        "en": "Materia catalogue"
+      }
+    },
+    {
+      "document": "documents/technical-features.pdf",
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Materia",
+        "en": "Materia technical characteristics"
+      }
+    }
+  ],
+  "decorProducts": {
+    "by": "family",
+    "types": {
+      "Edelis 120x280": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Hari 120x280": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Linova 120x280": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Trama 60x120": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Edelis 60x120": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Hari 60x120": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Linova 60x120": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Ecomateria 1x1": {
+        "el": "Ψηφιδωτό",
+        "en": "Mosaic"
+      },
+      "Ecomateria 3x3": {
+        "el": "Ψηφιδωτό",
+        "en": "Mosaic"
+      },
+      "Minibaguette 3D": {
+        "el": "Τρισδιάστατο διακοσμητικό",
+        "en": "3D decor"
+      },
+      "Listellato": {
+        "el": "Λωρίδα",
+        "en": "Strip"
+      }
+    },
+    "imageMode": "isolated",
+    "proof": "The website's Decors and Mosaics tables give each row a «View Image» file and a «Product details» link whose title is the row's article code; collected.json ties each decor row to that file (images/products/<heading>/<file>), checked by build_kronos.py."
+  },
+  "leftOut": {
+    "collection.shadeVariation": "The shade variation (chromatic_variation in the page's article data) per colour heading; the record has no field for it yet.",
+    "collection.articles": "One entry per code as the page and its article data print it (slip resistance, shade variation, inch sizes), kept for checking; the size rows and decor rows carry the codes.",
+    "collection.colours[].printed": "Where the page prints the option: its colour headings, as printed in lower case.",
+    "collection.sizes[].printed": "Each table row behind the size row, as printed, kept for checking.",
+    "collection.decors[].kind": "Whether the row is in the Decors or the Mosaics tab; each family's product names its type.",
+    "collection.decors[].printedWeb": "The website's row as printed, kept for checking.",
+    "collection.images[].code": "The article code a row's «View Image» file belongs to; the decor rows tie their own.",
+    "collection.images[].group": "The colour heading a photograph sits under; only each heading's first gallery file is tied, by its circle picture.",
+    "collection.documents[].firstLines": "The document's first printed lines, kept to name it.",
+    "collection.documents[].label": "The link's text on the page; the download is labelled by the sidecar.",
+    "collection.documents[].sha256": "The checksum of the downloaded file, kept for checking.",
+    "collection.technical[].requirement": "The requirement column (the norm's limit) is not shown: the table shows the declared values only."
+  },
+  "enquiry": [
+    "samples",
+    "info"
+  ],
+  "unknown": [
+    "No designer or year is printed.",
+    "No price, stock or delivery data is shown.",
+    "The codes are printed on the website's colour tables; each was checked against the catalogue's code tables, which print every one of them with the same colour.",
+    "The collection page's photographs print no captions and name no colour, so no photograph is tied to a colour or a size.",
+    "Ecomateria 3x3 (MA202 to MA210) is not shown: the website prints it at 4 mm, the catalogue's code and packaging tables (PDF page 51) at 3 mm; it waits for Kronos's answer.",
+    "The stain resistance of 6mm 120x280 is not shown: the technical sheet prints CLASSE 4, the catalogue's technical table (PDF page 52) CLASSE 5.",
+    "The catalogue's trim codes (Battiscopa 4,6x60 and 4,6x120, Close 6x60: MA175 to MA180, MA184 to MA189, MA211 to MA219) are not on the website and are not shown.",
+    "The technical sheet prints one column for «9mm GRIP SKE 2.0»; in it the bending and breaking strength each print two values, labelled 9mm and 20mm, and the deep abrasion row prints 102 and 123 without saying which thickness each is: the record shows them as printed.",
+    "The sheet prints the bending strength and deep abrasion values without a unit; its requirement column, not shown, gives them in N/mm² and mm³.",
+    "The SKE 2.0 load and impact rows printed below the technical table (EN 12825, EN 1339) are not shown.",
+    "The shade variation (V2 for every colour in the page's article data) is not shown."
+  ],
+  "notes": [
+    "Skeleton written by kronos-build/tools/skeleton.py (2026-12-05); the option images and the decor grouping come from build_kronos.py.",
+    "Phase 2 (builder b, 2026-12-05): sub «concrete» from the article data (effect «concrete» on all 183 articles) and the introduction («reinterpretation of concrete»).",
+    "Cross-check (kronos-build/per/MATERIA/crosscheck.build.json): all 183 codes are printed in the catalogue with the same colour words; no mismatch, no missing code, nothing withheld.",
+    "Technical table read on the rendered sheet (technical-features.pdf page 1, 110 and 220 dpi); see collected.json notes. Columns follow the four printed headings; the SKE 2.0 section is left out.",
+    "Media: the fifteen settings photographs were looked at; card Materia_10 (living room with fireplace, large slabs on floor and walls), hero Materia_4-1 (wide living room, garden beyond). No caption is printed, so the alt names no colour.",
+    "Decor types: Edelis, Hari, Linova and Trama are in the Decors tab (Decor); Ecomateria 1x1 and 3x3 in the Mosaics tab (Mosaic); Minibaguette 3D, Mosaics tab, named 3D (3D decor); Listellato, a strip (Strip).",
+    "Size and thickness check (kronos-build/b-tools/sizecheck.py, the catalogue's code tables PDF pages 48 to 51, column by column; verified on the rendered page 51): every code agrees in size and thickness but Ecomateria 3x3, 4 mm on the website and 3 mm in the catalogue: withheld. The catalogue's own technical table (PDF page 52) was compared with the sheet: they agree but for the stain resistance of 6mm 120x280 (sheet CLASSE 4, catalogue CLASSE 5), left out."
+  ],
+  "technical": {
+    "source": {
+      "el": "Kronos, τεχνικό φύλλο Materia «MATERIA ELEGANT . CONCRETE», σελίδα PDF 1",
+      "en": "Kronos, Materia technical sheet «MATERIA ELEGANT . CONCRETE», PDF page 1"
+    },
+    "columns": [
+      {
+        "heading": "6mm 120x280",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "6mm 120x280",
+            "all"
+          ]
+        }
+      },
+      {
+        "heading": "6mm",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "6mm",
+            "all"
+          ]
+        }
+      },
+      {
+        "heading": "9mm",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "9mm",
+            "all"
+          ]
+        }
+      },
+      {
+        "heading": "9mm GRIP SKE 2.0",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "9mm GRIP SKE 2.0",
+            "all"
+          ]
+        }
+      }
+    ],
+    "leaveOut": [
+      {
+        "label": "STATIC LOAD",
+        "rows": {
+          "sheet": [
+            "SKE 2.0"
+          ]
+        },
+        "note": "Printed in the section headed «SKE2.0» below the table, for the 20 mm pieces alone; the table's columns hold no SKE 2.0 column of its own (its fourth column is «9mm GRIP SKE 2.0»)."
+      },
+      {
+        "label": "DYMANIC LAOD CAPACITY, HAND OBJECT IMPACT TEST",
+        "rows": {
+          "sheet": [
+            "SKE 2.0"
+          ]
+        },
+        "note": "Printed in the section headed «SKE2.0» below the table, for the 20 mm pieces alone; the table's columns hold no SKE 2.0 column of its own (its fourth column is «9mm GRIP SKE 2.0»)."
+      },
+      {
+        "label": "DYMANIC LAOD CAPACITY, SOFT OBJECT IMPACT TEST",
+        "rows": {
+          "sheet": [
+            "SKE 2.0"
+          ]
+        },
+        "note": "Printed in the section headed «SKE2.0» below the table, for the 20 mm pieces alone; the table's columns hold no SKE 2.0 column of its own (its fourth column is «9mm GRIP SKE 2.0»)."
+      },
+      {
+        "label": "BENDIND STRENGTH, BREAKING FORCE IN N",
+        "rows": {
+          "sheet": [
+            "SKE 2.0"
+          ]
+        },
+        "note": "Printed in the section headed «SKE2.0» below the table, for the 20 mm pieces alone; the table's columns hold no SKE 2.0 column of its own (its fourth column is «9mm GRIP SKE 2.0»)."
+      },
+      {
+        "label": "BREAKING FORCE IN MPA",
+        "rows": {
+          "sheet": [
+            "SKE 2.0"
+          ]
+        },
+        "note": "Printed in the section headed «SKE2.0» below the table, for the 20 mm pieces alone; the table's columns hold no SKE 2.0 column of its own (its fourth column is «9mm GRIP SKE 2.0»)."
+      },
+      {
+        "label": "RESISTANCE TO STAIN",
+        "rows": {
+          "sheet": [
+            "6mm 120x280"
+          ]
+        },
+        "note": "The technical sheet prints CLASSE 4 for 6mm 120x280, the catalogue's own table (PDF page 52) CLASSE 5; the cell waits for Kronos's answer."
+      }
+    ]
+  },
+  "withheld": [
+    {
+      "code": "MA202",
+      "note": "MA202 is not shown: the website prints Ecomateria 3x3 at 4 mm (its Mosaics table «Thickness mm: 4» and article data), the catalogue at 3 mm (code table, PDF page 51, and packaging table «Mosaico Eco Materia 30x30 - 12”x12” Tessere 3x3 … 3»); it waits for Kronos's answer."
+    },
+    {
+      "code": "MA204",
+      "note": "MA204 is not shown: the website prints Ecomateria 3x3 at 4 mm (its Mosaics table «Thickness mm: 4» and article data), the catalogue at 3 mm (code table, PDF page 51, and packaging table «Mosaico Eco Materia 30x30 - 12”x12” Tessere 3x3 … 3»); it waits for Kronos's answer."
+    },
+    {
+      "code": "MA206",
+      "note": "MA206 is not shown: the website prints Ecomateria 3x3 at 4 mm (its Mosaics table «Thickness mm: 4» and article data), the catalogue at 3 mm (code table, PDF page 51, and packaging table «Mosaico Eco Materia 30x30 - 12”x12” Tessere 3x3 … 3»); it waits for Kronos's answer."
+    },
+    {
+      "code": "MA203",
+      "note": "MA203 is not shown: the website prints Ecomateria 3x3 at 4 mm (its Mosaics table «Thickness mm: 4» and article data), the catalogue at 3 mm (code table, PDF page 51, and packaging table «Mosaico Eco Materia 30x30 - 12”x12” Tessere 3x3 … 3»); it waits for Kronos's answer."
+    },
+    {
+      "code": "MA205",
+      "note": "MA205 is not shown: the website prints Ecomateria 3x3 at 4 mm (its Mosaics table «Thickness mm: 4» and article data), the catalogue at 3 mm (code table, PDF page 51, and packaging table «Mosaico Eco Materia 30x30 - 12”x12” Tessere 3x3 … 3»); it waits for Kronos's answer."
+    },
+    {
+      "code": "MA207",
+      "note": "MA207 is not shown: the website prints Ecomateria 3x3 at 4 mm (its Mosaics table «Thickness mm: 4» and article data), the catalogue at 3 mm (code table, PDF page 51, and packaging table «Mosaico Eco Materia 30x30 - 12”x12” Tessere 3x3 … 3»); it waits for Kronos's answer."
+    },
+    {
+      "code": "MA209",
+      "note": "MA209 is not shown: the website prints Ecomateria 3x3 at 4 mm (its Mosaics table «Thickness mm: 4» and article data), the catalogue at 3 mm (code table, PDF page 51, and packaging table «Mosaico Eco Materia 30x30 - 12”x12” Tessere 3x3 … 3»); it waits for Kronos's answer."
+    },
+    {
+      "code": "MA208",
+      "note": "MA208 is not shown: the website prints Ecomateria 3x3 at 4 mm (its Mosaics table «Thickness mm: 4» and article data), the catalogue at 3 mm (code table, PDF page 51, and packaging table «Mosaico Eco Materia 30x30 - 12”x12” Tessere 3x3 … 3»); it waits for Kronos's answer."
+    },
+    {
+      "code": "MA210",
+      "note": "MA210 is not shown: the website prints Ecomateria 3x3 at 4 mm (its Mosaics table «Thickness mm: 4» and article data), the catalogue at 3 mm (code table, PDF page 51, and packaging table «Mosaico Eco Materia 30x30 - 12”x12” Tessere 3x3 … 3»); it waits for Kronos's answer."
+    }
+  ]
+}

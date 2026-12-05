@@ -1,0 +1,150 @@
+{
+  "slug": "kronos-talco",
+  "category": "tiles",
+  "sub": "concrete",
+  "options": "colours",
+  "copy": {
+    "summary": {
+      "el": "Η καθαρότητα του λευκού και η απαλότητα του τάλκη, με δομές από ρόμβους, γραμμές και ντεγκραντέ.",
+      "en": "The purity of whiteness and the softness of talc, with structures of rhombi, lines and dègragè."
+    },
+    "intro": {
+      "el": "Η καθαρότητα του λευκού και η απαλότητα του τάλκη χαρακτηρίζουν τη μίνι συλλογή Sete της Kronos, αφιερωμένη στο φως. Η φωτεινότητα είναι το στοιχείο που ξεχωρίζει τις δομές της: ρόμβους, γραμμές και ντεγκραντέ.",
+      "en": "The purity of whiteness and the softness of talc characterize the Kronos Sete mini-capsule, whose soul is dedicated to light. Brightness is the element that distinguishes its structures: rhombi, lines and dègragè."
+    },
+    "source": "Kronos Ceramiche, Talco collection page (en): the first two sentences of its introduction, shortened («new» and «essential» left out)",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "1 χρώμα",
+      "en": "1 colour"
+    }
+  ],
+  "glossary": {},
+  "optionImages": [
+    {
+      "option": "Talco",
+      "image": "images/colours/talco/talco.jpg",
+      "surfaces": [],
+      "proof": "Collection page: the circle picture beside the heading «talco» is «talco-600x600.jpg», a size of the same upload («talco») as this file, which its magnifier opens first in the heading's gallery («colore-gallery-talco»)."
+    }
+  ],
+  "applications": [],
+  "formatGroups": [
+    "tile"
+  ],
+  "roles": {},
+  "media": {
+    "card": {
+      "file": "images/settings/talco-linee.jpg",
+      "alt": {
+        "el": "Λευκός τοίχος Talco με ανάγλυφες γραμμές και δύο φυτά σε γλάστρες πάνω σε γκρι πάγκο",
+        "en": "A white Talco wall with a relief of lines, two potted plants on a grey bench in front of it"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "images/page/sala-gres-porcellanato-bianco.webp",
+      "alt": {
+        "el": "Σαλόνι με δύο λευκούς καναπέδες γύρω από χαμηλό τραπέζι και τζάκι με στοιβαγμένα ξύλα, με τοίχο σε λευκά πλακίδια Talco",
+        "en": "A living room with two white sofas around a low table and a fireplace with stacked logs, its wall in white Talco tiles"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [],
+  "decorProducts": {
+    "by": "family",
+    "types": {
+      "Linee": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Degrade": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Rombi": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Mosaico Tessere 2x2": {
+        "el": "Ψηφιδωτό",
+        "en": "Mosaic"
+      },
+      "Mosaico Tessere 2x4": {
+        "el": "Ψηφιδωτό",
+        "en": "Mosaic"
+      },
+      "Mosaico Tessere 2x120": {
+        "el": "Ψηφιδωτό",
+        "en": "Mosaic"
+      }
+    },
+    "imageMode": "isolated",
+    "proof": "The website's Decors and Mosaics tables give each row a «View Image» file and a «Product details» link whose title is the row's article code; collected.json ties each decor row to that file (images/products/<heading>/<file>), checked by build_kronos.py."
+  },
+  "leftOut": {
+    "collection.shadeVariation": "The shade variation (chromatic_variation in the page's article data) per colour heading; the record has no field for it yet.",
+    "collection.articles": "One entry per code as the page and its article data print it (slip resistance, shade variation, inch sizes), kept for checking; the size rows and decor rows carry the codes.",
+    "collection.colours[].printed": "Where the page prints the option: its colour headings, as printed in lower case.",
+    "collection.sizes[].printed": "Each table row behind the size row, as printed, kept for checking.",
+    "collection.decors[].kind": "Whether the row is in the Decors or the Mosaics tab; each family's product names its type.",
+    "collection.decors[].printedWeb": "The website's row as printed, kept for checking.",
+    "collection.images[].code": "The article code a row's «View Image» file belongs to; the decor rows tie their own.",
+    "collection.images[].group": "The colour heading a photograph sits under; only each heading's first gallery file is tied, by its circle picture.",
+    "collection.images[].savedIn": "The collection folder that saved a photograph the page shares with another collection."
+  },
+  "enquiry": [
+    "samples",
+    "info"
+  ],
+  "unknown": [
+    "No designer or year is printed.",
+    "No price, stock or delivery data is shown.",
+    "The page links no technical sheet and no catalogue of its own: its «Download Catalog» is Prima Materia's catalogue, which this record does not offer. Prima Materia's technical sheet names Talco only in its shade-variation legend (V1), and that catalogue's slip resistance row prints «R9 talco»; neither is shown here.",
+    "The page's seven codes (the 60x120 tile 4251, the decors Linee, Degrade and Rombi, the mosaics Tessere 2x2, 2x4 and 2x120) are not shown: the page prints them at 9 mm, the catalogue it links (Prima Materia's, PDF pages 42 and 43) at 10 mm. That catalogue notes that some products are unavailable and that the updated range is on the website; the thickness waits for Kronos's answer.",
+    "Prima Materia's catalogue also prints a Talco 30x120 (4252) and 6 mm MAXI sizes 120x240 and 120x120 (4273, 4274) that the Talco page does not list; they are not shown.",
+    "The page prints no material look («effect») for Talco; the record files it under concrete look (see the sidecar's notes), a reading that awaits the owner's review.",
+    "The collection page's photographs print no captions and name no colour, so no photograph is tied to a size; the grey floors beside the white Talco walls are not named.",
+    "The shade variation (v1 in the page's article data) is not shown."
+  ],
+  "notes": [
+    "Skeleton written by kronos-build/tools/skeleton.py (2026-12-05); the option images and the decor grouping come from build_kronos.py.",
+    "Phase 2 (builder b, 2026-12-05): sub. The page's article data print no «effect» for any Talco article, and its copy names no look: it describes «the purity of whiteness and the softness of talc» and structures (rhombi, lines, dègragè), «matched with all the other Kronos Ceramiche collections». Talc is a mineral but the copy does not present a stone look, nor marble, wood, metal or terracotta. «concrete» was chosen because the page itself sets Talco in the concrete family: its settings photographs are titled «concrete effect porcelain stoneware for living room» and «concrete look porcelain stoneware for bathroom» (their alt texts), its catalogue is Prima Materia's («the material suggestions of the concrete surfaces»), which presents «la luminosa superficie talco» as its companion (PDF page 3), and the photographs pair the white Talco walls with Prima Materia's concrete floors. Overturnable: the taxonomy has no «white» or plain sub.",
+    "Thickness: every code withheld (7), as for Prima Materia: 9 mm on the page, 10 mm in the catalogue it links. The record shows the colour, the copy and the photographs only.",
+    "Media: the fourteen settings photographs and the page's opening picture were looked at; card talco-linee (a white lined-relief wall with plants), hero the page's opening picture sala-gres-porcellanato-bianco.webp (1320x660, living room with fireplace). No caption is printed.",
+    "Decor types: Linee, Degrade and Rombi in the Decors tab (Decor); the three Mosaico Tessere in the Mosaics tab (Mosaic). All are withheld, so no product record is written."
+  ],
+  "withheld": [
+    {
+      "code": "4251",
+      "note": "4251 is not shown: the Talco page prints Talco 60x120 - 24\"x48\" at 9 mm; the catalogue it links, Prima Materia's (PDF page 42, «SPESSORE / THICKNESS 10 mm», and the packaging table on page 43), at 10 mm; it waits for Kronos's answer."
+    },
+    {
+      "code": "4254",
+      "note": "4254 is not shown: the Talco page prints Talco Linee at 9 mm; the catalogue it links, Prima Materia's (PDF page 42, «SPESSORE / THICKNESS 10 mm», and the packaging table on page 43), at 10 mm; it waits for Kronos's answer."
+    },
+    {
+      "code": "4255",
+      "note": "4255 is not shown: the Talco page prints Talco Degrade at 9 mm; the catalogue it links, Prima Materia's (PDF page 42, «SPESSORE / THICKNESS 10 mm», and the packaging table on page 43), at 10 mm; it waits for Kronos's answer."
+    },
+    {
+      "code": "4259",
+      "note": "4259 is not shown: the Talco page prints Talco Rombi at 9 mm; the catalogue it links, Prima Materia's (PDF page 42, «SPESSORE / THICKNESS 10 mm», and the packaging table on page 43), at 10 mm; it waits for Kronos's answer."
+    },
+    {
+      "code": "4256",
+      "note": "4256 is not shown: the Talco page prints Talco Mosaico Tessere 2x2 at 9 mm; the catalogue it links, Prima Materia's (PDF page 42, «SPESSORE / THICKNESS 10 mm», and the packaging table on page 43), at 10 mm; it waits for Kronos's answer."
+    },
+    {
+      "code": "4257",
+      "note": "4257 is not shown: the Talco page prints Talco Mosaico Tessere 2x4 at 9 mm; the catalogue it links, Prima Materia's (PDF page 42, «SPESSORE / THICKNESS 10 mm», and the packaging table on page 43), at 10 mm; it waits for Kronos's answer."
+    },
+    {
+      "code": "4258",
+      "note": "4258 is not shown: the Talco page prints Talco Mosaico Tessere 2x120 at 9 mm; the catalogue it links, Prima Materia's (PDF page 42, «SPESSORE / THICKNESS 10 mm», and the packaging table on page 43), at 10 mm; it waits for Kronos's answer."
+    }
+  ]
+}

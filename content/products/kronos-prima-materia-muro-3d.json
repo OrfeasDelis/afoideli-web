@@ -1,0 +1,152 @@
+{
+  "id": "kronos-prima-materia-muro-3d",
+  "slug": "kronos-prima-materia-muro-3d",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Kronos Ceramiche, PRIMA MATERIA CONCRETE . PATTERN . TEXTURE, catalogue (PDF)",
+      "file": "scraping/KRONOS/PRIMA-MATERIA/documents/catalogue.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/04/PRIMA-MATERIA.pdf",
+      "page": "PDF pages 6, 7",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, PRIMA MATERIA TECHNICAL CHARACTERISTICS, technical sheet (PDF)",
+      "file": "scraping/KRONOS/PRIMA-MATERIA/documents/technical-features.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/09/Prima-Materia.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, website",
+      "file": null,
+      "url": "https://kronosceramiche.com/collections/prima-materia/",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Muro 3d",
+  "brand": "kronos",
+  "collection": "kronos-prima-materia",
+  "category": "tiles",
+  "type": {
+    "el": "Τρισδιάστατο διακοσμητικό",
+    "en": "3D decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "29x29 - 11 1/2\"x11 1/2\"",
+      "thickness": 9,
+      "codes": {
+        "cemento": "8190",
+        "cenere": "8191",
+        "sandalo": "8193"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "cemento",
+      "name": "Cemento",
+      "swatch": "/media/kronos/prima-materia/cemento-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "8190",
+        "en": "8190"
+      },
+      "image": 0
+    },
+    {
+      "id": "cenere",
+      "name": "Cenere",
+      "swatch": "/media/kronos/prima-materia/cenere-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "8191",
+        "en": "8191"
+      },
+      "image": 1
+    },
+    {
+      "id": "sandalo",
+      "name": "Sandalo",
+      "swatch": "/media/kronos/prima-materia/sandalo-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "8193",
+        "en": "8193"
+      },
+      "image": 2
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "29x29 - 11 1/2\"x11 1/2\""
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/kronos/kronos-prima-materia-muro-3d/8190-1.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Muro 3d Cemento, τρισδιάστατο διακοσμητικό",
+        "en": "Muro 3d Cemento, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-prima-materia-muro-3d/8191-1.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Muro 3d Cenere, τρισδιάστατο διακοσμητικό",
+        "en": "Muro 3d Cenere, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-prima-materia-muro-3d/8193-1.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Muro 3d Sandalo, τρισδιάστατο διακοσμητικό",
+        "en": "Muro 3d Sandalo, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/kronos/kronos-prima-materia-muro-3d/8190-1.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Muro 3d Cemento, τρισδιάστατο διακοσμητικό",
+        "en": "Muro 3d Cemento, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

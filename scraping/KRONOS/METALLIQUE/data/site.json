@@ -1,0 +1,281 @@
+{
+  "slug": "kronos-metallique",
+  "category": "tiles",
+  "sub": "metal",
+  "options": "colours",
+  "copy": {
+    "summary": {
+      "el": "Πορσελανάτο με όψη μετάλλου, σε τρία χρώματα και δύο εκδοχές σχεδίου, με διακοσμητικά πλακίδια.",
+      "en": "Porcelain stoneware with a metal look, in three colours and two patterning versions, with decorative tiles."
+    },
+    "intro": {
+      "el": "Η συλλογή METALLIQUE, με όψη μετάλλου, γεννήθηκε από την επιθυμία να εξερευνήσει νέες διαστάσεις στον σχεδιασμό του πορσελανάτου. Τρία χρώματα σε δύο εκδοχές σχεδίου, με μεγάλη επιλογή διακοσμητικών πλακιδίων και συνδυασμών.",
+      "en": "The METALLIQUE collection, with its metal look, is driven by the desire to explore new dimensions in porcelain stoneware design. Three colours in two patterning versions, with a wide choice of decorative tiles and combinations."
+    },
+    "source": "Kronos Ceramiche, Metallique collection page (en): the first sentence of each of its two introduction paragraphs, shortened («new» and «exquisite» left out)",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "6 χρώματα",
+      "en": "6 colours"
+    }
+  ],
+  "glossary": {
+    "SURFACE QUALITY": "Ποιότητα επιφάνειας",
+    "MAXIMUM STRAIGHTNESS DEVIATION IN %": "Μέγιστη απόκλιση ευθύτητας σε %",
+    "ADMITTED DEVIATION, IN %, OF THE AVERAGE THICKNESS OF EACH TILE FROM THE PRODUCTION DIMENSIONS": "Επιτρεπόμενη απόκλιση, σε %, του μέσου πάχους κάθε πλακιδίου από τη διάσταση παραγωγής",
+    "MAXIMUM RIGHT-ANGLE DEVIATION IN %": "Μέγιστη απόκλιση ορθογωνιότητας σε %",
+    "FLATNESS": "Επιπεδότητα",
+    "LENGTH AND WIDTH": "Μήκος και πλάτος",
+    "WATER ABSORPTION": "Υδαταπορρόφηση",
+    "BENDING STRENGTH": "Αντοχή σε κάμψη",
+    "IMPACT RESISTANCE": "Αντοχή σε κρούση",
+    "RESISTANCE TO DEEP ABRASION": "Αντοχή σε βαθιά τριβή",
+    "COEFFICIENT OF LINEAR THERMAL-EXPANSION": "Συντελεστής γραμμικής θερμικής διαστολής",
+    "THERMAL SHOCK RESISTANCE": "Αντοχή σε θερμικό σοκ",
+    "FROST RESISTANCE": "Αντοχή στον παγετό",
+    "CHEMICAL RESISTANCE": "Αντοχή σε χημικά",
+    "RESISTANCE TO STAIN": "Αντοχή στους λεκέδες",
+    "FIRE RESISTANCE": "Αντοχή στη φωτιά",
+    "SLIP RESISTANCE": "Αντιολισθηρότητα",
+    "COLOUR STABILITY ON EXPOSURE TO LIGHT AND UV RAYS": "Σταθερότητα χρώματος στο φως και στην υπεριώδη ακτινοβολία",
+    "COMPLIES WITH STANDARD": "Συμμορφώνεται με το πρότυπο",
+    "COMPLIES WITH STANDARD, NO VARIATION": "Συμμορφώνεται με το πρότυπο, χωρίς μεταβολή",
+    "NO DAMAGE": "Καμία φθορά",
+    "CONF": "Συμμορφώνεται",
+    "Classe 5": "Κλάση 5",
+    "CLASSE A1 - A1 FL": "Κλάση A1 - A1 FL",
+    "average value 0,08%": "μέση τιμή 0,08%",
+    "average value 52 N/mm²": "μέση τιμή 52 N/mm²"
+  },
+  "optionImages": [
+    {
+      "option": "Noir",
+      "image": "images/colours/noir/noir_1.jpg",
+      "surfaces": [],
+      "proof": "Collection page: the circle picture beside the heading «noir» is «noir_1-600x600.jpg», a size of the same upload («noir_1») as this file, which its magnifier opens first in the heading's gallery («colore-gallery-noir»)."
+    },
+    {
+      "option": "Lame",
+      "image": "images/colours/lame/lame_1.jpg",
+      "surfaces": [],
+      "proof": "Collection page: the circle picture beside the heading «lame» is «lame_1-600x600.jpg», a size of the same upload («lame_1») as this file, which its magnifier opens first in the heading's gallery («colore-gallery-lame»)."
+    },
+    {
+      "option": "Brune",
+      "image": "images/colours/brune/brune_1.jpg",
+      "surfaces": [],
+      "proof": "Collection page: the circle picture beside the heading «brune» is «brune_1-600x600.jpg», a size of the same upload («brune_1») as this file, which its magnifier opens first in the heading's gallery («colore-gallery-brune»)."
+    },
+    {
+      "option": "Noir Oxyde",
+      "image": "images/colours/noir-oxyde/noir-oxyde_1.jpg",
+      "surfaces": [],
+      "proof": "Collection page: the circle picture beside the heading «noir oxyde» is «noir-oxyde_1-600x600.jpg», a size of the same upload («noir-oxyde_1») as this file, which its magnifier opens first in the heading's gallery («colore-gallery-noir-oxyde»)."
+    },
+    {
+      "option": "Lame Oxyde",
+      "image": "images/colours/lame-oxyde/lame-oxyde_1.jpg",
+      "surfaces": [],
+      "proof": "Collection page: the circle picture beside the heading «lame oxyde» is «lame-oxyde_1-600x600.jpg», a size of the same upload («lame-oxyde_1») as this file, which its magnifier opens first in the heading's gallery («colore-gallery-lame-oxyde»)."
+    },
+    {
+      "option": "Brune Oxyde",
+      "image": "images/colours/brune-oxyde/brune-oxyde_1.jpg",
+      "surfaces": [],
+      "proof": "Collection page: the circle picture beside the heading «brune oxyde» is «brune-oxyde_1-600x600.jpg», a size of the same upload («brune-oxyde_1») as this file, which its magnifier opens first in the heading's gallery («colore-gallery-brune-oxyde»)."
+    }
+  ],
+  "applications": [
+    {
+      "from": "WALL (caption)",
+      "as": [
+        "wall"
+      ]
+    },
+    {
+      "from": "FLOOR (caption)",
+      "as": [
+        "floor"
+      ]
+    }
+  ],
+  "formatGroups": [
+    "tile"
+  ],
+  "roles": {},
+  "media": {
+    "card": {
+      "file": "images/settings/rivestimento-camino-decoro-metallo.jpg",
+      "alt": {
+        "el": "Πολυθρόνα δίπλα σε τζάκι, με τους τοίχους γύρω του σε πλακίδια Metallique όψης μετάλλου",
+        "en": "An armchair beside a fireplace, the walls around it in Metallique metal-look tiles"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "images/settings/piastrelle-effetto-metallizzato.jpg",
+      "alt": {
+        "el": "Γωνιά καθιστικού με πάγκο, τραπέζι και σκαμπό δίπλα σε ψηλό παράθυρο, με τοίχους Metallique σε μεγάλες πλάκες όψης μετάλλου",
+        "en": "A seating corner with a bench, a table and stools beside a tall window, its walls in Metallique large metal-look slabs"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [
+    {
+      "document": "documents/catalogue.pdf",
+      "label": {
+        "el": "Κατάλογος Metallique",
+        "en": "Metallique catalogue"
+      }
+    },
+    {
+      "document": "documents/technical-features.pdf",
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Metallique",
+        "en": "Metallique technical characteristics"
+      }
+    }
+  ],
+  "decorProducts": {
+    "by": "family",
+    "types": {
+      "Etnique": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Celtique": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Carre": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Tranche": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Texture Mix": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Mosaico Tessere 5x5": {
+        "el": "Ψηφιδωτό",
+        "en": "Mosaic"
+      },
+      "Mosaico Hexa": {
+        "el": "Ψηφιδωτό",
+        "en": "Mosaic"
+      }
+    },
+    "imageMode": "isolated",
+    "proof": "The website's Decors and Mosaics tables give each row a «View Image» file and a «Product details» link whose title is the row's article code; collected.json ties each decor row to that file (images/products/<heading>/<file>), checked by build_kronos.py.",
+    "variants": {
+      "Texture Mix": {
+        "names": [
+          "Melange"
+        ],
+        "proof": "The row «texture mix melange» (ME044) is printed under every colour heading beside «texture mix noir», «texture mix lame» and «texture mix brune»: one more colourway of Texture Mix, «Melange»."
+      }
+    }
+  },
+  "leftOut": {
+    "collection.shadeVariation": "The shade variation (chromatic_variation in the page's article data) per colour heading; the record has no field for it yet.",
+    "collection.articles": "One entry per code as the page and its article data print it (slip resistance, shade variation, inch sizes), kept for checking; the size rows and decor rows carry the codes.",
+    "collection.colours[].printed": "Where the page prints the option: its colour headings, as printed in lower case.",
+    "collection.sizes[].printed": "Each table row behind the size row, as printed, kept for checking.",
+    "collection.decors[].kind": "Whether the row is in the Decors or the Mosaics tab; each family's product names its type.",
+    "collection.decors[].printedWeb": "The website's row as printed, kept for checking.",
+    "collection.images[].code": "The article code a row's «View Image» file belongs to; the decor rows tie their own.",
+    "collection.images[].group": "The colour heading a photograph sits under; only each heading's first gallery file is tied, by its circle picture.",
+    "collection.documents[].firstLines": "The document's first printed lines, kept to name it.",
+    "collection.documents[].label": "The link's text on the page; the download is labelled by the sidecar.",
+    "collection.documents[].sha256": "The checksum of the downloaded file, kept for checking.",
+    "collection.technical[].requirement": "The requirement column (the standard's limit) is not shown: the table shows the declared values only."
+  },
+  "enquiry": [
+    "samples",
+    "info"
+  ],
+  "unknown": [
+    "No designer or year is printed.",
+    "No price, stock or delivery data is shown.",
+    "The codes are printed on the website's colour tables; each was checked against the catalogue's code tables, which print every one of them with the same colour.",
+    "The 60x120 tiles (ME020, ME022, ME025 to ME027) and the two mosaics (Mosaico Tessere 5x5, Mosaico Hexa) are not shown: the website prints them at 9 mm, the catalogue's code and packaging tables at 10 mm. The catalogue notes that some products are unavailable and that the updated range is on the website; the thickness waits for Kronos's answer.",
+    "The catalogue prints no thickness for the decors (Etnique, Celtique, Carre, Tranche, Texture Mix); the record shows the website's 9 mm.",
+    "The website prints ME066 as «caltique lame»; the catalogue prints «CELTIQUE LAME»: the record names its family Celtique.",
+    "Texture Mix Melange (ME044) is printed under every colour heading; the record shows it as a colourway of Texture Mix of its own, «Melange».",
+    "The catalogue also prints 120x120 and 80x80 Oxyde tiles, a Lame 60x120 (ME021), Battiscopa trims and the Asta Ottone and Asta Ferro profiles (ME055, ME056), which the website does not list; they are not shown.",
+    "The collection page's photographs print no captions and name no colour, so no photograph is tied to a colour or a size; the settings photographs are all upright, so the opening photograph is upright too.",
+    "The shade variation in the page's article data is not shown."
+  ],
+  "notes": [
+    "Skeleton written by kronos-build/tools/skeleton.py (2026-12-05); the option images and the decor grouping come from build_kronos.py.",
+    "Phase 2 (builder b, 2026-12-05): sub «metal» from the article data (effect «metal» on all 33 articles) and the introduction («metal look»).",
+    "Cross-check (crosscheck.build.json): all 33 codes printed in the catalogue with the same colour words (ME066's «caltique» on the website is a misprint of the catalogue's «CELTIQUE»; the skeleton's family Celtique and variant Melange kept, as instructed). Sizes agree (Hexa printed 31,1x32,2 on the code page and 32,2x31,1 on the website and in the packaging table: one piece). Thickness compared by hand: 11 codes withheld.",
+    "Technical table: one column, the product column, headed by the Kronos mark alone: shown as «Métallique», the sheet's own heading. The two ASTM C 1028/07 rows (dry and wet SCOF) print CONF under one norm and are shown as one row.",
+    "Media: the twenty-nine settings photographs were looked at; all are upright. Card rivestimento-camino-decoro-metallo (armchair by a fireplace), hero piastrelle-effetto-metallizzato (seating corner by a tall window). The floors in the catalogue's captions are often other collections', so the alt names only the walls.",
+    "Decor types: Etnique, Celtique, Carre, Tranche and Texture Mix in the Decors tab (Decor); Mosaico Tessere 5x5 and Mosaico Hexa in the Mosaics tab (Mosaic)."
+  ],
+  "technical": {
+    "source": {
+      "el": "Kronos, τεχνικό φύλλο «Métallique», σελίδα PDF 1",
+      "en": "Kronos, technical sheet «Métallique», PDF page 1"
+    },
+    "columns": [
+      {
+        "heading": "Métallique",
+        "value": "value"
+      }
+    ]
+  },
+  "withheld": [
+    {
+      "code": "ME020",
+      "note": "ME020 is not shown: the website prints Noir 60x120 - 24\"x48\" at 9 mm, the catalogue's code table (PDF pages 18 to 20, «10 mm - ⅜”») and packaging table (page 21) at 10 mm; it waits for Kronos's answer."
+    },
+    {
+      "code": "ME022",
+      "note": "ME022 is not shown: the website prints Brune 60x120 - 24\"x48\" at 9 mm, the catalogue's code table (PDF pages 18 to 20, «10 mm - ⅜”») and packaging table (page 21) at 10 mm; it waits for Kronos's answer."
+    },
+    {
+      "code": "ME025",
+      "note": "ME025 is not shown: the website prints Noir Oxyde 60x120 - 24\"x48\" at 9 mm, the catalogue's code table (PDF pages 18 to 20, «10 mm - ⅜”») and packaging table (page 21) at 10 mm; it waits for Kronos's answer."
+    },
+    {
+      "code": "ME026",
+      "note": "ME026 is not shown: the website prints Lame Oxyde 60x120 - 24\"x48\" at 9 mm, the catalogue's code table (PDF pages 18 to 20, «10 mm - ⅜”») and packaging table (page 21) at 10 mm; it waits for Kronos's answer."
+    },
+    {
+      "code": "ME027",
+      "note": "ME027 is not shown: the website prints Brune Oxyde 60x120 - 24\"x48\" at 9 mm, the catalogue's code table (PDF pages 18 to 20, «10 mm - ⅜”») and packaging table (page 21) at 10 mm; it waits for Kronos's answer."
+    },
+    {
+      "code": "ME045",
+      "note": "ME045 is not shown: the website prints Mosaico Tessere 5x5 Noir at 9 mm, the catalogue's packaging table (PDF page 21, «30x30 - mosaico tessere») at 10 mm; it waits for Kronos's answer."
+    },
+    {
+      "code": "ME080",
+      "note": "ME080 is not shown: the website prints Mosaico Hexa Noir at 9 mm, the catalogue's packaging table (PDF page 21, «32,2x31,1 mosaico hexa») at 10 mm; it waits for Kronos's answer."
+    },
+    {
+      "code": "ME046",
+      "note": "ME046 is not shown: the website prints Mosaico Tessere 5x5 Lame at 9 mm, the catalogue's packaging table (PDF page 21, «30x30 - mosaico tessere») at 10 mm; it waits for Kronos's answer."
+    },
+    {
+      "code": "ME081",
+      "note": "ME081 is not shown: the website prints Mosaico Hexa Lame at 9 mm, the catalogue's packaging table (PDF page 21, «32,2x31,1 mosaico hexa») at 10 mm; it waits for Kronos's answer."
+    },
+    {
+      "code": "ME047",
+      "note": "ME047 is not shown: the website prints Mosaico Tessere 5x5 Brune at 9 mm, the catalogue's packaging table (PDF page 21, «30x30 - mosaico tessere») at 10 mm; it waits for Kronos's answer."
+    },
+    {
+      "code": "ME082",
+      "note": "ME082 is not shown: the website prints Mosaico Hexa Brune at 9 mm, the catalogue's packaging table (PDF page 21, «32,2x31,1 mosaico hexa») at 10 mm; it waits for Kronos's answer."
+    }
+  ]
+}

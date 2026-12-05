@@ -1,0 +1,290 @@
+{
+  "id": "kronos-materia-edelis-120x280",
+  "slug": "kronos-materia-edelis-120x280",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Kronos Ceramiche, MATERIA ELEGANT . CONCRETE, catalogue (PDF)",
+      "file": "scraping/KRONOS/MATERIA/documents/catalogue.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2025/03/Materia.pdf",
+      "page": "PDF pages 8, 9, 34",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, MATERIA ELEGANT . CONCRETE, technical sheet (PDF)",
+      "file": "scraping/KRONOS/MATERIA/documents/technical-features.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2025/03/materia-st.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, website",
+      "file": null,
+      "url": "https://kronosceramiche.com/collections/materia/",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Edelis 120x280",
+  "brand": "kronos",
+  "collection": "kronos-materia",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "120x280 - 48\"x112\"",
+      "thickness": 6,
+      "codes": {
+        "gesso": "MA130",
+        "cemento": "MA132",
+        "sandalo": "MA134",
+        "seta": "MA131",
+        "cenere": "MA133",
+        "tortora": "MA135",
+        "incenso": "MA136",
+        "pesca": "MA137",
+        "oliva": "MA138"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "gesso",
+      "name": "Gesso",
+      "swatch": "/media/kronos/materia/gesso-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "MA130",
+        "en": "MA130"
+      },
+      "image": 0
+    },
+    {
+      "id": "cemento",
+      "name": "Cemento",
+      "swatch": "/media/kronos/materia/cementom-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "MA132",
+        "en": "MA132"
+      },
+      "image": 1
+    },
+    {
+      "id": "sandalo",
+      "name": "Sandalo",
+      "swatch": "/media/kronos/materia/sandalom-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "MA134",
+        "en": "MA134"
+      },
+      "image": 2
+    },
+    {
+      "id": "seta",
+      "name": "Seta",
+      "swatch": "/media/kronos/materia/seta-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "MA131",
+        "en": "MA131"
+      },
+      "image": 3
+    },
+    {
+      "id": "cenere",
+      "name": "Cenere",
+      "swatch": "/media/kronos/materia/cenerem-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "MA133",
+        "en": "MA133"
+      },
+      "image": 4
+    },
+    {
+      "id": "tortora",
+      "name": "Tortora",
+      "swatch": "/media/kronos/materia/tortora-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "MA135",
+        "en": "MA135"
+      },
+      "image": 5
+    },
+    {
+      "id": "incenso",
+      "name": "Incenso",
+      "swatch": "/media/kronos/materia/incenso-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "MA136",
+        "en": "MA136"
+      },
+      "image": 6
+    },
+    {
+      "id": "pesca",
+      "name": "Pesca",
+      "swatch": "/media/kronos/materia/pesca-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "MA137",
+        "en": "MA137"
+      },
+      "image": 7
+    },
+    {
+      "id": "oliva",
+      "name": "Oliva",
+      "swatch": "/media/kronos/materia/oliva-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "MA138",
+        "en": "MA138"
+      },
+      "image": 8
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "120x280 - 48\"x112\""
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/kronos/kronos-materia-edelis-120x280/ma130-1.webp",
+      "width": 386,
+      "height": 900,
+      "alt": {
+        "el": "Edelis 120x280 Gesso, διακοσμητικό",
+        "en": "Edelis 120x280 Gesso, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-materia-edelis-120x280/ma132-1.webp",
+      "width": 386,
+      "height": 900,
+      "alt": {
+        "el": "Edelis 120x280 Cemento, διακοσμητικό",
+        "en": "Edelis 120x280 Cemento, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-materia-edelis-120x280/ma134-1.webp",
+      "width": 386,
+      "height": 900,
+      "alt": {
+        "el": "Edelis 120x280 Sandalo, διακοσμητικό",
+        "en": "Edelis 120x280 Sandalo, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-materia-edelis-120x280/ma131-1.webp",
+      "width": 386,
+      "height": 900,
+      "alt": {
+        "el": "Edelis 120x280 Seta, διακοσμητικό",
+        "en": "Edelis 120x280 Seta, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-materia-edelis-120x280/ma133-1.webp",
+      "width": 386,
+      "height": 900,
+      "alt": {
+        "el": "Edelis 120x280 Cenere, διακοσμητικό",
+        "en": "Edelis 120x280 Cenere, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-materia-edelis-120x280/ma135-1.webp",
+      "width": 386,
+      "height": 900,
+      "alt": {
+        "el": "Edelis 120x280 Tortora, διακοσμητικό",
+        "en": "Edelis 120x280 Tortora, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-materia-edelis-120x280/ma136-1.webp",
+      "width": 386,
+      "height": 900,
+      "alt": {
+        "el": "Edelis 120x280 Incenso, διακοσμητικό",
+        "en": "Edelis 120x280 Incenso, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-materia-edelis-120x280/ma137-1.webp",
+      "width": 386,
+      "height": 900,
+      "alt": {
+        "el": "Edelis 120x280 Pesca, διακοσμητικό",
+        "en": "Edelis 120x280 Pesca, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-materia-edelis-120x280/ma138-1.webp",
+      "width": 386,
+      "height": 900,
+      "alt": {
+        "el": "Edelis 120x280 Oliva, διακοσμητικό",
+        "en": "Edelis 120x280 Oliva, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/kronos/kronos-materia-edelis-120x280/ma130-1.webp",
+      "width": 386,
+      "height": 900,
+      "alt": {
+        "el": "Edelis 120x280 Gesso, διακοσμητικό",
+        "en": "Edelis 120x280 Gesso, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

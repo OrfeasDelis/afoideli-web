@@ -1,0 +1,290 @@
+{
+  "id": "kronos-materia-ecomateria-1x1",
+  "slug": "kronos-materia-ecomateria-1x1",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Kronos Ceramiche, MATERIA ELEGANT . CONCRETE, catalogue (PDF)",
+      "file": "scraping/KRONOS/MATERIA/documents/catalogue.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2025/03/Materia.pdf",
+      "page": "PDF pages 8, 9, 34",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, MATERIA ELEGANT . CONCRETE, technical sheet (PDF)",
+      "file": "scraping/KRONOS/MATERIA/documents/technical-features.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2025/03/materia-st.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, website",
+      "file": null,
+      "url": "https://kronosceramiche.com/collections/materia/",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Ecomateria 1x1",
+  "brand": "kronos",
+  "collection": "kronos-materia",
+  "category": "tiles",
+  "type": {
+    "el": "Ψηφιδωτό",
+    "en": "Mosaic"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "30x30 - 12\"x12\"",
+      "thickness": 4,
+      "codes": {
+        "gesso": "MA121",
+        "cemento": "MA123",
+        "sandalo": "MA125",
+        "seta": "MA122",
+        "cenere": "MA124",
+        "tortora": "MA126",
+        "incenso": "MA127",
+        "pesca": "MA128",
+        "oliva": "MA129"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "gesso",
+      "name": "Gesso",
+      "swatch": "/media/kronos/materia/gesso-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "MA121",
+        "en": "MA121"
+      },
+      "image": 0
+    },
+    {
+      "id": "cemento",
+      "name": "Cemento",
+      "swatch": "/media/kronos/materia/cementom-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "MA123",
+        "en": "MA123"
+      },
+      "image": 1
+    },
+    {
+      "id": "sandalo",
+      "name": "Sandalo",
+      "swatch": "/media/kronos/materia/sandalom-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "MA125",
+        "en": "MA125"
+      },
+      "image": 2
+    },
+    {
+      "id": "seta",
+      "name": "Seta",
+      "swatch": "/media/kronos/materia/seta-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "MA122",
+        "en": "MA122"
+      },
+      "image": 3
+    },
+    {
+      "id": "cenere",
+      "name": "Cenere",
+      "swatch": "/media/kronos/materia/cenerem-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "MA124",
+        "en": "MA124"
+      },
+      "image": 4
+    },
+    {
+      "id": "tortora",
+      "name": "Tortora",
+      "swatch": "/media/kronos/materia/tortora-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "MA126",
+        "en": "MA126"
+      },
+      "image": 5
+    },
+    {
+      "id": "incenso",
+      "name": "Incenso",
+      "swatch": "/media/kronos/materia/incenso-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "MA127",
+        "en": "MA127"
+      },
+      "image": 6
+    },
+    {
+      "id": "pesca",
+      "name": "Pesca",
+      "swatch": "/media/kronos/materia/pesca-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "MA128",
+        "en": "MA128"
+      },
+      "image": 7
+    },
+    {
+      "id": "oliva",
+      "name": "Oliva",
+      "swatch": "/media/kronos/materia/oliva-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "MA129",
+        "en": "MA129"
+      },
+      "image": 8
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "30x30 - 12\"x12\""
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/kronos/kronos-materia-ecomateria-1x1/ma121.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Ecomateria 1x1 Gesso, ψηφιδωτό",
+        "en": "Ecomateria 1x1 Gesso, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-materia-ecomateria-1x1/ma123.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Ecomateria 1x1 Cemento, ψηφιδωτό",
+        "en": "Ecomateria 1x1 Cemento, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-materia-ecomateria-1x1/ma125.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Ecomateria 1x1 Sandalo, ψηφιδωτό",
+        "en": "Ecomateria 1x1 Sandalo, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-materia-ecomateria-1x1/ma122.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Ecomateria 1x1 Seta, ψηφιδωτό",
+        "en": "Ecomateria 1x1 Seta, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-materia-ecomateria-1x1/ma124.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Ecomateria 1x1 Cenere, ψηφιδωτό",
+        "en": "Ecomateria 1x1 Cenere, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-materia-ecomateria-1x1/ma126.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Ecomateria 1x1 Tortora, ψηφιδωτό",
+        "en": "Ecomateria 1x1 Tortora, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-materia-ecomateria-1x1/ma127.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Ecomateria 1x1 Incenso, ψηφιδωτό",
+        "en": "Ecomateria 1x1 Incenso, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-materia-ecomateria-1x1/ma128.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Ecomateria 1x1 Pesca, ψηφιδωτό",
+        "en": "Ecomateria 1x1 Pesca, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-materia-ecomateria-1x1/ma129.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Ecomateria 1x1 Oliva, ψηφιδωτό",
+        "en": "Ecomateria 1x1 Oliva, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/kronos/kronos-materia-ecomateria-1x1/ma121.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Ecomateria 1x1 Gesso, ψηφιδωτό",
+        "en": "Ecomateria 1x1 Gesso, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

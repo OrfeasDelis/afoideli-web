@@ -1,0 +1,98 @@
+{
+  "id": "kronos-talco",
+  "slug": "kronos-talco",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Kronos Ceramiche, website",
+      "file": null,
+      "url": "https://kronosceramiche.com/collections/talco/",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "unknown": [
+    "No designer or year is printed.",
+    "No price, stock or delivery data is shown.",
+    "The page links no technical sheet and no catalogue of its own: its «Download Catalog» is Prima Materia's catalogue, which this record does not offer. Prima Materia's technical sheet names Talco only in its shade-variation legend (V1), and that catalogue's slip resistance row prints «R9 talco»; neither is shown here.",
+    "The page's seven codes (the 60x120 tile 4251, the decors Linee, Degrade and Rombi, the mosaics Tessere 2x2, 2x4 and 2x120) are not shown: the page prints them at 9 mm, the catalogue it links (Prima Materia's, PDF pages 42 and 43) at 10 mm. That catalogue notes that some products are unavailable and that the updated range is on the website; the thickness waits for Kronos's answer.",
+    "Prima Materia's catalogue also prints a Talco 30x120 (4252) and 6 mm MAXI sizes 120x240 and 120x120 (4273, 4274) that the Talco page does not list; they are not shown.",
+    "The page prints no material look («effect») for Talco; the record files it under concrete look (see the sidecar's notes), a reading that awaits the owner's review.",
+    "The collection page's photographs print no captions and name no colour, so no photograph is tied to a size; the grey floors beside the white Talco walls are not named.",
+    "The shade variation (v1 in the page's article data) is not shown.",
+    "4251 is not shown: the Talco page prints Talco 60x120 - 24\"x48\" at 9 mm; the catalogue it links, Prima Materia's (PDF page 42, «SPESSORE / THICKNESS 10 mm», and the packaging table on page 43), at 10 mm; it waits for Kronos's answer.",
+    "4254 is not shown: the Talco page prints Talco Linee at 9 mm; the catalogue it links, Prima Materia's (PDF page 42, «SPESSORE / THICKNESS 10 mm», and the packaging table on page 43), at 10 mm; it waits for Kronos's answer.",
+    "4255 is not shown: the Talco page prints Talco Degrade at 9 mm; the catalogue it links, Prima Materia's (PDF page 42, «SPESSORE / THICKNESS 10 mm», and the packaging table on page 43), at 10 mm; it waits for Kronos's answer.",
+    "4259 is not shown: the Talco page prints Talco Rombi at 9 mm; the catalogue it links, Prima Materia's (PDF page 42, «SPESSORE / THICKNESS 10 mm», and the packaging table on page 43), at 10 mm; it waits for Kronos's answer.",
+    "4256 is not shown: the Talco page prints Talco Mosaico Tessere 2x2 at 9 mm; the catalogue it links, Prima Materia's (PDF page 42, «SPESSORE / THICKNESS 10 mm», and the packaging table on page 43), at 10 mm; it waits for Kronos's answer.",
+    "4257 is not shown: the Talco page prints Talco Mosaico Tessere 2x4 at 9 mm; the catalogue it links, Prima Materia's (PDF page 42, «SPESSORE / THICKNESS 10 mm», and the packaging table on page 43), at 10 mm; it waits for Kronos's answer.",
+    "4258 is not shown: the Talco page prints Talco Mosaico Tessere 2x120 at 9 mm; the catalogue it links, Prima Materia's (PDF page 42, «SPESSORE / THICKNESS 10 mm», and the packaging table on page 43), at 10 mm; it waits for Kronos's answer.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Kronos Ceramiche, Talco collection page (en): the first two sentences of its introduction, shortened («new» and «essential» left out)) and awaits the owner's review."
+  ],
+  "name": "Talco",
+  "brand": "kronos",
+  "category": "tiles",
+  "sub": "concrete",
+  "summary": {
+    "el": "Η καθαρότητα του λευκού και η απαλότητα του τάλκη, με δομές από ρόμβους, γραμμές και ντεγκραντέ.",
+    "en": "The purity of whiteness and the softness of talc, with structures of rhombi, lines and dègragè."
+  },
+  "intro": {
+    "el": "Η καθαρότητα του λευκού και η απαλότητα του τάλκη χαρακτηρίζουν τη μίνι συλλογή Sete της Kronos, αφιερωμένη στο φως. Η φωτεινότητα είναι το στοιχείο που ξεχωρίζει τις δομές της: ρόμβους, γραμμές και ντεγκραντέ.",
+    "en": "The purity of whiteness and the softness of talc characterize the Kronos Sete mini-capsule, whose soul is dedicated to light. Brightness is the element that distinguishes its structures: rhombi, lines and dègragè."
+  },
+  "facts": [
+    {
+      "el": "1 χρώμα",
+      "en": "1 colour"
+    }
+  ],
+  "keyFacts": [],
+  "colours": [
+    {
+      "id": "talco",
+      "name": "Talco",
+      "swatch": "/media/kronos/talco/talco.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [],
+  "formats": {},
+  "formatLegend": [],
+  "material": {},
+  "applications": [],
+  "thickness": [],
+  "formatGroups": [
+    "tile"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/kronos/talco/talco-linee.webp",
+      "width": 1274,
+      "height": 900,
+      "alt": {
+        "el": "Λευκός τοίχος Talco με ανάγλυφες γραμμές και δύο φυτά σε γλάστρες πάνω σε γκρι πάγκο",
+        "en": "A white Talco wall with a relief of lines, two potted plants on a grey bench in front of it"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/kronos/talco/sala-gres-porcellanato-bianco.webp",
+      "width": 1320,
+      "height": 660,
+      "alt": {
+        "el": "Σαλόνι με δύο λευκούς καναπέδες γύρω από χαμηλό τραπέζι και τζάκι με στοιβαγμένα ξύλα, με τοίχο σε λευκά πλακίδια Talco",
+        "en": "A living room with two white sofas around a low table and a fireplace with stacked logs, its wall in white Talco tiles"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

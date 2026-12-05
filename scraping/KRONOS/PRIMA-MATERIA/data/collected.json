@@ -12,7 +12,13 @@
     "category": "tiles",
     "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
     "designer": null,
-    "intro": [],
+    "intro": [
+      {
+        "lang": "en",
+        "text": "Prima Materia develops the material suggestions of the concrete surfaces for differentiated and creative solutions for indoor and outdoor, public and residential areas.",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      }
+    ],
     "features": [],
     "colours": [
       {
@@ -534,8 +540,141 @@
         "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
       }
     ],
-    "technical": [],
-    "applications": [],
+    "technical": [
+      {
+        "label": "Thickness",
+        "norm": "ISO 10545-2",
+        "requirement": "10 mm",
+        "value": "Complies with standard",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "label": "Length and width",
+        "norm": "ISO 10545-2",
+        "requirement": "+/- 0,5 %",
+        "value": "Complies with standard",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "label": "Water absorption",
+        "norm": "ISO 10545-3",
+        "requirement": "E < = 0,04 %",
+        "value": "Complies with standard",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "label": "Bending strength",
+        "norm": "ISO 10545-4",
+        "requirement": "-",
+        "value": "53 N/mm²",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "label": "Resistance to deep abrasion",
+        "norm": "ISO 10545-6",
+        "requirement": "<128 mm³",
+        "value": "Complies with standard",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "label": "Coefficient of linear thermal expansion",
+        "norm": "ISO 10545-8",
+        "requirement": "-",
+        "value": "α=7x10⁻⁶/°C⁻¹",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "label": "Thermal shock resistance",
+        "norm": "ISO 10545-9",
+        "requirement": "Requested",
+        "value": "Complies with standard",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "label": "Frost resistance",
+        "norm": "ISO 10545-12",
+        "requirement": "Requested",
+        "value": "Complies with standard",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "label": "Chemical resistance",
+        "norm": "ISO 10545-13",
+        "requirement": "-",
+        "value": "UA ULA UHA",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "label": "Resistance to stain",
+        "norm": "ISO 10545-14",
+        "requirement": "-",
+        "value": "Classe 5",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "label": "Fire resistance",
+        "norm": "EN 13501 - 1",
+        "requirement": "-",
+        "value": "Classe A1 - A1 FL",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "label": "Slip resistance",
+        "norm": "DIN 51130",
+        "requirement": "-",
+        "value": "R10 naturale; R11 grip",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "label": "Slip resistance",
+        "norm": "DIN 51097",
+        "requirement": "-",
+        "value": "A naturale; C grip",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "label": "Slip resistance",
+        "norm": "B.C.R.A. C.A. B.C.R.A. G.B. D.M. 236 del 4.6.1989",
+        "requirement": "Tortus Test",
+        "value": "60 DRY / 40 WET cenere - cemento naturale; 58 DRY / 30 WET sandalo naturale; 66 DRY / 60 WET grip (tutti i colori)",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "label": "Slip resistance",
+        "norm": "ASTM C 1028/07",
+        "requirement": "-",
+        "value": "0,88 DRY / 0,66 WET naturale; 0,76 DRY / 0,62 WET grip",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "label": "Pendolum",
+        "norm": "ENV 12633 BPN",
+        "requirement": "-",
+        "value": "NATURALE: Pendolum con pattino 4S: 60 DRY / 40 WET; Pendolum con pattino TRL: 60 DRY / 40 WET; GRIP: Pendolum con pattino 4S: 68 DRY / 60 WET; Pendolum con pattino TRL: 87 DRY / 52 WET",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "label": "Colour stability on exposure to light and UV rays",
+        "norm": "DIN 51094",
+        "requirement": "-",
+        "value": "Complies with standard, no variation",
+        "sourceUrl": "technical-features.pdf#page=1"
+      }
+    ],
+    "applications": [
+      {
+        "text": "for indoor and outdoor, public and residential areas (text)",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "text": "wall (caption)",
+        "sourceUrl": "catalogue.pdf#page=6"
+      },
+      {
+        "text": "floor (caption)",
+        "sourceUrl": "catalogue.pdf#page=7"
+      }
+    ],
     "images": [
       {
         "file": "images/products/cemento/8100-1.jpg",
@@ -1719,7 +1858,7 @@
       {
         "file": "documents/catalogue.pdf",
         "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/04/PRIMA-MATERIA.pdf",
-        "title": null,
+        "title": "PRIMA MATERIA CONCRETE . PATTERN . TEXTURE",
         "kind": "catalogue",
         "pages": 44,
         "textFile": "documents/text/catalogue.txt",
@@ -1731,7 +1870,7 @@
       {
         "file": "documents/technical-features.pdf",
         "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/09/Prima-Materia.pdf",
-        "title": null,
+        "title": "PRIMA MATERIA TECHNICAL CHARACTERISTICS",
         "kind": "technical sheet",
         "pages": 1,
         "textFile": "documents/text/technical-features.txt",
@@ -3235,6 +3374,12 @@
     "Sizes: one row per printed size, thickness, finishing and edge (and surface), with the code of each option the tables print; a finishing other than «Natural» and an edge other than «rectified» follow the size in the row's name, as the tables print them («grip», «heritage»). The thickness is the table's heading («Thickness mm: 9»), else the article data's.",
     "Decors: one row per code of the Decors and Mosaics tabs; a code printed under several headings is one row. The family is the product's printed name without its colour and surface words.",
     "Photographs: each heading's lightbox gallery (its first file is the full size of the circle beside the heading) and laying-pattern picture, each row's «View Image» file, the settings gallery and the pictures in the page's text, with their pixel sizes read from the files downloaded on 2026-12-05 (run-fetch.bat). A photo the page shares with another collection is saved once (savedIn).",
-    "Documents: the catalogue behind «Download Catalog» and the one-page technical sheet behind «Scarica la scheda tecnica» (it names no collection); the older catalogue editions behind the cover picture are not collected."
+    "Documents: the catalogue behind «Download Catalog» and the one-page technical sheet behind «Scarica la scheda tecnica» (it names no collection); the older catalogue editions behind the cover picture are not collected.",
+    "Phase 2 (builder b, 2026-12-05): titles read on the rendered first pages. The catalogue's cover prints «PRIMA MATERIA» over «CONCRETE . PATTERN . TEXTURE». The technical sheet prints the logo «PRIMA MATERIA» and the heading «CARATTERISTICHE TECNICHE_TECHNICAL CHARACTERISTICS_CARACTÉRISTIQUES TECHNIQUES_TECHNISCHE DATEN»: its title is the logo and the heading's English part.",
+    "Phase 2: intro[] was empty because the page prints its introduction in a text block, not a <p> (raw/page.html, the elementor text-editor beside PrimaMateria.jpg); its one sentence was added as printed.",
+    "Phase 2: technical[] was read on the rendered sheet (technical-features.pdf, page 1, 110 and 220 dpi), the English part of each label and cell as printed, stacked lines joined by «; ». This older sheet has one product column (headed by the Kronos mark alone) and a middle column headed «SECONDO LE NORME / COMPLIANCE WITH STANDARDS … UNI EN 14411 G» that prints the product's own figures for several rows (10 mm, +/- 0,5 %, E < = 0,04 %, <128 mm³), so both are kept: the middle under «requirement», the product column under «value». The ISO 10545-2 norm cell spans the first two rows. Its shade-variation legend marks TALCO V1 and PRIMA MATERIA V2.",
+    "Phase 2: the catalogue prints its own technical table (PDF page 43, read on the rendered page): the same rows but Length and width (+/- 0,3 % against the sheet's +/- 0,5 %) and DIN 51130, which adds «R9 talco».",
+    "Phase 2: applications[] are the introduction's «indoor and outdoor» and the catalogue captions «wall:» (PDF page 6) and «floor:» (page 7), each followed by a CEMENTO size of this collection.",
+    "Phase 2: thickness check (not in crosscheck.build.json, which compares codes and colour words only): the catalogue's code tables (PDF pages 38 to 40, read on the rendered page 38) print every 9 mm website code under «SPESSORE / THICKNESS 10 mm», and its packaging table (page 43) prints 80x180, 80x80, 40x80, 60x120, 60x60 and the 30x30 mosaico at 10 mm; the website's tables and article data print 9 mm. Sizes agree. Kept as the website prints them; the codes are withheld in site.json."
   ]
 }

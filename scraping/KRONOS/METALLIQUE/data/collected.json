@@ -419,8 +419,186 @@
         "sourceUrl": "https://kronosceramiche.com/collections/metallique/"
       }
     ],
-    "technical": [],
-    "applications": [],
+    "technical": [
+      {
+        "label": "SURFACE QUALITY",
+        "norm": "ISO 10545-2",
+        "requirement": "AT LEAST 95% OF THE TILe MUST BE FREE FROM VISIBLE FLAWS",
+        "value": "COMPLIES WITH STANDARD",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "label": "MAXIMUM STRAIGHTNESS DEVIATION IN %",
+        "norm": "ISO 10545-2",
+        "requirement": "± 0,5 %; ± 1,5 mm",
+        "value": "± 0,1 %",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "label": "ADMITTED DEVIATION, IN %, OF THE AVERAGE THICKNESS OF EACH TILE FROM THE PRODUCTION DIMENSIONS",
+        "norm": "ISO 10545-2",
+        "requirement": "± 0,5 %; ± 0,5 mm",
+        "value": "± 5 %",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "label": "MAXIMUM RIGHT-ANGLE DEVIATION IN %",
+        "norm": "ISO 10545-2",
+        "requirement": "± 0,5 %; ± 2,0 mm",
+        "value": "± 0,2 %",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "label": "FLATNESS",
+        "norm": "ISO 10545-2",
+        "requirement": "± 0,5 %; ± 2,0 mm",
+        "value": "± 0,2 %",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "label": "LENGTH AND WIDTH",
+        "norm": "ISO 10545-2",
+        "requirement": "± 0,6 %; ± 2,0 mm",
+        "value": "± 0,15 %",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "label": "WATER ABSORPTION",
+        "norm": "ISO 10545-3",
+        "requirement": "≤ 0,5 %",
+        "value": "average value 0,08%",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "label": "BENDING STRENGTH",
+        "norm": "ISO 10545-4",
+        "requirement": "R ≥ 35 N/mm²",
+        "value": "average value 52 N/mm²",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "label": "IMPACT RESISTANCE",
+        "norm": "ISO 10545-5",
+        "requirement": "DECLARED VALUE",
+        "value": "0,88",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "label": "RESISTANCE TO DEEP ABRASION",
+        "norm": "ISO 10545-6",
+        "requirement": "≤175 mm³",
+        "value": "<128 mm³",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "label": "COEFFICIENT OF LINEAR THERMAL-EXPANSION",
+        "norm": "ISO 10545-8",
+        "requirement": "-",
+        "value": "α=7x10⁻⁶/°C⁻¹",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "label": "THERMAL SHOCK RESISTANCE",
+        "norm": "ISO 10545-9",
+        "requirement": "PASS ACCORDING EN ISO 10545-1",
+        "value": "NO DAMAGE",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "label": "FROST RESISTANCE",
+        "norm": "ISO 10545-12",
+        "requirement": "PASS ACCORDING EN ISO 10545-1",
+        "value": "NO DAMAGE",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "label": "CHEMICAL RESISTANCE",
+        "norm": "ISO 10545-13",
+        "requirement": "UB MIN.",
+        "value": "UA - UBL - UHB",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "label": "RESISTANCE TO STAIN",
+        "norm": "ISO 10545-14",
+        "requirement": "DECLARED VALUE",
+        "value": "Classe 5",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "label": "FIRE RESISTANCE",
+        "norm": "EN 13501 - 1",
+        "requirement": "DECLARED VALUE",
+        "value": "CLASSE A1 - A1 FL",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "label": "SLIP RESISTANCE",
+        "norm": "B.C.R. C.A. B.C.R. G.B D. M. 236 DEL 4.6 1989",
+        "requirement": "> 0,40",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "label": "SLIP RESISTANCE",
+        "norm": "ASTM C 1028/07 BOT 3000",
+        "requirement": "Dry SCOF > 0,60",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "label": "SLIP RESISTANCE",
+        "norm": "ASTM C 1028/07 BOT 3000",
+        "requirement": "Wet SCOF > 0,60",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "label": "SLIP RESISTANCE",
+        "norm": "ANSI A137.1 BOT 3000",
+        "requirement": "Wet DCOF > 0,42",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "label": "SLIP RESISTANCE",
+        "norm": "DIN 51130",
+        "requirement": "-",
+        "value": "R9",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "label": "SLIP RESISTANCE",
+        "norm": "ENV 12633",
+        "requirement": "≥ CL 1",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "label": "SLIP RESISTANCE",
+        "norm": "UNI EN 13036 - 4 2011",
+        "requirement": "≥ 36",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "label": "COLOUR STABILITY ON EXPOSURE TO LIGHT AND UV RAYS",
+        "norm": "DIN 51094",
+        "requirement": "DECLARED VALUE",
+        "value": "COMPLIES WITH STANDARD, NO VARIATION",
+        "sourceUrl": "technical-features.pdf#page=1"
+      }
+    ],
+    "applications": [
+      {
+        "text": "WALL (caption)",
+        "sourceUrl": "catalogue.pdf#page=4"
+      },
+      {
+        "text": "FLOOR (caption)",
+        "sourceUrl": "catalogue.pdf#page=8"
+      }
+    ],
     "images": [
       {
         "file": "images/products/noir/ME001-1.jpg",
@@ -1397,7 +1575,7 @@
       {
         "file": "documents/catalogue.pdf",
         "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/04/METALLIQUE.pdf",
-        "title": null,
+        "title": "Métallique Minimal, contemporary allure.",
         "kind": "catalogue",
         "pages": 23,
         "textFile": "documents/text/catalogue.txt",
@@ -1409,7 +1587,7 @@
       {
         "file": "documents/technical-features.pdf",
         "url": "https://kronosceramiche.com/src/uploads/sites/4/2022/09/Metallique.pdf",
-        "title": null,
+        "title": "Métallique",
         "kind": "technical sheet",
         "pages": 1,
         "textFile": "documents/text/technical-features.txt",
@@ -2424,6 +2602,11 @@
     "Sizes: one row per printed size, thickness, finishing and edge (and surface), with the code of each option the tables print; a finishing other than «Natural» and an edge other than «rectified» follow the size in the row's name, as the tables print them («grip», «heritage»). The thickness is the table's heading («Thickness mm: 9»), else the article data's.",
     "Decors: one row per code of the Decors and Mosaics tabs; a code printed under several headings is one row. The family is the product's printed name without its colour and surface words.",
     "Photographs: each heading's lightbox gallery (its first file is the full size of the circle beside the heading) and laying-pattern picture, each row's «View Image» file, the settings gallery and the pictures in the page's text, with their pixel sizes read from the files downloaded on 2026-12-05 (run-fetch.bat). A photo the page shares with another collection is saved once (savedIn).",
-    "Documents: the catalogue behind «Download Catalog» and the one-page technical sheet behind «Scarica la scheda tecnica» (it names no collection); the older catalogue editions behind the cover picture are not collected."
+    "Documents: the catalogue behind «Download Catalog» and the one-page technical sheet behind «Scarica la scheda tecnica» (it names no collection); the older catalogue editions behind the cover picture are not collected.",
+    "Phase 2 (builder b, 2026-12-05): titles read on the rendered first pages. The catalogue's cover prints «Métallique» over «Minimal, contemporary allure.»; the technical sheet's top prints «Métallique» alone, above its table.",
+    "Phase 2: technical[] was read on the rendered sheet (technical-features.pdf, page 1, 110 and 220 dpi), the English part of each label and cell as printed (its «TILe» kept), stacked or side-by-side cells joined by «; ». One value column, headed by the Kronos mark alone; the middle column holds the standard's requirements. The ISO 10545-2 norm cell spans the first six rows, the slip resistance label its seven norm rows.",
+    "Phase 2: the catalogue's own technical table (PDF page 21) prints the same values in the product column; its requirement column differs for four ISO 10545-2 rows (± 0,3 % ± 0,8 mm and others against the sheet's ± 0,5 % ± 1,5 mm), which the record does not show.",
+    "Phase 2: applications[] are the catalogue captions «WALL brune oxydé 120x280» (PDF page 4) and «FLOOR noir oxydé 120x120» (page 8).",
+    "Phase 2: thickness check (crosscheck.build.json compares codes and colour words only): the catalogue's code tables (PDF pages 18 to 20, read on the rendered page 20) print the 60x120 tiles under «10 mm - ⅜”», and its packaging table (page 21) prints 60x120, the 30x30 mosaico tessere and the 32,2x31,1 mosaico hexa at 10 mm; the website prints them at 9 mm. Kept as the website prints them; withheld in site.json. The 120x280 agrees (6 mm)."
   ]
 }
