@@ -76,6 +76,73 @@ export function productPages(): readonly string[] {
   return recordsOf("products", Slugged).map((record) => `/products/${record.slug}`);
 }
 
+/** What a test reads of a product's options: each one's Greek name, state and group, and whether it is sold separately. */
+const OptionRecord = z.object({
+  name: z.union([z.string(), z.object({ el: z.string() })]),
+  swatch: z.string().nullable(),
+  status: z.string(),
+  group: z.object({ el: z.string() }).optional(),
+  separate: z.literal(true).optional(),
+});
+const ProductOptions = z.object({
+  slug: z.string(),
+  category: z.string().nullable().optional(),
+  collection: z.string().nullable(),
+  media: z.object({ card: z.object({ src: z.string().nullable() }) }),
+  finishes: z.array(OptionRecord),
+});
+const CollectionId = z.object({ id: z.string(), slug: z.string() });
+
+type OptionOf = z.infer<typeof OptionRecord>;
+const greek = (option: OptionOf): string => (typeof option.name === "string" ? option.name : option.name.el);
+
+/** A product whose record takes articles sold separately (a handle, a rosette: a finish option with separate: true). */
+export interface SeparateCase {
+  readonly page: string;
+  readonly slug: string;
+  /** Its collection's page, or null for a product of none. */
+  readonly collectionPage: string | null;
+  /** Its category's listing, or null for a product filed under none. */
+  readonly listing: string | null;
+  /** Whether its card has a photograph: a cell without one is a line of its name, with no finishes. */
+  readonly photographed: boolean;
+  /** Its own documented finishes, as its cards take them: Greek names, and whether each has a material image. */
+  readonly own: readonly { readonly name: string; readonly swatch: boolean }[];
+  /** Its groups of articles sold separately, in order: the legend and each article's Greek name and state. */
+  readonly groups: readonly { readonly legend: string; readonly articles: readonly { readonly name: string; readonly status: string }[] }[];
+  /** The Greek names of its articles that no product of its category has for a finish of its own. */
+  readonly articlesOnly: readonly string[];
+}
+
+/** The product pages whose record takes articles sold separately, each with what a test checks of it; none yet is []. */
+export function productsWithSeparateOptions(): readonly SeparateCase[] {
+  const products = recordsOf("products", ProductOptions);
+  const collections = new Map(recordsOf("collections", CollectionId).map((record) => [record.id, record.slug]));
+  return products
+    .filter((record) => record.finishes.some((option) => option.separate === true))
+    .map((record) => {
+      const articles = record.finishes.filter((option) => option.separate === true);
+      const legends = [...new Set(articles.map((option) => option.group?.el ?? ""))];
+      const ownNames = new Set(
+        products.filter((other) => other.category === record.category).flatMap((other) => other.finishes.filter((option) => option.separate !== true).map(greek)),
+      );
+      const collection = record.collection === null ? undefined : collections.get(record.collection);
+      return {
+        page: `/products/${record.slug}`,
+        slug: record.slug,
+        collectionPage: collection === undefined ? null : `/collections/${collection}`,
+        listing: typeof record.category === "string" ? `/categories/${record.category}` : null,
+        photographed: record.media.card.src !== null,
+        own: record.finishes.filter((option) => option.separate !== true && option.status === "documented").map((option) => ({ name: greek(option), swatch: option.swatch !== null })),
+        groups: legends.map((legend) => ({
+          legend,
+          articles: articles.filter((option) => (option.group?.el ?? "") === legend).map((option) => ({ name: greek(option), status: option.status })),
+        })),
+        articlesOnly: [...new Set(articles.map(greek))].filter((name) => !ownNames.has(name)),
+      };
+    });
+}
+
 /** Every showroom's page. */
 export function showroomPages(): readonly string[] {
   return recordsOf("showrooms", Slugged).map((record) => `/showrooms/${record.slug}`);
