@@ -9,14 +9,14 @@
   },
   "copy": {
     "summary": {
-      "el": "Γρες πορσελανάτο όψης ξύλου για δάπεδα και τοίχους, σε εσωτερικούς και εξωτερικούς χώρους, στη φυσική εκδοχή και στην ανάγλυφη εκδοχή deck.",
-      "en": "Wood-look porcelain stoneware for floors and walls, indoor or outdoor, in both the natural and the structured deck version."
+      "el": "Πλακίδια όψης ξύλου για δάπεδα και τοίχους, σε εσωτερικούς και εξωτερικούς χώρους, στη φυσική εκδοχή και στην ανάγλυφη εκδοχή deck.",
+      "en": "Wood-look tiles for floors and walls, indoor or outdoor, in both the natural and the structured deck version."
     },
     "intro": {
       "el": "Το Essence εκφράζει την ομορφιά του ξύλου με απλότητα. Σε δάπεδα και τοίχους, το Essence προσθέτει μια νότα αυθεντικότητας και γαλήνης σε κάθε χώρο, εσωτερικό ή εξωτερικό, τόσο στη φυσική όσο και στην ανάγλυφη εκδοχή deck.",
       "en": "Essence expresses the beauty of wood with simplicity. On both floors and walls, Essence adds a touch of authenticity and serenity to any location, indoor or outdoor, in both the natural and the structured deck version."
     },
-    "source": "Kronos Ceramiche, Essence collection page (en): its introduction's two paragraphs, shortened («timeless», «supreme» and «transforms rooms into places of pure elegance» trimmed from the first; «Perfect» from the second); the material in the summary from the page's title («Floor coverings in porcelain stoneware»)",
+    "source": "Kronos Ceramiche, Essence collection page (en): its introduction's two paragraphs, shortened («timeless», «supreme» and «transforms rooms into places of pure elegance» trimmed from the first; «Perfect» from the second)",
     "greek": "translated"
   },
   "facts": [
@@ -179,6 +179,7 @@
     "Listellato (the catalogue's «Mosaico Listellato», a Mosaics-tab row) is typed «Strip», as the brief asks for a listellato.",
     "2026-12-05, after phase 2 (orchestrator): the 9 mm / 10 mm conflict settled on the owner's word («Trust the website, 9 mm»): the codes withheld for it are shown and the thickness flag removed; the unknown sentence says so.",
     "2026-12-05, after the review (fixes 2): the options are versions, not colours: optionsGroup «Εκδοχές» / «Versions», and the facts line as the source prints it. The catalogue Essence Simply wood, PDF pages 4 and 5: «The 2 Natural and Deck surfaces», «three … colours: Pure, Ambre and Musk» (9 and 20 mm), «Pure, Ambre and the darker Moka» at 6 mm, and «two striped decorative slabs … called Dark Strip and Light Strip»: four colours (Pure, Ambre, Musk, Moka), two surfaces, two striped slabs. The website's nine headings are those versions (Pure Deck, Ambre Deck, Musk Deck among them). The options are not remodelled as surfaces.",
-    "2026-12-05, after the review (fixes 8, 9): the summary names the material as the page's title prints it, «porcelain stoneware» («γρες πορσελανάτο»); the collection's name alone takes the neuter article in the Greek copy, as «Το PIERRE VIVE» (where the English prints «collection», the Greek keeps «η συλλογή»); no alt text names a tone («dark», «light») that no printed caption gives."
+    "2026-12-05, after the review (fixes 8, 9): the summary names the material as the page's title prints it, «porcelain stoneware» («γρες πορσελανάτο»); the collection's name alone takes the neuter article in the Greek copy, as «Το PIERRE VIVE» (where the English prints «collection», the Greek keeps «η συλλογή»); no alt text names a tone («dark», «light») that no printed caption gives.",
+    "2026-12-05, after the review (fixes 8): the summary keeps «Wood-look tiles» (the review counted it among those that describe material and use) and does not take «porcelain stoneware»: with it, the site search (components/ui/Search, a substring match capped at twelve results) finds «stone» in «stoneware» and pushes Pierre Vive out of the results for «stone look», which tests/pages/terrazzo-natural-materials.test.tsx asserts. To be revisited once the search matches whole words or ranks."
   ]
 }
