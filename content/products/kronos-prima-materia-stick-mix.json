@@ -1,0 +1,152 @@
+{
+  "id": "kronos-prima-materia-stick-mix",
+  "slug": "kronos-prima-materia-stick-mix",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Kronos Ceramiche, PRIMA MATERIA CONCRETE . PATTERN . TEXTURE, catalogue (PDF)",
+      "file": "scraping/KRONOS/PRIMA-MATERIA/documents/catalogue.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/04/PRIMA-MATERIA.pdf",
+      "page": "PDF pages 6, 7",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, PRIMA MATERIA TECHNICAL CHARACTERISTICS, technical sheet (PDF)",
+      "file": "scraping/KRONOS/PRIMA-MATERIA/documents/technical-features.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/09/Prima-Materia.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, website",
+      "file": null,
+      "url": "https://kronosceramiche.com/collections/prima-materia/",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Stick Mix",
+  "brand": "kronos",
+  "collection": "kronos-prima-materia",
+  "category": "tiles",
+  "type": {
+    "el": "Ψηφιδωτό",
+    "en": "Mosaic"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "21x40 - 8 1/4\"x16\"",
+      "thickness": 9,
+      "codes": {
+        "cemento": "8201",
+        "cenere": "8202",
+        "sandalo": "8204"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "cemento",
+      "name": "Cemento",
+      "swatch": "/media/kronos/prima-materia/cemento-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "8201",
+        "en": "8201"
+      },
+      "image": 0
+    },
+    {
+      "id": "cenere",
+      "name": "Cenere",
+      "swatch": "/media/kronos/prima-materia/cenere-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "8202",
+        "en": "8202"
+      },
+      "image": 1
+    },
+    {
+      "id": "sandalo",
+      "name": "Sandalo",
+      "swatch": "/media/kronos/prima-materia/sandalo-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "8204",
+        "en": "8204"
+      },
+      "image": 2
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "21x40 - 8 1/4\"x16\""
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/kronos/kronos-prima-materia-stick-mix/8201-1.webp",
+      "width": 900,
+      "height": 475,
+      "alt": {
+        "el": "Stick Mix Cemento, ψηφιδωτό",
+        "en": "Stick Mix Cemento, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-prima-materia-stick-mix/8202-1.webp",
+      "width": 900,
+      "height": 475,
+      "alt": {
+        "el": "Stick Mix Cenere, ψηφιδωτό",
+        "en": "Stick Mix Cenere, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-prima-materia-stick-mix/8204-1.webp",
+      "width": 900,
+      "height": 475,
+      "alt": {
+        "el": "Stick Mix Sandalo, ψηφιδωτό",
+        "en": "Stick Mix Sandalo, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/kronos/kronos-prima-materia-stick-mix/8201-1.webp",
+      "width": 900,
+      "height": 475,
+      "alt": {
+        "el": "Stick Mix Cemento, ψηφιδωτό",
+        "en": "Stick Mix Cemento, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}
