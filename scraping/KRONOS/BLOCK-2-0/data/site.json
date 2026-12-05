@@ -1,0 +1,191 @@
+{
+  "slug": "kronos-block",
+  "category": "tiles",
+  "sub": "stone",
+  "options": "colours",
+  "copy": {
+    "summary": {
+      "en": "The six versions of Block have been designed to reproduce the authentic effect of stone and terracotta.",
+      "el": "Οι έξι εκδοχές του Block έχουν σχεδιαστεί ώστε να αποδίδουν την αυθεντική όψη της πέτρας και της τερακότας."
+    },
+    "intro": {
+      "en": "Block is a product that stands out for its technical characteristics: resistant and durable, with rounded edges. The six available versions have been designed to reproduce the authentic effect of stone and terracotta.",
+      "el": "Το Block ξεχωρίζει για τα τεχνικά του χαρακτηριστικά: ανθεκτικό και με μεγάλη διάρκεια ζωής, με στρογγυλεμένες ακμές. Οι έξι διαθέσιμες εκδοχές έχουν σχεδιαστεί ώστε να αποδίδουν την αυθεντική όψη της πέτρας και της τερακότας."
+    },
+    "source": "Kronos, catalogue BLOCK, PDF page 3 (printed page 2), the English paragraph, shortened (the page prints no introduction; «extremely», «notable», the sizes and the sentence on performance on the market left out)",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "6 χρώματα",
+      "en": "6 colours"
+    }
+  ],
+  "glossary": {
+    "COMPLIANCE WITH STANDARDS": "Συμμόρφωση με πρότυπα",
+    "RESISTANCE TO STAIN": "Αντοχή στους λεκέδες",
+    "CHEMICAL RESISTANCE": "Αντοχή σε χημικά",
+    "SLIP RESISTANCE": "Αντιολισθηρότητα",
+    "BENDING STRENGTH": "Αντοχή σε κάμψη",
+    "WATER ABSORPTION": "Υδαταπορρόφηση",
+    "RESISTANCE TO DEEP ABRASION": "Αντοχή σε βαθιά τριβή",
+    "THERMAL SHOCK RESISTANCE": "Αντοχή σε θερμικό σοκ",
+    "SURFACE QUALITY": "Ποιότητα επιφάνειας",
+    "MAXIMUM STRAIGHTNESS DEVIATION IN %": "Μέγιστη απόκλιση ευθύτητας σε %",
+    "ADMITTED DEVIATION, IN %, OF THE AVERAGE THICKNESS OF EACH TILE FROM THE PRODUCTION DIMENSIONS": "Επιτρεπόμενη απόκλιση, σε %, του μέσου πάχους κάθε πλακιδίου από τη διάσταση παραγωγής",
+    "MAXIMUM RIGHT-ANGLE DEVIATION IN %": "Μέγιστη απόκλιση ορθογωνιότητας σε %",
+    "FLATNESS": "Επιπεδότητα",
+    "LENGTH AND WIDTH": "Μήκος και πλάτος",
+    "FROST RESISTANCE": "Αντοχή στον παγετό",
+    "COMPLIES WITH STANDARD": "Συμμορφώνεται με το πρότυπο",
+    "COMPLIES WITH STANDARD, NO VARIATION": "Συμμορφώνεται με το πρότυπο, χωρίς μεταβολή",
+    "NO DAMAGE": "Καμία φθορά",
+    "DYNAMIC COEFFICIENT OF FRICTION": "Δυναμικός συντελεστής τριβής",
+    "BREAKING STRENGTH IN N": "Αντοχή στη θραύση σε N",
+    "RELEASE OF HAZARDOUS SUBSTANCES": "Έκλυση επικίνδυνων ουσιών",
+    "CLASSE 5": "Κλάση 5",
+    "AVERAGE VALUE > 45 N/mm²": "Μέση τιμή > 45 N/mm²"
+  },
+  "optionImages": [],
+  "applications": [
+    {
+      "from": "IN&OUT FLOOR (technical sheet)",
+      "as": [
+        "floor",
+        "outdoor"
+      ]
+    },
+    {
+      "from": "DRIVEWAYS (technical sheet)",
+      "as": [
+        "outdoor"
+      ]
+    },
+    {
+      "from": "STAIRWAY (technical sheet)",
+      "as": []
+    },
+    {
+      "from": "INDUSTRY (technical sheet)",
+      "as": []
+    },
+    {
+      "from": "URBAN LOCATIONS (technical sheet)",
+      "as": [
+        "outdoor"
+      ]
+    },
+    {
+      "from": "POOL (technical sheet)",
+      "as": [
+        "pool"
+      ]
+    },
+    {
+      "from": "HOSPITALITY AREAS (technical sheet)",
+      "as": []
+    },
+    {
+      "from": "WALKWAYS (technical sheet)",
+      "as": []
+    },
+    {
+      "from": "LANDSCAPING PROJECTS (technical sheet)",
+      "as": [
+        "outdoor"
+      ]
+    },
+    {
+      "from": "GARDENS PATIO AREAS (technical sheet)",
+      "as": [
+        "outdoor"
+      ]
+    }
+  ],
+  "formatGroups": [
+    "tile"
+  ],
+  "roles": {},
+  "media": {
+    "card": {
+      "file": "images/settings/Block_5.jpg",
+      "alt": {
+        "el": "Εστιατόριο με ξύλινα τραπέζια, ψάθινες καρέκλες και φυτά, σε δάπεδο Block από μικρές ορθογώνιες και τετράγωνες πλάκες όψης πέτρας",
+        "en": "A restaurant with wooden tables, woven chairs and plants, on a Block floor of small rectangular and square stone-look pavers"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "images/settings/Block_1.jpg",
+      "alt": {
+        "el": "Κήπος με γυάλινο περίπτερο, τραπεζαρία και καθιστικό εξωτερικού χώρου σε πλακόστρωτο Block",
+        "en": "A garden with a glass pavilion, an outdoor dining table and lounge seating on Block paving"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [
+    {
+      "document": "documents/catalogue.pdf",
+      "label": {
+        "el": "Κατάλογος Block",
+        "en": "Block catalogue"
+      }
+    },
+    {
+      "document": "documents/technical-features.pdf",
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Block",
+        "en": "Block technical characteristics"
+      }
+    }
+  ],
+  "leftOut": {
+    "collection.shadeVariation": "The shade variation (chromatic_variation in the page's article data) per colour heading; the record has no field for it yet.",
+    "collection.articles": "One entry per code as the page and its article data print it (slip resistance, shade variation, inch sizes), kept for checking; the size rows and decor rows carry the codes.",
+    "collection.colours[].printed": "Where the page prints the option: its colour headings, as printed in lower case.",
+    "collection.sizes[].printed": "Each table row behind the size row, as printed, kept for checking.",
+    "collection.images[].code": "The article code a row's «View Image» file belongs to; the decor rows tie their own.",
+    "collection.images[].group": "The colour heading a photograph sits under; only each heading's first gallery file is tied, by its circle picture.",
+    "collection.images[].savedIn": "The collection folder that saved a photograph the page shares with another collection.",
+    "collection.documents[].firstLines": "The document's first printed lines, kept to name it.",
+    "collection.documents[].label": "The link's text on the page; the download is labelled by the sidecar.",
+    "collection.documents[].sha256": "The checksum of the downloaded file, kept for checking.",
+    "collection.technical[].requirement": "The requirement column (the standard's limit) is not shown: the table shows the declared values only."
+  },
+  "enquiry": [
+    "samples",
+    "info"
+  ],
+  "unknown": [
+    "No designer or year is printed.",
+    "No price, stock or delivery data is shown.",
+    "The page prints no introduction: the copy is taken from the catalogue BLOCK (PDF page 3).",
+    "The options are named as the Block page's headings print them; most are colours other Kronos collections print too (Namur Antique, Gent Antique and Bruges Antique in Carrière du Kronos, Porfido in Rocks, Flamed in Piasentina Stone), and their Block codes are shown on those records as well. The page prints no colour picture beside its headings, so the options show none.",
+    "The codes are the website's; every one is printed in the catalogue's code tables (PDF pages 24 to 27) with the same size and 18 mm, named there «BLOCK NAMUR 1.8» and so on, without «Antique».",
+    "The collection page's photographs print no captions, so no photograph is tied to a colour.",
+    "The technical table was read on the rendered technical sheet; its requirement column, its packaging table and its shade-variation legend are not shown."
+  ],
+  "notes": [
+    "Skeleton written by kronos-build/tools/skeleton.py (2026-12-05); the option images and the decor grouping come from build_kronos.py.",
+    "Phase 2, 2026-12-05 (builder c): copy from the catalogue (no introduction on the page); uses from the technical sheet's ten icons; card and hero chosen after looking at the twelve settings photographs (those named by colour, Block-Namur_1-1 etc., not used, as no printed caption ties a colour). The Block codes BL001-BL006 and BL051-BL056 are also shown on the Carrière du Kronos, Rocks and Piasentina Stone records, as Kronos prints them."
+  ],
+  "technical": {
+    "source": {
+      "el": "Kronos, τεχνικό φύλλο BLOCK - CHARACTERISTICS OR PROPERTIES, σελίδα 1",
+      "en": "Kronos, technical sheet BLOCK - CHARACTERISTICS OR PROPERTIES, page 1"
+    },
+    "columns": [
+      {
+        "heading": "18MM",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "18MM",
+            "all"
+          ]
+        }
+      }
+    ]
+  }
+}

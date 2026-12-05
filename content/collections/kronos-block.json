@@ -1,0 +1,457 @@
+{
+  "id": "kronos-block",
+  "slug": "kronos-block",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Kronos Ceramiche, BLOCK, catalogue (PDF)",
+      "file": "scraping/KRONOS/BLOCK-2-0/documents/catalogue.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/12/BLOCK.pdf",
+      "page": "PDF page 3",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, BLOCK - CHARACTERISTICS OR PROPERTIES, technical sheet (PDF)",
+      "file": "scraping/KRONOS/BLOCK-2-0/documents/technical-features.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/12/Block-st.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, website",
+      "file": null,
+      "url": "https://kronosceramiche.com/collections/block-2-0/",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "unknown": [
+    "No designer or year is printed.",
+    "No price, stock or delivery data is shown.",
+    "The page prints no introduction: the copy is taken from the catalogue BLOCK (PDF page 3).",
+    "The options are named as the Block page's headings print them; most are colours other Kronos collections print too (Namur Antique, Gent Antique and Bruges Antique in Carrière du Kronos, Porfido in Rocks, Flamed in Piasentina Stone), and their Block codes are shown on those records as well. The page prints no colour picture beside its headings, so the options show none.",
+    "The codes are the website's; every one is printed in the catalogue's code tables (PDF pages 24 to 27) with the same size and 18 mm, named there «BLOCK NAMUR 1.8» and so on, without «Antique».",
+    "The collection page's photographs print no captions, so no photograph is tied to a colour.",
+    "The technical table was read on the rendered technical sheet; its requirement column, its packaging table and its shade-variation legend are not shown.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Kronos, catalogue BLOCK, PDF page 3 (printed page 2), the English paragraph, shortened (the page prints no introduction; «extremely», «notable», the sizes and the sentence on performance on the market left out)) and awaits the owner's review.",
+    "The source prints no Greek: on the Greek page the technical table gives the printed words «GRUPPO» as «ομάδα», through the site's word list (scripts/lib/digest/words.ts); figures, units, classes, codes, norms and names stay as printed, and the English page shows the table as printed. The Greek awaits the owner's review."
+  ],
+  "name": "Block",
+  "brand": "kronos",
+  "category": "tiles",
+  "sub": "stone",
+  "summary": {
+    "el": "Οι έξι εκδοχές του Block έχουν σχεδιαστεί ώστε να αποδίδουν την αυθεντική όψη της πέτρας και της τερακότας.",
+    "en": "The six versions of Block have been designed to reproduce the authentic effect of stone and terracotta."
+  },
+  "intro": {
+    "el": "Το Block ξεχωρίζει για τα τεχνικά του χαρακτηριστικά: ανθεκτικό και με μεγάλη διάρκεια ζωής, με στρογγυλεμένες ακμές. Οι έξι διαθέσιμες εκδοχές έχουν σχεδιαστεί ώστε να αποδίδουν την αυθεντική όψη της πέτρας και της τερακότας.",
+    "en": "Block is a product that stands out for its technical characteristics: resistant and durable, with rounded edges. The six available versions have been designed to reproduce the authentic effect of stone and terracotta."
+  },
+  "facts": [
+    {
+      "el": "6 χρώματα",
+      "en": "6 colours"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "20,2x20,2 - 8\"x8\" Grip Block · 20,2x30,4 - 8\"x12\" Grip Block"
+    }
+  ],
+  "colours": [
+    {
+      "id": "namur-antique",
+      "name": "Namur Antique",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "gent-antique",
+      "name": "Gent Antique",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "bruges-antique",
+      "name": "Bruges Antique",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "cotto",
+      "name": "Cotto",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "porfido",
+      "name": "Porfido",
+      "swatch": null,
+      "status": "documented"
+    },
+    {
+      "id": "flamed",
+      "name": "Flamed",
+      "swatch": null,
+      "status": "documented"
+    }
+  ],
+  "surfaces": [],
+  "formats": {
+    "_": [
+      {
+        "format": "20,2x20,2 - 8\"x8\" Grip Block",
+        "thickness": 18,
+        "codes": {
+          "namur-antique": "BL001",
+          "gent-antique": "BL002",
+          "bruges-antique": "BL003",
+          "cotto": "BL004",
+          "porfido": "BL005",
+          "flamed": "BL006"
+        }
+      },
+      {
+        "format": "20,2x30,4 - 8\"x12\" Grip Block",
+        "thickness": 18,
+        "codes": {
+          "namur-antique": "BL051",
+          "gent-antique": "BL052",
+          "bruges-antique": "BL053",
+          "cotto": "BL054",
+          "porfido": "BL055",
+          "flamed": "BL056"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {},
+  "applications": [
+    "floor",
+    "outdoor",
+    "pool"
+  ],
+  "thickness": [
+    18
+  ],
+  "formatGroups": [
+    "tile"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/kronos/block/block-5.webp",
+      "width": 1314,
+      "height": 800,
+      "alt": {
+        "el": "Εστιατόριο με ξύλινα τραπέζια, ψάθινες καρέκλες και φυτά, σε δάπεδο Block από μικρές ορθογώνιες και τετράγωνες πλάκες όψης πέτρας",
+        "en": "A restaurant with wooden tables, woven chairs and plants, on a Block floor of small rectangular and square stone-look pavers"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/kronos/block/block-1.webp",
+      "width": 1315,
+      "height": 800,
+      "alt": {
+        "el": "Κήπος με γυάλινο περίπτερο, τραπεζαρία και καθιστικό εξωτερικού χώρου σε πλακόστρωτο Block",
+        "en": "A garden with a glass pavilion, an outdoor dining table and lounge seating on Block paving"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "18MM"
+    ],
+    "source": {
+      "el": "Kronos, τεχνικό φύλλο BLOCK - CHARACTERISTICS OR PROPERTIES, σελίδα 1",
+      "en": "Kronos, technical sheet BLOCK - CHARACTERISTICS OR PROPERTIES, page 1"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Συμμόρφωση με πρότυπα",
+          "en": "COMPLIANCE WITH STANDARDS"
+        },
+        "norm": "",
+        "values": [
+          {
+            "el": "UNI EN 14411 G - ομάδα BIA UGL",
+            "en": "UNI EN 14411 G - GRUPPO BIA UGL"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "RESISTANCE TO STAIN"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          {
+            "el": "Κλάση 5",
+            "en": "CLASSE 5"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά",
+          "en": "CHEMICAL RESISTANCE"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "UA ULA UHA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "SLIP RESISTANCE"
+        },
+        "norm": "DIN EN 16165: 2021 ANNEX B",
+        "values": [
+          "R11"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "SLIP RESISTANCE"
+        },
+        "norm": "DIN EN 16165: 2021 ANNEX A",
+        "values": [
+          "A+B+C"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "SLIP RESISTANCE"
+        },
+        "norm": "BS-7976 PTV",
+        "values": [
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "DYNAMIC COEFFICIENT OF FRICTION"
+        },
+        "norm": "DCOF BOT 3000",
+        "values": [
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη",
+          "en": "BENDING STRENGTH"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή > 45 N/mm²",
+            "en": "AVERAGE VALUE > 45 N/mm²"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη θραύση σε N",
+          "en": "BREAKING STRENGTH IN N"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση",
+          "en": "WATER ABSORPTION"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          "< 0,10%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε βαθιά τριβή",
+          "en": "RESISTANCE TO DEEP ABRASION"
+        },
+        "norm": "ISO 10545-6",
+        "values": [
+          "140 mm³"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "THERMAL SHOCK RESISTANCE"
+        },
+        "norm": "ISO 10545-9",
+        "values": [
+          {
+            "el": "Καμία φθορά",
+            "en": "NO DAMAGE"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Ποιότητα επιφάνειας",
+          "en": "SURFACE QUALITY"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Μέγιστη απόκλιση ευθύτητας σε %",
+          "en": "MAXIMUM STRAIGHTNESS DEVIATION IN %"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Επιτρεπόμενη απόκλιση, σε %, του μέσου πάχους κάθε πλακιδίου από τη διάσταση παραγωγής",
+          "en": "ADMITTED DEVIATION, IN %, OF THE AVERAGE THICKNESS OF EACH TILE FROM THE PRODUCTION DIMENSIONS"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Μέγιστη απόκλιση ορθογωνιότητας σε %",
+          "en": "MAXIMUM RIGHT-ANGLE DEVIATION IN %"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Επιπεδότητα",
+          "en": "FLATNESS"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Μήκος και πλάτος",
+          "en": "LENGTH AND WIDTH"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "FROST RESISTANCE"
+        },
+        "norm": "ISO 10545-12",
+        "values": [
+          {
+            "el": "Καμία φθορά",
+            "en": "NO DAMAGE"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Έκλυση επικίνδυνων ουσιών",
+          "en": "RELEASE OF HAZARDOUS SUBSTANCES"
+        },
+        "norm": "DM-1-2-2007-Reg-CE 193-2004",
+        "values": [
+          {
+            "el": "Συμμορφώνεται με το πρότυπο, χωρίς μεταβολή",
+            "en": "COMPLIES WITH STANDARD, NO VARIATION"
+          }
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Block",
+        "en": "Block catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Kronos 2 ceramiche S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Block",
+        "en": "Block technical characteristics"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Kronos 2 ceramiche S.p.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}
