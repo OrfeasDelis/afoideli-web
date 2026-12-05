@@ -7,15 +7,16 @@
 // choosing a finish leaves the article; each group is a radio group whose first option holds the tab stop, whose arrow
 // keys move and choose, and whose options draw the finishes' focus ring. Its collection page's cell and its listing's card
 // count its own documented finishes alone; the listing's finish filter and the search's results page offer no article
-// that no product of its category has for a finish of its own. The pages are the Greek ones; no page logs an error or
-// scrolls sideways. The words come from the site's messages. No colour or font literal appears in this file: npm run
+// that no product of its category has for a finish of its own. The record's words and the page's are compared as shown
+// (records.ts), whatever the typesetting does to them. The pages are the Greek ones; no page logs an error or scrolls
+// sideways. The words come from the site's messages. No colour or font literal appears in this file: npm run
 // verify scans it.
 import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { expect, test, type Locator, type Page } from "@playwright/test";
 import * as z from "zod";
 import { openHydrated } from "./hydration.ts";
-import { productsWithSeparateOptions, type SeparateCase } from "./records.ts";
+import { productsWithSeparateOptions, shown, type SeparateCase } from "./records.ts";
 
 const Messages = z.object({ site: z.object({ units: z.object({ finishes: z.object({ one: z.string(), other: z.string() }) }) }) });
 const unit = Messages.parse(JSON.parse(readFileSync(fileURLToPath(new URL("../../messages/el.json", import.meta.url)), "utf8"))).site.units.finishes;
@@ -46,9 +47,12 @@ const groups = (page: Page): Locator => options(page).locator(":scope > fieldset
 async function articleGroup(page: Page, index: number): Promise<Locator> {
   return groups(page).nth((await groups(page).count()) - theCase().groups.length + index);
 }
-/** A legend's own words and its choice, as written: the stylesheet sets them in capitals. */
-const legendOf = (group: Locator): Promise<string> => group.locator("legend").evaluate((legend) => (legend.firstChild?.textContent ?? "").trim());
-const choiceOf = (group: Locator): Promise<string> => group.locator("legend output").evaluate((output) => output.textContent ?? "");
+/**
+ * A legend's own words and its choice, as the page writes them (the stylesheet sets them in capitals), read as the
+ * records' words are (shown): the page's typesetting and its white space do not count.
+ */
+const legendOf = async (group: Locator): Promise<string> => shown(await group.locator("legend").evaluate((legend) => legend.firstChild?.textContent ?? ""));
+const choiceOf = async (group: Locator): Promise<string> => shown(await group.locator("legend output").evaluate((output) => output.textContent ?? ""));
 /** The stage's pictures, by file: none for a product without a photograph. */
 const stageFiles = (page: Page): Promise<string> =>
   page.locator(".fb-product-stage img").evaluateAll((images) => images.map((image) => decodeURIComponent(image.getAttribute("src") ?? "")).join(" | "));
@@ -85,7 +89,7 @@ test.describe("a product that takes articles sold separately", () => {
       const names = await group
         .locator('[role="radio"]')
         .evaluateAll((radios) => radios.map((radio) => (radio.querySelector(".ad-swatch__name")?.firstChild?.textContent ?? radio.textContent ?? "").split(" · ")[0] ?? ""));
-      expect(names.map((name) => name.trim())).toEqual(expected.articles.map((article) => article.name));
+      expect(names.map(shown)).toEqual(expected.articles.map((article) => article.name));
     }
     expect(errors).toEqual([]);
   });
@@ -155,8 +159,8 @@ test.describe("a product that takes articles sold separately", () => {
       await openHydrated(page, collectionPage);
       const cell = page.locator(`li.fb-fit-cell[id="${slug}"]`);
       await expect(cell).toHaveCount(1);
-      const shown = await cell.locator(".fb-fit-dots .ad-sr, .fb-fit-dots--count").allTextContents();
-      for (const article of articlesOnly) expect(shown).not.toContain(article);
+      const named = (await cell.locator(".fb-fit-dots .ad-sr, .fb-fit-dots--count").allTextContents()).map(shown);
+      for (const article of articlesOnly) expect(named).not.toContain(article);
       if (own.length > 0 && own.every((finish) => !finish.swatch)) await expect(cell.locator(".fb-fit-dots")).toHaveText(counted(own.length));
       if (own.some((finish) => finish.swatch)) await expect(cell.locator(".fb-fit-dot")).toHaveCount(Math.min(own.length, 4));
       if (own.length === 0) await expect(cell.locator(".fb-fit-dots")).toHaveCount(0);
@@ -165,7 +169,7 @@ test.describe("a product that takes articles sold separately", () => {
       await openHydrated(page, listing);
       const card = page.locator(`article:has(a[href="${path}"])`).first();
       if (own.length > 0) await expect(card).toContainText(counted(own.length));
-      const filters = await page.locator('.ad-popover[role="group"] .ad-check__text').allTextContents();
+      const filters = (await page.locator('.ad-popover[role="group"] .ad-check__text').allTextContents()).map(shown);
       for (const article of articlesOnly) expect(filters).not.toContain(article);
     }
     expect(errors).toEqual([]);
