@@ -17,6 +17,7 @@ import type { ProductSchema } from "../../../lib/content/schemas/records.ts";
 import { documentPath, greek, listed, ownEntry, pageReference, type Context } from "./context.ts";
 import type { CollectedDocumentEntry, CollectedProductEntry, ProductTechnicalMapping, TechnicalMapping } from "./schemas.ts";
 import { DigestError, refuse } from "./schemas.ts";
+import { groupedParts } from "./separate-groups.ts";
 import { mapTechnical, technicalNote } from "./technical.ts";
 import { printsWords, typeset } from "./text.ts";
 
@@ -123,12 +124,13 @@ function printedParts(product: CollectedProductEntry): readonly { readonly text:
 
 /**
  * The parts shown, as printed: none without the sidecar's word (products.separate); but one whose words the summary
- * shows. A part that is a shown feature's very line (white space and letter case aside) stops the digest, so that
- * neither list hides it behind the other; a feature that only mentions a part («Supplied without RB 20») does not.
+ * shows, and those a group of articles shows (`grouped`: its heading and articles, separate-groups.ts). A part that is a
+ * shown feature's very line (white space and letter case aside) stops the digest, so that neither list hides it behind
+ * the other; a feature that only mentions a part («Supplied without RB 20») does not.
  */
-function shownParts(ctx: Context, product: CollectedProductEntry, index: number, summary: string, features: readonly string[]): readonly string[] {
+function shownParts(ctx: Context, product: CollectedProductEntry, index: number, summary: string, features: readonly string[], grouped: readonly string[]): readonly string[] {
   if (ctx.site.products?.separate !== true) return [];
-  const shown = printedParts(product).filter((part) => !printsWords(summary, part.text, { anyCase: true }));
+  const shown = printedParts(product).filter((part) => !grouped.some((text) => spaced(text) === spaced(part.text)) && !printsWords(summary, part.text, { anyCase: true }));
   shown.forEach((part) => {
     const feature = features.find((text) => spaced(text).toLowerCase() === spaced(part.text).toLowerCase());
     if (feature !== undefined) refuse(ctx.files.collected, `products[${index}].separate[${part.at}]`, `"${part.text}" is printed in the shown feature "${feature}": show it in one list`);
@@ -228,10 +230,20 @@ export function productExtras(ctx: Context, product: CollectedProductEntry, inde
     summary,
     withheld.map((entry) => entry.feature),
   );
-  const parts = shownParts(ctx, product, index, summary, features);
+  // The parts a group of articles shows, heading and articles: off the separate list, the heading stated once (by the
+  // group, not again by the summary), and each still read by the cites and withheld-words checks.
+  const grouped = groupedParts(ctx, product, index);
+  const shownInGroups = [...grouped.headings, ...grouped.articles];
+  const parts = shownParts(ctx, product, index, summary, features, shownInGroups);
+  grouped.headings.forEach((heading) => {
+    if (printsWords(summary, heading, { anyCase: true })) {
+      refuse(ctx.files.site, `products.separateGroups["${heading}"]`, `the summary of "${product.name}" states this heading of its group: the page would state it twice; give the product another summary`);
+    }
+  });
   checkWithheldWords(ctx, item.key, withheld, [
     ...features.map((text) => ({ where: `its feature "${text}"`, text })),
     ...parts.map((text) => ({ where: `its part sold separately "${text}"`, text })),
+    ...shownInGroups.map((text) => ({ where: `its group of articles "${text}"`, text })),
     { where: "its summary", text: summary },
     { where: "its name", text: others.name },
     { where: "its type line", text: others.type },
@@ -246,7 +258,7 @@ export function productExtras(ctx: Context, product: CollectedProductEntry, inde
       ...(featureLines === undefined ? {} : { features: [...featureLines] }),
       ...(partLines === undefined ? {} : { scope: { included: [], separate: [...partLines], shown: [] } }),
     },
-    printed: { features, separate: parts },
+    printed: { features, separate: [...parts, ...shownInGroups] },
     unknown: [...technicalNote(technical?.words ?? []), ...new Set(withheld.map((entry) => entry.note))],
     sources: technical === undefined ? [] : tableSources(ctx, product, index),
   };

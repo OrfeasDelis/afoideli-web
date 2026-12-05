@@ -5,6 +5,7 @@
 import { readdirSync, readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import * as z from "zod";
+import { joinUnits } from "../../lib/format.ts";
 
 const CONTENT = fileURLToPath(new URL("../../content/", import.meta.url));
 
@@ -74,6 +75,85 @@ export function productsWithTechnical(): readonly string[] {
 /** Every product page. */
 export function productPages(): readonly string[] {
   return recordsOf("products", Slugged).map((record) => `/products/${record.slug}`);
+}
+
+/** What a test reads of a product's options: each one's Greek name, state and group, and whether it is sold separately. */
+const OptionRecord = z.object({
+  name: z.union([z.string(), z.object({ el: z.string() })]),
+  swatch: z.string().nullable(),
+  status: z.string(),
+  group: z.object({ el: z.string() }).optional(),
+  separate: z.literal(true).optional(),
+});
+const ProductOptions = z.object({
+  slug: z.string(),
+  category: z.string().nullable().optional(),
+  collection: z.string().nullable(),
+  media: z.object({ card: z.object({ src: z.string().nullable() }) }),
+  finishes: z.array(OptionRecord),
+});
+const CollectionId = z.object({ id: z.string(), slug: z.string() });
+
+type OptionOf = z.infer<typeof OptionRecord>;
+
+/**
+ * A record's words as the page shows them, for comparing with the page's text: the page joins a figure to its unit with
+ * a non-breaking space (joinUnits, lib/format.ts), and any run of white space reads as one space, so a record's words and
+ * the page's agree whatever the typesetting does to them (a name such as «Λαβή 120 mm», a maker's sentence such as «…ο
+ * κωδικός F1420_ _»). A test passes the page's text through it too.
+ */
+export function shown(text: string): string {
+  return joinUnits(text).replace(/\s+/gu, " ").trim();
+}
+
+const greek = (option: OptionOf): string => shown(typeof option.name === "string" ? option.name : option.name.el);
+
+/** A product whose record takes articles sold separately (a handle, a rosette: a finish option with separate: true). */
+export interface SeparateCase {
+  readonly page: string;
+  readonly slug: string;
+  /** Its collection's page, or null for a product of none. */
+  readonly collectionPage: string | null;
+  /** Its category's listing, or null for a product filed under none. */
+  readonly listing: string | null;
+  /** Whether its card has a photograph: a cell without one is a line of its name, with no finishes. */
+  readonly photographed: boolean;
+  /** Its own documented finishes, as its cards take them: Greek names as shown, and whether each has a material image. */
+  readonly own: readonly { readonly name: string; readonly swatch: boolean }[];
+  /** Its groups of articles sold separately, in order: the legend and each article's Greek name, as shown, and state. */
+  readonly groups: readonly { readonly legend: string; readonly articles: readonly { readonly name: string; readonly status: string }[] }[];
+  /** The Greek names of its articles, as shown, that no product of its category has for a finish of its own. */
+  readonly articlesOnly: readonly string[];
+}
+
+/** The product pages whose record takes articles sold separately, each with what a test checks of it; none yet is []. */
+export function productsWithSeparateOptions(): readonly SeparateCase[] {
+  const products = recordsOf("products", ProductOptions);
+  const collections = new Map(recordsOf("collections", CollectionId).map((record) => [record.id, record.slug]));
+  return products
+    .filter((record) => record.finishes.some((option) => option.separate === true))
+    .map((record) => {
+      const articles = record.finishes.filter((option) => option.separate === true);
+      const legendOf = (option: OptionOf): string => shown(option.group?.el ?? "");
+      const legends = [...new Set(articles.map(legendOf))];
+      const ownNames = new Set(
+        products.filter((other) => other.category === record.category).flatMap((other) => other.finishes.filter((option) => option.separate !== true).map(greek)),
+      );
+      const collection = record.collection === null ? undefined : collections.get(record.collection);
+      return {
+        page: `/products/${record.slug}`,
+        slug: record.slug,
+        collectionPage: collection === undefined ? null : `/collections/${collection}`,
+        listing: typeof record.category === "string" ? `/categories/${record.category}` : null,
+        photographed: record.media.card.src !== null,
+        own: record.finishes.filter((option) => option.separate !== true && option.status === "documented").map((option) => ({ name: greek(option), swatch: option.swatch !== null })),
+        groups: legends.map((legend) => ({
+          legend,
+          articles: articles.filter((option) => legendOf(option) === legend).map((option) => ({ name: greek(option), status: option.status })),
+        })),
+        articlesOnly: [...new Set(articles.map(greek))].filter((name) => !ownNames.has(name)),
+      };
+    });
 }
 
 /** Every showroom's page. */

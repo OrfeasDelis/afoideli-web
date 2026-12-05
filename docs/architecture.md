@@ -90,8 +90,9 @@ Today every record is `review`; `content/` holds no placeholder record (those ar
 
 - `identity.ts`: a file's name is its `id`; slugs are unique per type, and a collection's or product's slug begins with
   its brand's. `references.ts`: every reference resolves; a product's brand is its collection's.
-- `keys.ts`: the keys inside a record name its own options and surfaces. `files.ts`: every image, swatch and download
-  exists under `public/`, and an image's stored size is its file's.
+- `keys.ts`: the keys inside a record name its own options and surfaces; with `separate.ts`, a product's articles sold
+  separately stand in groups of their own and name no size's code or photograph. `files.ts`: every image, swatch and
+  download exists under `public/`, and an image's stored size is its file's.
 - `parity.ts`: both languages are non-empty, and `[PLACEHOLDER]` stands in both or in neither.
 - `placeholders.ts`, `redirects.ts`, `synonyms.ts`: placeholder copy is marked; a redirect is one hop and never takes
   the address of a page the site serves; a synonyms group leads to words the records hold.
@@ -205,8 +206,12 @@ family that names it, and its entry in `LAYOUTS` in `CollectionPage.tsx`. The on
 Every product's page is `components/templates/product/ProductSheet.tsx`: the title row; the photograph stage beside a
 column of facts, the one action and the options; then the technical data in one disclosure beside the files, the
 related products and the enquiry band. `sheetPlan` in `model.ts` decides which blocks show. The stage and the finishes
-share one selection (`components/site/FinishLink.tsx`). A kitchen composition has no page: its address redirects to its
-place on its collection's page (`components/pages/compositions.ts`), and Octo X's leads to its configurator.
+share one selection (`components/site/FinishLink.tsx`). The articles sold separately that a product takes (a handle, a
+rosette: `separate: true` on its option) are not among its finishes: the data layer gives them apart
+(`separateOptions`, `lib/content/resolve/finishes.ts`), so that no card, listing filter or search counts them, and the
+sheet draws each of their groups after the finishes as a swatch group with a choice of its own, which never moves the
+stage or the finish. A kitchen composition has no page: its address redirects to its place on its collection's page
+(`components/pages/compositions.ts`), and Octo X's leads to its configurator.
 
 ## The component library
 
@@ -263,9 +268,9 @@ Matching is `lib/search/match.ts`, pure, run in the browser for the picks and on
 `/search?q=` (`components/pages/search-results.ts`), so the two agree. A result holds every word of the query in its
 folded words: no accents, lower case, final sigma read as sigma (`text.ts`). Greek words match by their stem
 (`forms.ts`); codes by their skeleton, so a Latin-looking Greek capital or a code typed on a Greek keyboard still finds
-it (`letters.ts`); a product is also found by its finishes and its category (`words.ts`). The synonyms are content,
-`content/site/synonyms.json`, which the owner edits; `npm run content:check` holds every group to a word the records
-hold and every word to one group.
+it (`letters.ts`); a product is also found by its own finishes, never an article sold separately, and its category
+(`words.ts`). The synonyms are content, `content/site/synonyms.json`, which the owner edits; `npm run content:check`
+holds every group to a word the records hold and every word to one group.
 
 ## Internationalisation
 

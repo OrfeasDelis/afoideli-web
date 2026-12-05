@@ -147,8 +147,21 @@ export const Option = z.strictObject({
 /**
  * A product's finish: an Option that may name the photograph that shows it, by its position in the product's gallery.
  * Whether the position exists is integrity rule 3's; a finish without one shows no photograph.
+ *
+ * `separate` marks instead an article sold separately that the product takes (a handle, a rosette its maker sells as an
+ * article of its own): not a finish of the product, it is drawn as a list of its own on the product's sheet, with its
+ * own choice, and nothing that counts, lists, filters or searches a product's finishes reads it (lib/content/resolve/
+ * finishes.ts). It names its group, the list it is drawn in; integrity rule 3 holds the rest
+ * (lib/content/integrity/separate.ts). Only a product's options take it: a collection's colours are its finishes.
  */
-export const ProductOption = Option.extend({ image: z.number().int().nonnegative().optional() });
+export const ProductOption = Option.extend({
+  image: z.number().int().nonnegative().optional(),
+  separate: z.literal(true, { error: "is true for an article sold separately, or left out" }).optional(),
+}).superRefine((option, ctx) => {
+  if (option.separate === true && option.group === undefined) {
+    ctx.addIssue({ code: "custom", path: ["group"], message: "an article sold separately names its group: the list the sheet draws it in" });
+  }
+});
 
 export const Surface = z.strictObject({
   id: LocalId,

@@ -29,6 +29,7 @@ import {
 } from "./common.ts";
 import { pageLabel, record, refView } from "./context.ts";
 import type { Context } from "./context.ts";
+import { ownFinishes, separateArticles } from "./finishes.ts";
 
 interface SeoFields {
   readonly seo?: { readonly title?: Localized; readonly description?: Localized };
@@ -153,6 +154,8 @@ export function collectionView(ctx: Context, collection: Collection): Collection
 export function productView(ctx: Context, product: Product): ProductView {
   const card = productCard(ctx, product);
   const parent = card.collection ?? card.brand;
+  // The articles sold separately that the product takes are not among its finishes (finishes.ts).
+  const articles = separateArticles(product);
   return {
     ...pageCommon(ctx, "product", product.slug, product, card.name, product.summary === null ? card.type : card.summary),
     id: product.id,
@@ -167,7 +170,8 @@ export function productView(ctx: Context, product: Product): ProductView {
     features: texts(ctx, product.features),
     formats: product.formats.map((row) => formatRowView(ctx, row)),
     formatLegend: legendView(ctx, product.formatLegend),
-    finishes: product.finishes.map((finish) => optionView(ctx, finish)),
+    finishes: ownFinishes(product).map((finish) => optionView(ctx, finish)),
+    ...(articles.length === 0 ? {} : { separateOptions: articles.map((article) => optionView(ctx, article)) }),
     ...(product.finishParts === undefined ? {} : { finishParts: texts(ctx, product.finishParts) }),
     keyFacts: specRows(ctx, product.keyFacts),
     technical: techTableView(ctx, product.technical),

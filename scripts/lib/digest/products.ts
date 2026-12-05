@@ -20,6 +20,7 @@ import { checkProductExtras, productExtras } from "./product-extras.ts";
 import { citedSources } from "./cites.ts";
 import { checkFinishGroups, inGroups, withheldFinishNotes } from "./finish-groups.ts";
 import { checkFinishSwatches, finishSwatch, finishSwatchJobs } from "./finish-swatches.ts";
+import { articleSwatchJobs, checkSeparateGroups, withArticles } from "./separate-groups.ts";
 import type { CollectedDocumentEntry, CollectedProductEntry, ProductItemSidecar } from "./schemas.ts";
 import { refuse } from "./schemas.ts";
 import { lookAlikeNote, lookAlikesOf, sentenceCaseProblem, transcriptionNote, type LookAlike } from "./sentence-case.ts";
@@ -179,13 +180,17 @@ function greekDescription(ctx: Context, product: CollectedProductEntry, descript
   return typeset({ el: description, en: lines.join(" · ") });
 }
 
-/** The summary: the sidecar's selection of whole printed sentences, else the printed description with the glossary's Greek. */
-function summaryOf(ctx: Context, product: CollectedProductEntry, index: number, item: { readonly key: string; readonly item: ProductItemSidecar | undefined }): SiteProduct["summary"] {
+/**
+ * The summary: the sidecar's selection of whole printed sentences (or of the type line as the record shows it, set in
+ * sentence case where the sidecar's typeLines say, which is checked against the print), else the printed description
+ * with the glossary's Greek.
+ */
+function summaryOf(ctx: Context, product: CollectedProductEntry, index: number, item: { readonly key: string; readonly item: ProductItemSidecar | undefined }, shownType: string): SiteProduct["summary"] {
   const printed = printedText(ctx);
   const chosen = item.item?.summary;
   if (chosen !== undefined) {
     const field = `products.items["${item.key}"].summary`;
-    const texts = [product.description ?? "", product.name, product.type, ...product.specs.map((spec) => spec.value)].join(" ");
+    const texts = [product.description ?? "", product.name, product.type, shownType, ...product.specs.map((spec) => spec.value)].join(" ");
     const stray = unprintedSentence(chosen.en, texts);
     if (stray !== null) refuse(ctx.files.site, `${field}.en`, `"${stray}" is not a sentence of the printed description, name, type or specs of this product`);
     checkCopy(ctx, field, chosen, printed);
@@ -249,14 +254,14 @@ function lessWithheld(ctx: Context, item: ItemMatch, printed: Words, cased: Word
 }
 
 /** The summary: the printed one (summaryOf), or the sidecar's sentence case of it (products.items[].sentenceCase). */
-function shownSummary(ctx: Context, product: CollectedProductEntry, index: number, item: ItemMatch): Shown<SiteProduct["summary"]> {
+function shownSummary(ctx: Context, product: CollectedProductEntry, index: number, item: ItemMatch, shownType: string): Shown<SiteProduct["summary"]> {
   const cased = item.item?.sentenceCase;
   const field = `products.items["${item.key}"].sentenceCase`;
   if (cased !== undefined && item.item?.summary !== undefined) refuse(ctx.files.site, field, "give the summary's selection or its sentence case, not both");
   if (cased === undefined && (item.item?.withheldCodes.length ?? 0) > 0) {
     refuse(ctx.files.site, `products.items["${item.key}"].withheldCodes`, "a code is withheld only from a description the sidecar sets in sentence case");
   }
-  const printed = summaryOf(ctx, product, index, item);
+  const printed = summaryOf(ctx, product, index, item, shownType);
   if (cased === undefined) return { value: printed, cased: false, lookAlikes: [] };
   if (printed === null) refuse(ctx.files.site, field, "the product prints no description to set in sentence case");
   const shown = lessWithheld(ctx, item, printed, cased);
@@ -447,7 +452,7 @@ function mapProduct(
   if (!product.type.includes(typeEn)) refuse(ctx.files.site, `products.items["${item.key}"].type`, `"${typeEn}" is not in the printed type "${product.type}"`);
   const typeLine = typeLineOf(ctx, typeEn);
   const type = typeLine.value;
-  const summary = shownSummary(ctx, product, index, item);
+  const summary = shownSummary(ctx, product, index, item, type.en);
   const unlabelled = product.specs.filter((spec) => spec.label === null).map((spec) => spec.value);
   const kinds = products.imageKinds;
   const untied = untiedPictures(ctx, product, item);
@@ -536,26 +541,32 @@ function mapProduct(
     ...(parts === undefined ? {} : { finishParts: parts }),
     formats: [],
     formatLegend: [],
-    // Each finish once, or once in every group its page prints it in where the sidecar asks (finish-groups.ts).
+    // Each finish once, or once in every group its page prints it in where the sidecar asks (finish-groups.ts); then the
+    // articles of its parts sold separately that the sidecar groups, each an option of its group (separate-groups.ts).
     finishes: [
-      ...inGroups(
+      ...withArticles(
         ctx,
         product,
-        product.finishes.map((finish) => {
-          const sample = samples.get(finish.name);
-          const proved = ownFinishes ? null : provedImage(ctx, finish.name);
-          // A finish no option of the collection names may take the sidecar's picture (finish-swatches.ts).
-          const own = finishSwatch(ctx, finish.name);
-          const option = {
-            id: slugify(finish.name),
-            name: optionName(ctx, finish.name),
-            swatch: sample !== undefined ? picturePath(ctx, sample, slug) : own ?? (proved === null ? null : picturePath(ctx, proved)),
-            status: "documented" as const,
-            ...(finish.code == null || finish.code === finish.name ? {} : { note: { el: finish.code, en: finish.code } }),
-            ...(finishImages.has(finish.name) ? { image: finishImages.get(finish.name) } : {}),
-          };
-          return [finish.name, option] as const;
-        }),
+        index,
+        inGroups(
+          ctx,
+          product,
+          product.finishes.map((finish) => {
+            const sample = samples.get(finish.name);
+            const proved = ownFinishes ? null : provedImage(ctx, finish.name);
+            // A finish no option of the collection names may take the sidecar's picture (finish-swatches.ts).
+            const own = finishSwatch(ctx, finish.name);
+            const option = {
+              id: slugify(finish.name),
+              name: optionName(ctx, finish.name),
+              swatch: sample !== undefined ? picturePath(ctx, sample, slug) : own ?? (proved === null ? null : picturePath(ctx, proved)),
+              status: "documented" as const,
+              ...(finish.code == null || finish.code === finish.name ? {} : { note: { el: finish.code, en: finish.code } }),
+              ...(finishImages.has(finish.name) ? { image: finishImages.get(finish.name) } : {}),
+            };
+            return [finish.name, option] as const;
+          }),
+        ),
       ),
     ],
     keyFacts: [...(code === null ? [] : [{ label: { ...CODE }, value: code }]), ...keyed.map((entry) => entry.fact)],
@@ -585,6 +596,7 @@ export function mapProducts(ctx: Context, sources: readonly Source[]): ProductPa
   checkProductExtras(ctx);
   checkFinishGroups(ctx);
   checkFinishSwatches(ctx);
+  checkSeparateGroups(ctx);
   if (products.length === 0) return { products: [], jobs: [] };
   if (ctx.site.products === undefined) refuse(ctx.files.site, "products", `collected.json holds ${products.length} products; give products.imageMode`);
   const keys = new Set(products.flatMap((product) => [product.name, ...(product.code == null ? [] : [product.code])]));
@@ -605,5 +617,5 @@ export function mapProducts(ctx: Context, sources: readonly Source[]): ProductPa
   const slugs = mapped.map(({ record }) => record.slug);
   const twice = slugs.find((slug, index) => slugs.indexOf(slug) !== index);
   if (twice !== undefined) refuse(ctx.files.collected, "products", `two products would both be ${twice}: their codes or names are the same`);
-  return { products: mapped.map(({ record }) => record), jobs: [...mapped.flatMap(({ jobs }) => jobs), ...finishSwatchJobs(ctx)] };
+  return { products: mapped.map(({ record }) => record), jobs: [...mapped.flatMap(({ jobs }) => jobs), ...finishSwatchJobs(ctx), ...articleSwatchJobs(ctx)] };
 }

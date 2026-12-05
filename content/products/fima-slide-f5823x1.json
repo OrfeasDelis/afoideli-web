@@ -144,6 +144,143 @@
         "el": "F5823X1OS",
         "en": "F5823X1OS"
       }
+    },
+    {
+      "id": "handle-black-portoro-marble-handle",
+      "name": {
+        "el": "Λαβή από μαύρο μάρμαρο Portoro",
+        "en": "Black Portoro marble handle"
+      },
+      "swatch": "/media/fima/slide/33665-05be374663a9e56.webp",
+      "status": "documented",
+      "note": {
+        "el": "F1420MN",
+        "en": "F1420MN"
+      },
+      "group": {
+        "el": "Για άλλη λαβή, παραγγέλνεται χωριστά ο κωδικός F1420_ _",
+        "en": "To have a different handle order separately article F1420_ _"
+      },
+      "separate": true
+    },
+    {
+      "id": "handle-f1420mb",
+      "name": "F1420MB",
+      "swatch": "/media/fima/slide/33668-45fc13944996c9b.webp",
+      "status": "documented",
+      "group": {
+        "el": "Για άλλη λαβή, παραγγέλνεται χωριστά ο κωδικός F1420_ _",
+        "en": "To have a different handle order separately article F1420_ _"
+      },
+      "separate": true
+    },
+    {
+      "id": "handle-green-guatemala-marble-handle",
+      "name": {
+        "el": "Λαβή από πράσινο μάρμαρο Guatemala",
+        "en": "Green Guatemala marble handle"
+      },
+      "swatch": "/media/fima/slide/33666-b80b47b95a0759e.webp",
+      "status": "documented",
+      "note": {
+        "el": "F1420MV",
+        "en": "F1420MV"
+      },
+      "group": {
+        "el": "Για άλλη λαβή, παραγγέλνεται χωριστά ο κωδικός F1420_ _",
+        "en": "To have a different handle order separately article F1420_ _"
+      },
+      "separate": true
+    },
+    {
+      "id": "handle-red-lepanto-marble",
+      "name": {
+        "el": "Κόκκινο μάρμαρο Lepanto",
+        "en": "Red Lepanto marble"
+      },
+      "swatch": "/media/fima/slide/33667-ea181352d4a5bde.webp",
+      "status": "documented",
+      "note": {
+        "el": "F1420MR",
+        "en": "F1420MR"
+      },
+      "group": {
+        "el": "Για άλλη λαβή, παραγγέλνεται χωριστά ο κωδικός F1420_ _",
+        "en": "To have a different handle order separately article F1420_ _"
+      },
+      "separate": true
+    },
+    {
+      "id": "handle-ivory-resin-handle",
+      "name": {
+        "el": "Λαβή από ρητίνη σε απόχρωση ελεφαντόδοντου",
+        "en": "Ivory resin handle"
+      },
+      "swatch": "/media/fima/slide/33669-1a6d648cf9fae4b.webp",
+      "status": "documented",
+      "note": {
+        "el": "F1420R1",
+        "en": "F1420R1"
+      },
+      "group": {
+        "el": "Για άλλη λαβή, παραγγέλνεται χωριστά ο κωδικός F1420_ _",
+        "en": "To have a different handle order separately article F1420_ _"
+      },
+      "separate": true
+    },
+    {
+      "id": "handle-tortoise-resin-handle",
+      "name": {
+        "el": "Λαβή από ρητίνη ταρταρούγα",
+        "en": "Tortoise resin handle"
+      },
+      "swatch": "/media/fima/slide/33672-9f247665b2ff179.webp",
+      "status": "documented",
+      "note": {
+        "el": "F1420R2",
+        "en": "F1420R2"
+      },
+      "group": {
+        "el": "Για άλλη λαβή, παραγγέλνεται χωριστά ο κωδικός F1420_ _",
+        "en": "To have a different handle order separately article F1420_ _"
+      },
+      "separate": true
+    },
+    {
+      "id": "handle-horn-resin-handle",
+      "name": {
+        "el": "Λαβή από ρητίνη σε όψη κέρατου",
+        "en": "Horn resin handle"
+      },
+      "swatch": "/media/fima/slide/33670-f7793870b5c6a43.webp",
+      "status": "documented",
+      "note": {
+        "el": "F1420R3",
+        "en": "F1420R3"
+      },
+      "group": {
+        "el": "Για άλλη λαβή, παραγγέλνεται χωριστά ο κωδικός F1420_ _",
+        "en": "To have a different handle order separately article F1420_ _"
+      },
+      "separate": true
+    },
+    {
+      "id": "handle-walnut-wood-handle",
+      "name": {
+        "el": "Λαβή από ξύλο καρυδιάς",
+        "en": "Walnut Wood handle"
+      },
+      "swatch": "/media/fima/slide/33671-b890b34a69cf212.webp",
+      "status": "documented",
+      "note": {
+        "el": "F1420LS",
+        "en": "F1420LS"
+      },
+      "group": {
+        "el": "Για άλλη λαβή, παραγγέλνεται χωριστά ο κωδικός F1420_ _",
+        "en": "To have a different handle order separately article F1420_ _"
+      },
+      "separate": true
     }
   ],
   "keyFacts": [
@@ -158,42 +295,6 @@
   "scope": {
     "included": [],
     "separate": [
-      {
-        "el": "Για άλλη λαβή, παραγγέλνεται χωριστά ο κωδικός F1420_ _",
-        "en": "To have a different handle order separately article F1420_ _"
-      },
-      {
-        "el": "Λαβή από μαύρο μάρμαρο Portoro: F1420MN",
-        "en": "Black Portoro marble handle: F1420MN"
-      },
-      {
-        "el": "F1420MB",
-        "en": "F1420MB"
-      },
-      {
-        "el": "Λαβή από πράσινο μάρμαρο Guatemala: F1420MV",
-        "en": "Green Guatemala marble handle: F1420MV"
-      },
-      {
-        "el": "Κόκκινο μάρμαρο Lepanto: F1420MR",
-        "en": "Red Lepanto marble: F1420MR"
-      },
-      {
-        "el": "Λαβή από ρητίνη σε απόχρωση ελεφαντόδοντου: F1420R1",
-        "en": "Ivory resin handle: F1420R1"
-      },
-      {
-        "el": "Λαβή από ρητίνη ταρταρούγα: F1420R2",
-        "en": "Tortoise resin handle: F1420R2"
-      },
-      {
-        "el": "Λαβή από ρητίνη σε όψη κέρατου: F1420R3",
-        "en": "Horn resin handle: F1420R3"
-      },
-      {
-        "el": "Λαβή από ξύλο καρυδιάς: F1420LS",
-        "en": "Walnut Wood handle: F1420LS"
-      },
       {
         "el": "Απαραίτητο εξάρτημα που παραγγέλνεται χωριστά / Εντοιχιζόμενο τμήμα: θερμοστατική έκδοση F2461",
         "en": "Necessary item to be ordered separately / Built-in part: THERMOSTATIC VERSION F2461"

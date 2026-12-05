@@ -93,6 +93,9 @@ export function leftOutProducts(input: DigestInput, collected: Collected): reado
   const keptNames = kept.flatMap((product) => [product.code, product.name]).filter((text): text is string => typeof text === "string");
   const left = found.map((entry) => {
     const mark = entry.product.code ?? entry.product.name;
+    // A kept product printing the mark itself would mask every mention of it: refused, as keys naming two products are.
+    const same = kept.find((product) => isProduct(product, mark));
+    if (same !== undefined) refuse(file, `products.leaveOut[${entry.at}].product`, `${how(entry.product, mark)} "${mark}" of the product it leaves out is ${how(same, mark)} of a product the record keeps (${same.code ?? same.name}): a mention of the one could not be told from the other`);
     return {
       ...entry,
       slug: `${products.slugPrefix ?? input.site.slug}-${slugify(mark)}`,

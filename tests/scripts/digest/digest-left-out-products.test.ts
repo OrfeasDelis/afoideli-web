@@ -222,6 +222,16 @@ describe("a left-out product among products whose codes or names are alike", () 
     expect(() => family(collected, leaving(key))).toThrow(message);
   });
 
+  it.each([
+    ["coded RV 990", "RV 990", /the record keeps \(RV 990\)/u],
+    ["with no code", null, /the record keeps \(RV 900\)/u],
+  ])("refuses a left-out product whose code a kept product %s prints as its name: a mention of the one could not be told from the other", (_name, code, keeps) => {
+    const named = withProducts(product("RV 900", code, "images/rv990.jpg"), product("Rivo wall mixer", "RV 900", "images/rv900.jpg"));
+    const run = () => family(named, leaving("Rivo wall mixer"));
+    expect(run).toThrow(/products\.leaveOut\[0\]\.product: the code "RV 900" of the product it leaves out is the name of a product the record keeps \(RV [0-9]+\): a mention of the one could not be told from the other/u);
+    expect(run).toThrow(keeps);
+  });
+
   it("says so where a kept product without a code prints the key too", () => {
     const named = withProducts(product("Rivo wall mixer", "RV 900", "images/rv900.jpg"), product("Rivo deck", null, "images/deck.jpg"), product("Rivo deck", "RV 902", "images/rv902.jpg"));
     const site = leaving("RV 902", (copy) => Object.assign(copy.products as Loose, { items: { "Rivo deck": { unknown: ["Seen."] } } }));

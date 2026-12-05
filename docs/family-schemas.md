@@ -28,6 +28,14 @@ records in `content/` and stops on anything the sidecar does not decide. The sam
 | `products[].documents` | `products.documentTitles`, `glossary` | `downloads`, on request | product files | no |
 | anything printed that the record does not show | `leftOut` (by path) or a label's `leaveOut`, each with the reason | `unknown`, where a visitor would miss it | nowhere | every printed field is named |
 
+A product's option that is an article sold separately carries `separate: true` (`lib/content/schemas/shared.ts`): a part
+the product takes that its maker sells as an article of its own, such as Fima's handles (F1420) and wall rosettes
+(F1427). It names its `group`, the list the product's sheet draws it in, after the finishes and with a choice of its
+own; a group is wholly such articles or wholly finishes, and a size's code and a photograph of the product name
+finishes only (`npm run content:check`, rule 3). The cards, the listings' counts and finish filter and the search count
+the product's own finishes alone. What the collector writes for such an article and what the sidecar decides is the
+digest's to say.
+
 Each family's own fields, below, all take the same path: the collector writes them in `products[].specs[]` with the
 label as printed; the sidecar's `products.specs` maps that label to the field; the site record keeps it as a `keyFacts`
 row (the field's label or the sidecar's, the value as printed or the glossary's Greek), in the family's order; the
@@ -44,7 +52,7 @@ Basis: grounded in collected or uploaded records.
 - Fantini Nostromo datasheets: a pressure and flow-rate table per article, which the technical block holds
 - Treemme Aurelia, collected 2026-11-14 (scraping/TREEMME/AURELIA): twelve mixers whose pages print the article code and the use as type, and their characteristics only as unlabelled icon values (spare part codes, flow rates such as 5 l/min, cartridge codes), so no field can be named from them; no finishes in the static pages
 
-Collections digested from a sidecar: treemme-aurelia, zucchetti-veloce.
+Collections digested from a sidecar: fima-slide, fima-snap, treemme-aurelia, zucchetti-veloce.
 
 Beyond the facts: `technical` (a norm or measurement table: the technical table).
 
