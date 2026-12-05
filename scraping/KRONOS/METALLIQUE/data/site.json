@@ -3,6 +3,10 @@
   "category": "tiles",
   "sub": "metal",
   "options": "colours",
+  "optionsGroup": {
+    "el": "Εκδοχές",
+    "en": "Versions"
+  },
   "copy": {
     "summary": {
       "el": "Πορσελανάτο με όψη μετάλλου, σε τρία χρώματα και δύο εκδοχές σχεδίου, με διακοσμητικά πλακίδια.",
@@ -17,8 +21,8 @@
   },
   "facts": [
     {
-      "el": "6 χρώματα",
-      "en": "6 colours"
+      "el": "3 χρώματα σε 2 εκδοχές",
+      "en": "3 colours in 2 versions"
     }
   ],
   "glossary": {
@@ -102,7 +106,8 @@
     }
   ],
   "formatGroups": [
-    "tile"
+    "tile",
+    "slab"
   ],
   "roles": {},
   "media": {
@@ -222,7 +227,9 @@
     "Media: the twenty-nine settings photographs were looked at; all are upright. Card rivestimento-camino-decoro-metallo (armchair by a fireplace), hero piastrelle-effetto-metallizzato (seating corner by a tall window). The floors in the catalogue's captions are often other collections', so the alt names only the walls.",
     "Decor types: Etnique, Celtique, Carre, Tranche and Texture Mix in the Decors tab (Decor); Mosaico Tessere 5x5 and Mosaico Hexa in the Mosaics tab (Mosaic).",
     "2026-12-05, after phase 2 (orchestrator): the 9 mm / 10 mm conflict settled on the owner's word («Trust the website, 9 mm»): the codes withheld for it are shown and the thickness flag removed; the unknown sentence says so.",
-    "2026-12-05, after the review (fixes 3, 4): one rule for the Kronos technical tables: the «CONF» slip rows are shown wherever a sheet prints them; the dimensional rows show the figures the sheet prints per row (its test results, where it prints them); the source line reads «Kronos, <sheet title>, technical sheet (one page)»; one Greek per label («Αντίδραση στη φωτιά» for FIRE RESISTANCE, as EN 13501-1 classes reaction to fire); the requirement column has one leftOut reason; unknown names the SKE 2.0 rows left out with what they print («TEST NOT PASSED» included) and the ASTM C 1028/07 dry/wet merge where the table makes it."
+    "2026-12-05, after the review (fixes 3, 4): one rule for the Kronos technical tables: the «CONF» slip rows are shown wherever a sheet prints them; the dimensional rows show the figures the sheet prints per row (its test results, where it prints them); the source line reads «Kronos, <sheet title>, technical sheet (one page)»; one Greek per label («Αντίδραση στη φωτιά» for FIRE RESISTANCE, as EN 13501-1 classes reaction to fire); the requirement column has one leftOut reason; unknown names the SKE 2.0 rows left out with what they print («TEST NOT PASSED» included) and the ASTM C 1028/07 dry/wet merge where the table makes it.",
+    "2026-12-05, after the review (fixes 2): the options are versions, not colours: optionsGroup «Εκδοχές» / «Versions», and the facts line as the source prints it. The page's introduction prints «Three colours in two patterning versions»: Noir, Lame and Brune, plain and Oxyde; its six headings are those versions. The options are not remodelled as surfaces.",
+    "2026-12-05, after the review (fixes 5): formatGroups «tile» and «slab», as every Kronos record that prints a 120x280 size."
   ],
   "technical": {
     "source": {

@@ -49,8 +49,8 @@
   },
   "facts": [
     {
-      "el": "6 χρώματα",
-      "en": "6 colours"
+      "el": "6 εκδοχές",
+      "en": "6 versions"
     }
   ],
   "keyFacts": [
@@ -67,37 +67,61 @@
       "id": "namur-antique",
       "name": "Namur Antique",
       "swatch": null,
-      "status": "documented"
+      "status": "documented",
+      "group": {
+        "el": "Εκδοχές",
+        "en": "Versions"
+      }
     },
     {
       "id": "gent-antique",
       "name": "Gent Antique",
       "swatch": null,
-      "status": "documented"
+      "status": "documented",
+      "group": {
+        "el": "Εκδοχές",
+        "en": "Versions"
+      }
     },
     {
       "id": "bruges-antique",
       "name": "Bruges Antique",
       "swatch": null,
-      "status": "documented"
+      "status": "documented",
+      "group": {
+        "el": "Εκδοχές",
+        "en": "Versions"
+      }
     },
     {
       "id": "cotto",
       "name": "Cotto",
       "swatch": null,
-      "status": "documented"
+      "status": "documented",
+      "group": {
+        "el": "Εκδοχές",
+        "en": "Versions"
+      }
     },
     {
       "id": "porfido",
       "name": "Porfido",
       "swatch": null,
-      "status": "documented"
+      "status": "documented",
+      "group": {
+        "el": "Εκδοχές",
+        "en": "Versions"
+      }
     },
     {
       "id": "flamed",
       "name": "Flamed",
       "swatch": null,
-      "status": "documented"
+      "status": "documented",
+      "group": {
+        "el": "Εκδοχές",
+        "en": "Versions"
+      }
     }
   ],
   "surfaces": [],

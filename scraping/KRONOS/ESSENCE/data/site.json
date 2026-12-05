@@ -3,6 +3,10 @@
   "category": "tiles",
   "sub": "wood",
   "options": "colours",
+  "optionsGroup": {
+    "el": "Εκδοχές",
+    "en": "Versions"
+  },
   "copy": {
     "summary": {
       "el": "Πλακίδια όψης ξύλου για δάπεδα και τοίχους, σε εσωτερικούς και εξωτερικούς χώρους, στη φυσική εκδοχή και στην ανάγλυφη εκδοχή deck.",
@@ -17,8 +21,8 @@
   },
   "facts": [
     {
-      "el": "9 χρώματα",
-      "en": "9 colours"
+      "el": "4 χρώματα, 2 επιφάνειες (Natural και Deck) και 2 ριγέ πλάκες",
+      "en": "4 colours, 2 surfaces (Natural and Deck) and 2 striped slabs"
     },
     {
       "el": "6 mm, 9 mm και 20 mm",
@@ -173,6 +177,7 @@
     "formatGroups: «slab» added for the 120x280 6 mm rows, as Pierre Vive did.",
     "Media: card Essence_11 (living room, wood-look plank floor) and hero Essence_2 (living room, 1297×800), chosen after looking at the fourteen settings photographs; the alt names no colour.",
     "Listellato (the catalogue's «Mosaico Listellato», a Mosaics-tab row) is typed «Strip», as the brief asks for a listellato.",
-    "2026-12-05, after phase 2 (orchestrator): the 9 mm / 10 mm conflict settled on the owner's word («Trust the website, 9 mm»): the codes withheld for it are shown and the thickness flag removed; the unknown sentence says so."
+    "2026-12-05, after phase 2 (orchestrator): the 9 mm / 10 mm conflict settled on the owner's word («Trust the website, 9 mm»): the codes withheld for it are shown and the thickness flag removed; the unknown sentence says so.",
+    "2026-12-05, after the review (fixes 2): the options are versions, not colours: optionsGroup «Εκδοχές» / «Versions», and the facts line as the source prints it. The catalogue Essence Simply wood, PDF pages 4 and 5: «The 2 Natural and Deck surfaces», «three … colours: Pure, Ambre and Musk» (9 and 20 mm), «Pure, Ambre and the darker Moka» at 6 mm, and «two striped decorative slabs … called Dark Strip and Light Strip»: four colours (Pure, Ambre, Musk, Moka), two surfaces, two striped slabs. The website's nine headings are those versions (Pure Deck, Ambre Deck, Musk Deck among them). The options are not remodelled as surfaces."
   ]
 }

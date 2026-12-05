@@ -3,6 +3,10 @@
   "category": "tiles",
   "sub": "stone",
   "options": "colours",
+  "optionsGroup": {
+    "el": "Εκδοχές",
+    "en": "Versions"
+  },
   "copy": {
     "summary": {
       "en": "Carrière du Kronos offers a complete range, through the combination of stone and concrete.",
@@ -17,8 +21,8 @@
   },
   "facts": [
     {
-      "el": "6 χρώματα",
-      "en": "6 colours"
+      "el": "3 χρώματα σε 2 εκδοχές",
+      "en": "3 colours in 2 versions"
     }
   ],
   "glossary": {
@@ -198,7 +202,8 @@
     "Skeleton written by kronos-build/tools/skeleton.py (2026-12-05); the option images and the decor grouping come from build_kronos.py.",
     "Phase 2, 2026-12-05 (builder c): copy selected from the page's introduction; the photographs of the settings gallery were looked at (contact sheet) and the card and hero chosen from them; the technical table, the document titles and the cross-check readings are written in collected.json's notes. The thickness conflict (9 mm on the website, 10 mm in the catalogue) is flagged rather than withheld because it concerns every 9 mm code of the record; withholding would leave only the 18 mm and 20 mm rows.",
     "2026-12-05, after phase 2 (orchestrator): the 9 mm / 10 mm conflict settled on the owner's word («Trust the website, 9 mm»): the codes withheld for it are shown and the thickness flag removed; the unknown sentence says so.",
-    "2026-12-05, after the review (fixes 3, 4): one rule for the Kronos technical tables: the «CONF» slip rows are shown wherever a sheet prints them; the dimensional rows show the figures the sheet prints per row (its test results, where it prints them); the source line reads «Kronos, <sheet title>, technical sheet (one page)»; one Greek per label («Αντίδραση στη φωτιά» for FIRE RESISTANCE, as EN 13501-1 classes reaction to fire); the requirement column has one leftOut reason; unknown names the SKE 2.0 rows left out with what they print («TEST NOT PASSED» included) and the ASTM C 1028/07 dry/wet merge where the table makes it."
+    "2026-12-05, after the review (fixes 3, 4): one rule for the Kronos technical tables: the «CONF» slip rows are shown wherever a sheet prints them; the dimensional rows show the figures the sheet prints per row (its test results, where it prints them); the source line reads «Kronos, <sheet title>, technical sheet (one page)»; one Greek per label («Αντίδραση στη φωτιά» for FIRE RESISTANCE, as EN 13501-1 classes reaction to fire); the requirement column has one leftOut reason; unknown names the SKE 2.0 rows left out with what they print («TEST NOT PASSED» included) and the ASTM C 1028/07 dry/wet merge where the table makes it.",
+    "2026-12-05, after the review (fixes 2): the options are versions, not colours: optionsGroup «Εκδοχές» / «Versions», and the facts line as the source prints it. The catalogue CARRIERE DU KRONOS, PDF page 4, prints the three colours BRUGES, GENT and NAMUR in two appearances, «NOBLE APPEARANCE» and «ANCIENT APPEARANCE»; the website's six headings are Namur, Gent and Bruges, plain and Antique. The options are not remodelled as surfaces."
   ],
   "name": {
     "use": "Carrière du Kronos",

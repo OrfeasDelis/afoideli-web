@@ -49,8 +49,8 @@
   },
   "facts": [
     {
-      "el": "6 χρώματα",
-      "en": "6 colours"
+      "el": "3 χρώματα σε 2 εκδοχές",
+      "en": "3 colours in 2 versions"
     }
   ],
   "keyFacts": [
@@ -67,37 +67,61 @@
       "id": "namur",
       "name": "Namur",
       "swatch": "/media/kronos/carriere-du-kronos/namur-1.webp",
-      "status": "documented"
+      "status": "documented",
+      "group": {
+        "el": "Εκδοχές",
+        "en": "Versions"
+      }
     },
     {
       "id": "gent",
       "name": "Gent",
       "swatch": "/media/kronos/carriere-du-kronos/gent-1.webp",
-      "status": "documented"
+      "status": "documented",
+      "group": {
+        "el": "Εκδοχές",
+        "en": "Versions"
+      }
     },
     {
       "id": "bruges",
       "name": "Bruges",
       "swatch": "/media/kronos/carriere-du-kronos/bruges-1.webp",
-      "status": "documented"
+      "status": "documented",
+      "group": {
+        "el": "Εκδοχές",
+        "en": "Versions"
+      }
     },
     {
       "id": "namur-antique",
       "name": "Namur Antique",
       "swatch": "/media/kronos/carriere-du-kronos/antique-namur-1.webp",
-      "status": "documented"
+      "status": "documented",
+      "group": {
+        "el": "Εκδοχές",
+        "en": "Versions"
+      }
     },
     {
       "id": "gent-antique",
       "name": "Gent Antique",
       "swatch": "/media/kronos/carriere-du-kronos/antique-gent-1.webp",
-      "status": "documented"
+      "status": "documented",
+      "group": {
+        "el": "Εκδοχές",
+        "en": "Versions"
+      }
     },
     {
       "id": "bruges-antique",
       "name": "Bruges Antique",
       "swatch": "/media/kronos/carriere-du-kronos/antique-bruges-1.webp",
-      "status": "documented"
+      "status": "documented",
+      "group": {
+        "el": "Εκδοχές",
+        "en": "Versions"
+      }
     }
   ],
   "surfaces": [],

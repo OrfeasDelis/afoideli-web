@@ -41,8 +41,8 @@
   },
   "facts": [
     {
-      "el": "9 χρώματα",
-      "en": "9 colours"
+      "el": "4 χρώματα, 2 επιφάνειες (Natural και Deck) και 2 ριγέ πλάκες",
+      "en": "4 colours, 2 surfaces (Natural and Deck) and 2 striped slabs"
     },
     {
       "el": "6 mm, 9 mm και 20 mm",
@@ -63,55 +63,91 @@
       "id": "pure",
       "name": "Pure",
       "swatch": "/media/kronos/essence/pure-1-151x1024.webp",
-      "status": "documented"
+      "status": "documented",
+      "group": {
+        "el": "Εκδοχές",
+        "en": "Versions"
+      }
     },
     {
       "id": "ambre",
       "name": "Ambre",
       "swatch": "/media/kronos/essence/ambre-1-151x1024.webp",
-      "status": "documented"
+      "status": "documented",
+      "group": {
+        "el": "Εκδοχές",
+        "en": "Versions"
+      }
     },
     {
       "id": "musk",
       "name": "Musk",
       "swatch": "/media/kronos/essence/musk-1-151x1024.webp",
-      "status": "documented"
+      "status": "documented",
+      "group": {
+        "el": "Εκδοχές",
+        "en": "Versions"
+      }
     },
     {
       "id": "moka",
       "name": "Moka",
       "swatch": "/media/kronos/essence/maximoka-1.webp",
-      "status": "documented"
+      "status": "documented",
+      "group": {
+        "el": "Εκδοχές",
+        "en": "Versions"
+      }
     },
     {
       "id": "strip-light",
       "name": "Strip Light",
       "swatch": "/media/kronos/essence/striplight.webp",
-      "status": "documented"
+      "status": "documented",
+      "group": {
+        "el": "Εκδοχές",
+        "en": "Versions"
+      }
     },
     {
       "id": "strip-dark",
       "name": "Strip Dark",
       "swatch": "/media/kronos/essence/stripdark.webp",
-      "status": "documented"
+      "status": "documented",
+      "group": {
+        "el": "Εκδοχές",
+        "en": "Versions"
+      }
     },
     {
       "id": "pure-deck",
       "name": "Pure Deck",
       "swatch": "/media/kronos/essence/puredeck-1-151x1024.webp",
-      "status": "documented"
+      "status": "documented",
+      "group": {
+        "el": "Εκδοχές",
+        "en": "Versions"
+      }
     },
     {
       "id": "ambre-deck",
       "name": "Ambre Deck",
       "swatch": "/media/kronos/essence/ambredeck-1-151x1024.webp",
-      "status": "documented"
+      "status": "documented",
+      "group": {
+        "el": "Εκδοχές",
+        "en": "Versions"
+      }
     },
     {
       "id": "musk-deck",
       "name": "Musk Deck",
       "swatch": "/media/kronos/essence/muskdeck-1-151x1024.webp",
-      "status": "documented"
+      "status": "documented",
+      "group": {
+        "el": "Εκδοχές",
+        "en": "Versions"
+      }
     }
   ],
   "surfaces": [],

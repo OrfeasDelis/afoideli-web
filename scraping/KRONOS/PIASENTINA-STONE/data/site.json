@@ -57,7 +57,8 @@
     }
   ],
   "formatGroups": [
-    "tile"
+    "tile",
+    "slab"
   ],
   "roles": {},
   "media": {
@@ -146,7 +147,8 @@
   ],
   "notes": [
     "Skeleton written by kronos-build/tools/skeleton.py (2026-12-05); the option images and the decor grouping come from build_kronos.py.",
-    "Phase 2, 2026-12-05 (builder c): the options are named «Surfaces» as the catalogue's page «Superfici / Surfaces» (PDF page 21) names Velvet, Flamed and Milled; uses from the catalogue's FLOOR and WALL captions; card and hero chosen after looking at the nine settings photographs. The skeleton's variants (Mix, Flamed Milled) are kept."
+    "Phase 2, 2026-12-05 (builder c): the options are named «Surfaces» as the catalogue's page «Superfici / Surfaces» (PDF page 21) names Velvet, Flamed and Milled; uses from the catalogue's FLOOR and WALL captions; card and hero chosen after looking at the nine settings photographs. The skeleton's variants (Mix, Flamed Milled) are kept.",
+    "2026-12-05, after the review (fixes 5): formatGroups «tile» and «slab», as every Kronos record that prints a 120x280 size."
   ],
   "optionsGroup": {
     "el": "Επιφάνειες",
