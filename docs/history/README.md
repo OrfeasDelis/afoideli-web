@@ -10,6 +10,7 @@ The record of how the site was planned and built, kept as it was written. Nothin
 | [`prompts/`](prompts/) | One-off prompts, kept for reference. |
 | [`round-17/`](round-17/) | The round 17 reports that a test, a record or the launch list still cites (below). |
 | [`round-19/claude-md-changes.md`](round-19/claude-md-changes.md) | `CLAUDE.md` rewritten on 2026-11-26, line by line. |
+| [`round-23/claude-md-cut.md`](round-23/claude-md-cut.md) | `CLAUDE.md` cut to its rules on 2026-12-05, rule by rule. |
 
 ## Round 17's reports
 
