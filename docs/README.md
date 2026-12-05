@@ -24,7 +24,7 @@
 | [`DECISIONS.md`](DECISIONS.md) and [`decisions/`](decisions/) | Every decision, as it was taken: the owner's words, what changed, what was checked, what was left open. `DECISIONS.md` holds the standing rules and lists every entry; the entries are the files of `decisions/`, one per round or wave. |
 | [`history/SITE_PLAN.md`](history/SITE_PLAN.md) | The first plan: sitemap and addresses, record schemas, components, the build checklist. |
 | [`history/AFOI-DELI-First-Iteration-Brief.md`](history/AFOI-DELI-First-Iteration-Brief.md) | The owner's first brief. |
-| [`history/round-17/`](history/round-17/) | The last round's reports, one per agent and task; the owner's answers (`owner-answers*.md`); `commit-map.md`. |
+| [`history/round-17/`](history/round-17/) | Round 17's reports that a test, a record or the launch list cites; the owner's answers (`owner-answers*.md`); `commit-map.md`. The other 41 reports were removed on 2026-12-05 and are read from git: [`history/README.md`](history/README.md) lists them and gives the command. |
 | [`history/prompts/`](history/prompts/) | One-off prompts, kept for reference. |
 
 The log is chronological, oldest first (`DECISIONS.md` lists the files of `decisions/` in order), so a later entry can

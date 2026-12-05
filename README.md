@@ -1175,4 +1175,5 @@ and of `docs/styling.md`. In short:
 
 The site was built between October and November 2026 by AI coding agents (Claude) working under the owner's direction.
 That is why the repository carries rules for agents (`CLAUDE.md`) and a decision log kept as the work went
-(`docs/DECISIONS.md`). The first plan, the brief and the agents' reports are in `docs/history/`.
+(`docs/DECISIONS.md`). The first plan, the brief and the agents' reports are in `docs/history/`, or, for the round 17
+reports nothing cites any longer, in git (`docs/history/README.md`).
