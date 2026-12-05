@@ -240,7 +240,7 @@
     "collection.articles": "One entry per code as the page and its article data print it (slip resistance, shade variation, inch sizes), kept for checking; the size rows and decor rows carry the codes.",
     "collection.colours[].printed": "Where the page prints the option: its colour headings, as printed in lower case.",
     "collection.sizes[].printed": "Each table row behind the size row, as printed, kept for checking.",
-    "collection.decors[].finishing": "The row's finishing where not Natural; the decor product does not state it.",
+    "collection.decors[].finishing": "Shown in the row's size, after the printed size, as the size rows show it; kept here as printed.",
     "collection.decors[].kind": "Whether the row is in the Decors or the Mosaics tab; each family's product names its type.",
     "collection.decors[].printedWeb": "The website's row as printed, kept for checking.",
     "collection.images[].code": "The article code a row's «View Image» file belongs to; the decor rows tie their own.",
