@@ -61,7 +61,7 @@ The stylesheets are imported once, in order, through `styles/index.css` (`docs/s
 | --- | --- | --- |
 | `content/brands/` | 21 | a maker: name, legal name, web site, summary, logo |
 | `content/collections/` | 42 | a collection: facts, colours, surfaces, formats, technical table, media, downloads |
-| `content/products/` | 536 | a product: type, finishes, formats, key facts, technical table, gallery, downloads |
+| `content/products/` | 535 | a product: type, finishes, formats, key facts, technical table, gallery, downloads |
 | `content/showrooms/` | 2 | Peristeri and Kolonaki: address, phones, hours, photographs |
 | `content/site/` | 4 files | `settings.json` (company, footer, help block, consent, SEO), `navigation.json`, `redirects.json`, `synonyms.json` |
 | `content/taxonomy/` | 1 file | `categories.json`: the 14 categories and their sub-categories |
@@ -100,8 +100,8 @@ Today every record is `review`; `content/` holds no placeholder record (those ar
   `null` in a declared row and references no hidden record, and the site record is published.
 
 `npm run content:check` runs the schemas and these checks without a build, prints the problems by file and field, and
-exits 1 on any; it also refuses a placeholder record. Today it passes (606 files). With `-- --stage=production` it stops
-at the unpublished site record; with every record marked published, it finds the 17 problems the launch list names.
+exits 1 on any; it also refuses a placeholder record. Today it passes (605 files). With `-- --stage=production` it stops
+at the unpublished site record; with every record marked published, it finds the 16 problems the launch list names.
 
 ### What the templates receive
 
