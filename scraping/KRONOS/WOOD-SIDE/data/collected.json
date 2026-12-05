@@ -1,0 +1,1540 @@
+{
+  "retrieved": "2026-12-05",
+  "robots": "kronosceramiche.com, www.kronosceramiche.com and kronosceramiche.it serve the same robots.txt: «User-agent: * / Disallow: /wp-admin/ / Allow: / / Allow: /wp-admin/admin-ajax.php» (read 2026-11-20 for Pierre Vive); the collection pages and the files under /src/uploads/ are allowed.",
+  "brand": {
+    "name": "Kronos Ceramiche",
+    "site": "https://kronosceramiche.com",
+    "about": "Kronos Ceramiche (logo alt text and page titles); KRONOS 2 CERAMICHE SPA (footer)",
+    "sourceUrl": "https://kronosceramiche.com/collections/wood-side/"
+  },
+  "collection": {
+    "name": "Wood Side",
+    "category": "tiles",
+    "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+    "designer": null,
+    "intro": [
+      {
+        "lang": "en",
+        "text": "The clear-cut separations between the spaces are becoming less distinct, the environments are linked together and the outdoor blends into the indoor and viceversa.WOOD SIDE collection proposes the space with no boundaries between outdoors and indoors with the natural irregularities of wood combined with the high performance of porcelain stoneware, offering a durable, versatile, innovative and unique charm product.Four essences to interpret what nature creates.Three planks to reproduce the continuity of parquet.Three sizes to dress the outdoor spaces.",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/"
+      }
+    ],
+    "features": [],
+    "colours": [
+      {
+        "name": "Oak",
+        "code": null,
+        "swatch": null,
+        "printed": "headings «oak»",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/"
+      },
+      {
+        "name": "Nut",
+        "code": null,
+        "swatch": null,
+        "printed": "headings «nut»",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/"
+      }
+    ],
+    "surfaces": [],
+    "sizes": [
+      {
+        "size": "26,5x180 - 10 1/2\"x72\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Oak",
+          "Nut"
+        ],
+        "codes": {
+          "Oak": "6506",
+          "Nut": "6508"
+        },
+        "printed": [
+          "oak 26,5x180 | 26,5x180 - 10 1/2\"x72\" | Natural | rectified | 6506 | «Thickness mm: 9» under «oak»",
+          "nut 26,5x180 | 26,5x180 - 10 1/2\"x72\" | Natural | rectified | 6508 | «Thickness mm: 9» under «nut»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/"
+      },
+      {
+        "size": "20x120 - 8\"x48\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Oak",
+          "Nut"
+        ],
+        "codes": {
+          "Oak": "6511",
+          "Nut": "6513"
+        },
+        "printed": [
+          "oak 20x120 | 20x120 - 8\"x48\" | Natural | rectified | 6511 | «Thickness mm: 9» under «oak»",
+          "nut 20x120 | 20x120 - 8\"x48\" | Natural | rectified | 6513 | «Thickness mm: 9» under «nut»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/"
+      },
+      {
+        "size": "20x120 - 8\"x48\" Grip",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Oak",
+          "Nut"
+        ],
+        "codes": {
+          "Oak": "6591",
+          "Nut": "6593"
+        },
+        "printed": [
+          "oak 20x120 | 20x120 - 8\"x48\" | grip | rectified | 6591 | «Thickness mm: 9» under «oak»",
+          "nut 20x120 | 20x120 - 8\"x48\" | grip | rectified | 6593 | «Thickness mm: 9» under «nut»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/"
+      },
+      {
+        "size": "26,5x180 - 10 1/2\"x72\" Grip",
+        "thickness": "20 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Oak",
+          "Nut"
+        ],
+        "codes": {
+          "Oak": "8054",
+          "Nut": "8055"
+        },
+        "printed": [
+          "oak 2.0 26,5x180 | 26,5x180 - 10 1/2\"x72\" | grip | rectified | 8054 | «Thickness mm: 20» under «oak»",
+          "nut 2.0 26,5x180 | 26,5x180 - 10 1/2\"x72\" | grip | rectified | 8055 | «Thickness mm: 20» under «nut»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/"
+      },
+      {
+        "size": "20x120 - 8\"x48\" Grip",
+        "thickness": "20 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Oak",
+          "Nut"
+        ],
+        "codes": {
+          "Oak": "6681",
+          "Nut": "6683"
+        },
+        "printed": [
+          "oak 2.0 20x120 | 20x120 - 8\"x48\" | grip | rectified | 6681 | «Thickness mm: 20» under «oak»",
+          "nut 2.0 20x120 | 20x120 - 8\"x48\" | grip | rectified | 6683 | «Thickness mm: 20» under «nut»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/"
+      },
+      {
+        "size": "40x120 - 16\"x48\" Grip",
+        "thickness": "20 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Oak",
+          "Nut"
+        ],
+        "codes": {
+          "Oak": "6651",
+          "Nut": "6653"
+        },
+        "printed": [
+          "oak doga 2.0 40x120 | 40x120 - 16\"x48\" | grip | rectified | 6651 | «Thickness mm: 20» under «oak»",
+          "nut doga 2.0 40x120 | 40x120 - 16\"x48\" | grip | rectified | 6653 | «Thickness mm: 20» under «nut»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/"
+      }
+    ],
+    "decors": [
+      {
+        "name": "Oak Mosaico",
+        "family": "Mosaico",
+        "kind": "mosaic",
+        "size": "30x30 - 12\"x12\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "6551",
+        "image": "images/products/oak/6551-3.jpg",
+        "printedWeb": "oak mosaico | 30x30 - 12\"x12\" | Natural | rectified | «Mosaics» under «oak»",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/"
+      },
+      {
+        "name": "Oak Sticks",
+        "family": "Sticks",
+        "kind": "mosaic",
+        "size": "30x30 - 12\"x12\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "6606",
+        "image": "images/products/oak/6606-3.jpg",
+        "printedWeb": "oak sticks | 30x30 - 12\"x12\" | Natural | rectified | «Mosaics» under «oak»",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/"
+      },
+      {
+        "name": "Oak Strip",
+        "family": "Strip",
+        "kind": "mosaic",
+        "size": "10x60 - 4\"x24\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "6611",
+        "image": "images/products/oak/6611-3.jpg",
+        "printedWeb": "oak strip | 10x60 - 4\"x24\" | Natural | rectified | «Mosaics» under «oak»",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/"
+      },
+      {
+        "name": "Wood Medium",
+        "family": "Wood Medium",
+        "kind": "mosaic",
+        "size": "30x30 - 12\"x12\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "6617",
+        "image": "images/products/oak/6617-3.jpg",
+        "printedWeb": "wood medium | 30x30 - 12\"x12\" | Natural | rectified | «Mosaics» under «oak»",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/"
+      },
+      {
+        "name": "Nut Mosaico",
+        "family": "Mosaico",
+        "kind": "mosaic",
+        "size": "30x30 - 12\"x12\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "6553",
+        "image": "images/products/nut/6553-3.jpg",
+        "printedWeb": "nut mosaico | 30x30 - 12\"x12\" | Natural | rectified | «Mosaics» under «nut»",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/"
+      },
+      {
+        "name": "Nut Sticks",
+        "family": "Sticks",
+        "kind": "mosaic",
+        "size": "30x30 - 12\"x12\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "6608",
+        "image": "images/products/nut/6608-3.jpg",
+        "printedWeb": "nut sticks | 30x30 - 12\"x12\" | Natural | rectified | «Mosaics» under «nut»",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/"
+      },
+      {
+        "name": "Nut Strip",
+        "family": "Strip",
+        "kind": "mosaic",
+        "size": "10x60 - 4\"x24\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "6613",
+        "image": "images/products/nut/6613-3.jpg",
+        "printedWeb": "nut strip | 10x60 - 4\"x24\" | Natural | rectified | «Mosaics» under «nut»",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/"
+      }
+    ],
+    "technical": [],
+    "applications": [],
+    "images": [
+      {
+        "file": "images/products/oak/6506-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/6506-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "kind": "product",
+        "caption": null,
+        "width": 133,
+        "height": 900,
+        "code": "6506",
+        "group": "oak"
+      },
+      {
+        "file": "images/products/oak/6511-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/6511-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "kind": "product",
+        "caption": null,
+        "width": 150,
+        "height": 900,
+        "code": "6511",
+        "group": "oak"
+      },
+      {
+        "file": "images/products/oak/6591-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/6591-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "kind": "product",
+        "caption": null,
+        "width": 150,
+        "height": 900,
+        "code": "6591",
+        "group": "oak"
+      },
+      {
+        "file": "images/products/oak/8054-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8054-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "kind": "product",
+        "caption": null,
+        "width": 133,
+        "height": 900,
+        "code": "8054",
+        "group": "oak"
+      },
+      {
+        "file": "images/products/oak/6681-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/6681-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "kind": "product",
+        "caption": null,
+        "width": 150,
+        "height": 900,
+        "code": "6681",
+        "group": "oak"
+      },
+      {
+        "file": "images/products/oak/6651-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/6651-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "kind": "product",
+        "caption": null,
+        "width": 300,
+        "height": 900,
+        "code": "6651",
+        "group": "oak"
+      },
+      {
+        "file": "images/products/oak/6551-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/6551-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "6551",
+        "group": "oak"
+      },
+      {
+        "file": "images/products/oak/6606-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/6606-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "6606",
+        "group": "oak"
+      },
+      {
+        "file": "images/products/oak/6611-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/6611-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 900,
+        "height": 150,
+        "code": "6611",
+        "group": "oak"
+      },
+      {
+        "file": "images/products/oak/6617-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/6617-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "6617",
+        "group": "oak"
+      },
+      {
+        "file": "images/products/nut/6508-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/6508-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "kind": "product",
+        "caption": null,
+        "width": 133,
+        "height": 900,
+        "code": "6508",
+        "group": "nut"
+      },
+      {
+        "file": "images/products/nut/6513-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/6513-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "kind": "product",
+        "caption": null,
+        "width": 150,
+        "height": 900,
+        "code": "6513",
+        "group": "nut"
+      },
+      {
+        "file": "images/products/nut/6593-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/6593-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "kind": "product",
+        "caption": null,
+        "width": 150,
+        "height": 900,
+        "code": "6593",
+        "group": "nut"
+      },
+      {
+        "file": "images/products/nut/8055-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8055-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "kind": "product",
+        "caption": null,
+        "width": 133,
+        "height": 900,
+        "code": "8055",
+        "group": "nut"
+      },
+      {
+        "file": "images/products/nut/6683-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/6683-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "kind": "product",
+        "caption": null,
+        "width": 150,
+        "height": 900,
+        "code": "6683",
+        "group": "nut"
+      },
+      {
+        "file": "images/products/nut/6653-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/6653-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "kind": "product",
+        "caption": null,
+        "width": 300,
+        "height": 900,
+        "code": "6653",
+        "group": "nut"
+      },
+      {
+        "file": "images/products/nut/6553-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/6553-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "6553",
+        "group": "nut"
+      },
+      {
+        "file": "images/products/nut/6608-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/6608-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "6608",
+        "group": "nut"
+      },
+      {
+        "file": "images/products/nut/6613-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/6613-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 900,
+        "height": 150,
+        "code": "6613",
+        "group": "nut"
+      },
+      {
+        "file": "images/colours/oak/oak_1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/oak_1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "kind": "colour",
+        "caption": null,
+        "width": 300,
+        "height": 900,
+        "group": "oak"
+      },
+      {
+        "file": "images/colours/oak/oak_2.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/oak_2.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "kind": "colour",
+        "caption": null,
+        "width": 300,
+        "height": 900,
+        "group": "oak"
+      },
+      {
+        "file": "images/colours/oak/oak_3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/oak_3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "kind": "colour",
+        "caption": null,
+        "width": 300,
+        "height": 900,
+        "group": "oak"
+      },
+      {
+        "file": "images/colours/oak/grid_oak.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/grid_oak.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "kind": "laying pattern",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "oak"
+      },
+      {
+        "file": "images/colours/nut/nut_1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/nut_1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "kind": "colour",
+        "caption": null,
+        "width": 300,
+        "height": 900,
+        "group": "nut"
+      },
+      {
+        "file": "images/colours/nut/nut_2.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/nut_2.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "kind": "colour",
+        "caption": null,
+        "width": 300,
+        "height": 900,
+        "group": "nut"
+      },
+      {
+        "file": "images/colours/nut/nut_3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/nut_3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "kind": "colour",
+        "caption": null,
+        "width": 300,
+        "height": 900,
+        "group": "nut"
+      },
+      {
+        "file": "images/colours/nut/grid_nut.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/grid_nut.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "kind": "laying pattern",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "nut"
+      },
+      {
+        "file": "images/settings/Woodside_7.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/11/Woodside_7.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 813,
+        "height": 900
+      },
+      {
+        "file": "images/settings/Woodside_8.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/11/Woodside_8.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1033,
+        "height": 900
+      },
+      {
+        "file": "images/settings/Woodside_9.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/11/Woodside_9.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 745,
+        "height": 900
+      },
+      {
+        "file": "images/settings/Woodside_1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/11/Woodside_1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1350,
+        "height": 900
+      },
+      {
+        "file": "images/settings/Woodside_2.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/11/Woodside_2.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1350,
+        "height": 900
+      },
+      {
+        "file": "images/settings/Woodside_3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/11/Woodside_3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 720,
+        "height": 900
+      },
+      {
+        "file": "images/settings/Woodside_4.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/11/Woodside_4.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1626,
+        "height": 900
+      },
+      {
+        "file": "images/settings/Woodside_5.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/11/Woodside_5.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1626,
+        "height": 900
+      },
+      {
+        "file": "images/settings/Woodside_6.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/11/Woodside_6.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 943,
+        "height": 900
+      },
+      {
+        "file": "images/page/pavimento-rivestimento-bagno-effetto-legno-1-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2026/05/pavimento-rivestimento-bagno-effetto-legno-1-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "kind": "page",
+        "caption": null,
+        "width": 1320,
+        "height": 564
+      },
+      {
+        "file": "images/page/pavimento-rivestimento-bagno-effetto-legno-1-m.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2026/05/pavimento-rivestimento-bagno-effetto-legno-1-m.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "kind": "page",
+        "caption": null,
+        "width": 441,
+        "height": 660
+      },
+      {
+        "file": "images/page/Hotel-Bellaria-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/Hotel-Bellaria-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "kind": "page",
+        "caption": null,
+        "width": 720,
+        "height": 860
+      },
+      {
+        "file": "images/page/Golfclub-Casalunga_3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2014/11/Golfclub-Casalunga_3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "kind": "page",
+        "caption": null,
+        "width": 720,
+        "height": 860
+      },
+      {
+        "file": "images/page/Cima-Mirandola-IE.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/Cima-Mirandola-IE.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "kind": "page",
+        "caption": null,
+        "width": 720,
+        "height": 860
+      },
+      {
+        "file": "images/page/Karlsruhe-Villa_a.jpeg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/01/Karlsruhe-Villa_a.jpeg",
+        "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "kind": "page",
+        "caption": null,
+        "width": 800,
+        "height": 800,
+        "savedIn": "KRONOS/PRIMA-MATERIA"
+      },
+      {
+        "file": "images/page/Youmami-hotel.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/01/Youmami-hotel.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "kind": "page",
+        "caption": null,
+        "width": 800,
+        "height": 800
+      },
+      {
+        "file": "images/page/Buchs-Geco-Maple-c.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2021/09/Buchs-Geco-Maple-c.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "kind": "page",
+        "caption": null,
+        "width": 800,
+        "height": 800
+      },
+      {
+        "file": "images/page/hilton.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2021/08/hilton.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "kind": "page",
+        "caption": null,
+        "width": 800,
+        "height": 800,
+        "savedIn": "KRONOS/PRIMA-MATERIA"
+      },
+      {
+        "file": "images/page/Tahiti-mare-jesolo_25.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2020/10/Tahiti-mare-jesolo_25.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "kind": "page",
+        "caption": null,
+        "width": 800,
+        "height": 800,
+        "savedIn": "KRONOS/PRIMA-MATERIA"
+      },
+      {
+        "file": "images/page/Hotel-the-Link_3_anteprima.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2020/02/Hotel-the-Link_3_anteprima.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "kind": "page",
+        "caption": null,
+        "width": 720,
+        "height": 860
+      },
+      {
+        "file": "images/page/projects-residence-france.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/projects-residence-france.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "kind": "page",
+        "caption": null,
+        "width": 720,
+        "height": 860,
+        "savedIn": "KRONOS/PRIMA-MATERIA"
+      },
+      {
+        "file": "images/page/projects-private-house.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/projects-private-house.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "kind": "page",
+        "caption": null,
+        "width": 720,
+        "height": 860,
+        "savedIn": "KRONOS/CARRIERE-DU-KRONOS"
+      },
+      {
+        "file": "images/page/W-Hotel-1l.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2020/01/W-Hotel-1l.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "kind": "page",
+        "caption": null,
+        "width": 720,
+        "height": 860
+      },
+      {
+        "file": "images/page/Le-Bocage.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2020/01/Le-Bocage.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "kind": "page",
+        "caption": null,
+        "width": 1128,
+        "height": 564
+      },
+      {
+        "file": "images/page/Top-of-the-Marq-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2020/01/Top-of-the-Marq-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "kind": "page",
+        "caption": null,
+        "width": 720,
+        "height": 860
+      },
+      {
+        "file": "images/page/Le-Fay_Resort_copertina.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/Le-Fay_Resort_copertina.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "kind": "page",
+        "caption": null,
+        "width": 720,
+        "height": 860,
+        "savedIn": "KRONOS/ROCKS"
+      },
+      {
+        "file": "images/page/Sporting-Club-Sassuolo_7.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2018/11/Sporting-Club-Sassuolo_7.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "kind": "page",
+        "caption": null,
+        "width": 720,
+        "height": 820
+      },
+      {
+        "file": "images/page/Abitazione-privata-Florida_copertina.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2020/01/Abitazione-privata-Florida_copertina.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "kind": "page",
+        "caption": null,
+        "width": 720,
+        "height": 860
+      },
+      {
+        "file": "images/page/Tergesteo.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2018/11/Tergesteo.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "kind": "page",
+        "caption": null,
+        "width": 720,
+        "height": 860,
+        "savedIn": "KRONOS/CARRIERE-DU-KRONOS"
+      },
+      {
+        "file": "images/page/Hotel-Stroblhof.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/Hotel-Stroblhof.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "kind": "page",
+        "caption": null,
+        "width": 720,
+        "height": 860,
+        "savedIn": "KRONOS/ROCKS"
+      },
+      {
+        "file": "images/page/Camping-Cavallino.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2017/04/Camping-Cavallino.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "kind": "page",
+        "caption": null,
+        "width": 720,
+        "height": 860,
+        "savedIn": "KRONOS/ROCKS"
+      },
+      {
+        "file": "images/page/Hotel-Le-Toiny_IE.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/Hotel-Le-Toiny_IE.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "kind": "page",
+        "caption": null,
+        "width": 720,
+        "height": 860
+      },
+      {
+        "file": "images/page/Agriturismo-Volpi.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2016/04/Agriturismo-Volpi.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "kind": "page",
+        "caption": null,
+        "width": 720,
+        "height": 860
+      },
+      {
+        "file": "images/page/Ristorante-Macello_1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2016/11/Ristorante-Macello_1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "kind": "page",
+        "caption": null,
+        "width": 720,
+        "height": 860,
+        "savedIn": "KRONOS/PRIMA-MATERIA"
+      },
+      {
+        "file": "images/page/NOI-Castelfranco_1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2020/01/NOI-Castelfranco_1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "kind": "page",
+        "caption": null,
+        "width": 1200,
+        "height": 798
+      },
+      {
+        "file": "images/page/Hotel-Casali-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2020/01/Hotel-Casali-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "kind": "page",
+        "caption": null,
+        "width": 720,
+        "height": 860
+      },
+      {
+        "file": "images/page/Penna-Tartufi_6.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2015/11/Penna-Tartufi_6.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "kind": "page",
+        "caption": null,
+        "width": 720,
+        "height": 860
+      },
+      {
+        "file": "images/page/wood-look-porcelain-tiles.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2020/02/wood-look-porcelain-tiles.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "kind": "page",
+        "caption": null,
+        "width": 1129,
+        "height": 565,
+        "savedIn": "KRONOS/ESSENCE"
+      }
+    ],
+    "documents": [
+      {
+        "file": "documents/technical-features.pdf",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/09/Woodside.pdf",
+        "title": null,
+        "kind": "technical sheet",
+        "pages": 1,
+        "textFile": "documents/text/technical-features.txt",
+        "label": "Download the technical features",
+        "firstLines": [
+          "CARATTERISTICHE E PROPRIETÀ NORME SECONDO LE NORME",
+          "CHARACTERISTICS OR PROPERTIES STANDARS COMPLIANCE WITH STANDARDS",
+          "CARACTERISTIQUES OU PROPRIETES NORMES CONFORME AUX NORMES",
+          "EIGENSCHAFTEN UND GÜTEMERKMALE NORMEN ENTSPRECHEND DEN NORMEN",
+          "UNI EN 14411 G",
+          "QUALITÀ DELLA SUPERFICIE - SURFACE QUALITY - QUALITE DE LA SURFACE - ISO IL 95% MIN DELLE PISTRELLE DEVE ESSERE"
+        ],
+        "sha256": "2b4e5b7e411fd9d1ae8576bb9fa610bbe9c1dba4dcf49083c554d412932f06fa",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/"
+      }
+    ],
+    "shadeVariation": [
+      {
+        "heading": "oak",
+        "value": "V3",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "printed": "chromatic_variation of the articles under «oak» in the page's article data"
+      },
+      {
+        "heading": "nut",
+        "value": "V3",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/",
+        "printed": "chromatic_variation of the articles under «nut» in the page's article data"
+      }
+    ],
+    "articles": [
+      {
+        "code": "6506",
+        "web": {
+          "product": "oak 26,5x180",
+          "size": "26,5x180 - 10 1/2\"x72\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "oak"
+          ],
+          "productId": "23874",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "10 1/2\"x72\"",
+          "color": "oak",
+          "effect": "wood",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 A",
+          "referring_color": "brown",
+          "collection": "woodside",
+          "catalog": "woodside",
+          "prod_type": "tile"
+        },
+        "image": "images/products/oak/6506-3.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/"
+      },
+      {
+        "code": "6511",
+        "web": {
+          "product": "oak 20x120",
+          "size": "20x120 - 8\"x48\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "oak"
+          ],
+          "productId": "23892",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "8\"x48\"",
+          "color": "oak",
+          "effect": "wood",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 A",
+          "referring_color": "brown",
+          "collection": "woodside",
+          "catalog": "woodside",
+          "prod_type": "tile"
+        },
+        "image": "images/products/oak/6511-3.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/"
+      },
+      {
+        "code": "6591",
+        "web": {
+          "product": "oak 20x120",
+          "size": "20x120 - 8\"x48\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "oak"
+          ],
+          "productId": "23898",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "8\"x48\"",
+          "color": "oak",
+          "effect": "wood",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "brown",
+          "collection": "woodside",
+          "catalog": "woodside",
+          "prod_type": "tile"
+        },
+        "image": "images/products/oak/6591-3.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/"
+      },
+      {
+        "code": "8054",
+        "web": {
+          "product": "oak 2.0 26,5x180",
+          "size": "26,5x180 - 10 1/2\"x72\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 20",
+          "groups": [
+            "oak"
+          ],
+          "productId": "23926",
+          "thickness": "20",
+          "thickness_inch": "3/4\"",
+          "format_inch": "10 1/2\"x72\"",
+          "color": "oak",
+          "effect": "wood",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "brown",
+          "collection": "ske 2.0 woodside, woodside",
+          "catalog": "woodside",
+          "prod_type": "tile"
+        },
+        "image": "images/products/oak/8054-3.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/"
+      },
+      {
+        "code": "6681",
+        "web": {
+          "product": "oak 2.0 20x120",
+          "size": "20x120 - 8\"x48\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 20",
+          "groups": [
+            "oak"
+          ],
+          "productId": "23932",
+          "thickness": "20",
+          "thickness_inch": "3/4\"",
+          "format_inch": "8\"x48\"",
+          "color": "oak",
+          "effect": "wood",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "brown",
+          "collection": "ske 2.0 woodside, woodside",
+          "catalog": "woodside",
+          "prod_type": "tile"
+        },
+        "image": "images/products/oak/6681-3.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/"
+      },
+      {
+        "code": "6651",
+        "web": {
+          "product": "oak doga 2.0 40x120",
+          "size": "40x120 - 16\"x48\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 20",
+          "groups": [
+            "oak"
+          ],
+          "productId": "23941",
+          "thickness": "20",
+          "thickness_inch": "3/4\"",
+          "format_inch": "16\"x48\"",
+          "color": "oak",
+          "effect": "wood",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "brown",
+          "collection": "ske 2.0 woodside, woodside",
+          "catalog": "woodside",
+          "prod_type": "tile"
+        },
+        "image": "images/products/oak/6651-3.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/"
+      },
+      {
+        "code": "6551",
+        "web": {
+          "product": "oak mosaico",
+          "size": "30x30 - 12\"x12\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "oak"
+          ],
+          "productId": "23906",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "12\"x12\"",
+          "color": "oak",
+          "effect": "wood",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 A",
+          "referring_color": "brown",
+          "collection": "woodside",
+          "catalog": "woodside",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/oak/6551-3.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/"
+      },
+      {
+        "code": "6606",
+        "web": {
+          "product": "oak sticks",
+          "size": "30x30 - 12\"x12\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "oak"
+          ],
+          "productId": "23912",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "12\"x12\"",
+          "color": "oak",
+          "effect": "wood",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 A",
+          "referring_color": "brown",
+          "collection": "woodside",
+          "catalog": "woodside",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/oak/6606-3.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/"
+      },
+      {
+        "code": "6611",
+        "web": {
+          "product": "oak strip",
+          "size": "10x60 - 4\"x24\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "oak"
+          ],
+          "productId": "23918",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "4\"x24\"",
+          "color": "oak",
+          "effect": "wood",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 A",
+          "referring_color": "brown",
+          "collection": "woodside",
+          "catalog": "woodside",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/oak/6611-3.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/"
+      },
+      {
+        "code": "6617",
+        "web": {
+          "product": "wood medium",
+          "size": "30x30 - 12\"x12\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "oak"
+          ],
+          "productId": "23924",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "12\"x12\"",
+          "color": "oak",
+          "effect": "wood",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 A",
+          "referring_color": "brown",
+          "collection": "woodside",
+          "catalog": "woodside",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/oak/6617-3.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/"
+      },
+      {
+        "code": "6508",
+        "web": {
+          "product": "nut 26,5x180",
+          "size": "26,5x180 - 10 1/2\"x72\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "nut"
+          ],
+          "productId": "23877",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "10 1/2\"x72\"",
+          "color": "nut",
+          "effect": "wood",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 A",
+          "referring_color": "brown",
+          "collection": "woodside",
+          "catalog": "woodside",
+          "prod_type": "tile"
+        },
+        "image": "images/products/nut/6508-3.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/"
+      },
+      {
+        "code": "6513",
+        "web": {
+          "product": "nut 20x120",
+          "size": "20x120 - 8\"x48\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "nut"
+          ],
+          "productId": "23895",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "8\"x48\"",
+          "color": "nut",
+          "effect": "wood",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 A",
+          "referring_color": "brown",
+          "collection": "woodside",
+          "catalog": "woodside",
+          "prod_type": "tile"
+        },
+        "image": "images/products/nut/6513-3.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/"
+      },
+      {
+        "code": "6593",
+        "web": {
+          "product": "nut 20x120",
+          "size": "20x120 - 8\"x48\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "nut"
+          ],
+          "productId": "23903",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "8\"x48\"",
+          "color": "nut",
+          "effect": "wood",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "brown",
+          "collection": "woodside",
+          "catalog": "woodside",
+          "prod_type": "tile"
+        },
+        "image": "images/products/nut/6593-3.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/"
+      },
+      {
+        "code": "8055",
+        "web": {
+          "product": "nut 2.0 26,5x180",
+          "size": "26,5x180 - 10 1/2\"x72\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 20",
+          "groups": [
+            "nut"
+          ],
+          "productId": "23929",
+          "thickness": "20",
+          "thickness_inch": "3/4\"",
+          "format_inch": "10 1/2\"x72\"",
+          "color": "nut",
+          "effect": "wood",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "brown",
+          "collection": "ske 2.0 woodside, woodside",
+          "catalog": "woodside",
+          "prod_type": "tile"
+        },
+        "image": "images/products/nut/8055-3.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/"
+      },
+      {
+        "code": "6683",
+        "web": {
+          "product": "nut 2.0 20x120",
+          "size": "20x120 - 8\"x48\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 20",
+          "groups": [
+            "nut"
+          ],
+          "productId": "23935",
+          "thickness": "20",
+          "thickness_inch": "3/4\"",
+          "format_inch": "8\"x48\"",
+          "color": "nut",
+          "effect": "wood",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "brown",
+          "collection": "ske 2.0 woodside, woodside",
+          "catalog": "woodside",
+          "prod_type": "tile"
+        },
+        "image": "images/products/nut/6683-3.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/"
+      },
+      {
+        "code": "6653",
+        "web": {
+          "product": "nut doga 2.0 40x120",
+          "size": "40x120 - 16\"x48\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 20",
+          "groups": [
+            "nut"
+          ],
+          "productId": "23944",
+          "thickness": "20",
+          "thickness_inch": "3/4\"",
+          "format_inch": "16\"x48\"",
+          "color": "nut",
+          "effect": "wood",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "brown",
+          "collection": "ske 2.0 woodside, woodside",
+          "catalog": "woodside",
+          "prod_type": "tile"
+        },
+        "image": "images/products/nut/6653-3.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/"
+      },
+      {
+        "code": "6553",
+        "web": {
+          "product": "nut mosaico",
+          "size": "30x30 - 12\"x12\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "nut"
+          ],
+          "productId": "23909",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "12\"x12\"",
+          "color": "nut",
+          "effect": "wood",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 A",
+          "referring_color": "brown",
+          "collection": "woodside",
+          "catalog": "woodside",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/nut/6553-3.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/"
+      },
+      {
+        "code": "6608",
+        "web": {
+          "product": "nut sticks",
+          "size": "30x30 - 12\"x12\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "nut"
+          ],
+          "productId": "23915",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "12\"x12\"",
+          "color": "nut",
+          "effect": "wood",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 A",
+          "referring_color": "brown",
+          "collection": "woodside",
+          "catalog": "woodside",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/nut/6608-3.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/"
+      },
+      {
+        "code": "6613",
+        "web": {
+          "product": "nut strip",
+          "size": "10x60 - 4\"x24\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "nut"
+          ],
+          "productId": "23921",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "4\"x24\"",
+          "color": "nut",
+          "effect": "wood",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 A",
+          "referring_color": "brown",
+          "collection": "woodside",
+          "catalog": "woodside",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/nut/6613-3.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/"
+      }
+    ]
+  },
+  "products": [],
+  "notes": [
+    "Read on 2026-12-05 from the English collection page saved by Firecrawl (raw/page.html, scrape 01a245f3-e1c3-749d-bd37-febc15a5341e): its colour headings, their tables (tabs Sizes, Decors, Mosaics: product, sizes cm/inch, finishing, edge, a «View Image» file and a «Product details» link whose title is the article code) and the page's embedded article data (the script block «grouped_product_json_data»), matched to each row by its image or by size, finishing and edge.",
+    "Names: the website prints colour headings and products in lower case; collected.json writes the record's names in title case («falda lux» → «Falda Lux»), and each decor's name is the row's product as printed in that case; printedWeb keeps each row as printed.",
+    "Options: each colour heading of the page is one option, named as printed.",
+    "Sizes: one row per printed size, thickness, finishing and edge (and surface), with the code of each option the tables print; a finishing other than «Natural» and an edge other than «rectified» follow the size in the row's name, as the tables print them («grip», «heritage»). The thickness is the table's heading («Thickness mm: 9»), else the article data's.",
+    "Decors: one row per code of the Decors and Mosaics tabs; a code printed under several headings is one row. The family is the product's printed name without its colour and surface words.",
+    "Photographs: each heading's lightbox gallery (its first file is the full size of the circle beside the heading) and laying-pattern picture, each row's «View Image» file, the settings gallery and the pictures in the page's text, with their pixel sizes read from the files downloaded on 2026-12-05 (run-fetch.bat). A photo the page shares with another collection is saved once (savedIn).",
+    "Documents: the catalogue behind «Download Catalog» and the one-page technical sheet behind «Scarica la scheda tecnica» (it names no collection); the older catalogue editions behind the cover picture are not collected."
+  ]
+}

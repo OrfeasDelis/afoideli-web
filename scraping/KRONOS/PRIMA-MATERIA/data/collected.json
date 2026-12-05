@@ -1,0 +1,3240 @@
+{
+  "retrieved": "2026-12-05",
+  "robots": "kronosceramiche.com, www.kronosceramiche.com and kronosceramiche.it serve the same robots.txt: «User-agent: * / Disallow: /wp-admin/ / Allow: / / Allow: /wp-admin/admin-ajax.php» (read 2026-11-20 for Pierre Vive); the collection pages and the files under /src/uploads/ are allowed.",
+  "brand": {
+    "name": "Kronos Ceramiche",
+    "site": "https://kronosceramiche.com",
+    "about": "Kronos Ceramiche (logo alt text and page titles); KRONOS 2 CERAMICHE SPA (footer)",
+    "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+  },
+  "collection": {
+    "name": "Prima Materia",
+    "category": "tiles",
+    "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+    "designer": null,
+    "intro": [],
+    "features": [],
+    "colours": [
+      {
+        "name": "Cemento",
+        "code": null,
+        "swatch": null,
+        "printed": "headings «cemento»",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "name": "Cenere",
+        "code": null,
+        "swatch": null,
+        "printed": "headings «cenere»",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "name": "Sandalo",
+        "code": null,
+        "swatch": null,
+        "printed": "headings «sandalo»",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      }
+    ],
+    "surfaces": [],
+    "sizes": [
+      {
+        "size": "80x180 - 32\"x72\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Cemento",
+          "Cenere",
+          "Sandalo"
+        ],
+        "codes": {
+          "Cemento": "8100",
+          "Cenere": "8101",
+          "Sandalo": "8103"
+        },
+        "printed": [
+          "cemento 80x180 | 80x180 - 32\"x72\" | Natural | rectified | 8100 | «Thickness mm: 9» under «cemento»",
+          "cenere 80x180 | 80x180 - 32\"x72\" | Natural | rectified | 8101 | «Thickness mm: 9» under «cenere»",
+          "sandalo 80x180 | 80x180 - 32\"x72\" | Natural | rectified | 8103 | «Thickness mm: 9» under «sandalo»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "size": "80x80 - 32\"x32\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Cemento",
+          "Cenere",
+          "Sandalo"
+        ],
+        "codes": {
+          "Cemento": "8110",
+          "Cenere": "8111",
+          "Sandalo": "8113"
+        },
+        "printed": [
+          "cemento 80x80 | 80x80 - 32\"x32\" | Natural | rectified | 8110 | «Thickness mm: 9» under «cemento»",
+          "cenere 80x80 | 80x80 - 32\"x32\" | Natural | rectified | 8111 | «Thickness mm: 9» under «cenere»",
+          "sandalo 80x80 | 80x80 - 32\"x32\" | Natural | rectified | 8113 | «Thickness mm: 9» under «sandalo»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "size": "40x80 - 16\"x32\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Cemento",
+          "Cenere",
+          "Sandalo"
+        ],
+        "codes": {
+          "Cemento": "8120",
+          "Cenere": "8121",
+          "Sandalo": "8123"
+        },
+        "printed": [
+          "cemento 40x80 | 40x80 - 16\"x32\" | Natural | rectified | 8120 | «Thickness mm: 9» under «cemento»",
+          "cenere 40x80 | 40x80 - 16\"x32\" | Natural | rectified | 8121 | «Thickness mm: 9» under «cenere»",
+          "sandalo 40x80 | 40x80 - 16\"x32\" | Natural | rectified | 8123 | «Thickness mm: 9» under «sandalo»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "size": "40x80 - 16\"x32\" Grip",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Cemento",
+          "Cenere",
+          "Sandalo"
+        ],
+        "codes": {
+          "Cemento": "8135",
+          "Cenere": "8136",
+          "Sandalo": "8138"
+        },
+        "printed": [
+          "cemento 40x80 | 40x80 - 16\"x32\" | grip | rectified | 8135 | «Thickness mm: 9» under «cemento»",
+          "cenere 40x80 | 40x80 - 16\"x32\" | grip | rectified | 8136 | «Thickness mm: 9» under «cenere»",
+          "sandalo 40x80 | 40x80 - 16\"x32\" | grip | rectified | 8138 | «Thickness mm: 9» under «sandalo»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "size": "60x120 - 24\"x48\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Cemento",
+          "Cenere",
+          "Sandalo"
+        ],
+        "codes": {
+          "Cemento": "8140",
+          "Cenere": "8141",
+          "Sandalo": "8143"
+        },
+        "printed": [
+          "cemento 60x120 | 60x120 - 24\"x48\" | Natural | rectified | 8140 | «Thickness mm: 9» under «cemento»",
+          "cenere 60x120 | 60x120 - 24\"x48\" | Natural | rectified | 8141 | «Thickness mm: 9» under «cenere»",
+          "sandalo 60x120 | 60x120 - 24\"x48\" | Natural | rectified | 8143 | «Thickness mm: 9» under «sandalo»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "size": "60x120 - 24\"x48\" Grip",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Cemento",
+          "Cenere",
+          "Sandalo"
+        ],
+        "codes": {
+          "Cemento": "8155",
+          "Cenere": "8156",
+          "Sandalo": "8158"
+        },
+        "printed": [
+          "cemento 60x120 | 60x120 - 24\"x48\" | grip | rectified | 8155 | «Thickness mm: 9» under «cemento»",
+          "cenere 60x120 | 60x120 - 24\"x48\" | grip | rectified | 8156 | «Thickness mm: 9» under «cenere»",
+          "sandalo 60x120 | 60x120 - 24\"x48\" | grip | rectified | 8158 | «Thickness mm: 9» under «sandalo»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "size": "60x60 - 24\"x24\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Cemento",
+          "Cenere",
+          "Sandalo"
+        ],
+        "codes": {
+          "Cemento": "8231",
+          "Cenere": "8232",
+          "Sandalo": "8233"
+        },
+        "printed": [
+          "cemento 60x60 | 60x60 - 24\"x24\" | Natural | rectified | 8231 | «Thickness mm: 9» under «cemento»",
+          "cenere 60x60 | 60x60 - 24\"x24\" | Natural | rectified | 8232 | «Thickness mm: 9» under «cenere»",
+          "sandalo 60x60 | 60x60 - 24\"x24\" | Natural | rectified | 8233 | «Thickness mm: 9» under «sandalo»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "size": "60x60 - 24\"x24\" Grip",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Cemento",
+          "Cenere",
+          "Sandalo"
+        ],
+        "codes": {
+          "Cemento": "8241",
+          "Cenere": "8242",
+          "Sandalo": "8243"
+        },
+        "printed": [
+          "cemento 60x60 | 60x60 - 24\"x24\" | grip | rectified | 8241 | «Thickness mm: 9» under «cemento»",
+          "cenere 60x60 | 60x60 - 24\"x24\" | grip | rectified | 8242 | «Thickness mm: 9» under «cenere»",
+          "sandalo 60x60 | 60x60 - 24\"x24\" | grip | rectified | 8243 | «Thickness mm: 9» under «sandalo»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "size": "80x180 - 32\"x72\" Grip",
+        "thickness": "20 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Cemento"
+        ],
+        "codes": {
+          "Cemento": "8038"
+        },
+        "printed": [
+          "cemento 2.0 80x180 | 80x180 - 32\"x72\" | grip | rectified | 8038 | «Thickness mm: 20» under «cemento»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "size": "60x60 - 24\"x24\" Grip",
+        "thickness": "20 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Cemento",
+          "Cenere",
+          "Sandalo"
+        ],
+        "codes": {
+          "Cemento": "8062",
+          "Cenere": "8063",
+          "Sandalo": "8064"
+        },
+        "printed": [
+          "cemento 2.0 60x60 | 60x60 - 24\"x24\" | grip | rectified | 8062 | «Thickness mm: 20» under «cemento»",
+          "cenere 2.0 60x60 | 60x60 - 24\"x24\" | grip | rectified | 8063 | «Thickness mm: 20» under «cenere»",
+          "sandalo 2.0 60x60 | 60x60 - 24\"x24\" | grip | rectified | 8064 | «Thickness mm: 20» under «sandalo»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "size": "20x120 - 8\"x48\" Grip",
+        "thickness": "20 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Cemento",
+          "Cenere",
+          "Sandalo"
+        ],
+        "codes": {
+          "Cemento": "8090",
+          "Cenere": "8091",
+          "Sandalo": "8093"
+        },
+        "printed": [
+          "cemento 2.0 20x120 | 20x120 - 8\"x48\" | grip | rectified | 8090 | «Thickness mm: 20» under «cemento»",
+          "cenere 2.0 20x120 | 20x120 - 8\"x48\" | grip | rectified | 8091 | «Thickness mm: 20» under «cenere»",
+          "sandalo 2.0 20x120 | 20x120 - 8\"x48\" | grip | rectified | 8093 | «Thickness mm: 20» under «sandalo»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "size": "40x120 - 16\"x48\" Grip",
+        "thickness": "20 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Cemento",
+          "Cenere",
+          "Sandalo"
+        ],
+        "codes": {
+          "Cemento": "8095",
+          "Cenere": "8096",
+          "Sandalo": "8098"
+        },
+        "printed": [
+          "cemento 2.0 40x120 | 40x120 - 16\"x48\" | grip | rectified | 8095 | «Thickness mm: 20» under «cemento»",
+          "cenere 2.0 40x120 | 40x120 - 16\"x48\" | grip | rectified | 8096 | «Thickness mm: 20» under «cenere»",
+          "sandalo 2.0 40x120 | 40x120 - 16\"x48\" | grip | rectified | 8098 | «Thickness mm: 20» under «sandalo»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      }
+    ],
+    "decors": [
+      {
+        "name": "Cemento Esagono",
+        "family": "Esagono",
+        "kind": "decor",
+        "size": "60x120 - 24\"x48\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "8206",
+        "image": "images/products/cemento/8206-1.jpg",
+        "printedWeb": "cemento esagono | 60x120 - 24\"x48\" | Natural | rectified | «Decors» under «cemento»",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "name": "Cemento Lisca",
+        "family": "Lisca",
+        "kind": "decor",
+        "size": "60x120 - 24\"x48\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "8211",
+        "image": "images/products/cemento/8211-1.jpg",
+        "printedWeb": "cemento lisca | 60x120 - 24\"x48\" | Natural | rectified | «Decors» under «cemento»",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "name": "Cemento 3x3 Mix",
+        "family": "3x3 Mix",
+        "kind": "mosaic",
+        "size": "30x30 - 12\"x12\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "8195",
+        "image": "images/products/cemento/8195-1.jpg",
+        "printedWeb": "cemento 3x3 mix | 30x30 - 12\"x12\" | Natural | rectified | «Mosaics» under «cemento»",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "name": "Cemento Muro 3d",
+        "family": "Muro 3d",
+        "kind": "mosaic",
+        "size": "29x29 - 11 1/2\"x11 1/2\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "8190",
+        "image": "images/products/cemento/8190-1.jpg",
+        "printedWeb": "cemento muro 3d | 29x29 - 11 1/2\"x11 1/2\" | Natural | rectified | «Mosaics» under «cemento»",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "name": "Cemento Stick Mix",
+        "family": "Stick Mix",
+        "kind": "mosaic",
+        "size": "21x40 - 8 1/4\"x16\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "8201",
+        "image": "images/products/cemento/8201-1.jpg",
+        "printedWeb": "cemento stick mix | 21x40 - 8 1/4\"x16\" | Natural | rectified | «Mosaics» under «cemento»",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "name": "Cemento Sunset 3d",
+        "family": "Sunset 3d",
+        "kind": "mosaic",
+        "size": "29x120 - 11 1/2\"x48\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "8221",
+        "image": "images/products/cemento/8221-1.jpg",
+        "printedWeb": "cemento sunset 3d | 29x120 - 11 1/2\"x48\" | Natural | rectified | «Mosaics» under «cemento»",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "name": "Cenere Esagono",
+        "family": "Esagono",
+        "kind": "decor",
+        "size": "60x120 - 24\"x48\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "8207",
+        "image": "images/products/cenere/8207-1.jpg",
+        "printedWeb": "cenere esagono | 60x120 - 24\"x48\" | Natural | rectified | «Decors» under «cenere»",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "name": "Cenere Lisca",
+        "family": "Lisca",
+        "kind": "decor",
+        "size": "60x120 - 24\"x48\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "8212",
+        "image": "images/products/cenere/8212-1.jpg",
+        "printedWeb": "cenere lisca | 60x120 - 24\"x48\" | Natural | rectified | «Decors» under «cenere»",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "name": "Cenere 3x3 Mix",
+        "family": "3x3 Mix",
+        "kind": "mosaic",
+        "size": "30x30 - 12\"x12\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "8196",
+        "image": "images/products/cenere/8196-1.jpg",
+        "printedWeb": "cenere 3x3 mix | 30x30 - 12\"x12\" | Natural | rectified | «Mosaics» under «cenere»",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "name": "Cenere Muro 3d",
+        "family": "Muro 3d",
+        "kind": "mosaic",
+        "size": "29x29 - 11 1/2\"x11 1/2\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "8191",
+        "image": "images/products/cenere/8191-1.jpg",
+        "printedWeb": "cenere muro 3d | 29x29 - 11 1/2\"x11 1/2\" | Natural | rectified | «Mosaics» under «cenere»",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "name": "Cenere Stick Mix",
+        "family": "Stick Mix",
+        "kind": "mosaic",
+        "size": "21x40 - 8 1/4\"x16\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "8202",
+        "image": "images/products/cenere/8202-1.jpg",
+        "printedWeb": "cenere stick mix | 21x40 - 8 1/4\"x16\" | Natural | rectified | «Mosaics» under «cenere»",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "name": "Cenere Sunset 3d",
+        "family": "Sunset 3d",
+        "kind": "mosaic",
+        "size": "29x120 - 11 1/2\"x48\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "8222",
+        "image": "images/products/cenere/8222-1.jpg",
+        "printedWeb": "cenere sunset 3d | 29x120 - 11 1/2\"x48\" | Natural | rectified | «Mosaics» under «cenere»",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "name": "Sandalo Esagono",
+        "family": "Esagono",
+        "kind": "decor",
+        "size": "60x120 - 24\"x48\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "8209",
+        "image": "images/products/sandalo/8209-1.jpg",
+        "printedWeb": "sandalo esagono | 60x120 - 24\"x48\" | Natural | rectified | «Decors» under «sandalo»",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "name": "Sandalo Lisca",
+        "family": "Lisca",
+        "kind": "decor",
+        "size": "60x120 - 24\"x48\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "8214",
+        "image": "images/products/sandalo/8214-1.jpg",
+        "printedWeb": "sandalo lisca | 60x120 - 24\"x48\" | Natural | rectified | «Decors» under «sandalo»",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "name": "Sandalo 3x3 Mix",
+        "family": "3x3 Mix",
+        "kind": "mosaic",
+        "size": "30x30 - 12\"x12\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "8198",
+        "image": "images/products/sandalo/8198-1.jpg",
+        "printedWeb": "sandalo 3x3 mix | 30x30 - 12\"x12\" | Natural | rectified | «Mosaics» under «sandalo»",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "name": "Sandalo Muro 3d",
+        "family": "Muro 3d",
+        "kind": "mosaic",
+        "size": "29x29 - 11 1/2\"x11 1/2\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "8193",
+        "image": "images/products/sandalo/8193-1.jpg",
+        "printedWeb": "sandalo muro 3d | 29x29 - 11 1/2\"x11 1/2\" | Natural | rectified | «Mosaics» under «sandalo»",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "name": "Sandalo Stick Mix",
+        "family": "Stick Mix",
+        "kind": "mosaic",
+        "size": "21x40 - 8 1/4\"x16\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "8204",
+        "image": "images/products/sandalo/8204-1.jpg",
+        "printedWeb": "sandalo stick mix | 21x40 - 8 1/4\"x16\" | Natural | rectified | «Mosaics» under «sandalo»",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "name": "Sandalo Sunset 3d",
+        "family": "Sunset 3d",
+        "kind": "mosaic",
+        "size": "29x120 - 11 1/2\"x48\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "8224",
+        "image": "images/products/sandalo/8224-1.jpg",
+        "printedWeb": "sandalo sunset 3d | 29x120 - 11 1/2\"x48\" | Natural | rectified | «Mosaics» under «sandalo»",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      }
+    ],
+    "technical": [],
+    "applications": [],
+    "images": [
+      {
+        "file": "images/products/cemento/8100-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8100-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "product",
+        "caption": null,
+        "width": 400,
+        "height": 900,
+        "code": "8100",
+        "group": "cemento"
+      },
+      {
+        "file": "images/products/cemento/8110-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8110-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "8110",
+        "group": "cemento"
+      },
+      {
+        "file": "images/products/cemento/8120-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8120-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "product",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "code": "8120",
+        "group": "cemento"
+      },
+      {
+        "file": "images/products/cemento/8135-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8135-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "product",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "code": "8135",
+        "group": "cemento"
+      },
+      {
+        "file": "images/products/cemento/8140-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8140-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "product",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "code": "8140",
+        "group": "cemento"
+      },
+      {
+        "file": "images/products/cemento/8155-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8155-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "product",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "code": "8155",
+        "group": "cemento"
+      },
+      {
+        "file": "images/products/cemento/8231-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8231-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "8231",
+        "group": "cemento"
+      },
+      {
+        "file": "images/products/cemento/8241-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8241-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "8241",
+        "group": "cemento"
+      },
+      {
+        "file": "images/products/cemento/8038-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8038-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "product",
+        "caption": null,
+        "width": 400,
+        "height": 900,
+        "code": "8038",
+        "group": "cemento"
+      },
+      {
+        "file": "images/products/cemento/8062-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8062-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "8062",
+        "group": "cemento"
+      },
+      {
+        "file": "images/products/cemento/8090-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8090-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "product",
+        "caption": null,
+        "width": 150,
+        "height": 900,
+        "code": "8090",
+        "group": "cemento"
+      },
+      {
+        "file": "images/products/cemento/8095-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8095-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "product",
+        "caption": null,
+        "width": 300,
+        "height": 900,
+        "code": "8095",
+        "group": "cemento"
+      },
+      {
+        "file": "images/products/cemento/8206-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8206-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "decor",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "code": "8206",
+        "group": "cemento"
+      },
+      {
+        "file": "images/products/cemento/8211-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8211-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "decor",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "code": "8211",
+        "group": "cemento"
+      },
+      {
+        "file": "images/products/cemento/8195-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8195-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "8195",
+        "group": "cemento"
+      },
+      {
+        "file": "images/products/cemento/8190-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8190-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "8190",
+        "group": "cemento"
+      },
+      {
+        "file": "images/products/cemento/8201-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8201-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 900,
+        "height": 475,
+        "code": "8201",
+        "group": "cemento"
+      },
+      {
+        "file": "images/products/cemento/8221-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8221-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 900,
+        "height": 218,
+        "code": "8221",
+        "group": "cemento"
+      },
+      {
+        "file": "images/products/cenere/8101-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8101-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "product",
+        "caption": null,
+        "width": 400,
+        "height": 900,
+        "code": "8101",
+        "group": "cenere"
+      },
+      {
+        "file": "images/products/cenere/8111-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8111-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "8111",
+        "group": "cenere"
+      },
+      {
+        "file": "images/products/cenere/8121-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8121-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "product",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "code": "8121",
+        "group": "cenere"
+      },
+      {
+        "file": "images/products/cenere/8136-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8136-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "product",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "code": "8136",
+        "group": "cenere"
+      },
+      {
+        "file": "images/products/cenere/8141-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8141-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "product",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "code": "8141",
+        "group": "cenere"
+      },
+      {
+        "file": "images/products/cenere/8156-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8156-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "product",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "code": "8156",
+        "group": "cenere"
+      },
+      {
+        "file": "images/products/cenere/8232-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8232-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "8232",
+        "group": "cenere"
+      },
+      {
+        "file": "images/products/cenere/8242-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8242-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "8242",
+        "group": "cenere"
+      },
+      {
+        "file": "images/products/cenere/8063-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8063-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "8063",
+        "group": "cenere"
+      },
+      {
+        "file": "images/products/cenere/8091-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8091-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "product",
+        "caption": null,
+        "width": 150,
+        "height": 900,
+        "code": "8091",
+        "group": "cenere"
+      },
+      {
+        "file": "images/products/cenere/8096-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8096-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "product",
+        "caption": null,
+        "width": 300,
+        "height": 900,
+        "code": "8096",
+        "group": "cenere"
+      },
+      {
+        "file": "images/products/cenere/8207-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8207-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "decor",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "code": "8207",
+        "group": "cenere"
+      },
+      {
+        "file": "images/products/cenere/8212-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8212-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "decor",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "code": "8212",
+        "group": "cenere"
+      },
+      {
+        "file": "images/products/cenere/8196-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8196-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "8196",
+        "group": "cenere"
+      },
+      {
+        "file": "images/products/cenere/8191-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8191-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "8191",
+        "group": "cenere"
+      },
+      {
+        "file": "images/products/cenere/8202-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8202-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 900,
+        "height": 475,
+        "code": "8202",
+        "group": "cenere"
+      },
+      {
+        "file": "images/products/cenere/8222-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8222-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 900,
+        "height": 218,
+        "code": "8222",
+        "group": "cenere"
+      },
+      {
+        "file": "images/products/sandalo/8103-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8103-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "product",
+        "caption": null,
+        "width": 400,
+        "height": 900,
+        "code": "8103",
+        "group": "sandalo"
+      },
+      {
+        "file": "images/products/sandalo/8113-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8113-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "8113",
+        "group": "sandalo"
+      },
+      {
+        "file": "images/products/sandalo/8123-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8123-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "product",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "code": "8123",
+        "group": "sandalo"
+      },
+      {
+        "file": "images/products/sandalo/8138-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8138-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "product",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "code": "8138",
+        "group": "sandalo"
+      },
+      {
+        "file": "images/products/sandalo/8143-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8143-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "product",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "code": "8143",
+        "group": "sandalo"
+      },
+      {
+        "file": "images/products/sandalo/8158-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8158-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "product",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "code": "8158",
+        "group": "sandalo"
+      },
+      {
+        "file": "images/products/sandalo/8233-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8233-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "8233",
+        "group": "sandalo"
+      },
+      {
+        "file": "images/products/sandalo/8243-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8243-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "8243",
+        "group": "sandalo"
+      },
+      {
+        "file": "images/products/sandalo/8064-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8064-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "8064",
+        "group": "sandalo"
+      },
+      {
+        "file": "images/products/sandalo/8093-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8093-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "product",
+        "caption": null,
+        "width": 150,
+        "height": 900,
+        "code": "8093",
+        "group": "sandalo"
+      },
+      {
+        "file": "images/products/sandalo/8098-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8098-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "product",
+        "caption": null,
+        "width": 300,
+        "height": 900,
+        "code": "8098",
+        "group": "sandalo"
+      },
+      {
+        "file": "images/products/sandalo/8209-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8209-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "decor",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "code": "8209",
+        "group": "sandalo"
+      },
+      {
+        "file": "images/products/sandalo/8214-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8214-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "decor",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "code": "8214",
+        "group": "sandalo"
+      },
+      {
+        "file": "images/products/sandalo/8198-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8198-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "8198",
+        "group": "sandalo"
+      },
+      {
+        "file": "images/products/sandalo/8193-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8193-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "8193",
+        "group": "sandalo"
+      },
+      {
+        "file": "images/products/sandalo/8204-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8204-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 900,
+        "height": 475,
+        "code": "8204",
+        "group": "sandalo"
+      },
+      {
+        "file": "images/products/sandalo/8224-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8224-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 900,
+        "height": 218,
+        "code": "8224",
+        "group": "sandalo"
+      },
+      {
+        "file": "images/colours/cemento/cemento_1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/cemento_1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "colour",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "cemento"
+      },
+      {
+        "file": "images/colours/cemento/cemento_2.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/cemento_2.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "colour",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "cemento"
+      },
+      {
+        "file": "images/colours/cemento/cemento_3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/cemento_3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "colour",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "cemento"
+      },
+      {
+        "file": "images/colours/cemento/grid_cemento.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/grid_cemento.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "laying pattern",
+        "caption": null,
+        "width": 675,
+        "height": 900,
+        "group": "cemento"
+      },
+      {
+        "file": "images/colours/cenere/cenere_1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/cenere_1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "colour",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "cenere"
+      },
+      {
+        "file": "images/colours/cenere/cenere_2.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/cenere_2.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "colour",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "cenere"
+      },
+      {
+        "file": "images/colours/cenere/cenere_3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/cenere_3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "colour",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "cenere"
+      },
+      {
+        "file": "images/colours/cenere/grid_cenere.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/grid_cenere.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "laying pattern",
+        "caption": null,
+        "width": 675,
+        "height": 900,
+        "group": "cenere"
+      },
+      {
+        "file": "images/colours/sandalo/sandalo_1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/sandalo_1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "colour",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "sandalo"
+      },
+      {
+        "file": "images/colours/sandalo/sandalo_2.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/sandalo_2.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "colour",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "sandalo"
+      },
+      {
+        "file": "images/colours/sandalo/sandalo_3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/sandalo_3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "colour",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "sandalo"
+      },
+      {
+        "file": "images/colours/sandalo/grid_sandalo.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/grid_sandalo.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "laying pattern",
+        "caption": null,
+        "width": 675,
+        "height": 900,
+        "group": "sandalo"
+      },
+      {
+        "file": "images/settings/concrete-look-porcelain-tiles-for-hotels.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/concrete-look-porcelain-tiles-for-hotels.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1199,
+        "height": 800
+      },
+      {
+        "file": "images/settings/piastrelle-ristorante-esterno-effetto-cemento.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/piastrelle-ristorante-esterno-effetto-cemento.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1150,
+        "height": 800
+      },
+      {
+        "file": "images/settings/rivestimento-muro-effetto-cemento.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/rivestimento-muro-effetto-cemento.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 624,
+        "height": 800
+      },
+      {
+        "file": "images/settings/bagno-effetto-cemento.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/bagno-effetto-cemento.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 657,
+        "height": 800
+      },
+      {
+        "file": "images/settings/grey-concrete-look-floor-tiles.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/grey-concrete-look-floor-tiles.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 511,
+        "height": 800
+      },
+      {
+        "file": "images/settings/washbasin-with-concrete-look-porcelain-tiles.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/washbasin-with-concrete-look-porcelain-tiles.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 657,
+        "height": 800
+      },
+      {
+        "file": "images/settings/exterior-cement-effect-tiles.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/exterior-cement-effect-tiles.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 800
+      },
+      {
+        "file": "images/settings/concrete-look-porcelain-stoneware-for-staircases.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/concrete-look-porcelain-stoneware-for-staircases.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 658,
+        "height": 800
+      },
+      {
+        "file": "images/settings/concrete-look-exterior-floor-tiles.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/concrete-look-exterior-floor-tiles.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 729
+      },
+      {
+        "file": "images/settings/pavimento-rivestimento-bagno-effetto-cemento.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/pavimento-rivestimento-bagno-effetto-cemento.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 800
+      },
+      {
+        "file": "images/settings/pavimento-rivestimento-esterno-effetto-cemento.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/pavimento-rivestimento-esterno-effetto-cemento.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1042,
+        "height": 800
+      },
+      {
+        "file": "images/settings/pavimento-sopraelevato-esterno.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/pavimento-sopraelevato-esterno.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 534,
+        "height": 800
+      },
+      {
+        "file": "images/settings/porcelain-stoneware-tiles-bathroom.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/porcelain-stoneware-tiles-bathroom.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 658,
+        "height": 800
+      },
+      {
+        "file": "images/settings/piastrelle-cucina-effetto-cemento.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/piastrelle-cucina-effetto-cemento.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 460,
+        "height": 800
+      },
+      {
+        "file": "images/settings/piastrelle-esterno-effetto-cemento.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/piastrelle-esterno-effetto-cemento.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 667,
+        "height": 800
+      },
+      {
+        "file": "images/settings/mosaico-muro3d-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/mosaico-muro3d-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 533,
+        "height": 800
+      },
+      {
+        "file": "images/settings/mosaico-sunset-3d-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/mosaico-sunset-3d-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 529,
+        "height": 800
+      },
+      {
+        "file": "images/settings/muro3d-mosaico-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/muro3d-mosaico-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 657,
+        "height": 800
+      },
+      {
+        "file": "images/settings/decoro-esagono-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/decoro-esagono-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1032,
+        "height": 800
+      },
+      {
+        "file": "images/settings/decoro-lisca-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/decoro-lisca-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1198,
+        "height": 800
+      },
+      {
+        "file": "images/page/PrimaMateria.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/10/PrimaMateria.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "page",
+        "caption": null,
+        "width": 554,
+        "height": 675
+      },
+      {
+        "file": "images/page/Castel-Porrona.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2016/11/Castel-Porrona.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "page",
+        "caption": null,
+        "width": 720,
+        "height": 860
+      },
+      {
+        "file": "images/page/Ristorante-Macello_1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2016/11/Ristorante-Macello_1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "page",
+        "caption": null,
+        "width": 720,
+        "height": 860
+      },
+      {
+        "file": "images/page/Gran-Bar_1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2020/01/Gran-Bar_1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "page",
+        "caption": null,
+        "width": 720,
+        "height": 860
+      },
+      {
+        "file": "images/page/Karlsruhe-Villa_a.jpeg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/01/Karlsruhe-Villa_a.jpeg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "page",
+        "caption": null,
+        "width": 800,
+        "height": 800
+      },
+      {
+        "file": "images/page/Warnsveld_9.jpeg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/01/Warnsveld_9.jpeg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "page",
+        "caption": null,
+        "width": 800,
+        "height": 800
+      },
+      {
+        "file": "images/page/Sea-roots-villas_2.jpeg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2023/06/Sea-roots-villas_2.jpeg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "page",
+        "caption": null,
+        "width": 1350,
+        "height": 900
+      },
+      {
+        "file": "images/page/Nodo-Hotel_b.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2021/09/Nodo-Hotel_b.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "page",
+        "caption": null,
+        "width": 800,
+        "height": 800
+      },
+      {
+        "file": "images/page/hilton.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2021/08/hilton.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "page",
+        "caption": null,
+        "width": 800,
+        "height": 800
+      },
+      {
+        "file": "images/page/residence-du-port-geneva.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2021/03/residence-du-port-geneva.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "page",
+        "caption": null,
+        "width": 800,
+        "height": 800
+      },
+      {
+        "file": "images/page/Tahiti-mare-jesolo_25.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2020/10/Tahiti-mare-jesolo_25.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "page",
+        "caption": null,
+        "width": 800,
+        "height": 800
+      },
+      {
+        "file": "images/page/Luxury-home-pool_16.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2020/10/Luxury-home-pool_16.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "page",
+        "caption": null,
+        "width": 800,
+        "height": 800
+      },
+      {
+        "file": "images/page/projects-residence-france.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/projects-residence-france.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "page",
+        "caption": null,
+        "width": 720,
+        "height": 860
+      },
+      {
+        "file": "images/page/Abitazione-Privata-LasVegas_1-cop.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2020/01/Abitazione-Privata-LasVegas_1-cop.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "page",
+        "caption": null,
+        "width": 360,
+        "height": 430
+      },
+      {
+        "file": "images/page/Holston-House-Hotel.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2020/01/Holston-House-Hotel.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "page",
+        "caption": null,
+        "width": 720,
+        "height": 860
+      },
+      {
+        "file": "images/page/Offshore_1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2020/01/Offshore_1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "page",
+        "caption": null,
+        "width": 720,
+        "height": 860
+      },
+      {
+        "file": "images/page/Villa-Ginevra.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/Villa-Ginevra.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "page",
+        "caption": null,
+        "width": 720,
+        "height": 860
+      },
+      {
+        "file": "images/page/Villa-Costa-Azzurra.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/Villa-Costa-Azzurra.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "page",
+        "caption": null,
+        "width": 720,
+        "height": 860
+      },
+      {
+        "file": "images/page/Villa-torakjpg.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/Villa-torakjpg.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "page",
+        "caption": null,
+        "width": 720,
+        "height": 860
+      },
+      {
+        "file": "images/page/Alcott-copertina.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/Alcott-copertina.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "page",
+        "caption": null,
+        "width": 720,
+        "height": 860
+      },
+      {
+        "file": "images/page/R-Hotel-Belgio.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/01/R-Hotel-Belgio.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "page",
+        "caption": null,
+        "width": 720,
+        "height": 860
+      },
+      {
+        "file": "images/page/porcelain-stoneware-tiles-bathroom.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/10/porcelain-stoneware-tiles-bathroom.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "kind": "page",
+        "caption": null,
+        "width": 1128,
+        "height": 564,
+        "savedIn": "KRONOS/TERRA-CREA"
+      }
+    ],
+    "documents": [
+      {
+        "file": "documents/catalogue.pdf",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/04/PRIMA-MATERIA.pdf",
+        "title": null,
+        "kind": "catalogue",
+        "pages": 44,
+        "textFile": "documents/text/catalogue.txt",
+        "label": "Download Catalog",
+        "firstLines": [],
+        "sha256": "dc2e77148e90fb7ef6a3613a1a3529c6c0bf2eeb222d470978229620897e6bce",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "file": "documents/technical-features.pdf",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/09/Prima-Materia.pdf",
+        "title": null,
+        "kind": "technical sheet",
+        "pages": 1,
+        "textFile": "documents/text/technical-features.txt",
+        "label": "Download the technical features",
+        "firstLines": [
+          "CARATTERISTICHE TECNICHE_TECHNICAL CHARACTERISTICS_CARACTÉRISTIQUES TECHNIQUES_TECHNISCHE DATEN",
+          "NORME CARATTERISTICHE E PROPRIETÀ SECONDO LE NORME",
+          "STANDARS CHARACTERISTICS OR PROPERTIES COMPLIANCE WITH STANDARDS",
+          "NORMES CARACTÉRISTIQUES OU PROPRIÉTÉS CONFORME AUX NORMES",
+          "NORMEN EIGENSCHAFTEN UND GÜTEMERKMALE ENTSPRECHEND DEN NORMEN",
+          "UNI EN 14411 G"
+        ],
+        "sha256": "e60e2f65cca9a80f186fd9108815e3017856c221879fc06210eb548b17970338",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      }
+    ],
+    "shadeVariation": [
+      {
+        "heading": "cemento",
+        "value": "V2, V3",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "printed": "chromatic_variation of the articles under «cemento» in the page's article data"
+      },
+      {
+        "heading": "cenere",
+        "value": "V2, V3",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "printed": "chromatic_variation of the articles under «cenere» in the page's article data"
+      },
+      {
+        "heading": "sandalo",
+        "value": "V2, V3",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/",
+        "printed": "chromatic_variation of the articles under «sandalo» in the page's article data"
+      }
+    ],
+    "articles": [
+      {
+        "code": "8100",
+        "web": {
+          "product": "cemento 80x180",
+          "size": "80x180 - 32\"x72\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "cemento"
+          ],
+          "productId": "24010",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "32\"x72\"",
+          "color": "cemento",
+          "effect": "concrete",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "grey",
+          "collection": "prima materia",
+          "catalog": "prima_materia",
+          "prod_type": "tile"
+        },
+        "image": "images/products/cemento/8100-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "code": "8110",
+        "web": {
+          "product": "cemento 80x80",
+          "size": "80x80 - 32\"x32\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "cemento"
+          ],
+          "productId": "24028",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "32\"x32\"",
+          "color": "cemento",
+          "effect": "concrete",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "grey",
+          "collection": "prima materia",
+          "catalog": "prima_materia",
+          "prod_type": "tile"
+        },
+        "image": "images/products/cemento/8110-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "code": "8120",
+        "web": {
+          "product": "cemento 40x80",
+          "size": "40x80 - 16\"x32\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "cemento"
+          ],
+          "productId": "24046",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "16\"x32\"",
+          "color": "cemento",
+          "effect": "concrete",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "grey",
+          "collection": "prima materia",
+          "catalog": "prima_materia",
+          "prod_type": "tile"
+        },
+        "image": "images/products/cemento/8120-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "code": "8135",
+        "web": {
+          "product": "cemento 40x80",
+          "size": "40x80 - 16\"x32\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "cemento"
+          ],
+          "productId": "24067",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "16\"x32\"",
+          "color": "cemento",
+          "effect": "concrete",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R11 C",
+          "referring_color": "grey",
+          "collection": "prima materia",
+          "catalog": "prima_materia",
+          "prod_type": "tile"
+        },
+        "image": "images/products/cemento/8135-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "code": "8140",
+        "web": {
+          "product": "cemento 60x120",
+          "size": "60x120 - 24\"x48\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "cemento"
+          ],
+          "productId": "24094",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x48\"",
+          "color": "cemento",
+          "effect": "concrete",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "grey",
+          "collection": "prima materia",
+          "catalog": "prima_materia",
+          "prod_type": "tile"
+        },
+        "image": "images/products/cemento/8140-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "code": "8155",
+        "web": {
+          "product": "cemento 60x120",
+          "size": "60x120 - 24\"x48\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "cemento"
+          ],
+          "productId": "24112",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x48\"",
+          "color": "cemento",
+          "effect": "concrete",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R11 C",
+          "referring_color": "grey",
+          "collection": "prima materia",
+          "catalog": "prima_materia",
+          "prod_type": "tile"
+        },
+        "image": "images/products/cemento/8155-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "code": "8231",
+        "web": {
+          "product": "cemento 60x60",
+          "size": "60x60 - 24\"x24\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "cemento"
+          ],
+          "productId": "24148",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x24\"",
+          "color": "cemento",
+          "effect": "concrete",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "grey",
+          "collection": "prima materia",
+          "catalog": "prima_materia",
+          "prod_type": "tile"
+        },
+        "image": "images/products/cemento/8231-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "code": "8241",
+        "web": {
+          "product": "cemento 60x60",
+          "size": "60x60 - 24\"x24\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "cemento"
+          ],
+          "productId": "24166",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x24\"",
+          "color": "cemento",
+          "effect": "concrete",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R11 C",
+          "referring_color": "grey",
+          "collection": "prima materia",
+          "catalog": "prima_materia",
+          "prod_type": "tile"
+        },
+        "image": "images/products/cemento/8241-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "code": "8038",
+        "web": {
+          "product": "cemento 2.0 80x180",
+          "size": "80x180 - 32\"x72\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 20",
+          "groups": [
+            "cemento"
+          ],
+          "productId": "24220",
+          "thickness": "20",
+          "thickness_inch": "3/4\"",
+          "format_inch": "32\"x72\"",
+          "color": "cemento",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "grey",
+          "collection": "prima materia, ske 2.0 concrete Prima Materia",
+          "catalog": "prima_materia",
+          "prod_type": "tile"
+        },
+        "image": "images/products/cemento/8038-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "code": "8062",
+        "web": {
+          "product": "cemento 2.0 60x60",
+          "size": "60x60 - 24\"x24\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 20",
+          "groups": [
+            "cemento"
+          ],
+          "productId": "24223",
+          "thickness": "20",
+          "thickness_inch": "3/4\"",
+          "format_inch": "24\"x24\"",
+          "color": "cemento",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "grey",
+          "collection": "prima materia, ske 2.0 concrete Prima Materia",
+          "catalog": "prima_materia",
+          "prod_type": "tile"
+        },
+        "image": "images/products/cemento/8062-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "code": "8090",
+        "web": {
+          "product": "cemento 2.0 20x120",
+          "size": "20x120 - 8\"x48\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 20",
+          "groups": [
+            "cemento"
+          ],
+          "productId": "24232",
+          "thickness": "20",
+          "thickness_inch": "3/4\"",
+          "format_inch": "8\"x48\"",
+          "color": "cemento",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "grey",
+          "collection": "prima materia, ske 2.0 concrete Prima Materia",
+          "catalog": "prima_materia",
+          "prod_type": "tile"
+        },
+        "image": "images/products/cemento/8090-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "code": "8095",
+        "web": {
+          "product": "cemento 2.0 40x120",
+          "size": "40x120 - 16\"x48\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 20",
+          "groups": [
+            "cemento"
+          ],
+          "productId": "24241",
+          "thickness": "20",
+          "thickness_inch": "3/4\"",
+          "format_inch": "16\"x48\"",
+          "color": "cemento",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "grey",
+          "collection": "prima materia, ske 2.0 concrete Prima Materia",
+          "catalog": "prima_materia",
+          "prod_type": "tile"
+        },
+        "image": "images/products/cemento/8095-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "code": "8206",
+        "web": {
+          "product": "cemento esagono",
+          "size": "60x120 - 24\"x48\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Decors",
+          "table": "Decors",
+          "groups": [
+            "cemento"
+          ],
+          "productId": "24175",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x48\"",
+          "color": "cemento",
+          "effect": "concrete",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "grey",
+          "collection": "prima materia",
+          "catalog": "prima_materia",
+          "prod_type": "decor"
+        },
+        "image": "images/products/cemento/8206-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "code": "8211",
+        "web": {
+          "product": "cemento lisca",
+          "size": "60x120 - 24\"x48\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Decors",
+          "table": "Decors",
+          "groups": [
+            "cemento"
+          ],
+          "productId": "24181",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x48\"",
+          "color": "cemento",
+          "effect": "concrete",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "grey",
+          "collection": "prima materia",
+          "catalog": "prima_materia",
+          "prod_type": "decor"
+        },
+        "image": "images/products/cemento/8211-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "code": "8195",
+        "web": {
+          "product": "cemento 3x3 mix",
+          "size": "30x30 - 12\"x12\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "cemento"
+          ],
+          "productId": "24187",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "12\"x12\"",
+          "color": "cemento",
+          "effect": "concrete",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "grey",
+          "collection": "prima materia",
+          "catalog": "prima_materia",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/cemento/8195-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "code": "8190",
+        "web": {
+          "product": "cemento muro 3d",
+          "size": "29x29 - 11 1/2\"x11 1/2\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "cemento"
+          ],
+          "productId": "24196",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "11 1/2\"x11 1/2\"",
+          "color": "cemento",
+          "effect": "concrete",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "grey",
+          "collection": "prima materia",
+          "catalog": "prima_materia",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/cemento/8190-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "code": "8201",
+        "web": {
+          "product": "cemento stick mix",
+          "size": "21x40 - 8 1/4\"x16\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "cemento"
+          ],
+          "productId": "24205",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "8 1/4\"x16\"",
+          "color": "cemento",
+          "effect": "concrete",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "grey",
+          "collection": "prima materia",
+          "catalog": "prima_materia",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/cemento/8201-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "code": "8221",
+        "web": {
+          "product": "cemento sunset 3d",
+          "size": "29x120 - 11 1/2\"x48\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "cemento"
+          ],
+          "productId": "24211",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "11 1/2\"x48\"",
+          "color": "cemento",
+          "effect": "concrete",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "grey",
+          "collection": "prima materia",
+          "catalog": "prima_materia",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/cemento/8221-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "code": "8101",
+        "web": {
+          "product": "cenere 80x180",
+          "size": "80x180 - 32\"x72\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "cenere"
+          ],
+          "productId": "24013",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "32\"x72\"",
+          "color": "cenere",
+          "effect": "concrete",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "cream",
+          "collection": "prima materia",
+          "catalog": "prima_materia",
+          "prod_type": "tile"
+        },
+        "image": "images/products/cenere/8101-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "code": "8111",
+        "web": {
+          "product": "cenere 80x80",
+          "size": "80x80 - 32\"x32\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "cenere"
+          ],
+          "productId": "24031",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "32\"x32\"",
+          "color": "cenere",
+          "effect": "concrete",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "cream",
+          "collection": "prima materia",
+          "catalog": "prima_materia",
+          "prod_type": "tile"
+        },
+        "image": "images/products/cenere/8111-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "code": "8121",
+        "web": {
+          "product": "cenere 40x80",
+          "size": "40x80 - 16\"x32\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "cenere"
+          ],
+          "productId": "24049",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "16\"x32\"",
+          "color": "cenere",
+          "effect": "concrete",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "cream",
+          "collection": "prima materia",
+          "catalog": "prima_materia",
+          "prod_type": "tile"
+        },
+        "image": "images/products/cenere/8121-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "code": "8136",
+        "web": {
+          "product": "cenere 40x80",
+          "size": "40x80 - 16\"x32\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "cenere"
+          ],
+          "productId": "24070",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "16\"x32\"",
+          "color": "cenere",
+          "effect": "concrete",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R11 C",
+          "referring_color": "cream",
+          "collection": "prima materia",
+          "catalog": "prima_materia",
+          "prod_type": "tile"
+        },
+        "image": "images/products/cenere/8136-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "code": "8141",
+        "web": {
+          "product": "cenere 60x120",
+          "size": "60x120 - 24\"x48\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "cenere"
+          ],
+          "productId": "24097",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x48\"",
+          "color": "cenere",
+          "effect": "concrete",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "cream",
+          "collection": "prima materia",
+          "catalog": "prima_materia",
+          "prod_type": "tile"
+        },
+        "image": "images/products/cenere/8141-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "code": "8156",
+        "web": {
+          "product": "cenere 60x120",
+          "size": "60x120 - 24\"x48\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "cenere"
+          ],
+          "productId": "24115",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x48\"",
+          "color": "cenere",
+          "effect": "concrete",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R11 C",
+          "referring_color": "cream",
+          "collection": "prima materia",
+          "catalog": "prima_materia",
+          "prod_type": "tile"
+        },
+        "image": "images/products/cenere/8156-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "code": "8232",
+        "web": {
+          "product": "cenere 60x60",
+          "size": "60x60 - 24\"x24\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "cenere"
+          ],
+          "productId": "24151",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x24\"",
+          "color": "cenere",
+          "effect": "concrete",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "cream",
+          "collection": "prima materia",
+          "catalog": "prima_materia",
+          "prod_type": "tile"
+        },
+        "image": "images/products/cenere/8232-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "code": "8242",
+        "web": {
+          "product": "cenere 60x60",
+          "size": "60x60 - 24\"x24\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "cenere"
+          ],
+          "productId": "24169",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x24\"",
+          "color": "cenere",
+          "effect": "concrete",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R11 C",
+          "referring_color": "cream",
+          "collection": "prima materia",
+          "catalog": "prima_materia",
+          "prod_type": "tile"
+        },
+        "image": "images/products/cenere/8242-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "code": "8063",
+        "web": {
+          "product": "cenere 2.0 60x60",
+          "size": "60x60 - 24\"x24\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 20",
+          "groups": [
+            "cenere"
+          ],
+          "productId": "24226",
+          "thickness": "20",
+          "thickness_inch": "3/4\"",
+          "format_inch": "24\"x24\"",
+          "color": "cenere",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "cream",
+          "collection": "prima materia, ske 2.0 concrete Prima Materia",
+          "catalog": "prima_materia",
+          "prod_type": "tile"
+        },
+        "image": "images/products/cenere/8063-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "code": "8091",
+        "web": {
+          "product": "cenere 2.0 20x120",
+          "size": "20x120 - 8\"x48\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 20",
+          "groups": [
+            "cenere"
+          ],
+          "productId": "24235",
+          "thickness": "20",
+          "thickness_inch": "3/4\"",
+          "format_inch": "8\"x48\"",
+          "color": "cenere",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "cream",
+          "collection": "prima materia, ske 2.0 concrete Prima Materia",
+          "catalog": "prima_materia",
+          "prod_type": "tile"
+        },
+        "image": "images/products/cenere/8091-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "code": "8096",
+        "web": {
+          "product": "cenere 2.0 40x120",
+          "size": "40x120 - 16\"x48\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 20",
+          "groups": [
+            "cenere"
+          ],
+          "productId": "24244",
+          "thickness": "20",
+          "thickness_inch": "3/4\"",
+          "format_inch": "16\"x48\"",
+          "color": "cenere",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "cream",
+          "collection": "prima materia, ske 2.0 concrete Prima Materia",
+          "catalog": "prima_materia",
+          "prod_type": "tile"
+        },
+        "image": "images/products/cenere/8096-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "code": "8207",
+        "web": {
+          "product": "cenere esagono",
+          "size": "60x120 - 24\"x48\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Decors",
+          "table": "Decors",
+          "groups": [
+            "cenere"
+          ],
+          "productId": "24177",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x48\"",
+          "color": "cenere",
+          "effect": "concrete",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "cream",
+          "collection": "prima materia",
+          "catalog": "prima_materia",
+          "prod_type": "decor"
+        },
+        "image": "images/products/cenere/8207-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "code": "8212",
+        "web": {
+          "product": "cenere lisca",
+          "size": "60x120 - 24\"x48\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Decors",
+          "table": "Decors",
+          "groups": [
+            "cenere"
+          ],
+          "productId": "24183",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x48\"",
+          "color": "cenere",
+          "effect": "concrete",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "cream",
+          "collection": "prima materia",
+          "catalog": "prima_materia",
+          "prod_type": "decor"
+        },
+        "image": "images/products/cenere/8212-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "code": "8196",
+        "web": {
+          "product": "cenere 3x3 mix",
+          "size": "30x30 - 12\"x12\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "cenere"
+          ],
+          "productId": "24190",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "12\"x12\"",
+          "color": "cenere",
+          "effect": "concrete",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "cream",
+          "collection": "prima materia",
+          "catalog": "prima_materia",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/cenere/8196-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "code": "8191",
+        "web": {
+          "product": "cenere muro 3d",
+          "size": "29x29 - 11 1/2\"x11 1/2\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "cenere"
+          ],
+          "productId": "24199",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "11 1/2\"x11 1/2\"",
+          "color": "cenere",
+          "effect": "concrete",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "cream",
+          "collection": "prima materia",
+          "catalog": "prima_materia",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/cenere/8191-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "code": "8202",
+        "web": {
+          "product": "cenere stick mix",
+          "size": "21x40 - 8 1/4\"x16\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "cenere"
+          ],
+          "productId": "24207",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "8 1/4\"x16\"",
+          "color": "cenere",
+          "effect": "concrete",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "cream",
+          "collection": "prima materia",
+          "catalog": "prima_materia",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/cenere/8202-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "code": "8222",
+        "web": {
+          "product": "cenere sunset 3d",
+          "size": "29x120 - 11 1/2\"x48\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "cenere"
+          ],
+          "productId": "24214",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "11 1/2\"x48\"",
+          "color": "cenere",
+          "effect": "concrete",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "cream",
+          "collection": "prima materia",
+          "catalog": "prima_materia",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/cenere/8222-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "code": "8103",
+        "web": {
+          "product": "sandalo 80x180",
+          "size": "80x180 - 32\"x72\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "sandalo"
+          ],
+          "productId": "24016",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "32\"x72\"",
+          "color": "sandalo",
+          "effect": "concrete",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "brown",
+          "collection": "prima materia",
+          "catalog": "prima_materia",
+          "prod_type": "tile"
+        },
+        "image": "images/products/sandalo/8103-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "code": "8113",
+        "web": {
+          "product": "sandalo 80x80",
+          "size": "80x80 - 32\"x32\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "sandalo"
+          ],
+          "productId": "24034",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "32\"x32\"",
+          "color": "sandalo",
+          "effect": "concrete",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "brown",
+          "collection": "prima materia",
+          "catalog": "prima_materia",
+          "prod_type": "tile"
+        },
+        "image": "images/products/sandalo/8113-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "code": "8123",
+        "web": {
+          "product": "sandalo 40x80",
+          "size": "40x80 - 16\"x32\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "sandalo"
+          ],
+          "productId": "24053",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "16\"x32\"",
+          "color": "sandalo",
+          "effect": "concrete",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "brown",
+          "collection": "prima materia",
+          "catalog": "prima_materia",
+          "prod_type": "tile"
+        },
+        "image": "images/products/sandalo/8123-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "code": "8138",
+        "web": {
+          "product": "sandalo 40x80",
+          "size": "40x80 - 16\"x32\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "sandalo"
+          ],
+          "productId": "24073",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "16\"x32\"",
+          "color": "sandalo",
+          "effect": "concrete",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R11 C",
+          "referring_color": "brown",
+          "collection": "prima materia",
+          "catalog": "prima_materia",
+          "prod_type": "tile"
+        },
+        "image": "images/products/sandalo/8138-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "code": "8143",
+        "web": {
+          "product": "sandalo 60x120",
+          "size": "60x120 - 24\"x48\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "sandalo"
+          ],
+          "productId": "24100",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x48\"",
+          "color": "sandalo",
+          "effect": "concrete",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "brown",
+          "collection": "prima materia",
+          "catalog": "prima_materia",
+          "prod_type": "tile"
+        },
+        "image": "images/products/sandalo/8143-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "code": "8158",
+        "web": {
+          "product": "sandalo 60x120",
+          "size": "60x120 - 24\"x48\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "sandalo"
+          ],
+          "productId": "24118",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x48\"",
+          "color": "sandalo",
+          "effect": "concrete",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R11 C",
+          "referring_color": "brown",
+          "collection": "prima materia",
+          "catalog": "prima_materia",
+          "prod_type": "tile"
+        },
+        "image": "images/products/sandalo/8158-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "code": "8233",
+        "web": {
+          "product": "sandalo 60x60",
+          "size": "60x60 - 24\"x24\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "sandalo"
+          ],
+          "productId": "24154",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x24\"",
+          "color": "sandalo",
+          "effect": "concrete",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "brown",
+          "collection": "prima materia",
+          "catalog": "prima_materia",
+          "prod_type": "tile"
+        },
+        "image": "images/products/sandalo/8233-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "code": "8243",
+        "web": {
+          "product": "sandalo 60x60",
+          "size": "60x60 - 24\"x24\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "sandalo"
+          ],
+          "productId": "24172",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x24\"",
+          "color": "sandalo",
+          "effect": "concrete",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R11 C",
+          "referring_color": "brown",
+          "collection": "prima materia",
+          "catalog": "prima_materia",
+          "prod_type": "tile"
+        },
+        "image": "images/products/sandalo/8243-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "code": "8064",
+        "web": {
+          "product": "sandalo 2.0 60x60",
+          "size": "60x60 - 24\"x24\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 20",
+          "groups": [
+            "sandalo"
+          ],
+          "productId": "24229",
+          "thickness": "20",
+          "thickness_inch": "3/4\"",
+          "format_inch": "24\"x24\"",
+          "color": "sandalo",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "brown",
+          "collection": "prima materia, ske 2.0 concrete Prima Materia",
+          "catalog": "prima_materia",
+          "prod_type": "tile"
+        },
+        "image": "images/products/sandalo/8064-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "code": "8093",
+        "web": {
+          "product": "sandalo 2.0 20x120",
+          "size": "20x120 - 8\"x48\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 20",
+          "groups": [
+            "sandalo"
+          ],
+          "productId": "24238",
+          "thickness": "20",
+          "thickness_inch": "3/4\"",
+          "format_inch": "8\"x48\"",
+          "color": "sandalo",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "brown",
+          "collection": "prima materia, ske 2.0 concrete Prima Materia",
+          "catalog": "prima_materia",
+          "prod_type": "tile"
+        },
+        "image": "images/products/sandalo/8093-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "code": "8098",
+        "web": {
+          "product": "sandalo 2.0 40x120",
+          "size": "40x120 - 16\"x48\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 20",
+          "groups": [
+            "sandalo"
+          ],
+          "productId": "24247",
+          "thickness": "20",
+          "thickness_inch": "3/4\"",
+          "format_inch": "16\"x48\"",
+          "color": "sandalo",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "brown",
+          "collection": "prima materia, ske 2.0 concrete Prima Materia",
+          "catalog": "prima_materia",
+          "prod_type": "tile"
+        },
+        "image": "images/products/sandalo/8098-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "code": "8209",
+        "web": {
+          "product": "sandalo esagono",
+          "size": "60x120 - 24\"x48\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Decors",
+          "table": "Decors",
+          "groups": [
+            "sandalo"
+          ],
+          "productId": "24179",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x48\"",
+          "color": "sandalo",
+          "effect": "concrete",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "brown",
+          "collection": "prima materia",
+          "catalog": "prima_materia",
+          "prod_type": "decor"
+        },
+        "image": "images/products/sandalo/8209-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "code": "8214",
+        "web": {
+          "product": "sandalo lisca",
+          "size": "60x120 - 24\"x48\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Decors",
+          "table": "Decors",
+          "groups": [
+            "sandalo"
+          ],
+          "productId": "24185",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x48\"",
+          "color": "sandalo",
+          "effect": "concrete",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "brown",
+          "collection": "prima materia",
+          "catalog": "prima_materia",
+          "prod_type": "decor"
+        },
+        "image": "images/products/sandalo/8214-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "code": "8198",
+        "web": {
+          "product": "sandalo 3x3 mix",
+          "size": "30x30 - 12\"x12\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "sandalo"
+          ],
+          "productId": "24193",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "12\"x12\"",
+          "color": "sandalo",
+          "effect": "concrete",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "brown",
+          "collection": "prima materia",
+          "catalog": "prima_materia",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/sandalo/8198-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "code": "8193",
+        "web": {
+          "product": "sandalo muro 3d",
+          "size": "29x29 - 11 1/2\"x11 1/2\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "sandalo"
+          ],
+          "productId": "24202",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "11 1/2\"x11 1/2\"",
+          "color": "sandalo",
+          "effect": "concrete",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "brown",
+          "collection": "prima materia",
+          "catalog": "prima_materia",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/sandalo/8193-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "code": "8204",
+        "web": {
+          "product": "sandalo stick mix",
+          "size": "21x40 - 8 1/4\"x16\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "sandalo"
+          ],
+          "productId": "24209",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "8 1/4\"x16\"",
+          "color": "sandalo",
+          "effect": "concrete",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "brown",
+          "collection": "prima materia",
+          "catalog": "prima_materia",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/sandalo/8204-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      },
+      {
+        "code": "8224",
+        "web": {
+          "product": "sandalo sunset 3d",
+          "size": "29x120 - 11 1/2\"x48\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "sandalo"
+          ],
+          "productId": "24217",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "11 1/2\"x48\"",
+          "color": "sandalo",
+          "effect": "concrete",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "brown",
+          "collection": "prima materia",
+          "catalog": "prima_materia",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/sandalo/8224-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/prima-materia/"
+      }
+    ]
+  },
+  "products": [],
+  "notes": [
+    "Read on 2026-12-05 from the English collection page saved by Firecrawl (raw/page.html, scrape 01a245e6-ace0-72ee-9e5d-6c5ae7094080): its colour headings, their tables (tabs Sizes, Decors, Mosaics: product, sizes cm/inch, finishing, edge, a «View Image» file and a «Product details» link whose title is the article code) and the page's embedded article data (the script block «grouped_product_json_data»), matched to each row by its image or by size, finishing and edge.",
+    "Names: the website prints colour headings and products in lower case; collected.json writes the record's names in title case («falda lux» → «Falda Lux»), and each decor's name is the row's product as printed in that case; printedWeb keeps each row as printed.",
+    "Options: each colour heading of the page is one option, named as printed.",
+    "Sizes: one row per printed size, thickness, finishing and edge (and surface), with the code of each option the tables print; a finishing other than «Natural» and an edge other than «rectified» follow the size in the row's name, as the tables print them («grip», «heritage»). The thickness is the table's heading («Thickness mm: 9»), else the article data's.",
+    "Decors: one row per code of the Decors and Mosaics tabs; a code printed under several headings is one row. The family is the product's printed name without its colour and surface words.",
+    "Photographs: each heading's lightbox gallery (its first file is the full size of the circle beside the heading) and laying-pattern picture, each row's «View Image» file, the settings gallery and the pictures in the page's text, with their pixel sizes read from the files downloaded on 2026-12-05 (run-fetch.bat). A photo the page shares with another collection is saved once (savedIn).",
+    "Documents: the catalogue behind «Download Catalog» and the one-page technical sheet behind «Scarica la scheda tecnica» (it names no collection); the older catalogue editions behind the cover picture are not collected."
+  ]
+}

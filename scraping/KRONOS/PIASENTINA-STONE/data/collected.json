@@ -1,0 +1,1618 @@
+{
+  "retrieved": "2026-12-05",
+  "robots": "kronosceramiche.com, www.kronosceramiche.com and kronosceramiche.it serve the same robots.txt: «User-agent: * / Disallow: /wp-admin/ / Allow: / / Allow: /wp-admin/admin-ajax.php» (read 2026-11-20 for Pierre Vive); the collection pages and the files under /src/uploads/ are allowed.",
+  "brand": {
+    "name": "Kronos Ceramiche",
+    "site": "https://kronosceramiche.com",
+    "about": "Kronos Ceramiche (logo alt text and page titles); KRONOS 2 CERAMICHE SPA (footer)",
+    "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/"
+  },
+  "collection": {
+    "name": "Piasentina Stone",
+    "category": "tiles",
+    "pageUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+    "designer": null,
+    "intro": [
+      {
+        "lang": "en",
+        "text": "Piasentina Stone breathes fresh life into the historic Italian stone of the same name.Inspired by the very essence of nature, each ceramic slab celebrates a seamless blend of tradition and innovation.Antique stone-working techniques handed down over the ages, with flamed, brushed and ridged surfaces, find a new, modern, contemporary dimension in Piasentina Stone.",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/"
+      }
+    ],
+    "features": [],
+    "colours": [
+      {
+        "name": "Velvet",
+        "code": null,
+        "swatch": null,
+        "printed": "headings «velvet»",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/"
+      },
+      {
+        "name": "Flamed",
+        "code": null,
+        "swatch": null,
+        "printed": "headings «flamed»",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/"
+      },
+      {
+        "name": "Milled",
+        "code": null,
+        "swatch": null,
+        "printed": "headings «milled»",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/"
+      }
+    ],
+    "surfaces": [],
+    "sizes": [
+      {
+        "size": "120x280 - 48\"x112\" Honed",
+        "thickness": "6 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Velvet"
+        ],
+        "codes": {
+          "Velvet": "PS001"
+        },
+        "printed": [
+          "velvet 120x280 | 120x280 - 48\"x112\" | honed | rectified | PS001 | «Thickness mm: 6» under «velvet»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/"
+      },
+      {
+        "size": "120x120 - 48\"x48\" Honed",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Velvet"
+        ],
+        "codes": {
+          "Velvet": "PS004"
+        },
+        "printed": [
+          "velvet 120x120 | 120x120 - 48\"x48\" | honed | rectified | PS004 | «Thickness mm: 9» under «velvet»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/"
+      },
+      {
+        "size": "60x120 - 24\"x48\" Honed",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Velvet"
+        ],
+        "codes": {
+          "Velvet": "PS019"
+        },
+        "printed": [
+          "velvet 60x120 | 60x120 - 24\"x48\" | honed | rectified | PS019 | «Thickness mm: 9» under «velvet»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/"
+      },
+      {
+        "size": "120x280 - 48\"x112\"",
+        "thickness": "6 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Flamed",
+          "Milled"
+        ],
+        "codes": {
+          "Flamed": "PS002",
+          "Milled": "PS003"
+        },
+        "printed": [
+          "flamed 120x280 | 120x280 - 48\"x112\" | Natural | rectified | PS002 | «Thickness mm: 6» under «flamed»",
+          "milled 120x280 | 120x280 - 48\"x112\" | Natural | rectified | PS003 | «Thickness mm: 6» under «milled»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/"
+      },
+      {
+        "size": "120x120 - 48\"x48\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Flamed"
+        ],
+        "codes": {
+          "Flamed": "PS005"
+        },
+        "printed": [
+          "flamed 120x120 | 120x120 - 48\"x48\" | Natural | rectified | PS005 | «Thickness mm: 9» under «flamed»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/"
+      },
+      {
+        "size": "80x180 - 32\"x72\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Flamed"
+        ],
+        "codes": {
+          "Flamed": "PS006"
+        },
+        "printed": [
+          "flamed 80x180 | 80x180 - 32\"x72\" | Natural | rectified | PS006 | «Thickness mm: 9» under «flamed»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/"
+      },
+      {
+        "size": "80x180 - 32\"x72\" Grip",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Flamed"
+        ],
+        "codes": {
+          "Flamed": "PS014"
+        },
+        "printed": [
+          "flamed grip 80x180 | 80x180 - 32\"x72\" | grip | rectified | PS014 | «Thickness mm: 9» under «flamed»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/"
+      },
+      {
+        "size": "60x120 - 24\"x48\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Flamed",
+          "Milled"
+        ],
+        "codes": {
+          "Flamed": "PS008",
+          "Milled": "PS009"
+        },
+        "printed": [
+          "flamed 60x120 | 60x120 - 24\"x48\" | Natural | rectified | PS008 | «Thickness mm: 9» under «flamed»",
+          "milled 60x120 | 60x120 - 24\"x48\" | Natural | rectified | PS009 | «Thickness mm: 9» under «milled»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/"
+      },
+      {
+        "size": "60x120 - 24\"x48\" Grip",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Flamed"
+        ],
+        "codes": {
+          "Flamed": "PS016"
+        },
+        "printed": [
+          "flamed grip 60x120 | 60x120 - 24\"x48\" | grip | rectified | PS016 | «Thickness mm: 9» under «flamed»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/"
+      },
+      {
+        "size": "40x80 - 16\"x32\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Flamed"
+        ],
+        "codes": {
+          "Flamed": "PS007"
+        },
+        "printed": [
+          "flamed 40x80 | 40x80 - 16\"x32\" | Natural | rectified | PS007 | «Thickness mm: 9» under «flamed»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/"
+      },
+      {
+        "size": "40x80 - 16\"x32\" Grip",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Flamed"
+        ],
+        "codes": {
+          "Flamed": "PS015"
+        },
+        "printed": [
+          "flamed grip 40x80 | 40x80 - 16\"x32\" | grip | rectified | PS015 | «Thickness mm: 9» under «flamed»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/"
+      },
+      {
+        "size": "20,2x20,2 - 8\"x8\" Grip Block",
+        "thickness": "18 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Flamed"
+        ],
+        "codes": {
+          "Flamed": "BL006"
+        },
+        "printed": [
+          "block piasentina stone 20,2x20,2 | 20,2x20,2 - 8\"x8\" | grip | block | BL006 | «Thickness mm: 18» under «flamed»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/"
+      },
+      {
+        "size": "20,2x30,4 - 8\"x12\" Grip Block",
+        "thickness": "18 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Flamed"
+        ],
+        "codes": {
+          "Flamed": "BL056"
+        },
+        "printed": [
+          "block piasentina stone 20,2x30,4 | 20,2x30,4 - 8\"x12\" | grip | block | BL056 | «Thickness mm: 18» under «flamed»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/"
+      },
+      {
+        "size": "80x180 - 32\"x72\" Grip",
+        "thickness": "20 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Flamed"
+        ],
+        "codes": {
+          "Flamed": "PS010"
+        },
+        "printed": [
+          "flamed 2.0 80x180 | 80x180 - 32\"x72\" | grip | rectified | PS010 | «Thickness mm: 20» under «flamed»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/"
+      },
+      {
+        "size": "60x120 - 24\"x48\" Grip",
+        "thickness": "20 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Flamed"
+        ],
+        "codes": {
+          "Flamed": "PS011"
+        },
+        "printed": [
+          "flamed 2.0 60x120 | 60x120 - 24\"x48\" | grip | rectified | PS011 | «Thickness mm: 20» under «flamed»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/"
+      },
+      {
+        "size": "40x120 - 16\"x48\" Grip",
+        "thickness": "20 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Flamed"
+        ],
+        "codes": {
+          "Flamed": "PS017"
+        },
+        "printed": [
+          "flamed 2.0 40x120 | 40x120 - 16\"x48\" | grip | rectified | PS017 | «Thickness mm: 20» under «flamed»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/"
+      },
+      {
+        "size": "40x180 - 16\"x72\" Grip",
+        "thickness": "20 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Flamed"
+        ],
+        "codes": {
+          "Flamed": "PS012"
+        },
+        "printed": [
+          "flamed 2.0 40x180 | 40x180 - 16\"x72\" | grip | rectified | PS012 | «Thickness mm: 20» under «flamed»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/"
+      },
+      {
+        "size": "60x60 - 24\"x24\" Grip",
+        "thickness": "20 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Flamed"
+        ],
+        "codes": {
+          "Flamed": "PS013"
+        },
+        "printed": [
+          "flamed 2.0 60x60 | 60x60 - 24\"x24\" | grip | rectified | PS013 | «Thickness mm: 20» under «flamed»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/"
+      },
+      {
+        "size": "40x60 - 16\"x24\" Grip",
+        "thickness": "20 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Flamed"
+        ],
+        "codes": {
+          "Flamed": "PS018"
+        },
+        "printed": [
+          "flamed 2.0 40x60 | 40x60 - 16\"x24\" | grip | rectified | PS018 | «Thickness mm: 20» under «flamed»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/"
+      }
+    ],
+    "decors": [
+      {
+        "name": "Mosaico Mix",
+        "family": "Mosaico Mix",
+        "kind": "mosaic",
+        "size": "7,5x40 - 3\"x16\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "PS022",
+        "image": null,
+        "printedWeb": "mosaico mix | 7,5x40 - 3\"x16\" | Natural | rectified | «Mosaics» under «velvet », «flamed », «milled»",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/"
+      },
+      {
+        "name": "Listellato Flamed",
+        "family": "Listellato",
+        "kind": "mosaic",
+        "size": "15x120 - 6\"x48\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "PS023",
+        "image": "images/products/flamed/PS023-3.jpg",
+        "printedWeb": "listellato flamed | 15x120 - 6\"x48\" | Natural | rectified | «Mosaics» under «flamed»",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/"
+      },
+      {
+        "name": "Flamed Milled Mix",
+        "family": "Flamed Milled Mix",
+        "kind": "mosaic",
+        "size": "30x36 - 12\"x14\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "PS021",
+        "image": "images/products/flamed/PS021-3.jpg",
+        "printedWeb": "flamed milled mix | 30x36 - 12\"x14\" | Natural | rectified | «Mosaics» under «flamed », «milled»",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/"
+      }
+    ],
+    "technical": [],
+    "applications": [],
+    "images": [
+      {
+        "file": "images/products/velvet/PS001-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/PS001-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "kind": "product",
+        "caption": null,
+        "width": 386,
+        "height": 900,
+        "code": "PS001",
+        "group": "velvet"
+      },
+      {
+        "file": "images/products/velvet/PS004-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/PS004-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "PS004",
+        "group": "velvet"
+      },
+      {
+        "file": "images/products/velvet/PS019-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/PS019-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "kind": "product",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "code": "PS019",
+        "group": "velvet"
+      },
+      {
+        "file": "images/products/flamed/PS002-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/PS002-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "kind": "product",
+        "caption": null,
+        "width": 386,
+        "height": 900,
+        "code": "PS002",
+        "group": "flamed"
+      },
+      {
+        "file": "images/products/flamed/PS005-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/PS005-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "PS005",
+        "group": "flamed"
+      },
+      {
+        "file": "images/products/flamed/PS006-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/PS006-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "kind": "product",
+        "caption": null,
+        "width": 400,
+        "height": 900,
+        "code": "PS006",
+        "group": "flamed"
+      },
+      {
+        "file": "images/products/flamed/PS014-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/PS014-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "kind": "product",
+        "caption": null,
+        "width": 400,
+        "height": 900,
+        "code": "PS014",
+        "group": "flamed"
+      },
+      {
+        "file": "images/products/flamed/PS008-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/PS008-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "kind": "product",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "code": "PS008",
+        "group": "flamed"
+      },
+      {
+        "file": "images/products/flamed/PS016-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/PS016-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "kind": "product",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "code": "PS016",
+        "group": "flamed"
+      },
+      {
+        "file": "images/products/flamed/PS007-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/PS007-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "kind": "product",
+        "caption": null,
+        "width": 400,
+        "height": 900,
+        "code": "PS007",
+        "group": "flamed"
+      },
+      {
+        "file": "images/products/flamed/PS015-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/PS015-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "kind": "product",
+        "caption": null,
+        "width": 400,
+        "height": 900,
+        "code": "PS015",
+        "group": "flamed"
+      },
+      {
+        "file": "images/products/flamed/BL006-3.webp",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/BL006-3.webp",
+        "pageUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "kind": "product",
+        "caption": null,
+        "width": 901,
+        "height": 900,
+        "code": "BL006",
+        "group": "flamed"
+      },
+      {
+        "file": "images/products/flamed/BL056-3.webp",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/BL056-3.webp",
+        "pageUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "kind": "product",
+        "caption": null,
+        "width": 597,
+        "height": 900,
+        "code": "BL056",
+        "group": "flamed"
+      },
+      {
+        "file": "images/products/flamed/PS010-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/PS010-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "kind": "product",
+        "caption": null,
+        "width": 400,
+        "height": 900,
+        "code": "PS010",
+        "group": "flamed"
+      },
+      {
+        "file": "images/products/flamed/PS011-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/PS011-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "kind": "product",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "code": "PS011",
+        "group": "flamed"
+      },
+      {
+        "file": "images/products/flamed/PS017-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/PS017-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "kind": "product",
+        "caption": null,
+        "width": 300,
+        "height": 900,
+        "code": "PS017",
+        "group": "flamed"
+      },
+      {
+        "file": "images/products/flamed/PS012-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/PS012-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "kind": "product",
+        "caption": null,
+        "width": 201,
+        "height": 900,
+        "code": "PS012",
+        "group": "flamed"
+      },
+      {
+        "file": "images/products/flamed/PS013-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/PS013-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "PS013",
+        "group": "flamed"
+      },
+      {
+        "file": "images/products/flamed/PS018-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/PS018-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "kind": "product",
+        "caption": null,
+        "width": 600,
+        "height": 900,
+        "code": "PS018",
+        "group": "flamed"
+      },
+      {
+        "file": "images/products/flamed/PS023-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/PS023-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 114,
+        "height": 900,
+        "code": "PS023",
+        "group": "flamed"
+      },
+      {
+        "file": "images/products/flamed/PS021-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/PS021-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 954,
+        "height": 900,
+        "code": "PS021",
+        "group": "flamed"
+      },
+      {
+        "file": "images/products/milled/PS003-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/PS003-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "kind": "product",
+        "caption": null,
+        "width": 386,
+        "height": 900,
+        "code": "PS003",
+        "group": "milled"
+      },
+      {
+        "file": "images/products/milled/PS009-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/PS009-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "kind": "product",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "code": "PS009",
+        "group": "milled"
+      },
+      {
+        "file": "images/colours/velvet/velvet_1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/03/velvet_1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "kind": "colour",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "group": "velvet"
+      },
+      {
+        "file": "images/colours/velvet/velvet_2.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/03/velvet_2.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "kind": "colour",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "group": "velvet"
+      },
+      {
+        "file": "images/colours/velvet/velvet_3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/03/velvet_3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "kind": "colour",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "group": "velvet"
+      },
+      {
+        "file": "images/colours/velvet/grid_velvet.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/03/grid_velvet.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "kind": "laying pattern",
+        "caption": null,
+        "width": 901,
+        "height": 900,
+        "group": "velvet"
+      },
+      {
+        "file": "images/colours/flamed/flamed_1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/03/flamed_1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "kind": "colour",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "group": "flamed"
+      },
+      {
+        "file": "images/colours/flamed/flamed_2.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/03/flamed_2.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "kind": "colour",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "group": "flamed"
+      },
+      {
+        "file": "images/colours/flamed/flamed_3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/03/flamed_3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "kind": "colour",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "group": "flamed"
+      },
+      {
+        "file": "images/colours/flamed/grid_flamed.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/03/grid_flamed.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "kind": "laying pattern",
+        "caption": null,
+        "width": 901,
+        "height": 900,
+        "group": "flamed"
+      },
+      {
+        "file": "images/colours/milled/milled_1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/03/milled_1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "kind": "colour",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "group": "milled"
+      },
+      {
+        "file": "images/colours/milled/milled_2.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/03/milled_2.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "kind": "colour",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "group": "milled"
+      },
+      {
+        "file": "images/colours/milled/milled_3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/03/milled_3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "kind": "colour",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "group": "milled"
+      },
+      {
+        "file": "images/settings/Piasentina-Stone_7.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/04/Piasentina-Stone_7.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1067,
+        "height": 800
+      },
+      {
+        "file": "images/settings/Piasentina-Stone_8.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/04/Piasentina-Stone_8.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 608,
+        "height": 800
+      },
+      {
+        "file": "images/settings/Piasentina-Stone_9.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/04/Piasentina-Stone_9.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 800
+      },
+      {
+        "file": "images/settings/Piasentina-Stone_1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/04/Piasentina-Stone_1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 657,
+        "height": 800
+      },
+      {
+        "file": "images/settings/Piasentina-Stone_2.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/04/Piasentina-Stone_2.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 657,
+        "height": 800
+      },
+      {
+        "file": "images/settings/Piasentina-Stone_3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/04/Piasentina-Stone_3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 771,
+        "height": 800
+      },
+      {
+        "file": "images/settings/Piasentina-Stone_4.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/04/Piasentina-Stone_4.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 533,
+        "height": 800
+      },
+      {
+        "file": "images/settings/Piasentina-Stone_5.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/04/Piasentina-Stone_5.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 533,
+        "height": 800
+      },
+      {
+        "file": "images/settings/Piasentina-Stone_6.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/04/Piasentina-Stone_6.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1271,
+        "height": 800
+      },
+      {
+        "file": "images/page/Piasentina-Stone-c.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/04/Piasentina-Stone-c.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "kind": "page",
+        "caption": null,
+        "width": 554,
+        "height": 675
+      }
+    ],
+    "documents": [
+      {
+        "file": "documents/catalogue.pdf",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/11/PIASENTINA-STONE.pdf",
+        "title": null,
+        "kind": "catalogue",
+        "pages": 29,
+        "textFile": "documents/text/catalogue.txt",
+        "label": "Download Catalog",
+        "firstLines": [],
+        "sha256": "3427d70d0d93eb369fac90dbe2d4de3100a77aa01ec4183e610bd418f49f6ff2",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/"
+      }
+    ],
+    "shadeVariation": [
+      {
+        "heading": "velvet",
+        "value": "V3",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "printed": "chromatic_variation of the articles under «velvet» in the page's article data"
+      },
+      {
+        "heading": "flamed",
+        "value": "V3",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "printed": "chromatic_variation of the articles under «flamed» in the page's article data"
+      },
+      {
+        "heading": "milled",
+        "value": "V3",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/",
+        "printed": "chromatic_variation of the articles under «milled» in the page's article data"
+      }
+    ],
+    "articles": [
+      {
+        "code": "PS001",
+        "web": {
+          "product": "velvet 120x280",
+          "size": "120x280 - 48\"x112\"",
+          "finishing": "honed",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 6",
+          "groups": [
+            "velvet"
+          ],
+          "productId": "99087",
+          "thickness": "6",
+          "thickness_inch": "1/4\"",
+          "format_inch": "48\"x112\"",
+          "color": "velvet",
+          "effect": "stone",
+          "chromatic_variation": "V3",
+          "referring_color": "grey",
+          "collection": "maxi piasentina stone, piasentina stone",
+          "catalog": "piasentina_stone",
+          "prod_type": "tile"
+        },
+        "image": "images/products/velvet/PS001-3.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/"
+      },
+      {
+        "code": "PS004",
+        "web": {
+          "product": "velvet 120x120",
+          "size": "120x120 - 48\"x48\"",
+          "finishing": "honed",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "velvet"
+          ],
+          "productId": "99096",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "48\"x48\"",
+          "color": "velvet",
+          "effect": "stone",
+          "chromatic_variation": "V3",
+          "referring_color": "grey",
+          "collection": "piasentina stone",
+          "catalog": "piasentina_stone",
+          "prod_type": "tile"
+        },
+        "image": "images/products/velvet/PS004-3.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/"
+      },
+      {
+        "code": "PS019",
+        "web": {
+          "product": "velvet 60x120",
+          "size": "60x120 - 24\"x48\"",
+          "finishing": "honed",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "velvet"
+          ],
+          "productId": "99108",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x48\"",
+          "color": "velvet",
+          "effect": "stone",
+          "chromatic_variation": "V3",
+          "referring_color": "grey",
+          "collection": "piasentina stone",
+          "catalog": "piasentina_stone",
+          "prod_type": "tile"
+        },
+        "image": "images/products/velvet/PS019-3.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/"
+      },
+      {
+        "code": "PS022",
+        "web": {
+          "product": "mosaico mix",
+          "size": "7,5x40 - 3\"x16\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "velvet",
+            "flamed",
+            "milled"
+          ],
+          "productId": "99132",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "3\"x16\"",
+          "effect": "stone",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "grey",
+          "collection": "piasentina stone",
+          "catalog": "piasentina_stone",
+          "prod_type": "mosaic"
+        },
+        "image": null,
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/"
+      },
+      {
+        "code": "PS002",
+        "web": {
+          "product": "flamed 120x280",
+          "size": "120x280 - 48\"x112\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 6",
+          "groups": [
+            "flamed"
+          ],
+          "productId": "99090",
+          "thickness": "6",
+          "thickness_inch": "1/4\"",
+          "format_inch": "48\"x112\"",
+          "color": "flamed",
+          "effect": "stone",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 A",
+          "referring_color": "grey",
+          "collection": "maxi piasentina stone, piasentina stone",
+          "catalog": "piasentina_stone",
+          "prod_type": "tile"
+        },
+        "image": "images/products/flamed/PS002-3.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/"
+      },
+      {
+        "code": "PS005",
+        "web": {
+          "product": "flamed 120x120",
+          "size": "120x120 - 48\"x48\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "flamed"
+          ],
+          "productId": "99099",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "48\"x48\"",
+          "color": "flamed",
+          "effect": "stone",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "grey",
+          "collection": "piasentina stone",
+          "catalog": "piasentina_stone",
+          "prod_type": "tile"
+        },
+        "image": "images/products/flamed/PS005-3.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/"
+      },
+      {
+        "code": "PS006",
+        "web": {
+          "product": "flamed 80x180",
+          "size": "80x180 - 32\"x72\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "flamed"
+          ],
+          "productId": "99102",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "32\"x72\"",
+          "color": "flamed",
+          "effect": "stone",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "grey",
+          "collection": "piasentina stone",
+          "catalog": "piasentina_stone",
+          "prod_type": "tile"
+        },
+        "image": "images/products/flamed/PS006-3.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/"
+      },
+      {
+        "code": "PS014",
+        "web": {
+          "product": "flamed grip 80x180",
+          "size": "80x180 - 32\"x72\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "flamed"
+          ],
+          "productId": "99105",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "32\"x72\"",
+          "color": "flamed",
+          "effect": "stone",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "grey",
+          "collection": "piasentina stone",
+          "catalog": "piasentina_stone",
+          "prod_type": "tile"
+        },
+        "image": "images/products/flamed/PS014-3.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/"
+      },
+      {
+        "code": "PS008",
+        "web": {
+          "product": "flamed 60x120",
+          "size": "60x120 - 24\"x48\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "flamed"
+          ],
+          "productId": "99111",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x48\"",
+          "color": "flamed",
+          "effect": "stone",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "grey",
+          "collection": "piasentina stone",
+          "catalog": "piasentina_stone",
+          "prod_type": "tile"
+        },
+        "image": "images/products/flamed/PS008-3.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/"
+      },
+      {
+        "code": "PS016",
+        "web": {
+          "product": "flamed grip 60x120",
+          "size": "60x120 - 24\"x48\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "flamed"
+          ],
+          "productId": "99114",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x48\"",
+          "color": "flamed",
+          "effect": "stone",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "grey",
+          "collection": "piasentina stone",
+          "catalog": "piasentina_stone",
+          "prod_type": "tile"
+        },
+        "image": "images/products/flamed/PS016-3.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/"
+      },
+      {
+        "code": "PS007",
+        "web": {
+          "product": "flamed 40x80",
+          "size": "40x80 - 16\"x32\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "flamed"
+          ],
+          "productId": "99120",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "16\"x32\"",
+          "color": "flamed",
+          "effect": "stone",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "grey",
+          "collection": "piasentina stone",
+          "catalog": "piasentina_stone",
+          "prod_type": "tile"
+        },
+        "image": "images/products/flamed/PS007-3.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/"
+      },
+      {
+        "code": "PS015",
+        "web": {
+          "product": "flamed grip 40x80",
+          "size": "40x80 - 16\"x32\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "flamed"
+          ],
+          "productId": "99123",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "16\"x32\"",
+          "color": "flamed",
+          "effect": "stone",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "grey",
+          "collection": "piasentina stone",
+          "catalog": "piasentina_stone",
+          "prod_type": "tile"
+        },
+        "image": "images/products/flamed/PS015-3.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/"
+      },
+      {
+        "code": "BL006",
+        "web": {
+          "product": "block piasentina stone 20,2x20,2",
+          "size": "20,2x20,2 - 8\"x8\"",
+          "finishing": "grip",
+          "edge": "block",
+          "tab": "Sizes",
+          "table": "Thickness mm: 18",
+          "groups": [
+            "flamed"
+          ],
+          "productId": "107739",
+          "thickness": "18",
+          "thickness_inch": "23/32\"",
+          "format_inch": "8\"x8\"",
+          "color": "flamed",
+          "effect": "stone",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "grey",
+          "collection": "block 2.0, piasentina stone",
+          "catalog": "piasentina_stone",
+          "prod_type": "tile"
+        },
+        "image": "images/products/flamed/BL006-3.webp",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/"
+      },
+      {
+        "code": "BL056",
+        "web": {
+          "product": "block piasentina stone 20,2x30,4",
+          "size": "20,2x30,4 - 8\"x12\"",
+          "finishing": "grip",
+          "edge": "block",
+          "tab": "Sizes",
+          "table": "Thickness mm: 18",
+          "groups": [
+            "flamed"
+          ],
+          "productId": "107743",
+          "thickness": "18",
+          "thickness_inch": "23/32\"",
+          "format_inch": "8\"x12\"",
+          "color": "flamed",
+          "effect": "stone",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "grey",
+          "collection": "block 2.0, piasentina stone",
+          "catalog": "piasentina_stone",
+          "prod_type": "tile"
+        },
+        "image": "images/products/flamed/BL056-3.webp",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/"
+      },
+      {
+        "code": "PS010",
+        "web": {
+          "product": "flamed 2.0 80x180",
+          "size": "80x180 - 32\"x72\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 20",
+          "groups": [
+            "flamed"
+          ],
+          "productId": "99133",
+          "thickness": "20",
+          "thickness_inch": "3/4\"",
+          "format_inch": "32\"x72\"",
+          "color": "flamed",
+          "effect": "stone",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "grey",
+          "collection": "piasentina stone, ske 2.0 stone",
+          "catalog": "piasentina_stone",
+          "prod_type": "tile"
+        },
+        "image": "images/products/flamed/PS010-3.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/"
+      },
+      {
+        "code": "PS011",
+        "web": {
+          "product": "flamed 2.0 60x120",
+          "size": "60x120 - 24\"x48\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 20",
+          "groups": [
+            "flamed"
+          ],
+          "productId": "99136",
+          "thickness": "20",
+          "thickness_inch": "3/4\"",
+          "format_inch": "24\"x48\"",
+          "color": "flamed",
+          "effect": "stone",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "grey",
+          "collection": "piasentina stone, ske 2.0 stone",
+          "catalog": "piasentina_stone",
+          "prod_type": "tile"
+        },
+        "image": "images/products/flamed/PS011-3.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/"
+      },
+      {
+        "code": "PS017",
+        "web": {
+          "product": "flamed 2.0 40x120",
+          "size": "40x120 - 16\"x48\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 20",
+          "groups": [
+            "flamed"
+          ],
+          "productId": "99139",
+          "thickness": "20",
+          "thickness_inch": "3/4\"",
+          "format_inch": "16\"x48\"",
+          "color": "flamed",
+          "effect": "stone",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "grey",
+          "collection": "piasentina stone, ske 2.0 stone",
+          "catalog": "piasentina_stone",
+          "prod_type": "tile"
+        },
+        "image": "images/products/flamed/PS017-3.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/"
+      },
+      {
+        "code": "PS012",
+        "web": {
+          "product": "flamed 2.0 40x180",
+          "size": "40x180 - 16\"x72\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 20",
+          "groups": [
+            "flamed"
+          ],
+          "productId": "99142",
+          "thickness": "20",
+          "thickness_inch": "3/4\"",
+          "format_inch": "16\"x72\"",
+          "color": "flamed",
+          "effect": "stone",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "grey",
+          "collection": "piasentina stone, ske 2.0 stone",
+          "catalog": "piasentina_stone",
+          "prod_type": "tile"
+        },
+        "image": "images/products/flamed/PS012-3.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/"
+      },
+      {
+        "code": "PS013",
+        "web": {
+          "product": "flamed 2.0 60x60",
+          "size": "60x60 - 24\"x24\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 20",
+          "groups": [
+            "flamed"
+          ],
+          "productId": "99145",
+          "thickness": "20",
+          "thickness_inch": "3/4\"",
+          "format_inch": "24\"x24\"",
+          "color": "flamed",
+          "effect": "stone",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "grey",
+          "collection": "piasentina stone, ske 2.0 stone",
+          "catalog": "piasentina_stone",
+          "prod_type": "tile"
+        },
+        "image": "images/products/flamed/PS013-3.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/"
+      },
+      {
+        "code": "PS018",
+        "web": {
+          "product": "flamed 2.0 40x60",
+          "size": "40x60 - 16\"x24\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 20",
+          "groups": [
+            "flamed"
+          ],
+          "productId": "99148",
+          "thickness": "20",
+          "thickness_inch": "3/4\"",
+          "format_inch": "16\"x24\"",
+          "color": "flamed",
+          "effect": "stone",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "grey",
+          "collection": "piasentina stone, ske 2.0 stone",
+          "catalog": "piasentina_stone",
+          "prod_type": "tile"
+        },
+        "image": "images/products/flamed/PS018-3.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/"
+      },
+      {
+        "code": "PS023",
+        "web": {
+          "product": "listellato flamed",
+          "size": "15x120 - 6\"x48\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "flamed"
+          ],
+          "productId": "99126",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "6\"x48\"",
+          "color": "flamed",
+          "effect": "stone",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "grey",
+          "collection": "piasentina stone",
+          "catalog": "piasentina_stone",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/flamed/PS023-3.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/"
+      },
+      {
+        "code": "PS021",
+        "web": {
+          "product": "flamed milled mix",
+          "size": "30x36 - 12\"x14\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "flamed",
+            "milled"
+          ],
+          "productId": "99129",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "12\"x14\"",
+          "effect": "stone",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "grey",
+          "collection": "piasentina stone",
+          "catalog": "piasentina_stone",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/flamed/PS021-3.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/"
+      },
+      {
+        "code": "PS003",
+        "web": {
+          "product": "milled 120x280",
+          "size": "120x280 - 48\"x112\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 6",
+          "groups": [
+            "milled"
+          ],
+          "productId": "99093",
+          "thickness": "6",
+          "thickness_inch": "1/4\"",
+          "format_inch": "48\"x112\"",
+          "color": "milled",
+          "effect": "stone",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R9",
+          "referring_color": "grey",
+          "collection": "maxi piasentina stone, piasentina stone",
+          "catalog": "piasentina_stone",
+          "prod_type": "tile"
+        },
+        "image": "images/products/milled/PS003-3.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/"
+      },
+      {
+        "code": "PS009",
+        "web": {
+          "product": "milled 60x120",
+          "size": "60x120 - 24\"x48\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "milled"
+          ],
+          "productId": "99117",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x48\"",
+          "color": "milled",
+          "effect": "stone",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "grey",
+          "collection": "piasentina stone",
+          "catalog": "piasentina_stone",
+          "prod_type": "tile"
+        },
+        "image": "images/products/milled/PS009-3.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/piasentina-stone/"
+      }
+    ]
+  },
+  "products": [],
+  "notes": [
+    "Read on 2026-12-05 from the English collection page saved by Firecrawl (raw/page.html, scrape 01a245e6-ace7-75eb-9bd8-cb83140a9785): its colour headings, their tables (tabs Sizes, Decors, Mosaics: product, sizes cm/inch, finishing, edge, a «View Image» file and a «Product details» link whose title is the article code) and the page's embedded article data (the script block «grouped_product_json_data»), matched to each row by its image or by size, finishing and edge.",
+    "Names: the website prints colour headings and products in lower case; collected.json writes the record's names in title case («falda lux» → «Falda Lux»), and each decor's name is the row's product as printed in that case; printedWeb keeps each row as printed.",
+    "Options: each colour heading of the page is one option, named as printed.",
+    "Sizes: one row per printed size, thickness, finishing and edge (and surface), with the code of each option the tables print; a finishing other than «Natural» and an edge other than «rectified» follow the size in the row's name, as the tables print them («grip», «heritage»). The thickness is the table's heading («Thickness mm: 9»), else the article data's.",
+    "Decors: one row per code of the Decors and Mosaics tabs; a code printed under several headings is one row. The family is the product's printed name without its colour and surface words.",
+    "Photographs: each heading's lightbox gallery (its first file is the full size of the circle beside the heading) and laying-pattern picture, each row's «View Image» file, the settings gallery and the pictures in the page's text, with their pixel sizes read from the files downloaded on 2026-12-05 (run-fetch.bat). A photo the page shares with another collection is saved once (savedIn).",
+    "Documents: the catalogue behind «Download Catalog» and the one-page technical sheet behind «Scarica la scheda tecnica» (it names no collection); the older catalogue editions behind the cover picture are not collected."
+  ]
+}

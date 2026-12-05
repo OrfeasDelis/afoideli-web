@@ -1,0 +1,2696 @@
+{
+  "retrieved": "2026-12-05",
+  "robots": "kronosceramiche.com, www.kronosceramiche.com and kronosceramiche.it serve the same robots.txt: «User-agent: * / Disallow: /wp-admin/ / Allow: / / Allow: /wp-admin/admin-ajax.php» (read 2026-11-20 for Pierre Vive); the collection pages and the files under /src/uploads/ are allowed.",
+  "brand": {
+    "name": "Kronos Ceramiche",
+    "site": "https://kronosceramiche.com",
+    "about": "Kronos Ceramiche (logo alt text and page titles); KRONOS 2 CERAMICHE SPA (footer)",
+    "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+  },
+  "collection": {
+    "name": "Les Bois",
+    "category": "tiles",
+    "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+    "designer": null,
+    "intro": [
+      {
+        "lang": "en",
+        "text": "Five intense shades, with a particular accent on dark colours.",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      }
+    ],
+    "features": [],
+    "colours": [
+      {
+        "name": "Slavonia",
+        "code": null,
+        "swatch": null,
+        "printed": "headings «slavonia»",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      },
+      {
+        "name": "Bocote",
+        "code": null,
+        "swatch": null,
+        "printed": "headings «bocote»",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      },
+      {
+        "name": "Mogano",
+        "code": null,
+        "swatch": null,
+        "printed": "headings «mogano»",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      },
+      {
+        "name": "Cobolo",
+        "code": null,
+        "swatch": null,
+        "printed": "headings «cobolo»",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      }
+    ],
+    "surfaces": [],
+    "sizes": [
+      {
+        "size": "26,5x180 - 10 1/2\"x72\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Slavonia",
+          "Bocote",
+          "Mogano",
+          "Cobolo"
+        ],
+        "codes": {
+          "Slavonia": "LB006",
+          "Bocote": "LB008",
+          "Mogano": "LB009",
+          "Cobolo": "LB010"
+        },
+        "printed": [
+          "slavonia 26,5x180 | 26,5x180 - 10 1/2\"x72\" | Natural | rectified | LB006 | «Thickness mm: 9» under «slavonia»",
+          "bocote 26,5x180 | 26,5x180 - 10 1/2\"x72\" | Natural | rectified | LB008 | «Thickness mm: 9» under «bocote»",
+          "mogano 26,5x180 | 26,5x180 - 10 1/2\"x72\" | Natural | rectified | LB009 | «Thickness mm: 9» under «mogano»",
+          "cobolo 26,5x180 | 26,5x180 - 10 1/2\"x72\" | Natural | rectified | LB010 | «Thickness mm: 9» under «cobolo»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      },
+      {
+        "size": "20x180 - 8\"x72\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Slavonia",
+          "Bocote",
+          "Mogano",
+          "Cobolo"
+        ],
+        "codes": {
+          "Slavonia": "LB011",
+          "Bocote": "LB013",
+          "Mogano": "LB014",
+          "Cobolo": "LB015"
+        },
+        "printed": [
+          "slavonia 20x180 | 20x180 - 8\"x72\" | Natural | rectified | LB011 | «Thickness mm: 9» under «slavonia»",
+          "bocote 20x180 | 20x180 - 8\"x72\" | Natural | rectified | LB013 | «Thickness mm: 9» under «bocote»",
+          "mogano 20x180 | 20x180 - 8\"x72\" | Natural | rectified | LB014 | «Thickness mm: 9» under «mogano»",
+          "cobolo 20x180 | 20x180 - 8\"x72\" | Natural | rectified | LB015 | «Thickness mm: 9» under «cobolo»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      },
+      {
+        "size": "20x120 - 8\"x48\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Slavonia",
+          "Bocote",
+          "Mogano",
+          "Cobolo"
+        ],
+        "codes": {
+          "Slavonia": "LB016",
+          "Bocote": "LB018",
+          "Mogano": "LB019",
+          "Cobolo": "LB020"
+        },
+        "printed": [
+          "slavonia 20x120 | 20x120 - 8\"x48\" | Natural | rectified | LB016 | «Thickness mm: 9» under «slavonia»",
+          "bocote 20x120 | 20x120 - 8\"x48\" | Natural | rectified | LB018 | «Thickness mm: 9» under «bocote»",
+          "mogano 20x120 | 20x120 - 8\"x48\" | Natural | rectified | LB019 | «Thickness mm: 9» under «mogano»",
+          "cobolo 20x120 | 20x120 - 8\"x48\" | Natural | rectified | LB020 | «Thickness mm: 9» under «cobolo»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      },
+      {
+        "size": "10x60 - 4\"x24\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Slavonia"
+        ],
+        "codes": {
+          "Slavonia": "LB136"
+        },
+        "printed": [
+          "slavonia 10x60 | 10x60 - 4\"x24\" | Natural | rectified | LB136 | «Thickness mm: 9» under «slavonia»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      },
+      {
+        "size": "22,5x39,5 - 8 7/8\"x15 1/2\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Slavonia",
+          "Bocote",
+          "Mogano",
+          "Cobolo"
+        ],
+        "codes": {
+          "Slavonia": "LB120",
+          "Bocote": "LB122",
+          "Mogano": "LB123",
+          "Cobolo": "LB124"
+        },
+        "printed": [
+          "rombo slavonia 22,5x39,5 | 22,5x39,5 - 8 7/8\"x15 1/2\" | Natural | rectified | LB120 | «Thickness mm: 9» under «slavonia»",
+          "rombo bocote 22,5x39,5 | 22,5x39,5 - 8 7/8\"x15 1/2\" | Natural | rectified | LB122 | «Thickness mm: 9» under «bocote»",
+          "rombo mogano 22,5x39,5 | 22,5x39,5 - 8 7/8\"x15 1/2\" | Natural | rectified | LB123 | «Thickness mm: 9» under «mogano»",
+          "rombo cobolo 22,5x39,5 | 22,5x39,5 - 8 7/8\"x15 1/2\" | Natural | rectified | LB124 | «Thickness mm: 9» under «cobolo»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      },
+      {
+        "size": "9x58,5 - 3 1/2\"x23\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Slavonia",
+          "Bocote",
+          "Mogano",
+          "Cobolo"
+        ],
+        "codes": {
+          "Slavonia": "LB056",
+          "Bocote": "LB058",
+          "Mogano": "LB059",
+          "Cobolo": "LB060"
+        },
+        "printed": [
+          "chevron slavonia 9x58,5 | 9x58,5 - 3 1/2\"x23\" | Natural | rectified | LB056 | «Thickness mm: 9» under «slavonia»",
+          "chevron bocote 9x58,5 | 9x58,5 - 3 1/2\"x23\" | Natural | rectified | LB058 | «Thickness mm: 9» under «bocote»",
+          "chevron mogano 9x58,5 | 9x58,5 - 3 1/2\"x23\" | Natural | rectified | LB059 | «Thickness mm: 9» under «mogano»",
+          "chevron cobolo 9x58,5 | 9x58,5 - 3 1/2\"x23\" | Natural | rectified | LB060 | «Thickness mm: 9» under «cobolo»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      },
+      {
+        "size": "40x120 - 16\"x48\" Grip",
+        "thickness": "20 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Slavonia"
+        ],
+        "codes": {
+          "Slavonia": "LB081"
+        },
+        "printed": [
+          "slavonia 2.0 40x120 | 40x120 - 16\"x48\" | grip | rectified | LB081 | «Thickness mm: 20» under «slavonia»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      },
+      {
+        "size": "26,5x180 - 10 1/2\"x72\" Grip",
+        "thickness": "20 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Slavonia"
+        ],
+        "codes": {
+          "Slavonia": "8058"
+        },
+        "printed": [
+          "slavonia 2.0 26,5x180 | 26,5x180 - 10 1/2\"x72\" | grip | rectified | 8058 | «Thickness mm: 20» under «slavonia»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      },
+      {
+        "size": "20x120 - 8\"x48\" Grip",
+        "thickness": "20 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Slavonia",
+          "Cobolo"
+        ],
+        "codes": {
+          "Slavonia": "LB126",
+          "Cobolo": "LB130"
+        },
+        "printed": [
+          "slavonia 2.0 20x120 | 20x120 - 8\"x48\" | grip | rectified | LB126 | «Thickness mm: 20» under «slavonia»",
+          "cobolo 2.0 20x120 | 20x120 - 8\"x48\" | grip | rectified | LB130 | «Thickness mm: 20» under «cobolo»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      }
+    ],
+    "decors": [
+      {
+        "name": "Slavonia Versailles",
+        "family": "Versailles",
+        "kind": "decor",
+        "size": "80x80 - 32\"x32\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "LB036",
+        "image": "images/products/slavonia/LB036-1.jpg",
+        "printedWeb": "slavonia versailles | 80x80 - 32\"x32\" | Natural | rectified | «Decors» under «slavonia»",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      },
+      {
+        "name": "Slavonia Baguette 3d",
+        "family": "Baguette 3d",
+        "kind": "mosaic",
+        "size": "29x120 - 11 1/2\"x48\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "LB046",
+        "image": "images/products/slavonia/LB046-1.jpg",
+        "printedWeb": "slavonia baguette 3d | 29x120 - 11 1/2\"x48\" | Natural | rectified | «Mosaics» under «slavonia»",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      },
+      {
+        "name": "Listellato Slavonia",
+        "family": "Listellato",
+        "kind": "mosaic",
+        "size": "15x120 - 6\"x48\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "LB091",
+        "image": "images/products/slavonia/LB091-1.jpg",
+        "printedWeb": "listellato slavonia | 15x120 - 6\"x48\" | Natural | rectified | «Mosaics» under «slavonia»",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      },
+      {
+        "name": "Chevry Slavonia",
+        "family": "Chevry",
+        "kind": "mosaic",
+        "size": "30x30 - 12\"x12\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "LB096",
+        "image": "images/products/slavonia/LB096-1.jpg",
+        "printedWeb": "chevry slavonia | 30x30 - 12\"x12\" | Natural | rectified | «Mosaics» under «slavonia»",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      },
+      {
+        "name": "Bocote Baguette 3d",
+        "family": "Baguette 3d",
+        "kind": "mosaic",
+        "size": "29x120 - 11 1/2\"x48\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "LB048",
+        "image": "images/products/bocote/LB048-1.jpg",
+        "printedWeb": "bocote baguette 3d | 29x120 - 11 1/2\"x48\" | Natural | rectified | «Mosaics» under «bocote»",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      },
+      {
+        "name": "Batonnet Dark 3d",
+        "family": "Batonnet Dark 3d",
+        "kind": "mosaic",
+        "size": "29x59 - 11 1/2\"x23 1/4\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "LB051",
+        "image": "images/products/bocote/LB051-1.jpg",
+        "printedWeb": "batonnet dark 3d | 29x59 - 11 1/2\"x23 1/4\" | Natural | rectified | «Mosaics» under «bocote », «mogano », «cobolo»",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      },
+      {
+        "name": "Listellato Bocote",
+        "family": "Listellato",
+        "kind": "mosaic",
+        "size": "15x120 - 6\"x48\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "LB093",
+        "image": "images/products/bocote/LB093-1.jpg",
+        "printedWeb": "listellato bocote | 15x120 - 6\"x48\" | Natural | rectified | «Mosaics» under «bocote»",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      },
+      {
+        "name": "Chevry Bocote",
+        "family": "Chevry",
+        "kind": "mosaic",
+        "size": "30x30 - 12\"x12\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "LB098",
+        "image": "images/products/bocote/LB098-1.jpg",
+        "printedWeb": "chevry bocote | 30x30 - 12\"x12\" | Natural | rectified | «Mosaics» under «bocote»",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      },
+      {
+        "name": "Chevry Mix Dark",
+        "family": "Chevry Mix Dark",
+        "kind": "mosaic",
+        "size": "30x30 - 12\"x12\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "LB101",
+        "image": "images/products/bocote/LB101-1.jpg",
+        "printedWeb": "chevry mix dark | 30x30 - 12\"x12\" | Natural | rectified | «Mosaics» under «bocote », «mogano », «cobolo»",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      },
+      {
+        "name": "Mogano Versailles",
+        "family": "Versailles",
+        "kind": "decor",
+        "size": "80x80 - 32\"x32\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "LB039",
+        "image": "images/products/mogano/LB039-1.jpg",
+        "printedWeb": "mogano versailles | 80x80 - 32\"x32\" | Natural | rectified | «Decors» under «mogano»",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      },
+      {
+        "name": "Mo-Cobolo Baguette 3d",
+        "family": "Baguette 3d",
+        "kind": "mosaic",
+        "size": "29x120 - 11 1/2\"x48\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "LB049",
+        "image": "images/products/mogano/LB049-1.jpg",
+        "printedWeb": "mo-cobolo baguette 3d | 29x120 - 11 1/2\"x48\" | Natural | rectified | «Mosaics» under «mogano », «cobolo»",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      },
+      {
+        "name": "Listellato Mogano",
+        "family": "Listellato",
+        "kind": "mosaic",
+        "size": "15x120 - 6\"x48\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "LB094",
+        "image": "images/products/mogano/LB094-1.jpg",
+        "printedWeb": "listellato mogano | 15x120 - 6\"x48\" | Natural | rectified | «Mosaics» under «mogano»",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      },
+      {
+        "name": "Chevry Mogano",
+        "family": "Chevry",
+        "kind": "mosaic",
+        "size": "30x30 - 12\"x12\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "LB099",
+        "image": "images/products/mogano/LB099-1.jpg",
+        "printedWeb": "chevry mogano | 30x30 - 12\"x12\" | Natural | rectified | «Mosaics» under «mogano»",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      },
+      {
+        "name": "Listellato Cobolo",
+        "family": "Listellato",
+        "kind": "mosaic",
+        "size": "15x120 - 6\"x48\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "LB095",
+        "image": "images/products/cobolo/LB095-1.jpg",
+        "printedWeb": "listellato cobolo | 15x120 - 6\"x48\" | Natural | rectified | «Mosaics» under «cobolo»",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      },
+      {
+        "name": "Chevry Cobolo",
+        "family": "Chevry",
+        "kind": "mosaic",
+        "size": "30x30 - 12\"x12\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "LB100",
+        "image": "images/products/cobolo/LB100-1.jpg",
+        "printedWeb": "chevry cobolo | 30x30 - 12\"x12\" | Natural | rectified | «Mosaics» under «cobolo»",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      }
+    ],
+    "technical": [],
+    "applications": [],
+    "images": [
+      {
+        "file": "images/products/slavonia/LB006-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/LB006-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "product",
+        "caption": null,
+        "width": 133,
+        "height": 900,
+        "code": "LB006",
+        "group": "slavonia"
+      },
+      {
+        "file": "images/products/slavonia/LB011-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/LB011-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "product",
+        "caption": null,
+        "width": 100,
+        "height": 900,
+        "code": "LB011",
+        "group": "slavonia"
+      },
+      {
+        "file": "images/products/slavonia/LB016-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/LB016-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "product",
+        "caption": null,
+        "width": 150,
+        "height": 900,
+        "code": "LB016",
+        "group": "slavonia"
+      },
+      {
+        "file": "images/products/slavonia/LB136-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/LB136-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "product",
+        "caption": null,
+        "width": 150,
+        "height": 900,
+        "code": "LB136",
+        "group": "slavonia"
+      },
+      {
+        "file": "images/products/slavonia/LB120-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/LB120-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "product",
+        "caption": null,
+        "width": 513,
+        "height": 900,
+        "code": "LB120",
+        "group": "slavonia"
+      },
+      {
+        "file": "images/products/slavonia/LB056-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/LB056-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 678,
+        "code": "LB056",
+        "group": "slavonia"
+      },
+      {
+        "file": "images/products/slavonia/LB081-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/LB081-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "product",
+        "caption": null,
+        "width": 300,
+        "height": 900,
+        "code": "LB081",
+        "group": "slavonia"
+      },
+      {
+        "file": "images/products/slavonia/8058-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8058-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "product",
+        "caption": null,
+        "width": 133,
+        "height": 900,
+        "code": "8058",
+        "group": "slavonia"
+      },
+      {
+        "file": "images/products/slavonia/LB126-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/LB126-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "product",
+        "caption": null,
+        "width": 150,
+        "height": 900,
+        "code": "LB126",
+        "group": "slavonia"
+      },
+      {
+        "file": "images/products/slavonia/LB036-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/LB036-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "decor",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "LB036",
+        "group": "slavonia"
+      },
+      {
+        "file": "images/products/slavonia/LB046-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/LB046-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 218,
+        "height": 900,
+        "code": "LB046",
+        "group": "slavonia"
+      },
+      {
+        "file": "images/products/slavonia/LB091-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/LB091-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 113,
+        "height": 900,
+        "code": "LB091",
+        "group": "slavonia"
+      },
+      {
+        "file": "images/products/slavonia/LB096-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/LB096-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 900,
+        "height": 880,
+        "code": "LB096",
+        "group": "slavonia"
+      },
+      {
+        "file": "images/products/bocote/LB008-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/LB008-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "product",
+        "caption": null,
+        "width": 133,
+        "height": 900,
+        "code": "LB008",
+        "group": "bocote"
+      },
+      {
+        "file": "images/products/bocote/LB013-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/LB013-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "product",
+        "caption": null,
+        "width": 100,
+        "height": 900,
+        "code": "LB013",
+        "group": "bocote"
+      },
+      {
+        "file": "images/products/bocote/LB018-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/LB018-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "product",
+        "caption": null,
+        "width": 150,
+        "height": 900,
+        "code": "LB018",
+        "group": "bocote"
+      },
+      {
+        "file": "images/products/bocote/LB122-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/LB122-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "product",
+        "caption": null,
+        "width": 513,
+        "height": 900,
+        "code": "LB122",
+        "group": "bocote"
+      },
+      {
+        "file": "images/products/bocote/LB058-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/LB058-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 678,
+        "code": "LB058",
+        "group": "bocote"
+      },
+      {
+        "file": "images/products/bocote/LB048-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/LB048-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 218,
+        "height": 900,
+        "code": "LB048",
+        "group": "bocote"
+      },
+      {
+        "file": "images/products/bocote/LB051-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/LB051-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 900,
+        "height": 442,
+        "code": "LB051",
+        "group": "bocote"
+      },
+      {
+        "file": "images/products/bocote/LB093-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/LB093-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 113,
+        "height": 900,
+        "code": "LB093",
+        "group": "bocote"
+      },
+      {
+        "file": "images/products/bocote/LB098-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/LB098-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 900,
+        "height": 880,
+        "code": "LB098",
+        "group": "bocote"
+      },
+      {
+        "file": "images/products/bocote/LB101-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/LB101-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 920,
+        "height": 900,
+        "code": "LB101",
+        "group": "bocote"
+      },
+      {
+        "file": "images/products/mogano/LB009-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/LB009-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "product",
+        "caption": null,
+        "width": 133,
+        "height": 900,
+        "code": "LB009",
+        "group": "mogano"
+      },
+      {
+        "file": "images/products/mogano/LB014-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/LB014-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "product",
+        "caption": null,
+        "width": 100,
+        "height": 900,
+        "code": "LB014",
+        "group": "mogano"
+      },
+      {
+        "file": "images/products/mogano/LB019-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/LB019-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "product",
+        "caption": null,
+        "width": 150,
+        "height": 900,
+        "code": "LB019",
+        "group": "mogano"
+      },
+      {
+        "file": "images/products/mogano/LB123-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/LB123-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "product",
+        "caption": null,
+        "width": 513,
+        "height": 900,
+        "code": "LB123",
+        "group": "mogano"
+      },
+      {
+        "file": "images/products/mogano/LB059-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/LB059-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 678,
+        "code": "LB059",
+        "group": "mogano"
+      },
+      {
+        "file": "images/products/mogano/LB039-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/LB039-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "decor",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "LB039",
+        "group": "mogano"
+      },
+      {
+        "file": "images/products/mogano/LB049-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/LB049-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 218,
+        "height": 900,
+        "code": "LB049",
+        "group": "mogano"
+      },
+      {
+        "file": "images/products/mogano/LB094-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/LB094-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 113,
+        "height": 900,
+        "code": "LB094",
+        "group": "mogano"
+      },
+      {
+        "file": "images/products/mogano/LB099-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/LB099-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 900,
+        "height": 880,
+        "code": "LB099",
+        "group": "mogano"
+      },
+      {
+        "file": "images/products/cobolo/LB010-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/LB010-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "product",
+        "caption": null,
+        "width": 133,
+        "height": 900,
+        "code": "LB010",
+        "group": "cobolo"
+      },
+      {
+        "file": "images/products/cobolo/LB015-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/LB015-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "product",
+        "caption": null,
+        "width": 100,
+        "height": 900,
+        "code": "LB015",
+        "group": "cobolo"
+      },
+      {
+        "file": "images/products/cobolo/LB020-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/LB020-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "product",
+        "caption": null,
+        "width": 150,
+        "height": 900,
+        "code": "LB020",
+        "group": "cobolo"
+      },
+      {
+        "file": "images/products/cobolo/LB124-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/LB124-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "product",
+        "caption": null,
+        "width": 513,
+        "height": 900,
+        "code": "LB124",
+        "group": "cobolo"
+      },
+      {
+        "file": "images/products/cobolo/LB060-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/LB060-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 678,
+        "code": "LB060",
+        "group": "cobolo"
+      },
+      {
+        "file": "images/products/cobolo/LB130-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/LB130-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "product",
+        "caption": null,
+        "width": 150,
+        "height": 900,
+        "code": "LB130",
+        "group": "cobolo"
+      },
+      {
+        "file": "images/products/cobolo/LB095-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/LB095-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 113,
+        "height": 900,
+        "code": "LB095",
+        "group": "cobolo"
+      },
+      {
+        "file": "images/products/cobolo/LB100-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/LB100-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 920,
+        "height": 900,
+        "code": "LB100",
+        "group": "cobolo"
+      },
+      {
+        "file": "images/colours/slavonia/slavonia_1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/slavonia_1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "colour",
+        "caption": null,
+        "width": 300,
+        "height": 900,
+        "group": "slavonia"
+      },
+      {
+        "file": "images/colours/slavonia/slavonia_2.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/slavonia_2.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "colour",
+        "caption": null,
+        "width": 300,
+        "height": 900,
+        "group": "slavonia"
+      },
+      {
+        "file": "images/colours/slavonia/slavonia_3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/slavonia_3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "colour",
+        "caption": null,
+        "width": 300,
+        "height": 900,
+        "group": "slavonia"
+      },
+      {
+        "file": "images/colours/slavonia/grid_slavonia.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/grid_slavonia.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "laying pattern",
+        "caption": null,
+        "width": 598,
+        "height": 900,
+        "group": "slavonia"
+      },
+      {
+        "file": "images/colours/bocote/bocote_1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/bocote_1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "colour",
+        "caption": null,
+        "width": 300,
+        "height": 900,
+        "group": "bocote"
+      },
+      {
+        "file": "images/colours/bocote/bocote_2.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/bocote_2.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "colour",
+        "caption": null,
+        "width": 300,
+        "height": 900,
+        "group": "bocote"
+      },
+      {
+        "file": "images/colours/bocote/bocote_3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/bocote_3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "colour",
+        "caption": null,
+        "width": 300,
+        "height": 900,
+        "group": "bocote"
+      },
+      {
+        "file": "images/colours/bocote/grid_bocote.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/03/grid_bocote.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "laying pattern",
+        "caption": null,
+        "width": 1413,
+        "height": 2125,
+        "group": "bocote"
+      },
+      {
+        "file": "images/colours/mogano/mogano_1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/mogano_1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "colour",
+        "caption": null,
+        "width": 300,
+        "height": 900,
+        "group": "mogano"
+      },
+      {
+        "file": "images/colours/mogano/mogano_2.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/mogano_2.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "colour",
+        "caption": null,
+        "width": 300,
+        "height": 900,
+        "group": "mogano"
+      },
+      {
+        "file": "images/colours/mogano/mogano_3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/mogano_3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "colour",
+        "caption": null,
+        "width": 300,
+        "height": 900,
+        "group": "mogano"
+      },
+      {
+        "file": "images/colours/mogano/grid_mogano.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/grid_mogano.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "laying pattern",
+        "caption": null,
+        "width": 598,
+        "height": 900,
+        "group": "mogano"
+      },
+      {
+        "file": "images/colours/cobolo/cobolo_1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/cobolo_1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "colour",
+        "caption": null,
+        "width": 300,
+        "height": 900,
+        "group": "cobolo"
+      },
+      {
+        "file": "images/colours/cobolo/cobolo_2.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/cobolo_2.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "colour",
+        "caption": null,
+        "width": 300,
+        "height": 900,
+        "group": "cobolo"
+      },
+      {
+        "file": "images/colours/cobolo/cobolo_3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/cobolo_3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "colour",
+        "caption": null,
+        "width": 300,
+        "height": 900,
+        "group": "cobolo"
+      },
+      {
+        "file": "images/colours/cobolo/grid_cobolo.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/grid_cobolo.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "laying pattern",
+        "caption": null,
+        "width": 598,
+        "height": 900,
+        "group": "cobolo"
+      },
+      {
+        "file": "images/settings/wood-look-tiles.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/wood-look-tiles.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 689,
+        "height": 800
+      },
+      {
+        "file": "images/settings/wood-tiles.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/wood-tiles.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 640,
+        "height": 800
+      },
+      {
+        "file": "images/settings/wood-effect-tiles-in-porcelain-stoneware-for-stairs.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/wood-effect-tiles-in-porcelain-stoneware-for-stairs.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 515,
+        "height": 800
+      },
+      {
+        "file": "images/settings/porcelain-stoneware-in-the-bathroom.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/porcelain-stoneware-in-the-bathroom.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 657,
+        "height": 800
+      },
+      {
+        "file": "images/settings/wood-effect-bar-counter.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/wood-effect-bar-counter.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 658,
+        "height": 800
+      },
+      {
+        "file": "images/settings/wood-effect-porcelain-tiles.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/wood-effect-porcelain-tiles.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 878,
+        "height": 800
+      },
+      {
+        "file": "images/settings/wood-effect-tiles-for-bedrooms.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/wood-effect-tiles-for-bedrooms.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 800,
+        "height": 800
+      },
+      {
+        "file": "images/settings/wood-effect-tiles.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/wood-effect-tiles.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 891,
+        "height": 800
+      },
+      {
+        "file": "images/settings/wood-effect-porcelain-tiles-for-flooring.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/wood-effect-porcelain-tiles-for-flooring.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 490,
+        "height": 800
+      },
+      {
+        "file": "images/settings/light-wood-look-porcelain-tiles-for-floors.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/light-wood-look-porcelain-tiles-for-floors.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 986,
+        "height": 800
+      },
+      {
+        "file": "images/settings/wood-look-floor-tiles-grey.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/wood-look-floor-tiles-grey.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 780
+      },
+      {
+        "file": "images/settings/porcelain-wood-look-floor.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/porcelain-wood-look-floor.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1096,
+        "height": 800
+      },
+      {
+        "file": "images/settings/wood-effect-porcelain-tiles-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/wood-effect-porcelain-tiles-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 478,
+        "height": 800
+      },
+      {
+        "file": "images/settings/porcelain-wood-effect-tiles-for-living-rooms.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/porcelain-wood-effect-tiles-for-living-rooms.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 564,
+        "height": 800
+      },
+      {
+        "file": "images/settings/wood-type-tiles-design.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/wood-type-tiles-design.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1111,
+        "height": 800
+      },
+      {
+        "file": "images/settings/porcelain-wood-tile-bathroom.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/porcelain-wood-tile-bathroom.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 658,
+        "height": 800
+      },
+      {
+        "file": "images/settings/wood-look-floor-tiles.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/wood-look-floor-tiles.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1116,
+        "height": 800
+      },
+      {
+        "file": "images/settings/wood-effect-tiles-floor-for-home-office.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/wood-effect-tiles-floor-for-home-office.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 418,
+        "height": 800
+      },
+      {
+        "file": "images/settings/wood-effect-tiles-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/wood-effect-tiles-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 555,
+        "height": 800
+      },
+      {
+        "file": "images/settings/wood-tiles-moodboard-sarawa.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/wood-tiles-moodboard-sarawa.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 731
+      },
+      {
+        "file": "images/settings/wood-tiles-moodboard-slavonia.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/wood-tiles-moodboard-slavonia.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 731
+      },
+      {
+        "file": "images/settings/decorative-wood-tiles-lesbois.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/decorative-wood-tiles-lesbois.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 710
+      },
+      {
+        "file": "images/settings/Villandry.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/Villandry.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 780
+      },
+      {
+        "file": "images/settings/Versailles.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/Versailles.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 780
+      },
+      {
+        "file": "images/settings/Tessere.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/Tessere.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 780
+      },
+      {
+        "file": "images/settings/Rombi.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/Rombi.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 780
+      },
+      {
+        "file": "images/settings/Louvre.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/Louvre.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 780
+      },
+      {
+        "file": "images/settings/Chevry.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/Chevry.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 780
+      },
+      {
+        "file": "images/settings/Batonette.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/Batonette.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 780
+      },
+      {
+        "file": "images/settings/Baguette3d.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/Baguette3d.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 780
+      },
+      {
+        "file": "images/settings/Bacchette-Ottone.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/Bacchette-Ottone.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 780
+      },
+      {
+        "file": "images/settings/wood-tiles-moodboard-bocote.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/wood-tiles-moodboard-bocote.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 731
+      },
+      {
+        "file": "images/settings/wood-tiles-moodboard-cobolo.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/wood-tiles-moodboard-cobolo.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 731
+      },
+      {
+        "file": "images/settings/wood-tiles-moodboard-mogano.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/wood-tiles-moodboard-mogano.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 731
+      },
+      {
+        "file": "images/page/Les-Bois-A.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/10/Les-Bois-A.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "page",
+        "caption": null,
+        "width": 554,
+        "height": 675
+      },
+      {
+        "file": "images/page/Hotel-Aeonic_b.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2021/12/Hotel-Aeonic_b.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "page",
+        "caption": null,
+        "width": 800,
+        "height": 800
+      },
+      {
+        "file": "images/page/Barneveld_b.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2025/07/Barneveld_b.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "page",
+        "caption": null,
+        "width": 800,
+        "height": 800
+      },
+      {
+        "file": "images/page/QCTerme-Chamonix.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/QCTerme-Chamonix.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "page",
+        "caption": null,
+        "width": 720,
+        "height": 860,
+        "savedIn": "KRONOS/CARRIERE-DU-KRONOS"
+      },
+      {
+        "file": "images/page/wood-look-porcelain-tiles.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2020/02/wood-look-porcelain-tiles.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "kind": "page",
+        "caption": null,
+        "width": 1129,
+        "height": 565,
+        "savedIn": "KRONOS/ESSENCE"
+      }
+    ],
+    "documents": [
+      {
+        "file": "documents/catalogue.pdf",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/04/LES-BOIS.pdf",
+        "title": null,
+        "kind": "catalogue",
+        "pages": 51,
+        "textFile": "documents/text/catalogue.txt",
+        "label": "Download Catalog",
+        "firstLines": [
+          "W O O D P O E T RY"
+        ],
+        "sha256": "9bf90ae155b8e77c10922228a5a7fccf35d8bfca23fa15d76936157588cb9e12",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      },
+      {
+        "file": "documents/technical-features.pdf",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/09/Les-Bois.pdf",
+        "title": null,
+        "kind": "technical sheet",
+        "pages": 1,
+        "textFile": "documents/text/technical-features.txt",
+        "label": "Download the technical features",
+        "firstLines": [
+          "CARATTERISTICHE E PROPRIETÀ NORME SECONDO LE NORME",
+          "CHARACTERISTICS OR PROPERTIES STANDARS COMPLIANCE WITH STANDARDS",
+          "CARACTÉRISTIQUES OU PROPRIÉTÉS NORMES CONFORME AUX NORMES",
+          "EIGENSCHAFTEN UND GÜTEMERKMALE NORMEN ENTSPRECHEND DEN NORMEN",
+          "UNI EN 14411 G",
+          "QUALITÀ DELLA SUPERFICIE - SURFACE QUALITY - QUALITÈ DE LA SURFACE - ISO IL 95% MIN DELLE PISTRELLE DEVE ESSERE"
+        ],
+        "sha256": "d6dfb181b134550f7804086bb94005ab075c5b76c7d699f98bb0955a1058baf3",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      }
+    ],
+    "shadeVariation": [
+      {
+        "heading": "slavonia",
+        "value": "V2, V3",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "printed": "chromatic_variation of the articles under «slavonia» in the page's article data"
+      },
+      {
+        "heading": "bocote",
+        "value": "V2",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "printed": "chromatic_variation of the articles under «bocote» in the page's article data"
+      },
+      {
+        "heading": "mogano",
+        "value": "V2",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "printed": "chromatic_variation of the articles under «mogano» in the page's article data"
+      },
+      {
+        "heading": "cobolo",
+        "value": "V2, V3",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/",
+        "printed": "chromatic_variation of the articles under «cobolo» in the page's article data"
+      }
+    ],
+    "articles": [
+      {
+        "code": "LB006",
+        "web": {
+          "product": "slavonia 26,5x180",
+          "size": "26,5x180 - 10 1/2\"x72\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "slavonia"
+          ],
+          "productId": "24581",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "10 1/2\"x72\"",
+          "color": "slavonia",
+          "effect": "wood",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "cream",
+          "collection": "les bois",
+          "catalog": "les_bois",
+          "prod_type": "tile"
+        },
+        "image": "images/products/slavonia/LB006-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      },
+      {
+        "code": "LB011",
+        "web": {
+          "product": "slavonia 20x180",
+          "size": "20x180 - 8\"x72\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "slavonia"
+          ],
+          "productId": "24596",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "8\"x72\"",
+          "color": "slavonia",
+          "effect": "wood",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "cream",
+          "collection": "les bois",
+          "catalog": "les_bois",
+          "prod_type": "tile"
+        },
+        "image": "images/products/slavonia/LB011-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      },
+      {
+        "code": "LB016",
+        "web": {
+          "product": "slavonia 20x120",
+          "size": "20x120 - 8\"x48\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "slavonia"
+          ],
+          "productId": "24611",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "8\"x48\"",
+          "color": "slavonia",
+          "effect": "wood",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "cream",
+          "collection": "les bois",
+          "catalog": "les_bois",
+          "prod_type": "tile"
+        },
+        "image": "images/products/slavonia/LB016-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      },
+      {
+        "code": "LB136",
+        "web": {
+          "product": "slavonia 10x60",
+          "size": "10x60 - 4\"x24\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "slavonia"
+          ],
+          "productId": "24641",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "4\"x24\"",
+          "color": "slavonia",
+          "effect": "wood",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "cream",
+          "collection": "les bois",
+          "catalog": "les_bois",
+          "prod_type": "tile"
+        },
+        "image": "images/products/slavonia/LB136-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      },
+      {
+        "code": "LB120",
+        "web": {
+          "product": "rombo slavonia 22,5x39,5",
+          "size": "22,5x39,5 - 8 7/8\"x15 1/2\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "slavonia"
+          ],
+          "productId": "24704",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "8 7/8\"x15 1/2\"",
+          "color": "slavonia",
+          "effect": "wood",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "cream",
+          "collection": "les bois",
+          "catalog": "les_bois",
+          "prod_type": "tile"
+        },
+        "image": "images/products/slavonia/LB120-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      },
+      {
+        "code": "LB056",
+        "web": {
+          "product": "chevron slavonia 9x58,5",
+          "size": "9x58,5 - 3 1/2\"x23\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "slavonia"
+          ],
+          "productId": "24749",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "3 1/2\"x23\"",
+          "color": "slavonia",
+          "effect": "wood",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "cream",
+          "collection": "les bois",
+          "catalog": "les_bois",
+          "prod_type": "tile"
+        },
+        "image": "images/products/slavonia/LB056-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      },
+      {
+        "code": "LB081",
+        "web": {
+          "product": "slavonia 2.0 40x120",
+          "size": "40x120 - 16\"x48\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 20",
+          "groups": [
+            "slavonia"
+          ],
+          "productId": "24827",
+          "thickness": "20",
+          "thickness_inch": "3/4\"",
+          "format_inch": "16\"x48\"",
+          "color": "slavonia",
+          "effect": "wood",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "cream",
+          "collection": "les bois, ske 2.0 wood",
+          "catalog": "les_bois",
+          "prod_type": "tile"
+        },
+        "image": "images/products/slavonia/LB081-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      },
+      {
+        "code": "8058",
+        "web": {
+          "product": "slavonia 2.0 26,5x180",
+          "size": "26,5x180 - 10 1/2\"x72\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 20",
+          "groups": [
+            "slavonia"
+          ],
+          "productId": "24851",
+          "thickness": "20",
+          "thickness_inch": "3/4\"",
+          "format_inch": "10 1/2\"x72\"",
+          "color": "slavonia",
+          "effect": "wood",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "cream",
+          "collection": "les bois, ske 2.0 wood",
+          "catalog": "les_bois",
+          "prod_type": "tile"
+        },
+        "image": "images/products/slavonia/8058-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      },
+      {
+        "code": "LB126",
+        "web": {
+          "product": "slavonia 2.0 20x120",
+          "size": "20x120 - 8\"x48\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 20",
+          "groups": [
+            "slavonia"
+          ],
+          "productId": "24857",
+          "thickness": "20",
+          "thickness_inch": "3/4\"",
+          "format_inch": "8\"x48\"",
+          "color": "slavonia",
+          "effect": "wood",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "cream",
+          "collection": "les bois, ske 2.0 wood",
+          "catalog": "les_bois",
+          "prod_type": "tile"
+        },
+        "image": "images/products/slavonia/LB126-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      },
+      {
+        "code": "LB036",
+        "web": {
+          "product": "slavonia versailles",
+          "size": "80x80 - 32\"x32\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Decors",
+          "table": "Decors",
+          "groups": [
+            "slavonia"
+          ],
+          "productId": "24719",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "32\"x32\"",
+          "color": "slavonia",
+          "effect": "wood",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "cream",
+          "collection": "les bois",
+          "catalog": "les_bois",
+          "prod_type": "decor"
+        },
+        "image": "images/products/slavonia/LB036-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      },
+      {
+        "code": "LB046",
+        "web": {
+          "product": "slavonia baguette 3d",
+          "size": "29x120 - 11 1/2\"x48\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "slavonia"
+          ],
+          "productId": "24734",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "11 1/2\"x48\"",
+          "color": "slavonia",
+          "effect": "wood",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "cream",
+          "collection": "les bois",
+          "catalog": "les_bois",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/slavonia/LB046-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      },
+      {
+        "code": "LB091",
+        "web": {
+          "product": "listellato slavonia",
+          "size": "15x120 - 6\"x48\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "slavonia"
+          ],
+          "productId": "24794",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "6\"x48\"",
+          "color": "slavonia",
+          "effect": "wood",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "cream",
+          "collection": "les bois",
+          "catalog": "les_bois",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/slavonia/LB091-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      },
+      {
+        "code": "LB096",
+        "web": {
+          "product": "chevry slavonia",
+          "size": "30x30 - 12\"x12\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "slavonia"
+          ],
+          "productId": "24809",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "12\"x12\"",
+          "color": "slavonia",
+          "effect": "wood",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "cream",
+          "collection": "les bois",
+          "catalog": "les_bois",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/slavonia/LB096-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      },
+      {
+        "code": "LB008",
+        "web": {
+          "product": "bocote 26,5x180",
+          "size": "26,5x180 - 10 1/2\"x72\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "bocote"
+          ],
+          "productId": "24587",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "10 1/2\"x72\"",
+          "color": "bocote",
+          "effect": "wood",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "brown",
+          "collection": "les bois",
+          "catalog": "les_bois",
+          "prod_type": "tile"
+        },
+        "image": "images/products/bocote/LB008-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      },
+      {
+        "code": "LB013",
+        "web": {
+          "product": "bocote 20x180",
+          "size": "20x180 - 8\"x72\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "bocote"
+          ],
+          "productId": "24602",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "8\"x72\"",
+          "color": "bocote",
+          "effect": "wood",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "brown",
+          "collection": "les bois",
+          "catalog": "les_bois",
+          "prod_type": "tile"
+        },
+        "image": "images/products/bocote/LB013-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      },
+      {
+        "code": "LB018",
+        "web": {
+          "product": "bocote 20x120",
+          "size": "20x120 - 8\"x48\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "bocote"
+          ],
+          "productId": "24617",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "8\"x48\"",
+          "color": "bocote",
+          "effect": "wood",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "brown",
+          "collection": "les bois",
+          "catalog": "les_bois",
+          "prod_type": "tile"
+        },
+        "image": "images/products/bocote/LB018-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      },
+      {
+        "code": "LB122",
+        "web": {
+          "product": "rombo bocote 22,5x39,5",
+          "size": "22,5x39,5 - 8 7/8\"x15 1/2\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "bocote"
+          ],
+          "productId": "24710",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "8 7/8\"x15 1/2\"",
+          "color": "bocote",
+          "effect": "wood",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "brown",
+          "collection": "les bois",
+          "catalog": "les_bois",
+          "prod_type": "tile"
+        },
+        "image": "images/products/bocote/LB122-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      },
+      {
+        "code": "LB058",
+        "web": {
+          "product": "chevron bocote 9x58,5",
+          "size": "9x58,5 - 3 1/2\"x23\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "bocote"
+          ],
+          "productId": "24755",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "3 1/2\"x23\"",
+          "color": "bocote",
+          "effect": "wood",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "brown",
+          "collection": "les bois",
+          "catalog": "les_bois",
+          "prod_type": "tile"
+        },
+        "image": "images/products/bocote/LB058-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      },
+      {
+        "code": "LB048",
+        "web": {
+          "product": "bocote baguette 3d",
+          "size": "29x120 - 11 1/2\"x48\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "bocote"
+          ],
+          "productId": "24740",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "11 1/2\"x48\"",
+          "color": "bocote",
+          "effect": "wood",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "brown",
+          "collection": "les bois",
+          "catalog": "les_bois",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/bocote/LB048-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      },
+      {
+        "code": "LB051",
+        "web": {
+          "product": "batonnet dark 3d",
+          "size": "29x59 - 11 1/2\"x23 1/4\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "bocote",
+            "mogano",
+            "cobolo"
+          ],
+          "productId": "24746",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "11 1/2\"x23 1/4\"",
+          "color": "bocote/mogano/cobolo",
+          "effect": "wood",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "brown",
+          "collection": "les bois",
+          "catalog": "les_bois",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/bocote/LB051-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      },
+      {
+        "code": "LB093",
+        "web": {
+          "product": "listellato bocote",
+          "size": "15x120 - 6\"x48\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "bocote"
+          ],
+          "productId": "24800",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "6\"x48\"",
+          "color": "bocote",
+          "effect": "wood",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "brown",
+          "collection": "les bois",
+          "catalog": "les_bois",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/bocote/LB093-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      },
+      {
+        "code": "LB098",
+        "web": {
+          "product": "chevry bocote",
+          "size": "30x30 - 12\"x12\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "bocote"
+          ],
+          "productId": "24815",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "12\"x12\"",
+          "color": "bocote",
+          "effect": "wood",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "brown",
+          "collection": "les bois",
+          "catalog": "les_bois",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/bocote/LB098-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      },
+      {
+        "code": "LB101",
+        "web": {
+          "product": "chevry mix dark",
+          "size": "30x30 - 12\"x12\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "bocote",
+            "mogano",
+            "cobolo"
+          ],
+          "productId": "24824",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "12\"x12\"",
+          "color": "bocote/mogano/cobolo",
+          "effect": "wood",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "brown",
+          "collection": "les bois",
+          "catalog": "les_bois",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/bocote/LB101-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      },
+      {
+        "code": "LB009",
+        "web": {
+          "product": "mogano 26,5x180",
+          "size": "26,5x180 - 10 1/2\"x72\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "mogano"
+          ],
+          "productId": "24590",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "10 1/2\"x72\"",
+          "color": "mogano",
+          "effect": "wood",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "brown",
+          "collection": "les bois",
+          "catalog": "les_bois",
+          "prod_type": "tile"
+        },
+        "image": "images/products/mogano/LB009-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      },
+      {
+        "code": "LB014",
+        "web": {
+          "product": "mogano 20x180",
+          "size": "20x180 - 8\"x72\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "mogano"
+          ],
+          "productId": "24605",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "8\"x72\"",
+          "color": "mogano",
+          "effect": "wood",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "brown",
+          "collection": "les bois",
+          "catalog": "les_bois",
+          "prod_type": "tile"
+        },
+        "image": "images/products/mogano/LB014-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      },
+      {
+        "code": "LB019",
+        "web": {
+          "product": "mogano 20x120",
+          "size": "20x120 - 8\"x48\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "mogano"
+          ],
+          "productId": "24620",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "8\"x48\"",
+          "color": "mogano",
+          "effect": "wood",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "brown",
+          "collection": "les bois",
+          "catalog": "les_bois",
+          "prod_type": "tile"
+        },
+        "image": "images/products/mogano/LB019-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      },
+      {
+        "code": "LB123",
+        "web": {
+          "product": "rombo mogano 22,5x39,5",
+          "size": "22,5x39,5 - 8 7/8\"x15 1/2\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "mogano"
+          ],
+          "productId": "24713",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "8 7/8\"x15 1/2\"",
+          "color": "mogano",
+          "effect": "wood",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "brown",
+          "collection": "les bois",
+          "catalog": "les_bois",
+          "prod_type": "tile"
+        },
+        "image": "images/products/mogano/LB123-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      },
+      {
+        "code": "LB059",
+        "web": {
+          "product": "chevron mogano 9x58,5",
+          "size": "9x58,5 - 3 1/2\"x23\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "mogano"
+          ],
+          "productId": "24758",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "3 1/2\"x23\"",
+          "color": "mogano",
+          "effect": "wood",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "brown",
+          "collection": "les bois",
+          "catalog": "les_bois",
+          "prod_type": "tile"
+        },
+        "image": "images/products/mogano/LB059-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      },
+      {
+        "code": "LB039",
+        "web": {
+          "product": "mogano versailles",
+          "size": "80x80 - 32\"x32\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Decors",
+          "table": "Decors",
+          "groups": [
+            "mogano"
+          ],
+          "productId": "24728",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "32\"x32\"",
+          "color": "mogano",
+          "effect": "wood",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "brown",
+          "collection": "les bois",
+          "catalog": "les_bois",
+          "prod_type": "decor"
+        },
+        "image": "images/products/mogano/LB039-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      },
+      {
+        "code": "LB049",
+        "web": {
+          "product": "mo-cobolo baguette 3d",
+          "size": "29x120 - 11 1/2\"x48\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "mogano",
+            "cobolo"
+          ],
+          "productId": "24743",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "11 1/2\"x48\"",
+          "color": "mogano/cobolo",
+          "effect": "wood",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "black",
+          "collection": "les bois",
+          "catalog": "les_bois",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/mogano/LB049-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      },
+      {
+        "code": "LB094",
+        "web": {
+          "product": "listellato mogano",
+          "size": "15x120 - 6\"x48\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "mogano"
+          ],
+          "productId": "24803",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "6\"x48\"",
+          "color": "mogano",
+          "effect": "wood",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "brown",
+          "collection": "les bois",
+          "catalog": "les_bois",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/mogano/LB094-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      },
+      {
+        "code": "LB099",
+        "web": {
+          "product": "chevry mogano",
+          "size": "30x30 - 12\"x12\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "mogano"
+          ],
+          "productId": "24818",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "12\"x12\"",
+          "color": "mogano",
+          "effect": "wood",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "brown",
+          "collection": "les bois",
+          "catalog": "les_bois",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/mogano/LB099-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      },
+      {
+        "code": "LB010",
+        "web": {
+          "product": "cobolo 26,5x180",
+          "size": "26,5x180 - 10 1/2\"x72\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "cobolo"
+          ],
+          "productId": "24593",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "10 1/2\"x72\"",
+          "color": "cobolo",
+          "effect": "wood",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "black",
+          "collection": "les bois",
+          "catalog": "les_bois",
+          "prod_type": "tile"
+        },
+        "image": "images/products/cobolo/LB010-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      },
+      {
+        "code": "LB015",
+        "web": {
+          "product": "cobolo 20x180",
+          "size": "20x180 - 8\"x72\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "cobolo"
+          ],
+          "productId": "24608",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "8\"x72\"",
+          "color": "cobolo",
+          "effect": "wood",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "black",
+          "collection": "les bois",
+          "catalog": "les_bois",
+          "prod_type": "tile"
+        },
+        "image": "images/products/cobolo/LB015-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      },
+      {
+        "code": "LB020",
+        "web": {
+          "product": "cobolo 20x120",
+          "size": "20x120 - 8\"x48\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "cobolo"
+          ],
+          "productId": "24623",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "8\"x48\"",
+          "color": "cobolo",
+          "effect": "wood",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "black",
+          "collection": "les bois",
+          "catalog": "les_bois",
+          "prod_type": "tile"
+        },
+        "image": "images/products/cobolo/LB020-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      },
+      {
+        "code": "LB124",
+        "web": {
+          "product": "rombo cobolo 22,5x39,5",
+          "size": "22,5x39,5 - 8 7/8\"x15 1/2\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "cobolo"
+          ],
+          "productId": "24716",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "8 7/8\"x15 1/2\"",
+          "color": "cobolo",
+          "effect": "wood",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "black",
+          "collection": "les bois",
+          "catalog": "les_bois",
+          "prod_type": "tile"
+        },
+        "image": "images/products/cobolo/LB124-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      },
+      {
+        "code": "LB060",
+        "web": {
+          "product": "chevron cobolo 9x58,5",
+          "size": "9x58,5 - 3 1/2\"x23\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "cobolo"
+          ],
+          "productId": "24761",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "3 1/2\"x23\"",
+          "color": "cobolo",
+          "effect": "wood",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "black",
+          "collection": "les bois",
+          "catalog": "les_bois",
+          "prod_type": "tile"
+        },
+        "image": "images/products/cobolo/LB060-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      },
+      {
+        "code": "LB130",
+        "web": {
+          "product": "cobolo 2.0 20x120",
+          "size": "20x120 - 8\"x48\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 20",
+          "groups": [
+            "cobolo"
+          ],
+          "productId": "24869",
+          "thickness": "20",
+          "thickness_inch": "3/4\"",
+          "format_inch": "8\"x48\"",
+          "color": "cobolo",
+          "effect": "wood",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "black",
+          "collection": "les bois, ske 2.0 wood",
+          "catalog": "les_bois",
+          "prod_type": "tile"
+        },
+        "image": "images/products/cobolo/LB130-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      },
+      {
+        "code": "LB095",
+        "web": {
+          "product": "listellato cobolo",
+          "size": "15x120 - 6\"x48\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "cobolo"
+          ],
+          "productId": "24806",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "6\"x48\"",
+          "color": "cobolo",
+          "effect": "wood",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "black",
+          "collection": "les bois",
+          "catalog": "les_bois",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/cobolo/LB095-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      },
+      {
+        "code": "LB100",
+        "web": {
+          "product": "chevry cobolo",
+          "size": "30x30 - 12\"x12\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "cobolo"
+          ],
+          "productId": "24821",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "12\"x12\"",
+          "color": "cobolo",
+          "effect": "wood",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "black",
+          "collection": "les bois",
+          "catalog": "les_bois",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/cobolo/LB100-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/les-bois/"
+      }
+    ]
+  },
+  "products": [],
+  "notes": [
+    "Read on 2026-12-05 from the English collection page saved by Firecrawl (raw/page.html, scrape 01a245e6-acdf-750a-ab6c-141d0c112ce9): its colour headings, their tables (tabs Sizes, Decors, Mosaics: product, sizes cm/inch, finishing, edge, a «View Image» file and a «Product details» link whose title is the article code) and the page's embedded article data (the script block «grouped_product_json_data»), matched to each row by its image or by size, finishing and edge.",
+    "Names: the website prints colour headings and products in lower case; collected.json writes the record's names in title case («falda lux» → «Falda Lux»), and each decor's name is the row's product as printed in that case; printedWeb keeps each row as printed.",
+    "Options: each colour heading of the page is one option, named as printed.",
+    "Sizes: one row per printed size, thickness, finishing and edge (and surface), with the code of each option the tables print; a finishing other than «Natural» and an edge other than «rectified» follow the size in the row's name, as the tables print them («grip», «heritage»). The thickness is the table's heading («Thickness mm: 9»), else the article data's.",
+    "Decors: one row per code of the Decors and Mosaics tabs; a code printed under several headings is one row. The family is the product's printed name without its colour and surface words.",
+    "Photographs: each heading's lightbox gallery (its first file is the full size of the circle beside the heading) and laying-pattern picture, each row's «View Image» file, the settings gallery and the pictures in the page's text, with their pixel sizes read from the files downloaded on 2026-12-05 (run-fetch.bat). A photo the page shares with another collection is saved once (savedIn).",
+    "Documents: the catalogue behind «Download Catalog» and the one-page technical sheet behind «Scarica la scheda tecnica» (it names no collection); the older catalogue editions behind the cover picture are not collected."
+  ]
+}

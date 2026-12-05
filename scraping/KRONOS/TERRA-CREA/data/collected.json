@@ -1,0 +1,5531 @@
+{
+  "retrieved": "2026-12-05",
+  "robots": "kronosceramiche.com, www.kronosceramiche.com and kronosceramiche.it serve the same robots.txt: «User-agent: * / Disallow: /wp-admin/ / Allow: / / Allow: /wp-admin/admin-ajax.php» (read 2026-11-20 for Pierre Vive); the collection pages and the files under /src/uploads/ are allowed.",
+  "brand": {
+    "name": "Kronos Ceramiche",
+    "site": "https://kronosceramiche.com",
+    "about": "Kronos Ceramiche (logo alt text and page titles); KRONOS 2 CERAMICHE SPA (footer)",
+    "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+  },
+  "collection": {
+    "name": "Terra Crea",
+    "category": "tiles",
+    "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+    "designer": null,
+    "intro": [
+      {
+        "lang": "en",
+        "text": "Down through the millennia, clay has been the chosen medium for amazing handmade creations, and the study of this fascinating material has led to TERRA CREA, a project that is vital, textural and highly engaging.",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "lang": "en",
+        "text": "Chromatic study draws inspiration from the natural element of earth, creating 5 tones that range from lime white and volcanic pumice black, to loam grey, the warm colour of rope, and finally the energy of brick.",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      }
+    ],
+    "features": [],
+    "colours": [
+      {
+        "name": "Calce",
+        "code": null,
+        "swatch": null,
+        "printed": "headings «calce»",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "name": "Corda",
+        "code": null,
+        "swatch": null,
+        "printed": "headings «corda»",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "name": "Limo",
+        "code": null,
+        "swatch": null,
+        "printed": "headings «limo»",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "name": "Pomice",
+        "code": null,
+        "swatch": null,
+        "printed": "headings «pomice»",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "name": "Mattone",
+        "code": null,
+        "swatch": null,
+        "printed": "headings «mattone»",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      }
+    ],
+    "surfaces": [],
+    "sizes": [
+      {
+        "size": "120x280 - 48\"x112\"",
+        "thickness": "6 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Calce",
+          "Corda",
+          "Limo",
+          "Pomice",
+          "Mattone"
+        ],
+        "codes": {
+          "Calce": "TE001",
+          "Corda": "TE003",
+          "Limo": "TE002",
+          "Pomice": "TE005",
+          "Mattone": "TE004"
+        },
+        "printed": [
+          "calce 120x280 | 120x280 - 48\"x112\" | Natural | rectified | TE001 | «Thickness mm: 6» under «calce»",
+          "corda 120x280 | 120x280 - 48\"x112\" | Natural | rectified | TE003 | «Thickness mm: 6» under «corda»",
+          "limo 120x280 | 120x280 - 48\"x112\" | Natural | rectified | TE002 | «Thickness mm: 6» under «limo»",
+          "pomice 120x280 | 120x280 - 48\"x112\" | Natural | rectified | TE005 | «Thickness mm: 6» under «pomice»",
+          "mattone 120x280 | 120x280 - 48\"x112\" | Natural | rectified | TE004 | «Thickness mm: 6» under «mattone»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "size": "80x180 - 32\"x72\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Calce",
+          "Corda",
+          "Limo",
+          "Pomice",
+          "Mattone"
+        ],
+        "codes": {
+          "Calce": "TE011",
+          "Corda": "TE013",
+          "Limo": "TE012",
+          "Pomice": "TE015",
+          "Mattone": "TE014"
+        },
+        "printed": [
+          "calce 80x180 | 80x180 - 32\"x72\" | Natural | rectified | TE011 | «Thickness mm: 9» under «calce»",
+          "corda 80x180 | 80x180 - 32\"x72\" | Natural | rectified | TE013 | «Thickness mm: 9» under «corda»",
+          "limo 80x180 | 80x180 - 32\"x72\" | Natural | rectified | TE012 | «Thickness mm: 9» under «limo»",
+          "pomice 80x180 | 80x180 - 32\"x72\" | Natural | rectified | TE015 | «Thickness mm: 9» under «pomice»",
+          "mattone 80x180 | 80x180 - 32\"x72\" | Natural | rectified | TE014 | «Thickness mm: 9» under «mattone»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "size": "80x180 - 32\"x72\" Grip",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Calce",
+          "Corda",
+          "Limo",
+          "Pomice",
+          "Mattone"
+        ],
+        "codes": {
+          "Calce": "TE071",
+          "Corda": "TE073",
+          "Limo": "TE072",
+          "Pomice": "TE075",
+          "Mattone": "TE074"
+        },
+        "printed": [
+          "calce rude 80x180 | 80x180 - 32\"x72\" | grip | rectified | TE071 | «Thickness mm: 9» under «calce»",
+          "corda rude 80x180 | 80x180 - 32\"x72\" | grip | rectified | TE073 | «Thickness mm: 9» under «corda»",
+          "limo rude 80x180 | 80x180 - 32\"x72\" | grip | rectified | TE072 | «Thickness mm: 9» under «limo»",
+          "pomice rude 80x180 | 80x180 - 32\"x72\" | grip | rectified | TE075 | «Thickness mm: 9» under «pomice»",
+          "mattone rude 80x180 | 80x180 - 32\"x72\" | grip | rectified | TE074 | «Thickness mm: 9» under «mattone»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "size": "80x80 - 32\"x32\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Calce",
+          "Corda",
+          "Limo",
+          "Pomice",
+          "Mattone"
+        ],
+        "codes": {
+          "Calce": "TE016",
+          "Corda": "TE018",
+          "Limo": "TE017",
+          "Pomice": "TE020",
+          "Mattone": "TE019"
+        },
+        "printed": [
+          "calce 80x80 | 80x80 - 32\"x32\" | Natural | rectified | TE016 | «Thickness mm: 9» under «calce»",
+          "corda 80x80 | 80x80 - 32\"x32\" | Natural | rectified | TE018 | «Thickness mm: 9» under «corda»",
+          "limo 80x80 | 80x80 - 32\"x32\" | Natural | rectified | TE017 | «Thickness mm: 9» under «limo»",
+          "pomice 80x80 | 80x80 - 32\"x32\" | Natural | rectified | TE020 | «Thickness mm: 9» under «pomice»",
+          "mattone 80x80 | 80x80 - 32\"x32\" | Natural | rectified | TE019 | «Thickness mm: 9» under «mattone»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "size": "80x80 - 32\"x32\" Grip",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Calce",
+          "Corda",
+          "Limo",
+          "Pomice",
+          "Mattone"
+        ],
+        "codes": {
+          "Calce": "TE061",
+          "Corda": "TE063",
+          "Limo": "TE062",
+          "Pomice": "TE065",
+          "Mattone": "TE064"
+        },
+        "printed": [
+          "calce rude 80x80 | 80x80 - 32\"x32\" | grip | rectified | TE061 | «Thickness mm: 9» under «calce»",
+          "corda rude 80x80 | 80x80 - 32\"x32\" | grip | rectified | TE063 | «Thickness mm: 9» under «corda»",
+          "limo rude 80x80 | 80x80 - 32\"x32\" | grip | rectified | TE062 | «Thickness mm: 9» under «limo»",
+          "pomice rude 80x80 | 80x80 - 32\"x32\" | grip | rectified | TE065 | «Thickness mm: 9» under «pomice»",
+          "mattone rude 80x80 | 80x80 - 32\"x32\" | grip | rectified | TE064 | «Thickness mm: 9» under «mattone»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "size": "60x120 - 24\"x48\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Calce",
+          "Corda",
+          "Limo",
+          "Pomice",
+          "Mattone"
+        ],
+        "codes": {
+          "Calce": "TE021",
+          "Corda": "TE023",
+          "Limo": "TE022",
+          "Pomice": "TE025",
+          "Mattone": "TE024"
+        },
+        "printed": [
+          "calce 60x120 | 60x120 - 24\"x48\" | Natural | rectified | TE021 | «Thickness mm: 9» under «calce»",
+          "corda 60x120 | 60x120 - 24\"x48\" | Natural | rectified | TE023 | «Thickness mm: 9» under «corda»",
+          "limo 60x120 | 60x120 - 24\"x48\" | Natural | rectified | TE022 | «Thickness mm: 9» under «limo»",
+          "pomice 60x120 | 60x120 - 24\"x48\" | Natural | rectified | TE025 | «Thickness mm: 9» under «pomice»",
+          "mattone 60x120 | 60x120 - 24\"x48\" | Natural | rectified | TE024 | «Thickness mm: 9» under «mattone»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "size": "60x120 - 24\"x48\" Grip",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Calce",
+          "Corda",
+          "Limo",
+          "Pomice",
+          "Mattone"
+        ],
+        "codes": {
+          "Calce": "TE066",
+          "Corda": "TE068",
+          "Limo": "TE067",
+          "Pomice": "TE070",
+          "Mattone": "TE069"
+        },
+        "printed": [
+          "calce rude 60x120 | 60x120 - 24\"x48\" | grip | rectified | TE066 | «Thickness mm: 9» under «calce»",
+          "corda rude 60x120 | 60x120 - 24\"x48\" | grip | rectified | TE068 | «Thickness mm: 9» under «corda»",
+          "limo rude 60x120 | 60x120 - 24\"x48\" | grip | rectified | TE067 | «Thickness mm: 9» under «limo»",
+          "pomice rude 60x120 | 60x120 - 24\"x48\" | grip | rectified | TE070 | «Thickness mm: 9» under «pomice»",
+          "mattone rude60x120 | 60x120 - 24\"x48\" | grip | rectified | TE069 | «Thickness mm: 9» under «mattone»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "size": "60x60 - 24\"x24\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Calce",
+          "Corda",
+          "Limo",
+          "Pomice",
+          "Mattone"
+        ],
+        "codes": {
+          "Calce": "TE026",
+          "Corda": "TE028",
+          "Limo": "TE027",
+          "Pomice": "TE030",
+          "Mattone": "TE029"
+        },
+        "printed": [
+          "calce 60x60 | 60x60 - 24\"x24\" | Natural | rectified | TE026 | «Thickness mm: 9» under «calce»",
+          "corda 60x60 | 60x60 - 24\"x24\" | Natural | rectified | TE028 | «Thickness mm: 9» under «corda»",
+          "limo 60x60 | 60x60 - 24\"x24\" | Natural | rectified | TE027 | «Thickness mm: 9» under «limo»",
+          "pomice 60x60 | 60x60 - 24\"x24\" | Natural | rectified | TE030 | «Thickness mm: 9» under «pomice»",
+          "mattone 60x60 | 60x60 - 24\"x24\" | Natural | rectified | TE029 | «Thickness mm: 9» under «mattone»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "size": "60x60 - 24\"x24\" Grip",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Calce",
+          "Corda",
+          "Limo",
+          "Pomice",
+          "Mattone"
+        ],
+        "codes": {
+          "Calce": "TE031",
+          "Corda": "TE033",
+          "Limo": "TE032",
+          "Pomice": "TE035",
+          "Mattone": "TE034"
+        },
+        "printed": [
+          "calce rude 60x60 | 60x60 - 24\"x24\" | grip | rectified | TE031 | «Thickness mm: 9» under «calce»",
+          "corda rude 60x60 | 60x60 - 24\"x24\" | grip | rectified | TE033 | «Thickness mm: 9» under «corda»",
+          "limo rude 60x60 | 60x60 - 24\"x24\" | grip | rectified | TE032 | «Thickness mm: 9» under «limo»",
+          "pomice rude 60x60 | 60x60 - 24\"x24\" | grip | rectified | TE035 | «Thickness mm: 9» under «pomice»",
+          "mattone rude 60x60 | 60x60 - 24\"x24\" | grip | rectified | TE034 | «Thickness mm: 9» under «mattone»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "size": "10x60 - 4\"x24\" Spakko",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Calce",
+          "Corda",
+          "Limo",
+          "Pomice",
+          "Mattone"
+        ],
+        "codes": {
+          "Calce": "TE091",
+          "Corda": "TE093",
+          "Limo": "TE092",
+          "Pomice": "TE095",
+          "Mattone": "TE094"
+        },
+        "printed": [
+          "calce spakko 10x60 | 10x60 - 4\"x24\" | Natural | spakko | TE091 | «Thickness mm: 9» under «calce»",
+          "corda spakko 10x60 | 10x60 - 4\"x24\" | Natural | spakko | TE093 | «Thickness mm: 9» under «corda»",
+          "limo spakko 10x60 | 10x60 - 4\"x24\" | Natural | spakko | TE092 | «Thickness mm: 9» under «limo»",
+          "pomice spakko 10x60 | 10x60 - 4\"x24\" | Natural | spakko | TE095 | «Thickness mm: 9» under «pomice»",
+          "mattone spakko 10x60 | 10x60 - 4\"x24\" | Natural | spakko | TE094 | «Thickness mm: 9» under «mattone»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "size": "30x30 - 12\"x12\" Spakko",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Calce",
+          "Corda",
+          "Limo",
+          "Pomice",
+          "Mattone"
+        ],
+        "codes": {
+          "Calce": "TE096",
+          "Corda": "TE098",
+          "Limo": "TE097",
+          "Pomice": "TE100",
+          "Mattone": "TE099"
+        },
+        "printed": [
+          "calce spakko 30x30 | 30x30 - 12\"x12\" | Natural | spakko | TE096 | «Thickness mm: 9» under «calce»",
+          "corda spakko 30x30 | 30x30 - 12\"x12\" | Natural | spakko | TE098 | «Thickness mm: 9» under «corda»",
+          "limo spakko 30x30 | 30x30 - 12\"x12\" | Natural | spakko | TE097 | «Thickness mm: 9» under «limo»",
+          "pomice spakko 30x30 | 30x30 - 12\"x12\" | Natural | spakko | TE100 | «Thickness mm: 9» under «pomice»",
+          "mattone spakko 30x30 | 30x30 - 12\"x12\" | Natural | spakko | TE099 | «Thickness mm: 9» under «mattone»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "size": "15x30 - 6\"x12\" Spakko",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Calce",
+          "Corda",
+          "Limo",
+          "Pomice",
+          "Mattone"
+        ],
+        "codes": {
+          "Calce": "TE086",
+          "Corda": "TE088",
+          "Limo": "TE087",
+          "Pomice": "TE090",
+          "Mattone": "TE089"
+        },
+        "printed": [
+          "calce spakko 15x30 | 15x30 - 6\"x12\" | Natural | spakko | TE086 | «Thickness mm: 9» under «calce»",
+          "corda spakko 15x30 | 15x30 - 6\"x12\" | Natural | spakko | TE088 | «Thickness mm: 9» under «corda»",
+          "limo spakko 15x30 | 15x30 - 6\"x12\" | Natural | spakko | TE087 | «Thickness mm: 9» under «limo»",
+          "pomice spakko 15x30 | 15x30 - 6\"x12\" | Natural | spakko | TE090 | «Thickness mm: 9» under «pomice»",
+          "mattone spakko 15x30 | 15x30 - 6\"x12\" | Natural | spakko | TE089 | «Thickness mm: 9» under «mattone»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "size": "7,5x30 - 3\"x12\" Spakko",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Calce",
+          "Corda",
+          "Limo",
+          "Pomice",
+          "Mattone"
+        ],
+        "codes": {
+          "Calce": "TE101",
+          "Corda": "TE103",
+          "Limo": "TE102",
+          "Pomice": "TE105",
+          "Mattone": "TE104"
+        },
+        "printed": [
+          "calce spakko 7,5x30 | 7,5x30 - 3\"x12\" | Natural | spakko | TE101 | «Thickness mm: 9» under «calce»",
+          "corda spakko 7,5x30 | 7,5x30 - 3\"x12\" | Natural | spakko | TE103 | «Thickness mm: 9» under «corda»",
+          "limo spakko 7,5x30 | 7,5x30 - 3\"x12\" | Natural | spakko | TE102 | «Thickness mm: 9» under «limo»",
+          "pomice spakko 7,5x30 | 7,5x30 - 3\"x12\" | Natural | spakko | TE105 | «Thickness mm: 9» under «pomice»",
+          "mattone spakko 7,5x30 | 7,5x30 - 3\"x12\" | Natural | spakko | TE104 | «Thickness mm: 9» under «mattone»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "size": "7,5x15 - 3\"x6\" Spakko",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Calce"
+        ],
+        "codes": {
+          "Calce": "TE106"
+        },
+        "printed": [
+          "calce spakko 7,5x15 | 7,5x15 - 3\"x6\" | Natural | spakko | TE106 | «Thickness mm: 9» under «calce»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "size": "120x120 - 48\"x48\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Calce",
+          "Corda",
+          "Limo",
+          "Pomice",
+          "Mattone"
+        ],
+        "codes": {
+          "Calce": "TE006",
+          "Corda": "TE008",
+          "Limo": "TE007",
+          "Pomice": "TE010",
+          "Mattone": "TE009"
+        },
+        "printed": [
+          "calce 120x120 | 120x120 - 48\"x48\" | Natural | rectified | TE006 | «Thickness mm: 9» under «calce»",
+          "corda 120x120 | 120x120 - 48\"x48\" | Natural | rectified | TE008 | «Thickness mm: 9» under «corda»",
+          "limo 120x120 | 120x120 - 48\"x48\" | Natural | rectified | TE007 | «Thickness mm: 9» under «limo»",
+          "pomice 120x120 | 120x120 - 48\"x48\" | Natural | rectified | TE010 | «Thickness mm: 9» under «pomice»",
+          "mattone 120x120 | 120x120 - 48\"x48\" | Natural | rectified | TE009 | «Thickness mm: 9» under «mattone»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "size": "15x15 - 6\"x6\" Spakko",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Calce",
+          "Corda",
+          "Limo",
+          "Pomice",
+          "Mattone"
+        ],
+        "codes": {
+          "Calce": "TE140",
+          "Corda": "TE142",
+          "Limo": "TE141",
+          "Pomice": "TE144",
+          "Mattone": "TE143"
+        },
+        "printed": [
+          "calce spakko 15x15 | 15x15 - 6\"x6\" | Natural | spakko | TE140 | «Thickness mm: 9» under «calce»",
+          "corda spakko 15x15 | 15x15 - 6\"x6\" | Natural | spakko | TE142 | «Thickness mm: 9» under «corda»",
+          "limo spakko 15x15 | 15x15 - 6\"x6\" | Natural | spakko | TE141 | «Thickness mm: 9» under «limo»",
+          "pomice spakko 15x15 | 15x15 - 6\"x6\" | Natural | spakko | TE144 | «Thickness mm: 9» under «pomice»",
+          "mattone spakko 15x15 | 15x15 - 6\"x6\" | Natural | spakko | TE143 | «Thickness mm: 9» under «mattone»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "size": "60x120 - 24\"x48\" Grip",
+        "thickness": "20 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Calce",
+          "Corda",
+          "Limo",
+          "Pomice",
+          "Mattone"
+        ],
+        "codes": {
+          "Calce": "TE051",
+          "Corda": "TE053",
+          "Limo": "TE052",
+          "Pomice": "TE055",
+          "Mattone": "TE054"
+        },
+        "printed": [
+          "calce 2.0 60x120 | 60x120 - 24\"x48\" | grip | rectified | TE051 | «Thickness mm: 20» under «calce»",
+          "corda 2.0 60x120 | 60x120 - 24\"x48\" | grip | rectified | TE053 | «Thickness mm: 20» under «corda»",
+          "limo 2.0 60x120 | 60x120 - 24\"x48\" | grip | rectified | TE052 | «Thickness mm: 20» under «limo»",
+          "pomice 2.0 60x120 | 60x120 - 24\"x48\" | grip | rectified | TE055 | «Thickness mm: 20» under «pomice»",
+          "mattone 2.0 60x120 | 60x120 - 24\"x48\" | grip | rectified | TE054 | «Thickness mm: 20» under «mattone»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "size": "60x60 - 24\"x24\" Grip",
+        "thickness": "20 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Calce",
+          "Corda",
+          "Limo",
+          "Pomice",
+          "Mattone"
+        ],
+        "codes": {
+          "Calce": "TE046",
+          "Corda": "TE048",
+          "Limo": "TE047",
+          "Pomice": "TE050",
+          "Mattone": "TE049"
+        },
+        "printed": [
+          "calce 2.0 60x60 | 60x60 - 24\"x24\" | grip | rectified | TE046 | «Thickness mm: 20» under «calce»",
+          "corda 2.0 60x60 | 60x60 - 24\"x24\" | grip | rectified | TE048 | «Thickness mm: 20» under «corda»",
+          "limo 2.0 60x60 | 60x60 - 24\"x24\" | grip | rectified | TE047 | «Thickness mm: 20» under «limo»",
+          "pomice 2.0 60x60 | 60x60 - 24\"x24\" | grip | rectified | TE050 | «Thickness mm: 20» under «pomice»",
+          "mattone 2.0 60x60 | 60x60 - 24\"x24\" | grip | rectified | TE049 | «Thickness mm: 20» under «mattone»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "size": "7,5x15 - 3\"x12\" Spakko",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Corda",
+          "Limo",
+          "Pomice",
+          "Mattone"
+        ],
+        "codes": {
+          "Corda": "TE108",
+          "Limo": "TE107",
+          "Pomice": "TE110",
+          "Mattone": "TE109"
+        },
+        "printed": [
+          "corda spakko 7,5x15 | 7,5x15 - 3\"x12\" | Natural | spakko | TE108 | «Thickness mm: 9» under «corda»",
+          "limo spakko 7,5x15 | 7,5x15 - 3\"x12\" | Natural | spakko | TE107 | «Thickness mm: 9» under «limo»",
+          "pomice spakko 7,5x15 | 7,5x15 - 3\"x12\" | Natural | spakko | TE110 | «Thickness mm: 9» under «pomice»",
+          "mattone spakko 7,5x15 | 7,5x15 - 3\"x12\" | Natural | spakko | TE109 | «Thickness mm: 9» under «mattone»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      }
+    ],
+    "decors": [
+      {
+        "name": "Calce Mosaico 7,5x7,5",
+        "family": "Mosaico 7,5x7,5",
+        "kind": "mosaic",
+        "size": "30x30 - 12\"x12\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "TE111",
+        "image": "images/products/calce/TE111-1.jpg",
+        "printedWeb": "calce mosaico 7,5x7,5 | 30x30 - 12\"x12\" | Natural | spakko | «Mosaics» under «calce»",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "edge": "spakko"
+      },
+      {
+        "name": "Calce Mosaico 3,5x20",
+        "family": "Mosaico 3,5x20",
+        "kind": "mosaic",
+        "size": "20x30 - 8\"x12\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "TE116",
+        "image": "images/products/calce/TE116-1.jpg",
+        "printedWeb": "calce mosaico 3,5x20 | 20x30 - 8\"x12\" | Natural | spakko | «Mosaics» under «calce»",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "edge": "spakko"
+      },
+      {
+        "name": "Calce Mosaico 1,5x1,5",
+        "family": "Mosaico 1,5x1,5",
+        "kind": "mosaic",
+        "size": "30x30 - 12\"x12\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "TE121",
+        "image": "images/products/calce/TE121-1.jpg",
+        "printedWeb": "calce mosaico 1,5x1,5 | 30x30 - 12\"x12\" | Natural | spakko | «Mosaics» under «calce»",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "edge": "spakko"
+      },
+      {
+        "name": "Corda Mosaico 7,5x7,5",
+        "family": "Mosaico 7,5x7,5",
+        "kind": "mosaic",
+        "size": "30x30 - 12\"x12\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "TE113",
+        "image": "images/products/corda/TE113-1.jpg",
+        "printedWeb": "corda mosaico 7,5x7,5 | 30x30 - 12\"x12\" | Natural | spakko | «Mosaics» under «corda»",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "edge": "spakko"
+      },
+      {
+        "name": "Corda Mosaico 3,5x20",
+        "family": "Mosaico 3,5x20",
+        "kind": "mosaic",
+        "size": "20x30 - 8\"x12\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "TE118",
+        "image": "images/products/corda/TE118-1.jpg",
+        "printedWeb": "corda mosaico 3,5x20 | 20x30 - 8\"x12\" | Natural | spakko | «Mosaics» under «corda»",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "edge": "spakko"
+      },
+      {
+        "name": "Corda Mosaico 1,5x1,5",
+        "family": "Mosaico 1,5x1,5",
+        "kind": "mosaic",
+        "size": "30x30 - 12\"x12\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "TE123",
+        "image": "images/products/corda/TE123-1.jpg",
+        "printedWeb": "corda mosaico 1,5x1,5 | 30x30 - 12\"x12\" | Natural | spakko | «Mosaics» under «corda»",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "edge": "spakko"
+      },
+      {
+        "name": "Limo Mosaico 7,5x7,5",
+        "family": "Mosaico 7,5x7,5",
+        "kind": "mosaic",
+        "size": "30x30 - 12\"x12\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "TE112",
+        "image": "images/products/limo/TE112-1.jpg",
+        "printedWeb": "limo mosaico 7,5x7,5 | 30x30 - 12\"x12\" | Natural | spakko | «Mosaics» under «limo»",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "edge": "spakko"
+      },
+      {
+        "name": "Limo Mosaico 3,5x20",
+        "family": "Mosaico 3,5x20",
+        "kind": "mosaic",
+        "size": "20x30 - 8\"x12\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "TE117",
+        "image": "images/products/limo/TE117-1.jpg",
+        "printedWeb": "limo mosaico 3,5x20 | 20x30 - 8\"x12\" | Natural | spakko | «Mosaics» under «limo»",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "edge": "spakko"
+      },
+      {
+        "name": "Limo Mosaico 1,5x1,5",
+        "family": "Mosaico 1,5x1,5",
+        "kind": "mosaic",
+        "size": "30x30 - 12\"x12\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "TE122",
+        "image": "images/products/limo/TE122-1.jpg",
+        "printedWeb": "limo mosaico 1,5x1,5 | 30x30 - 12\"x12\" | Natural | spakko | «Mosaics» under «limo»",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "edge": "spakko"
+      },
+      {
+        "name": "Pomice Mosaico 7,5x7,5",
+        "family": "Mosaico 7,5x7,5",
+        "kind": "mosaic",
+        "size": "30x30 - 12\"x12\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "TE115",
+        "image": "images/products/pomice/TE115-1.jpg",
+        "printedWeb": "pomice mosaico 7,5x7,5 | 30x30 - 12\"x12\" | Natural | spakko | «Mosaics» under «pomice»",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "edge": "spakko"
+      },
+      {
+        "name": "Pomice Mosaico 3,5x20",
+        "family": "Mosaico 3,5x20",
+        "kind": "mosaic",
+        "size": "20x30 - 8\"x12\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "TE120",
+        "image": "images/products/pomice/TE120-1.jpg",
+        "printedWeb": "pomice mosaico 3,5x20 | 20x30 - 8\"x12\" | Natural | spakko | «Mosaics» under «pomice»",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "edge": "spakko"
+      },
+      {
+        "name": "Pomice Mosaico 1,5x1,5",
+        "family": "Mosaico 1,5x1,5",
+        "kind": "mosaic",
+        "size": "30x30 - 12\"x12\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "TE125",
+        "image": "images/products/pomice/TE125-1.jpg",
+        "printedWeb": "pomice mosaico 1,5x1,5 | 30x30 - 12\"x12\" | Natural | spakko | «Mosaics» under «pomice»",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "edge": "spakko"
+      },
+      {
+        "name": "Mattone Mosaico 7,5x7,5",
+        "family": "Mosaico 7,5x7,5",
+        "kind": "mosaic",
+        "size": "30x30 - 12\"x12\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "TE114",
+        "image": "images/products/mattone/TE114-1.jpg",
+        "printedWeb": "mattone mosaico 7,5x7,5 | 30x30 - 12\"x12\" | Natural | spakko | «Mosaics» under «mattone»",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "edge": "spakko"
+      },
+      {
+        "name": "Mattone Mosaico 3,5x20",
+        "family": "Mosaico 3,5x20",
+        "kind": "mosaic",
+        "size": "20x30 - 8\"x12\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "TE119",
+        "image": "images/products/mattone/TE119-1.jpg",
+        "printedWeb": "mattone mosaico 3,5x20 | 20x30 - 8\"x12\" | Natural | spakko | «Mosaics» under «mattone»",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "edge": "spakko"
+      },
+      {
+        "name": "Mattone Mosaico 1,5x1,5",
+        "family": "Mosaico 1,5x1,5",
+        "kind": "mosaic",
+        "size": "30x30 - 12\"x12\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "TE124",
+        "image": "images/products/mattone/TE124-1.jpg",
+        "printedWeb": "mattone mosaico 1,5x1,5 | 30x30 - 12\"x12\" | Natural | spakko | «Mosaics» under «mattone»",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "edge": "spakko"
+      }
+    ],
+    "technical": [],
+    "applications": [],
+    "images": [
+      {
+        "file": "images/products/calce/TE001-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE001-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 386,
+        "height": 900,
+        "code": "TE001",
+        "group": "calce"
+      },
+      {
+        "file": "images/products/calce/TE011-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE011-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 400,
+        "height": 900,
+        "code": "TE011",
+        "group": "calce"
+      },
+      {
+        "file": "images/products/calce/TE011-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE011-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 400,
+        "height": 900,
+        "code": "TE071",
+        "group": "calce"
+      },
+      {
+        "file": "images/products/calce/TE016-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE016-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "TE016",
+        "group": "calce"
+      },
+      {
+        "file": "images/products/calce/TE016-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE016-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "TE061",
+        "group": "calce"
+      },
+      {
+        "file": "images/products/calce/TE021-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE021-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "code": "TE021",
+        "group": "calce"
+      },
+      {
+        "file": "images/products/calce/TE021-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE021-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "code": "TE066",
+        "group": "calce"
+      },
+      {
+        "file": "images/products/calce/TE026-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE026-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "TE026",
+        "group": "calce"
+      },
+      {
+        "file": "images/products/calce/TE026-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE026-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "TE031",
+        "group": "calce"
+      },
+      {
+        "file": "images/products/calce/10calce-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/10calce-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 246,
+        "code": "TE091",
+        "group": "calce"
+      },
+      {
+        "file": "images/products/calce/30calce-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/30calce-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 885,
+        "code": "TE096",
+        "group": "calce"
+      },
+      {
+        "file": "images/products/calce/15calce-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/15calce-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 505,
+        "code": "TE086",
+        "group": "calce"
+      },
+      {
+        "file": "images/products/calce/7calce-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/7calce-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 246,
+        "code": "TE101",
+        "group": "calce"
+      },
+      {
+        "file": "images/products/calce/spakko7calce-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/spakko7calce-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 495,
+        "code": "TE106",
+        "group": "calce"
+      },
+      {
+        "file": "images/products/calce/TE006-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE006-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "TE006",
+        "group": "calce"
+      },
+      {
+        "file": "images/products/calce/spakko15calce-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/spakko15calce-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 846,
+        "code": "TE140",
+        "group": "calce"
+      },
+      {
+        "file": "images/products/calce/TE051-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE051-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "code": "TE051",
+        "group": "calce"
+      },
+      {
+        "file": "images/products/calce/TE046-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE046-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "TE046",
+        "group": "calce"
+      },
+      {
+        "file": "images/products/calce/TE111-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE111-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 909,
+        "height": 900,
+        "code": "TE111",
+        "group": "calce"
+      },
+      {
+        "file": "images/products/calce/TE116-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE116-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 600,
+        "height": 900,
+        "code": "TE116",
+        "group": "calce"
+      },
+      {
+        "file": "images/products/calce/TE121-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE121-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "TE121",
+        "group": "calce"
+      },
+      {
+        "file": "images/products/corda/TE003-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE003-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 386,
+        "height": 900,
+        "code": "TE003",
+        "group": "corda"
+      },
+      {
+        "file": "images/products/corda/TE013-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE013-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 400,
+        "height": 900,
+        "code": "TE013",
+        "group": "corda"
+      },
+      {
+        "file": "images/products/corda/TE013-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE013-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 400,
+        "height": 900,
+        "code": "TE073",
+        "group": "corda"
+      },
+      {
+        "file": "images/products/corda/TE018-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE018-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "TE018",
+        "group": "corda"
+      },
+      {
+        "file": "images/products/corda/TE018-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE018-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "TE063",
+        "group": "corda"
+      },
+      {
+        "file": "images/products/corda/TE023-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE023-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "code": "TE023",
+        "group": "corda"
+      },
+      {
+        "file": "images/products/corda/TE023-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE023-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "code": "TE068",
+        "group": "corda"
+      },
+      {
+        "file": "images/products/corda/TE028-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE028-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "TE028",
+        "group": "corda"
+      },
+      {
+        "file": "images/products/corda/TE028-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE028-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "TE033",
+        "group": "corda"
+      },
+      {
+        "file": "images/products/corda/10corda-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/10corda-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 263,
+        "code": "TE093",
+        "group": "corda"
+      },
+      {
+        "file": "images/products/corda/30corda-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/30corda-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 878,
+        "code": "TE098",
+        "group": "corda"
+      },
+      {
+        "file": "images/products/corda/15corda-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/15corda-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 454,
+        "code": "TE088",
+        "group": "corda"
+      },
+      {
+        "file": "images/products/corda/7corda-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/7corda-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 263,
+        "code": "TE103",
+        "group": "corda"
+      },
+      {
+        "file": "images/products/corda/spakko7corda-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/spakko7corda-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 452,
+        "code": "TE108",
+        "group": "corda"
+      },
+      {
+        "file": "images/products/corda/TE008-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE008-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "TE008",
+        "group": "corda"
+      },
+      {
+        "file": "images/products/corda/spakko15corda-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/spakko15corda-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 898,
+        "code": "TE142",
+        "group": "corda"
+      },
+      {
+        "file": "images/products/corda/TE053-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE053-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "code": "TE053",
+        "group": "corda"
+      },
+      {
+        "file": "images/products/corda/TE048-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE048-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "TE048",
+        "group": "corda"
+      },
+      {
+        "file": "images/products/corda/TE113-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE113-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 909,
+        "height": 900,
+        "code": "TE113",
+        "group": "corda"
+      },
+      {
+        "file": "images/products/corda/TE118-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE118-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 600,
+        "height": 900,
+        "code": "TE118",
+        "group": "corda"
+      },
+      {
+        "file": "images/products/corda/TE123-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE123-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "TE123",
+        "group": "corda"
+      },
+      {
+        "file": "images/products/limo/TE002-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE002-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 386,
+        "height": 900,
+        "code": "TE002",
+        "group": "limo"
+      },
+      {
+        "file": "images/products/limo/TE012-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE012-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 400,
+        "height": 900,
+        "code": "TE012",
+        "group": "limo"
+      },
+      {
+        "file": "images/products/limo/TE012-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE012-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 400,
+        "height": 900,
+        "code": "TE072",
+        "group": "limo"
+      },
+      {
+        "file": "images/products/limo/TE017-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE017-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "TE017",
+        "group": "limo"
+      },
+      {
+        "file": "images/products/limo/TE017-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE017-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "TE062",
+        "group": "limo"
+      },
+      {
+        "file": "images/products/limo/TE022-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE022-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "code": "TE022",
+        "group": "limo"
+      },
+      {
+        "file": "images/products/limo/TE022-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE022-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "code": "TE067",
+        "group": "limo"
+      },
+      {
+        "file": "images/products/limo/TE027-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE027-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "TE027",
+        "group": "limo"
+      },
+      {
+        "file": "images/products/limo/TE027-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE027-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "TE032",
+        "group": "limo"
+      },
+      {
+        "file": "images/products/limo/10limo-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/10limo-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 256,
+        "code": "TE092",
+        "group": "limo"
+      },
+      {
+        "file": "images/products/limo/30limo-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/30limo-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 873,
+        "code": "TE097",
+        "group": "limo"
+      },
+      {
+        "file": "images/products/limo/15limo-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/15limo-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 471,
+        "code": "TE087",
+        "group": "limo"
+      },
+      {
+        "file": "images/products/limo/7limo-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/7limo-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 256,
+        "code": "TE102",
+        "group": "limo"
+      },
+      {
+        "file": "images/products/limo/spakko7limo-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/spakko7limo-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 471,
+        "code": "TE107",
+        "group": "limo"
+      },
+      {
+        "file": "images/products/limo/TE007-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE007-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "TE007",
+        "group": "limo"
+      },
+      {
+        "file": "images/products/limo/spakko15limo-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/spakko15limo-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 893,
+        "height": 900,
+        "code": "TE141",
+        "group": "limo"
+      },
+      {
+        "file": "images/products/limo/TE052-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE052-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "code": "TE052",
+        "group": "limo"
+      },
+      {
+        "file": "images/products/limo/TE047-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE047-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "TE047",
+        "group": "limo"
+      },
+      {
+        "file": "images/products/limo/TE112-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE112-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 909,
+        "height": 900,
+        "code": "TE112",
+        "group": "limo"
+      },
+      {
+        "file": "images/products/limo/TE117-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE117-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 600,
+        "height": 900,
+        "code": "TE117",
+        "group": "limo"
+      },
+      {
+        "file": "images/products/limo/TE122-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE122-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "TE122",
+        "group": "limo"
+      },
+      {
+        "file": "images/products/pomice/TE005@-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE005@-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 386,
+        "height": 900,
+        "code": "TE005",
+        "group": "pomice"
+      },
+      {
+        "file": "images/products/pomice/TE015-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE015-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 400,
+        "height": 900,
+        "code": "TE015",
+        "group": "pomice"
+      },
+      {
+        "file": "images/products/pomice/TE015-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE015-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 400,
+        "height": 900,
+        "code": "TE075",
+        "group": "pomice"
+      },
+      {
+        "file": "images/products/pomice/TE020-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE020-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "TE020",
+        "group": "pomice"
+      },
+      {
+        "file": "images/products/pomice/TE020-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE020-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "TE065",
+        "group": "pomice"
+      },
+      {
+        "file": "images/products/pomice/TE025-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE025-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "code": "TE025",
+        "group": "pomice"
+      },
+      {
+        "file": "images/products/pomice/TE025-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE025-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "code": "TE070",
+        "group": "pomice"
+      },
+      {
+        "file": "images/products/pomice/TE030-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE030-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "TE030",
+        "group": "pomice"
+      },
+      {
+        "file": "images/products/pomice/TE030-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE030-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "TE035",
+        "group": "pomice"
+      },
+      {
+        "file": "images/products/pomice/10pomice-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/10pomice-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 266,
+        "code": "TE095",
+        "group": "pomice"
+      },
+      {
+        "file": "images/products/pomice/30pomice-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/30pomice-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 891,
+        "height": 900,
+        "code": "TE100",
+        "group": "pomice"
+      },
+      {
+        "file": "images/products/pomice/15pomice-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/15pomice-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 481,
+        "code": "TE090",
+        "group": "pomice"
+      },
+      {
+        "file": "images/products/pomice/7pomice-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/7pomice-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 266,
+        "code": "TE105",
+        "group": "pomice"
+      },
+      {
+        "file": "images/products/pomice/spakko7pomice-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/spakko7pomice-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 513,
+        "code": "TE110",
+        "group": "pomice"
+      },
+      {
+        "file": "images/products/pomice/TE010-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE010-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "TE010",
+        "group": "pomice"
+      },
+      {
+        "file": "images/products/pomice/spakko15pomice-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/spakko15pomice-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 868,
+        "code": "TE144",
+        "group": "pomice"
+      },
+      {
+        "file": "images/products/pomice/TE055-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE055-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "code": "TE055",
+        "group": "pomice"
+      },
+      {
+        "file": "images/products/pomice/TE050-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE050-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "TE050",
+        "group": "pomice"
+      },
+      {
+        "file": "images/products/pomice/TE115-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE115-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 909,
+        "height": 900,
+        "code": "TE115",
+        "group": "pomice"
+      },
+      {
+        "file": "images/products/pomice/TE120-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE120-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 600,
+        "height": 900,
+        "code": "TE120",
+        "group": "pomice"
+      },
+      {
+        "file": "images/products/pomice/TE125-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE125-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "TE125",
+        "group": "pomice"
+      },
+      {
+        "file": "images/products/mattone/TE004-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE004-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 386,
+        "height": 900,
+        "code": "TE004",
+        "group": "mattone"
+      },
+      {
+        "file": "images/products/mattone/TE014@-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE014@-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 400,
+        "height": 900,
+        "code": "TE014",
+        "group": "mattone"
+      },
+      {
+        "file": "images/products/mattone/TE014@-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE014@-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 400,
+        "height": 900,
+        "code": "TE074",
+        "group": "mattone"
+      },
+      {
+        "file": "images/products/mattone/TE019-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE019-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "TE019",
+        "group": "mattone"
+      },
+      {
+        "file": "images/products/mattone/TE019-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE019-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "TE064",
+        "group": "mattone"
+      },
+      {
+        "file": "images/products/mattone/TE024-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE024-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "code": "TE024",
+        "group": "mattone"
+      },
+      {
+        "file": "images/products/mattone/TE024-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE024-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "code": "TE069",
+        "group": "mattone"
+      },
+      {
+        "file": "images/products/mattone/TE029-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE029-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "TE029",
+        "group": "mattone"
+      },
+      {
+        "file": "images/products/mattone/TE029-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE029-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "TE034",
+        "group": "mattone"
+      },
+      {
+        "file": "images/products/mattone/10mattone-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/10mattone-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 256,
+        "code": "TE094",
+        "group": "mattone"
+      },
+      {
+        "file": "images/products/mattone/30mattone-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/30mattone-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 871,
+        "code": "TE099",
+        "group": "mattone"
+      },
+      {
+        "file": "images/products/mattone/15mattone-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/15mattone-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 469,
+        "code": "TE089",
+        "group": "mattone"
+      },
+      {
+        "file": "images/products/mattone/7mattone-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/7mattone-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 256,
+        "code": "TE104",
+        "group": "mattone"
+      },
+      {
+        "file": "images/products/mattone/spakko7mattone-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/spakko7mattone-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 501,
+        "code": "TE109",
+        "group": "mattone"
+      },
+      {
+        "file": "images/products/mattone/TE009-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE009-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "TE009",
+        "group": "mattone"
+      },
+      {
+        "file": "images/products/mattone/spakko15mattone-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/spakko15mattone-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 889,
+        "height": 900,
+        "code": "TE143",
+        "group": "mattone"
+      },
+      {
+        "file": "images/products/mattone/TE054-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE054-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "code": "TE054",
+        "group": "mattone"
+      },
+      {
+        "file": "images/products/mattone/TE049-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE049-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "TE049",
+        "group": "mattone"
+      },
+      {
+        "file": "images/products/mattone/TE114-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE114-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 909,
+        "height": 900,
+        "code": "TE114",
+        "group": "mattone"
+      },
+      {
+        "file": "images/products/mattone/TE119-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE119-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 600,
+        "height": 900,
+        "code": "TE119",
+        "group": "mattone"
+      },
+      {
+        "file": "images/products/mattone/TE124-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/TE124-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "TE124",
+        "group": "mattone"
+      },
+      {
+        "file": "images/colours/calce/calce_1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/calce_1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "colour",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "calce"
+      },
+      {
+        "file": "images/colours/calce/calce_2.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/calce_2.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "colour",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "calce"
+      },
+      {
+        "file": "images/colours/calce/calce_3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/calce_3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "colour",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "calce"
+      },
+      {
+        "file": "images/colours/calce/grid_calce.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/grid_calce.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "laying pattern",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "calce"
+      },
+      {
+        "file": "images/colours/corda/corda_1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/corda_1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "colour",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "corda"
+      },
+      {
+        "file": "images/colours/corda/corda_2.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/corda_2.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "colour",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "corda"
+      },
+      {
+        "file": "images/colours/corda/corda_3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/corda_3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "colour",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "corda"
+      },
+      {
+        "file": "images/colours/corda/grid_corda.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/grid_corda.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "laying pattern",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "corda"
+      },
+      {
+        "file": "images/colours/limo/limo_1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/limo_1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "colour",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "limo"
+      },
+      {
+        "file": "images/colours/limo/limo_2.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/limo_2.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "colour",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "limo"
+      },
+      {
+        "file": "images/colours/limo/limo_3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/limo_3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "colour",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "limo"
+      },
+      {
+        "file": "images/colours/limo/grid_limo.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/grid_limo.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "laying pattern",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "limo"
+      },
+      {
+        "file": "images/colours/pomice/pomice_1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/pomice_1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "colour",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "pomice"
+      },
+      {
+        "file": "images/colours/pomice/pomice_2.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/pomice_2.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "colour",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "pomice"
+      },
+      {
+        "file": "images/colours/pomice/pomice_3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/pomice_3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "colour",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "pomice"
+      },
+      {
+        "file": "images/colours/pomice/grid_pomice.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/grid_pomice.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "laying pattern",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "pomice"
+      },
+      {
+        "file": "images/colours/mattone/mattone_1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/mattone_1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "colour",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "mattone"
+      },
+      {
+        "file": "images/colours/mattone/mattone_2.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/mattone_2.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "colour",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "mattone"
+      },
+      {
+        "file": "images/colours/mattone/mattone_3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/mattone_3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "colour",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "mattone"
+      },
+      {
+        "file": "images/colours/mattone/grid_mattone.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/grid_mattone.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "laying pattern",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "mattone"
+      },
+      {
+        "file": "images/settings/Terra-Crea_14.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2021/09/Terra-Crea_14.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 662,
+        "height": 800
+      },
+      {
+        "file": "images/settings/Terra-Crea_15.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2021/09/Terra-Crea_15.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 664,
+        "height": 800
+      },
+      {
+        "file": "images/settings/Terra-Crea_16.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2021/09/Terra-Crea_16.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 740
+      },
+      {
+        "file": "images/settings/Terra-Crea_1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2021/09/Terra-Crea_1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 662,
+        "height": 800
+      },
+      {
+        "file": "images/settings/Terra-Crea_2.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2021/09/Terra-Crea_2.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 740
+      },
+      {
+        "file": "images/settings/Terra-Crea_3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2021/09/Terra-Crea_3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 800
+      },
+      {
+        "file": "images/settings/Terra-Crea_4.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2021/09/Terra-Crea_4.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 657,
+        "height": 800
+      },
+      {
+        "file": "images/settings/Terra-Crea_5.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2021/09/Terra-Crea_5.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 525,
+        "height": 800
+      },
+      {
+        "file": "images/settings/Terra-Crea_6.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2021/09/Terra-Crea_6.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 532,
+        "height": 800
+      },
+      {
+        "file": "images/settings/Terra-Crea_7.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2021/09/Terra-Crea_7.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 532,
+        "height": 800
+      },
+      {
+        "file": "images/settings/Terra-Crea_8.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2021/09/Terra-Crea_8.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 740
+      },
+      {
+        "file": "images/settings/Terra-Crea_9.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2021/09/Terra-Crea_9.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 657,
+        "height": 800
+      },
+      {
+        "file": "images/settings/Terra-Crea_10.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2021/09/Terra-Crea_10.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 662,
+        "height": 800
+      },
+      {
+        "file": "images/settings/Terra-Crea_11.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2021/09/Terra-Crea_11.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1076,
+        "height": 800
+      },
+      {
+        "file": "images/settings/Terra-Crea_12.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2021/09/Terra-Crea_12.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 740
+      },
+      {
+        "file": "images/settings/Terra-Crea_13.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2021/09/Terra-Crea_13.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 662,
+        "height": 800
+      },
+      {
+        "file": "images/settings/Limo.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2021/09/Limo.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 800
+      },
+      {
+        "file": "images/settings/Pomice.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2021/09/Pomice.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 800
+      },
+      {
+        "file": "images/settings/Mattone.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2021/09/Mattone.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 800
+      },
+      {
+        "file": "images/settings/Calce.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2021/09/Calce.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 800
+      },
+      {
+        "file": "images/settings/Corda.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2021/09/Corda.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 800
+      },
+      {
+        "file": "images/page/TerraCrea-B.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2021/09/TerraCrea-B.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "page",
+        "caption": null,
+        "width": 554,
+        "height": 675
+      },
+      {
+        "file": "images/page/porcelain-stoneware-tiles-bathroom.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/10/porcelain-stoneware-tiles-bathroom.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "kind": "page",
+        "caption": null,
+        "width": 1128,
+        "height": 564
+      }
+    ],
+    "documents": [
+      {
+        "file": "documents/catalogue.pdf",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2021/09/Terra-Crea.pdf",
+        "title": null,
+        "kind": "catalogue",
+        "pages": 57,
+        "textFile": "documents/text/catalogue.txt",
+        "label": "Download Catalog",
+        "firstLines": [
+          "CLAY TEXTURE"
+        ],
+        "sha256": "2b269d4756489128cebde12c472b654a9ea49fea1ca34d3847ac46b921a68d1f",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "file": "documents/technical-features.pdf",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/09/Terra-Crea.pdf",
+        "title": null,
+        "kind": "technical sheet",
+        "pages": 1,
+        "textFile": "documents/text/technical-features.txt",
+        "label": "Download the technical features",
+        "firstLines": [
+          "CARATTERISTICHE E PROPRIETÀ NORME SECONDO LE NORME",
+          "CHARACTERISTICS OR PROPERTIES STANDARS COMPLIANCE WITH STANDARDS",
+          "CARACTERISTIQUES OU PROPRIETES NORMES CONFORME AUX NORMES",
+          "EIGENSCHAFTEN UND GÜTEMERKMALE NORMEN ENTSPRECHEND DEN NORMEN",
+          "UNI EN 14411 G - GRUPPO BIA UGL",
+          "QUALITÀ DELLA SUPERFICIE - SURFACE QUALITY - QUALITE DE LA SURFACE - ISO IL 95% MIN DELLE PISTRELLE DEVE ESSERE"
+        ],
+        "sha256": "62efe44e91db7bc41b2e38f58ebc101c2c2dd3f4bfddd52ee8a17002cac39b27",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      }
+    ],
+    "shadeVariation": [
+      {
+        "heading": "calce",
+        "value": "V2, V3",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "printed": "chromatic_variation of the articles under «calce» in the page's article data"
+      },
+      {
+        "heading": "corda",
+        "value": "V2, V3",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "printed": "chromatic_variation of the articles under «corda» in the page's article data"
+      },
+      {
+        "heading": "limo",
+        "value": "V2, V3",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "printed": "chromatic_variation of the articles under «limo» in the page's article data"
+      },
+      {
+        "heading": "pomice",
+        "value": "V2, V3",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "printed": "chromatic_variation of the articles under «pomice» in the page's article data"
+      },
+      {
+        "heading": "mattone",
+        "value": "V2, V3",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/",
+        "printed": "chromatic_variation of the articles under «mattone» in the page's article data"
+      }
+    ],
+    "articles": [
+      {
+        "code": "TE001",
+        "web": {
+          "product": "calce 120x280",
+          "size": "120x280 - 48\"x112\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 6",
+          "groups": [
+            "calce"
+          ],
+          "productId": "25314",
+          "thickness": "6",
+          "thickness_inch": "1/4\"",
+          "format_inch": "48\"x112\"",
+          "color": "calce",
+          "effect": "concrete",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 B",
+          "referring_color": "white",
+          "collection": "maxi terra crea, terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/calce/TE001-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE011",
+        "web": {
+          "product": "calce 80x180",
+          "size": "80x180 - 32\"x72\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "calce"
+          ],
+          "productId": "25344",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "32\"x72\"",
+          "color": "calce",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "white",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/calce/TE011-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE071",
+        "web": {
+          "product": "calce rude 80x180",
+          "size": "80x180 - 32\"x72\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "calce"
+          ],
+          "productId": "25359",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "32\"x72\"",
+          "color": "calce",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "white",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/calce/TE011-3.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE016",
+        "web": {
+          "product": "calce 80x80",
+          "size": "80x80 - 32\"x32\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "calce"
+          ],
+          "productId": "25375",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "32\"x32\"",
+          "color": "calce",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "white",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/calce/TE016-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE061",
+        "web": {
+          "product": "calce rude 80x80",
+          "size": "80x80 - 32\"x32\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "calce"
+          ],
+          "productId": "25392",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "32\"x32\"",
+          "color": "calce",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "white",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/calce/TE016-3.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE021",
+        "web": {
+          "product": "calce 60x120",
+          "size": "60x120 - 24\"x48\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "calce"
+          ],
+          "productId": "25407",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x48\"",
+          "color": "calce",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "white",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/calce/TE021-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE066",
+        "web": {
+          "product": "calce rude 60x120",
+          "size": "60x120 - 24\"x48\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "calce"
+          ],
+          "productId": "25423",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x48\"",
+          "color": "calce",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "white",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/calce/TE021-3.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE026",
+        "web": {
+          "product": "calce 60x60",
+          "size": "60x60 - 24\"x24\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "calce"
+          ],
+          "productId": "25440",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x24\"",
+          "color": "calce",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "white",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/calce/TE026-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE031",
+        "web": {
+          "product": "calce rude 60x60",
+          "size": "60x60 - 24\"x24\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "calce"
+          ],
+          "productId": "25455",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x24\"",
+          "color": "calce",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "white",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/calce/TE026-3.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE091",
+        "web": {
+          "product": "calce spakko 10x60",
+          "size": "10x60 - 4\"x24\"",
+          "finishing": "Natural",
+          "edge": "spakko",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "calce"
+          ],
+          "productId": "25470",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "4\"x24\"",
+          "color": "calce",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "white",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/calce/10calce-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE096",
+        "web": {
+          "product": "calce spakko 30x30",
+          "size": "30x30 - 12\"x12\"",
+          "finishing": "Natural",
+          "edge": "spakko",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "calce"
+          ],
+          "productId": "25485",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "12\"x12\"",
+          "color": "calce",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "white",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/calce/30calce-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE086",
+        "web": {
+          "product": "calce spakko 15x30",
+          "size": "15x30 - 6\"x12\"",
+          "finishing": "Natural",
+          "edge": "spakko",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "calce"
+          ],
+          "productId": "25500",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "6\"x12\"",
+          "color": "calce",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "white",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/calce/15calce-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE101",
+        "web": {
+          "product": "calce spakko 7,5x30",
+          "size": "7,5x30 - 3\"x12\"",
+          "finishing": "Natural",
+          "edge": "spakko",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "calce"
+          ],
+          "productId": "25510",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "3\"x12\"",
+          "color": "calce",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "white",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/calce/7calce-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE106",
+        "web": {
+          "product": "calce spakko 7,5x15",
+          "size": "7,5x15 - 3\"x6\"",
+          "finishing": "Natural",
+          "edge": "spakko",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "calce"
+          ],
+          "productId": "25520",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "3\"x6\"",
+          "color": "calce",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "white",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/calce/spakko7calce-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE006",
+        "web": {
+          "product": "calce 120x120",
+          "size": "120x120 - 48\"x48\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "calce"
+          ],
+          "productId": "98503",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "48\"x48\"",
+          "color": "calce",
+          "effect": "concrete",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 B",
+          "referring_color": "white",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/calce/TE006-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE140",
+        "web": {
+          "product": "calce spakko 15x15",
+          "size": "15x15 - 6\"x6\"",
+          "finishing": "Natural",
+          "edge": "spakko",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "calce"
+          ],
+          "productId": "25530",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "6\"x6\"",
+          "color": "calce",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "white",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/calce/spakko15calce-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE051",
+        "web": {
+          "product": "calce 2.0 60x120",
+          "size": "60x120 - 24\"x48\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 20",
+          "groups": [
+            "calce"
+          ],
+          "productId": "25600",
+          "thickness": "20",
+          "thickness_inch": "3/4\"",
+          "format_inch": "24\"x48\"",
+          "color": "calce",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "white",
+          "collection": "ske 2.0 concrete, terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/calce/TE051-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE046",
+        "web": {
+          "product": "calce 2.0 60x60",
+          "size": "60x60 - 24\"x24\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 20",
+          "groups": [
+            "calce"
+          ],
+          "productId": "25615",
+          "thickness": "20",
+          "thickness_inch": "3/4\"",
+          "format_inch": "24\"x24\"",
+          "color": "calce",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "white",
+          "collection": "ske 2.0 concrete, terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/calce/TE046-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE111",
+        "web": {
+          "product": "calce mosaico 7,5x7,5",
+          "size": "30x30 - 12\"x12\"",
+          "finishing": "Natural",
+          "edge": "spakko",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "calce"
+          ],
+          "productId": "25540",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "12\"x12\"",
+          "color": "calce",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "white",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/calce/TE111-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE116",
+        "web": {
+          "product": "calce mosaico 3,5x20",
+          "size": "20x30 - 8\"x12\"",
+          "finishing": "Natural",
+          "edge": "spakko",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "calce"
+          ],
+          "productId": "25555",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "8\"x12\"",
+          "color": "calce",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "white",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/calce/TE116-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE121",
+        "web": {
+          "product": "calce mosaico 1,5x1,5",
+          "size": "30x30 - 12\"x12\"",
+          "finishing": "Natural",
+          "edge": "spakko",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "calce"
+          ],
+          "productId": "25570",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "12\"x12\"",
+          "color": "calce",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "white",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/calce/TE121-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE003",
+        "web": {
+          "product": "corda 120x280",
+          "size": "120x280 - 48\"x112\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 6",
+          "groups": [
+            "corda"
+          ],
+          "productId": "25317",
+          "thickness": "6",
+          "thickness_inch": "1/4\"",
+          "format_inch": "48\"x112\"",
+          "color": "corda",
+          "effect": "concrete",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 B",
+          "referring_color": "cream",
+          "collection": "maxi terra crea, terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/corda/TE003-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE013",
+        "web": {
+          "product": "corda 80x180",
+          "size": "80x180 - 32\"x72\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "corda"
+          ],
+          "productId": "25347",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "32\"x72\"",
+          "color": "corda",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "cream",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/corda/TE013-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE073",
+        "web": {
+          "product": "corda rude 80x180",
+          "size": "80x180 - 32\"x72\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "corda"
+          ],
+          "productId": "25362",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "32\"x72\"",
+          "color": "corda",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "cream",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/corda/TE013-3.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE018",
+        "web": {
+          "product": "corda 80x80",
+          "size": "80x80 - 32\"x32\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "corda"
+          ],
+          "productId": "25379",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "32\"x32\"",
+          "color": "corda",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "cream",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/corda/TE018-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE063",
+        "web": {
+          "product": "corda rude 80x80",
+          "size": "80x80 - 32\"x32\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "corda"
+          ],
+          "productId": "25395",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "32\"x32\"",
+          "color": "corda",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "cream",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/corda/TE018-3.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE023",
+        "web": {
+          "product": "corda 60x120",
+          "size": "60x120 - 24\"x48\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "corda"
+          ],
+          "productId": "25410",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x48\"",
+          "color": "corda",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "cream",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/corda/TE023-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE068",
+        "web": {
+          "product": "corda rude 60x120",
+          "size": "60x120 - 24\"x48\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "corda"
+          ],
+          "productId": "25428",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x48\"",
+          "color": "corda",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "cream",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/corda/TE023-3.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE028",
+        "web": {
+          "product": "corda 60x60",
+          "size": "60x60 - 24\"x24\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "corda"
+          ],
+          "productId": "25443",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x24\"",
+          "color": "corda",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "cream",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/corda/TE028-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE033",
+        "web": {
+          "product": "corda rude 60x60",
+          "size": "60x60 - 24\"x24\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "corda"
+          ],
+          "productId": "25458",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x24\"",
+          "color": "corda",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "cream",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/corda/TE028-3.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE093",
+        "web": {
+          "product": "corda spakko 10x60",
+          "size": "10x60 - 4\"x24\"",
+          "finishing": "Natural",
+          "edge": "spakko",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "corda"
+          ],
+          "productId": "25473",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "4\"x24\"",
+          "color": "corda",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "cream",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/corda/10corda-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE098",
+        "web": {
+          "product": "corda spakko 30x30",
+          "size": "30x30 - 12\"x12\"",
+          "finishing": "Natural",
+          "edge": "spakko",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "corda"
+          ],
+          "productId": "25488",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "12\"x12\"",
+          "color": "corda",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "cream",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/corda/30corda-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE088",
+        "web": {
+          "product": "corda spakko 15x30",
+          "size": "15x30 - 6\"x12\"",
+          "finishing": "Natural",
+          "edge": "spakko",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "corda"
+          ],
+          "productId": "25502",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "6\"x12\"",
+          "color": "corda",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "cream",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/corda/15corda-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE103",
+        "web": {
+          "product": "corda spakko 7,5x30",
+          "size": "7,5x30 - 3\"x12\"",
+          "finishing": "Natural",
+          "edge": "spakko",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "corda"
+          ],
+          "productId": "25512",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "3\"x12\"",
+          "color": "corda",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "cream",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/corda/7corda-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE108",
+        "web": {
+          "product": "corda spakko 7,5x15",
+          "size": "7,5x15 - 3\"x12\"",
+          "finishing": "Natural",
+          "edge": "spakko",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "corda"
+          ],
+          "productId": "25522",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "3\"x12\"",
+          "color": "corda",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "cream",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/corda/spakko7corda-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE008",
+        "web": {
+          "product": "corda 120x120",
+          "size": "120x120 - 48\"x48\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "corda"
+          ],
+          "productId": "98506",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "48\"x48\"",
+          "color": "corda",
+          "effect": "concrete",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 B",
+          "referring_color": "cream",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/corda/TE008-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE142",
+        "web": {
+          "product": "corda spakko 15x15",
+          "size": "15x15 - 6\"x6\"",
+          "finishing": "Natural",
+          "edge": "spakko",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "corda"
+          ],
+          "productId": "25532",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "6\"x6\"",
+          "color": "corda",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "cream",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/corda/spakko15corda-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE053",
+        "web": {
+          "product": "corda 2.0 60x120",
+          "size": "60x120 - 24\"x48\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 20",
+          "groups": [
+            "corda"
+          ],
+          "productId": "25603",
+          "thickness": "20",
+          "thickness_inch": "3/4\"",
+          "format_inch": "24\"x48\"",
+          "color": "corda",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "cream",
+          "collection": "ske 2.0 concrete, terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/corda/TE053-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE048",
+        "web": {
+          "product": "corda 2.0 60x60",
+          "size": "60x60 - 24\"x24\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 20",
+          "groups": [
+            "corda"
+          ],
+          "productId": "25618",
+          "thickness": "20",
+          "thickness_inch": "3/4\"",
+          "format_inch": "24\"x24\"",
+          "color": "corda",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "cream",
+          "collection": "ske 2.0 concrete, terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/corda/TE048-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE113",
+        "web": {
+          "product": "corda mosaico 7,5x7,5",
+          "size": "30x30 - 12\"x12\"",
+          "finishing": "Natural",
+          "edge": "spakko",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "corda"
+          ],
+          "productId": "25543",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "12\"x12\"",
+          "color": "corda",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "cream",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/corda/TE113-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE118",
+        "web": {
+          "product": "corda mosaico 3,5x20",
+          "size": "20x30 - 8\"x12\"",
+          "finishing": "Natural",
+          "edge": "spakko",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "corda"
+          ],
+          "productId": "25558",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "8\"x12\"",
+          "color": "corda",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "cream",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/corda/TE118-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE123",
+        "web": {
+          "product": "corda mosaico 1,5x1,5",
+          "size": "30x30 - 12\"x12\"",
+          "finishing": "Natural",
+          "edge": "spakko",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "corda"
+          ],
+          "productId": "25573",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "12\"x12\"",
+          "color": "corda",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "cream",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/corda/TE123-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE002",
+        "web": {
+          "product": "limo 120x280",
+          "size": "120x280 - 48\"x112\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 6",
+          "groups": [
+            "limo"
+          ],
+          "productId": "25320",
+          "thickness": "6",
+          "thickness_inch": "1/4\"",
+          "format_inch": "48\"x112\"",
+          "color": "limo",
+          "effect": "concrete",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 B",
+          "referring_color": "grey",
+          "collection": "maxi terra crea, terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/limo/TE002-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE012",
+        "web": {
+          "product": "limo 80x180",
+          "size": "80x180 - 32\"x72\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "limo"
+          ],
+          "productId": "25350",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "32\"x72\"",
+          "color": "limo",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "grey",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/limo/TE012-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE072",
+        "web": {
+          "product": "limo rude 80x180",
+          "size": "80x180 - 32\"x72\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "limo"
+          ],
+          "productId": "25365",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "32\"x72\"",
+          "color": "limo",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "grey",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/limo/TE012-3.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE017",
+        "web": {
+          "product": "limo 80x80",
+          "size": "80x80 - 32\"x32\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "limo"
+          ],
+          "productId": "25383",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "32\"x32\"",
+          "color": "limo",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "grey",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/limo/TE017-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE062",
+        "web": {
+          "product": "limo rude 80x80",
+          "size": "80x80 - 32\"x32\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "limo"
+          ],
+          "productId": "25398",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "32\"x32\"",
+          "color": "limo",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "grey",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/limo/TE017-3.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE022",
+        "web": {
+          "product": "limo 60x120",
+          "size": "60x120 - 24\"x48\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "limo"
+          ],
+          "productId": "25413",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x48\"",
+          "color": "limo",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "grey",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/limo/TE022-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE067",
+        "web": {
+          "product": "limo rude 60x120",
+          "size": "60x120 - 24\"x48\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "limo"
+          ],
+          "productId": "25431",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x48\"",
+          "color": "limo",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "grey",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/limo/TE022-3.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE027",
+        "web": {
+          "product": "limo 60x60",
+          "size": "60x60 - 24\"x24\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "limo"
+          ],
+          "productId": "25446",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x24\"",
+          "color": "limo",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "grey",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/limo/TE027-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE032",
+        "web": {
+          "product": "limo rude 60x60",
+          "size": "60x60 - 24\"x24\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "limo"
+          ],
+          "productId": "25461",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x24\"",
+          "color": "limo",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "grey",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/limo/TE027-3.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE092",
+        "web": {
+          "product": "limo spakko 10x60",
+          "size": "10x60 - 4\"x24\"",
+          "finishing": "Natural",
+          "edge": "spakko",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "limo"
+          ],
+          "productId": "25476",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "4\"x24\"",
+          "color": "limo",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "grey",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/limo/10limo-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE097",
+        "web": {
+          "product": "limo spakko 30x30",
+          "size": "30x30 - 12\"x12\"",
+          "finishing": "Natural",
+          "edge": "spakko",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "limo"
+          ],
+          "productId": "25491",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "12\"x12\"",
+          "color": "limo",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "grey",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/limo/30limo-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE087",
+        "web": {
+          "product": "limo spakko 15x30",
+          "size": "15x30 - 6\"x12\"",
+          "finishing": "Natural",
+          "edge": "spakko",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "limo"
+          ],
+          "productId": "25504",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "6\"x12\"",
+          "color": "limo",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "grey",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/limo/15limo-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE102",
+        "web": {
+          "product": "limo spakko 7,5x30",
+          "size": "7,5x30 - 3\"x12\"",
+          "finishing": "Natural",
+          "edge": "spakko",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "limo"
+          ],
+          "productId": "25514",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "3\"x12\"",
+          "color": "limo",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "grey",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/limo/7limo-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE107",
+        "web": {
+          "product": "limo spakko 7,5x15",
+          "size": "7,5x15 - 3\"x12\"",
+          "finishing": "Natural",
+          "edge": "spakko",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "limo"
+          ],
+          "productId": "25524",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "3\"x12\"",
+          "color": "limo",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "grey",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/limo/spakko7limo-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE007",
+        "web": {
+          "product": "limo 120x120",
+          "size": "120x120 - 48\"x48\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "limo"
+          ],
+          "productId": "98509",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "48\"x48\"",
+          "color": "limo",
+          "effect": "concrete",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 B",
+          "referring_color": "grey",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/limo/TE007-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE141",
+        "web": {
+          "product": "limo spakko 15x15",
+          "size": "15x15 - 6\"x6\"",
+          "finishing": "Natural",
+          "edge": "spakko",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "limo"
+          ],
+          "productId": "25534",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "6\"x6\"",
+          "color": "limo",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "grey",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/limo/spakko15limo-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE052",
+        "web": {
+          "product": "limo 2.0 60x120",
+          "size": "60x120 - 24\"x48\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 20",
+          "groups": [
+            "limo"
+          ],
+          "productId": "25606",
+          "thickness": "20",
+          "thickness_inch": "3/4\"",
+          "format_inch": "24\"x48\"",
+          "color": "limo",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "grey",
+          "collection": "ske 2.0 concrete, terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/limo/TE052-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE047",
+        "web": {
+          "product": "limo 2.0 60x60",
+          "size": "60x60 - 24\"x24\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 20",
+          "groups": [
+            "limo"
+          ],
+          "productId": "25621",
+          "thickness": "20",
+          "thickness_inch": "3/4\"",
+          "format_inch": "24\"x24\"",
+          "color": "limo",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "grey",
+          "collection": "ske 2.0 concrete, terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/limo/TE047-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE112",
+        "web": {
+          "product": "limo mosaico 7,5x7,5",
+          "size": "30x30 - 12\"x12\"",
+          "finishing": "Natural",
+          "edge": "spakko",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "limo"
+          ],
+          "productId": "25546",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "12\"x12\"",
+          "color": "limo",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "grey",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/limo/TE112-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE117",
+        "web": {
+          "product": "limo mosaico 3,5x20",
+          "size": "20x30 - 8\"x12\"",
+          "finishing": "Natural",
+          "edge": "spakko",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "limo"
+          ],
+          "productId": "25561",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "8\"x12\"",
+          "color": "limo",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "grey",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/limo/TE117-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE122",
+        "web": {
+          "product": "limo mosaico 1,5x1,5",
+          "size": "30x30 - 12\"x12\"",
+          "finishing": "Natural",
+          "edge": "spakko",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "limo"
+          ],
+          "productId": "25576",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "12\"x12\"",
+          "color": "limo",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "grey",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/limo/TE122-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE005",
+        "web": {
+          "product": "pomice 120x280",
+          "size": "120x280 - 48\"x112\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 6",
+          "groups": [
+            "pomice"
+          ],
+          "productId": "25323",
+          "thickness": "6",
+          "thickness_inch": "1/4\"",
+          "format_inch": "48\"x112\"",
+          "color": "pomice",
+          "effect": "concrete",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 B",
+          "referring_color": "black",
+          "collection": "maxi terra crea, terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/pomice/TE005@-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE015",
+        "web": {
+          "product": "pomice 80x180",
+          "size": "80x180 - 32\"x72\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "pomice"
+          ],
+          "productId": "25353",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "32\"x72\"",
+          "color": "pomice",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "black",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/pomice/TE015-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE075",
+        "web": {
+          "product": "pomice rude 80x180",
+          "size": "80x180 - 32\"x72\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "pomice"
+          ],
+          "productId": "25368",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "32\"x72\"",
+          "color": "pomice",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "black",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/pomice/TE015-3.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE020",
+        "web": {
+          "product": "pomice 80x80",
+          "size": "80x80 - 32\"x32\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "pomice"
+          ],
+          "productId": "25386",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "32\"x32\"",
+          "color": "pomice",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "black",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/pomice/TE020-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE065",
+        "web": {
+          "product": "pomice rude 80x80",
+          "size": "80x80 - 32\"x32\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "pomice"
+          ],
+          "productId": "25401",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "32\"x32\"",
+          "color": "pomice",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "black",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/pomice/TE020-3.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE025",
+        "web": {
+          "product": "pomice 60x120",
+          "size": "60x120 - 24\"x48\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "pomice"
+          ],
+          "productId": "25416",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x48\"",
+          "color": "pomice",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "black",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/pomice/TE025-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE070",
+        "web": {
+          "product": "pomice rude 60x120",
+          "size": "60x120 - 24\"x48\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "pomice"
+          ],
+          "productId": "25434",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x48\"",
+          "color": "pomice",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "black",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/pomice/TE025-3.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE030",
+        "web": {
+          "product": "pomice 60x60",
+          "size": "60x60 - 24\"x24\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "pomice"
+          ],
+          "productId": "25449",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x24\"",
+          "color": "pomice",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "black",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/pomice/TE030-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE035",
+        "web": {
+          "product": "pomice rude 60x60",
+          "size": "60x60 - 24\"x24\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "pomice"
+          ],
+          "productId": "25464",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x24\"",
+          "color": "pomice",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "black",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/pomice/TE030-3.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE095",
+        "web": {
+          "product": "pomice spakko 10x60",
+          "size": "10x60 - 4\"x24\"",
+          "finishing": "Natural",
+          "edge": "spakko",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "pomice"
+          ],
+          "productId": "25479",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "4\"x24\"",
+          "color": "pomice",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "black",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/pomice/10pomice-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE100",
+        "web": {
+          "product": "pomice spakko 30x30",
+          "size": "30x30 - 12\"x12\"",
+          "finishing": "Natural",
+          "edge": "spakko",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "pomice"
+          ],
+          "productId": "25494",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "12\"x12\"",
+          "color": "pomice",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "black",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/pomice/30pomice-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE090",
+        "web": {
+          "product": "pomice spakko 15x30",
+          "size": "15x30 - 6\"x12\"",
+          "finishing": "Natural",
+          "edge": "spakko",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "pomice"
+          ],
+          "productId": "25506",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "6\"x12\"",
+          "color": "pomice",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "black",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/pomice/15pomice-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE105",
+        "web": {
+          "product": "pomice spakko 7,5x30",
+          "size": "7,5x30 - 3\"x12\"",
+          "finishing": "Natural",
+          "edge": "spakko",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "pomice"
+          ],
+          "productId": "25516",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "3\"x12\"",
+          "color": "pomice",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "black",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/pomice/7pomice-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE110",
+        "web": {
+          "product": "pomice spakko 7,5x15",
+          "size": "7,5x15 - 3\"x12\"",
+          "finishing": "Natural",
+          "edge": "spakko",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "pomice"
+          ],
+          "productId": "25526",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "3\"x12\"",
+          "color": "pomice",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "black",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/pomice/spakko7pomice-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE010",
+        "web": {
+          "product": "pomice 120x120",
+          "size": "120x120 - 48\"x48\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "pomice"
+          ],
+          "productId": "98512",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "48\"x48\"",
+          "color": "pomice",
+          "effect": "concrete",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 B",
+          "referring_color": "black",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/pomice/TE010-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE144",
+        "web": {
+          "product": "pomice spakko 15x15",
+          "size": "15x15 - 6\"x6\"",
+          "finishing": "Natural",
+          "edge": "spakko",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "pomice"
+          ],
+          "productId": "25536",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "6\"x6\"",
+          "color": "pomice",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "black",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/pomice/spakko15pomice-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE055",
+        "web": {
+          "product": "pomice 2.0 60x120",
+          "size": "60x120 - 24\"x48\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 20",
+          "groups": [
+            "pomice"
+          ],
+          "productId": "25609",
+          "thickness": "20",
+          "thickness_inch": "3/4\"",
+          "format_inch": "24\"x48\"",
+          "color": "pomice",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "black",
+          "collection": "ske 2.0 concrete, terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/pomice/TE055-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE050",
+        "web": {
+          "product": "pomice 2.0 60x60",
+          "size": "60x60 - 24\"x24\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 20",
+          "groups": [
+            "pomice"
+          ],
+          "productId": "25624",
+          "thickness": "20",
+          "thickness_inch": "3/4\"",
+          "format_inch": "24\"x24\"",
+          "color": "pomice",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "black",
+          "collection": "ske 2.0 concrete, terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/pomice/TE050-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE115",
+        "web": {
+          "product": "pomice mosaico 7,5x7,5",
+          "size": "30x30 - 12\"x12\"",
+          "finishing": "Natural",
+          "edge": "spakko",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "pomice"
+          ],
+          "productId": "25549",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "12\"x12\"",
+          "color": "pomice",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "black",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/pomice/TE115-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE120",
+        "web": {
+          "product": "pomice mosaico 3,5x20",
+          "size": "20x30 - 8\"x12\"",
+          "finishing": "Natural",
+          "edge": "spakko",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "pomice"
+          ],
+          "productId": "25564",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "8\"x12\"",
+          "color": "pomice",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "black",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/pomice/TE120-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE125",
+        "web": {
+          "product": "pomice mosaico 1,5x1,5",
+          "size": "30x30 - 12\"x12\"",
+          "finishing": "Natural",
+          "edge": "spakko",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "pomice"
+          ],
+          "productId": "25579",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "12\"x12\"",
+          "color": "pomice",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "black",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/pomice/TE125-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE004",
+        "web": {
+          "product": "mattone 120x280",
+          "size": "120x280 - 48\"x112\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 6",
+          "groups": [
+            "mattone"
+          ],
+          "productId": "25326",
+          "thickness": "6",
+          "thickness_inch": "1/4\"",
+          "format_inch": "48\"x112\"",
+          "color": "mattone",
+          "effect": "concrete",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 B",
+          "referring_color": "orange",
+          "collection": "maxi terra crea, terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/mattone/TE004-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE014",
+        "web": {
+          "product": "mattone 80x180",
+          "size": "80x180 - 32\"x72\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "mattone"
+          ],
+          "productId": "25356",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "32\"x72\"",
+          "color": "mattone",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "orange",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/mattone/TE014@-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE074",
+        "web": {
+          "product": "mattone rude 80x180",
+          "size": "80x180 - 32\"x72\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "mattone"
+          ],
+          "productId": "25372",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "32\"x72\"",
+          "color": "mattone",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "orange",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/mattone/TE014@-3.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE019",
+        "web": {
+          "product": "mattone 80x80",
+          "size": "80x80 - 32\"x32\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "mattone"
+          ],
+          "productId": "25389",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "32\"x32\"",
+          "color": "mattone",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "orange",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/mattone/TE019-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE064",
+        "web": {
+          "product": "mattone rude 80x80",
+          "size": "80x80 - 32\"x32\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "mattone"
+          ],
+          "productId": "25404",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "32\"x32\"",
+          "color": "mattone",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "orange",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/mattone/TE019-3.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE024",
+        "web": {
+          "product": "mattone 60x120",
+          "size": "60x120 - 24\"x48\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "mattone"
+          ],
+          "productId": "25419",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x48\"",
+          "color": "mattone",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "orange",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/mattone/TE024-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE069",
+        "web": {
+          "product": "mattone rude60x120",
+          "size": "60x120 - 24\"x48\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "mattone"
+          ],
+          "productId": "25437",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x48\"",
+          "color": "mattone",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "orange",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/mattone/TE024-3.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE029",
+        "web": {
+          "product": "mattone 60x60",
+          "size": "60x60 - 24\"x24\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "mattone"
+          ],
+          "productId": "25452",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x24\"",
+          "color": "mattone",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "orange",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/mattone/TE029-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE034",
+        "web": {
+          "product": "mattone rude 60x60",
+          "size": "60x60 - 24\"x24\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "mattone"
+          ],
+          "productId": "25467",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x24\"",
+          "color": "mattone",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "orange",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/mattone/TE029-3.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE094",
+        "web": {
+          "product": "mattone spakko 10x60",
+          "size": "10x60 - 4\"x24\"",
+          "finishing": "Natural",
+          "edge": "spakko",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "mattone"
+          ],
+          "productId": "25482",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "4\"x24\"",
+          "color": "mattone",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "orange",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/mattone/10mattone-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE099",
+        "web": {
+          "product": "mattone spakko 30x30",
+          "size": "30x30 - 12\"x12\"",
+          "finishing": "Natural",
+          "edge": "spakko",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "mattone"
+          ],
+          "productId": "25497",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "12\"x12\"",
+          "color": "mattone",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "orange",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/mattone/30mattone-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE089",
+        "web": {
+          "product": "mattone spakko 15x30",
+          "size": "15x30 - 6\"x12\"",
+          "finishing": "Natural",
+          "edge": "spakko",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "mattone"
+          ],
+          "productId": "25508",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "6\"x12\"",
+          "color": "mattone",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "orange",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/mattone/15mattone-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE104",
+        "web": {
+          "product": "mattone spakko 7,5x30",
+          "size": "7,5x30 - 3\"x12\"",
+          "finishing": "Natural",
+          "edge": "spakko",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "mattone"
+          ],
+          "productId": "25518",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "3\"x12\"",
+          "color": "mattone",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "orange",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/mattone/7mattone-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE109",
+        "web": {
+          "product": "mattone spakko 7,5x15",
+          "size": "7,5x15 - 3\"x12\"",
+          "finishing": "Natural",
+          "edge": "spakko",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "mattone"
+          ],
+          "productId": "25528",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "3\"x12\"",
+          "color": "mattone",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "orange",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/mattone/spakko7mattone-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE009",
+        "web": {
+          "product": "mattone 120x120",
+          "size": "120x120 - 48\"x48\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "mattone"
+          ],
+          "productId": "98515",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "48\"x48\"",
+          "color": "mattone",
+          "effect": "concrete",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 B",
+          "referring_color": "orange",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/mattone/TE009-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE143",
+        "web": {
+          "product": "mattone spakko 15x15",
+          "size": "15x15 - 6\"x6\"",
+          "finishing": "Natural",
+          "edge": "spakko",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "mattone"
+          ],
+          "productId": "25538",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "6\"x6\"",
+          "color": "mattone",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "orange",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/mattone/spakko15mattone-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE054",
+        "web": {
+          "product": "mattone 2.0 60x120",
+          "size": "60x120 - 24\"x48\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 20",
+          "groups": [
+            "mattone"
+          ],
+          "productId": "25612",
+          "thickness": "20",
+          "thickness_inch": "3/4\"",
+          "format_inch": "24\"x48\"",
+          "color": "mattone",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "orange",
+          "collection": "ske 2.0 concrete, terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/mattone/TE054-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE049",
+        "web": {
+          "product": "mattone 2.0 60x60",
+          "size": "60x60 - 24\"x24\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 20",
+          "groups": [
+            "mattone"
+          ],
+          "productId": "25627",
+          "thickness": "20",
+          "thickness_inch": "3/4\"",
+          "format_inch": "24\"x24\"",
+          "color": "mattone",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "orange",
+          "collection": "ske 2.0 concrete, terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "tile"
+        },
+        "image": "images/products/mattone/TE049-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE114",
+        "web": {
+          "product": "mattone mosaico 7,5x7,5",
+          "size": "30x30 - 12\"x12\"",
+          "finishing": "Natural",
+          "edge": "spakko",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "mattone"
+          ],
+          "productId": "25552",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "12\"x12\"",
+          "color": "mattone",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "orange",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/mattone/TE114-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE119",
+        "web": {
+          "product": "mattone mosaico 3,5x20",
+          "size": "20x30 - 8\"x12\"",
+          "finishing": "Natural",
+          "edge": "spakko",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "mattone"
+          ],
+          "productId": "25567",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "8\"x12\"",
+          "color": "mattone",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "orange",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/mattone/TE119-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      },
+      {
+        "code": "TE124",
+        "web": {
+          "product": "mattone mosaico 1,5x1,5",
+          "size": "30x30 - 12\"x12\"",
+          "finishing": "Natural",
+          "edge": "spakko",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "mattone"
+          ],
+          "productId": "25582",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "12\"x12\"",
+          "color": "mattone",
+          "effect": "concrete",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R10 B",
+          "referring_color": "orange",
+          "collection": "terra crea",
+          "catalog": "terra_crea",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/mattone/TE124-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/terra-crea/"
+      }
+    ]
+  },
+  "products": [],
+  "notes": [
+    "Read on 2026-12-05 from the English collection page saved by Firecrawl (raw/page.html, scrape 01a245e6-acdd-737b-97d8-5e9948d0a912): its colour headings, their tables (tabs Sizes, Decors, Mosaics: product, sizes cm/inch, finishing, edge, a «View Image» file and a «Product details» link whose title is the article code) and the page's embedded article data (the script block «grouped_product_json_data»), matched to each row by its image or by size, finishing and edge.",
+    "Names: the website prints colour headings and products in lower case; collected.json writes the record's names in title case («falda lux» → «Falda Lux»), and each decor's name is the row's product as printed in that case; printedWeb keeps each row as printed.",
+    "Options: each colour heading of the page is one option, named as printed.",
+    "Sizes: one row per printed size, thickness, finishing and edge (and surface), with the code of each option the tables print; a finishing other than «Natural» and an edge other than «rectified» follow the size in the row's name, as the tables print them («grip», «heritage»). The thickness is the table's heading («Thickness mm: 9»), else the article data's.",
+    "Decors: one row per code of the Decors and Mosaics tabs; a code printed under several headings is one row. The family is the product's printed name without its colour and surface words.",
+    "Photographs: each heading's lightbox gallery (its first file is the full size of the circle beside the heading) and laying-pattern picture, each row's «View Image» file, the settings gallery and the pictures in the page's text, with their pixel sizes read from the files downloaded on 2026-12-05 (run-fetch.bat). A photo the page shares with another collection is saved once (savedIn).",
+    "Documents: the catalogue behind «Download Catalog» and the one-page technical sheet behind «Scarica la scheda tecnica» (it names no collection); the older catalogue editions behind the cover picture are not collected."
+  ]
+}

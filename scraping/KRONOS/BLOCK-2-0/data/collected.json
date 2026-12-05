@@ -1,0 +1,1108 @@
+{
+  "retrieved": "2026-12-05",
+  "robots": "kronosceramiche.com, www.kronosceramiche.com and kronosceramiche.it serve the same robots.txt: «User-agent: * / Disallow: /wp-admin/ / Allow: / / Allow: /wp-admin/admin-ajax.php» (read 2026-11-20 for Pierre Vive); the collection pages and the files under /src/uploads/ are allowed.",
+  "brand": {
+    "name": "Kronos Ceramiche",
+    "site": "https://kronosceramiche.com",
+    "about": "Kronos Ceramiche (logo alt text and page titles); KRONOS 2 CERAMICHE SPA (footer)",
+    "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/"
+  },
+  "collection": {
+    "name": "Block",
+    "category": "tiles",
+    "pageUrl": "https://kronosceramiche.com/collections/block-2-0/",
+    "designer": null,
+    "intro": [],
+    "features": [],
+    "colours": [
+      {
+        "name": "Namur Antique",
+        "code": null,
+        "swatch": null,
+        "printed": "headings «namur antique»",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/"
+      },
+      {
+        "name": "Gent Antique",
+        "code": null,
+        "swatch": null,
+        "printed": "headings «gent antique»",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/"
+      },
+      {
+        "name": "Bruges Antique",
+        "code": null,
+        "swatch": null,
+        "printed": "headings «bruges antique»",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/"
+      },
+      {
+        "name": "Cotto",
+        "code": null,
+        "swatch": null,
+        "printed": "headings «cotto»",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/"
+      },
+      {
+        "name": "Porfido",
+        "code": null,
+        "swatch": null,
+        "printed": "headings «porfido»",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/"
+      },
+      {
+        "name": "Flamed",
+        "code": null,
+        "swatch": null,
+        "printed": "headings «flamed»",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/"
+      }
+    ],
+    "surfaces": [],
+    "sizes": [
+      {
+        "size": "20,2x20,2 - 8\"x8\" Grip Block",
+        "thickness": "18 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Namur Antique",
+          "Gent Antique",
+          "Bruges Antique",
+          "Cotto",
+          "Porfido",
+          "Flamed"
+        ],
+        "codes": {
+          "Namur Antique": "BL001",
+          "Gent Antique": "BL002",
+          "Bruges Antique": "BL003",
+          "Cotto": "BL004",
+          "Porfido": "BL005",
+          "Flamed": "BL006"
+        },
+        "printed": [
+          "block namur 20,2x20,2 | 20,2x20,2 - 8\"x8\" | grip | block | BL001 | «Thickness mm: 18» under «namur antique»",
+          "block gent 20,2x20,2 | 20,2x20,2 - 8\"x8\" | grip | block | BL002 | «Thickness mm: 18» under «gent antique»",
+          "block bruges 20,2x20,2 | 20,2x20,2 - 8\"x8\" | grip | block | BL003 | «Thickness mm: 18» under «bruges antique»",
+          "block cotto 20,2x20,2 | 20,2x20,2 - 8\"x8\" | grip | block | BL004 | «Thickness mm: 18» under «cotto»",
+          "block porfido 20,2x20,2 | 20,2x20,2 - 8\"x8\" | grip | block | BL005 | «Thickness mm: 18» under «porfido»",
+          "block piasentina stone 20,2x20,2 | 20,2x20,2 - 8\"x8\" | grip | block | BL006 | «Thickness mm: 18» under «flamed»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/"
+      },
+      {
+        "size": "20,2x30,4 - 8\"x12\" Grip Block",
+        "thickness": "18 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Namur Antique",
+          "Gent Antique",
+          "Bruges Antique",
+          "Cotto",
+          "Porfido",
+          "Flamed"
+        ],
+        "codes": {
+          "Namur Antique": "BL051",
+          "Gent Antique": "BL052",
+          "Bruges Antique": "BL053",
+          "Cotto": "BL054",
+          "Porfido": "BL055",
+          "Flamed": "BL056"
+        },
+        "printed": [
+          "block namur 20,2x30,4 | 20,2x30,4 - 8\"x12\" | grip | block | BL051 | «Thickness mm: 18» under «namur antique»",
+          "block gent 20,2x30,4 | 20,2x30,4 - 8\"x12\" | grip | block | BL052 | «Thickness mm: 18» under «gent antique»",
+          "block bruges 20,2x30,4 | 20,2x30,4 - 8\"x12\" | grip | block | BL053 | «Thickness mm: 18» under «bruges antique»",
+          "block cotto 20,2x30,4 | 20,2x30,4 - 8\"x12\" | grip | block | BL054 | «Thickness mm: 18» under «cotto»",
+          "block porfido 20,2x30,4 | 20,2x30,4 - 8\"x12\" | grip | block | BL055 | «Thickness mm: 18» under «porfido»",
+          "block piasentina stone 20,2x30,4 | 20,2x30,4 - 8\"x12\" | grip | block | BL056 | «Thickness mm: 18» under «flamed»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/"
+      }
+    ],
+    "decors": [],
+    "technical": [],
+    "applications": [],
+    "images": [
+      {
+        "file": "images/products/namur-antique/BL001-1.webp",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/BL001-1.webp",
+        "pageUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "kind": "product",
+        "caption": null,
+        "width": 901,
+        "height": 900,
+        "code": "BL001",
+        "group": "namur antique",
+        "savedIn": "KRONOS/CARRIERE-DU-KRONOS"
+      },
+      {
+        "file": "images/products/namur-antique/BL051-1.webp",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/BL051-1.webp",
+        "pageUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "kind": "product",
+        "caption": null,
+        "width": 599,
+        "height": 900,
+        "code": "BL051",
+        "group": "namur antique",
+        "savedIn": "KRONOS/CARRIERE-DU-KRONOS"
+      },
+      {
+        "file": "images/products/gent-antique/BL002-1.webp",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/BL002-1.webp",
+        "pageUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "BL002",
+        "group": "gent antique",
+        "savedIn": "KRONOS/CARRIERE-DU-KRONOS"
+      },
+      {
+        "file": "images/products/gent-antique/BL052-1.webp",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/BL052-1.webp",
+        "pageUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "kind": "product",
+        "caption": null,
+        "width": 597,
+        "height": 900,
+        "code": "BL052",
+        "group": "gent antique",
+        "savedIn": "KRONOS/CARRIERE-DU-KRONOS"
+      },
+      {
+        "file": "images/products/bruges-antique/BL003-1.webp",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/BL003-1.webp",
+        "pageUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "BL003",
+        "group": "bruges antique",
+        "savedIn": "KRONOS/CARRIERE-DU-KRONOS"
+      },
+      {
+        "file": "images/products/bruges-antique/BL053-1.webp",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/BL053-1.webp",
+        "pageUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "kind": "product",
+        "caption": null,
+        "width": 597,
+        "height": 900,
+        "code": "BL053",
+        "group": "bruges antique",
+        "savedIn": "KRONOS/CARRIERE-DU-KRONOS"
+      },
+      {
+        "file": "images/products/cotto/BL004.webp",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/BL004.webp",
+        "pageUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "BL004",
+        "group": "cotto"
+      },
+      {
+        "file": "images/products/cotto/BL054.webp",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/BL054.webp",
+        "pageUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "kind": "product",
+        "caption": null,
+        "width": 597,
+        "height": 900,
+        "code": "BL054",
+        "group": "cotto"
+      },
+      {
+        "file": "images/products/porfido/BL055-5.webp",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/BL055-5.webp",
+        "pageUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "kind": "product",
+        "caption": null,
+        "width": 598,
+        "height": 900,
+        "code": "BL055",
+        "group": "porfido",
+        "savedIn": "KRONOS/ROCKS"
+      },
+      {
+        "file": "images/products/porfido/BL005-5.webp",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/BL005-5.webp",
+        "pageUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "BL005",
+        "group": "porfido",
+        "savedIn": "KRONOS/ROCKS"
+      },
+      {
+        "file": "images/products/flamed/BL006-3.webp",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/BL006-3.webp",
+        "pageUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "kind": "product",
+        "caption": null,
+        "width": 901,
+        "height": 900,
+        "code": "BL006",
+        "group": "flamed",
+        "savedIn": "KRONOS/PIASENTINA-STONE"
+      },
+      {
+        "file": "images/products/flamed/BL056-3.webp",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/BL056-3.webp",
+        "pageUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "kind": "product",
+        "caption": null,
+        "width": 597,
+        "height": 900,
+        "code": "BL056",
+        "group": "flamed",
+        "savedIn": "KRONOS/PIASENTINA-STONE"
+      },
+      {
+        "file": "images/colours/namur-antique/grid_blocknamur.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/grid_blocknamur.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "kind": "laying pattern",
+        "caption": null,
+        "width": 864,
+        "height": 800,
+        "group": "namur antique"
+      },
+      {
+        "file": "images/colours/gent-antique/grid_blockgent.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/grid_blockgent.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "kind": "laying pattern",
+        "caption": null,
+        "width": 841,
+        "height": 800,
+        "group": "gent antique"
+      },
+      {
+        "file": "images/colours/bruges-antique/grid_blockbruges.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/grid_blockbruges.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "kind": "laying pattern",
+        "caption": null,
+        "width": 850,
+        "height": 800,
+        "group": "bruges antique"
+      },
+      {
+        "file": "images/colours/cotto/grid_blockcotto.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/grid_blockcotto.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "kind": "laying pattern",
+        "caption": null,
+        "width": 847,
+        "height": 800,
+        "group": "cotto"
+      },
+      {
+        "file": "images/colours/porfido/grid_blockporfido.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/grid_blockporfido.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "kind": "laying pattern",
+        "caption": null,
+        "width": 852,
+        "height": 800,
+        "group": "porfido"
+      },
+      {
+        "file": "images/colours/flamed/grid_blockpiasentina.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/grid_blockpiasentina.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "kind": "laying pattern",
+        "caption": null,
+        "width": 847,
+        "height": 800,
+        "group": "flamed"
+      },
+      {
+        "file": "images/settings/Block_10.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/10/Block_10.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 658,
+        "height": 800
+      },
+      {
+        "file": "images/settings/Block_11.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/10/Block_11.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 662,
+        "height": 800
+      },
+      {
+        "file": "images/settings/Block_12.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/10/Block_12.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 657,
+        "height": 800
+      },
+      {
+        "file": "images/settings/Block_1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/10/Block_1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1315,
+        "height": 800
+      },
+      {
+        "file": "images/settings/Block_2.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/10/Block_2.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 657,
+        "height": 800
+      },
+      {
+        "file": "images/settings/Block_3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/10/Block_3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1297,
+        "height": 800
+      },
+      {
+        "file": "images/settings/Block_4.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/10/Block_4.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 658,
+        "height": 800
+      },
+      {
+        "file": "images/settings/Block_5.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/10/Block_5.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1314,
+        "height": 800
+      },
+      {
+        "file": "images/settings/Block_6.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/10/Block_6.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1315,
+        "height": 800
+      },
+      {
+        "file": "images/settings/Block_7.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/10/Block_7.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1315,
+        "height": 800
+      },
+      {
+        "file": "images/settings/Block_8.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/10/Block_8.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1313,
+        "height": 800
+      },
+      {
+        "file": "images/settings/Block_9.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/10/Block_9.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1297,
+        "height": 800
+      },
+      {
+        "file": "images/settings/Block-Namur_1-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/Block-Namur_1-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 739,
+        "height": 900
+      },
+      {
+        "file": "images/settings/Block-Porfido_1-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/Block-Porfido_1-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 740,
+        "height": 900
+      },
+      {
+        "file": "images/settings/Block-Flamed.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/Block-Flamed.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 560,
+        "height": 800
+      },
+      {
+        "file": "images/settings/Block-Bruges_1-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/Block-Bruges_1-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 739,
+        "height": 900
+      },
+      {
+        "file": "images/settings/Block-Cotto_1-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/Block-Cotto_1-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 740,
+        "height": 900
+      },
+      {
+        "file": "images/settings/Block-Gent_1-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/Block-Gent_1-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 633,
+        "height": 900
+      },
+      {
+        "file": "images/page/Block.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/10/Block.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "kind": "page",
+        "caption": null,
+        "width": 487,
+        "height": 675
+      },
+      {
+        "file": "images/page/Block-in-out.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/10/Block-in-out.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "kind": "page",
+        "caption": null,
+        "width": 533,
+        "height": 313
+      },
+      {
+        "file": "images/page/Hotel-Stroblhof.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/Hotel-Stroblhof.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "kind": "page",
+        "caption": null,
+        "width": 720,
+        "height": 860,
+        "savedIn": "KRONOS/ROCKS"
+      },
+      {
+        "file": "images/page/Hotel-Erika-copertina.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/Hotel-Erika-copertina.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "kind": "page",
+        "caption": null,
+        "width": 720,
+        "height": 860,
+        "savedIn": "KRONOS/CARRIERE-DU-KRONOS"
+      },
+      {
+        "file": "images/page/Camping-Cavallino.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2017/04/Camping-Cavallino.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "kind": "page",
+        "caption": null,
+        "width": 720,
+        "height": 860,
+        "savedIn": "KRONOS/ROCKS"
+      },
+      {
+        "file": "images/page/Guest-House-na_b.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2025/11/Guest-House-na_b.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "kind": "page",
+        "caption": null,
+        "width": 800,
+        "height": 800
+      },
+      {
+        "file": "images/page/Oak-Knoll-Villa_b.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2025/11/Oak-Knoll-Villa_b.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "kind": "page",
+        "caption": null,
+        "width": 800,
+        "height": 800,
+        "savedIn": "KRONOS/CARRIERE-DU-KRONOS"
+      },
+      {
+        "file": "images/page/Warnsveld_9.jpeg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/01/Warnsveld_9.jpeg",
+        "pageUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "kind": "page",
+        "caption": null,
+        "width": 800,
+        "height": 800,
+        "savedIn": "KRONOS/PRIMA-MATERIA"
+      },
+      {
+        "file": "images/page/Al-Gatto-Verde_a.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2023/12/Al-Gatto-Verde_a.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "kind": "page",
+        "caption": null,
+        "width": 800,
+        "height": 800
+      },
+      {
+        "file": "images/page/Jenni-Kayne-Home.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/Jenni-Kayne-Home.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "kind": "page",
+        "caption": null,
+        "width": 800,
+        "height": 800
+      },
+      {
+        "file": "images/page/ant-hotel-le-rose.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2020/09/ant-hotel-le-rose.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "kind": "page",
+        "caption": null,
+        "width": 800,
+        "height": 800,
+        "savedIn": "KRONOS/ROCKS"
+      },
+      {
+        "file": "images/page/Fig-Olive-copertina.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/Fig-Olive-copertina.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "kind": "page",
+        "caption": null,
+        "width": 720,
+        "height": 860
+      },
+      {
+        "file": "images/page/Villa-Ginevra.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/Villa-Ginevra.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "kind": "page",
+        "caption": null,
+        "width": 720,
+        "height": 860,
+        "savedIn": "KRONOS/PRIMA-MATERIA"
+      },
+      {
+        "file": "images/page/outdoor-tiles-design.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2020/01/outdoor-tiles-design.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "kind": "page",
+        "caption": null,
+        "width": 1128,
+        "height": 564
+      },
+      {
+        "file": "images/page/ispirazioni-hotel.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2023/08/ispirazioni-hotel.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "kind": "page",
+        "caption": null,
+        "width": 638,
+        "height": 1024
+      }
+    ],
+    "documents": [
+      {
+        "file": "documents/catalogue.pdf",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/12/BLOCK.pdf",
+        "title": null,
+        "kind": "catalogue",
+        "pages": 31,
+        "textFile": "documents/text/catalogue.txt",
+        "label": "Download Catalog",
+        "firstLines": [],
+        "sha256": "6cd3339b9247e068d4c2e6e9eebe6c1ddca4271008ad90ff8de9eaaa3fe59190",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/"
+      },
+      {
+        "file": "documents/technical-features.pdf",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/12/Block-st.pdf",
+        "title": null,
+        "kind": "technical sheet",
+        "pages": 1,
+        "textFile": "documents/text/technical-features.txt",
+        "label": "Download the technical features",
+        "firstLines": [
+          "NORME - SECONDO LE NORME - COMPLIANCE WITH",
+          "CARATTERISTICHE E PROPRIETÀ - CHARACTERISTICS OR PROPERTIES STANDARS STANDARDS - CONFORME AUX NORMES -",
+          "CARACTERISTIQUES OU PROPRIETES - EIGENSCHAFTEN UND GÜTEMERKMALE NORMES - ENTSPRECHEND DEN NORMEN",
+          "NORMEN UNI EN 14411 G - GRUPPO BIA UGL",
+          "18MM",
+          "RESISTENZA ALLE MACCHIE - RESISTANCE TO STAIN - RESISTANCE AUX TACHES ISO VALOREDICHIARATO-DECLAREDVALUE-VALEURDECLAREE"
+        ],
+        "sha256": "364751685c190fbd59d77846a474224d89aaa5e42dfa24d810cbdfac893a0919",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/"
+      }
+    ],
+    "shadeVariation": [
+      {
+        "heading": "namur antique",
+        "value": "V3",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "printed": "chromatic_variation of the articles under «namur antique» in the page's article data"
+      },
+      {
+        "heading": "gent antique",
+        "value": "V3",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "printed": "chromatic_variation of the articles under «gent antique» in the page's article data"
+      },
+      {
+        "heading": "bruges antique",
+        "value": "V3",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "printed": "chromatic_variation of the articles under «bruges antique» in the page's article data"
+      },
+      {
+        "heading": "cotto",
+        "value": "V3",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "printed": "chromatic_variation of the articles under «cotto» in the page's article data"
+      },
+      {
+        "heading": "porfido",
+        "value": "V2",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "printed": "chromatic_variation of the articles under «porfido» in the page's article data"
+      },
+      {
+        "heading": "flamed",
+        "value": "V3",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/",
+        "printed": "chromatic_variation of the articles under «flamed» in the page's article data"
+      }
+    ],
+    "articles": [
+      {
+        "code": "BL001",
+        "web": {
+          "product": "block namur 20,2x20,2",
+          "size": "20,2x20,2 - 8\"x8\"",
+          "finishing": "grip",
+          "edge": "block",
+          "tab": "Sizes",
+          "table": "Thickness mm: 18",
+          "groups": [
+            "namur antique"
+          ],
+          "productId": "106204",
+          "thickness": "18",
+          "thickness_inch": "23/32\"",
+          "format_inch": "8\"x8\"",
+          "color": "namur",
+          "effect": "stone",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "black",
+          "collection": "block 2.0, carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "tile"
+        },
+        "image": "images/products/namur-antique/BL001-1.webp",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/"
+      },
+      {
+        "code": "BL051",
+        "web": {
+          "product": "block namur 20,2x30,4",
+          "size": "20,2x30,4 - 8\"x12\"",
+          "finishing": "grip",
+          "edge": "block",
+          "tab": "Sizes",
+          "table": "Thickness mm: 18",
+          "groups": [
+            "namur antique"
+          ],
+          "productId": "106216",
+          "thickness": "18",
+          "thickness_inch": "23/32\"",
+          "format_inch": "8\"x12\"",
+          "color": "namur",
+          "effect": "stone",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "black",
+          "collection": "block 2.0, carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "tile"
+        },
+        "image": "images/products/namur-antique/BL051-1.webp",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/"
+      },
+      {
+        "code": "BL002",
+        "web": {
+          "product": "block gent 20,2x20,2",
+          "size": "20,2x20,2 - 8\"x8\"",
+          "finishing": "grip",
+          "edge": "block",
+          "tab": "Sizes",
+          "table": "Thickness mm: 18",
+          "groups": [
+            "gent antique"
+          ],
+          "productId": "106208",
+          "thickness": "18",
+          "thickness_inch": "23/32\"",
+          "format_inch": "8\"x8\"",
+          "color": "gent",
+          "effect": "stone",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "grey",
+          "collection": "block 2.0, carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "tile"
+        },
+        "image": "images/products/gent-antique/BL002-1.webp",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/"
+      },
+      {
+        "code": "BL052",
+        "web": {
+          "product": "block gent 20,2x30,4",
+          "size": "20,2x30,4 - 8\"x12\"",
+          "finishing": "grip",
+          "edge": "block",
+          "tab": "Sizes",
+          "table": "Thickness mm: 18",
+          "groups": [
+            "gent antique"
+          ],
+          "productId": "106220",
+          "thickness": "18",
+          "thickness_inch": "23/32\"",
+          "format_inch": "8\"x12\"",
+          "color": "gent",
+          "effect": "stone",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "grey",
+          "collection": "block 2.0, carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "tile"
+        },
+        "image": "images/products/gent-antique/BL052-1.webp",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/"
+      },
+      {
+        "code": "BL003",
+        "web": {
+          "product": "block bruges 20,2x20,2",
+          "size": "20,2x20,2 - 8\"x8\"",
+          "finishing": "grip",
+          "edge": "block",
+          "tab": "Sizes",
+          "table": "Thickness mm: 18",
+          "groups": [
+            "bruges antique"
+          ],
+          "productId": "106212",
+          "thickness": "18",
+          "thickness_inch": "23/32\"",
+          "format_inch": "8\"x8\"",
+          "color": "bruges",
+          "effect": "stone",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "cream",
+          "collection": "block 2.0, carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "tile"
+        },
+        "image": "images/products/bruges-antique/BL003-1.webp",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/"
+      },
+      {
+        "code": "BL053",
+        "web": {
+          "product": "block bruges 20,2x30,4",
+          "size": "20,2x30,4 - 8\"x12\"",
+          "finishing": "grip",
+          "edge": "block",
+          "tab": "Sizes",
+          "table": "Thickness mm: 18",
+          "groups": [
+            "bruges antique"
+          ],
+          "productId": "106224",
+          "thickness": "18",
+          "thickness_inch": "23/32\"",
+          "format_inch": "8\"x12\"",
+          "color": "bruges",
+          "effect": "stone",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "cream",
+          "collection": "block 2.0, carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "tile"
+        },
+        "image": "images/products/bruges-antique/BL053-1.webp",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/"
+      },
+      {
+        "code": "BL004",
+        "web": {
+          "product": "block cotto 20,2x20,2",
+          "size": "20,2x20,2 - 8\"x8\"",
+          "finishing": "grip",
+          "edge": "block",
+          "tab": "Sizes",
+          "table": "Thickness mm: 18",
+          "groups": [
+            "cotto"
+          ],
+          "productId": "106910",
+          "thickness": "18",
+          "thickness_inch": "23/32\"",
+          "format_inch": "8\"x8\"",
+          "color": "cotto",
+          "effect": "stone",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "orange",
+          "collection": "block 2.0",
+          "catalog": "block",
+          "prod_type": "tile"
+        },
+        "image": "images/products/cotto/BL004.webp",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/"
+      },
+      {
+        "code": "BL054",
+        "web": {
+          "product": "block cotto 20,2x30,4",
+          "size": "20,2x30,4 - 8\"x12\"",
+          "finishing": "grip",
+          "edge": "block",
+          "tab": "Sizes",
+          "table": "Thickness mm: 18",
+          "groups": [
+            "cotto"
+          ],
+          "productId": "106912",
+          "thickness": "18",
+          "thickness_inch": "23/32\"",
+          "format_inch": "8\"x12\"",
+          "color": "cotto",
+          "effect": "stone",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "orange",
+          "collection": "block 2.0",
+          "catalog": "block",
+          "prod_type": "tile"
+        },
+        "image": "images/products/cotto/BL054.webp",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/"
+      },
+      {
+        "code": "BL055",
+        "web": {
+          "product": "block porfido 20,2x30,4",
+          "size": "20,2x30,4 - 8\"x12\"",
+          "finishing": "grip",
+          "edge": "block",
+          "tab": "Sizes",
+          "table": "Thickness mm: 18",
+          "groups": [
+            "porfido"
+          ],
+          "productId": "106948",
+          "thickness": "18",
+          "thickness_inch": "23/32\"",
+          "format_inch": "8\"x12\"",
+          "color": "porfido",
+          "effect": "stone",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R11 C",
+          "referring_color": "grey",
+          "collection": "block 2.0, rocks",
+          "catalog": "rocks",
+          "prod_type": "tile"
+        },
+        "image": "images/products/porfido/BL055-5.webp",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/"
+      },
+      {
+        "code": "BL005",
+        "web": {
+          "product": "block porfido 20,2x20,2",
+          "size": "20,2x20,2 - 8\"x8\"",
+          "finishing": "grip",
+          "edge": "block",
+          "tab": "Sizes",
+          "table": "Thickness mm: 18",
+          "groups": [
+            "porfido"
+          ],
+          "productId": "106952",
+          "thickness": "18",
+          "thickness_inch": "23/32\"",
+          "format_inch": "8\"x8\"",
+          "color": "porfido",
+          "effect": "stone",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R11 C",
+          "referring_color": "grey",
+          "collection": "block 2.0, rocks",
+          "catalog": "rocks",
+          "prod_type": "tile"
+        },
+        "image": "images/products/porfido/BL005-5.webp",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/"
+      },
+      {
+        "code": "BL006",
+        "web": {
+          "product": "block piasentina stone 20,2x20,2",
+          "size": "20,2x20,2 - 8\"x8\"",
+          "finishing": "grip",
+          "edge": "block",
+          "tab": "Sizes",
+          "table": "Thickness mm: 18",
+          "groups": [
+            "flamed"
+          ],
+          "productId": "107739",
+          "thickness": "18",
+          "thickness_inch": "23/32\"",
+          "format_inch": "8\"x8\"",
+          "color": "flamed",
+          "effect": "stone",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "grey",
+          "collection": "block 2.0, piasentina stone",
+          "catalog": "piasentina_stone",
+          "prod_type": "tile"
+        },
+        "image": "images/products/flamed/BL006-3.webp",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/"
+      },
+      {
+        "code": "BL056",
+        "web": {
+          "product": "block piasentina stone 20,2x30,4",
+          "size": "20,2x30,4 - 8\"x12\"",
+          "finishing": "grip",
+          "edge": "block",
+          "tab": "Sizes",
+          "table": "Thickness mm: 18",
+          "groups": [
+            "flamed"
+          ],
+          "productId": "107743",
+          "thickness": "18",
+          "thickness_inch": "23/32\"",
+          "format_inch": "8\"x12\"",
+          "color": "flamed",
+          "effect": "stone",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "grey",
+          "collection": "block 2.0, piasentina stone",
+          "catalog": "piasentina_stone",
+          "prod_type": "tile"
+        },
+        "image": "images/products/flamed/BL056-3.webp",
+        "sourceUrl": "https://kronosceramiche.com/collections/block-2-0/"
+      }
+    ]
+  },
+  "products": [],
+  "notes": [
+    "Read on 2026-12-05 from the English collection page saved by Firecrawl (raw/page.html, scrape 01a245f3-e2af-76f9-98ca-2db7437d98a3): its colour headings, their tables (tabs Sizes, Decors, Mosaics: product, sizes cm/inch, finishing, edge, a «View Image» file and a «Product details» link whose title is the article code) and the page's embedded article data (the script block «grouped_product_json_data»), matched to each row by its image or by size, finishing and edge.",
+    "Names: the website prints colour headings and products in lower case; collected.json writes the record's names in title case («falda lux» → «Falda Lux»), and each decor's name is the row's product as printed in that case; printedWeb keeps each row as printed.",
+    "Options: each colour heading of the page is one option, named as printed.",
+    "Sizes: one row per printed size, thickness, finishing and edge (and surface), with the code of each option the tables print; a finishing other than «Natural» and an edge other than «rectified» follow the size in the row's name, as the tables print them («grip», «heritage»). The thickness is the table's heading («Thickness mm: 9»), else the article data's.",
+    "Decors: one row per code of the Decors and Mosaics tabs; a code printed under several headings is one row. The family is the product's printed name without its colour and surface words.",
+    "Photographs: each heading's lightbox gallery (its first file is the full size of the circle beside the heading) and laying-pattern picture, each row's «View Image» file, the settings gallery and the pictures in the page's text, with their pixel sizes read from the files downloaded on 2026-12-05 (run-fetch.bat). A photo the page shares with another collection is saved once (savedIn).",
+    "Documents: the catalogue behind «Download Catalog» and the one-page technical sheet behind «Scarica la scheda tecnica» (it names no collection); the older catalogue editions behind the cover picture are not collected."
+  ]
+}

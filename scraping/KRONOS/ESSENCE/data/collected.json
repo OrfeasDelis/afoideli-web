@@ -1,0 +1,1877 @@
+{
+  "retrieved": "2026-12-05",
+  "robots": "kronosceramiche.com, www.kronosceramiche.com and kronosceramiche.it serve the same robots.txt: «User-agent: * / Disallow: /wp-admin/ / Allow: / / Allow: /wp-admin/admin-ajax.php» (read 2026-11-20 for Pierre Vive); the collection pages and the files under /src/uploads/ are allowed.",
+  "brand": {
+    "name": "Kronos Ceramiche",
+    "site": "https://kronosceramiche.com",
+    "about": "Kronos Ceramiche (logo alt text and page titles); KRONOS 2 CERAMICHE SPA (footer)",
+    "sourceUrl": "https://kronosceramiche.com/collections/essence/"
+  },
+  "collection": {
+    "name": "Essence",
+    "category": "tiles",
+    "pageUrl": "https://kronosceramiche.com/collections/essence/",
+    "designer": null,
+    "intro": [
+      {
+        "lang": "en",
+        "text": "Expressing the timeless beauty of wood with supreme simplicity, Essence transforms rooms into places of pure elegance.",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/"
+      },
+      {
+        "lang": "en",
+        "text": "Perfect on both floors and walls, Essence adds a touch of authenticity and serenity to any location, indoor or outdoor, in both the natural and the structured deck version.",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/"
+      }
+    ],
+    "features": [],
+    "colours": [
+      {
+        "name": "Pure",
+        "code": null,
+        "swatch": null,
+        "printed": "headings «pure»",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/"
+      },
+      {
+        "name": "Ambre",
+        "code": null,
+        "swatch": null,
+        "printed": "headings «ambre»",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/"
+      },
+      {
+        "name": "Musk",
+        "code": null,
+        "swatch": null,
+        "printed": "headings «musk»",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/"
+      },
+      {
+        "name": "Moka",
+        "code": null,
+        "swatch": null,
+        "printed": "headings «moka»",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/"
+      },
+      {
+        "name": "Strip Light",
+        "code": null,
+        "swatch": null,
+        "printed": "headings «strip light»",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/"
+      },
+      {
+        "name": "Strip Dark",
+        "code": null,
+        "swatch": null,
+        "printed": "headings «strip dark»",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/"
+      },
+      {
+        "name": "Pure Deck",
+        "code": null,
+        "swatch": null,
+        "printed": "headings «pure deck»",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/"
+      },
+      {
+        "name": "Ambre Deck",
+        "code": null,
+        "swatch": null,
+        "printed": "headings «ambre deck»",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/"
+      },
+      {
+        "name": "Musk Deck",
+        "code": null,
+        "swatch": null,
+        "printed": "headings «musk deck»",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/"
+      }
+    ],
+    "surfaces": [],
+    "sizes": [
+      {
+        "size": "120x280 - 48\"x112\"",
+        "thickness": "6 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Pure",
+          "Ambre",
+          "Moka",
+          "Strip Light",
+          "Strip Dark"
+        ],
+        "codes": {
+          "Pure": "ES001",
+          "Ambre": "ES002",
+          "Moka": "ES003",
+          "Strip Light": "ES005",
+          "Strip Dark": "ES006"
+        },
+        "printed": [
+          "pure 120x280 | 120x280 - 48\"x112\" | Natural | rectified | ES001 | «Thickness mm: 6» under «pure»",
+          "ambre 120x280 | 120x280 - 48\"x112\" | Natural | rectified | ES002 | «Thickness mm: 6» under «ambre»",
+          "moka 120x280 | 120x280 - 48\"x112\" | Natural | rectified | ES003 | «Thickness mm: 6» under «moka»",
+          "strip light 120x280 | 120x280 - 48\"x112\" | Natural | rectified | ES005 | «Thickness mm: 6» under «strip light»",
+          "strip dark 120x280 | 120x280 - 48\"x112\" | Natural | rectified | ES006 | «Thickness mm: 6» under «strip dark»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/"
+      },
+      {
+        "size": "26,5x180 - 10 1/2\"x72\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Pure",
+          "Ambre",
+          "Musk"
+        ],
+        "codes": {
+          "Pure": "ES030",
+          "Ambre": "ES031",
+          "Musk": "ES032"
+        },
+        "printed": [
+          "pure 26,5x180 | 26,5x180 - 10 1/2\"x72\" | Natural | rectified | ES030 | «Thickness mm: 9» under «pure»",
+          "ambre 26,5x180 | 26,5x180 - 10 1/2\"x72\" | Natural | rectified | ES031 | «Thickness mm: 9» under «ambre»",
+          "musk 26,5x180 | 26,5x180 - 10 1/2\"x72\" | Natural | rectified | ES032 | «Thickness mm: 9» under «musk»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/"
+      },
+      {
+        "size": "20x120 - 8\"x48\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Pure",
+          "Ambre",
+          "Musk"
+        ],
+        "codes": {
+          "Pure": "ES035",
+          "Ambre": "ES036",
+          "Musk": "ES037"
+        },
+        "printed": [
+          "pure 20x120 | 20x120 - 8\"x48\" | Natural | rectified | ES035 | «Thickness mm: 9» under «pure»",
+          "ambre 20x120 | 20x120 - 8\"x48\" | Natural | rectified | ES036 | «Thickness mm: 9» under «ambre»",
+          "musk 20x120 | 20x120 - 8\"x48\" | Natural | rectified | ES037 | «Thickness mm: 9» under «musk»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/"
+      },
+      {
+        "size": "9x58,5 - 3 1/2\"x23\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Pure",
+          "Ambre",
+          "Musk"
+        ],
+        "codes": {
+          "Pure": "ES110",
+          "Ambre": "ES111",
+          "Musk": "ES112"
+        },
+        "printed": [
+          "chevron pure | 9x58,5 - 3 1/2\"x23\" | Natural | rectified | ES110 | «Thickness mm: 9» under «pure»",
+          "chevron ambre | 9x58,5 - 3 1/2\"x23\" | Natural | rectified | ES111 | «Thickness mm: 9» under «ambre»",
+          "chevron musk | 9x58,5 - 3 1/2\"x23\" | Natural | rectified | ES112 | «Thickness mm: 9» under «musk»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/"
+      },
+      {
+        "size": "26,5x180 - 10 1/2\"x72\" Grip",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Pure Deck",
+          "Ambre Deck",
+          "Musk Deck"
+        ],
+        "codes": {
+          "Pure Deck": "ES025",
+          "Ambre Deck": "ES026",
+          "Musk Deck": "ES027"
+        },
+        "printed": [
+          "pure deck 26,5x180 | 26,5x180 - 10 1/2\"x72\" | grip | rectified | ES025 | «Thickness mm: 9» under «pure deck»",
+          "ambre deck 26,5x180 | 26,5x180 - 10 1/2\"x72\" | grip | rectified | ES026 | «Thickness mm: 9» under «ambre deck»",
+          "musk deck 26,5x180 | 26,5x180 - 10 1/2\"x72\" | grip | rectified | ES027 | «Thickness mm: 9» under «musk deck»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/"
+      },
+      {
+        "size": "20x120 - 8\"x48\" Grip",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Pure Deck",
+          "Ambre Deck",
+          "Musk Deck"
+        ],
+        "codes": {
+          "Pure Deck": "ES040",
+          "Ambre Deck": "ES041",
+          "Musk Deck": "ES042"
+        },
+        "printed": [
+          "pure deck 20x120 | 20x120 - 8\"x48\" | grip | rectified | ES040 | «Thickness mm: 9» under «pure deck»",
+          "ambre deck 20x120 | 20x120 - 8\"x48\" | grip | rectified | ES041 | «Thickness mm: 9» under «ambre deck»",
+          "musk deck 20x120 | 20x120 - 8\"x48\" | grip | rectified | ES042 | «Thickness mm: 9» under «musk deck»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/"
+      },
+      {
+        "size": "26,5x180 - 10 1/2\"x72\" Grip",
+        "thickness": "20 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Pure Deck",
+          "Ambre Deck",
+          "Musk Deck"
+        ],
+        "codes": {
+          "Pure Deck": "ES060",
+          "Ambre Deck": "ES061",
+          "Musk Deck": "ES062"
+        },
+        "printed": [
+          "pure deck 2.0 26,5x180 | 26,5x180 - 10 1/2\"x72\" | grip | rectified | ES060 | «Thickness mm: 20» under «pure deck»",
+          "ambre deck 2.0 26,5x180 | 26,5x180 - 10 1/2\"x72\" | grip | rectified | ES061 | «Thickness mm: 20» under «ambre deck»",
+          "musk deck 2.0 26,5x180 | 26,5x180 - 10 1/2\"x72\" | grip | rectified | ES062 | «Thickness mm: 20» under «musk deck»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/"
+      }
+    ],
+    "decors": [
+      {
+        "name": "Listellato Pure",
+        "family": "Listellato",
+        "kind": "mosaic",
+        "size": "15x120 - 6\"x48\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "ES115",
+        "image": "images/products/pure/ES115-1.jpg",
+        "printedWeb": "listellato pure | 15x120 - 6\"x48\" | Natural | rectified | «Mosaics» under «pure»",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/"
+      },
+      {
+        "name": "Listellato Ambre",
+        "family": "Listellato",
+        "kind": "mosaic",
+        "size": "15x120 - 6\"x48\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "ES116",
+        "image": "images/products/ambre/ES116-1.jpg",
+        "printedWeb": "listellato ambre | 15x120 - 6\"x48\" | Natural | rectified | «Mosaics» under «ambre»",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/"
+      },
+      {
+        "name": "Listellato Musk",
+        "family": "Listellato",
+        "kind": "mosaic",
+        "size": "15x120 - 6\"x48\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "ES117",
+        "image": "images/products/musk/ES117-1.jpg",
+        "printedWeb": "listellato musk | 15x120 - 6\"x48\" | Natural | rectified | «Mosaics» under «musk»",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/"
+      }
+    ],
+    "technical": [],
+    "applications": [],
+    "images": [
+      {
+        "file": "images/products/pure/ES001-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/ES001-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "product",
+        "caption": null,
+        "width": 386,
+        "height": 900,
+        "code": "ES001",
+        "group": "pure"
+      },
+      {
+        "file": "images/products/pure/ES030-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/ES030-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "product",
+        "caption": null,
+        "width": 133,
+        "height": 900,
+        "code": "ES030",
+        "group": "pure"
+      },
+      {
+        "file": "images/products/pure/ES035-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/ES035-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "product",
+        "caption": null,
+        "width": 150,
+        "height": 900,
+        "code": "ES035",
+        "group": "pure"
+      },
+      {
+        "file": "images/products/pure/ES115-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/ES115-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 113,
+        "height": 900,
+        "code": "ES115",
+        "group": "pure"
+      },
+      {
+        "file": "images/products/ambre/ES002-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/ES002-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "product",
+        "caption": null,
+        "width": 386,
+        "height": 900,
+        "code": "ES002",
+        "group": "ambre"
+      },
+      {
+        "file": "images/products/ambre/ES031-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/ES031-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "product",
+        "caption": null,
+        "width": 133,
+        "height": 900,
+        "code": "ES031",
+        "group": "ambre"
+      },
+      {
+        "file": "images/products/ambre/ES036-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/ES036-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "product",
+        "caption": null,
+        "width": 150,
+        "height": 900,
+        "code": "ES036",
+        "group": "ambre"
+      },
+      {
+        "file": "images/products/ambre/ES116-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/ES116-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 113,
+        "height": 900,
+        "code": "ES116",
+        "group": "ambre"
+      },
+      {
+        "file": "images/products/musk/ES032-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/ES032-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "product",
+        "caption": null,
+        "width": 133,
+        "height": 900,
+        "code": "ES032",
+        "group": "musk"
+      },
+      {
+        "file": "images/products/musk/ES037-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/ES037-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "product",
+        "caption": null,
+        "width": 150,
+        "height": 900,
+        "code": "ES037",
+        "group": "musk"
+      },
+      {
+        "file": "images/products/musk/ES117-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/ES117-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 113,
+        "height": 900,
+        "code": "ES117",
+        "group": "musk"
+      },
+      {
+        "file": "images/products/moka/ES003-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/ES003-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "product",
+        "caption": null,
+        "width": 386,
+        "height": 900,
+        "code": "ES003",
+        "group": "moka"
+      },
+      {
+        "file": "images/products/strip-light/ES005-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/ES005-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "product",
+        "caption": null,
+        "width": 386,
+        "height": 900,
+        "code": "ES005",
+        "group": "strip light"
+      },
+      {
+        "file": "images/products/strip-dark/ES006-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/ES006-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "product",
+        "caption": null,
+        "width": 386,
+        "height": 900,
+        "code": "ES006",
+        "group": "strip dark"
+      },
+      {
+        "file": "images/products/pure-deck/ES025-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/ES025-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "product",
+        "caption": null,
+        "width": 133,
+        "height": 900,
+        "code": "ES025",
+        "group": "pure deck"
+      },
+      {
+        "file": "images/products/pure-deck/ES040-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/ES040-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "product",
+        "caption": null,
+        "width": 150,
+        "height": 900,
+        "code": "ES040",
+        "group": "pure deck"
+      },
+      {
+        "file": "images/products/pure-deck/ES060-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/ES060-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "product",
+        "caption": null,
+        "width": 133,
+        "height": 900,
+        "code": "ES060",
+        "group": "pure deck"
+      },
+      {
+        "file": "images/products/ambre-deck/ES026-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/ES026-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "product",
+        "caption": null,
+        "width": 133,
+        "height": 900,
+        "code": "ES026",
+        "group": "ambre deck"
+      },
+      {
+        "file": "images/products/ambre-deck/ES041-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/ES041-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "product",
+        "caption": null,
+        "width": 150,
+        "height": 900,
+        "code": "ES041",
+        "group": "ambre deck"
+      },
+      {
+        "file": "images/products/ambre-deck/ES061-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/ES061-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "product",
+        "caption": null,
+        "width": 133,
+        "height": 900,
+        "code": "ES061",
+        "group": "ambre deck"
+      },
+      {
+        "file": "images/products/musk-deck/ES027-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/ES027-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "product",
+        "caption": null,
+        "width": 133,
+        "height": 900,
+        "code": "ES027",
+        "group": "musk deck"
+      },
+      {
+        "file": "images/products/musk-deck/ES042-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/ES042-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "product",
+        "caption": null,
+        "width": 150,
+        "height": 900,
+        "code": "ES042",
+        "group": "musk deck"
+      },
+      {
+        "file": "images/products/musk-deck/ES062-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/ES062-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "product",
+        "caption": null,
+        "width": 133,
+        "height": 900,
+        "code": "ES062",
+        "group": "musk deck"
+      },
+      {
+        "file": "images/colours/pure/pure_1-151x1024.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/03/pure_1-151x1024.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "colour",
+        "caption": null,
+        "width": 151,
+        "height": 1024,
+        "group": "pure"
+      },
+      {
+        "file": "images/colours/pure/pure_2-151x1024.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/03/pure_2-151x1024.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "colour",
+        "caption": null,
+        "width": 151,
+        "height": 1024,
+        "group": "pure"
+      },
+      {
+        "file": "images/colours/pure/pure_3-151x1024.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/03/pure_3-151x1024.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "colour",
+        "caption": null,
+        "width": 151,
+        "height": 1024,
+        "group": "pure"
+      },
+      {
+        "file": "images/colours/pure/grid_pure.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/03/grid_pure.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "laying pattern",
+        "caption": null,
+        "width": 520,
+        "height": 900,
+        "group": "pure"
+      },
+      {
+        "file": "images/colours/ambre/ambre_1-151x1024.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/03/ambre_1-151x1024.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "colour",
+        "caption": null,
+        "width": 151,
+        "height": 1024,
+        "group": "ambre"
+      },
+      {
+        "file": "images/colours/ambre/ambre_2-151x1024.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/03/ambre_2-151x1024.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "colour",
+        "caption": null,
+        "width": 151,
+        "height": 1024,
+        "group": "ambre"
+      },
+      {
+        "file": "images/colours/ambre/ambre_3-151x1024.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/03/ambre_3-151x1024.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "colour",
+        "caption": null,
+        "width": 151,
+        "height": 1024,
+        "group": "ambre"
+      },
+      {
+        "file": "images/colours/ambre/grid_ambre.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/03/grid_ambre.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "laying pattern",
+        "caption": null,
+        "width": 520,
+        "height": 900,
+        "group": "ambre"
+      },
+      {
+        "file": "images/colours/musk/musk_1-151x1024.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/03/musk_1-151x1024.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "colour",
+        "caption": null,
+        "width": 151,
+        "height": 1024,
+        "group": "musk"
+      },
+      {
+        "file": "images/colours/musk/musk_2-151x1024.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/03/musk_2-151x1024.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "colour",
+        "caption": null,
+        "width": 151,
+        "height": 1024,
+        "group": "musk"
+      },
+      {
+        "file": "images/colours/musk/musk_3-151x1024.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/03/musk_3-151x1024.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "colour",
+        "caption": null,
+        "width": 151,
+        "height": 1024,
+        "group": "musk"
+      },
+      {
+        "file": "images/colours/musk/grid_musk.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/03/grid_musk.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "laying pattern",
+        "caption": null,
+        "width": 520,
+        "height": 900,
+        "group": "musk"
+      },
+      {
+        "file": "images/colours/moka/maximoka_1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/03/maximoka_1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "colour",
+        "caption": null,
+        "width": 386,
+        "height": 900,
+        "group": "moka"
+      },
+      {
+        "file": "images/colours/moka/maximoka_2.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/03/maximoka_2.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "colour",
+        "caption": null,
+        "width": 386,
+        "height": 900,
+        "group": "moka"
+      },
+      {
+        "file": "images/colours/moka/maximoka_3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/03/maximoka_3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "colour",
+        "caption": null,
+        "width": 386,
+        "height": 900,
+        "group": "moka"
+      },
+      {
+        "file": "images/colours/strip-light/striplight.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/03/striplight.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "colour",
+        "caption": null,
+        "width": 386,
+        "height": 900,
+        "group": "strip light"
+      },
+      {
+        "file": "images/colours/strip-dark/stripdark.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/03/stripdark.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "colour",
+        "caption": null,
+        "width": 386,
+        "height": 900,
+        "group": "strip dark"
+      },
+      {
+        "file": "images/colours/pure-deck/puredeck_1-151x1024.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/03/puredeck_1-151x1024.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "colour",
+        "caption": null,
+        "width": 151,
+        "height": 1024,
+        "group": "pure deck"
+      },
+      {
+        "file": "images/colours/pure-deck/puredeck_2-151x1024.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/03/puredeck_2-151x1024.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "colour",
+        "caption": null,
+        "width": 151,
+        "height": 1024,
+        "group": "pure deck"
+      },
+      {
+        "file": "images/colours/pure-deck/puredeck_3-151x1024.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/03/puredeck_3-151x1024.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "colour",
+        "caption": null,
+        "width": 151,
+        "height": 1024,
+        "group": "pure deck"
+      },
+      {
+        "file": "images/colours/pure-deck/grid_puredeck.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/03/grid_puredeck.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "laying pattern",
+        "caption": null,
+        "width": 336,
+        "height": 900,
+        "group": "pure deck"
+      },
+      {
+        "file": "images/colours/ambre-deck/ambredeck_1-151x1024.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/03/ambredeck_1-151x1024.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "colour",
+        "caption": null,
+        "width": 151,
+        "height": 1024,
+        "group": "ambre deck"
+      },
+      {
+        "file": "images/colours/ambre-deck/ambredeck_2-151x1024.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/03/ambredeck_2-151x1024.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "colour",
+        "caption": null,
+        "width": 151,
+        "height": 1024,
+        "group": "ambre deck"
+      },
+      {
+        "file": "images/colours/ambre-deck/ambredeck_3-151x1024.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/03/ambredeck_3-151x1024.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "colour",
+        "caption": null,
+        "width": 151,
+        "height": 1024,
+        "group": "ambre deck"
+      },
+      {
+        "file": "images/colours/ambre-deck/grid_ambredeck.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/03/grid_ambredeck.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "laying pattern",
+        "caption": null,
+        "width": 336,
+        "height": 900,
+        "group": "ambre deck"
+      },
+      {
+        "file": "images/colours/musk-deck/muskdeck_1-151x1024.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/03/muskdeck_1-151x1024.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "colour",
+        "caption": null,
+        "width": 151,
+        "height": 1024,
+        "group": "musk deck"
+      },
+      {
+        "file": "images/colours/musk-deck/muskdeck_2-151x1024.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/03/muskdeck_2-151x1024.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "colour",
+        "caption": null,
+        "width": 151,
+        "height": 1024,
+        "group": "musk deck"
+      },
+      {
+        "file": "images/colours/musk-deck/muskdeck_3-151x1024.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/03/muskdeck_3-151x1024.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "colour",
+        "caption": null,
+        "width": 151,
+        "height": 1024,
+        "group": "musk deck"
+      },
+      {
+        "file": "images/colours/musk-deck/grid_muskdeck.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/03/grid_muskdeck.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "laying pattern",
+        "caption": null,
+        "width": 336,
+        "height": 900,
+        "group": "musk deck"
+      },
+      {
+        "file": "images/settings/Essence_12.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/08/Essence_12.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 662,
+        "height": 800
+      },
+      {
+        "file": "images/settings/Essence_13.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/08/Essence_13.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 662,
+        "height": 800
+      },
+      {
+        "file": "images/settings/Essence_14.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/08/Essence_14.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 662,
+        "height": 800
+      },
+      {
+        "file": "images/settings/Essence_1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/03/Essence_1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1297,
+        "height": 800
+      },
+      {
+        "file": "images/settings/Essence_2.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/03/Essence_2.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1297,
+        "height": 800
+      },
+      {
+        "file": "images/settings/Essence_3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/03/Essence_3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1297,
+        "height": 800
+      },
+      {
+        "file": "images/settings/Essence_4.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/03/Essence_4.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 662,
+        "height": 800
+      },
+      {
+        "file": "images/settings/Essence_5.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/03/Essence_5.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 657,
+        "height": 800
+      },
+      {
+        "file": "images/settings/Essence_6.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/03/Essence_6.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 657,
+        "height": 800
+      },
+      {
+        "file": "images/settings/Essence_7.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/03/Essence_7.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 662,
+        "height": 800
+      },
+      {
+        "file": "images/settings/Essence_8.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/03/Essence_8.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 662,
+        "height": 800
+      },
+      {
+        "file": "images/settings/Essence_9.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/03/Essence_9.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1297,
+        "height": 800
+      },
+      {
+        "file": "images/settings/Essence_10.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/03/Essence_10.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1297,
+        "height": 800
+      },
+      {
+        "file": "images/settings/Essence_11.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/08/Essence_11.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1297,
+        "height": 800
+      },
+      {
+        "file": "images/page/Essence-c.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/08/Essence-c.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "page",
+        "caption": null,
+        "width": 554,
+        "height": 675
+      },
+      {
+        "file": "images/page/essence.png",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/03/essence.png",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "page",
+        "caption": null,
+        "width": 396,
+        "height": 350
+      },
+      {
+        "file": "images/page/wood-look-porcelain-tiles.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2020/02/wood-look-porcelain-tiles.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/essence/",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "kind": "page",
+        "caption": null,
+        "width": 1129,
+        "height": 565
+      }
+    ],
+    "documents": [
+      {
+        "file": "documents/catalogue.pdf",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/04/Essence.pdf",
+        "title": null,
+        "kind": "catalogue",
+        "pages": 53,
+        "textFile": "documents/text/catalogue.txt",
+        "label": "Download Catalog",
+        "firstLines": [],
+        "sha256": "a4df0bbd7db8d2f13368f3e433d8b46a991e7c50d10c0942c59cffa756d1f203",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/"
+      }
+    ],
+    "shadeVariation": [
+      {
+        "heading": "pure",
+        "value": "V2",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "printed": "chromatic_variation of the articles under «pure» in the page's article data"
+      },
+      {
+        "heading": "ambre",
+        "value": "V2",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "printed": "chromatic_variation of the articles under «ambre» in the page's article data"
+      },
+      {
+        "heading": "musk",
+        "value": "V2",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "printed": "chromatic_variation of the articles under «musk» in the page's article data"
+      },
+      {
+        "heading": "moka",
+        "value": "V2",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "printed": "chromatic_variation of the articles under «moka» in the page's article data"
+      },
+      {
+        "heading": "strip light",
+        "value": "V2",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "printed": "chromatic_variation of the articles under «strip light» in the page's article data"
+      },
+      {
+        "heading": "strip dark",
+        "value": "V2",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "printed": "chromatic_variation of the articles under «strip dark» in the page's article data"
+      },
+      {
+        "heading": "pure deck",
+        "value": "V2",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "printed": "chromatic_variation of the articles under «pure deck» in the page's article data"
+      },
+      {
+        "heading": "ambre deck",
+        "value": "V2",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "printed": "chromatic_variation of the articles under «ambre deck» in the page's article data"
+      },
+      {
+        "heading": "musk deck",
+        "value": "V2",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/",
+        "printed": "chromatic_variation of the articles under «musk deck» in the page's article data"
+      }
+    ],
+    "articles": [
+      {
+        "code": "ES001",
+        "web": {
+          "product": "pure 120x280",
+          "size": "120x280 - 48\"x112\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 6",
+          "groups": [
+            "pure"
+          ],
+          "productId": "99015",
+          "thickness": "6",
+          "thickness_inch": "1/4\"",
+          "format_inch": "48\"x112\"",
+          "color": "pure",
+          "effect": "wood",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R9",
+          "referring_color": "cream",
+          "collection": "essence, maxi essence",
+          "catalog": "essence",
+          "prod_type": "tile"
+        },
+        "image": "images/products/pure/ES001-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/"
+      },
+      {
+        "code": "ES030",
+        "web": {
+          "product": "pure 26,5x180",
+          "size": "26,5x180 - 10 1/2\"x72\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "pure"
+          ],
+          "productId": "99033",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "10 1/2\"x72\"",
+          "color": "pure",
+          "effect": "wood",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R9",
+          "referring_color": "cream",
+          "collection": "essence",
+          "catalog": "essence",
+          "prod_type": "tile"
+        },
+        "image": "images/products/pure/ES030-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/"
+      },
+      {
+        "code": "ES035",
+        "web": {
+          "product": "pure 20x120",
+          "size": "20x120 - 8\"x48\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "pure"
+          ],
+          "productId": "99039",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "8\"x48\"",
+          "color": "pure",
+          "effect": "wood",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R9",
+          "referring_color": "cream",
+          "collection": "essence",
+          "catalog": "essence",
+          "prod_type": "tile"
+        },
+        "image": "images/products/pure/ES035-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/"
+      },
+      {
+        "code": "ES110",
+        "web": {
+          "product": "chevron pure",
+          "size": "9x58,5 - 3 1/2\"x23\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "pure"
+          ],
+          "productId": "99075",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "3 1/2\"x23\"",
+          "color": "pure",
+          "effect": "wood",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R9",
+          "referring_color": "cream",
+          "collection": "essence",
+          "catalog": "essence",
+          "prod_type": "tile"
+        },
+        "image": null,
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/"
+      },
+      {
+        "code": "ES115",
+        "web": {
+          "product": "listellato pure",
+          "size": "15x120 - 6\"x48\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "pure"
+          ],
+          "productId": "99078",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "6\"x48\"",
+          "color": "pure",
+          "effect": "wood",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R9",
+          "referring_color": "cream",
+          "collection": "essence",
+          "catalog": "essence",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/pure/ES115-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/"
+      },
+      {
+        "code": "ES002",
+        "web": {
+          "product": "ambre 120x280",
+          "size": "120x280 - 48\"x112\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 6",
+          "groups": [
+            "ambre"
+          ],
+          "productId": "99018",
+          "thickness": "6",
+          "thickness_inch": "1/4\"",
+          "format_inch": "48\"x112\"",
+          "color": "ambre",
+          "effect": "wood",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R9",
+          "referring_color": "cream",
+          "collection": "essence, maxi essence",
+          "catalog": "essence",
+          "prod_type": "tile"
+        },
+        "image": "images/products/ambre/ES002-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/"
+      },
+      {
+        "code": "ES031",
+        "web": {
+          "product": "ambre 26,5x180",
+          "size": "26,5x180 - 10 1/2\"x72\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "ambre"
+          ],
+          "productId": "99036",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "10 1/2\"x72\"",
+          "color": "ambre",
+          "effect": "wood",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R9",
+          "referring_color": "cream",
+          "collection": "essence",
+          "catalog": "essence",
+          "prod_type": "tile"
+        },
+        "image": "images/products/ambre/ES031-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/"
+      },
+      {
+        "code": "ES036",
+        "web": {
+          "product": "ambre 20x120",
+          "size": "20x120 - 8\"x48\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "ambre"
+          ],
+          "productId": "99042",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "8\"x48\"",
+          "color": "ambre",
+          "effect": "wood",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R9",
+          "referring_color": "cream",
+          "collection": "essence",
+          "catalog": "essence",
+          "prod_type": "tile"
+        },
+        "image": "images/products/ambre/ES036-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/"
+      },
+      {
+        "code": "ES111",
+        "web": {
+          "product": "chevron ambre",
+          "size": "9x58,5 - 3 1/2\"x23\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "ambre"
+          ],
+          "productId": "99076",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "3 1/2\"x23\"",
+          "color": "ambre",
+          "effect": "wood",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R9",
+          "referring_color": "cream",
+          "collection": "essence",
+          "catalog": "essence",
+          "prod_type": "tile"
+        },
+        "image": null,
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/"
+      },
+      {
+        "code": "ES116",
+        "web": {
+          "product": "listellato ambre",
+          "size": "15x120 - 6\"x48\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "ambre"
+          ],
+          "productId": "99081",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "6\"x48\"",
+          "color": "ambre",
+          "effect": "wood",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R9",
+          "referring_color": "cream",
+          "collection": "essence",
+          "catalog": "essence",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/ambre/ES116-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/"
+      },
+      {
+        "code": "ES032",
+        "web": {
+          "product": "musk 26,5x180",
+          "size": "26,5x180 - 10 1/2\"x72\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "musk"
+          ],
+          "productId": "99021",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "10 1/2\"x72\"",
+          "color": "musk",
+          "effect": "wood",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R9",
+          "referring_color": "grey",
+          "collection": "essence",
+          "catalog": "essence",
+          "prod_type": "tile"
+        },
+        "image": "images/products/musk/ES032-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/"
+      },
+      {
+        "code": "ES037",
+        "web": {
+          "product": "musk 20x120",
+          "size": "20x120 - 8\"x48\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "musk"
+          ],
+          "productId": "99045",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "8\"x48\"",
+          "color": "musk",
+          "effect": "wood",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R9",
+          "referring_color": "grey",
+          "collection": "essence",
+          "catalog": "essence",
+          "prod_type": "tile"
+        },
+        "image": "images/products/musk/ES037-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/"
+      },
+      {
+        "code": "ES112",
+        "web": {
+          "product": "chevron musk",
+          "size": "9x58,5 - 3 1/2\"x23\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "musk"
+          ],
+          "productId": "99077",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "3 1/2\"x23\"",
+          "color": "musk",
+          "effect": "wood",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R9",
+          "referring_color": "grey",
+          "collection": "essence",
+          "catalog": "essence",
+          "prod_type": "tile"
+        },
+        "image": null,
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/"
+      },
+      {
+        "code": "ES117",
+        "web": {
+          "product": "listellato musk",
+          "size": "15x120 - 6\"x48\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "musk"
+          ],
+          "productId": "99084",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "6\"x48\"",
+          "color": "musk",
+          "effect": "wood",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R9",
+          "referring_color": "grey",
+          "collection": "essence",
+          "catalog": "essence",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/musk/ES117-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/"
+      },
+      {
+        "code": "ES003",
+        "web": {
+          "product": "moka 120x280",
+          "size": "120x280 - 48\"x112\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 6",
+          "groups": [
+            "moka"
+          ],
+          "productId": "99024",
+          "thickness": "6",
+          "thickness_inch": "1/4\"",
+          "format_inch": "48\"x112\"",
+          "color": "moka",
+          "effect": "wood",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R9",
+          "referring_color": "brown",
+          "collection": "essence, maxi essence",
+          "catalog": "essence",
+          "prod_type": "tile"
+        },
+        "image": "images/products/moka/ES003-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/"
+      },
+      {
+        "code": "ES005",
+        "web": {
+          "product": "strip light 120x280",
+          "size": "120x280 - 48\"x112\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 6",
+          "groups": [
+            "strip light"
+          ],
+          "productId": "99027",
+          "thickness": "6",
+          "thickness_inch": "1/4\"",
+          "format_inch": "48\"x112\"",
+          "color": "strip light",
+          "effect": "wood",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R9",
+          "referring_color": "cream",
+          "collection": "essence, maxi essence",
+          "catalog": "essence",
+          "prod_type": "tile"
+        },
+        "image": "images/products/strip-light/ES005-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/"
+      },
+      {
+        "code": "ES006",
+        "web": {
+          "product": "strip dark 120x280",
+          "size": "120x280 - 48\"x112\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 6",
+          "groups": [
+            "strip dark"
+          ],
+          "productId": "99030",
+          "thickness": "6",
+          "thickness_inch": "1/4\"",
+          "format_inch": "48\"x112\"",
+          "color": "strip dark",
+          "effect": "wood",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R9",
+          "referring_color": "brown",
+          "collection": "essence, maxi essence",
+          "catalog": "essence",
+          "prod_type": "tile"
+        },
+        "image": "images/products/strip-dark/ES006-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/"
+      },
+      {
+        "code": "ES025",
+        "web": {
+          "product": "pure deck 26,5x180",
+          "size": "26,5x180 - 10 1/2\"x72\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "pure deck"
+          ],
+          "productId": "99048",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "10 1/2\"x72\"",
+          "color": "pure",
+          "effect": "wood",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R11 C",
+          "referring_color": "cream",
+          "collection": "essence",
+          "catalog": "essence",
+          "prod_type": "tile"
+        },
+        "image": "images/products/pure-deck/ES025-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/"
+      },
+      {
+        "code": "ES040",
+        "web": {
+          "product": "pure deck 20x120",
+          "size": "20x120 - 8\"x48\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "pure deck"
+          ],
+          "productId": "99057",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "8\"x48\"",
+          "color": "pure",
+          "effect": "wood",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R11 C",
+          "referring_color": "cream",
+          "collection": "essence",
+          "catalog": "essence",
+          "prod_type": "tile"
+        },
+        "image": "images/products/pure-deck/ES040-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/"
+      },
+      {
+        "code": "ES060",
+        "web": {
+          "product": "pure deck 2.0 26,5x180",
+          "size": "26,5x180 - 10 1/2\"x72\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 20",
+          "groups": [
+            "pure deck"
+          ],
+          "productId": "99066",
+          "thickness": "20",
+          "thickness_inch": "3/4\"",
+          "format_inch": "10 1/2\"x72\"",
+          "color": "pure",
+          "effect": "wood",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R11 C",
+          "referring_color": "cream",
+          "collection": "essence, ske 2.0 wood",
+          "catalog": "essence",
+          "prod_type": "tile"
+        },
+        "image": "images/products/pure-deck/ES060-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/"
+      },
+      {
+        "code": "ES026",
+        "web": {
+          "product": "ambre deck 26,5x180",
+          "size": "26,5x180 - 10 1/2\"x72\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "ambre deck"
+          ],
+          "productId": "99051",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "10 1/2\"x72\"",
+          "color": "ambre",
+          "effect": "wood",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R11 C",
+          "referring_color": "cream",
+          "collection": "essence",
+          "catalog": "essence",
+          "prod_type": "tile"
+        },
+        "image": "images/products/ambre-deck/ES026-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/"
+      },
+      {
+        "code": "ES041",
+        "web": {
+          "product": "ambre deck 20x120",
+          "size": "20x120 - 8\"x48\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "ambre deck"
+          ],
+          "productId": "99060",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "8\"x48\"",
+          "color": "ambre",
+          "effect": "wood",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R11 C",
+          "referring_color": "cream",
+          "collection": "essence",
+          "catalog": "essence",
+          "prod_type": "tile"
+        },
+        "image": "images/products/ambre-deck/ES041-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/"
+      },
+      {
+        "code": "ES061",
+        "web": {
+          "product": "ambre deck 2.0 26,5x180",
+          "size": "26,5x180 - 10 1/2\"x72\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 20",
+          "groups": [
+            "ambre deck"
+          ],
+          "productId": "99069",
+          "thickness": "20",
+          "thickness_inch": "3/4\"",
+          "format_inch": "10 1/2\"x72\"",
+          "color": "ambre",
+          "effect": "wood",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R11 C",
+          "referring_color": "cream",
+          "collection": "essence, ske 2.0 wood",
+          "catalog": "essence",
+          "prod_type": "tile"
+        },
+        "image": "images/products/ambre-deck/ES061-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/"
+      },
+      {
+        "code": "ES027",
+        "web": {
+          "product": "musk deck 26,5x180",
+          "size": "26,5x180 - 10 1/2\"x72\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "musk deck"
+          ],
+          "productId": "99054",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "10 1/2\"x72\"",
+          "color": "musk",
+          "effect": "wood",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R11 C",
+          "referring_color": "grey",
+          "collection": "essence",
+          "catalog": "essence",
+          "prod_type": "tile"
+        },
+        "image": "images/products/musk-deck/ES027-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/"
+      },
+      {
+        "code": "ES042",
+        "web": {
+          "product": "musk deck 20x120",
+          "size": "20x120 - 8\"x48\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "musk deck"
+          ],
+          "productId": "99063",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "8\"x48\"",
+          "color": "musk",
+          "effect": "wood",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R11 C",
+          "referring_color": "grey",
+          "collection": "essence",
+          "catalog": "essence",
+          "prod_type": "tile"
+        },
+        "image": "images/products/musk-deck/ES042-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/"
+      },
+      {
+        "code": "ES062",
+        "web": {
+          "product": "musk deck 2.0 26,5x180",
+          "size": "26,5x180 - 10 1/2\"x72\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 20",
+          "groups": [
+            "musk deck"
+          ],
+          "productId": "99072",
+          "thickness": "20",
+          "thickness_inch": "3/4\"",
+          "format_inch": "10 1/2\"x72\"",
+          "color": "musk",
+          "effect": "wood",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R11 C",
+          "referring_color": "grey",
+          "collection": "essence, ske 2.0 wood",
+          "catalog": "essence",
+          "prod_type": "tile"
+        },
+        "image": "images/products/musk-deck/ES062-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/"
+      }
+    ]
+  },
+  "products": [],
+  "notes": [
+    "Read on 2026-12-05 from the English collection page saved by Firecrawl (raw/page.html, scrape 01a245e6-ace2-712f-8b61-cc775689eaa7): its colour headings, their tables (tabs Sizes, Decors, Mosaics: product, sizes cm/inch, finishing, edge, a «View Image» file and a «Product details» link whose title is the article code) and the page's embedded article data (the script block «grouped_product_json_data»), matched to each row by its image or by size, finishing and edge.",
+    "Names: the website prints colour headings and products in lower case; collected.json writes the record's names in title case («falda lux» → «Falda Lux»), and each decor's name is the row's product as printed in that case; printedWeb keeps each row as printed.",
+    "Options: each colour heading of the page is one option, named as printed.",
+    "Sizes: one row per printed size, thickness, finishing and edge (and surface), with the code of each option the tables print; a finishing other than «Natural» and an edge other than «rectified» follow the size in the row's name, as the tables print them («grip», «heritage»). The thickness is the table's heading («Thickness mm: 9»), else the article data's.",
+    "Decors: one row per code of the Decors and Mosaics tabs; a code printed under several headings is one row. The family is the product's printed name without its colour and surface words.",
+    "Photographs: each heading's lightbox gallery (its first file is the full size of the circle beside the heading) and laying-pattern picture, each row's «View Image» file, the settings gallery and the pictures in the page's text, with their pixel sizes read from the files downloaded on 2026-12-05 (run-fetch.bat). A photo the page shares with another collection is saved once (savedIn).",
+    "Documents: the catalogue behind «Download Catalog» and the one-page technical sheet behind «Scarica la scheda tecnica» (it names no collection); the older catalogue editions behind the cover picture are not collected."
+  ]
+}

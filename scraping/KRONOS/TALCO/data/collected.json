@@ -1,0 +1,648 @@
+{
+  "retrieved": "2026-12-05",
+  "robots": "kronosceramiche.com, www.kronosceramiche.com and kronosceramiche.it serve the same robots.txt: «User-agent: * / Disallow: /wp-admin/ / Allow: / / Allow: /wp-admin/admin-ajax.php» (read 2026-11-20 for Pierre Vive); the collection pages and the files under /src/uploads/ are allowed.",
+  "brand": {
+    "name": "Kronos Ceramiche",
+    "site": "https://kronosceramiche.com",
+    "about": "Kronos Ceramiche (logo alt text and page titles); KRONOS 2 CERAMICHE SPA (footer)",
+    "sourceUrl": "https://kronosceramiche.com/collections/talco/"
+  },
+  "collection": {
+    "name": "Talco",
+    "category": "tiles",
+    "pageUrl": "https://kronosceramiche.com/collections/talco/",
+    "designer": null,
+    "intro": [
+      {
+        "lang": "en",
+        "text": "The purity of whiteness and the softness of talc characterize the new Kronos’ Sete mini-capsule, whose soul is dedicated to light.Brightness is the essential element that distinguishes it in it structures: rhombi, lines and dègragè. Due to its neutral colour, it is perfect to be matched with all the other Kronos Ceramiche collections.",
+        "sourceUrl": "https://kronosceramiche.com/collections/talco/"
+      }
+    ],
+    "features": [],
+    "colours": [
+      {
+        "name": "Talco",
+        "code": null,
+        "swatch": null,
+        "printed": "headings «talco»",
+        "sourceUrl": "https://kronosceramiche.com/collections/talco/"
+      }
+    ],
+    "surfaces": [],
+    "sizes": [
+      {
+        "size": "60x120 - 24\"x48\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Talco"
+        ],
+        "codes": {
+          "Talco": "4251"
+        },
+        "printed": [
+          "talco 60x120 | 60x120 - 24\"x48\" | Natural | rectified | 4251 | «Thickness mm: 9» under «talco»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/talco/"
+      }
+    ],
+    "decors": [
+      {
+        "name": "Talco Linee",
+        "family": "Linee",
+        "kind": "decor",
+        "size": "60x120 - 24\"x48\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "4254",
+        "image": "images/products/talco/4254-1.jpg",
+        "printedWeb": "talco linee | 60x120 - 24\"x48\" | Natural | rectified | «Decors» under «talco»",
+        "sourceUrl": "https://kronosceramiche.com/collections/talco/"
+      },
+      {
+        "name": "Talco Degrade",
+        "family": "Degrade",
+        "kind": "decor",
+        "size": "60x120 - 24\"x48\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "4255",
+        "image": "images/products/talco/4255-1.jpg",
+        "printedWeb": "talco degrade | 60x120 - 24\"x48\" | Natural | rectified | «Decors» under «talco»",
+        "sourceUrl": "https://kronosceramiche.com/collections/talco/"
+      },
+      {
+        "name": "Talco Rombi",
+        "family": "Rombi",
+        "kind": "decor",
+        "size": "60x120 - 24\"x48\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "4259",
+        "image": "images/products/talco/4259-1.jpg",
+        "printedWeb": "talco rombi | 60x120 - 24\"x48\" | Natural | rectified | «Decors» under «talco»",
+        "sourceUrl": "https://kronosceramiche.com/collections/talco/"
+      },
+      {
+        "name": "Talco Mosaico Tessere 2x2",
+        "family": "Mosaico Tessere 2x2",
+        "kind": "mosaic",
+        "size": "30x30 - 12\"x12\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "4256",
+        "image": "images/products/talco/4252-1.jpg",
+        "printedWeb": "talco mosaico tessere 2x2 | 30x30 - 12\"x12\" | Natural | rectified | «Mosaics» under «talco»",
+        "sourceUrl": "https://kronosceramiche.com/collections/talco/"
+      },
+      {
+        "name": "Talco Mosaico Tessere 2x4",
+        "family": "Mosaico Tessere 2x4",
+        "kind": "mosaic",
+        "size": "30x30 - 12\"x12\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "4257",
+        "image": "images/products/talco/4257-1.jpg",
+        "printedWeb": "talco mosaico tessere 2x4 | 30x30 - 12\"x12\" | Natural | rectified | «Mosaics» under «talco»",
+        "sourceUrl": "https://kronosceramiche.com/collections/talco/"
+      },
+      {
+        "name": "Talco Mosaico Tessere 2x120",
+        "family": "Mosaico Tessere 2x120",
+        "kind": "mosaic",
+        "size": "15x120 - 6\"x48\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "4258",
+        "image": "images/products/talco/4258-1.jpg",
+        "printedWeb": "talco mosaico tessere 2x120 | 15x120 - 6\"x48\" | Natural | rectified | «Mosaics» under «talco»",
+        "sourceUrl": "https://kronosceramiche.com/collections/talco/"
+      }
+    ],
+    "technical": [],
+    "applications": [],
+    "images": [
+      {
+        "file": "images/products/talco/4251-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/4251-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/talco/",
+        "sourceUrl": "https://kronosceramiche.com/collections/talco/",
+        "kind": "product",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "code": "4251",
+        "group": "talco"
+      },
+      {
+        "file": "images/products/talco/4254-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/4254-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/talco/",
+        "sourceUrl": "https://kronosceramiche.com/collections/talco/",
+        "kind": "decor",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "code": "4254",
+        "group": "talco"
+      },
+      {
+        "file": "images/products/talco/4255-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/4255-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/talco/",
+        "sourceUrl": "https://kronosceramiche.com/collections/talco/",
+        "kind": "decor",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "code": "4255",
+        "group": "talco"
+      },
+      {
+        "file": "images/products/talco/4259-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/4259-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/talco/",
+        "sourceUrl": "https://kronosceramiche.com/collections/talco/",
+        "kind": "decor",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "code": "4259",
+        "group": "talco"
+      },
+      {
+        "file": "images/products/talco/4252-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/4252-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/talco/",
+        "sourceUrl": "https://kronosceramiche.com/collections/talco/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 225,
+        "height": 900,
+        "code": "4256",
+        "group": "talco"
+      },
+      {
+        "file": "images/products/talco/4257-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/4257-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/talco/",
+        "sourceUrl": "https://kronosceramiche.com/collections/talco/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "4257",
+        "group": "talco"
+      },
+      {
+        "file": "images/products/talco/4258-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/4258-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/talco/",
+        "sourceUrl": "https://kronosceramiche.com/collections/talco/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 113,
+        "height": 900,
+        "code": "4258",
+        "group": "talco"
+      },
+      {
+        "file": "images/colours/talco/talco.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/talco.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/talco/",
+        "sourceUrl": "https://kronosceramiche.com/collections/talco/",
+        "kind": "colour",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "talco"
+      },
+      {
+        "file": "images/colours/talco/4251.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/4251.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/talco/",
+        "sourceUrl": "https://kronosceramiche.com/collections/talco/",
+        "kind": "laying pattern",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "group": "talco"
+      },
+      {
+        "file": "images/settings/rivestimento-bianco-linee-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/rivestimento-bianco-linee-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/talco/",
+        "sourceUrl": "https://kronosceramiche.com/collections/talco/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 657,
+        "height": 800
+      },
+      {
+        "file": "images/settings/sala-gres-porcellanato-bianco-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/sala-gres-porcellanato-bianco-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/talco/",
+        "sourceUrl": "https://kronosceramiche.com/collections/talco/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1114,
+        "height": 800
+      },
+      {
+        "file": "images/settings/concrete-effect-porcelain-stoneware-for-living-room-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/concrete-effect-porcelain-stoneware-for-living-room-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/talco/",
+        "sourceUrl": "https://kronosceramiche.com/collections/talco/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 887,
+        "height": 800
+      },
+      {
+        "file": "images/settings/bagno-decoro-rivestimento-bianco-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/bagno-decoro-rivestimento-bianco-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/talco/",
+        "sourceUrl": "https://kronosceramiche.com/collections/talco/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 800
+      },
+      {
+        "file": "images/settings/bagno-decoro-rivestmento-chiaro-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/bagno-decoro-rivestmento-chiaro-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/talco/",
+        "sourceUrl": "https://kronosceramiche.com/collections/talco/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1121,
+        "height": 800
+      },
+      {
+        "file": "images/settings/bagno-rivestimento-bianco-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/bagno-rivestimento-bianco-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/talco/",
+        "sourceUrl": "https://kronosceramiche.com/collections/talco/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 518,
+        "height": 800
+      },
+      {
+        "file": "images/settings/cucina-grandi-lastre-bianche-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/cucina-grandi-lastre-bianche-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/talco/",
+        "sourceUrl": "https://kronosceramiche.com/collections/talco/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 801,
+        "height": 800
+      },
+      {
+        "file": "images/settings/cucina-gres-porcellanato-bianco-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/cucina-gres-porcellanato-bianco-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/talco/",
+        "sourceUrl": "https://kronosceramiche.com/collections/talco/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1070,
+        "height": 800
+      },
+      {
+        "file": "images/settings/concrete-look-porcelain-stoneware-for-bathroom.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/concrete-look-porcelain-stoneware-for-bathroom.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/talco/",
+        "sourceUrl": "https://kronosceramiche.com/collections/talco/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 657,
+        "height": 800
+      },
+      {
+        "file": "images/settings/mensola-rivestimento-bianco-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/mensola-rivestimento-bianco-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/talco/",
+        "sourceUrl": "https://kronosceramiche.com/collections/talco/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 657,
+        "height": 800
+      },
+      {
+        "file": "images/settings/talco-degrade-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/talco-degrade-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/talco/",
+        "sourceUrl": "https://kronosceramiche.com/collections/talco/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 647,
+        "height": 800
+      },
+      {
+        "file": "images/settings/talco-rombi-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/talco-rombi-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/talco/",
+        "sourceUrl": "https://kronosceramiche.com/collections/talco/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1132,
+        "height": 800
+      },
+      {
+        "file": "images/settings/dettaglio-talco-degrade-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/dettaglio-talco-degrade-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/talco/",
+        "sourceUrl": "https://kronosceramiche.com/collections/talco/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1132,
+        "height": 800
+      },
+      {
+        "file": "images/settings/talco-linee.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/talco-linee.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/talco/",
+        "sourceUrl": "https://kronosceramiche.com/collections/talco/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1274,
+        "height": 900
+      },
+      {
+        "file": "images/page/sala-gres-porcellanato-bianco.webp",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/10/sala-gres-porcellanato-bianco.webp",
+        "pageUrl": "https://kronosceramiche.com/collections/talco/",
+        "sourceUrl": "https://kronosceramiche.com/collections/talco/",
+        "kind": "page",
+        "caption": null,
+        "width": 1320,
+        "height": 660
+      },
+      {
+        "file": "images/page/sala-gres-porcellanato-bianco-m.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2026/05/sala-gres-porcellanato-bianco-m.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/talco/",
+        "sourceUrl": "https://kronosceramiche.com/collections/talco/",
+        "kind": "page",
+        "caption": null,
+        "width": 439,
+        "height": 660
+      },
+      {
+        "file": "images/page/talco.png",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/10/talco.png",
+        "pageUrl": "https://kronosceramiche.com/collections/talco/",
+        "sourceUrl": "https://kronosceramiche.com/collections/talco/",
+        "kind": "page",
+        "caption": null,
+        "width": 249,
+        "height": 88
+      },
+      {
+        "file": "images/page/residence-du-port-geneva.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2021/03/residence-du-port-geneva.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/talco/",
+        "sourceUrl": "https://kronosceramiche.com/collections/talco/",
+        "kind": "page",
+        "caption": null,
+        "width": 800,
+        "height": 800,
+        "savedIn": "KRONOS/PRIMA-MATERIA"
+      },
+      {
+        "file": "images/page/Tahiti-mare-jesolo_25.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2020/10/Tahiti-mare-jesolo_25.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/talco/",
+        "sourceUrl": "https://kronosceramiche.com/collections/talco/",
+        "kind": "page",
+        "caption": null,
+        "width": 800,
+        "height": 800,
+        "savedIn": "KRONOS/PRIMA-MATERIA"
+      },
+      {
+        "file": "images/page/porcelain-stoneware-tiles-bathroom.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/10/porcelain-stoneware-tiles-bathroom.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/talco/",
+        "sourceUrl": "https://kronosceramiche.com/collections/talco/",
+        "kind": "page",
+        "caption": null,
+        "width": 1128,
+        "height": 564,
+        "savedIn": "KRONOS/TERRA-CREA"
+      }
+    ],
+    "documents": [],
+    "shadeVariation": [
+      {
+        "heading": "talco",
+        "value": "v1",
+        "sourceUrl": "https://kronosceramiche.com/collections/talco/",
+        "printed": "chromatic_variation of the articles under «talco» in the page's article data"
+      }
+    ],
+    "articles": [
+      {
+        "code": "4251",
+        "web": {
+          "product": "talco 60x120",
+          "size": "60x120 - 24\"x48\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "talco"
+          ],
+          "productId": "23956",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x48\"",
+          "color": "talco",
+          "chromatic_variation": "v1",
+          "referring_color": "white",
+          "collection": "talco",
+          "catalog": "talco",
+          "prod_type": "tile"
+        },
+        "image": "images/products/talco/4251-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/talco/"
+      },
+      {
+        "code": "4254",
+        "web": {
+          "product": "talco linee",
+          "size": "60x120 - 24\"x48\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Decors",
+          "table": "Decors",
+          "groups": [
+            "talco"
+          ],
+          "productId": "23971",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x48\"",
+          "color": "talco",
+          "chromatic_variation": "v1",
+          "referring_color": "white",
+          "collection": "talco",
+          "catalog": "talco",
+          "prod_type": "decor"
+        },
+        "image": "images/products/talco/4254-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/talco/"
+      },
+      {
+        "code": "4255",
+        "web": {
+          "product": "talco degrade",
+          "size": "60x120 - 24\"x48\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Decors",
+          "table": "Decors",
+          "groups": [
+            "talco"
+          ],
+          "productId": "23974",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x48\"",
+          "color": "talco",
+          "chromatic_variation": "v1",
+          "referring_color": "white",
+          "collection": "talco",
+          "catalog": "talco",
+          "prod_type": "decor"
+        },
+        "image": "images/products/talco/4255-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/talco/"
+      },
+      {
+        "code": "4259",
+        "web": {
+          "product": "talco rombi",
+          "size": "60x120 - 24\"x48\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Decors",
+          "table": "Decors",
+          "groups": [
+            "talco"
+          ],
+          "productId": "23978",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x48\"",
+          "color": "talco",
+          "chromatic_variation": "v1",
+          "referring_color": "white",
+          "collection": "talco",
+          "catalog": "talco",
+          "prod_type": "decor"
+        },
+        "image": "images/products/talco/4259-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/talco/"
+      },
+      {
+        "code": "4256",
+        "web": {
+          "product": "talco mosaico tessere 2x2",
+          "size": "30x30 - 12\"x12\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "talco"
+          ],
+          "productId": "23962",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "12\"x12\"",
+          "color": "talco",
+          "chromatic_variation": "v1",
+          "referring_color": "white",
+          "collection": "talco",
+          "catalog": "talco",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/talco/4252-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/talco/"
+      },
+      {
+        "code": "4257",
+        "web": {
+          "product": "talco mosaico tessere 2x4",
+          "size": "30x30 - 12\"x12\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "talco"
+          ],
+          "productId": "23965",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "12\"x12\"",
+          "color": "talco",
+          "chromatic_variation": "v1",
+          "referring_color": "white",
+          "collection": "talco",
+          "catalog": "talco",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/talco/4257-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/talco/"
+      },
+      {
+        "code": "4258",
+        "web": {
+          "product": "talco mosaico tessere 2x120",
+          "size": "15x120 - 6\"x48\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "talco"
+          ],
+          "productId": "23968",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "6\"x48\"",
+          "color": "talco",
+          "chromatic_variation": "v1",
+          "referring_color": "white",
+          "collection": "talco",
+          "catalog": "talco",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/talco/4258-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/talco/"
+      }
+    ]
+  },
+  "products": [],
+  "notes": [
+    "Read on 2026-12-05 from the English collection page saved by Firecrawl (raw/page.html, scrape 01a245f3-e206-73ec-80a9-3bee2dd5455c): its colour headings, their tables (tabs Sizes, Decors, Mosaics: product, sizes cm/inch, finishing, edge, a «View Image» file and a «Product details» link whose title is the article code) and the page's embedded article data (the script block «grouped_product_json_data»), matched to each row by its image or by size, finishing and edge.",
+    "Names: the website prints colour headings and products in lower case; collected.json writes the record's names in title case («falda lux» → «Falda Lux»), and each decor's name is the row's product as printed in that case; printedWeb keeps each row as printed.",
+    "Options: each colour heading of the page is one option, named as printed.",
+    "Sizes: one row per printed size, thickness, finishing and edge (and surface), with the code of each option the tables print; a finishing other than «Natural» and an edge other than «rectified» follow the size in the row's name, as the tables print them («grip», «heritage»). The thickness is the table's heading («Thickness mm: 9»), else the article data's.",
+    "Decors: one row per code of the Decors and Mosaics tabs; a code printed under several headings is one row. The family is the product's printed name without its colour and surface words.",
+    "Photographs: each heading's lightbox gallery (its first file is the full size of the circle beside the heading) and laying-pattern picture, each row's «View Image» file, the settings gallery and the pictures in the page's text, with their pixel sizes read from the files downloaded on 2026-12-05 (run-fetch.bat). A photo the page shares with another collection is saved once (savedIn).",
+    "Documents: the catalogue behind «Download Catalog» and the one-page technical sheet behind «Scarica la scheda tecnica» (it names no collection); the older catalogue editions behind the cover picture are not collected."
+  ]
+}

@@ -1,0 +1,4370 @@
+{
+  "retrieved": "2026-12-05",
+  "robots": "kronosceramiche.com, www.kronosceramiche.com and kronosceramiche.it serve the same robots.txt: «User-agent: * / Disallow: /wp-admin/ / Allow: / / Allow: /wp-admin/admin-ajax.php» (read 2026-11-20 for Pierre Vive); the collection pages and the files under /src/uploads/ are allowed.",
+  "brand": {
+    "name": "Kronos Ceramiche",
+    "site": "https://kronosceramiche.com",
+    "about": "Kronos Ceramiche (logo alt text and page titles); KRONOS 2 CERAMICHE SPA (footer)",
+    "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+  },
+  "collection": {
+    "name": "Carrière du kronos",
+    "category": "tiles",
+    "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+    "designer": null,
+    "intro": [
+      {
+        "lang": "en",
+        "text": "Carrière du Kronos offers a complete range, guided by a perfectly harmonious aesthetics, to review the world of design in a modern point of view.",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "lang": "en",
+        "text": "Carrière du Kronos, represents the innovative character of the company, through the combination of stone and concrete, to achieve the perfect synthesis between the green philosophy and the metropolitan trend of modern living.",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      }
+    ],
+    "features": [],
+    "colours": [
+      {
+        "name": "Namur",
+        "code": null,
+        "swatch": null,
+        "printed": "headings «namur»",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "name": "Gent",
+        "code": null,
+        "swatch": null,
+        "printed": "headings «gent»",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "name": "Bruges",
+        "code": null,
+        "swatch": null,
+        "printed": "headings «bruges»",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "name": "Namur Antique",
+        "code": null,
+        "swatch": null,
+        "printed": "headings «namur antique»",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "name": "Gent Antique",
+        "code": null,
+        "swatch": null,
+        "printed": "headings «gent antique»",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "name": "Bruges Antique",
+        "code": null,
+        "swatch": null,
+        "printed": "headings «bruges antique»",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      }
+    ],
+    "surfaces": [],
+    "sizes": [
+      {
+        "size": "60x120 - 24\"x48\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Namur",
+          "Gent",
+          "Bruges"
+        ],
+        "codes": {
+          "Namur": "8411",
+          "Gent": "8412",
+          "Bruges": "8424"
+        },
+        "printed": [
+          "namur 60x120 | 60x120 - 24\"x48\" | Natural | rectified | 8411 | «Thickness mm: 9» under «namur»",
+          "gent 60x120 | 60x120 - 24\"x48\" | Natural | rectified | 8412 | «Thickness mm: 9» under «gent»",
+          "bruges 60x120 | 60x120 - 24\"x48\" | Natural | rectified | 8424 | «Thickness mm: 9» under «bruges»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "size": "60x120 - 24\"x48\" Honed",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Namur",
+          "Gent",
+          "Bruges"
+        ],
+        "codes": {
+          "Namur": "8413",
+          "Gent": "8414",
+          "Bruges": "8415"
+        },
+        "printed": [
+          "namur lappato 60x120 | 60x120 - 24\"x48\" | honed | rectified | 8413 | «Thickness mm: 9» under «namur»",
+          "gent lappato 60x120 | 60x120 - 24\"x48\" | honed | rectified | 8414 | «Thickness mm: 9» under «gent»",
+          "bruges lappato 60x120 | 60x120 - 24\"x48\" | honed | rectified | 8415 | «Thickness mm: 9» under «bruges»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "size": "80x80 - 32\"x32\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Namur Antique",
+          "Gent Antique",
+          "Bruges Antique"
+        ],
+        "codes": {
+          "Namur Antique": "8406",
+          "Gent Antique": "8407",
+          "Bruges Antique": "8417"
+        },
+        "printed": [
+          "namur anticato 80x80 | 80x80 - 32\"x32\" | Natural | rectified | 8406 | «Thickness mm: 9» under «namur antique»",
+          "gent anticato 80x80 | 80x80 - 32\"x32\" | Natural | rectified | 8407 | «Thickness mm: 9» under «gent antique»",
+          "bruges anticato 80x80 | 80x80 - 32\"x32\" | Natural | rectified | 8417 | «Thickness mm: 9» under «bruges antique»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "size": "80x80 - 32\"x32\" Honed",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Namur Antique",
+          "Gent Antique",
+          "Bruges Antique"
+        ],
+        "codes": {
+          "Namur Antique": "8408",
+          "Gent Antique": "8409",
+          "Bruges Antique": "8418"
+        },
+        "printed": [
+          "namur anticato lappato 80x80 | 80x80 - 32\"x32\" | honed | rectified | 8408 | «Thickness mm: 9» under «namur antique»",
+          "gent anticato lappato 80x80 | 80x80 - 32\"x32\" | honed | rectified | 8409 | «Thickness mm: 9» under «gent antique»",
+          "bruges anticato lappato 80x80 | 80x80 - 32\"x32\" | honed | rectified | 8418 | «Thickness mm: 9» under «bruges antique»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "size": "60x60 - 24\"x24\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Namur Antique",
+          "Gent Antique",
+          "Bruges Antique"
+        ],
+        "codes": {
+          "Namur Antique": "8426",
+          "Gent Antique": "8427",
+          "Bruges Antique": "8425"
+        },
+        "printed": [
+          "namur anticato 60x60 | 60x60 - 24\"x24\" | Natural | rectified | 8426 | «Thickness mm: 9» under «namur antique»",
+          "gent anticato 60x60 | 60x60 - 24\"x24\" | Natural | rectified | 8427 | «Thickness mm: 9» under «gent antique»",
+          "bruges anticato 60x60 | 60x60 - 24\"x24\" | Natural | rectified | 8425 | «Thickness mm: 9» under «bruges antique»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "size": "60x60 - 24\"x24\" Honed",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Namur Antique",
+          "Gent Antique",
+          "Bruges Antique"
+        ],
+        "codes": {
+          "Namur Antique": "8428",
+          "Gent Antique": "8429",
+          "Bruges Antique": "8419"
+        },
+        "printed": [
+          "namur anticato lappato 60x60 | 60x60 - 24\"x24\" | honed | rectified | 8428 | «Thickness mm: 9» under «namur antique»",
+          "gent anticato lappato 60x60 | 60x60 - 24\"x24\" | honed | rectified | 8429 | «Thickness mm: 9» under «gent antique»",
+          "bruges anticato lappato 60x60 | 60x60 - 24\"x24\" | honed | rectified | 8419 | «Thickness mm: 9» under «bruges antique»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "size": "60x60 - 24\"x24\" Grip",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Namur Antique",
+          "Gent Antique",
+          "Bruges Antique"
+        ],
+        "codes": {
+          "Namur Antique": "8508",
+          "Gent Antique": "8509",
+          "Bruges Antique": "8511"
+        },
+        "printed": [
+          "namur anticato grip 60x60 | 60x60 - 24\"x24\" | grip | rectified | 8508 | «Thickness mm: 9» under «namur antique»",
+          "gent anticato grip 60x60 | 60x60 - 24\"x24\" | grip | rectified | 8509 | «Thickness mm: 9» under «gent antique»",
+          "bruges anticato grip 60x60 | 60x60 - 24\"x24\" | grip | rectified | 8511 | «Thickness mm: 9» under «bruges antique»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "size": "80x80 - 32\"x32\" Vintage",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Namur Antique",
+          "Gent Antique",
+          "Bruges Antique"
+        ],
+        "codes": {
+          "Namur Antique": "8434",
+          "Gent Antique": "8435",
+          "Bruges Antique": "8436"
+        },
+        "printed": [
+          "namur vintage 80x80 | 80x80 - 32\"x32\" | Natural | vintage | 8434 | «Thickness mm: 9» under «namur antique»",
+          "gent vintage 80x80 | 80x80 - 32\"x32\" | Natural | vintage | 8435 | «Thickness mm: 9» under «gent antique»",
+          "bruges vintage 80x80 | 80x80 - 32\"x32\" | Natural | vintage | 8436 | «Thickness mm: 9» under «bruges antique»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "size": "80x80 - 32\"x32\" Honed Vintage",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Namur Antique",
+          "Gent Antique",
+          "Bruges Antique"
+        ],
+        "codes": {
+          "Namur Antique": "8475",
+          "Gent Antique": "8476",
+          "Bruges Antique": "8477"
+        },
+        "printed": [
+          "namur vintage lappato 80x80 | 80x80 - 32\"x32\" | honed | vintage | 8475 | «Thickness mm: 9» under «namur antique»",
+          "gent vintage lappato 80x80 | 80x80 - 32\"x32\" | honed | vintage | 8476 | «Thickness mm: 9» under «gent antique»",
+          "bruges vintage lappato 80x80 | 80x80 - 32\"x32\" | honed | vintage | 8477 | «Thickness mm: 9» under «bruges antique»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "size": "60x60 - 24\"x24\" Vintage",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Namur Antique",
+          "Gent Antique",
+          "Bruges Antique"
+        ],
+        "codes": {
+          "Namur Antique": "8431",
+          "Gent Antique": "8432",
+          "Bruges Antique": "8433"
+        },
+        "printed": [
+          "namur vintage 60x60 | 60x60 - 24\"x24\" | Natural | vintage | 8431 | «Thickness mm: 9» under «namur antique»",
+          "gent vintage 60x60 | 60x60 - 24\"x24\" | Natural | vintage | 8432 | «Thickness mm: 9» under «gent antique»",
+          "bruges vintage 60x60 | 60x60 - 24\"x24\" | Natural | vintage | 8433 | «Thickness mm: 9» under «bruges antique»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "size": "60x60 - 24\"x24\" Honed Vintage",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Namur Antique",
+          "Gent Antique",
+          "Bruges Antique"
+        ],
+        "codes": {
+          "Namur Antique": "8472",
+          "Gent Antique": "8473",
+          "Bruges Antique": "8474"
+        },
+        "printed": [
+          "namur vintage lappato 60x60 | 60x60 - 24\"x24\" | honed | vintage | 8472 | «Thickness mm: 9» under «namur antique»",
+          "gent vintage lappato 60x60 | 60x60 - 24\"x24\" | honed | vintage | 8473 | «Thickness mm: 9» under «gent antique»",
+          "bruges vintage lappato 60x60 | 60x60 - 24\"x24\" | honed | vintage | 8474 | «Thickness mm: 9» under «bruges antique»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "size": "Modulo 80 Vintage",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Namur Antique",
+          "Gent Antique",
+          "Bruges Antique"
+        ],
+        "codes": {
+          "Namur Antique": "8437",
+          "Gent Antique": "8438",
+          "Bruges Antique": "8439"
+        },
+        "printed": [
+          "namur modulo 80 | Modulo 80 - | Natural | vintage | 8437 | «Thickness mm: 9» under «namur antique»",
+          "gent modulo 80 | Modulo 80 - | Natural | vintage | 8438 | «Thickness mm: 9» under «gent antique»",
+          "bruges modulo 80 | Modulo 80 - | Natural | vintage | 8439 | «Thickness mm: 9» under «bruges antique»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "size": "Modulo 80 Honed Vintage",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Namur Antique",
+          "Gent Antique",
+          "Bruges Antique"
+        ],
+        "codes": {
+          "Namur Antique": "8478",
+          "Gent Antique": "8479",
+          "Bruges Antique": "8480"
+        },
+        "printed": [
+          "namur modulo lappato 80 | Modulo 80 - | honed | vintage | 8478 | «Thickness mm: 9» under «namur antique»",
+          "gent modulo lappato 80 | Modulo 80 - | honed | vintage | 8479 | «Thickness mm: 9» under «gent antique»",
+          "bruges modulo lappato 80 | Modulo 80 - | honed | vintage | 8480 | «Thickness mm: 9» under «bruges antique»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "size": "20,2x20,2 - 8\"x8\" Grip Block",
+        "thickness": "18 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Namur Antique",
+          "Gent Antique",
+          "Bruges Antique"
+        ],
+        "codes": {
+          "Namur Antique": "BL001",
+          "Gent Antique": "BL002",
+          "Bruges Antique": "BL003"
+        },
+        "printed": [
+          "block namur 20,2x20,2 | 20,2x20,2 - 8\"x8\" | grip | block | BL001 | «Thickness mm: 18» under «namur antique»",
+          "block gent 20,2x20,2 | 20,2x20,2 - 8\"x8\" | grip | block | BL002 | «Thickness mm: 18» under «gent antique»",
+          "block bruges 20,2x20,2 | 20,2x20,2 - 8\"x8\" | grip | block | BL003 | «Thickness mm: 18» under «bruges antique»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "size": "20,2x30,4 - 8\"x12\" Grip Block",
+        "thickness": "18 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Namur Antique",
+          "Gent Antique",
+          "Bruges Antique"
+        ],
+        "codes": {
+          "Namur Antique": "BL051",
+          "Gent Antique": "BL052",
+          "Bruges Antique": "BL053"
+        },
+        "printed": [
+          "block namur 20,2x30,4 | 20,2x30,4 - 8\"x12\" | grip | block | BL051 | «Thickness mm: 18» under «namur antique»",
+          "block gent 20,2x30,4 | 20,2x30,4 - 8\"x12\" | grip | block | BL052 | «Thickness mm: 18» under «gent antique»",
+          "block bruges 20,2x30,4 | 20,2x30,4 - 8\"x12\" | grip | block | BL053 | «Thickness mm: 18» under «bruges antique»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "size": "60x60 - 24\"x24\" Grip",
+        "thickness": "20 mm",
+        "realSize": null,
+        "surfaces": [],
+        "colours": [
+          "Namur Antique",
+          "Gent Antique",
+          "Bruges Antique"
+        ],
+        "codes": {
+          "Namur Antique": "8355",
+          "Gent Antique": "8356",
+          "Bruges Antique": "8357"
+        },
+        "printed": [
+          "namur 2.0 60x60 | 60x60 - 24\"x24\" | grip | rectified | 8355 | «Thickness mm: 20» under «namur antique»",
+          "gent 2.0 60x60 | 60x60 - 24\"x24\" | grip | rectified | 8356 | «Thickness mm: 20» under «gent antique»",
+          "bruges 2.0 60x60 | 60x60 - 24\"x24\" | grip | rectified | 8357 | «Thickness mm: 20» under «bruges antique»"
+        ],
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      }
+    ],
+    "decors": [
+      {
+        "name": "Namur Twill",
+        "family": "Twill",
+        "kind": "decor",
+        "size": "60x120 - 24\"x48\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "8466",
+        "image": "images/products/namur/8466-1.jpg",
+        "printedWeb": "namur twill | 60x120 - 24\"x48\" | Natural | rectified | «Decors» under «namur », «namur antique»",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "name": "Namur Pois",
+        "family": "Pois",
+        "kind": "decor",
+        "size": "60x120 - 24\"x48\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "8468",
+        "image": "images/products/namur/8468-1.jpg",
+        "printedWeb": "namur pois | 60x120 - 24\"x48\" | Natural | rectified | «Decors» under «namur », «namur antique»",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "name": "Namur Mariniere",
+        "family": "Mariniere",
+        "kind": "decor",
+        "size": "60x120 - 24\"x48\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "8469",
+        "image": "images/products/namur/8469-1.jpg",
+        "printedWeb": "namur mariniere | 60x120 - 24\"x48\" | Natural | rectified | «Decors» under «namur », «namur antique»",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "name": "Namur Lignes",
+        "family": "Lignes",
+        "kind": "decor",
+        "size": "60x120 - 24\"x48\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "8470",
+        "image": "images/products/namur/8470-1.jpg",
+        "printedWeb": "namur lignes | 60x120 - 24\"x48\" | Natural | rectified | «Decors» under «namur », «namur antique»",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "name": "Namur Trama",
+        "family": "Trama",
+        "kind": "mosaic",
+        "size": "30x30 - 12\"x12\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "8487",
+        "image": "images/products/namur/8487-1.jpg",
+        "printedWeb": "namur trama | 30x30 - 12\"x12\" | Natural | rectified | «Mosaics» under «namur », «namur antique»",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "name": "Namur Murotto",
+        "family": "Murotto",
+        "kind": "mosaic",
+        "size": "15x60 - 6\"x24\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "8490",
+        "image": "images/products/namur/8490-1.jpg",
+        "printedWeb": "namur murotto | 15x60 - 6\"x24\" | Natural | rectified | «Mosaics» under «namur », «namur antique»",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "name": "Namur Exa",
+        "family": "Exa",
+        "kind": "mosaic",
+        "size": "25,5x29,5 - 10\"x11 5/8\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "8518",
+        "image": "images/products/namur/8518-1.jpg",
+        "printedWeb": "namur exa | 25,5x29,5 - 10\"x11 5/8\" | Natural | rectified | «Mosaics» under «namur », «namur antique»",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "name": "Namur Texture Mix",
+        "family": "Texture Mix",
+        "kind": "mosaic",
+        "size": "5x40 - 2\"x16\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "8531",
+        "image": "images/products/namur/8531-1.jpg",
+        "printedWeb": "namur texture mix | 5x40 - 2\"x16\" | Natural | rectified | «Mosaics» under «namur », «namur antique»",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "name": "Gent Twill",
+        "family": "Twill",
+        "kind": "decor",
+        "size": "60x120 - 24\"x48\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "8493",
+        "image": "images/products/gent/8493-1.jpg",
+        "printedWeb": "gent twill | 60x120 - 24\"x48\" | Natural | rectified | «Decors» under «gent », «gent antique»",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "name": "Gent Pois",
+        "family": "Pois",
+        "kind": "decor",
+        "size": "60x120 - 24\"x48\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "8494",
+        "image": "images/products/gent/8494-1.jpg",
+        "printedWeb": "gent pois | 60x120 - 24\"x48\" | Natural | rectified | «Decors» under «gent », «gent antique»",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "name": "Gent Mariniere",
+        "family": "Mariniere",
+        "kind": "decor",
+        "size": "60x120 - 24\"x48\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "8495",
+        "image": "images/products/gent/8495-1.jpg",
+        "printedWeb": "gent mariniere | 60x120 - 24\"x48\" | Natural | rectified | «Decors» under «gent », «gent antique»",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "name": "Gent Lignes",
+        "family": "Lignes",
+        "kind": "decor",
+        "size": "60x120 - 24\"x48\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "8496",
+        "image": "images/products/gent/8496-1.jpg",
+        "printedWeb": "gent lignes | 60x120 - 24\"x48\" | Natural | rectified | «Decors» under «gent », «gent antique»",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "name": "Gent Trama",
+        "family": "Trama",
+        "kind": "mosaic",
+        "size": "30x30 - 12\"x12\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "8488",
+        "image": "images/products/gent/8488-1.jpg",
+        "printedWeb": "gent trama | 30x30 - 12\"x12\" | Natural | rectified | «Mosaics» under «gent », «gent antique»",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "name": "Gent Murotto",
+        "family": "Murotto",
+        "kind": "mosaic",
+        "size": "15x60 - 6\"x24\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "8491",
+        "image": "images/products/gent/8491-1.jpg",
+        "printedWeb": "gent murotto | 15x60 - 6\"x24\" | Natural | rectified | «Mosaics» under «gent », «gent antique»",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "name": "Gent Exa",
+        "family": "Exa",
+        "kind": "mosaic",
+        "size": "25,5x29,5 - 10\"x11 5/8\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "8519",
+        "image": "images/products/gent/8519-1.jpg",
+        "printedWeb": "gent exa | 25,5x29,5 - 10\"x11 5/8\" | Natural | rectified | «Mosaics» under «gent », «gent antique»",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "name": "Gent Texture Mix",
+        "family": "Texture Mix",
+        "kind": "mosaic",
+        "size": "5x40 - 2\"x16\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "8532",
+        "image": "images/products/gent/8532-1.jpg",
+        "printedWeb": "gent texture mix | 5x40 - 2\"x16\" | Natural | rectified | «Mosaics» under «gent », «gent antique»",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "name": "Bruges Twill",
+        "family": "Twill",
+        "kind": "decor",
+        "size": "60x120 - 24\"x48\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "8497",
+        "image": "images/products/bruges/8497-1.jpg",
+        "printedWeb": "bruges twill | 60x120 - 24\"x48\" | Natural | rectified | «Decors» under «bruges », «bruges antique»",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "name": "Bruges Pois",
+        "family": "Pois",
+        "kind": "decor",
+        "size": "60x120 - 24\"x48\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "8498",
+        "image": "images/products/bruges/8498-1.jpg",
+        "printedWeb": "bruges pois | 60x120 - 24\"x48\" | Natural | rectified | «Decors» under «bruges », «bruges antique»",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "name": "Bruges Mariniere",
+        "family": "Mariniere",
+        "kind": "decor",
+        "size": "60x120 - 24\"x48\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "8499",
+        "image": "images/products/bruges/8499-1.jpg",
+        "printedWeb": "bruges mariniere | 60x120 - 24\"x48\" | Natural | rectified | «Decors» under «bruges », «bruges antique»",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "name": "Bruges Lignes",
+        "family": "Lignes",
+        "kind": "decor",
+        "size": "60x120 - 24\"x48\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "8501",
+        "image": "images/products/bruges/8501-1.jpg",
+        "printedWeb": "bruges lignes | 60x120 - 24\"x48\" | Natural | rectified | «Decors» under «bruges », «bruges antique»",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "name": "Bruges Trama",
+        "family": "Trama",
+        "kind": "mosaic",
+        "size": "30x30 - 12\"x12\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "8489",
+        "image": "images/products/bruges/8489-1.jpg",
+        "printedWeb": "bruges trama | 30x30 - 12\"x12\" | Natural | rectified | «Mosaics» under «bruges », «bruges antique»",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "name": "Bruges Murotto",
+        "family": "Murotto",
+        "kind": "mosaic",
+        "size": "15x60 - 6\"x24\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "8492",
+        "image": "images/products/bruges/8492-1.jpg",
+        "printedWeb": "bruges murotto | 15x60 - 6\"x24\" | Natural | rectified | «Mosaics» under «bruges », «bruges antique»",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "name": "Bruges Exa",
+        "family": "Exa",
+        "kind": "mosaic",
+        "size": "25,5x29,5 - 10\"x11 5/8\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "8521",
+        "image": "images/products/bruges/8521-1.jpg",
+        "printedWeb": "bruges exa | 25,5x29,5 - 10\"x11 5/8\" | Natural | rectified | «Mosaics» under «bruges », «bruges antique»",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "name": "Bruges Texture Mix",
+        "family": "Texture Mix",
+        "kind": "mosaic",
+        "size": "5x40 - 2\"x16\"",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": null,
+        "code": "8533",
+        "image": "images/products/bruges/8533-1.jpg",
+        "printedWeb": "bruges texture mix | 5x40 - 2\"x16\" | Natural | rectified | «Mosaics» under «bruges », «bruges antique»",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      }
+    ],
+    "technical": [],
+    "applications": [],
+    "images": [
+      {
+        "file": "images/products/namur/8411-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8411-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "product",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "code": "8411",
+        "group": "namur"
+      },
+      {
+        "file": "images/products/namur/8413-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8413-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "product",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "code": "8413",
+        "group": "namur"
+      },
+      {
+        "file": "images/products/namur/8466-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8466-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "decor",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "code": "8466",
+        "group": "namur"
+      },
+      {
+        "file": "images/products/namur/8468-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8468-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "decor",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "code": "8468",
+        "group": "namur"
+      },
+      {
+        "file": "images/products/namur/8469-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8469-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "decor",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "code": "8469",
+        "group": "namur"
+      },
+      {
+        "file": "images/products/namur/8470-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8470-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "decor",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "code": "8470",
+        "group": "namur"
+      },
+      {
+        "file": "images/products/namur/8487-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8487-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "8487",
+        "group": "namur"
+      },
+      {
+        "file": "images/products/namur/8490-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8490-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 900,
+        "height": 225,
+        "code": "8490",
+        "group": "namur"
+      },
+      {
+        "file": "images/products/namur/8518-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8518-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 900,
+        "height": 778,
+        "code": "8518",
+        "group": "namur"
+      },
+      {
+        "file": "images/products/namur/8531-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8531-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 900,
+        "height": 450,
+        "code": "8531",
+        "group": "namur"
+      },
+      {
+        "file": "images/products/gent/8412-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8412-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "product",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "code": "8412",
+        "group": "gent"
+      },
+      {
+        "file": "images/products/gent/8414-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8414-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "product",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "code": "8414",
+        "group": "gent"
+      },
+      {
+        "file": "images/products/gent/8493-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8493-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "decor",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "code": "8493",
+        "group": "gent"
+      },
+      {
+        "file": "images/products/gent/8494-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8494-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "decor",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "code": "8494",
+        "group": "gent"
+      },
+      {
+        "file": "images/products/gent/8495-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8495-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "decor",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "code": "8495",
+        "group": "gent"
+      },
+      {
+        "file": "images/products/gent/8496-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8496-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "decor",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "code": "8496",
+        "group": "gent"
+      },
+      {
+        "file": "images/products/gent/8488-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8488-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "8488",
+        "group": "gent"
+      },
+      {
+        "file": "images/products/gent/8491-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8491-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 900,
+        "height": 225,
+        "code": "8491",
+        "group": "gent"
+      },
+      {
+        "file": "images/products/gent/8519-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8519-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 1041,
+        "height": 900,
+        "code": "8519",
+        "group": "gent"
+      },
+      {
+        "file": "images/products/gent/8532-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8532-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 900,
+        "height": 450,
+        "code": "8532",
+        "group": "gent"
+      },
+      {
+        "file": "images/products/bruges/8424-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8424-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "product",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "code": "8424",
+        "group": "bruges"
+      },
+      {
+        "file": "images/products/bruges/8415-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8415-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "product",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "code": "8415",
+        "group": "bruges"
+      },
+      {
+        "file": "images/products/bruges/8497-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8497-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "decor",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "code": "8497",
+        "group": "bruges"
+      },
+      {
+        "file": "images/products/bruges/8498-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8498-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "decor",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "code": "8498",
+        "group": "bruges"
+      },
+      {
+        "file": "images/products/bruges/8499-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8499-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "decor",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "code": "8499",
+        "group": "bruges"
+      },
+      {
+        "file": "images/products/bruges/8501-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8501-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "decor",
+        "caption": null,
+        "width": 450,
+        "height": 900,
+        "code": "8501",
+        "group": "bruges"
+      },
+      {
+        "file": "images/products/bruges/8489-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8489-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "8489",
+        "group": "bruges"
+      },
+      {
+        "file": "images/products/bruges/8492-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8492-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 900,
+        "height": 225,
+        "code": "8492",
+        "group": "bruges"
+      },
+      {
+        "file": "images/products/bruges/8521-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8521-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 900,
+        "height": 778,
+        "code": "8521",
+        "group": "bruges"
+      },
+      {
+        "file": "images/products/bruges/8533-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8533-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "mosaic",
+        "caption": null,
+        "width": 900,
+        "height": 450,
+        "code": "8533",
+        "group": "bruges"
+      },
+      {
+        "file": "images/products/namur-antique/8406-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8406-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "8406",
+        "group": "namur antique"
+      },
+      {
+        "file": "images/products/namur-antique/8406-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8406-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "8408",
+        "group": "namur antique"
+      },
+      {
+        "file": "images/products/namur-antique/8426-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8426-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "8426",
+        "group": "namur antique"
+      },
+      {
+        "file": "images/products/namur-antique/8428-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8428-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "8428",
+        "group": "namur antique"
+      },
+      {
+        "file": "images/products/namur-antique/8508-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8508-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "8508",
+        "group": "namur antique"
+      },
+      {
+        "file": "images/products/namur-antique/8434-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8434-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "8434",
+        "group": "namur antique"
+      },
+      {
+        "file": "images/products/namur-antique/8475-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8475-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "8475",
+        "group": "namur antique"
+      },
+      {
+        "file": "images/products/namur-antique/8431-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8431-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "8431",
+        "group": "namur antique"
+      },
+      {
+        "file": "images/products/namur-antique/8472-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8472-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "8472",
+        "group": "namur antique"
+      },
+      {
+        "file": "images/products/namur-antique/8437-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8437-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "8437",
+        "group": "namur antique"
+      },
+      {
+        "file": "images/products/namur-antique/8437-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8437-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "8478",
+        "group": "namur antique"
+      },
+      {
+        "file": "images/products/namur-antique/BL001-1.webp",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/BL001-1.webp",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "product",
+        "caption": null,
+        "width": 901,
+        "height": 900,
+        "code": "BL001",
+        "group": "namur antique"
+      },
+      {
+        "file": "images/products/namur-antique/BL051-1.webp",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/BL051-1.webp",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "product",
+        "caption": null,
+        "width": 599,
+        "height": 900,
+        "code": "BL051",
+        "group": "namur antique"
+      },
+      {
+        "file": "images/products/namur-antique/8355-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8355-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "8355",
+        "group": "namur antique"
+      },
+      {
+        "file": "images/products/gent-antique/8407-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8407-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "8407",
+        "group": "gent antique"
+      },
+      {
+        "file": "images/products/gent-antique/8407-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8407-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "8409",
+        "group": "gent antique"
+      },
+      {
+        "file": "images/products/gent-antique/8427-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8427-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "8427",
+        "group": "gent antique"
+      },
+      {
+        "file": "images/products/gent-antique/8429-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8429-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "8429",
+        "group": "gent antique"
+      },
+      {
+        "file": "images/products/gent-antique/8509-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8509-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "8509",
+        "group": "gent antique"
+      },
+      {
+        "file": "images/products/gent-antique/8435-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8435-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "8435",
+        "group": "gent antique"
+      },
+      {
+        "file": "images/products/gent-antique/8476-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8476-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "8476",
+        "group": "gent antique"
+      },
+      {
+        "file": "images/products/gent-antique/8432-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8432-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "8432",
+        "group": "gent antique"
+      },
+      {
+        "file": "images/products/gent-antique/8473-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8473-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "8473",
+        "group": "gent antique"
+      },
+      {
+        "file": "images/products/gent-antique/8438-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8438-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "8438",
+        "group": "gent antique"
+      },
+      {
+        "file": "images/products/gent-antique/8438-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8438-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "8479",
+        "group": "gent antique"
+      },
+      {
+        "file": "images/products/gent-antique/BL002-1.webp",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/BL002-1.webp",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "BL002",
+        "group": "gent antique"
+      },
+      {
+        "file": "images/products/gent-antique/BL052-1.webp",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/BL052-1.webp",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "product",
+        "caption": null,
+        "width": 597,
+        "height": 900,
+        "code": "BL052",
+        "group": "gent antique"
+      },
+      {
+        "file": "images/products/gent-antique/8356-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8356-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "8356",
+        "group": "gent antique"
+      },
+      {
+        "file": "images/products/bruges-antique/8417-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8417-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "8417",
+        "group": "bruges antique"
+      },
+      {
+        "file": "images/products/bruges-antique/8418-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8418-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "8418",
+        "group": "bruges antique"
+      },
+      {
+        "file": "images/products/bruges-antique/8425-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8425-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "8425",
+        "group": "bruges antique"
+      },
+      {
+        "file": "images/products/bruges-antique/8419-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8419-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "8419",
+        "group": "bruges antique"
+      },
+      {
+        "file": "images/products/bruges-antique/8511-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8511-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "8511",
+        "group": "bruges antique"
+      },
+      {
+        "file": "images/products/bruges-antique/8436-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8436-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "8436",
+        "group": "bruges antique"
+      },
+      {
+        "file": "images/products/bruges-antique/8477-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8477-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "8477",
+        "group": "bruges antique"
+      },
+      {
+        "file": "images/products/bruges-antique/8433-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8433-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "8433",
+        "group": "bruges antique"
+      },
+      {
+        "file": "images/products/bruges-antique/8474-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8474-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "8474",
+        "group": "bruges antique"
+      },
+      {
+        "file": "images/products/bruges-antique/8439-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8439-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "8439",
+        "group": "bruges antique"
+      },
+      {
+        "file": "images/products/bruges-antique/8439-3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8439-3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "8480",
+        "group": "bruges antique"
+      },
+      {
+        "file": "images/products/bruges-antique/BL003-1.webp",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/BL003-1.webp",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "BL003",
+        "group": "bruges antique"
+      },
+      {
+        "file": "images/products/bruges-antique/BL053-1.webp",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/BL053-1.webp",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "product",
+        "caption": null,
+        "width": 597,
+        "height": 900,
+        "code": "BL053",
+        "group": "bruges antique"
+      },
+      {
+        "file": "images/products/bruges-antique/8357-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/09/8357-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "product",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "code": "8357",
+        "group": "bruges antique"
+      },
+      {
+        "file": "images/colours/namur/namur_1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/namur_1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "colour",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "namur"
+      },
+      {
+        "file": "images/colours/namur/namur_2.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/namur_2.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "colour",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "namur"
+      },
+      {
+        "file": "images/colours/namur/namur_3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/namur_3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "colour",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "namur"
+      },
+      {
+        "file": "images/colours/namur/grid_namur_nobile.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/grid_namur_nobile.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "laying pattern",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "namur"
+      },
+      {
+        "file": "images/colours/gent/gent_1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/gent_1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "colour",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "gent"
+      },
+      {
+        "file": "images/colours/gent/gent_2.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/gent_2.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "colour",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "gent"
+      },
+      {
+        "file": "images/colours/gent/gent_3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/gent_3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "colour",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "gent"
+      },
+      {
+        "file": "images/colours/gent/grid_gent_nobile.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/grid_gent_nobile.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "laying pattern",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "gent"
+      },
+      {
+        "file": "images/colours/bruges/bruges_1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/bruges_1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "colour",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "bruges"
+      },
+      {
+        "file": "images/colours/bruges/bruges_2.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/bruges_2.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "colour",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "bruges"
+      },
+      {
+        "file": "images/colours/bruges/bruges_3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/bruges_3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "colour",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "bruges"
+      },
+      {
+        "file": "images/colours/bruges/grid_bruges_nobile.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/grid_bruges_nobile.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "laying pattern",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "bruges"
+      },
+      {
+        "file": "images/colours/namur-antique/antique-namur_1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/antique-namur_1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "colour",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "namur antique"
+      },
+      {
+        "file": "images/colours/namur-antique/antique-namur_2.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/antique-namur_2.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "colour",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "namur antique"
+      },
+      {
+        "file": "images/colours/namur-antique/antique-namur_3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/antique-namur_3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "colour",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "namur antique"
+      },
+      {
+        "file": "images/colours/namur-antique/grid_namur_antique.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/grid_namur_antique.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "laying pattern",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "namur antique"
+      },
+      {
+        "file": "images/colours/gent-antique/antique-gent_1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/antique-gent_1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "colour",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "gent antique"
+      },
+      {
+        "file": "images/colours/gent-antique/antique-gent_2.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/antique-gent_2.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "colour",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "gent antique"
+      },
+      {
+        "file": "images/colours/gent-antique/antique-gent_3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/antique-gent_3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "colour",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "gent antique"
+      },
+      {
+        "file": "images/colours/gent-antique/grid_gent_antique.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/grid_gent_antique.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "laying pattern",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "gent antique"
+      },
+      {
+        "file": "images/colours/bruges-antique/antique-bruges_1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/antique-bruges_1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "colour",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "bruges antique"
+      },
+      {
+        "file": "images/colours/bruges-antique/antique-bruges_2.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/antique-bruges_2.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "colour",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "bruges antique"
+      },
+      {
+        "file": "images/colours/bruges-antique/antique-bruges_3.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/antique-bruges_3.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "colour",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "bruges antique"
+      },
+      {
+        "file": "images/colours/bruges-antique/grid_bruges_antique.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/grid_bruges_antique.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "laying pattern",
+        "caption": null,
+        "width": 900,
+        "height": 900,
+        "group": "bruges antique"
+      },
+      {
+        "file": "images/settings/vintage-stone-look-porcelain-tiles.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/vintage-stone-look-porcelain-tiles.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 852,
+        "height": 800
+      },
+      {
+        "file": "images/settings/rivestimento-bagno-effetto-pietra-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/rivestimento-bagno-effetto-pietra-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 564,
+        "height": 800
+      },
+      {
+        "file": "images/settings/rivestimento-lastra-effetto-pietra-grigia.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/rivestimento-lastra-effetto-pietra-grigia.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 493,
+        "height": 800
+      },
+      {
+        "file": "images/settings/gres-porcellanato-effetto-pietra-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/gres-porcellanato-effetto-pietra-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1200,
+        "height": 746
+      },
+      {
+        "file": "images/settings/gres-porcellanato-lappato-effetto-pietra-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/gres-porcellanato-lappato-effetto-pietra-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 534,
+        "height": 800
+      },
+      {
+        "file": "images/settings/pavimentazione-esterno-effetto-pietra-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/pavimentazione-esterno-effetto-pietra-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1000,
+        "height": 800
+      },
+      {
+        "file": "images/settings/porcelain-stoneware-flooring-with-stone-effect-for-kitchens-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/porcelain-stoneware-flooring-with-stone-effect-for-kitchens-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 500,
+        "height": 800
+      },
+      {
+        "file": "images/settings/stone-effect-porcelain-stoneware-for-floor-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/stone-effect-porcelain-stoneware-for-floor-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 905,
+        "height": 800
+      },
+      {
+        "file": "images/settings/pavimento-gres-pocellanato-grigio-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/pavimento-gres-pocellanato-grigio-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 534,
+        "height": 800
+      },
+      {
+        "file": "images/settings/pavimento-interno-effetto-pietra-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/pavimento-interno-effetto-pietra-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 771,
+        "height": 800
+      },
+      {
+        "file": "images/settings/dark-stone-look-floor-tiles.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/dark-stone-look-floor-tiles.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 430,
+        "height": 800
+      },
+      {
+        "file": "images/settings/piastrelle-effetto-pietra-spaccata-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/piastrelle-effetto-pietra-spaccata-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 533,
+        "height": 800
+      },
+      {
+        "file": "images/settings/stone-look-exterior-floor-tiles-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/stone-look-exterior-floor-tiles-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 427,
+        "height": 800
+      },
+      {
+        "file": "images/settings/piastrelle-esterno-effetto-pietra-chiara-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/piastrelle-esterno-effetto-pietra-chiara-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 427,
+        "height": 800
+      },
+      {
+        "file": "images/settings/piastrelle-piscina-effetto-pietra-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/piastrelle-piscina-effetto-pietra-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 455,
+        "height": 800
+      },
+      {
+        "file": "images/settings/mosaico-trama-gent.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/mosaico-trama-gent.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 654,
+        "height": 800
+      },
+      {
+        "file": "images/settings/pavimento-texture-mix-namur.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/pavimento-texture-mix-namur.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 1323,
+        "height": 800
+      },
+      {
+        "file": "images/settings/texture-mix-namur.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/texture-mix-namur.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 706,
+        "height": 800
+      },
+      {
+        "file": "images/settings/decori-mosaici-bruges.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/decori-mosaici-bruges.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 534,
+        "height": 800
+      },
+      {
+        "file": "images/settings/decori-mosaici-gent.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/decori-mosaici-gent.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 534,
+        "height": 800
+      },
+      {
+        "file": "images/settings/decori-mosaici-namur.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/decori-mosaici-namur.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 560,
+        "height": 800
+      },
+      {
+        "file": "images/settings/mosaico-exa-namur.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/mosaico-exa-namur.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 574,
+        "height": 800
+      },
+      {
+        "file": "images/settings/mosaico-murotto-bruges.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/mosaico-murotto-bruges.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "ambient",
+        "caption": null,
+        "width": 511,
+        "height": 800
+      },
+      {
+        "file": "images/page/Carriere-du-Kronos.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/10/Carriere-du-Kronos.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "page",
+        "caption": null,
+        "width": 554,
+        "height": 675
+      },
+      {
+        "file": "images/page/Tergesteo.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2018/11/Tergesteo.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "page",
+        "caption": null,
+        "width": 720,
+        "height": 860
+      },
+      {
+        "file": "images/page/Hotel-Erika-copertina.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/Hotel-Erika-copertina.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "page",
+        "caption": null,
+        "width": 720,
+        "height": 860
+      },
+      {
+        "file": "images/page/Alcott-copertina.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/Alcott-copertina.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "page",
+        "caption": null,
+        "width": 720,
+        "height": 860,
+        "savedIn": "KRONOS/PRIMA-MATERIA"
+      },
+      {
+        "file": "images/page/Oak-Knoll-Villa_b.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2025/11/Oak-Knoll-Villa_b.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "page",
+        "caption": null,
+        "width": 800,
+        "height": 800
+      },
+      {
+        "file": "images/page/Palos-verde_b.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/05/Palos-verde_b.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "page",
+        "caption": null,
+        "width": 800,
+        "height": 800
+      },
+      {
+        "file": "images/page/Vedbaek-House_b.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/03/Vedbaek-House_b.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "page",
+        "caption": null,
+        "width": 800,
+        "height": 800
+      },
+      {
+        "file": "images/page/Gerl_b.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2021/12/Gerl_b.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "page",
+        "caption": null,
+        "width": 800,
+        "height": 800,
+        "savedIn": "KRONOS/LE-REVERSE"
+      },
+      {
+        "file": "images/page/Sandbjerg-Residence.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2020/06/Sandbjerg-Residence.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "page",
+        "caption": null,
+        "width": 800,
+        "height": 800
+      },
+      {
+        "file": "images/page/PH-House.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2020/06/PH-House.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "page",
+        "caption": null,
+        "width": 800,
+        "height": 800
+      },
+      {
+        "file": "images/page/The-Audo.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2020/06/The-Audo.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "page",
+        "caption": null,
+        "width": 800,
+        "height": 800
+      },
+      {
+        "file": "images/page/projects-private-house.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/projects-private-house.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "page",
+        "caption": null,
+        "width": 720,
+        "height": 860
+      },
+      {
+        "file": "images/page/Hotel-Quellenhof-1.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/Hotel-Quellenhof-1.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "page",
+        "caption": null,
+        "width": 720,
+        "height": 860
+      },
+      {
+        "file": "images/page/historic-residential-building.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2018/11/historic-residential-building.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "page",
+        "caption": null,
+        "width": 720,
+        "height": 860
+      },
+      {
+        "file": "images/page/Abitazione-Bocholt.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2018/04/Abitazione-Bocholt.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "page",
+        "caption": null,
+        "width": 1500,
+        "height": 1001
+      },
+      {
+        "file": "images/page/QCTerme-Chamonix.jpg",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2019/12/QCTerme-Chamonix.jpg",
+        "pageUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "kind": "page",
+        "caption": null,
+        "width": 720,
+        "height": 860
+      }
+    ],
+    "documents": [
+      {
+        "file": "documents/catalogue.pdf",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/04/CARRIERE-DU-KRONOS.pdf",
+        "title": null,
+        "kind": "catalogue",
+        "pages": 47,
+        "textFile": "documents/text/catalogue.txt",
+        "label": "Download Catalog",
+        "firstLines": [
+          "TWILL POIS MARINIERE LIGNES 6 MM 10MM 20MM",
+          "NAMUR",
+          "GENT",
+          "BRUGES"
+        ],
+        "sha256": "acfd66a3e6db0d3fd98dd268a92aec27327a888e87c80008dd195f72fdd84073",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "file": "documents/technical-features.pdf",
+        "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/09/Carriere-du-kronos.pdf",
+        "title": null,
+        "kind": "technical sheet",
+        "pages": 1,
+        "textFile": "documents/text/technical-features.txt",
+        "label": "Download the technical features",
+        "firstLines": [
+          "CARATTERISTICHE E PROPRIETÀ NORME SECONDO LE NORME",
+          "CHARACTERISTICS OR PROPERTIES STANDARS COMPLIANCE WITH STANDARDS",
+          "CARACTERISTIQUES OU PROPRIETES NORMES CONFORME AUX NORMES",
+          "EIGENSCHAFTEN UND GÜTEMERKMALE NORMEN ENTSPRECHEND DEN NORMEN",
+          "UNI EN 14411 G",
+          "QUALITÀ DELLA SUPERFICIE - SURFACE QUALITY - QUALITE DE LA SURFACE - ISO IL 95% MIN DELLE PISTRELLE DEVE ESSERE"
+        ],
+        "sha256": "0981bcf6dce670ab65953ea5618eb11907ba288a55db61a3c467bf5582cd1de3",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      }
+    ],
+    "shadeVariation": [
+      {
+        "heading": "namur",
+        "value": "V2",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "printed": "chromatic_variation of the articles under «namur» in the page's article data"
+      },
+      {
+        "heading": "gent",
+        "value": "V2",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "printed": "chromatic_variation of the articles under «gent» in the page's article data"
+      },
+      {
+        "heading": "bruges",
+        "value": "V2",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "printed": "chromatic_variation of the articles under «bruges» in the page's article data"
+      },
+      {
+        "heading": "namur antique",
+        "value": "V2, V3",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "printed": "chromatic_variation of the articles under «namur antique» in the page's article data"
+      },
+      {
+        "heading": "gent antique",
+        "value": "V2, V3",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "printed": "chromatic_variation of the articles under «gent antique» in the page's article data"
+      },
+      {
+        "heading": "bruges antique",
+        "value": "V2, V3",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+        "printed": "chromatic_variation of the articles under «bruges antique» in the page's article data"
+      }
+    ],
+    "articles": [
+      {
+        "code": "8411",
+        "web": {
+          "product": "namur 60x120",
+          "size": "60x120 - 24\"x48\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "namur"
+          ],
+          "productId": "24312",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x48\"",
+          "color": "namur",
+          "effect": "stone",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "black",
+          "collection": "carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "tile"
+        },
+        "image": "images/products/namur/8411-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "8413",
+        "web": {
+          "product": "namur lappato 60x120",
+          "size": "60x120 - 24\"x48\"",
+          "finishing": "honed",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "namur"
+          ],
+          "productId": "24321",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x48\"",
+          "color": "namur",
+          "effect": "stone",
+          "chromatic_variation": "V2",
+          "referring_color": "black",
+          "collection": "carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "tile"
+        },
+        "image": "images/products/namur/8413-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "8466",
+        "web": {
+          "product": "namur twill",
+          "size": "60x120 - 24\"x48\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Decors",
+          "table": "Decors",
+          "groups": [
+            "namur",
+            "namur antique"
+          ],
+          "productId": "24339",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x48\"",
+          "color": "namur",
+          "effect": "stone",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "black",
+          "collection": "carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "decor"
+        },
+        "image": "images/products/namur/8466-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "8468",
+        "web": {
+          "product": "namur pois",
+          "size": "60x120 - 24\"x48\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Decors",
+          "table": "Decors",
+          "groups": [
+            "namur",
+            "namur antique"
+          ],
+          "productId": "24345",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x48\"",
+          "color": "namur",
+          "effect": "stone",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "black",
+          "collection": "carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "decor"
+        },
+        "image": "images/products/namur/8468-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "8469",
+        "web": {
+          "product": "namur mariniere",
+          "size": "60x120 - 24\"x48\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Decors",
+          "table": "Decors",
+          "groups": [
+            "namur",
+            "namur antique"
+          ],
+          "productId": "24351",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x48\"",
+          "color": "namur",
+          "effect": "stone",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "black",
+          "collection": "carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "decor"
+        },
+        "image": "images/products/namur/8469-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "8470",
+        "web": {
+          "product": "namur lignes",
+          "size": "60x120 - 24\"x48\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Decors",
+          "table": "Decors",
+          "groups": [
+            "namur",
+            "namur antique"
+          ],
+          "productId": "24357",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x48\"",
+          "color": "namur",
+          "effect": "stone",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "black",
+          "collection": "carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "decor"
+        },
+        "image": "images/products/namur/8470-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "8487",
+        "web": {
+          "product": "namur trama",
+          "size": "30x30 - 12\"x12\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "namur",
+            "namur antique"
+          ],
+          "productId": "24363",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "12\"x12\"",
+          "color": "namur",
+          "effect": "stone",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "black",
+          "collection": "carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/namur/8487-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "8490",
+        "web": {
+          "product": "namur murotto",
+          "size": "15x60 - 6\"x24\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "namur",
+            "namur antique"
+          ],
+          "productId": "24372",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "6\"x24\"",
+          "color": "namur",
+          "effect": "stone",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "black",
+          "collection": "carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/namur/8490-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "8518",
+        "web": {
+          "product": "namur exa",
+          "size": "25,5x29,5 - 10\"x11 5/8\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "namur",
+            "namur antique"
+          ],
+          "productId": "24381",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "10\"x11 5/8\"",
+          "color": "namur",
+          "effect": "stone",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "black",
+          "collection": "carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/namur/8518-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "8531",
+        "web": {
+          "product": "namur texture mix",
+          "size": "5x40 - 2\"x16\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "namur",
+            "namur antique"
+          ],
+          "productId": "24393",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "2\"x16\"",
+          "color": "namur",
+          "effect": "stone",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "black",
+          "collection": "carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/namur/8531-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "8412",
+        "web": {
+          "product": "gent 60x120",
+          "size": "60x120 - 24\"x48\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "gent"
+          ],
+          "productId": "24315",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x48\"",
+          "color": "gent",
+          "effect": "stone",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "grey",
+          "collection": "carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "tile"
+        },
+        "image": "images/products/gent/8412-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "8414",
+        "web": {
+          "product": "gent lappato 60x120",
+          "size": "60x120 - 24\"x48\"",
+          "finishing": "honed",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "gent"
+          ],
+          "productId": "24324",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x48\"",
+          "color": "gent",
+          "effect": "stone",
+          "chromatic_variation": "V2",
+          "referring_color": "grey",
+          "collection": "carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "tile"
+        },
+        "image": "images/products/gent/8414-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "8493",
+        "web": {
+          "product": "gent twill",
+          "size": "60x120 - 24\"x48\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Decors",
+          "table": "Decors",
+          "groups": [
+            "gent",
+            "gent antique"
+          ],
+          "productId": "24341",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x48\"",
+          "color": "gent",
+          "effect": "stone",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "grey",
+          "collection": "carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "decor"
+        },
+        "image": "images/products/gent/8493-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "8494",
+        "web": {
+          "product": "gent pois",
+          "size": "60x120 - 24\"x48\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Decors",
+          "table": "Decors",
+          "groups": [
+            "gent",
+            "gent antique"
+          ],
+          "productId": "24347",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x48\"",
+          "color": "gent",
+          "effect": "stone",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "grey",
+          "collection": "carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "decor"
+        },
+        "image": "images/products/gent/8494-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "8495",
+        "web": {
+          "product": "gent mariniere",
+          "size": "60x120 - 24\"x48\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Decors",
+          "table": "Decors",
+          "groups": [
+            "gent",
+            "gent antique"
+          ],
+          "productId": "24353",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x48\"",
+          "color": "gent",
+          "effect": "stone",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "grey",
+          "collection": "carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "decor"
+        },
+        "image": "images/products/gent/8495-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "8496",
+        "web": {
+          "product": "gent lignes",
+          "size": "60x120 - 24\"x48\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Decors",
+          "table": "Decors",
+          "groups": [
+            "gent",
+            "gent antique"
+          ],
+          "productId": "24359",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x48\"",
+          "color": "gent",
+          "effect": "stone",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "grey",
+          "collection": "carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "decor"
+        },
+        "image": "images/products/gent/8496-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "8488",
+        "web": {
+          "product": "gent trama",
+          "size": "30x30 - 12\"x12\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "gent",
+            "gent antique"
+          ],
+          "productId": "24366",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "12\"x12\"",
+          "color": "gent",
+          "effect": "stone",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "grey",
+          "collection": "carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/gent/8488-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "8491",
+        "web": {
+          "product": "gent murotto",
+          "size": "15x60 - 6\"x24\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "gent",
+            "gent antique"
+          ],
+          "productId": "24375",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "6\"x24\"",
+          "color": "gent",
+          "effect": "stone",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "grey",
+          "collection": "carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/gent/8491-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "8519",
+        "web": {
+          "product": "gent exa",
+          "size": "25,5x29,5 - 10\"x11 5/8\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "gent",
+            "gent antique"
+          ],
+          "productId": "24384",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "10\"x11 5/8\"",
+          "color": "gent",
+          "effect": "stone",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "grey",
+          "collection": "carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/gent/8519-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "8532",
+        "web": {
+          "product": "gent texture mix",
+          "size": "5x40 - 2\"x16\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "gent",
+            "gent antique"
+          ],
+          "productId": "24396",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "2\"x16\"",
+          "color": "gent",
+          "effect": "stone",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "grey",
+          "collection": "carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/gent/8532-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "8424",
+        "web": {
+          "product": "bruges 60x120",
+          "size": "60x120 - 24\"x48\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "bruges"
+          ],
+          "productId": "24318",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x48\"",
+          "color": "bruges",
+          "effect": "stone",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "cream",
+          "collection": "carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "tile"
+        },
+        "image": "images/products/bruges/8424-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "8415",
+        "web": {
+          "product": "bruges lappato 60x120",
+          "size": "60x120 - 24\"x48\"",
+          "finishing": "honed",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "bruges"
+          ],
+          "productId": "24327",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x48\"",
+          "color": "bruges",
+          "effect": "stone",
+          "chromatic_variation": "V2",
+          "referring_color": "cream",
+          "collection": "carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "tile"
+        },
+        "image": "images/products/bruges/8415-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "8497",
+        "web": {
+          "product": "bruges twill",
+          "size": "60x120 - 24\"x48\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Decors",
+          "table": "Decors",
+          "groups": [
+            "bruges",
+            "bruges antique"
+          ],
+          "productId": "24343",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x48\"",
+          "color": "bruges",
+          "effect": "stone",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "cream",
+          "collection": "carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "decor"
+        },
+        "image": "images/products/bruges/8497-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "8498",
+        "web": {
+          "product": "bruges pois",
+          "size": "60x120 - 24\"x48\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Decors",
+          "table": "Decors",
+          "groups": [
+            "bruges",
+            "bruges antique"
+          ],
+          "productId": "24349",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x48\"",
+          "color": "bruges",
+          "effect": "stone",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "cream",
+          "collection": "carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "decor"
+        },
+        "image": "images/products/bruges/8498-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "8499",
+        "web": {
+          "product": "bruges mariniere",
+          "size": "60x120 - 24\"x48\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Decors",
+          "table": "Decors",
+          "groups": [
+            "bruges",
+            "bruges antique"
+          ],
+          "productId": "24355",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x48\"",
+          "color": "bruges",
+          "effect": "stone",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "cream",
+          "collection": "carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "decor"
+        },
+        "image": "images/products/bruges/8499-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "8501",
+        "web": {
+          "product": "bruges lignes",
+          "size": "60x120 - 24\"x48\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Decors",
+          "table": "Decors",
+          "groups": [
+            "bruges",
+            "bruges antique"
+          ],
+          "productId": "24361",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x48\"",
+          "color": "bruges",
+          "effect": "stone",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "cream",
+          "collection": "carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "decor"
+        },
+        "image": "images/products/bruges/8501-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "8489",
+        "web": {
+          "product": "bruges trama",
+          "size": "30x30 - 12\"x12\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "bruges",
+            "bruges antique"
+          ],
+          "productId": "24369",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "12\"x12\"",
+          "color": "bruges",
+          "effect": "stone",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "cream",
+          "collection": "carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/bruges/8489-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "8492",
+        "web": {
+          "product": "bruges murotto",
+          "size": "15x60 - 6\"x24\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "bruges",
+            "bruges antique"
+          ],
+          "productId": "24378",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "6\"x24\"",
+          "color": "bruges",
+          "effect": "stone",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "cream",
+          "collection": "carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/bruges/8492-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "8521",
+        "web": {
+          "product": "bruges exa",
+          "size": "25,5x29,5 - 10\"x11 5/8\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "bruges",
+            "bruges antique"
+          ],
+          "productId": "24390",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "10\"x11 5/8\"",
+          "color": "bruges",
+          "effect": "stone",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "cream",
+          "collection": "carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/bruges/8521-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "8533",
+        "web": {
+          "product": "bruges texture mix",
+          "size": "5x40 - 2\"x16\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Mosaics",
+          "table": "Mosaics",
+          "groups": [
+            "bruges",
+            "bruges antique"
+          ],
+          "productId": "24399",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "2\"x16\"",
+          "color": "bruges",
+          "effect": "stone",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "cream",
+          "collection": "carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "mosaic"
+        },
+        "image": "images/products/bruges/8533-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "8406",
+        "web": {
+          "product": "namur anticato 80x80",
+          "size": "80x80 - 32\"x32\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "namur antique"
+          ],
+          "productId": "24402",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "32\"x32\"",
+          "color": "namur",
+          "effect": "stone",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "black",
+          "collection": "carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "tile"
+        },
+        "image": "images/products/namur-antique/8406-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "8408",
+        "web": {
+          "product": "namur anticato lappato 80x80",
+          "size": "80x80 - 32\"x32\"",
+          "finishing": "honed",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "namur antique"
+          ],
+          "productId": "24411",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "32\"x32\"",
+          "color": "namur",
+          "effect": "stone",
+          "chromatic_variation": "V2",
+          "referring_color": "black",
+          "collection": "carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "tile"
+        },
+        "image": "images/products/namur-antique/8406-3.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "8426",
+        "web": {
+          "product": "namur anticato 60x60",
+          "size": "60x60 - 24\"x24\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "namur antique"
+          ],
+          "productId": "24438",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x24\"",
+          "color": "namur",
+          "effect": "stone",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "black",
+          "collection": "carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "tile"
+        },
+        "image": "images/products/namur-antique/8426-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "8428",
+        "web": {
+          "product": "namur anticato lappato 60x60",
+          "size": "60x60 - 24\"x24\"",
+          "finishing": "honed",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "namur antique"
+          ],
+          "productId": "24447",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x24\"",
+          "color": "namur",
+          "effect": "stone",
+          "chromatic_variation": "V2",
+          "referring_color": "black",
+          "collection": "carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "tile"
+        },
+        "image": "images/products/namur-antique/8428-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "8508",
+        "web": {
+          "product": "namur anticato grip 60x60",
+          "size": "60x60 - 24\"x24\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "namur antique"
+          ],
+          "productId": "24459",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x24\"",
+          "color": "namur",
+          "effect": "stone",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "black",
+          "collection": "carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "tile"
+        },
+        "image": "images/products/namur-antique/8508-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "8434",
+        "web": {
+          "product": "namur vintage 80x80",
+          "size": "80x80 - 32\"x32\"",
+          "finishing": "Natural",
+          "edge": "vintage",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "namur antique"
+          ],
+          "productId": "24486",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "32\"x32\"",
+          "color": "namur",
+          "effect": "stone",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "black",
+          "collection": "carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "tile"
+        },
+        "image": "images/products/namur-antique/8434-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "8475",
+        "web": {
+          "product": "namur vintage lappato 80x80",
+          "size": "80x80 - 32\"x32\"",
+          "finishing": "honed",
+          "edge": "vintage",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "namur antique"
+          ],
+          "productId": "24495",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "32\"x32\"",
+          "color": "namur",
+          "effect": "stone",
+          "chromatic_variation": "V2",
+          "referring_color": "black",
+          "collection": "carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "tile"
+        },
+        "image": "images/products/namur-antique/8475-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "8431",
+        "web": {
+          "product": "namur vintage 60x60",
+          "size": "60x60 - 24\"x24\"",
+          "finishing": "Natural",
+          "edge": "vintage",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "namur antique"
+          ],
+          "productId": "24504",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x24\"",
+          "color": "namur",
+          "effect": "stone",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "black",
+          "collection": "carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "tile"
+        },
+        "image": "images/products/namur-antique/8431-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "8472",
+        "web": {
+          "product": "namur vintage lappato 60x60",
+          "size": "60x60 - 24\"x24\"",
+          "finishing": "honed",
+          "edge": "vintage",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "namur antique"
+          ],
+          "productId": "24513",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x24\"",
+          "color": "namur",
+          "effect": "stone",
+          "chromatic_variation": "V2",
+          "referring_color": "black",
+          "collection": "carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "tile"
+        },
+        "image": "images/products/namur-antique/8472-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "8437",
+        "web": {
+          "product": "namur modulo 80",
+          "size": "Modulo 80 -",
+          "finishing": "Natural",
+          "edge": "vintage",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "namur antique"
+          ],
+          "productId": "24557",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "color": "namur",
+          "effect": "stone",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "black",
+          "collection": "carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "tile"
+        },
+        "image": "images/products/namur-antique/8437-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "8478",
+        "web": {
+          "product": "namur modulo lappato 80",
+          "size": "Modulo 80 -",
+          "finishing": "honed",
+          "edge": "vintage",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "namur antique"
+          ],
+          "productId": "24566",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "color": "namur",
+          "effect": "stone",
+          "chromatic_variation": "V2",
+          "referring_color": "black",
+          "collection": "carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "tile"
+        },
+        "image": "images/products/namur-antique/8437-3.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "BL001",
+        "web": {
+          "product": "block namur 20,2x20,2",
+          "size": "20,2x20,2 - 8\"x8\"",
+          "finishing": "grip",
+          "edge": "block",
+          "tab": "Sizes",
+          "table": "Thickness mm: 18",
+          "groups": [
+            "namur antique"
+          ],
+          "productId": "106204",
+          "thickness": "18",
+          "thickness_inch": "23/32\"",
+          "format_inch": "8\"x8\"",
+          "color": "namur",
+          "effect": "stone",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "black",
+          "collection": "block 2.0, carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "tile"
+        },
+        "image": "images/products/namur-antique/BL001-1.webp",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "BL051",
+        "web": {
+          "product": "block namur 20,2x30,4",
+          "size": "20,2x30,4 - 8\"x12\"",
+          "finishing": "grip",
+          "edge": "block",
+          "tab": "Sizes",
+          "table": "Thickness mm: 18",
+          "groups": [
+            "namur antique"
+          ],
+          "productId": "106216",
+          "thickness": "18",
+          "thickness_inch": "23/32\"",
+          "format_inch": "8\"x12\"",
+          "color": "namur",
+          "effect": "stone",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "black",
+          "collection": "block 2.0, carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "tile"
+        },
+        "image": "images/products/namur-antique/BL051-1.webp",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "8355",
+        "web": {
+          "product": "namur 2.0 60x60",
+          "size": "60x60 - 24\"x24\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 20",
+          "groups": [
+            "namur antique"
+          ],
+          "productId": "24531",
+          "thickness": "20",
+          "thickness_inch": "3/4\"",
+          "format_inch": "24\"x24\"",
+          "color": "namur",
+          "effect": "stone",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "black",
+          "collection": "carriere du kronos, ske 2.0 stone",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "tile"
+        },
+        "image": "images/products/namur-antique/8355-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "8407",
+        "web": {
+          "product": "gent anticato 80x80",
+          "size": "80x80 - 32\"x32\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "gent antique"
+          ],
+          "productId": "24405",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "32\"x32\"",
+          "color": "gent",
+          "effect": "stone",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "grey",
+          "collection": "carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "tile"
+        },
+        "image": "images/products/gent-antique/8407-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "8409",
+        "web": {
+          "product": "gent anticato lappato 80x80",
+          "size": "80x80 - 32\"x32\"",
+          "finishing": "honed",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "gent antique"
+          ],
+          "productId": "24414",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "32\"x32\"",
+          "color": "gent",
+          "effect": "stone",
+          "chromatic_variation": "V2",
+          "referring_color": "grey",
+          "collection": "carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "tile"
+        },
+        "image": "images/products/gent-antique/8407-3.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "8427",
+        "web": {
+          "product": "gent anticato 60x60",
+          "size": "60x60 - 24\"x24\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "gent antique"
+          ],
+          "productId": "24441",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x24\"",
+          "color": "gent",
+          "effect": "stone",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "grey",
+          "collection": "carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "tile"
+        },
+        "image": "images/products/gent-antique/8427-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "8429",
+        "web": {
+          "product": "gent anticato lappato 60x60",
+          "size": "60x60 - 24\"x24\"",
+          "finishing": "honed",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "gent antique"
+          ],
+          "productId": "24452",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x24\"",
+          "color": "gent",
+          "effect": "stone",
+          "chromatic_variation": "V2",
+          "referring_color": "grey",
+          "collection": "carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "tile"
+        },
+        "image": "images/products/gent-antique/8429-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "8509",
+        "web": {
+          "product": "gent anticato grip 60x60",
+          "size": "60x60 - 24\"x24\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "gent antique"
+          ],
+          "productId": "24462",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x24\"",
+          "color": "gent",
+          "effect": "stone",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "grey",
+          "collection": "carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "tile"
+        },
+        "image": "images/products/gent-antique/8509-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "8435",
+        "web": {
+          "product": "gent vintage 80x80",
+          "size": "80x80 - 32\"x32\"",
+          "finishing": "Natural",
+          "edge": "vintage",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "gent antique"
+          ],
+          "productId": "24489",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "32\"x32\"",
+          "color": "gent",
+          "effect": "stone",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "grey",
+          "collection": "carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "tile"
+        },
+        "image": "images/products/gent-antique/8435-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "8476",
+        "web": {
+          "product": "gent vintage lappato 80x80",
+          "size": "80x80 - 32\"x32\"",
+          "finishing": "honed",
+          "edge": "vintage",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "gent antique"
+          ],
+          "productId": "24498",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "32\"x32\"",
+          "color": "gent",
+          "effect": "stone",
+          "chromatic_variation": "V2",
+          "referring_color": "grey",
+          "collection": "carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "tile"
+        },
+        "image": "images/products/gent-antique/8476-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "8432",
+        "web": {
+          "product": "gent vintage 60x60",
+          "size": "60x60 - 24\"x24\"",
+          "finishing": "Natural",
+          "edge": "vintage",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "gent antique"
+          ],
+          "productId": "24507",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x24\"",
+          "color": "gent",
+          "effect": "stone",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "grey",
+          "collection": "carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "tile"
+        },
+        "image": "images/products/gent-antique/8432-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "8473",
+        "web": {
+          "product": "gent vintage lappato 60x60",
+          "size": "60x60 - 24\"x24\"",
+          "finishing": "honed",
+          "edge": "vintage",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "gent antique"
+          ],
+          "productId": "24516",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x24\"",
+          "color": "gent",
+          "effect": "stone",
+          "chromatic_variation": "V2",
+          "referring_color": "grey",
+          "collection": "carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "tile"
+        },
+        "image": "images/products/gent-antique/8473-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "8438",
+        "web": {
+          "product": "gent modulo 80",
+          "size": "Modulo 80 -",
+          "finishing": "Natural",
+          "edge": "vintage",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "gent antique"
+          ],
+          "productId": "24560",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "color": "gent",
+          "effect": "stone",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "grey",
+          "collection": "carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "tile"
+        },
+        "image": "images/products/gent-antique/8438-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "8479",
+        "web": {
+          "product": "gent modulo lappato 80",
+          "size": "Modulo 80 -",
+          "finishing": "honed",
+          "edge": "vintage",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "gent antique"
+          ],
+          "productId": "24569",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "color": "gent",
+          "effect": "stone",
+          "chromatic_variation": "V2",
+          "referring_color": "grey",
+          "collection": "carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "tile"
+        },
+        "image": "images/products/gent-antique/8438-3.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "BL002",
+        "web": {
+          "product": "block gent 20,2x20,2",
+          "size": "20,2x20,2 - 8\"x8\"",
+          "finishing": "grip",
+          "edge": "block",
+          "tab": "Sizes",
+          "table": "Thickness mm: 18",
+          "groups": [
+            "gent antique"
+          ],
+          "productId": "106208",
+          "thickness": "18",
+          "thickness_inch": "23/32\"",
+          "format_inch": "8\"x8\"",
+          "color": "gent",
+          "effect": "stone",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "grey",
+          "collection": "block 2.0, carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "tile"
+        },
+        "image": "images/products/gent-antique/BL002-1.webp",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "BL052",
+        "web": {
+          "product": "block gent 20,2x30,4",
+          "size": "20,2x30,4 - 8\"x12\"",
+          "finishing": "grip",
+          "edge": "block",
+          "tab": "Sizes",
+          "table": "Thickness mm: 18",
+          "groups": [
+            "gent antique"
+          ],
+          "productId": "106220",
+          "thickness": "18",
+          "thickness_inch": "23/32\"",
+          "format_inch": "8\"x12\"",
+          "color": "gent",
+          "effect": "stone",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "grey",
+          "collection": "block 2.0, carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "tile"
+        },
+        "image": "images/products/gent-antique/BL052-1.webp",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "8356",
+        "web": {
+          "product": "gent 2.0 60x60",
+          "size": "60x60 - 24\"x24\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 20",
+          "groups": [
+            "gent antique"
+          ],
+          "productId": "24534",
+          "thickness": "20",
+          "thickness_inch": "3/4\"",
+          "format_inch": "24\"x24\"",
+          "color": "gent",
+          "effect": "stone",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "grey",
+          "collection": "carriere du kronos, ske 2.0 stone",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "tile"
+        },
+        "image": "images/products/gent-antique/8356-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "8417",
+        "web": {
+          "product": "bruges anticato 80x80",
+          "size": "80x80 - 32\"x32\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "bruges antique"
+          ],
+          "productId": "24408",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "32\"x32\"",
+          "color": "bruges",
+          "effect": "stone",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "cream",
+          "collection": "carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "tile"
+        },
+        "image": "images/products/bruges-antique/8417-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "8418",
+        "web": {
+          "product": "bruges anticato lappato 80x80",
+          "size": "80x80 - 32\"x32\"",
+          "finishing": "honed",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "bruges antique"
+          ],
+          "productId": "24417",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "32\"x32\"",
+          "color": "bruges",
+          "effect": "stone",
+          "chromatic_variation": "V2",
+          "referring_color": "cream",
+          "collection": "carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "tile"
+        },
+        "image": "images/products/bruges-antique/8418-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "8425",
+        "web": {
+          "product": "bruges anticato 60x60",
+          "size": "60x60 - 24\"x24\"",
+          "finishing": "Natural",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "bruges antique"
+          ],
+          "productId": "24444",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x24\"",
+          "color": "bruges",
+          "effect": "stone",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "cream",
+          "collection": "carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "tile"
+        },
+        "image": "images/products/bruges-antique/8425-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "8419",
+        "web": {
+          "product": "bruges anticato lappato 60x60",
+          "size": "60x60 - 24\"x24\"",
+          "finishing": "honed",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "bruges antique"
+          ],
+          "productId": "24456",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x24\"",
+          "color": "bruges",
+          "effect": "stone",
+          "chromatic_variation": "V2",
+          "referring_color": "cream",
+          "collection": "carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "tile"
+        },
+        "image": "images/products/bruges-antique/8419-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "8511",
+        "web": {
+          "product": "bruges anticato grip 60x60",
+          "size": "60x60 - 24\"x24\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "bruges antique"
+          ],
+          "productId": "24465",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x24\"",
+          "color": "bruges",
+          "effect": "stone",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "cream",
+          "collection": "carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "tile"
+        },
+        "image": "images/products/bruges-antique/8511-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "8436",
+        "web": {
+          "product": "bruges vintage 80x80",
+          "size": "80x80 - 32\"x32\"",
+          "finishing": "Natural",
+          "edge": "vintage",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "bruges antique"
+          ],
+          "productId": "24492",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "32\"x32\"",
+          "color": "bruges",
+          "effect": "stone",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "cream",
+          "collection": "carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "tile"
+        },
+        "image": "images/products/bruges-antique/8436-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "8477",
+        "web": {
+          "product": "bruges vintage lappato 80x80",
+          "size": "80x80 - 32\"x32\"",
+          "finishing": "honed",
+          "edge": "vintage",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "bruges antique"
+          ],
+          "productId": "24501",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "32\"x32\"",
+          "color": "bruges",
+          "effect": "stone",
+          "chromatic_variation": "V2",
+          "referring_color": "cream",
+          "collection": "carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "tile"
+        },
+        "image": "images/products/bruges-antique/8477-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "8433",
+        "web": {
+          "product": "bruges vintage 60x60",
+          "size": "60x60 - 24\"x24\"",
+          "finishing": "Natural",
+          "edge": "vintage",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "bruges antique"
+          ],
+          "productId": "24510",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x24\"",
+          "color": "bruges",
+          "effect": "stone",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "cream",
+          "collection": "carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "tile"
+        },
+        "image": "images/products/bruges-antique/8433-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "8474",
+        "web": {
+          "product": "bruges vintage lappato 60x60",
+          "size": "60x60 - 24\"x24\"",
+          "finishing": "honed",
+          "edge": "vintage",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "bruges antique"
+          ],
+          "productId": "24519",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "format_inch": "24\"x24\"",
+          "color": "bruges",
+          "effect": "stone",
+          "chromatic_variation": "V2",
+          "referring_color": "cream",
+          "collection": "carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "tile"
+        },
+        "image": "images/products/bruges-antique/8474-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "8439",
+        "web": {
+          "product": "bruges modulo 80",
+          "size": "Modulo 80 -",
+          "finishing": "Natural",
+          "edge": "vintage",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "bruges antique"
+          ],
+          "productId": "24563",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "color": "bruges",
+          "effect": "stone",
+          "chromatic_variation": "V2",
+          "slip_resistance": "R10 A",
+          "referring_color": "cream",
+          "collection": "carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "tile"
+        },
+        "image": "images/products/bruges-antique/8439-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "8480",
+        "web": {
+          "product": "bruges modulo lappato 80",
+          "size": "Modulo 80 -",
+          "finishing": "honed",
+          "edge": "vintage",
+          "tab": "Sizes",
+          "table": "Thickness mm: 9",
+          "groups": [
+            "bruges antique"
+          ],
+          "productId": "24572",
+          "thickness": "9",
+          "thickness_inch": "3/9\"",
+          "color": "bruges",
+          "effect": "stone",
+          "chromatic_variation": "V2",
+          "referring_color": "cream",
+          "collection": "carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "tile"
+        },
+        "image": "images/products/bruges-antique/8439-3.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "BL003",
+        "web": {
+          "product": "block bruges 20,2x20,2",
+          "size": "20,2x20,2 - 8\"x8\"",
+          "finishing": "grip",
+          "edge": "block",
+          "tab": "Sizes",
+          "table": "Thickness mm: 18",
+          "groups": [
+            "bruges antique"
+          ],
+          "productId": "106212",
+          "thickness": "18",
+          "thickness_inch": "23/32\"",
+          "format_inch": "8\"x8\"",
+          "color": "bruges",
+          "effect": "stone",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "cream",
+          "collection": "block 2.0, carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "tile"
+        },
+        "image": "images/products/bruges-antique/BL003-1.webp",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "BL053",
+        "web": {
+          "product": "block bruges 20,2x30,4",
+          "size": "20,2x30,4 - 8\"x12\"",
+          "finishing": "grip",
+          "edge": "block",
+          "tab": "Sizes",
+          "table": "Thickness mm: 18",
+          "groups": [
+            "bruges antique"
+          ],
+          "productId": "106224",
+          "thickness": "18",
+          "thickness_inch": "23/32\"",
+          "format_inch": "8\"x12\"",
+          "color": "bruges",
+          "effect": "stone",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "cream",
+          "collection": "block 2.0, carriere du kronos",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "tile"
+        },
+        "image": "images/products/bruges-antique/BL053-1.webp",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      },
+      {
+        "code": "8357",
+        "web": {
+          "product": "bruges 2.0 60x60",
+          "size": "60x60 - 24\"x24\"",
+          "finishing": "grip",
+          "edge": "rectified",
+          "tab": "Sizes",
+          "table": "Thickness mm: 20",
+          "groups": [
+            "bruges antique"
+          ],
+          "productId": "24528",
+          "thickness": "20",
+          "thickness_inch": "3/4\"",
+          "format_inch": "24\"x24\"",
+          "color": "bruges",
+          "effect": "stone",
+          "chromatic_variation": "V3",
+          "slip_resistance": "R11 C",
+          "referring_color": "cream",
+          "collection": "carriere du kronos, ske 2.0 stone",
+          "catalog": "carriere_du_kronos",
+          "prod_type": "tile"
+        },
+        "image": "images/products/bruges-antique/8357-1.jpg",
+        "sourceUrl": "https://kronosceramiche.com/collections/carriere-du-kronos/"
+      }
+    ]
+  },
+  "products": [],
+  "notes": [
+    "Read on 2026-12-05 from the English collection page saved by Firecrawl (raw/page.html, scrape 01a245e6-accf-71c1-8adb-9aebfa9521ff): its colour headings, their tables (tabs Sizes, Decors, Mosaics: product, sizes cm/inch, finishing, edge, a «View Image» file and a «Product details» link whose title is the article code) and the page's embedded article data (the script block «grouped_product_json_data»), matched to each row by its image or by size, finishing and edge.",
+    "Names: the website prints colour headings and products in lower case; collected.json writes the record's names in title case («falda lux» → «Falda Lux»), and each decor's name is the row's product as printed in that case; printedWeb keeps each row as printed.",
+    "Options: each colour heading of the page is one option, named as printed.",
+    "Sizes: one row per printed size, thickness, finishing and edge (and surface), with the code of each option the tables print; a finishing other than «Natural» and an edge other than «rectified» follow the size in the row's name, as the tables print them («grip», «heritage»). The thickness is the table's heading («Thickness mm: 9»), else the article data's.",
+    "Decors: one row per code of the Decors and Mosaics tabs; a code printed under several headings is one row. The family is the product's printed name without its colour and surface words.",
+    "Photographs: each heading's lightbox gallery (its first file is the full size of the circle beside the heading) and laying-pattern picture, each row's «View Image» file, the settings gallery and the pictures in the page's text, with their pixel sizes read from the files downloaded on 2026-12-05 (run-fetch.bat). A photo the page shares with another collection is saved once (savedIn).",
+    "Documents: the catalogue behind «Download Catalog» and the one-page technical sheet behind «Scarica la scheda tecnica» (it names no collection); the older catalogue editions behind the cover picture are not collected."
+  ]
+}
