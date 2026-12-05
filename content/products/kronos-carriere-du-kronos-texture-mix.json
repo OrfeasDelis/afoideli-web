@@ -1,0 +1,151 @@
+{
+  "id": "kronos-carriere-du-kronos-texture-mix",
+  "slug": "kronos-carriere-du-kronos-texture-mix",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Kronos Ceramiche, CARRIERE DU KRONOS, catalogue (PDF)",
+      "file": "scraping/KRONOS/CARRIERE-DU-KRONOS/documents/catalogue.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/04/CARRIERE-DU-KRONOS.pdf",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, CARRIERE DU KRONOS - CHARACTERISTICS OR PROPERTIES, technical sheet (PDF)",
+      "file": "scraping/KRONOS/CARRIERE-DU-KRONOS/documents/technical-features.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/09/Carriere-du-kronos.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, website",
+      "file": null,
+      "url": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Texture Mix",
+  "brand": "kronos",
+  "collection": "kronos-carriere-du-kronos",
+  "category": "tiles",
+  "type": {
+    "el": "Ψηφιδωτό",
+    "en": "Mosaic"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "5x40 - 2\"x16\"",
+      "thickness": 9,
+      "codes": {
+        "namur": "8531",
+        "gent": "8532",
+        "bruges": "8533"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "namur",
+      "name": "Namur",
+      "swatch": "/media/kronos/carriere-du-kronos/namur-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "8531",
+        "en": "8531"
+      },
+      "image": 0
+    },
+    {
+      "id": "gent",
+      "name": "Gent",
+      "swatch": "/media/kronos/carriere-du-kronos/gent-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "8532",
+        "en": "8532"
+      },
+      "image": 1
+    },
+    {
+      "id": "bruges",
+      "name": "Bruges",
+      "swatch": "/media/kronos/carriere-du-kronos/bruges-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "8533",
+        "en": "8533"
+      },
+      "image": 2
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "5x40 - 2\"x16\""
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/kronos/kronos-carriere-du-kronos-texture-mix/8531-1.webp",
+      "width": 900,
+      "height": 450,
+      "alt": {
+        "el": "Texture Mix Namur, ψηφιδωτό",
+        "en": "Texture Mix Namur, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-carriere-du-kronos-texture-mix/8532-1.webp",
+      "width": 900,
+      "height": 450,
+      "alt": {
+        "el": "Texture Mix Gent, ψηφιδωτό",
+        "en": "Texture Mix Gent, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-carriere-du-kronos-texture-mix/8533-1.webp",
+      "width": 900,
+      "height": 450,
+      "alt": {
+        "el": "Texture Mix Bruges, ψηφιδωτό",
+        "en": "Texture Mix Bruges, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/kronos/kronos-carriere-du-kronos-texture-mix/8531-1.webp",
+      "width": 900,
+      "height": 450,
+      "alt": {
+        "el": "Texture Mix Namur, ψηφιδωτό",
+        "en": "Texture Mix Namur, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

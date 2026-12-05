@@ -1,0 +1,755 @@
+{
+  "id": "kronos-carriere-du-kronos",
+  "slug": "kronos-carriere-du-kronos",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Kronos Ceramiche, CARRIERE DU KRONOS, catalogue (PDF)",
+      "file": "scraping/KRONOS/CARRIERE-DU-KRONOS/documents/catalogue.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/04/CARRIERE-DU-KRONOS.pdf",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, CARRIERE DU KRONOS - CHARACTERISTICS OR PROPERTIES, technical sheet (PDF)",
+      "file": "scraping/KRONOS/CARRIERE-DU-KRONOS/documents/technical-features.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/09/Carriere-du-kronos.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, website",
+      "file": null,
+      "url": "https://kronosceramiche.com/collections/carriere-du-kronos/",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "unknown": [
+    "No designer or year is printed.",
+    "No price, stock or delivery data is shown.",
+    "The codes are the website's; each was checked against the catalogue's code tables (PDF pages 35 to 42). The catalogue does not print the 18 mm block codes BL001, BL002, BL003, BL051, BL052 and BL053: it prints the 20,2x20,2 and 20,2x30,4 block sizes at 20 mm under the codes 9500 to 9507. It prints 8356 and 8357 «nat. rett.», where the website, the Namur line and the catalogue's own summary print the 20 mm as grip; the record shows them as grip.",
+    "Thickness: the catalogue prints the tiles, decors and mosaics shown here at 10 mm, the website at 9 mm; the record shows the website's 9 mm until Kronos confirms.",
+    "The catalogue prints sizes and pieces the website does not list (the 6 mm 120x240 and 120x120, 80x180, 40x80, 20x20, the 60x120 grip, the skirting 4,6x60 and the 80x80 2.0), and notes that some products are unavailable and that the website holds the updated range; the record shows the website's range.",
+    "The collection page's photographs print no captions and name no colour, so no photograph is tied to a colour or a size.",
+    "The technical table was read on the rendered technical sheet; its five load rows for the 20 mm SKE2.0 (EN 12825, EN 1339) and its requirement column are not shown. Its two ASTM C 1028/07 rows (dry and wet SCOF, «CONF» in every column) are shown as one row.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Kronos Ceramiche, Carrière du Kronos collection page (en): the two paragraphs of its introduction, shortened (the praise words and «the innovative character of the company» left out)) and awaits the owner's review."
+  ],
+  "flags": [
+    "Thickness: the website prints the 9 mm tiles, decors and mosaics of this record (63 codes) at «Thickness mm: 9», the catalogue CARRIERE DU KRONOS (PDF pages 35 to 45) at «10 mm - ⅜\"»; the record shows 9 mm, as the website prints, until Kronos confirms which is current."
+  ],
+  "name": "Carrière du Kronos",
+  "brand": "kronos",
+  "category": "tiles",
+  "sub": "stone",
+  "summary": {
+    "el": "Η Carrière du Kronos προσφέρει μια ολοκληρωμένη σειρά, μέσα από τον συνδυασμό πέτρας και τσιμέντου.",
+    "en": "Carrière du Kronos offers a complete range, through the combination of stone and concrete."
+  },
+  "intro": {
+    "el": "Η Carrière du Kronos προσφέρει μια ολοκληρωμένη σειρά, για να δει κανείς τον κόσμο του σχεδιασμού με σύγχρονη ματιά. Η Carrière du Kronos εκφράζει τον συνδυασμό πέτρας και τσιμέντου, ανάμεσα στην πράσινη φιλοσοφία και την αστική τάση της σύγχρονης ζωής.",
+    "en": "Carrière du Kronos offers a complete range, to review the world of design in a modern point of view. Carrière du Kronos represents the combination of stone and concrete, between the green philosophy and the metropolitan trend of modern living."
+  },
+  "facts": [
+    {
+      "el": "6 χρώματα",
+      "en": "6 colours"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "60x120 - 24\"x48\" · 60x120 - 24\"x48\" Honed · 80x80 - 32\"x32\" · 80x80 - 32\"x32\" Honed · 60x60 - 24\"x24\" · 60x60 - 24\"x24\" Honed · 60x60 - 24\"x24\" Grip · 80x80 - 32\"x32\" Vintage · 80x80 - 32\"x32\" Honed Vintage · 60x60 - 24\"x24\" Vintage · 60x60 - 24\"x24\" Honed Vintage · Modulo 80 Vintage · Modulo 80 Honed Vintage · 20,2x20,2 - 8\"x8\" Grip Block · 20,2x30,4 - 8\"x12\" Grip Block"
+    }
+  ],
+  "colours": [
+    {
+      "id": "namur",
+      "name": "Namur",
+      "swatch": "/media/kronos/carriere-du-kronos/namur-1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "gent",
+      "name": "Gent",
+      "swatch": "/media/kronos/carriere-du-kronos/gent-1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "bruges",
+      "name": "Bruges",
+      "swatch": "/media/kronos/carriere-du-kronos/bruges-1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "namur-antique",
+      "name": "Namur Antique",
+      "swatch": "/media/kronos/carriere-du-kronos/antique-namur-1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "gent-antique",
+      "name": "Gent Antique",
+      "swatch": "/media/kronos/carriere-du-kronos/antique-gent-1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "bruges-antique",
+      "name": "Bruges Antique",
+      "swatch": "/media/kronos/carriere-du-kronos/antique-bruges-1.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [],
+  "formats": {
+    "_": [
+      {
+        "format": "60x120 - 24\"x48\"",
+        "thickness": 9,
+        "codes": {
+          "namur": "8411",
+          "gent": "8412",
+          "bruges": "8424"
+        }
+      },
+      {
+        "format": "60x120 - 24\"x48\" Honed",
+        "thickness": 9,
+        "codes": {
+          "namur": "8413",
+          "gent": "8414",
+          "bruges": "8415"
+        }
+      },
+      {
+        "format": "80x80 - 32\"x32\"",
+        "thickness": 9,
+        "codes": {
+          "namur-antique": "8406",
+          "gent-antique": "8407",
+          "bruges-antique": "8417"
+        }
+      },
+      {
+        "format": "80x80 - 32\"x32\" Honed",
+        "thickness": 9,
+        "codes": {
+          "namur-antique": "8408",
+          "gent-antique": "8409",
+          "bruges-antique": "8418"
+        }
+      },
+      {
+        "format": "60x60 - 24\"x24\"",
+        "thickness": 9,
+        "codes": {
+          "namur-antique": "8426",
+          "gent-antique": "8427",
+          "bruges-antique": "8425"
+        }
+      },
+      {
+        "format": "60x60 - 24\"x24\" Honed",
+        "thickness": 9,
+        "codes": {
+          "namur-antique": "8428",
+          "gent-antique": "8429",
+          "bruges-antique": "8419"
+        }
+      },
+      {
+        "format": "60x60 - 24\"x24\" Grip",
+        "thickness": 9,
+        "codes": {
+          "namur-antique": "8508",
+          "gent-antique": "8509",
+          "bruges-antique": "8511"
+        }
+      },
+      {
+        "format": "80x80 - 32\"x32\" Vintage",
+        "thickness": 9,
+        "codes": {
+          "namur-antique": "8434",
+          "gent-antique": "8435",
+          "bruges-antique": "8436"
+        }
+      },
+      {
+        "format": "80x80 - 32\"x32\" Honed Vintage",
+        "thickness": 9,
+        "codes": {
+          "namur-antique": "8475",
+          "gent-antique": "8476",
+          "bruges-antique": "8477"
+        }
+      },
+      {
+        "format": "60x60 - 24\"x24\" Vintage",
+        "thickness": 9,
+        "codes": {
+          "namur-antique": "8431",
+          "gent-antique": "8432",
+          "bruges-antique": "8433"
+        }
+      },
+      {
+        "format": "60x60 - 24\"x24\" Honed Vintage",
+        "thickness": 9,
+        "codes": {
+          "namur-antique": "8472",
+          "gent-antique": "8473",
+          "bruges-antique": "8474"
+        }
+      },
+      {
+        "format": "Modulo 80 Vintage",
+        "thickness": 9,
+        "codes": {
+          "namur-antique": "8437",
+          "gent-antique": "8438",
+          "bruges-antique": "8439"
+        }
+      },
+      {
+        "format": "Modulo 80 Honed Vintage",
+        "thickness": 9,
+        "codes": {
+          "namur-antique": "8478",
+          "gent-antique": "8479",
+          "bruges-antique": "8480"
+        }
+      },
+      {
+        "format": "20,2x20,2 - 8\"x8\" Grip Block",
+        "thickness": 18,
+        "codes": {
+          "namur-antique": "BL001",
+          "gent-antique": "BL002",
+          "bruges-antique": "BL003"
+        }
+      },
+      {
+        "format": "20,2x30,4 - 8\"x12\" Grip Block",
+        "thickness": 18,
+        "codes": {
+          "namur-antique": "BL051",
+          "gent-antique": "BL052",
+          "bruges-antique": "BL053"
+        }
+      },
+      {
+        "format": "60x60 - 24\"x24\" Grip",
+        "thickness": 20,
+        "codes": {
+          "namur-antique": "8355",
+          "gent-antique": "8356",
+          "bruges-antique": "8357"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {},
+  "applications": [],
+  "thickness": [
+    9,
+    18,
+    20
+  ],
+  "formatGroups": [
+    "tile"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/kronos/carriere-du-kronos/vintage-stone-look-porcelain-tiles.webp",
+      "width": 852,
+      "height": 800,
+      "alt": {
+        "el": "Τραπεζαρία με μασίφ ξύλινο τραπέζι σε μαύρα μεταλλικά πόδια και λευκή καρέκλα, σε σκούρο δάπεδο Carrière du Kronos όψης πέτρας από τετράγωνα και ορθογώνια πλακίδια",
+        "en": "A dining area with a solid wood table on black metal legs and a white chair, on a dark Carrière du Kronos stone-look floor of square and rectangular tiles"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/kronos/carriere-du-kronos/stone-effect-porcelain-stoneware-for-floor-1.webp",
+      "width": 905,
+      "height": 800,
+      "alt": {
+        "el": "Στεγασμένη βεράντα με δύο πολυθρόνες σε δάπεδο Carrière du Kronos όψης πέτρας, ανοιχτή σε κήπο με γκαζόν και πισίνα",
+        "en": "A covered terrace with two lounge chairs on a Carrière du Kronos stone-look floor, open to a lawn and a pool"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "NAT",
+      "GRIP",
+      "SKE2.0"
+    ],
+    "source": {
+      "el": "Kronos, τεχνικό φύλλο CARRIERE DU KRONOS - CHARACTERISTICS OR PROPERTIES, σελίδα 1",
+      "en": "Kronos, technical sheet CARRIERE DU KRONOS - CHARACTERISTICS OR PROPERTIES, page 1"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Συμμόρφωση με πρότυπα",
+          "en": "COMPLIANCE WITH STANDARDS"
+        },
+        "norm": "",
+        "values": [
+          "UNI EN 14411 G",
+          "UNI EN 14411 G",
+          "UNI EN 14411 G"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ποιότητα επιφάνειας",
+          "en": "SURFACE QUALITY"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Μέγιστη απόκλιση ευθύτητας σε %",
+          "en": "MAXIMUM STRAIGHTNESS DEVIATION IN %"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Επιτρεπόμενη απόκλιση, σε %, του μέσου πάχους κάθε πλακιδίου από τη διάσταση παραγωγής",
+          "en": "ADMITTED DEVIATION, IN %, OF THE AVERAGE THICKNESS OF EACH TILE FROM THE PRODUCTION DIMENSIONS"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 5%",
+          "± 5%",
+          "± 5%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Μέγιστη απόκλιση ορθογωνιότητας σε %",
+          "en": "MAXIMUM RIGHT-ANGLE DEVIATION IN %"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Επιπεδότητα",
+          "en": "FLATNESS"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,35%",
+          "± 0,35%",
+          "± 0,35%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Μήκος και πλάτος",
+          "en": "LENGTH AND WIDTH"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση",
+          "en": "WATER ABSORPTION"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          "E < = 0,04 %",
+          "E < = 0,04 %",
+          "E < = 0,04 %"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη",
+          "en": "BENDING STRENGTH"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          "53 N/mm²",
+          "53 N/mm²",
+          "53 N/mm²"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κρούση",
+          "en": "IMPACT RESISTANCE"
+        },
+        "norm": "ISO 10545-5",
+        "values": [
+          "0,88",
+          "0,88",
+          "0,88"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε βαθιά τριβή",
+          "en": "RESISTANCE TO DEEP ABRASION"
+        },
+        "norm": "ISO 10545-6",
+        "values": [
+          "<128 mm³",
+          "<128 mm³",
+          "<128 mm³"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Συντελεστής γραμμικής θερμικής διαστολής",
+          "en": "COEFFICIENT OF LINEAR THERMAL-EXPANSION"
+        },
+        "norm": "ISO 10545-8",
+        "values": [
+          "α=7x10⁻⁶/°C⁻¹",
+          "α=7x10⁻⁶/°C⁻¹",
+          "α=7x10⁻⁶/°C⁻¹"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "THERMAL SHOCK RESISTANCE"
+        },
+        "norm": "ISO 10545-9",
+        "values": [
+          {
+            "el": "Καμία φθορά",
+            "en": "NO DAMAGE"
+          },
+          {
+            "el": "Καμία φθορά",
+            "en": "NO DAMAGE"
+          },
+          {
+            "el": "Καμία φθορά",
+            "en": "NO DAMAGE"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "FROST RESISTANCE"
+        },
+        "norm": "ISO 10545-12",
+        "values": [
+          {
+            "el": "Καμία φθορά",
+            "en": "NO DAMAGE"
+          },
+          {
+            "el": "Καμία φθορά",
+            "en": "NO DAMAGE"
+          },
+          {
+            "el": "Καμία φθορά",
+            "en": "NO DAMAGE"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά",
+          "en": "CHEMICAL RESISTANCE"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "UA ULA UHA",
+          "UA ULA UHA",
+          "UA ULA UHA"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "RESISTANCE TO STAIN"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          {
+            "el": "Κλάση 5",
+            "en": "Classe 5"
+          },
+          {
+            "el": "Κλάση 5",
+            "en": "Classe 5"
+          },
+          {
+            "el": "Κλάση 5",
+            "en": "Classe 5"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντίδραση στη φωτιά",
+          "en": "FIRE RESISTANCE"
+        },
+        "norm": "EN 13501 - 1",
+        "values": [
+          {
+            "el": "Κλάση A1 - A1 FL",
+            "en": "CLASSE A1 - A1 FL"
+          },
+          {
+            "el": "Κλάση A1 - A1 FL",
+            "en": "CLASSE A1 - A1 FL"
+          },
+          {
+            "el": "Κλάση A1 - A1 FL",
+            "en": "CLASSE A1 - A1 FL"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "SLIP RESISTANCE"
+        },
+        "norm": "B.C.R. C.A. B.C.R. G.B D. M. 236 DEL 4.6 1989",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "CONF"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "CONF"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "CONF"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "SLIP RESISTANCE"
+        },
+        "norm": "ASTM C 1028/07 BOT 3000",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "CONF"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "CONF"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "CONF"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "SLIP RESISTANCE"
+        },
+        "norm": "ANSI A137.1 BOT 3000",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "CONF"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "CONF"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "CONF"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "SLIP RESISTANCE"
+        },
+        "norm": "DIN 51130",
+        "values": [
+          "R10",
+          "R11",
+          "R11"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "SLIP RESISTANCE"
+        },
+        "norm": "DIN 51097",
+        "values": [
+          "A",
+          "A+B+C",
+          "A+B+C"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "SLIP RESISTANCE"
+        },
+        "norm": "ENV 12633",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "CONF"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "CONF"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "CONF"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "SLIP RESISTANCE"
+        },
+        "norm": "UNI EN 13036 - 4 2011",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "CONF"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "CONF"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "CONF"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Σταθερότητα χρωμάτων στο φως και στην υπεριώδη ακτινοβολία",
+          "en": "COLOUR STABILITY ON EXPOSURE TO LIGHT AND UV RAYS"
+        },
+        "norm": "DIN 51094",
+        "values": [
+          {
+            "el": "Συμμορφώνεται με το πρότυπο, χωρίς μεταβολή",
+            "en": "COMPLIES WITH STANDARD, NO VARIATION"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο, χωρίς μεταβολή",
+            "en": "COMPLIES WITH STANDARD, NO VARIATION"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο, χωρίς μεταβολή",
+            "en": "COMPLIES WITH STANDARD, NO VARIATION"
+          }
+        ],
+        "span": true
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Carrière du Kronos",
+        "en": "Carrière du Kronos catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Kronos 2 ceramiche S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Carrière du Kronos",
+        "en": "Carrière du Kronos technical characteristics"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Kronos 2 ceramiche S.p.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}
