@@ -1,0 +1,176 @@
+{
+  "id": "kronos-metallique-texture-mix",
+  "slug": "kronos-metallique-texture-mix",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Kronos Ceramiche, Métallique Minimal, contemporary allure., catalogue (PDF)",
+      "file": "scraping/KRONOS/METALLIQUE/documents/catalogue.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/04/METALLIQUE.pdf",
+      "page": "PDF pages 4, 8",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, Métallique, technical sheet (PDF)",
+      "file": "scraping/KRONOS/METALLIQUE/documents/technical-features.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/4/2022/09/Metallique.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, website",
+      "file": null,
+      "url": "https://kronosceramiche.com/collections/metallique/",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Its rows name no colour of the collection: each finish is named by the variant its row prints («Melange»). The row «texture mix melange» (ME044) is printed under every colour heading beside «texture mix noir», «texture mix lame» and «texture mix brune»: one more colourway of Texture Mix, «Melange».",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Texture Mix",
+  "brand": "kronos",
+  "collection": "kronos-metallique",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "20x20 - 8\"x8\"",
+      "thickness": 9,
+      "codes": {
+        "noir": "ME040",
+        "melange": "ME044",
+        "lame": "ME041",
+        "brune": "ME042"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "noir",
+      "name": "Noir",
+      "swatch": "/media/kronos/metallique/noir-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "ME040",
+        "en": "ME040"
+      },
+      "image": 0
+    },
+    {
+      "id": "melange",
+      "name": "Melange",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "ME044",
+        "en": "ME044"
+      },
+      "image": 1
+    },
+    {
+      "id": "lame",
+      "name": "Lame",
+      "swatch": "/media/kronos/metallique/lame-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "ME041",
+        "en": "ME041"
+      },
+      "image": 2
+    },
+    {
+      "id": "brune",
+      "name": "Brune",
+      "swatch": "/media/kronos/metallique/brune-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "ME042",
+        "en": "ME042"
+      },
+      "image": 3
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "20x20 - 8\"x8\""
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/kronos/kronos-metallique-texture-mix/me040-1.webp",
+      "width": 900,
+      "height": 899,
+      "alt": {
+        "el": "Texture Mix Noir, διακοσμητικό",
+        "en": "Texture Mix Noir, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-metallique-texture-mix/me044-1.webp",
+      "width": 900,
+      "height": 894,
+      "alt": {
+        "el": "Texture Mix Melange, διακοσμητικό",
+        "en": "Texture Mix Melange, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-metallique-texture-mix/me041-1.webp",
+      "width": 899,
+      "height": 900,
+      "alt": {
+        "el": "Texture Mix Lame, διακοσμητικό",
+        "en": "Texture Mix Lame, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-metallique-texture-mix/me042-1.webp",
+      "width": 900,
+      "height": 895,
+      "alt": {
+        "el": "Texture Mix Brune, διακοσμητικό",
+        "en": "Texture Mix Brune, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/kronos/kronos-metallique-texture-mix/me040-1.webp",
+      "width": 900,
+      "height": 899,
+      "alt": {
+        "el": "Texture Mix Noir, διακοσμητικό",
+        "en": "Texture Mix Noir, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

@@ -1,0 +1,152 @@
+{
+  "id": "kronos-metallique-tranche",
+  "slug": "kronos-metallique-tranche",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Kronos Ceramiche, Métallique Minimal, contemporary allure., catalogue (PDF)",
+      "file": "scraping/KRONOS/METALLIQUE/documents/catalogue.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/04/METALLIQUE.pdf",
+      "page": "PDF pages 4, 8",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, Métallique, technical sheet (PDF)",
+      "file": "scraping/KRONOS/METALLIQUE/documents/technical-features.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/4/2022/09/Metallique.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, website",
+      "file": null,
+      "url": "https://kronosceramiche.com/collections/metallique/",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Tranche",
+  "brand": "kronos",
+  "collection": "kronos-metallique",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "60x120 - 24\"x48\"",
+      "thickness": 9,
+      "codes": {
+        "noir": "ME075",
+        "lame": "ME076",
+        "brune": "ME077"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "noir",
+      "name": "Noir",
+      "swatch": "/media/kronos/metallique/noir-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "ME075",
+        "en": "ME075"
+      },
+      "image": 0
+    },
+    {
+      "id": "lame",
+      "name": "Lame",
+      "swatch": "/media/kronos/metallique/lame-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "ME076",
+        "en": "ME076"
+      },
+      "image": 1
+    },
+    {
+      "id": "brune",
+      "name": "Brune",
+      "swatch": "/media/kronos/metallique/brune-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "ME077",
+        "en": "ME077"
+      },
+      "image": 2
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "60x120 - 24\"x48\""
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/kronos/kronos-metallique-tranche/me075-1.webp",
+      "width": 450,
+      "height": 900,
+      "alt": {
+        "el": "Tranche Noir, διακοσμητικό",
+        "en": "Tranche Noir, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-metallique-tranche/me076-1.webp",
+      "width": 450,
+      "height": 900,
+      "alt": {
+        "el": "Tranche Lame, διακοσμητικό",
+        "en": "Tranche Lame, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-metallique-tranche/me077-1.webp",
+      "width": 450,
+      "height": 900,
+      "alt": {
+        "el": "Tranche Brune, διακοσμητικό",
+        "en": "Tranche Brune, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/kronos/kronos-metallique-tranche/me075-1.webp",
+      "width": 450,
+      "height": 900,
+      "alt": {
+        "el": "Tranche Noir, διακοσμητικό",
+        "en": "Tranche Noir, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

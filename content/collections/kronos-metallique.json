@@ -1,0 +1,481 @@
+{
+  "id": "kronos-metallique",
+  "slug": "kronos-metallique",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Kronos Ceramiche, Métallique Minimal, contemporary allure., catalogue (PDF)",
+      "file": "scraping/KRONOS/METALLIQUE/documents/catalogue.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/04/METALLIQUE.pdf",
+      "page": "PDF pages 4, 8",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, Métallique, technical sheet (PDF)",
+      "file": "scraping/KRONOS/METALLIQUE/documents/technical-features.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/4/2022/09/Metallique.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, website",
+      "file": null,
+      "url": "https://kronosceramiche.com/collections/metallique/",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "unknown": [
+    "No designer or year is printed.",
+    "No price, stock or delivery data is shown.",
+    "The codes are printed on the website's colour tables; each was checked against the catalogue's code tables, which print every one of them with the same colour.",
+    "The 60x120 tiles (ME020, ME022, ME025 to ME027) and the two mosaics (Mosaico Tessere 5x5, Mosaico Hexa) are not shown: the website prints them at 9 mm, the catalogue's code and packaging tables at 10 mm. The catalogue notes that some products are unavailable and that the updated range is on the website; the thickness waits for Kronos's answer.",
+    "The catalogue prints no thickness for the decors (Etnique, Celtique, Carre, Tranche, Texture Mix); the record shows the website's 9 mm.",
+    "The website prints ME066 as «caltique lame»; the catalogue prints «CELTIQUE LAME»: the record names its family Celtique.",
+    "Texture Mix Melange (ME044) is printed under every colour heading; the record shows it as a colourway of Texture Mix of its own, «Melange».",
+    "The catalogue also prints 120x120 and 80x80 Oxyde tiles, a Lame 60x120 (ME021), Battiscopa trims and the Asta Ottone and Asta Ferro profiles (ME055, ME056), which the website does not list; they are not shown.",
+    "The collection page's photographs print no captions and name no colour, so no photograph is tied to a colour or a size; the settings photographs are all upright, so the opening photograph is upright too.",
+    "The shade variation in the page's article data is not shown.",
+    "ME020 is not shown: the website prints Noir 60x120 - 24\"x48\" at 9 mm, the catalogue's code table (PDF pages 18 to 20, «10 mm - ⅜”») and packaging table (page 21) at 10 mm; it waits for Kronos's answer.",
+    "ME022 is not shown: the website prints Brune 60x120 - 24\"x48\" at 9 mm, the catalogue's code table (PDF pages 18 to 20, «10 mm - ⅜”») and packaging table (page 21) at 10 mm; it waits for Kronos's answer.",
+    "ME025 is not shown: the website prints Noir Oxyde 60x120 - 24\"x48\" at 9 mm, the catalogue's code table (PDF pages 18 to 20, «10 mm - ⅜”») and packaging table (page 21) at 10 mm; it waits for Kronos's answer.",
+    "ME026 is not shown: the website prints Lame Oxyde 60x120 - 24\"x48\" at 9 mm, the catalogue's code table (PDF pages 18 to 20, «10 mm - ⅜”») and packaging table (page 21) at 10 mm; it waits for Kronos's answer.",
+    "ME027 is not shown: the website prints Brune Oxyde 60x120 - 24\"x48\" at 9 mm, the catalogue's code table (PDF pages 18 to 20, «10 mm - ⅜”») and packaging table (page 21) at 10 mm; it waits for Kronos's answer.",
+    "ME045 is not shown: the website prints Mosaico Tessere 5x5 Noir at 9 mm, the catalogue's packaging table (PDF page 21, «30x30 - mosaico tessere») at 10 mm; it waits for Kronos's answer.",
+    "ME080 is not shown: the website prints Mosaico Hexa Noir at 9 mm, the catalogue's packaging table (PDF page 21, «32,2x31,1 mosaico hexa») at 10 mm; it waits for Kronos's answer.",
+    "ME046 is not shown: the website prints Mosaico Tessere 5x5 Lame at 9 mm, the catalogue's packaging table (PDF page 21, «30x30 - mosaico tessere») at 10 mm; it waits for Kronos's answer.",
+    "ME081 is not shown: the website prints Mosaico Hexa Lame at 9 mm, the catalogue's packaging table (PDF page 21, «32,2x31,1 mosaico hexa») at 10 mm; it waits for Kronos's answer.",
+    "ME047 is not shown: the website prints Mosaico Tessere 5x5 Brune at 9 mm, the catalogue's packaging table (PDF page 21, «30x30 - mosaico tessere») at 10 mm; it waits for Kronos's answer.",
+    "ME082 is not shown: the website prints Mosaico Hexa Brune at 9 mm, the catalogue's packaging table (PDF page 21, «32,2x31,1 mosaico hexa») at 10 mm; it waits for Kronos's answer.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Kronos Ceramiche, Metallique collection page (en): the first sentence of each of its two introduction paragraphs, shortened («new» and «exquisite» left out)) and awaits the owner's review."
+  ],
+  "name": "Metallique",
+  "brand": "kronos",
+  "category": "tiles",
+  "sub": "metal",
+  "summary": {
+    "el": "Πορσελανάτο με όψη μετάλλου, σε τρία χρώματα και δύο εκδοχές σχεδίου, με διακοσμητικά πλακίδια.",
+    "en": "Porcelain stoneware with a metal look, in three colours and two patterning versions, with decorative tiles."
+  },
+  "intro": {
+    "el": "Η συλλογή METALLIQUE, με όψη μετάλλου, γεννήθηκε από την επιθυμία να εξερευνήσει νέες διαστάσεις στον σχεδιασμό του πορσελανάτου. Τρία χρώματα σε δύο εκδοχές σχεδίου, με μεγάλη επιλογή διακοσμητικών πλακιδίων και συνδυασμών.",
+    "en": "The METALLIQUE collection, with its metal look, is driven by the desire to explore new dimensions in porcelain stoneware design. Three colours in two patterning versions, with a wide choice of decorative tiles and combinations."
+  },
+  "facts": [
+    {
+      "el": "6 χρώματα",
+      "en": "6 colours"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "120x280 - 48\"x112\""
+    }
+  ],
+  "colours": [
+    {
+      "id": "noir",
+      "name": "Noir",
+      "swatch": "/media/kronos/metallique/noir-1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "lame",
+      "name": "Lame",
+      "swatch": "/media/kronos/metallique/lame-1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "brune",
+      "name": "Brune",
+      "swatch": "/media/kronos/metallique/brune-1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "noir-oxyde",
+      "name": "Noir Oxyde",
+      "swatch": "/media/kronos/metallique/noir-oxyde-1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "lame-oxyde",
+      "name": "Lame Oxyde",
+      "swatch": "/media/kronos/metallique/lame-oxyde-1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "brune-oxyde",
+      "name": "Brune Oxyde",
+      "swatch": "/media/kronos/metallique/brune-oxyde-1.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [],
+  "formats": {
+    "_": [
+      {
+        "format": "120x280 - 48\"x112\"",
+        "thickness": 6,
+        "codes": {
+          "noir": "ME001",
+          "lame": "ME002",
+          "brune": "ME003",
+          "noir-oxyde": "ME005",
+          "lame-oxyde": "ME006",
+          "brune-oxyde": "ME007"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {},
+  "applications": [
+    "wall",
+    "floor"
+  ],
+  "thickness": [
+    6
+  ],
+  "formatGroups": [
+    "tile"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/kronos/metallique/rivestimento-camino-decoro-metallo.webp",
+      "width": 657,
+      "height": 800,
+      "alt": {
+        "el": "Πολυθρόνα δίπλα σε τζάκι, με τους τοίχους γύρω του σε πλακίδια Metallique όψης μετάλλου",
+        "en": "An armchair beside a fireplace, the walls around it in Metallique metal-look tiles"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/kronos/metallique/piastrelle-effetto-metallizzato.webp",
+      "width": 657,
+      "height": 800,
+      "alt": {
+        "el": "Γωνιά καθιστικού με πάγκο, τραπέζι και σκαμπό δίπλα σε ψηλό παράθυρο, με τοίχους Metallique σε μεγάλες πλάκες όψης μετάλλου",
+        "en": "A seating corner with a bench, a table and stools beside a tall window, its walls in Metallique large metal-look slabs"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "Métallique"
+    ],
+    "source": {
+      "el": "Kronos, τεχνικό φύλλο «Métallique», σελίδα PDF 1",
+      "en": "Kronos, technical sheet «Métallique», PDF page 1"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Ποιότητα επιφάνειας",
+          "en": "SURFACE QUALITY"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Μέγιστη απόκλιση ευθύτητας σε %",
+          "en": "MAXIMUM STRAIGHTNESS DEVIATION IN %"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,1 %"
+        ]
+      },
+      {
+        "label": {
+          "el": "Επιτρεπόμενη απόκλιση, σε %, του μέσου πάχους κάθε πλακιδίου από τη διάσταση παραγωγής",
+          "en": "ADMITTED DEVIATION, IN %, OF THE AVERAGE THICKNESS OF EACH TILE FROM THE PRODUCTION DIMENSIONS"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 5 %"
+        ]
+      },
+      {
+        "label": {
+          "el": "Μέγιστη απόκλιση ορθογωνιότητας σε %",
+          "en": "MAXIMUM RIGHT-ANGLE DEVIATION IN %"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,2 %"
+        ]
+      },
+      {
+        "label": {
+          "el": "Επιπεδότητα",
+          "en": "FLATNESS"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,2 %"
+        ]
+      },
+      {
+        "label": {
+          "el": "Μήκος και πλάτος",
+          "en": "LENGTH AND WIDTH"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,15 %"
+        ]
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση",
+          "en": "WATER ABSORPTION"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          {
+            "el": "μέση τιμή 0,08%",
+            "en": "average value 0,08%"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη",
+          "en": "BENDING STRENGTH"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "μέση τιμή 52 N/mm²",
+            "en": "average value 52 N/mm²"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κρούση",
+          "en": "IMPACT RESISTANCE"
+        },
+        "norm": "ISO 10545-5",
+        "values": [
+          "0,88"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε βαθιά τριβή",
+          "en": "RESISTANCE TO DEEP ABRASION"
+        },
+        "norm": "ISO 10545-6",
+        "values": [
+          "<128 mm³"
+        ]
+      },
+      {
+        "label": {
+          "el": "Συντελεστής γραμμικής θερμικής διαστολής",
+          "en": "COEFFICIENT OF LINEAR THERMAL-EXPANSION"
+        },
+        "norm": "ISO 10545-8",
+        "values": [
+          "α=7x10⁻⁶/°C⁻¹"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "THERMAL SHOCK RESISTANCE"
+        },
+        "norm": "ISO 10545-9",
+        "values": [
+          {
+            "el": "Καμία φθορά",
+            "en": "NO DAMAGE"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "FROST RESISTANCE"
+        },
+        "norm": "ISO 10545-12",
+        "values": [
+          {
+            "el": "Καμία φθορά",
+            "en": "NO DAMAGE"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά",
+          "en": "CHEMICAL RESISTANCE"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "UA - UBL - UHB"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "RESISTANCE TO STAIN"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          {
+            "el": "Κλάση 5",
+            "en": "Classe 5"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη φωτιά",
+          "en": "FIRE RESISTANCE"
+        },
+        "norm": "EN 13501 - 1",
+        "values": [
+          {
+            "el": "Κλάση A1 - A1 FL",
+            "en": "CLASSE A1 - A1 FL"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "SLIP RESISTANCE"
+        },
+        "norm": "B.C.R. C.A. B.C.R. G.B D. M. 236 DEL 4.6 1989",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "CONF"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "SLIP RESISTANCE"
+        },
+        "norm": "ASTM C 1028/07 BOT 3000",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "CONF"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "SLIP RESISTANCE"
+        },
+        "norm": "ANSI A137.1 BOT 3000",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "CONF"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "SLIP RESISTANCE"
+        },
+        "norm": "DIN 51130",
+        "values": [
+          "R9"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "SLIP RESISTANCE"
+        },
+        "norm": "ENV 12633",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "CONF"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "SLIP RESISTANCE"
+        },
+        "norm": "UNI EN 13036 - 4 2011",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "CONF"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Σταθερότητα χρώματος στο φως και στην υπεριώδη ακτινοβολία",
+          "en": "COLOUR STABILITY ON EXPOSURE TO LIGHT AND UV RAYS"
+        },
+        "norm": "DIN 51094",
+        "values": [
+          {
+            "el": "Συμμορφώνεται με το πρότυπο, χωρίς μεταβολή",
+            "en": "COMPLIES WITH STANDARD, NO VARIATION"
+          }
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Metallique",
+        "en": "Metallique catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Kronos 2 ceramiche S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Metallique",
+        "en": "Metallique technical characteristics"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Kronos 2 ceramiche S.p.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}
