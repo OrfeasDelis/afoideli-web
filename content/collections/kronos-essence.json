@@ -19,14 +19,12 @@
   "unknown": [
     "No designer or year is printed.",
     "No price, stock or delivery data is shown.",
+    "Thickness: the website prints Chevron 9x58,5 (ES110 to ES112) at 9 mm, the catalogue Essence Simply wood at 10 mm (PDF pages 45 to 47); the record shows the website's 9 mm on the owner's word of 2026-12-05 («Trust the website, 9 mm», his answer to whether the records should show the website's 9 mm, show it with a flag, or hide the codes until Kronos answers; the newest catalogues, Nativa's of 2024 and Materia's of 2025, print 9 mm as the website does).",
     "The collection page links no technical sheet, so the record shows no technical table; the catalogue prints a technical table of its own (PDF page 51), which has not been read into the record.",
     "The codes shown are printed in the website's colour tables; the catalogue's code tables print each with the same colour and size (they name the striped slabs «Light Strip» and «Dark Strip», the website «strip light» and «strip dark»).",
     "The catalogue prints three Close trims (ES080 to ES082, 3x60) that the website does not list; they are not shown.",
     "The collection page's photographs print no captions and name no colour, so no photograph is tied to a colour or a size.",
     "The shade variation (chromatic_variation in the page's article data) is not shown.",
-    "ES110 (Chevron Pure 9x58,5 - 3 1/2\"x23\") is not shown: the website prints it at 9 mm, the catalogue Essence Simply wood at 10 mm (PDF pages 45 to 47); it waits for Kronos's answer.",
-    "ES111 (Chevron Ambre 9x58,5 - 3 1/2\"x23\") is not shown: the website prints it at 9 mm, the catalogue Essence Simply wood at 10 mm (PDF pages 45 to 47); it waits for Kronos's answer.",
-    "ES112 (Chevron Musk 9x58,5 - 3 1/2\"x23\") is not shown: the website prints it at 9 mm, the catalogue Essence Simply wood at 10 mm (PDF pages 45 to 47); it waits for Kronos's answer.",
     "The source prints no Greek: the Greek copy of this record translates its English text (Kronos Ceramiche, Essence collection page (en): its introduction's two paragraphs, shortened («timeless», «supreme» and «transforms rooms into places of pure elegance» trimmed from the first; «Perfect» from the second)) and awaits the owner's review."
   ],
   "name": "Essence",
@@ -57,7 +55,7 @@
         "el": "Μεγέθη",
         "en": "Sizes"
       },
-      "value": "120x280 - 48\"x112\" · 26,5x180 - 10 1/2\"x72\" · 20x120 - 8\"x48\" · 26,5x180 - 10 1/2\"x72\" Grip · 20x120 - 8\"x48\" Grip"
+      "value": "120x280 - 48\"x112\" · 26,5x180 - 10 1/2\"x72\" · 20x120 - 8\"x48\" · 9x58,5 - 3 1/2\"x23\" · 26,5x180 - 10 1/2\"x72\" Grip · 20x120 - 8\"x48\" Grip"
     }
   ],
   "colours": [
@@ -146,6 +144,15 @@
           "pure": "ES035",
           "ambre": "ES036",
           "musk": "ES037"
+        }
+      },
+      {
+        "format": "9x58,5 - 3 1/2\"x23\"",
+        "thickness": 9,
+        "codes": {
+          "pure": "ES110",
+          "ambre": "ES111",
+          "musk": "ES112"
         }
       },
       {

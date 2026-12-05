@@ -170,6 +170,7 @@
   "unknown": [
     "No designer or year is printed.",
     "No price, stock or delivery data is shown.",
+    "Thickness: the website's tables print every Terra Crea article but the 6 mm 120x280 and the 20 mm SKE 2.0 rows at «Thickness mm: 9»; the catalogue TERRA CREA CLAY TEXTURE (code table, PDF page 53; packaging table, PDF page 55) and the technical sheet (columns «NATURALE 10MM», «RUDE 10MM», «SPAKKO 10MM») print 10 mm for the same articles. The record shows the website's 9 mm on the owner's word of 2026-12-05 («Trust the website, 9 mm», his answer to whether the records should show the website's 9 mm, show it with a flag, or hide the codes until Kronos answers; the newest catalogues, Nativa's of 2024 and Materia's of 2025, print 9 mm as the website does).",
     "The codes are the website's; each was checked against the catalogue's code table (PDF page 53), which prints all 105 with the same colour.",
     "The catalogue also prints pieces the website does not list (Battiscopa, the «Elle» corner pieces, Block 2.0 and Battiscopa 2.0, SKE 2.0 80x80): the record shows only what the website lists.",
     "The settings photographs print no captions and name no colour, so no photograph is tied to a colour or a size.",
@@ -180,7 +181,8 @@
     "Phase 2 (builder d, 2026-12-05): sub «concrete» from the page's article data (effect «concrete» on all 105 articles); the copy speaks of clay and earth (the catalogue's «CLAY TEXTURE»), so «terracotta» is the other reading.",
     "Cross-check: crosscheck.build.json found 105 codes ok, no mismatch, none missing. Beyond it, the rendered code table (PDF page 53) was compared row by row: all codes and colours agree; the 7,5x15 inch size and the 9/10 mm thickness differ (withheld and flags).",
     "Media seen 2026-12-05 in a contact sheet of the 23 settings and page pictures: card Terra-Crea_3 (bedroom), hero Terra-Crea_2 (pool terrace, 1200x740).",
-    "Applications: the page prints none; the catalogue's captions (FLOOR, WALL, SWIMMING POOL…) describe its own photographs and were not collected."
+    "Applications: the page prints none; the catalogue's captions (FLOOR, WALL, SWIMMING POOL…) describe its own photographs and were not collected.",
+    "2026-12-05, after phase 2 (orchestrator): the 9 mm / 10 mm conflict settled on the owner's word («Trust the website, 9 mm»): the codes withheld for it are shown and the thickness flag removed; the unknown sentence says so."
   ],
   "technical": {
     "source": {
@@ -294,8 +296,5 @@
       "code": "TE110",
       "note": "TE110 is not shown: the website prints it as 7,5x15 Spakko with the inch size «3\"x12\"» (the 7,5x30's), while TE106 of the same size is printed «3\"x6\"»; the catalogue's code table (PDF page 53, catalogue page 103) prints TE106 to TE110 together under «7,5x15 - 3\"x6\"», and its packaging table (PDF page 55) «SPAKKO 7,5x15 - 3\"x6\"». It waits for Kronos's correction of the website."
     }
-  ],
-  "flags": [
-    "Thickness: the website's tables print every Terra Crea article but the 6 mm 120x280 and the 20 mm SKE 2.0 rows at «Thickness mm: 9»; the catalogue (TERRA CREA CLAY TEXTURE, code table PDF page 53 and packaging table PDF page 55: «10 mm NATURALE», «RUDE», «10 mm SPAKKO», thickness 10) and the technical sheet (columns «NATURALE 10MM», «RUDE 10MM», «SPAKKO 10MM») print 10 mm for the same articles. The record shows the website's 9 mm; Kronos should confirm which is current before it is published."
   ]
 }

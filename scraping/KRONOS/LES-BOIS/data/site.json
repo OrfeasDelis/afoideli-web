@@ -193,6 +193,7 @@
   "unknown": [
     "No designer or year is printed.",
     "No price, stock or delivery data is shown.",
+    "Thickness: the website's tables print every Les Bois article but the 2.0 rows at «Thickness mm: 9»; the catalogue LES BOIS WOOD POETRY (PDF page 4, «SIZES 10 mm», and the packaging table on PDF page 49) prints 10 mm. The record shows the website's 9 mm on the owner's word of 2026-12-05 («Trust the website, 9 mm», his answer to whether the records should show the website's 9 mm, show it with a flag, or hide the codes until Kronos answers; the newest catalogues, Nativa's of 2024 and Materia's of 2025, print 9 mm as the website does).",
     "The codes are the website's, cross-checked against the catalogue's code tables (PDF pages 46 to 48); LB136 (Slavonia 10x60) is not printed in the catalogue.",
     "The catalogue prints a fifth colour, Sarawa, and «5 intense shades», and more pieces (80x180, 60x120, 20x60, 20x40, Louvre, Villandry, Chevron, battiscopa, brass strips, the 2 cm Chevry): the record shows only the four colours and the articles the website lists.",
     "The settings photographs print no captions and name no colour, so no photograph is tied to a colour or a size.",
@@ -206,7 +207,8 @@
     "The 2.0 (20 mm) rows: the website prints their finishing «grip»; the catalogue's «2 CM» page (PDF page 48) prints «SLAVONIA 2.0 rett» (8058, LB081, LB126) and «COBOLO 2.0 rett» (LB130), with no grip; the record follows the website, as Pierre Vive did. 8058 is printed so (no LB prefix) on both.",
     "Variants kept from the skeleton: Baguette 3d «Mo-Cobolo» (LB049, catalogue «BAGUETTE 3D MO-COB.»), Batonnet Dark 3d «Dark» (LB051), Chevry Mix Dark «Dark» (LB101).",
     "Media seen 2026-12-05 in a contact sheet of the 39 settings and page pictures: card wood-effect-tiles (dining room before a garden), hero wood-type-tiles-design (restaurant, 1111x800). The living room light-wood-look-porcelain-tiles-for-floors was set aside: its grey floor may be Sarawa, which the website does not list.",
-    "Applications: the page prints none; none collected."
+    "Applications: the page prints none; none collected.",
+    "2026-12-05, after phase 2 (orchestrator): the 9 mm / 10 mm conflict settled on the owner's word («Trust the website, 9 mm»): the codes withheld for it are shown and the thickness flag removed; the unknown sentence says so."
   ],
   "technical": {
     "source": {
@@ -280,8 +282,5 @@
         "note": "An SKE 2.0 raised-floor row (EN 12825, EN 1339), printed for SKE 2.0 alone; not shown, as for Pierre Vive."
       }
     ]
-  },
-  "flags": [
-    "Thickness: the website's tables print every Les Bois article but the 2.0 rows at «Thickness mm: 9»; the catalogue (LES BOIS WOOD POETRY, PDF page 4 «SIZES 10 mm» and the packaging table on PDF page 49, «10 mm» for every 9 mm size and piece but Baguette 3D) prints 10 mm. The record shows the website's 9 mm; Kronos should confirm which is current before it is published."
-  ]
+  }
 }

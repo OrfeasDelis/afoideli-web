@@ -1,0 +1,152 @@
+{
+  "id": "kronos-prima-materia-3x3-mix",
+  "slug": "kronos-prima-materia-3x3-mix",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Kronos Ceramiche, PRIMA MATERIA CONCRETE . PATTERN . TEXTURE, catalogue (PDF)",
+      "file": "scraping/KRONOS/PRIMA-MATERIA/documents/catalogue.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/04/PRIMA-MATERIA.pdf",
+      "page": "PDF pages 6, 7",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, PRIMA MATERIA TECHNICAL CHARACTERISTICS, technical sheet (PDF)",
+      "file": "scraping/KRONOS/PRIMA-MATERIA/documents/technical-features.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/09/Prima-Materia.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, website",
+      "file": null,
+      "url": "https://kronosceramiche.com/collections/prima-materia/",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "3x3 Mix",
+  "brand": "kronos",
+  "collection": "kronos-prima-materia",
+  "category": "tiles",
+  "type": {
+    "el": "Ψηφιδωτό",
+    "en": "Mosaic"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "30x30 - 12\"x12\"",
+      "thickness": 9,
+      "codes": {
+        "cemento": "8195",
+        "cenere": "8196",
+        "sandalo": "8198"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "cemento",
+      "name": "Cemento",
+      "swatch": "/media/kronos/prima-materia/cemento-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "8195",
+        "en": "8195"
+      },
+      "image": 0
+    },
+    {
+      "id": "cenere",
+      "name": "Cenere",
+      "swatch": "/media/kronos/prima-materia/cenere-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "8196",
+        "en": "8196"
+      },
+      "image": 1
+    },
+    {
+      "id": "sandalo",
+      "name": "Sandalo",
+      "swatch": "/media/kronos/prima-materia/sandalo-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "8198",
+        "en": "8198"
+      },
+      "image": 2
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "30x30 - 12\"x12\""
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/kronos/kronos-prima-materia-3x3-mix/8195-1.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "3x3 Mix Cemento, ψηφιδωτό",
+        "en": "3x3 Mix Cemento, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-prima-materia-3x3-mix/8196-1.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "3x3 Mix Cenere, ψηφιδωτό",
+        "en": "3x3 Mix Cenere, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-prima-materia-3x3-mix/8198-1.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "3x3 Mix Sandalo, ψηφιδωτό",
+        "en": "3x3 Mix Sandalo, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/kronos/kronos-prima-materia-3x3-mix/8195-1.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "3x3 Mix Cemento, ψηφιδωτό",
+        "en": "3x3 Mix Cemento, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

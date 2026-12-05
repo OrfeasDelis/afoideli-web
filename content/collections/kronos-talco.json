@@ -14,18 +14,11 @@
     "No designer or year is printed.",
     "No price, stock or delivery data is shown.",
     "The page links no technical sheet and no catalogue of its own: its «Download Catalog» is Prima Materia's catalogue, which this record does not offer. Prima Materia's technical sheet names Talco only in its shade-variation legend (V1), and that catalogue's slip resistance row prints «R9 talco»; neither is shown here.",
-    "The page's seven codes (the 60x120 tile 4251, the decors Linee, Degrade and Rombi, the mosaics Tessere 2x2, 2x4 and 2x120) are not shown: the page prints them at 9 mm, the catalogue it links (Prima Materia's, PDF pages 42 and 43) at 10 mm. That catalogue notes that some products are unavailable and that the updated range is on the website; the thickness waits for Kronos's answer.",
+    "Thickness: the page prints its seven codes (the 60x120 tile 4251, the decors Linee, Degrade and Rombi, the mosaics Tessere 2x2, 2x4 and 2x120) at 9 mm, the catalogue it links (Prima Materia's, PDF pages 42 and 43) at 10 mm; that catalogue notes that some products are unavailable and that the updated range is on the website. The record shows the website's 9 mm on the owner's word of 2026-12-05 («Trust the website, 9 mm», his answer to whether the records should show the website's 9 mm, show it with a flag, or hide the codes until Kronos answers; the newest catalogues, Nativa's of 2024 and Materia's of 2025, print 9 mm as the website does).",
     "Prima Materia's catalogue also prints a Talco 30x120 (4252) and 6 mm MAXI sizes 120x240 and 120x120 (4273, 4274) that the Talco page does not list; they are not shown.",
     "The page prints no material look («effect») for Talco; the record files it under concrete look (see the sidecar's notes), a reading that awaits the owner's review.",
     "The collection page's photographs print no captions and name no colour, so no photograph is tied to a size; the grey floors beside the white Talco walls are not named.",
     "The shade variation (v1 in the page's article data) is not shown.",
-    "4251 is not shown: the Talco page prints Talco 60x120 - 24\"x48\" at 9 mm; the catalogue it links, Prima Materia's (PDF page 42, «SPESSORE / THICKNESS 10 mm», and the packaging table on page 43), at 10 mm; it waits for Kronos's answer.",
-    "4254 is not shown: the Talco page prints Talco Linee at 9 mm; the catalogue it links, Prima Materia's (PDF page 42, «SPESSORE / THICKNESS 10 mm», and the packaging table on page 43), at 10 mm; it waits for Kronos's answer.",
-    "4255 is not shown: the Talco page prints Talco Degrade at 9 mm; the catalogue it links, Prima Materia's (PDF page 42, «SPESSORE / THICKNESS 10 mm», and the packaging table on page 43), at 10 mm; it waits for Kronos's answer.",
-    "4259 is not shown: the Talco page prints Talco Rombi at 9 mm; the catalogue it links, Prima Materia's (PDF page 42, «SPESSORE / THICKNESS 10 mm», and the packaging table on page 43), at 10 mm; it waits for Kronos's answer.",
-    "4256 is not shown: the Talco page prints Talco Mosaico Tessere 2x2 at 9 mm; the catalogue it links, Prima Materia's (PDF page 42, «SPESSORE / THICKNESS 10 mm», and the packaging table on page 43), at 10 mm; it waits for Kronos's answer.",
-    "4257 is not shown: the Talco page prints Talco Mosaico Tessere 2x4 at 9 mm; the catalogue it links, Prima Materia's (PDF page 42, «SPESSORE / THICKNESS 10 mm», and the packaging table on page 43), at 10 mm; it waits for Kronos's answer.",
-    "4258 is not shown: the Talco page prints Talco Mosaico Tessere 2x120 at 9 mm; the catalogue it links, Prima Materia's (PDF page 42, «SPESSORE / THICKNESS 10 mm», and the packaging table on page 43), at 10 mm; it waits for Kronos's answer.",
     "The source prints no Greek: the Greek copy of this record translates its English text (Kronos Ceramiche, Talco collection page (en): the first two sentences of its introduction, shortened («new» and «essential» left out)) and awaits the owner's review."
   ],
   "name": "Talco",
@@ -46,7 +39,15 @@
       "en": "1 colour"
     }
   ],
-  "keyFacts": [],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "60x120 - 24\"x48\""
+    }
+  ],
   "colours": [
     {
       "id": "talco",
@@ -56,11 +57,23 @@
     }
   ],
   "surfaces": [],
-  "formats": {},
+  "formats": {
+    "_": [
+      {
+        "format": "60x120 - 24\"x48\"",
+        "thickness": 9,
+        "codes": {
+          "talco": "4251"
+        }
+      }
+    ]
+  },
   "formatLegend": [],
   "material": {},
   "applications": [],
-  "thickness": [],
+  "thickness": [
+    9
+  ],
   "formatGroups": [
     "tile"
   ],

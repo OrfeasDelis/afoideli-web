@@ -28,24 +28,13 @@
     "No designer or year is printed.",
     "No price, stock or delivery data is shown.",
     "The codes are printed on the website's colour tables; each was checked against the catalogue's code tables, which print every one of them with the same colour.",
-    "The 60x120 tiles (ME020, ME022, ME025 to ME027) and the two mosaics (Mosaico Tessere 5x5, Mosaico Hexa) are not shown: the website prints them at 9 mm, the catalogue's code and packaging tables at 10 mm. The catalogue notes that some products are unavailable and that the updated range is on the website; the thickness waits for Kronos's answer.",
+    "Thickness: the website prints the 60x120 tiles (ME020, ME022, ME025 to ME027) and the two mosaics (Mosaico Tessere 5x5, Mosaico Hexa) at 9 mm, the catalogue's code and packaging tables (PDF pages 18 to 21) at 10 mm; the catalogue notes that some products are unavailable and that the updated range is on the website. The record shows the website's 9 mm on the owner's word of 2026-12-05 («Trust the website, 9 mm», his answer to whether the records should show the website's 9 mm, show it with a flag, or hide the codes until Kronos answers; the newest catalogues, Nativa's of 2024 and Materia's of 2025, print 9 mm as the website does).",
     "The catalogue prints no thickness for the decors (Etnique, Celtique, Carre, Tranche, Texture Mix); the record shows the website's 9 mm.",
     "The website prints ME066 as «caltique lame»; the catalogue prints «CELTIQUE LAME»: the record names its family Celtique.",
     "Texture Mix Melange (ME044) is printed under every colour heading; the record shows it as a colourway of Texture Mix of its own, «Melange».",
     "The catalogue also prints 120x120 and 80x80 Oxyde tiles, a Lame 60x120 (ME021), Battiscopa trims and the Asta Ottone and Asta Ferro profiles (ME055, ME056), which the website does not list; they are not shown.",
     "The collection page's photographs print no captions and name no colour, so no photograph is tied to a colour or a size; the settings photographs are all upright, so the opening photograph is upright too.",
     "The shade variation in the page's article data is not shown.",
-    "ME020 is not shown: the website prints Noir 60x120 - 24\"x48\" at 9 mm, the catalogue's code table (PDF pages 18 to 20, «10 mm - ⅜”») and packaging table (page 21) at 10 mm; it waits for Kronos's answer.",
-    "ME022 is not shown: the website prints Brune 60x120 - 24\"x48\" at 9 mm, the catalogue's code table (PDF pages 18 to 20, «10 mm - ⅜”») and packaging table (page 21) at 10 mm; it waits for Kronos's answer.",
-    "ME025 is not shown: the website prints Noir Oxyde 60x120 - 24\"x48\" at 9 mm, the catalogue's code table (PDF pages 18 to 20, «10 mm - ⅜”») and packaging table (page 21) at 10 mm; it waits for Kronos's answer.",
-    "ME026 is not shown: the website prints Lame Oxyde 60x120 - 24\"x48\" at 9 mm, the catalogue's code table (PDF pages 18 to 20, «10 mm - ⅜”») and packaging table (page 21) at 10 mm; it waits for Kronos's answer.",
-    "ME027 is not shown: the website prints Brune Oxyde 60x120 - 24\"x48\" at 9 mm, the catalogue's code table (PDF pages 18 to 20, «10 mm - ⅜”») and packaging table (page 21) at 10 mm; it waits for Kronos's answer.",
-    "ME045 is not shown: the website prints Mosaico Tessere 5x5 Noir at 9 mm, the catalogue's packaging table (PDF page 21, «30x30 - mosaico tessere») at 10 mm; it waits for Kronos's answer.",
-    "ME080 is not shown: the website prints Mosaico Hexa Noir at 9 mm, the catalogue's packaging table (PDF page 21, «32,2x31,1 mosaico hexa») at 10 mm; it waits for Kronos's answer.",
-    "ME046 is not shown: the website prints Mosaico Tessere 5x5 Lame at 9 mm, the catalogue's packaging table (PDF page 21, «30x30 - mosaico tessere») at 10 mm; it waits for Kronos's answer.",
-    "ME081 is not shown: the website prints Mosaico Hexa Lame at 9 mm, the catalogue's packaging table (PDF page 21, «32,2x31,1 mosaico hexa») at 10 mm; it waits for Kronos's answer.",
-    "ME047 is not shown: the website prints Mosaico Tessere 5x5 Brune at 9 mm, the catalogue's packaging table (PDF page 21, «30x30 - mosaico tessere») at 10 mm; it waits for Kronos's answer.",
-    "ME082 is not shown: the website prints Mosaico Hexa Brune at 9 mm, the catalogue's packaging table (PDF page 21, «32,2x31,1 mosaico hexa») at 10 mm; it waits for Kronos's answer.",
     "The source prints no Greek: the Greek copy of this record translates its English text (Kronos Ceramiche, Metallique collection page (en): the first sentence of each of its two introduction paragraphs, shortened («new» and «exquisite» left out)) and awaits the owner's review."
   ],
   "name": "Metallique",
@@ -69,10 +58,10 @@
   "keyFacts": [
     {
       "label": {
-        "el": "Μέγεθος",
-        "en": "Size"
+        "el": "Μεγέθη",
+        "en": "Sizes"
       },
-      "value": "120x280 - 48\"x112\""
+      "value": "120x280 - 48\"x112\" · 60x120 - 24\"x48\""
     }
   ],
   "colours": [
@@ -127,6 +116,17 @@
           "lame-oxyde": "ME006",
           "brune-oxyde": "ME007"
         }
+      },
+      {
+        "format": "60x120 - 24\"x48\"",
+        "thickness": 9,
+        "codes": {
+          "noir": "ME020",
+          "brune": "ME022",
+          "noir-oxyde": "ME025",
+          "lame-oxyde": "ME026",
+          "brune-oxyde": "ME027"
+        }
       }
     ]
   },
@@ -137,7 +137,8 @@
     "floor"
   ],
   "thickness": [
-    6
+    6,
+    9
   ],
   "formatGroups": [
     "tile"

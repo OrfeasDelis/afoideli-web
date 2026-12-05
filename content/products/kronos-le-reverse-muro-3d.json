@@ -1,0 +1,175 @@
+{
+  "id": "kronos-le-reverse-muro-3d",
+  "slug": "kronos-le-reverse-muro-3d",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Kronos Ceramiche, LE REVERSE STONE PROJECT, catalogue (PDF)",
+      "file": "scraping/KRONOS/LE-REVERSE/documents/catalogue.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/04/Le-Reverse.pdf",
+      "page": "PDF pages 3, 7, 9, 34, 45",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, LE REVERSE - CHARACTERISTICS OR PROPERTIES, technical sheet (PDF)",
+      "file": "scraping/KRONOS/LE-REVERSE/documents/technical-features.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/09/Le-Reverse.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, website",
+      "file": null,
+      "url": "https://kronosceramiche.com/collections/le-reverse/",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Muro 3d",
+  "brand": "kronos",
+  "collection": "kronos-le-reverse",
+  "category": "tiles",
+  "type": {
+    "el": "Τρισδιάστατο διακοσμητικό",
+    "en": "3D decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "29x33 - 11 1/2\"x13\"",
+      "thickness": 9,
+      "codes": {
+        "opal": "RS166",
+        "dune": "RS167",
+        "taupe": "RS168",
+        "nuit": "RS169"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "opal",
+      "name": "Opal",
+      "swatch": "/media/kronos/le-reverse/opal-elegance-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "RS166",
+        "en": "RS166"
+      },
+      "image": 0
+    },
+    {
+      "id": "dune",
+      "name": "Dune",
+      "swatch": "/media/kronos/le-reverse/dune-elegance-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "RS167",
+        "en": "RS167"
+      },
+      "image": 1
+    },
+    {
+      "id": "taupe",
+      "name": "Taupe",
+      "swatch": "/media/kronos/le-reverse/taupe-elegance-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "RS168",
+        "en": "RS168"
+      },
+      "image": 2
+    },
+    {
+      "id": "nuit",
+      "name": "Nuit",
+      "swatch": "/media/kronos/le-reverse/nuit-elegance-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "RS169",
+        "en": "RS169"
+      },
+      "image": 3
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "29x33 - 11 1/2\"x13\""
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/kronos/kronos-le-reverse-muro-3d/rs166-1.webp",
+      "width": 900,
+      "height": 791,
+      "alt": {
+        "el": "Muro 3d Opal, τρισδιάστατο διακοσμητικό",
+        "en": "Muro 3d Opal, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-le-reverse-muro-3d/rs167-1.webp",
+      "width": 900,
+      "height": 791,
+      "alt": {
+        "el": "Muro 3d Dune, τρισδιάστατο διακοσμητικό",
+        "en": "Muro 3d Dune, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-le-reverse-muro-3d/rs168-1.webp",
+      "width": 900,
+      "height": 791,
+      "alt": {
+        "el": "Muro 3d Taupe, τρισδιάστατο διακοσμητικό",
+        "en": "Muro 3d Taupe, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-le-reverse-muro-3d/rs169-1.webp",
+      "width": 900,
+      "height": 791,
+      "alt": {
+        "el": "Muro 3d Nuit, τρισδιάστατο διακοσμητικό",
+        "en": "Muro 3d Nuit, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/kronos/kronos-le-reverse-muro-3d/rs166-1.webp",
+      "width": 900,
+      "height": 791,
+      "alt": {
+        "el": "Muro 3d Opal, τρισδιάστατο διακοσμητικό",
+        "en": "Muro 3d Opal, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

@@ -1,0 +1,175 @@
+{
+  "id": "kronos-le-reverse-mosaico",
+  "slug": "kronos-le-reverse-mosaico",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Kronos Ceramiche, LE REVERSE STONE PROJECT, catalogue (PDF)",
+      "file": "scraping/KRONOS/LE-REVERSE/documents/catalogue.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/04/Le-Reverse.pdf",
+      "page": "PDF pages 3, 7, 9, 34, 45",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, LE REVERSE - CHARACTERISTICS OR PROPERTIES, technical sheet (PDF)",
+      "file": "scraping/KRONOS/LE-REVERSE/documents/technical-features.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/09/Le-Reverse.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, website",
+      "file": null,
+      "url": "https://kronosceramiche.com/collections/le-reverse/",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Mosaico",
+  "brand": "kronos",
+  "collection": "kronos-le-reverse",
+  "category": "tiles",
+  "type": {
+    "el": "Ψηφιδωτό",
+    "en": "Mosaic"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "30x30 - 12\"x12\"",
+      "thickness": 9,
+      "codes": {
+        "opal": "RS156",
+        "dune": "RS157",
+        "taupe": "RS158",
+        "nuit": "RS159"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "opal",
+      "name": "Opal",
+      "swatch": "/media/kronos/le-reverse/opal-elegance-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "RS156",
+        "en": "RS156"
+      },
+      "image": 0
+    },
+    {
+      "id": "dune",
+      "name": "Dune",
+      "swatch": "/media/kronos/le-reverse/dune-elegance-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "RS157",
+        "en": "RS157"
+      },
+      "image": 1
+    },
+    {
+      "id": "taupe",
+      "name": "Taupe",
+      "swatch": "/media/kronos/le-reverse/taupe-elegance-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "RS158",
+        "en": "RS158"
+      },
+      "image": 2
+    },
+    {
+      "id": "nuit",
+      "name": "Nuit",
+      "swatch": "/media/kronos/le-reverse/nuit-elegance-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "RS159",
+        "en": "RS159"
+      },
+      "image": 3
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "30x30 - 12\"x12\""
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/kronos/kronos-le-reverse-mosaico/rs156-1.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Mosaico Opal, ψηφιδωτό",
+        "en": "Mosaico Opal, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-le-reverse-mosaico/rs157-1.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Mosaico Dune, ψηφιδωτό",
+        "en": "Mosaico Dune, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-le-reverse-mosaico/rs158-1.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Mosaico Taupe, ψηφιδωτό",
+        "en": "Mosaico Taupe, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-le-reverse-mosaico/rs159-1.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Mosaico Nuit, ψηφιδωτό",
+        "en": "Mosaico Nuit, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/kronos/kronos-le-reverse-mosaico/rs156-1.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Mosaico Opal, ψηφιδωτό",
+        "en": "Mosaico Opal, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

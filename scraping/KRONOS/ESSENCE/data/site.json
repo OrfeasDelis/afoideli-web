@@ -159,6 +159,7 @@
   "unknown": [
     "No designer or year is printed.",
     "No price, stock or delivery data is shown.",
+    "Thickness: the website prints Chevron 9x58,5 (ES110 to ES112) at 9 mm, the catalogue Essence Simply wood at 10 mm (PDF pages 45 to 47); the record shows the website's 9 mm on the owner's word of 2026-12-05 («Trust the website, 9 mm», his answer to whether the records should show the website's 9 mm, show it with a flag, or hide the codes until Kronos answers; the newest catalogues, Nativa's of 2024 and Materia's of 2025, print 9 mm as the website does).",
     "The collection page links no technical sheet, so the record shows no technical table; the catalogue prints a technical table of its own (PDF page 51), which has not been read into the record.",
     "The codes shown are printed in the website's colour tables; the catalogue's code tables print each with the same colour and size (they name the striped slabs «Light Strip» and «Dark Strip», the website «strip light» and «strip dark»).",
     "The catalogue prints three Close trims (ES080 to ES082, 3x60) that the website does not list; they are not shown.",
@@ -171,20 +172,7 @@
     "sub «wood»: every article's effect in the page's article data is «wood», and the copy speaks of wood.",
     "formatGroups: «slab» added for the 120x280 6 mm rows, as Pierre Vive did.",
     "Media: card Essence_11 (living room, wood-look plank floor) and hero Essence_2 (living room, 1297×800), chosen after looking at the fourteen settings photographs; the alt names no colour.",
-    "Listellato (the catalogue's «Mosaico Listellato», a Mosaics-tab row) is typed «Strip», as the brief asks for a listellato."
-  ],
-  "withheld": [
-    {
-      "code": "ES110",
-      "note": "ES110 (Chevron Pure 9x58,5 - 3 1/2\"x23\") is not shown: the website prints it at 9 mm, the catalogue Essence Simply wood at 10 mm (PDF pages 45 to 47); it waits for Kronos's answer."
-    },
-    {
-      "code": "ES111",
-      "note": "ES111 (Chevron Ambre 9x58,5 - 3 1/2\"x23\") is not shown: the website prints it at 9 mm, the catalogue Essence Simply wood at 10 mm (PDF pages 45 to 47); it waits for Kronos's answer."
-    },
-    {
-      "code": "ES112",
-      "note": "ES112 (Chevron Musk 9x58,5 - 3 1/2\"x23\") is not shown: the website prints it at 9 mm, the catalogue Essence Simply wood at 10 mm (PDF pages 45 to 47); it waits for Kronos's answer."
-    }
+    "Listellato (the catalogue's «Mosaico Listellato», a Mosaics-tab row) is typed «Strip», as the brief asks for a listellato.",
+    "2026-12-05, after phase 2 (orchestrator): the 9 mm / 10 mm conflict settled on the owner's word («Trust the website, 9 mm»): the codes withheld for it are shown and the thickness flag removed; the unknown sentence says so."
   ]
 }

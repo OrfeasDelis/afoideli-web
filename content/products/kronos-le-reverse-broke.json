@@ -1,0 +1,175 @@
+{
+  "id": "kronos-le-reverse-broke",
+  "slug": "kronos-le-reverse-broke",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Kronos Ceramiche, LE REVERSE STONE PROJECT, catalogue (PDF)",
+      "file": "scraping/KRONOS/LE-REVERSE/documents/catalogue.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/04/Le-Reverse.pdf",
+      "page": "PDF pages 3, 7, 9, 34, 45",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, LE REVERSE - CHARACTERISTICS OR PROPERTIES, technical sheet (PDF)",
+      "file": "scraping/KRONOS/LE-REVERSE/documents/technical-features.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/09/Le-Reverse.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, website",
+      "file": null,
+      "url": "https://kronosceramiche.com/collections/le-reverse/",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Broke",
+  "brand": "kronos",
+  "collection": "kronos-le-reverse",
+  "category": "tiles",
+  "type": {
+    "el": "Ψηφιδωτό",
+    "en": "Mosaic"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "30x30 - 12\"x12\"",
+      "thickness": 9,
+      "codes": {
+        "opal": "RS161",
+        "dune": "RS162",
+        "taupe": "RS163",
+        "nuit": "RS164"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "opal",
+      "name": "Opal",
+      "swatch": "/media/kronos/le-reverse/opal-elegance-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "RS161",
+        "en": "RS161"
+      },
+      "image": 0
+    },
+    {
+      "id": "dune",
+      "name": "Dune",
+      "swatch": "/media/kronos/le-reverse/dune-elegance-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "RS162",
+        "en": "RS162"
+      },
+      "image": 1
+    },
+    {
+      "id": "taupe",
+      "name": "Taupe",
+      "swatch": "/media/kronos/le-reverse/taupe-elegance-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "RS163",
+        "en": "RS163"
+      },
+      "image": 2
+    },
+    {
+      "id": "nuit",
+      "name": "Nuit",
+      "swatch": "/media/kronos/le-reverse/nuit-elegance-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "RS164",
+        "en": "RS164"
+      },
+      "image": 3
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "30x30 - 12\"x12\""
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/kronos/kronos-le-reverse-broke/rs161-1.webp",
+      "width": 900,
+      "height": 894,
+      "alt": {
+        "el": "Broke Opal, ψηφιδωτό",
+        "en": "Broke Opal, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-le-reverse-broke/rs162-1.webp",
+      "width": 900,
+      "height": 894,
+      "alt": {
+        "el": "Broke Dune, ψηφιδωτό",
+        "en": "Broke Dune, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-le-reverse-broke/rs163-1.webp",
+      "width": 900,
+      "height": 894,
+      "alt": {
+        "el": "Broke Taupe, ψηφιδωτό",
+        "en": "Broke Taupe, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-le-reverse-broke/rs164-1.webp",
+      "width": 900,
+      "height": 894,
+      "alt": {
+        "el": "Broke Nuit, ψηφιδωτό",
+        "en": "Broke Nuit, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/kronos/kronos-le-reverse-broke/rs161-1.webp",
+      "width": 900,
+      "height": 894,
+      "alt": {
+        "el": "Broke Opal, ψηφιδωτό",
+        "en": "Broke Opal, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}
