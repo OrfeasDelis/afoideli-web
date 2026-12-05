@@ -1,0 +1,107 @@
+{
+  "id": "kronos-les-bois-batonnet-dark-3d",
+  "slug": "kronos-les-bois-batonnet-dark-3d",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Kronos Ceramiche, LES BOIS WOOD POETRY, catalogue (PDF)",
+      "file": "scraping/KRONOS/LES-BOIS/documents/catalogue.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/04/LES-BOIS.pdf",
+      "page": "PDF page 4",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, LES BOIS, technical sheet (PDF)",
+      "file": "scraping/KRONOS/LES-BOIS/documents/technical-features.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/09/Les-Bois.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, website",
+      "file": null,
+      "url": "https://kronosceramiche.com/collections/les-bois/",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Its rows name no colour of the collection: each finish is named by the variant its row prints («Dark»). The row «batonnet dark 3d» (LB051) names no colour of the collection; the catalogue prints «LB051 BATONNET DARK 3D»: its colourway is «Dark».",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Batonnet Dark 3d",
+  "brand": "kronos",
+  "collection": "kronos-les-bois",
+  "category": "tiles",
+  "type": {
+    "el": "Τρισδιάστατο διακοσμητικό",
+    "en": "3D decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "29x59 - 11 1/2\"x23 1/4\"",
+      "thickness": 9,
+      "codes": {
+        "dark": "LB051"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "dark",
+      "name": "Dark",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "LB051",
+        "en": "LB051"
+      },
+      "image": 0
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "29x59 - 11 1/2\"x23 1/4\""
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/kronos/kronos-les-bois-batonnet-dark-3d/lb051-1.webp",
+      "width": 900,
+      "height": 442,
+      "alt": {
+        "el": "Batonnet Dark 3d Dark, τρισδιάστατο διακοσμητικό",
+        "en": "Batonnet Dark 3d Dark, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/kronos/kronos-les-bois-batonnet-dark-3d/lb051-1.webp",
+      "width": 900,
+      "height": 442,
+      "alt": {
+        "el": "Batonnet Dark 3d Dark, τρισδιάστατο διακοσμητικό",
+        "en": "Batonnet Dark 3d Dark, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

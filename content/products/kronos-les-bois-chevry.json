@@ -1,0 +1,175 @@
+{
+  "id": "kronos-les-bois-chevry",
+  "slug": "kronos-les-bois-chevry",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Kronos Ceramiche, LES BOIS WOOD POETRY, catalogue (PDF)",
+      "file": "scraping/KRONOS/LES-BOIS/documents/catalogue.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/04/LES-BOIS.pdf",
+      "page": "PDF page 4",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, LES BOIS, technical sheet (PDF)",
+      "file": "scraping/KRONOS/LES-BOIS/documents/technical-features.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/09/Les-Bois.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, website",
+      "file": null,
+      "url": "https://kronosceramiche.com/collections/les-bois/",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Chevry",
+  "brand": "kronos",
+  "collection": "kronos-les-bois",
+  "category": "tiles",
+  "type": {
+    "el": "Ψηφιδωτό",
+    "en": "Mosaic"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "30x30 - 12\"x12\"",
+      "thickness": 9,
+      "codes": {
+        "slavonia": "LB096",
+        "bocote": "LB098",
+        "mogano": "LB099",
+        "cobolo": "LB100"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "slavonia",
+      "name": "Slavonia",
+      "swatch": "/media/kronos/les-bois/slavonia-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "LB096",
+        "en": "LB096"
+      },
+      "image": 0
+    },
+    {
+      "id": "bocote",
+      "name": "Bocote",
+      "swatch": "/media/kronos/les-bois/bocote-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "LB098",
+        "en": "LB098"
+      },
+      "image": 1
+    },
+    {
+      "id": "mogano",
+      "name": "Mogano",
+      "swatch": "/media/kronos/les-bois/mogano-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "LB099",
+        "en": "LB099"
+      },
+      "image": 2
+    },
+    {
+      "id": "cobolo",
+      "name": "Cobolo",
+      "swatch": "/media/kronos/les-bois/cobolo-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "LB100",
+        "en": "LB100"
+      },
+      "image": 3
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "30x30 - 12\"x12\""
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/kronos/kronos-les-bois-chevry/lb096-1.webp",
+      "width": 900,
+      "height": 880,
+      "alt": {
+        "el": "Chevry Slavonia, ψηφιδωτό",
+        "en": "Chevry Slavonia, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-les-bois-chevry/lb098-1.webp",
+      "width": 900,
+      "height": 880,
+      "alt": {
+        "el": "Chevry Bocote, ψηφιδωτό",
+        "en": "Chevry Bocote, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-les-bois-chevry/lb099-1.webp",
+      "width": 900,
+      "height": 880,
+      "alt": {
+        "el": "Chevry Mogano, ψηφιδωτό",
+        "en": "Chevry Mogano, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-les-bois-chevry/lb100-1.webp",
+      "width": 920,
+      "height": 900,
+      "alt": {
+        "el": "Chevry Cobolo, ψηφιδωτό",
+        "en": "Chevry Cobolo, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/kronos/kronos-les-bois-chevry/lb096-1.webp",
+      "width": 900,
+      "height": 880,
+      "alt": {
+        "el": "Chevry Slavonia, ψηφιδωτό",
+        "en": "Chevry Slavonia, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}
