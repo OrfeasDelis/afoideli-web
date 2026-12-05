@@ -9,7 +9,20 @@ import { SaveToggle } from "@/components/ui/SaveButton";
 import { headingUnit } from "@/components/ui/RangeExplorer/size-unit";
 import { SetScope } from "@/components/ui/SetScope";
 import type { EnquiryType, ProductView } from "@/lib/content";
-import { bulletItems, codePattern, finishGroups, sampledFinishes, sheetFacts, sizeLegend, sizeRows, type CodePart, type PanelBlock, type SizeRow, type VersionTable } from "./model";
+import {
+  bulletItems,
+  codePattern,
+  finishGroups,
+  sampledFinishes,
+  separateGroups,
+  sheetFacts,
+  sizeLegend,
+  sizeRows,
+  type CodePart,
+  type PanelBlock,
+  type SizeRow,
+  type VersionTable,
+} from "./model";
 import { finishAxes } from "./finish-axes";
 import { SheetAxes } from "./SheetAxes";
 import { SheetOptions } from "./SheetOptions";
@@ -162,15 +175,18 @@ function OptionsBlock({ view }: { readonly view: ProductView }): ReactElement {
   const t = useTranslations("site.product");
   const rows = sizeRows(view);
   // Finishes the maker names as pairs are chosen one part at a time (finish-axes.ts); any others, as a list. A
-  // furniture finish without a swatch shows its own sample in its chip (sampledFinishes).
+  // furniture finish without a swatch shows its own sample in its chip (sampledFinishes). The articles sold separately
+  // that the product takes follow the finishes, as lists of their own (SheetOptions).
   const finishes = sampledFinishes(view);
   const axes = finishAxes(finishes);
+  const separate = separateGroups(view);
   return (
     <section className="fb-product-block" data-block="options" aria-labelledby="sheet-options-title">
       <h2 id="sheet-options-title" className="fb-product-subhead">
         {t("options")}
       </h2>
-      {axes === null ? <SheetOptions groups={finishGroups(finishes, t)} /> : <SheetAxes model={axes} parts={view.finishParts} />}
+      {axes === null ? <SheetOptions groups={finishGroups(finishes, t)} separate={separate} /> : <SheetAxes model={axes} parts={view.finishParts} />}
+      {axes === null ? null : <SheetOptions groups={[]} separate={separate} />}
       {rows.length === 0 ? null : <SizesTable rows={rows} legend={sizeLegend(view)} />}
     </section>
   );
