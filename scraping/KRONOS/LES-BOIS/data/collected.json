@@ -820,7 +820,20 @@
         "sourceUrl": "technical-features.pdf#page=1"
       }
     ],
-    "applications": [],
+    "applications": [
+      {
+        "text": "FLOOR (caption)",
+        "sourceUrl": "catalogue.pdf#page=8"
+      },
+      {
+        "text": "OUTDOOR FLOOR (caption)",
+        "sourceUrl": "catalogue.pdf#page=9"
+      },
+      {
+        "text": "WALL (caption)",
+        "sourceUrl": "catalogue.pdf#page=12"
+      }
+    ],
     "images": [
       {
         "file": "images/products/slavonia/LB006-1.jpg",
@@ -3074,6 +3087,7 @@
     "Documents: the catalogue behind «Download Catalog» and the one-page technical sheet behind «Scarica la scheda tecnica» (it names no collection); the older catalogue editions behind the cover picture are not collected.",
     "Technical table, read on 2026-12-05 from the rendered technical sheet (documents/technical-features.pdf, one page headed «LES BOIS», pdftoppm at 200 dpi, looked at in four crops): one value column for most rows (sheet «all»: the test result; the verdict column beside it, «CONFORME ALLE NORME / COMPLIES WITH STANDARD», is not recorded where a result is printed), and three columns «NAT», «GRIP», «SKE2.0» for the slip-resistance rows. The English part of each label is kept as printed, misprints included («DYMANIC LAOD», «BENDIND»); ISO 10545-2 is printed once beside the surface-quality and dimensional rows; the dimensional requirements are printed in two sub-columns (N ≥ 15cm % and mm), joined here. The five SKE 2.0 load rows are recorded under «SKE2.0». The sheet prints no thickness. Superscripts written as Unicode.",
     "Document titles, read 2026-12-05 on the rendered pages: the catalogue's cover prints «LES BOIS» over «WOOD POETRY»; the technical sheet is headed «LES BOIS».",
-    "cites: the copy's first sentence is the catalogue's introduction on PDF page 4 (English column)."
+    "cites: the copy's first sentence is the catalogue's introduction on PDF page 4 (English column).",
+    "Applications (2026-12-05, after the review, fixes 6): three role captions of the catalogue, read in documents/text/catalogue.txt, each at the first PDF page where it names a Les Bois article: «FLOOR COBOLO 2.0 40x120» (page 8), «OUTDOOR FLOOR COBOLO 2.0 40x120» (page 9), «WALL BAGUETTE MO-COBOLO 29x120» (page 12). Captions that name other collections (WALL PORFIDO, WALL CARRIERE, SWIMMING POOL EDGE PORFIDO on page 21) are not counted."
   ]
 }

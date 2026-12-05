@@ -67,7 +67,14 @@
       "proof": "Collection page: the circle picture beside the heading «nut» is «nut_1-300x600.jpg», a size of the same upload («nut_1») as this file, which its magnifier opens first in the heading's gallery («colore-gallery-nut»)."
     }
   ],
-  "applications": [],
+  "applications": [
+    {
+      "from": "the space with no boundaries between outdoors and indoors (text)",
+      "as": [
+        "outdoor"
+      ]
+    }
+  ],
   "formatGroups": [
     "tile"
   ],
@@ -166,9 +173,9 @@
     "Variant kept from the skeleton: Wood Medium «Medium» (6617), a mosaic whose row names no colour of the collection; its «View Image» file shows a mix of light and dark wood strips.",
     "Types: Strip (6611, 6613; 10x60) is a sheet of narrow strips, typed «Strip»/«Λωρίδα» as its printed name says; Mosaico, Sticks and Wood Medium as mosaics (all in the Mosaics tab).",
     "Media seen 2026-12-05 in a contact sheet of the 9 settings and 29 page pictures (the page pictures are references and other collections' projects): card Woodside_4 (bathroom), hero Woodside_1 (pool deck, 1350x900).",
-    "Applications: the intro speaks of outdoors and indoors in general terms; none collected.",
     "2026-12-05, after the review (fixes 3, 4): one rule for the Kronos technical tables: the «CONF» slip rows are shown wherever a sheet prints them; the dimensional rows show the figures the sheet prints per row (its test results, where it prints them); the source line reads «Kronos, <sheet title>, technical sheet (one page)»; one Greek per label («Αντίδραση στη φωτιά» for FIRE RESISTANCE, as EN 13501-1 classes reaction to fire); the requirement column has one leftOut reason; unknown names the SKE 2.0 rows left out with what they print («TEST NOT PASSED» included) and the ASTM C 1028/07 dry/wet merge where the table makes it.",
-    "The CONF slip rows left out in phase 2 are shown now (fixes 3), as Carrière du Kronos, Le Reverse, Metallique and Rocks show them."
+    "The CONF slip rows left out in phase 2 are shown now (fixes 3), as Carrière du Kronos, Le Reverse, Metallique and Rocks show them.",
+    "Applications (fixes 6): collected and mapped as the other Kronos records map them; see collected.json's notes."
   ],
   "technical": {
     "source": {

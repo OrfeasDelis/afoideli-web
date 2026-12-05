@@ -91,7 +91,33 @@
       "proof": "Collection page: the circle picture beside the heading «mattone» is «mattone_1-600x600.jpg», a size of the same upload («mattone_1») as this file, which its magnifier opens first in the heading's gallery («colore-gallery-mattone»)."
     }
   ],
-  "applications": [],
+  "applications": [
+    {
+      "from": "SWIMMING POOL (caption)",
+      "as": [
+        "pool"
+      ]
+    },
+    {
+      "from": "FLOOR (caption)",
+      "as": [
+        "floor"
+      ]
+    },
+    {
+      "from": "WALL (caption)",
+      "as": [
+        "wall"
+      ]
+    },
+    {
+      "from": "OUTDOOR FLOOR (caption)",
+      "as": [
+        "floor",
+        "outdoor"
+      ]
+    }
+  ],
   "formatGroups": [
     "tile",
     "slab"
@@ -184,11 +210,11 @@
     "Phase 2 (builder d, 2026-12-05): sub «concrete» from the page's article data (effect «concrete» on all 105 articles); the copy speaks of clay and earth (the catalogue's «CLAY TEXTURE»), so «terracotta» is the other reading.",
     "Cross-check: crosscheck.build.json found 105 codes ok, no mismatch, none missing. Beyond it, the rendered code table (PDF page 53) was compared row by row: all codes and colours agree; the 7,5x15 inch size and the 9/10 mm thickness differ (withheld and flags).",
     "Media seen 2026-12-05 in a contact sheet of the 23 settings and page pictures: card Terra-Crea_3 (bedroom), hero Terra-Crea_2 (pool terrace, 1200x740).",
-    "Applications: the page prints none; the catalogue's captions (FLOOR, WALL, SWIMMING POOL…) describe its own photographs and were not collected.",
     "2026-12-05, after phase 2 (orchestrator): the 9 mm / 10 mm conflict settled on the owner's word («Trust the website, 9 mm»): the codes withheld for it are shown and the thickness flag removed; the unknown sentence says so.",
     "2026-12-05, after the review (fixes 3, 4): one rule for the Kronos technical tables: the «CONF» slip rows are shown wherever a sheet prints them; the dimensional rows show the figures the sheet prints per row (its test results, where it prints them); the source line reads «Kronos, <sheet title>, technical sheet (one page)»; one Greek per label («Αντίδραση στη φωτιά» for FIRE RESISTANCE, as EN 13501-1 classes reaction to fire); the requirement column has one leftOut reason; unknown names the SKE 2.0 rows left out with what they print («TEST NOT PASSED» included) and the ASTM C 1028/07 dry/wet merge where the table makes it.",
     "The CONF slip rows left out in phase 2 are shown now (fixes 3), as Carrière du Kronos, Le Reverse, Metallique and Rocks show them.",
-    "2026-12-05, after the review (fixes 5): formatGroups «tile» and «slab», as every Kronos record that prints a 120x280 size."
+    "2026-12-05, after the review (fixes 5): formatGroups «tile» and «slab», as every Kronos record that prints a 120x280 size.",
+    "Applications (fixes 6): collected and mapped as the other Kronos records map them; see collected.json's notes."
   ],
   "technical": {
     "source": {

@@ -7,6 +7,7 @@
       "label": "Kronos Ceramiche, CARRIERE DU KRONOS, catalogue (PDF)",
       "file": "scraping/KRONOS/CARRIERE-DU-KRONOS/documents/catalogue.pdf",
       "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/04/CARRIERE-DU-KRONOS.pdf",
+      "page": "PDF pages 9, 13",
       "retrieved": "2026-12-05"
     },
     {
@@ -26,7 +27,8 @@
   "unknown": [
     "No designer or year is printed.",
     "No price, stock or delivery data is shown.",
-    "The codes are the website's; each was checked against the catalogue's code tables (PDF pages 35 to 42). The catalogue does not print the 18 mm block codes BL001, BL002, BL003, BL051, BL052 and BL053: it prints the 20,2x20,2 and 20,2x30,4 block sizes at 20 mm under the codes 9500 to 9507. It prints 8356 and 8357 «nat. rett.», where the website, the Namur line and the catalogue's own summary print the 20 mm as grip; the record shows them as grip.",
+    "The codes are the website's; each was checked against the catalogue's code tables (PDF pages 35 to 42). The catalogue does not print the 18 mm block codes BL001, BL002, BL003, BL051, BL052 and BL053: it prints the 20,2x20,2 and 20,2x30,4 block sizes at 20 mm under the codes 9500 to 9507.",
+    "8356 and 8357 (Gent 2.0 and Bruges 2.0, 60x60, 20 mm) are shown as grip, as the website prints them: the catalogue's code table prints them «nat. rett.» (PDF pages 39 and 42), while its Namur line prints the same piece «8355 grip rett.» (PDF page 36) and its summary table (PDF page 45) gives the 20 mm only as «GRIP ANTICATO / GRIP ANTIQUE».",
     "Thickness: the catalogue CARRIERE DU KRONOS (PDF pages 35 to 45) prints the tiles, decors and mosaics shown here at «10 mm - ⅜\"», the website at «Thickness mm: 9»; the record shows the website's 9 mm on the owner's word of 2026-12-05 («Trust the website, 9 mm», his answer to whether the records should show the website's 9 mm, show it with a flag, or hide the codes until Kronos answers; the newest catalogues, Nativa's of 2024 and Materia's of 2025, print 9 mm as the website does).",
     "The catalogue prints sizes and pieces the website does not list (the 6 mm 120x240 and 120x120, 80x180, 40x80, 20x20, the 60x120 grip, the skirting 4,6x60 and the 80x80 2.0), and notes that some products are unavailable and that the website holds the updated range; the record shows the website's range.",
     "The collection page's photographs print no captions and name no colour, so no photograph is tied to a colour or a size.",
@@ -275,7 +277,10 @@
   },
   "formatLegend": [],
   "material": {},
-  "applications": [],
+  "applications": [
+    "floor",
+    "wall"
+  ],
   "thickness": [
     9,
     18,

@@ -90,7 +90,20 @@
       "proof": "Collection page: the circle picture beside the heading «bruges antique» is «antique-bruges_1-600x600.jpg», a size of the same upload («antique-bruges_1») as this file, which its magnifier opens first in the heading's gallery («colore-gallery-bruges-antique»)."
     }
   ],
-  "applications": [],
+  "applications": [
+    {
+      "from": "FLOOR (caption)",
+      "as": [
+        "floor"
+      ]
+    },
+    {
+      "from": "WALL (caption)",
+      "as": [
+        "wall"
+      ]
+    }
+  ],
   "formatGroups": [
     "tile"
   ],
@@ -190,7 +203,8 @@
   "unknown": [
     "No designer or year is printed.",
     "No price, stock or delivery data is shown.",
-    "The codes are the website's; each was checked against the catalogue's code tables (PDF pages 35 to 42). The catalogue does not print the 18 mm block codes BL001, BL002, BL003, BL051, BL052 and BL053: it prints the 20,2x20,2 and 20,2x30,4 block sizes at 20 mm under the codes 9500 to 9507. It prints 8356 and 8357 «nat. rett.», where the website, the Namur line and the catalogue's own summary print the 20 mm as grip; the record shows them as grip.",
+    "The codes are the website's; each was checked against the catalogue's code tables (PDF pages 35 to 42). The catalogue does not print the 18 mm block codes BL001, BL002, BL003, BL051, BL052 and BL053: it prints the 20,2x20,2 and 20,2x30,4 block sizes at 20 mm under the codes 9500 to 9507.",
+    "8356 and 8357 (Gent 2.0 and Bruges 2.0, 60x60, 20 mm) are shown as grip, as the website prints them: the catalogue's code table prints them «nat. rett.» (PDF pages 39 and 42), while its Namur line prints the same piece «8355 grip rett.» (PDF page 36) and its summary table (PDF page 45) gives the 20 mm only as «GRIP ANTICATO / GRIP ANTIQUE».",
     "Thickness: the catalogue CARRIERE DU KRONOS (PDF pages 35 to 45) prints the tiles, decors and mosaics shown here at «10 mm - ⅜\"», the website at «Thickness mm: 9»; the record shows the website's 9 mm on the owner's word of 2026-12-05 («Trust the website, 9 mm», his answer to whether the records should show the website's 9 mm, show it with a flag, or hide the codes until Kronos answers; the newest catalogues, Nativa's of 2024 and Materia's of 2025, print 9 mm as the website does).",
     "The catalogue prints sizes and pieces the website does not list (the 6 mm 120x240 and 120x120, 80x180, 40x80, 20x20, the 60x120 grip, the skirting 4,6x60 and the 80x80 2.0), and notes that some products are unavailable and that the website holds the updated range; the record shows the website's range.",
     "The collection page's photographs print no captions and name no colour, so no photograph is tied to a colour or a size.",
@@ -203,7 +217,9 @@
     "Phase 2, 2026-12-05 (builder c): copy selected from the page's introduction; the photographs of the settings gallery were looked at (contact sheet) and the card and hero chosen from them; the technical table, the document titles and the cross-check readings are written in collected.json's notes. The thickness conflict (9 mm on the website, 10 mm in the catalogue) is flagged rather than withheld because it concerns every 9 mm code of the record; withholding would leave only the 18 mm and 20 mm rows.",
     "2026-12-05, after phase 2 (orchestrator): the 9 mm / 10 mm conflict settled on the owner's word («Trust the website, 9 mm»): the codes withheld for it are shown and the thickness flag removed; the unknown sentence says so.",
     "2026-12-05, after the review (fixes 3, 4): one rule for the Kronos technical tables: the «CONF» slip rows are shown wherever a sheet prints them; the dimensional rows show the figures the sheet prints per row (its test results, where it prints them); the source line reads «Kronos, <sheet title>, technical sheet (one page)»; one Greek per label («Αντίδραση στη φωτιά» for FIRE RESISTANCE, as EN 13501-1 classes reaction to fire); the requirement column has one leftOut reason; unknown names the SKE 2.0 rows left out with what they print («TEST NOT PASSED» included) and the ASTM C 1028/07 dry/wet merge where the table makes it.",
-    "2026-12-05, after the review (fixes 2): the options are versions, not colours: optionsGroup «Εκδοχές» / «Versions», and the facts line as the source prints it. The catalogue CARRIERE DU KRONOS, PDF page 4, prints the three colours BRUGES, GENT and NAMUR in two appearances, «NOBLE APPEARANCE» and «ANCIENT APPEARANCE»; the website's six headings are Namur, Gent and Bruges, plain and Antique. The options are not remodelled as surfaces."
+    "2026-12-05, after the review (fixes 2): the options are versions, not colours: optionsGroup «Εκδοχές» / «Versions», and the facts line as the source prints it. The catalogue CARRIERE DU KRONOS, PDF page 4, prints the three colours BRUGES, GENT and NAMUR in two appearances, «NOBLE APPEARANCE» and «ANCIENT APPEARANCE»; the website's six headings are Namur, Gent and Bruges, plain and Antique. The options are not remodelled as surfaces.",
+    "Applications (fixes 6): collected and mapped as the other Kronos records map them; see collected.json's notes.",
+    "2026-12-05, after the review (fixes 7): 8356 and 8357 keep grip (the website, the catalogue's Namur line and its page 45 agree); unknown names the code table's «nat. rett.» for them in a sentence of its own."
   ],
   "name": {
     "use": "Carrière du Kronos",

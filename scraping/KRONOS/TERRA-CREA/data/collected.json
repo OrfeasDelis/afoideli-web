@@ -1532,7 +1532,24 @@
         "sourceUrl": "technical-features.pdf#page=1"
       }
     ],
-    "applications": [],
+    "applications": [
+      {
+        "text": "SWIMMING POOL (caption)",
+        "sourceUrl": "catalogue.pdf#page=9"
+      },
+      {
+        "text": "FLOOR (caption)",
+        "sourceUrl": "catalogue.pdf#page=11"
+      },
+      {
+        "text": "WALL (caption)",
+        "sourceUrl": "catalogue.pdf#page=11"
+      },
+      {
+        "text": "OUTDOOR FLOOR (caption)",
+        "sourceUrl": "catalogue.pdf#page=45"
+      }
+    ],
     "images": [
       {
         "file": "images/products/calce/TE001-1.jpg",
@@ -6266,6 +6283,7 @@
     "Documents: the catalogue behind «Download Catalog» and the one-page technical sheet behind «Scarica la scheda tecnica» (it names no collection); the older catalogue editions behind the cover picture are not collected.",
     "Technical table, read on 2026-12-05 from the rendered technical sheet (documents/technical-features.pdf, one page, pdftoppm at 110 and 220 dpi, looked at in four crops): five value columns headed «NATURALE 6MM», «NATURALE 10MM», «RUDE 10MM», the Spakko logo over «10MM» (written «SPAKKO 10MM») and «SKE2.0 20MM»; a value printed once across the five columns has sheet «all». The English part of each multilingual label is kept as printed, misprints included («TILe», «DYMANIC LAOD», «BENDIND»); the norm ISO 10545-2 is printed once beside the surface-quality and dimensional rows; the requirement of the dimensional rows is printed in two sub-columns (N ≥ 15cm % and mm), joined here. The five SKE 2.0 load rows (EN 12825, EN 1339) are printed under a «SKE2.0» band with one value each, recorded under the SKE2.0 column. Superscripts are written as Unicode (N/mm², mm³, 10⁻⁶/°C⁻¹).",
     "Document titles, read 2026-12-05 on the rendered pages: the catalogue's cover prints «terra crea» over «CLAY TEXTURE» (written «TERRA CREA CLAY TEXTURE», as Pierre Vive's); the technical sheet prints no collection name, its top-left cell reads «CARATTERISTICHE E PROPRIETÀ / CHARACTERISTICS OR PROPERTIES», which is its title here.",
-    "2026-12-05, after the review (orchestrator): a decor or mosaic row whose finishing is not Natural or whose edge is not rectified names them after its size («80x180 - 32\"x72\" Grip»), as the size rows do, so that the product's sizes say it; finishing and edge stay as printed in their own fields."
+    "2026-12-05, after the review (orchestrator): a decor or mosaic row whose finishing is not Natural or whose edge is not rectified names them after its size («80x180 - 32\"x72\" Grip»), as the size rows do, so that the product's sizes say it; finishing and edge stay as printed in their own fields.",
+    "Applications (2026-12-05, after the review, fixes 6): four role captions of the catalogue, read in documents/text/catalogue.txt (letter-spaced there), each at the first PDF page where it names a Terra Crea article: «SWIMMING POOL» Calce 2.0 60x120 (page 9), «FLOOR» Calce 80x80 and «WALL» Calce 120x280 (page 11), «OUTDOOR FLOOR, STAIRS» Mattone 2.0 60x120 (page 45, its OUTDOOR FLOOR kept). Page 8's FLOOR names Calce 2.0 Block, which the website does not list."
   ]
 }

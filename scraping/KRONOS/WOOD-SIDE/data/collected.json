@@ -624,7 +624,12 @@
         "sourceUrl": "technical-features.pdf#page=1"
       }
     ],
-    "applications": [],
+    "applications": [
+      {
+        "text": "the space with no boundaries between outdoors and indoors (text)",
+        "sourceUrl": "https://kronosceramiche.com/collections/wood-side/"
+      }
+    ],
     "images": [
       {
         "file": "images/products/oak/6506-3.jpg",
@@ -1915,6 +1920,7 @@
     "Documents: the catalogue behind «Download Catalog» and the one-page technical sheet behind «Scarica la scheda tecnica» (it names no collection); the older catalogue editions behind the cover picture are not collected.",
     "Technical table, read on 2026-12-05 from the rendered technical sheet (documents/technical-features.pdf, one page headed by the «WOOD side» logo, pdftoppm at 200 dpi, looked at in four crops): one value column for most rows (sheet «all»: the test result; the verdict column beside it, «CONFORME ALLE NORME / COMPLIES WITH STANDARD», is not recorded where a result is printed), and three columns «NAT», «GRIP», «SKE2.0» for the slip-resistance rows. The English part of each label is kept as printed, misprints included («DYMANIC LAOD», «BENDIND»); ISO 10545-2 is printed once beside the surface-quality and dimensional rows; the dimensional requirements are printed in two sub-columns (N ≥ 15cm % and mm), joined here. The five SKE 2.0 load rows are recorded under «SKE2.0». The sheet prints no thickness. Superscripts written as Unicode.",
     "Document title, read 2026-12-05 on the rendered sheet: its top prints the «WOOD side» logo, which is its title here. The page links no catalogue (no «Download Catalog»).",
-    "Technical values compared with Les Bois's sheet of the same date (2022/09): every value is printed the same on both."
+    "Technical values compared with Les Bois's sheet of the same date (2022/09): every value is printed the same on both.",
+    "Applications (2026-12-05, after the review, fixes 6): the introduction's phrase «the space with no boundaries between outdoors and indoors», as Essence's «any location, indoor or outdoor» and Prima Materia's «for indoor and outdoor» are collected."
   ]
 }

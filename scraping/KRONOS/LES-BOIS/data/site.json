@@ -81,7 +81,27 @@
       "proof": "Collection page: the circle picture beside the heading «cobolo» is «cobolo_1-300x600.jpg», a size of the same upload («cobolo_1») as this file, which its magnifier opens first in the heading's gallery («colore-gallery-cobolo»)."
     }
   ],
-  "applications": [],
+  "applications": [
+    {
+      "from": "FLOOR (caption)",
+      "as": [
+        "floor"
+      ]
+    },
+    {
+      "from": "OUTDOOR FLOOR (caption)",
+      "as": [
+        "floor",
+        "outdoor"
+      ]
+    },
+    {
+      "from": "WALL (caption)",
+      "as": [
+        "wall"
+      ]
+    }
+  ],
   "formatGroups": [
     "tile"
   ],
@@ -209,10 +229,10 @@
     "The 2.0 (20 mm) rows: the website prints their finishing «grip»; the catalogue's «2 CM» page (PDF page 48) prints «SLAVONIA 2.0 rett» (8058, LB081, LB126) and «COBOLO 2.0 rett» (LB130), with no grip; the record follows the website, as Pierre Vive did. 8058 is printed so (no LB prefix) on both.",
     "Variants kept from the skeleton: Baguette 3d «Mo-Cobolo» (LB049, catalogue «BAGUETTE 3D MO-COB.»), Batonnet Dark 3d «Dark» (LB051), Chevry Mix Dark «Dark» (LB101).",
     "Media seen 2026-12-05 in a contact sheet of the 39 settings and page pictures: card wood-effect-tiles (dining room before a garden), hero wood-type-tiles-design (restaurant, 1111x800). The living room light-wood-look-porcelain-tiles-for-floors was set aside: its grey floor may be Sarawa, which the website does not list.",
-    "Applications: the page prints none; none collected.",
     "2026-12-05, after phase 2 (orchestrator): the 9 mm / 10 mm conflict settled on the owner's word («Trust the website, 9 mm»): the codes withheld for it are shown and the thickness flag removed; the unknown sentence says so.",
     "2026-12-05, after the review (fixes 3, 4): one rule for the Kronos technical tables: the «CONF» slip rows are shown wherever a sheet prints them; the dimensional rows show the figures the sheet prints per row (its test results, where it prints them); the source line reads «Kronos, <sheet title>, technical sheet (one page)»; one Greek per label («Αντίδραση στη φωτιά» for FIRE RESISTANCE, as EN 13501-1 classes reaction to fire); the requirement column has one leftOut reason; unknown names the SKE 2.0 rows left out with what they print («TEST NOT PASSED» included) and the ASTM C 1028/07 dry/wet merge where the table makes it.",
-    "The CONF slip rows left out in phase 2 are shown now (fixes 3), as Carrière du Kronos, Le Reverse, Metallique and Rocks show them."
+    "The CONF slip rows left out in phase 2 are shown now (fixes 3), as Carrière du Kronos, Le Reverse, Metallique and Rocks show them.",
+    "Applications (fixes 6): collected and mapped as the other Kronos records map them; see collected.json's notes."
   ],
   "technical": {
     "source": {

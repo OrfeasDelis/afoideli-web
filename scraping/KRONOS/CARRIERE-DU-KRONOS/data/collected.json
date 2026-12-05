@@ -1116,7 +1116,16 @@
         "sourceUrl": "technical-features.pdf#page=1"
       }
     ],
-    "applications": [],
+    "applications": [
+      {
+        "text": "FLOOR (caption)",
+        "sourceUrl": "catalogue.pdf#page=9"
+      },
+      {
+        "text": "WALL (caption)",
+        "sourceUrl": "catalogue.pdf#page=13"
+      }
+    ],
     "images": [
       {
         "file": "images/products/namur/8411-1.jpg",
@@ -4748,6 +4757,7 @@
     "Cross-check against the catalogue, 2026-12-05 (phase 2), on the rendered code tables (PDF pages 36, 39 and 42, one per colour, each holding the anticato, vintage, structure, mosaic and 20 mm codes; pages 35, 38 and 41 the nobile ones): the 66 mismatches of crosscheck.build.json are layout. The tables print each size and colour name on the line above its code and only the finishing beside it («8411 nat. rett.», «8413 lapp. rett.», «8508 grip. rett.», «8434 nat.», «8475 lapp.»), and print a mosaic's code on the line under its name, so the text check read the next code or nothing; every code sits under its own size and colour name, with the size the website prints. The catalogue prints the Antique colours under the plain colour names (NAMUR, GENT, BRUGES) in its «ASPETTO ANTICATO / ANCIENT APPEARANCE» pages; the website's headings «namur antique» etc. are the same tiles.",
     "Cross-check, the six codes the catalogue does not print: BL001, BL002, BL003 (20,2x20,2 grip block, 18 mm) and BL051, BL052, BL053 (20,2x30,4 grip block, 18 mm). The catalogue prints these two sizes in its 20 mm «BLOCK2.0» blocks under other codes (9500 and 9505 for Namur, 9501 and 9506 for Gent, 9502 and 9507 for Bruges, PDF pages 36, 39 and 42) and at 20 mm; the website prints them under the BL codes at 18 mm. No code is printed by both, so nothing is withheld.",
     "Cross-check, 8356 and 8357 (Gent and Bruges 2.0, 60x60, 20 mm): the website prints them «grip»; the catalogue's code lines print «8356 nat. rett.» and «8357 nat. rett.» (PDF pages 39 and 42), while its Namur line prints «8355 grip rett.», its summary table (PDF page 45) marks the 20 mm only as «GRIP ANTICATO / GRIP ANTIQUE» and the technical sheet's SKE2.0 column prints R11 and A+B+C as for grip. Read as a misprint of the two code lines; the website's «grip» is kept and the codes are shown.",
-    "Cross-check, thickness: the catalogue prints every non-20 mm code of this record under «10 mm - ⅜\"» (PDF pages 36, 39, 42 and the summary on page 45, «SPESSORE / THICKNESS 10 mm»), the website «Thickness mm: 9» and its article data thickness 9. This is a conflict for every 9 mm code of the record (63 codes); the record keeps the website's 9 mm and the sidecar flags the conflict instead of withholding the codes."
+    "Cross-check, thickness: the catalogue prints every non-20 mm code of this record under «10 mm - ⅜\"» (PDF pages 36, 39, 42 and the summary on page 45, «SPESSORE / THICKNESS 10 mm»), the website «Thickness mm: 9» and its article data thickness 9. This is a conflict for every 9 mm code of the record (63 codes); the record keeps the website's 9 mm and the sidecar flags the conflict instead of withholding the codes.",
+    "Applications (2026-12-05, after the review, fixes 6): two role captions of the catalogue, read in documents/text/catalogue.txt, each at the first PDF page where it names a Carrière du Kronos article the website lists: «FLOOR: NAMUR 2.0 60x60 anticato rett.» (page 9) and «WALL: NAMUR LIGNES 60x120» (page 13). Its other roles (RECEPTION DESK, VOLUME, BENCH, TOP, SHELF) are furniture, and the earlier FLOOR and WALL captions name sizes the website does not list (20x20, 80x180, 120x240)."
   ]
 }

@@ -128,7 +128,9 @@
   },
   "formatLegend": [],
   "material": {},
-  "applications": [],
+  "applications": [
+    "outdoor"
+  ],
   "thickness": [
     9,
     20
