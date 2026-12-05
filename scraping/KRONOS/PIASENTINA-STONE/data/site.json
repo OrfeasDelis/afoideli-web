@@ -1,0 +1,155 @@
+{
+  "slug": "kronos-piasentina-stone",
+  "category": "tiles",
+  "sub": "stone",
+  "options": "colours",
+  "copy": {
+    "summary": {
+      "en": "Piasentina Stone breathes fresh life into the historic Italian stone of the same name.",
+      "el": "Η Piasentina Stone δίνει νέα ζωή στην ιστορική ιταλική πέτρα με το ίδιο όνομα."
+    },
+    "intro": {
+      "en": "Piasentina Stone breathes fresh life into the historic Italian stone of the same name. Antique stone-working techniques, with flamed, brushed and ridged surfaces, find a new, contemporary dimension in Piasentina Stone.",
+      "el": "Η Piasentina Stone δίνει νέα ζωή στην ιστορική ιταλική πέτρα με το ίδιο όνομα. Παλιές τεχνικές κατεργασίας της πέτρας, με φλογισμένες, βουρτσισμένες και ραβδωτές επιφάνειες, βρίσκουν μια νέα, σύγχρονη διάσταση στην Piasentina Stone."
+    },
+    "source": "Kronos Ceramiche, Piasentina Stone collection page (en): the first and third sentences of its introduction, shortened",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "3 επιφάνειες",
+      "en": "3 surfaces"
+    }
+  ],
+  "glossary": {},
+  "optionImages": [
+    {
+      "option": "Velvet",
+      "image": "images/colours/velvet/velvet_1.jpg",
+      "surfaces": [],
+      "proof": "Collection page: the circle picture beside the heading «velvet» is «velvet_1-450x600.jpg», a size of the same upload («velvet_1») as this file, which its magnifier opens first in the heading's gallery («colore-gallery-velvet»)."
+    },
+    {
+      "option": "Flamed",
+      "image": "images/colours/flamed/flamed_1.jpg",
+      "surfaces": [],
+      "proof": "Collection page: the circle picture beside the heading «flamed» is «flamed_1-450x600.jpg», a size of the same upload («flamed_1») as this file, which its magnifier opens first in the heading's gallery («colore-gallery-flamed»)."
+    },
+    {
+      "option": "Milled",
+      "image": "images/colours/milled/milled_1.jpg",
+      "surfaces": [],
+      "proof": "Collection page: the circle picture beside the heading «milled» is «milled_1-450x600.jpg», a size of the same upload («milled_1») as this file, which its magnifier opens first in the heading's gallery («colore-gallery-milled»)."
+    }
+  ],
+  "applications": [
+    {
+      "from": "FLOOR (caption)",
+      "as": [
+        "floor"
+      ]
+    },
+    {
+      "from": "WALL (caption)",
+      "as": [
+        "wall"
+      ]
+    }
+  ],
+  "formatGroups": [
+    "tile"
+  ],
+  "roles": {},
+  "media": {
+    "card": {
+      "file": "images/settings/Piasentina-Stone_8.jpg",
+      "alt": {
+        "el": "Βεράντα με δύο ξύλινες πολυθρόνες και χαμηλό στρογγυλό τραπέζι σε δάπεδο Piasentina Stone όψης πέτρας από ορθογώνιες πλάκες",
+        "en": "A terrace with two wooden armchairs and a low round table on a Piasentina Stone stone-look floor of rectangular slabs"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "images/settings/Piasentina-Stone_6.jpg",
+      "alt": {
+        "el": "Επιδαπέδιος νιπτήρας ντυμένος με πλάκες Piasentina Stone όψης πέτρας, σε δάπεδο από το ίδιο υλικό μπροστά σε ξύλινο τοίχο, από ψηλά",
+        "en": "A freestanding washbasin clad in Piasentina Stone stone-look slabs, on a floor of the same material against a wooden wall, seen from above"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [
+    {
+      "document": "documents/catalogue.pdf",
+      "label": {
+        "el": "Κατάλογος Piasentina Stone",
+        "en": "Piasentina Stone catalogue"
+      }
+    }
+  ],
+  "decorProducts": {
+    "by": "family",
+    "types": {
+      "Mosaico Mix": {
+        "el": "Ψηφιδωτό",
+        "en": "Mosaic"
+      },
+      "Listellato": {
+        "el": "Λωρίδα",
+        "en": "Strip"
+      },
+      "Flamed Milled Mix": {
+        "el": "Ψηφιδωτό",
+        "en": "Mosaic"
+      }
+    },
+    "imageMode": "isolated",
+    "proof": "The website's Decors and Mosaics tables give each row a «View Image» file and a «Product details» link whose title is the row's article code; collected.json ties each decor row to that file (images/products/<heading>/<file>), checked by build_kronos.py.",
+    "variants": {
+      "Mosaico Mix": {
+        "names": [
+          "Mix"
+        ],
+        "proof": "The row «mosaico mix» (PS022) is printed under all three colour headings; the catalogue prints «PS022 FLAMED/VELVET/MILLED»: one mosaic mixing the colours, its colourway «Mix»."
+      },
+      "Flamed Milled Mix": {
+        "names": [
+          "Flamed Milled"
+        ],
+        "proof": "The row «flamed milled mix» (PS021) names two colours together: its colourway is «Flamed Milled»."
+      }
+    }
+  },
+  "leftOut": {
+    "collection.shadeVariation": "The shade variation (chromatic_variation in the page's article data) per colour heading; the record has no field for it yet.",
+    "collection.articles": "One entry per code as the page and its article data print it (slip resistance, shade variation, inch sizes), kept for checking; the size rows and decor rows carry the codes.",
+    "collection.colours[].printed": "Where the page prints the option: its colour headings, as printed in lower case.",
+    "collection.sizes[].printed": "Each table row behind the size row, as printed, kept for checking.",
+    "collection.decors[].kind": "Whether the row is in the Decors or the Mosaics tab; each family's product names its type.",
+    "collection.decors[].printedWeb": "The website's row as printed, kept for checking.",
+    "collection.images[].code": "The article code a row's «View Image» file belongs to; the decor rows tie their own.",
+    "collection.images[].group": "The colour heading a photograph sits under; only each heading's first gallery file is tied, by its circle picture.",
+    "collection.documents[].label": "The link's text on the page; the download is labelled by the sidecar.",
+    "collection.documents[].sha256": "The checksum of the downloaded file, kept for checking."
+  },
+  "enquiry": [
+    "samples",
+    "info"
+  ],
+  "unknown": [
+    "No designer or year is printed.",
+    "No price, stock or delivery data is shown.",
+    "The page links no technical sheet; the catalogue prints a technical table (PDF page 27) that this record does not show yet.",
+    "The codes are the website's; every one is printed in the catalogue's code tables (PDF pages 24 to 26) under the same name and size. The catalogue prints Flamed Milled Mix (PS021) as 30x36 - 12”x14 3/16”, the website as 30x36 - 12\"x14\"; the record shows the website's line.",
+    "The page prints no photograph for Mosaico Mix (PS022).",
+    "The collection page's photographs print no captions and name no surface, so no photograph is tied to a surface or a size."
+  ],
+  "notes": [
+    "Skeleton written by kronos-build/tools/skeleton.py (2026-12-05); the option images and the decor grouping come from build_kronos.py.",
+    "Phase 2, 2026-12-05 (builder c): the options are named «Surfaces» as the catalogue's page «Superfici / Surfaces» (PDF page 21) names Velvet, Flamed and Milled; uses from the catalogue's FLOOR and WALL captions; card and hero chosen after looking at the nine settings photographs. The skeleton's variants (Mix, Flamed Milled) are kept."
+  ],
+  "optionsGroup": {
+    "el": "Επιφάνειες",
+    "en": "Surfaces"
+  }
+}

@@ -1,0 +1,287 @@
+{
+  "id": "kronos-piasentina-stone",
+  "slug": "kronos-piasentina-stone",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Kronos Ceramiche, PIASENTINA STONE Noble material, catalogue (PDF)",
+      "file": "scraping/KRONOS/PIASENTINA-STONE/documents/catalogue.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/11/PIASENTINA-STONE.pdf",
+      "page": "PDF page 6",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, website",
+      "file": null,
+      "url": "https://kronosceramiche.com/collections/piasentina-stone/",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "unknown": [
+    "No designer or year is printed.",
+    "No price, stock or delivery data is shown.",
+    "The page links no technical sheet; the catalogue prints a technical table (PDF page 27) that this record does not show yet.",
+    "The codes are the website's; every one is printed in the catalogue's code tables (PDF pages 24 to 26) under the same name and size. The catalogue prints Flamed Milled Mix (PS021) as 30x36 - 12”x14 3/16”, the website as 30x36 - 12\"x14\"; the record shows the website's line.",
+    "The page prints no photograph for Mosaico Mix (PS022).",
+    "The collection page's photographs print no captions and name no surface, so no photograph is tied to a surface or a size.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Kronos Ceramiche, Piasentina Stone collection page (en): the first and third sentences of its introduction, shortened) and awaits the owner's review."
+  ],
+  "name": "Piasentina Stone",
+  "brand": "kronos",
+  "category": "tiles",
+  "sub": "stone",
+  "summary": {
+    "el": "Η Piasentina Stone δίνει νέα ζωή στην ιστορική ιταλική πέτρα με το ίδιο όνομα.",
+    "en": "Piasentina Stone breathes fresh life into the historic Italian stone of the same name."
+  },
+  "intro": {
+    "el": "Η Piasentina Stone δίνει νέα ζωή στην ιστορική ιταλική πέτρα με το ίδιο όνομα. Παλιές τεχνικές κατεργασίας της πέτρας, με φλογισμένες, βουρτσισμένες και ραβδωτές επιφάνειες, βρίσκουν μια νέα, σύγχρονη διάσταση στην Piasentina Stone.",
+    "en": "Piasentina Stone breathes fresh life into the historic Italian stone of the same name. Antique stone-working techniques, with flamed, brushed and ridged surfaces, find a new, contemporary dimension in Piasentina Stone."
+  },
+  "facts": [
+    {
+      "el": "3 επιφάνειες",
+      "en": "3 surfaces"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "120x280 - 48\"x112\" Honed · 120x120 - 48\"x48\" Honed · 60x120 - 24\"x48\" Honed · 120x280 - 48\"x112\" · 120x120 - 48\"x48\" · 80x180 - 32\"x72\" · 80x180 - 32\"x72\" Grip · 60x120 - 24\"x48\" · 60x120 - 24\"x48\" Grip · 40x80 - 16\"x32\" · 40x80 - 16\"x32\" Grip · 20,2x20,2 - 8\"x8\" Grip Block · 20,2x30,4 - 8\"x12\" Grip Block · 40x120 - 16\"x48\" Grip · 40x180 - 16\"x72\" Grip · 60x60 - 24\"x24\" Grip · 40x60 - 16\"x24\" Grip"
+    }
+  ],
+  "colours": [
+    {
+      "id": "velvet",
+      "name": "Velvet",
+      "swatch": "/media/kronos/piasentina-stone/velvet-1.webp",
+      "status": "documented",
+      "group": {
+        "el": "Επιφάνειες",
+        "en": "Surfaces"
+      }
+    },
+    {
+      "id": "flamed",
+      "name": "Flamed",
+      "swatch": "/media/kronos/piasentina-stone/flamed-1.webp",
+      "status": "documented",
+      "group": {
+        "el": "Επιφάνειες",
+        "en": "Surfaces"
+      }
+    },
+    {
+      "id": "milled",
+      "name": "Milled",
+      "swatch": "/media/kronos/piasentina-stone/milled-1.webp",
+      "status": "documented",
+      "group": {
+        "el": "Επιφάνειες",
+        "en": "Surfaces"
+      }
+    }
+  ],
+  "surfaces": [],
+  "formats": {
+    "_": [
+      {
+        "format": "120x280 - 48\"x112\" Honed",
+        "thickness": 6,
+        "codes": {
+          "velvet": "PS001"
+        }
+      },
+      {
+        "format": "120x120 - 48\"x48\" Honed",
+        "thickness": 9,
+        "codes": {
+          "velvet": "PS004"
+        }
+      },
+      {
+        "format": "60x120 - 24\"x48\" Honed",
+        "thickness": 9,
+        "codes": {
+          "velvet": "PS019"
+        }
+      },
+      {
+        "format": "120x280 - 48\"x112\"",
+        "thickness": 6,
+        "codes": {
+          "flamed": "PS002",
+          "milled": "PS003"
+        }
+      },
+      {
+        "format": "120x120 - 48\"x48\"",
+        "thickness": 9,
+        "codes": {
+          "flamed": "PS005"
+        }
+      },
+      {
+        "format": "80x180 - 32\"x72\"",
+        "thickness": 9,
+        "codes": {
+          "flamed": "PS006"
+        }
+      },
+      {
+        "format": "80x180 - 32\"x72\" Grip",
+        "thickness": 9,
+        "codes": {
+          "flamed": "PS014"
+        }
+      },
+      {
+        "format": "60x120 - 24\"x48\"",
+        "thickness": 9,
+        "codes": {
+          "flamed": "PS008",
+          "milled": "PS009"
+        }
+      },
+      {
+        "format": "60x120 - 24\"x48\" Grip",
+        "thickness": 9,
+        "codes": {
+          "flamed": "PS016"
+        }
+      },
+      {
+        "format": "40x80 - 16\"x32\"",
+        "thickness": 9,
+        "codes": {
+          "flamed": "PS007"
+        }
+      },
+      {
+        "format": "40x80 - 16\"x32\" Grip",
+        "thickness": 9,
+        "codes": {
+          "flamed": "PS015"
+        }
+      },
+      {
+        "format": "20,2x20,2 - 8\"x8\" Grip Block",
+        "thickness": 18,
+        "codes": {
+          "flamed": "BL006"
+        }
+      },
+      {
+        "format": "20,2x30,4 - 8\"x12\" Grip Block",
+        "thickness": 18,
+        "codes": {
+          "flamed": "BL056"
+        }
+      },
+      {
+        "format": "80x180 - 32\"x72\" Grip",
+        "thickness": 20,
+        "codes": {
+          "flamed": "PS010"
+        }
+      },
+      {
+        "format": "60x120 - 24\"x48\" Grip",
+        "thickness": 20,
+        "codes": {
+          "flamed": "PS011"
+        }
+      },
+      {
+        "format": "40x120 - 16\"x48\" Grip",
+        "thickness": 20,
+        "codes": {
+          "flamed": "PS017"
+        }
+      },
+      {
+        "format": "40x180 - 16\"x72\" Grip",
+        "thickness": 20,
+        "codes": {
+          "flamed": "PS012"
+        }
+      },
+      {
+        "format": "60x60 - 24\"x24\" Grip",
+        "thickness": 20,
+        "codes": {
+          "flamed": "PS013"
+        }
+      },
+      {
+        "format": "40x60 - 16\"x24\" Grip",
+        "thickness": 20,
+        "codes": {
+          "flamed": "PS018"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {},
+  "applications": [
+    "floor",
+    "wall"
+  ],
+  "thickness": [
+    6,
+    9,
+    18,
+    20
+  ],
+  "formatGroups": [
+    "tile"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/kronos/piasentina-stone/piasentina-stone-8.webp",
+      "width": 608,
+      "height": 800,
+      "alt": {
+        "el": "Βεράντα με δύο ξύλινες πολυθρόνες και χαμηλό στρογγυλό τραπέζι σε δάπεδο Piasentina Stone όψης πέτρας από ορθογώνιες πλάκες",
+        "en": "A terrace with two wooden armchairs and a low round table on a Piasentina Stone stone-look floor of rectangular slabs"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/kronos/piasentina-stone/piasentina-stone-6.webp",
+      "width": 1271,
+      "height": 800,
+      "alt": {
+        "el": "Επιδαπέδιος νιπτήρας ντυμένος με πλάκες Piasentina Stone όψης πέτρας, σε δάπεδο από το ίδιο υλικό μπροστά σε ξύλινο τοίχο, από ψηλά",
+        "en": "A freestanding washbasin clad in Piasentina Stone stone-look slabs, on a floor of the same material against a wooden wall, seen from above"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Piasentina Stone",
+        "en": "Piasentina Stone catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Kronos 2 ceramiche S.p.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}
