@@ -72,6 +72,11 @@ describe("familySchemas", () => {
   it("names the family's tables beyond the facts: the technical table here", () => {
     expect(text).toMatch(/### Taps[\s\S]*`technical`/);
   });
+
+  it("says, right after the shared table, that an article sold separately is an option apart from the product's finishes", () => {
+    expect(text).toContain("| every printed field is named |\n\nA product's option that is an article sold separately carries `separate: true`");
+    expect(text).toContain("the product's own finishes alone. What the collector writes for such an article and what the sidecar decides is the\ndigest's to say.\n\nEach family's own fields");
+  });
 });
 
 // Each category of the taxonomy has its field list, grounded in what its collected makers print: furniture, mirrors,

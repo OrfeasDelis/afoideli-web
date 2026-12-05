@@ -66,6 +66,17 @@ const SHARED = [
   "| anything printed that the record does not show | `leftOut` (by path) or a label's `leaveOut`, each with the reason | `unknown`, where a visitor would miss it | nowhere | every printed field is named |",
 ].join("\n");
 
+/** After the shared table: an option that is an article sold separately (the site's part, branch import2/handles). */
+const SEPARATE = [
+  "A product's option that is an article sold separately carries `separate: true` (`lib/content/schemas/shared.ts`): a part",
+  "the product takes that its maker sells as an article of its own, such as Fima's handles (F1420) and wall rosettes",
+  "(F1427). It names its `group`, the list the product's sheet draws it in, after the finishes and with a choice of its",
+  "own; a group is wholly such articles or wholly finishes, and a size's code and a photograph of the product name",
+  "finishes only (`npm run content:check`, rule 3). The cards, the listings' counts and finish filter and the search count",
+  "the product's own finishes alone. What the collector writes for such an article and what the sidecar decides is the",
+  "digest's to say.",
+].join("\n");
+
 const BASIS: Readonly<Record<Family["basis"], string>> = {
   uploaded: "grounded in collected or uploaded records",
   proposed: "proposed from the category; no collection has been collected for this family",
@@ -127,6 +138,8 @@ export function familySchemas(families: readonly Family[], sidecars: readonly Si
     "## What every family shares",
     "",
     SHARED,
+    "",
+    SEPARATE,
     "",
     "Each family's own fields, below, all take the same path: the collector writes them in `products[].specs[]` with the",
     "label as printed; the sidecar's `products.specs` maps that label to the field; the site record keeps it as a `keyFacts`",

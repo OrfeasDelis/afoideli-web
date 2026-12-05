@@ -52,7 +52,7 @@ Basis: grounded in collected or uploaded records.
 - Fantini Nostromo datasheets: a pressure and flow-rate table per article, which the technical block holds
 - Treemme Aurelia, collected 2026-11-14 (scraping/TREEMME/AURELIA): twelve mixers whose pages print the article code and the use as type, and their characteristics only as unlabelled icon values (spare part codes, flow rates such as 5 l/min, cartridge codes), so no field can be named from them; no finishes in the static pages
 
-Collections digested from a sidecar: treemme-aurelia, zucchetti-veloce.
+Collections digested from a sidecar: fima-slide, fima-snap, treemme-aurelia, zucchetti-veloce.
 
 Beyond the facts: `technical` (a norm or measurement table: the technical table).
 
