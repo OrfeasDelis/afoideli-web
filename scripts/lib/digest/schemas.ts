@@ -508,6 +508,27 @@ export const SiteSidecarSchema = z.strictObject({
        */
       separate: z.literal(true).optional(),
       /**
+       * Groups of the printed parts sold separately that are articles a visitor picks (Fima Slide's handles and rosettes,
+       * by the owner's word of 2026-12-05), by the printed part that heads each (the block's sentence), as finishGroups
+       * keys its headings: the group's id, the heading's Greek, and its articles, each by its part's printed text, the
+       * name and code that text prints, and its picture with the proof. On a product that prints the heading and an
+       * article, each article is an option of the group with `separate: true` after the product's own finishes, labelled
+       * by the heading, and the heading and the articles leave the scope's separate list (separate-groups.ts). With
+       * products.separate.
+       */
+      separateGroups: z
+        .record(
+          z.string(),
+          z.strictObject({
+            id: Slug,
+            el: NonEmpty,
+            articles: z
+              .array(z.strictObject({ part: NonEmpty, name: NonEmpty, code: NonEmpty, picture: z.strictObject({ image: NonEmpty, proof: NonEmpty }).optional() }))
+              .min(1, { error: "names at least one article" }),
+          }),
+        )
+        .default({}),
+      /**
        * The picture of a product finish that is no option of the collection (Fima's handles and rosettes, ordered
        * separately), by its printed name: an image collected.json lists, with the proof that ties it; every product
        * finish of that name takes it as its swatch (finish-swatches.ts).
