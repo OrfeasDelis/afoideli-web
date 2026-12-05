@@ -5,14 +5,14 @@
   "options": "colours",
   "copy": {
     "summary": {
-      "el": "Επιφάνειες τσιμέντου για εσωτερικούς και εξωτερικούς, δημόσιους και οικιακούς χώρους.",
-      "en": "Concrete surfaces for indoor and outdoor, public and residential areas."
+      "el": "Γρες πορσελανάτο όψης τσιμέντου για εσωτερικούς και εξωτερικούς, δημόσιους και οικιακούς χώρους.",
+      "en": "Concrete-look porcelain stoneware for indoor and outdoor, public and residential areas."
     },
     "intro": {
       "el": "Το Prima Materia αναπτύσσει τους υλικούς συνειρμούς των επιφανειών τσιμέντου σε διαφοροποιημένες και δημιουργικές λύσεις για εσωτερικούς και εξωτερικούς, δημόσιους και οικιακούς χώρους.",
       "en": "Prima Materia develops the material suggestions of the concrete surfaces for differentiated and creative solutions for indoor and outdoor, public and residential areas."
     },
-    "source": "Kronos Ceramiche, Prima Materia collection page (en): its one-sentence introduction (the summary shortened from it)",
+    "source": "Kronos Ceramiche, Prima Materia collection page (en): its one-sentence introduction (the summary shortened from it); the material in the summary from the page's title («Floor coverings in porcelain stoneware»)",
     "greek": "translated"
   },
   "facts": [
@@ -182,12 +182,13 @@
   "notes": [
     "Skeleton written by kronos-build/tools/skeleton.py (2026-12-05); the option images and the decor grouping come from build_kronos.py.",
     "Phase 2 (builder b, 2026-12-05): sub «concrete» from the article data (effect «concrete» on all 52 articles) and the introduction («concrete surfaces»).",
-    "Cross-check (crosscheck.build.json): all 52 codes are printed in the catalogue with the same colour words. The thickness was compared by hand (see collected.json notes): 27 codes withheld for 9 mm against 10 mm.",
+    "Cross-check (crosscheck.build.json): all 52 codes are printed in the catalogue with the same colour words. The thickness was compared by hand (see collected.json notes): 27 codes differ (9 mm against 10 mm), shown at 9 mm on the owner's word of 2026-12-05 («Trust the website, 9 mm»).",
     "Media: the twenty settings photographs were looked at; card exterior-cement-effect-tiles (terrace with steps), hero concrete-look-exterior-floor-tiles (terrace over the sea). No caption is printed, so the alt names no colour.",
     "Decor types: Esagono and Lisca in the Decors tab (Decor); 3x3 Mix and Stick Mix in the Mosaics tab (Mosaic); Muro 3d and Sunset 3d named 3D (3D decor).",
     "2026-12-05, after phase 2 (orchestrator): the 9 mm / 10 mm conflict settled on the owner's word («Trust the website, 9 mm»): the codes withheld for it are shown and the thickness flag removed; the unknown sentence says so.",
     "2026-12-05, after the review (fixes 1): the technical table shows the product column alone, as the other Kronos records; the middle column («COMPLIANCE WITH STANDARDS») is left out with the shared reason and the glossary's «Requested» removed (on this sheet it means that the standard requires the test). Every shown row keeps a value.",
-    "2026-12-05, after the review (fixes 3, 4): one rule for the Kronos technical tables: the «CONF» slip rows are shown wherever a sheet prints them; the dimensional rows show the figures the sheet prints per row (its test results, where it prints them); the source line reads «Kronos, <sheet title>, technical sheet (one page)»; one Greek per label («Αντίδραση στη φωτιά» for FIRE RESISTANCE, as EN 13501-1 classes reaction to fire); the requirement column has one leftOut reason; unknown names the SKE 2.0 rows left out with what they print («TEST NOT PASSED» included) and the ASTM C 1028/07 dry/wet merge where the table makes it."
+    "2026-12-05, after the review (fixes 3, 4): one rule for the Kronos technical tables: the «CONF» slip rows are shown wherever a sheet prints them; the dimensional rows show the figures the sheet prints per row (its test results, where it prints them); the source line reads «Kronos, <sheet title>, technical sheet (one page)»; one Greek per label («Αντίδραση στη φωτιά» for FIRE RESISTANCE, as EN 13501-1 classes reaction to fire); the requirement column has one leftOut reason; unknown names the SKE 2.0 rows left out with what they print («TEST NOT PASSED» included) and the ASTM C 1028/07 dry/wet merge where the table makes it.",
+    "2026-12-05, after the review (fixes 8, 9): the summary names the material as the page's title prints it, «porcelain stoneware» («γρες πορσελανάτο»); the collection's name alone takes the neuter article in the Greek copy, as «Το PIERRE VIVE» (where the English prints «collection», the Greek keeps «η συλλογή»); no alt text names a tone («dark», «light») that no printed caption gives."
   ],
   "technical": {
     "source": {

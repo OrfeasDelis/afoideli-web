@@ -37,7 +37,7 @@
     "TE108 is not shown: the website prints it as 7,5x15 Spakko with the inch size «3\"x12\"» (the 7,5x30's), while TE106 of the same size is printed «3\"x6\"»; the catalogue's code table (PDF page 53, catalogue page 103) prints TE106 to TE110 together under «7,5x15 - 3\"x6\"», and its packaging table (PDF page 55) «SPAKKO 7,5x15 - 3\"x6\"». It waits for Kronos's correction of the website.",
     "TE109 is not shown: the website prints it as 7,5x15 Spakko with the inch size «3\"x12\"» (the 7,5x30's), while TE106 of the same size is printed «3\"x6\"»; the catalogue's code table (PDF page 53, catalogue page 103) prints TE106 to TE110 together under «7,5x15 - 3\"x6\"», and its packaging table (PDF page 55) «SPAKKO 7,5x15 - 3\"x6\"». It waits for Kronos's correction of the website.",
     "TE110 is not shown: the website prints it as 7,5x15 Spakko with the inch size «3\"x12\"» (the 7,5x30's), while TE106 of the same size is printed «3\"x6\"»; the catalogue's code table (PDF page 53, catalogue page 103) prints TE106 to TE110 together under «7,5x15 - 3\"x6\"», and its packaging table (PDF page 55) «SPAKKO 7,5x15 - 3\"x6\"». It waits for Kronos's correction of the website.",
-    "The source prints no Greek: the Greek copy of this record translates its English text (Kronos Ceramiche, Terra Crea collection page (en): its two introduction paragraphs, the first shortened (praise words trimmed), the summary drawn from both) and awaits the owner's review.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Kronos Ceramiche, Terra Crea collection page (en): its two introduction paragraphs, the first shortened (praise words trimmed), the summary drawn from both; the material in the summary from the page's title («Floor coverings in porcelain stoneware»)) and awaits the owner's review.",
     "The source prints no Greek: on the Greek page the technical table gives the printed words «GRUPPO» as «ομάδα», through the site's word list (scripts/lib/digest/words.ts); figures, units, classes, codes, norms and names stay as printed, and the English page shows the table as printed. The Greek awaits the owner's review."
   ],
   "name": "Terra Crea",
@@ -45,11 +45,11 @@
   "category": "tiles",
   "sub": "concrete",
   "summary": {
-    "el": "Πλακίδια από τη μελέτη του πηλού, σε 5 τόνους που αντλούν έμπνευση από το φυσικό στοιχείο της γης.",
-    "en": "Tiles from the study of clay, in 5 tones that draw inspiration from the natural element of earth."
+    "el": "Γρες πορσελανάτο από τη μελέτη του πηλού, σε 5 τόνους που αντλούν έμπνευση από το φυσικό στοιχείο της γης.",
+    "en": "Porcelain stoneware from the study of clay, in 5 tones that draw inspiration from the natural element of earth."
   },
   "intro": {
-    "el": "Ανά τις χιλιετίες ο πηλός υπήρξε το υλικό των χειροποίητων δημιουργιών, και η μελέτη του οδήγησε στο TERRA CREA. Η χρωματική μελέτη αντλεί έμπνευση από το φυσικό στοιχείο της γης και δημιουργεί 5 τόνους, από το λευκό του ασβέστη και το μαύρο της ηφαιστειακής κίσσηρης έως το γκρι της λάσπης, το ζεστό χρώμα του σχοινιού και, τέλος, την ενέργεια του τούβλου.",
+    "el": "Ανά τις χιλιετίες ο πηλός υπήρξε το υλικό των χειροποίητων δημιουργιών, και η μελέτη του οδήγησε στο TERRA CREA. Η χρωματική μελέτη αντλεί έμπνευση από το φυσικό στοιχείο της γης και δημιουργεί 5 τόνους, από το λευκό του ασβέστη και το μαύρο της ηφαιστειακής κίσσηρης έως το γκρι του αργιλώδους χώματος, το ζεστό χρώμα του σχοινιού και, τέλος, την ενέργεια του τούβλου.",
     "en": "Down through the millennia, clay has been the chosen medium for handmade creations, and the study of this material has led to TERRA CREA. Chromatic study draws inspiration from the natural element of earth, creating 5 tones that range from lime white and volcanic pumice black, to loam grey, the warm colour of rope, and finally the energy of brick."
   },
   "facts": [
@@ -325,8 +325,8 @@
       "width": 1200,
       "height": 800,
       "alt": {
-        "el": "Υπνοδωμάτιο με χαμηλό κρεβάτι, ξύλινο σκαμπό και ανοιχτό νιπτήρα πίσω από τοίχο, με δάπεδο Terra Crea σε μεγάλα ανοιχτόχρωμα πλακίδια και μικρά πλακίδια στο κεφαλάρι",
-        "en": "A bedroom with a low bed, a wooden stool and an open washbasin behind a wall, its floor in large light Terra Crea tiles and small tiles on the headboard wall"
+        "el": "Υπνοδωμάτιο με χαμηλό κρεβάτι, ξύλινο σκαμπό και ανοιχτό νιπτήρα πίσω από τοίχο, με δάπεδο Terra Crea σε μεγάλα πλακίδια και μικρά πλακίδια στο κεφαλάρι",
+        "en": "A bedroom with a low bed, a wooden stool and an open washbasin behind a wall, its floor in large Terra Crea tiles and small tiles on the headboard wall"
       },
       "rights": "cleared",
       "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
@@ -336,8 +336,8 @@
       "width": 1200,
       "height": 740,
       "alt": {
-        "el": "Υπαίθρια βεράντα με πισίνα, χτιστό καναπέ και ελαιόδεντρο, με δάπεδο Terra Crea σε μεγάλα ανοιχτόχρωμα πλακίδια μπροστά σε λευκά σπίτια με θέα στη θάλασσα",
-        "en": "An outdoor pool terrace with a built-in sofa and an olive tree, its floor in large light Terra Crea tiles, in front of white houses looking out to sea"
+        "el": "Υπαίθρια βεράντα με πισίνα, χτιστό καναπέ και ελαιόδεντρο, με δάπεδο Terra Crea σε μεγάλα πλακίδια μπροστά σε λευκά σπίτια με θέα στη θάλασσα",
+        "en": "An outdoor pool terrace with a built-in sofa and an olive tree, its floor in large Terra Crea tiles, in front of white houses looking out to sea"
       },
       "rights": "cleared",
       "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."

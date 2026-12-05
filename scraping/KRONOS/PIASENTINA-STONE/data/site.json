@@ -5,14 +5,14 @@
   "options": "colours",
   "copy": {
     "summary": {
-      "en": "Piasentina Stone breathes fresh life into the historic Italian stone of the same name.",
-      "el": "Η Piasentina Stone δίνει νέα ζωή στην ιστορική ιταλική πέτρα με το ίδιο όνομα."
+      "el": "Γρες πορσελανάτο που δίνει νέα ζωή στην ιστορική ιταλική πέτρα με το ίδιο όνομα.",
+      "en": "Porcelain stoneware that breathes fresh life into the historic Italian stone of the same name."
     },
     "intro": {
       "en": "Piasentina Stone breathes fresh life into the historic Italian stone of the same name. Antique stone-working techniques, with flamed, brushed and ridged surfaces, find a new, contemporary dimension in Piasentina Stone.",
-      "el": "Η Piasentina Stone δίνει νέα ζωή στην ιστορική ιταλική πέτρα με το ίδιο όνομα. Παλιές τεχνικές κατεργασίας της πέτρας, με φλογισμένες, βουρτσισμένες και ραβδωτές επιφάνειες, βρίσκουν μια νέα, σύγχρονη διάσταση στην Piasentina Stone."
+      "el": "Το Piasentina Stone δίνει νέα ζωή στην ιστορική ιταλική πέτρα με το ίδιο όνομα. Παλιές τεχνικές κατεργασίας της πέτρας, με φλογισμένες, βουρτσισμένες και ραβδωτές επιφάνειες, βρίσκουν μια νέα, σύγχρονη διάσταση στο Piasentina Stone."
     },
-    "source": "Kronos Ceramiche, Piasentina Stone collection page (en): the first and third sentences of its introduction, shortened",
+    "source": "Kronos Ceramiche, Piasentina Stone collection page (en): the first and third sentences of its introduction, shortened; the material in the summary from the page's title («Floor coverings in porcelain stoneware»)",
     "greek": "translated"
   },
   "facts": [
@@ -148,7 +148,8 @@
   "notes": [
     "Skeleton written by kronos-build/tools/skeleton.py (2026-12-05); the option images and the decor grouping come from build_kronos.py.",
     "Phase 2, 2026-12-05 (builder c): the options are named «Surfaces» as the catalogue's page «Superfici / Surfaces» (PDF page 21) names Velvet, Flamed and Milled; uses from the catalogue's FLOOR and WALL captions; card and hero chosen after looking at the nine settings photographs. The skeleton's variants (Mix, Flamed Milled) are kept.",
-    "2026-12-05, after the review (fixes 5): formatGroups «tile» and «slab», as every Kronos record that prints a 120x280 size."
+    "2026-12-05, after the review (fixes 5): formatGroups «tile» and «slab», as every Kronos record that prints a 120x280 size.",
+    "2026-12-05, after the review (fixes 8, 9): the summary names the material as the page's title prints it, «porcelain stoneware» («γρες πορσελανάτο»); the collection's name alone takes the neuter article in the Greek copy, as «Το PIERRE VIVE» (where the English prints «collection», the Greek keeps «η συλλογή»); no alt text names a tone («dark», «light») that no printed caption gives."
   ],
   "optionsGroup": {
     "el": "Επιφάνειες",

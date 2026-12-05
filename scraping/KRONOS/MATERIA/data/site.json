@@ -5,14 +5,14 @@
   "options": "colours",
   "copy": {
     "summary": {
-      "el": "Μια μοντέρνα επανερμηνεία του τσιμέντου: σύγχρονες αποχρώσεις και υφές σε συνδυασμό με διακοσμητικές λεπτομέρειες.",
-      "en": "A modern reinterpretation of concrete: contemporary shades and textures combined with decorative details."
+      "el": "Γρες πορσελανάτο που προσφέρει μια μοντέρνα επανερμηνεία του τσιμέντου: σύγχρονες αποχρώσεις και υφές σε συνδυασμό με διακοσμητικές λεπτομέρειες.",
+      "en": "Porcelain stoneware that offers a modern reinterpretation of concrete: contemporary shades and textures combined with decorative details."
     },
     "intro": {
       "el": "Το MATERIA προσφέρει μια μοντέρνα επανερμηνεία του τσιμέντου. Σύγχρονες αποχρώσεις και υφές συνδυάζονται με διακοσμητικές λεπτομέρειες, για δημιουργική ευελιξία σε κάθε χώρο.",
       "en": "MATERIA offers a modern reinterpretation of concrete. Contemporary shades and textures combine with decorative details to provide creative flexibility in every context."
     },
-    "source": "Kronos Ceramiche, Materia collection page (en): the two sentences of its introduction, shortened («elegant», «boundless» and «a unique personality» left out)",
+    "source": "Kronos Ceramiche, Materia collection page (en): the two sentences of its introduction, shortened («elegant», «boundless» and «a unique personality» left out); the material in the summary from the page's title («Floor coverings in porcelain stoneware»)",
     "greek": "translated"
   },
   "facts": [
@@ -265,7 +265,8 @@
     "Decor types: Edelis, Hari, Linova and Trama are in the Decors tab (Decor); Ecomateria 1x1 and 3x3 in the Mosaics tab (Mosaic); Minibaguette 3D, Mosaics tab, named 3D (3D decor); Listellato, a strip (Strip).",
     "Size and thickness check (kronos-build/b-tools/sizecheck.py, the catalogue's code tables PDF pages 48 to 51, column by column; verified on the rendered page 51): every code agrees in size and thickness but Ecomateria 3x3, 4 mm on the website and 3 mm in the catalogue: withheld. The catalogue's own technical table (PDF page 52) was compared with the sheet: they agree but for the stain resistance of 6mm 120x280 (sheet CLASSE 4, catalogue CLASSE 5), left out.",
     "2026-12-05, after the review (fixes 3, 4): one rule for the Kronos technical tables: the «CONF» slip rows are shown wherever a sheet prints them; the dimensional rows show the figures the sheet prints per row (its test results, where it prints them); the source line reads «Kronos, <sheet title>, technical sheet (one page)»; one Greek per label («Αντίδραση στη φωτιά» for FIRE RESISTANCE, as EN 13501-1 classes reaction to fire); the requirement column has one leftOut reason; unknown names the SKE 2.0 rows left out with what they print («TEST NOT PASSED» included) and the ASTM C 1028/07 dry/wet merge where the table makes it.",
-    "2026-12-05, after the review (fixes 5): formatGroups «tile» and «slab», as every Kronos record that prints a 120x280 size."
+    "2026-12-05, after the review (fixes 5): formatGroups «tile» and «slab», as every Kronos record that prints a 120x280 size.",
+    "2026-12-05, after the review (fixes 8, 9): the summary names the material as the page's title prints it, «porcelain stoneware» («γρες πορσελανάτο»); the collection's name alone takes the neuter article in the Greek copy, as «Το PIERRE VIVE» (where the English prints «collection», the Greek keeps «η συλλογή»); no alt text names a tone («dark», «light») that no printed caption gives."
   ],
   "technical": {
     "source": {

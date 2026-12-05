@@ -5,14 +5,14 @@
   "options": "colours",
   "copy": {
     "summary": {
-      "el": "Πορσελανάτο όψης ξύλου σε έντονες αποχρώσεις, με ιδιαίτερη έμφαση στα σκούρα χρώματα.",
-      "en": "Wood-effect stoneware in intense shades, with a particular accent on dark colours."
+      "el": "Γρες πορσελανάτο όψης ξύλου σε έντονες αποχρώσεις, με ιδιαίτερη έμφαση στα σκούρα χρώματα.",
+      "en": "Wood-effect porcelain stoneware in intense shades, with a particular accent on dark colours."
     },
     "intro": {
       "el": "Η Kronos επαναπροσεγγίζει την ιδέα του πορσελανάτου όψης ξύλου, με ένα σχέδιο που εκφράζει την αξία του υλικού μέσα από την προσοχή στη λεπτομέρεια, σε κάθε νερό, κάθε ρόζο και κάθε ακανόνιστο χαρακτηριστικό. Έντονες αποχρώσεις, με ιδιαίτερη έμφαση στα σκούρα χρώματα.",
       "en": "Kronos reinvents the collective idea of wood-effect stoneware, with a project designed to express the value of the material through attention to detail, in each grain pattern, each gnarl and each irregular feature. Intense shades, with a particular accent on dark colours."
     },
-    "source": "Kronos, catalogue LES BOIS WOOD POETRY, PDF page 4 (its English introduction, shortened: «in which … becomes an expression of tactile elegance, in 5» trimmed), and the Les Bois collection page (en), its colours line without «Five»: the website shows four colours",
+    "source": "Kronos, catalogue LES BOIS WOOD POETRY, PDF page 4 (its English introduction, shortened: «in which … becomes an expression of tactile elegance, in 5» trimmed), and the Les Bois collection page (en), its colours line without «Five»: the website shows four colours; the material in the summary from the page's title («Floor coverings in porcelain stoneware»)",
     "greek": "translated"
   },
   "facts": [
@@ -110,16 +110,16 @@
     "card": {
       "file": "images/settings/wood-effect-tiles.jpg",
       "alt": {
-        "el": "Τραπεζαρία με μακρύ τραπέζι και ανοιχτόχρωμες καρέκλες μπροστά σε τζαμαρία προς κήπο με πισίνα, με δάπεδο Les Bois σε μακριές σανίδες όψης ξύλου",
-        "en": "A dining room with a long table and light chairs before a glass wall onto a garden with a pool, its floor in Les Bois long wood-look planks"
+        "el": "Τραπεζαρία με μακρύ τραπέζι και καρέκλες μπροστά σε τζαμαρία προς κήπο με πισίνα, με δάπεδο Les Bois σε μακριές σανίδες όψης ξύλου",
+        "en": "A dining room with a long table and chairs before a glass wall onto a garden with a pool, its floor in Les Bois long wood-look planks"
       },
       "caption": "none"
     },
     "hero": {
       "file": "images/settings/wood-type-tiles-design.jpg",
       "alt": {
-        "el": "Εστιατόριο με μπαρ, σκαμπό και καναπέδες κατά μήκος του τοίχου, με δάπεδο Les Bois σε σκούρες σανίδες όψης ξύλου",
-        "en": "A restaurant with a bar, stools and banquettes along the wall, its floor in Les Bois dark wood-look planks"
+        "el": "Εστιατόριο με μπαρ, σκαμπό και καναπέδες κατά μήκος του τοίχου, με δάπεδο Les Bois σε σανίδες όψης ξύλου",
+        "en": "A restaurant with a bar, stools and banquettes along the wall, its floor in Les Bois wood-look planks"
       },
       "caption": "none"
     }
@@ -232,7 +232,8 @@
     "2026-12-05, after phase 2 (orchestrator): the 9 mm / 10 mm conflict settled on the owner's word («Trust the website, 9 mm»): the codes withheld for it are shown and the thickness flag removed; the unknown sentence says so.",
     "2026-12-05, after the review (fixes 3, 4): one rule for the Kronos technical tables: the «CONF» slip rows are shown wherever a sheet prints them; the dimensional rows show the figures the sheet prints per row (its test results, where it prints them); the source line reads «Kronos, <sheet title>, technical sheet (one page)»; one Greek per label («Αντίδραση στη φωτιά» for FIRE RESISTANCE, as EN 13501-1 classes reaction to fire); the requirement column has one leftOut reason; unknown names the SKE 2.0 rows left out with what they print («TEST NOT PASSED» included) and the ASTM C 1028/07 dry/wet merge where the table makes it.",
     "The CONF slip rows left out in phase 2 are shown now (fixes 3), as Carrière du Kronos, Le Reverse, Metallique and Rocks show them.",
-    "Applications (fixes 6): collected and mapped as the other Kronos records map them; see collected.json's notes."
+    "Applications (fixes 6): collected and mapped as the other Kronos records map them; see collected.json's notes.",
+    "2026-12-05, after the review (fixes 8, 9): the summary names the material as the page's title prints it, «porcelain stoneware» («γρες πορσελανάτο»); the collection's name alone takes the neuter article in the Greek copy, as «Το PIERRE VIVE» (where the English prints «collection», the Greek keeps «η συλλογή»); no alt text names a tone («dark», «light») that no printed caption gives."
   ],
   "technical": {
     "source": {

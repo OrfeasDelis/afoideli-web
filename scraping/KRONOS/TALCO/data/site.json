@@ -5,14 +5,14 @@
   "options": "colours",
   "copy": {
     "summary": {
-      "el": "Η καθαρότητα του λευκού και η απαλότητα του τάλκη, με δομές από ρόμβους, γραμμές και ντεγκραντέ.",
-      "en": "The purity of whiteness and the softness of talc, with structures of rhombi, lines and dègragè."
+      "el": "Γρες πορσελανάτο με την καθαρότητα του λευκού και την απαλότητα του τάλκη, σε δομές με ρόμβους, γραμμές και διαβαθμίσεις.",
+      "en": "Porcelain stoneware with the purity of whiteness and the softness of talc, in structures of rhombi, lines and gradients."
     },
     "intro": {
       "el": "Η καθαρότητα του λευκού και η απαλότητα του τάλκη χαρακτηρίζουν τη μίνι συλλογή Sete της Kronos, αφιερωμένη στο φως. Η φωτεινότητα είναι το στοιχείο που ξεχωρίζει τις δομές της: ρόμβους, γραμμές και ντεγκραντέ.",
       "en": "The purity of whiteness and the softness of talc characterize the Kronos Sete mini-capsule, whose soul is dedicated to light. Brightness is the element that distinguishes its structures: rhombi, lines and dègragè."
     },
-    "source": "Kronos Ceramiche, Talco collection page (en): the first two sentences of its introduction, shortened («new» and «essential» left out)",
+    "source": "Kronos Ceramiche, Talco collection page (en): the first two sentences of its introduction, shortened («new» and «essential» left out); the material in the summary from the page's title («Floor coverings in porcelain stoneware») (its decor «dègragè», as the page prints it, described without quoting it)",
     "greek": "translated"
   },
   "facts": [
@@ -114,7 +114,8 @@
     "Skeleton written by kronos-build/tools/skeleton.py (2026-12-05); the option images and the decor grouping come from build_kronos.py.",
     "Phase 2 (builder b, 2026-12-05): sub. The page's article data print no «effect» for any Talco article, and its copy names no look: it describes «the purity of whiteness and the softness of talc» and structures (rhombi, lines, dègragè), «matched with all the other Kronos Ceramiche collections». Talc is a mineral but the copy does not present a stone look, nor marble, wood, metal or terracotta. «concrete» was chosen because the page itself sets Talco in the concrete family: its settings photographs are titled «concrete effect porcelain stoneware for living room» and «concrete look porcelain stoneware for bathroom» (their alt texts), its catalogue is Prima Materia's («the material suggestions of the concrete surfaces»), which presents «la luminosa superficie talco» as its companion (PDF page 3), and the photographs pair the white Talco walls with Prima Materia's concrete floors. Overturnable: the taxonomy has no «white» or plain sub.",
     "Media: the fourteen settings photographs and the page's opening picture were looked at; card talco-linee (a white lined-relief wall with plants), hero the page's opening picture sala-gres-porcellanato-bianco.webp (1320x660, living room with fireplace). No caption is printed.",
-    "Decor types: Linee, Degrade and Rombi in the Decors tab (Decor); the three Mosaico Tessere in the Mosaics tab (Mosaic). All are withheld, so no product record is written.",
-    "2026-12-05, after phase 2 (orchestrator): the 9 mm / 10 mm conflict settled on the owner's word («Trust the website, 9 mm»): the codes withheld for it are shown and the thickness flag removed; the unknown sentence says so."
+    "Decor types: Linee, Degrade and Rombi in the Decors tab (Decor); the three Mosaico Tessere in the Mosaics tab (Mosaic).",
+    "2026-12-05, after phase 2 (orchestrator): the 9 mm / 10 mm conflict settled on the owner's word («Trust the website, 9 mm»): the codes withheld for it are shown and the thickness flag removed; the unknown sentence says so.",
+    "2026-12-05, after the review (fixes 8, 9): the summary names the material as the page's title prints it, «porcelain stoneware» («γρες πορσελανάτο»); the collection's name alone takes the neuter article in the Greek copy, as «Το PIERRE VIVE» (where the English prints «collection», the Greek keeps «η συλλογή»); no alt text names a tone («dark», «light») that no printed caption gives."
   ]
 }

@@ -45,7 +45,7 @@
     "MA209 is not shown: the website prints Ecomateria 3x3 at 4 mm (its Mosaics table «Thickness mm: 4» and article data), the catalogue at 3 mm (code table, PDF page 51, and packaging table «Mosaico Eco Materia 30x30 - 12”x12” Tessere 3x3 … 3»); it waits for Kronos's answer.",
     "MA208 is not shown: the website prints Ecomateria 3x3 at 4 mm (its Mosaics table «Thickness mm: 4» and article data), the catalogue at 3 mm (code table, PDF page 51, and packaging table «Mosaico Eco Materia 30x30 - 12”x12” Tessere 3x3 … 3»); it waits for Kronos's answer.",
     "MA210 is not shown: the website prints Ecomateria 3x3 at 4 mm (its Mosaics table «Thickness mm: 4» and article data), the catalogue at 3 mm (code table, PDF page 51, and packaging table «Mosaico Eco Materia 30x30 - 12”x12” Tessere 3x3 … 3»); it waits for Kronos's answer.",
-    "The source prints no Greek: the Greek copy of this record translates its English text (Kronos Ceramiche, Materia collection page (en): the two sentences of its introduction, shortened («elegant», «boundless» and «a unique personality» left out)) and awaits the owner's review.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Kronos Ceramiche, Materia collection page (en): the two sentences of its introduction, shortened («elegant», «boundless» and «a unique personality» left out); the material in the summary from the page's title («Floor coverings in porcelain stoneware»)) and awaits the owner's review.",
     "The source prints no Greek: on the Greek page the technical table gives the printed words «GRUPPO» as «ομάδα», through the site's word list (scripts/lib/digest/words.ts); figures, units, classes, codes, norms and names stay as printed, and the English page shows the table as printed. The Greek awaits the owner's review."
   ],
   "name": "Materia",
@@ -53,8 +53,8 @@
   "category": "tiles",
   "sub": "concrete",
   "summary": {
-    "el": "Μια μοντέρνα επανερμηνεία του τσιμέντου: σύγχρονες αποχρώσεις και υφές σε συνδυασμό με διακοσμητικές λεπτομέρειες.",
-    "en": "A modern reinterpretation of concrete: contemporary shades and textures combined with decorative details."
+    "el": "Γρες πορσελανάτο που προσφέρει μια μοντέρνα επανερμηνεία του τσιμέντου: σύγχρονες αποχρώσεις και υφές σε συνδυασμό με διακοσμητικές λεπτομέρειες.",
+    "en": "Porcelain stoneware that offers a modern reinterpretation of concrete: contemporary shades and textures combined with decorative details."
   },
   "intro": {
     "el": "Το MATERIA προσφέρει μια μοντέρνα επανερμηνεία του τσιμέντου. Σύγχρονες αποχρώσεις και υφές συνδυάζονται με διακοσμητικές λεπτομέρειες, για δημιουργική ευελιξία σε κάθε χώρο.",

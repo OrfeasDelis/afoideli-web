@@ -9,14 +9,14 @@
   },
   "copy": {
     "summary": {
-      "en": "The six versions of Block have been designed to reproduce the authentic effect of stone and terracotta.",
-      "el": "Οι έξι εκδοχές του Block έχουν σχεδιαστεί ώστε να αποδίδουν την αυθεντική όψη της πέτρας και της τερακότας."
+      "el": "Γρες πορσελανάτο σε έξι εκδοχές, σχεδιασμένες ώστε να αποδίδουν την αυθεντική όψη της πέτρας και της τερακότας.",
+      "en": "Porcelain stoneware in six versions, designed to reproduce the authentic effect of stone and terracotta."
     },
     "intro": {
       "en": "Block is a product that stands out for its technical characteristics: resistant and durable, with rounded edges. The six available versions have been designed to reproduce the authentic effect of stone and terracotta.",
       "el": "Το Block ξεχωρίζει για τα τεχνικά του χαρακτηριστικά: ανθεκτικό και με μεγάλη διάρκεια ζωής, με στρογγυλεμένες ακμές. Οι έξι διαθέσιμες εκδοχές έχουν σχεδιαστεί ώστε να αποδίδουν την αυθεντική όψη της πέτρας και της τερακότας."
     },
-    "source": "Kronos, catalogue BLOCK, PDF page 3 (printed page 2), the English paragraph, shortened (the page prints no introduction; «extremely», «notable», the sizes and the sentence on performance on the market left out)",
+    "source": "Kronos, catalogue BLOCK, PDF page 3 (printed page 2), the English paragraph, shortened (the page prints no introduction; «extremely», «notable», the sizes and the sentence on performance on the market left out); the material in the summary from the page's title («Floor coverings in porcelain stoneware»)",
     "greek": "translated"
   },
   "facts": [
@@ -174,7 +174,8 @@
     "Skeleton written by kronos-build/tools/skeleton.py (2026-12-05); the option images and the decor grouping come from build_kronos.py.",
     "Phase 2, 2026-12-05 (builder c): copy from the catalogue (no introduction on the page); uses from the technical sheet's ten icons; card and hero chosen after looking at the twelve settings photographs (those named by colour, Block-Namur_1-1 etc., not used, as no printed caption ties a colour). The Block codes BL001-BL006 and BL051-BL056 are also shown on the Carrière du Kronos, Rocks and Piasentina Stone records, as Kronos prints them.",
     "2026-12-05, after the review (fixes 3, 4): one rule for the Kronos technical tables: the «CONF» slip rows are shown wherever a sheet prints them; the dimensional rows show the figures the sheet prints per row (its test results, where it prints them); the source line reads «Kronos, <sheet title>, technical sheet (one page)»; one Greek per label («Αντίδραση στη φωτιά» for FIRE RESISTANCE, as EN 13501-1 classes reaction to fire); the requirement column has one leftOut reason; unknown names the SKE 2.0 rows left out with what they print («TEST NOT PASSED» included) and the ASTM C 1028/07 dry/wet merge where the table makes it.",
-    "2026-12-05, after the review (fixes 2): the options are versions, not colours: optionsGroup «Εκδοχές» / «Versions», and the facts line as the source prints it. The catalogue BLOCK, PDF page 3, prints «The six available versions»; the page's six headings are those versions. The options are not remodelled as surfaces."
+    "2026-12-05, after the review (fixes 2): the options are versions, not colours: optionsGroup «Εκδοχές» / «Versions», and the facts line as the source prints it. The catalogue BLOCK, PDF page 3, prints «The six available versions»; the page's six headings are those versions. The options are not remodelled as surfaces.",
+    "2026-12-05, after the review (fixes 8, 9): the summary names the material as the page's title prints it, «porcelain stoneware» («γρες πορσελανάτο»); the collection's name alone takes the neuter article in the Greek copy, as «Το PIERRE VIVE» (where the English prints «collection», the Greek keeps «η συλλογή»); no alt text names a tone («dark», «light») that no printed caption gives."
   ],
   "technical": {
     "source": {

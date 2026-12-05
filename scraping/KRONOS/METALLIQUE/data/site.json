@@ -9,14 +9,14 @@
   },
   "copy": {
     "summary": {
-      "el": "Πορσελανάτο με όψη μετάλλου, σε τρία χρώματα και δύο εκδοχές σχεδίου, με διακοσμητικά πλακίδια.",
+      "el": "Γρες πορσελανάτο με όψη μετάλλου, σε τρία χρώματα και δύο εκδοχές σχεδίου, με διακοσμητικά πλακίδια.",
       "en": "Porcelain stoneware with a metal look, in three colours and two patterning versions, with decorative tiles."
     },
     "intro": {
       "el": "Η συλλογή METALLIQUE, με όψη μετάλλου, γεννήθηκε από την επιθυμία να εξερευνήσει νέες διαστάσεις στον σχεδιασμό του πορσελανάτου. Τρία χρώματα σε δύο εκδοχές σχεδίου, με μεγάλη επιλογή διακοσμητικών πλακιδίων και συνδυασμών.",
       "en": "The METALLIQUE collection, with its metal look, is driven by the desire to explore new dimensions in porcelain stoneware design. Three colours in two patterning versions, with a wide choice of decorative tiles and combinations."
     },
-    "source": "Kronos Ceramiche, Metallique collection page (en): the first sentence of each of its two introduction paragraphs, shortened («new» and «exquisite» left out)",
+    "source": "Kronos Ceramiche, Metallique collection page (en): the first sentence of each of its two introduction paragraphs, shortened («new» and «exquisite» left out); the material in the summary from the page's title («Floor coverings in porcelain stoneware»)",
     "greek": "translated"
   },
   "facts": [
@@ -132,15 +132,15 @@
     {
       "document": "documents/catalogue.pdf",
       "label": {
-        "el": "Κατάλογος Metallique",
-        "en": "Metallique catalogue"
+        "el": "Κατάλογος Métallique",
+        "en": "Métallique catalogue"
       }
     },
     {
       "document": "documents/technical-features.pdf",
       "label": {
-        "el": "Τεχνικά χαρακτηριστικά Metallique",
-        "en": "Metallique technical characteristics"
+        "el": "Τεχνικά χαρακτηριστικά Métallique",
+        "en": "Métallique technical characteristics"
       }
     }
   ],
@@ -222,14 +222,16 @@
   "notes": [
     "Skeleton written by kronos-build/tools/skeleton.py (2026-12-05); the option images and the decor grouping come from build_kronos.py.",
     "Phase 2 (builder b, 2026-12-05): sub «metal» from the article data (effect «metal» on all 33 articles) and the introduction («metal look»).",
-    "Cross-check (crosscheck.build.json): all 33 codes printed in the catalogue with the same colour words (ME066's «caltique» on the website is a misprint of the catalogue's «CELTIQUE»; the skeleton's family Celtique and variant Melange kept, as instructed). Sizes agree (Hexa printed 31,1x32,2 on the code page and 32,2x31,1 on the website and in the packaging table: one piece). Thickness compared by hand: 11 codes withheld.",
+    "Cross-check (crosscheck.build.json): all 33 codes printed in the catalogue with the same colour words (ME066's «caltique» on the website is a misprint of the catalogue's «CELTIQUE»; the skeleton's family Celtique and variant Melange kept, as instructed). Sizes agree (Hexa printed 31,1x32,2 on the code page and 32,2x31,1 on the website and in the packaging table: one piece). Thickness compared by hand: 11 codes differ (9 mm against 10 mm), shown at 9 mm on the owner's word of 2026-12-05 («Trust the website, 9 mm»).",
     "Technical table: one column, the product column, headed by the Kronos mark alone: shown as «Métallique», the sheet's own heading. The two ASTM C 1028/07 rows (dry and wet SCOF) print CONF under one norm and are shown as one row; unknown says so.",
     "Media: the twenty-nine settings photographs were looked at; all are upright. Card rivestimento-camino-decoro-metallo (armchair by a fireplace), hero piastrelle-effetto-metallizzato (seating corner by a tall window). The floors in the catalogue's captions are often other collections', so the alt names only the walls.",
     "Decor types: Etnique, Celtique, Carre, Tranche and Texture Mix in the Decors tab (Decor); Mosaico Tessere 5x5 and Mosaico Hexa in the Mosaics tab (Mosaic).",
     "2026-12-05, after phase 2 (orchestrator): the 9 mm / 10 mm conflict settled on the owner's word («Trust the website, 9 mm»): the codes withheld for it are shown and the thickness flag removed; the unknown sentence says so.",
     "2026-12-05, after the review (fixes 3, 4): one rule for the Kronos technical tables: the «CONF» slip rows are shown wherever a sheet prints them; the dimensional rows show the figures the sheet prints per row (its test results, where it prints them); the source line reads «Kronos, <sheet title>, technical sheet (one page)»; one Greek per label («Αντίδραση στη φωτιά» for FIRE RESISTANCE, as EN 13501-1 classes reaction to fire); the requirement column has one leftOut reason; unknown names the SKE 2.0 rows left out with what they print («TEST NOT PASSED» included) and the ASTM C 1028/07 dry/wet merge where the table makes it.",
     "2026-12-05, after the review (fixes 2): the options are versions, not colours: optionsGroup «Εκδοχές» / «Versions», and the facts line as the source prints it. The page's introduction prints «Three colours in two patterning versions»: Noir, Lame and Brune, plain and Oxyde; its six headings are those versions. The options are not remodelled as surfaces.",
-    "2026-12-05, after the review (fixes 5): formatGroups «tile» and «slab», as every Kronos record that prints a 120x280 size."
+    "2026-12-05, after the review (fixes 5): formatGroups «tile» and «slab», as every Kronos record that prints a 120x280 size.",
+    "2026-12-05, after the review (fixes 8, 9): the summary names the material as the page's title prints it, «porcelain stoneware» («γρες πορσελανάτο»); the collection's name alone takes the neuter article in the Greek copy, as «Το PIERRE VIVE» (where the English prints «collection», the Greek keeps «η συλλογή»); no alt text names a tone («dark», «light») that no printed caption gives.",
+    "2026-12-05, after the review (fixes 9): the catalogue's cover, looked at again (PDF page 1, rendered), prints «Métallique» in small type above the slogan «Minimal, contemporary allure.» in larger type: the large type is the slogan, not the name, so the title stays name and tagline, as Essence's «Essence Simply wood» and Piasentina's «PIASENTINA STONE Noble material». The download labels take the accent the PDFs print («Métallique»)."
   ],
   "technical": {
     "source": {

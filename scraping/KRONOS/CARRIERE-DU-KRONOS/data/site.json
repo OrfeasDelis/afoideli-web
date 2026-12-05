@@ -9,14 +9,14 @@
   },
   "copy": {
     "summary": {
-      "en": "Carrière du Kronos offers a complete range, through the combination of stone and concrete.",
-      "el": "Η Carrière du Kronos προσφέρει μια ολοκληρωμένη σειρά, μέσα από τον συνδυασμό πέτρας και τσιμέντου."
+      "el": "Γρες πορσελανάτο σε ολοκληρωμένη σειρά, μέσα από τον συνδυασμό πέτρας και τσιμέντου.",
+      "en": "Porcelain stoneware in a complete range, through the combination of stone and concrete."
     },
     "intro": {
       "en": "Carrière du Kronos offers a complete range, to review the world of design in a modern point of view. Carrière du Kronos represents the combination of stone and concrete, between the green philosophy and the metropolitan trend of modern living.",
-      "el": "Η Carrière du Kronos προσφέρει μια ολοκληρωμένη σειρά, για να δει κανείς τον κόσμο του σχεδιασμού με σύγχρονη ματιά. Η Carrière du Kronos εκφράζει τον συνδυασμό πέτρας και τσιμέντου, ανάμεσα στην πράσινη φιλοσοφία και την αστική τάση της σύγχρονης ζωής."
+      "el": "Το Carrière du Kronos προσφέρει μια ολοκληρωμένη σειρά, για να δει κανείς τον κόσμο του σχεδιασμού με σύγχρονη ματιά. Το Carrière du Kronos εκφράζει τον συνδυασμό πέτρας και τσιμέντου, ανάμεσα στην πράσινη φιλοσοφία και την αστική τάση της σύγχρονης ζωής."
     },
-    "source": "Kronos Ceramiche, Carrière du Kronos collection page (en): the two paragraphs of its introduction, shortened (the praise words and «the innovative character of the company» left out)",
+    "source": "Kronos Ceramiche, Carrière du Kronos collection page (en): the two paragraphs of its introduction, shortened (the praise words and «the innovative character of the company» left out); the material in the summary from the page's title («Floor coverings in porcelain stoneware»)",
     "greek": "translated"
   },
   "facts": [
@@ -112,8 +112,8 @@
     "card": {
       "file": "images/settings/vintage-stone-look-porcelain-tiles.jpg",
       "alt": {
-        "el": "Τραπεζαρία με μασίφ ξύλινο τραπέζι σε μαύρα μεταλλικά πόδια και λευκή καρέκλα, σε σκούρο δάπεδο Carrière du Kronos όψης πέτρας από τετράγωνα και ορθογώνια πλακίδια",
-        "en": "A dining area with a solid wood table on black metal legs and a white chair, on a dark Carrière du Kronos stone-look floor of square and rectangular tiles"
+        "el": "Τραπεζαρία με μασίφ ξύλινο τραπέζι σε μαύρα μεταλλικά πόδια και λευκή καρέκλα, σε δάπεδο Carrière du Kronos όψης πέτρας από τετράγωνα και ορθογώνια πλακίδια",
+        "en": "A dining area with a solid wood table on black metal legs and a white chair, on a Carrière du Kronos stone-look floor of square and rectangular tiles"
       },
       "caption": "none"
     },
@@ -214,12 +214,13 @@
   ],
   "notes": [
     "Skeleton written by kronos-build/tools/skeleton.py (2026-12-05); the option images and the decor grouping come from build_kronos.py.",
-    "Phase 2, 2026-12-05 (builder c): copy selected from the page's introduction; the photographs of the settings gallery were looked at (contact sheet) and the card and hero chosen from them; the technical table, the document titles and the cross-check readings are written in collected.json's notes. The thickness conflict (9 mm on the website, 10 mm in the catalogue) is flagged rather than withheld because it concerns every 9 mm code of the record; withholding would leave only the 18 mm and 20 mm rows.",
+    "Phase 2, 2026-12-05 (builder c): copy selected from the page's introduction; the photographs of the settings gallery were looked at (contact sheet) and the card and hero chosen from them; the technical table, the document titles and the cross-check readings are written in collected.json's notes. The thickness conflict (9 mm on the website, 10 mm in the catalogue) is settled on the owner's word of 2026-12-05 («Trust the website, 9 mm»): no flag, nothing withheld.",
     "2026-12-05, after phase 2 (orchestrator): the 9 mm / 10 mm conflict settled on the owner's word («Trust the website, 9 mm»): the codes withheld for it are shown and the thickness flag removed; the unknown sentence says so.",
     "2026-12-05, after the review (fixes 3, 4): one rule for the Kronos technical tables: the «CONF» slip rows are shown wherever a sheet prints them; the dimensional rows show the figures the sheet prints per row (its test results, where it prints them); the source line reads «Kronos, <sheet title>, technical sheet (one page)»; one Greek per label («Αντίδραση στη φωτιά» for FIRE RESISTANCE, as EN 13501-1 classes reaction to fire); the requirement column has one leftOut reason; unknown names the SKE 2.0 rows left out with what they print («TEST NOT PASSED» included) and the ASTM C 1028/07 dry/wet merge where the table makes it.",
     "2026-12-05, after the review (fixes 2): the options are versions, not colours: optionsGroup «Εκδοχές» / «Versions», and the facts line as the source prints it. The catalogue CARRIERE DU KRONOS, PDF page 4, prints the three colours BRUGES, GENT and NAMUR in two appearances, «NOBLE APPEARANCE» and «ANCIENT APPEARANCE»; the website's six headings are Namur, Gent and Bruges, plain and Antique. The options are not remodelled as surfaces.",
     "Applications (fixes 6): collected and mapped as the other Kronos records map them; see collected.json's notes.",
-    "2026-12-05, after the review (fixes 7): 8356 and 8357 keep grip (the website, the catalogue's Namur line and its page 45 agree); unknown names the code table's «nat. rett.» for them in a sentence of its own."
+    "2026-12-05, after the review (fixes 7): 8356 and 8357 keep grip (the website, the catalogue's Namur line and its page 45 agree); unknown names the code table's «nat. rett.» for them in a sentence of its own.",
+    "2026-12-05, after the review (fixes 8, 9): the summary names the material as the page's title prints it, «porcelain stoneware» («γρες πορσελανάτο»); the collection's name alone takes the neuter article in the Greek copy, as «Το PIERRE VIVE» (where the English prints «collection», the Greek keeps «η συλλογή»); no alt text names a tone («dark», «light») that no printed caption gives."
   ],
   "name": {
     "use": "Carrière du Kronos",

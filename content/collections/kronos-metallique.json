@@ -37,14 +37,14 @@
     "The shade variation in the page's article data is not shown.",
     "The technical table's requirement column is not shown.",
     "The technical sheet's two ASTM C 1028/07 BOT 3000 rows (Dry SCOF > 0,60 and Wet SCOF > 0,60) print the same label, norm and value («CONF»); the table shows them as one row.",
-    "The source prints no Greek: the Greek copy of this record translates its English text (Kronos Ceramiche, Metallique collection page (en): the first sentence of each of its two introduction paragraphs, shortened («new» and «exquisite» left out)) and awaits the owner's review."
+    "The source prints no Greek: the Greek copy of this record translates its English text (Kronos Ceramiche, Metallique collection page (en): the first sentence of each of its two introduction paragraphs, shortened («new» and «exquisite» left out); the material in the summary from the page's title («Floor coverings in porcelain stoneware»)) and awaits the owner's review."
   ],
   "name": "Metallique",
   "brand": "kronos",
   "category": "tiles",
   "sub": "metal",
   "summary": {
-    "el": "Πορσελανάτο με όψη μετάλλου, σε τρία χρώματα και δύο εκδοχές σχεδίου, με διακοσμητικά πλακίδια.",
+    "el": "Γρες πορσελανάτο με όψη μετάλλου, σε τρία χρώματα και δύο εκδοχές σχεδίου, με διακοσμητικά πλακίδια.",
     "en": "Porcelain stoneware with a metal look, in three colours and two patterning versions, with decorative tiles."
   },
   "intro": {
@@ -477,8 +477,8 @@
   "downloads": [
     {
       "label": {
-        "el": "Κατάλογος Metallique",
-        "en": "Metallique catalogue"
+        "el": "Κατάλογος Métallique",
+        "en": "Métallique catalogue"
       },
       "type": "PDF",
       "sizeBytes": null,
@@ -489,8 +489,8 @@
     },
     {
       "label": {
-        "el": "Τεχνικά χαρακτηριστικά Metallique",
-        "en": "Metallique technical characteristics"
+        "el": "Τεχνικά χαρακτηριστικά Métallique",
+        "en": "Métallique technical characteristics"
       },
       "type": "PDF",
       "sizeBytes": null,
