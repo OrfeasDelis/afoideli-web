@@ -1,0 +1,175 @@
+{
+  "id": "kronos-nativa-mattoncino",
+  "slug": "kronos-nativa-mattoncino",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Kronos Ceramiche, NATIVA PURE STONE, catalogue (PDF)",
+      "file": "scraping/KRONOS/NATIVA/documents/catalogue.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/04/NATIVA.pdf",
+      "page": "PDF pages 7, 8, 12, 16",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, NATIVA PURE STONE - CHARACTERISTICS OR PROPERTIES, technical sheet (PDF)",
+      "file": "scraping/KRONOS/NATIVA/documents/technical-features.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2023/02/NATIVA.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, website",
+      "file": null,
+      "url": "https://kronosceramiche.com/collections/nativa/",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Mattoncino",
+  "brand": "kronos",
+  "collection": "kronos-nativa",
+  "category": "tiles",
+  "type": {
+    "el": "Ψηφιδωτό",
+    "en": "Mosaic"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "30x30 - 12\"x12\"",
+      "thickness": 9,
+      "codes": {
+        "lux": "NA095",
+        "aurum": "NA094",
+        "tibur": "NA093",
+        "lapillo": "NA092"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "lux",
+      "name": "Lux",
+      "swatch": "/media/kronos/nativa/luxfalda-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "NA095",
+        "en": "NA095"
+      },
+      "image": 0
+    },
+    {
+      "id": "aurum",
+      "name": "Aurum",
+      "swatch": "/media/kronos/nativa/aurumfalda-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "NA094",
+        "en": "NA094"
+      },
+      "image": 1
+    },
+    {
+      "id": "tibur",
+      "name": "Tibur",
+      "swatch": "/media/kronos/nativa/tiburfalda-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "NA093",
+        "en": "NA093"
+      },
+      "image": 2
+    },
+    {
+      "id": "lapillo",
+      "name": "Lapillo",
+      "swatch": "/media/kronos/nativa/lapillo-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "NA092",
+        "en": "NA092"
+      },
+      "image": 3
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "30x30 - 12\"x12\""
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/kronos/kronos-nativa-mattoncino/na095-7.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Mattoncino Lux, ψηφιδωτό",
+        "en": "Mattoncino Lux, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-nativa-mattoncino/na094-7.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Mattoncino Aurum, ψηφιδωτό",
+        "en": "Mattoncino Aurum, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-nativa-mattoncino/na093-7.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Mattoncino Tibur, ψηφιδωτό",
+        "en": "Mattoncino Tibur, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-nativa-mattoncino/na092-7.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Mattoncino Lapillo, ψηφιδωτό",
+        "en": "Mattoncino Lapillo, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/kronos/kronos-nativa-mattoncino/na095-7.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Mattoncino Lux, ψηφιδωτό",
+        "en": "Mattoncino Lux, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

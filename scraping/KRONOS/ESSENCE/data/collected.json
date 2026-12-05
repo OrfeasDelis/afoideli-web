@@ -295,7 +295,16 @@
       }
     ],
     "technical": [],
-    "applications": [],
+    "applications": [
+      {
+        "text": "on both floors and walls (text)",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/"
+      },
+      {
+        "text": "any location, indoor or outdoor (text)",
+        "sourceUrl": "https://kronosceramiche.com/collections/essence/"
+      }
+    ],
     "images": [
       {
         "file": "images/products/pure/ES001-1.jpg",
@@ -1067,7 +1076,7 @@
       {
         "file": "documents/catalogue.pdf",
         "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/04/Essence.pdf",
-        "title": null,
+        "title": "Essence Simply wood",
         "kind": "catalogue",
         "pages": 53,
         "textFile": "documents/text/catalogue.txt",
@@ -1872,6 +1881,9 @@
     "Sizes: one row per printed size, thickness, finishing and edge (and surface), with the code of each option the tables print; a finishing other than «Natural» and an edge other than «rectified» follow the size in the row's name, as the tables print them («grip», «heritage»). The thickness is the table's heading («Thickness mm: 9»), else the article data's.",
     "Decors: one row per code of the Decors and Mosaics tabs; a code printed under several headings is one row. The family is the product's printed name without its colour and surface words.",
     "Photographs: each heading's lightbox gallery (its first file is the full size of the circle beside the heading) and laying-pattern picture, each row's «View Image» file, the settings gallery and the pictures in the page's text, with their pixel sizes read from the files downloaded on 2026-12-05 (run-fetch.bat). A photo the page shares with another collection is saved once (savedIn).",
-    "Documents: the catalogue behind «Download Catalog» and the one-page technical sheet behind «Scarica la scheda tecnica» (it names no collection); the older catalogue editions behind the cover picture are not collected."
+    "Documents: the catalogue behind «Download Catalog» and the one-page technical sheet behind «Scarica la scheda tecnica» (it names no collection); the older catalogue editions behind the cover picture are not collected.",
+    "Document title (phase 2, 2026-12-05): read on the rendered cover (PDF page 1), which prints «Essence» over «Simply wood». The page links no technical sheet; the catalogue prints its own technical table (PDF page 51), not collected.",
+    "Thickness (phase 2, 2026-12-05): the catalogue prints Chevron 9x58,5 (ES110 Pure, ES111 Ambre, ES112 Musk) at «10 mm» (PDF pages 45 to 47, page 45 rendered and read), where the website prints the row at 9 mm. sizes[] keeps the website's 9 mm; the sidecar withholds the three codes. Every other code agrees in size and thickness with the catalogue (PDF pages 45 to 50).",
+    "Applications (phase 2, 2026-12-05): two phrases of the page's second intro paragraph («Perfect on both floors and walls, Essence adds … to any location, indoor or outdoor, …»)."
   ]
 }

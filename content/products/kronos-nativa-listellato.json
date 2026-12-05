@@ -1,0 +1,182 @@
+{
+  "id": "kronos-nativa-listellato",
+  "slug": "kronos-nativa-listellato",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Kronos Ceramiche, NATIVA PURE STONE, catalogue (PDF)",
+      "file": "scraping/KRONOS/NATIVA/documents/catalogue.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/04/NATIVA.pdf",
+      "page": "PDF pages 7, 8, 12, 16",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, NATIVA PURE STONE - CHARACTERISTICS OR PROPERTIES, technical sheet (PDF)",
+      "file": "scraping/KRONOS/NATIVA/documents/technical-features.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2023/02/NATIVA.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, website",
+      "file": null,
+      "url": "https://kronosceramiche.com/collections/nativa/",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Listellato",
+  "brand": "kronos",
+  "collection": "kronos-nativa",
+  "category": "tiles",
+  "type": {
+    "el": "Λωρίδα",
+    "en": "Strip"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "15x120 - 6\"x48\"",
+      "thickness": 9,
+      "codes": {
+        "lux": "NA123",
+        "aurum": "NA122",
+        "tibur": "NA121",
+        "lapillo": "NA120"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "lux",
+      "name": "Lux",
+      "swatch": "/media/kronos/nativa/luxfalda-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "NA123",
+        "en": "NA123"
+      },
+      "image": 0
+    },
+    {
+      "id": "aurum",
+      "name": "Aurum",
+      "swatch": "/media/kronos/nativa/aurumfalda-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "NA122",
+        "en": "NA122"
+      },
+      "image": 1
+    },
+    {
+      "id": "tibur",
+      "name": "Tibur",
+      "swatch": "/media/kronos/nativa/tiburfalda-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "NA121",
+        "en": "NA121"
+      },
+      "image": 2
+    },
+    {
+      "id": "lapillo",
+      "name": "Lapillo",
+      "swatch": "/media/kronos/nativa/lapillo-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "NA120",
+        "en": "NA120"
+      },
+      "image": 3
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "15x120 - 6\"x48\""
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": "Vena"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/kronos/kronos-nativa-listellato/na123-7.webp",
+      "width": 225,
+      "height": 900,
+      "alt": {
+        "el": "Listellato Lux, λωρίδα",
+        "en": "Listellato Lux, strip"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-nativa-listellato/na122-7.webp",
+      "width": 225,
+      "height": 900,
+      "alt": {
+        "el": "Listellato Aurum, λωρίδα",
+        "en": "Listellato Aurum, strip"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-nativa-listellato/na121-7.webp",
+      "width": 225,
+      "height": 900,
+      "alt": {
+        "el": "Listellato Tibur, λωρίδα",
+        "en": "Listellato Tibur, strip"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-nativa-listellato/na120-7.webp",
+      "width": 225,
+      "height": 900,
+      "alt": {
+        "el": "Listellato Lapillo, λωρίδα",
+        "en": "Listellato Lapillo, strip"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/kronos/kronos-nativa-listellato/na123-7.webp",
+      "width": 225,
+      "height": 900,
+      "alt": {
+        "el": "Listellato Lux, λωρίδα",
+        "en": "Listellato Lux, strip"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

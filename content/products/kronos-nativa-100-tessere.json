@@ -1,0 +1,175 @@
+{
+  "id": "kronos-nativa-100-tessere",
+  "slug": "kronos-nativa-100-tessere",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Kronos Ceramiche, NATIVA PURE STONE, catalogue (PDF)",
+      "file": "scraping/KRONOS/NATIVA/documents/catalogue.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/04/NATIVA.pdf",
+      "page": "PDF pages 7, 8, 12, 16",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, NATIVA PURE STONE - CHARACTERISTICS OR PROPERTIES, technical sheet (PDF)",
+      "file": "scraping/KRONOS/NATIVA/documents/technical-features.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2023/02/NATIVA.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, website",
+      "file": null,
+      "url": "https://kronosceramiche.com/collections/nativa/",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "100 Tessere",
+  "brand": "kronos",
+  "collection": "kronos-nativa",
+  "category": "tiles",
+  "type": {
+    "el": "Ψηφιδωτό",
+    "en": "Mosaic"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "30x30 - 12\"x12\"",
+      "thickness": 9,
+      "codes": {
+        "lux": "NA127",
+        "aurum": "NA126",
+        "tibur": "NA125",
+        "lapillo": "NA124"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "lux",
+      "name": "Lux",
+      "swatch": "/media/kronos/nativa/luxfalda-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "NA127",
+        "en": "NA127"
+      },
+      "image": 0
+    },
+    {
+      "id": "aurum",
+      "name": "Aurum",
+      "swatch": "/media/kronos/nativa/aurumfalda-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "NA126",
+        "en": "NA126"
+      },
+      "image": 1
+    },
+    {
+      "id": "tibur",
+      "name": "Tibur",
+      "swatch": "/media/kronos/nativa/tiburfalda-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "NA125",
+        "en": "NA125"
+      },
+      "image": 2
+    },
+    {
+      "id": "lapillo",
+      "name": "Lapillo",
+      "swatch": "/media/kronos/nativa/lapillo-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "NA124",
+        "en": "NA124"
+      },
+      "image": 3
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "30x30 - 12\"x12\""
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/kronos/kronos-nativa-100-tessere/na127-7.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "100 Tessere Lux, ψηφιδωτό",
+        "en": "100 Tessere Lux, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-nativa-100-tessere/na126-7.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "100 Tessere Aurum, ψηφιδωτό",
+        "en": "100 Tessere Aurum, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-nativa-100-tessere/na125-7.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "100 Tessere Tibur, ψηφιδωτό",
+        "en": "100 Tessere Tibur, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-nativa-100-tessere/na124-7.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "100 Tessere Lapillo, ψηφιδωτό",
+        "en": "100 Tessere Lapillo, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/kronos/kronos-nativa-100-tessere/na127-7.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "100 Tessere Lux, ψηφιδωτό",
+        "en": "100 Tessere Lux, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

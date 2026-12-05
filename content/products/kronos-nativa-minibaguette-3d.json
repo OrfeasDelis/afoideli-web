@@ -1,0 +1,175 @@
+{
+  "id": "kronos-nativa-minibaguette-3d",
+  "slug": "kronos-nativa-minibaguette-3d",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Kronos Ceramiche, NATIVA PURE STONE, catalogue (PDF)",
+      "file": "scraping/KRONOS/NATIVA/documents/catalogue.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/04/NATIVA.pdf",
+      "page": "PDF pages 7, 8, 12, 16",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, NATIVA PURE STONE - CHARACTERISTICS OR PROPERTIES, technical sheet (PDF)",
+      "file": "scraping/KRONOS/NATIVA/documents/technical-features.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2023/02/NATIVA.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, website",
+      "file": null,
+      "url": "https://kronosceramiche.com/collections/nativa/",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Minibaguette 3D",
+  "brand": "kronos",
+  "collection": "kronos-nativa",
+  "category": "tiles",
+  "type": {
+    "el": "Τρισδιάστατο διακοσμητικό",
+    "en": "3D decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "30x120 - 12\"x48\"",
+      "thickness": 9,
+      "codes": {
+        "lux": "NA102",
+        "aurum": "NA101",
+        "tibur": "NA100",
+        "lapillo": "NA099"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "lux",
+      "name": "Lux",
+      "swatch": "/media/kronos/nativa/luxfalda-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "NA102",
+        "en": "NA102"
+      },
+      "image": 0
+    },
+    {
+      "id": "aurum",
+      "name": "Aurum",
+      "swatch": "/media/kronos/nativa/aurumfalda-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "NA101",
+        "en": "NA101"
+      },
+      "image": 1
+    },
+    {
+      "id": "tibur",
+      "name": "Tibur",
+      "swatch": "/media/kronos/nativa/tiburfalda-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "NA100",
+        "en": "NA100"
+      },
+      "image": 2
+    },
+    {
+      "id": "lapillo",
+      "name": "Lapillo",
+      "swatch": "/media/kronos/nativa/lapillo-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "NA099",
+        "en": "NA099"
+      },
+      "image": 3
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "30x120 - 12\"x48\""
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/kronos/kronos-nativa-minibaguette-3d/na102-7.webp",
+      "width": 225,
+      "height": 900,
+      "alt": {
+        "el": "Minibaguette 3D Lux, τρισδιάστατο διακοσμητικό",
+        "en": "Minibaguette 3D Lux, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-nativa-minibaguette-3d/na101-7.webp",
+      "width": 225,
+      "height": 900,
+      "alt": {
+        "el": "Minibaguette 3D Aurum, τρισδιάστατο διακοσμητικό",
+        "en": "Minibaguette 3D Aurum, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-nativa-minibaguette-3d/na100-7.webp",
+      "width": 224,
+      "height": 900,
+      "alt": {
+        "el": "Minibaguette 3D Tibur, τρισδιάστατο διακοσμητικό",
+        "en": "Minibaguette 3D Tibur, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-nativa-minibaguette-3d/na099-7.webp",
+      "width": 225,
+      "height": 900,
+      "alt": {
+        "el": "Minibaguette 3D Lapillo, τρισδιάστατο διακοσμητικό",
+        "en": "Minibaguette 3D Lapillo, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/kronos/kronos-nativa-minibaguette-3d/na102-7.webp",
+      "width": 225,
+      "height": 900,
+      "alt": {
+        "el": "Minibaguette 3D Lux, τρισδιάστατο διακοσμητικό",
+        "en": "Minibaguette 3D Lux, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

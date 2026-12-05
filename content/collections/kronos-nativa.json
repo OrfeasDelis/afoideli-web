@@ -1,0 +1,1020 @@
+{
+  "id": "kronos-nativa",
+  "slug": "kronos-nativa",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Kronos Ceramiche, NATIVA PURE STONE, catalogue (PDF)",
+      "file": "scraping/KRONOS/NATIVA/documents/catalogue.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/04/NATIVA.pdf",
+      "page": "PDF pages 7, 8, 12, 16",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, NATIVA PURE STONE - CHARACTERISTICS OR PROPERTIES, technical sheet (PDF)",
+      "file": "scraping/KRONOS/NATIVA/documents/technical-features.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2023/02/NATIVA.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, website",
+      "file": null,
+      "url": "https://kronosceramiche.com/collections/nativa/",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "unknown": [
+    "No designer or year is printed.",
+    "No price, stock or delivery data is shown.",
+    "The codes are printed in the website's colour tables; the catalogue's code tables print each of the 111 with the same colour.",
+    "The collection page's photographs print no captions and name no colour, so no photograph is tied to a colour or a size.",
+    "The technical table was read on the rendered one-page technical sheet; the five rows it prints for SKE 2.0 alone (EN 12825 loads, EN 1339) are not shown, nor the requirement column.",
+    "The shade variation (V3 for every colour heading, in the page's article data) is not shown.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Kronos Ceramiche, Nativa collection page (en): its introduction's two paragraphs, shortened (the first paragraph's closing clause and «visually striking» trimmed)) and awaits the owner's review.",
+    "The source prints no Greek: on the Greek page the technical table gives the printed words «GRUPPO» as «ομάδα», through the site's word list (scripts/lib/digest/words.ts); figures, units, classes, codes, norms and names stay as printed, and the English page shows the table as printed. The Greek awaits the owner's review."
+  ],
+  "name": "Nativa",
+  "brand": "kronos",
+  "category": "tiles",
+  "sub": "stone",
+  "summary": {
+    "el": "Η ζεστή, λεπτή ομορφιά του τραβερτίνη, σε δύο γραφικά σχέδια, Vena και Falda, σε πάχη 6 – 9 – 20 mm.",
+    "en": "The warm, delicate beauty of travertine, in two graphic designs, Vena and Falda, in 6 – 9 – 20 mm thicknesses."
+  },
+  "intro": {
+    "el": "Ο διάλογος ανάμεσα στον φυσικό κόσμο και την ανθρώπινη διάσταση γέννησε τη συλλογή Nativa, με τη ζεστή, λεπτή ομορφιά του τραβερτίνη. Τα Vena και Falda αναπαράγουν τους διαφορετικούς τρόπους με τους οποίους κόβονται οι όγκοι στο λατομείο: τα δύο έντονα αντιθετικά γραφικά σχέδια διατίθενται σε μεγάλη ποικιλία μεγεθών, σε πάχη 6 – 9 – 20 mm.",
+    "en": "The dialogue between the natural universe and the human dimension has given birth to the Nativa collection, with the warm, delicate beauty of travertine. Vena and Falda reproduce the different ways blocks are cut in the quarry: the two strongly contrasting graphic designs are available in a wide assortment of sizes in 6 – 9 – 20 mm thicknesses."
+  },
+  "facts": [
+    {
+      "el": "4 χρώματα",
+      "en": "4 colours"
+    },
+    {
+      "el": "6 mm, 9 mm και 20 mm",
+      "en": "6 mm, 9 mm and 20 mm"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "120x280 - 48\"x112\" · 120x120 - 48\"x48\" · 80x80 - 32\"x32\" · 80x80 - 32\"x32\" Konfort · 60x120 - 24\"x48\" · 60x120 - 24\"x48\" Konfort · 60x120 - 24\"x48\" Grip · 60x60 - 24\"x24\" · 60x60 - 24\"x24\" Konfort · modulo 120 · 60x120 - 24\"x48\" Heritage · 60x120 - 24\"x48\" Grip Heritage · 60x60 - 24\"x24\" Heritage · modulo 120 Heritage · 60x60 - 24\"x24\" Grip · modulo 120 Grip · 60x60 - 24\"x24\" Grip Heritage · modulo 120 Grip Heritage · 120x280 - 48\"x112\" Honed · 80x180 - 32\"x72\" · 80x180 - 32\"x72\" Grip"
+    }
+  ],
+  "colours": [
+    {
+      "id": "lux",
+      "name": "Lux",
+      "swatch": "/media/kronos/nativa/luxfalda-1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "aurum",
+      "name": "Aurum",
+      "swatch": "/media/kronos/nativa/aurumfalda-1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "tibur",
+      "name": "Tibur",
+      "swatch": "/media/kronos/nativa/tiburfalda-1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "lapillo",
+      "name": "Lapillo",
+      "swatch": "/media/kronos/nativa/lapillo-1.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "falda",
+      "name": "Falda",
+      "thickness": [
+        6,
+        9,
+        20
+      ]
+    },
+    {
+      "id": "vena",
+      "name": "Vena",
+      "thickness": [
+        6,
+        9,
+        20
+      ]
+    }
+  ],
+  "formats": {
+    "falda": [
+      {
+        "format": "120x280 - 48\"x112\"",
+        "thickness": 6,
+        "codes": {
+          "lux": "NA018",
+          "aurum": "NA017",
+          "tibur": "NA016"
+        }
+      },
+      {
+        "format": "120x120 - 48\"x48\"",
+        "thickness": 9,
+        "codes": {
+          "lux": "NA021",
+          "aurum": "NA020",
+          "tibur": "NA019"
+        }
+      },
+      {
+        "format": "80x80 - 32\"x32\"",
+        "thickness": 9,
+        "codes": {
+          "lux": "NA036",
+          "aurum": "NA035",
+          "tibur": "NA034"
+        }
+      },
+      {
+        "format": "80x80 - 32\"x32\" Konfort",
+        "thickness": 9,
+        "codes": {
+          "lux": "NA112",
+          "aurum": "NA111",
+          "tibur": "NA110"
+        }
+      },
+      {
+        "format": "60x120 - 24\"x48\"",
+        "thickness": 9,
+        "codes": {
+          "lux": "NA024",
+          "aurum": "NA023",
+          "tibur": "NA022"
+        }
+      },
+      {
+        "format": "60x120 - 24\"x48\" Konfort",
+        "thickness": 9,
+        "codes": {
+          "lux": "NA109",
+          "aurum": "NA108",
+          "tibur": "NA107"
+        }
+      },
+      {
+        "format": "60x120 - 24\"x48\" Grip",
+        "thickness": 9,
+        "codes": {
+          "lux": "NA027",
+          "aurum": "NA026",
+          "tibur": "NA025"
+        }
+      },
+      {
+        "format": "60x60 - 24\"x24\"",
+        "thickness": 9,
+        "codes": {
+          "lux": "NA039",
+          "aurum": "NA038",
+          "tibur": "NA037"
+        }
+      },
+      {
+        "format": "60x60 - 24\"x24\" Konfort",
+        "thickness": 9,
+        "codes": {
+          "lux": "NA115",
+          "aurum": "NA114",
+          "tibur": "NA113"
+        }
+      },
+      {
+        "format": "modulo 120",
+        "thickness": 9,
+        "codes": {
+          "lux": "NA030",
+          "aurum": "NA029",
+          "tibur": "NA028"
+        }
+      },
+      {
+        "format": "60x120 - 24\"x48\" Heritage",
+        "thickness": 9,
+        "codes": {
+          "lux": "NA033",
+          "aurum": "NA032",
+          "tibur": "NA031"
+        }
+      },
+      {
+        "format": "60x120 - 24\"x48\" Grip Heritage",
+        "thickness": 9,
+        "codes": {
+          "lux": "NA054",
+          "aurum": "NA053",
+          "tibur": "NA052"
+        }
+      },
+      {
+        "format": "60x60 - 24\"x24\" Heritage",
+        "thickness": 9,
+        "codes": {
+          "lux": "NA045",
+          "aurum": "NA044",
+          "tibur": "NA043"
+        }
+      },
+      {
+        "format": "modulo 120 Heritage",
+        "thickness": 9,
+        "codes": {
+          "lux": "NA048",
+          "aurum": "NA047",
+          "tibur": "NA046"
+        }
+      },
+      {
+        "format": "60x120 - 24\"x48\" Grip",
+        "thickness": 20,
+        "codes": {
+          "lux": "NA072",
+          "aurum": "NA071",
+          "tibur": "NA070"
+        }
+      },
+      {
+        "format": "60x60 - 24\"x24\" Grip",
+        "thickness": 20,
+        "codes": {
+          "lux": "NA075",
+          "aurum": "NA074",
+          "tibur": "NA073"
+        }
+      },
+      {
+        "format": "modulo 120 Grip",
+        "thickness": 20,
+        "codes": {
+          "lux": "NA078",
+          "aurum": "NA077",
+          "tibur": "NA076"
+        }
+      },
+      {
+        "format": "60x120 - 24\"x48\" Grip Heritage",
+        "thickness": 20,
+        "codes": {
+          "lux": "NA081",
+          "aurum": "NA080",
+          "tibur": "NA079"
+        }
+      },
+      {
+        "format": "60x60 - 24\"x24\" Grip Heritage",
+        "thickness": 20,
+        "codes": {
+          "lux": "NA084",
+          "aurum": "NA083",
+          "tibur": "NA082"
+        }
+      },
+      {
+        "format": "modulo 120 Grip Heritage",
+        "thickness": 20,
+        "codes": {
+          "lux": "NA087",
+          "aurum": "NA086",
+          "tibur": "NA085"
+        }
+      }
+    ],
+    "vena": [
+      {
+        "format": "120x280 - 48\"x112\"",
+        "thickness": 6,
+        "codes": {
+          "lux": "NA004",
+          "aurum": "NA003",
+          "tibur": "NA002",
+          "lapillo": "NA001"
+        }
+      },
+      {
+        "format": "120x280 - 48\"x112\" Honed",
+        "thickness": 6,
+        "codes": {
+          "lux": "NA106",
+          "aurum": "NA105",
+          "tibur": "NA104",
+          "lapillo": "NA103"
+        }
+      },
+      {
+        "format": "80x180 - 32\"x72\"",
+        "thickness": 9,
+        "codes": {
+          "lux": "NA007",
+          "aurum": "NA006",
+          "tibur": "NA005",
+          "lapillo": "NA091"
+        }
+      },
+      {
+        "format": "60x120 - 24\"x48\"",
+        "thickness": 9,
+        "codes": {
+          "lux": "NA011",
+          "aurum": "NA010",
+          "tibur": "NA009",
+          "lapillo": "NA008"
+        }
+      },
+      {
+        "format": "60x120 - 24\"x48\" Grip",
+        "thickness": 9,
+        "codes": {
+          "lux": "NA015",
+          "aurum": "NA014",
+          "tibur": "NA013",
+          "lapillo": "NA012"
+        }
+      },
+      {
+        "format": "80x180 - 32\"x72\" Grip",
+        "thickness": 20,
+        "codes": {
+          "lux": "NA066",
+          "aurum": "NA065",
+          "tibur": "NA064"
+        }
+      },
+      {
+        "format": "60x120 - 24\"x48\" Grip",
+        "thickness": 20,
+        "codes": {
+          "lux": "NA069",
+          "aurum": "NA068",
+          "tibur": "NA067"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {
+    "lux": {
+      "falda": {
+        "src": "/media/kronos/nativa/luxfalda-1.webp",
+        "swatch": "/media/kronos/nativa/luxfalda-1.webp"
+      },
+      "vena": {
+        "src": "/media/kronos/nativa/lux-1.webp",
+        "swatch": "/media/kronos/nativa/lux-1.webp"
+      }
+    },
+    "aurum": {
+      "falda": {
+        "src": "/media/kronos/nativa/aurumfalda-1.webp",
+        "swatch": "/media/kronos/nativa/aurumfalda-1.webp"
+      },
+      "vena": {
+        "src": "/media/kronos/nativa/aurum-1.webp",
+        "swatch": "/media/kronos/nativa/aurum-1.webp"
+      }
+    },
+    "tibur": {
+      "falda": {
+        "src": "/media/kronos/nativa/tiburfalda-1.webp",
+        "swatch": "/media/kronos/nativa/tiburfalda-1.webp"
+      },
+      "vena": {
+        "src": "/media/kronos/nativa/tibur-1.webp",
+        "swatch": "/media/kronos/nativa/tibur-1.webp"
+      }
+    },
+    "lapillo": {
+      "vena": {
+        "src": "/media/kronos/nativa/lapillo-1.webp",
+        "swatch": "/media/kronos/nativa/lapillo-1.webp"
+      }
+    }
+  },
+  "applications": [
+    "pool",
+    "wall",
+    "floor",
+    "outdoor"
+  ],
+  "thickness": [
+    6,
+    9,
+    20
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/kronos/nativa/nativa-3-1.webp",
+      "width": 1303,
+      "height": 800,
+      "alt": {
+        "el": "Σαλόνι με καναπέ, χαμηλό τραπέζι και τζάκι, με δάπεδο Nativa σε μεγάλα τετράγωνα πλακίδια όψης τραβερτίνη και φωτισμένα ράφια σε τοίχους με νερά",
+        "en": "A living room with a sofa, a low table and a fireplace, its floor in Nativa large square travertine-look tiles and lit shelves set in veined walls"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/kronos/nativa/nativa-2-1.webp",
+      "width": 1314,
+      "height": 800,
+      "alt": {
+        "el": "Μπάνιο με δύο νιπτήρες σε πάγκο και ελεύθερη μπανιέρα, με δάπεδο, τοίχους και νιπτήρες Nativa όψης τραβερτίνη με νερά",
+        "en": "A bathroom with two basins on a counter and a freestanding bath, its floor, walls and basins in Nativa veined travertine-look tiles"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "NATURALE 6MM",
+      "NATURALE 9MM",
+      "KONFORT 9MM",
+      "GRIP 9MM",
+      "SKE 2.0 20MM"
+    ],
+    "source": {
+      "el": "Kronos, τεχνικό φύλλο NATIVA PURE STONE (μία σελίδα), όπως διαβάστηκε στη σελίδα",
+      "en": "Kronos, technical sheet NATIVA PURE STONE (one page), read on the rendered page"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Συμμόρφωση με πρότυπα",
+          "en": "COMPLIANCE WITH STANDARDS"
+        },
+        "norm": "",
+        "values": [
+          {
+            "el": "UNI EN 14411 G - ομάδα BIA UGL",
+            "en": "UNI EN 14411 G - GRUPPO BIA UGL"
+          },
+          {
+            "el": "UNI EN 14411 G - ομάδα BIA UGL",
+            "en": "UNI EN 14411 G - GRUPPO BIA UGL"
+          },
+          {
+            "el": "UNI EN 14411 G - ομάδα BIA UGL",
+            "en": "UNI EN 14411 G - GRUPPO BIA UGL"
+          },
+          {
+            "el": "UNI EN 14411 G - ομάδα BIA UGL",
+            "en": "UNI EN 14411 G - GRUPPO BIA UGL"
+          },
+          {
+            "el": "UNI EN 14411 G - ομάδα BIA UGL",
+            "en": "UNI EN 14411 G - GRUPPO BIA UGL"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "RESISTANCE TO STAIN"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          {
+            "el": "Κλάση 4",
+            "en": "CLASSE 4"
+          },
+          {
+            "el": "Κλάση 5",
+            "en": "CLASSE 5"
+          },
+          {
+            "el": "Κλάση 5",
+            "en": "CLASSE 5"
+          },
+          {
+            "el": "Κλάση 5",
+            "en": "CLASSE 5"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "CLASSE 4"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά",
+          "en": "CHEMICAL RESISTANCE"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "UA ULA ULB UHA UHB",
+          "UA ULA UHA",
+          "UA ULA UHA",
+          "UA ULA UHA",
+          "UA ULA UHA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "SLIP RESISTANCE"
+        },
+        "norm": "DIN EN 16165: 2021 ANNEX B",
+        "values": [
+          "R10",
+          "R10",
+          "R10",
+          "R11",
+          "R11"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "SLIP RESISTANCE"
+        },
+        "norm": "DIN EN 16165: 2021 ANNEX A",
+        "values": [
+          "A",
+          "A",
+          "A+B",
+          "A+B+C",
+          "A+B+C"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "SLIP RESISTANCE"
+        },
+        "norm": "BS-7976 PTV",
+        "values": [
+          "-",
+          "-",
+          {
+            "el": "Συμμορφώνεται",
+            "en": "COMPLIANT"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "COMPLIANT"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "COMPLIANT"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "DYNAMIC COEFFICIENT OF FRICTION"
+        },
+        "norm": "DCOF BOT 3000",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "COMPLIANT"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "COMPLIANT"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "COMPLIANT"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "COMPLIANT"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "COMPLIANT"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη",
+          "en": "BENDING STRENGTH"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 50 N/mm²",
+            "en": "AVERAGE VALUE 50 N/mm²"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm²",
+            "en": "AVERAGE VALUE 50 N/mm²"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm²",
+            "en": "AVERAGE VALUE 50 N/mm²"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm²",
+            "en": "AVERAGE VALUE 50 N/mm²"
+          },
+          {
+            "el": "Μέση τιμή 52 N/mm²",
+            "en": "AVERAGE VALUE 52 N/mm²"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη θραύση σε N",
+          "en": "BREAKING STRENGTH IN N"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "AVERAGE VALUE 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "AVERAGE VALUE 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "AVERAGE VALUE 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "AVERAGE VALUE 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 14000 N",
+            "en": "AVERAGE VALUE 14000 N"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση",
+          "en": "WATER ABSORPTION"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "AVERAGE VALUE 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "AVERAGE VALUE 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "AVERAGE VALUE 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "AVERAGE VALUE 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "AVERAGE VALUE 0,08%"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε βαθιά τριβή",
+          "en": "RESISTANCE TO DEEP ABRASION"
+        },
+        "norm": "ISO 10545-6",
+        "values": [
+          "140 mm³",
+          "140 mm³",
+          "140 mm³",
+          "140 mm³",
+          "140 mm³"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "THERMAL SHOCK RESISTANCE"
+        },
+        "norm": "ISO 10545-9",
+        "values": [
+          {
+            "el": "Καμία φθορά",
+            "en": "NO DAMAGE"
+          },
+          {
+            "el": "Καμία φθορά",
+            "en": "NO DAMAGE"
+          },
+          {
+            "el": "Καμία φθορά",
+            "en": "NO DAMAGE"
+          },
+          {
+            "el": "Καμία φθορά",
+            "en": "NO DAMAGE"
+          },
+          {
+            "el": "Καμία φθορά",
+            "en": "NO DAMAGE"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ποιότητα επιφάνειας",
+          "en": "SURFACE QUALITY"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Μέγιστη απόκλιση ευθύτητας σε %",
+          "en": "MAXIMUM STRAIGHTNESS DEVIATION IN %"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Επιτρεπόμενη απόκλιση, σε %, του μέσου πάχους κάθε πλακιδίου από τη διάσταση παραγωγής",
+          "en": "ADMITTED DEVIATION, IN %, OF THE AVERAGE THICKNESS OF EACH TILE FROM THE PRODUCTION DIMENSIONS"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Μέγιστη απόκλιση ορθής γωνίας σε %",
+          "en": "MAXIMUM RIGHT-ANGLE DEVIATION IN %"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Επιπεδότητα",
+          "en": "FLATNESS"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Μήκος και πλάτος",
+          "en": "LENGTH AND WIDTH"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "FROST RESISTANCE"
+        },
+        "norm": "ISO 10545-12",
+        "values": [
+          {
+            "el": "Καμία φθορά",
+            "en": "NO DAMAGE"
+          },
+          {
+            "el": "Καμία φθορά",
+            "en": "NO DAMAGE"
+          },
+          {
+            "el": "Καμία φθορά",
+            "en": "NO DAMAGE"
+          },
+          {
+            "el": "Καμία φθορά",
+            "en": "NO DAMAGE"
+          },
+          {
+            "el": "Καμία φθορά",
+            "en": "NO DAMAGE"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Έκλυση επικίνδυνων ουσιών",
+          "en": "RELEASE OF HAZARDOUS SUBSTANCES"
+        },
+        "norm": "DM-1-2-2007-Reg-CE 193-2004",
+        "values": [
+          {
+            "el": "Συμμορφώνεται με το πρότυπο, χωρίς μεταβολή",
+            "en": "COMPLIES WITH STANDARD, NO VARIATION"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο, χωρίς μεταβολή",
+            "en": "COMPLIES WITH STANDARD, NO VARIATION"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο, χωρίς μεταβολή",
+            "en": "COMPLIES WITH STANDARD, NO VARIATION"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο, χωρίς μεταβολή",
+            "en": "COMPLIES WITH STANDARD, NO VARIATION"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο, χωρίς μεταβολή",
+            "en": "COMPLIES WITH STANDARD, NO VARIATION"
+          }
+        ],
+        "span": true
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Nativa",
+        "en": "Nativa catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Kronos 2 ceramiche S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Nativa",
+        "en": "Nativa technical characteristics"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Kronos 2 ceramiche S.p.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}
