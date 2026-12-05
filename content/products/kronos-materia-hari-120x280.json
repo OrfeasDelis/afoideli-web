@@ -1,0 +1,290 @@
+{
+  "id": "kronos-materia-hari-120x280",
+  "slug": "kronos-materia-hari-120x280",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Kronos Ceramiche, MATERIA ELEGANT . CONCRETE, catalogue (PDF)",
+      "file": "scraping/KRONOS/MATERIA/documents/catalogue.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2025/03/Materia.pdf",
+      "page": "PDF pages 8, 9, 34",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, MATERIA ELEGANT . CONCRETE, technical sheet (PDF)",
+      "file": "scraping/KRONOS/MATERIA/documents/technical-features.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2025/03/materia-st.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, website",
+      "file": null,
+      "url": "https://kronosceramiche.com/collections/materia/",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Hari 120x280",
+  "brand": "kronos",
+  "collection": "kronos-materia",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "120x280 - 48\"x112\"",
+      "thickness": 6,
+      "codes": {
+        "gesso": "MA148",
+        "cemento": "MA150",
+        "sandalo": "MA152",
+        "seta": "MA149",
+        "cenere": "MA151",
+        "tortora": "MA153",
+        "incenso": "MA154",
+        "pesca": "MA155",
+        "oliva": "MA156"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "gesso",
+      "name": "Gesso",
+      "swatch": "/media/kronos/materia/gesso-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "MA148",
+        "en": "MA148"
+      },
+      "image": 0
+    },
+    {
+      "id": "cemento",
+      "name": "Cemento",
+      "swatch": "/media/kronos/materia/cementom-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "MA150",
+        "en": "MA150"
+      },
+      "image": 1
+    },
+    {
+      "id": "sandalo",
+      "name": "Sandalo",
+      "swatch": "/media/kronos/materia/sandalom-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "MA152",
+        "en": "MA152"
+      },
+      "image": 2
+    },
+    {
+      "id": "seta",
+      "name": "Seta",
+      "swatch": "/media/kronos/materia/seta-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "MA149",
+        "en": "MA149"
+      },
+      "image": 3
+    },
+    {
+      "id": "cenere",
+      "name": "Cenere",
+      "swatch": "/media/kronos/materia/cenerem-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "MA151",
+        "en": "MA151"
+      },
+      "image": 4
+    },
+    {
+      "id": "tortora",
+      "name": "Tortora",
+      "swatch": "/media/kronos/materia/tortora-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "MA153",
+        "en": "MA153"
+      },
+      "image": 5
+    },
+    {
+      "id": "incenso",
+      "name": "Incenso",
+      "swatch": "/media/kronos/materia/incenso-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "MA154",
+        "en": "MA154"
+      },
+      "image": 6
+    },
+    {
+      "id": "pesca",
+      "name": "Pesca",
+      "swatch": "/media/kronos/materia/pesca-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "MA155",
+        "en": "MA155"
+      },
+      "image": 7
+    },
+    {
+      "id": "oliva",
+      "name": "Oliva",
+      "swatch": "/media/kronos/materia/oliva-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "MA156",
+        "en": "MA156"
+      },
+      "image": 8
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "120x280 - 48\"x112\""
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/kronos/kronos-materia-hari-120x280/ma148-1.webp",
+      "width": 386,
+      "height": 900,
+      "alt": {
+        "el": "Hari 120x280 Gesso, διακοσμητικό",
+        "en": "Hari 120x280 Gesso, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-materia-hari-120x280/ma150-1.webp",
+      "width": 386,
+      "height": 900,
+      "alt": {
+        "el": "Hari 120x280 Cemento, διακοσμητικό",
+        "en": "Hari 120x280 Cemento, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-materia-hari-120x280/ma152-1.webp",
+      "width": 386,
+      "height": 900,
+      "alt": {
+        "el": "Hari 120x280 Sandalo, διακοσμητικό",
+        "en": "Hari 120x280 Sandalo, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-materia-hari-120x280/ma149-1.webp",
+      "width": 386,
+      "height": 900,
+      "alt": {
+        "el": "Hari 120x280 Seta, διακοσμητικό",
+        "en": "Hari 120x280 Seta, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-materia-hari-120x280/ma151-1.webp",
+      "width": 386,
+      "height": 900,
+      "alt": {
+        "el": "Hari 120x280 Cenere, διακοσμητικό",
+        "en": "Hari 120x280 Cenere, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-materia-hari-120x280/ma153-1.webp",
+      "width": 386,
+      "height": 900,
+      "alt": {
+        "el": "Hari 120x280 Tortora, διακοσμητικό",
+        "en": "Hari 120x280 Tortora, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-materia-hari-120x280/ma154-1.webp",
+      "width": 386,
+      "height": 900,
+      "alt": {
+        "el": "Hari 120x280 Incenso, διακοσμητικό",
+        "en": "Hari 120x280 Incenso, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-materia-hari-120x280/ma155-1.webp",
+      "width": 386,
+      "height": 900,
+      "alt": {
+        "el": "Hari 120x280 Pesca, διακοσμητικό",
+        "en": "Hari 120x280 Pesca, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-materia-hari-120x280/ma156-1.webp",
+      "width": 386,
+      "height": 900,
+      "alt": {
+        "el": "Hari 120x280 Oliva, διακοσμητικό",
+        "en": "Hari 120x280 Oliva, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/kronos/kronos-materia-hari-120x280/ma148-1.webp",
+      "width": 386,
+      "height": 900,
+      "alt": {
+        "el": "Hari 120x280 Gesso, διακοσμητικό",
+        "en": "Hari 120x280 Gesso, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

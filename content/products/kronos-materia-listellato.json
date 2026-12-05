@@ -1,0 +1,290 @@
+{
+  "id": "kronos-materia-listellato",
+  "slug": "kronos-materia-listellato",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Kronos Ceramiche, MATERIA ELEGANT . CONCRETE, catalogue (PDF)",
+      "file": "scraping/KRONOS/MATERIA/documents/catalogue.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2025/03/Materia.pdf",
+      "page": "PDF pages 8, 9, 34",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, MATERIA ELEGANT . CONCRETE, technical sheet (PDF)",
+      "file": "scraping/KRONOS/MATERIA/documents/technical-features.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2025/03/materia-st.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, website",
+      "file": null,
+      "url": "https://kronosceramiche.com/collections/materia/",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Listellato",
+  "brand": "kronos",
+  "collection": "kronos-materia",
+  "category": "tiles",
+  "type": {
+    "el": "Λωρίδα",
+    "en": "Strip"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "15x120 - 6\"x48\"",
+      "thickness": 9,
+      "codes": {
+        "gesso": "MA112",
+        "cemento": "MA114",
+        "sandalo": "MA116",
+        "seta": "MA113",
+        "cenere": "MA115",
+        "tortora": "MA117",
+        "incenso": "MA118",
+        "pesca": "MA119",
+        "oliva": "MA120"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "gesso",
+      "name": "Gesso",
+      "swatch": "/media/kronos/materia/gesso-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "MA112",
+        "en": "MA112"
+      },
+      "image": 0
+    },
+    {
+      "id": "cemento",
+      "name": "Cemento",
+      "swatch": "/media/kronos/materia/cementom-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "MA114",
+        "en": "MA114"
+      },
+      "image": 1
+    },
+    {
+      "id": "sandalo",
+      "name": "Sandalo",
+      "swatch": "/media/kronos/materia/sandalom-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "MA116",
+        "en": "MA116"
+      },
+      "image": 2
+    },
+    {
+      "id": "seta",
+      "name": "Seta",
+      "swatch": "/media/kronos/materia/seta-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "MA113",
+        "en": "MA113"
+      },
+      "image": 3
+    },
+    {
+      "id": "cenere",
+      "name": "Cenere",
+      "swatch": "/media/kronos/materia/cenerem-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "MA115",
+        "en": "MA115"
+      },
+      "image": 4
+    },
+    {
+      "id": "tortora",
+      "name": "Tortora",
+      "swatch": "/media/kronos/materia/tortora-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "MA117",
+        "en": "MA117"
+      },
+      "image": 5
+    },
+    {
+      "id": "incenso",
+      "name": "Incenso",
+      "swatch": "/media/kronos/materia/incenso-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "MA118",
+        "en": "MA118"
+      },
+      "image": 6
+    },
+    {
+      "id": "pesca",
+      "name": "Pesca",
+      "swatch": "/media/kronos/materia/pesca-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "MA119",
+        "en": "MA119"
+      },
+      "image": 7
+    },
+    {
+      "id": "oliva",
+      "name": "Oliva",
+      "swatch": "/media/kronos/materia/oliva-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "MA120",
+        "en": "MA120"
+      },
+      "image": 8
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "15x120 - 6\"x48\""
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/kronos/kronos-materia-listellato/ma112-1.webp",
+      "width": 112,
+      "height": 900,
+      "alt": {
+        "el": "Listellato Gesso, λωρίδα",
+        "en": "Listellato Gesso, strip"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-materia-listellato/ma114-1.webp",
+      "width": 112,
+      "height": 900,
+      "alt": {
+        "el": "Listellato Cemento, λωρίδα",
+        "en": "Listellato Cemento, strip"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-materia-listellato/ma116-1.webp",
+      "width": 112,
+      "height": 900,
+      "alt": {
+        "el": "Listellato Sandalo, λωρίδα",
+        "en": "Listellato Sandalo, strip"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-materia-listellato/ma113-1.webp",
+      "width": 112,
+      "height": 900,
+      "alt": {
+        "el": "Listellato Seta, λωρίδα",
+        "en": "Listellato Seta, strip"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-materia-listellato/ma115-1.webp",
+      "width": 112,
+      "height": 900,
+      "alt": {
+        "el": "Listellato Cenere, λωρίδα",
+        "en": "Listellato Cenere, strip"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-materia-listellato/ma117-1.webp",
+      "width": 112,
+      "height": 900,
+      "alt": {
+        "el": "Listellato Tortora, λωρίδα",
+        "en": "Listellato Tortora, strip"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-materia-listellato/ma118-1.webp",
+      "width": 112,
+      "height": 900,
+      "alt": {
+        "el": "Listellato Incenso, λωρίδα",
+        "en": "Listellato Incenso, strip"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-materia-listellato/ma119-1.webp",
+      "width": 112,
+      "height": 900,
+      "alt": {
+        "el": "Listellato Pesca, λωρίδα",
+        "en": "Listellato Pesca, strip"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-materia-listellato/ma120-1.webp",
+      "width": 112,
+      "height": 900,
+      "alt": {
+        "el": "Listellato Oliva, λωρίδα",
+        "en": "Listellato Oliva, strip"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/kronos/kronos-materia-listellato/ma112-1.webp",
+      "width": 112,
+      "height": 900,
+      "alt": {
+        "el": "Listellato Gesso, λωρίδα",
+        "en": "Listellato Gesso, strip"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

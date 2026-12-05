@@ -1,0 +1,290 @@
+{
+  "id": "kronos-materia-minibaguette-3d",
+  "slug": "kronos-materia-minibaguette-3d",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Kronos Ceramiche, MATERIA ELEGANT . CONCRETE, catalogue (PDF)",
+      "file": "scraping/KRONOS/MATERIA/documents/catalogue.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2025/03/Materia.pdf",
+      "page": "PDF pages 8, 9, 34",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, MATERIA ELEGANT . CONCRETE, technical sheet (PDF)",
+      "file": "scraping/KRONOS/MATERIA/documents/technical-features.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2025/03/materia-st.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, website",
+      "file": null,
+      "url": "https://kronosceramiche.com/collections/materia/",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Minibaguette 3D",
+  "brand": "kronos",
+  "collection": "kronos-materia",
+  "category": "tiles",
+  "type": {
+    "el": "Τρισδιάστατο διακοσμητικό",
+    "en": "3D decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "30x120 - 12\"x48\"",
+      "thickness": 9,
+      "codes": {
+        "gesso": "MA103",
+        "cemento": "MA105",
+        "sandalo": "MA107",
+        "seta": "MA104",
+        "cenere": "MA106",
+        "tortora": "MA108",
+        "incenso": "MA109",
+        "pesca": "MA110",
+        "oliva": "MA111"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "gesso",
+      "name": "Gesso",
+      "swatch": "/media/kronos/materia/gesso-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "MA103",
+        "en": "MA103"
+      },
+      "image": 0
+    },
+    {
+      "id": "cemento",
+      "name": "Cemento",
+      "swatch": "/media/kronos/materia/cementom-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "MA105",
+        "en": "MA105"
+      },
+      "image": 1
+    },
+    {
+      "id": "sandalo",
+      "name": "Sandalo",
+      "swatch": "/media/kronos/materia/sandalom-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "MA107",
+        "en": "MA107"
+      },
+      "image": 2
+    },
+    {
+      "id": "seta",
+      "name": "Seta",
+      "swatch": "/media/kronos/materia/seta-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "MA104",
+        "en": "MA104"
+      },
+      "image": 3
+    },
+    {
+      "id": "cenere",
+      "name": "Cenere",
+      "swatch": "/media/kronos/materia/cenerem-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "MA106",
+        "en": "MA106"
+      },
+      "image": 4
+    },
+    {
+      "id": "tortora",
+      "name": "Tortora",
+      "swatch": "/media/kronos/materia/tortora-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "MA108",
+        "en": "MA108"
+      },
+      "image": 5
+    },
+    {
+      "id": "incenso",
+      "name": "Incenso",
+      "swatch": "/media/kronos/materia/incenso-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "MA109",
+        "en": "MA109"
+      },
+      "image": 6
+    },
+    {
+      "id": "pesca",
+      "name": "Pesca",
+      "swatch": "/media/kronos/materia/pesca-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "MA110",
+        "en": "MA110"
+      },
+      "image": 7
+    },
+    {
+      "id": "oliva",
+      "name": "Oliva",
+      "swatch": "/media/kronos/materia/oliva-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "MA111",
+        "en": "MA111"
+      },
+      "image": 8
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "30x120 - 12\"x48\""
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/kronos/kronos-materia-minibaguette-3d/ma103-1.webp",
+      "width": 225,
+      "height": 900,
+      "alt": {
+        "el": "Minibaguette 3D Gesso, τρισδιάστατο διακοσμητικό",
+        "en": "Minibaguette 3D Gesso, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-materia-minibaguette-3d/ma105-1.webp",
+      "width": 225,
+      "height": 900,
+      "alt": {
+        "el": "Minibaguette 3D Cemento, τρισδιάστατο διακοσμητικό",
+        "en": "Minibaguette 3D Cemento, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-materia-minibaguette-3d/ma107-1.webp",
+      "width": 225,
+      "height": 900,
+      "alt": {
+        "el": "Minibaguette 3D Sandalo, τρισδιάστατο διακοσμητικό",
+        "en": "Minibaguette 3D Sandalo, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-materia-minibaguette-3d/ma104-1.webp",
+      "width": 225,
+      "height": 900,
+      "alt": {
+        "el": "Minibaguette 3D Seta, τρισδιάστατο διακοσμητικό",
+        "en": "Minibaguette 3D Seta, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-materia-minibaguette-3d/ma106-1.webp",
+      "width": 225,
+      "height": 900,
+      "alt": {
+        "el": "Minibaguette 3D Cenere, τρισδιάστατο διακοσμητικό",
+        "en": "Minibaguette 3D Cenere, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-materia-minibaguette-3d/ma108-1.webp",
+      "width": 225,
+      "height": 900,
+      "alt": {
+        "el": "Minibaguette 3D Tortora, τρισδιάστατο διακοσμητικό",
+        "en": "Minibaguette 3D Tortora, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-materia-minibaguette-3d/ma109-1.webp",
+      "width": 225,
+      "height": 900,
+      "alt": {
+        "el": "Minibaguette 3D Incenso, τρισδιάστατο διακοσμητικό",
+        "en": "Minibaguette 3D Incenso, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-materia-minibaguette-3d/ma110-1.webp",
+      "width": 225,
+      "height": 900,
+      "alt": {
+        "el": "Minibaguette 3D Pesca, τρισδιάστατο διακοσμητικό",
+        "en": "Minibaguette 3D Pesca, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-materia-minibaguette-3d/ma111-1.webp",
+      "width": 225,
+      "height": 900,
+      "alt": {
+        "el": "Minibaguette 3D Oliva, τρισδιάστατο διακοσμητικό",
+        "en": "Minibaguette 3D Oliva, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/kronos/kronos-materia-minibaguette-3d/ma103-1.webp",
+      "width": 225,
+      "height": 900,
+      "alt": {
+        "el": "Minibaguette 3D Gesso, τρισδιάστατο διακοσμητικό",
+        "en": "Minibaguette 3D Gesso, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

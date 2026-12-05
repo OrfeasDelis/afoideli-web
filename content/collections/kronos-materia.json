@@ -1,0 +1,819 @@
+{
+  "id": "kronos-materia",
+  "slug": "kronos-materia",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Kronos Ceramiche, MATERIA ELEGANT . CONCRETE, catalogue (PDF)",
+      "file": "scraping/KRONOS/MATERIA/documents/catalogue.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2025/03/Materia.pdf",
+      "page": "PDF pages 8, 9, 34",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, MATERIA ELEGANT . CONCRETE, technical sheet (PDF)",
+      "file": "scraping/KRONOS/MATERIA/documents/technical-features.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2025/03/materia-st.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, website",
+      "file": null,
+      "url": "https://kronosceramiche.com/collections/materia/",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "unknown": [
+    "No designer or year is printed.",
+    "No price, stock or delivery data is shown.",
+    "The codes are printed on the website's colour tables; each was checked against the catalogue's code tables, which print every one of them with the same colour.",
+    "The collection page's photographs print no captions and name no colour, so no photograph is tied to a colour or a size.",
+    "Ecomateria 3x3 (MA202 to MA210) is not shown: the website prints it at 4 mm, the catalogue's code and packaging tables (PDF page 51) at 3 mm; it waits for Kronos's answer.",
+    "The stain resistance of 6mm 120x280 is not shown: the technical sheet prints CLASSE 4, the catalogue's technical table (PDF page 52) CLASSE 5.",
+    "The catalogue's trim codes (Battiscopa 4,6x60 and 4,6x120, Close 6x60: MA175 to MA180, MA184 to MA189, MA211 to MA219) are not on the website and are not shown.",
+    "The technical sheet prints one column for «9mm GRIP SKE 2.0»; in it the bending and breaking strength each print two values, labelled 9mm and 20mm, and the deep abrasion row prints 102 and 123 without saying which thickness each is: the record shows them as printed.",
+    "The sheet prints the bending strength and deep abrasion values without a unit; its requirement column, not shown, gives them in N/mm² and mm³.",
+    "The SKE 2.0 load and impact rows printed below the technical table (EN 12825, EN 1339) are not shown.",
+    "The shade variation (V2 for every colour in the page's article data) is not shown.",
+    "MA202 is not shown: the website prints Ecomateria 3x3 at 4 mm (its Mosaics table «Thickness mm: 4» and article data), the catalogue at 3 mm (code table, PDF page 51, and packaging table «Mosaico Eco Materia 30x30 - 12”x12” Tessere 3x3 … 3»); it waits for Kronos's answer.",
+    "MA204 is not shown: the website prints Ecomateria 3x3 at 4 mm (its Mosaics table «Thickness mm: 4» and article data), the catalogue at 3 mm (code table, PDF page 51, and packaging table «Mosaico Eco Materia 30x30 - 12”x12” Tessere 3x3 … 3»); it waits for Kronos's answer.",
+    "MA206 is not shown: the website prints Ecomateria 3x3 at 4 mm (its Mosaics table «Thickness mm: 4» and article data), the catalogue at 3 mm (code table, PDF page 51, and packaging table «Mosaico Eco Materia 30x30 - 12”x12” Tessere 3x3 … 3»); it waits for Kronos's answer.",
+    "MA203 is not shown: the website prints Ecomateria 3x3 at 4 mm (its Mosaics table «Thickness mm: 4» and article data), the catalogue at 3 mm (code table, PDF page 51, and packaging table «Mosaico Eco Materia 30x30 - 12”x12” Tessere 3x3 … 3»); it waits for Kronos's answer.",
+    "MA205 is not shown: the website prints Ecomateria 3x3 at 4 mm (its Mosaics table «Thickness mm: 4» and article data), the catalogue at 3 mm (code table, PDF page 51, and packaging table «Mosaico Eco Materia 30x30 - 12”x12” Tessere 3x3 … 3»); it waits for Kronos's answer.",
+    "MA207 is not shown: the website prints Ecomateria 3x3 at 4 mm (its Mosaics table «Thickness mm: 4» and article data), the catalogue at 3 mm (code table, PDF page 51, and packaging table «Mosaico Eco Materia 30x30 - 12”x12” Tessere 3x3 … 3»); it waits for Kronos's answer.",
+    "MA209 is not shown: the website prints Ecomateria 3x3 at 4 mm (its Mosaics table «Thickness mm: 4» and article data), the catalogue at 3 mm (code table, PDF page 51, and packaging table «Mosaico Eco Materia 30x30 - 12”x12” Tessere 3x3 … 3»); it waits for Kronos's answer.",
+    "MA208 is not shown: the website prints Ecomateria 3x3 at 4 mm (its Mosaics table «Thickness mm: 4» and article data), the catalogue at 3 mm (code table, PDF page 51, and packaging table «Mosaico Eco Materia 30x30 - 12”x12” Tessere 3x3 … 3»); it waits for Kronos's answer.",
+    "MA210 is not shown: the website prints Ecomateria 3x3 at 4 mm (its Mosaics table «Thickness mm: 4» and article data), the catalogue at 3 mm (code table, PDF page 51, and packaging table «Mosaico Eco Materia 30x30 - 12”x12” Tessere 3x3 … 3»); it waits for Kronos's answer.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Kronos Ceramiche, Materia collection page (en): the two sentences of its introduction, shortened («elegant», «boundless» and «a unique personality» left out)) and awaits the owner's review.",
+    "The source prints no Greek: on the Greek page the technical table gives the printed words «GRUPPO» as «ομάδα», through the site's word list (scripts/lib/digest/words.ts); figures, units, classes, codes, norms and names stay as printed, and the English page shows the table as printed. The Greek awaits the owner's review."
+  ],
+  "name": "Materia",
+  "brand": "kronos",
+  "category": "tiles",
+  "sub": "concrete",
+  "summary": {
+    "el": "Μια μοντέρνα επανερμηνεία του τσιμέντου: σύγχρονες αποχρώσεις και υφές σε συνδυασμό με διακοσμητικές λεπτομέρειες.",
+    "en": "A modern reinterpretation of concrete: contemporary shades and textures combined with decorative details."
+  },
+  "intro": {
+    "el": "Το MATERIA προσφέρει μια μοντέρνα επανερμηνεία του τσιμέντου. Σύγχρονες αποχρώσεις και υφές συνδυάζονται με διακοσμητικές λεπτομέρειες, για δημιουργική ευελιξία σε κάθε χώρο.",
+    "en": "MATERIA offers a modern reinterpretation of concrete. Contemporary shades and textures combine with decorative details to provide creative flexibility in every context."
+  },
+  "facts": [
+    {
+      "el": "9 χρώματα",
+      "en": "9 colours"
+    },
+    {
+      "el": "6 mm, 9 mm και 20 mm",
+      "en": "6 mm, 9 mm and 20 mm"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "120x280 - 48\"x112\" · 120x120 - 48\"x48\" · 60x120 - 24\"x48\" · 120x120 - 48\"x48\" Grip · 60x120 - 24\"x48\" Grip · 80x80 - 32\"x32\" · 80x80 - 32\"x32\" Grip · 60x60 - 24\"x24\""
+    }
+  ],
+  "colours": [
+    {
+      "id": "gesso",
+      "name": "Gesso",
+      "swatch": "/media/kronos/materia/gesso-1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "cemento",
+      "name": "Cemento",
+      "swatch": "/media/kronos/materia/cementom-1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "sandalo",
+      "name": "Sandalo",
+      "swatch": "/media/kronos/materia/sandalom-1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "seta",
+      "name": "Seta",
+      "swatch": "/media/kronos/materia/seta-1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "cenere",
+      "name": "Cenere",
+      "swatch": "/media/kronos/materia/cenerem-1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "tortora",
+      "name": "Tortora",
+      "swatch": "/media/kronos/materia/tortora-1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "incenso",
+      "name": "Incenso",
+      "swatch": "/media/kronos/materia/incenso-1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "pesca",
+      "name": "Pesca",
+      "swatch": "/media/kronos/materia/pesca-1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "oliva",
+      "name": "Oliva",
+      "swatch": "/media/kronos/materia/oliva-1.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [],
+  "formats": {
+    "_": [
+      {
+        "format": "120x280 - 48\"x112\"",
+        "thickness": 6,
+        "codes": {
+          "gesso": "MA001",
+          "cemento": "MA003",
+          "sandalo": "MA005",
+          "seta": "MA002",
+          "cenere": "MA004",
+          "tortora": "MA006",
+          "incenso": "MA007",
+          "pesca": "MA008",
+          "oliva": "MA009"
+        }
+      },
+      {
+        "format": "120x120 - 48\"x48\"",
+        "thickness": 6,
+        "codes": {
+          "gesso": "MA016",
+          "cemento": "MA018",
+          "sandalo": "MA020",
+          "seta": "MA017",
+          "cenere": "MA019",
+          "tortora": "MA021",
+          "incenso": "MA022",
+          "pesca": "MA023",
+          "oliva": "MA024"
+        }
+      },
+      {
+        "format": "60x120 - 24\"x48\"",
+        "thickness": 6,
+        "codes": {
+          "gesso": "MA193",
+          "cemento": "MA195",
+          "sandalo": "MA197",
+          "seta": "MA194",
+          "cenere": "MA196",
+          "tortora": "MA198",
+          "incenso": "MA199",
+          "pesca": "MA200",
+          "oliva": "MA201"
+        }
+      },
+      {
+        "format": "120x120 - 48\"x48\"",
+        "thickness": 9,
+        "codes": {
+          "gesso": "MA010",
+          "cemento": "MA012",
+          "sandalo": "MA014",
+          "seta": "MA011",
+          "cenere": "MA013",
+          "tortora": "MA015"
+        }
+      },
+      {
+        "format": "120x120 - 48\"x48\" Grip",
+        "thickness": 9,
+        "codes": {
+          "gesso": "MA070",
+          "cemento": "MA072",
+          "sandalo": "MA074",
+          "seta": "MA071",
+          "cenere": "MA073",
+          "tortora": "MA075"
+        }
+      },
+      {
+        "format": "60x120 - 24\"x48\"",
+        "thickness": 9,
+        "codes": {
+          "gesso": "MA028",
+          "cemento": "MA030",
+          "sandalo": "MA032",
+          "seta": "MA029",
+          "cenere": "MA031",
+          "tortora": "MA033",
+          "incenso": "MA034",
+          "pesca": "MA035",
+          "oliva": "MA036"
+        }
+      },
+      {
+        "format": "60x120 - 24\"x48\" Grip",
+        "thickness": 9,
+        "codes": {
+          "gesso": "MA088",
+          "cemento": "MA090",
+          "sandalo": "MA092",
+          "seta": "MA089",
+          "cenere": "MA091",
+          "tortora": "MA093"
+        }
+      },
+      {
+        "format": "80x80 - 32\"x32\"",
+        "thickness": 9,
+        "codes": {
+          "gesso": "MA052",
+          "cemento": "MA054",
+          "sandalo": "MA056",
+          "seta": "MA053",
+          "cenere": "MA055",
+          "tortora": "MA057"
+        }
+      },
+      {
+        "format": "80x80 - 32\"x32\" Grip",
+        "thickness": 9,
+        "codes": {
+          "gesso": "MA058",
+          "cemento": "MA060",
+          "sandalo": "MA062",
+          "seta": "MA059",
+          "cenere": "MA061",
+          "tortora": "MA063"
+        }
+      },
+      {
+        "format": "60x60 - 24\"x24\"",
+        "thickness": 9,
+        "codes": {
+          "gesso": "MA064",
+          "cemento": "MA066",
+          "sandalo": "MA068",
+          "seta": "MA065",
+          "cenere": "MA067",
+          "tortora": "MA069"
+        }
+      },
+      {
+        "format": "120x120 - 48\"x48\" Grip",
+        "thickness": 20,
+        "codes": {
+          "gesso": "MA082",
+          "cemento": "MA084",
+          "sandalo": "MA086",
+          "seta": "MA083",
+          "cenere": "MA085",
+          "tortora": "MA087"
+        }
+      },
+      {
+        "format": "60x120 - 24\"x48\" Grip",
+        "thickness": 20,
+        "codes": {
+          "gesso": "MA037",
+          "cemento": "MA039",
+          "sandalo": "MA041",
+          "seta": "MA038",
+          "cenere": "MA040",
+          "tortora": "MA042"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {},
+  "applications": [
+    "floor",
+    "wall",
+    "pool",
+    "outdoor"
+  ],
+  "thickness": [
+    6,
+    9,
+    20
+  ],
+  "formatGroups": [
+    "tile"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/kronos/materia/materia-10.webp",
+      "width": 1314,
+      "height": 800,
+      "alt": {
+        "el": "Σαλόνι με τζάκι, πολυθρόνες και χαμηλό ξύλινο τραπέζι, με δάπεδο και τοίχους Materia σε μεγάλες πλάκες όψης τσιμέντου",
+        "en": "A living room with a fireplace, armchairs and a low wooden table, its floor and walls in Materia large concrete-look slabs"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/kronos/materia/materia-4-1.webp",
+      "width": 1297,
+      "height": 800,
+      "alt": {
+        "el": "Ευρύχωρο σαλόνι με καναπέδες και πουφ, δάπεδο Materia όψης τσιμέντου, διακοσμητικό τοίχο και τζαμαρία προς τον κήπο",
+        "en": "A wide living room with sofas and poufs, a Materia concrete-look floor, a decorated wall and glazing onto the garden"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "6mm 120x280",
+      "6mm",
+      "9mm",
+      "9mm GRIP SKE 2.0"
+    ],
+    "source": {
+      "el": "Kronos, τεχνικό φύλλο Materia «MATERIA ELEGANT . CONCRETE», σελίδα PDF 1",
+      "en": "Kronos, Materia technical sheet «MATERIA ELEGANT . CONCRETE», PDF page 1"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Συμμόρφωση με πρότυπα",
+          "en": "COMPLIANCE WITH STANDARDS"
+        },
+        "norm": "",
+        "values": [
+          {
+            "el": "UNI EN 14411 G - ομάδα BIA UGL",
+            "en": "UNI EN 14411 G - GRUPPO BIA UGL"
+          },
+          {
+            "el": "UNI EN 14411 G - ομάδα BIA UGL",
+            "en": "UNI EN 14411 G - GRUPPO BIA UGL"
+          },
+          {
+            "el": "UNI EN 14411 G - ομάδα BIA UGL",
+            "en": "UNI EN 14411 G - GRUPPO BIA UGL"
+          },
+          {
+            "el": "UNI EN 14411 G - ομάδα BIA UGL",
+            "en": "UNI EN 14411 G - GRUPPO BIA UGL"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "RESISTANCE TO STAIN"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          null,
+          {
+            "el": "Κλάση 5",
+            "en": "CLASSE 5"
+          },
+          {
+            "el": "Κλάση 5",
+            "en": "CLASSE 5"
+          },
+          {
+            "el": "Κλάση 5",
+            "en": "CLASSE 5"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά",
+          "en": "CHEMICAL RESISTANCE"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "UA ULA",
+          "UA ULA",
+          "UA ULA UHA",
+          "UA ULA UHA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "SLIP RESISTANCE"
+        },
+        "norm": "DIN EN 16165: 2021 ANNEX B",
+        "values": [
+          "R9",
+          "R10",
+          "R10",
+          "R11"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "SLIP RESISTANCE"
+        },
+        "norm": "DIN EN 16165: 2021 ANNEX A",
+        "values": [
+          "A",
+          "B",
+          "B",
+          "C"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "SLIP RESISTANCE"
+        },
+        "norm": "BS-7976 PTV",
+        "values": [
+          "-",
+          {
+            "el": "Συμμορφώνεται",
+            "en": "COMPLIANT"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "COMPLIANT"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "COMPLIANT"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "DYNAMIC COEFFICIENT OF FRICTION"
+        },
+        "norm": "DCOF BOT 3000",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "COMPLIANT"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "COMPLIANT"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "COMPLIANT"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "COMPLIANT"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη",
+          "en": "BENDING STRENGTH"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          "52",
+          "52",
+          "54",
+          "9mm 54; 20mm 49"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη θραύση σε N",
+          "en": "BREAKING STRENGTH IN N"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          "1350",
+          "1350",
+          "2157",
+          "9mm 2157; 20mm 11789"
+        ]
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση",
+          "en": "WATER ABSORPTION"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "AVERAGE VALUE 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "AVERAGE VALUE 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "AVERAGE VALUE 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "AVERAGE VALUE 0,08%"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε βαθιά τριβή",
+          "en": "RESISTANCE TO DEEP ABRASION"
+        },
+        "norm": "ISO 10545-6",
+        "values": [
+          "139",
+          "139",
+          "102",
+          "102; 123"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "THERMAL SHOCK RESISTANCE"
+        },
+        "norm": "ISO 10545-9",
+        "values": [
+          {
+            "el": "Καμία φθορά",
+            "en": "NO DAMAGE"
+          },
+          {
+            "el": "Καμία φθορά",
+            "en": "NO DAMAGE"
+          },
+          {
+            "el": "Καμία φθορά",
+            "en": "NO DAMAGE"
+          },
+          {
+            "el": "Καμία φθορά",
+            "en": "NO DAMAGE"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ποιότητα επιφάνειας",
+          "en": "SURFACE QUALITY"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Μέγιστη απόκλιση ευθύτητας σε %",
+          "en": "MAXIMUM STRAIGHTNESS DEVIATION IN %"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Επιτρεπόμενη απόκλιση, σε %, του μέσου πάχους κάθε πλακιδίου από τη διάσταση παραγωγής",
+          "en": "ADMITTED DEVIATION, IN %, OF THE AVERAGE THICKNESS OF EACH TILE FROM THE PRODUCTION DIMENSIONS"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Μέγιστη απόκλιση ορθογωνιότητας σε %",
+          "en": "MAXIMUM RIGHT-ANGLE DEVIATION IN %"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Επιπεδότητα",
+          "en": "FLATNESS"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Μήκος και πλάτος",
+          "en": "LENGTH AND WIDTH"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "FROST RESISTANCE"
+        },
+        "norm": "ISO 10545-12",
+        "values": [
+          {
+            "el": "Καμία φθορά",
+            "en": "NO DAMAGE"
+          },
+          {
+            "el": "Καμία φθορά",
+            "en": "NO DAMAGE"
+          },
+          {
+            "el": "Καμία φθορά",
+            "en": "NO DAMAGE"
+          },
+          {
+            "el": "Καμία φθορά",
+            "en": "NO DAMAGE"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Έκλυση επικίνδυνων ουσιών",
+          "en": "RELEASE OF HAZARDOUS SUBSTANCES"
+        },
+        "norm": "DM-1-2-2007-Reg-CE 193-2004",
+        "values": [
+          {
+            "el": "Συμμορφώνεται με το πρότυπο, χωρίς μεταβολή",
+            "en": "COMPLIES WITH STANDARD, NO VARIATION"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο, χωρίς μεταβολή",
+            "en": "COMPLIES WITH STANDARD, NO VARIATION"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο, χωρίς μεταβολή",
+            "en": "COMPLIES WITH STANDARD, NO VARIATION"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο, χωρίς μεταβολή",
+            "en": "COMPLIES WITH STANDARD, NO VARIATION"
+          }
+        ],
+        "span": true
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Materia",
+        "en": "Materia catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Kronos 2 ceramiche S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Materia",
+        "en": "Materia technical characteristics"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Kronos 2 ceramiche S.p.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}
