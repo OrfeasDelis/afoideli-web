@@ -1,0 +1,353 @@
+{
+  "slug": "kronos-nativa",
+  "category": "tiles",
+  "sub": "stone",
+  "options": "colours",
+  "copy": {
+    "summary": {
+      "el": "Η ζεστή, λεπτή ομορφιά του τραβερτίνη, σε δύο γραφικά σχέδια, Vena και Falda, σε πάχη 6 – 9 – 20 mm.",
+      "en": "The warm, delicate beauty of travertine, in two graphic designs, Vena and Falda, in 6 – 9 – 20 mm thicknesses."
+    },
+    "intro": {
+      "el": "Ο διάλογος ανάμεσα στον φυσικό κόσμο και την ανθρώπινη διάσταση γέννησε τη συλλογή Nativa, με τη ζεστή, λεπτή ομορφιά του τραβερτίνη. Τα Vena και Falda αναπαράγουν τους διαφορετικούς τρόπους με τους οποίους κόβονται οι όγκοι στο λατομείο: τα δύο έντονα αντιθετικά γραφικά σχέδια διατίθενται σε μεγάλη ποικιλία μεγεθών, σε πάχη 6 – 9 – 20 mm.",
+      "en": "The dialogue between the natural universe and the human dimension has given birth to the Nativa collection, with the warm, delicate beauty of travertine. Vena and Falda reproduce the different ways blocks are cut in the quarry: the two strongly contrasting graphic designs are available in a wide assortment of sizes in 6 – 9 – 20 mm thicknesses."
+    },
+    "source": "Kronos Ceramiche, Nativa collection page (en): its introduction's two paragraphs, shortened (the first paragraph's closing clause and «visually striking» trimmed)",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "4 χρώματα",
+      "en": "4 colours"
+    },
+    {
+      "el": "6 mm, 9 mm και 20 mm",
+      "en": "6 mm, 9 mm and 20 mm"
+    }
+  ],
+  "glossary": {
+    "Falda": "Falda",
+    "Vena": "Vena",
+    "COMPLIANCE WITH STANDARDS": "Συμμόρφωση με πρότυπα",
+    "RESISTANCE TO STAIN": "Αντοχή στους λεκέδες",
+    "CHEMICAL RESISTANCE": "Αντοχή σε χημικά",
+    "SLIP RESISTANCE": "Αντιολισθηρότητα",
+    "DYNAMIC COEFFICIENT OF FRICTION": "Δυναμικός συντελεστής τριβής",
+    "BENDING STRENGTH": "Αντοχή σε κάμψη",
+    "BREAKING STRENGTH IN N": "Αντοχή στη θραύση σε N",
+    "WATER ABSORPTION": "Υδαταπορρόφηση",
+    "RESISTANCE TO DEEP ABRASION": "Αντοχή σε βαθιά τριβή",
+    "THERMAL SHOCK RESISTANCE": "Αντοχή σε θερμικό σοκ",
+    "SURFACE QUALITY": "Ποιότητα επιφάνειας",
+    "MAXIMUM STRAIGHTNESS DEVIATION IN %": "Μέγιστη απόκλιση ευθύτητας σε %",
+    "ADMITTED DEVIATION, IN %, OF THE AVERAGE THICKNESS OF EACH TILE FROM THE PRODUCTION DIMENSIONS": "Επιτρεπόμενη απόκλιση, σε %, του μέσου πάχους κάθε πλακιδίου από τη διάσταση παραγωγής",
+    "MAXIMUM RIGHT-ANGLE DEVIATION IN %": "Μέγιστη απόκλιση ορθής γωνίας σε %",
+    "FLATNESS": "Επιπεδότητα",
+    "LENGTH AND WIDTH": "Μήκος και πλάτος",
+    "FROST RESISTANCE": "Αντοχή στον παγετό",
+    "RELEASE OF HAZARDOUS SUBSTANCES": "Έκλυση επικίνδυνων ουσιών",
+    "CLASSE 4": "Κλάση 4",
+    "CLASSE 5": "Κλάση 5",
+    "COMPLIANT": "Συμμορφώνεται",
+    "AVERAGE VALUE 50 N/mm²": "Μέση τιμή 50 N/mm²",
+    "AVERAGE VALUE 52 N/mm²": "Μέση τιμή 52 N/mm²",
+    "AVERAGE VALUE 2200 N": "Μέση τιμή 2200 N",
+    "AVERAGE VALUE 14000 N": "Μέση τιμή 14000 N",
+    "AVERAGE VALUE 0,08%": "Μέση τιμή 0,08%",
+    "NO DAMAGE": "Καμία φθορά",
+    "COMPLIES WITH STANDARD": "Συμμορφώνεται με το πρότυπο",
+    "COMPLIES WITH STANDARD, NO VARIATION": "Συμμορφώνεται με το πρότυπο, χωρίς μεταβολή"
+  },
+  "surfaces": [
+    {
+      "name": "Falda",
+      "id": "falda",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Vena",
+      "id": "vena",
+      "codeKey": "{colour}"
+    }
+  ],
+  "optionImages": [
+    {
+      "option": "Lux",
+      "image": "images/colours/falda-lux/luxfalda_1.jpg",
+      "surfaces": [
+        "Falda"
+      ],
+      "proof": "Collection page: the circle picture beside the heading «falda lux» is «luxfalda_1-600x600.jpg», a size of the same upload («luxfalda_1») as this file, which its magnifier opens first in the heading's gallery («colore-gallery-falda-lux»)."
+    },
+    {
+      "option": "Aurum",
+      "image": "images/colours/falda-aurum/aurumfalda_1.jpg",
+      "surfaces": [
+        "Falda"
+      ],
+      "proof": "Collection page: the circle picture beside the heading «falda aurum» is «aurumfalda_1-600x600.jpg», a size of the same upload («aurumfalda_1») as this file, which its magnifier opens first in the heading's gallery («colore-gallery-falda-aurum»)."
+    },
+    {
+      "option": "Tibur",
+      "image": "images/colours/falda-tibur/tiburfalda_1.jpg",
+      "surfaces": [
+        "Falda"
+      ],
+      "proof": "Collection page: the circle picture beside the heading «falda tibur» is «tiburfalda_1-600x600.jpg», a size of the same upload («tiburfalda_1») as this file, which its magnifier opens first in the heading's gallery («colore-gallery-falda-tibur»)."
+    },
+    {
+      "option": "Lux",
+      "image": "images/colours/vena-lux/lux_1.jpg",
+      "surfaces": [
+        "Vena"
+      ],
+      "proof": "Collection page: the circle picture beside the heading «vena lux» is «lux_1-450x600.jpg», a size of the same upload («lux_1») as this file, which its magnifier opens first in the heading's gallery («colore-gallery-vena-lux»)."
+    },
+    {
+      "option": "Aurum",
+      "image": "images/colours/vena-aurum/aurum_1.jpg",
+      "surfaces": [
+        "Vena"
+      ],
+      "proof": "Collection page: the circle picture beside the heading «vena aurum» is «aurum_1-450x600.jpg», a size of the same upload («aurum_1») as this file, which its magnifier opens first in the heading's gallery («colore-gallery-vena-aurum»)."
+    },
+    {
+      "option": "Tibur",
+      "image": "images/colours/vena-tibur/tibur_1.jpg",
+      "surfaces": [
+        "Vena"
+      ],
+      "proof": "Collection page: the circle picture beside the heading «vena tibur» is «tibur_1-450x600.jpg», a size of the same upload («tibur_1») as this file, which its magnifier opens first in the heading's gallery («colore-gallery-vena-tibur»)."
+    },
+    {
+      "option": "Lapillo",
+      "image": "images/colours/vena-lapillo/lapillo_1.jpg",
+      "surfaces": [
+        "Vena"
+      ],
+      "proof": "Collection page: the circle picture beside the heading «vena lapillo» is «lapillo_1-450x600.jpg», a size of the same upload («lapillo_1») as this file, which its magnifier opens first in the heading's gallery («colore-gallery-vena-lapillo»)."
+    }
+  ],
+  "applications": [
+    {
+      "from": "SWIMMING POOL (caption)",
+      "as": [
+        "pool"
+      ]
+    },
+    {
+      "from": "WALL (caption)",
+      "as": [
+        "wall"
+      ]
+    },
+    {
+      "from": "FLOOR (caption)",
+      "as": [
+        "floor"
+      ]
+    },
+    {
+      "from": "OUTDOOR FLOOR (caption)",
+      "as": [
+        "floor",
+        "outdoor"
+      ]
+    },
+    {
+      "from": "SHOWER WALL (caption)",
+      "as": [
+        "wall"
+      ]
+    }
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "roles": {},
+  "media": {
+    "card": {
+      "file": "images/settings/Nativa_3-1.jpg",
+      "alt": {
+        "el": "Σαλόνι με καναπέ, χαμηλό τραπέζι και τζάκι, με δάπεδο Nativa σε μεγάλα τετράγωνα πλακίδια όψης τραβερτίνη και φωτισμένα ράφια σε τοίχους με νερά",
+        "en": "A living room with a sofa, a low table and a fireplace, its floor in Nativa large square travertine-look tiles and lit shelves set in veined walls"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "images/settings/Nativa_2-1.jpg",
+      "alt": {
+        "el": "Μπάνιο με δύο νιπτήρες σε πάγκο και ελεύθερη μπανιέρα, με δάπεδο, τοίχους και νιπτήρες Nativa όψης τραβερτίνη με νερά",
+        "en": "A bathroom with two basins on a counter and a freestanding bath, its floor, walls and basins in Nativa veined travertine-look tiles"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [
+    {
+      "document": "documents/catalogue.pdf",
+      "label": {
+        "el": "Κατάλογος Nativa",
+        "en": "Nativa catalogue"
+      }
+    },
+    {
+      "document": "documents/technical-features.pdf",
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Nativa",
+        "en": "Nativa technical characteristics"
+      }
+    }
+  ],
+  "decorProducts": {
+    "by": "family",
+    "types": {
+      "Lapis 60x120": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Armis 2.0": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Minibaguette 3D": {
+        "el": "Τρισδιάστατο διακοσμητικό",
+        "en": "3D decor"
+      },
+      "Listellato": {
+        "el": "Λωρίδα",
+        "en": "Strip"
+      },
+      "Mattoncino": {
+        "el": "Ψηφιδωτό",
+        "en": "Mosaic"
+      },
+      "Lapis Mix": {
+        "el": "Ψηφιδωτό",
+        "en": "Mosaic"
+      },
+      "100 Tessere": {
+        "el": "Ψηφιδωτό",
+        "en": "Mosaic"
+      }
+    },
+    "imageMode": "isolated",
+    "proof": "The website's Decors and Mosaics tables give each row a «View Image» file and a «Product details» link whose title is the row's article code; collected.json ties each decor row to that file (images/products/<heading>/<file>), checked by build_kronos.py."
+  },
+  "leftOut": {
+    "collection.shadeVariation": "The shade variation (chromatic_variation in the page's article data) per colour heading; the record has no field for it yet.",
+    "collection.articles": "One entry per code as the page and its article data print it (slip resistance, shade variation, inch sizes), kept for checking; the size rows and decor rows carry the codes.",
+    "collection.colours[].printed": "Where the page prints the option: its colour headings, as printed in lower case.",
+    "collection.sizes[].printed": "Each table row behind the size row, as printed, kept for checking.",
+    "collection.decors[].finishing": "The row's finishing where not Natural; the decor product does not state it.",
+    "collection.decors[].kind": "Whether the row is in the Decors or the Mosaics tab; each family's product names its type.",
+    "collection.decors[].printedWeb": "The website's row as printed, kept for checking.",
+    "collection.images[].code": "The article code a row's «View Image» file belongs to; the decor rows tie their own.",
+    "collection.images[].group": "The colour heading a photograph sits under; only each heading's first gallery file is tied, by its circle picture.",
+    "collection.documents[].firstLines": "The document's first printed lines, kept to name it.",
+    "collection.documents[].label": "The link's text on the page; the download is labelled by the sidecar.",
+    "collection.documents[].sha256": "The checksum of the downloaded file, kept for checking.",
+    "collection.technical[].requirement": "The requirement column is not shown: the table shows the declared values only."
+  },
+  "enquiry": [
+    "samples",
+    "info"
+  ],
+  "unknown": [
+    "No designer or year is printed.",
+    "No price, stock or delivery data is shown.",
+    "The codes are printed in the website's colour tables; the catalogue's code tables print each of the 111 with the same colour.",
+    "The collection page's photographs print no captions and name no colour, so no photograph is tied to a colour or a size.",
+    "The technical table was read on the rendered one-page technical sheet; the five rows it prints for SKE 2.0 alone (EN 12825 loads, EN 1339) are not shown, nor the requirement column.",
+    "The shade variation (V3 for every colour heading, in the page's article data) is not shown."
+  ],
+  "notes": [
+    "Skeleton written by kronos-build/tools/skeleton.py (2026-12-05); the option images and the decor grouping come from build_kronos.py.",
+    "Phase 2 (builder a, 2026-12-05): titles, technical rows and the five applications added to collected.json (see its notes). The cross-check found no mismatch and no missing code (111 ok), so no code is withheld.",
+    "sub «stone»: every article's effect in the page's article data is «stone», and the copy names travertine.",
+    "formatGroups: «slab» added beside the skeleton's «tile» for the 120x280 6 mm rows (the catalogue writes «Lastra Falda 120x280» on PDF page 38), as Pierre Vive did.",
+    "Media: card Nativa_3-1 (living room, large square tiles on the floor) and hero Nativa_2-1 (bathroom, 1314×800), chosen after looking at the fourteen settings photographs; the alt names no colour, as nothing printed ties one.",
+    "Decor types: Minibaguette 3D (a Mosaics-tab row) is typed «3D decor» because its name says 3D; Listellato «Strip»."
+  ],
+  "technical": {
+    "source": {
+      "el": "Kronos, τεχνικό φύλλο NATIVA PURE STONE (μία σελίδα), όπως διαβάστηκε στη σελίδα",
+      "en": "Kronos, technical sheet NATIVA PURE STONE (one page), read on the rendered page"
+    },
+    "columns": [
+      {
+        "heading": "NATURALE 6MM",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "NATURALE 6MM",
+            "all"
+          ]
+        }
+      },
+      {
+        "heading": "NATURALE 9MM",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "NATURALE 9MM",
+            "all"
+          ]
+        }
+      },
+      {
+        "heading": "KONFORT 9MM",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "KONFORT 9MM",
+            "all"
+          ]
+        }
+      },
+      {
+        "heading": "GRIP 9MM",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "GRIP 9MM",
+            "all"
+          ]
+        }
+      },
+      {
+        "heading": "SKE 2.0 20MM",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "SKE 2.0 20MM",
+            "all"
+          ]
+        }
+      }
+    ],
+    "leaveOut": [
+      {
+        "label": "STATIC LOAD",
+        "note": "One of five rows the sheet prints under its «SKE2.0» band for the 20 mm tiles alone (EN 12825 static load, as Pierre Vive's SKE 2.0 load rows); not shown, as in Pierre Vive: the table has no place for a row of one column."
+      },
+      {
+        "label": "DYMANIC LAOD CAPACITY, HAND OBJECT IMPACT TEST",
+        "note": "SKE 2.0 load row (EN 12825; printed «TEST NOT PASSED»), with its label misprinted on the sheet; not shown, as the other SKE 2.0 load rows."
+      },
+      {
+        "label": "DYMANIC LAOD CAPACITY, SOFT OBJECT IMPACT TEST",
+        "note": "SKE 2.0 load row (EN 12825; printed «TEST PASSED»), with its label misprinted on the sheet; not shown, as the other SKE 2.0 load rows."
+      },
+      {
+        "label": "BENDIND STRENGTH, BREAKING FORCE IN N",
+        "note": "SKE 2.0 row (EN 1339, «CLASSE U14»), with its label misprinted on the sheet; not shown, as the other SKE 2.0 load rows."
+      },
+      {
+        "label": "BREAKING FORCE IN MPA",
+        "note": "SKE 2.0 row (EN 1339, «MPA 46,5»); not shown, as the other SKE 2.0 load rows."
+      }
+    ]
+  }
+}

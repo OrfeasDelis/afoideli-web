@@ -1,0 +1,152 @@
+{
+  "id": "kronos-nativa-lapis-60x120",
+  "slug": "kronos-nativa-lapis-60x120",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Kronos Ceramiche, NATIVA PURE STONE, catalogue (PDF)",
+      "file": "scraping/KRONOS/NATIVA/documents/catalogue.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/04/NATIVA.pdf",
+      "page": "PDF pages 7, 8, 12, 16",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, NATIVA PURE STONE - CHARACTERISTICS OR PROPERTIES, technical sheet (PDF)",
+      "file": "scraping/KRONOS/NATIVA/documents/technical-features.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2023/02/NATIVA.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, website",
+      "file": null,
+      "url": "https://kronosceramiche.com/collections/nativa/",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Lapis 60x120",
+  "brand": "kronos",
+  "collection": "kronos-nativa",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "60x120 - 24\"x48\"",
+      "thickness": 9,
+      "codes": {
+        "lux": "NA063",
+        "aurum": "NA062",
+        "tibur": "NA061"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "lux",
+      "name": "Lux",
+      "swatch": "/media/kronos/nativa/luxfalda-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "NA063",
+        "en": "NA063"
+      },
+      "image": 0
+    },
+    {
+      "id": "aurum",
+      "name": "Aurum",
+      "swatch": "/media/kronos/nativa/aurumfalda-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "NA062",
+        "en": "NA062"
+      },
+      "image": 1
+    },
+    {
+      "id": "tibur",
+      "name": "Tibur",
+      "swatch": "/media/kronos/nativa/tiburfalda-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "NA061",
+        "en": "NA061"
+      },
+      "image": 2
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "60x120 - 24\"x48\""
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/kronos/kronos-nativa-lapis-60x120/na063-7.webp",
+      "width": 450,
+      "height": 900,
+      "alt": {
+        "el": "Lapis 60x120 Lux, διακοσμητικό",
+        "en": "Lapis 60x120 Lux, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-nativa-lapis-60x120/na062-7.webp",
+      "width": 450,
+      "height": 900,
+      "alt": {
+        "el": "Lapis 60x120 Aurum, διακοσμητικό",
+        "en": "Lapis 60x120 Aurum, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-nativa-lapis-60x120/na061-7.webp",
+      "width": 450,
+      "height": 900,
+      "alt": {
+        "el": "Lapis 60x120 Tibur, διακοσμητικό",
+        "en": "Lapis 60x120 Tibur, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/kronos/kronos-nativa-lapis-60x120/na063-7.webp",
+      "width": 450,
+      "height": 900,
+      "alt": {
+        "el": "Lapis 60x120 Lux, διακοσμητικό",
+        "en": "Lapis 60x120 Lux, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

@@ -1066,8 +1066,486 @@
         "sourceUrl": "https://kronosceramiche.com/collections/nativa/"
       }
     ],
-    "technical": [],
-    "applications": [],
+    "technical": [
+      {
+        "sheet": "all",
+        "label": "COMPLIANCE WITH STANDARDS",
+        "norm": null,
+        "requirement": null,
+        "value": "UNI EN 14411 G - GRUPPO BIA UGL",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "NATURALE 6MM",
+        "label": "RESISTANCE TO STAIN",
+        "norm": "ISO 10545-14",
+        "requirement": "DECLARED VALUE",
+        "value": "CLASSE 4",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "NATURALE 9MM",
+        "label": "RESISTANCE TO STAIN",
+        "norm": "ISO 10545-14",
+        "requirement": "DECLARED VALUE",
+        "value": "CLASSE 5",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "KONFORT 9MM",
+        "label": "RESISTANCE TO STAIN",
+        "norm": "ISO 10545-14",
+        "requirement": "DECLARED VALUE",
+        "value": "CLASSE 5",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "GRIP 9MM",
+        "label": "RESISTANCE TO STAIN",
+        "norm": "ISO 10545-14",
+        "requirement": "DECLARED VALUE",
+        "value": "CLASSE 5",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "SKE 2.0 20MM",
+        "label": "RESISTANCE TO STAIN",
+        "norm": "ISO 10545-14",
+        "requirement": "DECLARED VALUE",
+        "value": "CLASSE 4",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "NATURALE 6MM",
+        "label": "CHEMICAL RESISTANCE",
+        "norm": "ISO 10545-13",
+        "requirement": "UB MIN.",
+        "value": "UA ULA ULB UHA UHB",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "NATURALE 9MM",
+        "label": "CHEMICAL RESISTANCE",
+        "norm": "ISO 10545-13",
+        "requirement": "UB MIN.",
+        "value": "UA ULA UHA",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "KONFORT 9MM",
+        "label": "CHEMICAL RESISTANCE",
+        "norm": "ISO 10545-13",
+        "requirement": "UB MIN.",
+        "value": "UA ULA UHA",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "GRIP 9MM",
+        "label": "CHEMICAL RESISTANCE",
+        "norm": "ISO 10545-13",
+        "requirement": "UB MIN.",
+        "value": "UA ULA UHA",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "SKE 2.0 20MM",
+        "label": "CHEMICAL RESISTANCE",
+        "norm": "ISO 10545-13",
+        "requirement": "UB MIN.",
+        "value": "UA ULA UHA",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "NATURALE 6MM",
+        "label": "SLIP RESISTANCE",
+        "norm": "DIN EN 16165: 2021 ANNEX B",
+        "requirement": "-",
+        "value": "R10",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "NATURALE 9MM",
+        "label": "SLIP RESISTANCE",
+        "norm": "DIN EN 16165: 2021 ANNEX B",
+        "requirement": "-",
+        "value": "R10",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "KONFORT 9MM",
+        "label": "SLIP RESISTANCE",
+        "norm": "DIN EN 16165: 2021 ANNEX B",
+        "requirement": "-",
+        "value": "R10",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "GRIP 9MM",
+        "label": "SLIP RESISTANCE",
+        "norm": "DIN EN 16165: 2021 ANNEX B",
+        "requirement": "-",
+        "value": "R11",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "SKE 2.0 20MM",
+        "label": "SLIP RESISTANCE",
+        "norm": "DIN EN 16165: 2021 ANNEX B",
+        "requirement": "-",
+        "value": "R11",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "NATURALE 6MM",
+        "label": "SLIP RESISTANCE",
+        "norm": "DIN EN 16165: 2021 ANNEX A",
+        "requirement": "-",
+        "value": "A",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "NATURALE 9MM",
+        "label": "SLIP RESISTANCE",
+        "norm": "DIN EN 16165: 2021 ANNEX A",
+        "requirement": "-",
+        "value": "A",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "KONFORT 9MM",
+        "label": "SLIP RESISTANCE",
+        "norm": "DIN EN 16165: 2021 ANNEX A",
+        "requirement": "-",
+        "value": "A+B",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "GRIP 9MM",
+        "label": "SLIP RESISTANCE",
+        "norm": "DIN EN 16165: 2021 ANNEX A",
+        "requirement": "-",
+        "value": "A+B+C",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "SKE 2.0 20MM",
+        "label": "SLIP RESISTANCE",
+        "norm": "DIN EN 16165: 2021 ANNEX A",
+        "requirement": "-",
+        "value": "A+B+C",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "NATURALE 6MM",
+        "label": "SLIP RESISTANCE",
+        "norm": "BS-7976 PTV",
+        "requirement": "≥ 36",
+        "value": "-",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "NATURALE 9MM",
+        "label": "SLIP RESISTANCE",
+        "norm": "BS-7976 PTV",
+        "requirement": "≥ 36",
+        "value": "-",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "KONFORT 9MM",
+        "label": "SLIP RESISTANCE",
+        "norm": "BS-7976 PTV",
+        "requirement": "≥ 36",
+        "value": "COMPLIANT",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "GRIP 9MM",
+        "label": "SLIP RESISTANCE",
+        "norm": "BS-7976 PTV",
+        "requirement": "≥ 36",
+        "value": "COMPLIANT",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "SKE 2.0 20MM",
+        "label": "SLIP RESISTANCE",
+        "norm": "BS-7976 PTV",
+        "requirement": "≥ 36",
+        "value": "COMPLIANT",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "NATURALE 6MM",
+        "label": "DYNAMIC COEFFICIENT OF FRICTION",
+        "norm": "DCOF BOT 3000",
+        "requirement": "WET ≥ 0,42",
+        "value": "COMPLIANT",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "NATURALE 9MM",
+        "label": "DYNAMIC COEFFICIENT OF FRICTION",
+        "norm": "DCOF BOT 3000",
+        "requirement": "WET ≥ 0,42",
+        "value": "COMPLIANT",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "KONFORT 9MM",
+        "label": "DYNAMIC COEFFICIENT OF FRICTION",
+        "norm": "DCOF BOT 3000",
+        "requirement": "WET ≥ 0,42",
+        "value": "COMPLIANT",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "GRIP 9MM",
+        "label": "DYNAMIC COEFFICIENT OF FRICTION",
+        "norm": "DCOF BOT 3000",
+        "requirement": "WET ≥ 0,42",
+        "value": "COMPLIANT",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "SKE 2.0 20MM",
+        "label": "DYNAMIC COEFFICIENT OF FRICTION",
+        "norm": "DCOF BOT 3000",
+        "requirement": "WET ≥ 0,42",
+        "value": "COMPLIANT",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "NATURALE 6MM",
+        "label": "BENDING STRENGTH",
+        "norm": "ISO 10545-4",
+        "requirement": "≥ 35 N/mm²",
+        "value": "AVERAGE VALUE 50 N/mm²",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "NATURALE 9MM",
+        "label": "BENDING STRENGTH",
+        "norm": "ISO 10545-4",
+        "requirement": "≥ 35 N/mm²",
+        "value": "AVERAGE VALUE 50 N/mm²",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "KONFORT 9MM",
+        "label": "BENDING STRENGTH",
+        "norm": "ISO 10545-4",
+        "requirement": "≥ 35 N/mm²",
+        "value": "AVERAGE VALUE 50 N/mm²",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "GRIP 9MM",
+        "label": "BENDING STRENGTH",
+        "norm": "ISO 10545-4",
+        "requirement": "≥ 35 N/mm²",
+        "value": "AVERAGE VALUE 50 N/mm²",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "SKE 2.0 20MM",
+        "label": "BENDING STRENGTH",
+        "norm": "ISO 10545-4",
+        "requirement": "≥ 35 N/mm²",
+        "value": "AVERAGE VALUE 52 N/mm²",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "NATURALE 6MM",
+        "label": "BREAKING STRENGTH IN N",
+        "norm": "ISO 10545-4",
+        "requirement": "≥ 700 N (sp < 7,5mm); ≥ 1300 N (sp ≥ 7,5mm)",
+        "value": "AVERAGE VALUE 2200 N",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "NATURALE 9MM",
+        "label": "BREAKING STRENGTH IN N",
+        "norm": "ISO 10545-4",
+        "requirement": "≥ 700 N (sp < 7,5mm); ≥ 1300 N (sp ≥ 7,5mm)",
+        "value": "AVERAGE VALUE 2200 N",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "KONFORT 9MM",
+        "label": "BREAKING STRENGTH IN N",
+        "norm": "ISO 10545-4",
+        "requirement": "≥ 700 N (sp < 7,5mm); ≥ 1300 N (sp ≥ 7,5mm)",
+        "value": "AVERAGE VALUE 2200 N",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "GRIP 9MM",
+        "label": "BREAKING STRENGTH IN N",
+        "norm": "ISO 10545-4",
+        "requirement": "≥ 700 N (sp < 7,5mm); ≥ 1300 N (sp ≥ 7,5mm)",
+        "value": "AVERAGE VALUE 2200 N",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "SKE 2.0 20MM",
+        "label": "BREAKING STRENGTH IN N",
+        "norm": "ISO 10545-4",
+        "requirement": "≥ 700 N (sp < 7,5mm); ≥ 1300 N (sp ≥ 7,5mm)",
+        "value": "AVERAGE VALUE 14000 N",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "all",
+        "label": "WATER ABSORPTION",
+        "norm": "ISO 10545-3",
+        "requirement": "≤ 0,5 %",
+        "value": "AVERAGE VALUE 0,08%",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "all",
+        "label": "RESISTANCE TO DEEP ABRASION",
+        "norm": "ISO 10545-6",
+        "requirement": "≤ 175 mm³",
+        "value": "140 mm³",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "all",
+        "label": "THERMAL SHOCK RESISTANCE",
+        "norm": "ISO 10545-9",
+        "requirement": "PASS ACCORDING EN ISO 10545-1",
+        "value": "NO DAMAGE",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "all",
+        "label": "SURFACE QUALITY",
+        "norm": "ISO 10545-2",
+        "requirement": "AT LEAST 95% OF THE TILE MUST BE FREE FROM VISIBLE FLAWS",
+        "value": "COMPLIES WITH STANDARD",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "all",
+        "label": "MAXIMUM STRAIGHTNESS DEVIATION IN %",
+        "norm": "ISO 10545-2",
+        "requirement": "± 0,5 % ± 1,5 mm",
+        "value": "COMPLIES WITH STANDARD",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "all",
+        "label": "ADMITTED DEVIATION, IN %, OF THE AVERAGE THICKNESS OF EACH TILE FROM THE PRODUCTION DIMENSIONS",
+        "norm": "ISO 10545-2",
+        "requirement": "± 0,5 % ± 0,5 mm",
+        "value": "COMPLIES WITH STANDARD",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "all",
+        "label": "MAXIMUM RIGHT-ANGLE DEVIATION IN %",
+        "norm": "ISO 10545-2",
+        "requirement": "± 0,5 % ± 2,0 mm",
+        "value": "COMPLIES WITH STANDARD",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "all",
+        "label": "FLATNESS",
+        "norm": "ISO 10545-2",
+        "requirement": "± 0,5 % ± 2,0 mm",
+        "value": "COMPLIES WITH STANDARD",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "all",
+        "label": "LENGTH AND WIDTH",
+        "norm": "ISO 10545-2",
+        "requirement": "± 0,6 % ± 2,0 mm",
+        "value": "COMPLIES WITH STANDARD",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "all",
+        "label": "FROST RESISTANCE",
+        "norm": "ISO 10545-12",
+        "requirement": "PASS ACCORDING EN ISO 10545-1",
+        "value": "NO DAMAGE",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "all",
+        "label": "RELEASE OF HAZARDOUS SUBSTANCES",
+        "norm": "DM-1-2-2007-Reg-CE 193-2004",
+        "requirement": "DECLARED VALUE",
+        "value": "COMPLIES WITH STANDARD, NO VARIATION",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "SKE 2.0 20MM",
+        "label": "STATIC LOAD",
+        "norm": "EN 12825",
+        "requirement": "DECLARED VALUE",
+        "value": "CENTRE 9,6 KN; CENTRE POINT OF SIDES 6,5 KN; DIAGONAL 8,19 KN (CLASSE 3)",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "SKE 2.0 20MM",
+        "label": "DYMANIC LAOD CAPACITY, HAND OBJECT IMPACT TEST",
+        "norm": "EN 12825",
+        "requirement": "DECLARED VALUE",
+        "value": "TEST NOT PASSED",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "SKE 2.0 20MM",
+        "label": "DYMANIC LAOD CAPACITY, SOFT OBJECT IMPACT TEST",
+        "norm": "EN 12825",
+        "requirement": "DECLARED VALUE",
+        "value": "TEST PASSED",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "SKE 2.0 20MM",
+        "label": "BENDIND STRENGTH, BREAKING FORCE IN N",
+        "norm": "EN 1339",
+        "requirement": "KN 14,38",
+        "value": "CLASSE U14",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "SKE 2.0 20MM",
+        "label": "BREAKING FORCE IN MPA",
+        "norm": "EN 1339",
+        "requirement": "-",
+        "value": "MPA 46,5",
+        "sourceUrl": "technical-features.pdf#page=1"
+      }
+    ],
+    "applications": [
+      {
+        "text": "SWIMMING POOL (caption)",
+        "sourceUrl": "catalogue.pdf#page=7"
+      },
+      {
+        "text": "WALL (caption)",
+        "sourceUrl": "catalogue.pdf#page=8"
+      },
+      {
+        "text": "FLOOR (caption)",
+        "sourceUrl": "catalogue.pdf#page=12"
+      },
+      {
+        "text": "OUTDOOR FLOOR (caption)",
+        "sourceUrl": "catalogue.pdf#page=12"
+      },
+      {
+        "text": "SHOWER WALL (caption)",
+        "sourceUrl": "catalogue.pdf#page=16"
+      }
+    ],
     "images": [
       {
         "file": "images/products/falda-lux/NA018-7.jpg",
@@ -2740,7 +3218,7 @@
       {
         "file": "documents/catalogue.pdf",
         "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/04/NATIVA.pdf",
-        "title": null,
+        "title": "NATIVA PURE STONE",
         "kind": "catalogue",
         "pages": 61,
         "textFile": "documents/text/catalogue.txt",
@@ -2752,7 +3230,7 @@
       {
         "file": "documents/technical-features.pdf",
         "url": "https://kronosceramiche.com/src/uploads/sites/3/2023/02/NATIVA.pdf",
-        "title": null,
+        "title": "NATIVA PURE STONE - CHARACTERISTICS OR PROPERTIES",
         "kind": "technical sheet",
         "pages": 1,
         "textFile": "documents/text/technical-features.txt",
@@ -5941,6 +6419,9 @@
     "Sizes: one row per printed size, thickness, finishing and edge (and surface), with the code of each option the tables print; a finishing other than «Natural» and an edge other than «rectified» follow the size in the row's name, as the tables print them («grip», «heritage»). The thickness is the table's heading («Thickness mm: 9»), else the article data's.",
     "Decors: one row per code of the Decors and Mosaics tabs; a code printed under several headings is one row. The family is the product's printed name without its colour and surface words.",
     "Photographs: each heading's lightbox gallery (its first file is the full size of the circle beside the heading) and laying-pattern picture, each row's «View Image» file, the settings gallery and the pictures in the page's text, with their pixel sizes read from the files downloaded on 2026-12-05 (run-fetch.bat). A photo the page shares with another collection is saved once (savedIn).",
-    "Documents: the catalogue behind «Download Catalog» and the one-page technical sheet behind «Scarica la scheda tecnica» (it names no collection); the older catalogue editions behind the cover picture are not collected."
+    "Documents: the catalogue behind «Download Catalog» and the one-page technical sheet behind «Scarica la scheda tecnica» (it names no collection); the older catalogue editions behind the cover picture are not collected.",
+    "Document titles (phase 2, 2026-12-05): read on the rendered pages. The catalogue's cover (PDF page 1) prints «NATIVA» over «PURE STONE»; the technical sheet's top prints the same «NATIVA / PURE STONE» mark (only «PURE STONE» is in its text layer, so the rendered page does name Nativa) and its table is headed «CARATTERISTICHE E PROPRIETÀ - CHARACTERISTICS OR PROPERTIES»: its title joins the mark and the English heading.",
+    "Technical table (phase 2, 2026-12-05): the rows were read from the rendered technical sheet (technical-features.pdf, page 1, at 110 and 220 dpi), not from its text layer. It prints five value columns, «NATURALE 6MM», «NATURALE 9MM», «KONFORT 9MM», «GRIP 9MM» (GRIP in red) and «SKE 2.0 20MM»; a value printed once across every column has sheet «all»; a value printed in one cell across the first four columns (bending and breaking strength) is written once per column. Labels are the English part of each multilingual label, in its capitals; the sheet's misprints are kept as printed («DYMANIC LAOD», «HAND OBJECT», «BENDIND»). The slip block prints one label cell for its four rows («SLIP RESISTANCE … DYNAMIC COEFFICIENT OF FRICTION»): the two DIN EN 16165 rows and the BS-7976 PTV row are recorded under SLIP RESISTANCE, the DCOF row under DYNAMIC COEFFICIENT OF FRICTION. Requirements are the English part of the middle column. The five rows under the sheet's «SKE2.0» band (EN 12825 static and dynamic loads, EN 1339) carry sheet «SKE 2.0 20MM»; their values are printed across the whole value area under that band, the English part kept.",
+    "Applications (phase 2, 2026-12-05): five role captions of the catalogue, each with the first PDF page that prints it (pages 7, 8, 12, 16), read in documents/text/catalogue.txt."
   ]
 }
