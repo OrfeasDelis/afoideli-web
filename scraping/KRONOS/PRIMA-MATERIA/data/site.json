@@ -162,7 +162,7 @@
     "collection.documents[].firstLines": "The document's first printed lines, kept to name it.",
     "collection.documents[].label": "The link's text on the page; the download is labelled by the sidecar.",
     "collection.documents[].sha256": "The checksum of the downloaded file, kept for checking.",
-    "collection.technical[].requirement": "The requirement column (the standard's limit) is not shown: the table shows the declared values only."
+    "collection.technical[].requirement": "This older sheet's middle column, headed «COMPLIANCE WITH STANDARDS», prints the standard's requirements («Requested», «Tortus Test», «-») and, for two rows, the product's own figures; the two figures are shown as those rows' values (technical.fixes), the rest of the column is not shown."
   },
   "enquiry": [
     "samples",
@@ -209,6 +209,22 @@
       {
         "label": "Length and width",
         "note": "Its middle column prints +/- 0,5 %, the catalogue's technical table (PDF page 43) +/- 0,3 %; with the middle column not shown the row would say «Complies with standard» alone. Not shown until Kronos answers."
+      }
+    ],
+    "fixes": [
+      {
+        "label": "Water absorption",
+        "field": "value",
+        "printed": "Complies with standard",
+        "use": "E < = 0,04 %",
+        "note": "This older sheet prints the product's own figure, «E < = 0,04 %», in its middle column (headed «COMPLIANCE WITH STANDARDS») and «Complies with standard» in its product column; the record shows the product's figure, as the other Kronos sheets print theirs, and leaves the middle column's other cells out (the standard's requirements)."
+      },
+      {
+        "label": "Resistance to deep abrasion",
+        "field": "value",
+        "printed": "Complies with standard",
+        "use": "<128 mm³",
+        "note": "This older sheet prints the product's own figure, «<128 mm³», in its middle column (headed «COMPLIANCE WITH STANDARDS») and «Complies with standard» in its product column; the record shows the product's figure, as the other Kronos sheets print theirs, and leaves the middle column's other cells out (the standard's requirements)."
       }
     ]
   }
