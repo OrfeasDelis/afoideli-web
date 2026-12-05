@@ -59,7 +59,7 @@ the developer who works on it: how to run it, where things are, and what will su
 | **What it does not do** | No prices, no cart, no stock, no delivery times, no discounts, no ratings. Nothing a visitor sends is kept on the server: an enquiry is one email. |
 | **The catalogue** | 21 brands, 42 collections and 535 products, filed in 14 categories; 2 showrooms. |
 | **Pages** | 1,250 pages, 625 in each language, as the site check (`npm run verify`) crawls a build. |
-| **Tests** | 5,719 unit tests in 423 files, 27 browser test files (Playwright), and the crawl of the build. |
+| **Tests** | 5,843 unit tests in 430 files, 28 browser test files (Playwright), and the crawl of the build. |
 | **Stack** | Next.js 16 (App Router), React 19 and TypeScript; next-intl; Zod; plain CSS; the content as JSON files, with no database and no CMS; eight runtime dependencies. |
 | **Where it will run** | On the owner's own server, behind a site password first and open on launch day. Today it runs on his computer; the server is not set up yet. |
 
@@ -1117,7 +1117,7 @@ Follow `/collections/kronos-kore`, a tile collection (`/en/collections/kronos-ko
   design's own unprefixed classes (`shell`, `kicker`, `hbtn`). Each has one stylesheet (`docs/styling.md`).
 - **A large test suite, of several kinds.** Unit tests; behaviour tests (`tests/behaviour/`: components in jsdom, driven
   by user events); parity tests (`tests/parity/`: each ported component's markup against the original design package's
-  own templates, run from its `bundle.js`); browser tests (`tests/e2e/`, 27 Playwright specs on the production build);
+  own templates, run from its `bundle.js`); browser tests (`tests/e2e/`, 28 Playwright specs on the production build);
   and the site check, `npm run verify`, which crawls a running build. `docs/architecture.md` maps the folders.
 - **Scripts are TypeScript run by Node itself**, `node scripts/<name>.ts` with no build step: Node strips the types from
   22.18 on. Hence the `engines` range, and the `.ts` extension on the relative imports of `lib/` and `scripts/`.
