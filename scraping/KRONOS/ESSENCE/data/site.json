@@ -1,0 +1,190 @@
+{
+  "slug": "kronos-essence",
+  "category": "tiles",
+  "sub": "wood",
+  "options": "colours",
+  "copy": {
+    "summary": {
+      "el": "Πλακίδια όψης ξύλου για δάπεδα και τοίχους, σε εσωτερικούς και εξωτερικούς χώρους, στη φυσική εκδοχή και στην ανάγλυφη εκδοχή deck.",
+      "en": "Wood-look tiles for floors and walls, indoor or outdoor, in both the natural and the structured deck version."
+    },
+    "intro": {
+      "el": "Το Essence εκφράζει την ομορφιά του ξύλου με απλότητα. Σε δάπεδα και τοίχους, το Essence προσθέτει μια νότα αυθεντικότητας και γαλήνης σε κάθε χώρο, εσωτερικό ή εξωτερικό, τόσο στη φυσική όσο και στην ανάγλυφη εκδοχή deck.",
+      "en": "Essence expresses the beauty of wood with simplicity. On both floors and walls, Essence adds a touch of authenticity and serenity to any location, indoor or outdoor, in both the natural and the structured deck version."
+    },
+    "source": "Kronos Ceramiche, Essence collection page (en): its introduction's two paragraphs, shortened («timeless», «supreme» and «transforms rooms into places of pure elegance» trimmed from the first; «Perfect» from the second)",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "9 χρώματα",
+      "en": "9 colours"
+    },
+    {
+      "el": "6 mm, 9 mm και 20 mm",
+      "en": "6 mm, 9 mm and 20 mm"
+    }
+  ],
+  "glossary": {},
+  "optionImages": [
+    {
+      "option": "Pure",
+      "image": "images/colours/pure/pure_1-151x1024.jpg",
+      "surfaces": [],
+      "proof": "Collection page: the circle picture beside the heading «pure» is «pure_1-360x600.jpg», a size of the same upload («pure_1») as this file, which its magnifier opens first in the heading's gallery («colore-gallery-pure»)."
+    },
+    {
+      "option": "Ambre",
+      "image": "images/colours/ambre/ambre_1-151x1024.jpg",
+      "surfaces": [],
+      "proof": "Collection page: the circle picture beside the heading «ambre» is «ambre_1-360x600.jpg», a size of the same upload («ambre_1») as this file, which its magnifier opens first in the heading's gallery («colore-gallery-ambre»)."
+    },
+    {
+      "option": "Musk",
+      "image": "images/colours/musk/musk_1-151x1024.jpg",
+      "surfaces": [],
+      "proof": "Collection page: the circle picture beside the heading «musk» is «musk_1-360x600.jpg», a size of the same upload («musk_1») as this file, which its magnifier opens first in the heading's gallery («colore-gallery-musk»)."
+    },
+    {
+      "option": "Moka",
+      "image": "images/colours/moka/maximoka_1.jpg",
+      "surfaces": [],
+      "proof": "Collection page: the circle picture beside the heading «moka» is «maximoka_1-386x600.jpg», a size of the same upload («maximoka_1») as this file, which its magnifier opens first in the heading's gallery («colore-gallery-moka»)."
+    },
+    {
+      "option": "Strip Light",
+      "image": "images/colours/strip-light/striplight.jpg",
+      "surfaces": [],
+      "proof": "Collection page: the circle picture beside the heading «strip light» is «striplight-386x600.jpg», a size of the same upload («striplight») as this file, which its magnifier opens first in the heading's gallery («colore-gallery-strip-light»)."
+    },
+    {
+      "option": "Strip Dark",
+      "image": "images/colours/strip-dark/stripdark.jpg",
+      "surfaces": [],
+      "proof": "Collection page: the circle picture beside the heading «strip dark» is «stripdark-386x600.jpg», a size of the same upload («stripdark») as this file, which its magnifier opens first in the heading's gallery («colore-gallery-strip-dark»)."
+    },
+    {
+      "option": "Pure Deck",
+      "image": "images/colours/pure-deck/puredeck_1-151x1024.jpg",
+      "surfaces": [],
+      "proof": "Collection page: the circle picture beside the heading «pure deck» is «puredeck_1-600x600.jpg», a size of the same upload («puredeck_1») as this file, which its magnifier opens first in the heading's gallery («colore-gallery-pure-deck»)."
+    },
+    {
+      "option": "Ambre Deck",
+      "image": "images/colours/ambre-deck/ambredeck_1-151x1024.jpg",
+      "surfaces": [],
+      "proof": "Collection page: the circle picture beside the heading «ambre deck» is «ambredeck_1-600x600.jpg», a size of the same upload («ambredeck_1») as this file, which its magnifier opens first in the heading's gallery («colore-gallery-ambre-deck»)."
+    },
+    {
+      "option": "Musk Deck",
+      "image": "images/colours/musk-deck/muskdeck_1-151x1024.jpg",
+      "surfaces": [],
+      "proof": "Collection page: the circle picture beside the heading «musk deck» is «muskdeck_1-600x600.jpg», a size of the same upload («muskdeck_1») as this file, which its magnifier opens first in the heading's gallery («colore-gallery-musk-deck»)."
+    }
+  ],
+  "applications": [
+    {
+      "from": "on both floors and walls (text)",
+      "as": [
+        "floor",
+        "wall"
+      ]
+    },
+    {
+      "from": "any location, indoor or outdoor (text)",
+      "as": [
+        "outdoor"
+      ]
+    }
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "roles": {},
+  "media": {
+    "card": {
+      "file": "images/settings/Essence_11.jpg",
+      "alt": {
+        "el": "Σαλόνι με καναπέ, πολυθρόνα και χαμηλό ξύλινο τραπέζι μπροστά σε τζαμαρία προς κήπο, με δάπεδο Essence σε σανίδες όψης ξύλου",
+        "en": "A living room with a sofa, an armchair and a low wooden table before a glazed wall onto a garden, its floor in Essence wood-look planks"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "images/settings/Essence_2.jpg",
+      "alt": {
+        "el": "Ευρύχωρο σαλόνι με μακρύ χτιστό καναπέ, τζάκι και ψηλά παράθυρα με κουρτίνες, με δάπεδο Essence σε σανίδες όψης ξύλου και τοίχο με επένδυση όψης ξύλου",
+        "en": "A large living room with a long built-in sofa, a fireplace and tall curtained windows, its floor in Essence wood-look planks and a wood-look clad wall"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [
+    {
+      "document": "documents/catalogue.pdf",
+      "label": {
+        "el": "Κατάλογος Essence",
+        "en": "Essence catalogue"
+      }
+    }
+  ],
+  "decorProducts": {
+    "by": "family",
+    "types": {
+      "Listellato": {
+        "el": "Λωρίδα",
+        "en": "Strip"
+      }
+    },
+    "imageMode": "isolated",
+    "proof": "The website's Decors and Mosaics tables give each row a «View Image» file and a «Product details» link whose title is the row's article code; collected.json ties each decor row to that file (images/products/<heading>/<file>), checked by build_kronos.py."
+  },
+  "leftOut": {
+    "collection.shadeVariation": "The shade variation (chromatic_variation in the page's article data) per colour heading; the record has no field for it yet.",
+    "collection.articles": "One entry per code as the page and its article data print it (slip resistance, shade variation, inch sizes), kept for checking; the size rows and decor rows carry the codes.",
+    "collection.colours[].printed": "Where the page prints the option: its colour headings, as printed in lower case.",
+    "collection.sizes[].printed": "Each table row behind the size row, as printed, kept for checking.",
+    "collection.decors[].kind": "Whether the row is in the Decors or the Mosaics tab; each family's product names its type.",
+    "collection.decors[].printedWeb": "The website's row as printed, kept for checking.",
+    "collection.images[].code": "The article code a row's «View Image» file belongs to; the decor rows tie their own.",
+    "collection.images[].group": "The colour heading a photograph sits under; only each heading's first gallery file is tied, by its circle picture.",
+    "collection.documents[].label": "The link's text on the page; the download is labelled by the sidecar.",
+    "collection.documents[].sha256": "The checksum of the downloaded file, kept for checking."
+  },
+  "enquiry": [
+    "samples",
+    "info"
+  ],
+  "unknown": [
+    "No designer or year is printed.",
+    "No price, stock or delivery data is shown.",
+    "The collection page links no technical sheet, so the record shows no technical table; the catalogue prints a technical table of its own (PDF page 51), which has not been read into the record.",
+    "The codes shown are printed in the website's colour tables; the catalogue's code tables print each with the same colour and size (they name the striped slabs «Light Strip» and «Dark Strip», the website «strip light» and «strip dark»).",
+    "The catalogue prints three Close trims (ES080 to ES082, 3x60) that the website does not list; they are not shown.",
+    "The collection page's photographs print no captions and name no colour, so no photograph is tied to a colour or a size.",
+    "The shade variation (chromatic_variation in the page's article data) is not shown."
+  ],
+  "notes": [
+    "Skeleton written by kronos-build/tools/skeleton.py (2026-12-05); the option images and the decor grouping come from build_kronos.py.",
+    "Phase 2 (builder a, 2026-12-05): title, applications and notes added to collected.json. The cross-check found no mismatch (26 ok); the thickness was compared by hand (crosscheck.build.json checks colour words only) and differs for Chevron alone, withheld.",
+    "sub «wood»: every article's effect in the page's article data is «wood», and the copy speaks of wood.",
+    "formatGroups: «slab» added for the 120x280 6 mm rows, as Pierre Vive did.",
+    "Media: card Essence_11 (living room, wood-look plank floor) and hero Essence_2 (living room, 1297×800), chosen after looking at the fourteen settings photographs; the alt names no colour.",
+    "Listellato (the catalogue's «Mosaico Listellato», a Mosaics-tab row) is typed «Strip», as the brief asks for a listellato."
+  ],
+  "withheld": [
+    {
+      "code": "ES110",
+      "note": "ES110 (Chevron Pure 9x58,5 - 3 1/2\"x23\") is not shown: the website prints it at 9 mm, the catalogue Essence Simply wood at 10 mm (PDF pages 45 to 47); it waits for Kronos's answer."
+    },
+    {
+      "code": "ES111",
+      "note": "ES111 (Chevron Ambre 9x58,5 - 3 1/2\"x23\") is not shown: the website prints it at 9 mm, the catalogue Essence Simply wood at 10 mm (PDF pages 45 to 47); it waits for Kronos's answer."
+    },
+    {
+      "code": "ES112",
+      "note": "ES112 (Chevron Musk 9x58,5 - 3 1/2\"x23\") is not shown: the website prints it at 9 mm, the catalogue Essence Simply wood at 10 mm (PDF pages 45 to 47); it waits for Kronos's answer."
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "id": "kronos-essence-listellato",
+  "slug": "kronos-essence-listellato",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Kronos Ceramiche, Essence Simply wood, catalogue (PDF)",
+      "file": "scraping/KRONOS/ESSENCE/documents/catalogue.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/04/Essence.pdf",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, website",
+      "file": null,
+      "url": "https://kronosceramiche.com/collections/essence/",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Listellato",
+  "brand": "kronos",
+  "collection": "kronos-essence",
+  "category": "tiles",
+  "type": {
+    "el": "Λωρίδα",
+    "en": "Strip"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "15x120 - 6\"x48\"",
+      "thickness": 9,
+      "codes": {
+        "pure": "ES115",
+        "ambre": "ES116",
+        "musk": "ES117"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "pure",
+      "name": "Pure",
+      "swatch": "/media/kronos/essence/pure-1-151x1024.webp",
+      "status": "documented",
+      "note": {
+        "el": "ES115",
+        "en": "ES115"
+      },
+      "image": 0
+    },
+    {
+      "id": "ambre",
+      "name": "Ambre",
+      "swatch": "/media/kronos/essence/ambre-1-151x1024.webp",
+      "status": "documented",
+      "note": {
+        "el": "ES116",
+        "en": "ES116"
+      },
+      "image": 1
+    },
+    {
+      "id": "musk",
+      "name": "Musk",
+      "swatch": "/media/kronos/essence/musk-1-151x1024.webp",
+      "status": "documented",
+      "note": {
+        "el": "ES117",
+        "en": "ES117"
+      },
+      "image": 2
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "15x120 - 6\"x48\""
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/kronos/kronos-essence-listellato/es115-1.webp",
+      "width": 113,
+      "height": 900,
+      "alt": {
+        "el": "Listellato Pure, λωρίδα",
+        "en": "Listellato Pure, strip"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-essence-listellato/es116-1.webp",
+      "width": 113,
+      "height": 900,
+      "alt": {
+        "el": "Listellato Ambre, λωρίδα",
+        "en": "Listellato Ambre, strip"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-essence-listellato/es117-1.webp",
+      "width": 113,
+      "height": 900,
+      "alt": {
+        "el": "Listellato Musk, λωρίδα",
+        "en": "Listellato Musk, strip"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/kronos/kronos-essence-listellato/es115-1.webp",
+      "width": 113,
+      "height": 900,
+      "alt": {
+        "el": "Listellato Pure, λωρίδα",
+        "en": "Listellato Pure, strip"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}
