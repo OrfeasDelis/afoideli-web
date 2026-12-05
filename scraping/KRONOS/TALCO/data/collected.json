@@ -97,7 +97,7 @@
         "realSize": null,
         "surface": null,
         "code": "4256",
-        "image": "images/products/talco/4252-1.jpg",
+        "image": null,
         "printedWeb": "talco mosaico tessere 2x2 | 30x30 - 12\"x12\" | Natural | rectified | «Mosaics» under «talco»",
         "sourceUrl": "https://kronosceramiche.com/collections/talco/"
       },
@@ -645,6 +645,7 @@
     "Photographs: each heading's lightbox gallery (its first file is the full size of the circle beside the heading) and laying-pattern picture, each row's «View Image» file, the settings gallery and the pictures in the page's text, with their pixel sizes read from the files downloaded on 2026-12-05 (run-fetch.bat). A photo the page shares with another collection is saved once (savedIn).",
     "Documents: the catalogue behind «Download Catalog» and the one-page technical sheet behind «Scarica la scheda tecnica» (it names no collection); the older catalogue editions behind the cover picture are not collected.",
     "Phase 2 (builder b, 2026-12-05): the page links no document of its own: its «Download Catalog» is Prima Materia's catalogue (PRIMA-MATERIA.pdf, collected under PRIMA-MATERIA) and it links no technical sheet. Nothing was added here.",
-    "Phase 2: Prima Materia's catalogue prints every Talco code of this page (PDF page 42, read on the rendered page: 4251, 4252, 4254 to 4259, 4273, 4274) under «SPESSORE / THICKNESS 10 mm» (4273 and 4274 under 6 mm, MAXI), and its packaging table (PDF page 43) prints 60x120, 60x120 linee/degradé/rombi, 30x120, the 30x30 mosaico and the 15x120 tessere 2x120 at 10 mm; this page prints all seven codes at 9 mm. Kept as the page prints them; shown on the owner's word of 2026-12-05 («Trust the website, 9 mm»)."
+    "Phase 2: Prima Materia's catalogue prints every Talco code of this page (PDF page 42, read on the rendered page: 4251, 4252, 4254 to 4259, 4273, 4274) under «SPESSORE / THICKNESS 10 mm» (4273 and 4274 under 6 mm, MAXI), and its packaging table (PDF page 43) prints 60x120, 60x120 linee/degradé/rombi, 30x120, the 30x30 mosaico and the 15x120 tessere 2x120 at 10 mm; this page prints all seven codes at 9 mm. Kept as the page prints them; shown on the owner's word of 2026-12-05 («Trust the website, 9 mm»).",
+    "2026-12-05, after the check (check F-2): the «View Image» link of the row «talco mosaico tessere 2x2» (4256) opens 4252-1.jpg, a blank off-white strip (225x900, seen; the file the page links is itself blank, and its name carries another code, 4252). The row's image is set to null, so the product shows no picture; the file stays in images[] as the page links it."
   ]
 }

@@ -42,8 +42,7 @@
       "note": {
         "el": "4256",
         "en": "4256"
-      },
-      "image": 0
+      }
     }
   ],
   "keyFacts": [
@@ -62,30 +61,17 @@
       "info"
     ]
   },
-  "gallery": [
-    {
-      "src": "/media/kronos/kronos-talco-mosaico-tessere-2x2/4252-1.webp",
-      "width": 225,
-      "height": 900,
-      "alt": {
-        "el": "Mosaico Tessere 2x2 Talco, ψηφιδωτό",
-        "en": "Mosaico Tessere 2x2 Talco, mosaic"
-      },
-      "rights": "cleared",
-      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
-    }
-  ],
+  "gallery": [],
   "media": {
     "card": {
-      "src": "/media/kronos/kronos-talco-mosaico-tessere-2x2/4252-1.webp",
-      "width": 225,
-      "height": 900,
+      "src": null,
+      "width": null,
+      "height": null,
       "alt": {
-        "el": "Mosaico Tessere 2x2 Talco, ψηφιδωτό",
-        "en": "Mosaico Tessere 2x2 Talco, mosaic"
+        "el": "Mosaico Tessere 2x2, ψηφιδωτό",
+        "en": "Mosaico Tessere 2x2, mosaic"
       },
-      "rights": "cleared",
-      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+      "rights": "review"
     }
   },
   "imageMode": "isolated"

@@ -108,7 +108,8 @@
     "Prima Materia's catalogue also prints a Talco 30x120 (4252) and 6 mm MAXI sizes 120x240 and 120x120 (4273, 4274) that the Talco page does not list; they are not shown.",
     "The page prints no material look («effect») for Talco; the record files it under concrete look (see the sidecar's notes), a reading that awaits the owner's review.",
     "The collection page's photographs print no captions and name no colour, so no photograph is tied to a size; the grey floors beside the white Talco walls are not named.",
-    "The shade variation (v1 in the page's article data) is not shown."
+    "The shade variation (v1 in the page's article data) is not shown.",
+    "The page's «View Image» for Mosaico Tessere 2x2 (4256) opens a blank file (4252-1.jpg, a plain off-white strip), so that product shows no picture."
   ],
   "notes": [
     "Skeleton written by kronos-build/tools/skeleton.py (2026-12-05); the option images and the decor grouping come from build_kronos.py.",
@@ -116,6 +117,7 @@
     "Media: the fourteen settings photographs and the page's opening picture were looked at; card talco-linee (a white lined-relief wall with plants), hero the page's opening picture sala-gres-porcellanato-bianco.webp (1320x660, living room with fireplace). No caption is printed.",
     "Decor types: Linee, Degrade and Rombi in the Decors tab (Decor); the three Mosaico Tessere in the Mosaics tab (Mosaic).",
     "2026-12-05, after phase 2 (orchestrator): the 9 mm / 10 mm conflict settled on the owner's word («Trust the website, 9 mm»): the codes withheld for it are shown and the thickness flag removed; the unknown sentence says so.",
-    "2026-12-05, after the review (fixes 8, 9): the summary names the material as the page's title prints it, «porcelain stoneware» («γρες πορσελανάτο»); the collection's name alone takes the neuter article in the Greek copy, as «Το PIERRE VIVE» (where the English prints «collection», the Greek keeps «η συλλογή»); no alt text names a tone («dark», «light») that no printed caption gives."
+    "2026-12-05, after the review (fixes 8, 9): the summary names the material as the page's title prints it, «porcelain stoneware» («γρες πορσελανάτο»); the collection's name alone takes the neuter article in the Greek copy, as «Το PIERRE VIVE» (where the English prints «collection», the Greek keeps «η συλλογή»); no alt text names a tone («dark», «light») that no printed caption gives.",
+    "2026-12-05, after the check (fixes 10): Mosaico Tessere 2x2 (4256) shows no picture: its row's «View Image» file is blank (see collected.json's notes)."
   ]
 }
