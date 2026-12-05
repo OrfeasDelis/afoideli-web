@@ -461,6 +461,12 @@ export const SiteSidecarSchema = z.strictObject({
         .optional(),
       items: z.record(z.string(), ProductItem).default({}),
       /**
+       * Collected products the record leaves out whole, by the editor's decision (Fima Slide's F5081/5N, by the owner's
+       * word of 2026-12-05), each by its printed code or name, with the note saying why, which goes to the collection's
+       * unknown; collected.json keeps each as printed (left-out-products.ts).
+       */
+      leaveOut: z.array(z.strictObject({ product: NonEmpty, note: NonEmpty })).default([]),
+      /**
        * The uses each printed type line names, by the line as collected.json prints it: a product of that line lists
        * them; a line not given here lists none, and the page groups it by its words.
        */
