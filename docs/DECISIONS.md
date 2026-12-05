@@ -53,3 +53,4 @@ Each line is an entry's heading as written, linked to the file that holds it; th
 - [Round 20: three collections imported from their makers' pages (2026-11-28 and 29)](decisions/23-round-20-three-collections.md)
 - [Round 21: five collections imported, three of Cielo's and two of Fima's (2026-11-29 to 2026-12-01)](decisions/24-round-21-five-collections.md)
 - [Round 22: Kronos, fourteen collections imported from its pages (2026-12-05)](decisions/25-round-22-kronos.md)
+- [Round 23: maintenance, the repository and the owner's folder tidied (2026-12-05)](decisions/26-round-23-maintenance.md)
