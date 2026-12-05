@@ -17,6 +17,7 @@
     }
   ],
   "unknown": [
+    "Resolved 2026-12-05, by the owner, who confirmed that a Fima order code is the article's code and the finish code joined («3. correct», to «Is a Fima order code the article plus the finish code (F5801 + CS = F5801CS)?»): every complete code on this page stands on his word; no source prints any of them.",
     "Its kind is printed two ways, and its type line, «Built-in shower mixer», names neither: the magazine's list of articles (MAGAZINE_SLIDE_2026.pdf, PDF page 34) calls it thermostatic, ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf «Built-in single lever bath/shower mixer with two outlets»; the source of record, ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf, «Built-in bath/shower mixer with two outlets», names no kind, and prints the built-in part it needs in two versions, thermostatic and mechanical (its features).",
     "«ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf» (PDF page 21) names it «Built-in single lever bath/shower mixer with two outlets» where «ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» names it «Built-in bath/shower mixer with two outlets» (English); the record's type line is its page's.",
     "«ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf» (PDF page 21) names it «Gruppo incasso vasca/doccia due uscite» where «ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» names it «Miscelatore incasso vasca/doccia due uscite» (Italian); the record's type line is its page's.",
@@ -75,8 +76,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "INOX",
-        "en": "INOX"
+        "el": "F5823X2INOX",
+        "en": "F5823X2INOX"
       }
     },
     {
@@ -88,8 +89,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "CS",
-        "en": "CS"
+        "el": "F5823X2CS",
+        "en": "F5823X2CS"
       }
     },
     {
@@ -101,8 +102,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "HS",
-        "en": "HS"
+        "el": "F5823X2HS",
+        "en": "F5823X2HS"
       }
     },
     {
@@ -114,8 +115,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "ZS",
-        "en": "ZS"
+        "el": "F5823X2ZS",
+        "en": "F5823X2ZS"
       }
     },
     {
@@ -127,8 +128,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "KS",
-        "en": "KS"
+        "el": "F5823X2KS",
+        "en": "F5823X2KS"
       }
     },
     {
@@ -140,8 +141,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "OS",
-        "en": "OS"
+        "el": "F5823X2OS",
+        "en": "F5823X2OS"
       }
     }
   ],

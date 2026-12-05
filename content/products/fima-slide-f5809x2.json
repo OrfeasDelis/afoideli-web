@@ -17,6 +17,7 @@
     }
   ],
   "unknown": [
+    "Resolved 2026-12-05, by the owner, who confirmed that a Fima order code is the article's code and the finish code joined («3. correct», to «Is a Fima order code the article plus the finish code (F5801 + CS = F5801CS)?»): every complete code on this page stands on his word; no source prints any of them.",
     "«ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf» (PDF page 17) names it «Single lever bath and shower mixer for concealed installation with 2 outlets diverter» where «ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» names it «2 outlets built in mixer» (English); the record's type line is its page's.",
     "«ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf» (PDF page 17), the earlier price list, also prints «• metal plate», which «ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» does not; the general list, the later one, is the source of record.",
     "«ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf» (PDF page 17) prints its Italian lines otherwise; the general list's are the record's.",
@@ -63,8 +64,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "INOX",
-        "en": "INOX"
+        "el": "F5809X2INOX",
+        "en": "F5809X2INOX"
       }
     },
     {
@@ -76,8 +77,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "CS",
-        "en": "CS"
+        "el": "F5809X2CS",
+        "en": "F5809X2CS"
       }
     },
     {
@@ -89,8 +90,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "HS",
-        "en": "HS"
+        "el": "F5809X2HS",
+        "en": "F5809X2HS"
       }
     },
     {
@@ -102,8 +103,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "ZS",
-        "en": "ZS"
+        "el": "F5809X2ZS",
+        "en": "F5809X2ZS"
       }
     },
     {
@@ -115,8 +116,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "KS",
-        "en": "KS"
+        "el": "F5809X2KS",
+        "en": "F5809X2KS"
       }
     },
     {
@@ -128,8 +129,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "OS",
-        "en": "OS"
+        "el": "F5809X2OS",
+        "en": "F5809X2OS"
       }
     }
   ],

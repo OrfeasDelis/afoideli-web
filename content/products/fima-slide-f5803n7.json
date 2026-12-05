@@ -23,6 +23,7 @@
     }
   ],
   "unknown": [
+    "Resolved 2026-12-05, by the owner, who confirmed that a Fima order code is the article's code and the finish code joined («3. correct», to «Is a Fima order code the article plus the finish code (F5801 + CS = F5801CS)?»): every complete code on this page stands on his word but those a source prints: F5803N7INOX («MAGAZINE_SLIDE_2026.pdf», PDF page 27).",
     "The label «TERMOSTATICO - TERMOSTATICO» the list prints beside its code is not shown: its type line says the same.",
     "«ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf» (PDF page 19) prints the tie sentence «To have a different wall handle order separately article F1420_ _» where «ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» prints «To have a different handle order separately article F1420_ _»; the general list's is shown.",
     "On the Greek page the printed finish names «BRUSHED AMBER BRONZE PVD», «BRUSHED BLACK CHROME», «BRUSHED CHAMPAGNE PVD», «BRUSHED GOLD PVD», «BRUSHED MOKA BRONZE PVD» and «STAINLESS STEEL» read «Βουρτσισμένο μπρονζέ κεχριμπαρί PVD», «Βουρτσισμένο μαύρο χρώμιο», «Βουρτσισμένο σαμπανί PVD», «Βουρτσισμένο χρυσό PVD», «Βουρτσισμένο μπρονζέ μόκα PVD» and «Ανοξείδωτος χάλυβας» (data/site.json, optionNames); colour names stay as printed, and the English page shows every name as printed.",
@@ -75,8 +76,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "CS",
-        "en": "CS"
+        "el": "F5803N7CS",
+        "en": "F5803N7CS"
       }
     },
     {
@@ -88,8 +89,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "HS",
-        "en": "HS"
+        "el": "F5803N7HS",
+        "en": "F5803N7HS"
       }
     },
     {
@@ -101,8 +102,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "ZS",
-        "en": "ZS"
+        "el": "F5803N7ZS",
+        "en": "F5803N7ZS"
       }
     },
     {
@@ -114,8 +115,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "KS",
-        "en": "KS"
+        "el": "F5803N7KS",
+        "en": "F5803N7KS"
       }
     },
     {
@@ -127,8 +128,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "OS",
-        "en": "OS"
+        "el": "F5803N7OS",
+        "en": "F5803N7OS"
       }
     }
   ],

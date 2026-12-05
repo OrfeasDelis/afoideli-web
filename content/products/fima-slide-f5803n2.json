@@ -17,6 +17,7 @@
     }
   ],
   "unknown": [
+    "Resolved 2026-12-05, by the owner, who confirmed that a Fima order code is the article's code and the finish code joined («3. correct», to «Is a Fima order code the article plus the finish code (F5801 + CS = F5801CS)?»): every complete code on this page stands on his word; no source prints any of them.",
     "«ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf» (PDF page 16) names it «2 outlets diverter» where «ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» names it «2-outlet diverter» (English); the record's type line is its page's.",
     "«ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf» (PDF page 16), the earlier price list, lacks «• exposed part only»; the general list, the later one, is the source of record.",
     "«ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf» (PDF page 16) prints its Italian lines otherwise; the general list's are the record's.",
@@ -65,8 +66,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "INOX",
-        "en": "INOX"
+        "el": "F5803N2INOX",
+        "en": "F5803N2INOX"
       }
     },
     {
@@ -78,8 +79,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "CS",
-        "en": "CS"
+        "el": "F5803N2CS",
+        "en": "F5803N2CS"
       }
     },
     {
@@ -91,8 +92,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "HS",
-        "en": "HS"
+        "el": "F5803N2HS",
+        "en": "F5803N2HS"
       }
     },
     {
@@ -104,8 +105,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "ZS",
-        "en": "ZS"
+        "el": "F5803N2ZS",
+        "en": "F5803N2ZS"
       }
     },
     {
@@ -117,8 +118,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "KS",
-        "en": "KS"
+        "el": "F5803N2KS",
+        "en": "F5803N2KS"
       }
     },
     {
@@ -130,8 +131,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "OS",
-        "en": "OS"
+        "el": "F5803N2OS",
+        "en": "F5803N2OS"
       }
     }
   ],

@@ -17,6 +17,7 @@
     }
   ],
   "unknown": [
+    "Resolved 2026-12-05, by the owner, who confirmed that a Fima order code is the article's code and the finish code joined («3. correct», to «Is a Fima order code the article plus the finish code (F5801 + CS = F5801CS)?»): every complete code on this page stands on his word; no source prints any of them.",
     "The magazine's list of articles (MAGAZINE_SLIDE_2026.pdf, PDF page 32) names it «Two-holes basin mixer with swivel spout» in English and «Lavabo tre fori con canna girevole» (three holes) in Italian; its page and both price lists name it a three-holes basin mixer, as shown.",
     "«ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» (PDF page 93) also prints this article without its pop-up waste («WITHOUT POP WASTE», pattern «F5811_ _.1») in 6 finishes; the record has no field for an article's version, so the page does not show it: it can be asked for in the enquiry.",
     "«ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf» (PDF page 8) prints the label «ESC CARTRIDGE» and «CARTUCCIA ESC», which «ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» does not: not shown.",
@@ -73,8 +74,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "INOX",
-        "en": "INOX"
+        "el": "F5811INOX",
+        "en": "F5811INOX"
       }
     },
     {
@@ -86,8 +87,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "CS",
-        "en": "CS"
+        "el": "F5811CS",
+        "en": "F5811CS"
       }
     },
     {
@@ -99,8 +100,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "ZS",
-        "en": "ZS"
+        "el": "F5811ZS",
+        "en": "F5811ZS"
       }
     },
     {
@@ -112,8 +113,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "HS",
-        "en": "HS"
+        "el": "F5811HS",
+        "en": "F5811HS"
       }
     },
     {
@@ -125,8 +126,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "KS",
-        "en": "KS"
+        "el": "F5811KS",
+        "en": "F5811KS"
       }
     },
     {
@@ -138,8 +139,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "OS",
-        "en": "OS"
+        "el": "F5811OS",
+        "en": "F5811OS"
       }
     }
   ],

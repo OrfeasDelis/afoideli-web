@@ -17,6 +17,7 @@
     }
   ],
   "unknown": [
+    "Resolved 2026-12-05, by the owner, who confirmed that a Fima order code is the article's code and the finish code joined («3. correct», to «Is a Fima order code the article plus the finish code (F5801 + CS = F5801CS)?»): every complete code on this page stands on his word; no source prints any of them.",
     "Its type line shows «bath/shower mixer with three outlets», the part of its page's title «Built-in single lever bath/shower mixer with three outlets» that names no kind of mixer: the magazine's list of articles (MAGAZINE_SLIDE_2026.pdf, PDF page 34) names it «Built-in thermostatic shower mixer with 2-4 outlets and shower set», ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf «Built-in single lever bath/shower mixer with three outlets» and the source of record, ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf, «Built-in bath/shower mixer with three outlets», which names no kind; the built-in part it needs is printed in two versions, thermostatic and mechanical (its features). Which kind the page's «single lever» means is not shown until Fima settles it.",
     "«ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf» (PDF page 23) names it «Built-in single lever bath/shower mixer with three outlets» where «ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» names it «Built-in bath/shower mixer with three outlets» (English); the record's type line is the part of its page's no source contradicts (above).",
     "«ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf» (PDF page 23) names it «Gruppo incasso vasca/doccia 3 uscite» where «ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» names it «Miscelatore incasso vasca/doccia 3 uscite» (Italian); the record's type line is the part of its page's no source contradicts (above).",
@@ -78,8 +79,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "INOX",
-        "en": "INOX"
+        "el": "F5828X3INOX",
+        "en": "F5828X3INOX"
       }
     },
     {
@@ -91,8 +92,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "CS",
-        "en": "CS"
+        "el": "F5828X3CS",
+        "en": "F5828X3CS"
       }
     },
     {
@@ -104,8 +105,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "HS",
-        "en": "HS"
+        "el": "F5828X3HS",
+        "en": "F5828X3HS"
       }
     },
     {
@@ -117,8 +118,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "ZS",
-        "en": "ZS"
+        "el": "F5828X3ZS",
+        "en": "F5828X3ZS"
       }
     },
     {
@@ -130,8 +131,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "KS",
-        "en": "KS"
+        "el": "F5828X3KS",
+        "en": "F5828X3KS"
       }
     },
     {
@@ -143,8 +144,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "OS",
-        "en": "OS"
+        "el": "F5828X3OS",
+        "en": "F5828X3OS"
       }
     }
   ],
