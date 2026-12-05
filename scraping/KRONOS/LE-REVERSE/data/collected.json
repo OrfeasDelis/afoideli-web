@@ -1196,8 +1196,475 @@
         "sourceUrl": "https://kronosceramiche.com/collections/le-reverse/"
       }
     ],
-    "technical": [],
-    "applications": [],
+    "technical": [
+      {
+        "sheet": "all",
+        "label": "COMPLIANCE WITH STANDARDS",
+        "norm": null,
+        "requirement": null,
+        "value": "UNI EN 14411 G",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "all",
+        "label": "SURFACE QUALITY",
+        "norm": "ISO 10545-2",
+        "requirement": "AT LEAST 95% OF THE TILe MUST BE FREE FROM VISIBLE FLAWS",
+        "value": "COMPLIES WITH STANDARD",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "all",
+        "label": "MAXIMUM STRAIGHTNESS DEVIATION IN %",
+        "norm": "ISO 10545-2",
+        "requirement": "± 0,5 % ± 1,5 mm",
+        "value": "COMPLIES WITH STANDARD",
+        "testResult": "± 0,10%",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "all",
+        "label": "ADMITTED DEVIATION, IN %, OF THE AVERAGE THICKNESS OF EACH TILE FROM THE PRODUCTION DIMENSIONS",
+        "norm": "ISO 10545-2",
+        "requirement": "± 0,5 % ± 0,5 mm",
+        "value": "COMPLIES WITH STANDARD",
+        "testResult": "± 5%",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "all",
+        "label": "MAXIMUM RIGHT-ANGLE DEVIATION IN %",
+        "norm": "ISO 10545-2",
+        "requirement": "± 0,5 % ± 2,0 mm",
+        "value": "COMPLIES WITH STANDARD",
+        "testResult": "± 0,20%",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "all",
+        "label": "FLATNESS",
+        "norm": "ISO 10545-2",
+        "requirement": "± 0,5 % ± 2,0 mm",
+        "value": "COMPLIES WITH STANDARD",
+        "testResult": "± 0,35%",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "all",
+        "label": "LENGTH AND WIDTH",
+        "norm": "ISO 10545-2",
+        "requirement": "± 0,6 % ± 2,0 mm",
+        "value": "COMPLIES WITH STANDARD",
+        "testResult": "± 0,15%",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "all",
+        "label": "WATER ABSORPTION",
+        "norm": "ISO 10545-3",
+        "requirement": "≤ 0,5 %",
+        "value": "E < = 0,04 %",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "all",
+        "label": "BENDING STRENGTH",
+        "norm": "ISO 10545-4",
+        "requirement": "R ≥ 35 N/mm²",
+        "value": "53 N/mm²",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "all",
+        "label": "IMPACT RESISTANCE",
+        "norm": "ISO 10545-5",
+        "requirement": "DECLARED VALUE",
+        "value": "0,88",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "all",
+        "label": "RESISTANCE TO DEEP ABRASION",
+        "norm": "ISO 10545-6",
+        "requirement": "≤175 mm³",
+        "value": "<128 mm³",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "all",
+        "label": "COEFFICIENT OF LINEAR THERMAL-EXPANSION",
+        "norm": "ISO 10545-8",
+        "requirement": "-",
+        "value": "α=7x10⁻⁶/°C⁻¹",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "all",
+        "label": "THERMAL SHOCK RESISTANCE",
+        "norm": "ISO 10545-9",
+        "requirement": "PASS ACCORDING EN ISO 10545-1",
+        "value": "NO DAMAGE",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "all",
+        "label": "FROST RESISTANCE",
+        "norm": "ISO 10545-12",
+        "requirement": "PASS ACCORDING EN ISO 10545-1",
+        "value": "NO DAMAGE",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "all",
+        "label": "CHEMICAL RESISTANCE",
+        "norm": "ISO 10545-13",
+        "requirement": "UB MIN.",
+        "value": "UA ULA UHA",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "all",
+        "label": "RESISTANCE TO STAIN",
+        "norm": "ISO 10545-14",
+        "requirement": "DECLARED VALUE",
+        "value": "Classe 5",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "all",
+        "label": "FIRE RESISTANCE",
+        "norm": "EN 13501 - 1",
+        "requirement": "DECLARED VALUE",
+        "value": "CLASSE A1 - A1 FL",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "NATURALE ELEGANCE / ANTIQUE",
+        "label": "SLIP RESISTANCE",
+        "norm": "B.C.R. C.A. B.C.R. G.B D. M. 236 DEL 4.6 1989",
+        "requirement": "> 0,40",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "CARVED",
+        "label": "SLIP RESISTANCE",
+        "norm": "B.C.R. C.A. B.C.R. G.B D. M. 236 DEL 4.6 1989",
+        "requirement": "> 0,40",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "CARVED GRIP",
+        "label": "SLIP RESISTANCE",
+        "norm": "B.C.R. C.A. B.C.R. G.B D. M. 236 DEL 4.6 1989",
+        "requirement": "> 0,40",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "CARVED SKE2.0",
+        "label": "SLIP RESISTANCE",
+        "norm": "B.C.R. C.A. B.C.R. G.B D. M. 236 DEL 4.6 1989",
+        "requirement": "> 0,40",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "NATURALE ELEGANCE / ANTIQUE",
+        "label": "SLIP RESISTANCE",
+        "norm": "ASTM C 1028/07 BOT 3000",
+        "requirement": "Dry SCOF > 0,60",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "CARVED",
+        "label": "SLIP RESISTANCE",
+        "norm": "ASTM C 1028/07 BOT 3000",
+        "requirement": "Dry SCOF > 0,60",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "CARVED GRIP",
+        "label": "SLIP RESISTANCE",
+        "norm": "ASTM C 1028/07 BOT 3000",
+        "requirement": "Dry SCOF > 0,60",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "CARVED SKE2.0",
+        "label": "SLIP RESISTANCE",
+        "norm": "ASTM C 1028/07 BOT 3000",
+        "requirement": "Dry SCOF > 0,60",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "NATURALE ELEGANCE / ANTIQUE",
+        "label": "SLIP RESISTANCE",
+        "norm": "ASTM C 1028/07 BOT 3000",
+        "requirement": "Wet SCOF > 0,60",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "CARVED",
+        "label": "SLIP RESISTANCE",
+        "norm": "ASTM C 1028/07 BOT 3000",
+        "requirement": "Wet SCOF > 0,60",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "CARVED GRIP",
+        "label": "SLIP RESISTANCE",
+        "norm": "ASTM C 1028/07 BOT 3000",
+        "requirement": "Wet SCOF > 0,60",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "CARVED SKE2.0",
+        "label": "SLIP RESISTANCE",
+        "norm": "ASTM C 1028/07 BOT 3000",
+        "requirement": "Wet SCOF > 0,60",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "NATURALE ELEGANCE / ANTIQUE",
+        "label": "SLIP RESISTANCE",
+        "norm": "ANSI A137.1 BOT 3000",
+        "requirement": "Wet DCOF > 0,42",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "CARVED",
+        "label": "SLIP RESISTANCE",
+        "norm": "ANSI A137.1 BOT 3000",
+        "requirement": "Wet DCOF > 0,42",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "CARVED GRIP",
+        "label": "SLIP RESISTANCE",
+        "norm": "ANSI A137.1 BOT 3000",
+        "requirement": "Wet DCOF > 0,42",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "CARVED SKE2.0",
+        "label": "SLIP RESISTANCE",
+        "norm": "ANSI A137.1 BOT 3000",
+        "requirement": "Wet DCOF > 0,42",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "NATURALE ELEGANCE / ANTIQUE",
+        "label": "SLIP RESISTANCE",
+        "norm": "DIN 51130",
+        "requirement": "-",
+        "value": "R10",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "CARVED",
+        "label": "SLIP RESISTANCE",
+        "norm": "DIN 51130",
+        "requirement": "-",
+        "value": "R10",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "CARVED GRIP",
+        "label": "SLIP RESISTANCE",
+        "norm": "DIN 51130",
+        "requirement": "-",
+        "value": "R11",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "CARVED SKE2.0",
+        "label": "SLIP RESISTANCE",
+        "norm": "DIN 51130",
+        "requirement": "-",
+        "value": "R11",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "NATURALE ELEGANCE / ANTIQUE",
+        "label": "SLIP RESISTANCE",
+        "norm": "DIN 51097",
+        "requirement": "-",
+        "value": "A",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "CARVED",
+        "label": "SLIP RESISTANCE",
+        "norm": "DIN 51097",
+        "requirement": "-",
+        "value": "A",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "CARVED GRIP",
+        "label": "SLIP RESISTANCE",
+        "norm": "DIN 51097",
+        "requirement": "-",
+        "value": "A+B+C",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "CARVED SKE2.0",
+        "label": "SLIP RESISTANCE",
+        "norm": "DIN 51097",
+        "requirement": "-",
+        "value": "A+B+C",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "NATURALE ELEGANCE / ANTIQUE",
+        "label": "SLIP RESISTANCE",
+        "norm": "ENV 12633",
+        "requirement": "≥ CL 1",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "CARVED",
+        "label": "SLIP RESISTANCE",
+        "norm": "ENV 12633",
+        "requirement": "≥ CL 1",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "CARVED GRIP",
+        "label": "SLIP RESISTANCE",
+        "norm": "ENV 12633",
+        "requirement": "≥ CL 1",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "CARVED SKE2.0",
+        "label": "SLIP RESISTANCE",
+        "norm": "ENV 12633",
+        "requirement": "≥ CL 1",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "NATURALE ELEGANCE / ANTIQUE",
+        "label": "SLIP RESISTANCE",
+        "norm": "UNI EN 13036 - 4 2011",
+        "requirement": "≥ 36",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "CARVED",
+        "label": "SLIP RESISTANCE",
+        "norm": "UNI EN 13036 - 4 2011",
+        "requirement": "≥ 36",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "CARVED GRIP",
+        "label": "SLIP RESISTANCE",
+        "norm": "UNI EN 13036 - 4 2011",
+        "requirement": "≥ 36",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "CARVED SKE2.0",
+        "label": "SLIP RESISTANCE",
+        "norm": "UNI EN 13036 - 4 2011",
+        "requirement": "≥ 36",
+        "value": "CONF",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "all",
+        "label": "COLOUR STABILITY ON EXPOSURE TO LIGHT AND UV RAYS",
+        "norm": "DIN 51094",
+        "requirement": "DECLARED VALUE",
+        "value": "COMPLIES WITH STANDARD, NO VARIATION",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "CARVED SKE2.0",
+        "label": "STATIC LOAD",
+        "norm": "EN 12825",
+        "requirement": "DECLARED VALUE",
+        "value": "CENTRE 9,6 KN; CENTRE POINT OF SIDES 6,5 KN; DIAGONAL 8,19 KN (CLASSE 3)",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "CARVED SKE2.0",
+        "label": "DYMANIC LAOD CAPACITY, HAND OBJECT IMPACT TEST",
+        "norm": "EN 12825",
+        "requirement": "DECLARED VALUE",
+        "value": "TEST NOT PASSED",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "CARVED SKE2.0",
+        "label": "DYMANIC LAOD CAPACITY, SOFT OBJECT IMPACT TEST",
+        "norm": "EN 12825",
+        "requirement": "DECLARED VALUE",
+        "value": "TEST PASSED",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "CARVED SKE2.0",
+        "label": "BENDIND STRENGTH, BREAKING FORCE IN N",
+        "norm": "EN 1339",
+        "requirement": "Kn 14,38",
+        "value": "CLASSE U14",
+        "sourceUrl": "technical-features.pdf#page=1"
+      },
+      {
+        "sheet": "CARVED SKE2.0",
+        "label": "BREAKING FORCE IN MPA",
+        "norm": "EN 1339",
+        "requirement": "-",
+        "value": "MPA 46,5",
+        "sourceUrl": "technical-features.pdf#page=1"
+      }
+    ],
+    "applications": [
+      {
+        "text": "WALL (caption)",
+        "sourceUrl": "catalogue.pdf#page=7"
+      },
+      {
+        "text": "FLOOR (caption)",
+        "sourceUrl": "catalogue.pdf#page=7"
+      },
+      {
+        "text": "OUTDOOR FLOOR (caption)",
+        "sourceUrl": "catalogue.pdf#page=9"
+      },
+      {
+        "text": "INDOOR FLOOR (caption)",
+        "sourceUrl": "catalogue.pdf#page=34"
+      },
+      {
+        "text": "SWIMMING POOL EDGE (caption)",
+        "sourceUrl": "catalogue.pdf#page=45"
+      }
+    ],
     "images": [
       {
         "file": "images/products/opal-elegance/RS091-1.jpg",
@@ -3960,7 +4427,7 @@
       {
         "file": "documents/catalogue.pdf",
         "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/04/Le-Reverse.pdf",
-        "title": null,
+        "title": "LE REVERSE STONE PROJECT",
         "kind": "catalogue",
         "pages": 63,
         "textFile": "documents/text/catalogue.txt",
@@ -3974,7 +4441,7 @@
       {
         "file": "documents/technical-features.pdf",
         "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/09/Le-Reverse.pdf",
-        "title": null,
+        "title": "LE REVERSE - CHARACTERISTICS OR PROPERTIES",
         "kind": "technical sheet",
         "pages": 1,
         "textFile": "documents/text/technical-features.txt",
@@ -8302,6 +8769,9 @@
         "image": "images/products/nuit-carved/8039-1.jpg",
         "sourceUrl": "https://kronosceramiche.com/collections/le-reverse/"
       }
+    ],
+    "cites": [
+      "catalogue.pdf#page=3"
     ]
   },
   "products": [],
@@ -8312,6 +8782,11 @@
     "Sizes: one row per printed size, thickness, finishing and edge (and surface), with the code of each option the tables print; a finishing other than «Natural» and an edge other than «rectified» follow the size in the row's name, as the tables print them («grip», «heritage»). The thickness is the table's heading («Thickness mm: 9»), else the article data's.",
     "Decors: one row per code of the Decors and Mosaics tabs; a code printed under several headings is one row. The family is the product's printed name without its colour and surface words.",
     "Photographs: each heading's lightbox gallery (its first file is the full size of the circle beside the heading) and laying-pattern picture, each row's «View Image» file, the settings gallery and the pictures in the page's text, with their pixel sizes read from the files downloaded on 2026-12-05 (run-fetch.bat). A photo the page shares with another collection is saved once (savedIn).",
-    "Documents: the catalogue behind «Download Catalog» and the one-page technical sheet behind «Scarica la scheda tecnica» (it names no collection); the older catalogue editions behind the cover picture are not collected."
+    "Documents: the catalogue behind «Download Catalog» and the one-page technical sheet behind «Scarica la scheda tecnica» (it names no collection); the older catalogue editions behind the cover picture are not collected.",
+    "Document titles (phase 2, 2026-12-05): read on the rendered pages. The catalogue's cover (PDF page 1) prints the LE REVERSE mark (its E's drawn reversed) over «STONE PROJECT»; the technical sheet's top prints the same LE REVERSE mark and its table is headed «CARATTERISTICHE E PROPRIETÀ / CHARACTERISTICS OR PROPERTIES»: its title joins the mark and the English heading. The rendered sheet names Le Reverse, though its text layer does not.",
+    "Technical table (phase 2, 2026-12-05): the rows were read from the rendered technical sheet (technical-features.pdf, page 1, at 110 and 220 dpi), not from its text layer. The sheet prints one value column for every row but the slip block, which prints four: «NATURALE ELEGANCE / ANTIQUE», «CARVED», «CARVED GRIP», «CARVED SKE2.0» («SKE» black, «2.0» red); a row printed once has sheet «all». Labels are the English part of each multilingual label, in its capitals; the sheet's misprints are kept («TILe», «DYMANIC LAOD», «HAND OBJECT», «BENDIND»). The five dimensional rows print, between the requirement and the declared value, a «RISULTATI TEST / TEST RESULTS» column (± 0,10% … ± 0,15%): kept as testResult. The two ASTM C 1028/07 BOT 3000 rows (Dry SCOF > 0,60, Wet SCOF > 0,60) print the same label and norm and the same values. The value of STATIC LOAD is the English part of its three printed lines. The five rows under the sheet's «SKE2.0» band (EN 12825, EN 1339) carry sheet «CARVED SKE2.0».",
+    "Thickness (phase 2, 2026-12-05): the catalogue (LE REVERSE STONE PROJECT, InDesign file of May 2024) prints «10 mm - ⅜”» over every size the website prints at 9 mm (code tables, PDF pages 52 to 55; the summary of surfaces, PDF page 5) and «Spessore 10» for those sizes and the three mosaics in its packaging table (PDF page 61); the website's tables print «Thickness mm: 9» and its article data thickness 9. The 6 mm (120x280) and 20 mm (SKE 2.0) rows agree. sizes[] keeps the website's 9 mm; the sidecar withholds the 9 mm codes until Kronos answers.",
+    "Applications (phase 2, 2026-12-05): five role captions of the catalogue, each with the first PDF page that prints it (pages 7, 9, 34, 45), read in documents/text/catalogue.txt.",
+    "cites: the copy's second sentence is the catalogue's own introduction (PDF page 3, rendered and read)."
   ]
 }
