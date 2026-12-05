@@ -20,12 +20,16 @@ export interface LeftOut {
   readonly slug: string;
   /** Its own pictures: the files it lists that no product the record keeps, nor the collection, lists. */
   readonly pictures: readonly string[];
+  /** The printed codes and names of the products the record keeps that hold its code (else its name), longest first. */
+  readonly masks: readonly string[];
 }
 
 type Products = NonNullable<SiteSidecar["products"]>;
 type Named = readonly [field: string, key: string];
 
 const isProduct = (product: CollectedProductEntry, key: string): boolean => product.code === key || product.name === key;
+/** How a key names a product, for a refusal: its code, else its name. */
+const how = (product: CollectedProductEntry, key: string): string => (product.code === key ? "the code" : "the name");
 
 /** Every place the sidecar names a product by its printed code or name, with the field. */
 function productKeys(site: SiteSidecar, products: Products): readonly Named[] {
@@ -69,8 +73,14 @@ export function leftOutProducts(input: DigestInput, collected: Collected): reado
   if (products === undefined || entries.length === 0) return [];
   const file = `${input.folder}/data/${input.sidecar ?? "site.json"}`;
   const found = entries.map((entry, at) => {
-    const product = collected.products.find((candidate) => isProduct(candidate, entry.product));
+    const matches = collected.products.filter((candidate) => isProduct(candidate, entry.product));
+    const [product] = matches;
+    if (!/[\p{L}\p{N}]/u.test(entry.note)) refuse(file, `products.leaveOut[${at}].note`, "holds no letter or digit: a note says why the product is left out");
     if (product === undefined) refuse(file, `products.leaveOut[${at}].product`, `no collected product of this record has the code or name "${entry.product}"`);
+    if (matches.length > 1) {
+      const named = matches.map((candidate) => candidate.code ?? `«${candidate.name}»`).join(", ");
+      refuse(file, `products.leaveOut[${at}].product`, `"${entry.product}" names ${matches.length} collected products (${named}): name the one to leave out by a code or name that only it prints`);
+    }
     const first = entries.findIndex((other) => isProduct(product, other.product));
     if (first !== at) refuse(file, `products.leaveOut[${at}].product`, `"${entry.product}" names the product products.leaveOut[${first}] leaves out`);
     return { at, product, note: entry.note };
@@ -79,10 +89,23 @@ export function leftOutProducts(input: DigestInput, collected: Collected): reado
   if (kept.length === 0) refuse(file, "products.leaveOut", "every collected product of this record would be left out; a record keeps one at least");
   const { collection } = collected;
   const listed = new Set([...collection.images, ...kept.flatMap((product) => product.images)].map((image) => image.file).concat([...collection.colours, ...collection.finishes, ...collection.surfaces].flatMap((option) => option.swatch ?? [])));
-  const left = found.map((entry) => ({ ...entry, slug: `${products.slugPrefix ?? input.site.slug}-${slugify(entry.product.code ?? entry.product.name)}`, pictures: entry.product.images.map((image) => image.file).filter((picture) => !listed.has(picture)) }));
+  // A kept product's printed code or name that holds the left-out product's mark is no mention of it (checkUnnamed).
+  const keptNames = kept.flatMap((product) => [product.code, product.name]).filter((text): text is string => typeof text === "string");
+  const left = found.map((entry) => {
+    const mark = entry.product.code ?? entry.product.name;
+    return {
+      ...entry,
+      slug: `${products.slugPrefix ?? input.site.slug}-${slugify(mark)}`,
+      pictures: entry.product.images.map((image) => image.file).filter((picture) => !listed.has(picture)),
+      masks: [...new Set(keptNames.filter((text) => text.includes(mark)))].sort((a, b) => b.length - a.length),
+    };
+  });
   for (const [field, key] of productKeys(input.site, products)) {
     const named = left.find((entry) => isProduct(entry.product, key));
-    if (named !== undefined) refuse(file, field, `names "${key}", a product products.leaveOut[${named.at}] leaves out`);
+    if (named === undefined) continue;
+    const other = kept.find((product) => isProduct(product, key));
+    const also = other === undefined ? "" : `, and ${how(other, key)} of a product the record keeps (${other.code ?? other.name})`;
+    refuse(file, field, `names "${key}", ${how(named.product, key)} of a product products.leaveOut[${named.at}] leaves out${also}`);
   }
   // Any field that holds a picture: the sidecar less what is never written (notes, leftOut's reasons) and the list itself.
   const shown = { ...input.site, notes: [], leftOut: {}, products: { ...products, leaveOut: [] } };
@@ -112,8 +135,10 @@ interface Written {
 }
 
 /**
- * Nothing the digest writes names a left-out product (its code, else its name; its address; its own pictures) but its
- * note in the collection's unknown: a shown product's text or part, a related list, a caption, the copy, a note, a picture.
+ * Nothing the digest writes names a left-out product (its code, else its name; its address, where no kept record has it;
+ * its own pictures) but its note in the collection's unknown: a shown product's text or part, a related list, a caption,
+ * the copy, a note, a picture. A kept product's printed code or name that holds the mark («RV 900 S», «Rivo basin with
+ * shelf» beside «RV 900», «Rivo basin») is read as no mention of it.
  */
 export function checkUnnamed(file: string, left: readonly LeftOut[], written: Written): void {
   if (left.length === 0) return;
@@ -127,9 +152,12 @@ export function checkUnnamed(file: string, left: readonly LeftOut[], written: Wr
   ];
   for (const entry of left) {
     const name = entry.product.code ?? entry.product.name;
-    const marks = [whole(name), segment(entry.slug), ...entry.pictures.map(whole)];
+    // An address a kept record has is that record's (the left-out product's own slug in its items entry, which goes with it, is not known).
+    const address = written.products.some((record) => record.id === entry.slug) ? [] : [segment(entry.slug)];
+    const marks = [whole(name), ...address, ...entry.pictures.map(whole)];
+    const unmasked = (text: string): string => entry.masks.reduce((rest, mask) => rest.split(mask).join(" "), text);
     for (const [where, value] of places) {
-      const found = namedAt(value, (text) => marks.some((mark) => mark.test(text)));
+      const found = namedAt(value, (text) => marks.some((mark) => mark.test(unmasked(text))));
       if (found !== null) refuse(file, `products.leaveOut[${entry.at}].product`, `"${name}" is left out, but ${where} still names it (${found.at})`);
     }
   }

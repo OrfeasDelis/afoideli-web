@@ -94,6 +94,8 @@ describe("a collected product the sidecar leaves out", () => {
       /site\.json: products\.leaveOut: every collected product of this record would be left out; a record keeps one at least/u,
     ],
     ["an empty note", leavingOut([{ product: "RV 900", note: " " }]), /site\.json: products\.leaveOut\[0\]\.note: must not be empty/u],
+    ["a note of a zero-width space", leavingOut([{ product: "RV 900", note: "\u200b" }]), /site\.json: products\.leaveOut\[0\]\.note: holds no letter or digit: a note says why the product is left out/u],
+    ["a note of a hyphen", leavingOut([{ product: "RV 900", note: "-" }]), /site\.json: products\.leaveOut\[0\]\.note: holds no letter or digit: a note says why the product is left out/u],
   ])("refuses %s", (_name, site, message) => {
     expect(() => family(WITH_THIRD, site)).toThrow(message);
   });
@@ -103,18 +105,18 @@ describe("a collected product the sidecar leaves out", () => {
   const products = (copy: Loose): Loose => copy.products as Loose;
 
   it.each([
-    ["its own entry", also((copy) => Object.assign(products(copy), { items: { "RV 900": { unknown: ["Seen once."] } } })), /products\.items\["RV 900"\]: names "RV 900", a product products\.leaveOut\[0\] leaves out/u],
+    ["its own entry", also((copy) => Object.assign(products(copy), { items: { "RV 900": { unknown: ["Seen once."] } } })), /products\.items\["RV 900"\]: names "RV 900", the code of a product products\.leaveOut\[0\] leaves out/u],
     [
       "a shown product's related list",
       also((copy) => Object.assign(products(copy), { items: { "RV 100": { related: [{ product: "RV 900", proof: "Its page lists it." }] } } })),
-      /products\.items\["RV 100"\]\.related\[0\]\.product: names "RV 900", a product products\.leaveOut\[0\] leaves out/u,
+      /products\.items\["RV 100"\]\.related\[0\]\.product: names "RV 900", the code of a product products\.leaveOut\[0\] leaves out/u,
     ],
     [
       "a shown product's caption",
       also((copy) =>
         Object.assign(products(copy), { items: { "RV 100": { captions: { "images/rv100.jpg": { shows: [{ role: { el: "Μπαταρία", en: "Basin mixer" }, product: "Rivo wall mixer" }], proof: "Its file name." } } } } }),
       ),
-      /products\.items\["RV 100"\]\.captions\["images\/rv100\.jpg"\]\.shows\[0\]\.product: names "Rivo wall mixer", a product products\.leaveOut\[0\] leaves out/u,
+      /products\.items\["RV 100"\]\.captions\["images\/rv100\.jpg"\]\.shows\[0\]\.product: names "Rivo wall mixer", the name of a product products\.leaveOut\[0\] leaves out/u,
     ],
     [
       "a finish group's withheld finish",
@@ -176,5 +178,117 @@ describe("a collected product the sidecar leaves out", () => {
     ],
   ])("refuses a left-out product that what the record shows still names: %s", (_name, collected, site, message) => {
     expect(() => family(collected, site)).toThrow(message);
+  });
+});
+
+// The code review of round 6 (review 5): a key that names two products, and false refusals of honest sidecars.
+describe("a left-out product among products whose codes or names are alike", () => {
+  /** A product printed on the maker's page, coded and named as given, with or without a picture of its own. */
+  const product = (name: string, code: string | null, picture: string | null): Loose => ({
+    name,
+    code,
+    pageUrl: `https://www.example.org/rivo/${encodeURIComponent(code ?? name)}`,
+    type: "Basin mixer",
+    description: "Single-lever basin mixer.",
+    specs: [],
+    finishes: code === null ? [] : [{ name: "Chrome", code: `${code} CR` }],
+    images: picture === null ? [] : [{ file: picture, url: null, pageUrl: null, kind: "product", caption: null, width: 1500, height: 1500 }],
+    documents: [],
+  });
+  const withProducts = (...added: Loose[]) => edited(FAMILY_COLLECTED, (copy) => collectedProducts(copy).push(...added));
+  const leaving = (key: string, change?: (site: Loose) => void) => edited(leavingOut([{ product: key, note: NOTE }]), (copy) => change?.(copy as Loose));
+  const slugs = (digest: ReturnType<typeof family>) => digest.products.map((record) => record.slug);
+
+  it.each([
+    [
+      "a name two products print",
+      withProducts(product("Rivo wall mixer", "RV 900", "images/rv900.jpg"), product("Rivo wall mixer", "RV 901", "images/rv901.jpg")),
+      "Rivo wall mixer",
+      /products\.leaveOut\[0\]\.product: "Rivo wall mixer" names 2 collected products \(RV 900, RV 901\): name the one to leave out by a code or name that only it prints/u,
+    ],
+    [
+      "a name that is another product's code",
+      withProducts(product("RV 900", "RV 990", "images/rv990.jpg"), product("Rivo wall mixer", "RV 900", "images/rv900.jpg")),
+      "RV 900",
+      /products\.leaveOut\[0\]\.product: "RV 900" names 2 collected products \(RV 990, RV 900\): name the one to leave out by a code or name that only it prints/u,
+    ],
+    [
+      "a name two products print without a code",
+      withProducts(product("Rivo spout", null, "images/spout-2.jpg")),
+      "Rivo spout",
+      /products\.leaveOut\[0\]\.product: "Rivo spout" names 2 collected products \(«Rivo spout», «Rivo spout»\): name the one to leave out by a code or name that only it prints/u,
+    ],
+  ])("refuses a key that names more than one product: %s", (_name, collected, key, message) => {
+    expect(() => family(collected, leaving(key))).toThrow(message);
+  });
+
+  it("says so where a kept product without a code prints the key too", () => {
+    const named = withProducts(product("Rivo wall mixer", "RV 900", "images/rv900.jpg"), product("Rivo deck", null, "images/deck.jpg"), product("Rivo deck", "RV 902", "images/rv902.jpg"));
+    const site = leaving("RV 902", (copy) => Object.assign(copy.products as Loose, { items: { "Rivo deck": { unknown: ["Seen."] } } }));
+    expect(() => family(named, site)).toThrow(/products\.items\["Rivo deck"\]: names "Rivo deck", the name of a product products\.leaveOut\[0\] leaves out, and the name of a product the record keeps \(Rivo deck\)/u);
+  });
+
+  it("says, where an items key of a kept product names the left-out one, which product it is of", () => {
+    const crossed = withProducts(product("RV 900", "RV 990", "images/rv990.jpg"), product("Rivo wall mixer", "RV 900", "images/rv900.jpg"));
+    const site = leaving("RV 990", (copy) => Object.assign(copy.products as Loose, { items: { "RV 900": { unknown: ["Seen."] } } }));
+    expect(() => family(crossed, site)).toThrow(/products\.items\["RV 900"\]: names "RV 900", the name of a product products\.leaveOut\[0\] leaves out, and the code of a product the record keeps \(RV 900\)/u);
+  });
+
+  it.each([
+    ["a kept product coded «RV 900 S»", withProducts(product("Rivo wall mixer", "RV 900", "images/rv900.jpg"), product("Rivo wall mixer S", "RV 900 S", "images/rv900s.jpg")), "RV 900", "tap-test-rivo-rv-900-s", null],
+    ["a kept product coded «RV 900.1»", withProducts(product("Rivo wall mixer", "RV 900", "images/rv900.jpg"), product("Rivo wall mixer 1", "RV 900.1", "images/rv9001.jpg")), "RV 900", "tap-test-rivo-rv-900-1", null],
+    ["a kept product named «Rivo basin with shelf»", withProducts(product("Rivo basin", null, "images/basin.jpg"), product("Rivo basin with shelf", null, "images/basin-shelf.jpg")), "Rivo basin", "tap-test-rivo-rivo-basin-with-shelf", null],
+    [
+      "a kept product whose address the left-out one's would be (a name «Rivo spoutΕ», a Greek capital the address drops, as Zebis's «SMILE 100Ε»)",
+      withProducts(product("Rivo spoutΕ", null, "images/spout-e.jpg")),
+      "Rivo spoutΕ",
+      "tap-test-rivo-rivo-spout",
+      FAMILY_COLLECTED,
+    ],
+  ])("leaves a product out beside %s, which stays as it was", (_name, collected, key, kept, without) => {
+    const left = family(collected, leaving(key));
+    // As the digest makes the kept product when nothing is left out (beside «Rivo spoutΕ», the fixture without it: the two
+    // would share one address, which is why Zebis gives «SMILE 100Ε» a slug of its own in an items entry).
+    const all = family(without ?? collected, FAMILY_SIDECAR);
+    expect(slugs(left)).toContain(kept);
+    expect(left.products.find((record) => record.slug === kept)).toEqual(all.products.find((record) => record.slug === kept));
+  });
+
+  it("leaves out «Teseo 75 Wall-Hung Single-Hole Washbasin» beside «Teseo 75 Wall-Hung Single-Hole Washbasin with Shelf», whose alt text and description print it", () => {
+    const basin = "Teseo 75 Wall-Hung Single-Hole Washbasin";
+    const shelf = { ...product(`${basin} with Shelf`, null, "images/shelf.jpg"), description: `${basin} with Shelf.` };
+    const site = edited(leaving(basin), (copy) => {
+      Object.assign((copy as { glossary: Loose }).glossary, { [`${basin} with Shelf.`]: "Νιπτήρας με ράφι." });
+      Object.assign(productsOf(copy), { items: { [`${basin} with Shelf`]: { alts: { "images/shelf.jpg": { el: "Νιπτήρας με ράφι", en: `${basin} with Shelf, on a white ground` } } } } });
+    });
+    expect(slugs(family(withProducts(product(basin, null, "images/basin.jpg"), shelf), site))).toContain("tap-test-rivo-teseo-75-wall-hung-single-hole-washbasin-with-shelf");
+  });
+
+  it("takes a kept product's own picture, listed by the left-out product too, for no picture of the left-out product", () => {
+    const collected = edited(WITH_THIRD, (copy) => {
+      const mixer = collectedProducts(copy)[0] as Loose;
+      mixer.images = [...(mixer.images as Loose[]), { file: "images/rv900.jpg", url: null, pageUrl: null, kind: "product", caption: null, width: 1500, height: 1500 }];
+    });
+    expect(family(collected, LEFT).pictures.map((picture) => picture.to)).toContain("/media/tap-test/tap-test-rivo-rv-100/rv900.webp");
+  });
+
+  it("reads a code as a whole: a kept part «Built-in part: RV 9001» does not name «RV 900»", () => {
+    const collected = edited(WITH_THIRD, (copy) => Object.assign(collectedProducts(copy)[0] as Loose, { separate: [{ text: "Built-in part: RV 9001", sourceUrl: "https://www.example.org/rivo/rv100" }] }));
+    const site = edited(LEFT, (copy) => {
+      Object.assign(productsOf(copy), { separate: true });
+      Object.assign((copy as { glossary: Loose }).glossary, { "Built-in part: RV 9001": "Εντοιχιζόμενο τμήμα: RV 9001" });
+    });
+    expect(family(collected, site).products[0]?.scope?.separate).toEqual([{ el: "Εντοιχιζόμενο τμήμα: RV 9001", en: "Built-in part: RV 9001" }]);
+  });
+
+  it.each([
+    ["its address", "See tap-test-rivo-rv-900.", /"RV 900" is left out, but the record tap-test-rivo still names it \(unknown\[0\]\)/u],
+    ["its own picture", "The picture images/rv900.jpg is not shown.", /"RV 900" is left out, but the record tap-test-rivo still names it \(unknown\[0\]\)/u],
+  ])("refuses a sentence of the collection's unknown that names %s", (_name, sentence, message) => {
+    expect(() => family(WITH_THIRD, edited(LEFT, (copy) => Object.assign(copy as Loose, { unknown: [sentence] })))).toThrow(message);
+  });
+
+  it("reads no note of the sidecar's, which is never written: a note may name the left-out product's picture", () => {
+    expect(family(WITH_THIRD, edited(LEFT, (copy) => Object.assign(copy as Loose, { notes: ["images/rv900.jpg"] }))).products).toHaveLength(2);
   });
 });
