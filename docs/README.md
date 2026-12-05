@@ -21,14 +21,15 @@
 
 | Document | What it holds |
 | --- | --- |
-| [`DECISIONS.md`](DECISIONS.md) | Every decision, as it was taken: the owner's words, what changed, what was checked, what was left open. |
+| [`DECISIONS.md`](DECISIONS.md) and [`decisions/`](decisions/) | Every decision, as it was taken: the owner's words, what changed, what was checked, what was left open. `DECISIONS.md` holds the standing rules and lists every entry; the entries are the files of `decisions/`, one per round or wave. |
 | [`history/SITE_PLAN.md`](history/SITE_PLAN.md) | The first plan: sitemap and addresses, record schemas, components, the build checklist. |
 | [`history/AFOI-DELI-First-Iteration-Brief.md`](history/AFOI-DELI-First-Iteration-Brief.md) | The owner's first brief. |
 | [`history/round-17/`](history/round-17/) | The last round's reports, one per agent and task; the owner's answers (`owner-answers*.md`); `commit-map.md`. |
 | [`history/prompts/`](history/prompts/) | One-off prompts, kept for reference. |
 
-`DECISIONS.md` is chronological, oldest first, so a later entry can replace an earlier one: read a topic to its last
-entry. It cites paths as they were when each entry was written, and these have moved since:
+The log is chronological, oldest first (`DECISIONS.md` lists the files of `decisions/` in order), so a later entry can
+replace an earlier one: read a topic to its last entry. It cites paths as they were when each entry was written, and
+these have moved since:
 
 | In the log | Now |
 | --- | --- |
@@ -39,6 +40,7 @@ entry. It cites paths as they were when each entry was written, and these have m
 | `eslint.site.config.mjs` | `eslint.config.mjs` |
 | `tests/prototype/`, `tests/floor-bath/` | `tests/pages/`; `tests/templates/` and `tests/shell/` |
 | `DECISIONS.md`, `SITE_PLAN.md`, the brief, at the root | `docs/DECISIONS.md`, `docs/history/` |
+| `DECISIONS.md` as one file (until 5 December 2026), and line numbers in it | `DECISIONS.md` (the index) and `decisions/` (the entries, word for word); `git show 00efd1ae:docs/DECISIONS.md` prints the one file |
 | `docs/round-17/`, `docs/prompts/` | `docs/history/round-17/`, `docs/history/prompts/`; the launch list is `docs/launch-list.md` |
 | `styles/site.css`, `styles/floor-bath/`, the generated `tokens.css` and `floor-bath.css`, `design-system/site/` | `styles/`, described in `styling.md` |
 
