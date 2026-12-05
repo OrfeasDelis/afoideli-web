@@ -182,6 +182,8 @@ describe.each(LOCALES)("a product that takes articles sold separately (%s)", (lo
   it("shows its articles on its own page alone, as a list of their own after its finishes", async () => {
     const page = await route(ProductRoute({ params: Promise.resolve({ locale, product: slug }) }), locale);
     const options = page.querySelector("[data-block=options] .fb-product-options") as HTMLElement;
+    // The finishes, their status line, then the articles: a list of their own, not a second group of finishes.
+    expect([...options.children].map((child) => child.tagName.toLowerCase())).toEqual(["fieldset", "p", "fieldset"]);
     const [finishes, articles] = [...options.querySelectorAll("fieldset")];
     expect(within(finishes as HTMLElement).getAllByRole("radio").map((radio) => radio.textContent)).toEqual([...OWN[locale]]);
     expect(within(articles as HTMLElement).getAllByRole("radio").map((radio) => radio.textContent)).toEqual(HANDLES[locale].map((word, position) => `${word}ZZH${position + 1}`));
