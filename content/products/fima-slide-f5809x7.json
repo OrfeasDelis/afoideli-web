@@ -17,6 +17,7 @@
     }
   ],
   "unknown": [
+    "Resolved 2026-12-05, by the owner, who confirmed that a Fima order code is the article's code and the finish code joined («3. correct», to «Is a Fima order code the article plus the finish code (F5801 + CS = F5801CS)?»): every complete code on this page stands on his word; no source prints any of them.",
     "The label «THERMOSTATIC - TERMOSTATICO» the list prints beside its code is not shown: its type line says the same.",
     "«ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf» (PDF page 20) names it «Thermostatic mixer for concealed installation with 2/3 outlets diverter» where «ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» names it «Thermostatic mixer with 2/3 outlets diverter» (English); the record's type line is its page's.",
     "«ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf» (PDF page 20) prints the tie sentence «To have a different wall handle order separately article F1420_ _» where «ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» prints «To have a different handle order separately article F1420_ _»; the general list's is shown.",
@@ -57,8 +58,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "INOX",
-        "en": "INOX"
+        "el": "F5809X7INOX",
+        "en": "F5809X7INOX"
       }
     },
     {
@@ -70,8 +71,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "CS",
-        "en": "CS"
+        "el": "F5809X7CS",
+        "en": "F5809X7CS"
       }
     },
     {
@@ -83,8 +84,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "HS",
-        "en": "HS"
+        "el": "F5809X7HS",
+        "en": "F5809X7HS"
       }
     },
     {
@@ -96,8 +97,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "ZS",
-        "en": "ZS"
+        "el": "F5809X7ZS",
+        "en": "F5809X7ZS"
       }
     },
     {
@@ -109,8 +110,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "KS",
-        "en": "KS"
+        "el": "F5809X7KS",
+        "en": "F5809X7KS"
       }
     },
     {
@@ -122,8 +123,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "OS",
-        "en": "OS"
+        "el": "F5809X7OS",
+        "en": "F5809X7OS"
       }
     }
   ],

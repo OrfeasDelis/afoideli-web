@@ -18,6 +18,7 @@
   ],
   "unknown": [
     "1 printed value has no label and is not shown: W 1.15 x D 28 x H 68 cm",
+    "Resolved 2026-12-05, by the owner, who confirmed that a Fima order code is the article's code and the finish code joined («3. correct», to «Is a Fima order code the article plus the finish code (F5801 + CS = F5801CS)?»): every complete code on this page stands on his word; no source prints any of them.",
     "On the Greek page the printed finish names «AMBER BRONZE PVD», «BLACK CHROME», «BLACK MATT», «BRUSHED AMBER BRONZE PVD», «BRUSHED BLACK CHROME», «BRUSHED CHAMPAGNE PVD», «BRUSHED GOLD PVD», «BRUSHED MOKA BRONZE PVD», «BRUSHED NICKEL», «CHAMPAGNE PVD», «CHROME», «GOLD PVD» and «WHITE MATT» read «Μπρονζέ κεχριμπαρί PVD», «Μαύρο χρώμιο», «Μαύρο ματ», «Βουρτσισμένο μπρονζέ κεχριμπαρί PVD», «Βουρτσισμένο μαύρο χρώμιο», «Βουρτσισμένο σαμπανί PVD», «Βουρτσισμένο χρυσό PVD», «Βουρτσισμένο μπρονζέ μόκα PVD», «Βουρτσισμένο νικέλιο», «Σαμπανί PVD», «Χρώμιο», «Χρυσό PVD» and «Λευκό ματ» (data/site.json, optionNames); colour names stay as printed, and the English page shows every name as printed.",
     "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
   ],
@@ -70,8 +71,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "CR",
-        "en": "CR"
+        "el": "F3124NCR",
+        "en": "F3124NCR"
       }
     },
     {
@@ -83,8 +84,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "CN",
-        "en": "CN"
+        "el": "F3124NCN",
+        "en": "F3124NCN"
       }
     },
     {
@@ -96,8 +97,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "BS",
-        "en": "BS"
+        "el": "F3124NBS",
+        "en": "F3124NBS"
       }
     },
     {
@@ -109,8 +110,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "NS",
-        "en": "NS"
+        "el": "F3124NNS",
+        "en": "F3124NNS"
       }
     },
     {
@@ -122,8 +123,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "SN",
-        "en": "SN"
+        "el": "F3124NSN",
+        "en": "F3124NSN"
       }
     },
     {
@@ -135,8 +136,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "CS",
-        "en": "CS"
+        "el": "F3124NCS",
+        "en": "F3124NCS"
       }
     },
     {
@@ -148,8 +149,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "ZL",
-        "en": "ZL"
+        "el": "F3124NZL",
+        "en": "F3124NZL"
       }
     },
     {
@@ -161,8 +162,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "HL",
-        "en": "HL"
+        "el": "F3124NHL",
+        "en": "F3124NHL"
       }
     },
     {
@@ -174,8 +175,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "OR",
-        "en": "OR"
+        "el": "F3124NOR",
+        "en": "F3124NOR"
       }
     },
     {
@@ -187,8 +188,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "HS",
-        "en": "HS"
+        "el": "F3124NHS",
+        "en": "F3124NHS"
       }
     },
     {
@@ -200,8 +201,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "ZS",
-        "en": "ZS"
+        "el": "F3124NZS",
+        "en": "F3124NZS"
       }
     },
     {
@@ -213,8 +214,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "KS",
-        "en": "KS"
+        "el": "F3124NKS",
+        "en": "F3124NKS"
       }
     },
     {
@@ -226,8 +227,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "OS",
-        "en": "OS"
+        "el": "F3124NOS",
+        "en": "F3124NOS"
       }
     }
   ],

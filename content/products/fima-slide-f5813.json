@@ -18,6 +18,7 @@
   ],
   "unknown": [
     "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Resolved 2026-12-05, by the owner, who confirmed that a Fima order code is the article's code and the finish code joined («3. correct», to «Is a Fima order code the article plus the finish code (F5801 + CS = F5801CS)?»): every complete code on this page stands on his word; no source prints any of them.",
     "The magazine's list of articles (MAGAZINE_SLIDE_2026.pdf, PDF page 34) names it «Showerhead Ø 325 mm» in English and «Braccio a parete 460 mm» (a wall bracket) in Italian; its page and both price lists name it a wall mounted bracket, as shown.",
     "On the Greek page the printed finish names «BRUSHED AMBER BRONZE PVD», «BRUSHED BLACK CHROME», «BRUSHED CHAMPAGNE PVD», «BRUSHED GOLD PVD», «BRUSHED MOKA BRONZE PVD» and «STAINLESS STEEL» read «Βουρτσισμένο μπρονζέ κεχριμπαρί PVD», «Βουρτσισμένο μαύρο χρώμιο», «Βουρτσισμένο σαμπανί PVD», «Βουρτσισμένο χρυσό PVD», «Βουρτσισμένο μπρονζέ μόκα PVD» and «Ανοξείδωτος χάλυβας» (data/site.json, optionNames); colour names stay as printed, and the English page shows every name as printed.",
     "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
@@ -43,8 +44,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "INOX",
-        "en": "INOX"
+        "el": "F5813INOX",
+        "en": "F5813INOX"
       }
     },
     {
@@ -56,8 +57,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "CS",
-        "en": "CS"
+        "el": "F5813CS",
+        "en": "F5813CS"
       }
     },
     {
@@ -69,8 +70,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "HS",
-        "en": "HS"
+        "el": "F5813HS",
+        "en": "F5813HS"
       }
     },
     {
@@ -82,8 +83,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "ZS",
-        "en": "ZS"
+        "el": "F5813ZS",
+        "en": "F5813ZS"
       }
     },
     {
@@ -95,8 +96,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "KS",
-        "en": "KS"
+        "el": "F5813KS",
+        "en": "F5813KS"
       }
     },
     {
@@ -108,8 +109,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "OS",
-        "en": "OS"
+        "el": "F5813OS",
+        "en": "F5813OS"
       }
     }
   ],

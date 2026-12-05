@@ -19,6 +19,7 @@
   "unknown": [
     "The maker prints no description of this product, so it has no summary line (S-03).",
     "Its row in «ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» (PDF page 111) prints «SN - CS», and no finishes page of Slide prints «SN»: withheld from its finishes until Fima settles it.",
+    "Resolved 2026-12-05, by the owner, who confirmed that a Fima order code is the article's code and the finish code joined («3. correct», to «Is a Fima order code the article plus the finish code (F5801 + CS = F5801CS)?»): every complete code on this page stands on his word; no source prints any of them.",
     "Its type line shows «washbasin spout», the part of its page's title «Wall mounted washbasin spout» no source contradicts: ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf (PDF page 111) names it «Deck mounted washbasin spout» and ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf (PDF page 25) «Deck mounted spout for washbasin mixer», so the way it is mounted is not shown until Fima settles it.",
     "«ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf» (PDF page 25) names it «Deck mounted spout for washbasin mixer» where «ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» names it «Deck mounted washbasin spout» (English); the record's type line is the part of its page's no source contradicts (above).",
     "«ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf» (PDF page 25) names it «Bocca da appoggio per lavabo completa» where «ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» names it «Bocca da appoggio per lavabo» (Italian); the record's type line is the part of its page's no source contradicts (above).",
@@ -49,8 +50,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "INOX",
-        "en": "INOX"
+        "el": "F5808INOX",
+        "en": "F5808INOX"
       }
     },
     {
@@ -62,8 +63,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "CS",
-        "en": "CS"
+        "el": "F5808CS",
+        "en": "F5808CS"
       }
     },
     {
@@ -75,8 +76,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "HS",
-        "en": "HS"
+        "el": "F5808HS",
+        "en": "F5808HS"
       }
     },
     {
@@ -88,8 +89,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "ZS",
-        "en": "ZS"
+        "el": "F5808ZS",
+        "en": "F5808ZS"
       }
     },
     {
@@ -101,8 +102,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "KS",
-        "en": "KS"
+        "el": "F5808KS",
+        "en": "F5808KS"
       }
     },
     {
@@ -114,8 +115,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "OS",
-        "en": "OS"
+        "el": "F5808OS",
+        "en": "F5808OS"
       }
     }
   ],

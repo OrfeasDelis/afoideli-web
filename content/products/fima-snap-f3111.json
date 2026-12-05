@@ -18,6 +18,7 @@
   ],
   "unknown": [
     "1 printed value has no label and is not shown: W 0.9 x D 19 x H 38 cm",
+    "Resolved 2026-12-05, by the owner, who confirmed that a Fima order code is the article's code and the finish code joined («3. correct», to «Is a Fima order code the article plus the finish code (F5801 + CS = F5801CS)?»): every complete code on this page stands on his word but those a source prints: F3111CS («ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf», PDF page 368); F3111KS («ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf», PDF page 369).",
     "«ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» (PDF page 370) also prints this article without its pop-up waste («WITHOUT POP WASTE», pattern «F3111_ _.1») in 13 finishes; the record has no field for an article's version, so the page does not show it: it can be asked for in the enquiry.",
     "On the Greek page the printed finish names «AMBER BRONZE PVD», «BLACK CHROME», «BLACK MATT», «BRUSHED AMBER BRONZE PVD», «BRUSHED BLACK CHROME», «BRUSHED CHAMPAGNE PVD», «BRUSHED GOLD PVD», «BRUSHED MOKA BRONZE PVD», «BRUSHED NICKEL», «CHAMPAGNE PVD», «CHROME», «GOLD PVD» and «WHITE MATT» read «Μπρονζέ κεχριμπαρί PVD», «Μαύρο χρώμιο», «Μαύρο ματ», «Βουρτσισμένο μπρονζέ κεχριμπαρί PVD», «Βουρτσισμένο μαύρο χρώμιο», «Βουρτσισμένο σαμπανί PVD», «Βουρτσισμένο χρυσό PVD», «Βουρτσισμένο μπρονζέ μόκα PVD», «Βουρτσισμένο νικέλιο», «Σαμπανί PVD», «Χρώμιο», «Χρυσό PVD» and «Λευκό ματ» (data/site.json, optionNames); colour names stay as printed, and the English page shows every name as printed.",
     "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
@@ -67,8 +68,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "CR",
-        "en": "CR"
+        "el": "F3111CR",
+        "en": "F3111CR"
       }
     },
     {
@@ -80,8 +81,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "CN",
-        "en": "CN"
+        "el": "F3111CN",
+        "en": "F3111CN"
       }
     },
     {
@@ -93,8 +94,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "BS",
-        "en": "BS"
+        "el": "F3111BS",
+        "en": "F3111BS"
       }
     },
     {
@@ -106,8 +107,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "NS",
-        "en": "NS"
+        "el": "F3111NS",
+        "en": "F3111NS"
       }
     },
     {
@@ -119,8 +120,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "SN",
-        "en": "SN"
+        "el": "F3111SN",
+        "en": "F3111SN"
       }
     },
     {
@@ -145,8 +146,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "ZL",
-        "en": "ZL"
+        "el": "F3111ZL",
+        "en": "F3111ZL"
       }
     },
     {
@@ -158,8 +159,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "HL",
-        "en": "HL"
+        "el": "F3111HL",
+        "en": "F3111HL"
       }
     },
     {
@@ -171,8 +172,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "OR",
-        "en": "OR"
+        "el": "F3111OR",
+        "en": "F3111OR"
       }
     },
     {
@@ -184,8 +185,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "ZS",
-        "en": "ZS"
+        "el": "F3111ZS",
+        "en": "F3111ZS"
       }
     },
     {
@@ -197,8 +198,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "HS",
-        "en": "HS"
+        "el": "F3111HS",
+        "en": "F3111HS"
       }
     },
     {
@@ -223,8 +224,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "OS",
-        "en": "OS"
+        "el": "F3111OS",
+        "en": "F3111OS"
       }
     }
   ],

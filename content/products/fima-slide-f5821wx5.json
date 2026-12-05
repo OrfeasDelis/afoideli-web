@@ -17,6 +17,7 @@
     }
   ],
   "unknown": [
+    "Resolved 2026-12-05, by the owner, who confirmed that a Fima order code is the article's code and the finish code joined («3. correct», to «Is a Fima order code the article plus the finish code (F5801 + CS = F5801CS)?»): every complete code on this page stands on his word; no source prints any of them.",
     "«ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» (PDF page 96) also prints this article without its pop-up waste («WITHOUT POP WASTE», pattern «F5821WX5_ _.1») in 6 finishes; the record has no field for an article's version, so the page does not show it: it can be asked for in the enquiry.",
     "«ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf» (PDF page 11) names it «Wall mounted wash basin mixer» where «ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» names it «Wall mounted washbasin mixer» (English); the record's type line is its page's.",
     "«ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf» (PDF page 11), the earlier price list, also prints «• metal plate», which «ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» does not; the general list, the later one, is the source of record.",
@@ -71,8 +72,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "INOX",
-        "en": "INOX"
+        "el": "F5821WX5INOX",
+        "en": "F5821WX5INOX"
       }
     },
     {
@@ -84,8 +85,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "CS",
-        "en": "CS"
+        "el": "F5821WX5CS",
+        "en": "F5821WX5CS"
       }
     },
     {
@@ -97,8 +98,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "ZS",
-        "en": "ZS"
+        "el": "F5821WX5ZS",
+        "en": "F5821WX5ZS"
       }
     },
     {
@@ -110,8 +111,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "HS",
-        "en": "HS"
+        "el": "F5821WX5HS",
+        "en": "F5821WX5HS"
       }
     },
     {
@@ -123,8 +124,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "KS",
-        "en": "KS"
+        "el": "F5821WX5KS",
+        "en": "F5821WX5KS"
       }
     },
     {
@@ -136,8 +137,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "OS",
-        "en": "OS"
+        "el": "F5821WX5OS",
+        "en": "F5821WX5OS"
       }
     }
   ],

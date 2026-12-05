@@ -23,6 +23,7 @@
     }
   ],
   "unknown": [
+    "Resolved 2026-12-05, by the owner, who confirmed that a Fima order code is the article's code and the finish code joined («3. correct», to «Is a Fima order code the article plus the finish code (F5801 + CS = F5801CS)?»): every complete code on this page stands on his word but those a source prints: F5801LINOX («MAGAZINE_SLIDE_2026.pdf», PDF page 7); F5801LHS («MAGAZINE_SLIDE_2026.pdf», PDF page 9).",
     "«ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» (PDF page 92) also prints this article without its pop-up waste («WITHOUT POP WASTE», pattern «F5801L_ _.1») in 6 finishes; the record has no field for an article's version, so the page does not show it: it can be asked for in the enquiry.",
     "«ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf» (PDF page 7) names it «Sleeve basin mixer» where «ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» names it «Sleeve washbasin mixer» (English); the record's type line is its page's.",
     "«ΤΙΜΟΚΑΤΑΛΟΓΟΣ SLIDE 2026.pdf» (PDF page 7) prints the label «ESC CARTRIDGE» and «CARTUCCIA ESC», which «ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» does not: not shown.",
@@ -90,8 +91,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "CS",
-        "en": "CS"
+        "el": "F5801LCS",
+        "en": "F5801LCS"
       }
     },
     {
@@ -103,8 +104,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "ZS",
-        "en": "ZS"
+        "el": "F5801LZS",
+        "en": "F5801LZS"
       }
     },
     {
@@ -129,8 +130,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "KS",
-        "en": "KS"
+        "el": "F5801LKS",
+        "en": "F5801LKS"
       }
     },
     {
@@ -142,8 +143,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "OS",
-        "en": "OS"
+        "el": "F5801LOS",
+        "en": "F5801LOS"
       }
     }
   ],

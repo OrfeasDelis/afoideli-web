@@ -17,6 +17,7 @@
     }
   ],
   "unknown": [
+    "Resolved 2026-12-05, by the owner, who confirmed that a Fima order code is the article's code and the finish code joined («3. correct», to «Is a Fima order code the article plus the finish code (F5801 + CS = F5801CS)?»): every complete code on this page stands on his word; no source prints any of them.",
     "On the Greek page the printed finish names «AMBER BRONZE PVD», «BLACK CHROME», «BLACK MATT», «BRUSHED AMBER BRONZE PVD», «BRUSHED BLACK CHROME», «BRUSHED CHAMPAGNE PVD», «BRUSHED GOLD PVD», «BRUSHED MOKA BRONZE PVD», «BRUSHED NICKEL», «CHAMPAGNE PVD», «CHROME», «GOLD PVD» and «WHITE MATT» read «Μπρονζέ κεχριμπαρί PVD», «Μαύρο χρώμιο», «Μαύρο ματ», «Βουρτσισμένο μπρονζέ κεχριμπαρί PVD», «Βουρτσισμένο μαύρο χρώμιο», «Βουρτσισμένο σαμπανί PVD», «Βουρτσισμένο χρυσό PVD», «Βουρτσισμένο μπρονζέ μόκα PVD», «Βουρτσισμένο νικέλιο», «Σαμπανί PVD», «Χρώμιο», «Χρυσό PVD» and «Λευκό ματ» (data/site.json, optionNames); colour names stay as printed, and the English page shows every name as printed.",
     "The height is printed two ways: «hight floor/aerator 722 mm» in «ΓΕΝΙΚΟΣ ΤΙΜΟΚΑΤΑΛΟΓΟΣ 2026.pdf» (PDF page 380) and «hight floor/aerator 769 mm» on the article's own page: the line is withheld until Fima settles it.",
     "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
@@ -62,8 +63,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "CR",
-        "en": "CR"
+        "el": "F3114/6NCR",
+        "en": "F3114/6NCR"
       }
     },
     {
@@ -75,8 +76,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "CN",
-        "en": "CN"
+        "el": "F3114/6NCN",
+        "en": "F3114/6NCN"
       }
     },
     {
@@ -88,8 +89,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "BS",
-        "en": "BS"
+        "el": "F3114/6NBS",
+        "en": "F3114/6NBS"
       }
     },
     {
@@ -101,8 +102,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "NS",
-        "en": "NS"
+        "el": "F3114/6NNS",
+        "en": "F3114/6NNS"
       }
     },
     {
@@ -114,8 +115,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "SN",
-        "en": "SN"
+        "el": "F3114/6NSN",
+        "en": "F3114/6NSN"
       }
     },
     {
@@ -127,8 +128,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "CS",
-        "en": "CS"
+        "el": "F3114/6NCS",
+        "en": "F3114/6NCS"
       }
     },
     {
@@ -140,8 +141,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "ZL",
-        "en": "ZL"
+        "el": "F3114/6NZL",
+        "en": "F3114/6NZL"
       }
     },
     {
@@ -153,8 +154,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "HL",
-        "en": "HL"
+        "el": "F3114/6NHL",
+        "en": "F3114/6NHL"
       }
     },
     {
@@ -166,8 +167,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "OR",
-        "en": "OR"
+        "el": "F3114/6NOR",
+        "en": "F3114/6NOR"
       }
     },
     {
@@ -179,8 +180,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "HS",
-        "en": "HS"
+        "el": "F3114/6NHS",
+        "en": "F3114/6NHS"
       }
     },
     {
@@ -192,8 +193,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "ZS",
-        "en": "ZS"
+        "el": "F3114/6NZS",
+        "en": "F3114/6NZS"
       }
     },
     {
@@ -205,8 +206,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "KS",
-        "en": "KS"
+        "el": "F3114/6NKS",
+        "en": "F3114/6NKS"
       }
     },
     {
@@ -218,8 +219,8 @@
       "swatch": null,
       "status": "documented",
       "note": {
-        "el": "OS",
-        "en": "OS"
+        "el": "F3114/6NOS",
+        "en": "F3114/6NOS"
       }
     }
   ],
