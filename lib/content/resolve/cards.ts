@@ -8,6 +8,7 @@ import type { BrandCard, CardFinishView, CollectionCard, List, ProductCard } fro
 import { imageView, localized, optionView, text, texts } from "./common.ts";
 import { recommended, refView } from "./context.ts";
 import type { Context } from "./context.ts";
+import { ownFinishes } from "./finishes.ts";
 
 export function brandCard(ctx: Context, brand: Brand): BrandCard {
   return {
@@ -53,9 +54,12 @@ export function productCard(ctx: Context, product: Product): ProductCard {
   };
 }
 
-/** The finishes a product's own record documents, in its order, each with the manufacturer's material image or null. */
+/**
+ * The finishes a product's own record documents, in its order, each with the manufacturer's material image or null:
+ * its own finishes, never an article sold separately that it takes (a handle, a rosette: finishes.ts).
+ */
 function documentedFinishes(ctx: Context, product: Product): readonly CardFinishView[] {
-  return product.finishes.filter((finish) => finish.status === "documented").map((finish) => ({ name: text(ctx, finish.name), swatch: finish.swatch }));
+  return ownFinishes(product).filter((finish) => finish.status === "documented").map((finish) => ({ name: text(ctx, finish.name), swatch: finish.swatch }));
 }
 
 /**
