@@ -1,0 +1,153 @@
+{
+  "id": "kronos-les-bois-baguette-3d",
+  "slug": "kronos-les-bois-baguette-3d",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Kronos Ceramiche, LES BOIS WOOD POETRY, catalogue (PDF)",
+      "file": "scraping/KRONOS/LES-BOIS/documents/catalogue.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/04/LES-BOIS.pdf",
+      "page": "PDF page 4",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, LES BOIS, technical sheet (PDF)",
+      "file": "scraping/KRONOS/LES-BOIS/documents/technical-features.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/09/Les-Bois.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, website",
+      "file": null,
+      "url": "https://kronosceramiche.com/collections/les-bois/",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Its rows name no colour of the collection: each finish is named by the variant its row prints («Mo-Cobolo»). The row «mo-cobolo baguette 3d» (LB049) is printed beside «slavonia baguette 3d» and «bocote baguette 3d»; the catalogue prints «LB049 BAGUETTE 3D MO-COB.»: Baguette 3d in the colourway «Mo-Cobolo».",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Baguette 3d",
+  "brand": "kronos",
+  "collection": "kronos-les-bois",
+  "category": "tiles",
+  "type": {
+    "el": "Τρισδιάστατο διακοσμητικό",
+    "en": "3D decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "29x120 - 11 1/2\"x48\"",
+      "thickness": 9,
+      "codes": {
+        "slavonia": "LB046",
+        "bocote": "LB048",
+        "mo-cobolo": "LB049"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "slavonia",
+      "name": "Slavonia",
+      "swatch": "/media/kronos/les-bois/slavonia-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "LB046",
+        "en": "LB046"
+      },
+      "image": 0
+    },
+    {
+      "id": "bocote",
+      "name": "Bocote",
+      "swatch": "/media/kronos/les-bois/bocote-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "LB048",
+        "en": "LB048"
+      },
+      "image": 1
+    },
+    {
+      "id": "mo-cobolo",
+      "name": "Mo-Cobolo",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "LB049",
+        "en": "LB049"
+      },
+      "image": 2
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "29x120 - 11 1/2\"x48\""
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/kronos/kronos-les-bois-baguette-3d/lb046-1.webp",
+      "width": 218,
+      "height": 900,
+      "alt": {
+        "el": "Baguette 3d Slavonia, τρισδιάστατο διακοσμητικό",
+        "en": "Baguette 3d Slavonia, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-les-bois-baguette-3d/lb048-1.webp",
+      "width": 218,
+      "height": 900,
+      "alt": {
+        "el": "Baguette 3d Bocote, τρισδιάστατο διακοσμητικό",
+        "en": "Baguette 3d Bocote, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-les-bois-baguette-3d/lb049-1.webp",
+      "width": 218,
+      "height": 900,
+      "alt": {
+        "el": "Baguette 3d Mo-Cobolo, τρισδιάστατο διακοσμητικό",
+        "en": "Baguette 3d Mo-Cobolo, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/kronos/kronos-les-bois-baguette-3d/lb046-1.webp",
+      "width": 218,
+      "height": 900,
+      "alt": {
+        "el": "Baguette 3d Slavonia, τρισδιάστατο διακοσμητικό",
+        "en": "Baguette 3d Slavonia, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

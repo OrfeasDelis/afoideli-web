@@ -1,0 +1,571 @@
+{
+  "id": "kronos-les-bois",
+  "slug": "kronos-les-bois",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Kronos Ceramiche, LES BOIS WOOD POETRY, catalogue (PDF)",
+      "file": "scraping/KRONOS/LES-BOIS/documents/catalogue.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/04/LES-BOIS.pdf",
+      "page": "PDF page 4",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, LES BOIS, technical sheet (PDF)",
+      "file": "scraping/KRONOS/LES-BOIS/documents/technical-features.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/09/Les-Bois.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, website",
+      "file": null,
+      "url": "https://kronosceramiche.com/collections/les-bois/",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "unknown": [
+    "No designer or year is printed.",
+    "No price, stock or delivery data is shown.",
+    "The codes are the website's, cross-checked against the catalogue's code tables (PDF pages 46 to 48); LB136 (Slavonia 10x60) is not printed in the catalogue.",
+    "The catalogue prints a fifth colour, Sarawa, and «5 intense shades», and more pieces (80x180, 60x120, 20x60, 20x40, Louvre, Villandry, Chevron, battiscopa, brass strips, the 2 cm Chevry): the record shows only the four colours and the articles the website lists.",
+    "The settings photographs print no captions and name no colour, so no photograph is tied to a colour or a size.",
+    "The technical table was read on the rendered technical sheet; its rows printed «CONF» in every column and its SKE 2.0 raised-floor rows are not shown.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Kronos, catalogue LES BOIS WOOD POETRY, PDF page 4 (its English introduction, shortened: «in which … becomes an expression of tactile elegance, in 5» trimmed), and the Les Bois collection page (en), its colours line without «Five»: the website shows four colours) and awaits the owner's review."
+  ],
+  "flags": [
+    "Thickness: the website's tables print every Les Bois article but the 2.0 rows at «Thickness mm: 9»; the catalogue (LES BOIS WOOD POETRY, PDF page 4 «SIZES 10 mm» and the packaging table on PDF page 49, «10 mm» for every 9 mm size and piece but Baguette 3D) prints 10 mm. The record shows the website's 9 mm; Kronos should confirm which is current before it is published."
+  ],
+  "name": "Les Bois",
+  "brand": "kronos",
+  "category": "tiles",
+  "sub": "wood",
+  "summary": {
+    "el": "Πορσελανάτο όψης ξύλου σε έντονες αποχρώσεις, με ιδιαίτερη έμφαση στα σκούρα χρώματα.",
+    "en": "Wood-effect stoneware in intense shades, with a particular accent on dark colours."
+  },
+  "intro": {
+    "el": "Η Kronos επαναπροσεγγίζει την ιδέα του πορσελανάτου όψης ξύλου, με ένα σχέδιο που εκφράζει την αξία του υλικού μέσα από την προσοχή στη λεπτομέρεια, σε κάθε νερό, κάθε ρόζο και κάθε ακανόνιστο χαρακτηριστικό. Έντονες αποχρώσεις, με ιδιαίτερη έμφαση στα σκούρα χρώματα.",
+    "en": "Kronos reinvents the collective idea of wood-effect stoneware, with a project designed to express the value of the material through attention to detail, in each grain pattern, each gnarl and each irregular feature. Intense shades, with a particular accent on dark colours."
+  },
+  "facts": [
+    {
+      "el": "4 χρώματα",
+      "en": "4 colours"
+    },
+    {
+      "el": "9 mm και 20 mm",
+      "en": "9 mm and 20 mm"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "26,5x180 - 10 1/2\"x72\" · 20x180 - 8\"x72\" · 20x120 - 8\"x48\" · 10x60 - 4\"x24\" · 22,5x39,5 - 8 7/8\"x15 1/2\" · 9x58,5 - 3 1/2\"x23\" · 40x120 - 16\"x48\" Grip · 26,5x180 - 10 1/2\"x72\" Grip · 20x120 - 8\"x48\" Grip"
+    }
+  ],
+  "colours": [
+    {
+      "id": "slavonia",
+      "name": "Slavonia",
+      "swatch": "/media/kronos/les-bois/slavonia-1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "bocote",
+      "name": "Bocote",
+      "swatch": "/media/kronos/les-bois/bocote-1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "mogano",
+      "name": "Mogano",
+      "swatch": "/media/kronos/les-bois/mogano-1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "cobolo",
+      "name": "Cobolo",
+      "swatch": "/media/kronos/les-bois/cobolo-1.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [],
+  "formats": {
+    "_": [
+      {
+        "format": "26,5x180 - 10 1/2\"x72\"",
+        "thickness": 9,
+        "codes": {
+          "slavonia": "LB006",
+          "bocote": "LB008",
+          "mogano": "LB009",
+          "cobolo": "LB010"
+        }
+      },
+      {
+        "format": "20x180 - 8\"x72\"",
+        "thickness": 9,
+        "codes": {
+          "slavonia": "LB011",
+          "bocote": "LB013",
+          "mogano": "LB014",
+          "cobolo": "LB015"
+        }
+      },
+      {
+        "format": "20x120 - 8\"x48\"",
+        "thickness": 9,
+        "codes": {
+          "slavonia": "LB016",
+          "bocote": "LB018",
+          "mogano": "LB019",
+          "cobolo": "LB020"
+        }
+      },
+      {
+        "format": "10x60 - 4\"x24\"",
+        "thickness": 9,
+        "codes": {
+          "slavonia": "LB136"
+        }
+      },
+      {
+        "format": "22,5x39,5 - 8 7/8\"x15 1/2\"",
+        "thickness": 9,
+        "codes": {
+          "slavonia": "LB120",
+          "bocote": "LB122",
+          "mogano": "LB123",
+          "cobolo": "LB124"
+        }
+      },
+      {
+        "format": "9x58,5 - 3 1/2\"x23\"",
+        "thickness": 9,
+        "codes": {
+          "slavonia": "LB056",
+          "bocote": "LB058",
+          "mogano": "LB059",
+          "cobolo": "LB060"
+        }
+      },
+      {
+        "format": "40x120 - 16\"x48\" Grip",
+        "thickness": 20,
+        "codes": {
+          "slavonia": "LB081"
+        }
+      },
+      {
+        "format": "26,5x180 - 10 1/2\"x72\" Grip",
+        "thickness": 20,
+        "codes": {
+          "slavonia": "8058"
+        }
+      },
+      {
+        "format": "20x120 - 8\"x48\" Grip",
+        "thickness": 20,
+        "codes": {
+          "slavonia": "LB126",
+          "cobolo": "LB130"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {},
+  "applications": [],
+  "thickness": [
+    9,
+    20
+  ],
+  "formatGroups": [
+    "tile"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/kronos/les-bois/wood-effect-tiles.webp",
+      "width": 891,
+      "height": 800,
+      "alt": {
+        "el": "Τραπεζαρία με μακρύ τραπέζι και ανοιχτόχρωμες καρέκλες μπροστά σε τζαμαρία προς κήπο με πισίνα, με δάπεδο Les Bois σε μακριές σανίδες όψης ξύλου",
+        "en": "A dining room with a long table and light chairs before a glass wall onto a garden with a pool, its floor in Les Bois long wood-look planks"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/kronos/les-bois/wood-type-tiles-design.webp",
+      "width": 1111,
+      "height": 800,
+      "alt": {
+        "el": "Εστιατόριο με μπαρ, σκαμπό και καναπέδες κατά μήκος του τοίχου, με δάπεδο Les Bois σε σκούρες σανίδες όψης ξύλου",
+        "en": "A restaurant with a bar, stools and banquettes along the wall, its floor in Les Bois dark wood-look planks"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "NAT",
+      "GRIP",
+      "SKE2.0"
+    ],
+    "source": {
+      "el": "Kronos, τεχνικό φύλλο LES BOIS, μία σελίδα",
+      "en": "Kronos, technical sheet LES BOIS, one page"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Συμμόρφωση με πρότυπα",
+          "en": "COMPLIANCE WITH STANDARDS"
+        },
+        "norm": "",
+        "values": [
+          "UNI EN 14411 G",
+          "UNI EN 14411 G",
+          "UNI EN 14411 G"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ποιότητα επιφάνειας",
+          "en": "SURFACE QUALITY"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Μέγιστη απόκλιση ευθύτητας σε %",
+          "en": "MAXIMUM STRAIGHTNESS DEVIATION IN %"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Επιτρεπόμενη απόκλιση, σε %, του μέσου πάχους κάθε πλακιδίου από τη διάσταση παραγωγής",
+          "en": "ADMITTED DEVIATION, IN %, OF THE AVERAGE THICKNESS OF EACH TILE FROM THE PRODUCTION DIMENSIONS"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 5%",
+          "± 5%",
+          "± 5%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Μέγιστη απόκλιση ορθογωνιότητας σε %",
+          "en": "MAXIMUM RIGHT-ANGLE DEVIATION IN %"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Επιπεδότητα",
+          "en": "FLATNESS"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,35%",
+          "± 0,35%",
+          "± 0,35%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Μήκος και πλάτος",
+          "en": "LENGTH AND WIDTH"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση",
+          "en": "WATER ABSORPTION"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          "E < = 0,04 %",
+          "E < = 0,04 %",
+          "E < = 0,04 %"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη",
+          "en": "BENDING STRENGTH"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          "53 N/mm²",
+          "53 N/mm²",
+          "53 N/mm²"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κρούση",
+          "en": "IMPACT RESISTANCE"
+        },
+        "norm": "ISO 10545-5",
+        "values": [
+          "0,88",
+          "0,88",
+          "0,88"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε βαθιά τριβή",
+          "en": "RESISTANCE TO DEEP ABRASION"
+        },
+        "norm": "ISO 10545-6",
+        "values": [
+          "<128 mm³",
+          "<128 mm³",
+          "<128 mm³"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Συντελεστής γραμμικής θερμικής διαστολής",
+          "en": "COEFFICIENT OF LINEAR THERMAL-EXPANSION"
+        },
+        "norm": "ISO 10545-8",
+        "values": [
+          "α=7x10⁻⁶/°C⁻¹",
+          "α=7x10⁻⁶/°C⁻¹",
+          "α=7x10⁻⁶/°C⁻¹"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "THERMAL SHOCK RESISTANCE"
+        },
+        "norm": "ISO 10545-9",
+        "values": [
+          {
+            "el": "Καμία φθορά",
+            "en": "NO DAMAGE"
+          },
+          {
+            "el": "Καμία φθορά",
+            "en": "NO DAMAGE"
+          },
+          {
+            "el": "Καμία φθορά",
+            "en": "NO DAMAGE"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "FROST RESISTANCE"
+        },
+        "norm": "ISO 10545-12",
+        "values": [
+          {
+            "el": "Καμία φθορά",
+            "en": "NO DAMAGE"
+          },
+          {
+            "el": "Καμία φθορά",
+            "en": "NO DAMAGE"
+          },
+          {
+            "el": "Καμία φθορά",
+            "en": "NO DAMAGE"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά",
+          "en": "CHEMICAL RESISTANCE"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "UA ULA UHA",
+          "UA ULA UHA",
+          "UA ULA UHA"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "RESISTANCE TO STAIN"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          {
+            "el": "Κλάση 5",
+            "en": "Classe 5"
+          },
+          {
+            "el": "Κλάση 5",
+            "en": "Classe 5"
+          },
+          {
+            "el": "Κλάση 5",
+            "en": "Classe 5"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη φωτιά",
+          "en": "FIRE RESISTANCE"
+        },
+        "norm": "EN 13501 - 1",
+        "values": [
+          {
+            "el": "Κλάση A1 - A1 FL",
+            "en": "CLASSE A1 - A1 FL"
+          },
+          {
+            "el": "Κλάση A1 - A1 FL",
+            "en": "CLASSE A1 - A1 FL"
+          },
+          {
+            "el": "Κλάση A1 - A1 FL",
+            "en": "CLASSE A1 - A1 FL"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "SLIP RESISTANCE"
+        },
+        "norm": "DIN 51130",
+        "values": [
+          "R10",
+          "R11",
+          "R11"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "SLIP RESISTANCE"
+        },
+        "norm": "DIN 51097",
+        "values": [
+          "A",
+          "A+B+C",
+          "A+B+C"
+        ]
+      },
+      {
+        "label": {
+          "el": "Σταθερότητα χρωμάτων στο φως και στην υπεριώδη ακτινοβολία",
+          "en": "COLOUR STABILITY ON EXPOSURE TO LIGHT AND UV RAYS"
+        },
+        "norm": "DIN 51094",
+        "values": [
+          {
+            "el": "Συμμορφώνεται με το πρότυπο, χωρίς μεταβολή",
+            "en": "COMPLIES WITH STANDARD, NO VARIATION"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο, χωρίς μεταβολή",
+            "en": "COMPLIES WITH STANDARD, NO VARIATION"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο, χωρίς μεταβολή",
+            "en": "COMPLIES WITH STANDARD, NO VARIATION"
+          }
+        ],
+        "span": true
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Les Bois",
+        "en": "Les Bois catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Kronos 2 ceramiche S.p.A.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Les Bois",
+        "en": "Les Bois technical characteristics"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Kronos 2 ceramiche S.p.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

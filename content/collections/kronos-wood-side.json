@@ -1,0 +1,506 @@
+{
+  "id": "kronos-wood-side",
+  "slug": "kronos-wood-side",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Kronos Ceramiche, WOOD side, technical sheet (PDF)",
+      "file": "scraping/KRONOS/WOOD-SIDE/documents/technical-features.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/09/Woodside.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, website",
+      "file": null,
+      "url": "https://kronosceramiche.com/collections/wood-side/",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "unknown": [
+    "No designer or year is printed.",
+    "No price, stock or delivery data is shown.",
+    "The page links no catalogue: the codes, sizes and thicknesses are the website's alone and could not be checked against a printed code table.",
+    "The introduction speaks of «Four essences», «Three planks» and «Three sizes to dress the outdoor spaces»; the website lists two colours, Oak and Nut, and the sizes shown.",
+    "The settings photographs print no captions and name no colour, so no photograph is tied to a colour or a size.",
+    "The technical table was read on the rendered technical sheet; its rows printed «CONF» in every column and its SKE 2.0 raised-floor rows are not shown. The sheet prints no thickness.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Kronos Ceramiche, Wood Side collection page (en): the first two sentences of its introduction, the second shortened («high» and «offering a durable, versatile, innovative and unique charm product» trimmed); the summary from the second) and awaits the owner's review."
+  ],
+  "name": "Wood Side",
+  "brand": "kronos",
+  "category": "tiles",
+  "sub": "wood",
+  "summary": {
+    "el": "Πορσελανάτο όψης ξύλου για χώρους χωρίς όρια ανάμεσα σε εξωτερικό και εσωτερικό.",
+    "en": "Wood-look porcelain stoneware for a space with no boundaries between outdoors and indoors."
+  },
+  "intro": {
+    "el": "Οι σαφείς διαχωρισμοί ανάμεσα στους χώρους γίνονται λιγότερο ευδιάκριτοι, τα περιβάλλοντα συνδέονται μεταξύ τους και ο εξωτερικός χώρος συναντά τον εσωτερικό και αντίστροφα. Η συλλογή WOOD SIDE προτείνει τον χώρο χωρίς όρια ανάμεσα σε εξωτερικό και εσωτερικό, με τις φυσικές ακανονιστίες του ξύλου σε συνδυασμό με τις επιδόσεις του πορσελανάτου.",
+    "en": "The clear-cut separations between the spaces are becoming less distinct, the environments are linked together and the outdoor blends into the indoor and viceversa. WOOD SIDE collection proposes the space with no boundaries between outdoors and indoors with the natural irregularities of wood combined with the performance of porcelain stoneware."
+  },
+  "facts": [
+    {
+      "el": "2 χρώματα",
+      "en": "2 colours"
+    },
+    {
+      "el": "9 mm και 20 mm",
+      "en": "9 mm and 20 mm"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "26,5x180 - 10 1/2\"x72\" · 20x120 - 8\"x48\" · 20x120 - 8\"x48\" Grip · 26,5x180 - 10 1/2\"x72\" Grip · 40x120 - 16\"x48\" Grip"
+    }
+  ],
+  "colours": [
+    {
+      "id": "oak",
+      "name": "Oak",
+      "swatch": "/media/kronos/wood-side/oak-1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "nut",
+      "name": "Nut",
+      "swatch": "/media/kronos/wood-side/nut-1.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [],
+  "formats": {
+    "_": [
+      {
+        "format": "26,5x180 - 10 1/2\"x72\"",
+        "thickness": 9,
+        "codes": {
+          "oak": "6506",
+          "nut": "6508"
+        }
+      },
+      {
+        "format": "20x120 - 8\"x48\"",
+        "thickness": 9,
+        "codes": {
+          "oak": "6511",
+          "nut": "6513"
+        }
+      },
+      {
+        "format": "20x120 - 8\"x48\" Grip",
+        "thickness": 9,
+        "codes": {
+          "oak": "6591",
+          "nut": "6593"
+        }
+      },
+      {
+        "format": "26,5x180 - 10 1/2\"x72\" Grip",
+        "thickness": 20,
+        "codes": {
+          "oak": "8054",
+          "nut": "8055"
+        }
+      },
+      {
+        "format": "20x120 - 8\"x48\" Grip",
+        "thickness": 20,
+        "codes": {
+          "oak": "6681",
+          "nut": "6683"
+        }
+      },
+      {
+        "format": "40x120 - 16\"x48\" Grip",
+        "thickness": 20,
+        "codes": {
+          "oak": "6651",
+          "nut": "6653"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {},
+  "applications": [],
+  "thickness": [
+    9,
+    20
+  ],
+  "formatGroups": [
+    "tile"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/kronos/wood-side/woodside-4.webp",
+      "width": 1600,
+      "height": 886,
+      "alt": {
+        "el": "Μπάνιο με ελεύθερη μπανιέρα και τζαμαρία προς κήπο, με δάπεδο Wood Side σε σανίδες όψης ξύλου και τοίχο πίσω από την μπανιέρα σε λωρίδες όψης ξύλου",
+        "en": "A bathroom with a freestanding bath and a glass wall onto a garden, its floor in Wood Side wood-look planks and the wall behind the bath in wood-look strips"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/kronos/wood-side/woodside-1.webp",
+      "width": 1350,
+      "height": 900,
+      "alt": {
+        "el": "Υπαίθριο κατάστρωμα με ξαπλώστρες δίπλα σε πισίνα υπερχείλισης ανάμεσα σε δέντρα, με δάπεδο Wood Side σε μακριές σανίδες όψης ξύλου",
+        "en": "An outdoor deck with sun loungers beside an infinity pool among trees, its floor in Wood Side long wood-look planks"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "NAT",
+      "GRIP",
+      "SKE2.0"
+    ],
+    "source": {
+      "el": "Kronos, τεχνικό φύλλο WOOD side, μία σελίδα",
+      "en": "Kronos, technical sheet WOOD side, one page"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Συμμόρφωση με πρότυπα",
+          "en": "COMPLIANCE WITH STANDARDS"
+        },
+        "norm": "",
+        "values": [
+          "UNI EN 14411 G",
+          "UNI EN 14411 G",
+          "UNI EN 14411 G"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ποιότητα επιφάνειας",
+          "en": "SURFACE QUALITY"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο",
+            "en": "COMPLIES WITH STANDARD"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Μέγιστη απόκλιση ευθύτητας σε %",
+          "en": "MAXIMUM STRAIGHTNESS DEVIATION IN %"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Επιτρεπόμενη απόκλιση, σε %, του μέσου πάχους κάθε πλακιδίου από τη διάσταση παραγωγής",
+          "en": "ADMITTED DEVIATION, IN %, OF THE AVERAGE THICKNESS OF EACH TILE FROM THE PRODUCTION DIMENSIONS"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 5%",
+          "± 5%",
+          "± 5%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Μέγιστη απόκλιση ορθογωνιότητας σε %",
+          "en": "MAXIMUM RIGHT-ANGLE DEVIATION IN %"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Επιπεδότητα",
+          "en": "FLATNESS"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,35%",
+          "± 0,35%",
+          "± 0,35%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Μήκος και πλάτος",
+          "en": "LENGTH AND WIDTH"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση",
+          "en": "WATER ABSORPTION"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          "E < = 0,04 %",
+          "E < = 0,04 %",
+          "E < = 0,04 %"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη",
+          "en": "BENDING STRENGTH"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          "53 N/mm²",
+          "53 N/mm²",
+          "53 N/mm²"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κρούση",
+          "en": "IMPACT RESISTANCE"
+        },
+        "norm": "ISO 10545-5",
+        "values": [
+          "0,88",
+          "0,88",
+          "0,88"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε βαθιά τριβή",
+          "en": "RESISTANCE TO DEEP ABRASION"
+        },
+        "norm": "ISO 10545-6",
+        "values": [
+          "<128 mm³",
+          "<128 mm³",
+          "<128 mm³"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Συντελεστής γραμμικής θερμικής διαστολής",
+          "en": "COEFFICIENT OF LINEAR THERMAL-EXPANSION"
+        },
+        "norm": "ISO 10545-8",
+        "values": [
+          "α=7x10⁻⁶/°C⁻¹",
+          "α=7x10⁻⁶/°C⁻¹",
+          "α=7x10⁻⁶/°C⁻¹"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "THERMAL SHOCK RESISTANCE"
+        },
+        "norm": "ISO 10545-9",
+        "values": [
+          {
+            "el": "Καμία φθορά",
+            "en": "NO DAMAGE"
+          },
+          {
+            "el": "Καμία φθορά",
+            "en": "NO DAMAGE"
+          },
+          {
+            "el": "Καμία φθορά",
+            "en": "NO DAMAGE"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "FROST RESISTANCE"
+        },
+        "norm": "ISO 10545-12",
+        "values": [
+          {
+            "el": "Καμία φθορά",
+            "en": "NO DAMAGE"
+          },
+          {
+            "el": "Καμία φθορά",
+            "en": "NO DAMAGE"
+          },
+          {
+            "el": "Καμία φθορά",
+            "en": "NO DAMAGE"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά",
+          "en": "CHEMICAL RESISTANCE"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "UA ULA UHA",
+          "UA ULA UHA",
+          "UA ULA UHA"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "RESISTANCE TO STAIN"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          {
+            "el": "Κλάση 5",
+            "en": "Classe 5"
+          },
+          {
+            "el": "Κλάση 5",
+            "en": "Classe 5"
+          },
+          {
+            "el": "Κλάση 5",
+            "en": "Classe 5"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη φωτιά",
+          "en": "FIRE RESISTANCE"
+        },
+        "norm": "EN 13501 - 1",
+        "values": [
+          {
+            "el": "Κλάση A1 - A1 FL",
+            "en": "CLASSE A1 - A1 FL"
+          },
+          {
+            "el": "Κλάση A1 - A1 FL",
+            "en": "CLASSE A1 - A1 FL"
+          },
+          {
+            "el": "Κλάση A1 - A1 FL",
+            "en": "CLASSE A1 - A1 FL"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "SLIP RESISTANCE"
+        },
+        "norm": "DIN 51130",
+        "values": [
+          "R10",
+          "R11",
+          "R11"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "SLIP RESISTANCE"
+        },
+        "norm": "DIN 51097",
+        "values": [
+          "A",
+          "A+B+C",
+          "A+B+C"
+        ]
+      },
+      {
+        "label": {
+          "el": "Σταθερότητα χρωμάτων στο φως και στην υπεριώδη ακτινοβολία",
+          "en": "COLOUR STABILITY ON EXPOSURE TO LIGHT AND UV RAYS"
+        },
+        "norm": "DIN 51094",
+        "values": [
+          {
+            "el": "Συμμορφώνεται με το πρότυπο, χωρίς μεταβολή",
+            "en": "COMPLIES WITH STANDARD, NO VARIATION"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο, χωρίς μεταβολή",
+            "en": "COMPLIES WITH STANDARD, NO VARIATION"
+          },
+          {
+            "el": "Συμμορφώνεται με το πρότυπο, χωρίς μεταβολή",
+            "en": "COMPLIES WITH STANDARD, NO VARIATION"
+          }
+        ],
+        "span": true
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Wood Side",
+        "en": "Wood Side technical characteristics"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Kronos 2 ceramiche S.p.A.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

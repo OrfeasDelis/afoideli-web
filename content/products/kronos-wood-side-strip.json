@@ -1,0 +1,122 @@
+{
+  "id": "kronos-wood-side-strip",
+  "slug": "kronos-wood-side-strip",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Kronos Ceramiche, WOOD side, technical sheet (PDF)",
+      "file": "scraping/KRONOS/WOOD-SIDE/documents/technical-features.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/09/Woodside.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, website",
+      "file": null,
+      "url": "https://kronosceramiche.com/collections/wood-side/",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Strip",
+  "brand": "kronos",
+  "collection": "kronos-wood-side",
+  "category": "tiles",
+  "type": {
+    "el": "Λωρίδα",
+    "en": "Strip"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "10x60 - 4\"x24\"",
+      "thickness": 9,
+      "codes": {
+        "oak": "6611",
+        "nut": "6613"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "oak",
+      "name": "Oak",
+      "swatch": "/media/kronos/wood-side/oak-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "6611",
+        "en": "6611"
+      },
+      "image": 0
+    },
+    {
+      "id": "nut",
+      "name": "Nut",
+      "swatch": "/media/kronos/wood-side/nut-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "6613",
+        "en": "6613"
+      },
+      "image": 1
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "10x60 - 4\"x24\""
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/kronos/kronos-wood-side-strip/6611-3.webp",
+      "width": 900,
+      "height": 150,
+      "alt": {
+        "el": "Strip Oak, λωρίδα",
+        "en": "Strip Oak, strip"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-wood-side-strip/6613-3.webp",
+      "width": 900,
+      "height": 150,
+      "alt": {
+        "el": "Strip Nut, λωρίδα",
+        "en": "Strip Nut, strip"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/kronos/kronos-wood-side-strip/6611-3.webp",
+      "width": 900,
+      "height": 150,
+      "alt": {
+        "el": "Strip Oak, λωρίδα",
+        "en": "Strip Oak, strip"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

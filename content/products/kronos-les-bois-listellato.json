@@ -1,0 +1,175 @@
+{
+  "id": "kronos-les-bois-listellato",
+  "slug": "kronos-les-bois-listellato",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Kronos Ceramiche, LES BOIS WOOD POETRY, catalogue (PDF)",
+      "file": "scraping/KRONOS/LES-BOIS/documents/catalogue.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/04/LES-BOIS.pdf",
+      "page": "PDF page 4",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, LES BOIS, technical sheet (PDF)",
+      "file": "scraping/KRONOS/LES-BOIS/documents/technical-features.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/09/Les-Bois.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, website",
+      "file": null,
+      "url": "https://kronosceramiche.com/collections/les-bois/",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Listellato",
+  "brand": "kronos",
+  "collection": "kronos-les-bois",
+  "category": "tiles",
+  "type": {
+    "el": "Λωρίδα",
+    "en": "Strip"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "15x120 - 6\"x48\"",
+      "thickness": 9,
+      "codes": {
+        "slavonia": "LB091",
+        "bocote": "LB093",
+        "mogano": "LB094",
+        "cobolo": "LB095"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "slavonia",
+      "name": "Slavonia",
+      "swatch": "/media/kronos/les-bois/slavonia-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "LB091",
+        "en": "LB091"
+      },
+      "image": 0
+    },
+    {
+      "id": "bocote",
+      "name": "Bocote",
+      "swatch": "/media/kronos/les-bois/bocote-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "LB093",
+        "en": "LB093"
+      },
+      "image": 1
+    },
+    {
+      "id": "mogano",
+      "name": "Mogano",
+      "swatch": "/media/kronos/les-bois/mogano-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "LB094",
+        "en": "LB094"
+      },
+      "image": 2
+    },
+    {
+      "id": "cobolo",
+      "name": "Cobolo",
+      "swatch": "/media/kronos/les-bois/cobolo-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "LB095",
+        "en": "LB095"
+      },
+      "image": 3
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "15x120 - 6\"x48\""
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/kronos/kronos-les-bois-listellato/lb091-1.webp",
+      "width": 113,
+      "height": 900,
+      "alt": {
+        "el": "Listellato Slavonia, λωρίδα",
+        "en": "Listellato Slavonia, strip"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-les-bois-listellato/lb093-1.webp",
+      "width": 113,
+      "height": 900,
+      "alt": {
+        "el": "Listellato Bocote, λωρίδα",
+        "en": "Listellato Bocote, strip"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-les-bois-listellato/lb094-1.webp",
+      "width": 113,
+      "height": 900,
+      "alt": {
+        "el": "Listellato Mogano, λωρίδα",
+        "en": "Listellato Mogano, strip"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-les-bois-listellato/lb095-1.webp",
+      "width": 113,
+      "height": 900,
+      "alt": {
+        "el": "Listellato Cobolo, λωρίδα",
+        "en": "Listellato Cobolo, strip"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/kronos/kronos-les-bois-listellato/lb091-1.webp",
+      "width": 113,
+      "height": 900,
+      "alt": {
+        "el": "Listellato Slavonia, λωρίδα",
+        "en": "Listellato Slavonia, strip"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

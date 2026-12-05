@@ -1,0 +1,197 @@
+{
+  "id": "kronos-terra-crea-mosaico-7-5x7-5",
+  "slug": "kronos-terra-crea-mosaico-7-5x7-5",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Kronos Ceramiche, TERRA CREA CLAY TEXTURE, catalogue (PDF)",
+      "file": "scraping/KRONOS/TERRA-CREA/documents/catalogue.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2021/09/Terra-Crea.pdf",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, CARATTERISTICHE E PROPRIETÀ - CHARACTERISTICS OR PROPERTIES, technical sheet (PDF)",
+      "file": "scraping/KRONOS/TERRA-CREA/documents/technical-features.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/09/Terra-Crea.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, website",
+      "file": null,
+      "url": "https://kronosceramiche.com/collections/terra-crea/",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Mosaico 7,5x7,5",
+  "brand": "kronos",
+  "collection": "kronos-terra-crea",
+  "category": "tiles",
+  "type": {
+    "el": "Ψηφιδωτό",
+    "en": "Mosaic"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "30x30 - 12\"x12\"",
+      "thickness": 9,
+      "codes": {
+        "calce": "TE111",
+        "corda": "TE113",
+        "limo": "TE112",
+        "pomice": "TE115",
+        "mattone": "TE114"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "calce",
+      "name": "Calce",
+      "swatch": "/media/kronos/terra-crea/calce-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "TE111",
+        "en": "TE111"
+      },
+      "image": 0
+    },
+    {
+      "id": "corda",
+      "name": "Corda",
+      "swatch": "/media/kronos/terra-crea/corda-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "TE113",
+        "en": "TE113"
+      },
+      "image": 1
+    },
+    {
+      "id": "limo",
+      "name": "Limo",
+      "swatch": "/media/kronos/terra-crea/limo-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "TE112",
+        "en": "TE112"
+      },
+      "image": 2
+    },
+    {
+      "id": "pomice",
+      "name": "Pomice",
+      "swatch": "/media/kronos/terra-crea/pomice-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "TE115",
+        "en": "TE115"
+      },
+      "image": 3
+    },
+    {
+      "id": "mattone",
+      "name": "Mattone",
+      "swatch": "/media/kronos/terra-crea/mattone-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "TE114",
+        "en": "TE114"
+      },
+      "image": 4
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "30x30 - 12\"x12\""
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/kronos/kronos-terra-crea-mosaico-7-5x7-5/te111-1.webp",
+      "width": 909,
+      "height": 900,
+      "alt": {
+        "el": "Mosaico 7,5x7,5 Calce, ψηφιδωτό",
+        "en": "Mosaico 7,5x7,5 Calce, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-terra-crea-mosaico-7-5x7-5/te113-1.webp",
+      "width": 909,
+      "height": 900,
+      "alt": {
+        "el": "Mosaico 7,5x7,5 Corda, ψηφιδωτό",
+        "en": "Mosaico 7,5x7,5 Corda, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-terra-crea-mosaico-7-5x7-5/te112-1.webp",
+      "width": 909,
+      "height": 900,
+      "alt": {
+        "el": "Mosaico 7,5x7,5 Limo, ψηφιδωτό",
+        "en": "Mosaico 7,5x7,5 Limo, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-terra-crea-mosaico-7-5x7-5/te115-1.webp",
+      "width": 909,
+      "height": 900,
+      "alt": {
+        "el": "Mosaico 7,5x7,5 Pomice, ψηφιδωτό",
+        "en": "Mosaico 7,5x7,5 Pomice, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-terra-crea-mosaico-7-5x7-5/te114-1.webp",
+      "width": 909,
+      "height": 900,
+      "alt": {
+        "el": "Mosaico 7,5x7,5 Mattone, ψηφιδωτό",
+        "en": "Mosaico 7,5x7,5 Mattone, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/kronos/kronos-terra-crea-mosaico-7-5x7-5/te111-1.webp",
+      "width": 909,
+      "height": 900,
+      "alt": {
+        "el": "Mosaico 7,5x7,5 Calce, ψηφιδωτό",
+        "en": "Mosaico 7,5x7,5 Calce, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

@@ -1,0 +1,129 @@
+{
+  "id": "kronos-les-bois-versailles",
+  "slug": "kronos-les-bois-versailles",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Kronos Ceramiche, LES BOIS WOOD POETRY, catalogue (PDF)",
+      "file": "scraping/KRONOS/LES-BOIS/documents/catalogue.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2024/04/LES-BOIS.pdf",
+      "page": "PDF page 4",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, LES BOIS, technical sheet (PDF)",
+      "file": "scraping/KRONOS/LES-BOIS/documents/technical-features.pdf",
+      "url": "https://kronosceramiche.com/src/uploads/sites/3/2022/09/Les-Bois.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "label": "Kronos Ceramiche, website",
+      "file": null,
+      "url": "https://kronosceramiche.com/collections/les-bois/",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Versailles",
+  "brand": "kronos",
+  "collection": "kronos-les-bois",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "80x80 - 32\"x32\"",
+      "thickness": 9,
+      "codes": {
+        "slavonia": "LB036",
+        "mogano": "LB039"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "slavonia",
+      "name": "Slavonia",
+      "swatch": "/media/kronos/les-bois/slavonia-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "LB036",
+        "en": "LB036"
+      },
+      "image": 0
+    },
+    {
+      "id": "mogano",
+      "name": "Mogano",
+      "swatch": "/media/kronos/les-bois/mogano-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "LB039",
+        "en": "LB039"
+      },
+      "image": 1
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "80x80 - 32\"x32\""
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/kronos/kronos-les-bois-versailles/lb036-1.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Versailles Slavonia, διακοσμητικό",
+        "en": "Versailles Slavonia, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/kronos/kronos-les-bois-versailles/lb039-1.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Versailles Mogano, διακοσμητικό",
+        "en": "Versailles Mogano, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/kronos/kronos-les-bois-versailles/lb036-1.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Versailles Slavonia, διακοσμητικό",
+        "en": "Versailles Slavonia, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}
