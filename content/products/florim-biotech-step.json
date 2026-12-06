@@ -64,8 +64,7 @@
         "crema-stone-matte-naturale": "779032",
         "lapis-greige-matte-naturale": "779033",
         "serizzo-stone-matte-naturale": "779034",
-        "soap-stone-matte-soft": "779035",
-        "stonewood-matte-soft": "779036"
+        "soap-stone-matte-soft": "779035"
       }
     }
   ],
@@ -121,20 +120,6 @@
       "note": {
         "el": "779035",
         "en": "779035"
-      },
-      "group": {
-        "el": "Matte Soft",
-        "en": "Matte Soft"
-      }
-    },
-    {
-      "id": "stonewood-matte-soft",
-      "name": "Stonewood",
-      "swatch": "/media/florim/biotech/779023.webp",
-      "status": "documented",
-      "note": {
-        "el": "779036",
-        "en": "779036"
       },
       "group": {
         "el": "Matte Soft",

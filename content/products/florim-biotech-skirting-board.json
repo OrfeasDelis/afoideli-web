@@ -64,7 +64,6 @@
         "crema-stone": "779580",
         "lapis-greige": "779581",
         "serizzo-stone": "779582",
-        "soap-stone": "779583",
         "stonewood": "779584"
       }
     }
@@ -99,16 +98,6 @@
       "note": {
         "el": "779582",
         "en": "779582"
-      }
-    },
-    {
-      "id": "soap-stone",
-      "name": "Soap Stone",
-      "swatch": "/media/florim/biotech/778795.webp",
-      "status": "documented",
-      "note": {
-        "el": "779583",
-        "en": "779583"
       }
     },
     {
