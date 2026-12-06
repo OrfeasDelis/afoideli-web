@@ -45,7 +45,7 @@
   "unknown": [
     "The maker prints no description of this product, so it has no summary line (S-03).",
     "Every Skirting Board 6 mm row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
-    "Its rows name no colour of the collection: each finish is named by the variant its row prints («Carbon Ground», «Desert Ground», «Fog Ground», «Outback Ground», «Pumice Ground», «Savannah Ground»). The rows of «Skirting Board 6 mm» print no colour of the collection as the colour list writes it: each title names its row by «Carbon Ground», «Desert Ground», «Fog Ground», «Outback Ground», «Pumice Ground», «Savannah Ground» (collection page data, e.g. «Skirting Carbon Ground - Matte PTV», code 772462). The colour list and the size table print these colours with an underscore («Carbon_Ground»), the special pieces' titles with a space («Carbon Ground»).",
+    "Where a row names no colour of the collection, its finish is named by the variant it prints («Carbon Ground», «Desert Ground», «Fog Ground», «Outback Ground», «Pumice Ground», «Savannah Ground»). The rows of «Skirting Board 6 mm» print no colour of the collection as the colour list writes it: each title names its row by «Carbon Ground», «Desert Ground», «Fog Ground», «Outback Ground», «Pumice Ground», «Savannah Ground» (collection page data, e.g. «Skirting Carbon Ground - Matte PTV», code 772462). The colour list and the size table print these colours with an underscore («Carbon_Ground»), the special pieces' titles with a space («Carbon Ground»).",
     "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
   ],
   "name": "Skirting Board 6 mm",

@@ -45,7 +45,7 @@
   "unknown": [
     "The maker prints no description of this product, so it has no summary line (S-03).",
     "Every Step row prints the same drawing (gradino.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
-    "Its rows name no colour of the collection: each finish is named by the variant its row prints («Pearl Trav»). The rows of «Step» print the colour list's names but for one title, which shortens Pearl Travertine to «Pearl Trav» (collection page data, «Step Pearl Trav - Matte Naturale», code 781360); that finish is named as its title prints it.",
+    "Where a row names no colour of the collection, its finish is named by the variant it prints («Pearl Trav»). The rows of «Step» print the colour list's names but for one title, which shortens Pearl Travertine to «Pearl Trav» (collection page data, «Step Pearl Trav - Matte Naturale», code 781360); that finish is named as its title prints it.",
     "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
   ],
   "name": "Step",

@@ -39,7 +39,7 @@
   "unknown": [
     "The maker prints no description of this product, so it has no summary line (S-03).",
     "Every Step row prints the same drawing (gradino.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
-    "Its rows name no colour of the collection: each finish is named by the variant its row prints («Origines Ombre Doree»). The rows of «Step» print the colour list's names but for Origines Ombre Dorée, whose titles print «Origines Ombre Doree», without the accent (collection page data, «Step Origines Ombre Doree - Glossy», code 770372): those finishes are named as their titles print them.",
+    "Where a row names no colour of the collection, its finish is named by the variant it prints («Origines Ombre Doree»). The rows of «Step» print the colour list's names but for Origines Ombre Dorée, whose titles print «Origines Ombre Doree», without the accent (collection page data, «Step Origines Ombre Doree - Glossy», code 770372): those finishes are named as their titles print them.",
     "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
   ],
   "name": "Step",

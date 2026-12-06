@@ -39,7 +39,7 @@
   "unknown": [
     "The maker prints no description of this product, so it has no summary line (S-03).",
     "Every Step row prints the same drawing (gradino.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
-    "Its rows name no colour of the collection: each finish is named by the variant its row prints («Breche Capraia», «I Marmi Creme»). The rows of «Step» print the colour list's names but for two titles: «Breche Capraia» (collection page data, «Step Breche Capraia - Glossy», code 767592) where the colour list prints «Brèche Capraia», and «I Marmi Creme» («Step I Marmi Creme - Glossy», code 761837) for the colour list's «Étoile Crème»; those finishes are named as their titles print them.",
+    "Where a row names no colour of the collection, its finish is named by the variant it prints («Breche Capraia», «I Marmi Creme»). The rows of «Step» print the colour list's names but for two titles: «Breche Capraia» (collection page data, «Step Breche Capraia - Glossy», code 767592) where the colour list prints «Brèche Capraia», and «I Marmi Creme» («Step I Marmi Creme - Glossy», code 761837) for the colour list's «Étoile Crème»; those finishes are named as their titles print them.",
     "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
   ],
   "name": "Step",

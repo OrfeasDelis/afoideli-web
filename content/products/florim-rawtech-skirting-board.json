@@ -45,7 +45,7 @@
   "unknown": [
     "The maker prints no description of this product, so it has no summary line (S-03).",
     "Every Skirting Board row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
-    "Its rows name no colour of the collection: each finish is named by the variant its row prints («Coal», «Dust», «Mud», «White»). The rows of «Skirting Board» print no colour of the collection as the colour list writes it: each title names its row by «Coal», «Dust», «Mud», «White» (collection page data, e.g. «Skirting Raw Coal - Matte Naturale», code 752217).",
+    "Where a row names no colour of the collection, its finish is named by the variant it prints («Coal», «Dust», «Mud», «White»). The rows of «Skirting Board» print no colour of the collection as the colour list writes it: each title names its row by «Coal», «Dust», «Mud», «White» (collection page data, e.g. «Skirting Raw Coal - Matte Naturale», code 752217).",
     "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
   ],
   "name": "Skirting Board",
