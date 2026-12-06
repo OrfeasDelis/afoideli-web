@@ -1,0 +1,343 @@
+{
+  "id": "wow-design-potters",
+  "slug": "wow-design-potters",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, Potters, catalogue (PDF)",
+      "file": "scraping/WOW/POTTERS/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/03/POTTERS-baja-2.pdf",
+      "page": "PDF pages 2, 4, 7, 17, 19, 20, 21",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, POTTERS PACKING, packing list (PDF)",
+      "file": "scraping/WOW/POTTERS/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/POTTERS_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/potters/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No designer is named: the catalogue's back cover prints «Designed by» over the WOW mark (PDF page 22); no year of design is printed (the catalogue is ©2025 WOW Tiles, S.L.).",
+    "No price, stock or delivery data is shown.",
+    "The page prints no thickness: the 8,5 mm of Potters and the 10,5 mm of Potters Bars are the catalogue's drawings' (PDF page 21); the technical table's Dimensional Features (PDF page 19) prints no thickness. The drawing «Potters Bars» prints «10,5 mm» beside «0.34 in», which does not convert to it: the record states the millimetres as printed.",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes, colours and finishes page (PDF page 4) prints every colour and size the cards print, and no other, with no finish word (the cards print «GLOSS»).",
+    "The uses table also marks «Showers & Steam S.», for which the site has no use.",
+    "The photographs print no captions on the page; the card's living room is printed in the catalogue (PDF page 17) with the caption «Potters Swan / Potters Bars Swan», and the hero's kitchen (PDF page 7) with «Potters Azur / Potters Bars Azur» and «Floor: Contempo Strip Oak (Love Affairs Collection)», which their alt texts follow; the wide photograph (the page's opening photograph) names no colour.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request, which prints no row for Potters Rounded Edge, and in the catalogue (PDF page 20); the record has no field for them. The cards' references (W12, W32, WS3) are printed on no packing sheet: the catalogue prints them as price codes («06. PRICE CODE», PDF page 20: W12 Potters, W32 Potters Bars, WS3 Potters Rounded Edge); the record shows no price data.",
+    "The «Installation» and «Pieces» ZIP files are not collected.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (WOW, Potters collection page (en) and catalogue Potters: the summary from the page's PRODUCT line («WHITE BODY»), the catalogue's technical features («Dry-Pressed ceramic tiles», PDF page 19), the page's paragraph («irregular edges»), the cards' finish («GLOSS») and the uses table («Indoor Wall», «Showers & Steam S.»); the intro is the page's paragraph, printed the same in the catalogue's introduction (PDF page 2): its first sentence trimmed of «unique» and «new», its third as printed; the second («Each piece tells a unique story, reflecting the authenticity of handmade craftsmanship.») and the fourth left out.) and awaits the owner's review."
+  ],
+  "name": "Potters",
+  "brand": "wow-design",
+  "category": "tiles",
+  "sub": null,
+  "summary": {
+    "el": "Κεραμικά πλακάκια λευκής μάζας, ξηρής συμπίεσης, με ακανόνιστες άκρες, σε γυαλιστερό φινίρισμα, για εσωτερικούς τοίχους και ντους.",
+    "en": "Dry-pressed white body ceramic tiles with irregular edges, in gloss, for indoor walls and showers."
+  },
+  "intro": {
+    "el": "Ανακαλύψτε τη συνάντηση του ρουστίκ με το μοντέρνο στη συλλογή Potters. Αναδείξτε την ομορφιά των ακανόνιστων άκρων, εκεί όπου η παράδοση συναντά το σύγχρονο.",
+    "en": "Explore the fusion of rustic and modern in our Potters collection. Celebrate the beauty of irregular edges, where tradition meets modernity."
+  },
+  "facts": [
+    {
+      "el": "8 χρώματα",
+      "en": "8 colours"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "5x25 cm / 2\"x10\" · 12.5x25 cm / 5\"x10\""
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λευκή μάζα",
+        "en": "White body"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "swan",
+      "name": "Swan",
+      "swatch": "/media/wow-design/potters/133172-swan.webp",
+      "status": "documented"
+    },
+    {
+      "id": "agave",
+      "name": "Agave",
+      "swatch": "/media/wow-design/potters/133168-potters-bars-agave.webp",
+      "status": "documented"
+    },
+    {
+      "id": "azur",
+      "name": "Azur",
+      "swatch": "/media/wow-design/potters/133169-potters-bars-azur.webp",
+      "status": "documented"
+    },
+    {
+      "id": "fossil",
+      "name": "Fossil",
+      "swatch": "/media/wow-design/potters/133171-potters-bars-fossil.webp",
+      "status": "documented"
+    },
+    {
+      "id": "forest",
+      "name": "Forest",
+      "swatch": "/media/wow-design/potters/133165-potters-bars-forest.webp",
+      "status": "documented"
+    },
+    {
+      "id": "prusian",
+      "name": "Prusian",
+      "swatch": "/media/wow-design/potters/133166-potters-bars-prusian.webp",
+      "status": "documented"
+    },
+    {
+      "id": "umber",
+      "name": "Umber",
+      "swatch": "/media/wow-design/potters/133170-potters-bars-umber.webp",
+      "status": "documented"
+    },
+    {
+      "id": "wine",
+      "name": "Wine",
+      "swatch": "/media/wow-design/potters/133167-potters-bars-wine.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "gloss",
+      "name": "Gloss",
+      "thickness": [
+        8.5,
+        10.5
+      ]
+    }
+  ],
+  "formats": {
+    "gloss": [
+      {
+        "format": "5x25 cm / 2\"x10\"",
+        "thickness": 8.5,
+        "codes": {
+          "swan": "133180",
+          "agave": "133176",
+          "azur": "133177",
+          "fossil": "133179",
+          "forest": "133173",
+          "prusian": "133174",
+          "umber": "133178",
+          "wine": "133175"
+        }
+      },
+      {
+        "format": "Potters Bars: 12.5x25 cm / 5\"x10\"",
+        "thickness": 10.5,
+        "codes": {
+          "swan": "133172",
+          "agave": "133168",
+          "azur": "133169",
+          "fossil": "133171",
+          "forest": "133165",
+          "prusian": "133166",
+          "umber": "133170",
+          "wine": "133167"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {},
+  "applications": [
+    "wall"
+  ],
+  "thickness": [
+    8.5,
+    10.5
+  ],
+  "formatGroups": [
+    "tile",
+    "brick"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/potters/0001-amb12-potters-swan-potters-bars-swan.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Σαλόνι με τζάκι: ο τοίχος σε πλακάκια Potters Swan σε όρθια τοποθέτηση, ο καμπύλος θόλος του τζακιού και ο πάγκος μπροστά του σε Potters Bars Swan",
+        "en": "A living room with a fireplace: its wall in Potters Swan tiles laid upright, the fireplace's curved hood and the bench before it clad in Potters Bars Swan"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "hero": {
+      "src": "/media/wow-design/potters/0005-amb08-potters-azur-potters-bars-azur.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Κουζίνα με καμπύλη νησίδα και δερμάτινα σκαμπό: ο τοίχος και η πλάτη σε πλακάκια Potters Azur σε όρθια τοποθέτηση, η νησίδα επενδυμένη με Potters Bars Azur και το δάπεδο σε Contempo Strip Oak",
+        "en": "A kitchen with a curved island and leather bar stools: its wall and splashback in Potters Azur tiles laid upright, the island clad in Potters Bars Azur and the floor in Contempo Strip Oak"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "wide": {
+      "src": "/media/wow-design/potters/potters-web-1-scaled.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "Πάνελ με πλακάκια Potters και Potters Bars σε οκτώ χρώματα και διάφορα μοτίβα τοποθέτησης, πάνω σε ξύλινη βάση",
+        "en": "Panels of Potters and Potters Bars tiles in eight colours and several laying patterns, standing on a wooden plinth"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "technical": {
+    "columns": [
+      "Potters"
+    ],
+    "source": {
+      "el": "WOW, κατάλογος Potters, σελίδα PDF 19 (σελίδα 34 του καταλόγου)",
+      "en": "WOW, catalogue Potters, PDF page 19 (catalogue page 34)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Χαρακτηριστικά διαστάσεων",
+          "en": "Dimensional Features"
+        },
+        "norm": "UNE-EN ISO 10545-2:2019",
+        "values": [
+          "Potters 48,5 mm +/- 0,75 mm x 248,5 mm +/- 1,20 mm; Potters Bars 124,0 mm +/- 0,75 mm x 249,0 mm +/- 1,20 mm"
+        ]
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση",
+          "en": "Water absorption"
+        },
+        "norm": "UNE-EN ISO 10545-3:2018",
+        "values": [
+          "Eb>10%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη και φορτίο θραύσης",
+          "en": "Modulus of rupture and breaking strength"
+        },
+        "norm": "UNE-EN ISO 10545-4:2019",
+        "values": [
+          "≥ 12 N/mm2; ≥ 600 N"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη ρηγμάτωση του υαλώματος",
+          "en": "Crazing resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης",
+          "en": "Household products resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "values": [
+          "GA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά",
+          "en": "Chemical resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "values": [
+          "GHA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Stain resistance"
+        },
+        "norm": "UNE-EN ISO 10545-14:2017",
+        "values": [
+          {
+            "el": "Κλάση 5",
+            "en": "Class 5"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Διαφοροποίηση απόχρωσης",
+          "en": "Tone variation"
+        },
+        "norm": "-",
+        "values": [
+          "V4"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Potters",
+        "en": "Potters catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Συσκευασία Potters",
+        "en": "Potters packing"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}
