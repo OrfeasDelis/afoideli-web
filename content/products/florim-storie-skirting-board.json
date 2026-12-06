@@ -1,0 +1,150 @@
+{
+  "id": "florim-storie-skirting-board",
+  "slug": "florim-storie-skirting-board",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Florim, Storie - Author's Book, catalogue (PDF)",
+      "file": "scraping/FLORIM/STORIE/raw/documents/CEDIT_libro-autore-STORIE_2021.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e302ab4d-0312-4981-a6f5-01726bb299e3/pdf/CEDIT_libro-autore-STORIE_2021.pdf",
+      "page": "PDF page 54",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, STORIE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/STORIE/raw/documents/2090 - EN - STORIE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/235515eb-c14d-4252-8f47-1b1459389a59/pdf/2090%20-%20EN%20-%20STORIE%20-%20Technical%20Features.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, Storie - Warnings - decors, document (PDF)",
+      "file": "scraping/FLORIM/STORIE/raw/documents/CEDIT_STORIE-Avvertenze.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/aa9e9aa0-4a5a-4426-9250-bfbfef515c6d/pdf/CEDIT_STORIE-Avvertenze.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, LEED Storie, certificate (PDF)",
+      "file": "scraping/FLORIM/STORIE/raw/documents/leed_storie.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4babe074-55ba-41a2-8658-5a8a9c471ac8/pdf/leed_storie.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/storie",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Every Skirting Board row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Skirting Board",
+  "brand": "florim",
+  "collection": "florim-storie",
+  "category": "tiles",
+  "type": {
+    "el": "Σοβατεπί",
+    "en": "Skirting board"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "4,6x60",
+      "thickness": 6,
+      "codes": {
+        "cascina": "752593",
+        "masseria": "752592",
+        "palazzo": "752591"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "cascina",
+      "name": "Cascina",
+      "swatch": "/media/florim/storie/752587-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "752593",
+        "en": "752593"
+      }
+    },
+    {
+      "id": "masseria",
+      "name": "Masseria",
+      "swatch": "/media/florim/storie/752586-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "752592",
+        "en": "752592"
+      }
+    },
+    {
+      "id": "palazzo",
+      "name": "Palazzo",
+      "swatch": "/media/florim/storie/752588-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "752591",
+        "en": "752591"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "4,6x60"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-storie-skirting-board/battiscopa.webp",
+      "width": 399,
+      "height": 272,
+      "alt": {
+        "el": "Skirting Board, σοβατεπί",
+        "en": "Skirting Board, skirting board"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-storie-skirting-board/battiscopa.webp",
+      "width": 399,
+      "height": 272,
+      "alt": {
+        "el": "Skirting Board, σοβατεπί",
+        "en": "Skirting Board, skirting board"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

@@ -1,0 +1,286 @@
+{
+  "slug": "florim-storie",
+  "category": "tiles",
+  "sub": null,
+  "options": "colours",
+  "copy": {
+    "summary": {
+      "el": "Μεγάλες πλάκες από λεπτόκοκκο γρες πορσελανάτο με τα σημάδια που αφήνει ο χρόνος στον σοβά και στις ξεθωριασμένες τοιχογραφίες.",
+      "en": "Large slabs of fine porcelain stoneware with the marks left by time on plaster and on faded wall frescoes."
+    },
+    "intro": {
+      "el": "Σχεδιασμένες για την επένδυση εσωτερικών επιφανειών, και σε ορισμένες περιπτώσεις εξωτερικών, οι μεγάλες πλάκες της συλλογής Storie είναι κεραμικά προϊόντα όπου τα μείγματα χρωστικών αποδίδονται σε χρωματικές διαβαθμίσεις με εντυπωσιακό αποτέλεσμα, με μια εκφραστικότητα εμπνευσμένη από το αργό και γοητευτικό ξεθώριασμα του σοβά και των τοιχογραφιών στην παραδοσιακή ιταλική αρχιτεκτονική.",
+      "en": "Designed to cover interior surfaces—and in some cases, exteriors—the large slabs of the Storie collection are ceramic products where pigment blends manifest in chromatic gradations with stunning effects, featuring a visual expressiveness inspired by the slow and fascinating fading over time of plaster and wall decorations in traditional Italian architecture."
+    },
+    "source": "Florim, Storie collection page (en): the summary from its headings («Marks left by time: degraded materials, wear, layering.», «The faded wall fresco, the traces of moisture on the plaster.») and the articles' production type («Fine porcelain stoneware»); the intro is the third paragraph, as printed",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "6 χρώματα",
+      "en": "6 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Σειρά",
+        "en": "Line"
+      },
+      "value": "CEDIT"
+    },
+    {
+      "label": {
+        "el": "Δημιουργός",
+        "en": "Author"
+      },
+      "value": "Giorgia Zanellato & Daniele Bortotto"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο",
+        "en": "Fine porcelain stoneware"
+      }
+    }
+  ],
+  "glossary": {
+    "Matte - Naturale": "Ματ - Naturale",
+    "Lenght and with: deviation of the average size for each tile from the work size": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+    "Thickness: deviation of the average thickness of each tile form the work size thickness": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+    "Straightness: maximum deviation to the corresonding work sizes": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+    "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Surface quality": "Ποιότητα επιφάνειας",
+    "Compliant": "Συμμορφώνεται",
+    "Water absorption, percent mass fraction": "Υδαταπορρόφηση, ποσοστό μάζας",
+    "Average value 0,08%": "Μέση τιμή 0,08%",
+    "Breaking strength in N (thickness < 7.5 mm)": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+    "Average value 1350 N": "Μέση τιμή 1350 N",
+    "Bending strength in N/mm2": "Αντοχή σε κάμψη σε N/mm2",
+    "Average value 52 N/mm2": "Μέση τιμή 52 N/mm2",
+    "Resistance to deep abrasion": "Αντοχή σε βαθιά τριβή",
+    "Average value 140 mm3": "Μέση τιμή 140 mm3",
+    "Thermal shock resistance": "Αντοχή σε θερμικό σοκ",
+    "Resistant": "Ανθεκτικό",
+    "Resistance to staining": "Αντοχή στους λεκέδες",
+    "Class 4": "Κλάση 4",
+    "Resistance to low concentrations of acids and alkali": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+    "Resistance to high concentrations of acids and alkali": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων",
+    "Resistance to household chemicals and swimming pool salts": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+    "Frost resistance": "Αντοχή στον παγετό",
+    "Release of hazardous substances": "Έκλυση επικίνδυνων ουσιών",
+    "Dynamic coefficient of friction": "Δυναμικός συντελεστής τριβής",
+    "≥ 0,42 wet": "≥ 0,42 σε υγρή κατάσταση",
+    "Shod ramp slipperiness": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα"
+  },
+  "surfaces": [
+    {
+      "name": "Matte - R9",
+      "id": "matte-r9",
+      "codeKey": "{colour}"
+    }
+  ],
+  "optionImages": [
+    {
+      "option": "Cascina",
+      "image": "raw/images/products/Cascina/752587_01.jpg",
+      "surfaces": [
+        "Matte - R9"
+      ],
+      "proof": "Collection page data: the colour card «Cascina» shows this photograph, titled «Storie Cascina 120X120 Naturale 752587»; it is the photograph of article 752587 («Cascina 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte - R9 code of Cascina. Checked by build_florim.py."
+    },
+    {
+      "option": "Palazzo",
+      "image": "raw/images/products/Palazzo/752588_01.jpg",
+      "surfaces": [
+        "Matte - R9"
+      ],
+      "proof": "Collection page data: the colour card «Palazzo» shows this photograph, titled «Storie Palazzo 60X120 Naturale - 752588»; it is the photograph of article 752588 («Palazzo 60x120 cm - Matte»), the size table's 60x120 cm 6 mm Matte - R9 code of Palazzo. Checked by build_florim.py."
+    },
+    {
+      "option": "Masseria",
+      "image": "raw/images/products/Masseria/752586_01.jpg",
+      "surfaces": [
+        "Matte - R9"
+      ],
+      "proof": "Collection page data: the colour card «Masseria» shows this photograph, titled «Storie Masseria 120X120 Naturale - 752586»; it is the photograph of article 752586 («Masseria 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte - R9 code of Masseria. Checked by build_florim.py."
+    },
+    {
+      "option": "Castello",
+      "image": "raw/images/products/Castello/752137_01.jpg",
+      "surfaces": [
+        "Matte - R9"
+      ],
+      "proof": "Collection page data: the colour card «Castello» shows this photograph, titled «Storie Castello 120X240 Naturale - 752137»; it is the photograph of article 752137 («Castello 120x240 cm - Matte»), the size table's 120x240 cm 6 mm Matte - R9 code of Castello. Checked by build_florim.py."
+    },
+    {
+      "option": "Villa",
+      "image": "raw/images/products/Villa/752139_01.jpg",
+      "surfaces": [
+        "Matte - R9"
+      ],
+      "proof": "Collection page data: the colour card «Villa» shows this photograph, titled «Storie Villa 120X240 Naturale - 752139»; it is the photograph of article 752139 («Villa 120x240 cm - Matte»), the size table's 120x240 cm 6 mm Matte - R9 code of Villa. Checked by build_florim.py."
+    },
+    {
+      "option": "Casale",
+      "image": "raw/images/products/Casale/752138_01.jpg",
+      "surfaces": [
+        "Matte - R9"
+      ],
+      "proof": "Collection page data: the colour card «Casale» shows this photograph, titled «Storie Casale 120X240 Naturale 752138»; it is the photograph of article 752138 («Casale 120x240 cm - Matte»), the size table's 120x240 cm 6 mm Matte - R9 code of Casale. Checked by build_florim.py."
+    }
+  ],
+  "applications": [
+    {
+      "from": "Wall application (CEDIT_libro-autore-STORIE_2021.pdf, PDF page 54)",
+      "as": [
+        "wall"
+      ]
+    },
+    {
+      "from": "Floor application (CEDIT_libro-autore-STORIE_2021.pdf, PDF page 54)",
+      "as": [
+        "floor"
+      ]
+    }
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "file": "raw/images/settings/2090_001.jpg",
+      "alt": {
+        "el": "Καθιστικό με ψηλό παράθυρο, πολυθρόνα και καναπέ, ένας τοίχος σε Storie Villa 120x240 cm Matte, το δάπεδο σε Palazzo 120x240 cm Matte",
+        "en": "A living room with a tall window, an armchair and a sofa, a wall in Storie Villa 120x240 cm Matte, the floor in Palazzo 120x240 cm Matte"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "raw/images/settings/2090_013.jpg",
+      "alt": {
+        "el": "Υπνοδωμάτιο με ταπετσαρισμένο κρεβάτι, γραφείο και στρογγυλό χαμηλό τραπέζι, οι τοίχοι σε Storie Castello 120x240 cm Matte, το δάπεδο σε Cascina 120x120 cm Matte",
+        "en": "A bedroom with an upholstered bed, a desk and a round low table, the walls in Storie Castello 120x240 cm Matte, the floor in Cascina 120x120 cm Matte"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [
+    {
+      "document": "raw/documents/CEDIT_libro-autore-STORIE_2021.pdf",
+      "label": {
+        "el": "Κατάλογος Storie",
+        "en": "Storie catalogue"
+      }
+    },
+    {
+      "document": "raw/documents/2090 - EN - STORIE - Technical Features.pdf",
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Storie (αγγλικά)",
+        "en": "Storie technical features (English)"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "Florim, STORIE - Technical Features: σελίδα 1, 6 mm (MATTE)",
+      "en": "Florim, STORIE - Technical Features: page 1, 6 mm (MATTE)"
+    },
+    "columns": [
+      {
+        "heading": "6 mm",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "MATTE"
+          ]
+        }
+      }
+    ]
+  },
+  "decorProducts": {
+    "by": "family",
+    "types": {
+      "Skirting Board": {
+        "el": "Σοβατεπί",
+        "en": "Skirting board"
+      }
+    },
+    "imageMode": "isolated",
+    "proof": "The page data gives each decor article its own photograph, titled with the article's colour, size and code, collected as the row's image; checked for every decor row by build_florim.py.",
+    "shared": {
+      "Skirting Board": "Every Skirting Board row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it."
+    }
+  },
+  "leftOut": {
+    "collection.author": "The CEDIT author the page names for the collection; the record's designer key fact is the page's designer, and the copy may name the author.",
+    "collection.brandLine": "The page prints the collection under one of Florim's design lines; the record names the brand only.",
+    "collection.code": "Florim's collection code, printed in the page data and in the technical sheet's file name; no visitor needs it.",
+    "collection.articles": "One entry per code as the page data prints it (title, internal name, description, size and inch size, thickness, surface, edge, production type, photograph, number of photographs), kept for checking; the size and decor rows carry the codes.",
+    "collection.technicalSheets": "Each technical sheet page's header as printed (title, thickness and inch, production type, edge, the standard's heading line, the result columns, the notes under the table); its rows are collection.technical.",
+    "collection.sharedDocuments": "The documents the page prints for Florim's whole range or design line (the design line's organizer, the outdoor system catalogues, the technical guide, company certificates), saved once under _SHARED: not this collection's own, so neither a source nor a download.",
+    "collection.webLinks": "The page's certification links that are web pages (UL, CSTB, NSF listings), not files: not collected.",
+    "collection.awards": "The page prints award and certification logos; the content rules keep prize claims off the record.",
+    "collection.videos": "The page's videos (YouTube), not collected.",
+    "collection.colours[].group": "The colour list's heading a colour sits under; each colour is one option of the record.",
+    "collection.colours[].colourPage": "Florim's own page for the colour; the record links the collection page.",
+    "collection.colours[].previewTitle": "The title of the colour card's photograph in Florim's media library, which proves the tie (optionImages).",
+    "collection.sizes[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.sizes[].edge": "The edge each row prints, as the page's size table does; the record states it in its facts where every row prints one.",
+    "collection.sizes[].productionType": "The production type each row prints; the record states it in its key facts.",
+    "collection.decors[].title": "The row's title as the page data prints it; the row's name is the title, or the short name where two rows of a family print one title.",
+    "collection.decors[].kind": "Whether a row is a decor or a special piece, as the page's tabs print it; each family's product names its type.",
+    "collection.decors[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.decors[].colour": "The row's colour as the page data gives it («Mix» for a decor in several colours); the finish is named by what the row's title prints.",
+    "collection.decors[].articleName": "Florim's internal article name (a decor's short name), kept for checking.",
+    "collection.decors[].description": "The page data's Italian description of a special piece, kept for checking.",
+    "collection.technical[].thickness": "The thickness the sheet's page is printed for; the column headings name it.",
+    "collection.technical[].class": "The tile class a dimensional row is printed for (Squadrato ISO 13006); not shown.",
+    "collection.technical[].requirement": "The standard's requirement column is not shown: the table shows the declared values only.",
+    "collection.technical[].requirementMm": "The standard's requirement in mm, of the dimensional rows; not shown.",
+    "collection.images[].title": "The file's title in Florim's media library, used to prove the ties.",
+    "collection.images[].codes": "The article codes whose photograph this is; the colour cards and decor rows tie their own.",
+    "collection.images[].family": "The family a decor photograph or special-piece drawing belongs to; the decor products show it.",
+    "collection.images[].note": "Where on the page the photograph is (the cover, the gallery, beside the text).",
+    "collection.images[].shown": "Florim's list of the products each setting photograph shows; the alt texts of the chosen photographs name only these."
+  },
+  "enquiry": [
+    "samples",
+    "info"
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «CEDIT» line: by the owner's ruling of 6 December 2026 the record is filed under the brand Florim and names CEDIT as its line, as a key fact («Σειρά / Line»); there is no CEDIT brand record.",
+    "The page prints award and certification logos; the record does not list them.",
+    "The page names «Giorgia Zanellato & Daniele Bortotto» as the collection's authors, stated as a key fact («Δημιουργός / Author») as printed; it names no designer.",
+    "Every code of the page is printed in the catalogue (Storie's author's book) on its size table, PDF page 54, with the colour and size the page gives it; read on the rendered page, since the table prints the sizes as column heads.",
+    "Uses: wall and floor from the catalogue's size table (PDF page 54), whose legend prints «Wall application» and «Floor application» and marks every row for both. The page says the slabs are designed for interiors «and in some cases, exteriors» without saying which: the record lists no outdoor use.",
+    "The technical table is the sheet's (STORIE - Technical Features: one 6 mm page, one column).",
+    "A photograph names a product only where Florim's list for that photograph names it: the card's living room Villa and Palazzo 120x240 cm (752139, 752142); the head's bedroom Castello 120x240 cm (752137) and Cascina 120x120 cm (752587)."
+  ],
+  "notes": [
+    "Skeleton written by /home/claude/florim/tools/build_florim.py from collected.json: slug, options, surfaces, option images (each colour card's photograph, with the article it shows), the decor and special-piece families (types, shared drawings, variants), the technical columns and blank cells, downloads and leftOut are mechanical; the rest needs a reader (TODO).",
+    "formatGroups proposed from the printed sizes: «slab» where both sides are 120 cm or more (Florim's Glam Luxe and SensiTerre), «small» to 20 cm, «brick» for strips to 60 cm at least 2.5 times as long as wide, «tile» otherwise.",
+    "Every size row prints the edge ['Rectified (single caliber)*']; production types by thickness: {'Fine porcelain stoneware': ['6 mm', '6 mm', '6 mm']}.",
+    "Batch e, 2026-12-06: the 23 setting photographs seen on per/STORIE/contact.jpg and the two chosen at 700 px; hero the page's cover (2090_013.jpg, a bedroom), card 2090_001.jpg (a living room). No band: no setting photograph is at least 1.75 times as wide as tall (the widest are 1.41).",
+    "Batch e: the catalogue cross-check finds every code on the author's book's PDF page 54 but pairs none with its size (rotated column heads); all 15 were read on the rendered page and agree. The warnings sheet (CEDIT_STORIE-Avvertenze.pdf) prints only its heading as text and was not read.",
+    "Batch e: line and author by the owner's ruling of 6 December (CEDIT filed under Florim): key facts «Σειρά / Line: CEDIT» and «Δημιουργός / Author» as the page prints the author; leftOut keeps the tool's reasons for collection.brandLine and collection.author, a mechanical key.",
+    "Batch e: no look («sub»: null): faded plaster and fresco name none of the taxonomy's tile looks."
+  ]
+}
