@@ -133,7 +133,7 @@
     "collection.tagline": "The slogan under the page's name; the copy is selected from the page's paragraphs.",
     "collection.uses": "The uses table as printed (every use, marked or not, its caveats, and the DCOF and PEI rows): the marked uses are the applications; the rest is kept for checking.",
     "collection.links": "The page's other download buttons (Installations and Pieces ZIP files), not downloaded.",
-    "collection.articles": "Every card as the page prints it (group, series, colour, size, finish, code and packing reference, photographs, its packing row), kept for checking; the size rows, decor rows and pieces carry the codes.",
+    "collection.articles": "Every card as the page prints it (group, series, colour, size, finish, code and price code, photographs, its packing row), kept for checking; the size rows, decor rows and pieces carry the codes.",
     "collection.colours[].printed": "Where the page prints the colour: its cards' groups and the filter's swatch.",
     "collection.sizes[].body": "The body the page prints for the size row's group (PORCELAIN BODY, WHITE BODY); the record states it in its facts.",
     "collection.sizes[].group": "The page group a size row comes from, kept for checking.",
@@ -158,7 +158,7 @@
     "The uses table prints «DCOF >0.53», a higher figure than the catalogue's «DCOF >0,50» (PDF page 2): the record shows the catalogue's row as printed and not the page's figure.",
     "The uses table also marks «Showers & Steam S.», for which the site has no use.",
     "The photographs print no captions on the page, and the catalogue's photographs (PDF page 2) none either: the alt texts name the collection's one colour by the collection's name; the pink wall tiles of the card's room are of no collection the page names.",
-    "The page offers no packing sheet: the packing figures (pieces, kg and m² per box, boxes and m² per pallet) are printed in the catalogue offered on request (PDF page 2, «PACKING»); the record has no field for them. The card's reference «W16» is printed beside the size there, after a «$» mark (seen at 300 dpi), the mark the WOW catalogues give their price codes; the record shows no price data.",
+    "The page offers no packing sheet: the packing figures (pieces, kg and m² per box, boxes and m² per pallet) are printed in the catalogue offered on request (PDF page 2, «PACKING»); the record has no field for them. The card's reference in brackets (W16) is WOW's price code, not a packing reference: the page offers no packing sheet, and the catalogue prints it beside the size, after a «$» mark (PDF page 2, seen at 300 dpi), the mark the WOW catalogues give their price codes; the record shows no price.",
     "The «Installations» and «Pieces» ZIP files are not collected.",
     "The catalogue prints the frost-resistance row's norm «UNE-EN ISO 10545-11:1997», the crazing row's; it is shown as printed."
   ],

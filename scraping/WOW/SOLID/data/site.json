@@ -171,7 +171,7 @@
     "collection.uses": "The uses table as printed (every use, marked or not, its caveats, and the DCOF and PEI rows): the marked uses are the applications; the rest is kept for checking.",
     "collection.packing": "The packing sheet's metric table as printed (pieces, kg and m² per box, boxes and m² per pallet): the record has no field for it yet (MAPPING.md proposes one).",
     "collection.links": "The page's other download buttons (Installations and Pieces ZIP files), not downloaded.",
-    "collection.articles": "Every card as the page prints it (group, series, colour, size, finish, code and packing reference, photographs, its packing row), kept for checking; the size rows, decor rows and pieces carry the codes.",
+    "collection.articles": "Every card as the page prints it (group, series, colour, size, finish, code and price code, photographs, its packing row), kept for checking; the size rows, decor rows and pieces carry the codes.",
     "collection.colours[].printed": "Where the page prints the colour: its cards' groups and the filter's swatch.",
     "collection.sizes[].body": "The body the page prints for the size row's group (PORCELAIN BODY, WHITE BODY); the record states it in its facts.",
     "collection.sizes[].group": "The page group a size row comes from, kept for checking.",
@@ -197,7 +197,7 @@
     "The uses table prints «Anti-Slip (DCOF) >0.67 DECOF» (as printed), a higher figure than the catalogue's «DCOF >0,42» (2019): the record shows the catalogue's row as printed and not the page's figure.",
     "The uses table also marks «Showers & Steam S.», for which the site has no use.",
     "The photographs print no captions on the page; the card's room is printed in the catalogue (PDF page 5) with the caption «Wall tiles: Solid S Chalk - 14% / Solid XS Cotto - 86% / Floor tiles: Solid S Cotto - 50% / Solid M Chalk - 50%», and the hero's lounge (PDF page 7) with «Wall tiles: Solid S Moss - 100% / Floor tiles: Solid S Moss - 50% / Chalk - 25% & Basalt - 25%», which their alt texts follow; the wide photograph (the page's opening photograph) names no colour.",
-    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them. The catalogue's own packing table (PDF page 21) prints other kg a box and boxes a pallet than the sheet. The cards' references (W37 to W45) are printed on no packing sheet: the catalogue prints them as price codes, in one order on its sizes page (PDF page 3) and in the reverse on its price-code table (PDF page 21), which the cards follow.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them. The catalogue's own packing table (PDF page 21) prints other kg a box and boxes a pallet than the sheet. The cards' references in brackets (W37 to W45) are WOW's price codes, not packing references: no packing sheet prints them, and the catalogue prints them as price codes, in one order on its sizes page (PDF page 3) and in the reverse on its price-code table (PDF page 21), which the cards follow; the record shows no price.",
     "The «Installations» and «Pieces» ZIP files are not collected."
   ],
   "notes": [

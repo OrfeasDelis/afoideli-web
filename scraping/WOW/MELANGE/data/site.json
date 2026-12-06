@@ -197,7 +197,7 @@
     "collection.uses": "The uses table as printed (every use, marked or not, its caveats, and the DCOF and PEI rows): the marked uses are the applications; the rest is kept for checking.",
     "collection.packing": "The packing sheet's metric table as printed (pieces, kg and m² per box, boxes and m² per pallet): the record has no field for it yet (MAPPING.md proposes one).",
     "collection.links": "The page's other download buttons (Installations and Pieces ZIP files), not downloaded.",
-    "collection.articles": "Every card as the page prints it (group, series, colour, size, finish, code and packing reference, photographs, its packing row), kept for checking; the size rows, decor rows and pieces carry the codes.",
+    "collection.articles": "Every card as the page prints it (group, series, colour, size, finish, code and price code, photographs, its packing row), kept for checking; the size rows, decor rows and pieces carry the codes.",
     "collection.colours[].printed": "Where the page prints the colour: its cards' groups and the filter's swatch.",
     "collection.sizes[].body": "The body the page prints for the size row's group (PORCELAIN BODY, WHITE BODY); the record states it in its facts.",
     "collection.sizes[].group": "The page group a size row comes from, kept for checking.",
@@ -222,7 +222,7 @@
     "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes and colours page (PDF page 4) prints the size and every colour the cards print, Khaki and Khaki Sea as «Kahki» and «Kakhi Sea», and no finish word: the finish «MATT» is the cards'.",
     "The uses table also marks «Showers & Steam S.», for which the site has no use.",
     "The photographs print no captions on the page; the card's café is printed in the catalogue (PDF page 4) captioned «Melange Lake 20%, Lake Talc 20%, Talc 20%, Talc Rose 20% & Rose 20%», and the hero's lounge (PDF page 9) captioned «Melange Rose 25%, Talc Rose 25% & Talc 50%», which their alt texts follow; the wide photograph (the page's opening photograph) names no colour.",
-    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them. The cards' references (W12) are printed on no packing sheet: the catalogue prints W12 as the model's price code (PDF page 16, «05. PRICE CODE / CODIGO TARIFA»), and the record shows no price data.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them. The cards' reference in brackets (W12) is WOW's price code, not a packing reference: no packing sheet prints it, and the catalogue prints it as the model's price code (PDF page 16, «05. PRICE CODE / CODIGO TARIFA»); the record shows no price.",
     "The «Installation» and «Pieces» ZIP files are not collected.",
     "The catalogue prints the modulus row's cells as «Thinkness ≤ 7,5 mm mínimo 15 N/mm2» and «Thinkness > 7,5 mm mínimo 12 N/mm2» («Thinkness» as printed, the Spanish «mínimo» and a raised 2 in the unit); they are shown as printed, the 2 written inline as in every WOW record."
   ],

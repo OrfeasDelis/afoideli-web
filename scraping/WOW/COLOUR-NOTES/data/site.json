@@ -158,7 +158,7 @@
     "collection.uses": "The uses table as printed (every use, marked or not, its caveats, and the DCOF and PEI rows): the marked uses are the applications; the rest is kept for checking.",
     "collection.packing": "The packing sheet's metric table as printed (pieces, kg and m² per box, boxes and m² per pallet): the record has no field for it yet (MAPPING.md proposes one).",
     "collection.links": "The page's other download buttons (Installations and Pieces ZIP files), not downloaded.",
-    "collection.articles": "Every card as the page prints it (group, series, colour, size, finish, code and packing reference, photographs, its packing row), kept for checking; the size rows, decor rows and pieces carry the codes.",
+    "collection.articles": "Every card as the page prints it (group, series, colour, size, finish, code and price code, photographs, its packing row), kept for checking; the size rows, decor rows and pieces carry the codes.",
     "collection.colours[].printed": "Where the page prints the colour: its cards' groups and the filter's swatch.",
     "collection.sizes[].body": "The body the page prints for the size row's group (PORCELAIN BODY, WHITE BODY); the record states it in its facts.",
     "collection.sizes[].group": "The page group a size row comes from, kept for checking.",
@@ -172,7 +172,7 @@
     "collection.documents[].label": "The button's text on the page; the download is labelled by the sidecar.",
     "collection.documents[].sha256": "The checksum of the downloaded file, kept for checking.",
     "products[].group": "The page group the piece comes from, kept for checking.",
-    "products[].packingRef": "The card's packing reference (WS3), which no packing sheet prints: kept for checking.",
+    "products[].packingRef": "The card's bracketed reference («(W25)»; «(WS3)» on a piece with no article code): WOW's price code, which the catalogues print in their price-code tables and no packing sheet prints; it is not a packing reference. Kept for checking; the record shows no price.",
     "products[].printedWeb": "The card as printed, kept for checking.",
     "products[].images[].colour": "The colour label the piece's card prints («All colours»).",
     "products[].images[].group": "The page group a photograph belongs to.",
@@ -189,7 +189,7 @@
     "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes and colours page (PDF page 4) prints every colour and size the cards print, and no other, and no finish word: the finish «GLOSS» is the cards'.",
     "The uses table also marks «Showers & Steam S.», for which the site has no use.",
     "The photographs print no captions on the page; the card's kitchen is printed in the catalogue (PDF page 16) captioned «CN Indigo / CN Bars Indigo», and the hero's café (PDF page 14) captioned «CN Oat 40,35%, Agata 29,62%, Rosemist 14,19% & Indigo 15,84%», which their alt texts follow; the wide photograph (the page's opening photograph) names no colour.",
-    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them, and the sheet prints no row for the rounded edge. The cards' references (W23, W32, WS3) are printed on no packing sheet: the catalogue prints them beside a «$» mark at each size heading (PDF page 4), and the record shows no price data.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them, and the sheet prints no row for the rounded edge. The cards' references in brackets (W23, W32, WS3) are WOW's price codes, not packing references: no packing sheet prints them, and the catalogue prints them beside a «$» mark at each size heading (PDF page 4); the record shows no price.",
     "The «Installation» and «Pieces» ZIP files are not collected."
   ],
   "notes": [

@@ -163,7 +163,7 @@
     "collection.packing": "The packing sheet's metric table as printed (pieces, kg and m² per box, boxes and m² per pallet): the record has no field for it yet (MAPPING.md proposes one).",
     "collection.links": "The page's other download buttons (Installations and Pieces ZIP files), not downloaded.",
     "collection.video": "The page's looping video, not downloaded.",
-    "collection.articles": "Every card as the page prints it (group, series, colour, size, finish, code and packing reference, photographs, its packing row), kept for checking; the size rows, decor rows and pieces carry the codes.",
+    "collection.articles": "Every card as the page prints it (group, series, colour, size, finish, code and price code, photographs, its packing row), kept for checking; the size rows, decor rows and pieces carry the codes.",
     "collection.colours[].printed": "Where the page prints the colour: its cards' groups and the filter's swatch.",
     "collection.sizes[].body": "The body the page prints for the size row's group (PORCELAIN BODY, WHITE BODY); the record states it in its facts.",
     "collection.sizes[].group": "The page group a size row comes from, kept for checking.",
@@ -188,7 +188,7 @@
     "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes and colours page (PDF page 4) prints every colour and size the cards print, and no other, and no finish word: the finish «MATT» is the cards'.",
     "The uses table also marks «Showers & Steam S.», for which the site has no use.",
     "The photographs print no captions on the page; the card's bathroom is printed in the catalogue (PDF page 14) beside a close view of its floor captioned «Halo XXL Noon 94,2% / Halo S Dawn 5,8%», and the hero's bedroom on the spread of PDF page 7 captioned «Halo XXL Midday Sand 94,2% / Roots S White Gloss 5,8% / Wall: Fayenza & Fayenza Square Deep White (Fayenza Collection)», which their alt texts follow; the wide photograph (the page's opening photograph) names no colour.",
-    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them. The cards' references (W25) are printed on no packing sheet: the catalogue prints W25 as each model's price code (PDF page 16, «05. PRICE CODE / CODIGO TARIFA»), and the record shows no price data.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them. The cards' reference in brackets (W25) is WOW's price code, not a packing reference: no packing sheet prints it, and the catalogue prints it as each model's price code (PDF page 16, «05. PRICE CODE / CODIGO TARIFA»); the record shows no price.",
     "The «Installation» and «Pieces» ZIP files and the page's video are not collected.",
     "The catalogue prints the frost-resistance row's norm «UNE-EN ISO 10545-11:1997», the crazing row's, and «Middday Sand» in the PEI row; both are shown as printed."
   ],
