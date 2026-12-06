@@ -79,6 +79,20 @@ function tilesFiledUnder(look: string): readonly { readonly slug: string; readon
 /** The pages of the tile collections the records file under the terrazzo look, in a language. */
 const terrazzoTiles = (locale: "el" | "en"): readonly string[] => tilesFiledUnder("terrazzo").map(({ slug }) => `${prefix(locale)}/collections/${slug}`);
 
+/**
+ * The pages of the tile collections filed under another look, or none, whose own summary prints «terrazzo» in a language
+ * (Florim's Match-Up, filed under concrete: «a cement effect and a terrazzo effect», «όψη τσιμέντου και όψη terrazzo»).
+ * The search reads a collection's summary, so it finds them by the word as well; which they are is read from the records.
+ */
+function tilesPrintingTerrazzo(locale: "el" | "en"): readonly string[] {
+  const dir = join(process.cwd(), "content", "collections");
+  return readdirSync(dir)
+    .filter((file) => file.endsWith(".json"))
+    .map((file) => JSON.parse(readFileSync(join(dir, file), "utf8")) as { slug?: string; category?: string; sub?: string | null; summary?: Partial<Record<"el" | "en", string>> })
+    .filter((record) => record.category === "tiles" && record.sub !== "terrazzo" && typeof record.slug === "string" && (record.summary?.[locale] ?? "").toLowerCase().includes("terrazzo"))
+    .map((record) => `${prefix(locale)}/collections/${record.slug as string}`);
+}
+
 describe("which collections are which, read from the records", () => {
   it("files Euval Matheria, real terrazzo of marble grits and white cement, under Natural materials' terrazzo", async () => {
     for (const locale of LOCALES) {
@@ -197,18 +211,20 @@ describe("the search", () => {
       .map((entry) => entry.href);
 
   it("finds Matheria, under Natural materials, by terrazzo and by the menu's words for it", async () => {
-    // «terrazzo» also finds the tile collections the records file under the tile look, and no other collection.
+    // «terrazzo» also finds the tile collections the records file under the tile look, and those whose own summary
+    // prints the word, as the records say, and no other collection.
     const sorted = (list: readonly string[]): readonly string[] => [...list].sort();
-    expect(sorted(await found("el", "terrazzo"))).toEqual(sorted(["/collections/euval-matheria", ...terrazzoTiles("el")]));
+    expect(sorted(await found("el", "terrazzo"))).toEqual(sorted(["/collections/euval-matheria", ...terrazzoTiles("el"), ...tilesPrintingTerrazzo("el")]));
     expect(await found("el", "φυσικο terrazzo")).toEqual(["/collections/euval-matheria"]);
     expect(await found("el", "Φυσικά υλικά")).toEqual(["/collections/euval-matheria"]);
-    expect(sorted(await found("en", "terrazzo"))).toEqual(sorted(["/en/collections/euval-matheria", ...terrazzoTiles("en")]));
+    expect(sorted(await found("en", "terrazzo"))).toEqual(sorted(["/en/collections/euval-matheria", ...terrazzoTiles("en"), ...tilesPrintingTerrazzo("en")]));
     expect(await found("en", "natural terrazzo")).toEqual(["/en/collections/euval-matheria"]);
   });
 
-  it("finds by the tile look's words the tile collections filed under it, and never Matheria", async () => {
-    expect([...(await found("el", "όψη terrazzo"))].sort()).toEqual([...terrazzoTiles("el")].sort());
-    expect([...(await found("en", "terrazzo look"))].sort()).toEqual([...terrazzoTiles("en")].sort());
+  it("finds by the tile look's words the tile collections filed under it or whose summary prints its word, and never Matheria", async () => {
+    expect([...(await found("el", "όψη terrazzo"))].sort()).toEqual([...terrazzoTiles("el"), ...tilesPrintingTerrazzo("el")].sort());
+    expect([...(await found("en", "terrazzo look"))].sort()).toEqual([...terrazzoTiles("en"), ...tilesPrintingTerrazzo("en")].sort());
+    for (const locale of LOCALES) expect(await found(locale, locale === "el" ? "όψη terrazzo" : "terrazzo look")).not.toContain(`${prefix(locale)}/collections/euval-matheria`);
   });
 
   it("finds a tile collection by its look, as the menu files it", async () => {
