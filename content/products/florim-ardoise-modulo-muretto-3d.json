@@ -56,10 +56,8 @@
       "codes": {
         "blanc": "739368",
         "ecr": "739370",
-        "gris": "739371",
         "ivoire": "739369",
-        "noir": "739373",
-        "plomb": "739372"
+        "noir": "739373"
       }
     }
   ],
@@ -88,17 +86,6 @@
       "image": 1
     },
     {
-      "id": "gris",
-      "name": "Gris",
-      "swatch": "/media/florim/ardoise/745926-01.webp",
-      "status": "documented",
-      "note": {
-        "el": "739371",
-        "en": "739371"
-      },
-      "image": 2
-    },
-    {
       "id": "ivoire",
       "name": "Ivoire",
       "swatch": "/media/florim/ardoise/738712-01.webp",
@@ -107,7 +94,7 @@
         "el": "739369",
         "en": "739369"
       },
-      "image": 3
+      "image": 2
     },
     {
       "id": "noir",
@@ -118,18 +105,7 @@
         "el": "739373",
         "en": "739373"
       },
-      "image": 4
-    },
-    {
-      "id": "plomb",
-      "name": "Plomb",
-      "swatch": "/media/florim/ardoise/738715-01.webp",
-      "status": "documented",
-      "note": {
-        "el": "739372",
-        "en": "739372"
-      },
-      "image": 5
+      "image": 3
     }
   ],
   "keyFacts": [
@@ -182,17 +158,6 @@
       "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
     },
     {
-      "src": "/media/florim/florim-ardoise-modulo-muretto-3d/739371.webp",
-      "width": 354,
-      "height": 164,
-      "alt": {
-        "el": "Modulo muretto 3D Gris, διακοσμητικό",
-        "en": "Modulo muretto 3D Gris, decor"
-      },
-      "rights": "cleared",
-      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
-    },
-    {
       "src": "/media/florim/florim-ardoise-modulo-muretto-3d/739369.webp",
       "width": 354,
       "height": 164,
@@ -210,17 +175,6 @@
       "alt": {
         "el": "Modulo muretto 3D Noir, διακοσμητικό",
         "en": "Modulo muretto 3D Noir, decor"
-      },
-      "rights": "cleared",
-      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
-    },
-    {
-      "src": "/media/florim/florim-ardoise-modulo-muretto-3d/739372.webp",
-      "width": 354,
-      "height": 164,
-      "alt": {
-        "el": "Modulo muretto 3D Plomb, διακοσμητικό",
-        "en": "Modulo muretto 3D Plomb, decor"
       },
       "rights": "cleared",
       "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."

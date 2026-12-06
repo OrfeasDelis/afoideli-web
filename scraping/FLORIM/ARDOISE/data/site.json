@@ -404,6 +404,14 @@
     {
       "code": "739360",
       "note": "Mosaico 5x5 739360: the page data prints it as «Mosaic Plomb - Grip», the catalogue's code table (cat_ardoise.pdf, PDF page 60, «mosaico grip tessere 5x5») in its gris row; the page's own photograph 739360.jpg shows the lighter grey. Withheld until Florim says which colour it is."
+    },
+    {
+      "code": "739371",
+      "note": "Modulo muretto 3D 739371: the page data prints it as «Brick Module 3D Gris - Matte», the catalogue's code table (cat_ardoise.pdf, PDF page 61, «modulo muretto 3D», the rows of page 60's colours) in its plombe row; the page's own photograph 739371.jpg shows the darker grey. Withheld until Florim says which colour it is."
+    },
+    {
+      "code": "739372",
+      "note": "Modulo muretto 3D 739372: the page data prints it as «Brick Module 3D Plomb - Matte», the catalogue's code table (cat_ardoise.pdf, PDF page 61, «modulo muretto 3D», the rows of page 60's colours) in its gris row; the page's own photograph 739372.jpg shows the lighter grey. Withheld until Florim says which colour it is."
     }
   ],
   "unknown": [
@@ -423,7 +431,7 @@
     "formatGroups proposed from the printed sizes: «slab» where both sides are 120 cm or more (Florim's Glam Luxe and SensiTerre), «small» to 20 cm, «brick» for strips to 60 cm at least 2.5 times as long as wide, «tile» otherwise.",
     "Every size row prints the edge ['Rectified (single caliber)*']; production types by thickness: {'Fine porcelain stoneware': ['6 mm', '6 mm', '6 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm']}.",
     "Batch c, 2026-12-06: setting photographs seen on per/ARDOISE/contact.jpg and each choice at 1100 px; card 001_amb.jpg (dining corner: Florim's list names Noir 80x80 cm Grip, 738655); hero ardoise.ecru.60x120.jpg, the page's cover; wide ardoise.80x80.40x80.20x80.jpg (3189×1782, 1.79), the view from above. The skeleton proposed no band: it measured the photographs before --place had put them in raw/.",
-    "Cross-check 0/108: every code is printed on the catalogue's code table (PDF page 60), whose colour names are set vertically (the text layer reads «cnalb» for «blanc»), in lower case and as «ecru» and «plombe»; read on the rendered page, every code but the Mosaico 5x5's 739359 and 739360 stands in its colour's row and its size's column.",
-    "Decor photographs checked by their mean colour against the colour cards (Gris about 190, Plomb about 154 in the red channel; the mosaics' grout adds about 20): 739359.jpg and 739365.jpg are the darker grey, 739360.jpg and 739366.jpg the lighter."
+    "Cross-check 0/108: every code is printed on the catalogue's code table, a spread (PDF pages 60 and 61), whose colour names are set vertically on page 60 only (the text layer reads «cnalb» for «blanc»), in lower case and as «ecru» and «plombe»; page 61 continues page 60's rows with the 3D brick module and the special trims. Read on the rendered pages, every code stands in its colour's row and its size's column but the Mosaico 5x5's 739359 and 739360 and the Modulo muretto 3D's 739371 and 739372, whose Gris and Plomb the catalogue prints the other way round.",
+    "Decor photographs checked by their mean colour against the colour cards (Gris about 190, Plomb about 154 in the red channel; the mosaics' grout adds about 20): 739359.jpg, 739365.jpg and 739371.jpg are the darker grey, 739360.jpg, 739366.jpg and 739372.jpg the lighter."
   ]
 }
