@@ -1,0 +1,253 @@
+{
+  "id": "wow-design-tesserae-suit",
+  "slug": "wow-design-tesserae-suit",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, TESSERAE, catalogue (PDF)",
+      "file": "scraping/WOW/TESSERAE/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/06/CATALOGOTESSERAE.pdf",
+      "page": "PDF pages 1, 3, 4, 9, 15, 25, 26",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, TESSERAE PACKING, packing list (PDF)",
+      "file": "scraping/WOW/TESSERAE/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/TESSERAE_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/tesserae/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Suit",
+  "brand": "wow-design",
+  "collection": "wow-design-tesserae",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "28x28 cm / 11”x11”",
+      "thickness": 8.5,
+      "codes": {
+        "blanc": "127406",
+        "ona": "127477",
+        "marino": "127476",
+        "grana": "127475",
+        "moss": "127935",
+        "b-w": "130012",
+        "b-w-plus": "130013"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "blanc",
+      "name": "Blanc",
+      "swatch": "/media/wow-design/tesserae/127401.webp",
+      "status": "documented",
+      "note": {
+        "el": "127406",
+        "en": "127406"
+      },
+      "image": 0
+    },
+    {
+      "id": "ona",
+      "name": "Ona",
+      "swatch": "/media/wow-design/tesserae/127477.webp",
+      "status": "documented",
+      "note": {
+        "el": "127477",
+        "en": "127477"
+      },
+      "image": 1
+    },
+    {
+      "id": "marino",
+      "name": "Marino",
+      "swatch": "/media/wow-design/tesserae/127404.webp",
+      "status": "documented",
+      "note": {
+        "el": "127476",
+        "en": "127476"
+      },
+      "image": 2
+    },
+    {
+      "id": "grana",
+      "name": "Grana",
+      "swatch": "/media/wow-design/tesserae/127402.webp",
+      "status": "documented",
+      "note": {
+        "el": "127475",
+        "en": "127475"
+      },
+      "image": 3
+    },
+    {
+      "id": "moss",
+      "name": "Moss",
+      "swatch": "/media/wow-design/tesserae/127935.webp",
+      "status": "documented",
+      "note": {
+        "el": "127935",
+        "en": "127935"
+      },
+      "image": 4
+    },
+    {
+      "id": "b-w",
+      "name": "B&W",
+      "swatch": "/media/wow-design/tesserae/130014.webp",
+      "status": "documented",
+      "note": {
+        "el": "130012",
+        "en": "130012"
+      },
+      "image": 5
+    },
+    {
+      "id": "b-w-plus",
+      "name": "B&W Plus",
+      "swatch": "/media/wow-design/tesserae/130013.webp",
+      "status": "documented",
+      "note": {
+        "el": "130013",
+        "en": "130013"
+      },
+      "image": 6
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "28x28 cm / 11”x11”"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ",
+        "en": "Matt"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/wow-design/wow-design-tesserae-suit/127406.webp",
+      "width": 1256,
+      "height": 1256,
+      "alt": {
+        "el": "Suit Blanc, διακοσμητικό",
+        "en": "Suit Blanc, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/tesserae/127477.webp",
+      "width": 1256,
+      "height": 1256,
+      "alt": {
+        "el": "Suit Ona, διακοσμητικό",
+        "en": "Suit Ona, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-tesserae-suit/127476-1.webp",
+      "width": 1256,
+      "height": 1256,
+      "alt": {
+        "el": "Suit Marino, διακοσμητικό",
+        "en": "Suit Marino, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-tesserae-suit/127475.webp",
+      "width": 1256,
+      "height": 1256,
+      "alt": {
+        "el": "Suit Grana, διακοσμητικό",
+        "en": "Suit Grana, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/tesserae/127935.webp",
+      "width": 1256,
+      "height": 1256,
+      "alt": {
+        "el": "Suit Moss, διακοσμητικό",
+        "en": "Suit Moss, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-tesserae-suit/130012.webp",
+      "width": 1244,
+      "height": 1244,
+      "alt": {
+        "el": "Suit B&W, διακοσμητικό",
+        "en": "Suit B&W, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/tesserae/130013.webp",
+      "width": 1248,
+      "height": 1240,
+      "alt": {
+        "el": "Suit B&W Plus, διακοσμητικό",
+        "en": "Suit B&W Plus, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/wow-design-tesserae-suit/127406.webp",
+      "width": 1256,
+      "height": 1256,
+      "alt": {
+        "el": "Suit Blanc, διακοσμητικό",
+        "en": "Suit Blanc, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "imageMode": "isolated"
+}

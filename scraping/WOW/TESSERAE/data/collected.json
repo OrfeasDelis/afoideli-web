@@ -23,6 +23,11 @@
         "lang": "en",
         "text": "PORCELAIN BODY",
         "sourceUrl": "https://www.wowdesigneu.com/collection/tesserae/"
+      },
+      {
+        "lang": "en",
+        "text": "Porcelain tiles with water absorption B Ia ≤ 0,5% for interior and exterior floors and walls.",
+        "sourceUrl": "catalogue.pdf#page=25"
       }
     ],
     "colours": [
@@ -98,7 +103,7 @@
         "family": "Like",
         "kind": "variant",
         "size": "28x28 cm / 11”x11”",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "127401",
@@ -119,7 +124,7 @@
         "family": "Like",
         "kind": "variant",
         "size": "28x28 cm / 11”x11”",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "127402",
@@ -140,7 +145,7 @@
         "family": "Like",
         "kind": "variant",
         "size": "28x28 cm / 11”x11”",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "127403",
@@ -161,7 +166,7 @@
         "family": "Like",
         "kind": "variant",
         "size": "28x28 cm / 11”x11”",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "127404",
@@ -182,7 +187,7 @@
         "family": "Like",
         "kind": "variant",
         "size": "28x28 cm / 11”x11”",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "127405",
@@ -203,7 +208,7 @@
         "family": "Like",
         "kind": "variant",
         "size": "28x28 cm / 11”x11”",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "130014",
@@ -224,7 +229,7 @@
         "family": "Suit",
         "kind": "variant",
         "size": "28x28 cm / 11”x11”",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "127406",
@@ -245,7 +250,7 @@
         "family": "Suit",
         "kind": "variant",
         "size": "28x28 cm / 11”x11”",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "127477",
@@ -266,7 +271,7 @@
         "family": "Suit",
         "kind": "variant",
         "size": "28x28 cm / 11”x11”",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "127476",
@@ -287,7 +292,7 @@
         "family": "Suit",
         "kind": "variant",
         "size": "28x28 cm / 11”x11”",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "127475",
@@ -308,7 +313,7 @@
         "family": "Suit",
         "kind": "variant",
         "size": "28x28 cm / 11”x11”",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "127935",
@@ -329,7 +334,7 @@
         "family": "Suit",
         "kind": "variant",
         "size": "28x28 cm / 11”x11”",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "130012",
@@ -350,7 +355,7 @@
         "family": "Suit",
         "kind": "variant",
         "size": "28x28 cm / 11”x11”",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "130013",
@@ -367,7 +372,80 @@
         }
       }
     ],
-    "technical": [],
+    "technical": [
+      {
+        "label": "Dimensional Features",
+        "norm": "UNE-EN ISO 10545-2:1998",
+        "value": "280 mm +/- 0,6% x 280 mm +/- 0,6% x 8,5 mm+/- 5 %",
+        "sourceUrl": "catalogue.pdf#page=25"
+      },
+      {
+        "label": "Water absorption",
+        "norm": "UNE-EN ISO 10545-3:1997",
+        "value": "Eb ≤ 0,5%",
+        "sourceUrl": "catalogue.pdf#page=25"
+      },
+      {
+        "label": "Modulus of rupture and breaking strength",
+        "norm": "UNE-EN ISO 10545-4:2012",
+        "value": "Minimum 35 N/mm2; Individual Minimum 32 N/mm2",
+        "sourceUrl": "catalogue.pdf#page=25"
+      },
+      {
+        "label": "Crazing resistance",
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "value": "Pass",
+        "sourceUrl": "catalogue.pdf#page=25"
+      },
+      {
+        "label": "Household products resistance",
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "value": "GA",
+        "sourceUrl": "catalogue.pdf#page=25"
+      },
+      {
+        "label": "Chemical resistance",
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "value": "GHA",
+        "sourceUrl": "catalogue.pdf#page=25"
+      },
+      {
+        "label": "Stain resistance",
+        "norm": "UNE-EN ISO 10545-14:1998",
+        "value": "Class 5",
+        "sourceUrl": "catalogue.pdf#page=25"
+      },
+      {
+        "label": "Abrasive resistance",
+        "norm": "UNE-EN ISO 10545-7:1999",
+        "value": "PEI 4: Blanc, Grana & Marino; PEI 3: Grana Plus, Marino Plus, Like B&W, Suit B&W & Suit B&W Plus",
+        "sourceUrl": "catalogue.pdf#page=25"
+      },
+      {
+        "label": "Non-slip value",
+        "norm": "DIN 51130:2014; ANSI A137.1:2012",
+        "value": "R10 / CLASS 2; DCOF >0,42",
+        "sourceUrl": "catalogue.pdf#page=25"
+      },
+      {
+        "label": "Frost resistance",
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "value": "Pass",
+        "sourceUrl": "catalogue.pdf#page=25"
+      },
+      {
+        "label": "Porcelain Tiles",
+        "norm": "-",
+        "value": "-",
+        "sourceUrl": "catalogue.pdf#page=25"
+      },
+      {
+        "label": "Tone Variation",
+        "norm": "-",
+        "value": "V3",
+        "sourceUrl": "catalogue.pdf#page=25"
+      }
+    ],
     "applications": [
       {
         "text": "Indoor Wall (uses table, Porcelain Body)",
@@ -1109,7 +1187,7 @@
       {
         "file": "documents/catalogue.pdf",
         "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/06/CATALOGOTESSERAE.pdf",
-        "title": null,
+        "title": "TESSERAE",
         "kind": "catalogue",
         "pages": 27,
         "textFile": "documents/text/catalogue.txt",
@@ -1653,6 +1731,14 @@
           "printed": "Suit             28x28 cm         10         14,41 kg     0,784 m2         64          50,176 m2"
         }
       }
+    ],
+    "cites": [
+      "catalogue.pdf#page=1",
+      "catalogue.pdf#page=3",
+      "catalogue.pdf#page=4",
+      "catalogue.pdf#page=9",
+      "catalogue.pdf#page=15",
+      "catalogue.pdf#page=26"
     ]
   },
   "products": [],
@@ -1666,6 +1752,10 @@
     "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",
     "Photographs: the filters' swatches (kind colour), each card's photograph and its carousel (kind product), the settings gallery (kind ambient) and the head's background (kind page), from raw/photos.json with their pixel sizes read from the saved files (sha256 checked).",
     "Documents: the catalogue behind «Catalog» and the packing sheet behind «Packing», each with its address, sha256 and pages (downloads.jsonl); the catalogue's title is read on its rendered cover in phase 2, the packing sheet's is its first printed line. The «Installations» and «Pieces» ZIP files and the video are listed in links and video, not downloaded.",
-    "robots.txt was not saved with this scrape."
+    "robots.txt was not saved with this scrape.",
+    "Phase 2 (2026-12-06), builder d, read on the rendered catalogue (pdftoppm, looked at with the Read tool; the table cropped at 220 dpi): the cover's title «TESSERAE» (PDF page 1, which prints the introduction under it) and the packing sheet's «TESSERAE PACKING»; the thickness, 8,5 mm for every row, on PDF page 25 (Dimensional Features) and PDF page 26 (the drawings «SUIT» and «LIKE», both 8,5 mm / 0.33 in).",
+    "Technical table: PDF page 25 (catalogue page 48), «03. TECHNICAL FEATURES / INFORMACIÓN TÉCNICA», one row per printed feature in the printed order, the English label, the specification and the norm as printed; cells wrapped onto a second line within one sentence (Dimensional Features, the PEI cell's second line) joined by a space, cells of two lines (modulus, PEI 4 and PEI 3, non-slip) by «; », the non-slip row's two norms by «; »; the subscript of «Eb» written inline; the label «Modulus of rupture and / breaking strength» read as one label; «Tone Variation» as printed (capital V); the frost row's norm printed «10545-11:1997», as the crazing row's; the row «Porcelain Tiles» prints «-» in both cells.",
+    "The bold line above the table, «Porcelain tiles with water absorption B Ia ≤ 0,5% for interior and exterior floors and walls.» (PDF page 25), is collected among the features, as printed.",
+    "Cites: PDF page 1 (the introduction the copy quotes), pages 3 and 4 (sizes and colours: «LIKE 28x28 cm / 11”x11”» and «SUIT 28x28 cm / 11”x11”», each marked «Porcelain tiles», with each model and «W20»; «Each model has different colour shades randomly mixed within the box.»), page 9 (the hero's café, «Wall Tile: Fayenza Greige / Floor Tile: Like Grana»), page 15 (the card's café, «Wall Tile: Stripes Cotto / Floor Tile: Like Grana») and page 26 (the drawings' thickness; the packing table; «07. PRICE CODE / CÓDIGO DE TARIFA»: W20)."
   ]
 }

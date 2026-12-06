@@ -1,0 +1,230 @@
+{
+  "id": "wow-design-tesserae-like",
+  "slug": "wow-design-tesserae-like",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, TESSERAE, catalogue (PDF)",
+      "file": "scraping/WOW/TESSERAE/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/06/CATALOGOTESSERAE.pdf",
+      "page": "PDF pages 1, 3, 4, 9, 15, 25, 26",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, TESSERAE PACKING, packing list (PDF)",
+      "file": "scraping/WOW/TESSERAE/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/TESSERAE_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/tesserae/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Like",
+  "brand": "wow-design",
+  "collection": "wow-design-tesserae",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "28x28 cm / 11”x11”",
+      "thickness": 8.5,
+      "codes": {
+        "blanc": "127401",
+        "grana": "127402",
+        "grana-plus": "127403",
+        "marino": "127404",
+        "marino-plus": "127405",
+        "b-w": "130014"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "blanc",
+      "name": "Blanc",
+      "swatch": "/media/wow-design/tesserae/127401.webp",
+      "status": "documented",
+      "note": {
+        "el": "127401",
+        "en": "127401"
+      },
+      "image": 0
+    },
+    {
+      "id": "grana",
+      "name": "Grana",
+      "swatch": "/media/wow-design/tesserae/127402.webp",
+      "status": "documented",
+      "note": {
+        "el": "127402",
+        "en": "127402"
+      },
+      "image": 1
+    },
+    {
+      "id": "grana-plus",
+      "name": "Grana Plus",
+      "swatch": "/media/wow-design/tesserae/127403.webp",
+      "status": "documented",
+      "note": {
+        "el": "127403",
+        "en": "127403"
+      },
+      "image": 2
+    },
+    {
+      "id": "marino",
+      "name": "Marino",
+      "swatch": "/media/wow-design/tesserae/127404.webp",
+      "status": "documented",
+      "note": {
+        "el": "127404",
+        "en": "127404"
+      },
+      "image": 3
+    },
+    {
+      "id": "marino-plus",
+      "name": "Marino Plus",
+      "swatch": "/media/wow-design/tesserae/127405.webp",
+      "status": "documented",
+      "note": {
+        "el": "127405",
+        "en": "127405"
+      },
+      "image": 4
+    },
+    {
+      "id": "b-w",
+      "name": "B&W",
+      "swatch": "/media/wow-design/tesserae/130014.webp",
+      "status": "documented",
+      "note": {
+        "el": "130014",
+        "en": "130014"
+      },
+      "image": 5
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "28x28 cm / 11”x11”"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ",
+        "en": "Matt"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/wow-design/tesserae/127401.webp",
+      "width": 1260,
+      "height": 1256,
+      "alt": {
+        "el": "Like Blanc, διακοσμητικό",
+        "en": "Like Blanc, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/tesserae/127402.webp",
+      "width": 1260,
+      "height": 1256,
+      "alt": {
+        "el": "Like Grana, διακοσμητικό",
+        "en": "Like Grana, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/tesserae/127403.webp",
+      "width": 1260,
+      "height": 1256,
+      "alt": {
+        "el": "Like Grana Plus, διακοσμητικό",
+        "en": "Like Grana Plus, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/tesserae/127404.webp",
+      "width": 1260,
+      "height": 1256,
+      "alt": {
+        "el": "Like Marino, διακοσμητικό",
+        "en": "Like Marino, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/tesserae/127405.webp",
+      "width": 1260,
+      "height": 1256,
+      "alt": {
+        "el": "Like Marino Plus, διακοσμητικό",
+        "en": "Like Marino Plus, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/tesserae/130014.webp",
+      "width": 1248,
+      "height": 1252,
+      "alt": {
+        "el": "Like B&W, διακοσμητικό",
+        "en": "Like B&W, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/tesserae/127401.webp",
+      "width": 1260,
+      "height": 1256,
+      "alt": {
+        "el": "Like Blanc, διακοσμητικό",
+        "en": "Like Blanc, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "imageMode": "isolated"
+}
