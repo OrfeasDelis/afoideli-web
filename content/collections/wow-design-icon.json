@@ -1,0 +1,248 @@
+{
+  "id": "wow-design-icon",
+  "slug": "wow-design-icon",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, ICON, catalogue (PDF)",
+      "file": "scraping/WOW/ICON/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/02/CATALOGO-ICON-INOUT.pdf",
+      "page": "PDF pages 2, 3, 4, 5, 7, 15, 19, 21",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, ICON PACKING, packing list (PDF)",
+      "file": "scraping/WOW/ICON/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/ICON_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/icon/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The catalogue prints «ICON designed by SUMMUMSTUDIO» (PDF page 2), and the page's opening photograph «by SUMMUMSTUDIO»; the record names no designer, since the page's text names none (collected.json reads none); no year of design is printed.",
+    "No price, stock or delivery data is shown.",
+    "The page prints no thickness: the 10 cm of IPN INOUT and UPN INOUT is each block's depth, the third measure of the nominal sizes «10 x 20 x 10 cm» and «6 x 20 x 10 cm» and of their drawings (PDF page 4); the catalogue adds that a block's measure can vary by 2-4 mm with the clay or finish.",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's finishes page (PDF page 5) prints IPN INOUT and UPN INOUT in Cotto and Sand, «Stoneware Terracotta», and no other, and prints no «MATT»: the cards' finish is the page's.",
+    "The page prints no uses table: the record's uses are the two applications the catalogue's placement advice names (PDF page 19), on the facade and in interiors.",
+    "The page's group prints a fifth card, «CUSTOM COLOR», with «(Finish not offered by WOW)» where a code stands: it is no article, and the record leaves it out; the catalogue's «Custom finishes» page (PDF page 6) says the pieces can be painted, and its white pieces (PDF page 13) are marked «* finish not offered by WOW».",
+    "The photographs print no captions on the page; the card's photograph is printed in the catalogue (PDF page 15) and the hero's (PDF page 7) beside «IPN INOUT COTTO / UPN INOUT COTTO», which their alt texts follow.",
+    "The page's opening photograph (ICON_OK-scaled.jpg, 2560×1440) prints «by SUMMUMSTUDIO» and two award marks beside the blocks: the record does not show it.",
+    "The packing figures are in the packing sheet offered on request; the record has no field for them. The cards' reference (WS7) is printed on no packing sheet: the catalogue prints it as the pieces' price code (PDF page 21, «Price code»).",
+    "The «Installation Video», the «Installation» and «Pieces» ZIP files and the page's video are not collected.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (WOW, catalogue ICON and Icon collection page (en): the summary names the page's PRODUCT line («STONEWARE»), the catalogue's «inspired by a structural concrete profile» (PDF page 3) and the two applications its placement advice names («the lattices on the facade», «lattices in interiors», PDF page 19), as batch e's Reef; the intro's first sentence is the catalogue's (PDF page 3), «a unique piece» trimmed to «a piece» and its close («that was born with the aim of becoming a symbol in architecture») left out, the second the page's paragraph, its opening «We present ICON,» trimmed (the catalogue's introduction, PDF page 2, prints «stoneware piece»); «an imposing symbolic and conceptual load» is left out.) and awaits the owner's review."
+  ],
+  "name": "Icon",
+  "brand": "wow-design",
+  "category": "tiles",
+  "sub": null,
+  "summary": {
+    "el": "Διάτρητα στοιχεία από γρες, εμπνευσμένα από ένα δομικό προφίλ σκυροδέματος, για προσόψεις και εσωτερικούς χώρους.",
+    "en": "Stoneware lattices inspired by a structural concrete profile, for facades and interiors."
+  },
+  "intro": {
+    "el": "ICON: ένα κομμάτι εμπνευσμένο από ένα δομικό προφίλ σκυροδέματος, με ευέλικτο χαρακτήρα και αρθρωτή δομή. Ένα απλό και ελαφρύ κεραμικό κομμάτι, χωρίς διακοσμήσεις, με μινιμαλιστικό χαρακτήρα.",
+    "en": "ICON is a piece inspired by a structural concrete profile, with a versatile character and a modular structure. A simple and light ceramic piece, devoid of decorations, with a minimalist character."
+  },
+  "facts": [
+    {
+      "el": "2 χρώματα",
+      "en": "2 colours"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Γρες",
+        "en": "Stoneware"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "sand",
+      "name": "Sand",
+      "swatch": "/media/wow-design/icon/132080-1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "cotto",
+      "name": "Cotto",
+      "swatch": "/media/wow-design/icon/133254.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [],
+  "formats": {},
+  "formatLegend": [],
+  "material": {},
+  "applications": [
+    "wall",
+    "outdoor"
+  ],
+  "thickness": [],
+  "formatGroups": [
+    "small",
+    "brick"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/icon/icon-3.webp",
+      "width": 960,
+      "height": 960,
+      "alt": {
+        "el": "Φωτεινό δωμάτιο με πέτασμα από διάτρητα στοιχεία IPN INOUT και UPN INOUT Cotto σε δύο διατάξεις, μια πολυθρόνα, ένα φωτιστικό και φυτά σε γλάστρες",
+        "en": "A sunlit room with a screen of IPN INOUT and UPN INOUT Cotto lattice blocks in two arrangements, an armchair, a lamp and potted plants"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "hero": {
+      "src": "/media/wow-design/icon/amb07-1-scaled.webp",
+      "width": 1600,
+      "height": 1120,
+      "alt": {
+        "el": "Σκεπαστή βεράντα με δύο ξαπλώστρες και σκαμπό, πίσω από καμπύλο πέτασμα από διάτρητα στοιχεία IPN INOUT και UPN INOUT Cotto που ρίχνει σκιές στο δάπεδο",
+        "en": "A covered terrace with two loungers and stools, behind a curved screen of IPN INOUT and UPN INOUT Cotto lattice blocks casting shadows on the floor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "technical": {
+    "columns": [
+      "IPN-UPN INOUT COTTO",
+      "IPN-UPN INOUT SAND"
+    ],
+    "source": {
+      "el": "WOW, κατάλογος ICON, σελίδα PDF 21 (σελίδα 38 του καταλόγου)",
+      "en": "WOW, catalogue ICON, PDF page 21 (catalogue page 38)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση.",
+          "en": "Water absorption."
+        },
+        "norm": "UNE-EN ISO 10545-3:1997",
+        "values": [
+          "1,5% – 3%",
+          "1,5% – 3%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά / οξέα και αλκάλια υψηλής συγκέντρωσης.",
+          "en": "Resistance to chemical agents / Acids and alkalis of high concentrations."
+        },
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "values": [
+          {
+            "el": "Χημικά οικιακής χρήσης και άλατα πισίνας. UA· οξέα και αλκάλια χαμηλής συγκέντρωσης. ULA· οξέα και αλκάλια υψηλής συγκέντρωσης. UHA",
+            "en": "Household chemicals and pool salts. UA; Acids and alkalis of low concentrations. ULA; Acids and alkalis of high concentrations. UHA"
+          },
+          {
+            "el": "Χημικά οικιακής χρήσης και άλατα πισίνας. UA· οξέα και αλκάλια χαμηλής συγκέντρωσης. ULA· οξέα και αλκάλια υψηλής συγκέντρωσης. UHA",
+            "en": "Household chemicals and pool salts. UA; Acids and alkalis of low concentrations. ULA; Acids and alkalis of high concentrations. UHA"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Γραμμική θερμική διαστολή.",
+          "en": "Linear thermal expansion."
+        },
+        "norm": "UNE – EN ISO 10545 – 8 : 2014",
+        "values": [
+          {
+            "el": "Κατά μήκος. 4,7x10-6/0C· κατά πλάτος. 5x10-6/0C",
+            "en": "Longitudinal direction. 4,7x10-6/0C; Transversal direction. 5x10-6/0C"
+          },
+          {
+            "el": "Κατά μήκος. 4,7x10-6/0C· κατά πλάτος. 5x10-6/0C",
+            "en": "Longitudinal direction. 4,7x10-6/0C; Transversal direction. 5x10-6/0C"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε τριβή.",
+          "en": "Resistance to abrasion."
+        },
+        "norm": "UNE-EN ISO 10545-7:1999",
+        "values": [
+          {
+            "el": "ΣΥΜΜΟΡΦΩΝΕΤΑΙ.",
+            "en": "COMPLIES."
+          },
+          {
+            "el": "ΣΥΜΜΟΡΦΩΝΕΤΑΙ.",
+            "en": "COMPLIES."
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό.",
+          "en": "Frost resistance."
+        },
+        "norm": "UNE-EN ISO 10545-12:1997",
+        "values": [
+          {
+            "el": "ΑΝΘΕΚΤΙΚΟ.",
+            "en": "RESIST."
+          },
+          {
+            "el": "ΑΝΘΕΚΤΙΚΟ.",
+            "en": "RESIST."
+          }
+        ],
+        "span": true
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Icon",
+        "en": "Icon catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Συσκευασία Icon",
+        "en": "Icon packing"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

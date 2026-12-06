@@ -49,7 +49,7 @@
         "family": "IPN INOUT",
         "kind": "variant",
         "size": "10x20x10 cm / 4”x8”x4”",
-        "thickness": null,
+        "thickness": "10 cm",
         "realSize": null,
         "surface": "Matt",
         "code": "132080",
@@ -70,7 +70,7 @@
         "family": "UPN INOUT",
         "kind": "variant",
         "size": "6x20x10 cm / 2”x8”x4”",
-        "thickness": null,
+        "thickness": "10 cm",
         "realSize": null,
         "surface": "Matt",
         "code": "132081",
@@ -91,7 +91,7 @@
         "family": "IPN INOUT",
         "kind": "variant",
         "size": "10x20x10 cm / 4”x8”x4”",
-        "thickness": null,
+        "thickness": "10 cm",
         "realSize": null,
         "surface": "Matt",
         "code": "133254",
@@ -112,7 +112,7 @@
         "family": "UPN INOUT",
         "kind": "variant",
         "size": "6x20x10 cm / 2”x8”x4”",
-        "thickness": null,
+        "thickness": "10 cm",
         "realSize": null,
         "surface": "Matt",
         "code": "133255",
@@ -129,8 +129,88 @@
         }
       }
     ],
-    "technical": [],
-    "applications": [],
+    "technical": [
+      {
+        "sheet": "IPN-UPN INOUT COTTO",
+        "label": "Water absorption.",
+        "norm": "UNE-EN ISO 10545-3:1997",
+        "value": "1,5% – 3%",
+        "sourceUrl": "catalogue.pdf#page=21"
+      },
+      {
+        "sheet": "IPN-UPN INOUT SAND",
+        "label": "Water absorption.",
+        "norm": "UNE-EN ISO 10545-3:1997",
+        "value": "1,5% – 3%",
+        "sourceUrl": "catalogue.pdf#page=21"
+      },
+      {
+        "sheet": "IPN-UPN INOUT COTTO",
+        "label": "Resistance to chemical agents / Acids and alkalis of high concentrations.",
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "value": "Household chemicals and pool salts. UA; Acids and alkalis of low concentrations. ULA; Acids and alkalis of high concentrations. UHA",
+        "sourceUrl": "catalogue.pdf#page=21"
+      },
+      {
+        "sheet": "IPN-UPN INOUT SAND",
+        "label": "Resistance to chemical agents / Acids and alkalis of high concentrations.",
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "value": "Household chemicals and pool salts. UA; Acids and alkalis of low concentrations. ULA; Acids and alkalis of high concentrations. UHA",
+        "sourceUrl": "catalogue.pdf#page=21"
+      },
+      {
+        "sheet": "IPN-UPN INOUT COTTO",
+        "label": "Linear thermal expansion.",
+        "norm": "UNE – EN ISO 10545 – 8 : 2014",
+        "value": "Longitudinal direction. 4,7x10-6/0C; Transversal direction. 5x10-6/0C",
+        "sourceUrl": "catalogue.pdf#page=21"
+      },
+      {
+        "sheet": "IPN-UPN INOUT SAND",
+        "label": "Linear thermal expansion.",
+        "norm": "UNE – EN ISO 10545 – 8 : 2014",
+        "value": "Longitudinal direction. 4,7x10-6/0C; Transversal direction. 5x10-6/0C",
+        "sourceUrl": "catalogue.pdf#page=21"
+      },
+      {
+        "sheet": "IPN-UPN INOUT COTTO",
+        "label": "Resistance to abrasion.",
+        "norm": "UNE-EN ISO 10545-7:1999",
+        "value": "COMPLIES.",
+        "sourceUrl": "catalogue.pdf#page=21"
+      },
+      {
+        "sheet": "IPN-UPN INOUT SAND",
+        "label": "Resistance to abrasion.",
+        "norm": "UNE-EN ISO 10545-7:1999",
+        "value": "COMPLIES.",
+        "sourceUrl": "catalogue.pdf#page=21"
+      },
+      {
+        "sheet": "IPN-UPN INOUT COTTO",
+        "label": "Frost resistance.",
+        "norm": "UNE-EN ISO 10545-12:1997",
+        "value": "RESIST.",
+        "sourceUrl": "catalogue.pdf#page=21"
+      },
+      {
+        "sheet": "IPN-UPN INOUT SAND",
+        "label": "Frost resistance.",
+        "norm": "UNE-EN ISO 10545-12:1997",
+        "value": "RESIST.",
+        "sourceUrl": "catalogue.pdf#page=21"
+      }
+    ],
+    "applications": [
+      {
+        "text": "For the application of the lattices on the facade (catalogue)",
+        "sourceUrl": "catalogue.pdf#page=19"
+      },
+      {
+        "text": "For the application of lattices in interiors (catalogue)",
+        "sourceUrl": "catalogue.pdf#page=19"
+      }
+    ],
     "images": [
       {
         "file": "images/colours/raster_0003_cotto_cmyk.jpg",
@@ -493,7 +573,7 @@
       {
         "file": "documents/catalogue.pdf",
         "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/02/CATALOGO-ICON-INOUT.pdf",
-        "title": null,
+        "title": "ICON",
         "kind": "catalogue",
         "pages": 23,
         "textFile": "documents/text/catalogue.txt",
@@ -727,6 +807,14 @@
         "carousel": [],
         "packing": null
       }
+    ],
+    "cites": [
+      "catalogue.pdf#page=2",
+      "catalogue.pdf#page=3",
+      "catalogue.pdf#page=4",
+      "catalogue.pdf#page=5",
+      "catalogue.pdf#page=7",
+      "catalogue.pdf#page=15"
     ]
   },
   "products": [],
@@ -740,6 +828,10 @@
     "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",
     "Photographs: the filters' swatches (kind colour), each card's photograph and its carousel (kind product), the settings gallery (kind ambient) and the head's background (kind page), from raw/photos.json with their pixel sizes read from the saved files (sha256 checked).",
     "Documents: the catalogue behind «Catalog» and the packing sheet behind «Packing», each with its address, sha256 and pages (downloads.jsonl); the catalogue's title is read on its rendered cover in phase 2, the packing sheet's is its first printed line. The «Installations» and «Pieces» ZIP files and the video are listed in links and video, not downloaded.",
-    "robots.txt was not saved with this scrape."
+    "robots.txt was not saved with this scrape.",
+    "Phase 2 (2026-12-06), read on the rendered catalogue (pdftoppm, looked at with the Read tool): the cover's title «ICON» (PDF page 1, along the cover's band) and the packing sheet's «ICON PACKING»; the thickness of each block is its depth, the third measure of its nominal size and of its drawing (PDF page 4): 10 cm for IPN INOUT (10 x 20 x 10 cm) and for UPN INOUT (6 x 20 x 10 cm), as batch e reads Reef's blocks; the technical table, PDF page 21 (catalogue page 38), «Technical characteristics | Características técnicas», two columns headed «IPN-UPN INOUT COTTO» and «IPN-UPN INOUT SAND», read into rows with a «sheet» key naming the column, as batch e's Reef: each bullet one row, its English label as printed (with its full stop; the Spanish lines under it left out), its norm as printed (the thermal row's «UNE – EN ISO 10545 – 8 : 2014» with its spaces), the bullet's English value lines joined by «; », each sub-line's label before its value; the raised «-6/0» of «4,7x10 -6/0C» written inline («4,7x10-6/0C», as batch e writes it); «COMPLIES.» and «RESIST.» as printed. The two columns print the same values.",
+    "Uses: the page prints no uses table; the catalogue's placement advice (PDF page 19) names two applications, «For the application of the lattices on the facade, we recommend the use of MURFOR type anchors …» and «For the application of lattices in interiors, we can use 3 mm diameter stainless steel or fiberglass threaded rod …», collected as printed up to the comma, as batch e's Reef.",
+    "Designer: the catalogue's introduction prints «ICON designed by SUMMUMSTUDIO» (PDF page 2), and the head's photograph «by SUMMUMSTUDIO»; collected.json's designer stays null (readings carry no designer): reported.",
+    "Cites: PDF page 2 (the introduction the intro trims), page 3 («ICON is a unique piece, inspired by a structural concrete profile …», which the intro quotes), page 4 (the dimensions and drawings: the thickness), page 5 (the finishes: «Stoneware Terracotta», IPN INOUT and UPN INOUT in Cotto and Sand, WS7), page 7 (the photograph the record's hero shows, captioned «IPN INOUT COTTO / UPN INOUT COTTO») and page 15 (the photograph the record's card shows, captioned «IPN INOUT COTTO / UPN INOUT COTTO»)."
   ]
 }
