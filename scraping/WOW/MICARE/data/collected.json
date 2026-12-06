@@ -33,6 +33,16 @@
         "lang": "en",
         "text": "PORCELAIN BODY",
         "sourceUrl": "https://www.wowdesigneu.com/collection/micare/"
+      },
+      {
+        "lang": "en",
+        "text": "Dry-pressed porcelain tiles with water absorption B Ia ≤ 0,5% for interior and exterior floors and walls.",
+        "sourceUrl": "catalogue.pdf#page=21"
+      },
+      {
+        "lang": "en",
+        "text": "ATTENTION: WOW recommends the color Linen as the only option in the collection suitable for installation on both floor and wall surfaces.",
+        "sourceUrl": "catalogue.pdf#page=3"
       }
     ],
     "colours": [
@@ -176,7 +186,7 @@
       {
         "name": null,
         "size": "5x15 cm / 2”x6”",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surfaces": [
           "Gloss"
@@ -257,7 +267,7 @@
         "family": "Micare Rim",
         "kind": "variant",
         "size": "5x15 cm / 2”x6”",
-        "thickness": null,
+        "thickness": "9 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "140059",
@@ -278,7 +288,7 @@
         "family": "Micare Rim",
         "kind": "variant",
         "size": "5x15 cm / 2”x6”",
-        "thickness": null,
+        "thickness": "9 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "139871",
@@ -299,7 +309,7 @@
         "family": "Micare Rim",
         "kind": "variant",
         "size": "5x15 cm / 2”x6”",
-        "thickness": null,
+        "thickness": "9 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "139870",
@@ -320,7 +330,7 @@
         "family": "Micare Rim",
         "kind": "variant",
         "size": "5x15 cm / 2”x6”",
-        "thickness": null,
+        "thickness": "9 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "141288",
@@ -341,7 +351,7 @@
         "family": "Micare Rim",
         "kind": "variant",
         "size": "5x15 cm / 2”x6”",
-        "thickness": null,
+        "thickness": "9 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "141290",
@@ -362,7 +372,7 @@
         "family": "Micare Rim",
         "kind": "variant",
         "size": "5x15 cm / 2”x6”",
-        "thickness": null,
+        "thickness": "9 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "141289",
@@ -383,7 +393,7 @@
         "family": "Micare Canale",
         "kind": "variant",
         "size": "5x15 cm / 2”x6”",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "140060",
@@ -404,7 +414,7 @@
         "family": "Micare Canale",
         "kind": "variant",
         "size": "5x15 cm / 2”x6”",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "139873",
@@ -425,7 +435,7 @@
         "family": "Micare Canale",
         "kind": "variant",
         "size": "5x15 cm / 2”x6”",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "139872",
@@ -446,7 +456,7 @@
         "family": "Micare Canale",
         "kind": "variant",
         "size": "5x15 cm / 2”x6”",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "141285",
@@ -467,7 +477,7 @@
         "family": "Micare Canale",
         "kind": "variant",
         "size": "5x15 cm / 2”x6”",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "141287",
@@ -488,7 +498,7 @@
         "family": "Micare Canale",
         "kind": "variant",
         "size": "5x15 cm / 2”x6”",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "141286",
@@ -505,7 +515,74 @@
         }
       }
     ],
-    "technical": [],
+    "technical": [
+      {
+        "label": "Dimensional Features",
+        "norm": "UNE-EN ISO 10545-2:2019",
+        "value": "48,0 mm +/- 0,5 mm x 148,0 mm +/- 0,9 mm",
+        "sourceUrl": "catalogue.pdf#page=21"
+      },
+      {
+        "label": "Water absorption",
+        "norm": "UNE-EN ISO 10545-3:2018",
+        "value": "Eb ≤ 0,5%",
+        "sourceUrl": "catalogue.pdf#page=21"
+      },
+      {
+        "label": "Modulus of rupture",
+        "norm": "UNE-EN ISO 10545-4:2019",
+        "value": "Minimum 35 N/mm2; Minimum 1300 N",
+        "sourceUrl": "catalogue.pdf#page=21"
+      },
+      {
+        "label": "Abrasive resistance",
+        "norm": "UNE-EN ISO 10545-7:1999",
+        "value": "PEI 3: Linen Light, Linen Medium & Linen Dark",
+        "sourceUrl": "catalogue.pdf#page=21"
+      },
+      {
+        "label": "Crazing resistance",
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "value": "Pass",
+        "sourceUrl": "catalogue.pdf#page=21"
+      },
+      {
+        "label": "Frost resistance",
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "value": "Pass",
+        "sourceUrl": "catalogue.pdf#page=21"
+      },
+      {
+        "label": "Household products resistance",
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "value": "GA",
+        "sourceUrl": "catalogue.pdf#page=21"
+      },
+      {
+        "label": "Chemical resistance",
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "value": "GHA",
+        "sourceUrl": "catalogue.pdf#page=21"
+      },
+      {
+        "label": "Stain resistance",
+        "norm": "UNE-EN ISO 10545-14:2015",
+        "value": "5",
+        "sourceUrl": "catalogue.pdf#page=21"
+      },
+      {
+        "label": "Tone variation",
+        "norm": "-",
+        "value": "V1",
+        "sourceUrl": "catalogue.pdf#page=21"
+      },
+      {
+        "label": "Porcelain tile",
+        "norm": "-",
+        "value": "-",
+        "sourceUrl": "catalogue.pdf#page=21"
+      }
+    ],
     "applications": [
       {
         "text": "Indoor Wall (uses table, Porcelain Body)",
@@ -2439,7 +2516,7 @@
       {
         "file": "documents/catalogue.pdf",
         "url": "https://www.wowdesigneu.com/wp-content/uploads/2025/12/MICARE-CAT_WEB.pdf",
-        "title": null,
+        "title": "MICARE",
         "kind": "catalogue",
         "pages": 23,
         "textFile": "documents/text/catalogue.txt",
@@ -3554,6 +3631,12 @@
           "printed": "MICARE CANALE       5x15 cm         78        10,90 kg   0,554 m   2 / 75         41,55 m2"
         }
       }
+    ],
+    "cites": [
+      "catalogue.pdf#page=3",
+      "catalogue.pdf#page=5",
+      "catalogue.pdf#page=17",
+      "catalogue.pdf#page=22"
     ]
   },
   "products": [],
@@ -3567,6 +3650,10 @@
     "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",
     "Photographs: the filters' swatches (kind colour), each card's photograph and its carousel (kind product), the settings gallery (kind ambient) and the head's background (kind page), from raw/photos.json with their pixel sizes read from the saved files (sha256 checked).",
     "Documents: the catalogue behind «Catalog» and the packing sheet behind «Packing», each with its address, sha256 and pages (downloads.jsonl); the catalogue's title is read on its rendered cover in phase 2, the packing sheet's is its first printed line. The «Installations» and «Pieces» ZIP files and the video are listed in links and video, not downloaded.",
-    "robots.txt was not saved with this scrape."
+    "robots.txt was not saved with this scrape.",
+    "Phase 2 (2026-12-06), read on the rendered catalogue (pdftoppm, looked at with the Read tool): the cover's title «MICARE» (PDF page 1) and the packing sheet's «MICARE PACKING»; the thickness on PDF page 22 (catalogue page 42, «07. TECHNICAL DRAWINGS»): «MICARE» 8,5 mm / 0.33 in, «MICARE CANALE» 8,5 mm / 0.33 in, «MICARE RIM» 9 mm / 0.35 in, each 48 mm × 148 mm; the technical table's Dimensional Features row prints no thickness.",
+    "Technical table: PDF page 21 (catalogue page 40), «04. TECHNICAL FEATURES / INFORMACIÓN TÉCNICA», 11 rows, one per printed feature: the English label, the norm (its two printed lines «UNE-EN ISO» and «10545-…» joined by a space) and the specification as printed; the two lines of the modulus cell joined by «; »; the subscript of «Eb» written inline; the frost row's norm printed «10545-11:1997», as the crazing row's; the PEI row prints «PEI 3: Linen Light, Linen Medium & Linen Dark» and no class for the other colours; there is no non-slip row; the last row «Porcelain tile» prints «-» in both cells beside the «P» icon.",
+    "The bold line above the table, «Dry-pressed porcelain tiles with water absorption B Ia ≤ 0,5% for interior and exterior floors and walls.» (PDF page 21), and the note on the sizes page, «ATTENTION: WOW recommends the color Linen as the only option in the collection suitable for installation on both floor and wall surfaces.» (PDF page 3), are collected among the features, as printed.",
+    "Cites: PDF page 3 (catalogue pages 4–5, «01. SIZES, COLOURS AND FINISHES»: «MICARE 5x15 cm / 2”x6”» with its 18 colours, «MICARE CANALE» and «MICARE RIM» 5x15 cm / 2”x6” with the six Dark colours each, and the Linen note), page 5 (the bedroom photograph the record's hero shows, captioned «Micare Ambar Medium 40%, Ambar Dark 40% & Linen Medium 20% / Floor: Micare Linen Medium / (Random composition)»), page 17 (the bathroom photograph the record's card shows, captioned «Micare Linen Light 69% & Linen Dark 25% / Micare Rim Linen Dark 6% / Floor: Micare Linen Medium / Sink: Micare Rim Linen Dark 83% & Micare Canale Linen Dark 17%») and page 22 (the drawings' thickness)."
   ]
 }

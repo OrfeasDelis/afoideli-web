@@ -1,0 +1,230 @@
+{
+  "id": "wow-design-micare-micare-rim",
+  "slug": "wow-design-micare-micare-rim",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, MICARE, catalogue (PDF)",
+      "file": "scraping/WOW/MICARE/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2025/12/MICARE-CAT_WEB.pdf",
+      "page": "PDF pages 3, 5, 17, 21, 22",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, MICARE PACKING, packing list (PDF)",
+      "file": "scraping/WOW/MICARE/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/MICARE_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/micare/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Micare Rim",
+  "brand": "wow-design",
+  "collection": "wow-design-micare",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "5x15 cm / 2”x6”",
+      "thickness": 9,
+      "codes": {
+        "linen-dark": "140059",
+        "alpi-dark": "139871",
+        "ambar-dark": "139870",
+        "saffron-dark": "141288",
+        "midnight-dark": "141290",
+        "evergreen-dark": "141289"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "linen-dark",
+      "name": "Linen Dark",
+      "swatch": "/media/wow-design/micare/139864-2.webp",
+      "status": "documented",
+      "note": {
+        "el": "140059",
+        "en": "140059"
+      },
+      "image": 0
+    },
+    {
+      "id": "alpi-dark",
+      "name": "Alpi Dark",
+      "swatch": "/media/wow-design/micare/139869-2.webp",
+      "status": "documented",
+      "note": {
+        "el": "139871",
+        "en": "139871"
+      },
+      "image": 1
+    },
+    {
+      "id": "ambar-dark",
+      "name": "Ambar Dark",
+      "swatch": "/media/wow-design/micare/139866-2.webp",
+      "status": "documented",
+      "note": {
+        "el": "139870",
+        "en": "139870"
+      },
+      "image": 2
+    },
+    {
+      "id": "saffron-dark",
+      "name": "Saffron Dark",
+      "swatch": "/media/wow-design/micare/141278-2.webp",
+      "status": "documented",
+      "note": {
+        "el": "141288",
+        "en": "141288"
+      },
+      "image": 3
+    },
+    {
+      "id": "midnight-dark",
+      "name": "Midnight Dark",
+      "swatch": "/media/wow-design/micare/141281-2.webp",
+      "status": "documented",
+      "note": {
+        "el": "141290",
+        "en": "141290"
+      },
+      "image": 4
+    },
+    {
+      "id": "evergreen-dark",
+      "name": "Evergreen Dark",
+      "swatch": "/media/wow-design/micare/141284-3.webp",
+      "status": "documented",
+      "note": {
+        "el": "141289",
+        "en": "141289"
+      },
+      "image": 5
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "5x15 cm / 2”x6”"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Γυαλιστερό",
+        "en": "Gloss"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/wow-design/wow-design-micare-micare-rim/140059-3.webp",
+      "width": 191,
+      "height": 581,
+      "alt": {
+        "el": "Micare Rim Linen Dark, διακοσμητικό",
+        "en": "Micare Rim Linen Dark, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-micare-micare-rim/139871-3.webp",
+      "width": 255,
+      "height": 773,
+      "alt": {
+        "el": "Micare Rim Alpi Dark, διακοσμητικό",
+        "en": "Micare Rim Alpi Dark, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-micare-micare-rim/139870-3.webp",
+      "width": 192,
+      "height": 581,
+      "alt": {
+        "el": "Micare Rim Ambar Dark, διακοσμητικό",
+        "en": "Micare Rim Ambar Dark, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-micare-micare-rim/141288-3.webp",
+      "width": 192,
+      "height": 581,
+      "alt": {
+        "el": "Micare Rim Saffron Dark, διακοσμητικό",
+        "en": "Micare Rim Saffron Dark, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-micare-micare-rim/141290-3.webp",
+      "width": 192,
+      "height": 581,
+      "alt": {
+        "el": "Micare Rim Midnight Dark, διακοσμητικό",
+        "en": "Micare Rim Midnight Dark, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-micare-micare-rim/141289-3.webp",
+      "width": 192,
+      "height": 581,
+      "alt": {
+        "el": "Micare Rim Evergreen Dark, διακοσμητικό",
+        "en": "Micare Rim Evergreen Dark, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/wow-design-micare-micare-rim/140059-3.webp",
+      "width": 191,
+      "height": 581,
+      "alt": {
+        "el": "Micare Rim Linen Dark, διακοσμητικό",
+        "en": "Micare Rim Linen Dark, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "imageMode": "isolated"
+}
