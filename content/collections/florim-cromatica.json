@@ -1,0 +1,660 @@
+{
+  "id": "florim-cromatica",
+  "slug": "florim-cromatica",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Florim, Cromatica - Author's Book, catalogue (PDF)",
+      "file": "scraping/FLORIM/CROMATICA/raw/documents/CEDIT_libro-autore-CROMATICA_2021.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9b4d426b-867e-4aa2-85f7-ddd772f1ca6e/pdf/CEDIT_libro-autore-CROMATICA_2021.pdf",
+      "page": "PDF page 60",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, CROMATICA - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/CROMATICA/raw/documents/CROMATICA - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/519fb5aa-7675-40d1-bfc3-45f0f8d834f1/pdf/CROMATICA%20-%20Technical%20Features.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, LEED Cromatica, certificate (PDF)",
+      "file": "scraping/FLORIM/CROMATICA/raw/documents/Cromatica.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/5a33974f-b3e4-47b1-8bd2-e2363eb1bfe1/pdf/Cromatica.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/cromatica",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «CEDIT» line: by the owner's ruling of 6 December 2026 the record is filed under the brand Florim and names CEDIT as its line, as a key fact («Σειρά / Line»); there is no CEDIT brand record.",
+    "The page prints award and certification logos; the record does not list them.",
+    "The page names «Formafantasma | Andrea Trimarchi & Simone Farresin» as the collection's authors, stated as a key fact («Δημιουργός / Author») as printed; it names no designer.",
+    "Every code of the page is printed in the catalogue (Cromatica's author's book) on its size tables, PDF page 60, with the colour, size and finish the page gives it; read on the rendered page, since the tables print the sizes as column heads.",
+    "Uses: wall and floor from the catalogue's size tables (PDF page 60), whose legend prints «Wall application» and «Floor application»: they mark the six decorated colours and the two Gradiente for the wall only and Cenere for the floor only.",
+    "The technical table is the sheet's (CROMATICA - Technical Features: one 6 mm page), whose two columns are printed for «Cenere 120x120 cm 48\"x48\"», MATTE and GLOSSY: the table speaks for Cenere; the sheet prints no figures for the six decorated colours or the Gradiente.",
+    "A photograph names a product only where Florim's list for that photograph names it: the card's shop Verde, Opale, Grigio and Rosa 120x240 cm Glossy (757469, 757470, 757467, 757468) and Cenere 120x120 cm Glossy (757479); the head's bar Rosa, Bianco and Grigio 6x24 cm Matte (757502, 757500, 757501) and Cenere 120x120 cm Matte (757481).",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Florim, Cromatica collection page (en): the summary from its second heading («A lexicon of colour shades for mixing. A large size and its submultiples.») and the third paragraph («Available in six encoded colors, a background and two complementary surface finishes – matt and glossy …», «… in pastel shades …»); the intro is the third paragraph's first and third sentences, as printed) and awaits the owner's review."
+  ],
+  "name": "Cromatica",
+  "brand": "florim",
+  "category": "tiles",
+  "sub": null,
+  "summary": {
+    "el": "Γρες πορσελανάτο σε έξι παστέλ χρώματα και ένα χρώμα βάσης, ματ και γυαλιστερό, σε ένα μεγάλο μέγεθος και τις υποδιαιρέσεις του.",
+    "en": "Porcelain stoneware in six pastel colours and a background, matt and glossy, in a large size and its submultiples."
+  },
+  "intro": {
+    "el": "Διαθέσιμη σε έξι κωδικοποιημένα χρώματα, ένα χρώμα βάσης και δύο συμπληρωματικά φινιρίσματα επιφάνειας, ματ και γυαλιστερό, η συλλογή «Cromatica» προτείνει έναν ευαίσθητο και πρωτότυπο στοχασμό πάνω στην κυριαρχία του καθαρού χρώματος. Εκτός από το μεγάλο της μέγεθος, η πλάκα κόβεται και σε μικρότερα μεγέθη, κάνοντας τη συλλογή ανοιχτή και ευέλικτη.",
+    "en": "Available in six encoded colors, a background and two complementary surface finishes – matt and glossy – the \"Cromatica\" collection brings out a sensitive and original reflection in the domination of pure color. In addition to being kept in its large size, the sheet can also be cut down to smaller sizes, making it an open and versatile collection."
+  },
+  "facts": [
+    {
+      "el": "7 χρώματα",
+      "en": "7 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Ο κατάλογος προορίζει τα έξι διακοσμημένα χρώματα και τα Gradiente για τοίχους και το Cenere για δάπεδα.",
+      "en": "The catalogue marks the six decorated colours and the Gradiente for walls and Cenere for floors."
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "120x240 cm · 120x120 cm · 12x24 cm · 6x24 cm"
+    },
+    {
+      "label": {
+        "el": "Σειρά",
+        "en": "Line"
+      },
+      "value": "CEDIT"
+    },
+    {
+      "label": {
+        "el": "Δημιουργός",
+        "en": "Author"
+      },
+      "value": "Formafantasma | Andrea Trimarchi & Simone Farresin"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Διακοσμημένο γρες πορσελανάτο (τα έξι χρώματα) · λεπτόκοκκο γρες πορσελανάτο (Cenere)",
+        "en": "Decorated porcelain stoneware (the six colours) · Fine porcelain stoneware (Cenere)"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "bianco",
+      "name": "Bianco",
+      "swatch": "/media/florim/cromatica/757472-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "grigio",
+      "name": "Grigio",
+      "swatch": "/media/florim/cromatica/757473-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "rosa",
+      "name": "Rosa",
+      "swatch": "/media/florim/cromatica/757474-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "verde",
+      "name": "Verde",
+      "swatch": "/media/florim/cromatica/757475-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "cenere",
+      "name": "Cenere",
+      "swatch": "/media/florim/cromatica/757481.webp",
+      "status": "documented"
+    },
+    {
+      "id": "cobalto",
+      "name": "Cobalto",
+      "swatch": "/media/florim/cromatica/757477-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "opale",
+      "name": "Opale",
+      "swatch": "/media/florim/cromatica/757476-01.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matte",
+      "name": "Matte",
+      "thickness": [
+        6
+      ]
+    },
+    {
+      "id": "glossy",
+      "name": "Glossy",
+      "thickness": [
+        6
+      ]
+    }
+  ],
+  "formats": {
+    "matte": [
+      {
+        "format": "120x240 cm",
+        "thickness": 6,
+        "codes": {
+          "bianco": "757472",
+          "grigio": "757473",
+          "rosa": "757474",
+          "verde": "757475",
+          "cobalto": "757477",
+          "opale": "757476"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "cenere": "757481"
+        }
+      },
+      {
+        "format": "12x24 cm",
+        "thickness": 6,
+        "codes": {
+          "bianco": "757488",
+          "grigio": "757489",
+          "rosa": "757490",
+          "verde": "757491",
+          "cobalto": "757493",
+          "opale": "757492"
+        }
+      },
+      {
+        "format": "6x24 cm",
+        "thickness": 6,
+        "codes": {
+          "bianco": "757500",
+          "grigio": "757501",
+          "rosa": "757502",
+          "verde": "757503",
+          "cobalto": "757505",
+          "opale": "757504"
+        }
+      }
+    ],
+    "glossy": [
+      {
+        "format": "120x240 cm",
+        "thickness": 6,
+        "codes": {
+          "bianco": "757466",
+          "grigio": "757467",
+          "rosa": "757468",
+          "verde": "757469",
+          "cobalto": "757471",
+          "opale": "757470"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "cenere": "757479"
+        }
+      },
+      {
+        "format": "12x24 cm",
+        "thickness": 6,
+        "codes": {
+          "bianco": "757482",
+          "grigio": "757483",
+          "rosa": "757484",
+          "verde": "757485",
+          "cobalto": "757487",
+          "opale": "757486"
+        }
+      },
+      {
+        "format": "6x24 cm",
+        "thickness": 6,
+        "codes": {
+          "bianco": "757494",
+          "grigio": "757495",
+          "rosa": "757496",
+          "verde": "757497",
+          "cobalto": "757499",
+          "opale": "757498"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {
+    "bianco": {
+      "matte": {
+        "src": "/media/florim/cromatica/757472-01.webp",
+        "swatch": "/media/florim/cromatica/757472-01.webp"
+      }
+    },
+    "grigio": {
+      "matte": {
+        "src": "/media/florim/cromatica/757473-01.webp",
+        "swatch": "/media/florim/cromatica/757473-01.webp"
+      }
+    },
+    "rosa": {
+      "matte": {
+        "src": "/media/florim/cromatica/757474-01.webp",
+        "swatch": "/media/florim/cromatica/757474-01.webp"
+      }
+    },
+    "verde": {
+      "matte": {
+        "src": "/media/florim/cromatica/757475-01.webp",
+        "swatch": "/media/florim/cromatica/757475-01.webp"
+      }
+    },
+    "cenere": {
+      "matte": {
+        "src": "/media/florim/cromatica/757481.webp",
+        "swatch": "/media/florim/cromatica/757481.webp"
+      }
+    },
+    "cobalto": {
+      "matte": {
+        "src": "/media/florim/cromatica/757477-01.webp",
+        "swatch": "/media/florim/cromatica/757477-01.webp"
+      }
+    },
+    "opale": {
+      "matte": {
+        "src": "/media/florim/cromatica/757476-01.webp",
+        "swatch": "/media/florim/cromatica/757476-01.webp"
+      }
+    }
+  },
+  "applications": [
+    "wall",
+    "floor"
+  ],
+  "thickness": [
+    6
+  ],
+  "formatGroups": [
+    "tile",
+    "slab",
+    "brick"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/cromatica/0198-021.webp",
+      "width": 1600,
+      "height": 1131,
+      "alt": {
+        "el": "Κατάστημα με δοκιμαστήρια πίσω από πράσινες κουρτίνες, οι τοίχοι τους σε Cromatica Verde, Opale, Grigio και Rosa 120x240 cm Glossy, το δάπεδο σε Cenere 120x120 cm Glossy",
+        "en": "A shop with fitting rooms behind green curtains, their walls in Cromatica Verde, Opale, Grigio and Rosa 120x240 cm Glossy, the floor in Cenere 120x120 cm Glossy"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/florim/cromatica/0198-001.webp",
+      "width": 1600,
+      "height": 1131,
+      "alt": {
+        "el": "Πάγκος μπαρ με ψηλά σκαμπό, ο τοίχος σε Cromatica Bianco, Grigio και Rosa 6x24 cm Matte σε διαβάθμιση, το δάπεδο σε Cenere 120x120 cm Matte",
+        "en": "A bar counter with high stools, the wall in Cromatica Bianco, Grigio and Rosa 6x24 cm Matte laid as a gradient, the floor in Cenere 120x120 cm Matte"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "6 mm MATTE (Cenere 120x120 cm 48\"x48\")",
+      "6 mm GLOSSY (Cenere 120x120 cm 48\"x48\")"
+    ],
+    "source": {
+      "el": "Florim, CROMATICA - Technical Features: σελίδα 1, 6 mm (MATTE (Cenere 120x120 cm 48\"x48\"), GLOSSY (Cenere 120x120 cm 48\"x48\"))",
+      "en": "Florim, CROMATICA - Technical Features: page 1, 6 mm (MATTE (Cenere 120x120 cm 48\"x48\"), GLOSSY (Cenere 120x120 cm 48\"x48\"))"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+          "en": "Lenght and with: deviation of the average size for each tile from the work size"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,15%",
+          "± 0,15%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+          "en": "Thickness: deviation of the average thickness of each tile form the work size thickness"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 5%",
+          "± 5%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+          "en": "Straightness: maximum deviation to the corresonding work sizes"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,10%",
+          "± 0,10%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,20%",
+          "± 0,20%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "0,20%",
+          "0,20%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ποιότητα επιφάνειας",
+          "en": "Surface quality"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση, ποσοστό μάζας",
+          "en": "Water absorption, percent mass fraction"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+          "en": "Breaking strength in N (thickness < 7.5 mm)"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          },
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη σε N/mm2",
+          "en": "Bending strength in N/mm2"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε βαθιά τριβή",
+          "en": "Resistance to deep abrasion"
+        },
+        "norm": "ISO 10545-6",
+        "values": [
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "Thermal shock resistance"
+        },
+        "norm": "ISO 10545-9",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Resistance to staining"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to low concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "LB",
+          "LB"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to high concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "HB",
+          "HB"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+          "en": "Resistance to household chemicals and swimming pool salts"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "A",
+          "A"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "ISO 10545-12",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Έκλυση επικίνδυνων ουσιών",
+          "en": "Release of hazardous substances"
+        },
+        "norm": "DM 1-2-2007 Reg. CE 1935-2004",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "ANSI-A326.3",
+        "values": [
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          }
+        ],
+        "span": true
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Cromatica",
+        "en": "Cromatica catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Cromatica (αγγλικά)",
+        "en": "Cromatica technical features (English)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}
