@@ -1,0 +1,418 @@
+{
+  "id": "wow-design-bejmat",
+  "slug": "wow-design-bejmat",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, BEJMAT, catalogue (PDF)",
+      "file": "scraping/WOW/BEJMAT/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/catalogoBejmat.pdf",
+      "page": "PDF pages 3, 5, 14, 28, 29",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, BEJMAT PACKING, packing list (PDF)",
+      "file": "scraping/WOW/BEJMAT/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/BEJMAT_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/bejmat/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No designer is named: the catalogue's back cover prints «Designed by» over the WOW mark (PDF page 30); no year of design is printed (the catalogue is ©2021 Tendencias Cerámicas).",
+    "No price, stock or delivery data is shown.",
+    "The page prints no thickness: the 10 mm of every size and decor row is the catalogue's (PDF page 28, Dimensional Features; PDF page 29, the technical drawings «BEJMAT» and «BEJMAT SQUARE & BEJMAT DECOR»).",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes, colours and finishes page (PDF page 5) prints every colour, finish and size the cards print, and no other.",
+    "The page's characteristics block prints «15 COLOURS», counting the six decors; the catalogue prints «nine shaded colours, six decors and two shapes» (PDF page 3): the record counts 9 colours and 6 decors.",
+    "The uses table marks Indoor Floor and Outdoor Floor with «Suitable for selected outdoor floor applications when properly installed. Glossy surfaces may become slippery when wet. Small formats and grout joints may improve traction, but the product is not slip-resistant.»; the record states its first two sentences, beside the catalogue's non-slip row (matt colours R10 / CLASS 2 / DCOF >0,42; glossy colours and decors «Not Comply»).",
+    "The uses table prints «Anti-Slip (DCOF) >0.66 (Matt)», a higher figure than the catalogue's «DCOF >0,42» (2021): the record shows the catalogue's row as printed and not the page's figure.",
+    "The uses table also marks «Showers & Steam S.», for which the site has no use.",
+    "The photographs print no captions on the page; the card's bathroom is printed in the catalogue (PDF page 14) with the caption «Wall tiles: Bejmat Lake & Olive / Floor tiles: Bejmat Square Biscuit Matt», which its alt text follows; the hero (the catalogue's cover photograph) and the wide photograph (the page's opening photograph) name no colour.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them, and the cards' packing references (W25, W18) are printed on no packing sheet.",
+    "The «Installations» and «Pieces» ZIP files and the page's video are not collected.",
+    "The catalogue prints the frost-resistance row's norm «UNE-EN ISO 10545-11:1997», the crazing row's; it is shown as printed.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (WOW, Bejmat collection page (en) and catalogue BEJMAT: the summary from the head's paragraph («reproduces traditional hand made tiles») and the catalogue's technical features (PDF page 28, «Dry-pressed porcelain tiles … for interior and exterior floors and walls»); the intro's first sentence is the head's paragraph, the second the catalogue's introduction (PDF page 3), its opening «Maintaining the original concept whilst rethinking the design for an actual market,» trimmed; spelling corrected: «dimentional» → «dimensional», «backplashes» → «backsplashes», and the spaces inside «( variable lengths and widths) ,») and awaits the owner's review."
+  ],
+  "name": "Bejmat",
+  "brand": "wow-design",
+  "category": "tiles",
+  "sub": null,
+  "summary": {
+    "el": "Πλακάκια από πορσελανάτο που αναπαράγουν τα παραδοσιακά χειροποίητα πλακάκια, για εσωτερικά και εξωτερικά δάπεδα και τοίχους.",
+    "en": "Porcelain tiles reproducing traditional hand made tiles, for interior and exterior floors and walls."
+  },
+  "intro": {
+    "el": "Η συλλογή αναπαράγει παραδοσιακά χειροποίητα πλακάκια· γι’ αυτό τα κομμάτια έχουν μικρές διαφορές διαστάσεων (μεταβλητά μήκη και πλάτη), που αποτελούν μέρος της επιδιωκόμενης αισθητικής. Η σειρά έχει εννέα χρώματα με διαβαθμίσεις τόνου, έξι διακοσμητικά και δύο σχήματα, για εισόδους, αυλές, τζάκια, πάγκους, πλάτες πάγκων, πισίνες και κάθε χώρο διαβίωσης.",
+    "en": "This collection reproduces traditional hand made tiles, this is the reason why there are slight dimensional differences between pieces (variable lengths and widths), which are part of the intended aesthetic. The line features nine shaded colours, six decors and two shapes to dress entrances, patios, fireplaces, countertops, backsplashes, pools and any living space."
+  },
+  "facts": [
+    {
+      "el": "9 χρώματα",
+      "en": "9 colours"
+    },
+    {
+      "el": "6 διακοσμητικά",
+      "en": "6 decors"
+    },
+    {
+      "el": "Κατάλληλο για επιλεγμένες εφαρμογές σε εξωτερικά δάπεδα, όταν τοποθετείται σωστά. Οι γυαλιστερές επιφάνειες μπορεί να γίνουν ολισθηρές όταν βραχούν.",
+      "en": "Suitable for selected outdoor floor applications when properly installed. Glossy surfaces may become slippery when wet."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "5x15 cm / 2\"x6\" · 15x15 cm / 6\"x6\""
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Πορσελανάτο",
+        "en": "Porcelain body"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "biscuit",
+      "name": "Biscuit",
+      "swatch": "/media/wow-design/bejmat/121739-1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "tan",
+      "name": "Tan",
+      "swatch": "/media/wow-design/bejmat/121740-1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "swatch": "/media/wow-design/bejmat/121741-1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "lake",
+      "name": "Lake",
+      "swatch": "/media/wow-design/bejmat/121733.webp",
+      "status": "documented"
+    },
+    {
+      "id": "lemonade",
+      "name": "Lemonade",
+      "swatch": "/media/wow-design/bejmat/121734.webp",
+      "status": "documented"
+    },
+    {
+      "id": "azur",
+      "name": "Azur",
+      "swatch": "/media/wow-design/bejmat/121735.webp",
+      "status": "documented"
+    },
+    {
+      "id": "carmin",
+      "name": "Carmin",
+      "swatch": "/media/wow-design/bejmat/121736.webp",
+      "status": "documented"
+    },
+    {
+      "id": "olive",
+      "name": "Olive",
+      "swatch": "/media/wow-design/bejmat/121737.webp",
+      "status": "documented"
+    },
+    {
+      "id": "ebony",
+      "name": "Ebony",
+      "swatch": "/media/wow-design/bejmat/121738.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matt",
+      "name": "Matt",
+      "thickness": [
+        10
+      ]
+    },
+    {
+      "id": "gloss",
+      "name": "Gloss",
+      "thickness": [
+        10
+      ]
+    }
+  ],
+  "formats": {
+    "matt": [
+      {
+        "format": "5x15 cm / 2\"x6\"",
+        "thickness": 10,
+        "codes": {
+          "biscuit": "121730",
+          "tan": "121731"
+        }
+      },
+      {
+        "format": "Bejmat Square: 15x15 cm / 6\"x6\"",
+        "thickness": 10,
+        "codes": {
+          "biscuit": "121739",
+          "tan": "121740"
+        }
+      }
+    ],
+    "gloss": [
+      {
+        "format": "5x15 cm / 2\"x6\"",
+        "thickness": 10,
+        "codes": {
+          "white": "121732",
+          "lake": "121733",
+          "lemonade": "121734",
+          "azur": "121735",
+          "carmin": "121736",
+          "olive": "121737",
+          "ebony": "121738"
+        }
+      },
+      {
+        "format": "Bejmat Square: 15x15 cm / 6\"x6\"",
+        "thickness": 10,
+        "codes": {
+          "white": "121741"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {},
+  "applications": [
+    "wall",
+    "outdoor",
+    "floor",
+    "pool"
+  ],
+  "thickness": [
+    10
+  ],
+  "formatGroups": [
+    "small",
+    "brick"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/bejmat/3-10.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Μπάνιο με πλακάκια Bejmat Lake και Olive στον τοίχο και στην πρόσοψη της μπανιέρας, σε κάθετη τοποθέτηση, και πλακάκια Bejmat Square Biscuit Matt στο δάπεδο",
+        "en": "A bathroom with Bejmat Lake and Olive tiles on the wall and on the front of the bath, laid upright, and Bejmat Square Biscuit Matt tiles on the floor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/wow-design/bejmat/1-10.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Εσωτερική αυλή με σπειροειδή σκάλα, τζαμόπορτες και χτιστό καθιστικό, με δάπεδο από πλακάκια Bejmat σε πολλά χρώματα, τοποθετημένα σε ψαροκόκαλο",
+        "en": "An inner courtyard with a spiral staircase, glazed doors and a built-in bench, its floor in Bejmat tiles of several colours laid in herringbone"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "wide": {
+      "src": "/media/wow-design/bejmat/bejmat-norm-scaled.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "Πάνελ με πλακάκια Bejmat σε διάφορα χρώματα και μοτίβα τοποθέτησης, πάνω σε ξύλινη βάση",
+        "en": "Panels of Bejmat tiles in several colours and laying patterns, standing on a wooden plinth"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "BEJMAT"
+    ],
+    "source": {
+      "el": "WOW, κατάλογος BEJMAT, σελίδα PDF 28 (σελίδα 53 του καταλόγου)",
+      "en": "WOW, catalogue BEJMAT, PDF page 28 (catalogue page 53)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Χαρακτηριστικά διαστάσεων",
+          "en": "Dimensional Features"
+        },
+        "norm": "UNE-EN ISO 10545-2:1998",
+        "values": [
+          "48 mm +/- 0,9 mm x 148 mm +/- 0,6% x 10 mm; 148 mm +/- 0,6% x 148 mm +/- 0,6% x 10 mm"
+        ]
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση",
+          "en": "Water absorption"
+        },
+        "norm": "UNE-EN ISO 10545-3:1997",
+        "values": [
+          "Eb ≤ 0,5%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη",
+          "en": "Modulus of rupture"
+        },
+        "norm": "UNE-EN ISO 10545-4:2012",
+        "values": [
+          {
+            "el": "Ελάχιστο 35 N/mm2· ατομικό ελάχιστο 32 N/mm2",
+            "en": "Minimum 35 N/mm2; Individual Minimum 32 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε τριβή",
+          "en": "Abrasive resistance"
+        },
+        "norm": "UNE-EN ISO 10545-7:1999",
+        "values": [
+          "White Gloss 5 / Biscuit Matt, Tan Matt, Lake Gloss & Lemonade Gloss 3 / Carmin Gloss, Azur Gloss, Olive Gloss & Ebony Gloss 2"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη ρηγμάτωση του υαλώματος",
+          "en": "Crazing resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης",
+          "en": "Household products resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "values": [
+          "GA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά",
+          "en": "Chemical resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "values": [
+          "GHA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Stain resistance"
+        },
+        "norm": "UNE-EN ISO 10545-14:1998",
+        "values": [
+          "5"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "Non-slip value"
+        },
+        "norm": "DIN 51130:2014; ANSI A137.1:2012",
+        "values": [
+          {
+            "el": "Ματ χρώματα: R10 / CLASS 2 / DCOF >0,42· γυαλιστερά χρώματα και διακοσμητικά: δεν συμμορφώνονται",
+            "en": "Matt Colours: R10 / CLASS 2 / DCOF >0,42; Glossy Colours & Decors: Not Comply"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Διαφοροποίηση απόχρωσης",
+          "en": "Tone variation"
+        },
+        "norm": "-",
+        "values": [
+          {
+            "el": "Μέτρια",
+            "en": "Medium"
+          }
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Bejmat",
+        "en": "Bejmat catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Συσκευασία Bejmat",
+        "en": "Bejmat packing"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

@@ -1,27 +1,53 @@
 {
   "slug": "wow-design-bejmat",
   "category": "tiles",
-  "sub": "TODO",
+  "sub": null,
   "options": "colours",
   "copy": {
     "summary": {
-      "el": "TODO",
-      "en": "TODO"
+      "el": "Πλακάκια από πορσελανάτο που αναπαράγουν τα παραδοσιακά χειροποίητα πλακάκια, για εσωτερικά και εξωτερικά δάπεδα και τοίχους.",
+      "en": "Porcelain tiles reproducing traditional hand made tiles, for interior and exterior floors and walls."
     },
     "intro": {
-      "el": "TODO",
-      "en": "TODO"
+      "el": "Η συλλογή αναπαράγει παραδοσιακά χειροποίητα πλακάκια· γι’ αυτό τα κομμάτια έχουν μικρές διαφορές διαστάσεων (μεταβλητά μήκη και πλάτη), που αποτελούν μέρος της επιδιωκόμενης αισθητικής. Η σειρά έχει εννέα χρώματα με διαβαθμίσεις τόνου, έξι διακοσμητικά και δύο σχήματα, για εισόδους, αυλές, τζάκια, πάγκους, πλάτες πάγκων, πισίνες και κάθε χώρο διαβίωσης.",
+      "en": "This collection reproduces traditional hand made tiles, this is the reason why there are slight dimensional differences between pieces (variable lengths and widths), which are part of the intended aesthetic. The line features nine shaded colours, six decors and two shapes to dress entrances, patios, fireplaces, countertops, backsplashes, pools and any living space."
     },
-    "source": "TODO",
+    "source": "WOW, Bejmat collection page (en) and catalogue BEJMAT: the summary from the head's paragraph («reproduces traditional hand made tiles») and the catalogue's technical features (PDF page 28, «Dry-pressed porcelain tiles … for interior and exterior floors and walls»); the intro's first sentence is the head's paragraph, the second the catalogue's introduction (PDF page 3), its opening «Maintaining the original concept whilst rethinking the design for an actual market,» trimmed; spelling corrected: «dimentional» → «dimensional», «backplashes» → «backsplashes», and the spaces inside «( variable lengths and widths) ,»",
     "greek": "translated"
   },
   "facts": [
     {
       "el": "9 χρώματα",
       "en": "9 colours"
+    },
+    {
+      "el": "6 διακοσμητικά",
+      "en": "6 decors"
+    },
+    {
+      "el": "Κατάλληλο για επιλεγμένες εφαρμογές σε εξωτερικά δάπεδα, όταν τοποθετείται σωστά. Οι γυαλιστερές επιφάνειες μπορεί να γίνουν ολισθηρές όταν βραχούν.",
+      "en": "Suitable for selected outdoor floor applications when properly installed. Glossy surfaces may become slippery when wet."
     }
   ],
-  "glossary": {},
+  "glossary": {
+    "Gloss, Matt": "Γυαλιστερό, ματ",
+    "Dimensional Features": "Χαρακτηριστικά διαστάσεων",
+    "Water absorption": "Υδαταπορρόφηση",
+    "Modulus of rupture": "Αντοχή σε κάμψη",
+    "Abrasive resistance": "Αντοχή σε τριβή",
+    "Crazing resistance": "Αντοχή στη ρηγμάτωση του υαλώματος",
+    "Frost resistance": "Αντοχή στον παγετό",
+    "Household products resistance": "Αντοχή σε χημικά οικιακής χρήσης",
+    "Chemical resistance": "Αντοχή σε χημικά",
+    "Stain resistance": "Αντοχή στους λεκέδες",
+    "Non-slip value": "Αντιολισθηρότητα",
+    "Tone variation": "Διαφοροποίηση απόχρωσης",
+    "Pass": "Επιτυχής",
+    "Medium": "Μέτρια",
+    "Minimum 35 N/mm2; Individual Minimum 32 N/mm2": "Ελάχιστο 35 N/mm2· ατομικό ελάχιστο 32 N/mm2",
+    "Matt Colours: R10 / CLASS 2 / DCOF >0,42; Glossy Colours & Decors: Not Comply": "Ματ χρώματα: R10 / CLASS 2 / DCOF >0,42· γυαλιστερά χρώματα και διακοσμητικά: δεν συμμορφώνονται",
+    "White Gloss 5 / Biscuit Matt, Tan Matt, Lake Gloss & Lemonade Gloss 3 / Carmin Gloss, Azur Gloss, Olive Gloss & Ebony Gloss 2": "White Gloss 5 / Biscuit Matt, Tan Matt, Lake Gloss & Lemonade Gloss 3 / Carmin Gloss, Azur Gloss, Olive Gloss & Ebony Gloss 2"
+  },
   "surfaces": [
     {
       "name": "Matt",
@@ -37,57 +63,57 @@
   "optionImages": [
     {
       "option": "Biscuit",
-      "image": "images/colours/Bejmat1Biscuit.jpg",
+      "image": "images/products/121739-1.jpg",
       "surfaces": [],
-      "proof": "Collection page: the colour filter of the group «Bejmat» prints this file («Bejmat1Biscuit.jpg») as the background of the swatch whose tooltip reads «Biscuit»."
+      "proof": "Collection page: the card of the group «Bejmat Square» that prints «Bejmat Square» and «Biscuit», 15x15 cm / 6\"x6\", MATT, code 121739, shows this photograph of its tile above those lines."
     },
     {
       "option": "Tan",
-      "image": "images/colours/Bejmat1Tan.jpg",
+      "image": "images/products/121740-1.jpg",
       "surfaces": [],
-      "proof": "Collection page: the colour filter of the group «Bejmat» prints this file («Bejmat1Tan.jpg») as the background of the swatch whose tooltip reads «Tan»."
+      "proof": "Collection page: the card of the group «Bejmat Square» that prints «Bejmat Square» and «Tan», 15x15 cm / 6\"x6\", MATT, code 121740, shows this photograph of its tile above those lines."
     },
     {
       "option": "White",
-      "image": "images/colours/Bejmat1White.jpg",
+      "image": "images/products/121741-1.jpg",
       "surfaces": [],
-      "proof": "Collection page: the colour filter of the group «Bejmat» prints this file («Bejmat1White.jpg») as the background of the swatch whose tooltip reads «White»."
+      "proof": "Collection page: the card of the group «Bejmat Square» that prints «Bejmat Square» and «White», 15x15 cm / 6\"x6\", GLOSS, code 121741, shows this photograph of its tile above those lines."
     },
     {
       "option": "Lake",
-      "image": "images/colours/Bejmat1Lake.jpg",
+      "image": "images/products/121733.jpg",
       "surfaces": [],
-      "proof": "Collection page: the colour filter of the group «Bejmat» prints this file («Bejmat1Lake.jpg») as the background of the swatch whose tooltip reads «Lake»."
+      "proof": "Collection page: the card of the group «Bejmat» that prints «Bejmat» and «Lake», 5x15 cm / 2\"x6\", GLOSS, code 121733, shows this photograph of its tile above those lines."
     },
     {
       "option": "Lemonade",
-      "image": "images/colours/Bejmat1Lemonade.jpg",
+      "image": "images/products/121734.jpg",
       "surfaces": [],
-      "proof": "Collection page: the colour filter of the group «Bejmat» prints this file («Bejmat1Lemonade.jpg») as the background of the swatch whose tooltip reads «Lemonade»."
+      "proof": "Collection page: the card of the group «Bejmat» that prints «Bejmat» and «Lemonade», 5x15 cm / 2\"x6\", GLOSS, code 121734, shows this photograph of its tile above those lines."
     },
     {
       "option": "Azur",
-      "image": "images/colours/Bejmat1Azur.jpg",
+      "image": "images/products/121735.jpg",
       "surfaces": [],
-      "proof": "Collection page: the colour filter of the group «Bejmat» prints this file («Bejmat1Azur.jpg») as the background of the swatch whose tooltip reads «Azur»."
+      "proof": "Collection page: the card of the group «Bejmat» that prints «Bejmat» and «Azur», 5x15 cm / 2\"x6\", GLOSS, code 121735, shows this photograph of its tile above those lines."
     },
     {
       "option": "Carmin",
-      "image": "images/colours/Bejmat1Carmin.jpg",
+      "image": "images/products/121736.jpg",
       "surfaces": [],
-      "proof": "Collection page: the colour filter of the group «Bejmat» prints this file («Bejmat1Carmin.jpg») as the background of the swatch whose tooltip reads «Carmin»."
+      "proof": "Collection page: the card of the group «Bejmat» that prints «Bejmat» and «Carmin», 5x15 cm / 2\"x6\", GLOSS, code 121736, shows this photograph of its tile above those lines."
     },
     {
       "option": "Olive",
-      "image": "images/colours/Bejmat1Olive.jpg",
+      "image": "images/products/121737.jpg",
       "surfaces": [],
-      "proof": "Collection page: the colour filter of the group «Bejmat» prints this file («Bejmat1Olive.jpg») as the background of the swatch whose tooltip reads «Olive»."
+      "proof": "Collection page: the card of the group «Bejmat» that prints «Bejmat» and «Olive», 5x15 cm / 2\"x6\", GLOSS, code 121737, shows this photograph of its tile above those lines."
     },
     {
       "option": "Ebony",
-      "image": "images/colours/Bejmat1Ebony.jpg",
+      "image": "images/products/121738.jpg",
       "surfaces": [],
-      "proof": "Collection page: the colour filter of the group «Bejmat» prints this file («Bejmat1Ebony.jpg») as the background of the swatch whose tooltip reads «Ebony»."
+      "proof": "Collection page: the card of the group «Bejmat» that prints «Bejmat» and «Ebony», 5x15 cm / 2\"x6\", GLOSS, code 121738, shows this photograph of its tile above those lines."
     }
   ],
   "applications": [
@@ -135,18 +161,26 @@
   "roles": {},
   "media": {
     "card": {
-      "file": "TODO",
+      "file": "images/settings/3-10.jpg",
       "alt": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Μπάνιο με πλακάκια Bejmat Lake και Olive στον τοίχο και στην πρόσοψη της μπανιέρας, σε κάθετη τοποθέτηση, και πλακάκια Bejmat Square Biscuit Matt στο δάπεδο",
+        "en": "A bathroom with Bejmat Lake and Olive tiles on the wall and on the front of the bath, laid upright, and Bejmat Square Biscuit Matt tiles on the floor"
       },
       "caption": "none"
     },
     "hero": {
-      "file": "TODO",
+      "file": "images/settings/1-10.jpg",
       "alt": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Εσωτερική αυλή με σπειροειδή σκάλα, τζαμόπορτες και χτιστό καθιστικό, με δάπεδο από πλακάκια Bejmat σε πολλά χρώματα, τοποθετημένα σε ψαροκόκαλο",
+        "en": "An inner courtyard with a spiral staircase, glazed doors and a built-in bench, its floor in Bejmat tiles of several colours laid in herringbone"
+      },
+      "caption": "none"
+    },
+    "wide": {
+      "file": "images/page/Bejmat-NORM-scaled.jpg",
+      "alt": {
+        "el": "Πάνελ με πλακάκια Bejmat σε διάφορα χρώματα και μοτίβα τοποθέτησης, πάνω σε ξύλινη βάση",
+        "en": "Panels of Bejmat tiles in several colours and laying patterns, standing on a wooden plinth"
       },
       "caption": "none"
     }
@@ -155,15 +189,15 @@
     {
       "document": "documents/catalogue.pdf",
       "label": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Κατάλογος Bejmat",
+        "en": "Bejmat catalogue"
       }
     },
     {
       "document": "documents/packing.pdf",
       "label": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Συσκευασία Bejmat",
+        "en": "Bejmat packing"
       }
     }
   ],
@@ -171,8 +205,8 @@
     "by": "family",
     "types": {
       "Bejmat Decor": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Διακοσμητικό",
+        "en": "Decor"
       }
     },
     "imageMode": "isolated",
@@ -223,15 +257,61 @@
     "info"
   ],
   "unknown": [
-    "No designer or year is printed.",
+    "No designer is named: the catalogue's back cover prints «Designed by» over the WOW mark (PDF page 30); no year of design is printed (the catalogue is ©2021 Tendencias Cerámicas).",
     "No price, stock or delivery data is shown.",
-    "The page prints no thickness; TODO (the catalogue's reading, phase 2).",
-    "TODO"
+    "The page prints no thickness: the 10 mm of every size and decor row is the catalogue's (PDF page 28, Dimensional Features; PDF page 29, the technical drawings «BEJMAT» and «BEJMAT SQUARE & BEJMAT DECOR»).",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes, colours and finishes page (PDF page 5) prints every colour, finish and size the cards print, and no other.",
+    "The page's characteristics block prints «15 COLOURS», counting the six decors; the catalogue prints «nine shaded colours, six decors and two shapes» (PDF page 3): the record counts 9 colours and 6 decors.",
+    "The uses table marks Indoor Floor and Outdoor Floor with «Suitable for selected outdoor floor applications when properly installed. Glossy surfaces may become slippery when wet. Small formats and grout joints may improve traction, but the product is not slip-resistant.»; the record states its first two sentences, beside the catalogue's non-slip row (matt colours R10 / CLASS 2 / DCOF >0,42; glossy colours and decors «Not Comply»).",
+    "The uses table prints «Anti-Slip (DCOF) >0.66 (Matt)», a higher figure than the catalogue's «DCOF >0,42» (2021): the record shows the catalogue's row as printed and not the page's figure.",
+    "The uses table also marks «Showers & Steam S.», for which the site has no use.",
+    "The photographs print no captions on the page; the card's bathroom is printed in the catalogue (PDF page 14) with the caption «Wall tiles: Bejmat Lake & Olive / Floor tiles: Bejmat Square Biscuit Matt», which its alt text follows; the hero (the catalogue's cover photograph) and the wide photograph (the page's opening photograph) name no colour.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them, and the cards' packing references (W25, W18) are printed on no packing sheet.",
+    "The «Installations» and «Pieces» ZIP files and the page's video are not collected.",
+    "The catalogue prints the frost-resistance row's norm «UNE-EN ISO 10545-11:1997», the crazing row's; it is shown as printed."
   ],
   "notes": [
-    "Skeleton written by /home/claude/wow-build/tools/skeleton.py (2026-12-06) from collected.json: the slug, options, surfaces, option images (proof: the page's colour filters), the uses (Indoor Wall → wall; Outdoor Wall → wall, outdoor; Indoor Floor → floor; Outdoor Floor → floor, outdoor; Pool → pool; Showers & Steam S. → none, the site has no such use), the decor families and their variants, the pieces' spec labels and leftOut are mechanical; every «TODO» needs a reader.",
+    "Skeleton written by /home/claude/wow-build/tools/skeleton.py (2026-12-06) from collected.json: the slug, options, surfaces, option images (proof: each colour's card), the uses (Indoor Wall → wall; Outdoor Wall → wall, outdoor; Indoor Floor → floor; Outdoor Floor → floor, outdoor; Pool → pool; Showers & Steam S. → none, the site has no such use), the decor families and their variants, the pieces' spec labels and leftOut are mechanical; every «TODO» needs a reader.",
     "formatGroups computed from the printed sizes by the site's own group words (messages: «Small sizes and mosaics» for a long side up to 20 cm, «Bricks and strips» for a length at least 2.5 times the width, «Tiles» otherwise, «Large slabs» from 100 cm): ['small', 'brick']; confirm in phase 2.",
     "The facts line counts the colours of the plain tiles (or, with none, the single-colour labels); the page's COLOURS line may count decors too (Bejmat: «15 COLOURS», its catalogue «nine shaded colours, six decors»): write what the sources print.",
-    "The head's background photograph (collection.images kind «page», note «the head's background photograph») is the page's opening photograph: the natural hero; the settings gallery (kind «ambient») holds the rest."
-  ]
+    "The head's background photograph (collection.images kind «page», note «the head's background photograph») is the page's opening photograph: the natural hero; the settings gallery (kind «ambient») holds the rest.",
+    "Phase 2 (2026-12-06): sub null, as Mutina DIN's: the site's tile sub-categories are looks (stone, wood, concrete, marble, metal, terracotta …) and Bejmat is a glazed tile reproducing hand made tiles, «as part of the Zellige iconic moorish trend» (page), with matt Biscuit and Tan beside seven gloss colours; none fits without a choice the sources do not make. The owner may want «terracotta» or a new sub.",
+    "Facts: 9 colours and 6 decors as the catalogue counts them (PDF page 3); the floor caveat's first two sentences as the page prints them; the third («… the product is not slip-resistant») is left to unknown, since the catalogue classes the matt colours R10 / CLASS 2.",
+    "Material key fact: the page's PRODUCT line «PORCELAIN BODY», in the casing of its own filter («Porcelain Body»).",
+    "Media seen 2026-12-06 in a contact sheet of the 28 settings and the head's photograph, then each choice at 900 px: card 3-10.jpg (bathroom, square), hero 1-10.jpg (courtyard, the catalogue's cover photograph, square: the tile page sets it beside the head), wide Bejmat-NORM-scaled.jpg (the page's opening photograph, 2560×1440: the band). No other settings photograph is shown, to keep the pictures few until the owner decides their weight.",
+    "Downloads: the catalogue and the packing sheet, both behind the page's buttons, on request.",
+    "Technical table: one column headed by the catalogue's title, as Métallique's and DIN's; the PEI row is kept whole as printed in both languages (colour names); «Pass», «Medium» and the two joined cells take the glossary's Greek; the rest print no English word.",
+    "Cross-check (per/BEJMAT/crosscheck.json): 18 of 18 codes' colour, finish, size and series printed together on the catalogue's PDF page 5; no code is printed in the catalogue.",
+    "Option images: each colour's picture is its own tile's photograph on the card that prints the colour (the largest of its cards: the 15x15 square for Biscuit, Tan and White, the 5x15 strip for the other six), because the colour filter's swatches are 50 px circles, too small for the tile page's 4:5 colour slabs."
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Πορσελανάτο",
+        "en": "Porcelain body"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "WOW, κατάλογος BEJMAT, σελίδα PDF 28 (σελίδα 53 του καταλόγου)",
+      "en": "WOW, catalogue BEJMAT, PDF page 28 (catalogue page 53)"
+    },
+    "columns": [
+      {
+        "heading": "BEJMAT",
+        "value": "value"
+      }
+    ],
+    "leaveOut": [
+      {
+        "label": "Porcelain body",
+        "note": "The row prints «-» in both its cells beside the body's icon; the record's material line states the body."
+      }
+    ]
+  }
 }

@@ -1,0 +1,231 @@
+{
+  "id": "wow-design-bejmat-bejmat-decor",
+  "slug": "wow-design-bejmat-bejmat-decor",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, BEJMAT, catalogue (PDF)",
+      "file": "scraping/WOW/BEJMAT/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/catalogoBejmat.pdf",
+      "page": "PDF pages 3, 5, 14, 28, 29",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, BEJMAT PACKING, packing list (PDF)",
+      "file": "scraping/WOW/BEJMAT/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/BEJMAT_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/bejmat/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Its rows name no colour of the collection: each finish is named by the variant its row prints («Biscuit White», «Biscuit Lake», «Biscuit Azur», «Tan White», «Tan Olive», «Tan Azur»). The cards of the group «Bejmat Decor» print the labels «Biscuit White», «Biscuit Lake», «Biscuit Azur», «Tan White», «Tan Olive», «Tan Azur», which are not colours of the collection's plain tiles: each is the finish's own name (collection page, the cards' colour line).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Bejmat Decor",
+  "brand": "wow-design",
+  "collection": "wow-design-bejmat",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "15x15 cm / 6\"x6\"",
+      "thickness": 10,
+      "codes": {
+        "biscuit-white": "125062",
+        "biscuit-lake": "125061",
+        "biscuit-azur": "125060",
+        "tan-white": "125059",
+        "tan-olive": "125058",
+        "tan-azur": "125057"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "biscuit-white",
+      "name": "Biscuit White",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "125062",
+        "en": "125062"
+      },
+      "image": 0
+    },
+    {
+      "id": "biscuit-lake",
+      "name": "Biscuit Lake",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "125061",
+        "en": "125061"
+      },
+      "image": 1
+    },
+    {
+      "id": "biscuit-azur",
+      "name": "Biscuit Azur",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "125060",
+        "en": "125060"
+      },
+      "image": 2
+    },
+    {
+      "id": "tan-white",
+      "name": "Tan White",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "125059",
+        "en": "125059"
+      },
+      "image": 3
+    },
+    {
+      "id": "tan-olive",
+      "name": "Tan Olive",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "125058",
+        "en": "125058"
+      },
+      "image": 4
+    },
+    {
+      "id": "tan-azur",
+      "name": "Tan Azur",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "125057",
+        "en": "125057"
+      },
+      "image": 5
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "15x15 cm / 6\"x6\""
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Γυαλιστερό, ματ",
+        "en": "Gloss, Matt"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/wow-design/wow-design-bejmat-bejmat-decor/125062.webp",
+      "width": 900,
+      "height": 889,
+      "alt": {
+        "el": "Bejmat Decor Biscuit White, διακοσμητικό",
+        "en": "Bejmat Decor Biscuit White, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/wow-design/wow-design-bejmat-bejmat-decor/125061.webp",
+      "width": 900,
+      "height": 889,
+      "alt": {
+        "el": "Bejmat Decor Biscuit Lake, διακοσμητικό",
+        "en": "Bejmat Decor Biscuit Lake, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/wow-design/wow-design-bejmat-bejmat-decor/125060.webp",
+      "width": 900,
+      "height": 889,
+      "alt": {
+        "el": "Bejmat Decor Biscuit Azur, διακοσμητικό",
+        "en": "Bejmat Decor Biscuit Azur, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/wow-design/wow-design-bejmat-bejmat-decor/125059.webp",
+      "width": 900,
+      "height": 889,
+      "alt": {
+        "el": "Bejmat Decor Tan White, διακοσμητικό",
+        "en": "Bejmat Decor Tan White, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/wow-design/wow-design-bejmat-bejmat-decor/125058.webp",
+      "width": 900,
+      "height": 889,
+      "alt": {
+        "el": "Bejmat Decor Tan Olive, διακοσμητικό",
+        "en": "Bejmat Decor Tan Olive, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/wow-design/wow-design-bejmat-bejmat-decor/125057.webp",
+      "width": 900,
+      "height": 889,
+      "alt": {
+        "el": "Bejmat Decor Tan Azur, διακοσμητικό",
+        "en": "Bejmat Decor Tan Azur, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/wow-design-bejmat-bejmat-decor/125062.webp",
+      "width": 900,
+      "height": 889,
+      "alt": {
+        "el": "Bejmat Decor Biscuit White, διακοσμητικό",
+        "en": "Bejmat Decor Biscuit White, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}
