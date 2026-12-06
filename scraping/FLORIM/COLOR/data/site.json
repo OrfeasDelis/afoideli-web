@@ -1,0 +1,142 @@
+{
+  "slug": "florim-color",
+  "category": "tiles",
+  "sub": null,
+  "options": "colours",
+  "copy": {
+    "summary": {
+      "el": "Πλάκες γρες πορσελανάτου σε ενιαίο χρώμα, λευκό και μαύρο.",
+      "en": "Solid color porcelain stoneware slabs in white and black."
+    },
+    "intro": {
+      "el": "Το λευκό και το μαύρο, τα δύο «χρώματα - μη χρώματα» της σειράς ενιαίων χρωμάτων της FLORIM stone, επιλέγονται για να ταιριάξουν με τα διάφορα στοιχεία της κουζίνας ή του μπάνιου. Το υλικό αντέχει στη θερμότητα, δεν φοβάται τους λεκέδες και δεν κιτρινίζει, γιατί δεν περιέχει ρητίνες.",
+      "en": "White and black, the two «colors - non-colors» of FLORIM stone's solid color range, are chosen to match the various elements of the kitchen or bathroom. The material is resistant to heat, unafraid of stains, and does not yellow because it does not contain resins."
+    },
+    "source": "Florim, Color collection page (en): the summary from the last paragraph («The solid color range of FLORIM stone offers … white and black») with the page's «porcelain stoneware»; the intro is that paragraph's «choose the two \"colors - non-colors\" to match the various elements of the kitchen or bathroom», without «the extremes of elegance» and «strong personalization of space», and the second paragraph's last sentence («It is resistant to heat, unafraid of stains, and does not yellow because it does not contain resins.»), its «It» written «The material»",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "3 χρώματα",
+      "en": "3 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη με φυσική (πρεσαριστή) ακμή",
+      "en": "Every size with a natural (pressed) edge"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Πορσελανάτο πλακίδιο με οπλισμό υαλοπιλήματος (6 mm, 12 mm) · λεπτόκοκκο γρες πορσελανάτο (20 mm)",
+        "en": "Porcelain tile with glass fibre mat backing (6 mm, 12 mm) · Fine porcelain stoneware (20 mm)"
+      }
+    }
+  ],
+  "glossary": {},
+  "surfaces": [
+    {
+      "name": "Matte - Naturale",
+      "id": "matte-naturale",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Matte Leather",
+      "id": "matte-leather",
+      "codeKey": "{colour}"
+    }
+  ],
+  "optionImages": [
+    {
+      "option": "Color White",
+      "image": "raw/images/products/Color White/751210_color.white.matte.jpg",
+      "surfaces": [
+        "Matte - Naturale"
+      ],
+      "proof": "Collection page data: the colour card «Color White» shows this photograph, titled «Color color white 160X320 matte - 751210»; it is the photograph of article 751210 («Color White 160x320 cm - Matte Naturale»), the size table's 160x320 cm 20 mm Matte - Naturale code of Color White. Checked by build_florim.py."
+    },
+    {
+      "option": "Color Black",
+      "image": "raw/images/products/Color Black/751222_color.black.matte__516585de.jpg",
+      "surfaces": [
+        "Matte - Naturale"
+      ],
+      "proof": "Collection page data: the colour card «Color Black» shows this photograph, titled «Color color black 160X320 matte - 751222»; it is the photograph of article 751222 («Color Black 160x320 cm - Matte Naturale»), the size table's 160x320 cm 20 mm Matte - Naturale code of Color Black. Checked by build_florim.py."
+    },
+    {
+      "option": "Solid Black",
+      "image": "raw/images/products/Solid Black/791731_Solid Black.jpg",
+      "surfaces": [
+        "Matte Leather"
+      ],
+      "proof": "Collection page data: the colour card «Solid Black» shows this photograph, titled «791731»; it is the photograph of article 791731 («Solid Black 160x320 cm - Matte Leather»), the size table's 160x320 cm 12 mm Matte Leather code of Solid Black. Checked by build_florim.py."
+    }
+  ],
+  "applications": [],
+  "formatGroups": [
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "file": "raw/images/settings/1835_004.jpg",
+      "alt": {
+        "el": "Κουζίνα με λευκό πάγκο και λευκή πλάτη πάνω από μαύρα μέτωπα συρταριών, σε Color White και Color Black 160x320 cm Matte - Naturale",
+        "en": "A kitchen with a white worktop and splashback over black drawer fronts, in Color White and Color Black 160x320 cm Matte - Naturale"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "raw/images/settings/1835_010.jpg",
+      "alt": {
+        "el": "Πάγκος νιπτήρα με ενσωματωμένη λεκάνη σε Color White 160x320 cm Matte - Naturale",
+        "en": "A washbasin worktop with a built-in basin in Color White 160x320 cm Matte - Naturale"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [],
+  "leftOut": {
+    "collection.brandLine": "The page prints the collection under one of Florim's design lines; the record names the brand only.",
+    "collection.code": "Florim's collection code, printed in the page data and in the technical sheet's file name; no visitor needs it.",
+    "collection.articles": "One entry per code as the page data prints it (title, internal name, description, size and inch size, thickness, surface, edge, production type, photograph, number of photographs), kept for checking; the size and decor rows carry the codes.",
+    "collection.sharedDocuments": "The documents the page prints for Florim's whole range or design line (the design line's organizer, the outdoor system catalogues, the technical guide, company certificates), saved once under _SHARED: not this collection's own, so neither a source nor a download.",
+    "collection.webLinks": "The page's certification links that are web pages (UL, CSTB, NSF listings), not files: not collected.",
+    "collection.awards": "The page prints award and certification logos; the content rules keep prize claims off the record.",
+    "collection.videos": "The page's videos (YouTube), not collected.",
+    "collection.colours[].group": "The colour list's heading a colour sits under; each colour is one option of the record.",
+    "collection.colours[].colourPage": "Florim's own page for the colour; the record links the collection page.",
+    "collection.colours[].previewTitle": "The title of the colour card's photograph in Florim's media library, which proves the tie (optionImages).",
+    "collection.sizes[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.sizes[].edge": "The edge each row prints, as the page's size table does; the record states it in its facts where every row prints one.",
+    "collection.sizes[].productionType": "The production type each row prints; the record states it in its key facts.",
+    "collection.images[].title": "The file's title in Florim's media library, used to prove the ties.",
+    "collection.images[].codes": "The article codes whose photograph this is; the colour cards and decor rows tie their own.",
+    "collection.images[].note": "Where on the page the photograph is (the cover, the gallery, beside the text).",
+    "collection.images[].shown": "Florim's list of the products each setting photograph shows; the alt texts of the chosen photographs name only these."
+  },
+  "enquiry": [
+    "samples",
+    "info"
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «FLORIM stone» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for Color.",
+    "No technical table: the collection has no technical sheet of its own, and FLORIM stone's shared «Technical features» sheet is another template, not read here.",
+    "No catalogue of its own: FLORIM stone's catalogue covers the whole line and is not this collection's source, so the codes have no second source beyond the page data. The page names no use either, so the record states none.",
+    "A photograph names a product only where Florim's list for that photograph names it: the head's washbasin Color White 160x320 cm Matte - Naturale (751212), the card's kitchen Color White and Color Black 160x320 cm Matte - Naturale (751212, 751224).",
+    "No setting photograph is at least 1.75 times as wide as tall (1.50 at most), so the page has no band."
+  ],
+  "notes": [
+    "Skeleton written by /home/claude/florim/tools/build_florim.py from collected.json: slug, options, surfaces, option images (each colour card's photograph, with the article it shows), the decor and special-piece families (types, shared drawings, variants), the technical columns and blank cells, downloads and leftOut are mechanical; the rest needs a reader (TODO).",
+    "formatGroups proposed from the printed sizes: «slab» where both sides are 120 cm or more (Florim's Glam Luxe and SensiTerre), «small» to 20 cm, «brick» for strips to 60 cm at least 2.5 times as long as wide, «tile» otherwise.",
+    "Every size row prints the edge ['Natural (pressed)']; production types by thickness: {'Porcelain tile with glass fibre mat backing': ['6 mm', '12 mm', '12 mm'], 'Fine porcelain stoneware': ['20 mm']}.",
+    "Batch f, 2026-12-06: setting photographs seen on per/COLOR/contact.jpg and at 300 px; head = the page's cover (Color White washbasin), card 1835_004.jpg (kitchen: Florim's list names Color Black and Color White 12 mm; the white worktop and splashback read as Color White, the black fronts as Color Black) rather than the skeleton's Solid Black close-up, which shows a worktop under food only.",
+    "Copy: the page's «completely safe for contact with any food» and Solid Black's «deepest possible black» are not repeated; sub null, since a solid colour is none of the taxonomy's looks."
+  ]
+}

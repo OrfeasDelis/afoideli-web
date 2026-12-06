@@ -1,0 +1,691 @@
+{
+  "id": "florim-natural-stone",
+  "slug": "florim-natural-stone",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Natural Stone - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/NATURAL-STONE/raw/documents/cat_natural_stone.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/dc7a2abb-af75-4b65-96d0-9581f2c66d4f/pdf/cat_natural_stone.pdf",
+      "page": "PDF pages 6, 10, 49",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, NATURAL STONE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/NATURAL-STONE/raw/documents/2085 - NATURAL STONE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/64203b07-aeb6-49bb-adc7-2d680365233b/pdf/2085%20-%20NATURAL%20STONE%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Natural Stone, certificate (PDF)",
+      "file": "scraping/FLORIM/NATURAL-STONE/raw/documents/Natural Stone.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3beea889-3605-419b-a108-036b0337723e/pdf/Natural%20Stone.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Natural Stone Outdoor (20mm), certificate (PDF)",
+      "file": "scraping/FLORIM/NATURAL-STONE/raw/documents/Natural Stone (20 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/019fd01a-7829-4449-b00a-80df48e798d5/pdf/Natural%20Stone%20%2820%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/natural-stone",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Contemporary Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for Natural Stone.",
+    "The 20 mm tile's material is printed two ways: the page data gives the five 20 mm Grip codes the production type «Fine porcelain stoneware», while the technical sheet heads its 20 mm page «Glazed Porcelain Stoneware», group BIa GL (PDF page 2). The key fact names the 9 mm tiles' material only, on which page and sheet agree.",
+    "Uses: floor and wall as the catalogue's captions print them; outdoor floor from its outdoor page (PDF page 49), which prints the 20 mm 60x60 cm tile's direct installation on grass, over gravel, on a screed or on feet. Its «Collection:» (PDF page 48) heads the outdoor special trims «Natural stone of cerim», pieces this page does not list; «uffici commerciali:» (PDF page 54) is Florim's sales offices.",
+    "The technical table is the sheet's (NATURAL STONE - Technical Features): its 9 mm page prints the flatness row's label in Italian and its 20 mm page in English, shown as one row under the English label; a cell is empty where its page prints no such row (surface abrasion and crazing on the 20 mm page, high concentrations of acids and alkali on the 9 mm page); the surface-abrasion cell gives a class per colour, as printed. The 20 mm page's deep abrasion, printed «Average value 140 N/mm3» beside a requirement in mm3, is not shown: it is the question the owner asked of Florim for SensiTerre's same cell (2026-11-23).",
+    "A photograph names a product only where Florim's list for that photograph names it: the head's bathroom Coal 60x60 cm Matte PTV (752013) and the Staggered Strip Module in Coal (753117), the card's office Mineral 60x120 cm Matte PTV (752008).",
+    "No setting photograph is at least 1.75 times as wide as tall (1.50 at most), so the page has no band.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Florim, Natural Stone collection page (en): the summary from its heading («Slate from the Northern countries») and its third and fourth paragraphs, with the articles' «porcelain stoneware»; the intro is the third paragraph's second sentence and the fourth paragraph, as printed) and awaits the owner's review."
+  ],
+  "name": "Natural Stone",
+  "brand": "florim",
+  "category": "tiles",
+  "sub": "stone",
+  "summary": {
+    "el": "Γρες πορσελανάτο εμπνευσμένο από τους σχιστόλιθους των βόρειων χωρών.",
+    "en": "Porcelain stoneware inspired by the slates of the northern countries."
+  },
+  "intro": {
+    "el": "Από τις βόρειες χώρες έρχεται η έμπνευση του Natural stone. Αρχαίοι σχιστόλιθοι ζωντανεύουν ξανά, στην αρμονία κυματιστών χρωμάτων.",
+    "en": "From the northern countries comes the inspiration of Natural stone. Ancient slates come to life, revived in the harmony of sinuous colors."
+  },
+  "facts": [
+    {
+      "el": "5 χρώματα",
+      "en": "5 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "60x120 cm · 60x60 cm · 30x60 cm"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Εφυαλωμένο γρες πορσελανάτο (9 mm)",
+        "en": "Glazed porcelain stoneware (9 mm)"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "white",
+      "name": "White",
+      "swatch": "/media/florim/natural-stone/752010-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "cream",
+      "name": "Cream",
+      "swatch": "/media/florim/natural-stone/753003-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "fossil",
+      "name": "Fossil",
+      "swatch": "/media/florim/natural-stone/752011-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "mineral",
+      "name": "Mineral",
+      "swatch": "/media/florim/natural-stone/752012-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "coal",
+      "name": "Coal",
+      "swatch": "/media/florim/natural-stone/752013-01.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matte-ptv-r10-ptv",
+      "name": "Matte PTV - R10 + PTV",
+      "thickness": [
+        9
+      ]
+    },
+    {
+      "id": "grip-r11-ptv",
+      "name": "Grip - R11 + PTV",
+      "thickness": [
+        9,
+        20
+      ]
+    }
+  ],
+  "formats": {
+    "matte-ptv-r10-ptv": [
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "white": "752006",
+          "cream": "753000",
+          "fossil": "752007",
+          "mineral": "752008",
+          "coal": "752009"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 9,
+        "codes": {
+          "white": "752010",
+          "cream": "753003",
+          "fossil": "752011",
+          "mineral": "752012",
+          "coal": "752013"
+        }
+      },
+      {
+        "format": "30x60 cm",
+        "thickness": 9,
+        "codes": {
+          "white": "752014",
+          "cream": "752997",
+          "fossil": "752015",
+          "mineral": "752016",
+          "coal": "752018"
+        }
+      }
+    ],
+    "grip-r11-ptv": [
+      {
+        "format": "30x60 cm",
+        "thickness": 9,
+        "codes": {
+          "white": "752019",
+          "cream": "753005",
+          "fossil": "752020",
+          "mineral": "752021",
+          "coal": "752022"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 20,
+        "codes": {
+          "white": "753277",
+          "cream": "752150",
+          "fossil": "752151",
+          "mineral": "753278",
+          "coal": "753279"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {
+    "white": {
+      "matte-ptv-r10-ptv": {
+        "src": "/media/florim/natural-stone/752010-01.webp",
+        "swatch": "/media/florim/natural-stone/752010-01.webp"
+      }
+    },
+    "cream": {
+      "matte-ptv-r10-ptv": {
+        "src": "/media/florim/natural-stone/753003-01.webp",
+        "swatch": "/media/florim/natural-stone/753003-01.webp"
+      }
+    },
+    "fossil": {
+      "matte-ptv-r10-ptv": {
+        "src": "/media/florim/natural-stone/752011-01.webp",
+        "swatch": "/media/florim/natural-stone/752011-01.webp"
+      }
+    },
+    "mineral": {
+      "matte-ptv-r10-ptv": {
+        "src": "/media/florim/natural-stone/752012-01.webp",
+        "swatch": "/media/florim/natural-stone/752012-01.webp"
+      }
+    },
+    "coal": {
+      "matte-ptv-r10-ptv": {
+        "src": "/media/florim/natural-stone/752013-01.webp",
+        "swatch": "/media/florim/natural-stone/752013-01.webp"
+      }
+    }
+  },
+  "applications": [
+    "floor",
+    "wall",
+    "outdoor"
+  ],
+  "thickness": [
+    9,
+    20
+  ],
+  "formatGroups": [
+    "tile"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/natural-stone/2085-006.webp",
+      "width": 1600,
+      "height": 1068,
+      "alt": {
+        "el": "Γραφείο κατοικίας από ψηλά, με πάγκο εργασίας κατά μήκος του παραθύρου, το δάπεδο σε Natural Stone Mineral 60x120 cm Matte PTV",
+        "en": "A home office seen from above, a desk along the window, the floor in Natural Stone Mineral 60x120 cm Matte PTV"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/florim/natural-stone/2085-001.webp",
+      "width": 1600,
+      "height": 1134,
+      "alt": {
+        "el": "Μπάνιο με πέτρινο νιπτήρα μπροστά σε καθρέφτη, οι τοίχοι σε Natural Stone Coal 60x60 cm Matte PTV, με το Staggered Strip Module σε Coal γύρω από τον καθρέφτη",
+        "en": "A bathroom with a stone washbasin before a mirror, the walls in Natural Stone Coal 60x60 cm Matte PTV, with the Staggered Strip Module in Coal around the mirror"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "9 mm MATTE PTV",
+      "9 mm GRIP",
+      "20 mm GRIP"
+    ],
+    "source": {
+      "el": "Florim, NATURAL STONE - Technical Features: σελίδα 1, 9 mm (MATTE PTV, GRIP)· σελίδα 2, 20 mm (GRIP)",
+      "en": "Florim, NATURAL STONE - Technical Features: page 1, 9 mm (MATTE PTV, GRIP); page 2, 20 mm (GRIP)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+          "en": "Lenght and with: deviation of the average size for each tile from the work size"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+          "en": "Thickness: deviation of the average thickness of each tile form the work size thickness"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 5%",
+          "± 5%",
+          "± 5%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+          "en": "Straightness: maximum deviation to the corresonding work sizes"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "0,35%",
+          "0,35%",
+          "0,35%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ποιότητα επιφάνειας",
+          "en": "Surface quality"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση, ποσοστό μάζας",
+          "en": "Water absorption, percent mass fraction"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+          "en": "Breaking strength in N (thickness < 7.5 mm)"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη σε N/mm2",
+          "en": "Bending strength in N/mm2"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε επιφανειακή τριβή",
+          "en": "Resistance to surface abrasion"
+        },
+        "norm": "ISO 10545-7",
+        "values": [
+          {
+            "el": "White κλάση 4 | Cream κλάση 4 | Fossil κλάση 4 | Mineral κλάση 3 | Coal κλάση 3",
+            "en": "White Class 4 | Cream Class 4 | Fossil Class 4 | Mineral Class 3 | Coal Class 3"
+          },
+          {
+            "el": "White κλάση 4 | Cream κλάση 4 | Fossil κλάση 4 | Mineral κλάση 3 | Coal κλάση 3",
+            "en": "White Class 4 | Cream Class 4 | Fossil Class 4 | Mineral Class 3 | Coal Class 3"
+          },
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "Thermal shock resistance"
+        },
+        "norm": "ISO 10545-9",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη ρηγμάτωση του υαλώματος",
+          "en": "Crazing resistance"
+        },
+        "norm": "ISO 10545-11",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Resistance to staining"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 3",
+            "en": "Class 3"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to low concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "LA",
+          "LA",
+          "LA"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+          "en": "Resistance to household chemicals and swimming pool salts"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "A",
+          "A",
+          "A"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "ISO 10545-12",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "ANSI-A326.3",
+        "values": [
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "METODO BCRA",
+        "values": [
+          "> 0,40",
+          "> 0,40",
+          "> 0,40"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+          "en": "Shod ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX B",
+        "values": [
+          "R10 (10° < α ≤ 19°)",
+          "R11 (19° < α ≤ 27°)",
+          "R11 (19° < α ≤ 27°)"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, χωρίς υποδήματα",
+          "en": "Barefoot ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX A",
+        "values": [
+          {
+            "el": "Κλάση B (18° ≤ α < 24°)",
+            "en": "Class B (18° ≤ α < 24°)"
+          },
+          {
+            "el": "Κλάση C (α > 24°)",
+            "en": "Class C (α > 24°)"
+          },
+          {
+            "el": "Κλάση C (α > 24°)",
+            "en": "Class C (α > 24°)"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα, δοκιμή εκκρεμούς",
+          "en": "Pendulum test slipperiness"
+        },
+        "norm": "BS EN 16165 ANNEX C",
+        "values": [
+          "PTV > 36 (slider 96)",
+          "PTV > 36 (slider 96)",
+          "PTV > 36 (slider 96)"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to high concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "",
+          "",
+          "HA"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Natural Stone",
+        "en": "Natural Stone catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Natural Stone (αγγλικά)",
+        "en": "Natural Stone technical features (English)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

@@ -1,0 +1,552 @@
+{
+  "id": "florim-stone",
+  "slug": "florim-stone",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Florim, LEED Stone, certificate (PDF)",
+      "file": "scraping/FLORIM/STONE/raw/documents/Stone.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e3249bd2-962d-4abd-a0b8-388f4d4b42fe/pdf/Stone.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/stone",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «FLORIM stone» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for Stone.",
+    "No technical table: the collection has no technical sheet of its own, and FLORIM stone's shared «Technical features» sheet is another template, not read here.",
+    "No catalogue of its own: FLORIM stone's catalogue covers the whole line and is not this collection's source, so the codes have no second source beyond the page data. The page names no use either, so the record states none.",
+    "The 160x320 cm 6 mm Matte - Naturale row is printed by two kinds of tile: Plimawhite/01 as «Fine porcelain stoneware» (rectified) and Stone Gris, Stone Brown and Stone Noir as «Porcelain tile with glass fibre mat backing» (natural edge, pressed). The page's size table prints them apart under its «Technology» column, and each row is named by it.",
+    "Four gallery photographs titled «Sand Ivory» are tagged by Florim with Mountain Peak articles of Marble and Nature Mood, not of this collection: not used.",
+    "A photograph names a product only where Florim's list for that photograph names it: the head's kitchen Stone Brown 160x320 cm Matte - Naturale (751236), the card's bathroom Stone Montpellier 160x320 cm Matte Leather (780355), the band's kitchen island Plimawhite/01 160x320 cm Matte - Naturale (777607).",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Florim, Stone collection page (en): the summary from the first paragraph («Diverse interpretations of natural stones to cover the kitchen environment.») and the third («Large slabs …», «… completing the kitchen and bathroom environment …»), with the page's «porcelain stoneware»; the intro is the second paragraph's last sentence without «offers high technical performance and», and the third paragraph's last sentence without «in the various proposed solutions» and «without losing functionality») and awaits the owner's review."
+  ],
+  "name": "Stone",
+  "brand": "florim",
+  "category": "tiles",
+  "sub": "stone",
+  "summary": {
+    "el": "Διαφορετικές ερμηνείες φυσικών πετρωμάτων σε μεγάλες πλάκες γρες πορσελανάτου, για την επένδυση της κουζίνας και του μπάνιου.",
+    "en": "Diverse interpretations of natural stones in large porcelain stoneware slabs, to cover the kitchen and bathroom environment."
+  },
+  "intro": {
+    "el": "Χάρη στα ιδιαίτερα χαρακτηριστικά παραγωγής του γρες πορσελανάτου, το υλικό δεν φοβάται τους λεκέδες, τη θερμότητα και τις χαρακιές, δεν αλλάζει χρώμα και συντηρείται εύκολα. Η FLORIM stone δίνει τη δυνατότητα να ολοκληρωθεί ο χώρος της κουζίνας και του μπάνιου με μία μόνο επιφάνεια ή με διαφορετικές ερμηνείες υλικού, απλώς αλλάζοντας τα πάχη.",
+    "en": "Thanks to the specific production features of porcelain stoneware, the material does not fear stains, heat, scratches, does not change color, and is easy to maintain. FLORIM stone offers the possibility of completing the kitchen and bathroom environment by choosing a single surface or different material interpretations simply by varying the thicknesses."
+  },
+  "facts": [
+    {
+      "el": "22 χρώματα",
+      "en": "22 colours"
+    },
+    {
+      "el": "Ακμή: ρεκτιφιέ (ενιαίο καλιμπράρισμα) στις πλάκες λεπτόκοκκου γρες πορσελανάτου 6 mm, φυσική (πρεσαριστή) σε όλες τις άλλες",
+      "en": "Edge: rectified (single caliber) on the 6 mm fine porcelain stoneware slabs, natural (pressed) on every other"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "160x320 cm"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Πορσελανάτο πλακίδιο με οπλισμό υαλοπιλήματος (6 mm, 12 mm) · λεπτόκοκκο γρες πορσελανάτο (6 mm, 20 mm)",
+        "en": "Porcelain tile with glass fibre mat backing (6 mm, 12 mm) · Fine porcelain stoneware (6 mm, 20 mm)"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "shake-travertine",
+      "name": "Shake Travertine",
+      "swatch": "/media/florim/stone/780359-shake-travertine.webp",
+      "status": "documented"
+    },
+    {
+      "id": "plimawhite-01",
+      "name": "Plimawhite/01",
+      "swatch": "/media/florim/stone/777607-plimawhite-01-2abe2824.webp",
+      "status": "documented"
+    },
+    {
+      "id": "pearl-travertine",
+      "name": "Pearl Travertine",
+      "swatch": "/media/florim/stone/780358-pearl-travertine.webp",
+      "status": "documented"
+    },
+    {
+      "id": "gold-travertine",
+      "name": "Gold Travertine",
+      "swatch": "/media/florim/stone/780361-gold-travertine.webp",
+      "status": "documented"
+    },
+    {
+      "id": "nut-travertine",
+      "name": "Nut Travertine",
+      "swatch": "/media/florim/stone/791733-nut-travertine.webp",
+      "status": "documented"
+    },
+    {
+      "id": "stone-grana-cotone",
+      "name": "Stone Grana Cotone",
+      "swatch": "/media/florim/stone/784101-stone-grana-cotone.webp",
+      "status": "documented"
+    },
+    {
+      "id": "stone-montpellier",
+      "name": "Stone Montpellier",
+      "swatch": "/media/florim/stone/780355-stone-montpellier.webp",
+      "status": "documented"
+    },
+    {
+      "id": "stone-dordogne",
+      "name": "Stone Dordogne",
+      "swatch": "/media/florim/stone/780356-stone-dordogne.webp",
+      "status": "documented"
+    },
+    {
+      "id": "sandscape-beige",
+      "name": "Sandscape Beige",
+      "swatch": "/media/florim/stone/791504-sandscape-beige.webp",
+      "status": "documented"
+    },
+    {
+      "id": "arena-conchiglia",
+      "name": "Arena Conchiglia",
+      "swatch": "/media/florim/stone/791734-arena-conchiglia.webp",
+      "status": "documented"
+    },
+    {
+      "id": "stone-chablis",
+      "name": "Stone Chablis",
+      "swatch": "/media/florim/stone/780357-stone-chablis.webp",
+      "status": "documented"
+    },
+    {
+      "id": "stone-lucania",
+      "name": "Stone Lucania",
+      "swatch": "/media/florim/stone/784098-stone-lucania.webp",
+      "status": "documented"
+    },
+    {
+      "id": "blue-granite",
+      "name": "Blue Granite",
+      "swatch": "/media/florim/stone/780360-blue-granite.webp",
+      "status": "documented"
+    },
+    {
+      "id": "sandscape-grey",
+      "name": "Sandscape Grey",
+      "swatch": "/media/florim/stone/791732-sandscape-grey.webp",
+      "status": "documented"
+    },
+    {
+      "id": "stone-gris",
+      "name": "Stone Gris",
+      "swatch": "/media/florim/stone/759755-stone-gris.webp",
+      "status": "documented"
+    },
+    {
+      "id": "stone-dijon",
+      "name": "Stone Dijon",
+      "swatch": "/media/florim/stone/784097-stone-dijon.webp",
+      "status": "documented"
+    },
+    {
+      "id": "stone-jura",
+      "name": "Stone Jura",
+      "swatch": "/media/florim/stone/780364-stone-jura.webp",
+      "status": "documented"
+    },
+    {
+      "id": "stone-etna-grey",
+      "name": "Stone Etna Grey",
+      "swatch": "/media/florim/stone/784105-stone-etna-grey.webp",
+      "status": "documented"
+    },
+    {
+      "id": "black-granite",
+      "name": "Black Granite",
+      "swatch": "/media/florim/stone/780363-black-granite.webp",
+      "status": "documented"
+    },
+    {
+      "id": "stone-brown",
+      "name": "Stone Brown",
+      "swatch": "/media/florim/stone/751235-stone-brown-f7fed83c.webp",
+      "status": "documented"
+    },
+    {
+      "id": "stone-etna-black",
+      "name": "Stone Etna Black",
+      "swatch": "/media/florim/stone/784099-stone-etna-black.webp",
+      "status": "documented"
+    },
+    {
+      "id": "stone-noir",
+      "name": "Stone Noir",
+      "swatch": "/media/florim/stone/759753-stone-noir.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matte-silk",
+      "name": "Matte Silk",
+      "thickness": [
+        6,
+        12,
+        20
+      ]
+    },
+    {
+      "id": "matte-naturale",
+      "name": "Matte - Naturale",
+      "thickness": [
+        6,
+        12
+      ]
+    },
+    {
+      "id": "matte-lithos",
+      "name": "Matte Lithos",
+      "thickness": [
+        6,
+        12,
+        20
+      ]
+    },
+    {
+      "id": "matte-leather",
+      "name": "Matte Leather",
+      "thickness": [
+        6,
+        12
+      ]
+    }
+  ],
+  "formats": {
+    "matte-silk": [
+      {
+        "format": "160x320 cm",
+        "thickness": 6,
+        "codes": {
+          "shake-travertine": "780359",
+          "pearl-travertine": "780358",
+          "gold-travertine": "780361",
+          "nut-travertine": "791761",
+          "stone-jura": "780364"
+        }
+      },
+      {
+        "format": "160x320 cm",
+        "thickness": 12,
+        "codes": {
+          "shake-travertine": "780438",
+          "pearl-travertine": "780437",
+          "gold-travertine": "780440",
+          "nut-travertine": "791733",
+          "stone-jura": "780442"
+        }
+      },
+      {
+        "format": "160x320 cm",
+        "thickness": 20,
+        "codes": {
+          "nut-travertine": "791757"
+        }
+      }
+    ],
+    "matte-naturale": [
+      {
+        "format": "Fine porcelain stoneware: 160x320 cm",
+        "thickness": 6,
+        "codes": {
+          "plimawhite-01": "777598"
+        }
+      },
+      {
+        "format": "Porcelain tile with glass fibre mat backing: 160x320 cm",
+        "thickness": 6,
+        "codes": {
+          "stone-gris": "759755",
+          "stone-brown": "751235",
+          "stone-noir": "759753"
+        }
+      },
+      {
+        "format": "160x320 cm",
+        "thickness": 12,
+        "codes": {
+          "plimawhite-01": "777607",
+          "stone-gris": "759760",
+          "stone-brown": "751236",
+          "stone-noir": "759758"
+        }
+      }
+    ],
+    "matte-lithos": [
+      {
+        "format": "160x320 cm",
+        "thickness": 6,
+        "codes": {
+          "stone-grana-cotone": "784119",
+          "stone-dijon": "784113",
+          "stone-etna-grey": "784122",
+          "stone-etna-black": "784118"
+        }
+      },
+      {
+        "format": "160x320 cm",
+        "thickness": 12,
+        "codes": {
+          "stone-grana-cotone": "784101",
+          "stone-dijon": "784097",
+          "stone-etna-grey": "784105",
+          "stone-etna-black": "784099"
+        }
+      },
+      {
+        "format": "160x320 cm",
+        "thickness": 20,
+        "codes": {
+          "stone-grana-cotone": "784323",
+          "stone-dijon": "784248",
+          "stone-etna-grey": "784251",
+          "stone-etna-black": "784249"
+        }
+      }
+    ],
+    "matte-leather": [
+      {
+        "format": "160x320 cm",
+        "thickness": 6,
+        "codes": {
+          "stone-montpellier": "780355",
+          "stone-dordogne": "780356",
+          "sandscape-beige": "791759",
+          "stone-chablis": "780357",
+          "stone-lucania": "784117",
+          "blue-granite": "780360",
+          "sandscape-grey": "791760",
+          "black-granite": "780363"
+        }
+      },
+      {
+        "format": "160x320 cm",
+        "thickness": 12,
+        "codes": {
+          "stone-montpellier": "780434",
+          "stone-dordogne": "780435",
+          "sandscape-beige": "791504",
+          "arena-conchiglia": "791734",
+          "stone-chablis": "780436",
+          "stone-lucania": "784098",
+          "blue-granite": "780439",
+          "sandscape-grey": "791732",
+          "black-granite": "780441"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {
+    "shake-travertine": {
+      "matte-silk": {
+        "src": "/media/florim/stone/780359-shake-travertine.webp",
+        "swatch": "/media/florim/stone/780359-shake-travertine.webp"
+      }
+    },
+    "plimawhite-01": {
+      "matte-naturale": {
+        "src": "/media/florim/stone/777607-plimawhite-01-2abe2824.webp",
+        "swatch": "/media/florim/stone/777607-plimawhite-01-2abe2824.webp"
+      }
+    },
+    "pearl-travertine": {
+      "matte-silk": {
+        "src": "/media/florim/stone/780358-pearl-travertine.webp",
+        "swatch": "/media/florim/stone/780358-pearl-travertine.webp"
+      }
+    },
+    "gold-travertine": {
+      "matte-silk": {
+        "src": "/media/florim/stone/780361-gold-travertine.webp",
+        "swatch": "/media/florim/stone/780361-gold-travertine.webp"
+      }
+    },
+    "nut-travertine": {
+      "matte-silk": {
+        "src": "/media/florim/stone/791733-nut-travertine.webp",
+        "swatch": "/media/florim/stone/791733-nut-travertine.webp"
+      }
+    },
+    "stone-grana-cotone": {
+      "matte-lithos": {
+        "src": "/media/florim/stone/784101-stone-grana-cotone.webp",
+        "swatch": "/media/florim/stone/784101-stone-grana-cotone.webp"
+      }
+    },
+    "stone-montpellier": {
+      "matte-leather": {
+        "src": "/media/florim/stone/780355-stone-montpellier.webp",
+        "swatch": "/media/florim/stone/780355-stone-montpellier.webp"
+      }
+    },
+    "stone-dordogne": {
+      "matte-leather": {
+        "src": "/media/florim/stone/780356-stone-dordogne.webp",
+        "swatch": "/media/florim/stone/780356-stone-dordogne.webp"
+      }
+    },
+    "sandscape-beige": {
+      "matte-leather": {
+        "src": "/media/florim/stone/791504-sandscape-beige.webp",
+        "swatch": "/media/florim/stone/791504-sandscape-beige.webp"
+      }
+    },
+    "arena-conchiglia": {
+      "matte-leather": {
+        "src": "/media/florim/stone/791734-arena-conchiglia.webp",
+        "swatch": "/media/florim/stone/791734-arena-conchiglia.webp"
+      }
+    },
+    "stone-chablis": {
+      "matte-leather": {
+        "src": "/media/florim/stone/780357-stone-chablis.webp",
+        "swatch": "/media/florim/stone/780357-stone-chablis.webp"
+      }
+    },
+    "stone-lucania": {
+      "matte-leather": {
+        "src": "/media/florim/stone/784098-stone-lucania.webp",
+        "swatch": "/media/florim/stone/784098-stone-lucania.webp"
+      }
+    },
+    "blue-granite": {
+      "matte-leather": {
+        "src": "/media/florim/stone/780360-blue-granite.webp",
+        "swatch": "/media/florim/stone/780360-blue-granite.webp"
+      }
+    },
+    "sandscape-grey": {
+      "matte-leather": {
+        "src": "/media/florim/stone/791732-sandscape-grey.webp",
+        "swatch": "/media/florim/stone/791732-sandscape-grey.webp"
+      }
+    },
+    "stone-gris": {
+      "matte-naturale": {
+        "src": "/media/florim/stone/759755-stone-gris.webp",
+        "swatch": "/media/florim/stone/759755-stone-gris.webp"
+      }
+    },
+    "stone-dijon": {
+      "matte-lithos": {
+        "src": "/media/florim/stone/784097-stone-dijon.webp",
+        "swatch": "/media/florim/stone/784097-stone-dijon.webp"
+      }
+    },
+    "stone-jura": {
+      "matte-silk": {
+        "src": "/media/florim/stone/780364-stone-jura.webp",
+        "swatch": "/media/florim/stone/780364-stone-jura.webp"
+      }
+    },
+    "stone-etna-grey": {
+      "matte-lithos": {
+        "src": "/media/florim/stone/784105-stone-etna-grey.webp",
+        "swatch": "/media/florim/stone/784105-stone-etna-grey.webp"
+      }
+    },
+    "black-granite": {
+      "matte-leather": {
+        "src": "/media/florim/stone/780363-black-granite.webp",
+        "swatch": "/media/florim/stone/780363-black-granite.webp"
+      }
+    },
+    "stone-brown": {
+      "matte-naturale": {
+        "src": "/media/florim/stone/751235-stone-brown-f7fed83c.webp",
+        "swatch": "/media/florim/stone/751235-stone-brown-f7fed83c.webp"
+      }
+    },
+    "stone-etna-black": {
+      "matte-lithos": {
+        "src": "/media/florim/stone/784099-stone-etna-black.webp",
+        "swatch": "/media/florim/stone/784099-stone-etna-black.webp"
+      }
+    },
+    "stone-noir": {
+      "matte-naturale": {
+        "src": "/media/florim/stone/759753-stone-noir.webp",
+        "swatch": "/media/florim/stone/759753-stone-noir.webp"
+      }
+    }
+  },
+  "applications": [],
+  "thickness": [
+    6,
+    12,
+    20
+  ],
+  "formatGroups": [
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/stone/sto-stone-01.webp",
+      "width": 1600,
+      "height": 1132,
+      "alt": {
+        "el": "Μπάνιο με δύο νιπτήρες μπροστά σε καθρέφτες και ντουζιέρα, οι τοίχοι σε Stone Montpellier 160x320 cm Matte Leather",
+        "en": "A bathroom with two washstands before mirrors and a walk-in shower, the walls in Stone Montpellier 160x320 cm Matte Leather"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/florim/stone/casa-2-cucina-stone-brown-fossil-ivory-120x120-eternal-gold.webp",
+      "width": 1600,
+      "height": 1143,
+      "alt": {
+        "el": "Ανοιχτή κουζίνα με νησίδα, μπαρ και ταπετσαρισμένα σκαμπό, η νησίδα σε Stone Brown 160x320 cm Matte - Naturale",
+        "en": "An open kitchen with an island, a breakfast bar and upholstered stools, the island in Stone Brown 160x320 cm Matte - Naturale"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "wide": {
+      "src": "/media/florim/stone/c.webp",
+      "width": 1600,
+      "height": 670,
+      "alt": {
+        "el": "Νησίδα κουζίνας με ενσωματωμένο νεροχύτη και εστίες, σε Plimawhite/01 160x320 cm Matte - Naturale",
+        "en": "A kitchen island with a built-in sink and hob, in Plimawhite/01 160x320 cm Matte - Naturale"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

@@ -1,0 +1,761 @@
+{
+  "id": "florim-mystic-luxe",
+  "slug": "florim-mystic-luxe",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Mystic Luxe - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/MYSTIC-LUXE/raw/documents/LUX-mystic-luxe-rivista.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/99400ac2-c8e1-4084-9780-1532178435a9/pdf/LUX-mystic-luxe-rivista.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, MYSTIC LUXE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/MYSTIC-LUXE/raw/documents/2434 - EN - MYSTIC LUXE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/51d6615f-e38d-4ce7-8157-bd07f55a95eb/pdf/2434%20-%20EN%20-%20MYSTIC%20LUXE%20-%20Technical%20Features.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Mystic Luxe 6mm, certificate (PDF)",
+      "file": "scraping/FLORIM/MYSTIC-LUXE/raw/documents/Leed Letter Mystic Luxe.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f5a25f61-ce15-4e84-9804-ac5d523f9065/pdf/Leed%20Letter%20Mystic%20Luxe.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/mystic-luxe",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Luxury Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for Mystic Luxe.",
+    "Uses: the technical sheet's note under its table (PDF page 1) prints in Italian «Lastre decorate destinate esclusivamente al rivestimento di pareti interne» (decorated slabs intended for interior wall cladding only): wall, and the fact. Its second sentence, Florim's joint, is the other fact, in our words. The catalogue names no use.",
+    "The catalogue prints the decorated colours in a two-line colour cell (GOLD / ARABESCATO, ROSEGOLD / GLYPH, TITANIUM / RAIN): their twelve codes stand there with their size and surface, the cross-check's «colour» counting another form only.",
+    "Twenty-two of the 82 tiles print no photograph (the 10x60 cm rows and some 60x120 cm ones): their finishes show none.",
+    "A photograph names a product only where Florim's list for that photograph names it: the head's living room Indigo Gold 120x280 cm Glossy (779862), the card's wall Claret Gold and Rosegold 120x280 cm Glossy (779864, 779856).",
+    "No band: the one setting photograph at least 1.75 times as wide as tall is the page's cover, which is the head.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Florim, Mystic Luxe collection page (en): the summary from the fourth paragraph («The Mystic Luxe collection's large decorated porcelain stoneware slabs …», «Chromium-plated metals and agates …») and the fifth («The metal-effect surfaces …», «glossy or satiny textures»); the intro is the fourth paragraph's second sentence without «to transform spaces into locations designed to give well-being» and «creating interplays of reflected gleams and shadows that enchant the eyes and caress the spirit», and the fifth paragraph's second sentence without «iconic, precious natural gems with voluptuous shapes» and «adding a touch of glamour». The page's other paragraphs describe prestige, not material) and awaits the owner's review."
+  ],
+  "name": "Mystic Luxe",
+  "brand": "florim",
+  "category": "tiles",
+  "sub": null,
+  "summary": {
+    "el": "Μεγάλες πλάκες διακοσμημένου γρες πορσελανάτου με επιφάνειες όψης μετάλλου και αχάτες, γυαλιστερές ή σατινέ.",
+    "en": "Large decorated porcelain stoneware slabs with metal-effect surfaces and agates, glossy or satiny."
+  },
+  "intro": {
+    "el": "Επιχρωμιωμένα μέταλλα και αχάτες συνδυάζονται στις μεγάλες πλάκες διακοσμημένου γρες πορσελανάτου της συλλογής, όπου το φως χορεύει πάνω σε χρυσά ένθετα και γυαλιστερά εφέ. Οι επιφάνειες όψης μετάλλου περιβάλλουν τους χώρους με ζωντανά χρώματα, ενώ οι αχάτες δημιουργούν αντιθέσεις στο φως χάρη στις γυαλιστερές ή σατινέ υφές τους.",
+    "en": "Chromium-plated metals and agates combine in the collection's large decorated porcelain stoneware slabs, where the light dances on golden inserts and glossy effects. The metal-effect surfaces surround spaces with vibrant colours, while the agates create contrasts in their interaction with light thanks to glossy or satiny textures."
+  },
+  "facts": [
+    {
+      "el": "22 χρώματα",
+      "en": "22 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Διακοσμημένες πλάκες μόνο για επένδυση εσωτερικών τοίχων",
+      "en": "Decorated slabs for interior wall cladding only"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For the best installation result, Florim suggests a joint of 2 mm for single-format installations and 3 mm to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "120x280 cm · 60x120 cm · 10x60 cm"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Διακοσμημένο γρες πορσελανάτο (6 mm)",
+        "en": "Decorated porcelain stoneware (6 mm)"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "gold",
+      "name": "Gold",
+      "swatch": "/media/florim/mystic-luxe/778070.webp",
+      "status": "documented"
+    },
+    {
+      "id": "gold-arabescato",
+      "name": "Gold Arabescato",
+      "swatch": "/media/florim/mystic-luxe/778071.webp",
+      "status": "documented"
+    },
+    {
+      "id": "rosegold",
+      "name": "Rosegold",
+      "swatch": "/media/florim/mystic-luxe/779856.webp",
+      "status": "documented"
+    },
+    {
+      "id": "rosegold-glyph",
+      "name": "Rosegold Glyph",
+      "swatch": "/media/florim/mystic-luxe/779857.webp",
+      "status": "documented"
+    },
+    {
+      "id": "titanium",
+      "name": "Titanium",
+      "swatch": "/media/florim/mystic-luxe/779858.webp",
+      "status": "documented"
+    },
+    {
+      "id": "titanium-rain",
+      "name": "Titanium Rain",
+      "swatch": "/media/florim/mystic-luxe/779859.webp",
+      "status": "documented"
+    },
+    {
+      "id": "carbon",
+      "name": "Carbon",
+      "swatch": "/media/florim/mystic-luxe/779860.webp",
+      "status": "documented"
+    },
+    {
+      "id": "carbon-warren",
+      "name": "Carbon Warren",
+      "swatch": "/media/florim/mystic-luxe/779861.webp",
+      "status": "documented"
+    },
+    {
+      "id": "indigo",
+      "name": "Indigo",
+      "swatch": "/media/florim/mystic-luxe/779863.webp",
+      "status": "documented"
+    },
+    {
+      "id": "claret",
+      "name": "Claret",
+      "swatch": "/media/florim/mystic-luxe/779865.webp",
+      "status": "documented"
+    },
+    {
+      "id": "juniper",
+      "name": "Juniper",
+      "swatch": "/media/florim/mystic-luxe/779867.webp",
+      "status": "documented"
+    },
+    {
+      "id": "viridian",
+      "name": "Viridian",
+      "swatch": "/media/florim/mystic-luxe/779869.webp",
+      "status": "documented"
+    },
+    {
+      "id": "black-sea",
+      "name": "Black Sea",
+      "swatch": "/media/florim/mystic-luxe/779871.webp",
+      "status": "documented"
+    },
+    {
+      "id": "gloom",
+      "name": "Gloom",
+      "swatch": "/media/florim/mystic-luxe/779873.webp",
+      "status": "documented"
+    },
+    {
+      "id": "umber",
+      "name": "Umber",
+      "swatch": "/media/florim/mystic-luxe/779875.webp",
+      "status": "documented"
+    },
+    {
+      "id": "indigo-gold",
+      "name": "Indigo Gold",
+      "swatch": "/media/florim/mystic-luxe/779862.webp",
+      "status": "documented"
+    },
+    {
+      "id": "claret-gold",
+      "name": "Claret Gold",
+      "swatch": "/media/florim/mystic-luxe/779864.webp",
+      "status": "documented"
+    },
+    {
+      "id": "juniper-gold",
+      "name": "Juniper Gold",
+      "swatch": "/media/florim/mystic-luxe/779866.webp",
+      "status": "documented"
+    },
+    {
+      "id": "viridian-gold",
+      "name": "Viridian Gold",
+      "swatch": "/media/florim/mystic-luxe/779868.webp",
+      "status": "documented"
+    },
+    {
+      "id": "black-sea-gold",
+      "name": "Black Sea Gold",
+      "swatch": "/media/florim/mystic-luxe/779870.webp",
+      "status": "documented"
+    },
+    {
+      "id": "gloom-gold",
+      "name": "Gloom Gold",
+      "swatch": "/media/florim/mystic-luxe/779872.webp",
+      "status": "documented"
+    },
+    {
+      "id": "umber-gold",
+      "name": "Umber Gold",
+      "swatch": "/media/florim/mystic-luxe/779874.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "satin",
+      "name": "Satin",
+      "thickness": [
+        6
+      ]
+    },
+    {
+      "id": "glossy",
+      "name": "Glossy",
+      "thickness": [
+        6
+      ]
+    }
+  ],
+  "formats": {
+    "satin": [
+      {
+        "format": "120x280 cm",
+        "thickness": 6,
+        "codes": {
+          "gold": "779905",
+          "gold-arabescato": "779906",
+          "rosegold": "779907",
+          "rosegold-glyph": "779908",
+          "titanium": "779909",
+          "titanium-rain": "779910",
+          "carbon": "779911",
+          "carbon-warren": "779912",
+          "indigo-gold": "779913",
+          "claret-gold": "779914",
+          "juniper-gold": "779915",
+          "viridian-gold": "779916",
+          "black-sea-gold": "779917",
+          "gloom-gold": "779918",
+          "umber-gold": "779919"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "gold": "779920",
+          "gold-arabescato": "779921",
+          "rosegold": "779922",
+          "rosegold-glyph": "779923",
+          "titanium": "779924",
+          "titanium-rain": "779925",
+          "carbon": "779926",
+          "carbon-warren": "779927",
+          "indigo-gold": "779928",
+          "claret-gold": "779929",
+          "juniper-gold": "779930",
+          "viridian-gold": "779931",
+          "black-sea-gold": "779932",
+          "gloom-gold": "779933",
+          "umber-gold": "779934"
+        }
+      },
+      {
+        "format": "10x60 cm",
+        "thickness": 6,
+        "codes": {
+          "gold": "779935",
+          "rosegold": "779936",
+          "titanium": "779937",
+          "carbon": "779938"
+        }
+      }
+    ],
+    "glossy": [
+      {
+        "format": "120x280 cm",
+        "thickness": 6,
+        "codes": {
+          "gold": "778070",
+          "gold-arabescato": "778071",
+          "rosegold": "779856",
+          "rosegold-glyph": "779857",
+          "titanium": "779858",
+          "titanium-rain": "779859",
+          "carbon": "779860",
+          "carbon-warren": "779861",
+          "indigo": "779863",
+          "indigo-gold": "779862",
+          "claret": "779865",
+          "claret-gold": "779864",
+          "juniper": "779867",
+          "juniper-gold": "779866",
+          "viridian": "779869",
+          "viridian-gold": "779868",
+          "black-sea": "779871",
+          "black-sea-gold": "779870",
+          "gloom": "779873",
+          "gloom-gold": "779872",
+          "umber": "779875",
+          "umber-gold": "779874"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "gold": "778072",
+          "gold-arabescato": "778073",
+          "rosegold": "779877",
+          "rosegold-glyph": "779883",
+          "titanium": "779884",
+          "titanium-rain": "779885",
+          "carbon": "779886",
+          "carbon-warren": "779887",
+          "indigo": "779889",
+          "indigo-gold": "779888",
+          "claret": "779891",
+          "claret-gold": "779890",
+          "juniper": "779893",
+          "juniper-gold": "779892",
+          "viridian": "779895",
+          "viridian-gold": "779894",
+          "black-sea": "779897",
+          "black-sea-gold": "779896",
+          "gloom": "779899",
+          "gloom-gold": "779898",
+          "umber": "779901",
+          "umber-gold": "779900"
+        }
+      },
+      {
+        "format": "10x60 cm",
+        "thickness": 6,
+        "codes": {
+          "gold": "778074",
+          "rosegold": "779902",
+          "titanium": "779903",
+          "carbon": "779904"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {
+    "gold": {
+      "glossy": {
+        "src": "/media/florim/mystic-luxe/778070.webp",
+        "swatch": "/media/florim/mystic-luxe/778070.webp"
+      }
+    },
+    "gold-arabescato": {
+      "glossy": {
+        "src": "/media/florim/mystic-luxe/778071.webp",
+        "swatch": "/media/florim/mystic-luxe/778071.webp"
+      }
+    },
+    "rosegold": {
+      "glossy": {
+        "src": "/media/florim/mystic-luxe/779856.webp",
+        "swatch": "/media/florim/mystic-luxe/779856.webp"
+      }
+    },
+    "rosegold-glyph": {
+      "glossy": {
+        "src": "/media/florim/mystic-luxe/779857.webp",
+        "swatch": "/media/florim/mystic-luxe/779857.webp"
+      }
+    },
+    "titanium": {
+      "glossy": {
+        "src": "/media/florim/mystic-luxe/779858.webp",
+        "swatch": "/media/florim/mystic-luxe/779858.webp"
+      }
+    },
+    "titanium-rain": {
+      "glossy": {
+        "src": "/media/florim/mystic-luxe/779859.webp",
+        "swatch": "/media/florim/mystic-luxe/779859.webp"
+      }
+    },
+    "carbon": {
+      "glossy": {
+        "src": "/media/florim/mystic-luxe/779860.webp",
+        "swatch": "/media/florim/mystic-luxe/779860.webp"
+      }
+    },
+    "carbon-warren": {
+      "glossy": {
+        "src": "/media/florim/mystic-luxe/779861.webp",
+        "swatch": "/media/florim/mystic-luxe/779861.webp"
+      }
+    },
+    "indigo": {
+      "glossy": {
+        "src": "/media/florim/mystic-luxe/779863.webp",
+        "swatch": "/media/florim/mystic-luxe/779863.webp"
+      }
+    },
+    "claret": {
+      "glossy": {
+        "src": "/media/florim/mystic-luxe/779865.webp",
+        "swatch": "/media/florim/mystic-luxe/779865.webp"
+      }
+    },
+    "juniper": {
+      "glossy": {
+        "src": "/media/florim/mystic-luxe/779867.webp",
+        "swatch": "/media/florim/mystic-luxe/779867.webp"
+      }
+    },
+    "viridian": {
+      "glossy": {
+        "src": "/media/florim/mystic-luxe/779869.webp",
+        "swatch": "/media/florim/mystic-luxe/779869.webp"
+      }
+    },
+    "black-sea": {
+      "glossy": {
+        "src": "/media/florim/mystic-luxe/779871.webp",
+        "swatch": "/media/florim/mystic-luxe/779871.webp"
+      }
+    },
+    "gloom": {
+      "glossy": {
+        "src": "/media/florim/mystic-luxe/779873.webp",
+        "swatch": "/media/florim/mystic-luxe/779873.webp"
+      }
+    },
+    "umber": {
+      "glossy": {
+        "src": "/media/florim/mystic-luxe/779875.webp",
+        "swatch": "/media/florim/mystic-luxe/779875.webp"
+      }
+    },
+    "indigo-gold": {
+      "glossy": {
+        "src": "/media/florim/mystic-luxe/779862.webp",
+        "swatch": "/media/florim/mystic-luxe/779862.webp"
+      }
+    },
+    "claret-gold": {
+      "glossy": {
+        "src": "/media/florim/mystic-luxe/779864.webp",
+        "swatch": "/media/florim/mystic-luxe/779864.webp"
+      }
+    },
+    "juniper-gold": {
+      "glossy": {
+        "src": "/media/florim/mystic-luxe/779866.webp",
+        "swatch": "/media/florim/mystic-luxe/779866.webp"
+      }
+    },
+    "viridian-gold": {
+      "glossy": {
+        "src": "/media/florim/mystic-luxe/779868.webp",
+        "swatch": "/media/florim/mystic-luxe/779868.webp"
+      }
+    },
+    "black-sea-gold": {
+      "glossy": {
+        "src": "/media/florim/mystic-luxe/779870.webp",
+        "swatch": "/media/florim/mystic-luxe/779870.webp"
+      }
+    },
+    "gloom-gold": {
+      "glossy": {
+        "src": "/media/florim/mystic-luxe/779872.webp",
+        "swatch": "/media/florim/mystic-luxe/779872.webp"
+      }
+    },
+    "umber-gold": {
+      "glossy": {
+        "src": "/media/florim/mystic-luxe/779874.webp",
+        "swatch": "/media/florim/mystic-luxe/779874.webp"
+      }
+    }
+  },
+  "applications": [
+    "wall"
+  ],
+  "thickness": [
+    6
+  ],
+  "formatGroups": [
+    "tile",
+    "slab",
+    "brick"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/mystic-luxe/luxury-design-claret-264.webp",
+      "width": 1067,
+      "height": 1600,
+      "alt": {
+        "el": "Τοίχος από βυσσινί αχάτες με χρυσά περιγράμματα δίπλα σε επιφάνεια σε χρώμα χαλκού, με μαύρο φωτιστικό τοίχου, σε Mystic Luxe Claret Gold και Rosegold 120x280 cm Glossy",
+        "en": "A wall of claret agates outlined in gold beside a copper-coloured panel, with a black wall lamp, in Mystic Luxe Claret Gold and Rosegold 120x280 cm Glossy"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/florim/mystic-luxe/sdm-milano-2024-29-03-24-parete-soggiorno-indigo.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "Καθιστικό με μακρύ καναπέ μπροστά σε τοίχο από μπλε αχάτες με χρυσά περιγράμματα, σε Mystic Luxe Indigo Gold 120x280 cm Glossy",
+        "en": "A living room with a long sofa before a wall of blue agates outlined in gold, in Mystic Luxe Indigo Gold 120x280 cm Glossy"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "6 mm SATIN",
+      "6 mm GLOSSY"
+    ],
+    "source": {
+      "el": "Florim, MYSTIC LUXE - Technical Features: σελίδα 1, 6 mm (SATIN, GLOSSY)",
+      "en": "Florim, MYSTIC LUXE - Technical Features: page 1, 6 mm (SATIN, GLOSSY)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+          "en": "Lenght and with: deviation of the average size for each tile from the work size"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,15%",
+          "± 0,15%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+          "en": "Thickness: deviation of the average thickness of each tile form the work size thickness"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 5%",
+          "± 5%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+          "en": "Straightness: maximum deviation to the corresonding work sizes"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,10%",
+          "± 0,10%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,20%",
+          "± 0,20%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,20%",
+          "± 0,20%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ποιότητα επιφάνειας",
+          "en": "Surface quality"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση, ποσοστό μάζας",
+          "en": "Water absorption, percent mass fraction"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+          "en": "Breaking strength in N (thickness < 7.5 mm)"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          },
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη σε N/mm2",
+          "en": "Bending strength in N/mm2"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Resistance to staining"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          {
+            "el": "Κλάση 3",
+            "en": "Class 3"
+          },
+          {
+            "el": "Κλάση 3",
+            "en": "Class 3"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+          "en": "Resistance to household chemicals and swimming pool salts"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "B",
+          "B"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντίδραση στη φωτιά",
+          "en": "Reaction-to-fire performance"
+        },
+        "norm": "UNI EN 13501-1",
+        "values": [
+          {
+            "el": "Κλάση B",
+            "en": "Class B"
+          },
+          {
+            "el": "Κλάση B",
+            "en": "Class B"
+          }
+        ],
+        "span": true
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Mystic Luxe",
+        "en": "Mystic Luxe catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Mystic Luxe (αγγλικά)",
+        "en": "Mystic Luxe technical features (English)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

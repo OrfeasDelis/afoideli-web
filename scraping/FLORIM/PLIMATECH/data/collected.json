@@ -1,0 +1,2987 @@
+{
+  "retrieved": "2026-12-06",
+  "brand": {
+    "name": "FLORIM",
+    "site": "https://www.florim.com",
+    "about": null,
+    "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech"
+  },
+  "collection": {
+    "name": "Plimatech",
+    "category": "tiles",
+    "pageUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+    "designer": null,
+    "intro": [
+      {
+        "lang": "en",
+        "text": "The naturalness of Plima granite combines with the versatility of Florim porcelain stoneware.",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech"
+      },
+      {
+        "lang": "en",
+        "text": "The inspiration for Florim's Plimatech Architectural Design comes from high up in the Martell Valley of the Alto Adige region.",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech"
+      },
+      {
+        "lang": "en",
+        "text": "Modeled on a variety of granite called Plima, this collection combines the innumerable technical and design advantages of porcelain stoneware with the natural look and feel of a highly sought-after stone.",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech"
+      },
+      {
+        "lang": "en",
+        "text": "It was in fact a local businessman who discovered it in the1980s when he had a large boulder cut from the banks of the Plima stream, unveiling a glittering blue-grey granite. With its unique characteristics, this South Tyrol pegmatite is distinctive for its rough texture, studded with brilliant crystalline formations and light-dark mottling distributed in a varied manner over the surface.",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech"
+      },
+      {
+        "lang": "en",
+        "text": "The aesthetic heterogeneity characteristic of natural stone is captured in the collection through different graphic variants.",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech"
+      },
+      {
+        "lang": "en",
+        "text": "01, the most minimalist is softly veined and, especially in the large format, is particularly appropriate to confer character on architecture of more essential taste.",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech"
+      },
+      {
+        "lang": "en",
+        "text": "02 has a more variegated appearance, with slight shading tending towards white, designed to add a rough, textural touch to spaces.",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech"
+      },
+      {
+        "lang": "en",
+        "text": "Finally, 03 is characterized by a high number of crystalline formations that give it a wavier line, ideal for design contexts that, between interior and exterior spaces, pursue a dialogue with the surrounding natural environment.",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech"
+      }
+    ],
+    "features": [
+      {
+        "lang": "en",
+        "text": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats.",
+        "sourceUrl": "2374 - PLIMATECH - Technical Features.pdf#page=1"
+      }
+    ],
+    "colours": [
+      {
+        "name": "Plimawhite/01",
+        "code": null,
+        "swatch": "raw/images/products/Plimawhite_01/776558_01.jpg",
+        "group": "White",
+        "colourPage": "https://www.florim.com/en/products/all-collections/plimatech/plimawhite01",
+        "previewTitle": "Plimatech Plimawhite/01 120X120 Matte 776558",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech"
+      },
+      {
+        "name": "Plimawhite/02",
+        "code": null,
+        "swatch": "raw/images/products/Plimawhite_02/776559_01.jpg",
+        "group": "White",
+        "colourPage": "https://www.florim.com/en/products/all-collections/plimatech/plimawhite02",
+        "previewTitle": "Plimatech Plimawhite/02 120X120 Matte 776559",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech"
+      },
+      {
+        "name": "Plimawhite/03",
+        "code": null,
+        "swatch": "raw/images/products/Plimawhite_03/776560_01.jpg",
+        "group": "White",
+        "colourPage": "https://www.florim.com/en/products/all-collections/plimatech/plimawhite03",
+        "previewTitle": "Plimatech Plimawhite/03 120X120 Matte 776560",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech"
+      }
+    ],
+    "surfaces": [
+      {
+        "name": "Matte PTV - R10 + PTV",
+        "description": null,
+        "swatch": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech"
+      },
+      {
+        "name": "Grip - R11 + PTV",
+        "description": null,
+        "swatch": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech"
+      },
+      {
+        "name": "Matte PTV",
+        "description": null,
+        "swatch": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech"
+      }
+    ],
+    "sizes": [
+      {
+        "name": null,
+        "size": "160x320 cm",
+        "thickness": "6 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte PTV - R10 + PTV"
+        ],
+        "colours": [
+          "Plimawhite/01"
+        ],
+        "codes": {
+          "Plimawhite/01": "777636"
+        },
+        "sizeInch": [
+          "63″x126″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech"
+      },
+      {
+        "name": null,
+        "size": "120x280 cm",
+        "thickness": "6 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte PTV - R10 + PTV"
+        ],
+        "colours": [
+          "Plimawhite/01",
+          "Plimawhite/02",
+          "Plimawhite/03"
+        ],
+        "codes": {
+          "Plimawhite/01": "776410",
+          "Plimawhite/02": "776412",
+          "Plimawhite/03": "776413"
+        },
+        "sizeInch": [
+          "47¹⁄₄″x110¹⁄₄″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech"
+      },
+      {
+        "name": null,
+        "size": "120x240 cm",
+        "thickness": "6 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte PTV - R10 + PTV"
+        ],
+        "colours": [
+          "Plimawhite/01",
+          "Plimawhite/02",
+          "Plimawhite/03"
+        ],
+        "codes": {
+          "Plimawhite/01": "776549",
+          "Plimawhite/02": "776550",
+          "Plimawhite/03": "776551"
+        },
+        "sizeInch": [
+          "47¹⁄₄″x94¹⁄₂″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech"
+      },
+      {
+        "name": null,
+        "size": "120x120 cm",
+        "thickness": "6 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte PTV - R10 + PTV"
+        ],
+        "colours": [
+          "Plimawhite/01",
+          "Plimawhite/02",
+          "Plimawhite/03"
+        ],
+        "codes": {
+          "Plimawhite/01": "776558",
+          "Plimawhite/02": "776559",
+          "Plimawhite/03": "776560"
+        },
+        "sizeInch": [
+          "47¹⁄₄″x47¹⁄₄″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech"
+      },
+      {
+        "name": null,
+        "size": "60x120 cm",
+        "thickness": "6 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte PTV - R10 + PTV"
+        ],
+        "colours": [
+          "Plimawhite/01",
+          "Plimawhite/02",
+          "Plimawhite/03"
+        ],
+        "codes": {
+          "Plimawhite/01": "776577",
+          "Plimawhite/02": "776578",
+          "Plimawhite/03": "776579"
+        },
+        "sizeInch": [
+          "23⁵⁄₈″x47¹⁄₄″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech"
+      },
+      {
+        "name": null,
+        "size": "60x120 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte PTV - R10 + PTV"
+        ],
+        "colours": [
+          "Plimawhite/01",
+          "Plimawhite/02",
+          "Plimawhite/03"
+        ],
+        "codes": {
+          "Plimawhite/01": "776566",
+          "Plimawhite/02": "776569",
+          "Plimawhite/03": "776570"
+        },
+        "sizeInch": [
+          "23⁵⁄₈″x47¹⁄₄″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech"
+      },
+      {
+        "name": null,
+        "size": "60x120 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Grip - R11 + PTV"
+        ],
+        "colours": [
+          "Plimawhite/01",
+          "Plimawhite/02",
+          "Plimawhite/03"
+        ],
+        "codes": {
+          "Plimawhite/01": "776658",
+          "Plimawhite/02": "776659",
+          "Plimawhite/03": "776660"
+        },
+        "sizeInch": [
+          "23⁵⁄₈″x47¹⁄₄″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech"
+      },
+      {
+        "name": null,
+        "size": "60x60 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte PTV - R10 + PTV"
+        ],
+        "colours": [
+          "Plimawhite/01",
+          "Plimawhite/02",
+          "Plimawhite/03"
+        ],
+        "codes": {
+          "Plimawhite/01": "776506",
+          "Plimawhite/02": "776507",
+          "Plimawhite/03": "776508"
+        },
+        "sizeInch": [
+          "23⁵⁄₈″x23⁵⁄₈″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech"
+      },
+      {
+        "name": null,
+        "size": "30x60 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte PTV - R10 + PTV"
+        ],
+        "colours": [
+          "Plimawhite/01",
+          "Plimawhite/02",
+          "Plimawhite/03"
+        ],
+        "codes": {
+          "Plimawhite/01": "776496",
+          "Plimawhite/02": "776497",
+          "Plimawhite/03": "776498"
+        },
+        "sizeInch": [
+          "11 ¹³⁄₁₆″x23⁵⁄₈″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech"
+      },
+      {
+        "name": null,
+        "size": "60x120 cm",
+        "thickness": "20 mm",
+        "realSize": null,
+        "surfaces": [
+          "Grip - R11 + PTV"
+        ],
+        "colours": [
+          "Plimawhite/02"
+        ],
+        "codes": {
+          "Plimawhite/02": "776401"
+        },
+        "sizeInch": [
+          "23⁵⁄₈″x47¹⁄₄″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech"
+      }
+    ],
+    "decors": [
+      {
+        "name": "Hive Plimawhite/02 - Matte PTV",
+        "title": "Hive Plimawhite/02 - Matte PTV",
+        "family": "Hive",
+        "kind": "decor",
+        "size": "30x34,5",
+        "sizeInch": "11 ¹³⁄₁₆″x135 ¹³⁄₁₆″",
+        "thickness": "6 mm",
+        "realSize": null,
+        "surface": "Matte PTV",
+        "colour": "Plimawhite/02",
+        "code": "776709",
+        "image": "raw/images/decors/776709.jpg",
+        "articleName": "Plimawhite/02",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "product": "Hive"
+      },
+      {
+        "name": "Brick 3D Plimawhite/02 - Matte PTV",
+        "title": "Brick 3D Plimawhite/02 - Matte PTV",
+        "family": "Muretto 3d",
+        "kind": "decor",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte PTV - R10 + PTV",
+        "colour": "Plimawhite/02",
+        "code": "776729",
+        "image": "raw/images/decors/776729.jpg",
+        "articleName": "Plimawhite/02",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "product": "Muretto 3d"
+      },
+      {
+        "name": "Brick Plimawhite/02 - Matte PTV",
+        "title": "Brick Plimawhite/02 - Matte PTV",
+        "family": "Muretto",
+        "kind": "decor",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "6 mm",
+        "realSize": null,
+        "surface": "Matte PTV",
+        "colour": "Plimawhite/02",
+        "code": "776704",
+        "image": "raw/images/decors/776704.jpg",
+        "articleName": "Plimawhite/02",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "product": "Muretto"
+      },
+      {
+        "name": "Skirting Plimawhite/01 - Matte PTV",
+        "title": "Skirting Plimawhite/01 - Matte PTV",
+        "family": "Skirting Board",
+        "kind": "special",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte PTV",
+        "colour": "Plimawhite/01",
+        "code": "776676",
+        "image": "raw/images/special-pieces/battiscopa.png",
+        "articleName": "PLIMATEC PLIMAWHITE 01 MPTV BS 4,6X60",
+        "description": "Battiscopa Plimawhite/01 Matte Ptv",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "product": "Skirting Board 9 mm"
+      },
+      {
+        "name": "Skirting Plimawhite/01 - Matte PTV",
+        "title": "Skirting Plimawhite/01 - Matte PTV",
+        "family": "Skirting Board",
+        "kind": "special",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "6 mm",
+        "realSize": null,
+        "surface": "Matte PTV",
+        "colour": "Plimawhite/01",
+        "code": "776695",
+        "image": "raw/images/special-pieces/battiscopa.png",
+        "articleName": "PLIMATEC PLIMAWHITE 01 MPTV BS4,6X60 6MM",
+        "description": "Battiscopa Plimawhite/01 Matte Ptv",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "product": "Skirting Board 6 mm"
+      },
+      {
+        "name": "Skirting Plimawhite/02 - Matte PTV",
+        "title": "Skirting Plimawhite/02 - Matte PTV",
+        "family": "Skirting Board",
+        "kind": "special",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte PTV",
+        "colour": "Plimawhite/02",
+        "code": "776679",
+        "image": "raw/images/special-pieces/battiscopa.png",
+        "articleName": "PLIMATEC PLIMAWHITE 02 MPTV BS 4,6X60",
+        "description": "Battiscopa Plimawhite/02 Matte Ptv",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "product": "Skirting Board 9 mm"
+      },
+      {
+        "name": "Skirting Plimawhite/02 - Matte PTV",
+        "title": "Skirting Plimawhite/02 - Matte PTV",
+        "family": "Skirting Board",
+        "kind": "special",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "6 mm",
+        "realSize": null,
+        "surface": "Matte PTV",
+        "colour": "Plimawhite/02",
+        "code": "776698",
+        "image": "raw/images/special-pieces/battiscopa.png",
+        "articleName": "PLIMATEC PLIMAWHITE 02 MPTV BS4,6X60 6MM",
+        "description": "Battiscopa Plimawhite/02 Matte Ptv",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "product": "Skirting Board 6 mm"
+      },
+      {
+        "name": "Skirting Plimawhite/03 - Matte PTV",
+        "title": "Skirting Plimawhite/03 - Matte PTV",
+        "family": "Skirting Board",
+        "kind": "special",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte PTV",
+        "colour": "Plimawhite/03",
+        "code": "776682",
+        "image": "raw/images/special-pieces/battiscopa.png",
+        "articleName": "PLIMATEC PLIMAWHITE 03 MPTV BS 4,6X60",
+        "description": "Battiscopa Plimawhite/03 Matte Ptv",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "product": "Skirting Board 9 mm"
+      },
+      {
+        "name": "Skirting Plimawhite/03 - Matte PTV",
+        "title": "Skirting Plimawhite/03 - Matte PTV",
+        "family": "Skirting Board",
+        "kind": "special",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "6 mm",
+        "realSize": null,
+        "surface": "Matte PTV",
+        "colour": "Plimawhite/03",
+        "code": "776701",
+        "image": "raw/images/special-pieces/battiscopa.png",
+        "articleName": "PLIMATEC PLIMAWHITE 03 MPTV BS4,6X60 6MM",
+        "description": "Battiscopa Plimawhite/03 Matte Ptv",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "product": "Skirting Board 6 mm"
+      },
+      {
+        "name": "Step Plimawhite/01 - Matte PTV",
+        "title": "Step Plimawhite/01 - Matte PTV",
+        "family": "Step",
+        "kind": "special",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte PTV",
+        "colour": "Plimawhite/01",
+        "code": "776685",
+        "image": "raw/images/special-pieces/gradino.png",
+        "articleName": "PLIMATEC PLIMAWHITE 01 MPTV GR 33X120",
+        "description": "Gradino Plimawhite/01 Matte Ptv",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "product": "Step"
+      },
+      {
+        "name": "Step Plimawhite/02 - Matte PTV",
+        "title": "Step Plimawhite/02 - Matte PTV",
+        "family": "Step",
+        "kind": "special",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte PTV",
+        "colour": "Plimawhite/02",
+        "code": "776688",
+        "image": "raw/images/special-pieces/gradino.png",
+        "articleName": "PLIMATEC PLIMAWHITE 02 MPTV GR 33X120",
+        "description": "Gradino Plimawhite/02 Matte Ptv",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "product": "Step"
+      },
+      {
+        "name": "Step Plimawhite/03 - Matte PTV",
+        "title": "Step Plimawhite/03 - Matte PTV",
+        "family": "Step",
+        "kind": "special",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte PTV",
+        "colour": "Plimawhite/03",
+        "code": "776691",
+        "image": "raw/images/special-pieces/gradino.png",
+        "articleName": "PLIMATEC PLIMAWHITE 03 MPTV GR 33X120",
+        "description": "Gradino Plimawhite/03 Matte Ptv",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "product": "Step"
+      }
+    ],
+    "technical": [
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE PTV",
+        "label": "Lenght and with: deviation of the average size for each tile from the work size",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 1 mm",
+        "value": "± 0,15%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2374 - PLIMATECH - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE PTV",
+        "label": "Thickness: deviation of the average thickness of each tile form the work size thickness",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 5%",
+        "requirementMm": "± 0,5 mm",
+        "value": "± 5%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2374 - PLIMATECH - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE PTV",
+        "label": "Straightness: maximum deviation to the corresonding work sizes",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 0,8 mm",
+        "value": "± 0,10%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2374 - PLIMATECH - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE PTV",
+        "label": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 1,5 mm",
+        "value": "± 0,20%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2374 - PLIMATECH - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE PTV",
+        "label": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,4%",
+        "requirementMm": "± 1,8 mm",
+        "value": "0,20%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2374 - PLIMATECH - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE PTV",
+        "label": "Surface quality",
+        "class": null,
+        "requirement": "A minimun of 95% of the tiles are to be free from visible defects",
+        "requirementMm": null,
+        "value": "Compliant",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2374 - PLIMATECH - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE PTV",
+        "label": "Water absorption, percent mass fraction",
+        "class": null,
+        "requirement": "≤ 0,5%",
+        "requirementMm": null,
+        "value": "Average value 0,08%",
+        "norm": "ISO 10545-3",
+        "sourceUrl": "2374 - PLIMATECH - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE PTV",
+        "label": "Breaking strength in N (thickness < 7.5 mm)",
+        "class": null,
+        "requirement": "≥ 700",
+        "requirementMm": null,
+        "value": "Average value 1350 N",
+        "norm": "ISO 10545-4",
+        "sourceUrl": "2374 - PLIMATECH - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE PTV",
+        "label": "Bending strength in N/mm2",
+        "class": null,
+        "requirement": "≥ 35",
+        "requirementMm": null,
+        "value": "Average value 52 N/mm2",
+        "norm": "ISO 10545-4",
+        "sourceUrl": "2374 - PLIMATECH - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE PTV",
+        "label": "Resistance to deep abrasion",
+        "class": null,
+        "requirement": "≤ 175 mm3",
+        "requirementMm": null,
+        "value": "Average value 140 mm3",
+        "norm": "ISO 10545-6",
+        "sourceUrl": "2374 - PLIMATECH - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE PTV",
+        "label": "Thermal shock resistance",
+        "class": null,
+        "requirement": "Available testing method",
+        "requirementMm": null,
+        "value": "Resistant",
+        "norm": "ISO 10545-9",
+        "sourceUrl": "2374 - PLIMATECH - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE PTV",
+        "label": "Resistance to staining",
+        "class": null,
+        "requirement": "Available testing method",
+        "requirementMm": null,
+        "value": "Class 4",
+        "norm": "ISO 10545-14",
+        "sourceUrl": "2374 - PLIMATECH - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE PTV",
+        "label": "Resistance to low concentrations of acids and alkali",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "LA",
+        "norm": "ISO 10545-13",
+        "sourceUrl": "2374 - PLIMATECH - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE PTV",
+        "label": "Resistance to household chemicals and swimming pool salts",
+        "class": null,
+        "requirement": "Minimum class B",
+        "requirementMm": null,
+        "value": "A",
+        "norm": "ISO 10545-13",
+        "sourceUrl": "2374 - PLIMATECH - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE PTV",
+        "label": "Frost resistance",
+        "class": null,
+        "requirement": "Required",
+        "requirementMm": null,
+        "value": "Resistant",
+        "norm": "ISO 10545-12",
+        "sourceUrl": "2374 - PLIMATECH - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE PTV",
+        "label": "Release of hazardous substances",
+        "class": null,
+        "requirement": "Declared value for GL surfaces intended for countertop applications",
+        "requirementMm": null,
+        "value": "Compliant",
+        "norm": "DM 1-2-2007 Reg. CE 1935-2004",
+        "sourceUrl": "2374 - PLIMATECH - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE PTV",
+        "label": "Dynamic coefficient of friction",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "≥ 0,42 wet",
+        "norm": "ANSI-A326.3",
+        "sourceUrl": "2374 - PLIMATECH - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE PTV",
+        "label": "Dynamic coefficient of friction",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "> 0,40",
+        "norm": "METODO BCRA",
+        "sourceUrl": "2374 - PLIMATECH - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE PTV",
+        "label": "Shod ramp slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "R10 (10° < α ≤ 19°)",
+        "norm": "DIN EN 16165 ANNEX B",
+        "sourceUrl": "2374 - PLIMATECH - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE PTV",
+        "label": "Barefoot ramp slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "Class B (18° ≤ α < 24°)",
+        "norm": "DIN EN 16165 ANNEX A",
+        "sourceUrl": "2374 - PLIMATECH - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE PTV",
+        "label": "Pendulum test slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "PTV > 36 (slider 96)",
+        "norm": "BS EN 16165 ANNEX C",
+        "sourceUrl": "2374 - PLIMATECH - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE PTV",
+          "GRIP"
+        ],
+        "label": "Lenght and with: deviation of the average size for each tile from the work size",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 1 mm",
+        "value": "± 0,15%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2374 - PLIMATECH - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE PTV",
+          "GRIP"
+        ],
+        "label": "Thickness: deviation of the average thickness of each tile form the work size thickness",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 5%",
+        "requirementMm": "± 0,5 mm",
+        "value": "± 5%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2374 - PLIMATECH - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE PTV",
+          "GRIP"
+        ],
+        "label": "Straightness: maximum deviation to the corresonding work sizes",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 0,8 mm",
+        "value": "± 0,10%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2374 - PLIMATECH - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE PTV",
+          "GRIP"
+        ],
+        "label": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 1,5 mm",
+        "value": "± 0,20%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2374 - PLIMATECH - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE PTV",
+          "GRIP"
+        ],
+        "label": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,4%",
+        "requirementMm": "± 1,8 mm",
+        "value": "0,35%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2374 - PLIMATECH - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE PTV",
+          "GRIP"
+        ],
+        "label": "Surface quality",
+        "class": null,
+        "requirement": "A minimun of 95% of the tiles are to be free from visible defects",
+        "requirementMm": null,
+        "value": "Compliant",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2374 - PLIMATECH - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE PTV",
+          "GRIP"
+        ],
+        "label": "Water absorption, percent mass fraction",
+        "class": null,
+        "requirement": "≤ 0,5%",
+        "requirementMm": null,
+        "value": "Average value 0,08%",
+        "norm": "ISO 10545-3",
+        "sourceUrl": "2374 - PLIMATECH - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE PTV",
+          "GRIP"
+        ],
+        "label": "Breaking strength in N (thickness < 7.5 mm)",
+        "class": null,
+        "requirement": "≥ 1300",
+        "requirementMm": null,
+        "value": "Average value 2200 N",
+        "norm": "ISO 10545-4",
+        "sourceUrl": "2374 - PLIMATECH - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE PTV",
+          "GRIP"
+        ],
+        "label": "Bending strength in N/mm2",
+        "class": null,
+        "requirement": "≥ 35",
+        "requirementMm": null,
+        "value": "Average value 50 N/mm2",
+        "norm": "ISO 10545-4",
+        "sourceUrl": "2374 - PLIMATECH - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE PTV",
+          "GRIP"
+        ],
+        "label": "Resistance to deep abrasion",
+        "class": null,
+        "requirement": "≤ 175 mm3",
+        "requirementMm": null,
+        "value": "Average value 140 mm3",
+        "norm": "ISO 10545-6",
+        "sourceUrl": "2374 - PLIMATECH - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE PTV",
+          "GRIP"
+        ],
+        "label": "Thermal shock resistance",
+        "class": null,
+        "requirement": "Available testing method",
+        "requirementMm": null,
+        "value": "Resistant",
+        "norm": "ISO 10545-9",
+        "sourceUrl": "2374 - PLIMATECH - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE PTV",
+          "GRIP"
+        ],
+        "label": "Resistance to staining",
+        "class": null,
+        "requirement": "Available testing method",
+        "requirementMm": null,
+        "value": "Class 4",
+        "norm": "ISO 10545-14",
+        "sourceUrl": "2374 - PLIMATECH - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE PTV",
+          "GRIP"
+        ],
+        "label": "Resistance to low concentrations of acids and alkali",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "LA",
+        "norm": "ISO 10545-13",
+        "sourceUrl": "2374 - PLIMATECH - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE PTV",
+          "GRIP"
+        ],
+        "label": "Resistance to household chemicals and swimming pool salts",
+        "class": null,
+        "requirement": "Minimum class B",
+        "requirementMm": null,
+        "value": "A",
+        "norm": "ISO 10545-13",
+        "sourceUrl": "2374 - PLIMATECH - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE PTV",
+          "GRIP"
+        ],
+        "label": "Frost resistance",
+        "class": null,
+        "requirement": "Required",
+        "requirementMm": null,
+        "value": "Resistant",
+        "norm": "ISO 10545-12",
+        "sourceUrl": "2374 - PLIMATECH - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE PTV",
+          "GRIP"
+        ],
+        "label": "Dynamic coefficient of friction",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "≥ 0,42 wet",
+        "norm": "ANSI-A326.3",
+        "sourceUrl": "2374 - PLIMATECH - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE PTV",
+          "GRIP"
+        ],
+        "label": "Dynamic coefficient of friction",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "> 0,40",
+        "norm": "METODO BCRA",
+        "sourceUrl": "2374 - PLIMATECH - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": "MATTE PTV",
+        "label": "Shod ramp slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "R10 (10° < α ≤ 19°)",
+        "norm": "DIN EN 16165 ANNEX B",
+        "sourceUrl": "2374 - PLIMATECH - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": "GRIP",
+        "label": "Shod ramp slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "R11 (19° < α ≤ 27°)",
+        "norm": "DIN EN 16165 ANNEX B",
+        "sourceUrl": "2374 - PLIMATECH - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": "MATTE PTV",
+        "label": "Barefoot ramp slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "Class B (18° ≤ α < 24°)",
+        "norm": "DIN EN 16165 ANNEX A",
+        "sourceUrl": "2374 - PLIMATECH - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": "GRIP",
+        "label": "Barefoot ramp slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "Class C (α > 24°)",
+        "norm": "DIN EN 16165 ANNEX A",
+        "sourceUrl": "2374 - PLIMATECH - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE PTV",
+          "GRIP"
+        ],
+        "label": "Pendulum test slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "PTV > 36 (slider 96)",
+        "norm": "BS EN 16165 ANNEX C",
+        "sourceUrl": "2374 - PLIMATECH - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 3",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Lenght and with: deviation of the average size for each tile from the work size",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 1 mm",
+        "value": "± 0,15%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2374 - PLIMATECH - Technical Features.pdf#page=3"
+      },
+      {
+        "sheet": "page 3",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Thickness: deviation of the average thickness of each tile form the work size thickness",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 5%",
+        "requirementMm": "± 0,5 mm",
+        "value": "± 5%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2374 - PLIMATECH - Technical Features.pdf#page=3"
+      },
+      {
+        "sheet": "page 3",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Straightness: maximum deviation to the corresonding work sizes",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 0,8 mm",
+        "value": "± 0,10%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2374 - PLIMATECH - Technical Features.pdf#page=3"
+      },
+      {
+        "sheet": "page 3",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 1,5 mm",
+        "value": "± 0,20%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2374 - PLIMATECH - Technical Features.pdf#page=3"
+      },
+      {
+        "sheet": "page 3",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,4%",
+        "requirementMm": "± 1,8 mm",
+        "value": "0,35%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2374 - PLIMATECH - Technical Features.pdf#page=3"
+      },
+      {
+        "sheet": "page 3",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Surface quality",
+        "class": null,
+        "requirement": "A minimun of 95% of the tiles are to be free from visible defects",
+        "requirementMm": null,
+        "value": "Compliant",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2374 - PLIMATECH - Technical Features.pdf#page=3"
+      },
+      {
+        "sheet": "page 3",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Water absorption, percent mass fraction",
+        "class": null,
+        "requirement": "≤ 0,5%",
+        "requirementMm": null,
+        "value": "Average value 0,08%",
+        "norm": "ISO 10545-3",
+        "sourceUrl": "2374 - PLIMATECH - Technical Features.pdf#page=3"
+      },
+      {
+        "sheet": "page 3",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Breaking strength in N (thickness < 7.5 mm)",
+        "class": null,
+        "requirement": "≥ 1300",
+        "requirementMm": null,
+        "value": "Compliant",
+        "norm": "ISO 10545-4",
+        "sourceUrl": "2374 - PLIMATECH - Technical Features.pdf#page=3"
+      },
+      {
+        "sheet": "page 3",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Bending strength in N/mm2",
+        "class": null,
+        "requirement": "≥ 35",
+        "requirementMm": null,
+        "value": "Average value 52 N/mm2",
+        "norm": "ISO 10545-4",
+        "sourceUrl": "2374 - PLIMATECH - Technical Features.pdf#page=3"
+      },
+      {
+        "sheet": "page 3",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Resistance to deep abrasion",
+        "class": null,
+        "requirement": "≤ 175 mm3",
+        "requirementMm": null,
+        "value": "Average value 140 N/mm3",
+        "norm": "ISO 10545-6",
+        "sourceUrl": "2374 - PLIMATECH - Technical Features.pdf#page=3"
+      },
+      {
+        "sheet": "page 3",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Thermal shock resistance",
+        "class": null,
+        "requirement": "Available testing method",
+        "requirementMm": null,
+        "value": "Resistant",
+        "norm": "ISO 10545-9",
+        "sourceUrl": "2374 - PLIMATECH - Technical Features.pdf#page=3"
+      },
+      {
+        "sheet": "page 3",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Resistance to staining",
+        "class": null,
+        "requirement": "Available testing method",
+        "requirementMm": null,
+        "value": "Class 4",
+        "norm": "ISO 10545-14",
+        "sourceUrl": "2374 - PLIMATECH - Technical Features.pdf#page=3"
+      },
+      {
+        "sheet": "page 3",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Resistance to low concentrations of acids and alkali",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "LA",
+        "norm": "ISO 10545-13",
+        "sourceUrl": "2374 - PLIMATECH - Technical Features.pdf#page=3"
+      },
+      {
+        "sheet": "page 3",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Resistance to high concentrations of acids and alkali",
+        "class": null,
+        "requirement": "Available testing method",
+        "requirementMm": null,
+        "value": "HA",
+        "norm": "ISO 10545-13",
+        "sourceUrl": "2374 - PLIMATECH - Technical Features.pdf#page=3"
+      },
+      {
+        "sheet": "page 3",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Resistance to household chemicals and swimming pool salts",
+        "class": null,
+        "requirement": "Minimum class B",
+        "requirementMm": null,
+        "value": "A",
+        "norm": "ISO 10545-13",
+        "sourceUrl": "2374 - PLIMATECH - Technical Features.pdf#page=3"
+      },
+      {
+        "sheet": "page 3",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Frost resistance",
+        "class": null,
+        "requirement": "Required",
+        "requirementMm": null,
+        "value": "Resistant",
+        "norm": "ISO 10545-12",
+        "sourceUrl": "2374 - PLIMATECH - Technical Features.pdf#page=3"
+      },
+      {
+        "sheet": "page 3",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Dynamic coefficient of friction",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "≥ 0,42 wet",
+        "norm": "ANSI-A326.3",
+        "sourceUrl": "2374 - PLIMATECH - Technical Features.pdf#page=3"
+      },
+      {
+        "sheet": "page 3",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Dynamic coefficient of friction",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "> 0,40",
+        "norm": "METODO BCRA",
+        "sourceUrl": "2374 - PLIMATECH - Technical Features.pdf#page=3"
+      },
+      {
+        "sheet": "page 3",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Shod ramp slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "R11 (19° < α ≤ 27°)",
+        "norm": "DIN EN 16165 ANNEX B",
+        "sourceUrl": "2374 - PLIMATECH - Technical Features.pdf#page=3"
+      },
+      {
+        "sheet": "page 3",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Barefoot ramp slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "Class C (α > 24°)",
+        "norm": "DIN EN 16165 ANNEX A",
+        "sourceUrl": "2374 - PLIMATECH - Technical Features.pdf#page=3"
+      },
+      {
+        "sheet": "page 3",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Pendulum test slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "PTV > 36 (slider 96)",
+        "norm": "BS EN 16165 ANNEX C",
+        "sourceUrl": "2374 - PLIMATECH - Technical Features.pdf#page=3"
+      }
+    ],
+    "applications": [
+      {
+        "text": "wall (catalogue captions, PDF pages 7, 9, 12, 13, 29, 31, 35, 37, 44, 47, 53, 58, 61, 69 and 71)",
+        "sourceUrl": "pdf.pdf#page=7"
+      },
+      {
+        "text": "floor (catalogue captions, PDF pages 9, 19, 21, 26, 27, 29, 33, 53, 58 and 61)",
+        "sourceUrl": "pdf.pdf#page=9"
+      },
+      {
+        "text": "shower (catalogue captions, PDF page 44)",
+        "sourceUrl": "pdf.pdf#page=44"
+      },
+      {
+        "text": "Direct installation on grass (pdf.pdf, PDF page 89)",
+        "sourceUrl": "pdf.pdf#page=89"
+      }
+    ],
+    "images": [
+      {
+        "file": "raw/images/products/Plimawhite_01/776558_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ab54870c-cc58-4199-8a14-70534defa5df/image/776558_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "kind": "swatch",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Plimatech Plimawhite/01 120X120 Matte 776558",
+        "codes": [
+          "776558"
+        ]
+      },
+      {
+        "file": "raw/images/products/Plimawhite_02/776559_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/6b0d6732-fede-4f56-9085-2e5303904e1b/image/776559_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "kind": "swatch",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Plimatech Plimawhite/02 120X120 Matte 776559",
+        "codes": [
+          "776559"
+        ]
+      },
+      {
+        "file": "raw/images/products/Plimawhite_03/776560_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/33218dd4-ce3e-4e57-9827-5979253d204b/image/776560_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "kind": "swatch",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Plimatech Plimawhite/03 120X120 Matte 776560",
+        "codes": [
+          "776560"
+        ]
+      },
+      {
+        "file": "raw/images/products/Plimawhite_01/776566_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1b539dab-1ac5-4ded-9f54-a82758626ef2/image/776566_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Plimatech Plimawhite/01 60x120 Matte 776566",
+        "codes": [
+          "776566"
+        ]
+      },
+      {
+        "file": "raw/images/products/Plimawhite_01/776506_28.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b0653d40-fecc-46ff-8b8c-2d944bd4b4a9/image/776506_28.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Plimatech Plimawhite/01 60x60 Matte - 776506 faccia 28",
+        "codes": [
+          "776506"
+        ]
+      },
+      {
+        "file": "raw/images/products/Plimawhite_01/776658_16.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c0fe115b-9388-46bc-b9f6-6c16c7dfe596/image/776658_16.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Plimatech Plimawhite/01 60x120 Strutturata - 776658 faccia 16",
+        "codes": [
+          "776658"
+        ]
+      },
+      {
+        "file": "raw/images/products/Plimawhite_01/776496_64.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ba4e3cc8-2e9c-4848-95b9-e4fefd858410/image/776496_64.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Plimatech Plimawhite/01 30x60 Matte - 776496 faccia 64",
+        "codes": [
+          "776496"
+        ]
+      },
+      {
+        "file": "raw/images/products/Plimawhite_01/776549_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/56737701-1940-48e6-8e0c-557233e5598c/image/776549_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Plimatech Plimawhite/01 120X240 Matte 776549",
+        "codes": [
+          "776549"
+        ]
+      },
+      {
+        "file": "raw/images/products/Plimawhite_01/777636.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4f9d2951-0d3f-4947-b2c7-fbe472a1b411/image/777636.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Plimatech White 01 160X320 Matte 777636",
+        "codes": [
+          "777636"
+        ]
+      },
+      {
+        "file": "raw/images/products/Plimawhite_01/776577_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/78417f1c-3999-4f58-980e-b79122c4376e/image/776577_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Plimatech Plimawhite/01 60X120 Matte 776577",
+        "codes": [
+          "776577"
+        ]
+      },
+      {
+        "file": "raw/images/products/Plimawhite_01/776410_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/02d75072-9ea5-485f-aed1-e09172e65c98/image/776410_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Plimatech Plimawhite/01 120X280 Matte 776410",
+        "codes": [
+          "776410"
+        ]
+      },
+      {
+        "file": "raw/images/products/Plimawhite_02/776659_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/cc95b48d-c1d5-4f68-b0aa-3c2d240ccc0d/image/776659_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Plimatech Plimawhite/02 60x120 Strutturata 776659",
+        "codes": [
+          "776659"
+        ]
+      },
+      {
+        "file": "raw/images/products/Plimawhite_02/776569_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e314fa59-c4a5-4b44-89e8-ae373d95fc17/image/776569_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Plimatech Plimawhite/02 60x120 Matte 776569",
+        "codes": [
+          "776569"
+        ]
+      },
+      {
+        "file": "raw/images/products/Plimawhite_02/776497_64.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ebf3be5e-dc0a-422f-994f-ab95cbf91868/image/776497_64.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Plimatech Plimawhite/02 30x60 Matte - 776497 faccia 64",
+        "codes": [
+          "776497"
+        ]
+      },
+      {
+        "file": "raw/images/products/Plimawhite_02/776507_32.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/78b4117d-a6ea-4086-926f-e1ec91842657/image/776507_32.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Plimatech Plimawhite/02 60x60 Matte - 776507 faccia 32",
+        "codes": [
+          "776507"
+        ]
+      },
+      {
+        "file": "raw/images/products/Plimawhite_02/776401_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4eea3c02-05d9-45ab-865b-cc38850bd464/image/776401_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Plimatech Plimawhite/02 60X120 Strutturata 776401",
+        "codes": [
+          "776401"
+        ]
+      },
+      {
+        "file": "raw/images/products/Plimawhite_02/776550_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/95f0c0b6-5965-4288-913c-ab5a66db693a/image/776550_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Plimatech Plimawhite/02 120X240 Matte 776550",
+        "codes": [
+          "776550"
+        ]
+      },
+      {
+        "file": "raw/images/products/Plimawhite_02/776412_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/002b1931-d7ed-4bd6-bbfb-d7ed03701cdf/image/776412_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Plimatech Plimawhite/02 120X280 Matte 776412",
+        "codes": [
+          "776412"
+        ]
+      },
+      {
+        "file": "raw/images/products/Plimawhite_02/776578_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/791826df-b656-4425-9b5d-93e06c9ce9c1/image/776578_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Plimatech Plimawhite/02 60X120 Matte 776578",
+        "codes": [
+          "776578"
+        ]
+      },
+      {
+        "file": "raw/images/products/Plimawhite_03/776570_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f8dbd6ac-a1ff-460c-894f-2026e1293e19/image/776570_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Plimatech Plimawhite/03 60x120 Matte 776570",
+        "codes": [
+          "776570"
+        ]
+      },
+      {
+        "file": "raw/images/products/Plimawhite_03/776498_64.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/93f7ac31-73e4-46f4-bc7c-8d8f54b30137/image/776498_64.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Plimatech Plimawhite/03 30x60 Matte - 776498 faccia 64",
+        "codes": [
+          "776498"
+        ]
+      },
+      {
+        "file": "raw/images/products/Plimawhite_03/776508_32.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/5b848201-24d2-438d-8963-1adb1c2a5431/image/776508_32.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Plimatech Plimawhite/03 60x60 Matte - 776508 faccia 32",
+        "codes": [
+          "776508"
+        ]
+      },
+      {
+        "file": "raw/images/products/Plimawhite_03/776660_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d6faff01-6c71-4a34-8fa0-22fffd490fc2/image/776660_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Plimatech Plimawhite/03 60x120 Strutturata 776660",
+        "codes": [
+          "776660"
+        ]
+      },
+      {
+        "file": "raw/images/products/Plimawhite_03/776413_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c032760e-790d-4f24-925e-68f345052ae6/image/776413_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Plimatech Plimawhite/03 120X280 Matte 776413",
+        "codes": [
+          "776413"
+        ]
+      },
+      {
+        "file": "raw/images/products/Plimawhite_03/776579_03.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/5be0e84a-dae8-4383-998a-de1a16f04e65/image/776579_03.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Plimatech Plimawhite/03 60X120 Matte 776579 faccia 3",
+        "codes": [
+          "776579"
+        ]
+      },
+      {
+        "file": "raw/images/products/Plimawhite_03/776551_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/5bb3ad5e-5830-4612-b3b3-1db1119dcb7c/image/776551_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Plimatech Plimawhite/03 120X240 Matte 776551",
+        "codes": [
+          "776551"
+        ]
+      },
+      {
+        "file": "raw/images/decors/776709.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4b0f00cb-abcd-4386-afe5-5eff88e42fcf/image/776709.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Plimatech Plimawhite/02 30X34,5 Matte 776709",
+        "codes": [
+          "776709"
+        ],
+        "family": "Hive"
+      },
+      {
+        "file": "raw/images/decors/776729.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e81fce8f-dc44-4603-94f0-b1d8174e9b01/image/776729.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Plimatech Plimawhite/02 30X60 Matte 776729",
+        "codes": [
+          "776729"
+        ],
+        "family": "Muretto 3d"
+      },
+      {
+        "file": "raw/images/decors/776704.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bd55e480-7189-42af-baff-77613f9439f6/image/776704.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Plimatech Plimawhite/02 30X60 Matte 776704",
+        "codes": [
+          "776704"
+        ],
+        "family": "Muretto"
+      },
+      {
+        "file": "raw/images/special-pieces/battiscopa.png",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "kind": "drawing",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Imagen estilizada de los rodapiés",
+        "codes": [
+          "776676",
+          "776695",
+          "776679",
+          "776698",
+          "776682",
+          "776701"
+        ],
+        "family": "Skirting Board"
+      },
+      {
+        "file": "raw/images/special-pieces/gradino.png",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bc40552f-fe2d-4e3d-8952-e58e9b9893b2/image/gradino.png",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "kind": "drawing",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Stilisiertes Stufenbild",
+        "codes": [
+          "776685",
+          "776688",
+          "776691"
+        ],
+        "family": "Step"
+      },
+      {
+        "file": "raw/images/settings/Plimatech - D3_plimawhite_02_120x280_decoro esagono white_02 .jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9e98f6dd-73ba-4561-aba9-47d1003ab817/image/Plimatech%20-%20D3_plimawhite_02_120x280_decoro%20esagono%20white_02%20.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Plimatech - D3_plimawhite_02_120x280_decoro esagono white_02",
+        "note": "the page's cover photograph, at the head of the page",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "PLIMATECH PLIMAWHITE/02 6MM 120X280 RETT",
+            "description": "Plimawhite/02",
+            "surface": "Matte PTV",
+            "code": "776412"
+          },
+          {
+            "kind": "decor",
+            "name": "PLIMATECH PLIMAWHITE/02 6MM HIVE 30X34",
+            "description": "Hive Plimawhite/02",
+            "surface": "Matte PTV",
+            "code": "776709"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/Plimatech - C4_ plimagrey 01 120x120_plimawhite 01 120x280.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d35e091d-0ade-456b-8788-50e6dfd78462/image/Plimatech%20-%20C4_%20plimagrey%2001%20120x120_plimawhite%2001%20120x280.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Plimatech - C4_ plimagrey 01 120x120_plimawhite 01 120x280",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "PLIMATECH PLIMAWHITE/01 6MM 120X280 RETT",
+            "description": "Plimawhite/01",
+            "surface": "Matte PTV",
+            "code": "776410"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/Plimatech - C1_ plimawhite 01 120x280.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e62fb177-f773-4802-8c19-fbfa44472b0a/image/Plimatech%20-%20C1_%20plimawhite%2001%20120x280.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Plimatech - C1_ plimawhite 01 120x280",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "PLIMATECH PLIMAWHITE/01 6MM 120X280 RETT",
+            "description": "Plimawhite/01",
+            "surface": "Matte PTV",
+            "code": "776410"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/Plimatech - C3_ plimagrey 01 120x120_plimawhite 01 120x280.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c33b625d-4b97-4439-9000-5947ec5fd51c/image/Plimatech%20-%20C3_%20plimagrey%2001%20120x120_plimawhite%2001%20120x280.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Plimatech - C3_ plimagrey 01 120x120_plimawhite 01 120x280",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "PLIMATECH PLIMAWHITE/01 6MM 120X280 RETT",
+            "description": "Plimawhite/01",
+            "surface": "Matte PTV",
+            "code": "776410"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/Plimatech - C7_ plimagrey 01 120x120_plimawhite 01 120x280 muretto 30x60.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f2195527-8367-4b9c-b1a4-a85d9fe9d955/image/Plimatech%20-%20C7_%20plimagrey%2001%20120x120_plimawhite%2001%20120x280%20muretto%2030x60.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Plimatech - C7_ plimagrey 01 120x120_plimawhite 01 120x280 muretto 30x60",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "PLIMATECH PLIMAWHITE/01 6MM 120X280 RETT",
+            "description": "Plimawhite/01",
+            "surface": "Matte PTV",
+            "code": "776410"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/Plimatech - D1_plimawhite_02 03_120x280.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/36059f2e-f1dc-45f8-876a-daba6014d96a/image/Plimatech%20-%20D1_plimawhite_02%2003_120x280.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Plimatech - D1_plimawhite_02 03_120x280",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "PLIMATECH PLIMAWHITE/02 6MM 120X280 RETT",
+            "description": "Plimawhite/02",
+            "surface": "Matte PTV",
+            "code": "776412"
+          },
+          {
+            "kind": "tile",
+            "name": "PLIMATECH PLIMAWHITE/01 6MM 120X280 RETT",
+            "description": "Plimawhite/01",
+            "surface": "Matte PTV",
+            "code": "776410"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/Plimatech - D2_plimawhite_02_120x280_decoro esagono white_02 .jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c467b636-c618-4233-a3aa-bbf954381301/image/Plimatech%20-%20D2_plimawhite_02_120x280_decoro%20esagono%20white_02%20.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Plimatech - D2_plimawhite_02_120x280_decoro esagono white_02",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "PLIMATECH PLIMAWHITE/02 6MM 120X280 RETT",
+            "description": "Plimawhite/02",
+            "surface": "Matte PTV",
+            "code": "776412"
+          },
+          {
+            "kind": "decor",
+            "name": "PLIMATECH PLIMAWHITE/02 6MM HIVE 30X34",
+            "description": "Hive Plimawhite/02",
+            "surface": "Matte PTV",
+            "code": "776709"
+          }
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "file": "raw/documents/pdf.pdf",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/0092e975-ee7e-41c6-8bda-15558db493d4/pdf/pdf.pdf",
+        "title": "Plimatech - Catalog",
+        "kind": "catalogue",
+        "pages": 95,
+        "textFile": "raw/documents/text/pdf.txt",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech"
+      },
+      {
+        "file": "raw/documents/2374 - PLIMATECH - Technical Features.pdf",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8e61feea-a995-46d4-bd06-055acaf23f3a/pdf/2374%20-%20PLIMATECH%20-%20Technical%20Features.pdf",
+        "title": "PLIMATECH - Technical Features",
+        "kind": "technical",
+        "pages": 3,
+        "textFile": "raw/documents/text/2374 - PLIMATECH - Technical Features.txt",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech"
+      },
+      {
+        "file": "raw/documents/Plimatech.pdf",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3db18933-2eff-4df0-9f5e-bb73bc666d85/pdf/Plimatech.pdf",
+        "title": "LEED Plimatech",
+        "kind": "certificate",
+        "pages": 1,
+        "textFile": "raw/documents/text/Plimatech.txt",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech"
+      },
+      {
+        "file": "raw/documents/Plimatech (20 mm).pdf",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4e5f1c54-23ff-4326-ad9e-6008f18ebe3d/pdf/Plimatech%20%2820%20mm%29.pdf",
+        "title": "LEED Plimatech Outdoor (20 mm)",
+        "kind": "certificate",
+        "pages": 1,
+        "textFile": "raw/documents/text/Plimatech (20 mm).txt",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/plimatech"
+      }
+    ],
+    "brandLine": "Architectural Design",
+    "code": "2374",
+    "articles": [
+      {
+        "code": "776566",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Plimawhite/01",
+        "title": "Plimawhite/01 60x120 cm - Matte PTV",
+        "name": "PLIMATECH PLIMAWHITE/01 MATT 60X120 RET",
+        "description": "Plimawhite/01",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte PTV - R10 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1b539dab-1ac5-4ded-9f54-a82758626ef2/image/776566_01.jpg",
+        "faces": 16
+      },
+      {
+        "code": "776506",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Plimawhite/01",
+        "title": "Plimawhite/01 60x60 cm - Matte PTV",
+        "name": "PLIMATECH PLIMAWHITE/01 MATT 60X60 RET",
+        "description": "Plimawhite/01",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte PTV - R10 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b0653d40-fecc-46ff-8b8c-2d944bd4b4a9/image/776506_28.jpg",
+        "faces": 32
+      },
+      {
+        "code": "776658",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Plimawhite/01",
+        "title": "Plimawhite/01 60x120 cm - Grip",
+        "name": "PLIMATECH PLIMAWHITE/01 STR 60X120 RET",
+        "description": "Plimawhite/01",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip - R11 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c0fe115b-9388-46bc-b9f6-6c16c7dfe596/image/776658_16.jpg",
+        "faces": 16
+      },
+      {
+        "code": "776496",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Plimawhite/01",
+        "title": "Plimawhite/01 30x60 cm - Matte PTV",
+        "name": "PLIMATECH PLIMAWHITE/01 MATT 30X60 RET",
+        "description": "Plimawhite/01",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte PTV - R10 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ba4e3cc8-2e9c-4848-95b9-e4fefd858410/image/776496_64.jpg",
+        "faces": 64
+      },
+      {
+        "code": "776549",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Plimawhite/01",
+        "title": "Plimawhite/01 120x240 cm - Matte PTV",
+        "name": "PLIMATECH PLIMAWHITE/01 6MM 120X240 RETT",
+        "description": "Plimawhite/01",
+        "size": "120x240",
+        "sizeInch": "47¹⁄₄″x94¹⁄₂″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte PTV - R10 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/56737701-1940-48e6-8e0c-557233e5598c/image/776549_01.jpg",
+        "faces": 4
+      },
+      {
+        "code": "777636",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Plimawhite/01",
+        "title": "Plimawhite/01 160x320 cm - Matte PTV",
+        "name": "PLIMATECH WHITE 01 MATT 6MM 160X320 RT",
+        "description": "Plimawhite/01",
+        "size": "160x320",
+        "sizeInch": "63″x126″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte PTV - R10 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4f9d2951-0d3f-4947-b2c7-fbe472a1b411/image/777636.jpg",
+        "faces": 4
+      },
+      {
+        "code": "776558",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Plimawhite/01",
+        "title": "Plimawhite/01 120x120 cm - Matte PTV",
+        "name": "PLIMATECH PLIMAWHITE/01 6MM 120X120 RETT",
+        "description": "Plimawhite/01",
+        "size": "120x120",
+        "sizeInch": "47¹⁄₄″x47¹⁄₄″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte PTV - R10 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ab54870c-cc58-4199-8a14-70534defa5df/image/776558_01.jpg",
+        "faces": 8
+      },
+      {
+        "code": "776577",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Plimawhite/01",
+        "title": "Plimawhite/01 60x120 cm - Matte PTV",
+        "name": "PLIMATECH PLIMAWHITE/01 6MM 60X120 RETT",
+        "description": "Plimawhite/01",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte PTV - R10 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/78417f1c-3999-4f58-980e-b79122c4376e/image/776577_01.jpg",
+        "faces": 16
+      },
+      {
+        "code": "776410",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Plimawhite/01",
+        "title": "Plimawhite/01 120x280 cm - Matte PTV",
+        "name": "PLIMATECH PLIMAWHITE/01 6MM 120X280 RETT",
+        "description": "Plimawhite/01",
+        "size": "120x280",
+        "sizeInch": "47¹⁄₄″x110¹⁄₄″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte PTV - R10 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/02d75072-9ea5-485f-aed1-e09172e65c98/image/776410_01.jpg",
+        "faces": 4
+      },
+      {
+        "code": "776659",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Plimawhite/02",
+        "title": "Plimawhite/02 60x120 cm - Grip",
+        "name": "PLIMATECH PLIMAWHITE/02 STR 60X120 RET",
+        "description": "Plimawhite/02",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip - R11 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/cc95b48d-c1d5-4f68-b0aa-3c2d240ccc0d/image/776659_01.jpg",
+        "faces": 16
+      },
+      {
+        "code": "776569",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Plimawhite/02",
+        "title": "Plimawhite/02 60x120 cm - Matte PTV",
+        "name": "PLIMATECH PLIMAWHITE/02 MATT 60X120 RET",
+        "description": "Plimawhite/02",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte PTV - R10 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e314fa59-c4a5-4b44-89e8-ae373d95fc17/image/776569_01.jpg",
+        "faces": 16
+      },
+      {
+        "code": "776497",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Plimawhite/02",
+        "title": "Plimawhite/02 30x60 cm - Matte PTV",
+        "name": "PLIMATECH PLIMAWHITE/02 MATT 30X60 RET",
+        "description": "Plimawhite/02",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte PTV - R10 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ebf3be5e-dc0a-422f-994f-ab95cbf91868/image/776497_64.jpg",
+        "faces": 64
+      },
+      {
+        "code": "776507",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Plimawhite/02",
+        "title": "Plimawhite/02 60x60 cm - Matte PTV",
+        "name": "PLIMATECH PLIMAWHITE/02 MATT 60X60 RET",
+        "description": "Plimawhite/02",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte PTV - R10 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/78b4117d-a6ea-4086-926f-e1ec91842657/image/776507_32.jpg",
+        "faces": 32
+      },
+      {
+        "code": "776401",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Plimawhite/02",
+        "title": "Plimawhite/02 60x120 cm - Grip",
+        "name": "PLIMATECH PLIMAWHITE/02 STR 20MM 60X120R",
+        "description": "Plimawhite/02",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "20",
+        "thicknessInch": "3/4",
+        "surface": "Grip - R11 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4eea3c02-05d9-45ab-865b-cc38850bd464/image/776401_01.jpg",
+        "faces": 16
+      },
+      {
+        "code": "776550",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Plimawhite/02",
+        "title": "Plimawhite/02 120x240 cm - Matte PTV",
+        "name": "PLIMATECH PLIMAWHITE/02 6MM 120X240 RETT",
+        "description": "Plimawhite/02",
+        "size": "120x240",
+        "sizeInch": "47¹⁄₄″x94¹⁄₂″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte PTV - R10 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/95f0c0b6-5965-4288-913c-ab5a66db693a/image/776550_01.jpg",
+        "faces": 4
+      },
+      {
+        "code": "776412",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Plimawhite/02",
+        "title": "Plimawhite/02 120x280 cm - Matte PTV",
+        "name": "PLIMATECH PLIMAWHITE/02 6MM 120X280 RETT",
+        "description": "Plimawhite/02",
+        "size": "120x280",
+        "sizeInch": "47¹⁄₄″x110¹⁄₄″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte PTV - R10 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/002b1931-d7ed-4bd6-bbfb-d7ed03701cdf/image/776412_01.jpg",
+        "faces": 4
+      },
+      {
+        "code": "776559",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Plimawhite/02",
+        "title": "Plimawhite/02 120x120 cm - Matte PTV",
+        "name": "PLIMATECH PLIMAWHITE/02 6MM 120X120 RETT",
+        "description": "Plimawhite/02",
+        "size": "120x120",
+        "sizeInch": "47¹⁄₄″x47¹⁄₄″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte PTV - R10 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/6b0d6732-fede-4f56-9085-2e5303904e1b/image/776559_01.jpg",
+        "faces": 8
+      },
+      {
+        "code": "776578",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Plimawhite/02",
+        "title": "Plimawhite/02 60x120 cm - Matte PTV",
+        "name": "PLIMATECH PLIMAWHITE/02 6MM 60X120 RETT",
+        "description": "Plimawhite/02",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte PTV - R10 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/791826df-b656-4425-9b5d-93e06c9ce9c1/image/776578_01.jpg",
+        "faces": 16
+      },
+      {
+        "code": "776570",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Plimawhite/03",
+        "title": "Plimawhite/03 60x120 cm - Matte PTV",
+        "name": "PLIMATECH PLIMAWHITE/03 MATT 60X120 RET",
+        "description": "Plimawhite/03",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte PTV - R10 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f8dbd6ac-a1ff-460c-894f-2026e1293e19/image/776570_01.jpg",
+        "faces": 16
+      },
+      {
+        "code": "776498",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Plimawhite/03",
+        "title": "Plimawhite/03 30x60 cm - Matte PTV",
+        "name": "PLIMATECH PLIMAWHITE/03 MATT 30X60 RET",
+        "description": "Plimawhite/03",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte PTV - R10 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/93f7ac31-73e4-46f4-bc7c-8d8f54b30137/image/776498_64.jpg",
+        "faces": 64
+      },
+      {
+        "code": "776508",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Plimawhite/03",
+        "title": "Plimawhite/03 60x60 cm - Matte PTV",
+        "name": "PLIMATECH PLIMAWHITE/03 MATT 60X60 RET",
+        "description": "Plimawhite/03",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte PTV - R10 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/5b848201-24d2-438d-8963-1adb1c2a5431/image/776508_32.jpg",
+        "faces": 32
+      },
+      {
+        "code": "776660",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Plimawhite/03",
+        "title": "Plimawhite/03 60x120 cm - Grip",
+        "name": "PLIMATECH PLIMAWHITE/03 STR 60X120 RET",
+        "description": "Plimawhite/03",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip - R11 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d6faff01-6c71-4a34-8fa0-22fffd490fc2/image/776660_01.jpg",
+        "faces": 16
+      },
+      {
+        "code": "776413",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Plimawhite/03",
+        "title": "Plimawhite/03 120x280 cm - Matte PTV",
+        "name": "PLIMATECH PLIMAWHITE/03 6MM 120X280 RETT",
+        "description": "Plimawhite/03",
+        "size": "120x280",
+        "sizeInch": "47¹⁄₄″x110¹⁄₄″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte PTV - R10 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c032760e-790d-4f24-925e-68f345052ae6/image/776413_01.jpg",
+        "faces": 4
+      },
+      {
+        "code": "776560",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Plimawhite/03",
+        "title": "Plimawhite/03 120x120 cm - Matte PTV",
+        "name": "PLIMATECH PLIMAWHITE/03 6MM 120X120 RETT",
+        "description": "Plimawhite/03",
+        "size": "120x120",
+        "sizeInch": "47¹⁄₄″x47¹⁄₄″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte PTV - R10 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/33218dd4-ce3e-4e57-9827-5979253d204b/image/776560_01.jpg",
+        "faces": 8
+      },
+      {
+        "code": "776579",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Plimawhite/03",
+        "title": "Plimawhite/03 60x120 cm - Matte PTV",
+        "name": "PLIMATECH PLIMAWHITE/03 6MM 60X120 RETT",
+        "description": "Plimawhite/03",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte PTV - R10 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/5be0e84a-dae8-4383-998a-de1a16f04e65/image/776579_03.jpg",
+        "faces": 16
+      },
+      {
+        "code": "776551",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Plimawhite/03",
+        "title": "Plimawhite/03 120x240 cm - Matte PTV",
+        "name": "PLIMATECH PLIMAWHITE/03 6MM 120X240 RETT",
+        "description": "Plimawhite/03",
+        "size": "120x240",
+        "sizeInch": "47¹⁄₄″x94¹⁄₂″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte PTV - R10 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/5bb3ad5e-5830-4612-b3b3-1db1119dcb7c/image/776551_01.jpg",
+        "faces": 4
+      },
+      {
+        "code": "776709",
+        "table": "Decors",
+        "family": "Hive",
+        "colour": "Plimawhite/02",
+        "title": "Hive Plimawhite/02 - Matte PTV",
+        "name": "Plimawhite/02",
+        "description": null,
+        "size": "30x34,5",
+        "sizeInch": "11 ¹³⁄₁₆″x135 ¹³⁄₁₆″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte PTV",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4b0f00cb-abcd-4386-afe5-5eff88e42fcf/image/776709.jpg",
+        "faces": 1
+      },
+      {
+        "code": "776729",
+        "table": "Decors",
+        "family": "Muretto 3d",
+        "colour": "Plimawhite/02",
+        "title": "Brick 3D Plimawhite/02 - Matte PTV",
+        "name": "Plimawhite/02",
+        "description": null,
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte PTV - R10 + PTV",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e81fce8f-dc44-4603-94f0-b1d8174e9b01/image/776729.jpg",
+        "faces": 1
+      },
+      {
+        "code": "776704",
+        "table": "Decors",
+        "family": "Muretto",
+        "colour": "Plimawhite/02",
+        "title": "Brick Plimawhite/02 - Matte PTV",
+        "name": "Plimawhite/02",
+        "description": null,
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte PTV",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bd55e480-7189-42af-baff-77613f9439f6/image/776704.jpg",
+        "faces": 1
+      },
+      {
+        "code": "776676",
+        "table": "Special pieces",
+        "family": "Skirting Board",
+        "colour": "Plimawhite/01",
+        "title": "Skirting Plimawhite/01 - Matte PTV",
+        "name": "PLIMATEC PLIMAWHITE 01 MPTV BS 4,6X60",
+        "description": "Battiscopa Plimawhite/01 Matte Ptv",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte PTV",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "faces": 1
+      },
+      {
+        "code": "776695",
+        "table": "Special pieces",
+        "family": "Skirting Board",
+        "colour": "Plimawhite/01",
+        "title": "Skirting Plimawhite/01 - Matte PTV",
+        "name": "PLIMATEC PLIMAWHITE 01 MPTV BS4,6X60 6MM",
+        "description": "Battiscopa Plimawhite/01 Matte Ptv",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte PTV",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "faces": 1
+      },
+      {
+        "code": "776679",
+        "table": "Special pieces",
+        "family": "Skirting Board",
+        "colour": "Plimawhite/02",
+        "title": "Skirting Plimawhite/02 - Matte PTV",
+        "name": "PLIMATEC PLIMAWHITE 02 MPTV BS 4,6X60",
+        "description": "Battiscopa Plimawhite/02 Matte Ptv",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte PTV",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "faces": 1
+      },
+      {
+        "code": "776698",
+        "table": "Special pieces",
+        "family": "Skirting Board",
+        "colour": "Plimawhite/02",
+        "title": "Skirting Plimawhite/02 - Matte PTV",
+        "name": "PLIMATEC PLIMAWHITE 02 MPTV BS4,6X60 6MM",
+        "description": "Battiscopa Plimawhite/02 Matte Ptv",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte PTV",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "faces": 1
+      },
+      {
+        "code": "776682",
+        "table": "Special pieces",
+        "family": "Skirting Board",
+        "colour": "Plimawhite/03",
+        "title": "Skirting Plimawhite/03 - Matte PTV",
+        "name": "PLIMATEC PLIMAWHITE 03 MPTV BS 4,6X60",
+        "description": "Battiscopa Plimawhite/03 Matte Ptv",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte PTV",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "faces": 1
+      },
+      {
+        "code": "776701",
+        "table": "Special pieces",
+        "family": "Skirting Board",
+        "colour": "Plimawhite/03",
+        "title": "Skirting Plimawhite/03 - Matte PTV",
+        "name": "PLIMATEC PLIMAWHITE 03 MPTV BS4,6X60 6MM",
+        "description": "Battiscopa Plimawhite/03 Matte Ptv",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte PTV",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "faces": 1
+      },
+      {
+        "code": "776685",
+        "table": "Special pieces",
+        "family": "Step",
+        "colour": "Plimawhite/01",
+        "title": "Step Plimawhite/01 - Matte PTV",
+        "name": "PLIMATEC PLIMAWHITE 01 MPTV GR 33X120",
+        "description": "Gradino Plimawhite/01 Matte Ptv",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte PTV",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bc40552f-fe2d-4e3d-8952-e58e9b9893b2/image/gradino.png",
+        "faces": 1
+      },
+      {
+        "code": "776688",
+        "table": "Special pieces",
+        "family": "Step",
+        "colour": "Plimawhite/02",
+        "title": "Step Plimawhite/02 - Matte PTV",
+        "name": "PLIMATEC PLIMAWHITE 02 MPTV GR 33X120",
+        "description": "Gradino Plimawhite/02 Matte Ptv",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte PTV",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bc40552f-fe2d-4e3d-8952-e58e9b9893b2/image/gradino.png",
+        "faces": 1
+      },
+      {
+        "code": "776691",
+        "table": "Special pieces",
+        "family": "Step",
+        "colour": "Plimawhite/03",
+        "title": "Step Plimawhite/03 - Matte PTV",
+        "name": "PLIMATEC PLIMAWHITE 03 MPTV GR 33X120",
+        "description": "Gradino Plimawhite/03 Matte Ptv",
+        "size": "33x120x3",
+        "sizeInch": "13″x47¹⁄₄″x1 ³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte PTV",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bc40552f-fe2d-4e3d-8952-e58e9b9893b2/image/gradino.png",
+        "faces": 1
+      }
+    ],
+    "technicalSheets": [
+      {
+        "document": "raw/documents/2374 - PLIMATECH - Technical Features.pdf",
+        "page": 1,
+        "title": "PLIMATECH / FLORIM",
+        "thickness": "6 mm",
+        "inch": "2/8\"",
+        "lines": [
+          "Fine porcelain stoneware",
+          "Rectified"
+        ],
+        "classification": "Dry-pressed ceramic tiles. Quality specifications, according to control tests of EN 14411-ISO 13006 Appendix G group Bla UGL",
+        "columns": [
+          "MATTE PTV"
+        ],
+        "notes": [
+          "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+        ]
+      },
+      {
+        "document": "raw/documents/2374 - PLIMATECH - Technical Features.pdf",
+        "page": 2,
+        "title": "PLIMATECH / FLORIM",
+        "thickness": "9 mm",
+        "inch": "3/8\"",
+        "lines": [
+          "Fine porcelain stoneware",
+          "Rectified"
+        ],
+        "classification": "Dry-pressed ceramic tiles. Quality specifications, according to control tests of EN 14411-ISO 13006 Appendix G group Bla UGL",
+        "columns": [
+          "MATTE PTV",
+          "GRIP"
+        ],
+        "notes": [
+          "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+        ]
+      },
+      {
+        "document": "raw/documents/2374 - PLIMATECH - Technical Features.pdf",
+        "page": 3,
+        "title": "PLIMATECH / FLORIM",
+        "thickness": "20 mm",
+        "inch": "6/8\"",
+        "lines": [
+          "Fine porcelain stoneware",
+          "Rectified"
+        ],
+        "classification": "Dry-pressed ceramic tiles. Quality specifications, according to control tests of EN 14411-ISO 13006 Appendix G group Bla UGL",
+        "columns": [
+          "GRIP"
+        ],
+        "notes": [
+          "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+        ]
+      }
+    ],
+    "sharedDocuments": [
+      {
+        "title": "Magnum Oversize - general catalog extra-large sizes",
+        "kind": "catalogue",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9572d952-37d8-49ca-99c5-08db202d1cd7/pdf/generale%20magnum%202026.pdf",
+        "saved": "_SHARED/raw/documents/generale magnum 2026.pdf"
+      },
+      {
+        "title": "Architectural Design - Organizer",
+        "kind": "catalogue",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/49bba858-3041-41fe-b264-a5b67f8be9b3/pdf/organizer%20Architectural%20design%202026.pdf",
+        "saved": "_SHARED/raw/documents/organizer Architectural design 2026.pdf"
+      },
+      {
+        "title": "Florim Outdoor System (Italian, English)",
+        "kind": "catalogue",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bd11222d-2966-4468-9ed0-8e5c5f27d725/pdf/Florim-outdoor-system.pdf",
+        "saved": "_SHARED/raw/documents/Florim-outdoor-system.pdf"
+      },
+      {
+        "title": "Florim Outdoor System (French, German)",
+        "kind": "catalogue",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/56950fde-49b9-4386-b228-3d0d572caeed/pdf/FR_TED_FLORIM-catalogo%20outdoor%20system_lingue.pdf",
+        "saved": "_SHARED/raw/documents/FR_TED_FLORIM-catalogo outdoor system_lingue.pdf"
+      },
+      {
+        "title": "Florim Outdoor System (English, Spanish)",
+        "kind": "catalogue",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/06b93710-8520-42ab-85ae-0a9e5b46a239/pdf/EN_ES_FLORIM-catalogo%20outdoor%20system_lingue.pdf",
+        "saved": "_SHARED/raw/documents/EN_ES_FLORIM-catalogo outdoor system_lingue.pdf"
+      },
+      {
+        "title": "FLORIM - Ceramic materials technical guide",
+        "kind": "document",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/796f9ed7-f029-4257-969f-5ee7b00e13a9/pdf/Guida%20tecnica%20Florim%202022_EN.pdf",
+        "saved": "_SHARED/raw/documents/Guida tecnica Florim 2022_EN.pdf"
+      },
+      {
+        "title": "Magnum Oversize - Instructions manual",
+        "kind": "document",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d21f85dc-73ee-46d5-9b49-a30bfb1324e2/pdf/Florim%20Magnum%20Oversize%20Instructions%20manual.pdf",
+        "saved": "_SHARED/raw/documents/Florim Magnum Oversize Instructions manual.pdf"
+      },
+      {
+        "title": "B Corp Certification",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a35a8d48-089e-4ce0-8187-b29e4a2a90da/pdf/CERTIFICATO%20B%20CORP%20V2%20FLORIM%20SPA%20SB.pdf",
+        "saved": "_SHARED/raw/documents/CERTIFICATO B CORP V2 FLORIM SPA SB.pdf"
+      },
+      {
+        "title": "CAM - Criteri Ambientali Minimi",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1158a1fe-dabf-48f3-896a-9c9db0fea0ba/pdf/TUV-722356615-240709-PUG-M028_signed.pdf",
+        "saved": "_SHARED/raw/documents/TUV-722356615-240709-PUG-M028_signed.pdf"
+      },
+      {
+        "title": "Declaration of performance (CE) | FLORIM - Architectural design Magnum (6 mm) - 003",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/dbdbe12f-e421-4aaf-8a0d-7f41e3713e76/pdf/ARC-003-en.pdf",
+        "saved": "_SHARED/raw/documents/ARC-003-en.pdf"
+      },
+      {
+        "title": "ISO 45001 - Occupational health and safety system",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/addd9ee0-5f80-4a3a-b59a-7d7349c34af5/pdf/ISO45001%20TUV%20FLORIM%20SB%202025.pdf",
+        "saved": "_SHARED/raw/documents/ISO45001 TUV FLORIM SB 2025.pdf"
+      },
+      {
+        "title": "Recycled Content Certification | Florim",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7fa37f8c-d26d-4696-8e25-5cffcb26e290/pdf/1299_001_REV3_florimMO.pdf",
+        "saved": "_SHARED/raw/documents/1299_001_REV3_florimMO.pdf"
+      },
+      {
+        "title": "Declaration of performance (CE) | FLORIM - Architectural design - 001",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ff45a33b-bb69-445f-890b-219b1391068e/pdf/ARC-001-en.pdf",
+        "saved": "_SHARED/raw/documents/ARC-001-en.pdf"
+      },
+      {
+        "title": "ISO 14001 - Environmental management system",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8b2d5cfc-8f4e-4ebe-ab47-bcb1b60330bb/pdf/ISO14001%20TUV%20FLORIM%20SB%202025.pdf",
+        "saved": "_SHARED/raw/documents/ISO14001 TUV FLORIM SB 2025.pdf"
+      },
+      {
+        "title": "Recycled Content Certification | Florim Outdoor (20 mm)",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/cf48cc21-5cb5-49a1-aae3-ea169a297948/pdf/1299_003_REV3_outdoorMO.pdf",
+        "saved": "_SHARED/raw/documents/1299_003_REV3_outdoorMO.pdf"
+      },
+      {
+        "title": "ISO 50001 - Energy management system",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7da6d3c0-ce9c-47c1-887a-95b6ba1c4b0c/pdf/ISO50001%20TUV%20FLORIM%20SB%202026.pdf",
+        "saved": "_SHARED/raw/documents/ISO50001 TUV FLORIM SB 2026.pdf"
+      },
+      {
+        "title": "EPD Florim Spa SB",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/0fed74e4-e717-400e-a3f6-ad0edbdd5361/pdf/EPD%20Florim%20Spa%20SB%20-%2001.pdf",
+        "saved": null
+      },
+      {
+        "title": "ISO 9001 - Quality System",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4fc1820f-2347-4a9c-8ccd-1f2e3986e079/pdf/ISO9001%20TUV%20FLORIM%20SB%202025.pdf",
+        "saved": "_SHARED/raw/documents/ISO9001 TUV FLORIM SB 2025.pdf"
+      },
+      {
+        "title": "AEO certification",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/201e2495-a72d-424d-8820-2ac969480726/pdf/aeo.pdf",
+        "saved": "_SHARED/raw/documents/aeo.pdf"
+      },
+      {
+        "title": "ISO 17889-1",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/62ec98ca-de5e-493b-b6fc-3be6123c8510/pdf/TUVIT-SPC-0001.pdf",
+        "saved": "_SHARED/raw/documents/TUVIT-SPC-0001.pdf"
+      },
+      {
+        "title": "Florim SGBP",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1a3036ef-8b53-432e-92e4-baf44da08dea/pdf/SGBP%203759%20%5BFlorim%20Ceramiche%20S.p.A%20SB%5D.pdf",
+        "saved": "_SHARED/raw/documents/SGBP 3759 [Florim Ceramiche S.p.A SB].pdf"
+      },
+      {
+        "title": "IMO MED USCG – Certification for marine use",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bed6c2c9-1466-487b-bdf0-e2aa22522c18/pdf/Certificato%20RINA.pdf",
+        "saved": "_SHARED/raw/documents/Certificato RINA.pdf"
+      }
+    ],
+    "webLinks": [
+      {
+        "kind": "certification",
+        "title": "Greenguard Florim",
+        "url": "https://spot.ul.com/main-app/products/catalog/?filter=Manufacturer%2520/%2520Brands:Florim%2520Ceramiche%2520S.P.A.&sort=name&order=asc"
+      },
+      {
+        "kind": "certification",
+        "title": "QB UPEC F+ - FLORIM - Fiorano (IT)",
+        "url": "https://database.cstb.fr/fr-FR/CertificateDetails/index/QB32-687e5e392d5c542369d1012a"
+      },
+      {
+        "kind": "certification",
+        "title": "QB UPEC - FLORIM - Mordano (IT)",
+        "url": "https://database.cstb.fr/fr-fr/CertificateDetails/QB32-662a3df32a53f60eba940609?id=66911d72b808f1d347260b08"
+      }
+    ],
+    "awards": [
+      {
+        "name": "Magnum Compasso d'oro",
+        "logo": "https://www.florim.com/media/filer_public/38/3f/383f144d-02fa-4bd6-a481-45b45f6e7a5e/premio-magnum-compasso-doro.png"
+      },
+      {
+        "name": "Certificazione contenuto riciclato",
+        "logo": "https://www.florim.com/media/filer_public/f7/25/f7256242-41b0-4f2d-9336-b5a14978356c/bureau-veritas-logo_1.png"
+      }
+    ]
+  },
+  "products": [],
+  "notes": [
+    "Read on 2026-12-06 by /home/claude/florim/tools/build_florim.py from the collection page saved by the scraping session (raw/next.json, the page's embedded data `props.pageProps.item`, scrape 01a24c30-3388-742f-8d0d-e99f3bbe4039; page.md for the size table's column order and the thickness list), the scraping session's index of saved files (downloads-saved.jsonl) and the collection's own PDFs; nothing typed.",
+    "Names as printed: the colours as the colour list prints them (with their underscores where Florim writes them so); a size row is the page data's formatoPulito with «cm», as the articles' titles print it, and its thickness the page data's spessore with «mm», as the page's thickness list prints it; a decor or special piece's name is its title as printed (titoloProdottoPreferiti).",
+    "Size rows: one per size, thickness, surface, edge and production type, each colour's code as the page data prints it. Decors and special pieces: one row per article, grouped by the family the page prints them under; collection.articles keeps every article as printed.",
+    "Photographs: the first photograph of each article (the one the scraping session saved: «one photograph per article»), each colour card's photograph, and every setting photograph (the cover, the gallery, the pictures beside the text). Pixel sizes are left to the digest, which measures the files. A file saved once under another collection (the special pieces' drawings) is named at this collection's planned path; place_files.py copies it there.",
+    "Documents: the collection's own files (its catalogue, its technical features sheet, its certificates); the documents Florim prints for its whole range or design line are listed in collection.sharedDocuments and are neither sources nor downloads.",
+    "Technical table: 2374 - PLIMATECH - Technical Features.pdf read by tech_sheet.py from the PDF's rulings and text layer, one row per label, page and result column (a value printed once across two surface columns lists both in «column»; a norm printed once beside several rows is given to each).",
+    "Uses: the catalogue's role captions («floor: …», «wall: …»), read by catalogue.py from the PDF's text layer, each role once with the PDF pages that print it."
+  ]
+}

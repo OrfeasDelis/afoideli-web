@@ -1,0 +1,536 @@
+{
+  "id": "florim-sensietna",
+  "slug": "florim-sensietna",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, SensiEtna - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/SENSIETNA/raw/documents/CRE-SensiEtna-Catalogo-0925.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/fe2d39ea-1f8d-4532-a4e9-ecaaf1f28cae/pdf/CRE-SensiEtna-Catalogo-0925.pdf",
+      "page": "PDF page 28",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, SENSIETNA - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/SENSIETNA/raw/documents/2586 - SENSIETNA - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a8304497-7477-4302-8965-af50bd25e384/pdf/2586%20-%20SENSIETNA%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, Declaration of performance (CE) | SensiEtna - 012, certificate (PDF)",
+      "file": "scraping/FLORIM/SENSIETNA/raw/documents/DoP FLORIM 012 EN rev.0 (2026).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9d5d4d04-2759-42af-b895-d32b2bc86f73/pdf/DoP%20FLORIM%20012%20EN%20rev.0%20%282026%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/sensietna",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Creative Design» design line; the record names the brand only.",
+    "The record names no designer: the page data prints «Matteo Thun & Partners» as the designer, the catalogue's credit reads «Collection by Matteo Thun & Benedetto Fasciana» (PDF page 30); the intro keeps the page's «collaboration between Florim and Matteo Thun & Partners».",
+    "Uses: wall, as the catalogue's code table marks every line («Wall», PDF page 28) and each design's page prints it («Wall - Glossy», «Wall - Matte»).",
+    "The catalogue prints each code under its design and colour apart (BUGNATO, AVORIO …), not as the colour list joins them («Bugnato Avorio»): all 48 codes are printed there (PDF pages 20 to 29) with their size and thickness.",
+    "The technical table shows the sheet's 10 mm page only (GLOSSY, the Bugnato and Rigatino tiles); its 20 mm page heads its results GLOSSY, while every 20 mm tile, Crosta, is Matte on the page and in the catalogue: those three results are not shown until Florim says which tile they describe.",
+    "Florim's media library titles Bugnato Blu's photograph (786065) «SensiEtna Crosta Ocra 10x10 Glossy 10mm - 786065»; the photograph shows a blue glossy Bugnato, as its code says, and pictures Bugnato Blu. Florim serves Crosta Avorio's photograph under the file name «786098.jpg» and Crosta Ocra's under «786097.jpg», each linked from its own article and titled with its own colour and code: each colour card shows its own colour.",
+    "Thirty of the 48 tiles print no photograph (the 20x20 and 10x40 cm Bugnato and Rigatino, and the 10x40 cm Crosta): their finishes show none.",
+    "A photograph names a product only where Florim's list for that photograph names it: the head's hall Rigatino Mattone 20x20 cm (786075) and Bugnato Mattone 10x40 cm (786057), the card's kitchen Rigatino Ocra 10x40 cm and 10x10 cm (786080, 786086). Seven gallery photographs of the Milan Design Week 2025 («MDW 2025») name no product and are not used.",
+    "No setting photograph is at least 1.75 times as wide as tall (1.51 at most), so the page has no band.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Florim, SensiEtna collection page (en): the summary from the last paragraph («SensiEtna combines lava stone and glass …»), the third («… a journey to Sicily, to Mount Etna and its volcano») and the colour list's three groups of six; the intro is the third paragraph's first clause and the fifth paragraph joined in one sentence, and the sixth paragraph without «surprising» and «unique») and awaits the owner's review."
+  ],
+  "name": "SensiEtna",
+  "brand": "florim",
+  "category": "tiles",
+  "sub": "stone",
+  "summary": {
+    "el": "Πέτρα λάβας από την Αίτνα σε συνδυασμό με γυαλί, σε Bugnato, Crosta και Rigatino, το καθένα σε έξι χρώματα.",
+    "en": "Lava stone from Mount Etna combined with glass, in Bugnato, Crosta and Rigatino, each in six colours."
+  },
+  "intro": {
+    "el": "Το SensiEtna γεννήθηκε από τη συνεργασία της Florim με τους Matteo Thun & Partners και υλοποιήθηκε με την τεχνογνωσία της Nerosicilia, ιταλικής εταιρείας που ειδικεύεται στην παραγωγή και την επεξεργασία φυσικών επιφανειών. Η αλληλεπίδραση της λάβας με τα ορυκτά του ηφαιστείου δημιουργεί μια ποικιλία αποχρώσεων, οπτική έκφραση μιας φυσικής διεργασίας.",
+    "en": "SensiEtna was born from the collaboration between Florim and Matteo Thun & Partners, brought to life through the know-how of Nerosicilia, an Italian company specialized in the production and processing of natural surfaces. The interaction between lava and the minerals present in the volcano generates a variety of hues, the visual expression of a natural process."
+  },
+  "facts": [
+    {
+      "el": "18 χρώματα",
+      "en": "18 colours"
+    },
+    {
+      "el": "Bugnato και Rigatino σε Glossy, 10 mm· Crosta σε Matte, 20 mm",
+      "en": "Bugnato and Rigatino in Glossy, 10 mm; Crosta in Matte, 20 mm"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Σχεδιαστής",
+        "en": "Designer"
+      },
+      "value": "Matteo Thun & Partners"
+    },
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "20x20 cm · 10x40 cm · 10x10 cm"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Πέτρα λάβας (10 mm, 20 mm)",
+        "en": "Lava stone (10 mm, 20 mm)"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "bugnato-avorio",
+      "name": "Bugnato Avorio",
+      "swatch": "/media/florim/sensietna/786061.webp",
+      "status": "documented"
+    },
+    {
+      "id": "bugnato-ocra",
+      "name": "Bugnato Ocra",
+      "swatch": "/media/florim/sensietna/786062.webp",
+      "status": "documented"
+    },
+    {
+      "id": "bugnato-mattone",
+      "name": "Bugnato Mattone",
+      "swatch": "/media/florim/sensietna/786063.webp",
+      "status": "documented"
+    },
+    {
+      "id": "bugnato-verde",
+      "name": "Bugnato Verde",
+      "swatch": "/media/florim/sensietna/786064.webp",
+      "status": "documented"
+    },
+    {
+      "id": "bugnato-blu",
+      "name": "Bugnato Blu",
+      "swatch": "/media/florim/sensietna/786065.webp",
+      "status": "documented"
+    },
+    {
+      "id": "bugnato-carbone",
+      "name": "Bugnato Carbone",
+      "swatch": "/media/florim/sensietna/786066.webp",
+      "status": "documented"
+    },
+    {
+      "id": "crosta-avorio",
+      "name": "Crosta Avorio",
+      "swatch": "/media/florim/sensietna/786098.webp",
+      "status": "documented"
+    },
+    {
+      "id": "crosta-ocra",
+      "name": "Crosta Ocra",
+      "swatch": "/media/florim/sensietna/786097.webp",
+      "status": "documented"
+    },
+    {
+      "id": "crosta-mattone",
+      "name": "Crosta Mattone",
+      "swatch": "/media/florim/sensietna/786099.webp",
+      "status": "documented"
+    },
+    {
+      "id": "crosta-verde",
+      "name": "Crosta Verde",
+      "swatch": "/media/florim/sensietna/786100.webp",
+      "status": "documented"
+    },
+    {
+      "id": "crosta-blu",
+      "name": "Crosta Blu",
+      "swatch": "/media/florim/sensietna/786101.webp",
+      "status": "documented"
+    },
+    {
+      "id": "crosta-carbone",
+      "name": "Crosta Carbone",
+      "swatch": "/media/florim/sensietna/786102.webp",
+      "status": "documented"
+    },
+    {
+      "id": "rigatino-avorio",
+      "name": "Rigatino Avorio",
+      "swatch": "/media/florim/sensietna/786085.webp",
+      "status": "documented"
+    },
+    {
+      "id": "rigatino-ocra",
+      "name": "Rigatino Ocra",
+      "swatch": "/media/florim/sensietna/786086.webp",
+      "status": "documented"
+    },
+    {
+      "id": "rigatino-mattone",
+      "name": "Rigatino Mattone",
+      "swatch": "/media/florim/sensietna/786087.webp",
+      "status": "documented"
+    },
+    {
+      "id": "rigatino-verde",
+      "name": "Rigatino Verde",
+      "swatch": "/media/florim/sensietna/786088.webp",
+      "status": "documented"
+    },
+    {
+      "id": "rigatino-blu",
+      "name": "Rigatino Blu",
+      "swatch": "/media/florim/sensietna/786089.webp",
+      "status": "documented"
+    },
+    {
+      "id": "rigatino-carbone",
+      "name": "Rigatino Carbone",
+      "swatch": "/media/florim/sensietna/786090.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "glossy",
+      "name": "Glossy",
+      "thickness": [
+        10
+      ]
+    },
+    {
+      "id": "matte",
+      "name": "Matte",
+      "thickness": [
+        20
+      ]
+    }
+  ],
+  "formats": {
+    "glossy": [
+      {
+        "format": "20x20 cm",
+        "thickness": 10,
+        "codes": {
+          "bugnato-avorio": "786067",
+          "bugnato-ocra": "786068",
+          "bugnato-mattone": "786069",
+          "bugnato-verde": "786070",
+          "bugnato-blu": "786071",
+          "bugnato-carbone": "786072",
+          "rigatino-avorio": "786073",
+          "rigatino-ocra": "786074",
+          "rigatino-mattone": "786075",
+          "rigatino-verde": "786076",
+          "rigatino-blu": "786077",
+          "rigatino-carbone": "786078"
+        }
+      },
+      {
+        "format": "10x40 cm",
+        "thickness": 10,
+        "codes": {
+          "bugnato-avorio": "786055",
+          "bugnato-ocra": "786056",
+          "bugnato-mattone": "786057",
+          "bugnato-verde": "786058",
+          "bugnato-blu": "786059",
+          "bugnato-carbone": "786060",
+          "rigatino-avorio": "786079",
+          "rigatino-ocra": "786080",
+          "rigatino-mattone": "786081",
+          "rigatino-verde": "786082",
+          "rigatino-blu": "786083",
+          "rigatino-carbone": "786084"
+        }
+      },
+      {
+        "format": "10x10 cm",
+        "thickness": 10,
+        "codes": {
+          "bugnato-avorio": "786061",
+          "bugnato-ocra": "786062",
+          "bugnato-mattone": "786063",
+          "bugnato-verde": "786064",
+          "bugnato-blu": "786065",
+          "bugnato-carbone": "786066",
+          "rigatino-avorio": "786085",
+          "rigatino-ocra": "786086",
+          "rigatino-mattone": "786087",
+          "rigatino-verde": "786088",
+          "rigatino-blu": "786089",
+          "rigatino-carbone": "786090"
+        }
+      }
+    ],
+    "matte": [
+      {
+        "format": "10x40 cm",
+        "thickness": 20,
+        "codes": {
+          "crosta-avorio": "786091",
+          "crosta-ocra": "786092",
+          "crosta-mattone": "786093",
+          "crosta-verde": "786094",
+          "crosta-blu": "786095",
+          "crosta-carbone": "786096"
+        }
+      },
+      {
+        "format": "10x10 cm",
+        "thickness": 20,
+        "codes": {
+          "crosta-avorio": "786097",
+          "crosta-ocra": "786098",
+          "crosta-mattone": "786099",
+          "crosta-verde": "786100",
+          "crosta-blu": "786101",
+          "crosta-carbone": "786102"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {
+    "bugnato-avorio": {
+      "glossy": {
+        "src": "/media/florim/sensietna/786061.webp",
+        "swatch": "/media/florim/sensietna/786061.webp"
+      }
+    },
+    "bugnato-ocra": {
+      "glossy": {
+        "src": "/media/florim/sensietna/786062.webp",
+        "swatch": "/media/florim/sensietna/786062.webp"
+      }
+    },
+    "bugnato-mattone": {
+      "glossy": {
+        "src": "/media/florim/sensietna/786063.webp",
+        "swatch": "/media/florim/sensietna/786063.webp"
+      }
+    },
+    "bugnato-verde": {
+      "glossy": {
+        "src": "/media/florim/sensietna/786064.webp",
+        "swatch": "/media/florim/sensietna/786064.webp"
+      }
+    },
+    "bugnato-blu": {
+      "glossy": {
+        "src": "/media/florim/sensietna/786065.webp",
+        "swatch": "/media/florim/sensietna/786065.webp"
+      }
+    },
+    "bugnato-carbone": {
+      "glossy": {
+        "src": "/media/florim/sensietna/786066.webp",
+        "swatch": "/media/florim/sensietna/786066.webp"
+      }
+    },
+    "crosta-avorio": {
+      "matte": {
+        "src": "/media/florim/sensietna/786098.webp",
+        "swatch": "/media/florim/sensietna/786098.webp"
+      }
+    },
+    "crosta-ocra": {
+      "matte": {
+        "src": "/media/florim/sensietna/786097.webp",
+        "swatch": "/media/florim/sensietna/786097.webp"
+      }
+    },
+    "crosta-mattone": {
+      "matte": {
+        "src": "/media/florim/sensietna/786099.webp",
+        "swatch": "/media/florim/sensietna/786099.webp"
+      }
+    },
+    "crosta-verde": {
+      "matte": {
+        "src": "/media/florim/sensietna/786100.webp",
+        "swatch": "/media/florim/sensietna/786100.webp"
+      }
+    },
+    "crosta-blu": {
+      "matte": {
+        "src": "/media/florim/sensietna/786101.webp",
+        "swatch": "/media/florim/sensietna/786101.webp"
+      }
+    },
+    "crosta-carbone": {
+      "matte": {
+        "src": "/media/florim/sensietna/786102.webp",
+        "swatch": "/media/florim/sensietna/786102.webp"
+      }
+    },
+    "rigatino-avorio": {
+      "glossy": {
+        "src": "/media/florim/sensietna/786085.webp",
+        "swatch": "/media/florim/sensietna/786085.webp"
+      }
+    },
+    "rigatino-ocra": {
+      "glossy": {
+        "src": "/media/florim/sensietna/786086.webp",
+        "swatch": "/media/florim/sensietna/786086.webp"
+      }
+    },
+    "rigatino-mattone": {
+      "glossy": {
+        "src": "/media/florim/sensietna/786087.webp",
+        "swatch": "/media/florim/sensietna/786087.webp"
+      }
+    },
+    "rigatino-verde": {
+      "glossy": {
+        "src": "/media/florim/sensietna/786088.webp",
+        "swatch": "/media/florim/sensietna/786088.webp"
+      }
+    },
+    "rigatino-blu": {
+      "glossy": {
+        "src": "/media/florim/sensietna/786089.webp",
+        "swatch": "/media/florim/sensietna/786089.webp"
+      }
+    },
+    "rigatino-carbone": {
+      "glossy": {
+        "src": "/media/florim/sensietna/786090.webp",
+        "swatch": "/media/florim/sensietna/786090.webp"
+      }
+    }
+  },
+  "applications": [
+    "wall"
+  ],
+  "thickness": [
+    10,
+    20
+  ],
+  "formatGroups": [
+    "small",
+    "brick"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/sensietna/d1-rigatino-ocra-10x40-rigatino-ocra-10x10-etna-black-160x320-copia.webp",
+      "width": 1600,
+      "height": 1066,
+      "alt": {
+        "el": "Κουζίνα με νησίδα και τρία σκαμπό, η νησίδα ντυμένη με SensiEtna Rigatino Ocra 10x40 cm και 10x10 cm Glossy",
+        "en": "A kitchen with an island and three stools, the island clad in SensiEtna Rigatino Ocra 10x40 cm and 10x10 cm Glossy"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/florim/sensietna/c1-rigatino-mattone-20x20-bugnato-mattone-10x40-etna-grey-160x320-copia.webp",
+      "width": 1600,
+      "height": 1061,
+      "alt": {
+        "el": "Χολ με κρεμαστή σκάλα μπροστά σε τοίχο από τετράγωνα πλακίδια σε SensiEtna Rigatino Mattone 20x20 cm Glossy, με Bugnato Mattone 10x40 cm Glossy",
+        "en": "A hall with a floating staircase before a wall of square tiles in SensiEtna Rigatino Mattone 20x20 cm Glossy, with Bugnato Mattone 10x40 cm Glossy"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "10 mm GLOSSY"
+    ],
+    "source": {
+      "el": "Florim, SENSIETNA - Technical Features: σελίδα 1, 10 mm (GLOSSY)",
+      "en": "Florim, SENSIETNA - Technical Features: page 1, 10 mm (GLOSSY)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Μάζα νερού που απορροφάται σε ατμοσφαιρική πίεση, επί τοις εκατό",
+          "en": "Mass of water absorbed at atmospheric pressure, in percentage"
+        },
+        "norm": "EN 13755",
+        "values": [
+          {
+            "el": "Μέση τιμή 1.2%",
+            "en": "Average value 1.2%"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Μάζα νερού που απορροφάται τριχοειδώς, επί τοις εκατό",
+          "en": "Mass of water absorbed by capillarity, in percentage"
+        },
+        "norm": "EN 12372",
+        "values": [
+          {
+            "el": "Μέση τιμή 1.2%",
+            "en": "Average value 1.2%"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη σε MPa",
+          "en": "Flexural strength in MPa"
+        },
+        "norm": "EN 1925",
+        "values": [
+          {
+            "el": "Μέση τιμή 7 MPa",
+            "en": "Average value 7 MPa"
+          }
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος SensiEtna",
+        "en": "SensiEtna catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά SensiEtna (αγγλικά)",
+        "en": "SensiEtna technical features (English)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

@@ -1,0 +1,270 @@
+{
+  "id": "florim-tonalia-lineare",
+  "slug": "florim-tonalia-lineare",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, TONALIA - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/TONALIA/raw/documents/2614 - EN - TONALIA - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/93844287-376e-4f81-87cb-20a25d480c02/pdf/2614%20-%20EN%20-%20TONALIA%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/tonalia",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Lineare",
+  "brand": "florim",
+  "collection": "florim-tonalia",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "7x28",
+      "thickness": 9,
+      "codes": {
+        "bronzo": "794269",
+        "cacao": "794268",
+        "eucalipto": "794270",
+        "lino": "794265",
+        "ottanio": "794272",
+        "senape": "794267",
+        "terracotta": "794271",
+        "tufo": "794266"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "bronzo",
+      "name": "Bronzo",
+      "swatch": "/media/florim/tonalia/794269.webp",
+      "status": "documented",
+      "note": {
+        "el": "794269",
+        "en": "794269"
+      },
+      "image": 0
+    },
+    {
+      "id": "cacao",
+      "name": "Cacao",
+      "swatch": "/media/florim/tonalia/794268.webp",
+      "status": "documented",
+      "note": {
+        "el": "794268",
+        "en": "794268"
+      },
+      "image": 1
+    },
+    {
+      "id": "eucalipto",
+      "name": "Eucalipto",
+      "swatch": "/media/florim/tonalia/794270.webp",
+      "status": "documented",
+      "note": {
+        "el": "794270",
+        "en": "794270"
+      },
+      "image": 2
+    },
+    {
+      "id": "lino",
+      "name": "Lino",
+      "swatch": "/media/florim/tonalia/794265.webp",
+      "status": "documented",
+      "note": {
+        "el": "794265",
+        "en": "794265"
+      },
+      "image": 3
+    },
+    {
+      "id": "ottanio",
+      "name": "Ottanio",
+      "swatch": "/media/florim/tonalia/794272.webp",
+      "status": "documented",
+      "note": {
+        "el": "794272",
+        "en": "794272"
+      },
+      "image": 4
+    },
+    {
+      "id": "senape",
+      "name": "Senape",
+      "swatch": "/media/florim/tonalia/794267.webp",
+      "status": "documented",
+      "note": {
+        "el": "794267",
+        "en": "794267"
+      },
+      "image": 5
+    },
+    {
+      "id": "terracotta",
+      "name": "Terracotta",
+      "swatch": "/media/florim/tonalia/794271.webp",
+      "status": "documented",
+      "note": {
+        "el": "794271",
+        "en": "794271"
+      },
+      "image": 6
+    },
+    {
+      "id": "tufo",
+      "name": "Tufo",
+      "swatch": "/media/florim/tonalia/794266.webp",
+      "status": "documented",
+      "note": {
+        "el": "794266",
+        "en": "794266"
+      },
+      "image": 7
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "7x28"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-tonalia-lineare/794269-01.webp",
+      "width": 1600,
+      "height": 1127,
+      "alt": {
+        "el": "Lineare Bronzo, διακοσμητικό",
+        "en": "Lineare Bronzo, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-tonalia-lineare/794268-01.webp",
+      "width": 1600,
+      "height": 1125,
+      "alt": {
+        "el": "Lineare Cacao, διακοσμητικό",
+        "en": "Lineare Cacao, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-tonalia-lineare/794270-01.webp",
+      "width": 1600,
+      "height": 1127,
+      "alt": {
+        "el": "Lineare Eucalipto, διακοσμητικό",
+        "en": "Lineare Eucalipto, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-tonalia-lineare/794265-01.webp",
+      "width": 1600,
+      "height": 1127,
+      "alt": {
+        "el": "Lineare Lino, διακοσμητικό",
+        "en": "Lineare Lino, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-tonalia-lineare/794272-01.webp",
+      "width": 1600,
+      "height": 1127,
+      "alt": {
+        "el": "Lineare Ottanio, διακοσμητικό",
+        "en": "Lineare Ottanio, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-tonalia-lineare/794267-01.webp",
+      "width": 1600,
+      "height": 1127,
+      "alt": {
+        "el": "Lineare Senape, διακοσμητικό",
+        "en": "Lineare Senape, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-tonalia-lineare/794271-01.webp",
+      "width": 1600,
+      "height": 1127,
+      "alt": {
+        "el": "Lineare Terracotta, διακοσμητικό",
+        "en": "Lineare Terracotta, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-tonalia-lineare/794266-01.webp",
+      "width": 1600,
+      "height": 1127,
+      "alt": {
+        "el": "Lineare Tufo, διακοσμητικό",
+        "en": "Lineare Tufo, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-tonalia-lineare/794269-01.webp",
+      "width": 1600,
+      "height": 1127,
+      "alt": {
+        "el": "Lineare Bronzo, διακοσμητικό",
+        "en": "Lineare Bronzo, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

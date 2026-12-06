@@ -1,0 +1,165 @@
+{
+  "id": "florim-metal",
+  "slug": "florim-metal",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Florim, LEED Metal, certificate (PDF)",
+      "file": "scraping/FLORIM/METAL/raw/documents/Metal.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/597dd3d1-e253-4dc8-8dd3-7e833ef85fe3/pdf/Metal.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/metal",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «FLORIM stone» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for Metal.",
+    "No technical table: the collection has no technical sheet of its own, and FLORIM stone's shared «Technical features» sheet is another template, not read here.",
+    "No catalogue of its own: FLORIM stone's catalogue covers the whole line and is not this collection's source, so the codes have no second source beyond the page data. The page names no use the site lists either, so the record states none.",
+    "A photograph names a product only where Florim's list for that photograph names it: the head's shelving, the card's sink unit and the band's kitchen, each Metal Burnished 160x320 cm Matte - Naturale (759809).",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Florim, Metal collection page (en): the summary from the second paragraph («A metal effect … to the kitchen») and the third («Large slabs inspired by raw metal», «FLORIM stone porcelain slabs»); the intro is the third paragraph, its last sentence without «do not release toxic substances when in contact with food») and awaits the owner's review."
+  ],
+  "name": "Metal",
+  "brand": "florim",
+  "category": "tiles",
+  "sub": "metal",
+  "summary": {
+    "el": "Πλάκες πορσελανάτου με όψη μετάλλου, εμπνευσμένες από το ακατέργαστο μέταλλο, για την κουζίνα.",
+    "en": "Porcelain slabs with a metal effect, inspired by raw metal, for the kitchen."
+  },
+  "intro": {
+    "el": "Μεγάλες πλάκες εμπνευσμένες από το ακατέργαστο μέταλλο, ένα υλικό που συνήθως δεν χρησιμοποιείται ως επιφάνεια εργασίας λόγω της περιορισμένης λειτουργικότητάς του. Οι πορσελανάτες πλάκες της FLORIM stone δεν φοβούνται τον χρόνο, τους λεκέδες, τη θερμότητα ή τις χαρακιές· καθαρίζονται και συντηρούνται εύκολα.",
+    "en": "Large slabs inspired by raw metal, a material not typically used as a work surface due to its lack of functionality. FLORIM stone porcelain slabs do not fear time, stains, heat, or scratches; they are easy to clean and easy to maintain."
+  },
+  "facts": [
+    {
+      "el": "1 χρώμα",
+      "en": "1 colour"
+    },
+    {
+      "el": "Όλα τα μεγέθη με φυσική (πρεσαριστή) ακμή",
+      "en": "Every size with a natural (pressed) edge"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "160x320 cm"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Πορσελανάτο πλακίδιο με οπλισμό υαλοπιλήματος (6 mm, 12 mm)",
+        "en": "Porcelain tile with glass fibre mat backing (6 mm, 12 mm)"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "metal-burnished",
+      "name": "Metal Burnished",
+      "swatch": "/media/florim/metal/759809-metal-burnished.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matte-naturale",
+      "name": "Matte - Naturale",
+      "thickness": [
+        6,
+        12
+      ]
+    }
+  ],
+  "formats": {
+    "matte-naturale": [
+      {
+        "format": "160x320 cm",
+        "thickness": 6,
+        "codes": {
+          "metal-burnished": "759809"
+        }
+      },
+      {
+        "format": "160x320 cm",
+        "thickness": 12,
+        "codes": {
+          "metal-burnished": "759806"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {
+    "metal-burnished": {
+      "matte-naturale": {
+        "src": "/media/florim/metal/759809-metal-burnished.webp",
+        "swatch": "/media/florim/metal/759809-metal-burnished.webp"
+      }
+    }
+  },
+  "applications": [],
+  "thickness": [
+    6,
+    12
+  ],
+  "formatGroups": [
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/metal/metal-burnished-2.webp",
+      "width": 1600,
+      "height": 1068,
+      "alt": {
+        "el": "Μονάδα νεροχύτη με ενσωματωμένη λεκάνη και ανοιχτό ράφι κάτω από φτέρες, σε Metal Burnished 160x320 cm Matte - Naturale",
+        "en": "A sink unit with a built-in basin and an open shelf under ferns, in Metal Burnished 160x320 cm Matte - Naturale"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/florim/metal/metal-burnished-3.webp",
+      "width": 1600,
+      "height": 1115,
+      "alt": {
+        "el": "Ανοιχτά ράφια με σκεύη κάτω από μια σειρά φτέρες, σε Metal Burnished 160x320 cm Matte - Naturale",
+        "en": "Open shelving with tableware under a row of ferns, in Metal Burnished 160x320 cm Matte - Naturale"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "wide": {
+      "src": "/media/florim/metal/metal-burnished-1.webp",
+      "width": 1600,
+      "height": 857,
+      "alt": {
+        "el": "Κουζίνα με ενσωματωμένη ψησταριά και απορροφητήρα, τα έπιπλα και ο απορροφητήρας σε Metal Burnished 160x320 cm Matte - Naturale",
+        "en": "A kitchen with a built-in barbecue and a hood, the units and the hood in Metal Burnished 160x320 cm Matte - Naturale"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

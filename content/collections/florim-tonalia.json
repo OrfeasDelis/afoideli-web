@@ -1,0 +1,489 @@
+{
+  "id": "florim-tonalia",
+  "slug": "florim-tonalia",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, TONALIA - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/TONALIA/raw/documents/2614 - EN - TONALIA - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/93844287-376e-4f81-87cb-20a25d480c02/pdf/2614%20-%20EN%20-%20TONALIA%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/tonalia",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Creative Design» design line; the record names the brand only.",
+    "No designer is named: the page data prints neither a designer nor an author for Tonalia.",
+    "No catalogue: the collection has none on file, so its sixteen codes have no second source beyond the page data. It prints no size row: every code is a 7x28 cm strip of one of its two geometries, Lineare and Morbida, each a product.",
+    "Uses: no document names one; the page's text names floors and walls («… the creative possibilities for floors and walls in residential and contract spaces»), stated as a fact.",
+    "The Lineare thickness is printed two ways, 9 mm by the page and 8,5 mm by the technical sheet: the record is flagged (flags).",
+    "Florim's lists for the setting photographs name the strips «… GLOSSY 6,9X28» (e.g. «TONALIA OTTANIO LIN GLOSSY 6,9X28»); the record shows the size field's 7x28 cm, which the page's text prints too («Available in a 7×28 cm format»).",
+    "The technical table is the sheet's (TONALIA - Technical Features), one column per page; its surface-abrasion cell gives a class per colour, as printed, «OTTARIO» for the colour list's Ottanio.",
+    "A photograph names a product only where Florim's list for that photograph names it: the head's wall Bronzo Lineare and Morbida (794269, 794277), the card's washbasin Eucalipto Lineare and Morbida (794270, 794278). The band is the page's cover, a crop of the gallery's Ottanio dining corner, for which Florim lists no product: its alt text names the collection only.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Florim, Tonalia collection page (en): the summary from the second paragraph («A new interpretation of the ceramic strip …»), the third («… this porcelain stoneware collection …») and the fifth («… eight colours … and two complementary geometries …»); the intro is the third paragraph's first sentence with its «Inspired by the atmosphere of the 1970s», and the fourth paragraph's first sentence as printed, its quotation marks as the site's) and awaits the owner's review."
+  ],
+  "flags": [
+    "The page data prints the eight Lineare strips (794265 to 794272) at 9 mm, in each row, in their colour cards' titles («Tonalia Lino Lineare 7x28 Glossy 9 mm - 794265») and in the page's thickness list («9 mm | 3/8»), while the technical features sheet heads its GLOSSY (LINEARE) page «8,5 mm 5/16\"» (2614 - EN - TONALIA - Technical Features.pdf, PDF page 1); the eight Morbida strips agree at 10 mm. Neither figure is settled: the Lineare product shows the page's 9 mm, as collected, and the technical table names its column as the sheet prints it («8,5 mm GLOSSY (LINEARE)»), and this flag keeps the record unpublished, with its Lineare and Morbida products, until Florim or the owner says which is right."
+  ],
+  "name": "Tonalia",
+  "brand": "florim",
+  "category": "tiles",
+  "sub": null,
+  "summary": {
+    "el": "Επανερμηνεία της κεραμικής λωρίδας σε γρες πορσελανάτο, σε οκτώ χρώματα και δύο γεωμετρίες.",
+    "en": "A reinterpretation of the ceramic strip in porcelain stoneware, in eight colours and two geometries."
+  },
+  "intro": {
+    "el": "Το Tonalia αποδίδει την κεραμική λωρίδα ως αρχιτεκτονικό και διακοσμητικό στοιχείο, με έμπνευση την ατμόσφαιρα της δεκαετίας του 1970. Η χαρακτηριστική υφή της επιφάνειας θυμίζει το εφέ «φλούδας πορτοκαλιού», με λεπτό διάστικτο φινίρισμα και ημιγυαλιστερές ανταύγειες που θυμίζουν την κοκκώδη υφή της ζάχαρης.",
+    "en": "Tonalia reinterprets the ceramic strip as an architectural and decorative element, inspired by the atmosphere of the 1970s. The distinctive surface texture recalls the characteristic «orange peel» effect, with a finely speckled finish and semi-gloss highlights reminiscent of the granular texture of sugar."
+  },
+  "facts": [
+    {
+      "el": "8 χρώματα",
+      "en": "8 colours"
+    },
+    {
+      "el": "Δύο γεωμετρίες: Lineare, με κανονικό, ακριβές προφίλ, και Morbida, με στρογγυλεμένα άκρα και κοίλο σχήμα",
+      "en": "Two geometries: Lineare, with its regular, precise profile, and Morbida, featuring rounded ends and a concave shape"
+    },
+    {
+      "el": "Για δάπεδα και τοίχους, σε κατοικίες και επαγγελματικούς χώρους",
+      "en": "For floors and walls in residential and contract spaces"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Εφυαλωμένο γρες πορσελανάτο",
+        "en": "Glazed porcelain stoneware"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "lino",
+      "name": "Lino",
+      "swatch": "/media/florim/tonalia/794265.webp",
+      "status": "documented"
+    },
+    {
+      "id": "tufo",
+      "name": "Tufo",
+      "swatch": "/media/florim/tonalia/794266.webp",
+      "status": "documented"
+    },
+    {
+      "id": "senape",
+      "name": "Senape",
+      "swatch": "/media/florim/tonalia/794267.webp",
+      "status": "documented"
+    },
+    {
+      "id": "cacao",
+      "name": "Cacao",
+      "swatch": "/media/florim/tonalia/794268.webp",
+      "status": "documented"
+    },
+    {
+      "id": "bronzo",
+      "name": "Bronzo",
+      "swatch": "/media/florim/tonalia/794269.webp",
+      "status": "documented"
+    },
+    {
+      "id": "eucalipto",
+      "name": "Eucalipto",
+      "swatch": "/media/florim/tonalia/794270.webp",
+      "status": "documented"
+    },
+    {
+      "id": "terracotta",
+      "name": "Terracotta",
+      "swatch": "/media/florim/tonalia/794271.webp",
+      "status": "documented"
+    },
+    {
+      "id": "ottanio",
+      "name": "Ottanio",
+      "swatch": "/media/florim/tonalia/794272.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [],
+  "formats": {},
+  "formatLegend": [],
+  "material": {},
+  "applications": [],
+  "thickness": [],
+  "formatGroups": [],
+  "media": {
+    "card": {
+      "src": "/media/florim/tonalia/tonalia-b2-forest-green-120x280-eucalipto-lineare-7x28.webp",
+      "width": 1600,
+      "height": 1166,
+      "alt": {
+        "el": "Τοίχος νιπτήρα από γυαλιστερές πράσινες λωρίδες πάνω από σκούρο νιπτήρα με νερά, με Tonalia Lineare και Morbida σε Eucalipto, 7x28 cm Glossy",
+        "en": "A washbasin wall of glossy green strips above a dark veined basin, with Tonalia Lineare and Morbida in Eucalipto, 7x28 cm Glossy"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/florim/tonalia/tonalia-d1-lithos-ivory-bronzo-lineare-7x28.webp",
+      "width": 1600,
+      "height": 1060,
+      "alt": {
+        "el": "Τοίχος από γυαλιστερές μπρονζέ λωρίδες πίσω από δύο φωτιζόμενους οβάλ καθρέφτες και ένα ράφι, με Tonalia Lineare και Morbida σε Bronzo, 7x28 cm Glossy",
+        "en": "A wall of glossy bronze strips behind two backlit oval mirrors and a shelf, with Tonalia Lineare and Morbida in Bronzo, 7x28 cm Glossy"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "wide": {
+      "src": "/media/florim/tonalia/tonalia-a2-giardini-120x120-ottanio-morbido-7x28-copia.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "Γωνιά φαγητού με στρογγυλό τραπέζι και δύο καρέκλες μπροστά σε τοίχο από γυαλιστερές σκούρες πράσινες λωρίδες Tonalia",
+        "en": "A dining corner with a round table and two chairs before a wall of glossy dark green Tonalia strips"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "8,5 mm GLOSSY (LINEARE)",
+      "10 mm GLOSSY (MORBIDA)"
+    ],
+    "source": {
+      "el": "Florim, TONALIA - Technical Features: σελίδα 1, 8,5 mm (GLOSSY (LINEARE))· σελίδα 2, 10 mm (GLOSSY (MORBIDA))",
+      "en": "Florim, TONALIA - Technical Features: page 1, 8,5 mm (GLOSSY (LINEARE)); page 2, 10 mm (GLOSSY (MORBIDA))"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+          "en": "Lenght and with: deviation of the average size for each tile from the work size"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+          "en": "Thickness: deviation of the average thickness of each tile form the work size thickness"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+          "en": "Straightness: maximum deviation to the corresonding work sizes"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ποιότητα επιφάνειας",
+          "en": "Surface quality"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση, ποσοστό μάζας",
+          "en": "Water absorption, percent mass fraction"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+          "en": "Breaking strength in N (thickness < 7.5 mm)"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη σε N/mm2",
+          "en": "Bending strength in N/mm2"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε επιφανειακή τριβή",
+          "en": "Resistance to surface abrasion"
+        },
+        "norm": "ISO 10545-7",
+        "values": [
+          {
+            "el": "LINO ΚΛΑΣΗ 4 | EUCALIPTO ΚΛΑΣΗ 3 | TUFO ΚΛΑΣΗ 3 | CACAO ΚΛΑΣΗ 2 | TERRACOTTA ΚΛΑΣΗ 2 | SENAPE ΚΛΑΣΗ 2 | OTTARIO ΚΛΑΣΗ 2 | BRONZO ΚΛΑΣΗ 2",
+            "en": "LINO CLASS 4 | EUCALIPTO CLASS 3 | TUFO CLASS 3 | CACAO CLASS 2 | TERRACOTTA CLASS 2 | SENAPE CLASS 2 | OTTARIO CLASS 2 | BRONZO CLASS 2"
+          },
+          {
+            "el": "LINO ΚΛΑΣΗ 4 | EUCALIPTO ΚΛΑΣΗ 3 | TUFO ΚΛΑΣΗ 3 | CACAO ΚΛΑΣΗ 2 | TERRACOTTA ΚΛΑΣΗ 2 | SENAPE ΚΛΑΣΗ 2 | OTTARIO ΚΛΑΣΗ 2 | BRONZO ΚΛΑΣΗ 2",
+            "en": "LINO CLASS 4 | EUCALIPTO CLASS 3 | TUFO CLASS 3 | CACAO CLASS 2 | TERRACOTTA CLASS 2 | SENAPE CLASS 2 | OTTARIO CLASS 2 | BRONZO CLASS 2"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "Thermal shock resistance"
+        },
+        "norm": "ISO 10545-9",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη ρηγμάτωση του υαλώματος",
+          "en": "Crazing resistance"
+        },
+        "norm": "ISO 10545-11",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Resistance to staining"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          {
+            "el": "Κλάση 5",
+            "en": "Class 5"
+          },
+          {
+            "el": "Κλάση 5",
+            "en": "Class 5"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to low concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "LA",
+          "LA"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to high concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "HA",
+          "HA"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+          "en": "Resistance to household chemicals and swimming pool salts"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "A",
+          "A"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "ISO 10545-12",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Tonalia (αγγλικά)",
+        "en": "Tonalia technical features (English)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

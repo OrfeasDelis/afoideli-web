@@ -1,0 +1,392 @@
+{
+  "slug": "florim-marble",
+  "category": "tiles",
+  "sub": "marble",
+  "options": "colours",
+  "copy": {
+    "summary": {
+      "el": "Πλάκες γρες πορσελανάτου που αποδίδουν ποικιλίες μαρμάρου όπως τα Marble Marquinia, Statuario, Calacatta και Calacatta Gold.",
+      "en": "Porcelain stoneware slabs that interpret marble variations such as Marble Marquinia, Statuario, Calacatta and Calacatta Gold."
+    },
+    "intro": {
+      "el": "Τα Marble Marquinia, Statuario, Calacatta και Calacatta Gold είναι μερικές μόνο από τις ποικιλίες μαρμάρου που επέλεξε η FLORIM stone. Πλάκες γρες πορσελανάτου τις αποδίδουν σε μεγάλες διαστάσεις· το υλικό δεν φοβάται τη θερμότητα, τους λεκέδες ή τις αλλαγές χρώματος και συντηρείται εύκολα, τόσο στους σκούρους τόνους όσο και στις πιο απαλές αποχρώσεις.",
+      "en": "Marble Marquinia, Statuario, Calacatta, and Calacatta Gold are just some of the marble variations chosen by FLORIM stone. Porcelain stoneware slabs interpret them in large formats; the material does not fear heat, stains, or color changes, and it is easy to maintain in both dark tones and more delicate shades."
+    },
+    "source": "Florim, Marble collection page (en): the summary from the page's second paragraph («Marble Marquinia, Statuario, Calacatta, and Calacatta Gold are just some of the marble variations …») and third («Imposing porcelain stoneware slabs interpret these …»); the intro is the second paragraph's first clause and the third paragraph's first and last sentences, trimmed of «to conquer space with elegance and uncompromising functionality», «precious very rare essences, which are extremely difficult to find» and «FLORIM stone, with a unique attention to detail, brings new life to a material as beautiful as it is delicate»",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "32 χρώματα",
+      "en": "32 colours"
+    },
+    {
+      "el": "Ακμή: ρεκτιφιέ (ενιαίο καλιμπράρισμα) στις πλάκες λεπτόκοκκου γρες πορσελανάτου 6 mm, φυσική (πρεσαριστή) σε όλες τις άλλες",
+      "en": "Edge: rectified (single caliber) on the 6 mm fine porcelain stoneware slabs, natural (pressed) on every other"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Πορσελανάτο πλακίδιο με οπλισμό υαλοπιλήματος (6 mm, 12 mm) · λεπτόκοκκο γρες πορσελανάτο (6 mm, 20 mm)",
+        "en": "Porcelain tile with glass fibre mat backing (6 mm, 12 mm) · Fine porcelain stoneware (6 mm, 20 mm)"
+      }
+    }
+  ],
+  "glossary": {},
+  "surfaces": [
+    {
+      "name": "Glossy Mirror",
+      "id": "glossy-mirror",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Matte - Naturale",
+      "id": "matte-naturale",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Matte Soft",
+      "id": "matte-soft",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Matte Silk",
+      "id": "matte-silk",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Matte Leather",
+      "id": "matte-leather",
+      "codeKey": "{colour}"
+    }
+  ],
+  "optionImages": [
+    {
+      "option": "Bianco Lasa",
+      "image": "raw/images/products/Bianco Lasa/772948_marble.bianco.lasa.matte.jpg",
+      "surfaces": [
+        "Matte - Naturale"
+      ],
+      "proof": "Collection page data: the colour card «Bianco Lasa» shows this photograph, titled «Marble Bianco Lasa** 160X320 Matte 772948»; it is the photograph of article 772948 («Bianco Lasa 160x320 cm - Matte Naturale»), the size table's 160x320 cm 12 mm Matte - Naturale code of Bianco Lasa. Checked by build_florim.py."
+    },
+    {
+      "option": "Marble Breach A",
+      "image": "raw/images/products/Marble Breach A/768749_marble.breach.A.glossy.jpg",
+      "surfaces": [
+        "Glossy Mirror"
+      ],
+      "proof": "Collection page data: the colour card «Marble Breach A» shows this photograph, titled «Marble Marble Breach A** 160X320 Glossy - 768749»; it is the photograph of article 768749 («Marble Breach A 160x320 cm - Glossy Mirror»), the size table's 160x320 cm 12 mm Glossy Mirror code of Marble Breach A. Checked by build_florim.py."
+    },
+    {
+      "option": "Marble Calacatta A",
+      "image": "raw/images/products/Marble Calacatta A/768799_marble.calacatta.A.glossy.jpg",
+      "surfaces": [
+        "Glossy Mirror"
+      ],
+      "proof": "Collection page data: the colour card «Marble Calacatta A» shows this photograph, titled «Marble Marble Calacatta A** 160X320 Glossy - 768799»; it is the photograph of article 768799 («Marble Calacatta A 160x320 cm - Glossy Mirror»), the size table's 160x320 cm 12 mm Glossy Mirror code of Marble Calacatta A. Checked by build_florim.py."
+    },
+    {
+      "option": "Stone_01",
+      "image": "raw/images/products/Stone_01/777604_stone_01.matte.jpg",
+      "surfaces": [
+        "Matte - Naturale"
+      ],
+      "proof": "Collection page data: the colour card «Stone_01» shows this photograph, titled «Stone Stone_01** 160X320 MATTE spessore 6 - 777604 faccia 1»; it is the photograph of article 777604 («Stone_01 160x320 cm - Matte Naturale»), the size table's 160x320 cm 6 mm Matte - Naturale code of Stone_01. Checked by build_florim.py."
+    },
+    {
+      "option": "Marble Calacatta Gold A",
+      "image": "raw/images/products/Marble Calacatta Gold A/751348_marble.calacatta.gold.A.glossy__aa22cfa2.jpg",
+      "surfaces": [
+        "Glossy Mirror"
+      ],
+      "proof": "Collection page data: the colour card «Marble Calacatta Gold A» shows this photograph, titled «Marble marble calacatta gold a 160X320 glossy - 751348»; it is the photograph of article 751348 («Marble Calacatta Gold A 160x320 cm - Glossy Mirror»), the size table's 160x320 cm 20 mm Glossy Mirror code of Marble Calacatta Gold A. Checked by build_florim.py."
+    },
+    {
+      "option": "Marble Calacatta Gold B",
+      "image": "raw/images/products/Marble Calacatta Gold B/751360_marble.calacatta.gold.B.glossy__817ed679.jpg",
+      "surfaces": [
+        "Glossy Mirror"
+      ],
+      "proof": "Collection page data: the colour card «Marble Calacatta Gold B» shows this photograph, titled «Marble marble calacatta gold b 160X320 glossy - 751360»; it is the photograph of article 751360 («Marble Calacatta Gold B 160x320 cm - Glossy Mirror»), the size table's 160x320 cm 20 mm Glossy Mirror code of Marble Calacatta Gold B. Checked by build_florim.py."
+    },
+    {
+      "option": "Apuano Oro",
+      "image": "raw/images/products/Apuano Oro/791689_APUANO ORO.jpg",
+      "surfaces": [
+        "Matte Silk"
+      ],
+      "proof": "Collection page data: the colour card «Apuano Oro» shows this photograph, titled «791689»; it is the photograph of article 791689 («Apuano Oro 160x320 cm - Matte Silk»), the size table's 160x320 cm 12 mm Matte Silk code of Apuano Oro. Checked by build_florim.py."
+    },
+    {
+      "option": "Marble Statuario A",
+      "image": "raw/images/products/Marble Statuario A/751324_marble.statuario.A.glossy__376ab7b6.jpg",
+      "surfaces": [
+        "Glossy Mirror"
+      ],
+      "proof": "Collection page data: the colour card «Marble Statuario A» shows this photograph, titled «Marble marble statuario a 160X320 glossy - 751324»; it is the photograph of article 751324 («Marble Statuario A 160x320 cm - Glossy Mirror»), the size table's 160x320 cm 20 mm Glossy Mirror code of Marble Statuario A. Checked by build_florim.py."
+    },
+    {
+      "option": "Marble Statuario B",
+      "image": "raw/images/products/Marble Statuario B/751336_marble.statuario.B.glossy__45515c2e.jpg",
+      "surfaces": [
+        "Glossy Mirror"
+      ],
+      "proof": "Collection page data: the colour card «Marble Statuario B» shows this photograph, titled «Marble marble statuario b 160X320 glossy - 751336»; it is the photograph of article 751336 («Marble Statuario B 160x320 cm - Glossy Mirror»), the size table's 160x320 cm 20 mm Glossy Mirror code of Marble Statuario B. Checked by build_florim.py."
+    },
+    {
+      "option": "Eternal Gold A",
+      "image": "raw/images/products/Eternal Gold A/768760_eternal.gold.A.glossy.jpg",
+      "surfaces": [
+        "Glossy Mirror"
+      ],
+      "proof": "Collection page data: the colour card «Eternal Gold A» shows this photograph, titled «Marble Eternal Gold A** 160X320 Glossy - 768760»; it is the photograph of article 768760 («Eternal Gold A 160x320 cm - Glossy Mirror»), the size table's 160x320 cm 12 mm Glossy Mirror code of Eternal Gold A. Checked by build_florim.py."
+    },
+    {
+      "option": "Eternal Gold B",
+      "image": "raw/images/products/Eternal Gold B/768761_eternal.gold.B.glossy.jpg",
+      "surfaces": [
+        "Glossy Mirror"
+      ],
+      "proof": "Collection page data: the colour card «Eternal Gold B» shows this photograph, titled «Marble Eternal Gold B** 160X320 Glossy - 768761»; it is the photograph of article 768761 («Eternal Gold B 160x320 cm - Glossy Mirror»), the size table's 160x320 cm 12 mm Glossy Mirror code of Eternal Gold B. Checked by build_florim.py."
+    },
+    {
+      "option": "Marble Mahal",
+      "image": "raw/images/products/Marble Mahal/784104_marble mahal.jpg",
+      "surfaces": [
+        "Matte Silk"
+      ],
+      "proof": "Collection page data: the colour card «Marble Mahal» shows this photograph, titled «FLORIM stone Marble Mahal 160x320 Matte Silk 12mm - 784104»; it is the photograph of article 784104 («Marble Mahal 160x320 cm - Matte Silk»), the size table's 160x320 cm 12 mm Matte Silk code of Marble Mahal. Checked by build_florim.py."
+    },
+    {
+      "option": "Yamuna",
+      "image": "raw/images/products/Yamuna/768762_yamuna.glossy.jpg",
+      "surfaces": [
+        "Glossy Mirror"
+      ],
+      "proof": "Collection page data: the colour card «Yamuna» shows this photograph, titled «Marble Yamuna** 160X320 Glossy - 768762»; it is the photograph of article 768762 («Yamuna 160x320 cm - Glossy Mirror»), the size table's 160x320 cm 12 mm Glossy Mirror code of Yamuna. Checked by build_florim.py."
+    },
+    {
+      "option": "Marble Yamuna Opal",
+      "image": "raw/ICONIC-LIFE/images/products/Marble Yamuna Opal/784108_marble yamuna opal matte.jpg",
+      "surfaces": [
+        "Matte Silk"
+      ],
+      "proof": "Collection page data: the colour card «Marble Yamuna Opal» shows this photograph, titled «FLORIM stone Marble Yamuna Opal 160x320 Matte Silk 12mm - 784108»; it is the photograph of article 784108 («Marble Yamuna Opal 160x320 cm - Matte Silk»), the size table's 160x320 cm 12 mm Matte Silk code of Marble Yamuna Opal. Checked by build_florim.py."
+    },
+    {
+      "option": "Marble Capraia",
+      "image": "raw/images/products/Marble Capraia/772945_marble.capraia.glossy.jpg",
+      "surfaces": [
+        "Glossy Mirror"
+      ],
+      "proof": "Collection page data: the colour card «Marble Capraia» shows this photograph, titled «Marble Marble Capraia** 160X320 Glossy 772945»; it is the photograph of article 772945 («Marble Capraia 160x320 cm - Glossy Mirror»), the size table's 160x320 cm 12 mm Glossy Mirror code of Marble Capraia. Checked by build_florim.py."
+    },
+    {
+      "option": "Tundra",
+      "image": "raw/images/products/Tundra/777572_01.tundra.glossy.jpg",
+      "surfaces": [
+        "Glossy Mirror"
+      ],
+      "proof": "Collection page data: the colour card «Tundra» shows this photograph, titled «Marble Tundra 160X320 Glossy 777572»; it is the photograph of article 777572 («Tundra 160x320 cm - Glossy Mirror»), the size table's 160x320 cm 6 mm Glossy Mirror code of Tundra. Checked by build_florim.py."
+    },
+    {
+      "option": "Tundra A",
+      "image": "raw/images/products/Tundra A/777584_A.777585_B.tundra.glossy__8471702e.jpg",
+      "surfaces": [
+        "Glossy Mirror"
+      ],
+      "proof": "Collection page data: the colour card «Tundra A» shows this photograph, titled «Marble Tundra A** 160X320 GLOSSY spessore 12 - 777584»; it is the photograph of article 777584 («Tundra A 160x320 cm - Glossy Mirror»), the size table's 160x320 cm 12 mm Glossy Mirror code of Tundra A. Checked by build_florim.py."
+    },
+    {
+      "option": "Tundra B",
+      "image": "raw/images/products/Tundra B/777585_B.tundra.glossy__656ff825.jpg",
+      "surfaces": [
+        "Glossy Mirror"
+      ],
+      "proof": "Collection page data: the colour card «Tundra B» shows this photograph, titled «Marble Tundra B** 160X320 GLOSSY spessore 12 - 777585»; it is the photograph of article 777585 («Tundra B 160x320 cm - Glossy Mirror»), the size table's 160x320 cm 12 mm Glossy Mirror code of Tundra B. Checked by build_florim.py."
+    },
+    {
+      "option": "Marble Sequoia",
+      "image": "raw/images/products/Marble Sequoia/784107_marble sequoia.jpg",
+      "surfaces": [
+        "Matte Silk"
+      ],
+      "proof": "Collection page data: the colour card «Marble Sequoia» shows this photograph, titled «FLORIM stone Marble Sequoia 160x320 Matte Silk 12mm - 784107»; it is the photograph of article 784107 («Marble Sequoia 160x320 cm - Matte Silk»), the size table's 160x320 cm 12 mm Matte Silk code of Marble Sequoia. Checked by build_florim.py."
+    },
+    {
+      "option": "Marfil",
+      "image": "raw/images/products/Marfil/777606_01.stone.marfil.glossy.jpg",
+      "surfaces": [
+        "Glossy Mirror"
+      ],
+      "proof": "Collection page data: the colour card «Marfil» shows this photograph, titled «Marble Marfil 160X320 Glossy 777606»; it is the photograph of article 777606 («Marfil 160x320 cm - Glossy Mirror»), the size table's 160x320 cm 6 mm Glossy Mirror code of Marfil. Checked by build_florim.py."
+    },
+    {
+      "option": "Bronze Fantasy",
+      "image": "raw/images/products/Bronze Fantasy/791725_BRONZE FANTASY.jpg",
+      "surfaces": [
+        "Matte Silk"
+      ],
+      "proof": "Collection page data: the colour card «Bronze Fantasy» shows this photograph, titled «791725»; it is the photograph of article 791725 («Bronze Fantasy 160x320 cm - Matte Silk»), the size table's 160x320 cm 12 mm Matte Silk code of Bronze Fantasy. Checked by build_florim.py."
+    },
+    {
+      "option": "Marble Aubisque",
+      "image": "raw/images/products/Marble Aubisque/780362_marble aubisque.jpg",
+      "surfaces": [
+        "Matte Silk"
+      ],
+      "proof": "Collection page data: the colour card «Marble Aubisque» shows this photograph, titled «Marble Marble Aubisque 160X320 Matte - 780362»; it is the photograph of article 780362 («Marble Aubisque 160x320 cm - Matte Silk»), the size table's 160x320 cm 6 mm Matte Silk code of Marble Aubisque. Checked by build_florim.py."
+    },
+    {
+      "option": "Dusty Rose",
+      "image": "raw/images/products/Dusty Rose/791728_DUSTY ROSE.jpg",
+      "surfaces": [
+        "Matte Leather"
+      ],
+      "proof": "Collection page data: the colour card «Dusty Rose» shows this photograph, titled «791728»; it is the photograph of article 791728 («Dusty Rose 160x320 cm - Matte Leather»), the size table's 160x320 cm 12 mm Matte Leather code of Dusty Rose. Checked by build_florim.py."
+    },
+    {
+      "option": "Marble Yamuna Moka",
+      "image": "raw/images/products/Marble Yamuna Moka/784102_marble yamuna moka matte.jpg",
+      "surfaces": [
+        "Matte Silk"
+      ],
+      "proof": "Collection page data: the colour card «Marble Yamuna Moka» shows this photograph, titled «FLORIM stone Marble Yamuna Moka 160x320 Matte Silk 12mm - 784102»; it is the photograph of article 784102 («Marble Yamuna Moka 160x320 cm - Matte Silk»), the size table's 160x320 cm 12 mm Matte Silk code of Marble Yamuna Moka. Checked by build_florim.py."
+    },
+    {
+      "option": "Mountain Peak",
+      "image": "raw/images/products/Mountain Peak/777570_mountain.peak.glossy.jpg",
+      "surfaces": [
+        "Glossy Mirror"
+      ],
+      "proof": "Collection page data: the colour card «Mountain Peak» shows this photograph, titled «Marble Mountain Peak** 160X320 GLOSSY spessore 6 - 777570»; it is the photograph of article 777570 («Mountain Peak 160x320 cm - Glossy Mirror»), the size table's 160x320 cm 6 mm Glossy Mirror code of Mountain Peak. Checked by build_florim.py."
+    },
+    {
+      "option": "Baroque Red",
+      "image": "raw/images/products/Baroque Red/791729_BAROQUE RED.jpg",
+      "surfaces": [
+        "Glossy Mirror"
+      ],
+      "proof": "Collection page data: the colour card «Baroque Red» shows this photograph, titled «791729»; it is the photograph of article 791729 («Baroque Red 160x320 cm - Glossy Mirror»), the size table's 160x320 cm 12 mm Glossy Mirror code of Baroque Red. Checked by build_florim.py."
+    },
+    {
+      "option": "Marble Gray",
+      "image": "raw/images/products/Marble Gray/759749_marble.gray.glossy.jpg",
+      "surfaces": [
+        "Glossy Mirror"
+      ],
+      "proof": "Collection page data: the colour card «Marble Gray» shows this photograph, titled «Marble Marble Gray** 160X320 Glossy - 759749»; it is the photograph of article 759749 («Marble Gray 160x320 cm - Glossy Mirror»), the size table's 160x320 cm 6 mm Glossy Mirror code of Marble Gray. Checked by build_florim.py."
+    },
+    {
+      "option": "Marble Brun",
+      "image": "raw/images/products/Marble Brun/784106_marble brun.jpg",
+      "surfaces": [
+        "Matte Silk"
+      ],
+      "proof": "Collection page data: the colour card «Marble Brun» shows this photograph, titled «FLORIM stone Marble Brun 160x320 Matte Silk 12mm - 784106»; it is the photograph of article 784106 («Marble Brun 160x320 cm - Matte Silk»), the size table's 160x320 cm 12 mm Matte Silk code of Marble Brun. Checked by build_florim.py."
+    },
+    {
+      "option": "Verde Alpi",
+      "image": "raw/images/products/Verde Alpi/777573_01.verde.alpi.glossy.jpg",
+      "surfaces": [
+        "Glossy Mirror"
+      ],
+      "proof": "Collection page data: the colour card «Verde Alpi» shows this photograph, titled «Marble Verde Alpi** 160X320 Glossy 777573»; it is the photograph of article 777573 («Verde Alpi 160x320 cm - Glossy Mirror»), the size table's 160x320 cm 6 mm Glossy Mirror code of Verde Alpi. Checked by build_florim.py."
+    },
+    {
+      "option": "Marble Beryl",
+      "image": "raw/images/products/Marble Beryl/784197_marble beryl.jpg",
+      "surfaces": [
+        "Matte Silk"
+      ],
+      "proof": "Collection page data: the colour card «Marble Beryl» shows this photograph, titled «FLORIM stone Marble Beryl 160x320 Matte Silk 12mm - 784197»; it is the photograph of article 784197 («Marble Beryl 160x320 cm - Matte Silk»), the size table's 160x320 cm 12 mm Matte Silk code of Marble Beryl. Checked by build_florim.py."
+    },
+    {
+      "option": "Marble Marquinia",
+      "image": "raw/images/products/Marble Marquinia/751385_marble.marquinia.glossy__164fb165.jpg",
+      "surfaces": [
+        "Glossy Mirror"
+      ],
+      "proof": "Collection page data: the colour card «Marble Marquinia» shows this photograph, titled «Marble marble marquinia** 160X320 glossy - 751385»; it is the photograph of article 751385 («Marble Marquinia 160x320 cm - Glossy Mirror»), the size table's 160x320 cm 6 mm Glossy Mirror code of Marble Marquinia. Checked by build_florim.py."
+    },
+    {
+      "option": "Marble Laurent",
+      "image": "raw/images/products/Marble Laurent/759747_marble.laurent.glossy.jpg",
+      "surfaces": [
+        "Glossy Mirror"
+      ],
+      "proof": "Collection page data: the colour card «Marble Laurent» shows this photograph, titled «Marble Marble Laurent** 160X320 Glossy - 759747»; it is the photograph of article 759747 («Marble Laurent 160x320 cm - Glossy Mirror»), the size table's 160x320 cm 6 mm Glossy Mirror code of Marble Laurent. Checked by build_florim.py."
+    }
+  ],
+  "applications": [],
+  "formatGroups": [
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "file": "raw/images/settings/Bianco_Lasa_1_160x320.jpg",
+      "alt": {
+        "el": "Πάγκος κουζίνας με ενσωματωμένο νεροχύτη, η πλάτη και τα μέτωπα των συρταριών σε Bianco Lasa 160x320 cm Matte - Naturale",
+        "en": "A kitchen worktop with a built-in sink, its splashback and drawer fronts in Bianco Lasa 160x320 cm Matte - Naturale"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "raw/images/settings/1840_014.jpg",
+      "alt": {
+        "el": "Μπάνιο με χτιστή μπανιέρα μπροστά σε γυάλινη ντουζιέρα, οι τοίχοι σε Marble Calacatta Gold A και Marble Calacatta Gold B 160x320 cm Matte - Naturale, η μπανιέρα και το δάπεδο σε Marble Marquinia 160x320 cm Glossy Mirror",
+        "en": "A bathroom with a built-in bath before a glass shower, the walls in Marble Calacatta Gold A and Marble Calacatta Gold B 160x320 cm Matte - Naturale, the bath and the floor in Marble Marquinia 160x320 cm Glossy Mirror"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [],
+  "leftOut": {
+    "collection.brandLine": "The page prints the collection under one of Florim's design lines; the record names the brand only.",
+    "collection.code": "Florim's collection code, printed in the page data and in the technical sheet's file name; no visitor needs it.",
+    "collection.articles": "One entry per code as the page data prints it (title, internal name, description, size and inch size, thickness, surface, edge, production type, photograph, number of photographs), kept for checking; the size and decor rows carry the codes.",
+    "collection.sharedDocuments": "The documents the page prints for Florim's whole range or design line (the design line's organizer, the outdoor system catalogues, the technical guide, company certificates), saved once under _SHARED: not this collection's own, so neither a source nor a download.",
+    "collection.webLinks": "The page's certification links that are web pages (UL, CSTB, NSF listings), not files: not collected.",
+    "collection.awards": "The page prints award and certification logos; the content rules keep prize claims off the record.",
+    "collection.videos": "The page's videos (YouTube), not collected.",
+    "collection.colours[].group": "The colour list's heading a colour sits under; each colour is one option of the record.",
+    "collection.colours[].colourPage": "Florim's own page for the colour; the record links the collection page.",
+    "collection.colours[].previewTitle": "The title of the colour card's photograph in Florim's media library, which proves the tie (optionImages).",
+    "collection.sizes[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.sizes[].edge": "The edge each row prints, as the page's size table does; the record states it in its facts where every row prints one.",
+    "collection.sizes[].productionType": "The production type each row prints; the record states it in its key facts.",
+    "collection.images[].title": "The file's title in Florim's media library, used to prove the ties.",
+    "collection.images[].codes": "The article codes whose photograph this is; the colour cards and decor rows tie their own.",
+    "collection.images[].note": "Where on the page the photograph is (the cover, the gallery, beside the text).",
+    "collection.images[].shown": "Florim's list of the products each setting photograph shows; the alt texts of the chosen photographs name only these."
+  },
+  "enquiry": [
+    "samples",
+    "info"
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «FLORIM stone» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for Marble.",
+    "No technical table: the collection has no technical sheet of its own, and FLORIM stone's shared «Technical features» sheet is another template, not read here.",
+    "No catalogue of its own: FLORIM stone's catalogue covers the whole line and is not this collection's source, so the codes have no second source beyond the page data. The page names no use either, so the record states none.",
+    "Two 160x320 cm 6 mm rows are printed in one surface each by two kinds of tile, in other colours: Glossy Mirror and Matte - Naturale as «Porcelain tile with glass fibre mat backing» (natural edge, pressed) and as «Fine porcelain stoneware» (rectified). The page's size table prints them apart under its «Technology» column, and each row is named by it.",
+    "The page's cover photograph is filed «CASA 7_Bagno Calacatta gold 120x240 fossil gray 120x120», a size the collection does not print, while Florim's list for it names Marble Calacatta Gold A and B 160x320 cm: it is not used.",
+    "Two gallery photographs of Marble Yamuna Opal (Bagno_opal_03 and Bagno_opal_08) are also tagged by Florim with ICONIC LIFE articles: not used.",
+    "A photograph names a product only where Florim's list for that photograph names it: the head's bathroom Marble Calacatta Gold A and B 160x320 cm Matte - Naturale (751343, 751355) and Marble Marquinia 160x320 cm Glossy Mirror (751385); the card's kitchen Bianco Lasa 160x320 cm Matte - Naturale (772948).",
+    "No setting photograph is at least 1.75 times as wide as tall (the widest, the Bianco Lasa and Verde Alpi kitchens, are 1.70), so the page has no band."
+  ],
+  "notes": [
+    "Skeleton written by /home/claude/florim/tools/build_florim.py from collected.json: slug, options, surfaces, option images (each colour card's photograph, with the article it shows), the decor and special-piece families (types, shared drawings, variants), the technical columns and blank cells, downloads and leftOut are mechanical; the rest needs a reader (TODO).",
+    "formatGroups proposed from the printed sizes: «slab» where both sides are 120 cm or more (Florim's Glam Luxe and SensiTerre), «small» to 20 cm, «brick» for strips to 60 cm at least 2.5 times as long as wide, «tile» otherwise.",
+    "Every size row prints the edge ['Natural (pressed)', 'Rectified (single caliber)*']; production types by thickness: {'Porcelain tile with glass fibre mat backing': ['6 mm', '6 mm', '6 mm', '12 mm', '12 mm', '12 mm', '12 mm', '12 mm'], 'Fine porcelain stoneware': ['6 mm', '6 mm', '6 mm', '20 mm', '20 mm', '20 mm']}.",
+    "Batch f, 2026-12-06: setting photographs seen on per/MARBLE/contact.jpg and the choices at 700 px; head 1840_014.jpg (bathroom: Florim's list names Calacatta Gold A and B Matte - Naturale 6 mm and Marquinia Glossy Mirror 6 mm; the white veined walls are read as the Calacatta Gold, the black veined bath and floor as the Marquinia), card Bianco_Lasa_1_160x320.jpg (file name and Florim's list agree). The page's cover is not the head because its file name prints 120x240 against the list's 160x320.",
+    "Copy: «porcelain stoneware» as the page prints it; the key fact names both production types by thickness, and the fact states the edges, since rows differ."
+  ]
+}

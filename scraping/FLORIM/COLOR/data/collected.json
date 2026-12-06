@@ -1,0 +1,1027 @@
+{
+  "retrieved": "2026-12-06",
+  "brand": {
+    "name": "Florim",
+    "site": "https://www.florim.com",
+    "about": null,
+    "sourceUrl": "https://www.florim.com/en/products/all-collections/color"
+  },
+  "collection": {
+    "name": "Color",
+    "category": "tiles",
+    "pageUrl": "https://www.florim.com/en/products/all-collections/color",
+    "designer": null,
+    "intro": [
+      {
+        "lang": "en",
+        "text": "The safety of a single color",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/color"
+      },
+      {
+        "lang": "en",
+        "text": "Color purity and color play.",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/color"
+      },
+      {
+        "lang": "en",
+        "text": "A neutral surface leaves room for change, allowing you to postpone any difficult decisions or change your mind over time. A solid color is an easy choice for those who have already decided on the color of their space and also for those who need time and prefer to add color using furniture elements. In every situation, FLORIM stone offers the assurance of continuity over time. It is resistant to heat, unafraid of stains, and does not yellow because it does not contain resins.",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/color"
+      },
+      {
+        "lang": "en",
+        "text": "SOLID BLACK is a next-generation shade of solid black, created using a specially formulated mix to achieve the deepest possible black in ceramic. The introduction of this product in the range aims to fill the premium gap that currently exists in the black segment, tapping into new opportunities, particularly in countertop applications. The SOLID BLACK slab is available in a 12 mm thickness and Matte Leather finish, offering intense colour and a tactile feel.",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/color"
+      },
+      {
+        "lang": "en",
+        "text": "The solid color range of FLORIM stone offers the extremes of elegance: white and black. An essential chromatic dualism that develops on white for those seeking brightness and cleanliness and on black for the elegance of space. Opposites meet for those who seek strong personalization of space and choose the two \"colors - non-colors\" to match the various elements of the kitchen or bathroom. FLORIM stone porcelain stoneware is a blend of natural raw materials and is completely safe for contact with any food.",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/color"
+      }
+    ],
+    "features": [],
+    "colours": [
+      {
+        "name": "Color White",
+        "code": null,
+        "swatch": "raw/images/products/Color White/751210_color.white.matte.jpg",
+        "group": "Base",
+        "colourPage": "https://www.florim.com/en/products/all-collections/color/color-white",
+        "previewTitle": "Color color white 160X320 matte - 751210",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/color"
+      },
+      {
+        "name": "Color Black",
+        "code": null,
+        "swatch": "raw/images/products/Color Black/751222_color.black.matte__516585de.jpg",
+        "group": "Base",
+        "colourPage": "https://www.florim.com/en/products/all-collections/color/color-black",
+        "previewTitle": "Color color black 160X320 matte - 751222",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/color"
+      },
+      {
+        "name": "Solid Black",
+        "code": null,
+        "swatch": "raw/images/products/Solid Black/791731_Solid Black.jpg",
+        "group": "Base",
+        "colourPage": "https://www.florim.com/en/products/all-collections/color/solid-black",
+        "previewTitle": "791731",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/color"
+      }
+    ],
+    "surfaces": [
+      {
+        "name": "Matte - Naturale",
+        "description": null,
+        "swatch": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/color"
+      },
+      {
+        "name": "Matte Leather",
+        "description": null,
+        "swatch": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/color"
+      }
+    ],
+    "sizes": [
+      {
+        "name": null,
+        "size": "160x320 cm",
+        "thickness": "6 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte - Naturale"
+        ],
+        "colours": [
+          "Color White",
+          "Color Black"
+        ],
+        "codes": {
+          "Color White": "751211",
+          "Color Black": "751223"
+        },
+        "sizeInch": [
+          "63″x126″"
+        ],
+        "edge": "Natural (pressed)",
+        "productionType": "Porcelain tile with glass fibre mat backing",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/color"
+      },
+      {
+        "name": null,
+        "size": "160x320 cm",
+        "thickness": "12 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte - Naturale"
+        ],
+        "colours": [
+          "Color White",
+          "Color Black"
+        ],
+        "codes": {
+          "Color White": "751212",
+          "Color Black": "751224"
+        },
+        "sizeInch": [
+          "63″x126″"
+        ],
+        "edge": "Natural (pressed)",
+        "productionType": "Porcelain tile with glass fibre mat backing",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/color"
+      },
+      {
+        "name": null,
+        "size": "160x320 cm",
+        "thickness": "12 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte Leather"
+        ],
+        "colours": [
+          "Solid Black"
+        ],
+        "codes": {
+          "Solid Black": "791731"
+        },
+        "sizeInch": [
+          "63″x126″"
+        ],
+        "edge": "Natural (pressed)",
+        "productionType": "Porcelain tile with glass fibre mat backing",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/color"
+      },
+      {
+        "name": null,
+        "size": "160x320 cm",
+        "thickness": "20 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte - Naturale"
+        ],
+        "colours": [
+          "Color White",
+          "Color Black"
+        ],
+        "codes": {
+          "Color White": "751210",
+          "Color Black": "751222"
+        },
+        "sizeInch": [
+          "63″x126″"
+        ],
+        "edge": "Natural (pressed)",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/color"
+      }
+    ],
+    "decors": [],
+    "technical": [],
+    "applications": [],
+    "images": [
+      {
+        "file": "raw/images/products/Color White/751210_color.white.matte.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1bacc1a2-0990-4320-afe0-1eee1ce89d59/image/751210_color.white.matte.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/color",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/color",
+        "kind": "swatch",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Color color white 160X320 matte - 751210",
+        "codes": [
+          "751210"
+        ]
+      },
+      {
+        "file": "raw/images/products/Color Black/751222_color.black.matte__516585de.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/516585de-37a6-4fe2-974c-b7d93d7c8499/image/751222_color.black.matte.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/color",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/color",
+        "kind": "swatch",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Color color black 160X320 matte - 751222"
+      },
+      {
+        "file": "raw/images/products/Solid Black/791731_Solid Black.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9097f33c-27ce-4699-a391-ca678b2568d9/image/791731_Solid%20Black.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/color",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/color",
+        "kind": "swatch",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "791731",
+        "codes": [
+          "791731"
+        ]
+      },
+      {
+        "file": "raw/images/products/Color White/751211_color.white.matte.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/cc2db5ae-8aa8-4e36-a3e0-0ba93da769e6/image/751211_color.white.matte.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/color",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/color",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Color Color White 160X320 Matte 751211",
+        "codes": [
+          "751211"
+        ]
+      },
+      {
+        "file": "raw/images/products/Color White/751212_color.white.matte__45d5907c.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/45d5907c-5fd2-42ee-85cd-b4ef6ee1c222/image/751212_color.white.matte.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/color",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/color",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Color Color White 160X320 Matte 751212",
+        "codes": [
+          "751212"
+        ]
+      },
+      {
+        "file": "raw/images/products/Color Black/751223_color.black.matte__532a16e4.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/532a16e4-dc51-4486-a696-27d89fa049ec/image/751223_color.black.matte.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/color",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/color",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Color Color Black 160X320 Matte 751223",
+        "codes": [
+          "751223"
+        ]
+      },
+      {
+        "file": "raw/images/products/Color Black/751224_color.black.matte__3b5a90fa.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3b5a90fa-1a95-46db-9f26-cd6913c3b1eb/image/751224_color.black.matte.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/color",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/color",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Color Color Black 160X320 Matte 751224",
+        "codes": [
+          "751224"
+        ]
+      },
+      {
+        "file": "raw/images/products/Color Black/751222_color.black.matte__aa2967a8.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/aa2967a8-d7a8-4417-a91c-48af582cbdad/image/751222_color.black.matte.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/color",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/color",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Color Color Black 160X320 Matte 751222",
+        "codes": [
+          "751222"
+        ]
+      },
+      {
+        "file": "raw/images/settings/1835_010.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f694a4c8-b59c-428d-8659-50f74e286b5f/image/1835_010.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/color",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/color",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM stone - Color - 12",
+        "note": "the page's cover photograph, at the head of the page",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "COLOR WHITE MATTE STU.12MM SU 160X320",
+            "description": "Color White",
+            "surface": "Matte - Naturale",
+            "code": "751212"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/colorsolid_black-5386.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c374231c-3c67-432c-97e3-89b221701dcd/image/colorsolid_black-5386.tif",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/color",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/color",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM stone - Color - 18 - Solid Black",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "COLOR SOLID BLACK  STU LEA 160X320SU12MM",
+            "description": "Solid Black",
+            "surface": "Matte Leather",
+            "code": "791731"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/colorsolid_black-5374.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2adf13bf-152c-4d3b-95a0-f02c9f1e157a/image/colorsolid_black-5374.tif",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/color",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/color",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM stone - Color - 19 - Solid Black",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "COLOR SOLID BLACK  STU LEA 160X320SU12MM",
+            "description": "Solid Black",
+            "surface": "Matte Leather",
+            "code": "791731"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/colorsolid_black-5381.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d365be1c-52b3-4d84-98ab-479265d629dd/image/colorsolid_black-5381.tif",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/color",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/color",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM stone - Color - 16 - Solid Black",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "COLOR SOLID BLACK  STU LEA 160X320SU12MM",
+            "description": "Solid Black",
+            "surface": "Matte Leather",
+            "code": "791731"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/colorsolid_black-5383.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/0dba70f5-30b7-44ab-9f9d-478e0d4804a1/image/colorsolid_black-5383.tif",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/color",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/color",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM stone - Color - 17 - Solid Black",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "COLOR SOLID BLACK  STU LEA 160X320SU12MM",
+            "description": "Solid Black",
+            "surface": "Matte Leather",
+            "code": "791731"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/1835_008.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1deabc32-c683-4e0c-bebd-a8af03b33375/image/1835_008.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/color",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/color",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM stone - Color - 10",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "COLOR BLACK MATTE STU.12MM SU 160X320",
+            "description": "Color Black",
+            "surface": "Matte - Naturale",
+            "code": "751224"
+          },
+          {
+            "kind": "tile",
+            "name": "COLOR WHITE MATTE STU.12MM SU 160X320",
+            "description": "Color White",
+            "surface": "Matte - Naturale",
+            "code": "751212"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/1835_012.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2a7bfebe-8304-438b-ac8d-af405ffb55b4/image/1835_012.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/color",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/color",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM stone - Color - 14",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "COLOR WHITE MATTE STU.12MM SU 160X320",
+            "description": "Color White",
+            "surface": "Matte - Naturale",
+            "code": "751212"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/1835_013.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/0cb21768-7a57-44fc-8ac8-5073b66a69ea/image/1835_013.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/color",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/color",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM stone - Color - 15",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "COLOR WHITE MATTE STU.12MM SU 160X320",
+            "description": "Color White",
+            "surface": "Matte - Naturale",
+            "code": "751212"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/1835_014.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/747dba79-9085-437d-bba3-54598dfaa2c2/image/1835_014.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/color",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/color",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Color - ambientata 14",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "COLOR BLACK MATTE STU.12MM SU 160X320",
+            "description": "Color Black",
+            "surface": "Matte - Naturale",
+            "code": "751224"
+          },
+          {
+            "kind": "tile",
+            "name": "COLOR BLACK MATTE 20MM SU 160X320",
+            "description": "Color Black",
+            "surface": "Matte - Naturale",
+            "code": "751222"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/kbis_2020-7871-HDR.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/0e628492-5911-44b6-a857-9ebb156dbd1c/image/kbis_2020-7871-HDR.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/color",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/color",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM stone - Color - 21 - Black, White",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "COLOR BLACK MATTE STU.12MM SU 160X320",
+            "description": "Color Black",
+            "surface": "Matte - Naturale",
+            "code": "751224"
+          },
+          {
+            "kind": "tile",
+            "name": "COLOR WHITE MATTE STU.12MM SU 160X320",
+            "description": "Color White",
+            "surface": "Matte - Naturale",
+            "code": "751212"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/1835_011.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/195368c6-4435-4f90-8290-26b0197b0ec8/image/1835_011.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/color",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/color",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM stone - Color - 13",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "COLOR WHITE MATTE STU.12MM SU 160X320",
+            "description": "Color White",
+            "surface": "Matte - Naturale",
+            "code": "751212"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/1835_007.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d33bc472-a094-43c3-b6c3-307947eefdb2/image/1835_007.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/color",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/color",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM stone - Color - 08",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "COLOR BLACK MATTE STU.12MM SU 160X320",
+            "description": "Color Black",
+            "surface": "Matte - Naturale",
+            "code": "751224"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/1835_002.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/88847576-150e-4d3f-b99d-cdfb47652298/image/1835_002.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/color",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/color",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM stone - Color - 02",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "COLOR BLACK MATTE STU.12MM SU 160X320",
+            "description": "Color Black",
+            "surface": "Matte - Naturale",
+            "code": "751224"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/1835_005.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2e47706b-433c-4396-bfcd-b794626d9e8e/image/1835_005.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/color",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/color",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM stone - Color - 06",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "COLOR BLACK MATTE STU.12MM SU 160X320",
+            "description": "Color Black",
+            "surface": "Matte - Naturale",
+            "code": "751224"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/1835_003.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/fe1d749d-b0ba-4083-8d8e-5c076f579448/image/1835_003.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/color",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/color",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM stone - Color - 04",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "COLOR BLACK MATTE STU.12MM SU 160X320",
+            "description": "Color Black",
+            "surface": "Matte - Naturale",
+            "code": "751224"
+          },
+          {
+            "kind": "tile",
+            "name": "COLOR WHITE MATTE STU.12MM SU 160X320",
+            "description": "Color White",
+            "surface": "Matte - Naturale",
+            "code": "751212"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/1835_004.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/6d4e8bb3-5d84-4834-9641-880e65aead2e/image/1835_004.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/color",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/color",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Color - ambientata 04",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "COLOR BLACK MATTE STU.12MM SU 160X320",
+            "description": "Color Black",
+            "surface": "Matte - Naturale",
+            "code": "751224"
+          },
+          {
+            "kind": "tile",
+            "name": "COLOR WHITE MATTE STU.12MM SU 160X320",
+            "description": "Color White",
+            "surface": "Matte - Naturale",
+            "code": "751212"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/1835_006.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/fcf7b654-b28b-46ab-bbc2-ea59207e1eeb/image/1835_006.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/color",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/color",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM stone - Color - 07",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "COLOR BLACK MATTE STU.12MM SU 160X320",
+            "description": "Color Black",
+            "surface": "Matte - Naturale",
+            "code": "751224"
+          },
+          {
+            "kind": "tile",
+            "name": "COLOR WHITE MATTE STU.12MM SU 160X320",
+            "description": "Color White",
+            "surface": "Matte - Naturale",
+            "code": "751212"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/page/colorsolid_black-5381_ok.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4bf595ee-6a60-4a90-b289-f3f135a68851/image/colorsolid_black-5381_ok.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/color",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/color",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM stone - Color - 20 - Solid Black",
+        "note": "beside the page's text"
+      }
+    ],
+    "documents": [
+      {
+        "file": "raw/documents/Color.pdf",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/01133f68-48b7-43bf-a673-64945ce5c89f/pdf/Color.pdf",
+        "title": "LEED Color",
+        "kind": "certificate",
+        "pages": 1,
+        "textFile": "raw/documents/text/Color.txt",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/color"
+      }
+    ],
+    "brandLine": "FLORIM stone",
+    "code": "1835",
+    "articles": [
+      {
+        "code": "751210",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Color White",
+        "title": "Color White 160x320 cm - Matte Naturale",
+        "name": "COLOR WHITE MATTE 20MM SU 160X320",
+        "description": "Color White",
+        "size": "160x320",
+        "sizeInch": "63″x126″",
+        "thickness": "20",
+        "thicknessInch": "3/4",
+        "surface": "Matte - Naturale",
+        "edge": "Natural (pressed)",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1bacc1a2-0990-4320-afe0-1eee1ce89d59/image/751210_color.white.matte.jpg",
+        "faces": 1
+      },
+      {
+        "code": "751211",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Color White",
+        "title": "Color White 160x320 cm - Matte Naturale",
+        "name": "COLOR WHITE MATTE STU.6MM SU 160X320",
+        "description": "Color White",
+        "size": "160x320",
+        "sizeInch": "63″x126″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - Naturale",
+        "edge": "Natural (pressed)",
+        "productionType": "Porcelain tile with glass fibre mat backing",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/cc2db5ae-8aa8-4e36-a3e0-0ba93da769e6/image/751211_color.white.matte.jpg",
+        "faces": 1
+      },
+      {
+        "code": "751212",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Color White",
+        "title": "Color White 160x320 cm - Matte Naturale",
+        "name": "COLOR WHITE MATTE STU.12MM SU 160X320",
+        "description": "Color White",
+        "size": "160x320",
+        "sizeInch": "63″x126″",
+        "thickness": "12",
+        "thicknessInch": "1/2",
+        "surface": "Matte - Naturale",
+        "edge": "Natural (pressed)",
+        "productionType": "Porcelain tile with glass fibre mat backing",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/45d5907c-5fd2-42ee-85cd-b4ef6ee1c222/image/751212_color.white.matte.jpg",
+        "faces": 2
+      },
+      {
+        "code": "751223",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Color Black",
+        "title": "Color Black 160x320 cm - Matte Naturale",
+        "name": "COLOR BLACK MATTE STU.6MM SU 160X320",
+        "description": "Color Black",
+        "size": "160x320",
+        "sizeInch": "63″x126″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - Naturale",
+        "edge": "Natural (pressed)",
+        "productionType": "Porcelain tile with glass fibre mat backing",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/532a16e4-dc51-4486-a696-27d89fa049ec/image/751223_color.black.matte.jpg",
+        "faces": 2
+      },
+      {
+        "code": "751224",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Color Black",
+        "title": "Color Black 160x320 cm - Matte Naturale",
+        "name": "COLOR BLACK MATTE STU.12MM SU 160X320",
+        "description": "Color Black",
+        "size": "160x320",
+        "sizeInch": "63″x126″",
+        "thickness": "12",
+        "thicknessInch": "1/2",
+        "surface": "Matte - Naturale",
+        "edge": "Natural (pressed)",
+        "productionType": "Porcelain tile with glass fibre mat backing",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3b5a90fa-1a95-46db-9f26-cd6913c3b1eb/image/751224_color.black.matte.jpg",
+        "faces": 2
+      },
+      {
+        "code": "751222",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Color Black",
+        "title": "Color Black 160x320 cm - Matte Naturale",
+        "name": "COLOR BLACK MATTE 20MM SU 160X320",
+        "description": "Color Black",
+        "size": "160x320",
+        "sizeInch": "63″x126″",
+        "thickness": "20",
+        "thicknessInch": "3/4",
+        "surface": "Matte - Naturale",
+        "edge": "Natural (pressed)",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/aa2967a8-d7a8-4417-a91c-48af582cbdad/image/751222_color.black.matte.jpg",
+        "faces": 2
+      },
+      {
+        "code": "791731",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Solid Black",
+        "title": "Solid Black 160x320 cm - Matte Leather",
+        "name": "COLOR SOLID BLACK  STU LEA 160X320SU12MM",
+        "description": "Solid Black",
+        "size": "160x320",
+        "sizeInch": "63″x126″",
+        "thickness": "12",
+        "thicknessInch": "1/2",
+        "surface": "Matte Leather",
+        "edge": "Natural (pressed)",
+        "productionType": "Porcelain tile with glass fibre mat backing",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9097f33c-27ce-4699-a391-ca678b2568d9/image/791731_Solid%20Black.jpg",
+        "faces": 1
+      }
+    ],
+    "sharedDocuments": [
+      {
+        "title": "FLORIM stone - Catalog",
+        "kind": "catalogue",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ee6f7883-bbea-4938-aee9-d0a47a05b948/pdf/CATALOGO%20florim%20stone%2005_2026%20%281%29.pdf",
+        "saved": "_SHARED/raw/documents/CATALOGO florim stone 05_2026 (1).pdf"
+      },
+      {
+        "title": "Florim Outdoor System (Italian, English)",
+        "kind": "catalogue",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bd11222d-2966-4468-9ed0-8e5c5f27d725/pdf/Florim-outdoor-system.pdf",
+        "saved": "_SHARED/raw/documents/Florim-outdoor-system.pdf"
+      },
+      {
+        "title": "Florim Outdoor System (French, German)",
+        "kind": "catalogue",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/56950fde-49b9-4386-b228-3d0d572caeed/pdf/FR_TED_FLORIM-catalogo%20outdoor%20system_lingue.pdf",
+        "saved": "_SHARED/raw/documents/FR_TED_FLORIM-catalogo outdoor system_lingue.pdf"
+      },
+      {
+        "title": "Florim Outdoor System (English, Spanish)",
+        "kind": "catalogue",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/06b93710-8520-42ab-85ae-0a9e5b46a239/pdf/EN_ES_FLORIM-catalogo%20outdoor%20system_lingue.pdf",
+        "saved": "_SHARED/raw/documents/EN_ES_FLORIM-catalogo outdoor system_lingue.pdf"
+      },
+      {
+        "title": "FLORIM stone - Caratteristiche tecniche",
+        "kind": "document",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/cb402839-2b3d-440e-b00b-ce5db8c084b0/pdf/FLORIM%20stone%20-%20Technical%20features.pdf",
+        "saved": "_SHARED/raw/documents/FLORIM stone - Technical features.pdf"
+      },
+      {
+        "title": "FLORIM - Ceramic materials technical guide",
+        "kind": "document",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/796f9ed7-f029-4257-969f-5ee7b00e13a9/pdf/Guida%20tecnica%20Florim%202022_EN.pdf",
+        "saved": "_SHARED/raw/documents/Guida tecnica Florim 2022_EN.pdf"
+      },
+      {
+        "title": "FLORIM stone - Technical manual",
+        "kind": "document",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/30de3909-889f-472d-9462-83cfe8c66ed9/pdf/Manuale%20FLORIM%20stone%20EN%2009_2024.pdf",
+        "saved": "_SHARED/raw/documents/Manuale FLORIM stone EN 09_2024.pdf"
+      },
+      {
+        "title": "FLORIM stone - Cleaning and maintenance",
+        "kind": "document",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/875c6203-7e13-4e08-ad80-044dc2d3d015/pdf/FLORIM%20stone%20Cleaning%20and%20maintenance.pdf",
+        "saved": "_SHARED/raw/documents/FLORIM stone Cleaning and maintenance.pdf"
+      },
+      {
+        "title": "B Corp Certification",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a35a8d48-089e-4ce0-8187-b29e4a2a90da/pdf/CERTIFICATO%20B%20CORP%20V2%20FLORIM%20SPA%20SB.pdf",
+        "saved": "_SHARED/raw/documents/CERTIFICATO B CORP V2 FLORIM SPA SB.pdf"
+      },
+      {
+        "title": "CAM - Criteri Ambientali Minimi",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1158a1fe-dabf-48f3-896a-9c9db0fea0ba/pdf/TUV-722356615-240709-PUG-M028_signed.pdf",
+        "saved": "_SHARED/raw/documents/TUV-722356615-240709-PUG-M028_signed.pdf"
+      },
+      {
+        "title": "ISO 45001 - Occupational health and safety system",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/addd9ee0-5f80-4a3a-b59a-7d7349c34af5/pdf/ISO45001%20TUV%20FLORIM%20SB%202025.pdf",
+        "saved": "_SHARED/raw/documents/ISO45001 TUV FLORIM SB 2025.pdf"
+      },
+      {
+        "title": "Recycled Content Certification | Florim Magnum",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8eb4718b-3544-4e39-bae9-cf0f8d632706/pdf/Certificato%20Contenuto%20Riciclato%20art%20magg%2020_%20%28magnum%29.pdf",
+        "saved": "_SHARED/raw/documents/Certificato Contenuto Riciclato art magg 20_ (magnum).pdf"
+      },
+      {
+        "title": "ISO 14001 - Environmental management system",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8b2d5cfc-8f4e-4ebe-ab47-bcb1b60330bb/pdf/ISO14001%20TUV%20FLORIM%20SB%202025.pdf",
+        "saved": "_SHARED/raw/documents/ISO14001 TUV FLORIM SB 2025.pdf"
+      },
+      {
+        "title": "EPD Florim Spa SB",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/0fed74e4-e717-400e-a3f6-ad0edbdd5361/pdf/EPD%20Florim%20Spa%20SB%20-%2001.pdf",
+        "saved": null
+      },
+      {
+        "title": "ISO 50001 - Energy management system",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7da6d3c0-ce9c-47c1-887a-95b6ba1c4b0c/pdf/ISO50001%20TUV%20FLORIM%20SB%202026.pdf",
+        "saved": "_SHARED/raw/documents/ISO50001 TUV FLORIM SB 2026.pdf"
+      },
+      {
+        "title": "Florim SGBP",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1a3036ef-8b53-432e-92e4-baf44da08dea/pdf/SGBP%203759%20%5BFlorim%20Ceramiche%20S.p.A%20SB%5D.pdf",
+        "saved": "_SHARED/raw/documents/SGBP 3759 [Florim Ceramiche S.p.A SB].pdf"
+      },
+      {
+        "title": "ISO 9001 - Quality System",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4fc1820f-2347-4a9c-8ccd-1f2e3986e079/pdf/ISO9001%20TUV%20FLORIM%20SB%202025.pdf",
+        "saved": "_SHARED/raw/documents/ISO9001 TUV FLORIM SB 2025.pdf"
+      },
+      {
+        "title": "AEO certification",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/201e2495-a72d-424d-8820-2ac969480726/pdf/aeo.pdf",
+        "saved": "_SHARED/raw/documents/aeo.pdf"
+      },
+      {
+        "title": "ISO 17889-1",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/62ec98ca-de5e-493b-b6fc-3be6123c8510/pdf/TUVIT-SPC-0001.pdf",
+        "saved": "_SHARED/raw/documents/TUVIT-SPC-0001.pdf"
+      },
+      {
+        "title": "Declaration of performance (CE) | FLORIM stone (20 mm) - 001",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/faa79b10-0683-4731-9a32-b5d43e801906/pdf/florimstone-001-en.pdf",
+        "saved": "_SHARED/raw/documents/florimstone-001-en.pdf"
+      },
+      {
+        "title": "Dichiarazione di prestazione (CE) | FLORIM stone (6 mm) - 003",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ebccaeb9-0d58-40ad-88b7-128d5356c1f2/pdf/florimstone-003-it.pdf",
+        "saved": "_SHARED/raw/documents/florimstone-003-it.pdf"
+      },
+      {
+        "title": "Declaration of performance (CE) | FLORIM stone (6 mm) - 003",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2e15ebdf-725a-43b6-8124-51fb24d29908/pdf/florimstone-003-en.pdf",
+        "saved": "_SHARED/raw/documents/florimstone-003-en.pdf"
+      },
+      {
+        "title": "Dichiarazione di prestazione (CE) | FLORIM stone (20 mm) - 001",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e840d3eb-55b9-4998-b2b8-19eb41dc21a4/pdf/florimstone-001-it.pdf",
+        "saved": "_SHARED/raw/documents/florimstone-001-it.pdf"
+      },
+      {
+        "title": "IMO MED USCG – Certification for marine use",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bed6c2c9-1466-487b-bdf0-e2aa22522c18/pdf/Certificato%20RINA.pdf",
+        "saved": "_SHARED/raw/documents/Certificato RINA.pdf"
+      }
+    ],
+    "webLinks": [
+      {
+        "kind": "certification",
+        "title": "Greenguard FLORIM stone",
+        "url": "https://spot.ul.com/main-app/products/catalog/?filter=Manufacturer%20/%20Brands:Florim%20stone&sort=name&order=asc"
+      },
+      {
+        "kind": "certification",
+        "title": "NSF",
+        "url": "https://info.nsf.org/Certified/Food/Listings.asp?Company=C0384860&Standard=051"
+      }
+    ],
+    "awards": [
+      {
+        "name": "Green Good design",
+        "logo": "https://www.florim.com/media/filer_public/e5/50/e5505117-ecc9-44d5-914c-43492e6f03bb/premio-green-good-design.jpg"
+      },
+      {
+        "name": "Certificazione contenuto riciclato",
+        "logo": "https://www.florim.com/media/filer_public/f7/25/f7256242-41b0-4f2d-9336-b5a14978356c/bureau-veritas-logo_1.png"
+      }
+    ],
+    "videos": [
+      {
+        "where": "gallery",
+        "title": "Video FLORIM stone - novità 2026",
+        "url": "https://youtu.be/_iGYJ9CRq3E"
+      }
+    ]
+  },
+  "products": [],
+  "notes": [
+    "Read on 2026-12-06 by /home/claude/florim/tools/build_florim.py from the collection page saved by the scraping session (raw/next.json, the page's embedded data `props.pageProps.item`, scrape 01a24c2f-eb38-767e-ae9b-cb572a199c02; page.md for the size table's column order and the thickness list), the scraping session's index of saved files (downloads-saved.jsonl) and the collection's own PDFs; nothing typed.",
+    "Names as printed: the colours as the colour list prints them (with their underscores where Florim writes them so); a size row is the page data's formatoPulito with «cm», as the articles' titles print it, and its thickness the page data's spessore with «mm», as the page's thickness list prints it; a decor or special piece's name is its title as printed (titoloProdottoPreferiti).",
+    "Size rows: one per size, thickness, surface, edge and production type, each colour's code as the page data prints it. Decors and special pieces: one row per article, grouped by the family the page prints them under; collection.articles keeps every article as printed.",
+    "Photographs: the first photograph of each article (the one the scraping session saved: «one photograph per article»), each colour card's photograph, and every setting photograph (the cover, the gallery, the pictures beside the text). Pixel sizes are left to the digest, which measures the files. A file saved once under another collection (the special pieces' drawings) is named at this collection's planned path; place_files.py copies it there.",
+    "Documents: the collection's own files (its catalogue, its technical features sheet, its certificates); the documents Florim prints for its whole range or design line are listed in collection.sharedDocuments and are neither sources nor downloads."
+  ]
+}

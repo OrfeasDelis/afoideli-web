@@ -1,0 +1,129 @@
+{
+  "id": "florim-eccentric-luxe-charm",
+  "slug": "florim-eccentric-luxe-charm",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Eccentric Luxe - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/ECCENTRIC-LUXE/raw/documents/Cat_Eccentric Luxe.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bb8f04df-95d7-4be0-a5c5-ab5c1644f7ed/pdf/Cat_Eccentric%20Luxe.pdf",
+      "page": "PDF pages 9, 27",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, ECCENTRIC LUXE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/ECCENTRIC-LUXE/raw/documents/2405 - ECCENTRIC LUXE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e9a12c15-cb08-4dcd-9950-af5c3d0b7ba9/pdf/2405%20-%20ECCENTRIC%20LUXE%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Eccentric Luxe 9mm, certificate (PDF)",
+      "file": "scraping/FLORIM/ECCENTRIC-LUXE/raw/documents/LEED Eccentric Luxe (9mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/70c3e765-bbba-41c5-9044-a265c58cc72f/pdf/LEED%20Eccentric%20Luxe%20%289mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Eccentric Luxe 6mm, certificate (PDF)",
+      "file": "scraping/FLORIM/ECCENTRIC-LUXE/raw/documents/LEED Eccentric Luxe (6mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2d334b80-9653-4796-bb95-4635d9613d7a/pdf/LEED%20Eccentric%20Luxe%20%286mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/eccentric-luxe",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Its rows name no colour of the collection: each finish is named by the variant its row prints («Charm»). The rows of «Charm» print no colour of the collection as the colour list writes it: each title names its row by «Charm» (collection page data, e.g. «Charm - Glossy», code 779338).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Charm",
+  "brand": "florim",
+  "collection": "florim-eccentric-luxe",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "26x26",
+      "thickness": 6,
+      "codes": {
+        "charm": "779338"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "charm",
+      "name": "Charm",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "779338",
+        "en": "779338"
+      },
+      "image": 0
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "26x26"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-eccentric-luxe-charm/779338.webp",
+      "width": 1596,
+      "height": 1600,
+      "alt": {
+        "el": "Charm Charm, διακοσμητικό",
+        "en": "Charm Charm, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-eccentric-luxe-charm/779338.webp",
+      "width": 1596,
+      "height": 1600,
+      "alt": {
+        "el": "Charm Charm, διακοσμητικό",
+        "en": "Charm Charm, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

@@ -1,0 +1,220 @@
+{
+  "id": "florim-natural-stone-modulo-listello-sfalsato",
+  "slug": "florim-natural-stone-modulo-listello-sfalsato",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Natural Stone - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/NATURAL-STONE/raw/documents/cat_natural_stone.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/dc7a2abb-af75-4b65-96d0-9581f2c66d4f/pdf/cat_natural_stone.pdf",
+      "page": "PDF pages 6, 10, 49",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, NATURAL STONE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/NATURAL-STONE/raw/documents/2085 - NATURAL STONE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/64203b07-aeb6-49bb-adc7-2d680365233b/pdf/2085%20-%20NATURAL%20STONE%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Natural Stone, certificate (PDF)",
+      "file": "scraping/FLORIM/NATURAL-STONE/raw/documents/Natural Stone.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3beea889-3605-419b-a108-036b0337723e/pdf/Natural%20Stone.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Natural Stone Outdoor (20mm), certificate (PDF)",
+      "file": "scraping/FLORIM/NATURAL-STONE/raw/documents/Natural Stone (20 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/019fd01a-7829-4449-b00a-80df48e798d5/pdf/Natural%20Stone%20%2820%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/natural-stone",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Modulo listello sfalsato",
+  "brand": "florim",
+  "collection": "florim-natural-stone",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "21x40",
+      "thickness": 9,
+      "codes": {
+        "coal": "753117",
+        "cream": "753114",
+        "fossil": "753115",
+        "mineral": "753116",
+        "white": "753112"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "coal",
+      "name": "Coal",
+      "swatch": "/media/florim/natural-stone/752013-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "753117",
+        "en": "753117"
+      },
+      "image": 0
+    },
+    {
+      "id": "cream",
+      "name": "Cream",
+      "swatch": "/media/florim/natural-stone/753003-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "753114",
+        "en": "753114"
+      },
+      "image": 1
+    },
+    {
+      "id": "fossil",
+      "name": "Fossil",
+      "swatch": "/media/florim/natural-stone/752011-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "753115",
+        "en": "753115"
+      },
+      "image": 2
+    },
+    {
+      "id": "mineral",
+      "name": "Mineral",
+      "swatch": "/media/florim/natural-stone/752012-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "753116",
+        "en": "753116"
+      },
+      "image": 3
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "swatch": "/media/florim/natural-stone/752010-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "753112",
+        "en": "753112"
+      },
+      "image": 4
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "21x40"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-natural-stone-modulo-listello-sfalsato/753117.webp",
+      "width": 1600,
+      "height": 593,
+      "alt": {
+        "el": "Modulo listello sfalsato Coal, διακοσμητικό",
+        "en": "Modulo listello sfalsato Coal, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-natural-stone-modulo-listello-sfalsato/753114.webp",
+      "width": 1600,
+      "height": 593,
+      "alt": {
+        "el": "Modulo listello sfalsato Cream, διακοσμητικό",
+        "en": "Modulo listello sfalsato Cream, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-natural-stone-modulo-listello-sfalsato/753115.webp",
+      "width": 1600,
+      "height": 593,
+      "alt": {
+        "el": "Modulo listello sfalsato Fossil, διακοσμητικό",
+        "en": "Modulo listello sfalsato Fossil, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-natural-stone-modulo-listello-sfalsato/753116.webp",
+      "width": 1600,
+      "height": 593,
+      "alt": {
+        "el": "Modulo listello sfalsato Mineral, διακοσμητικό",
+        "en": "Modulo listello sfalsato Mineral, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-natural-stone-modulo-listello-sfalsato/753112.webp",
+      "width": 1600,
+      "height": 593,
+      "alt": {
+        "el": "Modulo listello sfalsato White, διακοσμητικό",
+        "en": "Modulo listello sfalsato White, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-natural-stone-modulo-listello-sfalsato/753117.webp",
+      "width": 1600,
+      "height": 593,
+      "alt": {
+        "el": "Modulo listello sfalsato Coal, διακοσμητικό",
+        "en": "Modulo listello sfalsato Coal, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

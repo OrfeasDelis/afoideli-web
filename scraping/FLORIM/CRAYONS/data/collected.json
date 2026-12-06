@@ -1,0 +1,1768 @@
+{
+  "retrieved": "2026-12-06",
+  "brand": {
+    "name": "FLORIM",
+    "site": "https://www.florim.com",
+    "about": null,
+    "sourceUrl": "https://www.florim.com/en/products/all-collections/crayons"
+  },
+  "collection": {
+    "name": "Crayons",
+    "category": "tiles",
+    "pageUrl": "https://www.florim.com/en/products/all-collections/crayons",
+    "designer": null,
+    "intro": [
+      {
+        "lang": "en",
+        "text": "1950s soft pastel shades",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/crayons"
+      },
+      {
+        "lang": "en",
+        "text": "Color and design through the characteristic fresh and functional approach of Contemporary Design.",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/crayons"
+      },
+      {
+        "lang": "en",
+        "text": "Crayons bring to mind the soft and colorful style of the fifties, which today is increasingly used as a reference in many furnishings and home accessories. Lamps, tables, armchairs, and appliances are characterized by a distinctive retro design that combines bright or pastel colors with the latest technologies.",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/crayons"
+      },
+      {
+        "lang": "en",
+        "text": "Many pastel shades, designed to create lively and balanced compositions, harmonize with each other and with the context. They range from the dusty tones of the fifties-inspired taupe, hazelnut, pink, faded yellow, and sky blue to the more pronounced shades of dusty gray and moss green, all perfect for creating spaces with a retro style and a contemporary character.",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/crayons"
+      }
+    ],
+    "features": [
+      {
+        "lang": "en",
+        "text": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats.",
+        "sourceUrl": "2230 - CRAYONS - Technical Features.pdf#page=1"
+      }
+    ],
+    "colours": [
+      {
+        "name": "Milk",
+        "code": null,
+        "swatch": "raw/images/products/Milk/767798.jpg",
+        "group": "Base",
+        "colourPage": "https://www.florim.com/en/products/all-collections/crayons/milk",
+        "previewTitle": "Crayons Milk 120X120 Naturale - 767798",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/crayons"
+      },
+      {
+        "name": "Buttercream",
+        "code": null,
+        "swatch": "raw/images/products/Buttercream/767251.jpg",
+        "group": "Base",
+        "colourPage": "https://www.florim.com/en/products/all-collections/crayons/buttercream",
+        "previewTitle": "Crayons Buttercream 120X120 Naturale - 767251",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/crayons"
+      },
+      {
+        "name": "Primrose",
+        "code": null,
+        "swatch": "raw/images/products/Primrose/767250.jpg",
+        "group": "Base",
+        "colourPage": "https://www.florim.com/en/products/all-collections/crayons/primrose",
+        "previewTitle": "Crayons Primrose 120X120 Naturale - 767250",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/crayons"
+      },
+      {
+        "name": "Skyline",
+        "code": null,
+        "swatch": "raw/images/products/Skyline/767252.jpg",
+        "group": "Base",
+        "colourPage": "https://www.florim.com/en/products/all-collections/crayons/skyline",
+        "previewTitle": "Crayons Skyline 120X120 Naturale - 767252",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/crayons"
+      },
+      {
+        "name": "Old Lace",
+        "code": null,
+        "swatch": "raw/images/products/Old Lace/767249.jpg",
+        "group": "Base",
+        "colourPage": "https://www.florim.com/en/products/all-collections/crayons/old-lace",
+        "previewTitle": "Crayons Old Lace 120X120 Naturale - 767249",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/crayons"
+      },
+      {
+        "name": "Moss",
+        "code": null,
+        "swatch": "raw/images/products/Moss/767254.jpg",
+        "group": "Base",
+        "colourPage": "https://www.florim.com/en/products/all-collections/crayons/moss",
+        "previewTitle": "Crayons Moss 120X120 Naturale - 767254",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/crayons"
+      },
+      {
+        "name": "Hazelnut",
+        "code": null,
+        "swatch": "raw/images/products/Hazelnut/767248.jpg",
+        "group": "Base",
+        "colourPage": "https://www.florim.com/en/products/all-collections/crayons/hazelnut",
+        "previewTitle": "Crayons Hazelnut 120X120 Naturale - 767248",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/crayons"
+      },
+      {
+        "name": "Mist",
+        "code": null,
+        "swatch": "raw/images/products/Mist/767253.jpg",
+        "group": "Base",
+        "colourPage": "https://www.florim.com/en/products/all-collections/crayons/mist",
+        "previewTitle": "Crayons MIST 120X120 Naturale - 767253",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/crayons"
+      }
+    ],
+    "surfaces": [
+      {
+        "name": "Matte - R9",
+        "description": null,
+        "swatch": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/crayons"
+      }
+    ],
+    "sizes": [
+      {
+        "name": null,
+        "size": "120x240 cm",
+        "thickness": "6 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte - R9"
+        ],
+        "colours": [
+          "Milk",
+          "Buttercream",
+          "Primrose",
+          "Skyline",
+          "Old Lace",
+          "Moss",
+          "Hazelnut",
+          "Mist"
+        ],
+        "codes": {
+          "Milk": "767797",
+          "Buttercream": "767237",
+          "Primrose": "767236",
+          "Skyline": "767238",
+          "Old Lace": "767235",
+          "Moss": "767240",
+          "Hazelnut": "767234",
+          "Mist": "767239"
+        },
+        "sizeInch": [
+          "47¹⁄₄″x94¹⁄₂″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/crayons"
+      },
+      {
+        "name": null,
+        "size": "120x120 cm",
+        "thickness": "6 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte - R9"
+        ],
+        "colours": [
+          "Milk",
+          "Buttercream",
+          "Primrose",
+          "Skyline",
+          "Old Lace",
+          "Moss",
+          "Hazelnut",
+          "Mist"
+        ],
+        "codes": {
+          "Milk": "767798",
+          "Buttercream": "767251",
+          "Primrose": "767250",
+          "Skyline": "767252",
+          "Old Lace": "767249",
+          "Moss": "767254",
+          "Hazelnut": "767248",
+          "Mist": "767253"
+        },
+        "sizeInch": [
+          "47¹⁄₄″x47¹⁄₄″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/crayons"
+      },
+      {
+        "name": null,
+        "size": "60x120 cm",
+        "thickness": "6 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte - R9"
+        ],
+        "colours": [
+          "Milk",
+          "Buttercream",
+          "Primrose",
+          "Skyline",
+          "Old Lace",
+          "Moss",
+          "Hazelnut",
+          "Mist"
+        ],
+        "codes": {
+          "Milk": "767799",
+          "Buttercream": "767265",
+          "Primrose": "767264",
+          "Skyline": "767266",
+          "Old Lace": "767263",
+          "Moss": "767268",
+          "Hazelnut": "767262",
+          "Mist": "767267"
+        },
+        "sizeInch": [
+          "23⁵⁄₈″x47¹⁄₄″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/crayons"
+      }
+    ],
+    "decors": [],
+    "technical": [
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Lenght and with: deviation of the average size for each tile from the work size",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 1 mm",
+        "value": "± 0,15%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2230 - CRAYONS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Thickness: deviation of the average thickness of each tile form the work size thickness",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 5%",
+        "requirementMm": "± 0,5 mm",
+        "value": "± 5%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2230 - CRAYONS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Straightness: maximum deviation to the corresonding work sizes",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 0,8 mm",
+        "value": "± 0,10%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2230 - CRAYONS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 1,5 mm",
+        "value": "± 0,20%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2230 - CRAYONS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,4%",
+        "requirementMm": "± 1,8 mm",
+        "value": "0,20%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2230 - CRAYONS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Surface quality",
+        "class": null,
+        "requirement": "A minimun of 95% of the tiles are to be free from visible defects",
+        "requirementMm": null,
+        "value": "Compliant",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2230 - CRAYONS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Water absorption, percent mass fraction",
+        "class": null,
+        "requirement": "≤ 0,5%",
+        "requirementMm": null,
+        "value": "Average value 0,08%",
+        "norm": "ISO 10545-3",
+        "sourceUrl": "2230 - CRAYONS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Breaking strength in N (thickness < 7.5 mm)",
+        "class": null,
+        "requirement": "≥ 700",
+        "requirementMm": null,
+        "value": "Average value 1350 N",
+        "norm": "ISO 10545-4",
+        "sourceUrl": "2230 - CRAYONS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Bending strength in N/mm2",
+        "class": null,
+        "requirement": "≥ 35",
+        "requirementMm": null,
+        "value": "Average value 52 N/mm2",
+        "norm": "ISO 10545-4",
+        "sourceUrl": "2230 - CRAYONS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Resistance to deep abrasion",
+        "class": null,
+        "requirement": "≤ 175 mm3",
+        "requirementMm": null,
+        "value": "Average value 140 mm3",
+        "norm": "ISO 10545-6",
+        "sourceUrl": "2230 - CRAYONS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Thermal shock resistance",
+        "class": null,
+        "requirement": "Available testing method",
+        "requirementMm": null,
+        "value": "Resistant",
+        "norm": "ISO 10545-9",
+        "sourceUrl": "2230 - CRAYONS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Resistance to staining",
+        "class": null,
+        "requirement": "Available testing method",
+        "requirementMm": null,
+        "value": "Class 5",
+        "norm": "ISO 10545-14",
+        "sourceUrl": "2230 - CRAYONS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Resistance to low concentrations of acids and alkali",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "LA",
+        "norm": "ISO 10545-13",
+        "sourceUrl": "2230 - CRAYONS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Resistance to household chemicals and swimming pool salts",
+        "class": null,
+        "requirement": "Minimum class B",
+        "requirementMm": null,
+        "value": "A",
+        "norm": "ISO 10545-13",
+        "sourceUrl": "2230 - CRAYONS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Frost resistance",
+        "class": null,
+        "requirement": "Required",
+        "requirementMm": null,
+        "value": "Resistant",
+        "norm": "ISO 10545-12",
+        "sourceUrl": "2230 - CRAYONS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Release of hazardous substances",
+        "class": null,
+        "requirement": "Declared value for GL surfaces intended for countertop applications",
+        "requirementMm": null,
+        "value": "Compliant",
+        "norm": "DM 1-2-2007 Reg. CE 1935-2004",
+        "sourceUrl": "2230 - CRAYONS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Dynamic coefficient of friction",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "> 0,40",
+        "norm": "METODO BCRA",
+        "sourceUrl": "2230 - CRAYONS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "6 mm",
+        "column": "MATTE",
+        "label": "Shod ramp slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "R9 (6° < α ≤ 10°)",
+        "norm": "DIN EN 16165 ANNEX B",
+        "sourceUrl": "2230 - CRAYONS - Technical Features.pdf#page=1"
+      }
+    ],
+    "applications": [
+      {
+        "text": "wall (catalogue captions, PDF pages 7, 9, 11, 15, 17, 19, 21, 23, 25, 27, 29, 31 and 33)",
+        "sourceUrl": "Cat_Crayons.pdf#page=7"
+      },
+      {
+        "text": "floor (catalogue captions, PDF pages 9, 11, 13, 21 and 31)",
+        "sourceUrl": "Cat_Crayons.pdf#page=9"
+      }
+    ],
+    "images": [
+      {
+        "file": "raw/images/products/Milk/767798.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/da6c82ae-ab08-481d-8f39-8bdff2dc3015/image/767798.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "kind": "swatch",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Crayons Milk 120X120 Naturale - 767798",
+        "codes": [
+          "767798"
+        ]
+      },
+      {
+        "file": "raw/images/products/Buttercream/767251.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/46309265-8667-43c6-8cc0-90dcfec1eb74/image/767251.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "kind": "swatch",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Crayons Buttercream 120X120 Naturale - 767251",
+        "codes": [
+          "767251"
+        ]
+      },
+      {
+        "file": "raw/images/products/Primrose/767250.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/56071f87-2390-46dd-838b-dde63405916c/image/767250.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "kind": "swatch",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Crayons Primrose 120X120 Naturale - 767250",
+        "codes": [
+          "767250"
+        ]
+      },
+      {
+        "file": "raw/images/products/Skyline/767252.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/70f17c1c-cccb-47be-bd99-20fa16218f05/image/767252.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "kind": "swatch",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Crayons Skyline 120X120 Naturale - 767252",
+        "codes": [
+          "767252"
+        ]
+      },
+      {
+        "file": "raw/images/products/Old Lace/767249.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/afba8b22-ac8e-4d10-8789-6fa5f0521847/image/767249.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "kind": "swatch",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Crayons Old Lace 120X120 Naturale - 767249",
+        "codes": [
+          "767249"
+        ]
+      },
+      {
+        "file": "raw/images/products/Moss/767254.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/45001005-e0fc-4c18-90ca-0c20b43b38e7/image/767254.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "kind": "swatch",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Crayons Moss 120X120 Naturale - 767254",
+        "codes": [
+          "767254"
+        ]
+      },
+      {
+        "file": "raw/images/products/Hazelnut/767248.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ced3baf8-c6c4-4b32-a783-66036fae883e/image/767248.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "kind": "swatch",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Crayons Hazelnut 120X120 Naturale - 767248",
+        "codes": [
+          "767248"
+        ]
+      },
+      {
+        "file": "raw/images/products/Mist/767253.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/181db32b-3264-474c-ba34-20ce4ab3283e/image/767253.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "kind": "swatch",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Crayons MIST 120X120 Naturale - 767253",
+        "codes": [
+          "767253"
+        ]
+      },
+      {
+        "file": "raw/images/products/Milk/767797.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9f153723-a8ac-4fe6-b51a-b44ca55f1aa9/image/767797.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Crayons Milk 120X240 Naturale 767797",
+        "codes": [
+          "767797"
+        ]
+      },
+      {
+        "file": "raw/images/products/Milk/767799.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/cf91c5ea-d619-4acc-8166-ebffa0fbe12a/image/767799.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Crayons Milk 60X120 Naturale - 767799",
+        "codes": [
+          "767799"
+        ]
+      },
+      {
+        "file": "raw/images/products/Buttercream/767265.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/5e0b3164-78f7-44b6-b60a-cf26bcc95891/image/767265.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Crayons Buttercream 60X120 Naturale - 767265",
+        "codes": [
+          "767265"
+        ]
+      },
+      {
+        "file": "raw/images/products/Buttercream/767237.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e8a75fad-3ec4-4cb6-acb1-2a599ee882f5/image/767237.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Crayons Buttercream 120X240 Naturale 767237",
+        "codes": [
+          "767237"
+        ]
+      },
+      {
+        "file": "raw/images/products/Primrose/767264.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c27ffb94-b741-4596-acfc-d7a55572b2b0/image/767264.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Crayons Primrose 60X120 Naturale - 767264",
+        "codes": [
+          "767264"
+        ]
+      },
+      {
+        "file": "raw/images/products/Primrose/767236.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/94b987db-2ff9-4e3f-8209-318bc2017478/image/767236.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Crayons Primrose 120X240 Naturale 767236",
+        "codes": [
+          "767236"
+        ]
+      },
+      {
+        "file": "raw/images/products/Skyline/767238.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/672305dd-71d4-4697-81fa-1fd75928c975/image/767238.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Crayons Skyline 120X240 Naturale 767238",
+        "codes": [
+          "767238"
+        ]
+      },
+      {
+        "file": "raw/images/products/Skyline/767266.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4cbbbc01-2340-4420-bca9-93c7c5a0287b/image/767266.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Crayons Skyline 60X120 Naturale - 767266",
+        "codes": [
+          "767266"
+        ]
+      },
+      {
+        "file": "raw/images/products/Old Lace/767235.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1ff7bf54-fccb-4cb6-af40-e403aff26f28/image/767235.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Crayons Old Lace 120X240 Naturale 767235",
+        "codes": [
+          "767235"
+        ]
+      },
+      {
+        "file": "raw/images/products/Old Lace/767263.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/64383bb5-a9ab-43ad-9877-085be3c4a031/image/767263.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Crayons Old Lace 60X120 Naturale - 767263",
+        "codes": [
+          "767263"
+        ]
+      },
+      {
+        "file": "raw/images/products/Moss/767268.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c27aa623-5b9f-4f43-a61d-067e9aba6306/image/767268.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Crayons Moss 60X120 Naturale - 767268",
+        "codes": [
+          "767268"
+        ]
+      },
+      {
+        "file": "raw/images/products/Moss/767240.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/509c71f2-7657-4739-b780-f5b45660e5ea/image/767240.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Crayons Moss 120X240 Naturale 767240",
+        "codes": [
+          "767240"
+        ]
+      },
+      {
+        "file": "raw/images/products/Hazelnut/767262.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d1852825-cb57-442e-ab50-2c1160b06b3c/image/767262.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Crayons Hazelnut 60X120 Naturale - 767262",
+        "codes": [
+          "767262"
+        ]
+      },
+      {
+        "file": "raw/images/products/Hazelnut/767234.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9ce3e908-88bc-4c76-9144-c44ef8dae3bf/image/767234.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Crayons Hazelnut 120X240 Naturale 767234",
+        "codes": [
+          "767234"
+        ]
+      },
+      {
+        "file": "raw/images/products/Mist/767267.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/5939cbc1-d2a3-4203-8212-ac6cc5db2fb3/image/767267.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Crayons MIST 60X120 Naturale - 767267",
+        "codes": [
+          "767267"
+        ]
+      },
+      {
+        "file": "raw/images/products/Mist/767239.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/02853b4c-6705-4f53-970e-84213ba921d2/image/767239.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Crayons Mist 120X240 Naturale 767239",
+        "codes": [
+          "767239"
+        ]
+      },
+      {
+        "file": "raw/images/settings/2230_001.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/dc7de354-5c64-434b-84da-177017f357fe/image/2230_001.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Crayons - ambientata 01",
+        "note": "the page's cover photograph, at the head of the page",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "CRAYONS CERIM PRIMROSE NAT 6MM 120X240R",
+            "description": "Primrose",
+            "surface": "Matte",
+            "code": "767236"
+          },
+          {
+            "kind": "tile",
+            "name": "CRAYONS CERIM MILK NAT 6MM 120X240R",
+            "description": "Milk",
+            "surface": "Matte",
+            "code": "767797"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/2230_003.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/081b83d7-0ec7-4d8b-9556-7c3f7c09014e/image/2230_003.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Crayons - ambientata 03",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "CRAYONS CERIM MOSS NAT 6MM 120X240R",
+            "description": "Moss",
+            "surface": "Matte",
+            "code": "767240"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/2230_004.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7a358378-5c49-4f46-829c-4a19ee2e7f23/image/2230_004.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Crayons - ambientata 04",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "CRAYONS CERIM MOSS NAT 6MM 120X240R",
+            "description": "Moss",
+            "surface": "Matte",
+            "code": "767240"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/2230_005.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/66dcf074-c68f-450e-a5ae-386b6abb62e0/image/2230_005.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Crayons - ambientata 05",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "CRAYONS CERIM MOSS NAT 6MM 120X240R",
+            "description": "Moss",
+            "surface": "Matte",
+            "code": "767240"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/2230_006.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b481bb17-577a-405d-95ff-47a0c1a58b1f/image/2230_006.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Crayons - ambientata 06",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "CRAYONS CERIM OLD LACE NAT 6MM 120X240R",
+            "description": "Old Lace",
+            "surface": "Matte",
+            "code": "767235"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/2230_008.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/86c957a8-74d1-40e3-a404-1c4278102566/image/2230_008.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Crayons - ambientata 16",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "CRAYONS CERIM MIST NAT 6MM 120X240R",
+            "description": "Mist",
+            "surface": "Matte",
+            "code": "767239"
+          },
+          {
+            "kind": "tile",
+            "name": "CRAYONS CERIM BUTTERCRE NAT 6MM 120X240R",
+            "description": "Buttercream",
+            "surface": "Matte",
+            "code": "767237"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/2230_009.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/83ecbfb4-8c42-4cf8-a165-efd27bb680c0/image/2230_009.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM - Crayons - 09",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "CRAYONS CERIM SKYLINE NAT 6MM 120X240R",
+            "description": "Skyline",
+            "surface": "Matte",
+            "code": "767238"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/2230_010.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/573dac69-d349-493d-8ae5-4c2ebd87f7af/image/2230_010.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Crayons - ambientata 10",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "CRAYONS CERIM MOSS NAT 6MM 120X240R",
+            "description": "Moss",
+            "surface": "Matte",
+            "code": "767240"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/2230_011.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c2a65816-1248-49a7-95e9-1c383507a276/image/2230_011.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Crayons - ambientata 11",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "CRAYONS CERIM MOSS NAT 6MM 120X240R",
+            "description": "Moss",
+            "surface": "Matte",
+            "code": "767240"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/2230_012.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1640d15b-1ac6-4bee-8239-b1d94dba1744/image/2230_012.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Crayons - ambientata 12",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "CRAYONS CERIM MIST NAT 6MM 120X240R",
+            "description": "Mist",
+            "surface": "Matte",
+            "code": "767239"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/2230_013.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/80cc5840-6904-4879-9b14-1f1f1486b104/image/2230_013.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Crayons - ambientata 13",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "CRAYONS CERIM SKYLINE NAT 6MM 120X240R",
+            "description": "Skyline",
+            "surface": "Matte",
+            "code": "767238"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/2230_014.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/0c96886e-cf4a-4178-b322-d2cd926b4410/image/2230_014.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Crayons - ambientata 14",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "CRAYONS CERIM HAZELNUT NAT 6MM 120X240R",
+            "description": "Hazelnut",
+            "surface": "Matte",
+            "code": "767234"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/2230_015.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/73803bbb-a531-4567-880f-4bdceda9c612/image/2230_015.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Crayons - ambientata 15",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "CRAYONS CERIM HAZELNUT NAT 6MM 120X240R",
+            "description": "Hazelnut",
+            "surface": "Matte",
+            "code": "767234"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/2230_007.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a37d8729-aa57-41a8-b89c-2daf93e6cbb8/image/2230_007.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Crayons - ambientata 07",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "CRAYONS CERIM OLD LACE NAT 6MM 120X240R",
+            "description": "Old Lace",
+            "surface": "Matte",
+            "code": "767235"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/2230_002.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/76f2a3d6-9135-4fb4-b1ae-195a7b881719/image/2230_002.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/crayons",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Crayons - ambientata 02",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "CRAYONS CERIM PRIMROSE NAT 6MM 120X240R",
+            "description": "Primrose",
+            "surface": "Matte",
+            "code": "767236"
+          },
+          {
+            "kind": "tile",
+            "name": "CRAYONS CERIM MILK NAT 6MM 120X240R",
+            "description": "Milk",
+            "surface": "Matte",
+            "code": "767797"
+          }
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "file": "raw/documents/Cat_Crayons.pdf",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/eb186795-912f-4866-bda2-b1402f7c367b/pdf/Cat_Crayons.pdf",
+        "title": "Crayons - Catalog",
+        "kind": "catalogue",
+        "pages": 47,
+        "textFile": "raw/documents/text/Cat_Crayons.txt",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/crayons"
+      },
+      {
+        "file": "raw/documents/2230 - CRAYONS - Technical Features.pdf",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f58dae73-04ca-4a37-853c-a9638a2811bb/pdf/2230%20-%20CRAYONS%20-%20Technical%20Features.pdf",
+        "title": "CRAYONS - Technical Features",
+        "kind": "technical",
+        "pages": 1,
+        "textFile": "raw/documents/text/2230 - CRAYONS - Technical Features.txt",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/crayons"
+      },
+      {
+        "file": "raw/documents/Crayons (6 mm).pdf",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/90f75fc2-b1f2-4e1a-8ff4-e64c8969efb7/pdf/Crayons%20%286%20mm%29.pdf",
+        "title": "LEED Crayons",
+        "kind": "certificate",
+        "pages": 1,
+        "textFile": "raw/documents/text/Crayons (6 mm).txt",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/crayons"
+      }
+    ],
+    "brandLine": "Contemporary Design",
+    "code": "2230",
+    "articles": [
+      {
+        "code": "767797",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Milk",
+        "title": "Milk 120x240 cm - Matte",
+        "name": "CRAYONS CERIM MILK NAT 6MM 120X240R",
+        "description": "Milk",
+        "size": "120x240",
+        "sizeInch": "47¹⁄₄″x94¹⁄₂″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9f153723-a8ac-4fe6-b51a-b44ca55f1aa9/image/767797.jpg",
+        "faces": 1
+      },
+      {
+        "code": "767799",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Milk",
+        "title": "Milk 60x120 cm - Matte",
+        "name": "CRAYONS CERIM MILK NAT 6MM 60X120R",
+        "description": "Milk",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/cf91c5ea-d619-4acc-8166-ebffa0fbe12a/image/767799.jpg",
+        "faces": 1
+      },
+      {
+        "code": "767798",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Milk",
+        "title": "Milk 120x120 cm - Matte",
+        "name": "CRAYONS CERIM MILK NAT 6MM 120X120R",
+        "description": "Milk",
+        "size": "120x120",
+        "sizeInch": "47¹⁄₄″x47¹⁄₄″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/da6c82ae-ab08-481d-8f39-8bdff2dc3015/image/767798.jpg",
+        "faces": 1
+      },
+      {
+        "code": "767265",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Buttercream",
+        "title": "Buttercream 60x120 cm - Matte",
+        "name": "CRAYONS CERIM BUTTERCRE NAT 6MM 60X120R",
+        "description": "Buttercream",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/5e0b3164-78f7-44b6-b60a-cf26bcc95891/image/767265.jpg",
+        "faces": 1
+      },
+      {
+        "code": "767237",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Buttercream",
+        "title": "Buttercream 120x240 cm - Matte",
+        "name": "CRAYONS CERIM BUTTERCRE NAT 6MM 120X240R",
+        "description": "Buttercream",
+        "size": "120x240",
+        "sizeInch": "47¹⁄₄″x94¹⁄₂″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e8a75fad-3ec4-4cb6-acb1-2a599ee882f5/image/767237.jpg",
+        "faces": 1
+      },
+      {
+        "code": "767251",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Buttercream",
+        "title": "Buttercream 120x120 cm - Matte",
+        "name": "CRAYONS CERIM BUTTERCRE NAT 6MM 120X120R",
+        "description": "Buttercream",
+        "size": "120x120",
+        "sizeInch": "47¹⁄₄″x47¹⁄₄″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/46309265-8667-43c6-8cc0-90dcfec1eb74/image/767251.jpg",
+        "faces": 1
+      },
+      {
+        "code": "767250",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Primrose",
+        "title": "Primrose 120x120 cm - Matte",
+        "name": "CRAYONS CERIM PRIMROSE NAT 6MM 120X120R",
+        "description": "Primrose",
+        "size": "120x120",
+        "sizeInch": "47¹⁄₄″x47¹⁄₄″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/56071f87-2390-46dd-838b-dde63405916c/image/767250.jpg",
+        "faces": 1
+      },
+      {
+        "code": "767264",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Primrose",
+        "title": "Primrose 60x120 cm - Matte",
+        "name": "CRAYONS CERIM PRIMROSE NAT 6MM 60X120R",
+        "description": "Primrose",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c27ffb94-b741-4596-acfc-d7a55572b2b0/image/767264.jpg",
+        "faces": 1
+      },
+      {
+        "code": "767236",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Primrose",
+        "title": "Primrose 120x240 cm - Matte",
+        "name": "CRAYONS CERIM PRIMROSE NAT 6MM 120X240R",
+        "description": "Primrose",
+        "size": "120x240",
+        "sizeInch": "47¹⁄₄″x94¹⁄₂″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/94b987db-2ff9-4e3f-8209-318bc2017478/image/767236.jpg",
+        "faces": 1
+      },
+      {
+        "code": "767252",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Skyline",
+        "title": "Skyline 120x120 cm - Matte",
+        "name": "CRAYONS CERIM SKYLINE NAT 6MM 120X120R",
+        "description": "Skyline",
+        "size": "120x120",
+        "sizeInch": "47¹⁄₄″x47¹⁄₄″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/70f17c1c-cccb-47be-bd99-20fa16218f05/image/767252.jpg",
+        "faces": 1
+      },
+      {
+        "code": "767238",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Skyline",
+        "title": "Skyline 120x240 cm - Matte",
+        "name": "CRAYONS CERIM SKYLINE NAT 6MM 120X240R",
+        "description": "Skyline",
+        "size": "120x240",
+        "sizeInch": "47¹⁄₄″x94¹⁄₂″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/672305dd-71d4-4697-81fa-1fd75928c975/image/767238.jpg",
+        "faces": 1
+      },
+      {
+        "code": "767266",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Skyline",
+        "title": "Skyline 60x120 cm - Matte",
+        "name": "CRAYONS CERIM SKYLINE NAT 6MM 60X120R",
+        "description": "Skyline",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4cbbbc01-2340-4420-bca9-93c7c5a0287b/image/767266.jpg",
+        "faces": 1
+      },
+      {
+        "code": "767235",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Old Lace",
+        "title": "Old Lace 120x240 cm - Matte",
+        "name": "CRAYONS CERIM OLD LACE NAT 6MM 120X240R",
+        "description": "Old Lace",
+        "size": "120x240",
+        "sizeInch": "47¹⁄₄″x94¹⁄₂″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1ff7bf54-fccb-4cb6-af40-e403aff26f28/image/767235.jpg",
+        "faces": 1
+      },
+      {
+        "code": "767249",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Old Lace",
+        "title": "Old Lace 120x120 cm - Matte",
+        "name": "CRAYONS CERIM OLD LACE NAT 6MM 120X120R",
+        "description": "Old Lace",
+        "size": "120x120",
+        "sizeInch": "47¹⁄₄″x47¹⁄₄″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/afba8b22-ac8e-4d10-8789-6fa5f0521847/image/767249.jpg",
+        "faces": 1
+      },
+      {
+        "code": "767263",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Old Lace",
+        "title": "Old Lace 60x120 cm - Matte",
+        "name": "CRAYONS CERIM OLD LACE NAT 6MM 60X120R",
+        "description": "Old Lace",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/64383bb5-a9ab-43ad-9877-085be3c4a031/image/767263.jpg",
+        "faces": 1
+      },
+      {
+        "code": "767268",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Moss",
+        "title": "Moss 60x120 cm - Matte",
+        "name": "CRAYONS CERIM MOSS NAT 6MM 60X120R",
+        "description": "Moss",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c27aa623-5b9f-4f43-a61d-067e9aba6306/image/767268.jpg",
+        "faces": 1
+      },
+      {
+        "code": "767254",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Moss",
+        "title": "Moss 120x120 cm - Matte",
+        "name": "CRAYONS CERIM MOSS NAT 6MM 120X120R",
+        "description": "Moss",
+        "size": "120x120",
+        "sizeInch": "47¹⁄₄″x47¹⁄₄″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/45001005-e0fc-4c18-90ca-0c20b43b38e7/image/767254.jpg",
+        "faces": 1
+      },
+      {
+        "code": "767240",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Moss",
+        "title": "Moss 120x240 cm - Matte",
+        "name": "CRAYONS CERIM MOSS NAT 6MM 120X240R",
+        "description": "Moss",
+        "size": "120x240",
+        "sizeInch": "47¹⁄₄″x94¹⁄₂″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/509c71f2-7657-4739-b780-f5b45660e5ea/image/767240.jpg",
+        "faces": 1
+      },
+      {
+        "code": "767262",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Hazelnut",
+        "title": "Hazelnut 60x120 cm - Matte",
+        "name": "CRAYONS CERIM HAZELNUT NAT 6MM 60X120R",
+        "description": "Hazelnut",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d1852825-cb57-442e-ab50-2c1160b06b3c/image/767262.jpg",
+        "faces": 1
+      },
+      {
+        "code": "767234",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Hazelnut",
+        "title": "Hazelnut 120x240 cm - Matte",
+        "name": "CRAYONS CERIM HAZELNUT NAT 6MM 120X240R",
+        "description": "Hazelnut",
+        "size": "120x240",
+        "sizeInch": "47¹⁄₄″x94¹⁄₂″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9ce3e908-88bc-4c76-9144-c44ef8dae3bf/image/767234.jpg",
+        "faces": 1
+      },
+      {
+        "code": "767248",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Hazelnut",
+        "title": "Hazelnut 120x120 cm - Matte",
+        "name": "CRAYONS CERIM HAZELNUT NAT 6MM 120X120R",
+        "description": "Hazelnut",
+        "size": "120x120",
+        "sizeInch": "47¹⁄₄″x47¹⁄₄″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ced3baf8-c6c4-4b32-a783-66036fae883e/image/767248.jpg",
+        "faces": 1
+      },
+      {
+        "code": "767267",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Mist",
+        "title": "Mist 60x120 cm - Matte",
+        "name": "CRAYONS CERIM MIST NAT 6MM 60X120R",
+        "description": "Mist",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/5939cbc1-d2a3-4203-8212-ac6cc5db2fb3/image/767267.jpg",
+        "faces": 1
+      },
+      {
+        "code": "767239",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Mist",
+        "title": "Mist 120x240 cm - Matte",
+        "name": "CRAYONS CERIM MIST NAT 6MM 120X240R",
+        "description": "Mist",
+        "size": "120x240",
+        "sizeInch": "47¹⁄₄″x94¹⁄₂″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/02853b4c-6705-4f53-970e-84213ba921d2/image/767239.jpg",
+        "faces": 1
+      },
+      {
+        "code": "767253",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Mist",
+        "title": "Mist 120x120 cm - Matte",
+        "name": "CRAYONS CERIM MIST NAT 6MM 120X120R",
+        "description": "Mist",
+        "size": "120x120",
+        "sizeInch": "47¹⁄₄″x47¹⁄₄″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/181db32b-3264-474c-ba34-20ce4ab3283e/image/767253.jpg",
+        "faces": 1
+      }
+    ],
+    "technicalSheets": [
+      {
+        "document": "raw/documents/2230 - CRAYONS - Technical Features.pdf",
+        "page": 1,
+        "title": "CRAYONS / FLORIM",
+        "thickness": "6 mm",
+        "inch": "2/8\"",
+        "lines": [
+          "Fine porcelain stoneware",
+          "Rectified"
+        ],
+        "classification": "Dry-pressed ceramic tiles. Quality specifications, according to control tests of EN 14411-ISO 13006 Appendix G group Bla UGL",
+        "columns": [
+          "MATTE"
+        ],
+        "notes": [
+          "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+        ]
+      }
+    ],
+    "sharedDocuments": [
+      {
+        "title": "Contemporary Design - Organizer",
+        "kind": "catalogue",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d08637a5-91f3-4657-bbfe-623510ac0071/pdf/organizer%20Contemporary%20Design%202026.pdf",
+        "saved": "_SHARED/raw/documents/organizer Contemporary Design 2026.pdf"
+      },
+      {
+        "title": "Magnum Oversize - general catalog extra-large sizes",
+        "kind": "catalogue",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9572d952-37d8-49ca-99c5-08db202d1cd7/pdf/generale%20magnum%202026.pdf",
+        "saved": "_SHARED/raw/documents/generale magnum 2026.pdf"
+      },
+      {
+        "title": "FLORIM - Ceramic materials technical guide",
+        "kind": "document",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/796f9ed7-f029-4257-969f-5ee7b00e13a9/pdf/Guida%20tecnica%20Florim%202022_EN.pdf",
+        "saved": "_SHARED/raw/documents/Guida tecnica Florim 2022_EN.pdf"
+      },
+      {
+        "title": "Magnum Oversize - Instructions manual",
+        "kind": "document",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d21f85dc-73ee-46d5-9b49-a30bfb1324e2/pdf/Florim%20Magnum%20Oversize%20Instructions%20manual.pdf",
+        "saved": "_SHARED/raw/documents/Florim Magnum Oversize Instructions manual.pdf"
+      },
+      {
+        "title": "CAM - Criteri Ambientali Minimi",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1158a1fe-dabf-48f3-896a-9c9db0fea0ba/pdf/TUV-722356615-240709-PUG-M028_signed.pdf",
+        "saved": "_SHARED/raw/documents/TUV-722356615-240709-PUG-M028_signed.pdf"
+      },
+      {
+        "title": "Declaration of performance (CE) | FLORIM - Contemporary design Magnum (6 mm) - 003",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/41c7abb3-b9de-44ab-8fbd-d67a42ddf67b/pdf/CON-003-en.pdf",
+        "saved": "_SHARED/raw/documents/CON-003-en.pdf"
+      },
+      {
+        "title": "B Corp Certification",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a35a8d48-089e-4ce0-8187-b29e4a2a90da/pdf/CERTIFICATO%20B%20CORP%20V2%20FLORIM%20SPA%20SB.pdf",
+        "saved": "_SHARED/raw/documents/CERTIFICATO B CORP V2 FLORIM SPA SB.pdf"
+      },
+      {
+        "title": "EPD Florim Spa SB",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/0fed74e4-e717-400e-a3f6-ad0edbdd5361/pdf/EPD%20Florim%20Spa%20SB%20-%2001.pdf",
+        "saved": null
+      },
+      {
+        "title": "ISO 45001 - Occupational health and safety system",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/addd9ee0-5f80-4a3a-b59a-7d7349c34af5/pdf/ISO45001%20TUV%20FLORIM%20SB%202025.pdf",
+        "saved": "_SHARED/raw/documents/ISO45001 TUV FLORIM SB 2025.pdf"
+      },
+      {
+        "title": "ISO 14001 - Environmental management system",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8b2d5cfc-8f4e-4ebe-ab47-bcb1b60330bb/pdf/ISO14001%20TUV%20FLORIM%20SB%202025.pdf",
+        "saved": "_SHARED/raw/documents/ISO14001 TUV FLORIM SB 2025.pdf"
+      },
+      {
+        "title": "ISO 17889-1",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/62ec98ca-de5e-493b-b6fc-3be6123c8510/pdf/TUVIT-SPC-0001.pdf",
+        "saved": "_SHARED/raw/documents/TUVIT-SPC-0001.pdf"
+      },
+      {
+        "title": "ISO 50001 - Energy management system",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7da6d3c0-ce9c-47c1-887a-95b6ba1c4b0c/pdf/ISO50001%20TUV%20FLORIM%20SB%202026.pdf",
+        "saved": "_SHARED/raw/documents/ISO50001 TUV FLORIM SB 2026.pdf"
+      },
+      {
+        "title": "ISO 9001 - Quality System",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4fc1820f-2347-4a9c-8ccd-1f2e3986e079/pdf/ISO9001%20TUV%20FLORIM%20SB%202025.pdf",
+        "saved": "_SHARED/raw/documents/ISO9001 TUV FLORIM SB 2025.pdf"
+      },
+      {
+        "title": "AEO certification",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/201e2495-a72d-424d-8820-2ac969480726/pdf/aeo.pdf",
+        "saved": "_SHARED/raw/documents/aeo.pdf"
+      },
+      {
+        "title": "Florim SGBP",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1a3036ef-8b53-432e-92e4-baf44da08dea/pdf/SGBP%203759%20%5BFlorim%20Ceramiche%20S.p.A%20SB%5D.pdf",
+        "saved": "_SHARED/raw/documents/SGBP 3759 [Florim Ceramiche S.p.A SB].pdf"
+      },
+      {
+        "title": "Recycled Content Certification | Florim Magnum",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8eb4718b-3544-4e39-bae9-cf0f8d632706/pdf/Certificato%20Contenuto%20Riciclato%20art%20magg%2020_%20%28magnum%29.pdf",
+        "saved": "_SHARED/raw/documents/Certificato Contenuto Riciclato art magg 20_ (magnum).pdf"
+      },
+      {
+        "title": "IMO MED USCG – Certification for marine use",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bed6c2c9-1466-487b-bdf0-e2aa22522c18/pdf/Certificato%20RINA.pdf",
+        "saved": "_SHARED/raw/documents/Certificato RINA.pdf"
+      }
+    ],
+    "webLinks": [
+      {
+        "kind": "certification",
+        "title": "Greenguard Florim",
+        "url": "https://spot.ul.com/main-app/products/catalog/?filter=Manufacturer%2520/%2520Brands:Florim%2520Ceramiche%2520S.P.A.&sort=name&order=asc"
+      },
+      {
+        "kind": "certification",
+        "title": "QB Wallpec - FLORIM - Mordano (IT)",
+        "url": "https://database.cstb.fr/fr-FR/CertificateDetails/QB50-6690e44db808f1d347260a3c?id=669f4be76a05d43fd05656ea"
+      }
+    ],
+    "awards": [
+      {
+        "name": "Magnum Compasso d'oro",
+        "logo": "https://www.florim.com/media/filer_public/38/3f/383f144d-02fa-4bd6-a481-45b45f6e7a5e/premio-magnum-compasso-doro.png"
+      },
+      {
+        "name": "Certificazione contenuto riciclato",
+        "logo": "https://www.florim.com/media/filer_public/f7/25/f7256242-41b0-4f2d-9336-b5a14978356c/bureau-veritas-logo_1.png"
+      }
+    ],
+    "videos": [
+      {
+        "where": "collection",
+        "url": "https://youtu.be/mds3lz9zFZc"
+      },
+      {
+        "where": "gallery",
+        "title": "Crayons - Video",
+        "url": "https://youtu.be/mds3lz9zFZc?si=_kVBAFtjvvJnbsCz"
+      }
+    ]
+  },
+  "products": [],
+  "notes": [
+    "Read on 2026-12-06 by /home/claude/florim/tools/build_florim.py from the collection page saved by the scraping session (raw/next.json, the page's embedded data `props.pageProps.item`, scrape 01a24c2f-ec30-74fd-a3e9-0cbbe3c6c24a; page.md for the size table's column order and the thickness list), the scraping session's index of saved files (downloads-saved.jsonl) and the collection's own PDFs; nothing typed.",
+    "Names as printed: the colours as the colour list prints them (with their underscores where Florim writes them so); a size row is the page data's formatoPulito with «cm», as the articles' titles print it, and its thickness the page data's spessore with «mm», as the page's thickness list prints it; a decor or special piece's name is its title as printed (titoloProdottoPreferiti).",
+    "Size rows: one per size, thickness, surface, edge and production type, each colour's code as the page data prints it. Decors and special pieces: one row per article, grouped by the family the page prints them under; collection.articles keeps every article as printed.",
+    "Photographs: the first photograph of each article (the one the scraping session saved: «one photograph per article»), each colour card's photograph, and every setting photograph (the cover, the gallery, the pictures beside the text). Pixel sizes are left to the digest, which measures the files. A file saved once under another collection (the special pieces' drawings) is named at this collection's planned path; place_files.py copies it there.",
+    "Documents: the collection's own files (its catalogue, its technical features sheet, its certificates); the documents Florim prints for its whole range or design line are listed in collection.sharedDocuments and are neither sources nor downloads.",
+    "Technical table: 2230 - CRAYONS - Technical Features.pdf read by tech_sheet.py from the PDF's rulings and text layer, one row per label, page and result column (a value printed once across two surface columns lists both in «column»; a norm printed once beside several rows is given to each).",
+    "Uses: the catalogue's role captions («floor: …», «wall: …»), read by catalogue.py from the PDF's text layer, each role once with the PDF pages that print it."
+  ]
+}

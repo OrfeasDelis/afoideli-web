@@ -1,0 +1,548 @@
+{
+  "id": "florim-florim-skin",
+  "slug": "florim-florim-skin",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Florim, FLORIM skin - Magazine, catalogue (PDF)",
+      "file": "scraping/FLORIM/FLORIM-SKIN/raw/documents/Rivista Skin_3 (1).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4fb3c75a-d646-4a67-8d01-c7199b1c1529/pdf/Rivista%20Skin_3%20%281%29.pdf",
+      "page": "PDF page 51",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, FLORIM skin - Technical manual, document (PDF)",
+      "file": "scraping/FLORIM/FLORIM-SKIN/raw/documents/FLORIM skin - manuale tecnico_EN_ES_RU.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/fc96179b-5ad3-41b1-be6f-c2188581cf59/pdf/FLORIM%20skin%20-%20manuale%20tecnico_EN_ES_RU.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, FLORIM SKIN - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/FLORIM-SKIN/raw/documents/2437 - FLORIM SKIN - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a792c26b-2060-4ad0-8848-91c7525b0ac6/pdf/2437%20-%20FLORIM%20SKIN%20-%20Technical%20Features.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/florim-skin",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «FLORIM skin» design line; the record names the brand only.",
+    "No designer is named: the page data prints neither a designer nor an author for FLORIM skin.",
+    "The technical sheet prints its results for MATTE only, so the table is headed «3 mm MATTE»: the Matte Leather slabs (Stone Dordogne, Stone Chablis) and the Glossy one (Marble Statuario, 785115) have no results of their own.",
+    "Uses: the magazine's table «What are the application fields of FLORIM skin?» (PDF page 51) marks interior cladding, furniture and exterior cladding in its «3mm FLORIM skin» column, as the recommended thickness; furniture is none of the site's uses. The table's other columns (6 to 20 mm) are other Florim slabs. The magazine's caption «Improved handling:» on that page is one of coated glass fibre's benefits, not a use.",
+    "The fact «Ceramic slab 3 mm thick; 3,7 mm with its mat backing» is our reading of the sheet's Italian note «Lastra ceramica spessore 3 mm - lastra stuoiata spessore 3,7 mm».",
+    "A photograph names a product only where Florim's list for that photograph names it: the head's living room Stone Chablis 120x300 cm Matte Leather (780659), the card's house Dust Brown 120x300 cm Matte (780666).",
+    "No setting photograph is at least 1.75 times as wide as tall (1.59 at most), so the page has no band.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Florim, FLORIM skin collection page (en): the summary from the second paragraph («With a thickness of only 3 mm, reinforced with coated glass fiber, FLORIM skin offers a size of 120x300 cm …») and the third («… an ultra-thin ceramic surface of only 3 mm»); the intro is the second paragraph without «without compromise», and the third paragraph's «the addition of glass fiber … ensures … lightness and ease of application», without «unprecedented» and «while maintaining extraordinary strength») and awaits the owner's review."
+  ],
+  "name": "FLORIM skin",
+  "brand": "florim",
+  "category": "tiles",
+  "sub": null,
+  "summary": {
+    "el": "Κεραμική επιφάνεια πάχους μόλις 3 mm σε πλάκες 120x300 cm, ενισχυμένη με επικαλυμμένο υαλόνημα.",
+    "en": "A ceramic surface of only 3 mm in 120x300 cm slabs, reinforced with coated glass fiber."
+  },
+  "intro": {
+    "el": "Με πάχος μόλις 3 mm και ενίσχυση από επικαλυμμένο υαλόνημα, η FLORIM skin προσφέρει μέγεθος 120x300 cm για πολλές χρήσεις, συνδυάζοντας αισθητική και λειτουργικότητα. Η προσθήκη του υαλονήματος εξασφαλίζει ελαφρότητα και εύκολη τοποθέτηση.",
+    "en": "With a thickness of only 3 mm, reinforced with coated glass fiber, FLORIM skin offers a size of 120x300 cm for multiple uses, combining aesthetics and functionality. The addition of glass fiber ensures lightness and ease of application."
+  },
+  "facts": [
+    {
+      "el": "12 χρώματα",
+      "en": "12 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Κεραμική πλάκα πάχους 3 mm· 3,7 mm μαζί με τον οπλισμό της",
+      "en": "Ceramic slab 3 mm thick; 3,7 mm with its mat backing"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "120x300 cm"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Πορσελανάτο πλακίδιο με οπλισμό υαλοπιλήματος (3 mm)",
+        "en": "Porcelain tile with glass fibre mat backing (3 mm)"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "cement-white",
+      "name": "Cement White",
+      "swatch": "/media/florim/florim-skin/780661.webp",
+      "status": "documented"
+    },
+    {
+      "id": "cement-ivory",
+      "name": "Cement Ivory",
+      "swatch": "/media/florim/florim-skin/780662.webp",
+      "status": "documented"
+    },
+    {
+      "id": "cement-light-gray",
+      "name": "Cement Light Gray",
+      "swatch": "/media/florim/florim-skin/780663.webp",
+      "status": "documented"
+    },
+    {
+      "id": "cement-dark-gray",
+      "name": "Cement Dark Gray",
+      "swatch": "/media/florim/florim-skin/780664.webp",
+      "status": "documented"
+    },
+    {
+      "id": "stone-dordogne",
+      "name": "Stone Dordogne",
+      "swatch": "/media/florim/florim-skin/780658.webp",
+      "status": "documented"
+    },
+    {
+      "id": "stone-chablis",
+      "name": "Stone Chablis",
+      "swatch": "/media/florim/florim-skin/780659.webp",
+      "status": "documented"
+    },
+    {
+      "id": "dust-brown",
+      "name": "Dust Brown",
+      "swatch": "/media/florim/florim-skin/780666.webp",
+      "status": "documented"
+    },
+    {
+      "id": "wood-plank",
+      "name": "Wood Plank",
+      "swatch": "/media/florim/florim-skin/780665.webp",
+      "status": "documented"
+    },
+    {
+      "id": "marble-statuario",
+      "name": "Marble Statuario",
+      "swatch": "/media/florim/florim-skin/780670.webp",
+      "status": "documented"
+    },
+    {
+      "id": "metal-bronze",
+      "name": "Metal Bronze",
+      "swatch": "/media/florim/florim-skin/780669.webp",
+      "status": "documented"
+    },
+    {
+      "id": "metal-burnished",
+      "name": "Metal Burnished",
+      "swatch": "/media/florim/florim-skin/780667.webp",
+      "status": "documented"
+    },
+    {
+      "id": "metal-corten",
+      "name": "Metal Corten",
+      "swatch": "/media/florim/florim-skin/780668.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matte",
+      "name": "Matte",
+      "thickness": [
+        3
+      ]
+    },
+    {
+      "id": "matte-leather",
+      "name": "Matte Leather",
+      "thickness": [
+        3
+      ]
+    },
+    {
+      "id": "glossy",
+      "name": "Glossy",
+      "thickness": [
+        3
+      ]
+    }
+  ],
+  "formats": {
+    "matte": [
+      {
+        "format": "120x300 cm",
+        "thickness": 3,
+        "codes": {
+          "cement-white": "780661",
+          "cement-ivory": "780662",
+          "cement-light-gray": "780663",
+          "cement-dark-gray": "780664",
+          "dust-brown": "780666",
+          "wood-plank": "780665",
+          "marble-statuario": "780670",
+          "metal-bronze": "780669",
+          "metal-burnished": "780667",
+          "metal-corten": "780668"
+        }
+      }
+    ],
+    "matte-leather": [
+      {
+        "format": "120x300 cm",
+        "thickness": 3,
+        "codes": {
+          "stone-dordogne": "780658",
+          "stone-chablis": "780659"
+        }
+      }
+    ],
+    "glossy": [
+      {
+        "format": "120x300 cm",
+        "thickness": 3,
+        "codes": {
+          "marble-statuario": "785115"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {
+    "cement-white": {
+      "matte": {
+        "src": "/media/florim/florim-skin/780661.webp",
+        "swatch": "/media/florim/florim-skin/780661.webp"
+      }
+    },
+    "cement-ivory": {
+      "matte": {
+        "src": "/media/florim/florim-skin/780662.webp",
+        "swatch": "/media/florim/florim-skin/780662.webp"
+      }
+    },
+    "cement-light-gray": {
+      "matte": {
+        "src": "/media/florim/florim-skin/780663.webp",
+        "swatch": "/media/florim/florim-skin/780663.webp"
+      }
+    },
+    "cement-dark-gray": {
+      "matte": {
+        "src": "/media/florim/florim-skin/780664.webp",
+        "swatch": "/media/florim/florim-skin/780664.webp"
+      }
+    },
+    "stone-dordogne": {
+      "matte-leather": {
+        "src": "/media/florim/florim-skin/780658.webp",
+        "swatch": "/media/florim/florim-skin/780658.webp"
+      }
+    },
+    "stone-chablis": {
+      "matte-leather": {
+        "src": "/media/florim/florim-skin/780659.webp",
+        "swatch": "/media/florim/florim-skin/780659.webp"
+      }
+    },
+    "dust-brown": {
+      "matte": {
+        "src": "/media/florim/florim-skin/780666.webp",
+        "swatch": "/media/florim/florim-skin/780666.webp"
+      }
+    },
+    "wood-plank": {
+      "matte": {
+        "src": "/media/florim/florim-skin/780665.webp",
+        "swatch": "/media/florim/florim-skin/780665.webp"
+      }
+    },
+    "marble-statuario": {
+      "matte": {
+        "src": "/media/florim/florim-skin/780670.webp",
+        "swatch": "/media/florim/florim-skin/780670.webp"
+      }
+    },
+    "metal-bronze": {
+      "matte": {
+        "src": "/media/florim/florim-skin/780669.webp",
+        "swatch": "/media/florim/florim-skin/780669.webp"
+      }
+    },
+    "metal-burnished": {
+      "matte": {
+        "src": "/media/florim/florim-skin/780667.webp",
+        "swatch": "/media/florim/florim-skin/780667.webp"
+      }
+    },
+    "metal-corten": {
+      "matte": {
+        "src": "/media/florim/florim-skin/780668.webp",
+        "swatch": "/media/florim/florim-skin/780668.webp"
+      }
+    }
+  },
+  "applications": [
+    "wall",
+    "outdoor"
+  ],
+  "thickness": [
+    3
+  ],
+  "formatGroups": [
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-skin/florim-skin-04-b1-dust-brown-porridge.webp",
+      "width": 1600,
+      "height": 1066,
+      "alt": {
+        "el": "Διώροφη κατοικία πάνω σε γκαζόν, η καφέ επένδυση της πρόσοψής της σε Dust Brown 120x300 cm Matte",
+        "en": "A two-storey house above a lawn, the brown cladding of its facade in Dust Brown 120x300 cm Matte"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/florim/florim-skin/florim-skin-17-e1-chablis-120x120-120x300.webp",
+      "width": 1600,
+      "height": 1116,
+      "alt": {
+        "el": "Καθιστικό με τοίχο από ψηλά ντουλάπια και ανοιχτά ράφια, τα φύλλα των ντουλαπιών σε Stone Chablis 120x300 cm Matte Leather",
+        "en": "A living room with a wall of tall cupboards and open shelving, the cupboard doors in Stone Chablis 120x300 cm Matte Leather"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "3 mm MATTE"
+    ],
+    "source": {
+      "el": "Florim, FLORIM SKIN - Technical Features: σελίδα 1, 3 mm (MATTE)",
+      "en": "Florim, FLORIM SKIN - Technical Features: page 1, 3 mm (MATTE)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+          "en": "Lenght and with: deviation of the average size for each tile from the work size"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,15%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+          "en": "Thickness: deviation of the average thickness of each tile form the work size thickness"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 5%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+          "en": "Straightness: maximum deviation to the corresonding work sizes"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,10%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,20%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,20%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ποιότητα επιφάνειας",
+          "en": "Surface quality"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση, ποσοστό μάζας",
+          "en": "Water absorption, percent mass fraction"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "Thermal shock resistance"
+        },
+        "norm": "ISO 10545-9",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Resistance to staining"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to low concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "LA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to high concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "HB"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+          "en": "Resistance to household chemicals and swimming pool salts"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "A"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "ISO 10545-12",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Ακτίνα κάμψης",
+          "en": "Bending radius"
+        },
+        "norm": "ISO 10545-20",
+        "values": [
+          {
+            "el": "Μέση τιμή 6,2 m",
+            "en": "Average value 6,2 m"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντίδραση στη φωτιά",
+          "en": "Reaction-to-fire performance"
+        },
+        "norm": "UNI EN 13501-1",
+        "values": [
+          {
+            "el": "Κλάση A2 s1,d0",
+            "en": "Class A2 s1,d0"
+          }
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος FLORIM skin",
+        "en": "FLORIM skin catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά FLORIM skin (αγγλικά)",
+        "en": "FLORIM skin technical features (English)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

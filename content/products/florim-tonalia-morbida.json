@@ -1,0 +1,270 @@
+{
+  "id": "florim-tonalia-morbida",
+  "slug": "florim-tonalia-morbida",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, TONALIA - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/TONALIA/raw/documents/2614 - EN - TONALIA - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/93844287-376e-4f81-87cb-20a25d480c02/pdf/2614%20-%20EN%20-%20TONALIA%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/tonalia",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Morbida",
+  "brand": "florim",
+  "collection": "florim-tonalia",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "7x28",
+      "thickness": 10,
+      "codes": {
+        "bronzo": "794277",
+        "cacao": "794276",
+        "eucalipto": "794278",
+        "lino": "794273",
+        "ottanio": "794280",
+        "senape": "794275",
+        "terracotta": "794279",
+        "tufo": "794274"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "bronzo",
+      "name": "Bronzo",
+      "swatch": "/media/florim/tonalia/794269.webp",
+      "status": "documented",
+      "note": {
+        "el": "794277",
+        "en": "794277"
+      },
+      "image": 0
+    },
+    {
+      "id": "cacao",
+      "name": "Cacao",
+      "swatch": "/media/florim/tonalia/794268.webp",
+      "status": "documented",
+      "note": {
+        "el": "794276",
+        "en": "794276"
+      },
+      "image": 1
+    },
+    {
+      "id": "eucalipto",
+      "name": "Eucalipto",
+      "swatch": "/media/florim/tonalia/794270.webp",
+      "status": "documented",
+      "note": {
+        "el": "794278",
+        "en": "794278"
+      },
+      "image": 2
+    },
+    {
+      "id": "lino",
+      "name": "Lino",
+      "swatch": "/media/florim/tonalia/794265.webp",
+      "status": "documented",
+      "note": {
+        "el": "794273",
+        "en": "794273"
+      },
+      "image": 3
+    },
+    {
+      "id": "ottanio",
+      "name": "Ottanio",
+      "swatch": "/media/florim/tonalia/794272.webp",
+      "status": "documented",
+      "note": {
+        "el": "794280",
+        "en": "794280"
+      },
+      "image": 4
+    },
+    {
+      "id": "senape",
+      "name": "Senape",
+      "swatch": "/media/florim/tonalia/794267.webp",
+      "status": "documented",
+      "note": {
+        "el": "794275",
+        "en": "794275"
+      },
+      "image": 5
+    },
+    {
+      "id": "terracotta",
+      "name": "Terracotta",
+      "swatch": "/media/florim/tonalia/794271.webp",
+      "status": "documented",
+      "note": {
+        "el": "794279",
+        "en": "794279"
+      },
+      "image": 6
+    },
+    {
+      "id": "tufo",
+      "name": "Tufo",
+      "swatch": "/media/florim/tonalia/794266.webp",
+      "status": "documented",
+      "note": {
+        "el": "794274",
+        "en": "794274"
+      },
+      "image": 7
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "7x28"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-tonalia-morbida/794277-01.webp",
+      "width": 1600,
+      "height": 1109,
+      "alt": {
+        "el": "Morbida Bronzo, διακοσμητικό",
+        "en": "Morbida Bronzo, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-tonalia-morbida/794276-01.webp",
+      "width": 1600,
+      "height": 1109,
+      "alt": {
+        "el": "Morbida Cacao, διακοσμητικό",
+        "en": "Morbida Cacao, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-tonalia-morbida/794278-01.webp",
+      "width": 1600,
+      "height": 1109,
+      "alt": {
+        "el": "Morbida Eucalipto, διακοσμητικό",
+        "en": "Morbida Eucalipto, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-tonalia-morbida/794273-01.webp",
+      "width": 1600,
+      "height": 1113,
+      "alt": {
+        "el": "Morbida Lino, διακοσμητικό",
+        "en": "Morbida Lino, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-tonalia-morbida/794280-01.webp",
+      "width": 1600,
+      "height": 1109,
+      "alt": {
+        "el": "Morbida Ottanio, διακοσμητικό",
+        "en": "Morbida Ottanio, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-tonalia-morbida/794275-01.webp",
+      "width": 1600,
+      "height": 1109,
+      "alt": {
+        "el": "Morbida Senape, διακοσμητικό",
+        "en": "Morbida Senape, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-tonalia-morbida/794279-01.webp",
+      "width": 1600,
+      "height": 1109,
+      "alt": {
+        "el": "Morbida Terracotta, διακοσμητικό",
+        "en": "Morbida Terracotta, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-tonalia-morbida/794274-01.webp",
+      "width": 1600,
+      "height": 1109,
+      "alt": {
+        "el": "Morbida Tufo, διακοσμητικό",
+        "en": "Morbida Tufo, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-tonalia-morbida/794277-01.webp",
+      "width": 1600,
+      "height": 1109,
+      "alt": {
+        "el": "Morbida Bronzo, διακοσμητικό",
+        "en": "Morbida Bronzo, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

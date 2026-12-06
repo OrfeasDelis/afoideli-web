@@ -1,0 +1,529 @@
+{
+  "id": "florim-crayons",
+  "slug": "florim-crayons",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Crayons - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/CRAYONS/raw/documents/Cat_Crayons.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/eb186795-912f-4866-bda2-b1402f7c367b/pdf/Cat_Crayons.pdf",
+      "page": "PDF pages 7, 9",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, CRAYONS - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/CRAYONS/raw/documents/2230 - CRAYONS - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f58dae73-04ca-4a37-853c-a9638a2811bb/pdf/2230%20-%20CRAYONS%20-%20Technical%20Features.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Crayons, certificate (PDF)",
+      "file": "scraping/FLORIM/CRAYONS/raw/documents/Crayons (6 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/90f75fc2-b1f2-4e1a-8ff4-e64c8969efb7/pdf/Crayons%20%286%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/crayons",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Contemporary Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for Crayons.",
+    "Uses: wall and floor as the catalogue's captions print them; its «cflooonrt:» (PDF pages 7 and 19) is a «floor:» caption run into the page's edge title, and «und breite:» (PDF page 43) the German «Länge und Breite» of its technical table.",
+    "A photograph names a product only where Florim's list for that photograph names it: the head's living room Primrose and Milk 120x240 cm Matte (767236, 767797), the card's dining corner Mist and Buttercream 120x240 cm Matte (767239, 767237).",
+    "No setting photograph is at least 1.75 times as wide as tall (1.50 at most), so the page has no band.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Florim, Crayons collection page (en): the summary from its heading («1950s soft pastel shades») and the third paragraph («Crayons bring to mind the soft and colorful style of the fifties …»), with the articles' production type, fine porcelain stoneware; the intro is the fourth paragraph without «all perfect for creating spaces with a retro style and a contemporary character». The second paragraph names the design line and is not used) and awaits the owner's review."
+  ],
+  "name": "Crayons",
+  "brand": "florim",
+  "category": "tiles",
+  "sub": null,
+  "summary": {
+    "el": "Λεπτόκοκκο γρες πορσελανάτο σε παστέλ αποχρώσεις που θυμίζουν το απαλό και πολύχρωμο ύφος της δεκαετίας του '50.",
+    "en": "Fine porcelain stoneware in pastel shades that bring to mind the soft and colorful style of the fifties."
+  },
+  "intro": {
+    "el": "Πολλές παστέλ αποχρώσεις, σχεδιασμένες για ζωηρές και ισορροπημένες συνθέσεις, εναρμονίζονται μεταξύ τους και με τον χώρο. Κυμαίνονται από τους θαμπούς τόνους του taupe, του φουντουκιού, του ροζ, του ξεθωριασμένου κίτρινου και του γαλάζιου, εμπνευσμένους από τη δεκαετία του '50, ως τις πιο έντονες αποχρώσεις του θαμπού γκρι και του πράσινου των βρύων.",
+    "en": "Many pastel shades, designed to create lively and balanced compositions, harmonize with each other and with the context. They range from the dusty tones of the fifties-inspired taupe, hazelnut, pink, faded yellow, and sky blue to the more pronounced shades of dusty gray and moss green."
+  },
+  "facts": [
+    {
+      "el": "8 χρώματα",
+      "en": "8 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "120x240 cm · 120x120 cm · 60x120 cm"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο (6 mm)",
+        "en": "Fine porcelain stoneware (6 mm)"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "milk",
+      "name": "Milk",
+      "swatch": "/media/florim/crayons/767798.webp",
+      "status": "documented"
+    },
+    {
+      "id": "buttercream",
+      "name": "Buttercream",
+      "swatch": "/media/florim/crayons/767251.webp",
+      "status": "documented"
+    },
+    {
+      "id": "primrose",
+      "name": "Primrose",
+      "swatch": "/media/florim/crayons/767250.webp",
+      "status": "documented"
+    },
+    {
+      "id": "skyline",
+      "name": "Skyline",
+      "swatch": "/media/florim/crayons/767252.webp",
+      "status": "documented"
+    },
+    {
+      "id": "old-lace",
+      "name": "Old Lace",
+      "swatch": "/media/florim/crayons/767249.webp",
+      "status": "documented"
+    },
+    {
+      "id": "moss",
+      "name": "Moss",
+      "swatch": "/media/florim/crayons/767254.webp",
+      "status": "documented"
+    },
+    {
+      "id": "hazelnut",
+      "name": "Hazelnut",
+      "swatch": "/media/florim/crayons/767248.webp",
+      "status": "documented"
+    },
+    {
+      "id": "mist",
+      "name": "Mist",
+      "swatch": "/media/florim/crayons/767253.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matte-r9",
+      "name": "Matte - R9",
+      "thickness": [
+        6
+      ]
+    }
+  ],
+  "formats": {
+    "matte-r9": [
+      {
+        "format": "120x240 cm",
+        "thickness": 6,
+        "codes": {
+          "milk": "767797",
+          "buttercream": "767237",
+          "primrose": "767236",
+          "skyline": "767238",
+          "old-lace": "767235",
+          "moss": "767240",
+          "hazelnut": "767234",
+          "mist": "767239"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "milk": "767798",
+          "buttercream": "767251",
+          "primrose": "767250",
+          "skyline": "767252",
+          "old-lace": "767249",
+          "moss": "767254",
+          "hazelnut": "767248",
+          "mist": "767253"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "milk": "767799",
+          "buttercream": "767265",
+          "primrose": "767264",
+          "skyline": "767266",
+          "old-lace": "767263",
+          "moss": "767268",
+          "hazelnut": "767262",
+          "mist": "767267"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {
+    "milk": {
+      "matte-r9": {
+        "src": "/media/florim/crayons/767798.webp",
+        "swatch": "/media/florim/crayons/767798.webp"
+      }
+    },
+    "buttercream": {
+      "matte-r9": {
+        "src": "/media/florim/crayons/767251.webp",
+        "swatch": "/media/florim/crayons/767251.webp"
+      }
+    },
+    "primrose": {
+      "matte-r9": {
+        "src": "/media/florim/crayons/767250.webp",
+        "swatch": "/media/florim/crayons/767250.webp"
+      }
+    },
+    "skyline": {
+      "matte-r9": {
+        "src": "/media/florim/crayons/767252.webp",
+        "swatch": "/media/florim/crayons/767252.webp"
+      }
+    },
+    "old-lace": {
+      "matte-r9": {
+        "src": "/media/florim/crayons/767249.webp",
+        "swatch": "/media/florim/crayons/767249.webp"
+      }
+    },
+    "moss": {
+      "matte-r9": {
+        "src": "/media/florim/crayons/767254.webp",
+        "swatch": "/media/florim/crayons/767254.webp"
+      }
+    },
+    "hazelnut": {
+      "matte-r9": {
+        "src": "/media/florim/crayons/767248.webp",
+        "swatch": "/media/florim/crayons/767248.webp"
+      }
+    },
+    "mist": {
+      "matte-r9": {
+        "src": "/media/florim/crayons/767253.webp",
+        "swatch": "/media/florim/crayons/767253.webp"
+      }
+    }
+  },
+  "applications": [
+    "wall",
+    "floor"
+  ],
+  "thickness": [
+    6
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/crayons/2230-008.webp",
+      "width": 1600,
+      "height": 1067,
+      "alt": {
+        "el": "Γωνιά φαγητού μπροστά σε τοίχο με οριζόντιες ρίγες σε Crayons Mist και Buttercream 120x240 cm Matte",
+        "en": "A dining corner before a wall striped in Crayons Mist and Buttercream 120x240 cm Matte"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/florim/crayons/2230-001.webp",
+      "width": 1600,
+      "height": 1180,
+      "alt": {
+        "el": "Καθιστικό με τιρκουάζ καναπέ μπροστά σε τοίχο με οριζόντιες ρίγες σε Crayons Primrose και Milk 120x240 cm Matte",
+        "en": "A living room with a turquoise sofa before a wall striped in Crayons Primrose and Milk 120x240 cm Matte"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "6 mm"
+    ],
+    "source": {
+      "el": "Florim, CRAYONS - Technical Features: σελίδα 1, 6 mm (MATTE)",
+      "en": "Florim, CRAYONS - Technical Features: page 1, 6 mm (MATTE)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+          "en": "Lenght and with: deviation of the average size for each tile from the work size"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,15%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+          "en": "Thickness: deviation of the average thickness of each tile form the work size thickness"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 5%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+          "en": "Straightness: maximum deviation to the corresonding work sizes"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,10%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,20%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "0,20%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ποιότητα επιφάνειας",
+          "en": "Surface quality"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση, ποσοστό μάζας",
+          "en": "Water absorption, percent mass fraction"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+          "en": "Breaking strength in N (thickness < 7.5 mm)"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη σε N/mm2",
+          "en": "Bending strength in N/mm2"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε βαθιά τριβή",
+          "en": "Resistance to deep abrasion"
+        },
+        "norm": "ISO 10545-6",
+        "values": [
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "Thermal shock resistance"
+        },
+        "norm": "ISO 10545-9",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Resistance to staining"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          {
+            "el": "Κλάση 5",
+            "en": "Class 5"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to low concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "LA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+          "en": "Resistance to household chemicals and swimming pool salts"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "A"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "ISO 10545-12",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Έκλυση επικίνδυνων ουσιών",
+          "en": "Release of hazardous substances"
+        },
+        "norm": "DM 1-2-2007 Reg. CE 1935-2004",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "METODO BCRA",
+        "values": [
+          "> 0,40"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+          "en": "Shod ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX B",
+        "values": [
+          "R9 (6° < α ≤ 10°)"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Crayons",
+        "en": "Crayons catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Crayons (αγγλικά)",
+        "en": "Crayons technical features (English)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

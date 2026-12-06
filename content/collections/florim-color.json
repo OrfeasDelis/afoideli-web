@@ -1,0 +1,207 @@
+{
+  "id": "florim-color",
+  "slug": "florim-color",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Florim, LEED Color, certificate (PDF)",
+      "file": "scraping/FLORIM/COLOR/raw/documents/Color.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/01133f68-48b7-43bf-a673-64945ce5c89f/pdf/Color.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/color",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «FLORIM stone» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for Color.",
+    "No technical table: the collection has no technical sheet of its own, and FLORIM stone's shared «Technical features» sheet is another template, not read here.",
+    "No catalogue of its own: FLORIM stone's catalogue covers the whole line and is not this collection's source, so the codes have no second source beyond the page data. The page names no use either, so the record states none.",
+    "A photograph names a product only where Florim's list for that photograph names it: the head's washbasin Color White 160x320 cm Matte - Naturale (751212), the card's kitchen Color White and Color Black 160x320 cm Matte - Naturale (751212, 751224).",
+    "No setting photograph is at least 1.75 times as wide as tall (1.50 at most), so the page has no band.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Florim, Color collection page (en): the summary from the last paragraph («The solid color range of FLORIM stone offers … white and black») with the page's «porcelain stoneware»; the intro is that paragraph's «choose the two \"colors - non-colors\" to match the various elements of the kitchen or bathroom», without «the extremes of elegance» and «strong personalization of space», and the second paragraph's last sentence («It is resistant to heat, unafraid of stains, and does not yellow because it does not contain resins.»), its «It» written «The material») and awaits the owner's review."
+  ],
+  "name": "Color",
+  "brand": "florim",
+  "category": "tiles",
+  "sub": null,
+  "summary": {
+    "el": "Πλάκες γρες πορσελανάτου σε ενιαίο χρώμα, λευκό και μαύρο.",
+    "en": "Solid color porcelain stoneware slabs in white and black."
+  },
+  "intro": {
+    "el": "Το λευκό και το μαύρο, τα δύο «χρώματα - μη χρώματα» της σειράς ενιαίων χρωμάτων της FLORIM stone, επιλέγονται για να ταιριάξουν με τα διάφορα στοιχεία της κουζίνας ή του μπάνιου. Το υλικό αντέχει στη θερμότητα, δεν φοβάται τους λεκέδες και δεν κιτρινίζει, γιατί δεν περιέχει ρητίνες.",
+    "en": "White and black, the two «colors - non-colors» of FLORIM stone's solid color range, are chosen to match the various elements of the kitchen or bathroom. The material is resistant to heat, unafraid of stains, and does not yellow because it does not contain resins."
+  },
+  "facts": [
+    {
+      "el": "3 χρώματα",
+      "en": "3 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη με φυσική (πρεσαριστή) ακμή",
+      "en": "Every size with a natural (pressed) edge"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "160x320 cm"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Πορσελανάτο πλακίδιο με οπλισμό υαλοπιλήματος (6 mm, 12 mm) · λεπτόκοκκο γρες πορσελανάτο (20 mm)",
+        "en": "Porcelain tile with glass fibre mat backing (6 mm, 12 mm) · Fine porcelain stoneware (20 mm)"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "color-white",
+      "name": "Color White",
+      "swatch": "/media/florim/color/751210-color-white-matte.webp",
+      "status": "documented"
+    },
+    {
+      "id": "color-black",
+      "name": "Color Black",
+      "swatch": "/media/florim/color/751222-color-black-matte-516585de.webp",
+      "status": "documented"
+    },
+    {
+      "id": "solid-black",
+      "name": "Solid Black",
+      "swatch": "/media/florim/color/791731-solid-black.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matte-naturale",
+      "name": "Matte - Naturale",
+      "thickness": [
+        6,
+        12,
+        20
+      ]
+    },
+    {
+      "id": "matte-leather",
+      "name": "Matte Leather",
+      "thickness": [
+        12
+      ]
+    }
+  ],
+  "formats": {
+    "matte-naturale": [
+      {
+        "format": "160x320 cm",
+        "thickness": 6,
+        "codes": {
+          "color-white": "751211",
+          "color-black": "751223"
+        }
+      },
+      {
+        "format": "160x320 cm",
+        "thickness": 12,
+        "codes": {
+          "color-white": "751212",
+          "color-black": "751224"
+        }
+      },
+      {
+        "format": "160x320 cm",
+        "thickness": 20,
+        "codes": {
+          "color-white": "751210",
+          "color-black": "751222"
+        }
+      }
+    ],
+    "matte-leather": [
+      {
+        "format": "160x320 cm",
+        "thickness": 12,
+        "codes": {
+          "solid-black": "791731"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {
+    "color-white": {
+      "matte-naturale": {
+        "src": "/media/florim/color/751210-color-white-matte.webp",
+        "swatch": "/media/florim/color/751210-color-white-matte.webp"
+      }
+    },
+    "color-black": {
+      "matte-naturale": {
+        "src": "/media/florim/color/751222-color-black-matte-516585de.webp",
+        "swatch": "/media/florim/color/751222-color-black-matte-516585de.webp"
+      }
+    },
+    "solid-black": {
+      "matte-leather": {
+        "src": "/media/florim/color/791731-solid-black.webp",
+        "swatch": "/media/florim/color/791731-solid-black.webp"
+      }
+    }
+  },
+  "applications": [],
+  "thickness": [
+    6,
+    12,
+    20
+  ],
+  "formatGroups": [
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/color/1835-004.webp",
+      "width": 1600,
+      "height": 1067,
+      "alt": {
+        "el": "Κουζίνα με λευκό πάγκο και λευκή πλάτη πάνω από μαύρα μέτωπα συρταριών, σε Color White και Color Black 160x320 cm Matte - Naturale",
+        "en": "A kitchen with a white worktop and splashback over black drawer fronts, in Color White and Color Black 160x320 cm Matte - Naturale"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/florim/color/1835-010.webp",
+      "width": 1600,
+      "height": 1066,
+      "alt": {
+        "el": "Πάγκος νιπτήρα με ενσωματωμένη λεκάνη σε Color White 160x320 cm Matte - Naturale",
+        "en": "A washbasin worktop with a built-in basin in Color White 160x320 cm Matte - Naturale"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

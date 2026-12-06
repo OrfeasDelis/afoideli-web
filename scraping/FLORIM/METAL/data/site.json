@@ -1,0 +1,127 @@
+{
+  "slug": "florim-metal",
+  "category": "tiles",
+  "sub": "metal",
+  "options": "colours",
+  "copy": {
+    "summary": {
+      "el": "Πλάκες πορσελανάτου με όψη μετάλλου, εμπνευσμένες από το ακατέργαστο μέταλλο, για την κουζίνα.",
+      "en": "Porcelain slabs with a metal effect, inspired by raw metal, for the kitchen."
+    },
+    "intro": {
+      "el": "Μεγάλες πλάκες εμπνευσμένες από το ακατέργαστο μέταλλο, ένα υλικό που συνήθως δεν χρησιμοποιείται ως επιφάνεια εργασίας λόγω της περιορισμένης λειτουργικότητάς του. Οι πορσελανάτες πλάκες της FLORIM stone δεν φοβούνται τον χρόνο, τους λεκέδες, τη θερμότητα ή τις χαρακιές· καθαρίζονται και συντηρούνται εύκολα.",
+      "en": "Large slabs inspired by raw metal, a material not typically used as a work surface due to its lack of functionality. FLORIM stone porcelain slabs do not fear time, stains, heat, or scratches; they are easy to clean and easy to maintain."
+    },
+    "source": "Florim, Metal collection page (en): the summary from the second paragraph («A metal effect … to the kitchen») and the third («Large slabs inspired by raw metal», «FLORIM stone porcelain slabs»); the intro is the third paragraph, its last sentence without «do not release toxic substances when in contact with food»",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "1 χρώμα",
+      "en": "1 colour"
+    },
+    {
+      "el": "Όλα τα μεγέθη με φυσική (πρεσαριστή) ακμή",
+      "en": "Every size with a natural (pressed) edge"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Πορσελανάτο πλακίδιο με οπλισμό υαλοπιλήματος (6 mm, 12 mm)",
+        "en": "Porcelain tile with glass fibre mat backing (6 mm, 12 mm)"
+      }
+    }
+  ],
+  "glossary": {},
+  "surfaces": [
+    {
+      "name": "Matte - Naturale",
+      "id": "matte-naturale",
+      "codeKey": "{colour}"
+    }
+  ],
+  "optionImages": [
+    {
+      "option": "Metal Burnished",
+      "image": "raw/images/products/Metal Burnished/759809_metal.burnished.jpg",
+      "surfaces": [
+        "Matte - Naturale"
+      ],
+      "proof": "Collection page data: the colour card «Metal Burnished» shows this photograph, titled «Metal Metal Burnished** 160X320 Matte - 759809»; it is the photograph of article 759809 («Metal Burnished 160x320 cm - Matte Naturale»), the size table's 160x320 cm 6 mm Matte - Naturale code of Metal Burnished. Checked by build_florim.py."
+    }
+  ],
+  "applications": [],
+  "formatGroups": [
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "file": "raw/images/settings/metal.burnished.2.jpg",
+      "alt": {
+        "el": "Μονάδα νεροχύτη με ενσωματωμένη λεκάνη και ανοιχτό ράφι κάτω από φτέρες, σε Metal Burnished 160x320 cm Matte - Naturale",
+        "en": "A sink unit with a built-in basin and an open shelf under ferns, in Metal Burnished 160x320 cm Matte - Naturale"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "raw/images/settings/metal.burnished.3.jpg",
+      "alt": {
+        "el": "Ανοιχτά ράφια με σκεύη κάτω από μια σειρά φτέρες, σε Metal Burnished 160x320 cm Matte - Naturale",
+        "en": "Open shelving with tableware under a row of ferns, in Metal Burnished 160x320 cm Matte - Naturale"
+      },
+      "caption": "none"
+    },
+    "wide": {
+      "file": "raw/images/settings/metal.burnished.1.jpg",
+      "alt": {
+        "el": "Κουζίνα με ενσωματωμένη ψησταριά και απορροφητήρα, τα έπιπλα και ο απορροφητήρας σε Metal Burnished 160x320 cm Matte - Naturale",
+        "en": "A kitchen with a built-in barbecue and a hood, the units and the hood in Metal Burnished 160x320 cm Matte - Naturale"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [],
+  "leftOut": {
+    "collection.brandLine": "The page prints the collection under one of Florim's design lines; the record names the brand only.",
+    "collection.code": "Florim's collection code, printed in the page data and in the technical sheet's file name; no visitor needs it.",
+    "collection.articles": "One entry per code as the page data prints it (title, internal name, description, size and inch size, thickness, surface, edge, production type, photograph, number of photographs), kept for checking; the size and decor rows carry the codes.",
+    "collection.sharedDocuments": "The documents the page prints for Florim's whole range or design line (the design line's organizer, the outdoor system catalogues, the technical guide, company certificates), saved once under _SHARED: not this collection's own, so neither a source nor a download.",
+    "collection.webLinks": "The page's certification links that are web pages (UL, CSTB, NSF listings), not files: not collected.",
+    "collection.awards": "The page prints award and certification logos; the content rules keep prize claims off the record.",
+    "collection.colours[].group": "The colour list's heading a colour sits under; each colour is one option of the record.",
+    "collection.colours[].colourPage": "Florim's own page for the colour; the record links the collection page.",
+    "collection.colours[].previewTitle": "The title of the colour card's photograph in Florim's media library, which proves the tie (optionImages).",
+    "collection.sizes[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.sizes[].edge": "The edge each row prints, as the page's size table does; the record states it in its facts where every row prints one.",
+    "collection.sizes[].productionType": "The production type each row prints; the record states it in its key facts.",
+    "collection.images[].title": "The file's title in Florim's media library, used to prove the ties.",
+    "collection.images[].codes": "The article codes whose photograph this is; the colour cards and decor rows tie their own.",
+    "collection.images[].note": "Where on the page the photograph is (the cover, the gallery, beside the text).",
+    "collection.images[].shown": "Florim's list of the products each setting photograph shows; the alt texts of the chosen photographs name only these."
+  },
+  "enquiry": [
+    "samples",
+    "info"
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «FLORIM stone» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for Metal.",
+    "No technical table: the collection has no technical sheet of its own, and FLORIM stone's shared «Technical features» sheet is another template, not read here.",
+    "No catalogue of its own: FLORIM stone's catalogue covers the whole line and is not this collection's source, so the codes have no second source beyond the page data. The page names no use the site lists either, so the record states none.",
+    "A photograph names a product only where Florim's list for that photograph names it: the head's shelving, the card's sink unit and the band's kitchen, each Metal Burnished 160x320 cm Matte - Naturale (759809)."
+  ],
+  "notes": [
+    "Skeleton written by /home/claude/florim/tools/build_florim.py from collected.json: slug, options, surfaces, option images (each colour card's photograph, with the article it shows), the decor and special-piece families (types, shared drawings, variants), the technical columns and blank cells, downloads and leftOut are mechanical; the rest needs a reader (TODO).",
+    "formatGroups proposed from the printed sizes: «slab» where both sides are 120 cm or more (Florim's Glam Luxe and SensiTerre), «small» to 20 cm, «brick» for strips to 60 cm at least 2.5 times as long as wide, «tile» otherwise.",
+    "Every size row prints the edge ['Natural (pressed)']; production types by thickness: {'Porcelain tile with glass fibre mat backing': ['6 mm', '12 mm']}.",
+    "Batch f, 2026-12-06: setting photographs seen at 300 px; head = the page's cover (metal.burnished.3.jpg), card metal.burnished.2.jpg (landscape) rather than the skeleton's portrait metal.burnished.5.jpg, band metal.burnished.1.jpg (3667×1965, 1.87), which the skeleton did not propose because it read the photographs' sizes before --place had put them in.",
+    "Copy: the page's «do not release toxic substances when in contact with food» is not repeated, as Color's food sentence."
+  ]
+}

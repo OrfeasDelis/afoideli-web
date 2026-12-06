@@ -1,0 +1,383 @@
+{
+  "slug": "florim-mystic-luxe",
+  "category": "tiles",
+  "sub": null,
+  "options": "colours",
+  "copy": {
+    "summary": {
+      "el": "Μεγάλες πλάκες διακοσμημένου γρες πορσελανάτου με επιφάνειες όψης μετάλλου και αχάτες, γυαλιστερές ή σατινέ.",
+      "en": "Large decorated porcelain stoneware slabs with metal-effect surfaces and agates, glossy or satiny."
+    },
+    "intro": {
+      "el": "Επιχρωμιωμένα μέταλλα και αχάτες συνδυάζονται στις μεγάλες πλάκες διακοσμημένου γρες πορσελανάτου της συλλογής, όπου το φως χορεύει πάνω σε χρυσά ένθετα και γυαλιστερά εφέ. Οι επιφάνειες όψης μετάλλου περιβάλλουν τους χώρους με ζωντανά χρώματα, ενώ οι αχάτες δημιουργούν αντιθέσεις στο φως χάρη στις γυαλιστερές ή σατινέ υφές τους.",
+      "en": "Chromium-plated metals and agates combine in the collection's large decorated porcelain stoneware slabs, where the light dances on golden inserts and glossy effects. The metal-effect surfaces surround spaces with vibrant colours, while the agates create contrasts in their interaction with light thanks to glossy or satiny textures."
+    },
+    "source": "Florim, Mystic Luxe collection page (en): the summary from the fourth paragraph («The Mystic Luxe collection's large decorated porcelain stoneware slabs …», «Chromium-plated metals and agates …») and the fifth («The metal-effect surfaces …», «glossy or satiny textures»); the intro is the fourth paragraph's second sentence without «to transform spaces into locations designed to give well-being» and «creating interplays of reflected gleams and shadows that enchant the eyes and caress the spirit», and the fifth paragraph's second sentence without «iconic, precious natural gems with voluptuous shapes» and «adding a touch of glamour». The page's other paragraphs describe prestige, not material",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "22 χρώματα",
+      "en": "22 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Διακοσμημένες πλάκες μόνο για επένδυση εσωτερικών τοίχων",
+      "en": "Decorated slabs for interior wall cladding only"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For the best installation result, Florim suggests a joint of 2 mm for single-format installations and 3 mm to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Διακοσμημένο γρες πορσελανάτο (6 mm)",
+        "en": "Decorated porcelain stoneware (6 mm)"
+      }
+    }
+  ],
+  "glossary": {
+    "Lenght and with: deviation of the average size for each tile from the work size": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+    "Thickness: deviation of the average thickness of each tile form the work size thickness": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+    "Straightness: maximum deviation to the corresonding work sizes": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+    "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Surface quality": "Ποιότητα επιφάνειας",
+    "Compliant": "Συμμορφώνεται",
+    "Water absorption, percent mass fraction": "Υδαταπορρόφηση, ποσοστό μάζας",
+    "Average value 0,08%": "Μέση τιμή 0,08%",
+    "Breaking strength in N (thickness < 7.5 mm)": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+    "Average value 1350 N": "Μέση τιμή 1350 N",
+    "Bending strength in N/mm2": "Αντοχή σε κάμψη σε N/mm2",
+    "Average value 52 N/mm2": "Μέση τιμή 52 N/mm2",
+    "Resistance to staining": "Αντοχή στους λεκέδες",
+    "Class 3": "Κλάση 3",
+    "Resistance to household chemicals and swimming pool salts": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+    "Reaction-to-fire performance": "Αντίδραση στη φωτιά",
+    "Class B": "Κλάση B"
+  },
+  "surfaces": [
+    {
+      "name": "Satin",
+      "id": "satin",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Glossy",
+      "id": "glossy",
+      "codeKey": "{colour}"
+    }
+  ],
+  "optionImages": [
+    {
+      "option": "Gold",
+      "image": "raw/images/products/Gold/778070.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Gold» shows this photograph, titled «Mystic Luxe Gold 120X280 Glossy - 778070»; it is the photograph of article 778070 («Gold 120x280 cm - Glossy»), the size table's 120x280 cm 6 mm Glossy code of Gold. Checked by build_florim.py."
+    },
+    {
+      "option": "Gold Arabescato",
+      "image": "raw/images/products/Gold Arabescato/778071.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Gold Arabescato» shows this photograph, titled «Mystic Luxe Gold Arabescato 120X280 Glossy - 778071»; it is the photograph of article 778071 («Gold Arabescato 120x280 cm - Glossy»), the size table's 120x280 cm 6 mm Glossy code of Gold Arabescato. Checked by build_florim.py."
+    },
+    {
+      "option": "Rosegold",
+      "image": "raw/images/products/Rosegold/779856.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Rosegold» shows this photograph, titled «Mystic Luxe Rosegold 120X280 Glossy - 779856»; it is the photograph of article 779856 («Rosegold 120x280 cm - Glossy»), the size table's 120x280 cm 6 mm Glossy code of Rosegold. Checked by build_florim.py."
+    },
+    {
+      "option": "Rosegold Glyph",
+      "image": "raw/images/products/Rosegold Glyph/779857.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Rosegold Glyph» shows this photograph, titled «Mystic Luxe Rosegold Glyph 120X280 Glossy - 779857»; it is the photograph of article 779857 («Rosegold Glyph 120x280 cm - Glossy»), the size table's 120x280 cm 6 mm Glossy code of Rosegold Glyph. Checked by build_florim.py."
+    },
+    {
+      "option": "Titanium",
+      "image": "raw/images/products/Titanium/779858.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Titanium» shows this photograph, titled «Mystic Luxe Titanium 120X280 Glossy - 779858»; it is the photograph of article 779858 («Titanium 120x280 cm - Glossy»), the size table's 120x280 cm 6 mm Glossy code of Titanium. Checked by build_florim.py."
+    },
+    {
+      "option": "Titanium Rain",
+      "image": "raw/images/products/Titanium Rain/779859.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Titanium Rain» shows this photograph, titled «Mystic Luxe Titanium Rain 120X280 Glossy - 779859»; it is the photograph of article 779859 («Titanium Rain 120x280 cm - Glossy»), the size table's 120x280 cm 6 mm Glossy code of Titanium Rain. Checked by build_florim.py."
+    },
+    {
+      "option": "Carbon",
+      "image": "raw/images/products/Carbon/779860.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Carbon» shows this photograph, titled «Mystic Luxe Carbon 120X280 Glossy - 779860»; it is the photograph of article 779860 («Carbon 120x280 cm - Glossy»), the size table's 120x280 cm 6 mm Glossy code of Carbon. Checked by build_florim.py."
+    },
+    {
+      "option": "Carbon Warren",
+      "image": "raw/images/products/Carbon Warren/779861.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Carbon Warren» shows this photograph, titled «Mystic Luxe Carbon Warren 120X280 Glossy - 779861»; it is the photograph of article 779861 («Carbon Warren 120x280 cm - Glossy»), the size table's 120x280 cm 6 mm Glossy code of Carbon Warren. Checked by build_florim.py."
+    },
+    {
+      "option": "Indigo",
+      "image": "raw/images/products/Indigo/779863.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Indigo» shows this photograph, titled «Mystic Luxe Indigo 120X280 Glossy - 779863»; it is the photograph of article 779863 («Indigo 120x280 cm - Glossy»), the size table's 120x280 cm 6 mm Glossy code of Indigo. Checked by build_florim.py."
+    },
+    {
+      "option": "Claret",
+      "image": "raw/images/products/Claret/779865.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Claret» shows this photograph, titled «Mystic Luxe Claret 120X280 Glossy - 779865»; it is the photograph of article 779865 («Claret 120x280 cm - Glossy»), the size table's 120x280 cm 6 mm Glossy code of Claret. Checked by build_florim.py."
+    },
+    {
+      "option": "Juniper",
+      "image": "raw/images/products/Juniper/779867.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Juniper» shows this photograph, titled «Mystic Luxe Juniper 120X280 Glossy - 779867»; it is the photograph of article 779867 («Juniper 120x280 cm - Glossy»), the size table's 120x280 cm 6 mm Glossy code of Juniper. Checked by build_florim.py."
+    },
+    {
+      "option": "Viridian",
+      "image": "raw/images/products/Viridian/779869.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Viridian» shows this photograph, titled «Mystic Luxe Viridian 120X280 Glossy - 779869»; it is the photograph of article 779869 («Viridian 120x280 cm - Glossy»), the size table's 120x280 cm 6 mm Glossy code of Viridian. Checked by build_florim.py."
+    },
+    {
+      "option": "Black Sea",
+      "image": "raw/images/products/Black Sea/779871.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Black Sea» shows this photograph, titled «Mystic Luxe Black Sea 120X280 Glossy - 779871»; it is the photograph of article 779871 («Black Sea 120x280 cm - Glossy»), the size table's 120x280 cm 6 mm Glossy code of Black Sea. Checked by build_florim.py."
+    },
+    {
+      "option": "Gloom",
+      "image": "raw/images/products/Gloom/779873.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Gloom» shows this photograph, titled «Mystic Luxe Gloom 120X280 Glossy - 779873»; it is the photograph of article 779873 («Gloom 120x280 cm - Glossy»), the size table's 120x280 cm 6 mm Glossy code of Gloom. Checked by build_florim.py."
+    },
+    {
+      "option": "Umber",
+      "image": "raw/images/products/Umber/779875.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Umber» shows this photograph, titled «Mystic Luxe Umber 120X280 Glossy - 779875»; it is the photograph of article 779875 («Umber 120x280 cm - Glossy»), the size table's 120x280 cm 6 mm Glossy code of Umber. Checked by build_florim.py."
+    },
+    {
+      "option": "Indigo Gold",
+      "image": "raw/images/products/Indigo Gold/779862.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Indigo Gold» shows this photograph, titled «Mystic Luxe Indigo Gold 120X280 Glossy - 779862»; it is the photograph of article 779862 («Indigo Gold 120x280 cm - Glossy»), the size table's 120x280 cm 6 mm Glossy code of Indigo Gold. Checked by build_florim.py."
+    },
+    {
+      "option": "Claret Gold",
+      "image": "raw/images/products/Claret Gold/779864.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Claret Gold» shows this photograph, titled «Mystic Luxe Claret Gold 120X280 Glossy - 779864»; it is the photograph of article 779864 («Claret Gold 120x280 cm - Glossy»), the size table's 120x280 cm 6 mm Glossy code of Claret Gold. Checked by build_florim.py."
+    },
+    {
+      "option": "Juniper Gold",
+      "image": "raw/images/products/Juniper Gold/779866.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Juniper Gold» shows this photograph, titled «Mystic Luxe Juniper Gold 120X280 Glossy - 779866»; it is the photograph of article 779866 («Juniper Gold 120x280 cm - Glossy»), the size table's 120x280 cm 6 mm Glossy code of Juniper Gold. Checked by build_florim.py."
+    },
+    {
+      "option": "Viridian Gold",
+      "image": "raw/images/products/Viridian Gold/779868.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Viridian Gold» shows this photograph, titled «Mystic Luxe Viridian Gold 120X280 Glossy - 779868»; it is the photograph of article 779868 («Viridian Gold 120x280 cm - Glossy»), the size table's 120x280 cm 6 mm Glossy code of Viridian Gold. Checked by build_florim.py."
+    },
+    {
+      "option": "Black Sea Gold",
+      "image": "raw/images/products/Black Sea Gold/779870.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Black Sea Gold» shows this photograph, titled «Mystic Luxe Black Sea Gold 120X280 Glossy - 779870»; it is the photograph of article 779870 («Black Sea Gold 120x280 cm - Glossy»), the size table's 120x280 cm 6 mm Glossy code of Black Sea Gold. Checked by build_florim.py."
+    },
+    {
+      "option": "Gloom Gold",
+      "image": "raw/images/products/Gloom Gold/779872.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Gloom Gold» shows this photograph, titled «Mystic Luxe Gloom Gold 120X280 Glossy - 779872»; it is the photograph of article 779872 («Gloom Gold 120x280 cm - Glossy»), the size table's 120x280 cm 6 mm Glossy code of Gloom Gold. Checked by build_florim.py."
+    },
+    {
+      "option": "Umber Gold",
+      "image": "raw/images/products/Umber Gold/779874.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Umber Gold» shows this photograph, titled «Mystic Luxe Umber Gold 120X280 Glossy - 779874»; it is the photograph of article 779874 («Umber Gold 120x280 cm - Glossy»), the size table's 120x280 cm 6 mm Glossy code of Umber Gold. Checked by build_florim.py."
+    }
+  ],
+  "applications": [
+    {
+      "from": "rivestimento di pareti interne (2434 - EN - MYSTIC LUXE - Technical Features.pdf, PDF page 1)",
+      "as": [
+        "wall"
+      ]
+    }
+  ],
+  "formatGroups": [
+    "tile",
+    "slab",
+    "brick"
+  ],
+  "media": {
+    "card": {
+      "file": "raw/images/settings/luxury_design_claret_264.jpg",
+      "alt": {
+        "el": "Τοίχος από βυσσινί αχάτες με χρυσά περιγράμματα δίπλα σε επιφάνεια σε χρώμα χαλκού, με μαύρο φωτιστικό τοίχου, σε Mystic Luxe Claret Gold και Rosegold 120x280 cm Glossy",
+        "en": "A wall of claret agates outlined in gold beside a copper-coloured panel, with a black wall lamp, in Mystic Luxe Claret Gold and Rosegold 120x280 cm Glossy"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "raw/images/settings/SdM Milano 2024 29-03-24 parete soggiorno INDIGO.jpg",
+      "alt": {
+        "el": "Καθιστικό με μακρύ καναπέ μπροστά σε τοίχο από μπλε αχάτες με χρυσά περιγράμματα, σε Mystic Luxe Indigo Gold 120x280 cm Glossy",
+        "en": "A living room with a long sofa before a wall of blue agates outlined in gold, in Mystic Luxe Indigo Gold 120x280 cm Glossy"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [
+    {
+      "document": "raw/documents/LUX-mystic-luxe-rivista.pdf",
+      "label": {
+        "el": "Κατάλογος Mystic Luxe",
+        "en": "Mystic Luxe catalogue"
+      }
+    },
+    {
+      "document": "raw/documents/2434 - EN - MYSTIC LUXE - Technical Features.pdf",
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Mystic Luxe (αγγλικά)",
+        "en": "Mystic Luxe technical features (English)"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "Florim, MYSTIC LUXE - Technical Features: σελίδα 1, 6 mm (SATIN, GLOSSY)",
+      "en": "Florim, MYSTIC LUXE - Technical Features: page 1, 6 mm (SATIN, GLOSSY)"
+    },
+    "columns": [
+      {
+        "heading": "6 mm SATIN",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "SATIN"
+          ]
+        }
+      },
+      {
+        "heading": "6 mm GLOSSY",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "GLOSSY"
+          ]
+        }
+      }
+    ]
+  },
+  "leftOut": {
+    "collection.brandLine": "The page prints the collection under one of Florim's design lines; the record names the brand only.",
+    "collection.code": "Florim's collection code, printed in the page data and in the technical sheet's file name; no visitor needs it.",
+    "collection.articles": "One entry per code as the page data prints it (title, internal name, description, size and inch size, thickness, surface, edge, production type, photograph, number of photographs), kept for checking; the size and decor rows carry the codes.",
+    "collection.technicalSheets": "Each technical sheet page's header as printed (title, thickness and inch, production type, edge, the standard's heading line, the result columns, the notes under the table); its rows are collection.technical.",
+    "collection.sharedDocuments": "The documents the page prints for Florim's whole range or design line (the design line's organizer, the outdoor system catalogues, the technical guide, company certificates), saved once under _SHARED: not this collection's own, so neither a source nor a download.",
+    "collection.awards": "The page prints award and certification logos; the content rules keep prize claims off the record.",
+    "collection.videos": "The page's videos (YouTube), not collected.",
+    "collection.colours[].group": "The colour list's heading a colour sits under; each colour is one option of the record.",
+    "collection.colours[].colourPage": "Florim's own page for the colour; the record links the collection page.",
+    "collection.colours[].previewTitle": "The title of the colour card's photograph in Florim's media library, which proves the tie (optionImages).",
+    "collection.sizes[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.sizes[].edge": "The edge each row prints, as the page's size table does; the record states it in its facts where every row prints one.",
+    "collection.sizes[].productionType": "The production type each row prints; the record states it in its key facts.",
+    "collection.technical[].thickness": "The thickness the sheet's page is printed for; the column headings name it.",
+    "collection.technical[].class": "The tile class a dimensional row is printed for (Squadrato ISO 13006); not shown.",
+    "collection.technical[].requirement": "The standard's requirement column is not shown: the table shows the declared values only.",
+    "collection.technical[].requirementMm": "The standard's requirement in mm, of the dimensional rows; not shown.",
+    "collection.images[].title": "The file's title in Florim's media library, used to prove the ties.",
+    "collection.images[].codes": "The article codes whose photograph this is; the colour cards and decor rows tie their own.",
+    "collection.images[].note": "Where on the page the photograph is (the cover, the gallery, beside the text).",
+    "collection.images[].shown": "Florim's list of the products each setting photograph shows; the alt texts of the chosen photographs name only these."
+  },
+  "enquiry": [
+    "samples",
+    "info"
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Luxury Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for Mystic Luxe.",
+    "Uses: the technical sheet's note under its table (PDF page 1) prints in Italian «Lastre decorate destinate esclusivamente al rivestimento di pareti interne» (decorated slabs intended for interior wall cladding only): wall, and the fact. Its second sentence, Florim's joint, is the other fact, in our words. The catalogue names no use.",
+    "The catalogue prints the decorated colours in a two-line colour cell (GOLD / ARABESCATO, ROSEGOLD / GLYPH, TITANIUM / RAIN): their twelve codes stand there with their size and surface, the cross-check's «colour» counting another form only.",
+    "Twenty-two of the 82 tiles print no photograph (the 10x60 cm rows and some 60x120 cm ones): their finishes show none.",
+    "A photograph names a product only where Florim's list for that photograph names it: the head's living room Indigo Gold 120x280 cm Glossy (779862), the card's wall Claret Gold and Rosegold 120x280 cm Glossy (779864, 779856).",
+    "No band: the one setting photograph at least 1.75 times as wide as tall is the page's cover, which is the head."
+  ],
+  "notes": [
+    "Skeleton written by /home/claude/florim/tools/build_florim.py from collected.json: slug, options, surfaces, option images (each colour card's photograph, with the article it shows), the decor and special-piece families (types, shared drawings, variants), the technical columns and blank cells, downloads and leftOut are mechanical; the rest needs a reader (TODO).",
+    "formatGroups proposed from the printed sizes: «slab» where both sides are 120 cm or more (Florim's Glam Luxe and SensiTerre), «small» to 20 cm, «brick» for strips to 60 cm at least 2.5 times as long as wide, «tile» otherwise.",
+    "Every size row prints the edge ['Rectified (single caliber)*']; production types by thickness: {'Decorated porcelain stoneware': ['6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm']}.",
+    "Batch f, 2026-12-06: setting photographs seen at 240 px; head = the page's cover (1920×1080), card luxury_design_claret_264.jpg (the claret agates read as the Claret Gold, the copper panel as the Rosegold Florim lists).",
+    "Copy: the page's «luxury», «exclusive» and well-being lines are not used, nor the design line's name; sub null, since the collection joins metal effects and agates.",
+    "Uses from per/MYSTIC-LUXE/readings.json (the technical sheet, PDF page 1), verified against the page's text by build_florim.py."
+  ]
+}

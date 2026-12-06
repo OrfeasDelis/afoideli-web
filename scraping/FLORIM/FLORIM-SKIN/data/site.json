@@ -1,0 +1,300 @@
+{
+  "slug": "florim-florim-skin",
+  "category": "tiles",
+  "sub": null,
+  "options": "colours",
+  "copy": {
+    "summary": {
+      "el": "Κεραμική επιφάνεια πάχους μόλις 3 mm σε πλάκες 120x300 cm, ενισχυμένη με επικαλυμμένο υαλόνημα.",
+      "en": "A ceramic surface of only 3 mm in 120x300 cm slabs, reinforced with coated glass fiber."
+    },
+    "intro": {
+      "el": "Με πάχος μόλις 3 mm και ενίσχυση από επικαλυμμένο υαλόνημα, η FLORIM skin προσφέρει μέγεθος 120x300 cm για πολλές χρήσεις, συνδυάζοντας αισθητική και λειτουργικότητα. Η προσθήκη του υαλονήματος εξασφαλίζει ελαφρότητα και εύκολη τοποθέτηση.",
+      "en": "With a thickness of only 3 mm, reinforced with coated glass fiber, FLORIM skin offers a size of 120x300 cm for multiple uses, combining aesthetics and functionality. The addition of glass fiber ensures lightness and ease of application."
+    },
+    "source": "Florim, FLORIM skin collection page (en): the summary from the second paragraph («With a thickness of only 3 mm, reinforced with coated glass fiber, FLORIM skin offers a size of 120x300 cm …») and the third («… an ultra-thin ceramic surface of only 3 mm»); the intro is the second paragraph without «without compromise», and the third paragraph's «the addition of glass fiber … ensures … lightness and ease of application», without «unprecedented» and «while maintaining extraordinary strength»",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "12 χρώματα",
+      "en": "12 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Κεραμική πλάκα πάχους 3 mm· 3,7 mm μαζί με τον οπλισμό της",
+      "en": "Ceramic slab 3 mm thick; 3,7 mm with its mat backing"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Πορσελανάτο πλακίδιο με οπλισμό υαλοπιλήματος (3 mm)",
+        "en": "Porcelain tile with glass fibre mat backing (3 mm)"
+      }
+    }
+  ],
+  "glossary": {
+    "Lenght and with: deviation of the average size for each tile from the work size": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+    "Thickness: deviation of the average thickness of each tile form the work size thickness": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+    "Straightness: maximum deviation to the corresonding work sizes": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+    "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Surface quality": "Ποιότητα επιφάνειας",
+    "Compliant": "Συμμορφώνεται",
+    "Water absorption, percent mass fraction": "Υδαταπορρόφηση, ποσοστό μάζας",
+    "Thermal shock resistance": "Αντοχή σε θερμικό σοκ",
+    "Resistant": "Ανθεκτικό",
+    "Resistance to staining": "Αντοχή στους λεκέδες",
+    "Class 4": "Κλάση 4",
+    "Resistance to low concentrations of acids and alkali": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+    "Resistance to high concentrations of acids and alkali": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων",
+    "Resistance to household chemicals and swimming pool salts": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+    "Frost resistance": "Αντοχή στον παγετό",
+    "Bending radius": "Ακτίνα κάμψης",
+    "Reaction-to-fire performance": "Αντίδραση στη φωτιά",
+    "Average value 6,2 m": "Μέση τιμή 6,2 m",
+    "Class A2 s1,d0": "Κλάση A2 s1,d0"
+  },
+  "surfaces": [
+    {
+      "name": "Matte",
+      "id": "matte",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Matte Leather",
+      "id": "matte-leather",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Glossy",
+      "id": "glossy",
+      "codeKey": "{colour}"
+    }
+  ],
+  "optionImages": [
+    {
+      "option": "Cement White",
+      "image": "raw/images/products/Cement White/780661.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Cement White» shows this photograph, titled «FLORIM skin Cement White 120x300 Matte 3mm - 780661»; it is the photograph of article 780661 («Cement White 120x300 cm - Matte»), the size table's 120x300 cm 3 mm Matte code of Cement White. Checked by build_florim.py."
+    },
+    {
+      "option": "Cement Ivory",
+      "image": "raw/images/products/Cement Ivory/780662.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Cement Ivory» shows this photograph, titled «FLORIM skin Cement Ivory 120x300 Matte 3mm - 780662»; it is the photograph of article 780662 («Cement Ivory 120x300 cm - Matte»), the size table's 120x300 cm 3 mm Matte code of Cement Ivory. Checked by build_florim.py."
+    },
+    {
+      "option": "Cement Light Gray",
+      "image": "raw/images/products/Cement Light Gray/780663.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Cement Light Gray» shows this photograph, titled «FLORIM skin Cement Light Gray 120x300 Matte 3mm - 780663»; it is the photograph of article 780663 («Cement Light Gray 120x300 cm - Matte»), the size table's 120x300 cm 3 mm Matte code of Cement Light Gray. Checked by build_florim.py."
+    },
+    {
+      "option": "Cement Dark Gray",
+      "image": "raw/images/products/Cement Dark Gray/780664.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Cement Dark Gray» shows this photograph, titled «FLORIM skin Cement Dark Gray 120x300 Matte 3mm - 780664»; it is the photograph of article 780664 («Cement Dark Gray 120x300 cm - Matte»), the size table's 120x300 cm 3 mm Matte code of Cement Dark Gray. Checked by build_florim.py."
+    },
+    {
+      "option": "Stone Dordogne",
+      "image": "raw/AUTHENTIC-LUXE/images/products/Stone Dordogne/780658.jpg",
+      "surfaces": [
+        "Matte Leather"
+      ],
+      "proof": "Collection page data: the colour card «Stone Dordogne» shows this photograph, titled «FLORIM skin Stone Dordogne 120x300 Matte 3mm - 780658»; it is the photograph of article 780658 («Stone Dordogne 120x300 cm - Matte Leather»), the size table's 120x300 cm 3 mm Matte Leather code of Stone Dordogne. Checked by build_florim.py."
+    },
+    {
+      "option": "Stone Chablis",
+      "image": "raw/images/products/Stone Chablis/780659.jpg",
+      "surfaces": [
+        "Matte Leather"
+      ],
+      "proof": "Collection page data: the colour card «Stone Chablis» shows this photograph, titled «FLORIM skin Stone Chablis 120x300 Matte 3mm - 780659»; it is the photograph of article 780659 («Stone Chablis 120x300 cm - Matte Leather»), the size table's 120x300 cm 3 mm Matte Leather code of Stone Chablis. Checked by build_florim.py."
+    },
+    {
+      "option": "Dust Brown",
+      "image": "raw/images/products/Dust Brown/780666.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Dust Brown» shows this photograph, titled «FLORIM skin Dust Brown 120x300 Matte 3mm - 780666»; it is the photograph of article 780666 («Dust Brown 120x300 cm - Matte»), the size table's 120x300 cm 3 mm Matte code of Dust Brown. Checked by build_florim.py."
+    },
+    {
+      "option": "Wood Plank",
+      "image": "raw/images/products/Wood Plank/780665.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Wood Plank» shows this photograph, titled «FLORIM skin Wood Plank 120x300 Matte 3mm - 780665»; it is the photograph of article 780665 («Wood Plank 120x300 cm - Matte»), the size table's 120x300 cm 3 mm Matte code of Wood Plank. Checked by build_florim.py."
+    },
+    {
+      "option": "Marble Statuario",
+      "image": "raw/images/products/Marble Statuario/780670.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Marble Statuario» shows this photograph, titled «FLORIM skin Marble Statuario 120x300 Matte 3mm - 780670»; it is the photograph of article 780670 («Marble Statuario 120x300 cm - Matte»), the size table's 120x300 cm 3 mm Matte code of Marble Statuario. Checked by build_florim.py."
+    },
+    {
+      "option": "Metal Bronze",
+      "image": "raw/images/products/Metal Bronze/780669.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Metal Bronze» shows this photograph, titled «FLORIM skin Metal Bronze 120x300 Matte 3mm - 780669»; it is the photograph of article 780669 («Metal Bronze 120x300 cm - Matte»), the size table's 120x300 cm 3 mm Matte code of Metal Bronze. Checked by build_florim.py."
+    },
+    {
+      "option": "Metal Burnished",
+      "image": "raw/images/products/Metal Burnished/780667.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Metal Burnished» shows this photograph, titled «FLORIM skin Metal Burnished 120x300 Matte 3mm - 780667»; it is the photograph of article 780667 («Metal Burnished 120x300 cm - Matte»), the size table's 120x300 cm 3 mm Matte code of Metal Burnished. Checked by build_florim.py."
+    },
+    {
+      "option": "Metal Corten",
+      "image": "raw/images/products/Metal Corten/780668.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «Metal Corten» shows this photograph, titled «FLORIM skin Metal Corten 120x300 Matte 3mm - 780668»; it is the photograph of article 780668 («Metal Corten 120x300 cm - Matte»), the size table's 120x300 cm 3 mm Matte code of Metal Corten. Checked by build_florim.py."
+    }
+  ],
+  "applications": [
+    {
+      "from": "Interior cladding (Rivista Skin_3 (1).pdf, PDF page 51)",
+      "as": [
+        "wall"
+      ]
+    },
+    {
+      "from": "Furniture (Rivista Skin_3 (1).pdf, PDF page 51)",
+      "as": []
+    },
+    {
+      "from": "Exterior cladding (Rivista Skin_3 (1).pdf, PDF page 51)",
+      "as": [
+        "wall",
+        "outdoor"
+      ]
+    }
+  ],
+  "formatGroups": [
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "file": "raw/images/settings/Florim-skin-04-B1_Dust brown_Porridge.jpg",
+      "alt": {
+        "el": "Διώροφη κατοικία πάνω σε γκαζόν, η καφέ επένδυση της πρόσοψής της σε Dust Brown 120x300 cm Matte",
+        "en": "A two-storey house above a lawn, the brown cladding of its facade in Dust Brown 120x300 cm Matte"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "raw/images/settings/Florim-skin-17-E1_Chablis 120x120 120x300.jpg",
+      "alt": {
+        "el": "Καθιστικό με τοίχο από ψηλά ντουλάπια και ανοιχτά ράφια, τα φύλλα των ντουλαπιών σε Stone Chablis 120x300 cm Matte Leather",
+        "en": "A living room with a wall of tall cupboards and open shelving, the cupboard doors in Stone Chablis 120x300 cm Matte Leather"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [
+    {
+      "document": "raw/documents/Rivista Skin_3 (1).pdf",
+      "label": {
+        "el": "Κατάλογος FLORIM skin",
+        "en": "FLORIM skin catalogue"
+      }
+    },
+    {
+      "document": "raw/documents/2437 - FLORIM SKIN - Technical Features.pdf",
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά FLORIM skin (αγγλικά)",
+        "en": "FLORIM skin technical features (English)"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "Florim, FLORIM SKIN - Technical Features: σελίδα 1, 3 mm (MATTE)",
+      "en": "Florim, FLORIM SKIN - Technical Features: page 1, 3 mm (MATTE)"
+    },
+    "columns": [
+      {
+        "heading": "3 mm MATTE",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "MATTE"
+          ]
+        }
+      }
+    ]
+  },
+  "leftOut": {
+    "collection.brandLine": "The page prints the collection under one of Florim's design lines; the record names the brand only.",
+    "collection.code": "Florim's collection code, printed in the page data and in the technical sheet's file name; no visitor needs it.",
+    "collection.articles": "One entry per code as the page data prints it (title, internal name, description, size and inch size, thickness, surface, edge, production type, photograph, number of photographs), kept for checking; the size and decor rows carry the codes.",
+    "collection.technicalSheets": "Each technical sheet page's header as printed (title, thickness and inch, production type, edge, the standard's heading line, the result columns, the notes under the table); its rows are collection.technical.",
+    "collection.sharedDocuments": "The documents the page prints for Florim's whole range or design line (the design line's organizer, the outdoor system catalogues, the technical guide, company certificates), saved once under _SHARED: not this collection's own, so neither a source nor a download.",
+    "collection.videos": "The page's videos (YouTube), not collected.",
+    "collection.colours[].group": "The colour list's heading a colour sits under; each colour is one option of the record.",
+    "collection.colours[].colourPage": "Florim's own page for the colour; the record links the collection page.",
+    "collection.colours[].previewTitle": "The title of the colour card's photograph in Florim's media library, which proves the tie (optionImages).",
+    "collection.sizes[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.sizes[].edge": "The edge each row prints, as the page's size table does; the record states it in its facts where every row prints one.",
+    "collection.sizes[].productionType": "The production type each row prints; the record states it in its key facts.",
+    "collection.technical[].thickness": "The thickness the sheet's page is printed for; the column headings name it.",
+    "collection.technical[].class": "The tile class a dimensional row is printed for (Squadrato ISO 13006); not shown.",
+    "collection.technical[].requirement": "The standard's requirement column is not shown: the table shows the declared values only.",
+    "collection.technical[].requirementMm": "The standard's requirement in mm, of the dimensional rows; not shown.",
+    "collection.images[].title": "The file's title in Florim's media library, used to prove the ties.",
+    "collection.images[].codes": "The article codes whose photograph this is; the colour cards and decor rows tie their own.",
+    "collection.images[].note": "Where on the page the photograph is (the cover, the gallery, beside the text).",
+    "collection.images[].shown": "Florim's list of the products each setting photograph shows; the alt texts of the chosen photographs name only these."
+  },
+  "enquiry": [
+    "samples",
+    "info"
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «FLORIM skin» design line; the record names the brand only.",
+    "No designer is named: the page data prints neither a designer nor an author for FLORIM skin.",
+    "The technical sheet prints its results for MATTE only, so the table is headed «3 mm MATTE»: the Matte Leather slabs (Stone Dordogne, Stone Chablis) and the Glossy one (Marble Statuario, 785115) have no results of their own.",
+    "Uses: the magazine's table «What are the application fields of FLORIM skin?» (PDF page 51) marks interior cladding, furniture and exterior cladding in its «3mm FLORIM skin» column, as the recommended thickness; furniture is none of the site's uses. The table's other columns (6 to 20 mm) are other Florim slabs. The magazine's caption «Improved handling:» on that page is one of coated glass fibre's benefits, not a use.",
+    "The fact «Ceramic slab 3 mm thick; 3,7 mm with its mat backing» is our reading of the sheet's Italian note «Lastra ceramica spessore 3 mm - lastra stuoiata spessore 3,7 mm».",
+    "A photograph names a product only where Florim's list for that photograph names it: the head's living room Stone Chablis 120x300 cm Matte Leather (780659), the card's house Dust Brown 120x300 cm Matte (780666).",
+    "No setting photograph is at least 1.75 times as wide as tall (1.59 at most), so the page has no band."
+  ],
+  "notes": [
+    "Skeleton written by /home/claude/florim/tools/build_florim.py from collected.json: slug, options, surfaces, option images (each colour card's photograph, with the article it shows), the decor and special-piece families (types, shared drawings, variants), the technical columns and blank cells, downloads and leftOut are mechanical; the rest needs a reader (TODO).",
+    "formatGroups proposed from the printed sizes: «slab» where both sides are 120 cm or more (Florim's Glam Luxe and SensiTerre), «small» to 20 cm, «brick» for strips to 60 cm at least 2.5 times as long as wide, «tile» otherwise.",
+    "Every size row prints the edge ['Rectified (single caliber)*']; production types by thickness: {'Porcelain tile with glass fibre mat backing': ['3 mm', '3 mm', '3 mm']}.",
+    "Batch f, 2026-12-06: setting photographs seen at 400 px; head = the page's cover (Stone Chablis cupboards; its file name's «120x120» is another tile, the list naming the 120x300 cm slab only), card Florim-skin-04-B1 (Dust Brown facade, the exterior cladding the magazine marks) rather than the skeleton's Dordogne hall.",
+    "Uses from per/FLORIM-SKIN/readings.json (Rivista Skin_3 (1).pdf PDF page 51), verified against the page's text by build_florim.py. Sub null: the twelve colours imitate cement, stone, wood, marble and metal. The single technical column is headed «3 mm MATTE», as ARTIFACT's, since the sheet prints one result column for the matte surface."
+  ]
+}

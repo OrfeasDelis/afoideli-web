@@ -1,0 +1,755 @@
+{
+  "id": "florim-marble",
+  "slug": "florim-marble",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Florim, LEED Marble, certificate (PDF)",
+      "file": "scraping/FLORIM/MARBLE/raw/documents/Marble.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/6ec96f77-5cd3-49a8-ad0b-7b99fe289823/pdf/Marble.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/marble",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «FLORIM stone» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for Marble.",
+    "No technical table: the collection has no technical sheet of its own, and FLORIM stone's shared «Technical features» sheet is another template, not read here.",
+    "No catalogue of its own: FLORIM stone's catalogue covers the whole line and is not this collection's source, so the codes have no second source beyond the page data. The page names no use either, so the record states none.",
+    "Two 160x320 cm 6 mm rows are printed in one surface each by two kinds of tile, in other colours: Glossy Mirror and Matte - Naturale as «Porcelain tile with glass fibre mat backing» (natural edge, pressed) and as «Fine porcelain stoneware» (rectified). The page's size table prints them apart under its «Technology» column, and each row is named by it.",
+    "The page's cover photograph is filed «CASA 7_Bagno Calacatta gold 120x240 fossil gray 120x120», a size the collection does not print, while Florim's list for it names Marble Calacatta Gold A and B 160x320 cm: it is not used.",
+    "Two gallery photographs of Marble Yamuna Opal (Bagno_opal_03 and Bagno_opal_08) are also tagged by Florim with ICONIC LIFE articles: not used.",
+    "A photograph names a product only where Florim's list for that photograph names it: the head's bathroom Marble Calacatta Gold A and B 160x320 cm Matte - Naturale (751343, 751355) and Marble Marquinia 160x320 cm Glossy Mirror (751385); the card's kitchen Bianco Lasa 160x320 cm Matte - Naturale (772948).",
+    "No setting photograph is at least 1.75 times as wide as tall (the widest, the Bianco Lasa and Verde Alpi kitchens, are 1.70), so the page has no band.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Florim, Marble collection page (en): the summary from the page's second paragraph («Marble Marquinia, Statuario, Calacatta, and Calacatta Gold are just some of the marble variations …») and third («Imposing porcelain stoneware slabs interpret these …»); the intro is the second paragraph's first clause and the third paragraph's first and last sentences, trimmed of «to conquer space with elegance and uncompromising functionality», «precious very rare essences, which are extremely difficult to find» and «FLORIM stone, with a unique attention to detail, brings new life to a material as beautiful as it is delicate») and awaits the owner's review."
+  ],
+  "name": "Marble",
+  "brand": "florim",
+  "category": "tiles",
+  "sub": "marble",
+  "summary": {
+    "el": "Πλάκες γρες πορσελανάτου που αποδίδουν ποικιλίες μαρμάρου όπως τα Marble Marquinia, Statuario, Calacatta και Calacatta Gold.",
+    "en": "Porcelain stoneware slabs that interpret marble variations such as Marble Marquinia, Statuario, Calacatta and Calacatta Gold."
+  },
+  "intro": {
+    "el": "Τα Marble Marquinia, Statuario, Calacatta και Calacatta Gold είναι μερικές μόνο από τις ποικιλίες μαρμάρου που επέλεξε η FLORIM stone. Πλάκες γρες πορσελανάτου τις αποδίδουν σε μεγάλες διαστάσεις· το υλικό δεν φοβάται τη θερμότητα, τους λεκέδες ή τις αλλαγές χρώματος και συντηρείται εύκολα, τόσο στους σκούρους τόνους όσο και στις πιο απαλές αποχρώσεις.",
+    "en": "Marble Marquinia, Statuario, Calacatta, and Calacatta Gold are just some of the marble variations chosen by FLORIM stone. Porcelain stoneware slabs interpret them in large formats; the material does not fear heat, stains, or color changes, and it is easy to maintain in both dark tones and more delicate shades."
+  },
+  "facts": [
+    {
+      "el": "32 χρώματα",
+      "en": "32 colours"
+    },
+    {
+      "el": "Ακμή: ρεκτιφιέ (ενιαίο καλιμπράρισμα) στις πλάκες λεπτόκοκκου γρες πορσελανάτου 6 mm, φυσική (πρεσαριστή) σε όλες τις άλλες",
+      "en": "Edge: rectified (single caliber) on the 6 mm fine porcelain stoneware slabs, natural (pressed) on every other"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "160x320 cm"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Πορσελανάτο πλακίδιο με οπλισμό υαλοπιλήματος (6 mm, 12 mm) · λεπτόκοκκο γρες πορσελανάτο (6 mm, 20 mm)",
+        "en": "Porcelain tile with glass fibre mat backing (6 mm, 12 mm) · Fine porcelain stoneware (6 mm, 20 mm)"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "bianco-lasa",
+      "name": "Bianco Lasa",
+      "swatch": "/media/florim/marble/772948-marble-bianco-lasa-matte.webp",
+      "status": "documented"
+    },
+    {
+      "id": "marble-breach-a",
+      "name": "Marble Breach A",
+      "swatch": "/media/florim/marble/768749-marble-breach-a-glossy.webp",
+      "status": "documented"
+    },
+    {
+      "id": "marble-calacatta-a",
+      "name": "Marble Calacatta A",
+      "swatch": "/media/florim/marble/768799-marble-calacatta-a-glossy.webp",
+      "status": "documented"
+    },
+    {
+      "id": "stone-01",
+      "name": "Stone_01",
+      "swatch": "/media/florim/marble/777604-stone-01-matte.webp",
+      "status": "documented"
+    },
+    {
+      "id": "marble-calacatta-gold-a",
+      "name": "Marble Calacatta Gold A",
+      "swatch": "/media/florim/marble/751348-marble-calacatta-gold-a-glossy-aa22cfa2.webp",
+      "status": "documented"
+    },
+    {
+      "id": "marble-calacatta-gold-b",
+      "name": "Marble Calacatta Gold B",
+      "swatch": "/media/florim/marble/751360-marble-calacatta-gold-b-glossy-817ed679.webp",
+      "status": "documented"
+    },
+    {
+      "id": "apuano-oro",
+      "name": "Apuano Oro",
+      "swatch": "/media/florim/marble/791689-apuano-oro.webp",
+      "status": "documented"
+    },
+    {
+      "id": "marble-statuario-a",
+      "name": "Marble Statuario A",
+      "swatch": "/media/florim/marble/751324-marble-statuario-a-glossy-376ab7b6.webp",
+      "status": "documented"
+    },
+    {
+      "id": "marble-statuario-b",
+      "name": "Marble Statuario B",
+      "swatch": "/media/florim/marble/751336-marble-statuario-b-glossy-45515c2e.webp",
+      "status": "documented"
+    },
+    {
+      "id": "eternal-gold-a",
+      "name": "Eternal Gold A",
+      "swatch": "/media/florim/marble/768760-eternal-gold-a-glossy.webp",
+      "status": "documented"
+    },
+    {
+      "id": "eternal-gold-b",
+      "name": "Eternal Gold B",
+      "swatch": "/media/florim/marble/768761-eternal-gold-b-glossy.webp",
+      "status": "documented"
+    },
+    {
+      "id": "marble-mahal",
+      "name": "Marble Mahal",
+      "swatch": "/media/florim/marble/784104-marble-mahal.webp",
+      "status": "documented"
+    },
+    {
+      "id": "yamuna",
+      "name": "Yamuna",
+      "swatch": "/media/florim/marble/768762-yamuna-glossy.webp",
+      "status": "documented"
+    },
+    {
+      "id": "marble-yamuna-opal",
+      "name": "Marble Yamuna Opal",
+      "swatch": "/media/florim/marble/784108-marble-yamuna-opal-matte.webp",
+      "status": "documented"
+    },
+    {
+      "id": "marble-capraia",
+      "name": "Marble Capraia",
+      "swatch": "/media/florim/marble/772945-marble-capraia-glossy.webp",
+      "status": "documented"
+    },
+    {
+      "id": "tundra",
+      "name": "Tundra",
+      "swatch": "/media/florim/marble/777572-01-tundra-glossy.webp",
+      "status": "documented"
+    },
+    {
+      "id": "tundra-a",
+      "name": "Tundra A",
+      "swatch": "/media/florim/marble/777584-a-777585-b-tundra-glossy-8471702e.webp",
+      "status": "documented"
+    },
+    {
+      "id": "tundra-b",
+      "name": "Tundra B",
+      "swatch": "/media/florim/marble/777585-b-tundra-glossy-656ff825.webp",
+      "status": "documented"
+    },
+    {
+      "id": "marble-sequoia",
+      "name": "Marble Sequoia",
+      "swatch": "/media/florim/marble/784107-marble-sequoia.webp",
+      "status": "documented"
+    },
+    {
+      "id": "marfil",
+      "name": "Marfil",
+      "swatch": "/media/florim/marble/777606-01-stone-marfil-glossy.webp",
+      "status": "documented"
+    },
+    {
+      "id": "bronze-fantasy",
+      "name": "Bronze Fantasy",
+      "swatch": "/media/florim/marble/791725-bronze-fantasy.webp",
+      "status": "documented"
+    },
+    {
+      "id": "marble-aubisque",
+      "name": "Marble Aubisque",
+      "swatch": "/media/florim/marble/780362-marble-aubisque.webp",
+      "status": "documented"
+    },
+    {
+      "id": "dusty-rose",
+      "name": "Dusty Rose",
+      "swatch": "/media/florim/marble/791728-dusty-rose.webp",
+      "status": "documented"
+    },
+    {
+      "id": "marble-yamuna-moka",
+      "name": "Marble Yamuna Moka",
+      "swatch": "/media/florim/marble/784102-marble-yamuna-moka-matte.webp",
+      "status": "documented"
+    },
+    {
+      "id": "mountain-peak",
+      "name": "Mountain Peak",
+      "swatch": "/media/florim/marble/777570-mountain-peak-glossy.webp",
+      "status": "documented"
+    },
+    {
+      "id": "baroque-red",
+      "name": "Baroque Red",
+      "swatch": "/media/florim/marble/791729-baroque-red.webp",
+      "status": "documented"
+    },
+    {
+      "id": "marble-gray",
+      "name": "Marble Gray",
+      "swatch": "/media/florim/marble/759749-marble-gray-glossy.webp",
+      "status": "documented"
+    },
+    {
+      "id": "marble-brun",
+      "name": "Marble Brun",
+      "swatch": "/media/florim/marble/784106-marble-brun.webp",
+      "status": "documented"
+    },
+    {
+      "id": "verde-alpi",
+      "name": "Verde Alpi",
+      "swatch": "/media/florim/marble/777573-01-verde-alpi-glossy.webp",
+      "status": "documented"
+    },
+    {
+      "id": "marble-beryl",
+      "name": "Marble Beryl",
+      "swatch": "/media/florim/marble/784197-marble-beryl.webp",
+      "status": "documented"
+    },
+    {
+      "id": "marble-marquinia",
+      "name": "Marble Marquinia",
+      "swatch": "/media/florim/marble/751385-marble-marquinia-glossy-164fb165.webp",
+      "status": "documented"
+    },
+    {
+      "id": "marble-laurent",
+      "name": "Marble Laurent",
+      "swatch": "/media/florim/marble/759747-marble-laurent-glossy.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "glossy-mirror",
+      "name": "Glossy Mirror",
+      "thickness": [
+        6,
+        12,
+        20
+      ]
+    },
+    {
+      "id": "matte-naturale",
+      "name": "Matte - Naturale",
+      "thickness": [
+        6,
+        12,
+        20
+      ]
+    },
+    {
+      "id": "matte-soft",
+      "name": "Matte Soft",
+      "thickness": [
+        6,
+        12
+      ]
+    },
+    {
+      "id": "matte-silk",
+      "name": "Matte Silk",
+      "thickness": [
+        6,
+        12,
+        20
+      ]
+    },
+    {
+      "id": "matte-leather",
+      "name": "Matte Leather",
+      "thickness": [
+        12
+      ]
+    }
+  ],
+  "formats": {
+    "glossy-mirror": [
+      {
+        "format": "Porcelain tile with glass fibre mat backing: 160x320 cm",
+        "thickness": 6,
+        "codes": {
+          "marble-calacatta-gold-a": "751349",
+          "marble-calacatta-gold-b": "751361",
+          "marble-statuario-a": "751325",
+          "marble-statuario-b": "751337",
+          "yamuna": "772929",
+          "marble-capraia": "773453",
+          "marble-gray": "759749",
+          "marble-marquinia": "751385",
+          "marble-laurent": "759747"
+        }
+      },
+      {
+        "format": "Fine porcelain stoneware: 160x320 cm",
+        "thickness": 6,
+        "codes": {
+          "apuano-oro": "791763",
+          "eternal-gold-a": "777559",
+          "eternal-gold-b": "777561",
+          "marble-yamuna-opal": "784233",
+          "tundra": "777572",
+          "marfil": "777606",
+          "marble-yamuna-moka": "784232",
+          "mountain-peak": "777570",
+          "verde-alpi": "777573"
+        }
+      },
+      {
+        "format": "160x320 cm",
+        "thickness": 12,
+        "codes": {
+          "bianco-lasa": "772951",
+          "marble-breach-a": "768749",
+          "marble-calacatta-a": "768799",
+          "marble-calacatta-gold-a": "751350",
+          "marble-calacatta-gold-b": "751362",
+          "apuano-oro": "791690",
+          "marble-statuario-a": "751326",
+          "marble-statuario-b": "751338",
+          "eternal-gold-a": "768760",
+          "eternal-gold-b": "768761",
+          "yamuna": "768762",
+          "marble-yamuna-opal": "784192",
+          "marble-capraia": "772945",
+          "tundra-a": "777584",
+          "tundra-b": "777585",
+          "marfil": "777615",
+          "dusty-rose": "791727",
+          "marble-yamuna-moka": "784193",
+          "mountain-peak": "777587",
+          "baroque-red": "791729",
+          "marble-gray": "759777",
+          "verde-alpi": "777586",
+          "marble-marquinia": "751386",
+          "marble-laurent": "759774"
+        }
+      },
+      {
+        "format": "160x320 cm",
+        "thickness": 20,
+        "codes": {
+          "marble-calacatta-gold-a": "751348",
+          "marble-calacatta-gold-b": "751360",
+          "apuano-oro": "792181",
+          "marble-statuario-a": "751324",
+          "marble-statuario-b": "751336"
+        }
+      }
+    ],
+    "matte-naturale": [
+      {
+        "format": "Fine porcelain stoneware: 160x320 cm",
+        "thickness": 6,
+        "codes": {
+          "stone-01": "777604",
+          "tundra": "777578",
+          "marfil": "777600",
+          "mountain-peak": "777576",
+          "verde-alpi": "777579"
+        }
+      },
+      {
+        "format": "Porcelain tile with glass fibre mat backing: 160x320 cm",
+        "thickness": 6,
+        "codes": {
+          "marble-calacatta-gold-a": "751343",
+          "marble-calacatta-gold-b": "751355",
+          "marble-statuario-a": "751319",
+          "marble-statuario-b": "751331",
+          "yamuna": "772928",
+          "marble-capraia": "773451",
+          "marble-gray": "759741",
+          "marble-marquinia": "751379",
+          "marble-laurent": "759734"
+        }
+      },
+      {
+        "format": "160x320 cm",
+        "thickness": 12,
+        "codes": {
+          "bianco-lasa": "772948",
+          "marble-breach-a": "768746",
+          "marble-calacatta-a": "768792",
+          "stone-01": "777612",
+          "marble-calacatta-gold-a": "751344",
+          "marble-calacatta-gold-b": "751356",
+          "marble-statuario-a": "751320",
+          "marble-statuario-b": "751332",
+          "eternal-gold-a": "768752",
+          "eternal-gold-b": "768753",
+          "yamuna": "768755",
+          "marble-capraia": "772942",
+          "tundra-a": "777594",
+          "tundra-b": "777595",
+          "marfil": "777613",
+          "mountain-peak": "777592",
+          "marble-gray": "759772",
+          "verde-alpi": "777596",
+          "marble-marquinia": "751380",
+          "marble-laurent": "759763"
+        }
+      },
+      {
+        "format": "160x320 cm",
+        "thickness": 20,
+        "codes": {
+          "stone-01": "780594",
+          "marble-calacatta-gold-a": "751342",
+          "marble-calacatta-gold-b": "751354",
+          "marble-statuario-a": "751318",
+          "marble-statuario-b": "751330",
+          "yamuna": "780595",
+          "tundra-a": "781016"
+        }
+      }
+    ],
+    "matte-soft": [
+      {
+        "format": "160x320 cm",
+        "thickness": 6,
+        "codes": {
+          "marble-calacatta-a": "751367"
+        }
+      },
+      {
+        "format": "160x320 cm",
+        "thickness": 12,
+        "codes": {
+          "marble-calacatta-a": "751368"
+        }
+      }
+    ],
+    "matte-silk": [
+      {
+        "format": "160x320 cm",
+        "thickness": 6,
+        "codes": {
+          "apuano-oro": "791762",
+          "marble-mahal": "784121",
+          "marble-yamuna-opal": "784173",
+          "marble-sequoia": "784115",
+          "marble-aubisque": "780362",
+          "marble-yamuna-moka": "784120",
+          "marble-brun": "784114",
+          "marble-beryl": "784116"
+        }
+      },
+      {
+        "format": "160x320 cm",
+        "thickness": 12,
+        "codes": {
+          "apuano-oro": "791689",
+          "marble-mahal": "784104",
+          "marble-yamuna-opal": "784108",
+          "marble-sequoia": "784107",
+          "bronze-fantasy": "791725",
+          "marble-aubisque": "780446",
+          "marble-yamuna-moka": "784102",
+          "marble-brun": "784106",
+          "marble-beryl": "784197"
+        }
+      },
+      {
+        "format": "160x320 cm",
+        "thickness": 20,
+        "codes": {
+          "apuano-oro": "792180",
+          "marble-brun": "784250"
+        }
+      }
+    ],
+    "matte-leather": [
+      {
+        "format": "160x320 cm",
+        "thickness": 12,
+        "codes": {
+          "bronze-fantasy": "791726",
+          "dusty-rose": "791728",
+          "baroque-red": "791730"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {
+    "bianco-lasa": {
+      "matte-naturale": {
+        "src": "/media/florim/marble/772948-marble-bianco-lasa-matte.webp",
+        "swatch": "/media/florim/marble/772948-marble-bianco-lasa-matte.webp"
+      }
+    },
+    "marble-breach-a": {
+      "glossy-mirror": {
+        "src": "/media/florim/marble/768749-marble-breach-a-glossy.webp",
+        "swatch": "/media/florim/marble/768749-marble-breach-a-glossy.webp"
+      }
+    },
+    "marble-calacatta-a": {
+      "glossy-mirror": {
+        "src": "/media/florim/marble/768799-marble-calacatta-a-glossy.webp",
+        "swatch": "/media/florim/marble/768799-marble-calacatta-a-glossy.webp"
+      }
+    },
+    "stone-01": {
+      "matte-naturale": {
+        "src": "/media/florim/marble/777604-stone-01-matte.webp",
+        "swatch": "/media/florim/marble/777604-stone-01-matte.webp"
+      }
+    },
+    "marble-calacatta-gold-a": {
+      "glossy-mirror": {
+        "src": "/media/florim/marble/751348-marble-calacatta-gold-a-glossy-aa22cfa2.webp",
+        "swatch": "/media/florim/marble/751348-marble-calacatta-gold-a-glossy-aa22cfa2.webp"
+      }
+    },
+    "marble-calacatta-gold-b": {
+      "glossy-mirror": {
+        "src": "/media/florim/marble/751360-marble-calacatta-gold-b-glossy-817ed679.webp",
+        "swatch": "/media/florim/marble/751360-marble-calacatta-gold-b-glossy-817ed679.webp"
+      }
+    },
+    "apuano-oro": {
+      "matte-silk": {
+        "src": "/media/florim/marble/791689-apuano-oro.webp",
+        "swatch": "/media/florim/marble/791689-apuano-oro.webp"
+      }
+    },
+    "marble-statuario-a": {
+      "glossy-mirror": {
+        "src": "/media/florim/marble/751324-marble-statuario-a-glossy-376ab7b6.webp",
+        "swatch": "/media/florim/marble/751324-marble-statuario-a-glossy-376ab7b6.webp"
+      }
+    },
+    "marble-statuario-b": {
+      "glossy-mirror": {
+        "src": "/media/florim/marble/751336-marble-statuario-b-glossy-45515c2e.webp",
+        "swatch": "/media/florim/marble/751336-marble-statuario-b-glossy-45515c2e.webp"
+      }
+    },
+    "eternal-gold-a": {
+      "glossy-mirror": {
+        "src": "/media/florim/marble/768760-eternal-gold-a-glossy.webp",
+        "swatch": "/media/florim/marble/768760-eternal-gold-a-glossy.webp"
+      }
+    },
+    "eternal-gold-b": {
+      "glossy-mirror": {
+        "src": "/media/florim/marble/768761-eternal-gold-b-glossy.webp",
+        "swatch": "/media/florim/marble/768761-eternal-gold-b-glossy.webp"
+      }
+    },
+    "marble-mahal": {
+      "matte-silk": {
+        "src": "/media/florim/marble/784104-marble-mahal.webp",
+        "swatch": "/media/florim/marble/784104-marble-mahal.webp"
+      }
+    },
+    "yamuna": {
+      "glossy-mirror": {
+        "src": "/media/florim/marble/768762-yamuna-glossy.webp",
+        "swatch": "/media/florim/marble/768762-yamuna-glossy.webp"
+      }
+    },
+    "marble-yamuna-opal": {
+      "matte-silk": {
+        "src": "/media/florim/marble/784108-marble-yamuna-opal-matte.webp",
+        "swatch": "/media/florim/marble/784108-marble-yamuna-opal-matte.webp"
+      }
+    },
+    "marble-capraia": {
+      "glossy-mirror": {
+        "src": "/media/florim/marble/772945-marble-capraia-glossy.webp",
+        "swatch": "/media/florim/marble/772945-marble-capraia-glossy.webp"
+      }
+    },
+    "tundra": {
+      "glossy-mirror": {
+        "src": "/media/florim/marble/777572-01-tundra-glossy.webp",
+        "swatch": "/media/florim/marble/777572-01-tundra-glossy.webp"
+      }
+    },
+    "tundra-a": {
+      "glossy-mirror": {
+        "src": "/media/florim/marble/777584-a-777585-b-tundra-glossy-8471702e.webp",
+        "swatch": "/media/florim/marble/777584-a-777585-b-tundra-glossy-8471702e.webp"
+      }
+    },
+    "tundra-b": {
+      "glossy-mirror": {
+        "src": "/media/florim/marble/777585-b-tundra-glossy-656ff825.webp",
+        "swatch": "/media/florim/marble/777585-b-tundra-glossy-656ff825.webp"
+      }
+    },
+    "marble-sequoia": {
+      "matte-silk": {
+        "src": "/media/florim/marble/784107-marble-sequoia.webp",
+        "swatch": "/media/florim/marble/784107-marble-sequoia.webp"
+      }
+    },
+    "marfil": {
+      "glossy-mirror": {
+        "src": "/media/florim/marble/777606-01-stone-marfil-glossy.webp",
+        "swatch": "/media/florim/marble/777606-01-stone-marfil-glossy.webp"
+      }
+    },
+    "bronze-fantasy": {
+      "matte-silk": {
+        "src": "/media/florim/marble/791725-bronze-fantasy.webp",
+        "swatch": "/media/florim/marble/791725-bronze-fantasy.webp"
+      }
+    },
+    "marble-aubisque": {
+      "matte-silk": {
+        "src": "/media/florim/marble/780362-marble-aubisque.webp",
+        "swatch": "/media/florim/marble/780362-marble-aubisque.webp"
+      }
+    },
+    "dusty-rose": {
+      "matte-leather": {
+        "src": "/media/florim/marble/791728-dusty-rose.webp",
+        "swatch": "/media/florim/marble/791728-dusty-rose.webp"
+      }
+    },
+    "marble-yamuna-moka": {
+      "matte-silk": {
+        "src": "/media/florim/marble/784102-marble-yamuna-moka-matte.webp",
+        "swatch": "/media/florim/marble/784102-marble-yamuna-moka-matte.webp"
+      }
+    },
+    "mountain-peak": {
+      "glossy-mirror": {
+        "src": "/media/florim/marble/777570-mountain-peak-glossy.webp",
+        "swatch": "/media/florim/marble/777570-mountain-peak-glossy.webp"
+      }
+    },
+    "baroque-red": {
+      "glossy-mirror": {
+        "src": "/media/florim/marble/791729-baroque-red.webp",
+        "swatch": "/media/florim/marble/791729-baroque-red.webp"
+      }
+    },
+    "marble-gray": {
+      "glossy-mirror": {
+        "src": "/media/florim/marble/759749-marble-gray-glossy.webp",
+        "swatch": "/media/florim/marble/759749-marble-gray-glossy.webp"
+      }
+    },
+    "marble-brun": {
+      "matte-silk": {
+        "src": "/media/florim/marble/784106-marble-brun.webp",
+        "swatch": "/media/florim/marble/784106-marble-brun.webp"
+      }
+    },
+    "verde-alpi": {
+      "glossy-mirror": {
+        "src": "/media/florim/marble/777573-01-verde-alpi-glossy.webp",
+        "swatch": "/media/florim/marble/777573-01-verde-alpi-glossy.webp"
+      }
+    },
+    "marble-beryl": {
+      "matte-silk": {
+        "src": "/media/florim/marble/784197-marble-beryl.webp",
+        "swatch": "/media/florim/marble/784197-marble-beryl.webp"
+      }
+    },
+    "marble-marquinia": {
+      "glossy-mirror": {
+        "src": "/media/florim/marble/751385-marble-marquinia-glossy-164fb165.webp",
+        "swatch": "/media/florim/marble/751385-marble-marquinia-glossy-164fb165.webp"
+      }
+    },
+    "marble-laurent": {
+      "glossy-mirror": {
+        "src": "/media/florim/marble/759747-marble-laurent-glossy.webp",
+        "swatch": "/media/florim/marble/759747-marble-laurent-glossy.webp"
+      }
+    }
+  },
+  "applications": [],
+  "thickness": [
+    6,
+    12,
+    20
+  ],
+  "formatGroups": [
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/marble/bianco-lasa-1-160x320.webp",
+      "width": 1600,
+      "height": 939,
+      "alt": {
+        "el": "Πάγκος κουζίνας με ενσωματωμένο νεροχύτη, η πλάτη και τα μέτωπα των συρταριών σε Bianco Lasa 160x320 cm Matte - Naturale",
+        "en": "A kitchen worktop with a built-in sink, its splashback and drawer fronts in Bianco Lasa 160x320 cm Matte - Naturale"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/florim/marble/1840-014.webp",
+      "width": 1600,
+      "height": 1068,
+      "alt": {
+        "el": "Μπάνιο με χτιστή μπανιέρα μπροστά σε γυάλινη ντουζιέρα, οι τοίχοι σε Marble Calacatta Gold A και Marble Calacatta Gold B 160x320 cm Matte - Naturale, η μπανιέρα και το δάπεδο σε Marble Marquinia 160x320 cm Glossy Mirror",
+        "en": "A bathroom with a built-in bath before a glass shower, the walls in Marble Calacatta Gold A and Marble Calacatta Gold B 160x320 cm Matte - Naturale, the bath and the floor in Marble Marquinia 160x320 cm Glossy Mirror"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

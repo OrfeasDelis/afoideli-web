@@ -1,0 +1,499 @@
+{
+  "retrieved": "2026-12-06",
+  "brand": {
+    "name": "Florim",
+    "site": "https://www.florim.com",
+    "about": null,
+    "sourceUrl": "https://www.florim.com/en/products/all-collections/metal"
+  },
+  "collection": {
+    "name": "Metal",
+    "category": "tiles",
+    "pageUrl": "https://www.florim.com/en/products/all-collections/metal",
+    "designer": null,
+    "intro": [
+      {
+        "lang": "en",
+        "text": "New effects for furnishing",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/metal"
+      },
+      {
+        "lang": "en",
+        "text": "For those who want a personal, modern, and absolutely recognizable space.",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/metal"
+      },
+      {
+        "lang": "en",
+        "text": "A metal effect adds a touch of industrial creativity to the kitchen for those who seek uniqueness in their decor choices.",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/metal"
+      },
+      {
+        "lang": "en",
+        "text": "Large slabs inspired by raw metal, a material not typically used as a work surface due to its lack of functionality. FLORIM stone porcelain slabs do not fear time, stains, heat, or scratches. They are easy to clean, do not release toxic substances when in contact with food, and are easy to maintain.",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/metal"
+      }
+    ],
+    "features": [],
+    "colours": [
+      {
+        "name": "Metal Burnished",
+        "code": null,
+        "swatch": "raw/images/products/Metal Burnished/759809_metal.burnished.jpg",
+        "group": "Base",
+        "colourPage": "https://www.florim.com/en/products/all-collections/metal/metal-burnished",
+        "previewTitle": "Metal Metal Burnished** 160X320 Matte - 759809",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/metal"
+      }
+    ],
+    "surfaces": [
+      {
+        "name": "Matte - Naturale",
+        "description": null,
+        "swatch": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/metal"
+      }
+    ],
+    "sizes": [
+      {
+        "name": null,
+        "size": "160x320 cm",
+        "thickness": "6 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte - Naturale"
+        ],
+        "colours": [
+          "Metal Burnished"
+        ],
+        "codes": {
+          "Metal Burnished": "759809"
+        },
+        "sizeInch": [
+          "63″x126″"
+        ],
+        "edge": "Natural (pressed)",
+        "productionType": "Porcelain tile with glass fibre mat backing",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/metal"
+      },
+      {
+        "name": null,
+        "size": "160x320 cm",
+        "thickness": "12 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte - Naturale"
+        ],
+        "colours": [
+          "Metal Burnished"
+        ],
+        "codes": {
+          "Metal Burnished": "759806"
+        },
+        "sizeInch": [
+          "63″x126″"
+        ],
+        "edge": "Natural (pressed)",
+        "productionType": "Porcelain tile with glass fibre mat backing",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/metal"
+      }
+    ],
+    "decors": [],
+    "technical": [],
+    "applications": [],
+    "images": [
+      {
+        "file": "raw/images/products/Metal Burnished/759809_metal.burnished.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ec5d5ea8-7af6-444c-ba0f-eb0bb7717308/image/759809_metal.burnished.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/metal",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/metal",
+        "kind": "swatch",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Metal Metal Burnished** 160X320 Matte - 759809",
+        "codes": [
+          "759809"
+        ]
+      },
+      {
+        "file": "raw/images/products/Metal Burnished/759806_metal.burnished.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c54eb2bf-6d14-4fd1-8d5b-a3baa7c007c8/image/759806_metal.burnished.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/metal",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/metal",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Metal Metal Burnished** 160X320 Matte - 759806",
+        "codes": [
+          "759806"
+        ]
+      },
+      {
+        "file": "raw/images/settings/metal.burnished.3.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c6287cc0-9917-435f-892c-44e32acb908a/image/metal.burnished.3.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/metal",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/metal",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM stone - Metal - 05",
+        "note": "the page's cover photograph, at the head of the page",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "METAL BURNISHED MATTE STU.6MM SU 160X320",
+            "description": "Metal Burnished",
+            "surface": "Matte - Naturale",
+            "code": "759809"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/metal.burnished.5.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3875345f-d786-430e-9be1-b4309c476c6b/image/metal.burnished.5.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/metal",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/metal",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM stone - Metal - 06",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "METAL BURNISHED MATTE STU.6MM SU 160X320",
+            "description": "Metal Burnished",
+            "surface": "Matte - Naturale",
+            "code": "759809"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/metal.burnished.1.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/75a0e0e8-2e32-45ef-85fb-2f2922a4ce04/image/metal.burnished.1.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/metal",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/metal",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM stone - Metal - 01",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "METAL BURNISHED MATTE STU.6MM SU 160X320",
+            "description": "Metal Burnished",
+            "surface": "Matte - Naturale",
+            "code": "759809"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/1838_002_amb.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8b4b3255-424a-46bd-87fb-c623d562e890/image/1838_002_amb.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/metal",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/metal",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM stone - Metal - 02",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "METAL BURNISHED MATTE STU.12MM SU160X320",
+            "description": "Metal Burnished",
+            "surface": "Matte - Naturale",
+            "code": "759806"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/metal.burnished.2.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ee3065f1-3f05-4b90-b722-01ed3864b3be/image/metal.burnished.2.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/metal",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/metal",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM stone - Metal - 04",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "METAL BURNISHED MATTE STU.6MM SU 160X320",
+            "description": "Metal Burnished",
+            "surface": "Matte - Naturale",
+            "code": "759809"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/showroom_ott2019-7175-HDR copia.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/12439160-e187-4f29-9bab-56ce92658e68/image/showroom_ott2019-7175-HDR%20copia.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/metal",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/metal",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM stone - Metal - 6 - Metal Burnished",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "METAL BURNISHED MATTE STU.12MM SU160X320",
+            "description": "Metal Burnished",
+            "surface": "Matte - Naturale",
+            "code": "759806"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/page/05_1838_003_sto.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/0a3cf13b-5bab-450e-9871-6387211642c8/image/05_1838_003_sto.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/metal",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/metal",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM stone - Metal - 03",
+        "note": "beside the page's text"
+      }
+    ],
+    "documents": [
+      {
+        "file": "raw/documents/Metal.pdf",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/597dd3d1-e253-4dc8-8dd3-7e833ef85fe3/pdf/Metal.pdf",
+        "title": "LEED Metal",
+        "kind": "certificate",
+        "pages": 1,
+        "textFile": "raw/documents/text/Metal.txt",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/metal"
+      }
+    ],
+    "brandLine": "FLORIM stone",
+    "code": "1838",
+    "articles": [
+      {
+        "code": "759809",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Metal Burnished",
+        "title": "Metal Burnished 160x320 cm - Matte Naturale",
+        "name": "METAL BURNISHED MATTE STU.6MM SU 160X320",
+        "description": "Metal Burnished",
+        "size": "160x320",
+        "sizeInch": "63″x126″",
+        "thickness": "6",
+        "thicknessInch": "1/4",
+        "surface": "Matte - Naturale",
+        "edge": "Natural (pressed)",
+        "productionType": "Porcelain tile with glass fibre mat backing",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ec5d5ea8-7af6-444c-ba0f-eb0bb7717308/image/759809_metal.burnished.jpg",
+        "faces": 1
+      },
+      {
+        "code": "759806",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Metal Burnished",
+        "title": "Metal Burnished 160x320 cm - Matte Naturale",
+        "name": "METAL BURNISHED MATTE STU.12MM SU160X320",
+        "description": "Metal Burnished",
+        "size": "160x320",
+        "sizeInch": "63″x126″",
+        "thickness": "12",
+        "thicknessInch": "1/2",
+        "surface": "Matte - Naturale",
+        "edge": "Natural (pressed)",
+        "productionType": "Porcelain tile with glass fibre mat backing",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c54eb2bf-6d14-4fd1-8d5b-a3baa7c007c8/image/759806_metal.burnished.jpg",
+        "faces": 1
+      }
+    ],
+    "sharedDocuments": [
+      {
+        "title": "FLORIM stone - Catalog",
+        "kind": "catalogue",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ee6f7883-bbea-4938-aee9-d0a47a05b948/pdf/CATALOGO%20florim%20stone%2005_2026%20%281%29.pdf",
+        "saved": "_SHARED/raw/documents/CATALOGO florim stone 05_2026 (1).pdf"
+      },
+      {
+        "title": "Florim Outdoor System (Italian, English)",
+        "kind": "catalogue",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bd11222d-2966-4468-9ed0-8e5c5f27d725/pdf/Florim-outdoor-system.pdf",
+        "saved": "_SHARED/raw/documents/Florim-outdoor-system.pdf"
+      },
+      {
+        "title": "Florim Outdoor System (French, German)",
+        "kind": "catalogue",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/56950fde-49b9-4386-b228-3d0d572caeed/pdf/FR_TED_FLORIM-catalogo%20outdoor%20system_lingue.pdf",
+        "saved": "_SHARED/raw/documents/FR_TED_FLORIM-catalogo outdoor system_lingue.pdf"
+      },
+      {
+        "title": "Florim Outdoor System (English, Spanish)",
+        "kind": "catalogue",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/06b93710-8520-42ab-85ae-0a9e5b46a239/pdf/EN_ES_FLORIM-catalogo%20outdoor%20system_lingue.pdf",
+        "saved": "_SHARED/raw/documents/EN_ES_FLORIM-catalogo outdoor system_lingue.pdf"
+      },
+      {
+        "title": "FLORIM stone - Caratteristiche tecniche",
+        "kind": "document",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/cb402839-2b3d-440e-b00b-ce5db8c084b0/pdf/FLORIM%20stone%20-%20Technical%20features.pdf",
+        "saved": "_SHARED/raw/documents/FLORIM stone - Technical features.pdf"
+      },
+      {
+        "title": "FLORIM - Ceramic materials technical guide",
+        "kind": "document",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/796f9ed7-f029-4257-969f-5ee7b00e13a9/pdf/Guida%20tecnica%20Florim%202022_EN.pdf",
+        "saved": "_SHARED/raw/documents/Guida tecnica Florim 2022_EN.pdf"
+      },
+      {
+        "title": "FLORIM stone - Technical manual",
+        "kind": "document",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/30de3909-889f-472d-9462-83cfe8c66ed9/pdf/Manuale%20FLORIM%20stone%20EN%2009_2024.pdf",
+        "saved": "_SHARED/raw/documents/Manuale FLORIM stone EN 09_2024.pdf"
+      },
+      {
+        "title": "FLORIM stone - Cleaning and maintenance",
+        "kind": "document",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/875c6203-7e13-4e08-ad80-044dc2d3d015/pdf/FLORIM%20stone%20Cleaning%20and%20maintenance.pdf",
+        "saved": "_SHARED/raw/documents/FLORIM stone Cleaning and maintenance.pdf"
+      },
+      {
+        "title": "B Corp Certification",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a35a8d48-089e-4ce0-8187-b29e4a2a90da/pdf/CERTIFICATO%20B%20CORP%20V2%20FLORIM%20SPA%20SB.pdf",
+        "saved": "_SHARED/raw/documents/CERTIFICATO B CORP V2 FLORIM SPA SB.pdf"
+      },
+      {
+        "title": "CAM - Criteri Ambientali Minimi",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1158a1fe-dabf-48f3-896a-9c9db0fea0ba/pdf/TUV-722356615-240709-PUG-M028_signed.pdf",
+        "saved": "_SHARED/raw/documents/TUV-722356615-240709-PUG-M028_signed.pdf"
+      },
+      {
+        "title": "ISO 45001 - Occupational health and safety system",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/addd9ee0-5f80-4a3a-b59a-7d7349c34af5/pdf/ISO45001%20TUV%20FLORIM%20SB%202025.pdf",
+        "saved": "_SHARED/raw/documents/ISO45001 TUV FLORIM SB 2025.pdf"
+      },
+      {
+        "title": "Recycled Content Certification | Florim Magnum",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8eb4718b-3544-4e39-bae9-cf0f8d632706/pdf/Certificato%20Contenuto%20Riciclato%20art%20magg%2020_%20%28magnum%29.pdf",
+        "saved": "_SHARED/raw/documents/Certificato Contenuto Riciclato art magg 20_ (magnum).pdf"
+      },
+      {
+        "title": "ISO 14001 - Environmental management system",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8b2d5cfc-8f4e-4ebe-ab47-bcb1b60330bb/pdf/ISO14001%20TUV%20FLORIM%20SB%202025.pdf",
+        "saved": "_SHARED/raw/documents/ISO14001 TUV FLORIM SB 2025.pdf"
+      },
+      {
+        "title": "EPD Florim Spa SB",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/0fed74e4-e717-400e-a3f6-ad0edbdd5361/pdf/EPD%20Florim%20Spa%20SB%20-%2001.pdf",
+        "saved": null
+      },
+      {
+        "title": "ISO 50001 - Energy management system",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7da6d3c0-ce9c-47c1-887a-95b6ba1c4b0c/pdf/ISO50001%20TUV%20FLORIM%20SB%202026.pdf",
+        "saved": "_SHARED/raw/documents/ISO50001 TUV FLORIM SB 2026.pdf"
+      },
+      {
+        "title": "Florim SGBP",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1a3036ef-8b53-432e-92e4-baf44da08dea/pdf/SGBP%203759%20%5BFlorim%20Ceramiche%20S.p.A%20SB%5D.pdf",
+        "saved": "_SHARED/raw/documents/SGBP 3759 [Florim Ceramiche S.p.A SB].pdf"
+      },
+      {
+        "title": "ISO 9001 - Quality System",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4fc1820f-2347-4a9c-8ccd-1f2e3986e079/pdf/ISO9001%20TUV%20FLORIM%20SB%202025.pdf",
+        "saved": "_SHARED/raw/documents/ISO9001 TUV FLORIM SB 2025.pdf"
+      },
+      {
+        "title": "AEO certification",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/201e2495-a72d-424d-8820-2ac969480726/pdf/aeo.pdf",
+        "saved": "_SHARED/raw/documents/aeo.pdf"
+      },
+      {
+        "title": "ISO 17889-1",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/62ec98ca-de5e-493b-b6fc-3be6123c8510/pdf/TUVIT-SPC-0001.pdf",
+        "saved": "_SHARED/raw/documents/TUVIT-SPC-0001.pdf"
+      },
+      {
+        "title": "Declaration of performance (CE) | FLORIM stone (20 mm) - 001",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/faa79b10-0683-4731-9a32-b5d43e801906/pdf/florimstone-001-en.pdf",
+        "saved": "_SHARED/raw/documents/florimstone-001-en.pdf"
+      },
+      {
+        "title": "Dichiarazione di prestazione (CE) | FLORIM stone (6 mm) - 003",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ebccaeb9-0d58-40ad-88b7-128d5356c1f2/pdf/florimstone-003-it.pdf",
+        "saved": "_SHARED/raw/documents/florimstone-003-it.pdf"
+      },
+      {
+        "title": "Declaration of performance (CE) | FLORIM stone (6 mm) - 003",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2e15ebdf-725a-43b6-8124-51fb24d29908/pdf/florimstone-003-en.pdf",
+        "saved": "_SHARED/raw/documents/florimstone-003-en.pdf"
+      },
+      {
+        "title": "Dichiarazione di prestazione (CE) | FLORIM stone (20 mm) - 001",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e840d3eb-55b9-4998-b2b8-19eb41dc21a4/pdf/florimstone-001-it.pdf",
+        "saved": "_SHARED/raw/documents/florimstone-001-it.pdf"
+      },
+      {
+        "title": "IMO MED USCG – Certification for marine use",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bed6c2c9-1466-487b-bdf0-e2aa22522c18/pdf/Certificato%20RINA.pdf",
+        "saved": "_SHARED/raw/documents/Certificato RINA.pdf"
+      }
+    ],
+    "webLinks": [
+      {
+        "kind": "certification",
+        "title": "Greenguard FLORIM stone",
+        "url": "https://spot.ul.com/main-app/products/catalog/?filter=Manufacturer%20/%20Brands:Florim%20stone&sort=name&order=asc"
+      },
+      {
+        "kind": "certification",
+        "title": "NSF",
+        "url": "https://info.nsf.org/Certified/Food/Listings.asp?Company=C0384860&Standard=051"
+      }
+    ],
+    "awards": [
+      {
+        "name": "Green Good design",
+        "logo": "https://www.florim.com/media/filer_public/e5/50/e5505117-ecc9-44d5-914c-43492e6f03bb/premio-green-good-design.jpg"
+      },
+      {
+        "name": "Certificazione contenuto riciclato",
+        "logo": "https://www.florim.com/media/filer_public/f7/25/f7256242-41b0-4f2d-9336-b5a14978356c/bureau-veritas-logo_1.png"
+      }
+    ]
+  },
+  "products": [],
+  "notes": [
+    "Read on 2026-12-06 by /home/claude/florim/tools/build_florim.py from the collection page saved by the scraping session (raw/next.json, the page's embedded data `props.pageProps.item`, scrape 01a24c30-3235-72ef-9cd3-0389522e8426; page.md for the size table's column order and the thickness list), the scraping session's index of saved files (downloads-saved.jsonl) and the collection's own PDFs; nothing typed.",
+    "Names as printed: the colours as the colour list prints them (with their underscores where Florim writes them so); a size row is the page data's formatoPulito with «cm», as the articles' titles print it, and its thickness the page data's spessore with «mm», as the page's thickness list prints it; a decor or special piece's name is its title as printed (titoloProdottoPreferiti).",
+    "Size rows: one per size, thickness, surface, edge and production type, each colour's code as the page data prints it. Decors and special pieces: one row per article, grouped by the family the page prints them under; collection.articles keeps every article as printed.",
+    "Photographs: the first photograph of each article (the one the scraping session saved: «one photograph per article»), each colour card's photograph, and every setting photograph (the cover, the gallery, the pictures beside the text). Pixel sizes are left to the digest, which measures the files. A file saved once under another collection (the special pieces' drawings) is named at this collection's planned path; place_files.py copies it there.",
+    "Documents: the collection's own files (its catalogue, its technical features sheet, its certificates); the documents Florim prints for its whole range or design line are listed in collection.sharedDocuments and are neither sources nor downloads."
+  ]
+}
