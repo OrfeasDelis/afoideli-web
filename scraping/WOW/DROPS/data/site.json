@@ -1,27 +1,41 @@
 {
   "slug": "wow-design-drops",
   "category": "tiles",
-  "sub": "TODO",
+  "sub": "terrazzo",
   "options": "colours",
   "copy": {
     "summary": {
-      "el": "TODO",
-      "en": "TODO"
+      "el": "Πλακάκια από πορσελανάτο με ενσωματωμένα θραύσματα που μοιάζουν με γυαλί, για εσωτερικά και εξωτερικά δάπεδα και τοίχους.",
+      "en": "Porcelain tiles with embedded glass looking fragments, for interior and exterior floors and walls."
     },
     "intro": {
-      "el": "TODO",
-      "en": "TODO"
+      "el": "Εμπνευσμένο από το αυθεντικό terrazzo της Βενετίας του 15ου αιώνα. Ένα προϊόν με ενσωματωμένα θραύσματα που μοιάζουν με γυαλί, μέσα σε σώμα από πορσελανάτο.",
+      "en": "Inspired in the Terrazzo original from Venice XV century. A product with embedded glass looking fragments within a porcelain body."
     },
-    "source": "TODO",
+    "source": "WOW, Drops collection page (en) and catalogue DROPS: the summary from the page's paragraph («with embedded glass looking fragments within a porcelain body») and the catalogue's technical features (PDF page 2, «Dry-pressed porcelain tiles … for interior and exterior floors and walls.»); the intro is the page's paragraph, its first sentence as printed («Inspired in», kept), its second trimmed of «We present you a state of the art» and of «, visual continuity for a perfect match to any space»; no spelling corrected.",
     "greek": "translated"
   },
   "facts": [
     {
-      "el": "1 χρώματα",
-      "en": "1 colours"
+      "el": "1 χρώμα",
+      "en": "1 colour"
     }
   ],
-  "glossary": {},
+  "glossary": {
+    "Dimensional Features": "Χαρακτηριστικά διαστάσεων",
+    "Water absorption": "Υδαταπορρόφηση",
+    "Modulus of rupture": "Αντοχή σε κάμψη",
+    "Abrasive resistance": "Αντοχή σε τριβή",
+    "Crazing resistance": "Αντοχή στη ρηγμάτωση του υαλώματος",
+    "Frost resistance": "Αντοχή στον παγετό",
+    "Household products resistance": "Αντοχή σε χημικά οικιακής χρήσης",
+    "Chemical resistance": "Αντοχή σε χημικά",
+    "Stain resistance": "Αντοχή στους λεκέδες",
+    "Non-slip value": "Αντιολισθηρότητα",
+    "Tone variation": "Διαφοροποίηση απόχρωσης",
+    "Pass": "Επιτυχής",
+    "Minimum 35 N/mm2; Individual Minimum 32 N/mm2": "Ελάχιστο 35 N/mm2· ατομικό ελάχιστο 32 N/mm2"
+  },
   "surfaces": [
     {
       "name": "Matt",
@@ -81,18 +95,26 @@
   "roles": {},
   "media": {
     "card": {
-      "file": "TODO",
+      "file": "images/settings/06-3.jpg",
       "alt": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Δωμάτιο με καθιστικό στο παράθυρο, μικρό τραπέζι και γκρι χαλί, με ροζ πλακάκια με στρογγυλεμένα άκρα στους τοίχους και πλακάκια Drops στο δάπεδο, σε ευθεία τοποθέτηση· πίσω από γυάλινο χώρισμα, ένα κρεβάτι",
+        "en": "A room with a window seat, a small table and a grey rug, pink tiles with rounded ends on its walls and Drops tiles on its floor, laid straight; a bed behind a glazed partition"
       },
       "caption": "none"
     },
     "hero": {
-      "file": "TODO",
+      "file": "images/settings/DROPS-2-1.jpg",
       "alt": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Χώρος από ψηλά: λευκό τραπέζι με δύο μαύρα βάζα και κίτρινες καρέκλες, πάνω σε δάπεδο από πλακάκια Drops σε ευθεία τοποθέτηση",
+        "en": "A room seen from above: a white table with two black vases and yellow chairs, on a floor of Drops tiles laid straight"
+      },
+      "caption": "none"
+    },
+    "wide": {
+      "file": "images/page/drops-2-scaled.jpg",
+      "alt": {
+        "el": "Πάνελ με πλακάκια Drops σε ευθεία τοποθέτηση, πάνω σε ξύλινη βάση",
+        "en": "A panel of Drops tiles laid straight, standing on a wooden plinth"
       },
       "caption": "none"
     }
@@ -101,8 +123,8 @@
     {
       "document": "documents/catalogue.pdf",
       "label": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Κατάλογος Drops",
+        "en": "Drops catalogue"
       }
     }
   ],
@@ -129,15 +151,58 @@
     "info"
   ],
   "unknown": [
-    "No designer or year is printed.",
+    "No designer or year is printed: the catalogue's back cover (PDF page 3) prints only the WOW mark and «www.wowdesigneu.com».",
     "No price, stock or delivery data is shown.",
-    "The page prints no thickness; TODO (the catalogue's reading, phase 2).",
-    "TODO"
+    "The page prints no thickness: the 9,5 mm of the size row is the catalogue's (PDF page 2, Dimensional Features); the catalogue prints no technical drawing.",
+    "No catalogue page prints an article code: the code is the website's card's; the catalogue's sizes, colours and finishes block (PDF page 2) prints the card's series, size and colour («Color Drops», «7\"x7\" / 18,5x18,5 cm», «Off White») and no finish word, where the card prints «MATT».",
+    "The uses table prints «DCOF >0.53», a higher figure than the catalogue's «DCOF >0,50» (PDF page 2): the record shows the catalogue's row as printed and not the page's figure.",
+    "The uses table also marks «Showers & Steam S.», for which the site has no use.",
+    "The photographs print no captions on the page, and the catalogue's photographs (PDF page 2) none either: the alt texts name the collection's one colour by the collection's name; the pink wall tiles of the card's room are of no collection the page names.",
+    "The page offers no packing sheet: the packing figures (pieces, kg and m² per box, boxes and m² per pallet) are printed in the catalogue offered on request (PDF page 2, «PACKING»); the record has no field for them. The card's reference «W16» is printed beside the size there.",
+    "The «Installations» and «Pieces» ZIP files are not collected.",
+    "The catalogue prints the frost-resistance row's norm «UNE-EN ISO 10545-11:1997», the crazing row's; it is shown as printed."
   ],
   "notes": [
     "Skeleton written by /home/claude/wow-build/tools/skeleton.py (2026-12-06) from collected.json: the slug, options, surfaces, option images (proof: the page's colour filters), the uses (Indoor Wall → wall; Outdoor Wall → wall, outdoor; Indoor Floor → floor; Outdoor Floor → floor, outdoor; Pool → pool; Showers & Steam S. → none, the site has no such use), the decor families and their variants, the pieces' spec labels and leftOut are mechanical; every «TODO» needs a reader.",
-    "formatGroups computed from the printed sizes by the site's own group words (messages: «Small sizes and mosaics» for a long side up to 20 cm, «Bricks and strips» for a length at least 2.5 times the width, «Tiles» otherwise, «Large slabs» from 100 cm): ['small']; confirm in phase 2.",
-    "The facts line counts the colours of the plain tiles (or, with none, the single-colour labels); the page's COLOURS line may count decors too (Bejmat: «15 COLOURS», its catalogue «nine shaded colours, six decors»): write what the sources print.",
-    "The head's background photograph (collection.images kind «page», note «the head's background photograph») is the page's opening photograph: the natural hero; the settings gallery (kind «ambient») holds the rest."
-  ]
+    "formatGroups computed from the printed sizes by the site's own group words (messages: «Small sizes and mosaics» for a long side up to 20 cm, «Bricks and strips» for a length at least 2.5 times the width, «Tiles» otherwise, «Large slabs» from 100 cm): ['small']; confirmed in phase 2 (18.5x18.5).",
+    "Phase 2 (2026-12-06), builder d: sub «terrazzo», because the page names the look in those words: «Inspired in the Terrazzo original from Venice XV century» and «embedded glass looking fragments within a porcelain body».",
+    "Facts: «1 colour» (the page's «1 COLOURS»; the record shows the one colour Off White). The uses table prints no caveat beside its marked uses.",
+    "Material key fact: the page's PRODUCT line «PORCELAIN BODY», in the casing of its own filter («Porcelain body»).",
+    "Copy: the English kept as printed but for the cuts listed in copy.source; «Inspired in» (for «Inspired by») is the page's, left for the owner. The Greek translated; «XV century» as «15ου αιώνα».",
+    "Media seen 2026-12-06 in a contact sheet of the five settings and the two page photographs, then each choice at 900 px: hero DROPS-2-1.jpg (a white table with yellow chairs on a Drops floor, seen from above, 2000×1125: the tile page opens it across its width), card 06-3.jpg (a room with a window seat, its floor in Drops, its walls in pink tiles of another, unnamed collection; square), wide drops-2-scaled.jpg (the page's opening photograph, a panel of Drops on a plinth, 2560×1440: the band). Left out: 13-31.jpg and 0014_f_drops.jpg (one flat lay of a notebook, glasses and a compass, the second a crop of the first), 24-14.jpg (shoes) and DROPS-1-1.jpg (a camera), still lifes on the tile.",
+    "Downloads: the catalogue, behind the page's button, on request; the page offers no packing sheet.",
+    "Technical table: one column headed by the catalogue's title, as Bejmat's; «Pass» and the joined modulus cell take the glossary's Greek; the row «Porcelain tile» («-» in both cells) left out as Bejmat's «Porcelain body».",
+    "Cross-check (per/DROPS/crosscheck.json): 1 of 1 code's colour, size and series printed together on the catalogue's PDF page 2 («Color Drops», «7\"x7\" / 18,5x18,5 cm», «Off White»), with two icons and «W16» and no finish word; no code is printed in the catalogue.",
+    "Option images: Off White's picture is its own tile's photograph on its card (108794, seen: the white tile with its coloured fragments)."
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Πορσελανάτο",
+        "en": "Porcelain body"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "WOW, κατάλογος DROPS, σελίδα PDF 2 (ο κατάλογος δεν τυπώνει αριθμό σελίδας)",
+      "en": "WOW, catalogue DROPS, PDF page 2 (the catalogue prints no page number)"
+    },
+    "columns": [
+      {
+        "heading": "DROPS",
+        "value": "value"
+      }
+    ],
+    "leaveOut": [
+      {
+        "label": "Porcelain tile",
+        "note": "The row prints «-» in both its cells beside the body's icon; the record's material line states the body."
+      }
+    ]
+  }
 }
