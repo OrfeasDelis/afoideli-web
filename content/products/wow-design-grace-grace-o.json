@@ -1,0 +1,298 @@
+{
+  "id": "wow-design-grace-grace-o",
+  "slug": "wow-design-grace-grace-o",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, GRACE, catalogue (PDF)",
+      "file": "scraping/WOW/GRACE/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/CATALOGO-GRACE_BAJA.pdf",
+      "page": "PDF pages 2, 3, 16, 17, 18",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, GRACE PACKING, packing list (PDF)",
+      "file": "scraping/WOW/GRACE/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/GRACE_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/grace/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Grace O",
+  "brand": "wow-design",
+  "collection": "wow-design-grace",
+  "category": "tiles",
+  "type": {
+    "el": "Πλακάκι",
+    "en": "Tile"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "7.5x30 cm / 3\"x12\"",
+      "thickness": 8.5,
+      "codes": {
+        "white-matt": "124915",
+        "blush-matt": "124918",
+        "sage-matt": "124920",
+        "teal-matt": "124921",
+        "white-gloss": "124929",
+        "blush-gloss": "124932",
+        "sage-gloss": "124934",
+        "teal-gloss": "124935"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "white-matt",
+      "name": "White",
+      "swatch": "/media/wow-design/grace/124908.webp",
+      "status": "documented",
+      "note": {
+        "el": "124915",
+        "en": "124915"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matt"
+      },
+      "image": 0
+    },
+    {
+      "id": "blush-matt",
+      "name": "Blush",
+      "swatch": "/media/wow-design/grace/124911.webp",
+      "status": "documented",
+      "note": {
+        "el": "124918",
+        "en": "124918"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matt"
+      },
+      "image": 1
+    },
+    {
+      "id": "sage-matt",
+      "name": "Sage",
+      "swatch": "/media/wow-design/grace/124913.webp",
+      "status": "documented",
+      "note": {
+        "el": "124920",
+        "en": "124920"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matt"
+      },
+      "image": 2
+    },
+    {
+      "id": "teal-matt",
+      "name": "Teal",
+      "swatch": "/media/wow-design/grace/124928-112x450.webp",
+      "status": "documented",
+      "note": {
+        "el": "124921",
+        "en": "124921"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matt"
+      },
+      "image": 3
+    },
+    {
+      "id": "white-gloss",
+      "name": "White",
+      "swatch": "/media/wow-design/grace/124908.webp",
+      "status": "documented",
+      "note": {
+        "el": "124929",
+        "en": "124929"
+      },
+      "group": {
+        "el": "Γυαλιστερό",
+        "en": "Gloss"
+      },
+      "image": 4
+    },
+    {
+      "id": "blush-gloss",
+      "name": "Blush",
+      "swatch": "/media/wow-design/grace/124911.webp",
+      "status": "documented",
+      "note": {
+        "el": "124932",
+        "en": "124932"
+      },
+      "group": {
+        "el": "Γυαλιστερό",
+        "en": "Gloss"
+      },
+      "image": 5
+    },
+    {
+      "id": "sage-gloss",
+      "name": "Sage",
+      "swatch": "/media/wow-design/grace/124913.webp",
+      "status": "documented",
+      "note": {
+        "el": "124934",
+        "en": "124934"
+      },
+      "group": {
+        "el": "Γυαλιστερό",
+        "en": "Gloss"
+      },
+      "image": 6
+    },
+    {
+      "id": "teal-gloss",
+      "name": "Teal",
+      "swatch": "/media/wow-design/grace/124928-112x450.webp",
+      "status": "documented",
+      "note": {
+        "el": "124935",
+        "en": "124935"
+      },
+      "group": {
+        "el": "Γυαλιστερό",
+        "en": "Gloss"
+      },
+      "image": 7
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "7.5x30 cm / 3\"x12\""
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/wow-design/wow-design-grace-grace-o/124915-1-112x450.webp",
+      "width": 112,
+      "height": 450,
+      "alt": {
+        "el": "Grace O White Matt, πλακάκι",
+        "en": "Grace O White Matt, tile"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-grace-grace-o/124918-1.webp",
+      "width": 222,
+      "height": 900,
+      "alt": {
+        "el": "Grace O Blush Matt, πλακάκι",
+        "en": "Grace O Blush Matt, tile"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-grace-grace-o/124920-1.webp",
+      "width": 222,
+      "height": 900,
+      "alt": {
+        "el": "Grace O Sage Matt, πλακάκι",
+        "en": "Grace O Sage Matt, tile"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-grace-grace-o/124921-1.webp",
+      "width": 222,
+      "height": 900,
+      "alt": {
+        "el": "Grace O Teal Matt, πλακάκι",
+        "en": "Grace O Teal Matt, tile"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-grace-grace-o/124929-1-112x450.webp",
+      "width": 112,
+      "height": 450,
+      "alt": {
+        "el": "Grace O White Gloss, πλακάκι",
+        "en": "Grace O White Gloss, tile"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-grace-grace-o/124932-1-112x450.webp",
+      "width": 112,
+      "height": 450,
+      "alt": {
+        "el": "Grace O Blush Gloss, πλακάκι",
+        "en": "Grace O Blush Gloss, tile"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-grace-grace-o/124934-1-111x450.webp",
+      "width": 111,
+      "height": 450,
+      "alt": {
+        "el": "Grace O Sage Gloss, πλακάκι",
+        "en": "Grace O Sage Gloss, tile"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-grace-grace-o/124935-1-111x450.webp",
+      "width": 111,
+      "height": 450,
+      "alt": {
+        "el": "Grace O Teal Gloss, πλακάκι",
+        "en": "Grace O Teal Gloss, tile"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/wow-design-grace-grace-o/124915-1-112x450.webp",
+      "width": 112,
+      "height": 450,
+      "alt": {
+        "el": "Grace O White Matt, πλακάκι",
+        "en": "Grace O White Matt, tile"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "imageMode": "isolated"
+}

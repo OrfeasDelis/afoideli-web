@@ -1,0 +1,311 @@
+{
+  "id": "wow-design-grace",
+  "slug": "wow-design-grace",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, GRACE, catalogue (PDF)",
+      "file": "scraping/WOW/GRACE/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/CATALOGO-GRACE_BAJA.pdf",
+      "page": "PDF pages 2, 3, 16, 17, 18",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, GRACE PACKING, packing list (PDF)",
+      "file": "scraping/WOW/GRACE/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/GRACE_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/grace/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No designer is named: the catalogue's last page prints «Designed by» over the WOW mark (PDF page 19); no year of design is printed (the catalogue is ©2025 WOW Group).",
+    "No price, stock or delivery data is shown.",
+    "The page prints no thickness: the 8,5 mm of the two size rows and of the eight Grace O rows is the catalogue's (PDF page 17, the technical drawings «Grace O» and «Grace», 8,5 mm / 0.33 in); the technical table's Dimensional Features (PDF page 18) prints no thickness.",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes, colours and finishes page (PDF page 3) prints every colour, finish, size and series the cards print.",
+    "The catalogue also prints Grey, Matt and Gloss, in Grace and in Grace O (PDF page 3), and settings captioned «GRACE & GRACE O Grey Matt» (PDF pages 5 and 8); the page prints no Grey card and no code for it, so the record shows no Grey.",
+    "The page's characteristics block prints «3 COLOURS»; its cards print four colours (White, Blush, Sage and Teal, each Matt and Gloss, in Grace and Grace O) and the catalogue five, with Grey: the record counts the cards' 4.",
+    "Grace O is shown as a product of the collection, its type «Tile»: the page and the catalogue name it only «Grace O», a 7,5x30 cm tile whose drawing (PDF page 17) has both ends rounded, the oval of the introduction's «Is Oval and Rectangular».",
+    "The catalogue's cover prints no name (PDF page 1); its title «GRACE» is read at the head of its introduction (PDF page 2).",
+    "The uses table also marks «Showers & Steam S.», for which the site has no use.",
+    "The photographs print no captions on the page; the card's bathroom is printed in the catalogue (PDF page 16) with the caption «GRACE O Sage Matt & Gloss», and the hero's room (PDF page 2) with «GRACE O Blush Matt / Floor tiles: Drops Collection», which their alt texts follow; the wide photograph (the page's opening photograph) names no colour.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them, and the cards' references (W07, W14, WS3) are printed on no packing sheet: the catalogue prints them as price codes (PDF pages 3 and 18).",
+    "The «Installation Guide» video and the «Installations» and «Pieces» ZIP files are not collected.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (WOW, Grace collection page (en) and catalogue GRACE: the summary from the page's PRODUCT line («WHITE BODY»), the catalogue's technical features («DRY-PRESSED CERAMIC TILES», PDF page 18), the introduction's «Is Oval and Rectangular», the cards' finishes («GLOSS», «MATT») and the uses table («Indoor Wall»); the intro is the catalogue's introduction (PDF page 2), printed on the page in one paragraph without its full stops: «Grace collection is diversity in colour.» and «Is Oval and Rectangular.» joined as one sentence, and «the smoothest» (a superlative) trimmed from «the smoothest mats») and awaits the owner's review."
+  ],
+  "name": "Grace",
+  "brand": "wow-design",
+  "category": "tiles",
+  "sub": null,
+  "summary": {
+    "el": "Κεραμικά πλακάκια λευκής μάζας, ξηρής συμπίεσης, οβάλ και ορθογώνια, γυαλιστερά και ματ, για εσωτερικούς τοίχους.",
+    "en": "Dry-pressed white body ceramic tiles, oval and rectangular, in gloss and matt, for indoor walls."
+  },
+  "intro": {
+    "el": "Η συλλογή Grace είναι ποικιλία στο χρώμα, οβάλ και ορθογώνια. Πρωταγωνιστές, διάφανα κρυσταλλικά βαθιά σμάλτα και ματ επιφάνειες που δεν αντανακλούν καθόλου φως.",
+    "en": "Grace collection is diversity in colour, oval and rectangular. As the main characters, translucent crystalline deep glazes and mats which do not reflect any light."
+  },
+  "facts": [
+    {
+      "el": "4 χρώματα",
+      "en": "4 colours"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "7.5x30 cm / 3\"x12\""
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λευκή μάζα",
+        "en": "White body"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "white",
+      "name": "White",
+      "swatch": "/media/wow-design/grace/124908.webp",
+      "status": "documented"
+    },
+    {
+      "id": "blush",
+      "name": "Blush",
+      "swatch": "/media/wow-design/grace/124911.webp",
+      "status": "documented"
+    },
+    {
+      "id": "sage",
+      "name": "Sage",
+      "swatch": "/media/wow-design/grace/124913.webp",
+      "status": "documented"
+    },
+    {
+      "id": "teal",
+      "name": "Teal",
+      "swatch": "/media/wow-design/grace/124928-112x450.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matt",
+      "name": "Matt",
+      "thickness": [
+        8.5
+      ]
+    },
+    {
+      "id": "gloss",
+      "name": "Gloss",
+      "thickness": [
+        8.5
+      ]
+    }
+  ],
+  "formats": {
+    "matt": [
+      {
+        "format": "7.5x30 cm / 3\"x12\"",
+        "thickness": 8.5,
+        "codes": {
+          "white": "124908",
+          "blush": "124911",
+          "sage": "124913",
+          "teal": "124914"
+        }
+      }
+    ],
+    "gloss": [
+      {
+        "format": "7.5x30 cm / 3\"x12\"",
+        "thickness": 8.5,
+        "codes": {
+          "white": "124922",
+          "blush": "124925",
+          "sage": "124927",
+          "teal": "124928"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {},
+  "applications": [
+    "wall"
+  ],
+  "thickness": [
+    8.5
+  ],
+  "formatGroups": [
+    "brick"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/grace/09-6.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Τοίχος μπάνιου με πλακάκια Grace O Sage, ματ και γυαλιστερά, σε όρθια, εναλλασσόμενη τοποθέτηση, πίσω από κρεμαστό λευκό νιπτήρα με μαύρη βρύση, καθρέφτη και μπανιέρα κάτω από παράθυρο",
+        "en": "A bathroom wall in Grace O Sage tiles, matt and gloss, laid upright and staggered, behind a wall-hung white basin with a black tap, a mirror and a bath under a window"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "hero": {
+      "src": "/media/wow-design/grace/01-6.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Δωμάτιο με τοίχους από πλακάκια Grace O Blush Matt σε όρθια τοποθέτηση, τα ίδια πλακάκια οριζόντια στην πρόσοψη ενός καθιστικού στο παράθυρο και σε μια κολόνα, με δάπεδο από πλακάκια Drops",
+        "en": "A room with walls in Grace O Blush Matt tiles laid upright, the same tiles laid horizontally on the front of a window seat and on a pillar, over a floor of Drops tiles"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "wide": {
+      "src": "/media/wow-design/grace/grace-2026-scaled.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "Πάνελ με πλακάκια Grace σε διάφορα χρώματα και μοτίβα τοποθέτησης, πάνω σε ξύλινη βάση",
+        "en": "Panels of Grace tiles in several colours and laying patterns, standing on a wooden plinth"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "technical": {
+    "columns": [
+      "GRACE"
+    ],
+    "source": {
+      "el": "WOW, κατάλογος GRACE, σελίδα PDF 18 (σελίδα 35 του καταλόγου)",
+      "en": "WOW, catalogue GRACE, PDF page 18 (catalogue page 35)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Χαρακτηριστικά διαστάσεων",
+          "en": "Dimensional Features"
+        },
+        "norm": "UNE-EN ISO 10545-2:1998",
+        "values": [
+          "(W 74,5 mm +/- 0,75 mm x 300 mm +/- 0,5 %) GL"
+        ]
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση",
+          "en": "Water absorption"
+        },
+        "norm": "UNE-EN ISO 10545-3:1997",
+        "values": [
+          ">10%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη και φορτίο θραύσης",
+          "en": "Modulus of rupture and breaking strength"
+        },
+        "norm": "UNE-EN ISO 10545-4:2012",
+        "values": [
+          {
+            "el": "Ελάχιστο 15 N/mm2· ατομικό ελάχιστο 12 N/mm2",
+            "en": "Minimum 15 N/mm2; Individual Minimum 12 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη ρηγμάτωση του υαλώματος",
+          "en": "Crazing resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης",
+          "en": "Household products resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "values": [
+          "GA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά",
+          "en": "Chemical resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "values": [
+          "GHA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Stain resistance"
+        },
+        "norm": "UNE-EN ISO 10545-14:1998",
+        "values": [
+          "5"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Grace",
+        "en": "Grace catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Συσκευασία Grace",
+        "en": "Grace packing"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

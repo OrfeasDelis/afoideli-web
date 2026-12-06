@@ -1,18 +1,18 @@
 {
   "slug": "wow-design-grace",
   "category": "tiles",
-  "sub": "TODO",
+  "sub": null,
   "options": "colours",
   "copy": {
     "summary": {
-      "el": "TODO",
-      "en": "TODO"
+      "el": "Κεραμικά πλακάκια λευκής μάζας, ξηρής συμπίεσης, οβάλ και ορθογώνια, γυαλιστερά και ματ, για εσωτερικούς τοίχους.",
+      "en": "Dry-pressed white body ceramic tiles, oval and rectangular, in gloss and matt, for indoor walls."
     },
     "intro": {
-      "el": "TODO",
-      "en": "TODO"
+      "el": "Η συλλογή Grace είναι ποικιλία στο χρώμα, οβάλ και ορθογώνια. Πρωταγωνιστές, διάφανα κρυσταλλικά βαθιά σμάλτα και ματ επιφάνειες που δεν αντανακλούν καθόλου φως.",
+      "en": "Grace collection is diversity in colour, oval and rectangular. As the main characters, translucent crystalline deep glazes and mats which do not reflect any light."
     },
-    "source": "TODO",
+    "source": "WOW, Grace collection page (en) and catalogue GRACE: the summary from the page's PRODUCT line («WHITE BODY»), the catalogue's technical features («DRY-PRESSED CERAMIC TILES», PDF page 18), the introduction's «Is Oval and Rectangular», the cards' finishes («GLOSS», «MATT») and the uses table («Indoor Wall»); the intro is the catalogue's introduction (PDF page 2), printed on the page in one paragraph without its full stops: «Grace collection is diversity in colour.» and «Is Oval and Rectangular.» joined as one sentence, and «the smoothest» (a superlative) trimmed from «the smoothest mats»",
     "greek": "translated"
   },
   "facts": [
@@ -21,7 +21,21 @@
       "en": "4 colours"
     }
   ],
-  "glossary": {},
+  "glossary": {
+    "Dimensional Features": "Χαρακτηριστικά διαστάσεων",
+    "Water absorption": "Υδαταπορρόφηση",
+    "Modulus of rupture and breaking strength": "Αντοχή σε κάμψη και φορτίο θραύσης",
+    "Minimum 15 N/mm2; Individual Minimum 12 N/mm2": "Ελάχιστο 15 N/mm2· ατομικό ελάχιστο 12 N/mm2",
+    "Crazing resistance": "Αντοχή στη ρηγμάτωση του υαλώματος",
+    "Household products resistance": "Αντοχή σε χημικά οικιακής χρήσης",
+    "Chemical resistance": "Αντοχή σε χημικά",
+    "Stain resistance": "Αντοχή στους λεκέδες",
+    "Pass": "Επιτυχής",
+    "Gloss": "Γυαλιστερό",
+    "Matt": "Ματ",
+    "GLOSS, MATT": "Γυαλιστερό, ματ",
+    "Rounded Edge": "Στρογγυλεμένο τελείωμα"
+  },
   "surfaces": [
     {
       "name": "Matt",
@@ -78,18 +92,26 @@
   "roles": {},
   "media": {
     "card": {
-      "file": "TODO",
+      "file": "images/settings/09-6.jpg",
       "alt": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Τοίχος μπάνιου με πλακάκια Grace O Sage, ματ και γυαλιστερά, σε όρθια, εναλλασσόμενη τοποθέτηση, πίσω από κρεμαστό λευκό νιπτήρα με μαύρη βρύση, καθρέφτη και μπανιέρα κάτω από παράθυρο",
+        "en": "A bathroom wall in Grace O Sage tiles, matt and gloss, laid upright and staggered, behind a wall-hung white basin with a black tap, a mirror and a bath under a window"
       },
       "caption": "none"
     },
     "hero": {
-      "file": "TODO",
+      "file": "images/settings/01-6.jpg",
       "alt": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Δωμάτιο με τοίχους από πλακάκια Grace O Blush Matt σε όρθια τοποθέτηση, τα ίδια πλακάκια οριζόντια στην πρόσοψη ενός καθιστικού στο παράθυρο και σε μια κολόνα, με δάπεδο από πλακάκια Drops",
+        "en": "A room with walls in Grace O Blush Matt tiles laid upright, the same tiles laid horizontally on the front of a window seat and on a pillar, over a floor of Drops tiles"
+      },
+      "caption": "none"
+    },
+    "wide": {
+      "file": "images/page/GRACE_2026-scaled.jpg",
+      "alt": {
+        "el": "Πάνελ με πλακάκια Grace σε διάφορα χρώματα και μοτίβα τοποθέτησης, πάνω σε ξύλινη βάση",
+        "en": "Panels of Grace tiles in several colours and laying patterns, standing on a wooden plinth"
       },
       "caption": "none"
     }
@@ -98,15 +120,15 @@
     {
       "document": "documents/catalogue.pdf",
       "label": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Κατάλογος Grace",
+        "en": "Grace catalogue"
       }
     },
     {
       "document": "documents/packing.pdf",
       "label": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Συσκευασία Grace",
+        "en": "Grace packing"
       }
     }
   ],
@@ -114,8 +136,8 @@
     "by": "family",
     "types": {
       "Grace O": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Πλακάκι",
+        "en": "Tile"
       }
     },
     "imageMode": "isolated",
@@ -125,7 +147,7 @@
     "imageMode": "isolated",
     "specs": {
       "COLOURS": {
-        "leaveOut": "TODO"
+        "leaveOut": "The card prints «All colours» where a tile's colour stands: the piece is made in the collection's colours, which the record lists (the catalogue: «Available in all Colours», PDF page 3)."
       },
       "FINISHES": {
         "key": "surface",
@@ -140,6 +162,20 @@
           "el": "Μέγεθος",
           "en": "Size"
         }
+      }
+    },
+    "items": {
+      "Grace Rounded Edge": {
+        "alts": {
+          "images/products/GraceRounded.jpg": {
+            "el": "Grace Rounded Edge: λευκό γυαλιστερό στρογγυλεμένο τελείωμα",
+            "en": "Grace Rounded Edge: a white gloss rounded edge piece"
+          }
+        },
+        "unknown": [
+          "The card prints «1.1x30 cm / 0.4\"x12\"»; the catalogue's sizes page prints «1,1x30 cm / 0.43”x12”» (PDF page 3): the record shows the card's.",
+          "No thickness is shown for it: the drawing «Rounded Edge» (PDF page 17) prints «1,1 mm / 0.43 in» beside its profile, where 0.43 in is 1,1 cm, the width its size prints."
+        ]
       }
     }
   },
@@ -181,15 +217,57 @@
     "info"
   ],
   "unknown": [
-    "No designer or year is printed.",
+    "No designer is named: the catalogue's last page prints «Designed by» over the WOW mark (PDF page 19); no year of design is printed (the catalogue is ©2025 WOW Group).",
     "No price, stock or delivery data is shown.",
-    "The page prints no thickness; TODO (the catalogue's reading, phase 2).",
-    "TODO"
+    "The page prints no thickness: the 8,5 mm of the two size rows and of the eight Grace O rows is the catalogue's (PDF page 17, the technical drawings «Grace O» and «Grace», 8,5 mm / 0.33 in); the technical table's Dimensional Features (PDF page 18) prints no thickness.",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes, colours and finishes page (PDF page 3) prints every colour, finish, size and series the cards print.",
+    "The catalogue also prints Grey, Matt and Gloss, in Grace and in Grace O (PDF page 3), and settings captioned «GRACE & GRACE O Grey Matt» (PDF pages 5 and 8); the page prints no Grey card and no code for it, so the record shows no Grey.",
+    "The page's characteristics block prints «3 COLOURS»; its cards print four colours (White, Blush, Sage and Teal, each Matt and Gloss, in Grace and Grace O) and the catalogue five, with Grey: the record counts the cards' 4.",
+    "Grace O is shown as a product of the collection, its type «Tile»: the page and the catalogue name it only «Grace O», a 7,5x30 cm tile whose drawing (PDF page 17) has both ends rounded, the oval of the introduction's «Is Oval and Rectangular».",
+    "The catalogue's cover prints no name (PDF page 1); its title «GRACE» is read at the head of its introduction (PDF page 2).",
+    "The uses table also marks «Showers & Steam S.», for which the site has no use.",
+    "The photographs print no captions on the page; the card's bathroom is printed in the catalogue (PDF page 16) with the caption «GRACE O Sage Matt & Gloss», and the hero's room (PDF page 2) with «GRACE O Blush Matt / Floor tiles: Drops Collection», which their alt texts follow; the wide photograph (the page's opening photograph) names no colour.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them, and the cards' references (W07, W14, WS3) are printed on no packing sheet: the catalogue prints them as price codes (PDF pages 3 and 18).",
+    "The «Installation Guide» video and the «Installations» and «Pieces» ZIP files are not collected."
   ],
   "notes": [
     "Skeleton written by /home/claude/wow-build/tools/skeleton.py (2026-12-06) from collected.json: the slug, options, surfaces, option images (proof: the page's colour filters), the uses (Indoor Wall → wall; Outdoor Wall → wall, outdoor; Indoor Floor → floor; Outdoor Floor → floor, outdoor; Pool → pool; Showers & Steam S. → none, the site has no such use), the decor families and their variants, the pieces' spec labels and leftOut are mechanical; every «TODO» needs a reader.",
     "formatGroups computed from the printed sizes by the site's own group words (messages: «Small sizes and mosaics» for a long side up to 20 cm, «Bricks and strips» for a length at least 2.5 times the width, «Tiles» otherwise, «Large slabs» from 100 cm): ['brick']; confirm in phase 2.",
     "The facts line counts the colours of the plain tiles (or, with none, the single-colour labels); the page's COLOURS line may count decors too (Bejmat: «15 COLOURS», its catalogue «nine shaded colours, six decors»): write what the sources print.",
-    "The head's background photograph (collection.images kind «page», note «the head's background photograph») is the page's opening photograph: the natural hero; the settings gallery (kind «ambient») holds the rest."
-  ]
+    "The head's background photograph (collection.images kind «page», note «the head's background photograph») is the page's opening photograph: the natural hero; the settings gallery (kind «ambient») holds the rest.",
+    "Phase 2 (2026-12-06): sub null: the page and the catalogue name no look in the taxonomy's words (oval and rectangular tiles in «translucent crystalline deep glazes» and mats); the owner may choose one.",
+    "Facts: 4 colours, the cards' (White, Blush, Sage, Teal); the page's «3 COLOURS» and the catalogue's fifth colour, Grey, which no card prints, are named in unknown. No floor use is marked, so no caveat.",
+    "Material key fact: the page's PRODUCT line «WHITE BODY», in the casing of its own filter («White body»), Greek as GLOSSARY.md.",
+    "Media seen 2026-12-06 in a contact sheet of the 23 settings and the head's two page photographs, then each choice at 900 px: card 09-6.jpg (bathroom, square; the catalogue's PDF page 16, captioned «GRACE O Sage Matt & Gloss»), hero 01-6.jpg (room with a window seat, square: set beside the head; the catalogue's opening photograph, PDF page 2, captioned «GRACE O Blush Matt / Floor tiles: Drops Collection»), wide GRACE_2026-scaled.jpg (the page's opening photograph, 2560×1440: the band). The other page photograph, v_Grace1.jpg (865×431), is too narrow for the band. No other settings photograph is shown.",
+    "Downloads: the catalogue and the packing sheet, both behind the page's buttons, on request.",
+    "Technical table: one column headed by the catalogue's title, as Bejmat's; «Pass» and the modulus cell take the glossary's Greek (GLOSSARY.md's form); the table prints no body row, so nothing is left out.",
+    "Cross-check (per/GRACE/crosscheck.json): 16 of 16 codes' colour, finish, size and series printed together on the catalogue's PDF page 3 (Grace and Grace O, each colour Matt and Gloss); no code is printed in the catalogue.",
+    "Option images: each colour's picture is its own tile's card photograph (the skeleton's: White, Blush and Sage matt, Teal gloss), each looked at in the product contact sheet: every one shows its colour; the Grace O rows' photographs show the rounded tile in their row's colour and finish.",
+    "Grace O's type: «Tile» (Πλακάκι), as Aquarelle O's (glossary-b.md); the owner may prefer another word.",
+    "The piece «Grace Rounded Edge» (WS3) prints «All colours» (COLOURS left out with the reason); its type «Rounded Edge» takes «Στρογγυλεμένο τελείωμα» and its finishes «GLOSS, MATT» «Γυαλιστερό, ματ» (glossary-b.md); its photograph (GraceRounded.jpg, a white piece) is given a seen alt."
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λευκή μάζα",
+        "en": "White body"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "WOW, κατάλογος GRACE, σελίδα PDF 18 (σελίδα 35 του καταλόγου)",
+      "en": "WOW, catalogue GRACE, PDF page 18 (catalogue page 35)"
+    },
+    "columns": [
+      {
+        "heading": "GRACE",
+        "value": "value"
+      }
+    ]
+  }
 }
