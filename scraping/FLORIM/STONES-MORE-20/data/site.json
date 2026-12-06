@@ -1,0 +1,446 @@
+{
+  "slug": "florim-stones-more-20",
+  "category": "tiles",
+  "sub": "marble",
+  "options": "colours",
+  "copy": {
+    "summary": {
+      "el": "Λεπτόκοκκο γρες πορσελανάτο σε μια επιλογή μαρμάρων, με λείες επιφάνειες που αντανακλούν το φως.",
+      "en": "Fine porcelain stoneware in a selection of marbles, with smooth and reflective surfaces."
+    },
+    "intro": {
+      "el": "Μια προσεγμένη επιλογή μαρμάρων δίνει ζωή σε μια νέα εμπειρία του χώρου. Η Stones&More 2.0 αφηγείται μια ιστορία ανανεωμένης χάρης μέσα από επιφάνειες γρες πορσελανάτο με βαθιά διαφορετικό γραφισμό.",
+      "en": "A refined selection of marbles gives life to a new living experience. Stones&More 2.0 tells a story of renewed grace through porcelain stoneware surfaces that are profoundly different in graphic design."
+    },
+    "source": "Florim, Stones & More 2.0 collection page (en): the summary from the second paragraph («A refined selection of marbles …»), the last («… smooth and reflective surfaces …») and the articles' production type (fine porcelain stoneware); the intro is the second paragraph and the third paragraph's second sentence up to «graphic design», as printed, without its closing clause («yet united by the same philosophy of elegance»)",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "5 χρώματα",
+      "en": "5 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο (6 mm, 9 mm)",
+        "en": "Fine porcelain stoneware (6 mm, 9 mm)"
+      }
+    }
+  ],
+  "glossary": {
+    "Matte": "Ματ",
+    "Matte Soft": "Matte Soft",
+    "Matte - R9": "Ματ - R9",
+    "Matte Soft - R9": "Matte Soft - R9",
+    "Glossy": "Γυαλιστερή",
+    "Matte - Naturale": "Ματ - Naturale",
+    "Lenght and with: deviation of the average size for each tile from the work size": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+    "Thickness: deviation of the average thickness of each tile form the work size thickness": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+    "Straightness: maximum deviation to the corresonding work sizes": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+    "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Surface quality": "Ποιότητα επιφάνειας",
+    "Compliant": "Συμμορφώνεται",
+    "Water absorption, percent mass fraction": "Υδαταπορρόφηση, ποσοστό μάζας",
+    "Average value 0,08%": "Μέση τιμή 0,08%",
+    "Breaking strength in N (thickness < 7.5 mm)": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+    "Average value 1350 N": "Μέση τιμή 1350 N",
+    "Bending strength in N/mm2": "Αντοχή σε κάμψη σε N/mm2",
+    "Average value 52 N/mm2": "Μέση τιμή 52 N/mm2",
+    "Resistance to deep abrasion": "Αντοχή σε βαθιά τριβή",
+    "Average value 140 mm3": "Μέση τιμή 140 mm3",
+    "Thermal shock resistance": "Αντοχή σε θερμικό σοκ",
+    "Resistant": "Ανθεκτικό",
+    "Resistance to staining": "Αντοχή στους λεκέδες",
+    "Class 4": "Κλάση 4",
+    "Class 5": "Κλάση 5",
+    "Resistance to low concentrations of acids and alkali": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+    "Resistance to household chemicals and swimming pool salts": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+    "Frost resistance": "Αντοχή στον παγετό",
+    "Release of hazardous substances": "Έκλυση επικίνδυνων ουσιών",
+    "Dynamic coefficient of friction": "Δυναμικός συντελεστής τριβής",
+    "≥ 0,42 wet": "≥ 0,42 σε υγρή κατάσταση",
+    "Shod ramp slipperiness": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+    "Barefoot ramp slipperiness": "Ολισθηρότητα σε κεκλιμένο επίπεδο, χωρίς υποδήματα",
+    "Class B (18° ≤ α < 24°)": "Κλάση B (18° ≤ α < 24°)",
+    "Pendulum test slipperiness": "Ολισθηρότητα, δοκιμή εκκρεμούς",
+    "Average value 2200 N": "Μέση τιμή 2200 N",
+    "Average value 50 N/mm2": "Μέση τιμή 50 N/mm2"
+  },
+  "surfaces": [
+    {
+      "name": "Glossy",
+      "id": "glossy",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Matte PTV - R10 + PTV",
+      "id": "matte-ptv-r10-ptv",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Matte Soft",
+      "id": "matte-soft",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Matte Soft - R9",
+      "id": "matte-soft-r9",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Matte - R9",
+      "id": "matte-r9",
+      "codeKey": "{colour}"
+    }
+  ],
+  "optionImages": [
+    {
+      "option": "Stone Calacatta",
+      "image": "raw/images/products/Stone Calacatta/751781_01.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Stone Calacatta» shows this photograph, titled «Stones & More 2.0 Stone Calacatta 120X120 Glossy - 751781»; it is the photograph of article 751781 («Stone Calacatta 120x120 cm - Glossy»), the size table's 120x120 cm 6 mm Glossy code of Stone Calacatta. Checked by build_florim.py."
+    },
+    {
+      "option": "Stone Marfil",
+      "image": "raw/images/products/Stone Marfil/756498_01.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Stone Marfil» shows this photograph, titled «Stones & More 2.0 Stone Marfil 120X120 Glossy - 756498»; it is the photograph of article 756498 («Stone Marfil 120x120 cm - Glossy»), the size table's 120x120 cm 6 mm Glossy code of Stone Marfil. Checked by build_florim.py."
+    },
+    {
+      "option": "Amani Bronze",
+      "image": "raw/images/products/Amani Bronze/756211_01.jpg",
+      "surfaces": [
+        "Matte - R9"
+      ],
+      "proof": "Collection page data: the colour card «Amani Bronze» shows this photograph, titled «Stones & More 2.0 Amani Bronze 80X80 Matte 756211»; it is the photograph of article 756211 («Amani Bronze 80x80 cm - Matte»), the size table's 80x80 cm 9 mm Matte - R9 code of Amani Bronze. Checked by build_florim.py."
+    },
+    {
+      "option": "Stone Calacatta Black",
+      "image": "raw/images/products/Stone Calacatta Black/756232_01.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Stone Calacatta Black» shows this photograph, titled «Stones & More 2.0 Stone Calacatta Black 60X120 Glossy 756232»; it is the photograph of article 756232 («Stone Calacatta Black 60x120 cm - Glossy»), the size table's 60x120 cm 9 mm Glossy code of Stone Calacatta Black. Checked by build_florim.py."
+    },
+    {
+      "option": "Stone Sahara Noir",
+      "image": "raw/images/products/Stone Sahara Noir/752805_01.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Stone Sahara Noir» shows this photograph, titled «Stones & More 2.0 Stone Sahara Noir 120X120 Glossy - 752805»; it is the photograph of article 752805 («Stone Sahara Noir 120x120 cm - Glossy»), the size table's 120x120 cm 6 mm Glossy code of Stone Sahara Noir. Checked by build_florim.py."
+    }
+  ],
+  "applications": [
+    {
+      "from": "wall (catalogue captions, PDF pages 7, 9, 14, 23, 25, 27, 29, 31, 33, 41 and 43)",
+      "as": [
+        "wall"
+      ]
+    },
+    {
+      "from": "floor (catalogue captions, PDF pages 7, 15, 18, 19, 21, 23, 27, 31, 33, 35, 38, 39 and 41)",
+      "as": [
+        "floor"
+      ]
+    }
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "file": "raw/images/settings/AMB 3 calacatta black 80x180.jpg",
+      "alt": {
+        "el": "Λευκό σαλόνι με δερμάτινη πολυθρόνα και σκαμπό, ψηλή ντουλάπα με ξύλινο πλαίσιο και ανάκλιντρο, με δάπεδο Stones & More 2.0 Stone Calacatta Black 80x180 cm Glossy",
+        "en": "A white room with a leather lounge chair and ottoman, a tall wood-framed wardrobe and a daybed, the floor in Stones & More 2.0 Stone Calacatta Black 80x180 cm Glossy"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "raw/images/settings/1764_048.jpg",
+      "alt": {
+        "el": "Μπάνιο με κρεμαστό λευκό νιπτήρα, καθρέφτη με μαύρο πλαίσιο και δύο κάδρα σε ράφι, με τοίχους Stones & More 2.0 Stone Calacatta 80x180 cm Matte Soft",
+        "en": "A bathroom with a floating white washbasin, a black-framed mirror and two framed prints on a ledge, the walls in Stones & More 2.0 Stone Calacatta 80x180 cm Matte Soft"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [
+    {
+      "document": "raw/documents/Cat_Stones&More 2.0.pdf",
+      "label": {
+        "el": "Κατάλογος Stones & More 2.0",
+        "en": "Stones & More 2.0 catalogue"
+      }
+    },
+    {
+      "document": "raw/documents/1764 - STONES & MORE 2.0 - Technical Features.pdf",
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Stones & More 2.0 (αγγλικά)",
+        "en": "Stones & More 2.0 technical features (English)"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "Florim, STONES & MORE 2.0 - Technical Features: σελίδα 1, 6 mm (MATTE SOFT, MATTE PTV, GLOSSY, MATTE)· σελίδα 2, 9 mm (MATTE, MATTE SOFT, GLOSSY)",
+      "en": "Florim, STONES & MORE 2.0 - Technical Features: page 1, 6 mm (MATTE SOFT, MATTE PTV, GLOSSY, MATTE); page 2, 9 mm (MATTE, MATTE SOFT, GLOSSY)"
+    },
+    "columns": [
+      {
+        "heading": "6 mm MATTE SOFT",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "MATTE SOFT"
+          ]
+        }
+      },
+      {
+        "heading": "6 mm MATTE PTV",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "MATTE PTV"
+          ]
+        }
+      },
+      {
+        "heading": "6 mm GLOSSY",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "GLOSSY"
+          ]
+        }
+      },
+      {
+        "heading": "6 mm MATTE",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "MATTE"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm MATTE",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "MATTE"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm MATTE SOFT",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "MATTE SOFT"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm GLOSSY",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "GLOSSY"
+          ]
+        }
+      }
+    ],
+    "blanks": [
+      {
+        "label": "Release of hazardous substances",
+        "column": "9 mm MATTE",
+        "note": "1764 - STONES & MORE 2.0 - Technical Features.pdf, PDF page 2 (9 mm MATTE), prints no such row."
+      },
+      {
+        "label": "Release of hazardous substances",
+        "column": "9 mm MATTE SOFT",
+        "note": "1764 - STONES & MORE 2.0 - Technical Features.pdf, PDF page 2 (9 mm MATTE SOFT), prints no such row."
+      },
+      {
+        "label": "Release of hazardous substances",
+        "column": "9 mm GLOSSY",
+        "note": "1764 - STONES & MORE 2.0 - Technical Features.pdf, PDF page 2 (9 mm GLOSSY), prints no such row."
+      },
+      {
+        "label": "Barefoot ramp slipperiness",
+        "column": "9 mm MATTE",
+        "note": "1764 - STONES & MORE 2.0 - Technical Features.pdf, PDF page 2 (9 mm MATTE), prints no such row."
+      },
+      {
+        "label": "Barefoot ramp slipperiness",
+        "column": "9 mm MATTE SOFT",
+        "note": "1764 - STONES & MORE 2.0 - Technical Features.pdf, PDF page 2 (9 mm MATTE SOFT), prints no such row."
+      },
+      {
+        "label": "Barefoot ramp slipperiness",
+        "column": "9 mm GLOSSY",
+        "note": "1764 - STONES & MORE 2.0 - Technical Features.pdf, PDF page 2 (9 mm GLOSSY), prints no such row."
+      },
+      {
+        "label": "Pendulum test slipperiness",
+        "column": "9 mm MATTE",
+        "note": "1764 - STONES & MORE 2.0 - Technical Features.pdf, PDF page 2 (9 mm MATTE), prints no such row."
+      },
+      {
+        "label": "Pendulum test slipperiness",
+        "column": "9 mm MATTE SOFT",
+        "note": "1764 - STONES & MORE 2.0 - Technical Features.pdf, PDF page 2 (9 mm MATTE SOFT), prints no such row."
+      },
+      {
+        "label": "Pendulum test slipperiness",
+        "column": "9 mm GLOSSY",
+        "note": "1764 - STONES & MORE 2.0 - Technical Features.pdf, PDF page 2 (9 mm GLOSSY), prints no such row."
+      }
+    ]
+  },
+  "decorProducts": {
+    "by": "family",
+    "types": {
+      "Mosaico 5x5": {
+        "el": "Ψηφιδωτό",
+        "en": "Mosaic"
+      },
+      "Modulo listello sfalsato": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Modulo listello sfalsato 3D": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Staggered wall module Magnum 7,5x15": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Mosaico magnum 7,5x7,5": {
+        "el": "Ψηφιδωτό",
+        "en": "Mosaic"
+      },
+      "Skirting Board": {
+        "el": "Σοβατεπί",
+        "en": "Skirting board"
+      },
+      "Right Corner Step": {
+        "el": "Δεξί γωνιακό σκαλοπάτι",
+        "en": "Right corner step"
+      },
+      "Left Corner Step": {
+        "el": "Αριστερό γωνιακό σκαλοπάτι",
+        "en": "Left corner step"
+      },
+      "Step": {
+        "el": "Σκαλοπάτι",
+        "en": "Step"
+      }
+    },
+    "imageMode": "isolated",
+    "proof": "The page data gives each decor article its own photograph, titled with the article's colour, size and code (e.g. «Stones & More 2.0 Amani Bronze Mosaico_5X5-30X30 Matte 756683»), collected as the row's image; checked for every decor row by build_florim.py.",
+    "shared": {
+      "Skirting Board": "Every Skirting Board row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+      "Right Corner Step": "Every Right Corner Step row prints the same drawing (gradino angolo destra.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+      "Left Corner Step": "Every Left Corner Step row prints the same drawing (gradino angolo sinistro.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+      "Step": "Every Step row prints the same drawing (gradino.png): it shows the piece's shape, not its colour, so no finish is tied to it."
+    }
+  },
+  "leftOut": {
+    "collection.brandLine": "The page prints the collection under one of Florim's design lines; the record names the brand only.",
+    "collection.code": "Florim's collection code, printed in the page data and in the technical sheet's file name; no visitor needs it.",
+    "collection.articles": "One entry per code as the page data prints it (title, internal name, description, size and inch size, thickness, surface, edge, production type, photograph, number of photographs), kept for checking; the size and decor rows carry the codes.",
+    "collection.technicalSheets": "Each technical sheet page's header as printed (title, thickness and inch, production type, edge, the standard's heading line, the result columns, the notes under the table); its rows are collection.technical.",
+    "collection.sharedDocuments": "The documents the page prints for Florim's whole range or design line (the design line's organizer, the outdoor system catalogues, the technical guide, company certificates), saved once under _SHARED: not this collection's own, so neither a source nor a download.",
+    "collection.webLinks": "The page's certification links that are web pages (UL, CSTB, NSF listings), not files: not collected.",
+    "collection.awards": "The page prints award and certification logos; the content rules keep prize claims off the record.",
+    "collection.colours[].group": "The colour list's heading a colour sits under; each colour is one option of the record.",
+    "collection.colours[].colourPage": "Florim's own page for the colour; the record links the collection page.",
+    "collection.colours[].previewTitle": "The title of the colour card's photograph in Florim's media library, which proves the tie (optionImages).",
+    "collection.sizes[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.sizes[].edge": "The edge each row prints, as the page's size table does; the record states it in its facts where every row prints one.",
+    "collection.sizes[].productionType": "The production type each row prints; the record states it in its key facts.",
+    "collection.decors[].title": "The row's title as the page data prints it; the row's name is the title, or the short name where two rows of a family print one title.",
+    "collection.decors[].kind": "Whether a row is a decor or a special piece, as the page's tabs print it; each family's product names its type.",
+    "collection.decors[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.decors[].colour": "The row's colour as the page data gives it («Mix» for a decor in several colours); the finish is named by what the row's title prints.",
+    "collection.decors[].articleName": "Florim's internal article name (a decor's short name), kept for checking.",
+    "collection.decors[].description": "The page data's Italian description of a special piece, kept for checking.",
+    "collection.technical[].thickness": "The thickness the sheet's page is printed for; the column headings name it.",
+    "collection.technical[].class": "The tile class a dimensional row is printed for (Squadrato ISO 13006); not shown.",
+    "collection.technical[].requirement": "The standard's requirement column is not shown: the table shows the declared values only.",
+    "collection.technical[].requirementMm": "The standard's requirement in mm, of the dimensional rows; not shown.",
+    "collection.images[].title": "The file's title in Florim's media library, used to prove the ties.",
+    "collection.images[].codes": "The article codes whose photograph this is; the colour cards and decor rows tie their own.",
+    "collection.images[].family": "The family a decor photograph or special-piece drawing belongs to; the decor products show it.",
+    "collection.images[].note": "Where on the page the photograph is (the cover, the gallery, beside the text).",
+    "collection.images[].shown": "Florim's list of the products each setting photograph shows; the alt texts of the chosen photographs name only these."
+  },
+  "enquiry": [
+    "samples",
+    "info"
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Creative Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for Stones & More 2.0.",
+    "A photograph names a product only where Florim's list for that photograph names it: the head's bathroom Stone Calacatta 80x180 cm Matte Soft (741845), the card's room Stone Calacatta Black 80x180 cm Glossy (756204). No setting photograph is wide enough for the tile page's band (the widest is 1.59 times as wide as tall), so the record has no band photograph. Several setting photographs are filed under names that differ from Florim's list for them (as «part 5 60x120 amani bronze», which the list names Stone Calacatta Black 80x180 cm); none of those is used.",
+    "Staggered Brick Module Magnum Amani Bronze - Matte (756818) is printed by the page alone: the catalogue's 6 mm table of the Magnum modules (PDF page 51, read rendered) prints them in Stone Marfil, Stone Calacatta and Stone Sahara Noir only. Shown, with no second source.",
+    "Four of the five Staggered Strip Module 3D rows (756704, 756705, 756707, 742292) print no photograph: their finishes show none.",
+    "Uses: wall and floor as the catalogue's captions print them. The catalogue also advises against laying tiles of different thicknesses side by side (PDF page 51); it is not in the facts.",
+    "The technical table is the sheet's (STONES & MORE 2.0 - Technical Features), in seven columns by thickness and surface; a cell is empty where its page prints no such row (the release of hazardous substances, the barefoot ramp and the pendulum test on the 9 mm page), and a cell printed «-» is shown so."
+  ],
+  "notes": [
+    "Skeleton written by /home/claude/florim/tools/build_florim.py from collected.json: slug, options, surfaces, option images (each colour card's photograph, with the article it shows), the decor and special-piece families (types, shared drawings, variants), the technical columns and blank cells, downloads and leftOut are mechanical; the rest needs a reader (TODO).",
+    "formatGroups proposed from the printed sizes: «slab» where both sides are 120 cm or more (Florim's Glam Luxe and SensiTerre), «small» to 20 cm, «brick» for strips to 60 cm at least 2.5 times as long as wide, «tile» otherwise.",
+    "Every size row prints the edge ['Rectified (single caliber)*']; production types by thickness: {'Fine porcelain stoneware': ['6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm']}.",
+    "Batch b, 2026-12-06: setting photographs seen on per/STONES-MORE-20/contact.jpg and each choice at 800 to 1000 px; hero 1764_048.jpg (the page's cover; Florim's list names Stone Calacatta 80x180 cm, 741845), card «AMB 3 calacatta black 80x180.jpg» (the list names Stone Calacatta Black 80x180 cm Glossy, 756204, as the file name does), in place of the skeleton's 18_1764_050_sld.jpg, a second white Calacatta bathroom.",
+    "Look: marble, from the page's «Stones and marble for a voyage …» and «A refined selection of marbles …», and the colour list's Calacatta, Marfil and Sahara Noir.",
+    "Cross-check: 87 of 116 codes agree; the 28 «differ» print their colour over two lines («STONE / SAHARA NOIR», PDF pages 47, 49 and 50), their sizes agreeing; 756818 is not printed (unknown). Inch sizes: batch b's inchcheck.py finds none wrong."
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "id": "florim-stones-more-20-staggered-wall-module-magnum-7-5x15",
+  "slug": "florim-stones-more-20-staggered-wall-module-magnum-7-5x15",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Stones&More 2.0 - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/STONES-MORE-20/raw/documents/Cat_Stones&More 2.0.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/cf0fb2de-580b-411b-82d1-1ef512eb59cb/pdf/Cat_Stones%26More%202.0.pdf",
+      "page": "PDF page 7",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, STONES & MORE 2.0 - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/STONES-MORE-20/raw/documents/1764 - STONES & MORE 2.0 - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/860971a1-2e61-45d9-9519-073d5839e6cc/pdf/1764%20-%20STONES%20%26%20MORE%202.0%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Stones & More 2.0, certificate (PDF)",
+      "file": "scraping/FLORIM/STONES-MORE-20/raw/documents/Stone & More 2.0.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1713ce92-703c-4f4a-9142-a87edb220652/pdf/Stone%20%26%20More%202.0.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Stones & More 2.0 Magnum (6 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/STONES-MORE-20/raw/documents/Stone & More 2.0 (Magnum).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b4605359-981d-424f-a587-253aff5d7b1b/pdf/Stone%20%26%20More%202.0%20%28Magnum%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/stones-more-20",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Staggered wall module Magnum 7,5x15",
+  "brand": "florim",
+  "collection": "florim-stones-more-20",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "30x30",
+      "thickness": 6,
+      "codes": {
+        "amani-bronze-matte": "756818",
+        "stone-calacatta-glossy": "752812",
+        "stone-calacatta-matte-soft": "747843",
+        "stone-marfil-glossy": "756822",
+        "stone-marfil-matte-soft": "747842",
+        "stone-sahara-noir-glossy": "752809"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "amani-bronze-matte",
+      "name": "Amani Bronze",
+      "swatch": "/media/florim/stones-more-20/756211-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "756818",
+        "en": "756818"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 0
+    },
+    {
+      "id": "stone-calacatta-glossy",
+      "name": "Stone Calacatta",
+      "swatch": "/media/florim/stones-more-20/751781-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "752812",
+        "en": "752812"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 1
+    },
+    {
+      "id": "stone-calacatta-matte-soft",
+      "name": "Stone Calacatta",
+      "swatch": "/media/florim/stones-more-20/751781-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "747843",
+        "en": "747843"
+      },
+      "group": {
+        "el": "Matte Soft",
+        "en": "Matte Soft"
+      },
+      "image": 2
+    },
+    {
+      "id": "stone-marfil-glossy",
+      "name": "Stone Marfil",
+      "swatch": "/media/florim/stones-more-20/756498-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "756822",
+        "en": "756822"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 3
+    },
+    {
+      "id": "stone-marfil-matte-soft",
+      "name": "Stone Marfil",
+      "swatch": "/media/florim/stones-more-20/756498-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "747842",
+        "en": "747842"
+      },
+      "group": {
+        "el": "Matte Soft",
+        "en": "Matte Soft"
+      },
+      "image": 4
+    },
+    {
+      "id": "stone-sahara-noir-glossy",
+      "name": "Stone Sahara Noir",
+      "swatch": "/media/florim/stones-more-20/752805-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "752809",
+        "en": "752809"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 5
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "30x30"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-stones-more-20-staggered-wall-module-magnum-7-5x15/756818.webp",
+      "width": 1600,
+      "height": 1267,
+      "alt": {
+        "el": "Staggered wall module Magnum 7,5x15 Amani Bronze Matte, διακοσμητικό",
+        "en": "Staggered wall module Magnum 7,5x15 Amani Bronze Matte, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-stones-more-20-staggered-wall-module-magnum-7-5x15/747843.webp",
+      "width": 1031,
+      "height": 884,
+      "alt": {
+        "el": "Staggered wall module Magnum 7,5x15 Stone Calacatta Glossy, διακοσμητικό",
+        "en": "Staggered wall module Magnum 7,5x15 Stone Calacatta Glossy, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-stones-more-20-staggered-wall-module-magnum-7-5x15/747843.webp",
+      "width": 1031,
+      "height": 884,
+      "alt": {
+        "el": "Staggered wall module Magnum 7,5x15 Stone Calacatta Matte Soft, διακοσμητικό",
+        "en": "Staggered wall module Magnum 7,5x15 Stone Calacatta Matte Soft, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-stones-more-20-staggered-wall-module-magnum-7-5x15/756822.webp",
+      "width": 1600,
+      "height": 1267,
+      "alt": {
+        "el": "Staggered wall module Magnum 7,5x15 Stone Marfil Glossy, διακοσμητικό",
+        "en": "Staggered wall module Magnum 7,5x15 Stone Marfil Glossy, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-stones-more-20-staggered-wall-module-magnum-7-5x15/747842.webp",
+      "width": 1600,
+      "height": 1267,
+      "alt": {
+        "el": "Staggered wall module Magnum 7,5x15 Stone Marfil Matte Soft, διακοσμητικό",
+        "en": "Staggered wall module Magnum 7,5x15 Stone Marfil Matte Soft, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-stones-more-20-staggered-wall-module-magnum-7-5x15/752809.webp",
+      "width": 1600,
+      "height": 1253,
+      "alt": {
+        "el": "Staggered wall module Magnum 7,5x15 Stone Sahara Noir Glossy, διακοσμητικό",
+        "en": "Staggered wall module Magnum 7,5x15 Stone Sahara Noir Glossy, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-stones-more-20-staggered-wall-module-magnum-7-5x15/756818.webp",
+      "width": 1600,
+      "height": 1267,
+      "alt": {
+        "el": "Staggered wall module Magnum 7,5x15 Amani Bronze Matte, διακοσμητικό",
+        "en": "Staggered wall module Magnum 7,5x15 Amani Bronze Matte, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

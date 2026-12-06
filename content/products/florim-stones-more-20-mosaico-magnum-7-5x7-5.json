@@ -1,0 +1,230 @@
+{
+  "id": "florim-stones-more-20-mosaico-magnum-7-5x7-5",
+  "slug": "florim-stones-more-20-mosaico-magnum-7-5x7-5",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Stones&More 2.0 - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/STONES-MORE-20/raw/documents/Cat_Stones&More 2.0.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/cf0fb2de-580b-411b-82d1-1ef512eb59cb/pdf/Cat_Stones%26More%202.0.pdf",
+      "page": "PDF page 7",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, STONES & MORE 2.0 - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/STONES-MORE-20/raw/documents/1764 - STONES & MORE 2.0 - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/860971a1-2e61-45d9-9519-073d5839e6cc/pdf/1764%20-%20STONES%20%26%20MORE%202.0%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Stones & More 2.0, certificate (PDF)",
+      "file": "scraping/FLORIM/STONES-MORE-20/raw/documents/Stone & More 2.0.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1713ce92-703c-4f4a-9142-a87edb220652/pdf/Stone%20%26%20More%202.0.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Stones & More 2.0 Magnum (6 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/STONES-MORE-20/raw/documents/Stone & More 2.0 (Magnum).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b4605359-981d-424f-a587-253aff5d7b1b/pdf/Stone%20%26%20More%202.0%20%28Magnum%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/stones-more-20",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Mosaico magnum 7,5x7,5",
+  "brand": "florim",
+  "collection": "florim-stones-more-20",
+  "category": "tiles",
+  "type": {
+    "el": "Ψηφιδωτό",
+    "en": "Mosaic"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "30x30",
+      "thickness": 6,
+      "codes": {
+        "stone-calacatta-matte-soft": "747828",
+        "stone-calacatta-glossy": "752811",
+        "stone-marfil-glossy": "756814",
+        "stone-marfil-matte-soft": "747827",
+        "stone-sahara-noir-glossy": "752808"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "stone-calacatta-matte-soft",
+      "name": "Stone Calacatta",
+      "swatch": "/media/florim/stones-more-20/751781-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "747828",
+        "en": "747828"
+      },
+      "group": {
+        "el": "Matte Soft",
+        "en": "Matte Soft"
+      },
+      "image": 0
+    },
+    {
+      "id": "stone-calacatta-glossy",
+      "name": "Stone Calacatta",
+      "swatch": "/media/florim/stones-more-20/751781-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "752811",
+        "en": "752811"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 1
+    },
+    {
+      "id": "stone-marfil-glossy",
+      "name": "Stone Marfil",
+      "swatch": "/media/florim/stones-more-20/756498-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "756814",
+        "en": "756814"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 2
+    },
+    {
+      "id": "stone-marfil-matte-soft",
+      "name": "Stone Marfil",
+      "swatch": "/media/florim/stones-more-20/756498-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "747827",
+        "en": "747827"
+      },
+      "group": {
+        "el": "Matte Soft",
+        "en": "Matte Soft"
+      },
+      "image": 3
+    },
+    {
+      "id": "stone-sahara-noir-glossy",
+      "name": "Stone Sahara Noir",
+      "swatch": "/media/florim/stones-more-20/752805-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "752808",
+        "en": "752808"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 4
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "30x30"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-stones-more-20-mosaico-magnum-7-5x7-5/747828.webp",
+      "width": 903,
+      "height": 895,
+      "alt": {
+        "el": "Mosaico magnum 7,5x7,5 Stone Calacatta Matte Soft, ψηφιδωτό",
+        "en": "Mosaico magnum 7,5x7,5 Stone Calacatta Matte Soft, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-stones-more-20-mosaico-magnum-7-5x7-5/747828.webp",
+      "width": 903,
+      "height": 895,
+      "alt": {
+        "el": "Mosaico magnum 7,5x7,5 Stone Calacatta Glossy, ψηφιδωτό",
+        "en": "Mosaico magnum 7,5x7,5 Stone Calacatta Glossy, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-stones-more-20-mosaico-magnum-7-5x7-5/756814.webp",
+      "width": 1600,
+      "height": 1598,
+      "alt": {
+        "el": "Mosaico magnum 7,5x7,5 Stone Marfil Glossy, ψηφιδωτό",
+        "en": "Mosaico magnum 7,5x7,5 Stone Marfil Glossy, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-stones-more-20-mosaico-magnum-7-5x7-5/747827.webp",
+      "width": 1600,
+      "height": 1598,
+      "alt": {
+        "el": "Mosaico magnum 7,5x7,5 Stone Marfil Matte Soft, ψηφιδωτό",
+        "en": "Mosaico magnum 7,5x7,5 Stone Marfil Matte Soft, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-stones-more-20-mosaico-magnum-7-5x7-5/752808.webp",
+      "width": 1600,
+      "height": 1598,
+      "alt": {
+        "el": "Mosaico magnum 7,5x7,5 Stone Sahara Noir Glossy, ψηφιδωτό",
+        "en": "Mosaico magnum 7,5x7,5 Stone Sahara Noir Glossy, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-stones-more-20-mosaico-magnum-7-5x7-5/747828.webp",
+      "width": 903,
+      "height": 895,
+      "alt": {
+        "el": "Mosaico magnum 7,5x7,5 Stone Calacatta Matte Soft, ψηφιδωτό",
+        "en": "Mosaico magnum 7,5x7,5 Stone Calacatta Matte Soft, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

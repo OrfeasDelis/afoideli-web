@@ -1,0 +1,230 @@
+{
+  "id": "florim-stones-more-20-mosaico-5x5",
+  "slug": "florim-stones-more-20-mosaico-5x5",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Stones&More 2.0 - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/STONES-MORE-20/raw/documents/Cat_Stones&More 2.0.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/cf0fb2de-580b-411b-82d1-1ef512eb59cb/pdf/Cat_Stones%26More%202.0.pdf",
+      "page": "PDF page 7",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, STONES & MORE 2.0 - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/STONES-MORE-20/raw/documents/1764 - STONES & MORE 2.0 - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/860971a1-2e61-45d9-9519-073d5839e6cc/pdf/1764%20-%20STONES%20%26%20MORE%202.0%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Stones & More 2.0, certificate (PDF)",
+      "file": "scraping/FLORIM/STONES-MORE-20/raw/documents/Stone & More 2.0.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1713ce92-703c-4f4a-9142-a87edb220652/pdf/Stone%20%26%20More%202.0.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Stones & More 2.0 Magnum (6 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/STONES-MORE-20/raw/documents/Stone & More 2.0 (Magnum).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b4605359-981d-424f-a587-253aff5d7b1b/pdf/Stone%20%26%20More%202.0%20%28Magnum%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/stones-more-20",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Mosaico 5x5",
+  "brand": "florim",
+  "collection": "florim-stones-more-20",
+  "category": "tiles",
+  "type": {
+    "el": "Ψηφιδωτό",
+    "en": "Mosaic"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "30x30",
+      "thickness": 9,
+      "codes": {
+        "amani-bronze-matte": "756683",
+        "stone-calacatta-matte-soft": "756682",
+        "stone-calacatta-black-matte-soft": "756680",
+        "stone-marfil-matte-soft": "756681",
+        "stone-sahara-noir-matte": "756685"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "amani-bronze-matte",
+      "name": "Amani Bronze",
+      "swatch": "/media/florim/stones-more-20/756211-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "756683",
+        "en": "756683"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 0
+    },
+    {
+      "id": "stone-calacatta-matte-soft",
+      "name": "Stone Calacatta",
+      "swatch": "/media/florim/stones-more-20/751781-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "756682",
+        "en": "756682"
+      },
+      "group": {
+        "el": "Matte Soft",
+        "en": "Matte Soft"
+      },
+      "image": 1
+    },
+    {
+      "id": "stone-calacatta-black-matte-soft",
+      "name": "Stone Calacatta Black",
+      "swatch": "/media/florim/stones-more-20/756232-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "756680",
+        "en": "756680"
+      },
+      "group": {
+        "el": "Matte Soft",
+        "en": "Matte Soft"
+      },
+      "image": 2
+    },
+    {
+      "id": "stone-marfil-matte-soft",
+      "name": "Stone Marfil",
+      "swatch": "/media/florim/stones-more-20/756498-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "756681",
+        "en": "756681"
+      },
+      "group": {
+        "el": "Matte Soft",
+        "en": "Matte Soft"
+      },
+      "image": 3
+    },
+    {
+      "id": "stone-sahara-noir-matte",
+      "name": "Stone Sahara Noir",
+      "swatch": "/media/florim/stones-more-20/752805-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "756685",
+        "en": "756685"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 4
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "30x30"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-stones-more-20-mosaico-5x5/756683.webp",
+      "width": 1593,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaico 5x5 Amani Bronze Matte, ψηφιδωτό",
+        "en": "Mosaico 5x5 Amani Bronze Matte, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-stones-more-20-mosaico-5x5/756682.webp",
+      "width": 1593,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaico 5x5 Stone Calacatta Matte Soft, ψηφιδωτό",
+        "en": "Mosaico 5x5 Stone Calacatta Matte Soft, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-stones-more-20-mosaico-5x5/756680.webp",
+      "width": 1593,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaico 5x5 Stone Calacatta Black Matte Soft, ψηφιδωτό",
+        "en": "Mosaico 5x5 Stone Calacatta Black Matte Soft, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-stones-more-20-mosaico-5x5/756681.webp",
+      "width": 1593,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaico 5x5 Stone Marfil Matte Soft, ψηφιδωτό",
+        "en": "Mosaico 5x5 Stone Marfil Matte Soft, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-stones-more-20-mosaico-5x5/756685.webp",
+      "width": 1593,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaico 5x5 Stone Sahara Noir Matte, ψηφιδωτό",
+        "en": "Mosaico 5x5 Stone Sahara Noir Matte, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-stones-more-20-mosaico-5x5/756683.webp",
+      "width": 1593,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaico 5x5 Amani Bronze Matte, ψηφιδωτό",
+        "en": "Mosaico 5x5 Amani Bronze Matte, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}
