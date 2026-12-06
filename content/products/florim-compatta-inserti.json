@@ -1,0 +1,181 @@
+{
+  "id": "florim-compatta-inserti",
+  "slug": "florim-compatta-inserti",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Florim, Compatta - Author's Book, catalogue (PDF)",
+      "file": "scraping/FLORIM/COMPATTA/raw/documents/cat-compatta.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d9bebc12-749b-4460-aec5-9a93d0a93cbf/pdf/cat-compatta.pdf",
+      "page": "PDF page 59",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, Compatta - Examples of composition layouts, document (PDF)",
+      "file": "scraping/FLORIM/COMPATTA/raw/documents/2390_esempi di composizioni.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b56cf424-477d-45f8-abad-b0cfe2e39df2/pdf/2390_esempi%20di%20composizioni.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, COMPATTA - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/COMPATTA/raw/documents/2390 - COMPATTA - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ce797c74-7cb2-4eea-b0df-5511013c217a/pdf/2390%20-%20COMPATTA%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2, 3",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, LEED Compatta 9 mm, certificate (PDF)",
+      "file": "scraping/FLORIM/COMPATTA/raw/documents/LEED - Compatta 9 mm.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b29ab6dd-2d06-42ee-bf3f-d0bcb2a65e33/pdf/LEED%20-%20Compatta%209%20mm.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, LEED Compatta 6 mm, certificate (PDF)",
+      "file": "scraping/FLORIM/COMPATTA/raw/documents/LEED -Compatta 6 mm.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b518ea28-20a2-4672-86c0-909916a03ff9/pdf/LEED%20-Compatta%206%20mm.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/compatta",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Its rows name no colour of the collection: each finish is named by the variant its row prints («Melange»). The rows of «Inserti» print no colour of the collection as the colour list writes it: each title names its row by «Melange» (collection page data, e.g. «Inserti Melange - Matte», code 778015).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Inserti",
+  "brand": "florim",
+  "collection": "florim-compatta",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "30x30",
+      "thickness": 9,
+      "codes": {
+        "limo-ghiaia": "778017",
+        "melange": "778015",
+        "sabbia-argilla": "778016"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "limo-ghiaia",
+      "name": "Limo-Ghiaia",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "778017",
+        "en": "778017"
+      },
+      "image": 0
+    },
+    {
+      "id": "melange",
+      "name": "Melange",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "778015",
+        "en": "778015"
+      },
+      "image": 1
+    },
+    {
+      "id": "sabbia-argilla",
+      "name": "Sabbia-Argilla",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "778016",
+        "en": "778016"
+      },
+      "image": 2
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "30x30"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ",
+        "en": "Matte"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-compatta-inserti/778017.webp",
+      "width": 1482,
+      "height": 1492,
+      "alt": {
+        "el": "Inserti Limo-Ghiaia, διακοσμητικό",
+        "en": "Inserti Limo-Ghiaia, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-compatta-inserti/778015.webp",
+      "width": 1488,
+      "height": 1489,
+      "alt": {
+        "el": "Inserti Melange, διακοσμητικό",
+        "en": "Inserti Melange, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-compatta-inserti/778016.webp",
+      "width": 1480,
+      "height": 1478,
+      "alt": {
+        "el": "Inserti Sabbia-Argilla, διακοσμητικό",
+        "en": "Inserti Sabbia-Argilla, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-compatta-inserti/778017.webp",
+      "width": 1482,
+      "height": 1492,
+      "alt": {
+        "el": "Inserti Limo-Ghiaia, διακοσμητικό",
+        "en": "Inserti Limo-Ghiaia, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

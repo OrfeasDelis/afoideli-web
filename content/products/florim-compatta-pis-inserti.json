@@ -1,0 +1,181 @@
+{
+  "id": "florim-compatta-pis-inserti",
+  "slug": "florim-compatta-pis-inserti",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Florim, Compatta - Author's Book, catalogue (PDF)",
+      "file": "scraping/FLORIM/COMPATTA/raw/documents/cat-compatta.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d9bebc12-749b-4460-aec5-9a93d0a93cbf/pdf/cat-compatta.pdf",
+      "page": "PDF page 59",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, Compatta - Examples of composition layouts, document (PDF)",
+      "file": "scraping/FLORIM/COMPATTA/raw/documents/2390_esempi di composizioni.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b56cf424-477d-45f8-abad-b0cfe2e39df2/pdf/2390_esempi%20di%20composizioni.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, COMPATTA - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/COMPATTA/raw/documents/2390 - COMPATTA - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ce797c74-7cb2-4eea-b0df-5511013c217a/pdf/2390%20-%20COMPATTA%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2, 3",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, LEED Compatta 9 mm, certificate (PDF)",
+      "file": "scraping/FLORIM/COMPATTA/raw/documents/LEED - Compatta 9 mm.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b29ab6dd-2d06-42ee-bf3f-d0bcb2a65e33/pdf/LEED%20-%20Compatta%209%20mm.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, LEED Compatta 6 mm, certificate (PDF)",
+      "file": "scraping/FLORIM/COMPATTA/raw/documents/LEED -Compatta 6 mm.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b518ea28-20a2-4672-86c0-909916a03ff9/pdf/LEED%20-Compatta%206%20mm.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/compatta",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Its rows name no colour of the collection: each finish is named by the variant its row prints («A», «B», «C»). The rows of «Pisè inserti» print no colour of the collection as the colour list writes it: each title names its row by «A», «B», «C» (collection page data, e.g. «Pisé Inserti A - Matte», code 778012).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Pisè inserti",
+  "brand": "florim",
+  "collection": "florim-compatta",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "120x280",
+      "thickness": 6,
+      "codes": {
+        "a": "778012",
+        "b": "778013",
+        "c": "778014"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "a",
+      "name": "A",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "778012",
+        "en": "778012"
+      },
+      "image": 0
+    },
+    {
+      "id": "b",
+      "name": "B",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "778013",
+        "en": "778013"
+      },
+      "image": 1
+    },
+    {
+      "id": "c",
+      "name": "C",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "778014",
+        "en": "778014"
+      },
+      "image": 2
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "120x280"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ - R10 + PTV",
+        "en": "Matte - R10 + PTV"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-compatta-pis-inserti/778012.webp",
+      "width": 686,
+      "height": 1600,
+      "alt": {
+        "el": "Pisè inserti A, διακοσμητικό",
+        "en": "Pisè inserti A, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-compatta-pis-inserti/778013.webp",
+      "width": 686,
+      "height": 1600,
+      "alt": {
+        "el": "Pisè inserti B, διακοσμητικό",
+        "en": "Pisè inserti B, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-compatta-pis-inserti/778014.webp",
+      "width": 686,
+      "height": 1600,
+      "alt": {
+        "el": "Pisè inserti C, διακοσμητικό",
+        "en": "Pisè inserti C, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-compatta-pis-inserti/778012.webp",
+      "width": 686,
+      "height": 1600,
+      "alt": {
+        "el": "Pisè inserti A, διακοσμητικό",
+        "en": "Pisè inserti A, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

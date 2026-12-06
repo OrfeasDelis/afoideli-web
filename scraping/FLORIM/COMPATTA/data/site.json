@@ -1,0 +1,412 @@
+{
+  "slug": "florim-compatta",
+  "category": "tiles",
+  "sub": null,
+  "options": "colours",
+  "copy": {
+    "summary": {
+      "el": "Λεπτόκοκκο γρες πορσελανάτο με την όψη της συμπιεσμένης ωμής γης και της αρχαίας τεχνικής κατασκευής από πατημένο χώμα.",
+      "en": "Fine porcelain stoneware with the effects of compacted raw earth and of rammed earth, an ancient construction technique."
+    },
+    "intro": {
+      "el": "Τα Sabbia και Argilla θυμίζουν την πυκνή, κονιώδη ανάμειξη σκόνης και κοκκωδών λασπών σε ζεστές αποχρώσεις, που γίνονται ψυχρές και γκρίζες στα χρώματα Limo και Ghiaia. Οι μεγάλες πλάκες, από την άλλη, αποκαλύπτουν την ελικοειδή στρωμάτωση ομοιόχρωμων στρωμάτων γης, χαρακτηριστική της κατασκευής με πατημένο χώμα, και διατίθενται στις ζεστές αποχρώσεις Pisé Sabbia και Pisé Melange και στις ψυχρές Pisé Limo και Pisé Ghiaia.",
+      "en": "Sabbia and Argilla evoke the dense, powdery intermingling of dust and grainy muds in warm shades, which turn cool and grey in the Limo and Ghiaia colors. The large slabs, on the other hand, reveal the sinuous stratification of layers of earth of uniform color typical of the rammed earth building method and are available in the warm Pisé Sabbia and Pisé Melange and cool Pisé Limo and Pisé Ghiaia shades."
+    },
+    "source": "Florim, Compatta collection page (en): the summary from its second heading («A passion for earth as a natural material and for rammed earth, an ancient construction technique.»), the fourth paragraph («The effects of compacted raw earth and of the ancient rammed earth construction technique …») and the articles' production type («Fine porcelain stoneware»); the intro is the fourth paragraph's second sentence and the fifth paragraph, as printed",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "8 χρώματα",
+      "en": "8 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Σειρά",
+        "en": "Line"
+      },
+      "value": "CEDIT"
+    },
+    {
+      "label": {
+        "el": "Δημιουργός",
+        "en": "Author"
+      },
+      "value": "Federico Peri"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο",
+        "en": "Fine porcelain stoneware"
+      }
+    }
+  ],
+  "glossary": {
+    "Matte - R10 + PTV": "Ματ - R10 + PTV",
+    "Matte": "Ματ",
+    "Matte - Naturale": "Ματ - Naturale",
+    "Lenght and with: deviation of the average size for each tile from the work size": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+    "Thickness: deviation of the average thickness of each tile form the work size thickness": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+    "Straightness: maximum deviation to the corresonding work sizes": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+    "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Surface quality": "Ποιότητα επιφάνειας",
+    "Compliant": "Συμμορφώνεται",
+    "Water absorption, percent mass fraction": "Υδαταπορρόφηση, ποσοστό μάζας",
+    "Average value 0,08%": "Μέση τιμή 0,08%",
+    "Breaking strength in N (thickness < 7.5 mm)": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+    "Average value 1350 N": "Μέση τιμή 1350 N",
+    "Bending strength in N/mm2": "Αντοχή σε κάμψη σε N/mm2",
+    "Average value 52 N/mm2": "Μέση τιμή 52 N/mm2",
+    "Resistance to deep abrasion": "Αντοχή σε βαθιά τριβή",
+    "Average value 140 mm3": "Μέση τιμή 140 mm3",
+    "Thermal shock resistance": "Αντοχή σε θερμικό σοκ",
+    "Resistant": "Ανθεκτικό",
+    "Resistance to staining": "Αντοχή στους λεκέδες",
+    "Class 4": "Κλάση 4",
+    "Resistance to low concentrations of acids and alkali": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+    "Resistance to household chemicals and swimming pool salts": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+    "Frost resistance": "Αντοχή στον παγετό",
+    "Release of hazardous substances": "Έκλυση επικίνδυνων ουσιών",
+    "Dynamic coefficient of friction": "Δυναμικός συντελεστής τριβής",
+    "≥ 0,42 wet": "≥ 0,42 σε υγρή κατάσταση",
+    "Shod ramp slipperiness": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+    "Barefoot ramp slipperiness": "Ολισθηρότητα σε κεκλιμένο επίπεδο, χωρίς υποδήματα",
+    "Class B (18° ≤ α < 24°)": "Κλάση B (18° ≤ α < 24°)",
+    "Pendulum test slipperiness": "Ολισθηρότητα, δοκιμή εκκρεμούς",
+    "Average value 2200 N": "Μέση τιμή 2200 N",
+    "Average value 50 N/mm2": "Μέση τιμή 50 N/mm2",
+    "Class C (α > 24°)": "Κλάση C (α > 24°)",
+    "Resistance to high concentrations of acids and alkali": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων"
+  },
+  "surfaces": [
+    {
+      "name": "Matte - R10 + PTV",
+      "id": "matte-r10-ptv",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Grip - R11 + PTV",
+      "id": "grip-r11-ptv",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Smart In&Out - R11 + PTV",
+      "id": "smart-in-out-r11-ptv",
+      "codeKey": "{colour}"
+    }
+  ],
+  "optionImages": [
+    {
+      "option": "Sabbia",
+      "image": "raw/images/products/Sabbia/777974_01.jpg",
+      "surfaces": [
+        "Matte - R10 + PTV"
+      ],
+      "proof": "Collection page data: the colour card «Sabbia» shows this photograph, titled «Compatta Sabbia 120X120 Naturale - 777974 faccia 1»; it is the photograph of article 777974 («Sabbia 120x120 cm - Matte»), the size table's 120x120 cm 9 mm Matte - R10 + PTV code of Sabbia. Checked by build_florim.py."
+    },
+    {
+      "option": "Limo",
+      "image": "raw/images/products/Limo/777975_01.jpg",
+      "surfaces": [
+        "Matte - R10 + PTV"
+      ],
+      "proof": "Collection page data: the colour card «Limo» shows this photograph, titled «Compatta Limo 120X120 Naturale - 777975 faccia 1»; it is the photograph of article 777975 («Limo 120x120 cm - Matte»), the size table's 120x120 cm 9 mm Matte - R10 + PTV code of Limo. Checked by build_florim.py."
+    },
+    {
+      "option": "Argilla",
+      "image": "raw/images/products/Argilla/777976_01.jpg",
+      "surfaces": [
+        "Matte - R10 + PTV"
+      ],
+      "proof": "Collection page data: the colour card «Argilla» shows this photograph, titled «Compatta Argilla 120X120 Naturale - 777976 faccia 1»; it is the photograph of article 777976 («Argilla 120x120 cm - Matte»), the size table's 120x120 cm 9 mm Matte - R10 + PTV code of Argilla. Checked by build_florim.py."
+    },
+    {
+      "option": "Ghiaia",
+      "image": "raw/images/products/Ghiaia/777977_01.jpg",
+      "surfaces": [
+        "Matte - R10 + PTV"
+      ],
+      "proof": "Collection page data: the colour card «Ghiaia» shows this photograph, titled «Compatta Ghiaia 120X120 Naturale - 777977 faccia 1»; it is the photograph of article 777977 («Ghiaia 120x120 cm - Matte»), the size table's 120x120 cm 9 mm Matte - R10 + PTV code of Ghiaia. Checked by build_florim.py."
+    },
+    {
+      "option": "Pisé Sabbia",
+      "image": "raw/images/products/Pisé Sabbia/777970.jpg",
+      "surfaces": [
+        "Matte - R10 + PTV"
+      ],
+      "proof": "Collection page data: the colour card «Pisé Sabbia» shows this photograph, titled «Compatta Pisè Sabbia 120X280 Naturale - 777970 faccia 01»; it is the photograph of article 777970 («Pisé Sabbia 120x280 cm - Matte»), the size table's 120x280 cm 6 mm Matte - R10 + PTV code of Pisé Sabbia. Checked by build_florim.py."
+    },
+    {
+      "option": "Pisé Limo",
+      "image": "raw/images/products/Pisé Limo/777971.jpg",
+      "surfaces": [
+        "Matte - R10 + PTV"
+      ],
+      "proof": "Collection page data: the colour card «Pisé Limo» shows this photograph, titled «Compatta Pisè Limo 120X280 Naturale - 777971 faccia 01»; it is the photograph of article 777971 («Pisé Limo 120x280 cm - Matte»), the size table's 120x280 cm 6 mm Matte - R10 + PTV code of Pisé Limo. Checked by build_florim.py."
+    },
+    {
+      "option": "Pisé Melange",
+      "image": "raw/images/products/Pisé Melange/777972.jpg",
+      "surfaces": [
+        "Matte - R10 + PTV"
+      ],
+      "proof": "Collection page data: the colour card «Pisé Melange» shows this photograph, titled «Compatta Pisè Melange 120X280 Naturale - 777972 faccia 01»; it is the photograph of article 777972 («Pisé Melange 120x280 cm - Matte»), the size table's 120x280 cm 6 mm Matte - R10 + PTV code of Pisé Melange. Checked by build_florim.py."
+    },
+    {
+      "option": "Pisé Ghiaia",
+      "image": "raw/images/products/Pisé Ghiaia/777973.jpg",
+      "surfaces": [
+        "Matte - R10 + PTV"
+      ],
+      "proof": "Collection page data: the colour card «Pisé Ghiaia» shows this photograph, titled «Compatta Pisè Ghiaia 120X280 Naturale - 777973 faccia 01»; it is the photograph of article 777973 («Pisé Ghiaia 120x280 cm - Matte»), the size table's 120x280 cm 6 mm Matte - R10 + PTV code of Pisé Ghiaia. Checked by build_florim.py."
+    }
+  ],
+  "applications": [
+    {
+      "from": "Wall application (cat-compatta.pdf, PDF page 59)",
+      "as": [
+        "wall"
+      ]
+    },
+    {
+      "from": "Floor application (cat-compatta.pdf, PDF page 59)",
+      "as": [
+        "floor"
+      ]
+    }
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "file": "raw/images/settings/01_openspace_giorno_03.jpg",
+      "alt": {
+        "el": "Ενιαίος χώρος με τραπεζαρία και ξύλινες καρέκλες, ο τοίχος σε Compatta Pisé Limo 120x280 cm Matte με Pisé Inserti A, B και C, το δάπεδο σε Ghiaia 120x120 cm Matte",
+        "en": "An open space with a dining table and wooden chairs, the wall in Compatta Pisé Limo 120x280 cm Matte with Pisé Inserti A, B and C, the floor in Ghiaia 120x120 cm Matte"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "raw/images/settings/03_hall_albergo_04.jpg",
+      "alt": {
+        "el": "Υποδοχή ξενοδοχείου με πάγκο επενδυμένο με Compatta Inserti Limo-Ghiaia 30x30, κολόνες σε Pisé Melange 60x120 cm Matte, και Ghiaia και Limo 120x120 cm Matte",
+        "en": "A hotel reception with a counter clad in Compatta Inserti Limo-Ghiaia 30x30, pillars in Pisé Melange 60x120 cm Matte, and Ghiaia and Limo 120x120 cm Matte"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [
+    {
+      "document": "raw/documents/cat-compatta.pdf",
+      "label": {
+        "el": "Κατάλογος Compatta",
+        "en": "Compatta catalogue"
+      }
+    },
+    {
+      "document": "raw/documents/2390 - COMPATTA - Technical Features.pdf",
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Compatta (αγγλικά)",
+        "en": "Compatta technical features (English)"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "Florim, COMPATTA - Technical Features: σελίδα 1, 6 mm (MATTE)· σελίδα 2, 9 mm (MATTE, GRIP)· σελίδα 3, 20 mm (GRIP)",
+      "en": "Florim, COMPATTA - Technical Features: page 1, 6 mm (MATTE); page 2, 9 mm (MATTE, GRIP); page 3, 20 mm (GRIP)"
+    },
+    "columns": [
+      {
+        "heading": "6 mm MATTE",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "MATTE"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm MATTE",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "MATTE"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm GRIP",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "GRIP"
+          ]
+        }
+      },
+      {
+        "heading": "20 mm GRIP",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 3"
+          ],
+          "column": [
+            "GRIP"
+          ]
+        }
+      }
+    ],
+    "blanks": [
+      {
+        "label": "Release of hazardous substances",
+        "column": "9 mm MATTE",
+        "note": "2390 - COMPATTA - Technical Features.pdf, PDF page 2 (9 mm MATTE), prints no such row."
+      },
+      {
+        "label": "Release of hazardous substances",
+        "column": "9 mm GRIP",
+        "note": "2390 - COMPATTA - Technical Features.pdf, PDF page 2 (9 mm GRIP), prints no such row."
+      },
+      {
+        "label": "Release of hazardous substances",
+        "column": "20 mm GRIP",
+        "note": "2390 - COMPATTA - Technical Features.pdf, PDF page 3 (20 mm GRIP), prints no such row."
+      },
+      {
+        "label": "Resistance to high concentrations of acids and alkali",
+        "column": "6 mm MATTE",
+        "note": "2390 - COMPATTA - Technical Features.pdf, PDF page 1 (6 mm MATTE), prints no such row."
+      },
+      {
+        "label": "Resistance to high concentrations of acids and alkali",
+        "column": "9 mm MATTE",
+        "note": "2390 - COMPATTA - Technical Features.pdf, PDF page 2 (9 mm MATTE), prints no such row."
+      },
+      {
+        "label": "Resistance to high concentrations of acids and alkali",
+        "column": "9 mm GRIP",
+        "note": "2390 - COMPATTA - Technical Features.pdf, PDF page 2 (9 mm GRIP), prints no such row."
+      }
+    ]
+  },
+  "decorProducts": {
+    "by": "family",
+    "types": {
+      "Pisè inserti": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Inserti": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Skirting Board": {
+        "el": "Σοβατεπί",
+        "en": "Skirting board"
+      }
+    },
+    "imageMode": "isolated",
+    "proof": "The page data gives each decor article its own photograph, titled with the article's colour, size and code (e.g. «Compatta Inserti Pisè A»), collected as the row's image; checked for every decor row by build_florim.py.",
+    "shared": {
+      "Skirting Board": "Every Skirting Board row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it."
+    },
+    "variants": {
+      "Pisè inserti": {
+        "names": [
+          "A",
+          "B",
+          "C"
+        ],
+        "proof": "The rows of «Pisè inserti» print no colour of the collection as the colour list writes it: each title names its row by «A», «B», «C» (collection page data, e.g. «Pisé Inserti A - Matte», code 778012)."
+      },
+      "Inserti": {
+        "names": [
+          "Melange"
+        ],
+        "proof": "The rows of «Inserti» print no colour of the collection as the colour list writes it: each title names its row by «Melange» (collection page data, e.g. «Inserti Melange - Matte», code 778015)."
+      }
+    }
+  },
+  "leftOut": {
+    "collection.author": "The CEDIT author the page names for the collection; the record's designer key fact is the page's designer, and the copy may name the author.",
+    "collection.brandLine": "The page prints the collection under one of Florim's design lines; the record names the brand only.",
+    "collection.code": "Florim's collection code, printed in the page data and in the technical sheet's file name; no visitor needs it.",
+    "collection.articles": "One entry per code as the page data prints it (title, internal name, description, size and inch size, thickness, surface, edge, production type, photograph, number of photographs), kept for checking; the size and decor rows carry the codes.",
+    "collection.technicalSheets": "Each technical sheet page's header as printed (title, thickness and inch, production type, edge, the standard's heading line, the result columns, the notes under the table); its rows are collection.technical.",
+    "collection.sharedDocuments": "The documents the page prints for Florim's whole range or design line (the design line's organizer, the outdoor system catalogues, the technical guide, company certificates), saved once under _SHARED: not this collection's own, so neither a source nor a download.",
+    "collection.webLinks": "The page's certification links that are web pages (UL, CSTB, NSF listings), not files: not collected.",
+    "collection.awards": "The page prints award and certification logos; the content rules keep prize claims off the record.",
+    "collection.videos": "The page's videos (YouTube), not collected.",
+    "collection.colours[].group": "The colour list's heading a colour sits under; each colour is one option of the record.",
+    "collection.colours[].colourPage": "Florim's own page for the colour; the record links the collection page.",
+    "collection.colours[].previewTitle": "The title of the colour card's photograph in Florim's media library, which proves the tie (optionImages).",
+    "collection.sizes[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.sizes[].edge": "The edge each row prints, as the page's size table does; the record states it in its facts where every row prints one.",
+    "collection.sizes[].productionType": "The production type each row prints; the record states it in its key facts.",
+    "collection.decors[].title": "The row's title as the page data prints it; the row's name is the title, or the short name where two rows of a family print one title.",
+    "collection.decors[].kind": "Whether a row is a decor or a special piece, as the page's tabs print it; each family's product names its type.",
+    "collection.decors[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.decors[].colour": "The row's colour as the page data gives it («Mix» for a decor in several colours); the finish is named by what the row's title prints.",
+    "collection.decors[].articleName": "Florim's internal article name (a decor's short name), kept for checking.",
+    "collection.decors[].description": "The page data's Italian description of a special piece, kept for checking.",
+    "collection.technical[].thickness": "The thickness the sheet's page is printed for; the column headings name it.",
+    "collection.technical[].class": "The tile class a dimensional row is printed for (Squadrato ISO 13006); not shown.",
+    "collection.technical[].requirement": "The standard's requirement column is not shown: the table shows the declared values only.",
+    "collection.technical[].requirementMm": "The standard's requirement in mm, of the dimensional rows; not shown.",
+    "collection.images[].title": "The file's title in Florim's media library, used to prove the ties.",
+    "collection.images[].codes": "The article codes whose photograph this is; the colour cards and decor rows tie their own.",
+    "collection.images[].family": "The family a decor photograph or special-piece drawing belongs to; the decor products show it.",
+    "collection.images[].note": "Where on the page the photograph is (the cover, the gallery, beside the text).",
+    "collection.images[].shown": "Florim's list of the products each setting photograph shows; the alt texts of the chosen photographs name only these."
+  },
+  "enquiry": [
+    "samples",
+    "info"
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «CEDIT» line: by the owner's ruling of 6 December 2026 the record is filed under the brand Florim and names CEDIT as its line, as a key fact («Σειρά / Line»); there is no CEDIT brand record.",
+    "The page prints award and certification logos; the record does not list them.",
+    "The page names Federico Peri as the collection's author, stated as a key fact («Δημιουργός / Author»); it names no designer.",
+    "26 of the page's 32 codes are printed in the catalogue (Compatta's author's book) on its size tables, PDF page 59, with the colour, size and finish the page gives them; read on the rendered page, since the tables print the sizes as column heads. The book writes «Pisé Mélange» where the colour list writes «Pisé Melange». It does not print the Sabbia 60x120 cm at 9 mm in Grip - R11 + PTV (779547) or at 20 mm in Smart In&Out - R11 + PTV (776408), nor the four skirting boards (778398 to 778401): those six codes have the page as their only source.",
+    "Uses: wall and floor from the catalogue's size tables (PDF page 59), whose legend prints «Wall application» and «Floor application»: they mark the slabs for wall and floor and the Pisé Inserti and Inserti for the wall only.",
+    "The technical table is the sheet's (COMPATTA - Technical Features): its 6 mm page in one MATTE column, its 9 mm page in MATTE and GRIP (the Grip - R11 + PTV tile), its 20 mm page in GRIP, the 20 mm tile the page names Smart In&Out - R11 + PTV. A cell is empty where its page prints no such row.",
+    "A photograph names a product only where Florim's list for that photograph names it: the card's open space Pisé Limo 120x280 cm (777971), Ghiaia 120x120 cm (777977) and Pisé Inserti A, B and C (778012, 778013, 778014); the head's hotel reception Pisé Melange 60x120 cm (777956), Ghiaia and Limo 120x120 cm (777977, 777975) and Inserti Limo-Ghiaia (778017)."
+  ],
+  "notes": [
+    "Skeleton written by /home/claude/florim/tools/build_florim.py from collected.json: slug, options, surfaces, option images (each colour card's photograph, with the article it shows), the decor and special-piece families (types, shared drawings, variants), the technical columns and blank cells, downloads and leftOut are mechanical; the rest needs a reader (TODO).",
+    "formatGroups proposed from the printed sizes: «slab» where both sides are 120 cm or more (Florim's Glam Luxe and SensiTerre), «small» to 20 cm, «brick» for strips to 60 cm at least 2.5 times as long as wide, «tile» otherwise.",
+    "Every size row prints the edge ['Rectified (single caliber)*']; production types by thickness: {'Fine porcelain stoneware': ['6 mm', '9 mm', '9 mm', '9 mm', '9 mm', '20 mm']}.",
+    "Batch e, 2026-12-06: the 22 setting photographs seen on per/COMPATTA/contact.jpg and the two chosen at 700 px; hero the page's cover (03_hall_albergo_04.jpg), card 01_openspace_giorno_03.jpg, which shows the large Pisé slabs and their inserts. No band: no setting photograph is at least 1.75 times as wide as tall (the widest are 1.41).",
+    "Batch e: the catalogue cross-check finds 26 codes on the author's book's PDF page 59 but pairs none with its size (rotated column heads); all 26 were read on the rendered page and agree; six codes are not in the book.",
+    "Batch e: line and author by the owner's ruling of 6 December (CEDIT filed under Florim): key facts «Σειρά / Line: CEDIT» and «Δημιουργός / Author» as the page prints the author; leftOut keeps the tool's reasons for collection.brandLine and collection.author, a mechanical key.",
+    "Batch e: no look («sub»: null): raw earth and rammed earth name none of the taxonomy's tile looks."
+  ]
+}

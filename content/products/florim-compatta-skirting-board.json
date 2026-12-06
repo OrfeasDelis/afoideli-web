@@ -1,0 +1,167 @@
+{
+  "id": "florim-compatta-skirting-board",
+  "slug": "florim-compatta-skirting-board",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Florim, Compatta - Author's Book, catalogue (PDF)",
+      "file": "scraping/FLORIM/COMPATTA/raw/documents/cat-compatta.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d9bebc12-749b-4460-aec5-9a93d0a93cbf/pdf/cat-compatta.pdf",
+      "page": "PDF page 59",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, Compatta - Examples of composition layouts, document (PDF)",
+      "file": "scraping/FLORIM/COMPATTA/raw/documents/2390_esempi di composizioni.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b56cf424-477d-45f8-abad-b0cfe2e39df2/pdf/2390_esempi%20di%20composizioni.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, COMPATTA - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/COMPATTA/raw/documents/2390 - COMPATTA - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ce797c74-7cb2-4eea-b0df-5511013c217a/pdf/2390%20-%20COMPATTA%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2, 3",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, LEED Compatta 9 mm, certificate (PDF)",
+      "file": "scraping/FLORIM/COMPATTA/raw/documents/LEED - Compatta 9 mm.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b29ab6dd-2d06-42ee-bf3f-d0bcb2a65e33/pdf/LEED%20-%20Compatta%209%20mm.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, LEED Compatta 6 mm, certificate (PDF)",
+      "file": "scraping/FLORIM/COMPATTA/raw/documents/LEED -Compatta 6 mm.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b518ea28-20a2-4672-86c0-909916a03ff9/pdf/LEED%20-Compatta%206%20mm.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/compatta",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Every Skirting Board row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Skirting Board",
+  "brand": "florim",
+  "collection": "florim-compatta",
+  "category": "tiles",
+  "type": {
+    "el": "Σοβατεπί",
+    "en": "Skirting board"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "4,6x60",
+      "thickness": 9,
+      "codes": {
+        "argilla": "778400",
+        "ghiaia": "778401",
+        "limo": "778399",
+        "sabbia": "778398"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "argilla",
+      "name": "Argilla",
+      "swatch": "/media/florim/compatta/777976-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "778400",
+        "en": "778400"
+      }
+    },
+    {
+      "id": "ghiaia",
+      "name": "Ghiaia",
+      "swatch": "/media/florim/compatta/777977-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "778401",
+        "en": "778401"
+      }
+    },
+    {
+      "id": "limo",
+      "name": "Limo",
+      "swatch": "/media/florim/compatta/777975-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "778399",
+        "en": "778399"
+      }
+    },
+    {
+      "id": "sabbia",
+      "name": "Sabbia",
+      "swatch": "/media/florim/compatta/777974-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "778398",
+        "en": "778398"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "4,6x60"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-compatta-skirting-board/battiscopa.webp",
+      "width": 399,
+      "height": 272,
+      "alt": {
+        "el": "Skirting Board, σοβατεπί",
+        "en": "Skirting Board, skirting board"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-compatta-skirting-board/battiscopa.webp",
+      "width": 399,
+      "height": 272,
+      "alt": {
+        "el": "Skirting Board, σοβατεπί",
+        "en": "Skirting Board, skirting board"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}
