@@ -1,0 +1,587 @@
+{
+  "id": "florim-earthtech-mosaic-3x3",
+  "slug": "florim-earthtech-mosaic-3x3",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Earthtech/ - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/EARTHTECH/raw/documents/Cat_Earthech.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/6dc1220c-8724-41f8-b72d-ecbe09fb5691/pdf/Cat_Earthech.pdf",
+      "page": "PDF pages 7, 9, 99",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, EARTHTECH - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/EARTHTECH/raw/documents/2294 - EARTHTECH - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c8cff5e4-c2f4-4a6b-beeb-6a0774a3f319/pdf/2294%20-%20EARTHTECH%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2, 3",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Earthtech Outdoor (20mm), certificate (PDF)",
+      "file": "scraping/FLORIM/EARTHTECH/raw/documents/Earthtech (20 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e598ed2f-3c2f-45d5-81da-c24ded972467/pdf/Earthtech%20%2820%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Earthtech Magnum (6mm), certificate (PDF)",
+      "file": "scraping/FLORIM/EARTHTECH/raw/documents/Earthtech (Magnum).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3d92b4ad-8d31-42d4-ba53-55aa1997ce80/pdf/Earthtech%20%28Magnum%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Earthtech, certificate (PDF)",
+      "file": "scraping/FLORIM/EARTHTECH/raw/documents/Earthtech.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2e5d8b26-2c69-483c-825a-45540a403479/pdf/Earthtech.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/earthtech",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Mosaic 3x3",
+  "brand": "florim",
+  "collection": "florim-earthtech",
+  "category": "tiles",
+  "type": {
+    "el": "Ψηφιδωτό",
+    "en": "Mosaic"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "30x30",
+      "thickness": 9,
+      "codes": {
+        "carbon-flakes-matte-ptv": "772402",
+        "carbon-flakes-glossy": "772438",
+        "carbon-ground-matte-ptv": "772396",
+        "desert-flakes-matte-ptv": "772400",
+        "desert-flakes-glossy": "772436",
+        "desert-ground-matte-ptv": "772394",
+        "fog-flakes-matte-ptv": "772401",
+        "fog-flakes-glossy": "772437",
+        "fog-ground-matte-ptv": "772395",
+        "outback-flakes-matte-ptv": "772404",
+        "outback-flakes-glossy": "772440",
+        "outback-ground-matte-ptv": "772398",
+        "pumice-flakes-matte-ptv": "772399",
+        "pumice-flakes-glossy": "772435",
+        "pumice-ground-matte-ptv": "772393",
+        "savannah-flakes-matte-ptv": "772403",
+        "savannah-flakes-glossy": "772439",
+        "savannah-ground-matte-ptv": "772397"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "carbon-flakes-matte-ptv",
+      "name": "Carbon_Flakes",
+      "swatch": "/media/florim/earthtech/776945-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772402",
+        "en": "772402"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      },
+      "image": 0
+    },
+    {
+      "id": "carbon-flakes-glossy",
+      "name": "Carbon_Flakes",
+      "swatch": "/media/florim/earthtech/776945-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772438",
+        "en": "772438"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 1
+    },
+    {
+      "id": "carbon-ground-matte-ptv",
+      "name": "Carbon_Ground",
+      "swatch": "/media/florim/earthtech/771628-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772396",
+        "en": "772396"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      },
+      "image": 2
+    },
+    {
+      "id": "desert-flakes-matte-ptv",
+      "name": "Desert_Flakes",
+      "swatch": "/media/florim/earthtech/776944-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772400",
+        "en": "772400"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      },
+      "image": 3
+    },
+    {
+      "id": "desert-flakes-glossy",
+      "name": "Desert_Flakes",
+      "swatch": "/media/florim/earthtech/776944-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772436",
+        "en": "772436"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 4
+    },
+    {
+      "id": "desert-ground-matte-ptv",
+      "name": "Desert_Ground",
+      "swatch": "/media/florim/earthtech/771626-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772394",
+        "en": "772394"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      },
+      "image": 5
+    },
+    {
+      "id": "fog-flakes-matte-ptv",
+      "name": "Fog_Flakes",
+      "swatch": "/media/florim/earthtech/776943-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772401",
+        "en": "772401"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      },
+      "image": 6
+    },
+    {
+      "id": "fog-flakes-glossy",
+      "name": "Fog_Flakes",
+      "swatch": "/media/florim/earthtech/776943-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772437",
+        "en": "772437"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 7
+    },
+    {
+      "id": "fog-ground-matte-ptv",
+      "name": "Fog_Ground",
+      "swatch": "/media/florim/earthtech/771627-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772395",
+        "en": "772395"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      },
+      "image": 8
+    },
+    {
+      "id": "outback-flakes-matte-ptv",
+      "name": "Outback_Flakes",
+      "swatch": "/media/florim/earthtech/776942-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772404",
+        "en": "772404"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      },
+      "image": 9
+    },
+    {
+      "id": "outback-flakes-glossy",
+      "name": "Outback_Flakes",
+      "swatch": "/media/florim/earthtech/776942-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772440",
+        "en": "772440"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 10
+    },
+    {
+      "id": "outback-ground-matte-ptv",
+      "name": "Outback_Ground",
+      "swatch": "/media/florim/earthtech/771630-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772398",
+        "en": "772398"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      },
+      "image": 11
+    },
+    {
+      "id": "pumice-flakes-matte-ptv",
+      "name": "Pumice_Flakes",
+      "swatch": "/media/florim/earthtech/776941-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772399",
+        "en": "772399"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      },
+      "image": 12
+    },
+    {
+      "id": "pumice-flakes-glossy",
+      "name": "Pumice_Flakes",
+      "swatch": "/media/florim/earthtech/776941-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772435",
+        "en": "772435"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 13
+    },
+    {
+      "id": "pumice-ground-matte-ptv",
+      "name": "Pumice_Ground",
+      "swatch": "/media/florim/earthtech/771607-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772393",
+        "en": "772393"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      },
+      "image": 14
+    },
+    {
+      "id": "savannah-flakes-matte-ptv",
+      "name": "Savannah_Flakes",
+      "swatch": "/media/florim/earthtech/776940-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772403",
+        "en": "772403"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      },
+      "image": 15
+    },
+    {
+      "id": "savannah-flakes-glossy",
+      "name": "Savannah_Flakes",
+      "swatch": "/media/florim/earthtech/776940-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772439",
+        "en": "772439"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 16
+    },
+    {
+      "id": "savannah-ground-matte-ptv",
+      "name": "Savannah_Ground",
+      "swatch": "/media/florim/earthtech/771629-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772397",
+        "en": "772397"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      },
+      "image": 17
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "30x30"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-earthtech-mosaic-3x3/772402.webp",
+      "width": 1600,
+      "height": 1599,
+      "alt": {
+        "el": "Mosaic 3x3 Carbon_Flakes Matte PTV, ψηφιδωτό",
+        "en": "Mosaic 3x3 Carbon_Flakes Matte PTV, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-earthtech-mosaic-3x3/772402.webp",
+      "width": 1600,
+      "height": 1599,
+      "alt": {
+        "el": "Mosaic 3x3 Carbon_Flakes Glossy, ψηφιδωτό",
+        "en": "Mosaic 3x3 Carbon_Flakes Glossy, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-earthtech-mosaic-3x3/772396.webp",
+      "width": 1600,
+      "height": 1596,
+      "alt": {
+        "el": "Mosaic 3x3 Carbon_Ground Matte PTV, ψηφιδωτό",
+        "en": "Mosaic 3x3 Carbon_Ground Matte PTV, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-earthtech-mosaic-3x3/772400.webp",
+      "width": 1600,
+      "height": 1598,
+      "alt": {
+        "el": "Mosaic 3x3 Desert_Flakes Matte PTV, ψηφιδωτό",
+        "en": "Mosaic 3x3 Desert_Flakes Matte PTV, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-earthtech-mosaic-3x3/772400.webp",
+      "width": 1600,
+      "height": 1598,
+      "alt": {
+        "el": "Mosaic 3x3 Desert_Flakes Glossy, ψηφιδωτό",
+        "en": "Mosaic 3x3 Desert_Flakes Glossy, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-earthtech-mosaic-3x3/772394.webp",
+      "width": 1600,
+      "height": 1595,
+      "alt": {
+        "el": "Mosaic 3x3 Desert_Ground Matte PTV, ψηφιδωτό",
+        "en": "Mosaic 3x3 Desert_Ground Matte PTV, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-earthtech-mosaic-3x3/772401.webp",
+      "width": 1600,
+      "height": 1593,
+      "alt": {
+        "el": "Mosaic 3x3 Fog_Flakes Matte PTV, ψηφιδωτό",
+        "en": "Mosaic 3x3 Fog_Flakes Matte PTV, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-earthtech-mosaic-3x3/772401.webp",
+      "width": 1600,
+      "height": 1593,
+      "alt": {
+        "el": "Mosaic 3x3 Fog_Flakes Glossy, ψηφιδωτό",
+        "en": "Mosaic 3x3 Fog_Flakes Glossy, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-earthtech-mosaic-3x3/772395.webp",
+      "width": 1600,
+      "height": 1597,
+      "alt": {
+        "el": "Mosaic 3x3 Fog_Ground Matte PTV, ψηφιδωτό",
+        "en": "Mosaic 3x3 Fog_Ground Matte PTV, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-earthtech-mosaic-3x3/772404.webp",
+      "width": 1600,
+      "height": 1598,
+      "alt": {
+        "el": "Mosaic 3x3 Outback_Flakes Matte PTV, ψηφιδωτό",
+        "en": "Mosaic 3x3 Outback_Flakes Matte PTV, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-earthtech-mosaic-3x3/772404.webp",
+      "width": 1600,
+      "height": 1598,
+      "alt": {
+        "el": "Mosaic 3x3 Outback_Flakes Glossy, ψηφιδωτό",
+        "en": "Mosaic 3x3 Outback_Flakes Glossy, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-earthtech-mosaic-3x3/772398.webp",
+      "width": 1600,
+      "height": 1596,
+      "alt": {
+        "el": "Mosaic 3x3 Outback_Ground Matte PTV, ψηφιδωτό",
+        "en": "Mosaic 3x3 Outback_Ground Matte PTV, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-earthtech-mosaic-3x3/772399.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaic 3x3 Pumice_Flakes Matte PTV, ψηφιδωτό",
+        "en": "Mosaic 3x3 Pumice_Flakes Matte PTV, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-earthtech-mosaic-3x3/772399.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaic 3x3 Pumice_Flakes Glossy, ψηφιδωτό",
+        "en": "Mosaic 3x3 Pumice_Flakes Glossy, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-earthtech-mosaic-3x3/772393.webp",
+      "width": 1600,
+      "height": 1595,
+      "alt": {
+        "el": "Mosaic 3x3 Pumice_Ground Matte PTV, ψηφιδωτό",
+        "en": "Mosaic 3x3 Pumice_Ground Matte PTV, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-earthtech-mosaic-3x3/772403.webp",
+      "width": 1600,
+      "height": 1597,
+      "alt": {
+        "el": "Mosaic 3x3 Savannah_Flakes Matte PTV, ψηφιδωτό",
+        "en": "Mosaic 3x3 Savannah_Flakes Matte PTV, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-earthtech-mosaic-3x3/772403.webp",
+      "width": 1600,
+      "height": 1597,
+      "alt": {
+        "el": "Mosaic 3x3 Savannah_Flakes Glossy, ψηφιδωτό",
+        "en": "Mosaic 3x3 Savannah_Flakes Glossy, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-earthtech-mosaic-3x3/772397.webp",
+      "width": 1600,
+      "height": 1595,
+      "alt": {
+        "el": "Mosaic 3x3 Savannah_Ground Matte PTV, ψηφιδωτό",
+        "en": "Mosaic 3x3 Savannah_Ground Matte PTV, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-earthtech-mosaic-3x3/772402.webp",
+      "width": 1600,
+      "height": 1599,
+      "alt": {
+        "el": "Mosaic 3x3 Carbon_Flakes Matte PTV, ψηφιδωτό",
+        "en": "Mosaic 3x3 Carbon_Flakes Matte PTV, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

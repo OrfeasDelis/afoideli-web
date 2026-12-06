@@ -1,0 +1,616 @@
+{
+  "slug": "florim-earthtech",
+  "category": "tiles",
+  "sub": null,
+  "options": "colours",
+  "copy": {
+    "summary": {
+      "el": "Γρες πορσελανάτο ενιαίας μάζας, όπου επιφάνεια και πάχος γίνονται ένα, από μείγμα μικρών θραυσμάτων και χρωστικών σε διάφορες αποχρώσεις.",
+      "en": "Full-body porcelain stoneware that blends surface and thickness, from a mix of small fragments and pigments of various shades."
+    },
+    "intro": {
+      "el": "Η Earthtech επανερμηνεύει τη γη ως υλικό και στοιχείο σχεδιασμού, μέσα από τη σύγχρονη ματιά της Florim. Η βιομηχανική και τεχνολογική έρευνα δίνει μια συλλογή ενιαίας μάζας που συνδυάζει τον αισθητικό πειραματισμό με την τεχνική απόδοση.",
+      "en": "Earthtech reinterprets earth as a material and design element through Florim’s contemporary perspective. Industrial and technological research gives rise to a full-body collection that combines aesthetic experimentation with technical performance."
+    },
+    "source": "Florim, Earthtech collection page (en): the intro is the paragraph «Earthtech reinterprets earth as a material …», its two sentences as printed; the summary from the paragraph «Earthtech refers to a return to the origins of the Florim brand …» («a technical full-body product that blends surface and thickness, arising from the spontaneous mixing of small fragments and pigments of various shades») and the articles' production type («Fine porcelain stoneware»)",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "12 χρώματα",
+      "en": "12 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο",
+        "en": "Fine porcelain stoneware"
+      }
+    }
+  ],
+  "glossary": {
+    "Matte PTV": "Ματ PTV",
+    "Glossy": "Γυαλιστερή",
+    "Matte PTV - R10 + PTV": "Ματ PTV - R10 + PTV",
+    "Lenght and with: deviation of the average size for each tile from the work size": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+    "Thickness: deviation of the average thickness of each tile form the work size thickness": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+    "Straightness: maximum deviation to the corresonding work sizes": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+    "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Surface quality": "Ποιότητα επιφάνειας",
+    "Compliant": "Συμμορφώνεται",
+    "Water absorption, percent mass fraction": "Υδαταπορρόφηση, ποσοστό μάζας",
+    "Average value 0,08%": "Μέση τιμή 0,08%",
+    "Breaking strength in N (thickness < 7.5 mm)": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+    "Average value 1350 N": "Μέση τιμή 1350 N",
+    "Bending strength in N/mm2": "Αντοχή σε κάμψη σε N/mm2",
+    "Average value 52 N/mm2": "Μέση τιμή 52 N/mm2",
+    "Resistance to deep abrasion": "Αντοχή σε βαθιά τριβή",
+    "Average value 140 mm3": "Μέση τιμή 140 mm3",
+    "Thermal shock resistance": "Αντοχή σε θερμικό σοκ",
+    "Resistant": "Ανθεκτικό",
+    "Resistance to staining": "Αντοχή στους λεκέδες",
+    "Class 4": "Κλάση 4",
+    "Resistance to low concentrations of acids and alkali": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+    "Resistance to household chemicals and swimming pool salts": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+    "Frost resistance": "Αντοχή στον παγετό",
+    "Release of hazardous substances": "Έκλυση επικίνδυνων ουσιών",
+    "Dynamic coefficient of friction": "Δυναμικός συντελεστής τριβής",
+    "Shod ramp slipperiness": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+    "Barefoot ramp slipperiness": "Ολισθηρότητα σε κεκλιμένο επίπεδο, χωρίς υποδήματα",
+    "Class B (18° ≤ α < 24°)": "Κλάση B (18° ≤ α < 24°)",
+    "Pendulum test slipperiness": "Ολισθηρότητα, δοκιμή εκκρεμούς",
+    "Average value 2200 N": "Μέση τιμή 2200 N",
+    "Average value 50 N/mm2": "Μέση τιμή 50 N/mm2",
+    "≥ 0,42 wet": "≥ 0,42 σε υγρή κατάσταση",
+    "Class C (α > 24°)": "Κλάση C (α > 24°)"
+  },
+  "surfaces": [
+    {
+      "name": "Matte PTV - R10 + PTV",
+      "id": "matte-ptv-r10-ptv",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Glossy",
+      "id": "glossy",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Grip - R11 + PTV",
+      "id": "grip-r11-ptv",
+      "codeKey": "{colour}"
+    }
+  ],
+  "optionImages": [
+    {
+      "option": "Pumice_Flakes",
+      "image": "raw/images/products/Pumice_Flakes/776941_01.jpg",
+      "surfaces": [
+        "Matte PTV - R10 + PTV"
+      ],
+      "proof": "Collection page data: the colour card «Pumice_Flakes» shows this photograph, titled «Earthtech PUMICE_FLAKES 120X120  Comfort - 776941»; it is the photograph of article 776941 («Pumice_Flakes 120x120 cm - Matte PTV»), the size table's 120x120 cm 9 mm Matte PTV - R10 + PTV code of Pumice_Flakes. Checked by build_florim.py."
+    },
+    {
+      "option": "Desert_Flakes",
+      "image": "raw/images/products/Desert_Flakes/776944_01.jpg",
+      "surfaces": [
+        "Matte PTV - R10 + PTV"
+      ],
+      "proof": "Collection page data: the colour card «Desert_Flakes» shows this photograph, titled «Earthtech DESERT_FLAKES 120X120  Comfort - 776944»; it is the photograph of article 776944 («Desert_Flakes 120x120 cm - Matte PTV»), the size table's 120x120 cm 9 mm Matte PTV - R10 + PTV code of Desert_Flakes. Checked by build_florim.py."
+    },
+    {
+      "option": "Fog_Flakes",
+      "image": "raw/images/products/Fog_Flakes/776943_01.jpg",
+      "surfaces": [
+        "Matte PTV - R10 + PTV"
+      ],
+      "proof": "Collection page data: the colour card «Fog_Flakes» shows this photograph, titled «Earthtech FOG_FLAKES 120X120  Comfort - 776943»; it is the photograph of article 776943 («Fog_Flakes 120x120 cm - Matte PTV»), the size table's 120x120 cm 9 mm Matte PTV - R10 + PTV code of Fog_Flakes. Checked by build_florim.py."
+    },
+    {
+      "option": "Carbon_Flakes",
+      "image": "raw/images/products/Carbon_Flakes/776945_01.jpg",
+      "surfaces": [
+        "Matte PTV - R10 + PTV"
+      ],
+      "proof": "Collection page data: the colour card «Carbon_Flakes» shows this photograph, titled «Earthtech CARBON_FLAKES 120X120  Comfort - 776945»; it is the photograph of article 776945 («Carbon_Flakes 120x120 cm - Matte PTV»), the size table's 120x120 cm 9 mm Matte PTV - R10 + PTV code of Carbon_Flakes. Checked by build_florim.py."
+    },
+    {
+      "option": "Savannah_Flakes",
+      "image": "raw/images/products/Savannah_Flakes/776940_01.jpg",
+      "surfaces": [
+        "Matte PTV - R10 + PTV"
+      ],
+      "proof": "Collection page data: the colour card «Savannah_Flakes» shows this photograph, titled «Earthtech SAVANNAH_FLAKES 120X120  Comfort - 776940»; it is the photograph of article 776940 («Savannah_Flakes 120x120 cm - Matte PTV»), the size table's 120x120 cm 9 mm Matte PTV - R10 + PTV code of Savannah_Flakes. Checked by build_florim.py."
+    },
+    {
+      "option": "Outback_Flakes",
+      "image": "raw/images/products/Outback_Flakes/776942_01.jpg",
+      "surfaces": [
+        "Matte PTV - R10 + PTV"
+      ],
+      "proof": "Collection page data: the colour card «Outback_Flakes» shows this photograph, titled «Earthtech OUTBACK_FLAKES 120X120  Comfort - 776942»; it is the photograph of article 776942 («Outback_Flakes 120x120 cm - Matte PTV»), the size table's 120x120 cm 9 mm Matte PTV - R10 + PTV code of Outback_Flakes. Checked by build_florim.py."
+    },
+    {
+      "option": "Pumice_Ground",
+      "image": "raw/images/products/Pumice_Ground/771607_01.jpg",
+      "surfaces": [
+        "Matte PTV - R10 + PTV"
+      ],
+      "proof": "Collection page data: the colour card «Pumice_Ground» shows this photograph, titled «Earthtech PUMICE_GROUND 120X120  Comfort - 771607»; it is the photograph of article 771607 («Pumice_Ground 120x120 cm - Matte PTV»), the size table's 120x120 cm 6 mm Matte PTV - R10 + PTV code of Pumice_Ground. Checked by build_florim.py."
+    },
+    {
+      "option": "Desert_Ground",
+      "image": "raw/images/products/Desert_Ground/771626_01.jpg",
+      "surfaces": [
+        "Matte PTV - R10 + PTV"
+      ],
+      "proof": "Collection page data: the colour card «Desert_Ground» shows this photograph, titled «Earthtech DESERT_GROUND 120X120  Comfort - 771626»; it is the photograph of article 771626 («Desert_Ground 120x120 cm - Matte PTV»), the size table's 120x120 cm 6 mm Matte PTV - R10 + PTV code of Desert_Ground. Checked by build_florim.py."
+    },
+    {
+      "option": "Fog_Ground",
+      "image": "raw/images/products/Fog_Ground/771627_01.jpg",
+      "surfaces": [
+        "Matte PTV - R10 + PTV"
+      ],
+      "proof": "Collection page data: the colour card «Fog_Ground» shows this photograph, titled «Earthtech FOG_GROUND 120X120  Comfort - 771627»; it is the photograph of article 771627 («Fog_Ground 120x120 cm - Matte PTV»), the size table's 120x120 cm 6 mm Matte PTV - R10 + PTV code of Fog_Ground. Checked by build_florim.py."
+    },
+    {
+      "option": "Carbon_Ground",
+      "image": "raw/images/products/Carbon_Ground/771628_01.jpg",
+      "surfaces": [
+        "Matte PTV - R10 + PTV"
+      ],
+      "proof": "Collection page data: the colour card «Carbon_Ground» shows this photograph, titled «Earthtech CARBON_GROUND 120X120  Comfort - 771628»; it is the photograph of article 771628 («Carbon_Ground 120x120 cm - Matte PTV»), the size table's 120x120 cm 6 mm Matte PTV - R10 + PTV code of Carbon_Ground. Checked by build_florim.py."
+    },
+    {
+      "option": "Savannah_Ground",
+      "image": "raw/images/products/Savannah_Ground/771629_01.jpg",
+      "surfaces": [
+        "Matte PTV - R10 + PTV"
+      ],
+      "proof": "Collection page data: the colour card «Savannah_Ground» shows this photograph, titled «Earthtech SAVANNAH_GROUND 120X120  Comfort - 771629»; it is the photograph of article 771629 («Savannah_Ground 120x120 cm - Matte PTV»), the size table's 120x120 cm 6 mm Matte PTV - R10 + PTV code of Savannah_Ground. Checked by build_florim.py."
+    },
+    {
+      "option": "Outback_Ground",
+      "image": "raw/images/products/Outback_Ground/771630_01.jpg",
+      "surfaces": [
+        "Matte PTV - R10 + PTV"
+      ],
+      "proof": "Collection page data: the colour card «Outback_Ground» shows this photograph, titled «Earthtech OUTBACK_GROUND 120X120  Comfort - 771630»; it is the photograph of article 771630 («Outback_Ground 120x120 cm - Matte PTV»), the size table's 120x120 cm 6 mm Matte PTV - R10 + PTV code of Outback_Ground. Checked by build_florim.py."
+    }
+  ],
+  "applications": [
+    {
+      "from": "wall (catalogue captions, PDF pages 7, 10, 15, 18, 26, 28, 29, 31, 34, 36, 38, 39, 41, 42, 43, 45, 46, 47, 49, 51, 53, 56, 57, 60, 61, 63, 64, 65, 67, 69, 71, 74 and 75)",
+      "as": [
+        "wall"
+      ]
+    },
+    {
+      "from": "floor (catalogue captions, PDF pages 9, 12, 18, 21, 29, 31, 43, 47, 51, 56, 57, 65 and 74)",
+      "as": [
+        "floor"
+      ]
+    },
+    {
+      "from": "Direct installation on grass (Cat_Earthech.pdf, PDF page 99)",
+      "as": [
+        "floor",
+        "outdoor"
+      ]
+    }
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "file": "raw/images/settings/19_2294_19_sld.jpg",
+      "alt": {
+        "el": "Πολυθρόνα με υποπόδιο κάτω από φωτιστικό δαπέδου με τόξο, δίπλα σε τζαμαρία, με περιοδικά στο δάπεδο, σε Earthtech Fog_Flakes 120x120 cm και Desert_Ground 120x280 cm, Ματ PTV",
+        "en": "A lounge chair and ottoman under an arc floor lamp beside a glazed wall, magazines on the floor, in Earthtech Fog_Flakes 120x120 cm and Desert_Ground 120x280 cm, Matte PTV"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "raw/images/settings/pav.fog_ground_120x120_riv_outback_flakes.120x240_1.jpg",
+      "alt": {
+        "el": "Χώρος με ξύλινα τραπέζια και πάγκους μπροστά σε γυάλινο διαχωριστικό και αιωρούμενη σκάλα, με δάπεδο και τοίχο σε Earthtech",
+        "en": "A room with wooden tables and benches before a glass partition and a floating staircase, the floor and wall in Earthtech"
+      },
+      "caption": "none"
+    },
+    "wide": {
+      "file": "raw/images/settings/01_2294_01_sld.jpg",
+      "alt": {
+        "el": "Αποβάθρα σταθμού με σειρές μεταλλικών καθισμάτων, χάρτη σε κορνίζα και οθόνες δρομολογίων, σε Earthtech Pumice_Ground 60x60 cm και Pumice_Flakes 60x120 cm, Ματ PTV",
+        "en": "A station platform with rows of metal seats, a framed map and timetable screens, in Earthtech Pumice_Ground 60x60 cm and Pumice_Flakes 60x120 cm, Matte PTV"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [
+    {
+      "document": "raw/documents/Cat_Earthech.pdf",
+      "label": {
+        "el": "Κατάλογος Earthtech",
+        "en": "Earthtech catalogue"
+      }
+    },
+    {
+      "document": "raw/documents/2294 - EARTHTECH - Technical Features.pdf",
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Earthtech (αγγλικά)",
+        "en": "Earthtech technical features (English)"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "Florim, EARTHTECH - Technical Features: σελίδα 1, 6 mm (MATTE PTV)· σελίδα 2, 9 mm (GLOSSY, MATTE PTV)· σελίδα 3, 20 mm (GRIP)",
+      "en": "Florim, EARTHTECH - Technical Features: page 1, 6 mm (MATTE PTV); page 2, 9 mm (GLOSSY, MATTE PTV); page 3, 20 mm (GRIP)"
+    },
+    "columns": [
+      {
+        "heading": "6 mm MATTE PTV",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "MATTE PTV"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm GLOSSY",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "GLOSSY"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm MATTE PTV",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "MATTE PTV"
+          ]
+        }
+      },
+      {
+        "heading": "20 mm GRIP",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 3"
+          ],
+          "column": [
+            "GRIP"
+          ]
+        }
+      }
+    ],
+    "leaveOut": [
+      {
+        "label": "Resistance to deep abrasion",
+        "rows": {
+          "sheet": [
+            "page 3"
+          ]
+        },
+        "note": "The 20 mm page prints «Average value 140 N/mm3», a unit that does not fit an abrasion volume (its requirement prints mm3): not shown, as SensiTerre's 20 mm cell (the owner's answer of 2026-11-23 asks Florim about «140 N/mm3»); the cell stays unknown until Florim answers."
+      }
+    ],
+    "blanks": [
+      {
+        "label": "Release of hazardous substances",
+        "column": "9 mm GLOSSY",
+        "note": "2294 - EARTHTECH - Technical Features.pdf, PDF page 2 (9 mm GLOSSY), prints no such row."
+      },
+      {
+        "label": "Release of hazardous substances",
+        "column": "9 mm MATTE PTV",
+        "note": "2294 - EARTHTECH - Technical Features.pdf, PDF page 2 (9 mm MATTE PTV), prints no such row."
+      },
+      {
+        "label": "Release of hazardous substances",
+        "column": "20 mm GRIP",
+        "note": "2294 - EARTHTECH - Technical Features.pdf, PDF page 3 (20 mm GRIP), prints no such row."
+      }
+    ]
+  },
+  "decorProducts": {
+    "by": "product",
+    "types": {
+      "Mosaic 3x3": {
+        "el": "Ψηφιδωτό",
+        "en": "Mosaic"
+      },
+      "Mosaico magnum 7,5x7,5": {
+        "el": "Ψηφιδωτό",
+        "en": "Mosaic"
+      },
+      "Modulo listello sfalsato": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Staggered wall module Magnum 7,5x15": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Decoro twist": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Decoro Leaves 120x280": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Decoro Leaves 120x240": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Decoro Leaves 60x120": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Decoro Fronds 120x280": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Decoro Fronds 120x240": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Decoro Fronds 60x120": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Right Corner Step": {
+        "el": "Δεξί γωνιακό σκαλοπάτι",
+        "en": "Right corner step"
+      },
+      "Skirting Board 9 mm": {
+        "el": "Σοβατεπί",
+        "en": "Skirting board"
+      },
+      "Skirting Board 6 mm": {
+        "el": "Σοβατεπί",
+        "en": "Skirting board"
+      },
+      "Left Corner Step": {
+        "el": "Αριστερό γωνιακό σκαλοπάτι",
+        "en": "Left corner step"
+      },
+      "Step": {
+        "el": "Σκαλοπάτι",
+        "en": "Step"
+      }
+    },
+    "imageMode": "isolated",
+    "proof": "The page data gives each decor article its own photograph, titled with the article's colour, size and code (e.g. «Earthtech CARBON_FLAKES Mosaico_3X3-30X30 Comfort - 772402»), collected as the row's image; checked for every decor row by build_florim.py.",
+    "shared": {
+      "Right Corner Step": "Every Right Corner Step row prints the same drawing (gradino angolo destra.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+      "Skirting Board 9 mm": "Every Skirting Board 9 mm row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+      "Skirting Board 6 mm": "Every Skirting Board 6 mm row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+      "Left Corner Step": "Every Left Corner Step row prints the same drawing (gradino angolo sinistro.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+      "Step": "Every Step row prints the same drawing (gradino.png): it shows the piece's shape, not its colour, so no finish is tied to it."
+    },
+    "variants": {
+      "Right Corner Step": {
+        "names": [
+          "Carbon Flakes",
+          "Carbon Ground",
+          "Desert Flakes",
+          "Desert Ground",
+          "Fog Flakes",
+          "Fog Ground",
+          "Outback Flakes",
+          "Outback Ground",
+          "Pumice Flakes",
+          "Pumice Ground",
+          "Savannah Flakes",
+          "Savannah Ground"
+        ],
+        "proof": "The rows of «Right Corner Step» print no colour of the collection as the colour list writes it: each title names its row by «Carbon Flakes», «Carbon Ground», «Desert Flakes», «Desert Ground», «Fog Flakes», «Fog Ground», «Outback Flakes», «Outback Ground», «Pumice Flakes», «Pumice Ground», «Savannah Flakes», «Savannah Ground» (collection page data, e.g. «Right Corner Step Carbon Flakes - Glossy», code 772514). The colour list and the size table print these colours with an underscore («Carbon_Flakes»), the special pieces' titles with a space («Carbon Flakes»)."
+      },
+      "Skirting Board 9 mm": {
+        "names": [
+          "Carbon Flakes",
+          "Carbon Ground",
+          "Desert Flakes",
+          "Desert Ground",
+          "Fog Flakes",
+          "Fog Ground",
+          "Outback Flakes",
+          "Outback Ground",
+          "Pumice Flakes",
+          "Pumice Ground",
+          "Savannah Flakes",
+          "Savannah Ground"
+        ],
+        "proof": "The rows of «Skirting Board 9 mm» print no colour of the collection as the colour list writes it: each title names its row by «Carbon Flakes», «Carbon Ground», «Desert Flakes», «Desert Ground», «Fog Flakes», «Fog Ground», «Outback Flakes», «Outback Ground», «Pumice Flakes», «Pumice Ground», «Savannah Flakes», «Savannah Ground» (collection page data, e.g. «Skirting Carbon Flakes - Glossy», code 772456). The colour list and the size table print these colours with an underscore («Carbon_Flakes»), the special pieces' titles with a space («Carbon Flakes»)."
+      },
+      "Skirting Board 6 mm": {
+        "names": [
+          "Carbon Ground",
+          "Desert Ground",
+          "Fog Ground",
+          "Outback Ground",
+          "Pumice Ground",
+          "Savannah Ground"
+        ],
+        "proof": "The rows of «Skirting Board 6 mm» print no colour of the collection as the colour list writes it: each title names its row by «Carbon Ground», «Desert Ground», «Fog Ground», «Outback Ground», «Pumice Ground», «Savannah Ground» (collection page data, e.g. «Skirting Carbon Ground - Matte PTV», code 772462). The colour list and the size table print these colours with an underscore («Carbon_Ground»), the special pieces' titles with a space («Carbon Ground»)."
+      },
+      "Left Corner Step": {
+        "names": [
+          "Carbon Flakes",
+          "Carbon Ground",
+          "Desert Flakes",
+          "Desert Ground",
+          "Fog Flakes",
+          "Fog Ground",
+          "Outback Flakes",
+          "Outback Ground",
+          "Pumice Flakes",
+          "Pumice Ground",
+          "Savannah Flakes",
+          "Savannah Ground"
+        ],
+        "proof": "The rows of «Left Corner Step» print no colour of the collection as the colour list writes it: each title names its row by «Carbon Flakes», «Carbon Ground», «Desert Flakes», «Desert Ground», «Fog Flakes», «Fog Ground», «Outback Flakes», «Outback Ground», «Pumice Flakes», «Pumice Ground», «Savannah Flakes», «Savannah Ground» (collection page data, e.g. «Left Corner Step Carbon Flakes - Glossy», code 772520). The colour list and the size table print these colours with an underscore («Carbon_Flakes»), the special pieces' titles with a space («Carbon Flakes»)."
+      },
+      "Step": {
+        "names": [
+          "Carbon Flakes",
+          "Carbon Ground",
+          "Desert Flakes",
+          "Desert Ground",
+          "Fog Flakes",
+          "Fog Ground",
+          "Outback Flakes",
+          "Outback Ground",
+          "Pumice Flakes",
+          "Pumice Ground",
+          "Savannah Flakes",
+          "Savannah Ground"
+        ],
+        "proof": "The rows of «Step» print no colour of the collection as the colour list writes it: each title names its row by «Carbon Flakes», «Carbon Ground», «Desert Flakes», «Desert Ground», «Fog Flakes», «Fog Ground», «Outback Flakes», «Outback Ground», «Pumice Flakes», «Pumice Ground», «Savannah Flakes», «Savannah Ground» (collection page data, e.g. «Step Carbon Flakes - Glossy», code 772481). The colour list and the size table print these colours with an underscore («Carbon_Flakes»), the special pieces' titles with a space («Carbon Flakes»)."
+      }
+    }
+  },
+  "withheld": [
+    {
+      "code": "772753",
+      "note": "772753 is not shown: the page prints «Decor Leaves Pumice_Ground - Matte PTV» (60x120, 6 mm, Matte PTV - R10 + PTV) for four codes of «Decoro Leaves 60x120», 772753 to 772756, alike; the catalogue (Cat_Earthech.pdf, PDF pages 93 and 95) prints them as the four pieces of one design, LEAVES_PUMICE_GROUND_1 to _4 (772753 is piece 1), each box holding two pieces of one graphic, the pattern running from piece to piece. The record names a decor by the page's title, which does not tell the four apart: withheld until the record can name each piece."
+    },
+    {
+      "code": "772754",
+      "note": "772754 is not shown: the page prints «Decor Leaves Pumice_Ground - Matte PTV» (60x120, 6 mm, Matte PTV - R10 + PTV) for four codes of «Decoro Leaves 60x120», 772753 to 772756, alike; the catalogue (Cat_Earthech.pdf, PDF pages 93 and 95) prints them as the four pieces of one design, LEAVES_PUMICE_GROUND_1 to _4 (772754 is piece 2), each box holding two pieces of one graphic, the pattern running from piece to piece. The record names a decor by the page's title, which does not tell the four apart: withheld until the record can name each piece."
+    },
+    {
+      "code": "772755",
+      "note": "772755 is not shown: the page prints «Decor Leaves Pumice_Ground - Matte PTV» (60x120, 6 mm, Matte PTV - R10 + PTV) for four codes of «Decoro Leaves 60x120», 772753 to 772756, alike; the catalogue (Cat_Earthech.pdf, PDF pages 93 and 95) prints them as the four pieces of one design, LEAVES_PUMICE_GROUND_1 to _4 (772755 is piece 3), each box holding two pieces of one graphic, the pattern running from piece to piece. The record names a decor by the page's title, which does not tell the four apart: withheld until the record can name each piece."
+    },
+    {
+      "code": "772756",
+      "note": "772756 is not shown: the page prints «Decor Leaves Pumice_Ground - Matte PTV» (60x120, 6 mm, Matte PTV - R10 + PTV) for four codes of «Decoro Leaves 60x120», 772753 to 772756, alike; the catalogue (Cat_Earthech.pdf, PDF pages 93 and 95) prints them as the four pieces of one design, LEAVES_PUMICE_GROUND_1 to _4 (772756 is piece 4), each box holding two pieces of one graphic, the pattern running from piece to piece. The record names a decor by the page's title, which does not tell the four apart: withheld until the record can name each piece."
+    },
+    {
+      "code": "772737",
+      "note": "772737 is not shown: the page prints «Decor Fronds Carbon_Ground - Matte PTV» (60x120, 6 mm, Matte PTV - R10 + PTV) for four codes of «Decoro Fronds 60x120», 772737 to 772740, alike; the catalogue (Cat_Earthech.pdf, PDF pages 89 and 95) prints them as the four pieces of one design, FRONDS_A_CARBON_GROUND_1 to _4 (772737 is piece 1), each box holding two pieces of one graphic, the pattern running from piece to piece. The record names a decor by the page's title, which does not tell the four apart: withheld until the record can name each piece."
+    },
+    {
+      "code": "772738",
+      "note": "772738 is not shown: the page prints «Decor Fronds Carbon_Ground - Matte PTV» (60x120, 6 mm, Matte PTV - R10 + PTV) for four codes of «Decoro Fronds 60x120», 772737 to 772740, alike; the catalogue (Cat_Earthech.pdf, PDF pages 89 and 95) prints them as the four pieces of one design, FRONDS_A_CARBON_GROUND_1 to _4 (772738 is piece 2), each box holding two pieces of one graphic, the pattern running from piece to piece. The record names a decor by the page's title, which does not tell the four apart: withheld until the record can name each piece."
+    },
+    {
+      "code": "772739",
+      "note": "772739 is not shown: the page prints «Decor Fronds Carbon_Ground - Matte PTV» (60x120, 6 mm, Matte PTV - R10 + PTV) for four codes of «Decoro Fronds 60x120», 772737 to 772740, alike; the catalogue (Cat_Earthech.pdf, PDF pages 89 and 95) prints them as the four pieces of one design, FRONDS_A_CARBON_GROUND_1 to _4 (772739 is piece 3), each box holding two pieces of one graphic, the pattern running from piece to piece. The record names a decor by the page's title, which does not tell the four apart: withheld until the record can name each piece."
+    },
+    {
+      "code": "772740",
+      "note": "772740 is not shown: the page prints «Decor Fronds Carbon_Ground - Matte PTV» (60x120, 6 mm, Matte PTV - R10 + PTV) for four codes of «Decoro Fronds 60x120», 772737 to 772740, alike; the catalogue (Cat_Earthech.pdf, PDF pages 89 and 95) prints them as the four pieces of one design, FRONDS_A_CARBON_GROUND_1 to _4 (772740 is piece 4), each box holding two pieces of one graphic, the pattern running from piece to piece. The record names a decor by the page's title, which does not tell the four apart: withheld until the record can name each piece."
+    },
+    {
+      "code": "772745",
+      "note": "772745 is not shown: the page prints «Decor Fronds Desert_Ground - Matte PTV» (60x120, 6 mm, Matte PTV - R10 + PTV) for four codes of «Decoro Fronds 60x120», 772745 to 772748, alike; the catalogue (Cat_Earthech.pdf, PDF pages 91 and 95) prints them as the four pieces of one design, FRONDS_B_DESERT_GROUND_1 to _4 (772745 is piece 1), each box holding two pieces of one graphic, the pattern running from piece to piece. The record names a decor by the page's title, which does not tell the four apart: withheld until the record can name each piece."
+    },
+    {
+      "code": "772746",
+      "note": "772746 is not shown: the page prints «Decor Fronds Desert_Ground - Matte PTV» (60x120, 6 mm, Matte PTV - R10 + PTV) for four codes of «Decoro Fronds 60x120», 772745 to 772748, alike; the catalogue (Cat_Earthech.pdf, PDF pages 91 and 95) prints them as the four pieces of one design, FRONDS_B_DESERT_GROUND_1 to _4 (772746 is piece 2), each box holding two pieces of one graphic, the pattern running from piece to piece. The record names a decor by the page's title, which does not tell the four apart: withheld until the record can name each piece."
+    },
+    {
+      "code": "772747",
+      "note": "772747 is not shown: the page prints «Decor Fronds Desert_Ground - Matte PTV» (60x120, 6 mm, Matte PTV - R10 + PTV) for four codes of «Decoro Fronds 60x120», 772745 to 772748, alike; the catalogue (Cat_Earthech.pdf, PDF pages 91 and 95) prints them as the four pieces of one design, FRONDS_B_DESERT_GROUND_1 to _4 (772747 is piece 3), each box holding two pieces of one graphic, the pattern running from piece to piece. The record names a decor by the page's title, which does not tell the four apart: withheld until the record can name each piece."
+    },
+    {
+      "code": "772748",
+      "note": "772748 is not shown: the page prints «Decor Fronds Desert_Ground - Matte PTV» (60x120, 6 mm, Matte PTV - R10 + PTV) for four codes of «Decoro Fronds 60x120», 772745 to 772748, alike; the catalogue (Cat_Earthech.pdf, PDF pages 91 and 95) prints them as the four pieces of one design, FRONDS_B_DESERT_GROUND_1 to _4 (772748 is piece 4), each box holding two pieces of one graphic, the pattern running from piece to piece. The record names a decor by the page's title, which does not tell the four apart: withheld until the record can name each piece."
+    },
+    {
+      "code": "772716",
+      "note": "772716 is not shown: the page prints «Decor Twist - Matte PTV» (30x30, 9 mm, colour «Mix», surface «Matte PTV»), while the catalogue (Cat_Earthech.pdf, PDF page 96) prints the Twist decor 772716 as CARBON_FLAKES GLOSSY with PUMICE_FLAKES MATTE PTV, two finishes, one of them glossy. Withheld until the two agree on the decor's surface."
+    }
+  ],
+  "leftOut": {
+    "collection.brandLine": "The page prints the collection under one of Florim's design lines; the record names the brand only.",
+    "collection.code": "Florim's collection code, printed in the page data and in the technical sheet's file name; no visitor needs it.",
+    "collection.articles": "One entry per code as the page data prints it (title, internal name, description, size and inch size, thickness, surface, edge, production type, photograph, number of photographs), kept for checking; the size and decor rows carry the codes.",
+    "collection.technicalSheets": "Each technical sheet page's header as printed (title, thickness and inch, production type, edge, the standard's heading line, the result columns, the notes under the table); its rows are collection.technical.",
+    "collection.sharedDocuments": "The documents the page prints for Florim's whole range or design line (the design line's organizer, the outdoor system catalogues, the technical guide, company certificates), saved once under _SHARED: not this collection's own, so neither a source nor a download.",
+    "collection.webLinks": "The page's certification links that are web pages (UL, CSTB, NSF listings), not files: not collected.",
+    "collection.awards": "The page prints award and certification logos; the content rules keep prize claims off the record.",
+    "collection.videos": "The page's videos (YouTube), not collected.",
+    "collection.colours[].group": "The colour list's heading a colour sits under; each colour is one option of the record.",
+    "collection.colours[].colourPage": "Florim's own page for the colour; the record links the collection page.",
+    "collection.colours[].previewTitle": "The title of the colour card's photograph in Florim's media library, which proves the tie (optionImages).",
+    "collection.sizes[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.sizes[].edge": "The edge each row prints, as the page's size table does; the record states it in its facts where every row prints one.",
+    "collection.sizes[].productionType": "The production type each row prints; the record states it in its key facts.",
+    "collection.decors[].title": "The row's title as the page data prints it; the row's name is the title, or the short name where two rows of a family print one title.",
+    "collection.decors[].family": "The table heading a row is printed under; split by size into collection.decors[].product, which names the record's product.",
+    "collection.decors[].kind": "Whether a row is a decor or a special piece, as the page's tabs print it; each family's product names its type.",
+    "collection.decors[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.decors[].colour": "The row's colour as the page data gives it («Mix» for a decor in several colours); the finish is named by what the row's title prints.",
+    "collection.decors[].articleName": "Florim's internal article name (a decor's short name), kept for checking.",
+    "collection.decors[].description": "The page data's Italian description of a special piece, kept for checking.",
+    "collection.technical[].thickness": "The thickness the sheet's page is printed for; the column headings name it.",
+    "collection.technical[].class": "The tile class a dimensional row is printed for (Squadrato ISO 13006); not shown.",
+    "collection.technical[].requirement": "The standard's requirement column is not shown: the table shows the declared values only.",
+    "collection.technical[].requirementMm": "The standard's requirement in mm, of the dimensional rows; not shown.",
+    "collection.images[].title": "The file's title in Florim's media library, used to prove the ties.",
+    "collection.images[].codes": "The article codes whose photograph this is; the colour cards and decor rows tie their own.",
+    "collection.images[].family": "The family a decor photograph or special-piece drawing belongs to; the decor products show it.",
+    "collection.images[].note": "Where on the page the photograph is (the cover, the gallery, beside the text).",
+    "collection.images[].shown": "Florim's list of the products each setting photograph shows; the alt texts of the chosen photographs name only these."
+  },
+  "enquiry": [
+    "samples",
+    "info"
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Architectural Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for Earthtech.",
+    "A photograph names a product only where Florim's list for that photograph names it: the card's room Fog_Flakes 120x120 cm (776943) and Desert_Ground 120x280 cm (771450), the band's station platform Pumice_Ground 60x60 cm (776977) and Pumice_Flakes 60x120 cm (776960).",
+    "The head's photograph, the page's cover «FLORIM - Earthtech - 00», is filed as pav.fog_ground_120x120_riv_outback_flakes.120x240_1.jpg (a floor in Fog_Ground 120x120, a wall in Outback_Flakes 120x240) while Florim's list for it names Outback_Flakes 120x240 cm (776930) and Desert_Ground 120x120 cm (777184): its alt text names the collection only until the two agree.",
+    "Uses: floor and wall as the catalogue's captions print them; outdoor from the catalogue's «EARTHTECH OUTDOOR» page (PDF page 99), which prints the 20 mm slab's direct installation on grass or over gravel, on a sand-cement screed and on fixed or adjustable feet.",
+    "The technical table is the sheet's (EARTHTECH - Technical Features): a cell is empty where its page prints no such row (the release of hazardous substances on the 9 mm and 20 mm pages), and the 9 mm page's «-» for the glossy tile's slip rows is shown as printed. The 20 mm page's deep abrasion, printed «Average value 140 N/mm3» beside a requirement in mm3, is not shown: it is the question the owner asked of Florim for SensiTerre's same cell (2026-11-23).",
+    "The catalogue also prints «on demand» codes for the Fronds, Leaves and Twist decors in the other colours (PDF pages 90, 92, 94 and 96); the page does not print them, and the record does not show them."
+  ],
+  "notes": [
+    "Skeleton written by /home/claude/florim/tools/build_florim.py from collected.json: slug, options, surfaces, option images (each colour card's photograph, with the article it shows), the decor and special-piece families (types, shared drawings, variants), the technical columns and blank cells, downloads and leftOut are mechanical; the rest needs a reader (TODO).",
+    "formatGroups proposed from the printed sizes: «slab» where both sides are 120 cm or more (Florim's Glam Luxe and SensiTerre), «small» to 20 cm, «brick» for strips to 60 cm at least 2.5 times as long as wide, «tile» otherwise.",
+    "Every size row prints the edge ['Rectified (single caliber)*']; production types by thickness: {'Fine porcelain stoneware': ['6 mm', '6 mm', '6 mm', '6 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '20 mm']}.",
+    "Batch a, 2026-12-06: setting photographs seen on per/EARTHTECH/contact.jpg and each choice at full size. Band 01_2294_01_sld.jpg, the only setting photograph wide enough for the tile page's band (4096x2322, 1.76); the skeleton had proposed it as the card, having measured the photographs before they were placed. Card 19_2294_19_sld.jpg (Florim's list: Fog_Flakes 120x120 cm and Desert_Ground 120x280 cm). Head: the page's cover, its alt naming the collection only (unknown).",
+    "Withheld: the twelve 60x120 Leaves and Fronds pieces (the page prints four codes alike per design; the catalogue numbers them 1 to 4, which the record cannot take from the page's titles) and the Twist decor 772716, whose surface the page prints «Matte PTV» and the catalogue Carbon_Flakes Glossy with Pumice_Flakes Matte PTV. The products Decoro Leaves 60x120, Decoro Fronds 60x120 and Decoro twist are left with no code and dropped.",
+    "Technical: the skeleton's blank for the 20 mm GRIP deep abrasion cell is removed: that page prints the row («140 N/mm3»), which leaveOut keeps out, so the cell stays unknown (null), as SensiTerre's 20 mm cell.",
+    "Uses: «outdoor» from per/EARTHTECH/readings.json (Cat_Earthech.pdf PDF page 99, «Direct installation on grass»), verified against the page's text by build_florim.py. The look is left null: neither the page nor the catalogue names one of the taxonomy's looks (earth, flakes and grains)."
+  ]
+}

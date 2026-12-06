@@ -1,0 +1,587 @@
+{
+  "id": "florim-earthtech-modulo-listello-sfalsato",
+  "slug": "florim-earthtech-modulo-listello-sfalsato",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Earthtech/ - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/EARTHTECH/raw/documents/Cat_Earthech.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/6dc1220c-8724-41f8-b72d-ecbe09fb5691/pdf/Cat_Earthech.pdf",
+      "page": "PDF pages 7, 9, 99",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, EARTHTECH - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/EARTHTECH/raw/documents/2294 - EARTHTECH - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c8cff5e4-c2f4-4a6b-beeb-6a0774a3f319/pdf/2294%20-%20EARTHTECH%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2, 3",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Earthtech Outdoor (20mm), certificate (PDF)",
+      "file": "scraping/FLORIM/EARTHTECH/raw/documents/Earthtech (20 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e598ed2f-3c2f-45d5-81da-c24ded972467/pdf/Earthtech%20%2820%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Earthtech Magnum (6mm), certificate (PDF)",
+      "file": "scraping/FLORIM/EARTHTECH/raw/documents/Earthtech (Magnum).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3d92b4ad-8d31-42d4-ba53-55aa1997ce80/pdf/Earthtech%20%28Magnum%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Earthtech, certificate (PDF)",
+      "file": "scraping/FLORIM/EARTHTECH/raw/documents/Earthtech.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2e5d8b26-2c69-483c-825a-45540a403479/pdf/Earthtech.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/earthtech",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Modulo listello sfalsato",
+  "brand": "florim",
+  "collection": "florim-earthtech",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "21x40",
+      "thickness": 9,
+      "codes": {
+        "carbon-flakes-matte-ptv": "772426",
+        "carbon-flakes-glossy": "772432",
+        "carbon-ground-matte-ptv": "772420",
+        "desert-flakes-matte-ptv": "772424",
+        "desert-flakes-glossy": "772430",
+        "desert-ground-matte-ptv": "772418",
+        "fog-flakes-matte-ptv": "772425",
+        "fog-flakes-glossy": "772431",
+        "fog-ground-matte-ptv": "772419",
+        "outback-flakes-matte-ptv": "772428",
+        "outback-flakes-glossy": "772434",
+        "outback-ground-matte-ptv": "772422",
+        "pumice-flakes-matte-ptv": "772423",
+        "pumice-flakes-glossy": "772429",
+        "pumice-ground-matte-ptv": "772417",
+        "savannah-flakes-matte-ptv": "772427",
+        "savannah-flakes-glossy": "772433",
+        "savannah-ground-matte-ptv": "772421"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "carbon-flakes-matte-ptv",
+      "name": "Carbon_Flakes",
+      "swatch": "/media/florim/earthtech/776945-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772426",
+        "en": "772426"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      },
+      "image": 0
+    },
+    {
+      "id": "carbon-flakes-glossy",
+      "name": "Carbon_Flakes",
+      "swatch": "/media/florim/earthtech/776945-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772432",
+        "en": "772432"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 1
+    },
+    {
+      "id": "carbon-ground-matte-ptv",
+      "name": "Carbon_Ground",
+      "swatch": "/media/florim/earthtech/771628-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772420",
+        "en": "772420"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      },
+      "image": 2
+    },
+    {
+      "id": "desert-flakes-matte-ptv",
+      "name": "Desert_Flakes",
+      "swatch": "/media/florim/earthtech/776944-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772424",
+        "en": "772424"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      },
+      "image": 3
+    },
+    {
+      "id": "desert-flakes-glossy",
+      "name": "Desert_Flakes",
+      "swatch": "/media/florim/earthtech/776944-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772430",
+        "en": "772430"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 4
+    },
+    {
+      "id": "desert-ground-matte-ptv",
+      "name": "Desert_Ground",
+      "swatch": "/media/florim/earthtech/771626-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772418",
+        "en": "772418"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      },
+      "image": 5
+    },
+    {
+      "id": "fog-flakes-matte-ptv",
+      "name": "Fog_Flakes",
+      "swatch": "/media/florim/earthtech/776943-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772425",
+        "en": "772425"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      },
+      "image": 6
+    },
+    {
+      "id": "fog-flakes-glossy",
+      "name": "Fog_Flakes",
+      "swatch": "/media/florim/earthtech/776943-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772431",
+        "en": "772431"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 7
+    },
+    {
+      "id": "fog-ground-matte-ptv",
+      "name": "Fog_Ground",
+      "swatch": "/media/florim/earthtech/771627-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772419",
+        "en": "772419"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      },
+      "image": 8
+    },
+    {
+      "id": "outback-flakes-matte-ptv",
+      "name": "Outback_Flakes",
+      "swatch": "/media/florim/earthtech/776942-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772428",
+        "en": "772428"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      },
+      "image": 9
+    },
+    {
+      "id": "outback-flakes-glossy",
+      "name": "Outback_Flakes",
+      "swatch": "/media/florim/earthtech/776942-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772434",
+        "en": "772434"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 10
+    },
+    {
+      "id": "outback-ground-matte-ptv",
+      "name": "Outback_Ground",
+      "swatch": "/media/florim/earthtech/771630-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772422",
+        "en": "772422"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      },
+      "image": 11
+    },
+    {
+      "id": "pumice-flakes-matte-ptv",
+      "name": "Pumice_Flakes",
+      "swatch": "/media/florim/earthtech/776941-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772423",
+        "en": "772423"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      },
+      "image": 12
+    },
+    {
+      "id": "pumice-flakes-glossy",
+      "name": "Pumice_Flakes",
+      "swatch": "/media/florim/earthtech/776941-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772429",
+        "en": "772429"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 13
+    },
+    {
+      "id": "pumice-ground-matte-ptv",
+      "name": "Pumice_Ground",
+      "swatch": "/media/florim/earthtech/771607-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772417",
+        "en": "772417"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      },
+      "image": 14
+    },
+    {
+      "id": "savannah-flakes-matte-ptv",
+      "name": "Savannah_Flakes",
+      "swatch": "/media/florim/earthtech/776940-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772427",
+        "en": "772427"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      },
+      "image": 15
+    },
+    {
+      "id": "savannah-flakes-glossy",
+      "name": "Savannah_Flakes",
+      "swatch": "/media/florim/earthtech/776940-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772433",
+        "en": "772433"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 16
+    },
+    {
+      "id": "savannah-ground-matte-ptv",
+      "name": "Savannah_Ground",
+      "swatch": "/media/florim/earthtech/771629-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772421",
+        "en": "772421"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      },
+      "image": 17
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "21x40"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-earthtech-modulo-listello-sfalsato/772426.webp",
+      "width": 1600,
+      "height": 591,
+      "alt": {
+        "el": "Modulo listello sfalsato Carbon_Flakes Matte PTV, διακοσμητικό",
+        "en": "Modulo listello sfalsato Carbon_Flakes Matte PTV, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-earthtech-modulo-listello-sfalsato/772426.webp",
+      "width": 1600,
+      "height": 591,
+      "alt": {
+        "el": "Modulo listello sfalsato Carbon_Flakes Glossy, διακοσμητικό",
+        "en": "Modulo listello sfalsato Carbon_Flakes Glossy, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-earthtech-modulo-listello-sfalsato/772420.webp",
+      "width": 1600,
+      "height": 591,
+      "alt": {
+        "el": "Modulo listello sfalsato Carbon_Ground Matte PTV, διακοσμητικό",
+        "en": "Modulo listello sfalsato Carbon_Ground Matte PTV, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-earthtech-modulo-listello-sfalsato/772424.webp",
+      "width": 1600,
+      "height": 592,
+      "alt": {
+        "el": "Modulo listello sfalsato Desert_Flakes Matte PTV, διακοσμητικό",
+        "en": "Modulo listello sfalsato Desert_Flakes Matte PTV, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-earthtech-modulo-listello-sfalsato/772424.webp",
+      "width": 1600,
+      "height": 592,
+      "alt": {
+        "el": "Modulo listello sfalsato Desert_Flakes Glossy, διακοσμητικό",
+        "en": "Modulo listello sfalsato Desert_Flakes Glossy, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-earthtech-modulo-listello-sfalsato/772418.webp",
+      "width": 1600,
+      "height": 591,
+      "alt": {
+        "el": "Modulo listello sfalsato Desert_Ground Matte PTV, διακοσμητικό",
+        "en": "Modulo listello sfalsato Desert_Ground Matte PTV, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-earthtech-modulo-listello-sfalsato/772425.webp",
+      "width": 1600,
+      "height": 591,
+      "alt": {
+        "el": "Modulo listello sfalsato Fog_Flakes Matte PTV, διακοσμητικό",
+        "en": "Modulo listello sfalsato Fog_Flakes Matte PTV, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-earthtech-modulo-listello-sfalsato/772425.webp",
+      "width": 1600,
+      "height": 591,
+      "alt": {
+        "el": "Modulo listello sfalsato Fog_Flakes Glossy, διακοσμητικό",
+        "en": "Modulo listello sfalsato Fog_Flakes Glossy, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-earthtech-modulo-listello-sfalsato/772419.webp",
+      "width": 1600,
+      "height": 591,
+      "alt": {
+        "el": "Modulo listello sfalsato Fog_Ground Matte PTV, διακοσμητικό",
+        "en": "Modulo listello sfalsato Fog_Ground Matte PTV, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-earthtech-modulo-listello-sfalsato/772428.webp",
+      "width": 1600,
+      "height": 591,
+      "alt": {
+        "el": "Modulo listello sfalsato Outback_Flakes Matte PTV, διακοσμητικό",
+        "en": "Modulo listello sfalsato Outback_Flakes Matte PTV, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-earthtech-modulo-listello-sfalsato/772428.webp",
+      "width": 1600,
+      "height": 591,
+      "alt": {
+        "el": "Modulo listello sfalsato Outback_Flakes Glossy, διακοσμητικό",
+        "en": "Modulo listello sfalsato Outback_Flakes Glossy, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-earthtech-modulo-listello-sfalsato/772422.webp",
+      "width": 1600,
+      "height": 591,
+      "alt": {
+        "el": "Modulo listello sfalsato Outback_Ground Matte PTV, διακοσμητικό",
+        "en": "Modulo listello sfalsato Outback_Ground Matte PTV, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-earthtech-modulo-listello-sfalsato/772423.webp",
+      "width": 1600,
+      "height": 592,
+      "alt": {
+        "el": "Modulo listello sfalsato Pumice_Flakes Matte PTV, διακοσμητικό",
+        "en": "Modulo listello sfalsato Pumice_Flakes Matte PTV, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-earthtech-modulo-listello-sfalsato/772423.webp",
+      "width": 1600,
+      "height": 592,
+      "alt": {
+        "el": "Modulo listello sfalsato Pumice_Flakes Glossy, διακοσμητικό",
+        "en": "Modulo listello sfalsato Pumice_Flakes Glossy, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-earthtech-modulo-listello-sfalsato/772417.webp",
+      "width": 1600,
+      "height": 591,
+      "alt": {
+        "el": "Modulo listello sfalsato Pumice_Ground Matte PTV, διακοσμητικό",
+        "en": "Modulo listello sfalsato Pumice_Ground Matte PTV, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-earthtech-modulo-listello-sfalsato/772427.webp",
+      "width": 1600,
+      "height": 591,
+      "alt": {
+        "el": "Modulo listello sfalsato Savannah_Flakes Matte PTV, διακοσμητικό",
+        "en": "Modulo listello sfalsato Savannah_Flakes Matte PTV, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-earthtech-modulo-listello-sfalsato/772427.webp",
+      "width": 1600,
+      "height": 591,
+      "alt": {
+        "el": "Modulo listello sfalsato Savannah_Flakes Glossy, διακοσμητικό",
+        "en": "Modulo listello sfalsato Savannah_Flakes Glossy, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-earthtech-modulo-listello-sfalsato/772421.webp",
+      "width": 1600,
+      "height": 592,
+      "alt": {
+        "el": "Modulo listello sfalsato Savannah_Ground Matte PTV, διακοσμητικό",
+        "en": "Modulo listello sfalsato Savannah_Ground Matte PTV, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-earthtech-modulo-listello-sfalsato/772426.webp",
+      "width": 1600,
+      "height": 591,
+      "alt": {
+        "el": "Modulo listello sfalsato Carbon_Flakes Matte PTV, διακοσμητικό",
+        "en": "Modulo listello sfalsato Carbon_Flakes Matte PTV, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

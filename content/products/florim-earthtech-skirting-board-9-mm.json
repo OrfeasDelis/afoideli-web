@@ -1,0 +1,384 @@
+{
+  "id": "florim-earthtech-skirting-board-9-mm",
+  "slug": "florim-earthtech-skirting-board-9-mm",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Earthtech/ - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/EARTHTECH/raw/documents/Cat_Earthech.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/6dc1220c-8724-41f8-b72d-ecbe09fb5691/pdf/Cat_Earthech.pdf",
+      "page": "PDF pages 7, 9, 99",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, EARTHTECH - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/EARTHTECH/raw/documents/2294 - EARTHTECH - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c8cff5e4-c2f4-4a6b-beeb-6a0774a3f319/pdf/2294%20-%20EARTHTECH%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2, 3",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Earthtech Outdoor (20mm), certificate (PDF)",
+      "file": "scraping/FLORIM/EARTHTECH/raw/documents/Earthtech (20 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e598ed2f-3c2f-45d5-81da-c24ded972467/pdf/Earthtech%20%2820%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Earthtech Magnum (6mm), certificate (PDF)",
+      "file": "scraping/FLORIM/EARTHTECH/raw/documents/Earthtech (Magnum).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3d92b4ad-8d31-42d4-ba53-55aa1997ce80/pdf/Earthtech%20%28Magnum%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Earthtech, certificate (PDF)",
+      "file": "scraping/FLORIM/EARTHTECH/raw/documents/Earthtech.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2e5d8b26-2c69-483c-825a-45540a403479/pdf/Earthtech.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/earthtech",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Every Skirting Board 9 mm row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+    "Its rows name no colour of the collection: each finish is named by the variant its row prints («Carbon Flakes», «Carbon Ground», «Desert Flakes», «Desert Ground», «Fog Flakes», «Fog Ground», «Outback Flakes», «Outback Ground», «Pumice Flakes», «Pumice Ground», «Savannah Flakes», «Savannah Ground»). The rows of «Skirting Board 9 mm» print no colour of the collection as the colour list writes it: each title names its row by «Carbon Flakes», «Carbon Ground», «Desert Flakes», «Desert Ground», «Fog Flakes», «Fog Ground», «Outback Flakes», «Outback Ground», «Pumice Flakes», «Pumice Ground», «Savannah Flakes», «Savannah Ground» (collection page data, e.g. «Skirting Carbon Flakes - Glossy», code 772456). The colour list and the size table print these colours with an underscore («Carbon_Flakes»), the special pieces' titles with a space («Carbon Flakes»).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Skirting Board 9 mm",
+  "brand": "florim",
+  "collection": "florim-earthtech",
+  "category": "tiles",
+  "type": {
+    "el": "Σοβατεπί",
+    "en": "Skirting board"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "4,6x60",
+      "thickness": 9,
+      "codes": {
+        "carbon-flakes-glossy": "772456",
+        "carbon-flakes-matte-ptv": "772450",
+        "carbon-ground-matte-ptv": "772444",
+        "desert-flakes-glossy": "780287",
+        "desert-flakes-matte-ptv": "780286",
+        "desert-ground-matte-ptv": "772442",
+        "fog-flakes-glossy": "780288",
+        "fog-flakes-matte-ptv": "772449",
+        "fog-ground-matte-ptv": "772443",
+        "outback-flakes-glossy": "772458",
+        "outback-flakes-matte-ptv": "772452",
+        "outback-ground-matte-ptv": "772446",
+        "pumice-flakes-glossy": "772453",
+        "pumice-flakes-matte-ptv": "772447",
+        "pumice-ground-matte-ptv": "772441",
+        "savannah-flakes-glossy": "780289",
+        "savannah-flakes-matte-ptv": "772451",
+        "savannah-ground-matte-ptv": "772445"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "carbon-flakes-glossy",
+      "name": "Carbon Flakes",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "772456",
+        "en": "772456"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "carbon-flakes-matte-ptv",
+      "name": "Carbon Flakes",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "772450",
+        "en": "772450"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      }
+    },
+    {
+      "id": "carbon-ground-matte-ptv",
+      "name": "Carbon Ground",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "772444",
+        "en": "772444"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      }
+    },
+    {
+      "id": "desert-flakes-glossy",
+      "name": "Desert Flakes",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "780287",
+        "en": "780287"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "desert-flakes-matte-ptv",
+      "name": "Desert Flakes",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "780286",
+        "en": "780286"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      }
+    },
+    {
+      "id": "desert-ground-matte-ptv",
+      "name": "Desert Ground",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "772442",
+        "en": "772442"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      }
+    },
+    {
+      "id": "fog-flakes-glossy",
+      "name": "Fog Flakes",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "780288",
+        "en": "780288"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "fog-flakes-matte-ptv",
+      "name": "Fog Flakes",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "772449",
+        "en": "772449"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      }
+    },
+    {
+      "id": "fog-ground-matte-ptv",
+      "name": "Fog Ground",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "772443",
+        "en": "772443"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      }
+    },
+    {
+      "id": "outback-flakes-glossy",
+      "name": "Outback Flakes",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "772458",
+        "en": "772458"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "outback-flakes-matte-ptv",
+      "name": "Outback Flakes",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "772452",
+        "en": "772452"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      }
+    },
+    {
+      "id": "outback-ground-matte-ptv",
+      "name": "Outback Ground",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "772446",
+        "en": "772446"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      }
+    },
+    {
+      "id": "pumice-flakes-glossy",
+      "name": "Pumice Flakes",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "772453",
+        "en": "772453"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "pumice-flakes-matte-ptv",
+      "name": "Pumice Flakes",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "772447",
+        "en": "772447"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      }
+    },
+    {
+      "id": "pumice-ground-matte-ptv",
+      "name": "Pumice Ground",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "772441",
+        "en": "772441"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      }
+    },
+    {
+      "id": "savannah-flakes-glossy",
+      "name": "Savannah Flakes",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "780289",
+        "en": "780289"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "savannah-flakes-matte-ptv",
+      "name": "Savannah Flakes",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "772451",
+        "en": "772451"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      }
+    },
+    {
+      "id": "savannah-ground-matte-ptv",
+      "name": "Savannah Ground",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "772445",
+        "en": "772445"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "4,6x60"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/earthtech/battiscopa.webp",
+      "width": 399,
+      "height": 272,
+      "alt": {
+        "el": "Skirting Board 9 mm, σοβατεπί",
+        "en": "Skirting Board 9 mm, skirting board"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/earthtech/battiscopa.webp",
+      "width": 399,
+      "height": 272,
+      "alt": {
+        "el": "Skirting Board 9 mm, σοβατεπί",
+        "en": "Skirting Board 9 mm, skirting board"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}
