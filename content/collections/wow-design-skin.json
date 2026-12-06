@@ -1,0 +1,325 @@
+{
+  "id": "wow-design-skin",
+  "slug": "wow-design-skin",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, SKIN, catalogue (PDF)",
+      "file": "scraping/WOW/SKIN/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/SKIN-CAT_web.pdf",
+      "page": "PDF pages 1, 3, 7, 10, 12, 13",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, SKIN PACKING, packing list (PDF)",
+      "file": "scraping/WOW/SKIN/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/SKIN_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/skin/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No designer is named: the catalogue's back cover prints «Designed by» over the WOW mark (PDF page 14); no year of design is printed (the catalogue is ©2024 Tendencias Cerámicas).",
+    "No price, stock or delivery data is shown.",
+    "The page prints no thickness: the 8,5 mm of both size rows is the catalogue's (PDF page 13, the technical drawing «Skin», 8,5 mm / 0.33 in); the technical table's Dimensional Features (PDF page 12) prints no thickness.",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes, colours and finishes page (PDF page 3) prints every colour, finish and size the cards print, and no other.",
+    "The uses table also marks «Showers & Steam S.», for which the site has no use.",
+    "The photographs print no captions on the page; the card's kitchen is printed in the catalogue (PDF page 7) with the caption «Skin Biscuit Gloss», and the hero's bathroom (PDF page 10) with «Skin Moss Matt 85% & Moss Gloss 15% / Edge Skin Moss Gloss», which their alt texts follow; the wide photograph (the page's opening photograph) names no colour.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them, and the cards' references (W23, WS3) are printed on no packing sheet: the catalogue prints them as price codes (PDF page 12).",
+    "The «Installation» and «Pieces» ZIP files are not collected.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (WOW, Skin collection page (en) and catalogue SKIN: the summary from the page's PRODUCT line («WHITE BODY»), the catalogue's technical features («Dry-Pressed ceramic tiles», PDF page 12), the head's paragraph («Inspired by the textures of the skin», «gloss and matt») and the uses table («Indoor Wall»); the intro is the head's paragraph, printed the same on the catalogue's cover (PDF page 1)) and awaits the owner's review."
+  ],
+  "name": "Skin",
+  "brand": "wow-design",
+  "category": "tiles",
+  "sub": null,
+  "summary": {
+    "el": "Κεραμικά πλακάκια λευκής μάζας, ξηρής συμπίεσης, εμπνευσμένα από την υφή του δέρματος, σε γυαλιστερό και ματ φινίρισμα, για εσωτερικούς τοίχους.",
+    "en": "Dry-pressed white body ceramic tiles inspired by the textures of the skin, in gloss and matt, for indoor walls."
+  },
+  "intro": {
+    "el": "Εμπνευσμένη από την υφή του δέρματος και με στόχο να αποδώσει τα φυσικά μικροανάγλυφά του, η συλλογή γεννιέται με καινοτόμες τεχνικές παραγωγής. Προσφέρονται δύο διαφορετικά φινιρίσματα, γυαλιστερό και ματ, που λειτουργούν τόσο μεμονωμένα όσο και σε συνδυασμό, δημιουργώντας μοτίβα φωτός και σκιάς.",
+    "en": "Inspired by the textures of the skin and aiming to achieve those natural microreliefs, this collection is born with innovative manufacturing techniques. We offer two different finishes, gloss and matt, which work both individually and combined, allowing for the creation of patterns of light and shadow."
+  },
+  "facts": [
+    {
+      "el": "5 χρώματα",
+      "en": "5 colours"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "4x12,5 / 1.6”x5”"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λευκή μάζα",
+        "en": "White body"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "white",
+      "name": "White",
+      "swatch": "/media/wow-design/skin/135290-3.webp",
+      "status": "documented"
+    },
+    {
+      "id": "sabbia",
+      "name": "Sabbia",
+      "swatch": "/media/wow-design/skin/135295-3.webp",
+      "status": "documented"
+    },
+    {
+      "id": "biscuit",
+      "name": "Biscuit",
+      "swatch": "/media/wow-design/skin/135296-3.webp",
+      "status": "documented"
+    },
+    {
+      "id": "moss",
+      "name": "Moss",
+      "swatch": "/media/wow-design/skin/135299-3.webp",
+      "status": "documented"
+    },
+    {
+      "id": "marea-blue",
+      "name": "Marea Blue",
+      "swatch": "/media/wow-design/skin/135291-3.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matt",
+      "name": "Matt",
+      "thickness": [
+        8.5
+      ]
+    },
+    {
+      "id": "gloss",
+      "name": "Gloss",
+      "thickness": [
+        8.5
+      ]
+    }
+  ],
+  "formats": {
+    "matt": [
+      {
+        "format": "4x12,5 / 1.6”x5”",
+        "thickness": 8.5,
+        "codes": {
+          "white": "135290",
+          "sabbia": "135295",
+          "biscuit": "135296",
+          "moss": "135292",
+          "marea-blue": "135291"
+        }
+      }
+    ],
+    "gloss": [
+      {
+        "format": "4x12,5 / 1.6”x5”",
+        "thickness": 8.5,
+        "codes": {
+          "white": "135297",
+          "sabbia": "135304",
+          "biscuit": "135303",
+          "moss": "135299",
+          "marea-blue": "135298"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {},
+  "applications": [
+    "wall"
+  ],
+  "thickness": [
+    8.5
+  ],
+  "formatGroups": [
+    "brick"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/skin/0001-amb13-biscuit-gloss.webp",
+      "width": 1280,
+      "height": 1280,
+      "alt": {
+        "el": "Πλάτη κουζίνας με πλακάκια Skin Biscuit Gloss σε όρθια τοποθέτηση, σε ίσιες σειρές, πάνω από πάγκο τερατσό και ξύλινα ντουλάπια",
+        "en": "A kitchen splashback in Skin Biscuit Gloss tiles laid upright in straight rows, above a terrazzo worktop and wooden cabinets"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "hero": {
+      "src": "/media/wow-design/skin/0007-amb07-moss-matt-gloss.webp",
+      "width": 1280,
+      "height": 1280,
+      "alt": {
+        "el": "Τοίχος μπάνιου με πλακάκια Skin Moss, ματ και γυαλιστερά μαζί, σε σειρές όρθιων πλακιδίων ανάμεσα σε ζώνες οριζόντιων, πίσω από μαρμάρινο νιπτήρα με χρυσαφένια βρύση και μαρμάρινο ράφι",
+        "en": "A bathroom wall in Skin Moss tiles, matt and gloss together, in rows of upright tiles between bands of horizontal ones, behind a marble basin with a gold-coloured tap and a marble shelf"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "wide": {
+      "src": "/media/wow-design/skin/skin-2026-scaled.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "Πάνελ με πλακάκια Skin σε διάφορα χρώματα και μοτίβα τοποθέτησης, πάνω σε ξύλινη βάση",
+        "en": "Panels of Skin tiles in several colours and laying patterns, standing on a wooden plinth"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "technical": {
+    "columns": [
+      "SKIN"
+    ],
+    "source": {
+      "el": "WOW, κατάλογος SKIN, σελίδα PDF 12 (σελίδα 22 του καταλόγου)",
+      "en": "WOW, catalogue SKIN, PDF page 12 (catalogue page 22)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Χαρακτηριστικά διαστάσεων",
+          "en": "Dimensional Features"
+        },
+        "norm": "UNE-EN ISO 10545-2:2019",
+        "values": [
+          "40,0 mm +/- 1,5 mm x 124 mm +/- 1,5 mm"
+        ]
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση",
+          "en": "Water absorption"
+        },
+        "norm": "UNE-EN ISO 10545-3:2018",
+        "values": [
+          "Eb>10%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη και φορτίο θραύσης",
+          "en": "Modulus of rupture and breaking strength"
+        },
+        "norm": "UNE-EN ISO 10545-4:2019",
+        "values": [
+          "≥ 12 N/mm2; ≥ 600 N"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη ρηγμάτωση του υαλώματος",
+          "en": "Crazing resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης",
+          "en": "Household products resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "values": [
+          "GA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά",
+          "en": "Chemical resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "values": [
+          "GHA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Stain resistance"
+        },
+        "norm": "UNE-EN ISO 10545-14:2015",
+        "values": [
+          {
+            "el": "Κλάση 5",
+            "en": "Class 5"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Διαφοροποίηση απόχρωσης",
+          "en": "Tone variation"
+        },
+        "norm": "-",
+        "values": [
+          "V3"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Skin",
+        "en": "Skin catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Συσκευασία Skin",
+        "en": "Skin packing"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}
