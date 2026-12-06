@@ -25,6 +25,7 @@
   ],
   "unknown": [
     "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The page's Nouvelle Vague Old White card (139389, GLOSS) prints the photograph of the Nouvelle Vague Talc Matt card, 139388-3.jpg, the same file on both cards (seen: a matt tile with no gloss highlight): the Old White finish shows no photograph until one of its own is collected.",
     "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
   ],
   "name": "Nouvelle Vague",
@@ -84,8 +85,7 @@
       "group": {
         "el": "Γυαλιστερό",
         "en": "Gloss"
-      },
-      "image": 0
+      }
     },
     {
       "id": "almond-gloss",
