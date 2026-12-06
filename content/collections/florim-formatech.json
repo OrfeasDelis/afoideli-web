@@ -1,0 +1,1058 @@
+{
+  "id": "florim-formatech",
+  "slug": "florim-formatech",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Formatech - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/FORMATECH/raw/documents/Cat_ FORMATECH.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ed653bda-c75d-48e0-b514-4ad620ed44ae/pdf/Cat_%20FORMATECH.pdf",
+      "page": "PDF pages 10, 22, 70",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, FORMATECH - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/FORMATECH/raw/documents/2583 - FORMATECH - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/5940c925-0719-440b-a271-5dfc00bae8a0/pdf/2583%20-%20FORMATECH%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2, 3",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Formatech (20 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/FORMATECH/raw/documents/Formatech (20 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9c63c3d9-f9b2-450d-9b40-14e6817001f0/pdf/Formatech%20%2820%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Formatech (9 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/FORMATECH/raw/documents/Formatech (9 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/dfc17cb0-09e7-4cf9-bbf8-29f16c8b9188/pdf/Formatech%20%289%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Formatech (6 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/FORMATECH/raw/documents/Formatech (6 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c8d820b5-4c1d-43da-bbe6-2b75628c9b17/pdf/Formatech%20%286%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/formatech",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Architectural Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "A photograph names a product only where Florim's list for that photograph names it: the card's bathroom Cast 05 60x120 cm (785368) and Cure 01 120x240 cm (785738), the head's room Forge 02 120x280 cm (785745) and Cure 04 120x120 cm (785276). The head's file name also names Cure 01 120x240, which Florim's list for it does not. The page's cover is its only setting photograph wide enough for the tile page's band (1.75), and it is the head, so the record has no band.",
+    "No look is named: the page names three («raw elements such as concrete, metal, and plaster», «three material archetypes») without tying them to the colour groups Forge, Cure and Cast, and a record holds one look.",
+    "Uses: floor and wall as the catalogue's captions print them; outdoor from the catalogue's outdoor page (PDF page 70), which prints the 20 mm tile's direct installation on grass or over gravel. The catalogue also captions a kitchen island (PDF page 48), which the record's uses do not name.",
+    "The page's surface «Smart In&Out - R11 + PTV» is the one its titles call «Grip» («Cure 01 60x120 cm - Grip»), which the catalogue's code tables and the technical sheet print «GRIP»: the technical table's GRIP columns are that surface. The 6 mm page prints its Matte in two columns, «MATTE (Forge)» and «MATTE (Cure)», the page's 6 mm Matte - R9 (Forge) and Matte - R10 (Cure).",
+    "The technical table is the sheet's (FORMATECH - Technical Features): a cell is empty where its page prints no such row (the release of hazardous substances outside the 6 mm page, the pendulum test on the 6 mm page), and a «-» printed in a cell is shown as printed. The 20 mm page's deep abrasion, printed «Average value 140 N/mm3» beside a requirement in mm3, is not shown: it is the question the owner asked of Florim for SensiTerre's same cell (2026-11-23).",
+    "The page's line «A meditation on material truth. A collection that preserves the traces of time, the marks of tools, the patina that tells the story of lived experience. A manifesto of design honesty.» is a statement of intent, not a fact the record shows.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Florim, Formatech collection page (en): the summary from the paragraphs «Formatech stems from the desire to investigate …» («raw elements such as concrete, metal, and plaster») and «The result is a collection that interprets three material archetypes …», and the articles' production type («Fine porcelain stoneware»); the intro is the first of those paragraphs and the second's first sentence, as printed) and awaits the owner's review."
+  ],
+  "name": "Formatech",
+  "brand": "florim",
+  "category": "tiles",
+  "sub": null,
+  "summary": {
+    "el": "Λεπτόκοκκο γρες πορσελανάτο που ερμηνεύει τρία αρχέτυπα υλικά: το τσιμέντο, το μέταλλο και τον σοβά.",
+    "en": "Fine porcelain stoneware interpreting three material archetypes: concrete, metal and plaster."
+  },
+  "intro": {
+    "el": "Η Formatech γεννιέται από την επιθυμία να διερευνηθεί πώς οι κεραμικές επιφάνειες μπορούν να αποδώσουν με αυστηρότητα και ευαισθησία την ουσία πρωτογενών υλικών όπως το τσιμέντο, το μέταλλο και ο σοβάς, αποκαθιστώντας την τυπική τους αλήθεια σε μια διάσταση προσιτή και διαρκή. Το αποτέλεσμα είναι μια συλλογή που ερμηνεύει τρία αρχέτυπα υλικά, το καθένα αποτυπωμένο σε ένα συγκεκριμένο στάδιο του κύκλου ζωής του.",
+    "en": "Formatech stems from the desire to investigate how ceramic surfaces can rigorously and sensitively convey the essence of raw elements such as concrete, metal, and plaster, restoring their formal truth in a dimension that is both accessible and enduring. The result is a collection that interprets three material archetypes, each portrayed at a specific stage of its lifecycle."
+  },
+  "facts": [
+    {
+      "el": "14 χρώματα",
+      "en": "14 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Σχεδιαστής",
+        "en": "Designer"
+      },
+      "value": "Gensler"
+    },
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "120x280 cm · 120x240 cm · 120x120 cm · 60x120 cm · 60x60 cm · 30x60 cm"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο",
+        "en": "Fine porcelain stoneware"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "forge-01",
+      "name": "Forge 01",
+      "swatch": "/media/florim/formatech/785744.webp",
+      "status": "documented"
+    },
+    {
+      "id": "forge-02",
+      "name": "Forge 02",
+      "swatch": "/media/florim/formatech/785745.webp",
+      "status": "documented"
+    },
+    {
+      "id": "forge-03",
+      "name": "Forge 03",
+      "swatch": "/media/florim/formatech/785746.webp",
+      "status": "documented"
+    },
+    {
+      "id": "cure-01",
+      "name": "Cure 01",
+      "swatch": "/media/florim/formatech/785273.webp",
+      "status": "documented"
+    },
+    {
+      "id": "cure-02",
+      "name": "Cure 02",
+      "swatch": "/media/florim/formatech/785274.webp",
+      "status": "documented"
+    },
+    {
+      "id": "cure-03",
+      "name": "Cure 03",
+      "swatch": "/media/florim/formatech/785275.webp",
+      "status": "documented"
+    },
+    {
+      "id": "cure-04",
+      "name": "Cure 04",
+      "swatch": "/media/florim/formatech/785276.webp",
+      "status": "documented"
+    },
+    {
+      "id": "cure-05",
+      "name": "Cure 05",
+      "swatch": "/media/florim/formatech/785277.webp",
+      "status": "documented"
+    },
+    {
+      "id": "cure-06",
+      "name": "Cure 06",
+      "swatch": "/media/florim/formatech/785278.webp",
+      "status": "documented"
+    },
+    {
+      "id": "cast-01",
+      "name": "Cast 01",
+      "swatch": "/media/florim/formatech/785358.webp",
+      "status": "documented"
+    },
+    {
+      "id": "cast-02",
+      "name": "Cast 02",
+      "swatch": "/media/florim/formatech/785360.webp",
+      "status": "documented"
+    },
+    {
+      "id": "cast-03",
+      "name": "Cast 03",
+      "swatch": "/media/florim/formatech/785361.webp",
+      "status": "documented"
+    },
+    {
+      "id": "cast-04",
+      "name": "Cast 04",
+      "swatch": "/media/florim/formatech/785362.webp",
+      "status": "documented"
+    },
+    {
+      "id": "cast-05",
+      "name": "Cast 05",
+      "swatch": "/media/florim/formatech/785363.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matte-r9",
+      "name": "Matte - R9",
+      "thickness": [
+        6
+      ]
+    },
+    {
+      "id": "matte-r10",
+      "name": "Matte - R10",
+      "thickness": [
+        6,
+        9
+      ]
+    },
+    {
+      "id": "smart-in-out-r11-ptv",
+      "name": "Smart In&Out - R11 + PTV",
+      "thickness": [
+        9,
+        20
+      ]
+    }
+  ],
+  "formats": {
+    "matte-r9": [
+      {
+        "format": "120x280 cm",
+        "thickness": 6,
+        "codes": {
+          "forge-01": "785744",
+          "forge-02": "785745",
+          "forge-03": "785746"
+        }
+      }
+    ],
+    "matte-r10": [
+      {
+        "format": "120x240 cm",
+        "thickness": 6,
+        "codes": {
+          "cure-01": "785738",
+          "cure-02": "785739",
+          "cure-03": "785740",
+          "cure-04": "785741",
+          "cure-05": "785742",
+          "cure-06": "785743"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "cure-01": "785732",
+          "cure-02": "785733",
+          "cure-03": "785734",
+          "cure-04": "785735",
+          "cure-05": "785736",
+          "cure-06": "785737"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "cure-01": "785726",
+          "cure-02": "785727",
+          "cure-03": "785728",
+          "cure-04": "785729",
+          "cure-05": "785730",
+          "cure-06": "785731"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 9,
+        "codes": {
+          "forge-01": "785405",
+          "forge-02": "785406",
+          "forge-03": "785407",
+          "cure-01": "785273",
+          "cure-02": "785274",
+          "cure-03": "785275",
+          "cure-04": "785276",
+          "cure-05": "785277",
+          "cure-06": "785278",
+          "cast-01": "785358",
+          "cast-02": "785360",
+          "cast-03": "785361",
+          "cast-04": "785362",
+          "cast-05": "785363"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "forge-01": "785408",
+          "forge-02": "785409",
+          "forge-03": "785410",
+          "cure-01": "785279",
+          "cure-02": "785280",
+          "cure-03": "785281",
+          "cure-04": "785282",
+          "cure-05": "785283",
+          "cure-06": "785284",
+          "cast-01": "785364",
+          "cast-02": "785365",
+          "cast-03": "785366",
+          "cast-04": "785367",
+          "cast-05": "785368"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 9,
+        "codes": {
+          "cure-01": "785285",
+          "cure-02": "785286",
+          "cure-03": "785287",
+          "cure-04": "785288",
+          "cure-05": "785289",
+          "cure-06": "785290",
+          "cast-01": "785369",
+          "cast-02": "785370",
+          "cast-03": "785371",
+          "cast-04": "785372",
+          "cast-05": "785373"
+        }
+      },
+      {
+        "format": "30x60 cm",
+        "thickness": 9,
+        "codes": {
+          "cure-01": "785291",
+          "cure-02": "785292",
+          "cure-03": "785293",
+          "cure-04": "785294",
+          "cure-05": "785295",
+          "cure-06": "785296",
+          "cast-01": "785374",
+          "cast-02": "785375",
+          "cast-03": "785376",
+          "cast-04": "785377",
+          "cast-05": "785378"
+        }
+      }
+    ],
+    "smart-in-out-r11-ptv": [
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "cure-01": "785297",
+          "cure-02": "785298",
+          "cure-03": "785299",
+          "cure-04": "785300",
+          "cure-05": "785301",
+          "cure-06": "785302",
+          "cast-01": "785379",
+          "cast-02": "785380",
+          "cast-03": "785381",
+          "cast-04": "785382",
+          "cast-05": "785383"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 9,
+        "codes": {
+          "cure-01": "785303",
+          "cure-02": "785304",
+          "cure-03": "785305",
+          "cure-04": "785306",
+          "cure-05": "785307",
+          "cure-06": "785308",
+          "cast-01": "785384",
+          "cast-02": "785385",
+          "cast-03": "785386",
+          "cast-04": "785387",
+          "cast-05": "785388"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 20,
+        "codes": {
+          "cure-01": "785309",
+          "cure-02": "785311",
+          "cure-03": "785313",
+          "cure-04": "785314",
+          "cure-05": "785315",
+          "cure-06": "785316",
+          "cast-01": "785389",
+          "cast-02": "785390",
+          "cast-03": "785391",
+          "cast-04": "785392",
+          "cast-05": "785393"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 20,
+        "codes": {
+          "cure-01": "785317",
+          "cure-02": "785318",
+          "cure-03": "785319",
+          "cure-04": "785320",
+          "cure-05": "785321",
+          "cure-06": "785322",
+          "cast-01": "785394",
+          "cast-02": "785395",
+          "cast-03": "785396",
+          "cast-04": "785397",
+          "cast-05": "785398"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {
+    "forge-01": {
+      "matte-r9": {
+        "src": "/media/florim/formatech/785744.webp",
+        "swatch": "/media/florim/formatech/785744.webp"
+      }
+    },
+    "forge-02": {
+      "matte-r9": {
+        "src": "/media/florim/formatech/785745.webp",
+        "swatch": "/media/florim/formatech/785745.webp"
+      }
+    },
+    "forge-03": {
+      "matte-r9": {
+        "src": "/media/florim/formatech/785746.webp",
+        "swatch": "/media/florim/formatech/785746.webp"
+      }
+    },
+    "cure-01": {
+      "matte-r10": {
+        "src": "/media/florim/formatech/785273.webp",
+        "swatch": "/media/florim/formatech/785273.webp"
+      }
+    },
+    "cure-02": {
+      "matte-r10": {
+        "src": "/media/florim/formatech/785274.webp",
+        "swatch": "/media/florim/formatech/785274.webp"
+      }
+    },
+    "cure-03": {
+      "matte-r10": {
+        "src": "/media/florim/formatech/785275.webp",
+        "swatch": "/media/florim/formatech/785275.webp"
+      }
+    },
+    "cure-04": {
+      "matte-r10": {
+        "src": "/media/florim/formatech/785276.webp",
+        "swatch": "/media/florim/formatech/785276.webp"
+      }
+    },
+    "cure-05": {
+      "matte-r10": {
+        "src": "/media/florim/formatech/785277.webp",
+        "swatch": "/media/florim/formatech/785277.webp"
+      }
+    },
+    "cure-06": {
+      "matte-r10": {
+        "src": "/media/florim/formatech/785278.webp",
+        "swatch": "/media/florim/formatech/785278.webp"
+      }
+    },
+    "cast-01": {
+      "matte-r10": {
+        "src": "/media/florim/formatech/785358.webp",
+        "swatch": "/media/florim/formatech/785358.webp"
+      }
+    },
+    "cast-02": {
+      "matte-r10": {
+        "src": "/media/florim/formatech/785360.webp",
+        "swatch": "/media/florim/formatech/785360.webp"
+      }
+    },
+    "cast-03": {
+      "matte-r10": {
+        "src": "/media/florim/formatech/785361.webp",
+        "swatch": "/media/florim/formatech/785361.webp"
+      }
+    },
+    "cast-04": {
+      "matte-r10": {
+        "src": "/media/florim/formatech/785362.webp",
+        "swatch": "/media/florim/formatech/785362.webp"
+      }
+    },
+    "cast-05": {
+      "matte-r10": {
+        "src": "/media/florim/formatech/785363.webp",
+        "swatch": "/media/florim/formatech/785363.webp"
+      }
+    }
+  },
+  "applications": [
+    "floor",
+    "wall",
+    "outdoor"
+  ],
+  "thickness": [
+    6,
+    9,
+    20
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/formatech/d3-cure-01-120x240-cast-05-60x120.webp",
+      "width": 1186,
+      "height": 1600,
+      "alt": {
+        "el": "Μπάνιο με μακρύ πάγκο νιπτήρα και δύο επιτοίχιες βρύσες ανάμεσα σε καθρέφτες, σε Formatech Cast 05 60x120 cm και Cure 01 120x240 cm, Ματ",
+        "en": "A bathroom with a long washbasin counter and two wall taps between mirrored panels, in Formatech Cast 05 60x120 cm and Cure 01 120x240 cm, Matte"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/florim/formatech/h2-cure-04-120x120-forge-02-cure-01-120x240.webp",
+      "width": 1600,
+      "height": 914,
+      "alt": {
+        "el": "Ενιαία κουζίνα και καθιστικό με πράσινη νησίδα, χαμηλούς καναπέδες και τζαμαρίες προς κήπο με πισίνα, σε Formatech Forge 02 120x280 cm και Cure 04 120x120 cm, Ματ",
+        "en": "An open kitchen and living room with a green island, low sofas and glazed walls onto a garden with a pool, in Formatech Forge 02 120x280 cm and Cure 04 120x120 cm, Matte"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "6 mm MATTE (Forge)",
+      "6 mm MATTE (Cure)",
+      "9 mm MATTE",
+      "9 mm GRIP",
+      "20 mm GRIP"
+    ],
+    "source": {
+      "el": "Florim, FORMATECH - Technical Features: σελίδα 1, 6 mm (MATTE (Forge), MATTE (Cure))· σελίδα 2, 9 mm (MATTE, GRIP)· σελίδα 3, 20 mm (GRIP)",
+      "en": "Florim, FORMATECH - Technical Features: page 1, 6 mm (MATTE (Forge), MATTE (Cure)); page 2, 9 mm (MATTE, GRIP); page 3, 20 mm (GRIP)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+          "en": "Lenght and with: deviation of the average size for each tile from the work size"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+          "en": "Thickness: deviation of the average thickness of each tile form the work size thickness"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+          "en": "Straightness: maximum deviation to the corresonding work sizes"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "0,20%",
+          "0,20%",
+          "0,35%",
+          "0,35%",
+          "0,35%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ποιότητα επιφάνειας",
+          "en": "Surface quality"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση, ποσοστό μάζας",
+          "en": "Water absorption, percent mass fraction"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+          "en": "Breaking strength in N (thickness < 7.5 mm)"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          },
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη σε N/mm2",
+          "en": "Bending strength in N/mm2"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε βαθιά τριβή",
+          "en": "Resistance to deep abrasion"
+        },
+        "norm": "ISO 10545-6",
+        "values": [
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          null
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "Thermal shock resistance"
+        },
+        "norm": "ISO 10545-9",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Resistance to staining"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 5",
+            "en": "Class 5"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to low concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "LA",
+          "LA",
+          "LA",
+          "LA",
+          "LA"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to high concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "HA",
+          "HA",
+          "HA",
+          "HA",
+          "HA"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+          "en": "Resistance to household chemicals and swimming pool salts"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "ISO 10545-12",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Έκλυση επικίνδυνων ουσιών",
+          "en": "Release of hazardous substances"
+        },
+        "norm": "DM 1-2-2007 Reg. CE 1935-2004",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "ANSI-A326.3",
+        "values": [
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "METODO BCRA",
+        "values": [
+          "> 0,40",
+          "> 0,40",
+          "> 0,40",
+          "> 0,40",
+          "> 0,40"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+          "en": "Shod ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX B",
+        "values": [
+          "R9 (6° < α ≤ 10°)",
+          "R10 (10° < α ≤ 19°)",
+          "R10 (10° < α ≤ 19°)",
+          "R11 (19° < α ≤ 27°)",
+          "R11 (19° < α ≤ 27°)"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, χωρίς υποδήματα",
+          "en": "Barefoot ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX A",
+        "values": [
+          "-",
+          {
+            "el": "Κλάση B (18° ≤ α < 24°)",
+            "en": "Class B (18° ≤ α < 24°)"
+          },
+          {
+            "el": "Κλάση B (18° ≤ α < 24°)",
+            "en": "Class B (18° ≤ α < 24°)"
+          },
+          {
+            "el": "Κλάση C (α > 24°)",
+            "en": "Class C (α > 24°)"
+          },
+          {
+            "el": "Κλάση C (α > 24°)",
+            "en": "Class C (α > 24°)"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα, δοκιμή εκκρεμούς",
+          "en": "Pendulum test slipperiness"
+        },
+        "norm": "BS EN 16165 ANNEX C",
+        "values": [
+          "",
+          "",
+          "-",
+          "PTV > 36 (slider 96)",
+          "PTV > 36 (slider 96)"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Formatech",
+        "en": "Formatech catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Formatech (αγγλικά)",
+        "en": "Formatech technical features (English)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}
