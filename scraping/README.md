@@ -232,7 +232,8 @@ it is printed; the record's `unknown` names the words translated); the designer;
 document, the pages read, the date; the web page); each chosen photograph fitted inside 1600 px under its own file name in
 `public/media/<brand>/<collection>/` (a product's in `public/media/<brand>/<product>/`), its «Στη φωτογραφία» rows its
 printed caption, its rights its brand file's (`cleared`, naming the statement, where the brand file states it; else
-`review`); each picture once: one that several records show, or that two collected files hold byte for byte, is written
+`review`); each picture once: one that several records show, or that two collected files hold to the pixel (their
+decoded pixels as shown and their colour profile, whatever else their metadata holds), is written
 once, in the folder those records share, else in the collection's, and every record names that file (RD-14,
 `scripts/lib/digest/share.ts`: the paths change, the pictures and their sizes do not); for a product
 family, one product record per collected product (type, description and file titles through the glossary; each labelled

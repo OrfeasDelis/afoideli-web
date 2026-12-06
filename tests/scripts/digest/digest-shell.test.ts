@@ -1,10 +1,10 @@
 // The digest's shell (scripts/digest-collected.ts): the folder it is given, and a refusal before anything is written.
-import { mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import { mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import sharp from "sharp";
 import { describe, expect, it } from "vitest";
-import { collectionFolder, digestFolder, pixelSizeOf, sidecarNames } from "../../../scripts/digest-collected.ts";
+import { collectionFolder, digestFolder, pictureDigest, pixelSizeOf, sidecarNames } from "../../../scripts/digest-collected.ts";
 
 describe("collectionFolder", () => {
   it("takes a collection folder in either slash and with a trailing one, written as the records name it", () => {
@@ -50,6 +50,35 @@ describe("pixelSizeOf", () => {
       expect(await pixelSizeOf(file)).toEqual({ width: 20, height: 40 });
       writeFileSync(file, await make(1));
       expect(await pixelSizeOf(file)).toEqual({ width: 40, height: 20 });
+    } finally {
+      rmSync(folder, { recursive: true, force: true });
+    }
+  });
+});
+
+// One file for one picture (scripts/lib/digest/share.ts): the shell tells two collected files alike by the picture each
+// holds as it is shown, not by its bytes, so that one photograph the maker saved twice under other metadata is written
+// once (WOW Design's Stripes Transition Ice white, Gloss and Matt: 108930.jpg and 108931.jpg).
+describe("pictureDigest", () => {
+  it("is one for two files that hold the same pixels under other bytes, and another for another picture or another turn", async () => {
+    const folder = mkdtempSync(join(tmpdir(), "digest-picture-"));
+    try {
+      const flat = (r: number) => sharp({ create: { width: 40, height: 20, channels: 3, background: { r, g: 120, b: 40 } } }).jpeg().toBuffer();
+      const jpeg = await flat(200);
+      // The same JPEG with a comment segment after its start marker: other bytes, the same compressed picture.
+      const comment = Buffer.from("saved again");
+      const file = (name: string, bytes: Buffer): string => {
+        writeFileSync(join(folder, name), bytes);
+        return join(folder, name);
+      };
+      const plain = file("plain.jpg", jpeg);
+      const commented = file("commented.jpg", Buffer.concat([jpeg.subarray(0, 2), Buffer.from([0xff, 0xfe, 0, comment.length + 2]), comment, jpeg.subarray(2)]));
+      const other = file("other.jpg", await flat(0));
+      const turned = file("turned.jpg", await sharp(jpeg).withMetadata({ orientation: 6 }).jpeg().toBuffer());
+      expect(readFileSync(commented).equals(readFileSync(plain))).toBe(false);
+      expect(await pictureDigest(commented)).toBe(await pictureDigest(plain));
+      expect(await pictureDigest(other)).not.toBe(await pictureDigest(plain));
+      expect(await pictureDigest(turned)).not.toBe(await pictureDigest(plain));
     } finally {
       rmSync(folder, { recursive: true, force: true });
     }

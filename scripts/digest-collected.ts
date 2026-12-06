@@ -27,7 +27,7 @@ import { MAX_SIDE, type PictureJob } from "./lib/digest/media.ts";
 import { unmeasured, withPixelSizes, type PixelSizes } from "./lib/digest/measure.ts";
 import { relativePaths } from "./lib/digest/paths.ts";
 import { DigestError, parseBrandSidecar, parseCollected, parseSiteSidecar, type Collected } from "./lib/digest/schemas.ts";
-import { pictureFolders, sharePictures, type PictureBytes } from "./lib/digest/share.ts";
+import { pictureFolders, sharePictures, type PictureDigests } from "./lib/digest/share.ts";
 
 export const ROOT = join(import.meta.dirname, "..");
 const WEBP_QUALITY = 82;
@@ -114,9 +114,26 @@ async function checkPictures(folder: string, pictures: readonly PictureJob[]): P
   }
 }
 
-/** The digest of each planned file's bytes (sha-256), by its path in the collection folder: what tells two files alike. */
-function pictureBytes(folder: string, pictures: readonly PictureJob[]): PictureBytes {
-  return Object.fromEntries(pictures.map((job) => [job.from, createHash("sha256").update(readFileSync(join(ROOT, folder, job.from))).digest("hex")]));
+/**
+ * What tells two collected files alike: the digest (sha-256) of the picture a file holds as it is shown, its decoded
+ * pixels after its EXIF orientation, with their size and channels, and its colour profile. A file's bytes would tell
+ * apart one photograph the maker saved twice under other metadata (WOW Design's Stripes Transition Ice white, Gloss and
+ * Matt: 108930.jpg and 108931.jpg, alike to the pixel but for a few bytes of XMP), which is one picture, written once.
+ */
+export async function pictureDigest(path: string): Promise<string> {
+  const { icc } = await sharp(path).metadata();
+  const { data, info } = await sharp(path).rotate().raw().toBuffer({ resolveWithObject: true });
+  return createHash("sha256")
+    .update(`${info.width}×${info.height}×${info.channels}; icc ${icc?.length ?? 0};`)
+    .update(icc ?? Buffer.alloc(0))
+    .update(data)
+    .digest("hex");
+}
+
+/** The digest of the picture each planned file holds (pictureDigest), by its path in the collection folder. */
+async function pictureDigests(folder: string, pictures: readonly PictureJob[]): Promise<PictureDigests> {
+  const files = [...new Set(pictures.map((job) => job.from))];
+  return Object.fromEntries(await Promise.all(files.map(async (file) => [file, await pictureDigest(join(ROOT, folder, file))] as const)));
 }
 
 async function writePicture(folder: string, job: PictureJob): Promise<void> {
@@ -200,7 +217,7 @@ export async function digestFolder(argument: string, sidecar = "site.json"): Pro
     documentTexts: documentTexts(folder, collected),
   });
   await checkPictures(folder, mapped.pictures);
-  const digest = sharePictures(mapped, pictureBytes(folder, mapped.pictures), `${folder}/data/collected.json`);
+  const digest = sharePictures(mapped, await pictureDigests(folder, mapped.pictures), `${folder}/data/collected.json`);
   const collection = CollectionSchema.parse(digest.collection);
   const brand = BrandSchema.parse(digest.brand);
   const products = digest.products.map((product) => ProductSchema.parse(product));

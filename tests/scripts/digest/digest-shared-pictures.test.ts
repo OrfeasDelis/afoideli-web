@@ -1,6 +1,7 @@
 // One file for one picture (scripts/lib/digest/share.ts): a photograph that two records of a collection name, or that
-// two collected files hold byte for byte, is written once, and every record names that one file. The shell gives each
-// collected file the digest of its bytes; here the tests give them by hand.
+// two collected files hold to the pixel, is written once, and every record names that one file. The shell gives each
+// collected file the digest of the picture it holds (tests/scripts/digest/digest-shell.test.ts); here the tests give
+// them by hand.
 import { describe, expect, it } from "vitest";
 import { ProductSchema } from "../../../lib/content/schemas/records.ts";
 import { digestCollection } from "../../../scripts/lib/digest/digest.ts";
@@ -81,7 +82,7 @@ describe("sharePictures", () => {
     const digest = family(collected);
     const bytes = { ...ownBytes(digest.pictures.map((job) => job.from)), "images/spout.jpg": "bytes of images/rv100.jpg" };
     expect(() => sharePictures(digest, bytes, COLLECTED_FILE)).toThrow(
-      `${COLLECTED_FILE}: collection.images: images/spout.jpg and images/rv100.jpg hold the same bytes, but collected.json records 1400×1500 and 1500×1500 px`,
+      `${COLLECTED_FILE}: collection.images: images/spout.jpg and images/rv100.jpg hold the same picture, but collected.json records 1400×1500 and 1500×1500 px`,
     );
   });
 });

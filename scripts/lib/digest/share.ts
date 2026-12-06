@@ -1,7 +1,9 @@
 // One file for one picture. The digest plans each picture under its own file's name, in the folder of the record that
-// shows it; a photograph that the collection and a product both show, or that two collected files hold byte for byte
-// (the maker's same swatch under two finishes, one room photograph under five products), would be written once for
-// each. Here the shell's digest of each collected file's bytes groups the planned pictures: a group is written once,
+// shows it; a photograph that the collection and a product both show, or that two collected files hold to the pixel
+// (the maker's same swatch under two finishes, one room photograph under five products, one photograph saved twice under
+// other metadata), would be written once for each. Here the shell's digest of the picture each collected file holds (its
+// decoded pixels as shown and its colour profile, not its bytes: scripts/digest-collected.ts's pictureDigest) groups
+// the planned pictures: a group is written once,
 // and every record names that one file. Its folder is the one folder the group's pictures share, else the collection's;
 // its name, the name of the group's picture already in that folder, else the first in path order. The records change
 // only in the paths they name, and each picture keeps the size it had, so the pages show the same pictures. Pictures
@@ -11,8 +13,8 @@ import type { PictureJob } from "./media.ts";
 import { collectionShort } from "./names.ts";
 import { refuse } from "./schemas.ts";
 
-/** The digest of a collected file's bytes, by the file's path in the collection folder, as the shell reads them. */
-export type PictureBytes = Readonly<Record<string, string>>;
+/** The digest of the picture a collected file holds, by the file's path in the collection folder, as the shell reads it. */
+export type PictureDigests = Readonly<Record<string, string>>;
 
 export interface SharedDigest extends Digest {
   /** Each path the digest no longer writes, and the path of the file that holds the same picture. */
@@ -24,11 +26,11 @@ const nameOf = (path: string): string => path.slice(path.lastIndexOf("/") + 1);
 const byPath = (a: PictureJob, b: PictureJob): number => a.to.localeCompare(b.to);
 const size = (job: PictureJob): string => `${job.sourceWidth ?? "?"}×${job.sourceHeight ?? "?"}`;
 
-/** The planned pictures grouped by their bytes, each group in path order; a file the shell gave no digest is its own. */
-function groupsOf(pictures: readonly PictureJob[], bytes: PictureBytes): readonly (readonly PictureJob[])[] {
+/** The planned pictures grouped by the picture they hold, each group in path order; a file given no digest is its own. */
+function groupsOf(pictures: readonly PictureJob[], digests: PictureDigests): readonly (readonly PictureJob[])[] {
   const groups = new Map<string, readonly PictureJob[]>();
   for (const job of pictures) {
-    const key = bytes[job.from] ?? `file:${job.from}`;
+    const key = digests[job.from] ?? `file:${job.from}`;
     groups.set(key, [...(groups.get(key) ?? []), job]);
   }
   return [...groups.values()].map((group) => [...group].sort(byPath));
@@ -39,7 +41,7 @@ function keptJob(group: readonly [PictureJob, ...PictureJob[]], folder: string, 
   const [first] = group;
   for (const job of group) {
     const differs = job.sourceWidth !== null && first.sourceWidth !== null && (job.sourceWidth !== first.sourceWidth || job.sourceHeight !== first.sourceHeight);
-    if (differs) refuse(file, "collection.images", `${first.from} and ${job.from} hold the same bytes, but collected.json records ${size(first)} and ${size(job)} px`);
+    if (differs) refuse(file, "collection.images", `${first.from} and ${job.from} hold the same picture, but collected.json records ${size(first)} and ${size(job)} px`);
   }
   if (new Set(group.map((job) => folderOf(job.to))).size === 1) return first;
   return group.find((job) => folderOf(job.to) === folder) ?? { ...first, to: `${folder}/${nameOf(first.to)}` };
@@ -54,11 +56,11 @@ function renamed<T>(value: T, moved: ReadonlyMap<string, string>): T {
 }
 
 /** The digest with each picture written once, the records naming the files kept, and the paths it no longer writes. */
-export function sharePictures(digest: Digest, bytes: PictureBytes, file: string): SharedDigest {
+export function sharePictures(digest: Digest, digests: PictureDigests, file: string): SharedDigest {
   const folder = `/media/${digest.brand.slug}/${collectionShort(digest.brand.slug, digest.collection.slug)}`;
   const kept: PictureJob[] = [];
   const moved = new Map<string, string>();
-  for (const group of groupsOf(digest.pictures, bytes)) {
+  for (const group of groupsOf(digest.pictures, digests)) {
     const [first, ...rest] = group;
     if (first === undefined) continue;
     const job = keptJob([first, ...rest], folder, file);
