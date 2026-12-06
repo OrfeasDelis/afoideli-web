@@ -3,12 +3,13 @@
 // The taxonomy, the menu, the category pages, the filters, Home's entries, the search and the sitemap say one thing:
 // real terrazzo is «Φυσικό terrazzo» / "Natural terrazzo", a sub-category of Natural materials with a page of its own
 // (Euval Matheria: «EUVAL® is a terrazzo produced with marble grits and white cement»); «Όψη terrazzo» / "Terrazzo
-// look" is a tile look, for tile collections that imitate terrazzo, and none of the tile records says it imitates
-// terrazzo, so the look holds nothing and, as an empty sub-category, shows nowhere until one is filed under it. The
-// tile look keeps its own address, so nothing redirects, and Natural materials' sub-categories have pages of their own.
+// look" is a tile look, for tile collections that imitate terrazzo: it holds the tile records filed under it, and, as an
+// empty sub-category, shows nowhere while it holds none. Which records those are is read from the records, not named
+// (WOW Design's Drops, «Inspired in the Terrazzo original from Venice», was the first, on 6 December 2026). The tile
+// look keeps its own address, so nothing redirects, and Natural materials' sub-categories have pages of their own.
 // Read from the catalogue as it stands, in both languages.
 import "@testing-library/jest-dom/vitest";
-import { readFileSync } from "node:fs";
+import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { cleanup } from "@testing-library/react";
 import type { ReactElement } from "react";
@@ -64,6 +65,19 @@ async function renderRoute(page: Promise<unknown>, locale: "el" | "en"): Promise
 
 const hrefs = (container: HTMLElement, selector = "a"): readonly string[] => [...container.querySelectorAll(selector)].map((link) => link.getAttribute("href") ?? "");
 
+/** The tile collection records filed under a look, read from content/ as the records say it: slug and name. */
+function tilesFiledUnder(look: string): readonly { readonly slug: string; readonly name: string }[] {
+  const dir = join(process.cwd(), "content", "collections");
+  return readdirSync(dir)
+    .filter((file) => file.endsWith(".json"))
+    .map((file) => JSON.parse(readFileSync(join(dir, file), "utf8")) as { slug?: string; name?: string; category?: string; sub?: string | null })
+    .filter((record) => record.category === "tiles" && record.sub === look && typeof record.slug === "string" && typeof record.name === "string")
+    .map((record) => ({ slug: record.slug as string, name: record.name as string }));
+}
+
+/** The pages of the tile collections the records file under the terrazzo look, in a language. */
+const terrazzoTiles = (locale: "el" | "en"): readonly string[] => tilesFiledUnder("terrazzo").map(({ slug }) => `${prefix(locale)}/collections/${slug}`);
+
 describe("which collections are which, read from the records", () => {
   it("files Euval Matheria, real terrazzo of marble grits and white cement, under Natural materials' terrazzo", async () => {
     for (const locale of LOCALES) {
@@ -72,8 +86,10 @@ describe("which collections are which, read from the records", () => {
     }
   });
 
-  it("files no tile collection under the look «Όψη terrazzo»: none of the tile records says it imitates terrazzo", async () => {
-    expect(await categoryCollections("tiles", "el", "terrazzo")).toEqual([]);
+  it("files under the look «Όψη terrazzo» the tile collections whose records say they imitate terrazzo, and never Matheria", async () => {
+    const filed = (await categoryCollections("tiles", "el", "terrazzo")).map(({ view }) => view.slug);
+    expect([...filed].sort()).toEqual(tilesFiledUnder("terrazzo").map(({ slug }) => slug).sort());
+    expect(filed).not.toContain("euval-matheria");
     const tiles = (await listCollections("el", { category: "tiles" })).items.map((card) => card.slug);
     expect(tiles.length).toBeGreaterThan(0);
     expect(tiles).not.toContain("euval-matheria");
@@ -81,14 +97,17 @@ describe("which collections are which, read from the records", () => {
 });
 
 describe("the menu", () => {
-  it("names terrazzo under Natural materials, and the tile look nowhere while it holds nothing", async () => {
+  it("names terrazzo under Natural materials, and the tile look only while it holds something", async () => {
     for (const locale of LOCALES) {
       const shown = await subShown(locale);
       const groups = productsPanelColumns(locale, shown).flat();
       const naturals = groups.find((group) => group.id === "natural-materials");
       expect(naturals?.links).toEqual([{ href: `${prefix(locale)}/categories/natural-materials/natural-terrazzo`, label: locale === "el" ? "Φυσικό terrazzo" : "Natural terrazzo" }]);
       const terrazzoLinks = groups.flatMap((group) => [group.title, ...group.links]).filter((link) => /terrazzo/iu.test(`${link.href} ${link.label}`));
-      expect(terrazzoLinks.map((link) => link.href)).toEqual([`${prefix(locale)}/categories/natural-materials/natural-terrazzo`]);
+      // The tile look is named as the taxonomy names it, while a tile record is filed under it (read from the records).
+      const look = tilesFiledUnder("terrazzo").length > 0 ? [{ href: `${prefix(locale)}/categories/tiles/terrazzo`, label: locale === "el" ? "Όψη terrazzo" : "Terrazzo look" }] : [];
+      const expected = [...look, { href: `${prefix(locale)}/categories/natural-materials/natural-terrazzo`, label: locale === "el" ? "Φυσικό terrazzo" : "Natural terrazzo" }];
+      expect(terrazzoLinks.map(({ href, label }) => ({ href, label })).sort((a, b) => a.href.localeCompare(b.href))).toEqual(expected.sort((a, b) => a.href.localeCompare(b.href)));
     }
   });
 });
@@ -119,11 +138,22 @@ describe("the category pages", () => {
     }
   });
 
-  it("answer Not found for a natural material that holds nothing (Επιφάνειες, which no record is filed under) and for the empty tile look", async () => {
+  it("answer Not found for a natural material that holds nothing (Επιφάνειες, which no record is filed under), and serve the tile look only while it holds something", async () => {
     await expect(NaturalMaterialsSubPage(params("el", "surfaces"))).rejects.toThrow("NEXT_HTTP_ERROR_FALLBACK;404");
     await expect(NaturalMaterialsSubPage(params("en", "terrazzo"))).rejects.toThrow("NEXT_HTTP_ERROR_FALLBACK;404");
-    await expect(TileSubPage(params("el", "terrazzo"))).rejects.toThrow("NEXT_HTTP_ERROR_FALLBACK;404");
     expect(await generateMetadata(params("el", "surfaces"))).toEqual({});
+    // The tile look's page lists the tile collections the records file under it, never Matheria; empty, it is Not found.
+    if (tilesFiledUnder("terrazzo").length === 0) {
+      await expect(TileSubPage(params("el", "terrazzo"))).rejects.toThrow("NEXT_HTTP_ERROR_FALLBACK;404");
+      return;
+    }
+    for (const locale of LOCALES) {
+      const page = await renderRoute(TileSubPage(params(locale, "terrazzo")), locale);
+      const listed = hrefs(page, "article a");
+      expect(listed).toEqual(expect.arrayContaining([...terrazzoTiles(locale)]));
+      expect(listed).not.toContain(`${prefix(locale)}/collections/euval-matheria`);
+      cleanup();
+    }
   });
 
   it("lead Matheria's page back through Natural materials and its terrazzo", () => {
@@ -166,31 +196,42 @@ describe("the search", () => {
       .map((entry) => entry.href);
 
   it("finds Matheria, under Natural materials, by terrazzo and by the menu's words for it", async () => {
-    expect(await found("el", "terrazzo")).toEqual(["/collections/euval-matheria"]);
+    // «terrazzo» also finds the tile collections the records file under the tile look, and no other collection.
+    const sorted = (list: readonly string[]): readonly string[] => [...list].sort();
+    expect(sorted(await found("el", "terrazzo"))).toEqual(sorted(["/collections/euval-matheria", ...terrazzoTiles("el")]));
     expect(await found("el", "φυσικο terrazzo")).toEqual(["/collections/euval-matheria"]);
     expect(await found("el", "Φυσικά υλικά")).toEqual(["/collections/euval-matheria"]);
-    expect(await found("en", "terrazzo")).toEqual(["/en/collections/euval-matheria"]);
+    expect(sorted(await found("en", "terrazzo"))).toEqual(sorted(["/en/collections/euval-matheria", ...terrazzoTiles("en")]));
     expect(await found("en", "natural terrazzo")).toEqual(["/en/collections/euval-matheria"]);
   });
 
-  it("finds no collection by the tile look's words while no tile collection is filed under it", async () => {
-    expect(await found("el", "όψη terrazzo")).toEqual([]);
-    expect(await found("en", "terrazzo look")).toEqual([]);
+  it("finds by the tile look's words the tile collections filed under it, and never Matheria", async () => {
+    expect([...(await found("el", "όψη terrazzo"))].sort()).toEqual([...terrazzoTiles("el")].sort());
+    expect([...(await found("en", "terrazzo look"))].sort()).toEqual([...terrazzoTiles("en")].sort());
   });
 
   it("finds a tile collection by its look, as the menu files it", async () => {
-    expect(await found("el", "όψη πέτρας")).toContain("/collections/kronos-pierre-vive");
-    expect(await found("en", "stone look")).toContain("/en/collections/kronos-pierre-vive");
+    // The stone look's collections are read from the records. The search shows twelve matches at most, in the index's
+    // order, and in English «stone» also matches «stoneware» (a limitation of the search, listed for the developer),
+    // so the look's words show some of them, and each is found by the look's words with its name.
+    const stone = tilesFiledUnder("stone");
+    expect(stone.length).toBeGreaterThan(0);
+    for (const locale of LOCALES) {
+      const look = locale === "el" ? "όψη πέτρας" : "stone look";
+      const pages = stone.map(({ slug }) => `${prefix(locale)}/collections/${slug}`);
+      expect((await found(locale, look)).filter((href) => pages.includes(href)).length).toBeGreaterThan(0);
+      for (const { slug, name } of stone) expect(await found(locale, `${look} ${name}`)).toContain(`${prefix(locale)}/collections/${slug}`);
+    }
   });
 });
 
 describe("the sitemap and the addresses", () => {
-  it("counts «Φυσικό terrazzo»'s page among the pages served, and no page of the empty tile look or surfaces", async () => {
+  it("counts «Φυσικό terrazzo»'s page among the pages served, the tile look's only while it holds something, and no page of surfaces", async () => {
     const paths = await servedPagePaths();
     expect(paths).toContain("/categories/natural-materials");
     expect(paths).toContain("/categories/natural-materials/natural-terrazzo");
     expect(paths).not.toContain("/categories/natural-materials/surfaces");
-    expect(paths).not.toContain("/categories/tiles/terrazzo");
+    expect(paths.includes("/categories/tiles/terrazzo")).toBe(tilesFiledUnder("terrazzo").length > 0);
   });
 
   it("redirects nothing: the tile look keeps its address for tiles that imitate terrazzo", () => {
