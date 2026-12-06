@@ -1,0 +1,338 @@
+{
+  "id": "wow-design-raster",
+  "slug": "wow-design-raster",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, RASTER, catalogue (PDF)",
+      "file": "scraping/WOW/RASTER/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/07/CATALOGO-RASTER.pdf",
+      "page": "PDF pages 2, 4, 10, 12, 19, 23, 24",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, RASTER PACKING, packing list (PDF)",
+      "file": "scraping/WOW/RASTER/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/RASTER_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/raster/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No designer is named: the catalogue's back cover prints «Designed by» over the WOW mark (PDF page 25); no year of design is printed (the catalogue is ©2026 WOW Tiles, S.L.).",
+    "No price, stock or delivery data is shown.",
+    "The page prints no thickness: the 8,5 mm of every piece is the catalogue's (PDF page 23, Dimensional Features; PDF page 24, the four technical drawings under «RASTER»).",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes and colours page (PDF page 4) prints every piece, colour and size the cards print, and no other, and prints no finish: the «MATT» of every card is the page's.",
+    "The page's Grid M Off White card (131395) shows the Grid M Chalk card's photograph (131358.jpg, an even surface, where the other Off White cards and the catalogue's Grid M Off White, PDF page 4, show a clouded one): the Grid M product's Off White finish shows that photograph, described as Grid M Chalk, until a photograph of its own is collected.",
+    "The uses table prints «Anti-Slip (DCOF) >0.67 DCOF», a higher figure than the catalogue's «DCOF >0,42» (PDF page 23): the record shows the catalogue's row as printed and not the page's figure.",
+    "The uses table also marks «Showers & Steam S.», for which the site has no use.",
+    "The photographs print no captions on the page; the hero's kitchen is printed in the catalogue (PDF page 12) with the caption «Grid S Chalk & Deep Blue / Grid M Chalk & Deep Blue» and the card's patio (PDF page 10) with «Grid S Clay 50% / Lines M Clay 50%», which their alt texts follow without the shares; the wide photograph (the page's opening photograph) names no colour.",
+    "The catalogue's «RAL COLOURS» page (PDF page 22) prints an approximate RAL reference for each colour, «for guidance only»: the record does not show them.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them. The cards' reference (W20) is printed on no packing sheet: the catalogue's «09. PRICE CODE» (PDF page 24) prints it as the collection's price code, which the record does not show.",
+    "The «Installation» and «Pieces» ZIP files and the «Installation Video» are not collected.",
+    "The catalogue prints the frost-resistance row's norm «UNE-EN ISO 10545-11:1997», the crazing row's; it is shown as printed.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (WOW, Raster collection page (en) and catalogue RASTER: the summary from the catalogue's technical features (PDF page 23, «Porcelain tiles whith water absorption B Ia ≤ 0,5% for interior and exterior floors and walls») and the page's paragraph («tiny, uniform sized pixels arranged in a grid»); the intro is the page's third sentence, printed also in the catalogue's introduction (PDF page 2), as printed; the slogan («Ongoing design evolution»), «Architecture speaks of space, form, place & function.» and «Teaming up with Wow creative thinking, chromatic choice and an easy installation method, the essence of this collection is revealed.» left out.) and awaits the owner's review."
+  ],
+  "name": "Raster",
+  "brand": "wow-design",
+  "category": "tiles",
+  "sub": null,
+  "summary": {
+    "el": "Πλακάκια από πορσελανάτο με μικρά, ομοιόμορφα pixel διατεταγμένα σε κάνναβο, για εσωτερικά και εξωτερικά δάπεδα και τοίχους.",
+    "en": "Porcelain tiles of tiny, uniform sized pixels arranged in a grid, for interior and exterior floors and walls."
+  },
+  "intro": {
+    "el": "Raster είναι μια δομή δεδομένων σε μορφή πίνακα, φτιαγμένη από μικροσκοπικά pixel ίδιου μεγέθους διατεταγμένα σε κάνναβο, που χρησιμοποιείται για τη δημιουργία σύνθετων συνθέσεων.",
+    "en": "Raster is a matrix data structure, made up of a collection of tiny, uniform sized pixels arranged in a grid, used to create complex compositions."
+  },
+  "facts": [
+    {
+      "el": "8 χρώματα",
+      "en": "8 colours"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Πορσελανάτο",
+        "en": "Porcelain body"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "chalk",
+      "name": "Chalk",
+      "swatch": "/media/wow-design/raster/131376.webp",
+      "status": "documented"
+    },
+    {
+      "id": "ash",
+      "name": "Ash",
+      "swatch": "/media/wow-design/raster/131377.webp",
+      "status": "documented"
+    },
+    {
+      "id": "mud",
+      "name": "Mud",
+      "swatch": "/media/wow-design/raster/131378.webp",
+      "status": "documented"
+    },
+    {
+      "id": "moss",
+      "name": "Moss",
+      "swatch": "/media/wow-design/raster/131379.webp",
+      "status": "documented"
+    },
+    {
+      "id": "deep-blue",
+      "name": "Deep Blue",
+      "swatch": "/media/wow-design/raster/131380.webp",
+      "status": "documented"
+    },
+    {
+      "id": "basalt",
+      "name": "Basalt",
+      "swatch": "/media/wow-design/raster/131381.webp",
+      "status": "documented"
+    },
+    {
+      "id": "clay",
+      "name": "Clay",
+      "swatch": "/media/wow-design/raster/131400.webp",
+      "status": "documented"
+    },
+    {
+      "id": "off-white",
+      "name": "Off White",
+      "swatch": "/media/wow-design/raster/off-white-lines-s.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [],
+  "formats": {},
+  "formatLegend": [],
+  "material": {},
+  "applications": [
+    "wall",
+    "outdoor",
+    "floor",
+    "pool"
+  ],
+  "thickness": [],
+  "formatGroups": [
+    "small"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/raster/amb18-grid-s-clay-lines-m-clay-1.webp",
+      "width": 960,
+      "height": 960,
+      "alt": {
+        "el": "Αυλή με μικρή πισίνα· το δάπεδο, το περίζωμα της πισίνας και τα σκαλοπάτια με πλακάκια Raster Grid S και Lines M Clay",
+        "en": "A patio with a small pool, its floor, the pool's surround and the steps in Raster Grid S and Lines M Clay tiles"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "hero": {
+      "src": "/media/wow-design/raster/amb02-grid-s-chalk-deep-blue-grid-m-chalk-deep-blue-1.webp",
+      "width": 960,
+      "height": 960,
+      "alt": {
+        "el": "Κουζίνα με πλακάκια Raster Grid S και Grid M σε Chalk και Deep Blue στο δάπεδο, σε ένα υπερυψωμένο πλατύσκαλο, στους τοίχους και στη νησίδα",
+        "en": "A kitchen with Raster Grid S and Grid M tiles in Chalk and Deep Blue on the floor, a raised platform, the walls and the island"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "wide": {
+      "src": "/media/wow-design/raster/rasterok-scaled.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "Πάνελ με πλακάκια Raster σε διάφορα χρώματα και μοτίβα, πάνω σε ξύλινη βάση",
+        "en": "Panels of Raster tiles in several colours and patterns, standing on a wooden plinth"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "technical": {
+    "columns": [
+      "RASTER"
+    ],
+    "source": {
+      "el": "WOW, κατάλογος RASTER, σελίδα PDF 23 (σελίδα 42 του καταλόγου)",
+      "en": "WOW, catalogue RASTER, PDF page 23 (catalogue page 42)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Χαρακτηριστικά διαστάσεων",
+          "en": "Dimensional Features"
+        },
+        "norm": "UNE-EN ISO 10545-2:2019",
+        "values": [
+          "148 mm +/- 0,6% x 148 mm +/- 0,6% x 8,5 mm+/- 5 %"
+        ]
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση",
+          "en": "Water absorption"
+        },
+        "norm": "UNE-EN ISO 10545-3:2018",
+        "values": [
+          "Eb ≤ 0,5%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη",
+          "en": "Modulus of rupture"
+        },
+        "norm": "UNE-EN ISO 10545-4:2019",
+        "values": [
+          {
+            "el": "Ελάχιστο 35 N/mm2· ατομικό ελάχιστο 32 N/mm2",
+            "en": "Minimum 35 N/mm2; Individual Minimum 32 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε τριβή",
+          "en": "Abrasive resistance"
+        },
+        "norm": "UNE-EN ISO 10545-7:1999",
+        "values": [
+          {
+            "el": "PEI 4 : Chalk & Off White· PEI 3: Clay, Ash & Mud· PEI 2: Moss, Deep Blue & Basalt",
+            "en": "PEI 4 : Chalk & Off White; PEI 3: Clay, Ash & Mud; PEI 2: Moss, Deep Blue & Basalt"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη ρηγμάτωση του υαλώματος",
+          "en": "Crazing resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης",
+          "en": "Household products resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "values": [
+          "GA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά",
+          "en": "Chemical resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "values": [
+          "GHA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Stain resistance"
+        },
+        "norm": "UNE-EN ISO 10545-14:2015",
+        "values": [
+          "5"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "Non-slip value"
+        },
+        "norm": "UNE-EN 16165:2022; ANSI A137.1:2012",
+        "values": [
+          {
+            "el": "R10 / CLASS 2· DCOF >0,42",
+            "en": "R10 / CLASS 2; DCOF >0,42"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Διαφοροποίηση απόχρωσης",
+          "en": "Tone variation"
+        },
+        "norm": "-",
+        "values": [
+          "V2"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Raster",
+        "en": "Raster catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Συσκευασία Raster",
+        "en": "Raster packing"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

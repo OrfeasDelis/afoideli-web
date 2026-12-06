@@ -1,0 +1,276 @@
+{
+  "id": "wow-design-raster-lines-m",
+  "slug": "wow-design-raster-lines-m",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, RASTER, catalogue (PDF)",
+      "file": "scraping/WOW/RASTER/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/07/CATALOGO-RASTER.pdf",
+      "page": "PDF pages 2, 4, 10, 12, 19, 23, 24",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, RASTER PACKING, packing list (PDF)",
+      "file": "scraping/WOW/RASTER/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/RASTER_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/raster/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Lines M",
+  "brand": "wow-design",
+  "collection": "wow-design-raster",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "15x15 cm / 6\"x6\"",
+      "thickness": 8.5,
+      "codes": {
+        "chalk": "131370",
+        "ash": "131371",
+        "mud": "131372",
+        "moss": "131373",
+        "deep-blue": "131374",
+        "basalt": "131375",
+        "clay": "131398",
+        "off-white": "131399"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "chalk",
+      "name": "Chalk",
+      "swatch": "/media/wow-design/raster/131376.webp",
+      "status": "documented",
+      "note": {
+        "el": "131370",
+        "en": "131370"
+      },
+      "image": 0
+    },
+    {
+      "id": "ash",
+      "name": "Ash",
+      "swatch": "/media/wow-design/raster/131377.webp",
+      "status": "documented",
+      "note": {
+        "el": "131371",
+        "en": "131371"
+      },
+      "image": 1
+    },
+    {
+      "id": "mud",
+      "name": "Mud",
+      "swatch": "/media/wow-design/raster/131378.webp",
+      "status": "documented",
+      "note": {
+        "el": "131372",
+        "en": "131372"
+      },
+      "image": 2
+    },
+    {
+      "id": "moss",
+      "name": "Moss",
+      "swatch": "/media/wow-design/raster/131379.webp",
+      "status": "documented",
+      "note": {
+        "el": "131373",
+        "en": "131373"
+      },
+      "image": 3
+    },
+    {
+      "id": "deep-blue",
+      "name": "Deep Blue",
+      "swatch": "/media/wow-design/raster/131380.webp",
+      "status": "documented",
+      "note": {
+        "el": "131374",
+        "en": "131374"
+      },
+      "image": 4
+    },
+    {
+      "id": "basalt",
+      "name": "Basalt",
+      "swatch": "/media/wow-design/raster/131381.webp",
+      "status": "documented",
+      "note": {
+        "el": "131375",
+        "en": "131375"
+      },
+      "image": 5
+    },
+    {
+      "id": "clay",
+      "name": "Clay",
+      "swatch": "/media/wow-design/raster/131400.webp",
+      "status": "documented",
+      "note": {
+        "el": "131398",
+        "en": "131398"
+      },
+      "image": 6
+    },
+    {
+      "id": "off-white",
+      "name": "Off White",
+      "swatch": "/media/wow-design/raster/off-white-lines-s.webp",
+      "status": "documented",
+      "note": {
+        "el": "131399",
+        "en": "131399"
+      },
+      "image": 7
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "15x15 cm / 6\"x6\""
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ",
+        "en": "Matt"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/wow-design/wow-design-raster-lines-m/131370.webp",
+      "width": 1181,
+      "height": 1181,
+      "alt": {
+        "el": "Lines M Chalk, διακοσμητικό",
+        "en": "Lines M Chalk, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-raster-lines-m/131371.webp",
+      "width": 1181,
+      "height": 1181,
+      "alt": {
+        "el": "Lines M Ash, διακοσμητικό",
+        "en": "Lines M Ash, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-raster-lines-m/131372.webp",
+      "width": 1181,
+      "height": 1181,
+      "alt": {
+        "el": "Lines M Mud, διακοσμητικό",
+        "en": "Lines M Mud, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-raster-lines-m/131373.webp",
+      "width": 1181,
+      "height": 1181,
+      "alt": {
+        "el": "Lines M Moss, διακοσμητικό",
+        "en": "Lines M Moss, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-raster-lines-m/131374.webp",
+      "width": 1181,
+      "height": 1181,
+      "alt": {
+        "el": "Lines M Deep Blue, διακοσμητικό",
+        "en": "Lines M Deep Blue, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-raster-lines-m/131375.webp",
+      "width": 1181,
+      "height": 1181,
+      "alt": {
+        "el": "Lines M Basalt, διακοσμητικό",
+        "en": "Lines M Basalt, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-raster-lines-m/131398.webp",
+      "width": 1181,
+      "height": 1181,
+      "alt": {
+        "el": "Lines M Clay, διακοσμητικό",
+        "en": "Lines M Clay, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-raster-lines-m/131399.webp",
+      "width": 1181,
+      "height": 1181,
+      "alt": {
+        "el": "Lines M Off White, διακοσμητικό",
+        "en": "Lines M Off White, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/wow-design-raster-lines-m/131370.webp",
+      "width": 1181,
+      "height": 1181,
+      "alt": {
+        "el": "Lines M Chalk, διακοσμητικό",
+        "en": "Lines M Chalk, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "imageMode": "isolated"
+}
