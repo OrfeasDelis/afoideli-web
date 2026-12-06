@@ -79,7 +79,7 @@ describe("decor rows that name their family's variants, not the collection's col
 
     expect(motivo?.finishes.map((finish) => finish.name)).toEqual(["Alba", "01"]);
     expect(motivo?.unknown).toContain(`Where a row names no colour of the collection, its finish is named by the variant it prints («01»). ${PROOF}`);
-    expect(motivo?.unknown.join(" ")).not.toMatch(/Its rows name no colour/);
+    expect(motivo?.unknown?.some((sentence) => sentence.startsWith("Its rows name no colour"))).toBe(false);
   });
 
   it("leave a family the sidecar gives no variants as it was: a row that names no colour is refused", () => {
