@@ -27,6 +27,10 @@
     {
       "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
       "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    },
+    {
+      "el": "Εξωτερικοί χώροι: τα πλακίδια 20 mm, όπως τα παρουσιάζει ο κατάλογος (σελίδα PDF 89).",
+      "en": "Outdoors: the 20 mm tiles, as the catalogue prints them (PDF page 89)."
     }
   ],
   "keyFacts": [
@@ -367,7 +371,8 @@
     "Every size row prints the edge ['Rectified (single caliber)*']; production types by thickness: {'Fine porcelain stoneware': ['6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '9 mm', '9 mm', '9 mm', '9 mm', '20 mm']}.",
     "Batch f, 2026-12-06: setting photographs seen at 300 px; only the cover and its detail (D2) are landscape, and Florim lists the withheld Hive in both: the head is the cover, its alt naming the 120x280 cm slab only; card C1 (portrait), whose list names Plimawhite/01 alone.",
     "Uses from per/PLIMATECH/readings.json (pdf.pdf PDF page 89), verified against the page's text by build_florim.py. The technical sheet's second page (two columns) was looked at rendered (95 dpi): every cell as tech_sheet.py reads it.",
-    "Inch check (/home/claude/florim-b-scripts/inchcheck.py): 776709 only; withheld by the orchestrator's rule of 6 December 22:40 as amended at 21:50, since the catalogue prints another cm size."
+    "Inch check (/home/claude/florim-b-scripts/inchcheck.py): 776709 only; withheld by the orchestrator's rule of 6 December 22:40 as amended at 21:50, since the catalogue prints another cm size.",
+    "Outdoors (review 1, M1): the record's outdoor use is read from the catalogue's «PLIMATECH OUTDOOR» page (pdf.pdf, PDF page 89), which prints the 2 cm slab («Compact monolithic slab 2 cm thick»), the record's 20 mm tiles: stated as a fact beside the uses, as round 24's Vestige, the uses kept. The page's «between interior and exterior spaces» speaks of the 03 variant's design contexts and names no thickness."
   ],
   "withheld": [
     {

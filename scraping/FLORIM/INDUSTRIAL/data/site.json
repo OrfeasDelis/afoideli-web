@@ -27,6 +27,10 @@
     {
       "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
       "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    },
+    {
+      "el": "Εξωτερικοί χώροι: τα πλακίδια 20 mm, όπως τα παρουσιάζει ο κατάλογος (σελίδα PDF 63).",
+      "en": "Outdoors: the 20 mm tiles, as the catalogue prints them (PDF page 63)."
     }
   ],
   "keyFacts": [
@@ -550,6 +554,7 @@
     "Withheld: the 60x60 cm 9 mm Grip - R11 row's six codes (784938 to 784943), for which every colour's code table in the catalogue prints «-»; the catalogue's «-» marks a combination it does not offer (its 120x120 cm Matte Soft cells print «-» too, and the page prints no such tile). The row is dropped; Grip - R11 stays, on the 30x60 cm row.",
     "Cross-check: Decoro A and B agree code for code with the catalogue (PDF page 59; the page's colour «Mix» is no colour of the catalogue's, which prints the pairs). The Puzzle decor's suffixed codes are kept as printed (RECIPE 3.16).",
     "Technical: the skeleton's blank for the 20 mm GRIP deep abrasion cell is removed: that page prints the row («140 N/mm3»), which leaveOut keeps out, so the cell stays unknown (null), as SensiTerre's.",
-    "Uses: «outdoor» from per/INDUSTRIAL/readings.json (PDF page 63, «Direct installation on grass»), verified by build_florim.py. Look: concrete («The transversal texture of cement», «The cementitious material in its pure and rigorous form»)."
+    "Uses: «outdoor» from per/INDUSTRIAL/readings.json (PDF page 63, «Direct installation on grass»), verified by build_florim.py. Look: concrete («The transversal texture of cement», «The cementitious material in its pure and rigorous form»).",
+    "Outdoors (review 1, M1): the record's outdoor use is read from the catalogue's «INDUSTRIAL OUTDOOR» page (03_2026_CATALOGO Industrial.pdf, PDF page 63), which prints the 2 cm slab («Compact monolithic slab 2 cm thick»), the record's 20 mm tiles: stated as a fact beside the uses, as round 24's Vestige, the uses kept."
   ]
 }

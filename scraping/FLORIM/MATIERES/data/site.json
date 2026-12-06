@@ -27,6 +27,10 @@
     {
       "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
       "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    },
+    {
+      "el": "Εξωτερικοί χώροι: τα πλακίδια 20 mm, όπως τα παρουσιάζει ο κατάλογος (σελίδα PDF 47).",
+      "en": "Outdoors: the 20 mm tiles, as the catalogue prints them (PDF page 47)."
     }
   ],
   "keyFacts": [
@@ -459,6 +463,7 @@
     "Batch c, 2026-12-06: setting photographs seen on per/MATIERES/contact.jpg and the choices at 900 px; card 03_0658_002_amb_sto.jpg (0.78, the nearest to the card's 4:5; Florim's list: Brun, 755722, the 60x120 cm 9 mm Matte - R10 tile); hero 14_0658_019_amb_sld.jpg, the page's cover (Gris, 756125, the 120x120 cm 6 mm Matte - R9 tile). Every setting photograph is 1440 px wide and 1.5 or narrower: no band.",
     "Look: none; neither the page nor the catalogue names a material the surface imitates («surfaces born from the working of the material»).",
     "Cross-check 123/124, then read row by row on the code tables (PDF pages 41 to 50; the 20 mm on page 48): every code stands in its colour's row, its size's column and its surface's line; 782391, the Sable Matte Naturale L-shaped element, is printed on no page.",
-    "Inch sizes checked with /home/claude/florim-b-scripts/inchcheck.py: none departs from its cm size."
+    "Inch sizes checked with /home/claude/florim-b-scripts/inchcheck.py: none departs from its cm size.",
+    "Outdoors (review 1, M1): the record's outdoor use is read from the catalogue's «MATIÈRES OUTDOOR» page (Cat_Matières.pdf, PDF page 47), which prints the 2 cm slab («Compact monolithic slab 2 cm thick»), the record's 20 mm tiles: stated as a fact beside the uses, as round 24's Vestige, the uses kept. The page's «A specific format for outdoor spaces» names no thickness either."
   ]
 }

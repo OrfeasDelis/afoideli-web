@@ -31,6 +31,10 @@
     {
       "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
       "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    },
+    {
+      "el": "Εξωτερικοί χώροι: τα πλακίδια 20 mm, όπως τα παρουσιάζει ο κατάλογος (σελίδα PDF 31).",
+      "en": "Outdoors: the 20 mm tiles, as the catalogue prints them (PDF page 31)."
     }
   ],
   "keyFacts": [
@@ -558,6 +562,7 @@
     "Withheld: 767497 (Mosaic 3x3 Build Coal CE Matte), printed «749497» in the catalogue's cell (PDF page 29). Every other decor and special-piece code agrees with the catalogue's tables (9 mm on PDF page 29, 6 mm on PDF page 30).",
     "Facts: the Bold Colors' use restriction from the catalogue's PDF page 43 («Slabs decorated by innovative hand techniques intended only for covering indoor walls», «The material can also be used to cover the walls of showers»), cited through per/BUILDTECH20/readings.json. Key fact: the production types by colour group (CE fine, Bold Colors decorated), as the size rows print them.",
     "Technical: the skeleton's blank for the 20 mm GRIP deep abrasion cell is removed: that page prints the row («140 N/mm3»), which leaveOut keeps out, so the cell stays unknown (null), as SensiTerre's.",
-    "Uses: «outdoor» from per/BUILDTECH20/readings.json (PDF page 31, «Direct installation on grass»), verified by build_florim.py. Look: concrete («The brutalism of cement», «the neutrality of cement»)."
+    "Uses: «outdoor» from per/BUILDTECH20/readings.json (PDF page 31, «Direct installation on grass»), verified by build_florim.py. Look: concrete («The brutalism of cement», «the neutrality of cement»).",
+    "Outdoors (review 1, M1): the record's outdoor use is read from the catalogue's «BUILDTECH/2.0 OUTDOOR» page (Cat_Buildtech .pdf, PDF page 31), which prints the 2 cm slab («Compact monolithic slab 2 cm thick»), the record's 20 mm tiles: stated as a fact beside the uses, as round 24's Vestige, the uses kept."
   ]
 }

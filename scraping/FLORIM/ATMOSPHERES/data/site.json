@@ -27,6 +27,10 @@
     {
       "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
       "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    },
+    {
+      "el": "Εξωτερικοί χώροι: τα πλακίδια 20 mm, όπως τα παρουσιάζει ο κατάλογος (σελίδα PDF 87).",
+      "en": "Outdoors: the 20 mm tiles, as the catalogue prints them (PDF page 87)."
     }
   ],
   "keyFacts": [
@@ -454,6 +458,7 @@
     "Every size row prints the edge ['Rectified (single caliber)*']; production types by thickness: {'Fine porcelain stoneware': ['6 mm', '6 mm', '6 mm', '6 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '20 mm']}.",
     "Batch c, 2026-12-06: setting photographs seen on per/ATMOSPHERES/contact.jpg and the choices at 850 px; card 2323_19.jpg (Florim's list: Ombre 120x120 cm Matte Soft, 773415; the floor's mean tone, about 163/160/153, sits with Ombre's card, 152/144/135), hero 2323_05.jpg, the page's cover (Florim's list empty). Every setting photograph is 1.63 or narrower: no band.",
     "Cross-check 79/79, and read again row by row on the code tables (PDF pages 75 to 86): every code stands in its colour's row, size's column and surface's line. The page's two videos are left out (their ids differ by one character, BRIEF).",
-    "Inch sizes checked with /home/claude/florim-b-scripts/inchcheck.py: none departs from its cm size."
+    "Inch sizes checked with /home/claude/florim-b-scripts/inchcheck.py: none departs from its cm size.",
+    "Outdoors (review 1, M1): the record's outdoor use is read from the catalogue's «ATMOSPHÈRES OUTDOOR» page (Cat_Atmosphères.pdf, PDF page 87), which prints the 2 cm slab («Compact monolithic slab 2 cm thick»), the record's 20 mm tiles: stated as a fact beside the uses, as round 24's Vestige, the uses kept."
   ]
 }

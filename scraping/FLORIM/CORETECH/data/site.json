@@ -27,6 +27,10 @@
     {
       "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
       "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    },
+    {
+      "el": "Εξωτερικοί χώροι: τα πλακίδια 20 mm, όπως τα παρουσιάζει ο κατάλογος (σελίδα PDF 55).",
+      "en": "Outdoors: the 20 mm tiles, as the catalogue prints them (PDF page 55)."
     }
   ],
   "keyFacts": [
@@ -465,6 +469,7 @@
     "formatGroups proposed from the printed sizes: «slab» where both sides are 120 cm or more (Florim's Glam Luxe and SensiTerre), «small» to 20 cm, «brick» for strips to 60 cm at least 2.5 times as long as wide, «tile» otherwise.",
     "Every size row prints the edge ['Rectified (single caliber)*']; production types by thickness: {'Fine porcelain stoneware': ['6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '20 mm']}.",
     "Batch f, 2026-12-06: setting photographs seen at 300 px; head = the page's cover, card ARC-Coretech-53-E3 (landscape) rather than the skeleton's portrait ARC-Coretech-29. The head's alt names both tiles Florim lists without placing them, since the photograph does not show which floor is which.",
-    "Uses from per/CORETECH/readings.json (Cat_Coretech.pdf PDF pages 42 and 55), verified against the pages' text by build_florim.py; «kitchen island» mapped to the site's worktop. The technical sheet's three pages were looked at rendered (95 dpi): every cell as tech_sheet.py reads it."
+    "Uses from per/CORETECH/readings.json (Cat_Coretech.pdf PDF pages 42 and 55), verified against the pages' text by build_florim.py; «kitchen island» mapped to the site's worktop. The technical sheet's three pages were looked at rendered (95 dpi): every cell as tech_sheet.py reads it.",
+    "Outdoors (review 1, M1): the record's outdoor use is read from the catalogue's «CORETECH OUTDOOR» page (Cat_Coretech.pdf, PDF page 55), which prints the 2 cm slab («Compact monolithic slab 2 cm thick»), the record's 20 mm tiles: stated as a fact beside the uses, as round 24's Vestige, the uses kept. The page's «indoors and outdoors, on both urban floors and walls» speaks of Piasentina stone itself, not of the tiles."
   ]
 }

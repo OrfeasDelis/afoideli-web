@@ -27,6 +27,10 @@
     {
       "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
       "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    },
+    {
+      "el": "Εξωτερικοί χώροι: τα πλακίδια 20 mm, όπως τα παρουσιάζει ο κατάλογος (σελίδα PDF 63).",
+      "en": "Outdoors: the 20 mm tiles, as the catalogue prints them (PDF page 63)."
     }
   ],
   "keyFacts": [
@@ -479,6 +483,7 @@
     "Withheld: 779357, the Squares in Soap Stone, «Matte» on the page and «MATTE SOFT» in the catalogue (PDF page 60). Cross-check otherwise: the six Herringbone codes are printed under «HERRINGBONE» with no size in the table, their size in the drawings.",
     "Technical: the skeleton's blank for the 20 mm GRIP deep abrasion cell is removed: that page prints the row («140 N/mm3»), which leaveOut keeps out, so the cell stays unknown (null), as SensiTerre's.",
     "Uses: «outdoor» from per/BIOTECH/readings.json (PDF page 63, «Direct installation on grass»), verified by build_florim.py. Look: stone («industrial stones», «Material surfaces inspired by stone»).",
-    "Batch a, follow-up: a code-by-code surface check against the catalogue's table rows (each code's row read for its surface word, then the rendered page) found two more trims the catalogue prints in another surface than the page, on PDF page 61: the Soap Stone skirting 779583 (page «Matte - Naturale», catalogue «MATTE SOFT») and the Stonewood step 779036 (page «Matte Soft», catalogue «MATTE»); both withheld. The page's own article names agree with its surfaces («SOAP STONE MAT BS», «STONEWOOD SOFT GR»); the catalogue prints one surface per colour for both pieces."
+    "Batch a, follow-up: a code-by-code surface check against the catalogue's table rows (each code's row read for its surface word, then the rendered page) found two more trims the catalogue prints in another surface than the page, on PDF page 61: the Soap Stone skirting 779583 (page «Matte - Naturale», catalogue «MATTE SOFT») and the Stonewood step 779036 (page «Matte Soft», catalogue «MATTE»); both withheld. The page's own article names agree with its surfaces («SOAP STONE MAT BS», «STONEWOOD SOFT GR»); the catalogue prints one surface per colour for both pieces.",
+    "Outdoors (review 1, M1): the record's outdoor use is read from the catalogue's «BIOTECH OUTDOOR» page (Cat_Biotech (1).pdf, PDF page 63), which prints the 2 cm slab («Compact monolithic slab 2 cm thick»), the record's 20 mm tiles: stated as a fact beside the uses, as round 24's Vestige, the uses kept."
   ]
 }

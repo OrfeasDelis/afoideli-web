@@ -27,6 +27,10 @@
     {
       "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
       "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    },
+    {
+      "el": "Εξωτερικοί χώροι: τα πλακίδια 20 mm, όπως τα παρουσιάζει ο κατάλογος (σελίδα PDF 75).",
+      "en": "Outdoors: the 20 mm tiles, as the catalogue prints them (PDF page 75)."
     }
   ],
   "keyFacts": [
@@ -576,6 +580,7 @@
     "Cross-check 179/207, then read row by row on the code tables (PDF pages 65 to 76): every code stands in its colour's row, size's column and surface's line but Rustic edge 60x60 Stone Jura 781621 (withheld); the 24 «not printed» are Nut Travertine's, a colour the catalogue does not print; the four «differ» are the Honeycomb's, whose size the table prints in no text.",
     "Rustic edge 80x80's only photograph, 781618_20.jpg, matches Stone Montpellier's colour card (mean about 231/224/204 against 233/223/204).",
     "Technical headings «9 mm MATTE LEATHER» and «9 mm CANNETÉ»: the sheet's words, which its narrow cells wrap; the columns take the rows the tool read under «MATTE LEATHE R» and «CANNE TÉ».",
-    "Inch sizes checked with /home/claude/florim-b-scripts/inchcheck.py: none departs from its cm size."
+    "Inch sizes checked with /home/claude/florim-b-scripts/inchcheck.py: none departs from its cm size.",
+    "Outdoors (review 1, M1): the record's outdoor use is read from the catalogue's «AUTHENTIC LUXE OUTDOOR» page (Cat_Authentic Luxe.pdf, PDF page 75), which prints the 2 cm slab («Compact monolithic slab 2 cm thick»), the record's 20 mm tiles: stated as a fact beside the uses, as round 24's Vestige, the uses kept."
   ]
 }

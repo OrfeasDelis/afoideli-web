@@ -27,6 +27,10 @@
     {
       "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
       "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    },
+    {
+      "el": "Εξωτερικοί χώροι: τα πλακίδια 20 mm, όπως τα παρουσιάζει ο κατάλογος (σελίδα PDF 23).",
+      "en": "Outdoors: the 20 mm tiles, as the catalogue prints them (PDF page 23)."
     }
   ],
   "keyFacts": [
@@ -405,6 +409,7 @@
     "Every size row prints the edge ['Rectified (single caliber)*']; production types by thickness: {'Glazed porcelain stoneware': ['9 mm', '9 mm', '9 mm', '9 mm', '9 mm'], 'Fine porcelain stoneware': ['20 mm']}.",
     "Pilot, 2026-12-06: setting photographs seen on per/ARTIFACT/contact.jpg and each choice at 1100 px; card 003_amb.jpg (bathroom: Florim's list names Used_Grey 60x120 cm and the Used_Grey staggered strip module), hero 001_amb.jpg (the page's cover: Aged_White 80x80 cm), wide artifact.vintage.taupe.60x120.jpg, the only setting photograph wide enough for the tile page's band (3189×1788; the band takes one at least 1.75 times as wide as tall), its alt text naming the collection only, since its file name (vintage taupe 60x120) and Florim's list (Used_Grey 30x60, 760629) disagree. The first wide choice, 004_amb.jpg (1.57), was not drawn as a band: the page set it beside the card.",
     "Copy: the summary's «porcelain stoneware» rather than «glazed», since the 20 mm tile is «Fine porcelain stoneware», classed BIa UGL on its sheet; the key fact names both production types by thickness. «Fine porcelain stoneware» reads «λεπτόκοκκο γρες πορσελανάτο» here, where Glam Luxe's glossary has «Λεπτό πορσελανάτο»: one of the two to be made the other by the integrator.",
-    "Uses: «outdoor» from per/ARTIFACT/readings.json (Cat_Artifact.pdf PDF page 23, «Direct installation on grass»), verified against the page's text by build_florim.py."
+    "Uses: «outdoor» from per/ARTIFACT/readings.json (Cat_Artifact.pdf PDF page 23, «Direct installation on grass»), verified against the page's text by build_florim.py.",
+    "Outdoors (review 1, M1): the record's outdoor use is read from the catalogue's «ARTIFACT OUTDOOR» page (Cat_Artifact.pdf, PDF page 23), which prints the 2 cm slab («Compact monolithic slab 2 cm thick»), the record's 20 mm tiles: stated as a fact beside the uses, as round 24's Vestige, the uses kept. The page's «various thicknesses and finishes for interior and exterior anti-slip surfaces» names no thickness."
   ]
 }

@@ -27,6 +27,10 @@
     {
       "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
       "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    },
+    {
+      "el": "Εξωτερικοί χώροι: τα πλακίδια 20 mm, όπως τα παρουσιάζει ο κατάλογος (σελίδα PDF 49).",
+      "en": "Outdoors: the 20 mm tiles, as the catalogue prints them (PDF page 49)."
     }
   ],
   "keyFacts": [
@@ -349,6 +353,7 @@
     "formatGroups proposed from the printed sizes: «slab» where both sides are 120 cm or more (Florim's Glam Luxe and SensiTerre), «small» to 20 cm, «brick» for strips to 60 cm at least 2.5 times as long as wide, «tile» otherwise.",
     "Every size row prints the edge ['Rectified (single caliber)*']; production types by thickness: {'Glazed porcelain stoneware': ['9 mm', '9 mm', '9 mm', '9 mm'], 'Fine porcelain stoneware': ['20 mm']}.",
     "Batch f, 2026-12-06: setting photographs seen at 400 px; head = the page's cover, card 2085_006.jpg (landscape) rather than the skeleton's 2085_002.jpg.",
-    "Uses from per/NATURAL-STONE/readings.json (cat_natural_stone.pdf PDF page 49, cited by «Direct installation over gravel», the line the tool's text layer keeps whole), verified by build_florim.py. The Italian flatness label merged by a fix, as ARTIFACT's; the per-colour abrasion cell given its Greek in the glossary, as ARTIFACT's."
+    "Uses from per/NATURAL-STONE/readings.json (cat_natural_stone.pdf PDF page 49, cited by «Direct installation over gravel», the line the tool's text layer keeps whole), verified by build_florim.py. The Italian flatness label merged by a fix, as ARTIFACT's; the per-colour abrasion cell given its Greek in the glossary, as ARTIFACT's.",
+    "Outdoors (review 1, M1): the record's outdoor use is read from the catalogue's outdoor page (cat_natural_stone.pdf, PDF page 49), which prints the 2 cm slab («Compact monolithic slab 2 cm thick»), the record's 20 mm tiles: stated as a fact beside the uses, as round 24's Vestige, the uses kept."
   ]
 }

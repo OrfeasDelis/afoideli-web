@@ -27,6 +27,10 @@
     {
       "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
       "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    },
+    {
+      "el": "Εξωτερικοί χώροι: τα πλακίδια 20 mm, όπως τα παρουσιάζει ο κατάλογος (σελίδα PDF 49).",
+      "en": "Outdoors: the 20 mm tiles, as the catalogue prints them (PDF page 49)."
     }
   ],
   "keyFacts": [
@@ -457,6 +461,7 @@
     "Variant names: the tool proposed «Ecrù»; the sidecar names the whole colour as the titles print it, «La Roche Ecrù», as Artifact's variants are the titles' «Aged White», so that the four finishes read alike. --check-sidecar names decorProducts.variants for this reason.",
     "Cross-check 42/79: the 37 «differ» are the code tables (PDF pages 41 to 44), which set each colour's name on two lines («LA ROCHE» / «BLANC»), and the special trims (PDF page 45), which print the L-shaped element 15,2x30,4x4; read on the rendered pages, every code stands in its colour's row and its size's column.",
     "The caption warnings («floolru:» and the like) are floor and wall captions whose text layer is interleaved with the running title «LUXURY DESIGN / LA ROCHE / n».",
-    "Inch sizes checked with /home/claude/florim-b-scripts/inchcheck.py: none departs from its cm size."
+    "Inch sizes checked with /home/claude/florim-b-scripts/inchcheck.py: none departs from its cm size.",
+    "Outdoors (review 1, M1): the record's outdoor use is read from the catalogue's «LA ROCHE OUTDOOR» page (Cat_La Roche.pdf, PDF page 49), which prints the 2 cm slab («Compact monolithic slab 2 cm thick»), the record's 20 mm tiles: stated as a fact beside the uses, as round 24's Vestige, the uses kept."
   ]
 }

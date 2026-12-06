@@ -27,6 +27,10 @@
     {
       "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
       "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    },
+    {
+      "el": "Εξωτερικοί χώροι: τα πλακίδια 20 mm, όπως τα παρουσιάζει ο κατάλογος (σελίδα PDF 43).",
+      "en": "Outdoors: the 20 mm tiles, as the catalogue prints them (PDF page 43)."
     }
   ],
   "keyFacts": [
@@ -381,6 +385,7 @@
     "Look: concrete («The austerity of cement»).",
     "Cross-check: 47 of 47 codes printed with their colour and size; a surface check found no disagreement. A production check: the catalogue's headings agree with the page; the sheet prints its 20 mm page glazed (unknown).",
     "Catalogue captions the tool could not name: «floocro:» and «cflooonrt:» are «floor:» set through the page's vertical running head. Floor and wall stand already.",
-    "Blank cells: the skeleton's blanks for the flatness rows are removed, the Italian and English rows being one (technical.fixes)."
+    "Blank cells: the skeleton's blanks for the flatness rows are removed, the Italian and English rows being one (technical.fixes).",
+    "Outdoors (review 1, M1): the record's outdoor use is read from the catalogue's «MAPS OUTDOOR» page (Cat_Maps.pdf, PDF page 43), which prints the 2 cm slab («Compact monolithic slab 2 cm thick»), the record's 20 mm tiles: stated as a fact beside the uses, as round 24's Vestige, the uses kept."
   ]
 }

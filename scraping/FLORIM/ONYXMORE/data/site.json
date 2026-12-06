@@ -27,6 +27,10 @@
     {
       "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
       "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    },
+    {
+      "el": "Εξωτερικοί χώροι: τα πλακίδια 20 mm, όπως τα παρουσιάζει ο κατάλογος (σελίδα PDF 43).",
+      "en": "Outdoors: the 20 mm tiles, as the catalogue prints them (PDF page 43)."
     }
   ],
   "keyFacts": [
@@ -496,7 +500,8 @@
     "Every size row prints the edge ['Rectified (single caliber)*']; production types by thickness: {'Fine porcelain stoneware': ['6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '20 mm']}.",
     "Batch b, 2026-12-06: setting photographs seen on per/ONYXMORE/contact.jpg and each choice at 600 to 1000 px; hero 02_1894_002_sld.jpg (the page's cover; Florim's list names White Blend 120x240 cm, 765886), card 11_1894_011_sld.jpg (the list names Golden Onyx 120x240 cm and Golden Porphyry 120x120 cm, the onyx and the porphyry together, as the page describes the collection), in place of the skeleton's 01_1894_001_sld.jpg.",
     "Look: stone, from the page's «two very different stone materials» (onyx and porphyry).",
-    "Uses: per/ONYXMORE/readings.json, the catalogue's outdoor page, verified against its text by build_florim.py. Cross-check: all 159 codes agree. Inch sizes: batch b's inchcheck.py finds none wrong."
+    "Uses: per/ONYXMORE/readings.json, the catalogue's outdoor page, verified against its text by build_florim.py. Cross-check: all 159 codes agree. Inch sizes: batch b's inchcheck.py finds none wrong.",
+    "Outdoors (review 1, M1): the record's outdoor use is read from the catalogue's «ONYX&MORE OUTDOOR» page (Cat_Onyx&More.pdf, PDF page 43), which prints the 2 cm slab («Compact monolithic slab 2 cm thick»), the record's 20 mm tiles: stated as a fact beside the uses, as round 24's Vestige, the uses kept."
   ],
   "withheld": [
     {
