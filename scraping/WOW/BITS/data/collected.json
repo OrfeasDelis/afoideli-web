@@ -23,6 +23,11 @@
         "lang": "en",
         "text": "PORCELAIN BODY",
         "sourceUrl": "https://www.wowdesigneu.com/collection/bits/"
+      },
+      {
+        "lang": "en",
+        "text": "Porcelain tiles whith water absorption B Ia ≤ 0,5% for interior and exterior floors and walls.",
+        "sourceUrl": "catalogue.pdf#page=14"
       }
     ],
     "colours": [
@@ -110,7 +115,7 @@
       {
         "name": null,
         "size": "3,7x11,6 cm / 1.5”x4.6”",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surfaces": [
           "Gloss"
@@ -160,7 +165,7 @@
       {
         "name": null,
         "size": "3,7x11,6 cm / 1.5”x4.6”",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surfaces": [
           "Matt"
@@ -210,7 +215,7 @@
       {
         "name": "Bits Square",
         "size": "11,6x11,6 cm / 4.6”x4.6”",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surfaces": [
           "Gloss"
@@ -260,7 +265,7 @@
       {
         "name": "Bits Square",
         "size": "11,6x11,6 cm / 4.6”x4.6”",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surfaces": [
           "Matt"
@@ -309,7 +314,80 @@
       }
     ],
     "decors": [],
-    "technical": [],
+    "technical": [
+      {
+        "label": "Dimensional Features",
+        "norm": "UNE-EN ISO 10545-2:2019",
+        "value": "Bits: 37,2 mm +/- 0,9 mm x 115,5 mm +/- 0,9 mm; Bits Square: 115,5 mm +/- 0,9 mm x 115,5 mm +/- 0,9 mm",
+        "sourceUrl": "catalogue.pdf#page=14"
+      },
+      {
+        "label": "Water absorption",
+        "norm": "UNE-EN ISO 10545-3:2018",
+        "value": "Eb ≤ 0,5%",
+        "sourceUrl": "catalogue.pdf#page=14"
+      },
+      {
+        "label": "Modulus of rupture",
+        "norm": "UNE-EN ISO 10545-4:2019",
+        "value": "Minimum 35 N/mm2; Individual Minimum 32 N/mm2",
+        "sourceUrl": "catalogue.pdf#page=14"
+      },
+      {
+        "label": "Abrasive resistance",
+        "norm": "UNE-EN ISO 10545-7:1999",
+        "value": "PEI 5: Tundra; PEI 4: Cloud, Scuba Blue & Celadon; PEI 3: Cider & Kale; PEI 2: Steel Blue, Chestnut & Storm",
+        "sourceUrl": "catalogue.pdf#page=14"
+      },
+      {
+        "label": "Crazing resistance",
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "value": "Pass",
+        "sourceUrl": "catalogue.pdf#page=14"
+      },
+      {
+        "label": "Frost resistance",
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "value": "Pass",
+        "sourceUrl": "catalogue.pdf#page=14"
+      },
+      {
+        "label": "Household products resistance",
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "value": "GA",
+        "sourceUrl": "catalogue.pdf#page=14"
+      },
+      {
+        "label": "Chemical resistance",
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "value": "GHA",
+        "sourceUrl": "catalogue.pdf#page=14"
+      },
+      {
+        "label": "Stain resistance",
+        "norm": "UNE-EN ISO 10545-14:2015",
+        "value": ">3",
+        "sourceUrl": "catalogue.pdf#page=14"
+      },
+      {
+        "label": "Non-slip value",
+        "norm": "UNE-EN 16165:2022; ANSI A137.1:2012",
+        "value": "R10 / CLASS 2 (Except Gloss); DCOF >0,42 (Except Gloss)",
+        "sourceUrl": "catalogue.pdf#page=14"
+      },
+      {
+        "label": "Tone variation",
+        "norm": "-",
+        "value": "Medium",
+        "sourceUrl": "catalogue.pdf#page=14"
+      },
+      {
+        "label": "Porcelain body",
+        "norm": "-",
+        "value": "-",
+        "sourceUrl": "catalogue.pdf#page=14"
+      }
+    ],
     "applications": [
       {
         "text": "Indoor Wall (uses table, Porcelain Body)",
@@ -1228,7 +1306,7 @@
       {
         "file": "documents/catalogue.pdf",
         "url": "https://www.wowdesigneu.com/wp-content/uploads/2025/10/BITS.pdf",
-        "title": null,
+        "title": "BITS",
         "kind": "catalogue",
         "pages": 16,
         "textFile": "documents/text/catalogue.txt",
@@ -2439,6 +2517,13 @@
         "carousel": [],
         "packing": null
       }
+    ],
+    "cites": [
+      "catalogue.pdf#page=1",
+      "catalogue.pdf#page=3",
+      "catalogue.pdf#page=7",
+      "catalogue.pdf#page=12",
+      "catalogue.pdf#page=15"
     ]
   },
   "products": [
@@ -2498,6 +2583,10 @@
     "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",
     "Photographs: the filters' swatches (kind colour), each card's photograph and its carousel (kind product), the settings gallery (kind ambient) and the head's background (kind page), from raw/photos.json with their pixel sizes read from the saved files (sha256 checked).",
     "Documents: the catalogue behind «Catalog» and the packing sheet behind «Packing», each with its address, sha256 and pages (downloads.jsonl); the catalogue's title is read on its rendered cover in phase 2, the packing sheet's is its first printed line. The «Installations» and «Pieces» ZIP files and the video are listed in links and video, not downloaded.",
-    "robots.txt was not saved with this scrape."
+    "robots.txt was not saved with this scrape.",
+    "Phase 2 (2026-12-06), read on the rendered catalogue (pdftoppm, looked at with the Read tool): the cover's title «BITS» (PDF page 1) and the packing sheet's «BITS PACKING»; the thickness, 8,5 mm for both sizes, on PDF page 15 (catalogue page 30, «05. TECHNICAL DRAWINGS»: «Bits» and «Bits Square», 8,5 mm / 0.33 in each; «Bits Edge» 8,5 mm / 0.33 in thick and 8 mm / 0.31 in wide); the technical table's Dimensional Features row prints no thickness.",
+    "Technical table: PDF page 14 (catalogue page 28), «03. TECHNICAL FEATURES / INFORMACIÓN TÉCNICA», 12 rows, one per printed feature: the English label, the norm (two printed lines of one norm joined by a space, two norms by «; ») and the specification as printed; the Dimensional Features cell prints «Bits:» and «Bits Square:» each over its own line, written as one entry each (the name, its colon, a space, its dimensions) and the two entries joined by «; »; the other cells' printed lines joined by «; »; the superscript of «N/mm²» written «N/mm2» and the subscript of «Eb» inline, as Bejmat's; the bold «PEI 5:» … kept in plain text; the frost row's norm printed «10545-11:1997», as the crazing row's; the row «Porcelain body» prints «-» in both cells beside the «P» icon.",
+    "The bold line above the table, «Porcelain tiles whith water absorption B Ia ≤ 0,5% for interior and exterior floors and walls.» (PDF page 14, as printed: «whith»), is collected among the features.",
+    "Cites: PDF page 1 (the catalogue's introduction, which the intro quotes), page 3 (catalogue pages 4–5, «01. SIZES, COLOURS AND FINISHES»: «BITS 3,7x11, 6 cm /1.5”x4.6”» and «BITS SQUARE 11,6x11, 6 cm / 4.6”x4.6”», each colour printed with its finish, Matt and Gloss, and «EDGE 0,8x11, 6 cm / 0.31”x4.6”» «* Available in all Bits Colours»), page 7 (the living room the record's card shows, captioned «Bits Tundra Matt 25% & Kale Matt 75% / Wall: Bits Celadon Gloss & Tundra Gloss»), page 12 (the courtyard the record's hero shows, captioned «Bits Celadon Matt 12,5% & Cider Matt 12,5% / Bits Square Tundra Matt 75% / Wall: Bits Celadon Matt, Celadon Gloss / Bits Square Celadon Gloss») and page 15 (the drawings' thickness)."
   ]
 }
