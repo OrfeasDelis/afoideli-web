@@ -1,0 +1,271 @@
+{
+  "id": "wow-design-faces-coast",
+  "slug": "wow-design-faces-coast",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, FACES, catalogue (PDF)",
+      "file": "scraping/WOW/FACES/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/11/FACES-2026-WEB.pdf",
+      "page": "PDF pages 1, 3, 9, 15, 23, 24",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, FACES PACKING, packing list (PDF)",
+      "file": "scraping/WOW/FACES/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/FACES_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/faces/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "COAST",
+  "brand": "wow-design",
+  "collection": "wow-design-faces",
+  "category": "tiles",
+  "type": {
+    "el": "Τρισδιάστατο διακοσμητικό",
+    "en": "3D decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "5x40 cm / 2\"x16\"",
+      "thickness": 10.5,
+      "codes": {
+        "bone-matt": "131499",
+        "tan-matt": "131503",
+        "henna-matt": "131506",
+        "pine-matt": "131502",
+        "steel-blue-matt": "131504",
+        "coal-matt": "131505",
+        "white-gloss": "131797"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "bone-matt",
+      "name": "Bone",
+      "swatch": "/media/wow-design/faces/133420-bars-bone.webp",
+      "status": "documented",
+      "note": {
+        "el": "131499",
+        "en": "131499"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matt"
+      },
+      "image": 0
+    },
+    {
+      "id": "tan-matt",
+      "name": "Tan",
+      "swatch": "/media/wow-design/faces/133423-bars-tan.webp",
+      "status": "documented",
+      "note": {
+        "el": "131503",
+        "en": "131503"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matt"
+      },
+      "image": 1
+    },
+    {
+      "id": "henna-matt",
+      "name": "Henna",
+      "swatch": "/media/wow-design/faces/133424-bars-henna.webp",
+      "status": "documented",
+      "note": {
+        "el": "131506",
+        "en": "131506"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matt"
+      },
+      "image": 2
+    },
+    {
+      "id": "pine-matt",
+      "name": "Pine",
+      "swatch": "/media/wow-design/faces/133425-bars-pine.webp",
+      "status": "documented",
+      "note": {
+        "el": "131502",
+        "en": "131502"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matt"
+      },
+      "image": 3
+    },
+    {
+      "id": "steel-blue-matt",
+      "name": "Steel Blue",
+      "swatch": "/media/wow-design/faces/133426-bars-steel-blue.webp",
+      "status": "documented",
+      "note": {
+        "el": "131504",
+        "en": "131504"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matt"
+      },
+      "image": 4
+    },
+    {
+      "id": "coal-matt",
+      "name": "Coal",
+      "swatch": "/media/wow-design/faces/133427-bars-coal.webp",
+      "status": "documented",
+      "note": {
+        "el": "131505",
+        "en": "131505"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matt"
+      },
+      "image": 5
+    },
+    {
+      "id": "white-gloss",
+      "name": "White",
+      "swatch": "/media/wow-design/faces/133431-bars-white-gloss.webp",
+      "status": "documented",
+      "note": {
+        "el": "131797",
+        "en": "131797"
+      },
+      "group": {
+        "el": "Γυαλιστερό",
+        "en": "Gloss"
+      },
+      "image": 6
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "5x40 cm / 2\"x16\""
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/wow-design/wow-design-faces-coast/131499-coast-bone-57x450.webp",
+      "width": 57,
+      "height": 450,
+      "alt": {
+        "el": "COAST Bone Matt, τρισδιάστατο διακοσμητικό",
+        "en": "COAST Bone Matt, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-faces-coast/131503-coast-tan-57x450.webp",
+      "width": 57,
+      "height": 450,
+      "alt": {
+        "el": "COAST Tan Matt, τρισδιάστατο διακοσμητικό",
+        "en": "COAST Tan Matt, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-faces-coast/131506-coast-henna-57x450.webp",
+      "width": 57,
+      "height": 450,
+      "alt": {
+        "el": "COAST Henna Matt, τρισδιάστατο διακοσμητικό",
+        "en": "COAST Henna Matt, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-faces-coast/131502-coast-pine-57x450.webp",
+      "width": 57,
+      "height": 450,
+      "alt": {
+        "el": "COAST Pine Matt, τρισδιάστατο διακοσμητικό",
+        "en": "COAST Pine Matt, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-faces-coast/131504-coast-steel-blue-57x450.webp",
+      "width": 57,
+      "height": 450,
+      "alt": {
+        "el": "COAST Steel Blue Matt, τρισδιάστατο διακοσμητικό",
+        "en": "COAST Steel Blue Matt, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-faces-coast/131505-coast-coal-57x450.webp",
+      "width": 57,
+      "height": 450,
+      "alt": {
+        "el": "COAST Coal Matt, τρισδιάστατο διακοσμητικό",
+        "en": "COAST Coal Matt, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-faces-coast/131797-coast-white-gloss-57x450.webp",
+      "width": 57,
+      "height": 450,
+      "alt": {
+        "el": "COAST White Gloss, τρισδιάστατο διακοσμητικό",
+        "en": "COAST White Gloss, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/wow-design-faces-coast/131499-coast-bone-57x450.webp",
+      "width": 57,
+      "height": 450,
+      "alt": {
+        "el": "COAST Bone Matt, τρισδιάστατο διακοσμητικό",
+        "en": "COAST Bone Matt, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "imageMode": "isolated"
+}

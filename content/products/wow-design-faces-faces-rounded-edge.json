@@ -1,0 +1,85 @@
+{
+  "id": "wow-design-faces-faces-rounded-edge",
+  "slug": "wow-design-faces-faces-rounded-edge",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/faces/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Its photograph is the card's own, a white piece; its file is named «geaRoundedEdge.jpg» (Gea is another WOW collection), which proves nothing about which piece or colour it shows.",
+    "No thickness is shown for it: the drawing «FACES ROUNDED EDGE» (PDF page 24) prints 6,5 mm (0.25 in) and 11 mm (0.43 in) beside its profile, 200 mm (7.80 in) long.",
+    "The packing sheet prints no row for it; the catalogue's packing table does (PDF page 23: 1,1x20 cm, 10 pieces, 0,240 kg and «2 m» per box, 200 boxes and «400 m» per pallet).",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "Faces Rounded Edge",
+  "brand": "wow-design",
+  "collection": "wow-design-faces",
+  "category": "tiles",
+  "type": {
+    "el": "Στρογγυλεμένο τελείωμα",
+    "en": "Rounded Edge"
+  },
+  "summary": null,
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Φινίρισμα",
+        "en": "Finish"
+      },
+      "value": {
+        "el": "Γυαλιστερό, ματ",
+        "en": "GLOSS, MATT"
+      }
+    },
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "1,1x20cm / 0.43\"x7.8\""
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/wow-design/wow-design-faces-faces-rounded-edge/gearoundededge.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Faces Rounded Edge: λευκό στρογγυλεμένο τελείωμα",
+        "en": "Faces Rounded Edge: a white rounded edge piece"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/wow-design-faces-faces-rounded-edge/gearoundededge.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Faces Rounded Edge: λευκό στρογγυλεμένο τελείωμα",
+        "en": "Faces Rounded Edge: a white rounded edge piece"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "imageMode": "isolated"
+}
