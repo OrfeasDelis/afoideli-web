@@ -1,0 +1,391 @@
+{
+  "id": "wow-design-london-calling",
+  "slug": "wow-design-london-calling",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, LONDON CALLING, catalogue (PDF)",
+      "file": "scraping/WOW/LONDON-CALLING/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/LONDON-CALLING.pdf",
+      "page": "PDF pages 2, 4, 5, 8, 14, 15",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, LONDON CALLING PACKING, packing list (PDF)",
+      "file": "scraping/WOW/LONDON-CALLING/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/LONDON_CALLING_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/london-calling/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No designer is named: the catalogue's back cover prints «Designed by» over the WOW mark (PDF page 16); no year of design is printed (the catalogue is ©2024 WOW Tiles).",
+    "No price, stock or delivery data is shown.",
+    "The page prints no thickness: the 8,5 mm of LC and the 9,5 mm of LC Bars are the catalogue's (PDF page 15, the drawings «LC» and «LC Bars»; LC Bars measures 8,5 mm below its bars); its technical table prints the faces only (PDF page 14).",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes, colours and finishes page (PDF page 4) prints every colour and size the cards print, and no other; it prints no finish word, the cards print «MATT» for White, Bone and Black and «GLOSS» for Silver and Golden.",
+    "The uses table prints PEI «4 White», «4 Bone», «0 Black» and «N/A Golden & Silver»; the catalogue prints «PEI 4: White», «PEI 3: Bone», «PEI 2: Black», «Golden & Silver: N/A» (PDF page 14): the record shows the catalogue's row as printed and not the page's figures. Both print «DCOF <0,42».",
+    "The uses table also marks «Showers & Steam S.», for which the site has no use.",
+    "The page opens with the notice «Available in the USA - Summer 2025»; the record does not state availability.",
+    "The catalogue's recommendations (PDF page 15), that metal tiles scratch easily and are cleaned with a soft cloth, water and neutral soap, never acidic or abrasive products, and that the artisanal manufacture with metal, gold and silver gives variations in calibre, texture, design and shade, are not stated by the record.",
+    "The photographs print no captions on the page; the card's photograph is printed in the catalogue (PDF page 8) with the caption «▲ LC White / LC Bars Silver», and the hero's (PDF page 5) with «LC Black 85% & Silver 15%», which their alt texts follow without the shares; the wide photograph (the page's opening photograph) names no colour. The page's settings also hold seven collages of London motifs around the tiles, not shown.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them. The cards' references (W26, W30, W41) are printed on no packing sheet; the catalogue prints them as price codes (PDF page 14, «05. PRICE CODE»).",
+    "The «Installation» and «Pieces» ZIP files are not collected.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (WOW, London Calling collection page (en) and catalogue LONDON CALLING: the summary from the page's PRODUCT line «PORCELAIN BODY», its cards' colours and finishes (MATT White, Bone, Black; GLOSS Silver, Golden), the paragraph's «metallic tones» and the uses table with its «(Except Golden and Silver finishes)» beside both floors and the pool; the intro is the page's paragraph (also the catalogue's introduction, PDF page 2), «the elegance and», «unique» and «iconic» trimmed; the notice «Available in the USA - Summer 2025» and the tagline «London’s architectural legacy.» are left out; nothing corrected.) and awaits the owner's review."
+  ],
+  "name": "London Calling",
+  "brand": "wow-design",
+  "category": "tiles",
+  "sub": "metal",
+  "summary": {
+    "el": "Πλακάκια τοίχου από πορσελανάτο σε ματ White, Bone και Black και μεταλλικά Silver και Golden· τα ματ χρώματα και για δάπεδα και πισίνες.",
+    "en": "Porcelain wall tiles in matt White, Bone and Black and metallic Silver and Golden; the matt colours for floors and pools too."
+  },
+  "intro": {
+    "el": "Η συλλογή αποτυπώνει τον τολμηρό, αυστηρό χαρακτήρα της ιστορικής αρχιτεκτονικής των κτιρίων του Λονδίνου. Το μαύρο του σφυρήλατου σιδήρου, σε συνδυασμό με μεταλλικούς τόνους, θυμίζει τις προσόψεις της πόλης.",
+    "en": "This collection captures the bold, austere character of London’s historic building architecture. The black of wrought iron, combined with metallic tones, evokes the city’s facades."
+  },
+  "facts": [
+    {
+      "el": "5 χρώματα",
+      "en": "5 colours"
+    },
+    {
+      "el": "Δάπεδα και πισίνα: εκτός από τα φινιρίσματα Golden και Silver",
+      "en": "Floors and pool: except Golden and Silver finishes"
+    },
+    {
+      "el": "Προσοχή: η παρατεταμένη επαφή με όξινες συνθήκες μπορεί να φθείρει τα φινιρίσματα Golden και Silver (εξωτερικοί τοίχοι).",
+      "en": "Caution: Prolonged contact with acidic conditions may damage Golden and Silver finishes (outdoor walls)."
+    },
+    {
+      "el": "Προσοχή: η παρατεταμένη επαφή με όξινα προϊόντα μπορεί να φθείρει τα φινιρίσματα Golden και Silver (ντους και ντους ατμού).",
+      "en": "Caution: Prolonged contact with acidic products may damage Golden and Silver finishes (showers and steam showers)."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "3,7x11,6 / 1.5”x4.6” · 11,6x11,6 / 4.6”x4.6”"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Πορσελανάτο",
+        "en": "Porcelain body"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "white",
+      "name": "White",
+      "swatch": "/media/wow-design/london-calling/134900-2.webp",
+      "status": "documented"
+    },
+    {
+      "id": "bone",
+      "name": "Bone",
+      "swatch": "/media/wow-design/london-calling/134899-3.webp",
+      "status": "documented"
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "swatch": "/media/wow-design/london-calling/134901-2.webp",
+      "status": "documented"
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "swatch": "/media/wow-design/london-calling/134904.webp",
+      "status": "documented"
+    },
+    {
+      "id": "golden",
+      "name": "Golden",
+      "swatch": "/media/wow-design/london-calling/134905-2.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matt",
+      "name": "Matt",
+      "thickness": [
+        8.5
+      ]
+    },
+    {
+      "id": "gloss",
+      "name": "Gloss",
+      "thickness": [
+        8.5,
+        9.5
+      ]
+    }
+  ],
+  "formats": {
+    "matt": [
+      {
+        "format": "LC: 3,7x11,6 / 1.5”x4.6”",
+        "thickness": 8.5,
+        "codes": {
+          "white": "134900",
+          "bone": "134899",
+          "black": "134901"
+        }
+      }
+    ],
+    "gloss": [
+      {
+        "format": "LC: 3,7x11,6 / 1.5”x4.6”",
+        "thickness": 8.5,
+        "codes": {
+          "silver": "134902",
+          "golden": "134903"
+        }
+      },
+      {
+        "format": "LC Bars: 11,6x11,6 / 4.6”x4.6”",
+        "thickness": 9.5,
+        "codes": {
+          "silver": "134904",
+          "golden": "134905"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {},
+  "applications": [
+    "wall",
+    "outdoor",
+    "floor",
+    "pool"
+  ],
+  "thickness": [
+    8.5,
+    9.5
+  ],
+  "formatGroups": [
+    "small",
+    "brick"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/london-calling/amb03-bars-silver-white.webp",
+      "width": 1280,
+      "height": 1280,
+      "alt": {
+        "el": "Τοίχος με LC White σε κάθετη τοποθέτηση σε κάναβο με σκούρους αρμούς, πάνω από ξύλινο ράφι σε κονσόλα επενδυμένη με LC Bars Silver, με κορνίζες με ασπρόμαυρες φωτογραφίες, φωτιστικό-σφαίρα και μολυβοθήκη",
+        "en": "A wall in LC White laid vertically in a stacked grid with dark joints, above a wooden shelf on a console clad in LC Bars Silver, with framed black-and-white photographs, a globe lamp and a pen pot"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "hero": {
+      "src": "/media/wow-design/london-calling/0001-amb10-cmyk.webp",
+      "width": 1280,
+      "height": 1280,
+      "alt": {
+        "el": "Καμπύλος τοίχος σαλονιού με LC Black και κάθετες γραμμές από LC Silver, σε κάθετη τοποθέτηση σε κάναβο, πίσω από ροζ βελούδινες πολυθρόνες, ένα στρογγυλό σκούρο τραπεζάκι και ένα φωτιστικό δαπέδου-σφαίρα",
+        "en": "A curved lounge wall in LC Black with vertical lines of LC Silver, laid vertically in a stacked grid, behind pink velvet armchairs, a round dark side table and a globe floor lamp"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "wide": {
+      "src": "/media/wow-design/london-calling/lc-3-scaled.webp",
+      "width": 1600,
+      "height": 901,
+      "alt": {
+        "el": "Όρθια πάνελ με πλακάκια σε λευκό, κρεμ, μαύρο, ασημί και χρυσό, σε διαφορετικά ύψη σαν σειρά από πύργους, πάνω σε ξύλινη βάση σε μαύρο φόντο",
+        "en": "Upright panels of tiles in white, cream, black, silver and gold, of different heights like a row of towers, standing on a wooden plinth against a black ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "technical": {
+    "columns": [
+      "LONDON CALLING"
+    ],
+    "source": {
+      "el": "WOW, κατάλογος LONDON CALLING, σελίδα PDF 14 (σελίδα 24 του καταλόγου)",
+      "en": "WOW, catalogue LONDON CALLING, PDF page 14 (catalogue page 24)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Χαρακτηριστικά διαστάσεων",
+          "en": "Dimensional Features"
+        },
+        "norm": "UNE-EN ISO 10545-2:2019",
+        "values": [
+          "LC: 37,2 mm +/- 0,5 mm x 115,5 mm +/- 0,9 mm; LC BARS: 115,5 mm +/- 0,9 mm x 115,5 mm +/- 0,9 mm"
+        ]
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση",
+          "en": "Water absorption"
+        },
+        "norm": "UNE-EN ISO 10545-3:2018",
+        "values": [
+          "Eb ≤ 0,5%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη",
+          "en": "Modulus of rupture"
+        },
+        "norm": "UNE-EN ISO 10545-4:2019",
+        "values": [
+          {
+            "el": "Ελάχιστο 35 N/mm2",
+            "en": "Minimum 35 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε τριβή",
+          "en": "Abrasive resistance"
+        },
+        "norm": "UNE-EN ISO 10545-7:1999",
+        "values": [
+          {
+            "el": "PEI 4: White· PEI 3: Bone· PEI 2: Black· Golden και Silver: N/A",
+            "en": "PEI 4: White; PEI 3: Bone; PEI 2: Black; Golden & Silver: N/A"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη ρηγμάτωση του υαλώματος",
+          "en": "Crazing resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης",
+          "en": "Household products resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "values": [
+          "GA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά",
+          "en": "Chemical resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "values": [
+          {
+            "el": "GHA: White, Bone και Black· GHC: Silver και Golden",
+            "en": "GHA: White, Bone & Black; GHC: Silver & Golden"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Stain resistance"
+        },
+        "norm": "UNE-EN ISO 10545-14:2015",
+        "values": [
+          "5"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "Non-slip value"
+        },
+        "norm": "UNE-EN ISO 16165:2022; ANSI A137.1:2012",
+        "values": [
+          {
+            "el": "R9 / CLASS 1 / DCOF <0,42· εκτός από: Silver και Golden",
+            "en": "R9 / CLASS 1 / DCOF <0,42; Except: Silver & Golden"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Διαφοροποίηση απόχρωσης",
+          "en": "Tone variation"
+        },
+        "norm": "-",
+        "values": [
+          "V1"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος London Calling",
+        "en": "London Calling catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Συσκευασία London Calling",
+        "en": "London Calling packing"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}
