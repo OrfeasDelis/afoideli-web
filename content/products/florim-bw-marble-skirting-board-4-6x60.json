@@ -1,0 +1,197 @@
+{
+  "id": "florim-bw-marble-skirting-board-4-6x60",
+  "slug": "florim-bw-marble-skirting-board-4-6x60",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, B&W_marble - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/BW_MARBLE/raw/documents/Cat_B&W_Marble.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9092faaf-48c6-480e-b9c8-15a883be3de5/pdf/Cat_B%26W_Marble.pdf",
+      "page": "PDF pages 7, 9",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, B&W_MARBLE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/BW_MARBLE/raw/documents/0193 - B&W_MARBLE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8ef1b1da-f3a8-47f9-8ced-46211659811f/pdf/0193%20-%20B%26W_MARBLE%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED B&W_Marble Magnum (6 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/BW_MARBLE/raw/documents/B&W Marble (Magnum).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/5056cb42-436c-4f79-a9c9-ad84075ab13b/pdf/B%26W%20Marble%20%28Magnum%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED B&W_Marble, certificate (PDF)",
+      "file": "scraping/FLORIM/BW_MARBLE/raw/documents/B&W Marble (9 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3a9fb93e-b083-43fa-8bca-7a57e253946b/pdf/B%26W%20Marble%20%289%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/bw_marble",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Every Skirting Board 4,6x60 row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Skirting Board 4,6x60",
+  "brand": "florim",
+  "collection": "florim-bw-marble",
+  "category": "tiles",
+  "type": {
+    "el": "Σοβατεπί",
+    "en": "Skirting board"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "4,6x60",
+      "thickness": 9,
+      "codes": {
+        "black-glossy": "756612",
+        "black-matte-naturale": "756614",
+        "breach-glossy": "767411",
+        "breach-matte-naturale": "767417",
+        "white-glossy": "756611",
+        "white-matte-naturale": "756613"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "black-glossy",
+      "name": "Black",
+      "swatch": "/media/florim/bw-marble/751188.webp",
+      "status": "documented",
+      "note": {
+        "el": "756612",
+        "en": "756612"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "black-matte-naturale",
+      "name": "Black",
+      "swatch": "/media/florim/bw-marble/751188.webp",
+      "status": "documented",
+      "note": {
+        "el": "756614",
+        "en": "756614"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "breach-glossy",
+      "name": "Breach",
+      "swatch": "/media/florim/bw-marble/765575-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "767411",
+        "en": "767411"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "breach-matte-naturale",
+      "name": "Breach",
+      "swatch": "/media/florim/bw-marble/765575-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "767417",
+        "en": "767417"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "white-glossy",
+      "name": "White",
+      "swatch": "/media/florim/bw-marble/751174.webp",
+      "status": "documented",
+      "note": {
+        "el": "756611",
+        "en": "756611"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "white-matte-naturale",
+      "name": "White",
+      "swatch": "/media/florim/bw-marble/751174.webp",
+      "status": "documented",
+      "note": {
+        "el": "756613",
+        "en": "756613"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "4,6x60"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/bw-marble/battiscopa.webp",
+      "width": 399,
+      "height": 272,
+      "alt": {
+        "el": "Skirting Board 4,6x60, σοβατεπί",
+        "en": "Skirting Board 4,6x60, skirting board"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/bw-marble/battiscopa.webp",
+      "width": 399,
+      "height": 272,
+      "alt": {
+        "el": "Skirting Board 4,6x60, σοβατεπί",
+        "en": "Skirting Board 4,6x60, skirting board"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

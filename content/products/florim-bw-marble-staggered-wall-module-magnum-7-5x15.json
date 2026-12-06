@@ -1,0 +1,257 @@
+{
+  "id": "florim-bw-marble-staggered-wall-module-magnum-7-5x15",
+  "slug": "florim-bw-marble-staggered-wall-module-magnum-7-5x15",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, B&W_marble - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/BW_MARBLE/raw/documents/Cat_B&W_Marble.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9092faaf-48c6-480e-b9c8-15a883be3de5/pdf/Cat_B%26W_Marble.pdf",
+      "page": "PDF pages 7, 9",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, B&W_MARBLE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/BW_MARBLE/raw/documents/0193 - B&W_MARBLE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8ef1b1da-f3a8-47f9-8ced-46211659811f/pdf/0193%20-%20B%26W_MARBLE%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED B&W_Marble Magnum (6 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/BW_MARBLE/raw/documents/B&W Marble (Magnum).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/5056cb42-436c-4f79-a9c9-ad84075ab13b/pdf/B%26W%20Marble%20%28Magnum%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED B&W_Marble, certificate (PDF)",
+      "file": "scraping/FLORIM/BW_MARBLE/raw/documents/B&W Marble (9 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3a9fb93e-b083-43fa-8bca-7a57e253946b/pdf/B%26W%20Marble%20%289%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/bw_marble",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Staggered wall module Magnum 7,5x15",
+  "brand": "florim",
+  "collection": "florim-bw-marble",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "30x30",
+      "thickness": 6,
+      "codes": {
+        "black-glossy": "751199",
+        "black-matte": "751197",
+        "breach-glossy": "767460",
+        "breach-matte": "767466",
+        "white-glossy": "751198",
+        "white-matte": "751196"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "black-glossy",
+      "name": "Black",
+      "swatch": "/media/florim/bw-marble/751188.webp",
+      "status": "documented",
+      "note": {
+        "el": "751199",
+        "en": "751199"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 0
+    },
+    {
+      "id": "black-matte",
+      "name": "Black",
+      "swatch": "/media/florim/bw-marble/751188.webp",
+      "status": "documented",
+      "note": {
+        "el": "751197",
+        "en": "751197"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 1
+    },
+    {
+      "id": "breach-glossy",
+      "name": "Breach",
+      "swatch": "/media/florim/bw-marble/765575-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "767460",
+        "en": "767460"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 2
+    },
+    {
+      "id": "breach-matte",
+      "name": "Breach",
+      "swatch": "/media/florim/bw-marble/765575-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "767466",
+        "en": "767466"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 3
+    },
+    {
+      "id": "white-glossy",
+      "name": "White",
+      "swatch": "/media/florim/bw-marble/751174.webp",
+      "status": "documented",
+      "note": {
+        "el": "751198",
+        "en": "751198"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 4
+    },
+    {
+      "id": "white-matte",
+      "name": "White",
+      "swatch": "/media/florim/bw-marble/751174.webp",
+      "status": "documented",
+      "note": {
+        "el": "751196",
+        "en": "751196"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 5
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "30x30"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-bw-marble-staggered-wall-module-magnum-7-5x15/751199.webp",
+      "width": 1600,
+      "height": 1369,
+      "alt": {
+        "el": "Staggered wall module Magnum 7,5x15 Black Glossy, διακοσμητικό",
+        "en": "Staggered wall module Magnum 7,5x15 Black Glossy, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-bw-marble-staggered-wall-module-magnum-7-5x15/751197.webp",
+      "width": 1600,
+      "height": 1369,
+      "alt": {
+        "el": "Staggered wall module Magnum 7,5x15 Black Matte, διακοσμητικό",
+        "en": "Staggered wall module Magnum 7,5x15 Black Matte, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-bw-marble-staggered-wall-module-magnum-7-5x15/767460.webp",
+      "width": 1600,
+      "height": 1365,
+      "alt": {
+        "el": "Staggered wall module Magnum 7,5x15 Breach Glossy, διακοσμητικό",
+        "en": "Staggered wall module Magnum 7,5x15 Breach Glossy, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-bw-marble-staggered-wall-module-magnum-7-5x15/767460.webp",
+      "width": 1600,
+      "height": 1365,
+      "alt": {
+        "el": "Staggered wall module Magnum 7,5x15 Breach Matte, διακοσμητικό",
+        "en": "Staggered wall module Magnum 7,5x15 Breach Matte, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-bw-marble-staggered-wall-module-magnum-7-5x15/751198.webp",
+      "width": 1600,
+      "height": 1369,
+      "alt": {
+        "el": "Staggered wall module Magnum 7,5x15 White Glossy, διακοσμητικό",
+        "en": "Staggered wall module Magnum 7,5x15 White Glossy, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-bw-marble-staggered-wall-module-magnum-7-5x15/751196.webp",
+      "width": 1600,
+      "height": 1369,
+      "alt": {
+        "el": "Staggered wall module Magnum 7,5x15 White Matte, διακοσμητικό",
+        "en": "Staggered wall module Magnum 7,5x15 White Matte, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-bw-marble-staggered-wall-module-magnum-7-5x15/751199.webp",
+      "width": 1600,
+      "height": 1369,
+      "alt": {
+        "el": "Staggered wall module Magnum 7,5x15 Black Glossy, διακοσμητικό",
+        "en": "Staggered wall module Magnum 7,5x15 Black Glossy, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

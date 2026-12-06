@@ -1,0 +1,752 @@
+{
+  "id": "florim-bw-marble",
+  "slug": "florim-bw-marble",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, B&W_marble - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/BW_MARBLE/raw/documents/Cat_B&W_Marble.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9092faaf-48c6-480e-b9c8-15a883be3de5/pdf/Cat_B%26W_Marble.pdf",
+      "page": "PDF pages 7, 9",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, B&W_MARBLE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/BW_MARBLE/raw/documents/0193 - B&W_MARBLE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8ef1b1da-f3a8-47f9-8ced-46211659811f/pdf/0193%20-%20B%26W_MARBLE%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED B&W_Marble Magnum (6 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/BW_MARBLE/raw/documents/B&W Marble (Magnum).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/5056cb42-436c-4f79-a9c9-ad84075ab13b/pdf/B%26W%20Marble%20%28Magnum%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED B&W_Marble, certificate (PDF)",
+      "file": "scraping/FLORIM/BW_MARBLE/raw/documents/B&W Marble (9 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3a9fb93e-b083-43fa-8bca-7a57e253946b/pdf/B%26W%20Marble%20%289%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/bw_marble",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Architectural Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for B&W_Marble.",
+    "A photograph names a product only where Florim's list for that photograph names it: the card's washbasin wall and the head's bathroom, Breach 120x240 cm Matte (765539); Florim's lists name no other product in them. No setting photograph is wide enough for the tile page's band (the widest is 1.50 times as wide as tall), so the record has none.",
+    "Uses: floor and wall as the catalogue's captions print them (PDF pages 7, 9, 11 and 13); the catalogue prints no outdoor page and the page no 20 mm tile.",
+    "The technical table is the sheet's (B&W_MARBLE - Technical Features): a cell is empty where its page prints no such row (the release of hazardous substances on the 9 mm page), and a «-» printed in a cell is shown as printed.",
+    "The Decoro magnum's one finish is named «Decor Decor», as the page's title prints it («Decor Decor - Matte», 767918, colour «Mix»); the catalogue prints the same code as «B&W DECOR», 60x120, Matte (PDF page 21).",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Florim, B&W_Marble collection page (en): the summary from the storytelling title («Marble as a design material linked to the earth and nature …»), the paragraph «Inspired by the different morphologies …» («a multi-faceted graphic proposal that joins the two monochromatic surfaces, White and Black») and the articles' production type («Fine porcelain stoneware»); the intro is that paragraph, as printed) and awaits the owner's review."
+  ],
+  "name": "B&W_Marble",
+  "brand": "florim",
+  "category": "tiles",
+  "sub": "marble",
+  "summary": {
+    "el": "Λεπτόκοκκο γρες πορσελανάτο με το μάρμαρο ως υλικό σχεδιασμού, σε λευκό και μαύρο και ένα γραφικό που ενώνει τα δύο.",
+    "en": "Fine porcelain stoneware with marble as a design material, in white and black and a graphic that joins the two."
+  },
+  "intro": {
+    "el": "Εμπνευσμένες από τις διαφορετικές μορφολογίες που σχηματίζει η εσωτερική κίνηση της γης, οι μεγάλες πλάκες της συλλογής εξερευνούν την έννοια του φωτός και της απουσίας του, με μια χρωματική διαβάθμιση από το λευκό στο μαύρο, σε μια πολύπλευρη γραφική πρόταση που ενώνει τις δύο μονόχρωμες επιφάνειες, White και Black.",
+    "en": "Inspired by the different morphologies formed by the visceral movement of the earth, the collection's large slabs embrace and explore the concept of light-absence of light by presenting a chromatic gradient based on white and black in a multi-faceted graphic proposal that joins the two monochromatic surfaces, White and Black."
+  },
+  "facts": [
+    {
+      "el": "3 χρώματα",
+      "en": "3 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "160x320 cm · 120x280 cm · 120x240 cm · 120x120 cm · 60x120 cm · 30x60 cm · 60x60 cm"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο",
+        "en": "Fine porcelain stoneware"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "white",
+      "name": "White",
+      "swatch": "/media/florim/bw-marble/751174.webp",
+      "status": "documented"
+    },
+    {
+      "id": "breach",
+      "name": "Breach",
+      "swatch": "/media/florim/bw-marble/765575-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "swatch": "/media/florim/bw-marble/751188.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matte-r9",
+      "name": "Matte - R9",
+      "thickness": [
+        6,
+        9
+      ]
+    },
+    {
+      "id": "glossy",
+      "name": "Glossy",
+      "thickness": [
+        6,
+        9
+      ]
+    }
+  ],
+  "formats": {
+    "matte-r9": [
+      {
+        "format": "160x320 cm",
+        "thickness": 6,
+        "codes": {
+          "white": "751164",
+          "breach": "765497",
+          "black": "751178"
+        }
+      },
+      {
+        "format": "120x280 cm",
+        "thickness": 6,
+        "codes": {
+          "white": "765518",
+          "breach": "765521",
+          "black": "765515"
+        }
+      },
+      {
+        "format": "120x240 cm",
+        "thickness": 6,
+        "codes": {
+          "white": "751165",
+          "breach": "765539",
+          "black": "751179"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "white": "751167",
+          "breach": "765566",
+          "black": "751181"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "white": "751166",
+          "breach": "765586",
+          "black": "751180"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "white": "755567",
+          "breach": "766401",
+          "black": "755566"
+        }
+      },
+      {
+        "format": "30x60 cm",
+        "thickness": 9,
+        "codes": {
+          "white": "754462",
+          "breach": "766587",
+          "black": "754463"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 9,
+        "codes": {
+          "white": "755473",
+          "breach": "766598",
+          "black": "755474"
+        }
+      }
+    ],
+    "glossy": [
+      {
+        "format": "160x320 cm",
+        "thickness": 6,
+        "codes": {
+          "white": "751171",
+          "breach": "765503",
+          "black": "751185"
+        }
+      },
+      {
+        "format": "120x280 cm",
+        "thickness": 6,
+        "codes": {
+          "white": "765527",
+          "breach": "765533",
+          "black": "765525"
+        }
+      },
+      {
+        "format": "120x240 cm",
+        "thickness": 6,
+        "codes": {
+          "white": "751172",
+          "breach": "765545",
+          "black": "751186"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "white": "751174",
+          "breach": "765575",
+          "black": "751188"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "white": "751173",
+          "breach": "765596",
+          "black": "751187"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "white": "755569",
+          "breach": "766402",
+          "black": "755568"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 9,
+        "codes": {
+          "white": "755475",
+          "breach": "766603",
+          "black": "755476"
+        }
+      },
+      {
+        "format": "30x60 cm",
+        "thickness": 9,
+        "codes": {
+          "white": "754464",
+          "breach": "766593",
+          "black": "754465"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {
+    "white": {
+      "glossy": {
+        "src": "/media/florim/bw-marble/751174.webp",
+        "swatch": "/media/florim/bw-marble/751174.webp"
+      }
+    },
+    "breach": {
+      "glossy": {
+        "src": "/media/florim/bw-marble/765575-01.webp",
+        "swatch": "/media/florim/bw-marble/765575-01.webp"
+      }
+    },
+    "black": {
+      "glossy": {
+        "src": "/media/florim/bw-marble/751188.webp",
+        "swatch": "/media/florim/bw-marble/751188.webp"
+      }
+    }
+  },
+  "applications": [
+    "floor",
+    "wall"
+  ],
+  "thickness": [
+    6,
+    9
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/bw-marble/0193-014.webp",
+      "width": 1066,
+      "height": 1600,
+      "alt": {
+        "el": "Μαύρο έπιπλο νιπτήρα με καθρέφτη και επιτοίχιες βρύσες, μπροστά σε τοίχο από B&W_Marble Breach 120x240 cm Ματ",
+        "en": "A black washbasin unit with a mirror and wall-mounted taps, before a wall in B&W_Marble Breach 120x240 cm Matte"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/florim/bw-marble/0193-015.webp",
+      "width": 1139,
+      "height": 1600,
+      "alt": {
+        "el": "Μπάνιο με μαύρο έπιπλο νιπτήρα και μαύρη επένδυση μπανιέρας κάτω από παράθυρο, σε B&W_Marble Breach 120x240 cm Ματ",
+        "en": "A bathroom with a black washbasin unit and a black bath surround below a window, in B&W_Marble Breach 120x240 cm Matte"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "6 mm GLOSSY",
+      "6 mm MATTE",
+      "9 mm GLOSSY",
+      "9 mm MATTE"
+    ],
+    "source": {
+      "el": "Florim, B&W_MARBLE - Technical Features: σελίδα 1, 6 mm (GLOSSY, MATTE)· σελίδα 2, 9 mm (GLOSSY, MATTE)",
+      "en": "Florim, B&W_MARBLE - Technical Features: page 1, 6 mm (GLOSSY, MATTE); page 2, 9 mm (GLOSSY, MATTE)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+          "en": "Lenght and with: deviation of the average size for each tile from the work size"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+          "en": "Thickness: deviation of the average thickness of each tile form the work size thickness"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+          "en": "Straightness: maximum deviation to the corresonding work sizes"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "0,20%",
+          "0,20%",
+          "0,35%",
+          "0,35%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ποιότητα επιφάνειας",
+          "en": "Surface quality"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση, ποσοστό μάζας",
+          "en": "Water absorption, percent mass fraction"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+          "en": "Breaking strength in N (thickness < 7.5 mm)"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          },
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη σε N/mm2",
+          "en": "Bending strength in N/mm2"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε βαθιά τριβή",
+          "en": "Resistance to deep abrasion"
+        },
+        "norm": "ISO 10545-6",
+        "values": [
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "Thermal shock resistance"
+        },
+        "norm": "ISO 10545-9",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Resistance to staining"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 5",
+            "en": "Class 5"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 5",
+            "en": "Class 5"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to low concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "LB",
+          "LA",
+          "LB",
+          "LA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+          "en": "Resistance to household chemicals and swimming pool salts"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "ISO 10545-12",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Έκλυση επικίνδυνων ουσιών",
+          "en": "Release of hazardous substances"
+        },
+        "norm": "DM 1-2-2007 Reg. CE 1935-2004",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          "",
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "ANSI-A326.3",
+        "values": [
+          "-",
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          "-",
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "METODO BCRA",
+        "values": [
+          "> 0,40",
+          "> 0,40",
+          "> 0,40",
+          "> 0,40"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+          "en": "Shod ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX B",
+        "values": [
+          "-",
+          "R9 (6° < α ≤ 10°)",
+          "-",
+          "R9 (6° < α ≤ 10°)"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος B&W_Marble",
+        "en": "B&W_Marble catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά B&W_Marble (αγγλικά)",
+        "en": "B&W_Marble technical features (English)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

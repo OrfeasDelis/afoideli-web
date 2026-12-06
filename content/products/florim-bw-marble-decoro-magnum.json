@@ -1,0 +1,129 @@
+{
+  "id": "florim-bw-marble-decoro-magnum",
+  "slug": "florim-bw-marble-decoro-magnum",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, B&W_marble - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/BW_MARBLE/raw/documents/Cat_B&W_Marble.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9092faaf-48c6-480e-b9c8-15a883be3de5/pdf/Cat_B%26W_Marble.pdf",
+      "page": "PDF pages 7, 9",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, B&W_MARBLE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/BW_MARBLE/raw/documents/0193 - B&W_MARBLE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8ef1b1da-f3a8-47f9-8ced-46211659811f/pdf/0193%20-%20B%26W_MARBLE%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED B&W_Marble Magnum (6 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/BW_MARBLE/raw/documents/B&W Marble (Magnum).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/5056cb42-436c-4f79-a9c9-ad84075ab13b/pdf/B%26W%20Marble%20%28Magnum%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED B&W_Marble, certificate (PDF)",
+      "file": "scraping/FLORIM/BW_MARBLE/raw/documents/B&W Marble (9 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3a9fb93e-b083-43fa-8bca-7a57e253946b/pdf/B%26W%20Marble%20%289%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/bw_marble",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Its rows name no colour of the collection: each finish is named by the variant its row prints («Decor Decor»). The rows of «Decoro magnum» print no colour of the collection as the colour list writes it: each title names its row by «Decor Decor» (collection page data, e.g. «Decor Decor - Matte», code 767918).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Decoro magnum",
+  "brand": "florim",
+  "collection": "florim-bw-marble",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "60x120",
+      "thickness": 6,
+      "codes": {
+        "decor-decor": "767918"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "decor-decor",
+      "name": "Decor Decor",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "767918",
+        "en": "767918"
+      },
+      "image": 0
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "60x120"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ - R9",
+        "en": "Matte - R9"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-bw-marble-decoro-magnum/767918.webp",
+      "width": 800,
+      "height": 1600,
+      "alt": {
+        "el": "Decoro magnum Decor Decor, διακοσμητικό",
+        "en": "Decoro magnum Decor Decor, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-bw-marble-decoro-magnum/767918.webp",
+      "width": 800,
+      "height": 1600,
+      "alt": {
+        "el": "Decoro magnum Decor Decor, διακοσμητικό",
+        "en": "Decoro magnum Decor Decor, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

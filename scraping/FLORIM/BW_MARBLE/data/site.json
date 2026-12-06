@@ -1,0 +1,353 @@
+{
+  "slug": "florim-bw-marble",
+  "category": "tiles",
+  "sub": "marble",
+  "options": "colours",
+  "copy": {
+    "summary": {
+      "el": "Λεπτόκοκκο γρες πορσελανάτο με το μάρμαρο ως υλικό σχεδιασμού, σε λευκό και μαύρο και ένα γραφικό που ενώνει τα δύο.",
+      "en": "Fine porcelain stoneware with marble as a design material, in white and black and a graphic that joins the two."
+    },
+    "intro": {
+      "el": "Εμπνευσμένες από τις διαφορετικές μορφολογίες που σχηματίζει η εσωτερική κίνηση της γης, οι μεγάλες πλάκες της συλλογής εξερευνούν την έννοια του φωτός και της απουσίας του, με μια χρωματική διαβάθμιση από το λευκό στο μαύρο, σε μια πολύπλευρη γραφική πρόταση που ενώνει τις δύο μονόχρωμες επιφάνειες, White και Black.",
+      "en": "Inspired by the different morphologies formed by the visceral movement of the earth, the collection's large slabs embrace and explore the concept of light-absence of light by presenting a chromatic gradient based on white and black in a multi-faceted graphic proposal that joins the two monochromatic surfaces, White and Black."
+    },
+    "source": "Florim, B&W_Marble collection page (en): the summary from the storytelling title («Marble as a design material linked to the earth and nature …»), the paragraph «Inspired by the different morphologies …» («a multi-faceted graphic proposal that joins the two monochromatic surfaces, White and Black») and the articles' production type («Fine porcelain stoneware»); the intro is that paragraph, as printed",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "3 χρώματα",
+      "en": "3 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο",
+        "en": "Fine porcelain stoneware"
+      }
+    }
+  ],
+  "glossary": {
+    "Glossy": "Γυαλιστερή",
+    "Matte": "Ματ",
+    "Matte - R9": "Ματ - R9",
+    "Matte - Naturale": "Ματ - Naturale",
+    "Lenght and with: deviation of the average size for each tile from the work size": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+    "Thickness: deviation of the average thickness of each tile form the work size thickness": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+    "Straightness: maximum deviation to the corresonding work sizes": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+    "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Surface quality": "Ποιότητα επιφάνειας",
+    "Compliant": "Συμμορφώνεται",
+    "Water absorption, percent mass fraction": "Υδαταπορρόφηση, ποσοστό μάζας",
+    "Average value 0,08%": "Μέση τιμή 0,08%",
+    "Breaking strength in N (thickness < 7.5 mm)": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+    "Average value 1350 N": "Μέση τιμή 1350 N",
+    "Bending strength in N/mm2": "Αντοχή σε κάμψη σε N/mm2",
+    "Average value 52 N/mm2": "Μέση τιμή 52 N/mm2",
+    "Resistance to deep abrasion": "Αντοχή σε βαθιά τριβή",
+    "Average value 140 mm3": "Μέση τιμή 140 mm3",
+    "Thermal shock resistance": "Αντοχή σε θερμικό σοκ",
+    "Resistant": "Ανθεκτικό",
+    "Resistance to staining": "Αντοχή στους λεκέδες",
+    "Class 4": "Κλάση 4",
+    "Class 5": "Κλάση 5",
+    "Resistance to low concentrations of acids and alkali": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+    "Resistance to household chemicals and swimming pool salts": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+    "Frost resistance": "Αντοχή στον παγετό",
+    "Release of hazardous substances": "Έκλυση επικίνδυνων ουσιών",
+    "Dynamic coefficient of friction": "Δυναμικός συντελεστής τριβής",
+    "≥ 0,42 wet": "≥ 0,42 σε υγρή κατάσταση",
+    "Shod ramp slipperiness": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+    "Average value 2200 N": "Μέση τιμή 2200 N",
+    "Average value 50 N/mm2": "Μέση τιμή 50 N/mm2"
+  },
+  "surfaces": [
+    {
+      "name": "Matte - R9",
+      "id": "matte-r9",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Glossy",
+      "id": "glossy",
+      "codeKey": "{colour}"
+    }
+  ],
+  "optionImages": [
+    {
+      "option": "White",
+      "image": "raw/images/products/White/751174.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «White» shows this photograph, titled «B&W_Marble White 120X120 High-Glossy 751174»; it is the photograph of article 751174 («White 120x120 cm - Glossy»), the size table's 120x120 cm 6 mm Glossy code of White. Checked by build_florim.py."
+    },
+    {
+      "option": "Breach",
+      "image": "raw/images/products/Breach/765575_01.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Breach» shows this photograph, titled «B&W_Marble Breach 120X120 High-Glossy - 765575»; it is the photograph of article 765575 («Breach 120x120 cm - Glossy»), the size table's 120x120 cm 6 mm Glossy code of Breach. Checked by build_florim.py."
+    },
+    {
+      "option": "Black",
+      "image": "raw/images/products/Black/751188.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Black» shows this photograph, titled «B&W_Marble Black 120X120 High-Glossy 751188»; it is the photograph of article 751188 («Black 120x120 cm - Glossy»), the size table's 120x120 cm 6 mm Glossy code of Black. Checked by build_florim.py."
+    }
+  ],
+  "applications": [
+    {
+      "from": "floor (catalogue captions, PDF page 7)",
+      "as": [
+        "floor"
+      ]
+    },
+    {
+      "from": "wall (catalogue captions, PDF pages 9, 11 and 13)",
+      "as": [
+        "wall"
+      ]
+    }
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "file": "raw/images/settings/0193_014.jpg",
+      "alt": {
+        "el": "Μαύρο έπιπλο νιπτήρα με καθρέφτη και επιτοίχιες βρύσες, μπροστά σε τοίχο από B&W_Marble Breach 120x240 cm Ματ",
+        "en": "A black washbasin unit with a mirror and wall-mounted taps, before a wall in B&W_Marble Breach 120x240 cm Matte"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "raw/images/settings/0193_015.jpg",
+      "alt": {
+        "el": "Μπάνιο με μαύρο έπιπλο νιπτήρα και μαύρη επένδυση μπανιέρας κάτω από παράθυρο, σε B&W_Marble Breach 120x240 cm Ματ",
+        "en": "A bathroom with a black washbasin unit and a black bath surround below a window, in B&W_Marble Breach 120x240 cm Matte"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [
+    {
+      "document": "raw/documents/Cat_B&W_Marble.pdf",
+      "label": {
+        "el": "Κατάλογος B&W_Marble",
+        "en": "B&W_Marble catalogue"
+      }
+    },
+    {
+      "document": "raw/documents/0193 - B&W_MARBLE - Technical Features.pdf",
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά B&W_Marble (αγγλικά)",
+        "en": "B&W_Marble technical features (English)"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "Florim, B&W_MARBLE - Technical Features: σελίδα 1, 6 mm (GLOSSY, MATTE)· σελίδα 2, 9 mm (GLOSSY, MATTE)",
+      "en": "Florim, B&W_MARBLE - Technical Features: page 1, 6 mm (GLOSSY, MATTE); page 2, 9 mm (GLOSSY, MATTE)"
+    },
+    "columns": [
+      {
+        "heading": "6 mm GLOSSY",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "GLOSSY"
+          ]
+        }
+      },
+      {
+        "heading": "6 mm MATTE",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "MATTE"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm GLOSSY",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "GLOSSY"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm MATTE",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "MATTE"
+          ]
+        }
+      }
+    ],
+    "blanks": [
+      {
+        "label": "Release of hazardous substances",
+        "column": "9 mm GLOSSY",
+        "note": "0193 - B&W_MARBLE - Technical Features.pdf, PDF page 2 (9 mm GLOSSY), prints no such row."
+      },
+      {
+        "label": "Release of hazardous substances",
+        "column": "9 mm MATTE",
+        "note": "0193 - B&W_MARBLE - Technical Features.pdf, PDF page 2 (9 mm MATTE), prints no such row."
+      }
+    ]
+  },
+  "decorProducts": {
+    "by": "product",
+    "types": {
+      "Mosaic 3x3": {
+        "el": "Ψηφιδωτό",
+        "en": "Mosaic"
+      },
+      "Mosaico magnum 7,5x7,5": {
+        "el": "Ψηφιδωτό",
+        "en": "Mosaic"
+      },
+      "Mosaico magnum 1,5x3": {
+        "el": "Ψηφιδωτό",
+        "en": "Mosaic"
+      },
+      "Staggered wall module Magnum 7,5x15": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Decoro magnum": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Step": {
+        "el": "Σκαλοπάτι",
+        "en": "Step"
+      },
+      "Skirting Board 4,6x80": {
+        "el": "Σοβατεπί",
+        "en": "Skirting board"
+      },
+      "Skirting Board 4,6x60": {
+        "el": "Σοβατεπί",
+        "en": "Skirting board"
+      },
+      "Right Corner Step": {
+        "el": "Δεξί γωνιακό σκαλοπάτι",
+        "en": "Right corner step"
+      },
+      "Left Corner Step": {
+        "el": "Αριστερό γωνιακό σκαλοπάτι",
+        "en": "Left corner step"
+      }
+    },
+    "imageMode": "isolated",
+    "proof": "The page data gives each decor article its own photograph, titled with the article's colour, size and code (e.g. «B&W_Marble Black Mosaico_3X3-30X30 High-Glossy 767377»), collected as the row's image; checked for every decor row by build_florim.py.",
+    "shared": {
+      "Step": "Every Step row prints the same drawing (gradino.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+      "Skirting Board 4,6x80": "Every Skirting Board 4,6x80 row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+      "Skirting Board 4,6x60": "Every Skirting Board 4,6x60 row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+      "Right Corner Step": "Every Right Corner Step row prints the same drawing (gradino angolo destra.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+      "Left Corner Step": "Every Left Corner Step row prints the same drawing (gradino angolo sinistro.png): it shows the piece's shape, not its colour, so no finish is tied to it."
+    },
+    "variants": {
+      "Decoro magnum": {
+        "names": [
+          "Decor Decor"
+        ],
+        "proof": "The rows of «Decoro magnum» print no colour of the collection as the colour list writes it: each title names its row by «Decor Decor» (collection page data, e.g. «Decor Decor - Matte», code 767918)."
+      }
+    }
+  },
+  "leftOut": {
+    "collection.brandLine": "The page prints the collection under one of Florim's design lines; the record names the brand only.",
+    "collection.code": "Florim's collection code, printed in the page data and in the technical sheet's file name; no visitor needs it.",
+    "collection.articles": "One entry per code as the page data prints it (title, internal name, description, size and inch size, thickness, surface, edge, production type, photograph, number of photographs), kept for checking; the size and decor rows carry the codes.",
+    "collection.technicalSheets": "Each technical sheet page's header as printed (title, thickness and inch, production type, edge, the standard's heading line, the result columns, the notes under the table); its rows are collection.technical.",
+    "collection.sharedDocuments": "The documents the page prints for Florim's whole range or design line (the design line's organizer, the outdoor system catalogues, the technical guide, company certificates), saved once under _SHARED: not this collection's own, so neither a source nor a download.",
+    "collection.webLinks": "The page's certification links that are web pages (UL, CSTB, NSF listings), not files: not collected.",
+    "collection.awards": "The page prints award and certification logos; the content rules keep prize claims off the record.",
+    "collection.videos": "The page's videos (YouTube), not collected.",
+    "collection.colours[].group": "The colour list's heading a colour sits under; each colour is one option of the record.",
+    "collection.colours[].colourPage": "Florim's own page for the colour; the record links the collection page.",
+    "collection.colours[].previewTitle": "The title of the colour card's photograph in Florim's media library, which proves the tie (optionImages).",
+    "collection.sizes[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.sizes[].edge": "The edge each row prints, as the page's size table does; the record states it in its facts where every row prints one.",
+    "collection.sizes[].productionType": "The production type each row prints; the record states it in its key facts.",
+    "collection.decors[].title": "The row's title as the page data prints it; the row's name is the title, or the short name where two rows of a family print one title.",
+    "collection.decors[].family": "The table heading a row is printed under; split by size into collection.decors[].product, which names the record's product.",
+    "collection.decors[].kind": "Whether a row is a decor or a special piece, as the page's tabs print it; each family's product names its type.",
+    "collection.decors[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.decors[].colour": "The row's colour as the page data gives it («Mix» for a decor in several colours); the finish is named by what the row's title prints.",
+    "collection.decors[].articleName": "Florim's internal article name (a decor's short name), kept for checking.",
+    "collection.decors[].description": "The page data's Italian description of a special piece, kept for checking.",
+    "collection.technical[].thickness": "The thickness the sheet's page is printed for; the column headings name it.",
+    "collection.technical[].class": "The tile class a dimensional row is printed for (Squadrato ISO 13006); not shown.",
+    "collection.technical[].requirement": "The standard's requirement column is not shown: the table shows the declared values only.",
+    "collection.technical[].requirementMm": "The standard's requirement in mm, of the dimensional rows; not shown.",
+    "collection.images[].title": "The file's title in Florim's media library, used to prove the ties.",
+    "collection.images[].codes": "The article codes whose photograph this is; the colour cards and decor rows tie their own.",
+    "collection.images[].family": "The family a decor photograph or special-piece drawing belongs to; the decor products show it.",
+    "collection.images[].note": "Where on the page the photograph is (the cover, the gallery, beside the text).",
+    "collection.images[].shown": "Florim's list of the products each setting photograph shows; the alt texts of the chosen photographs name only these."
+  },
+  "enquiry": [
+    "samples",
+    "info"
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Architectural Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for B&W_Marble.",
+    "A photograph names a product only where Florim's list for that photograph names it: the card's washbasin wall and the head's bathroom, Breach 120x240 cm Matte (765539); Florim's lists name no other product in them. No setting photograph is wide enough for the tile page's band (the widest is 1.50 times as wide as tall), so the record has none.",
+    "Uses: floor and wall as the catalogue's captions print them (PDF pages 7, 9, 11 and 13); the catalogue prints no outdoor page and the page no 20 mm tile.",
+    "The technical table is the sheet's (B&W_MARBLE - Technical Features): a cell is empty where its page prints no such row (the release of hazardous substances on the 9 mm page), and a «-» printed in a cell is shown as printed.",
+    "The Decoro magnum's one finish is named «Decor Decor», as the page's title prints it («Decor Decor - Matte», 767918, colour «Mix»); the catalogue prints the same code as «B&W DECOR», 60x120, Matte (PDF page 21)."
+  ],
+  "notes": [
+    "Skeleton written by /home/claude/florim/tools/build_florim.py from collected.json: slug, options, surfaces, option images (each colour card's photograph, with the article it shows), the decor and special-piece families (types, shared drawings, variants), the technical columns and blank cells, downloads and leftOut are mechanical; the rest needs a reader (TODO).",
+    "formatGroups proposed from the printed sizes: «slab» where both sides are 120 cm or more (Florim's Glam Luxe and SensiTerre), «small» to 20 cm, «brick» for strips to 60 cm at least 2.5 times as long as wide, «tile» otherwise.",
+    "Every size row prints the edge ['Rectified (single caliber)*']; production types by thickness: {'Fine porcelain stoneware': ['6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm']}.",
+    "Batch a, 2026-12-06: the five setting photographs seen on per/BW_MARBLE/contact.jpg and at full size; card 0193_014.jpg, head the page's cover 0193_015.jpg, the same bathroom; no band (no setting photograph reaches 1.75).",
+    "Cross-check: 93 of 94 codes printed in the catalogue with their colour and size; the 94th, 767918, is printed there as «B&W DECOR» (the page's colour «Mix»), its size and surface agreeing. Thickness headings agree for all 94.",
+    "Look: marble («Marble as a design material …», «recalling the veining of marble»)."
+  ]
+}
