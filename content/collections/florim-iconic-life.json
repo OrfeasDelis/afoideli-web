@@ -1,0 +1,897 @@
+{
+  "id": "florim-iconic-life",
+  "slug": "florim-iconic-life",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Iconic Life - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/ICONIC-LIFE/raw/documents/Cat_ICONIC LIFE .pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/69d1fbed-4508-4d5d-907f-84265f541e9b/pdf/Cat_ICONIC%20LIFE%20.pdf",
+      "page": "PDF pages 9, 16",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, ICONIC LIFE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/ICONIC-LIFE/raw/documents/2479 - ICONIC LIFE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/37ad4613-d0dc-4294-94a8-bc175393a435/pdf/2479%20-%20ICONIC%20LIFE%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Iconic Life (6 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/ICONIC-LIFE/raw/documents/Iconic Life (6 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/37945219-cb04-46a8-aab0-53ec1bcfdbae/pdf/Iconic%20Life%20%286%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Iconic Life (9 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/ICONIC-LIFE/raw/documents/Iconic Life (9 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/fdb8ec44-43fc-4a23-84a8-2d336a516a33/pdf/Iconic%20Life%20%289%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/iconic-life",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Contemporary Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for Iconic Life.",
+    "A photograph names a product only where Florim's list for that photograph names it: the card's corridor Honey Yamuna 120x280 cm (785042) and Moka Yamuna 120x120 cm (785077); the head's room Opal Yamuna 120x120 cm (785076) and 120x280 cm (785043).",
+    "Uses: floor and wall as the catalogue's captions print them.",
+    "The 60x120 cm Grip tiles' surface is shown as the page data's surface list prints it, «Smart In&Out - R11 + PTV», as SensiTerre's; their titles and the technical sheet's 9 mm page print «Grip».",
+    "Slats and Slats Dx/Sx have no photograph: the page data gives their rows none, so their cards show no picture, as Kronos's Piasentina Stone Mosaico Mix.",
+    "The technical table is the sheet's (ICONIC LIFE - Technical Features), in five columns: 6 mm GLOSSY and MATTE SILK, 9 mm GLOSSY, MATTE and GRIP. A cell is empty where its page prints no such row (release of hazardous substances: 9 mm GLOSSY, 9 mm MATTE, 9 mm GRIP; dynamic coefficient of friction (ANSI-A326.3): 6 mm GLOSSY, 6 mm MATTE SILK; shod ramp slipperiness: 6 mm GLOSSY, 6 mm MATTE SILK; barefoot ramp slipperiness: 6 mm GLOSSY, 6 mm MATTE SILK; pendulum test slipperiness: 6 mm GLOSSY, 6 mm MATTE SILK).",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Florim, Iconic Life collection page (en): the summary from the fifth paragraph («… Taj Mahal quartzite … Both glossy and matte finishes …»), the third («Amber tones … intertwining veins») and the articles' production type («Fine porcelain stoneware»); the intro is the third paragraph without «that create an elegant graphic interplay» and the fourth's second sentence without «fascinating» and «precious») and awaits the owner's review."
+  ],
+  "name": "Iconic Life",
+  "brand": "florim",
+  "category": "tiles",
+  "sub": "stone",
+  "summary": {
+    "el": "Γρες πορσελανάτο που θυμίζει τον χαλαζίτη Taj Mahal, με κεχριμπαρένιους τόνους και νερά που διαπλέκονται, σε γυαλιστερά και ματ φινιρίσματα.",
+    "en": "Porcelain stoneware evoking Taj Mahal quartzite, with amber tones and intertwining veins, in glossy and matte finishes."
+  },
+  "intro": {
+    "el": "Κεχριμπαρένιοι τόνοι εναλλάσσονται στην επιφάνεια· μια ζεστή, περιβάλλουσα χρωματική παλέτα αλληλεπιδρά με το φως και αναδεικνύει την απαλή, κυματιστή υφή, πλούσια σε νερά που διαπλέκονται. Στις τέσσερις χρωματικές παραλλαγές, οι αποχρώσεις και τα νερά θυμίζουν την καθίζηση μετάλλων και ορυκτών με τον χρόνο.",
+    "en": "Amber tones alternate across the surface, a warm and enveloping color palette interacts with the light, enhancing the soft and undulating texture, rich in intertwining veins. Across the four color variations, chromatic shades and veining evoke the sedimentation of metals and minerals over time."
+  },
+  "facts": [
+    {
+      "el": "4 χρώματα",
+      "en": "4 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "120x280 cm · 120x120 cm · 60x120 cm · 30x60 cm · 80x80 cm · 60x60 cm"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο",
+        "en": "Fine porcelain stoneware"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "rice-yamuna",
+      "name": "Rice Yamuna",
+      "swatch": "/media/florim/iconic-life/784512.webp",
+      "status": "documented"
+    },
+    {
+      "id": "honey-yamuna",
+      "name": "Honey Yamuna",
+      "swatch": "/media/florim/iconic-life/784513.webp",
+      "status": "documented"
+    },
+    {
+      "id": "opal-yamuna",
+      "name": "Opal Yamuna",
+      "swatch": "/media/florim/iconic-life/784514.webp",
+      "status": "documented"
+    },
+    {
+      "id": "moka-yamuna",
+      "name": "Moka Yamuna",
+      "swatch": "/media/florim/iconic-life/784515.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "glossy",
+      "name": "Glossy",
+      "thickness": [
+        6,
+        9
+      ]
+    },
+    {
+      "id": "matte-silk",
+      "name": "Matte Silk",
+      "thickness": [
+        6
+      ]
+    },
+    {
+      "id": "matte-r9",
+      "name": "Matte - R9",
+      "thickness": [
+        9
+      ]
+    },
+    {
+      "id": "smart-in-out-r11-ptv",
+      "name": "Smart In&Out - R11 + PTV",
+      "thickness": [
+        9
+      ]
+    }
+  ],
+  "formats": {
+    "glossy": [
+      {
+        "format": "120x280 cm",
+        "thickness": 6,
+        "codes": {
+          "rice-yamuna": "785045",
+          "honey-yamuna": "785046",
+          "opal-yamuna": "785047",
+          "moka-yamuna": "785048"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "rice-yamuna": "785078",
+          "honey-yamuna": "785079",
+          "opal-yamuna": "785080",
+          "moka-yamuna": "785081"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "rice-yamuna": "785070",
+          "honey-yamuna": "785071",
+          "opal-yamuna": "785072",
+          "moka-yamuna": "785073"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 9,
+        "codes": {
+          "rice-yamuna": "784536",
+          "honey-yamuna": "784537",
+          "opal-yamuna": "784538",
+          "moka-yamuna": "784539"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "rice-yamuna": "784540",
+          "honey-yamuna": "784542",
+          "opal-yamuna": "784543",
+          "moka-yamuna": "784544"
+        }
+      },
+      {
+        "format": "80x80 cm",
+        "thickness": 9,
+        "codes": {
+          "rice-yamuna": "784545",
+          "honey-yamuna": "784546",
+          "opal-yamuna": "784547",
+          "moka-yamuna": "784548"
+        }
+      },
+      {
+        "format": "30x60 cm",
+        "thickness": 9,
+        "codes": {
+          "rice-yamuna": "784553",
+          "honey-yamuna": "784554",
+          "opal-yamuna": "784555",
+          "moka-yamuna": "784556"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 9,
+        "codes": {
+          "rice-yamuna": "784549",
+          "honey-yamuna": "784550",
+          "opal-yamuna": "784551",
+          "moka-yamuna": "784552"
+        }
+      }
+    ],
+    "matte-silk": [
+      {
+        "format": "120x280 cm",
+        "thickness": 6,
+        "codes": {
+          "rice-yamuna": "785041",
+          "honey-yamuna": "785042",
+          "opal-yamuna": "785043",
+          "moka-yamuna": "785044"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "rice-yamuna": "785074",
+          "honey-yamuna": "785075",
+          "opal-yamuna": "785076",
+          "moka-yamuna": "785077"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "rice-yamuna": "785066",
+          "honey-yamuna": "785067",
+          "opal-yamuna": "785068",
+          "moka-yamuna": "785069"
+        }
+      }
+    ],
+    "matte-r9": [
+      {
+        "format": "120x120 cm",
+        "thickness": 9,
+        "codes": {
+          "rice-yamuna": "784512",
+          "honey-yamuna": "784513",
+          "opal-yamuna": "784514",
+          "moka-yamuna": "784515"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "rice-yamuna": "784516",
+          "honey-yamuna": "784517",
+          "opal-yamuna": "784518",
+          "moka-yamuna": "784519"
+        }
+      },
+      {
+        "format": "30x60 cm",
+        "thickness": 9,
+        "codes": {
+          "rice-yamuna": "784528",
+          "honey-yamuna": "784529",
+          "opal-yamuna": "784530",
+          "moka-yamuna": "784531"
+        }
+      },
+      {
+        "format": "80x80 cm",
+        "thickness": 9,
+        "codes": {
+          "rice-yamuna": "784520",
+          "honey-yamuna": "784521",
+          "opal-yamuna": "784522",
+          "moka-yamuna": "784523"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 9,
+        "codes": {
+          "rice-yamuna": "784524",
+          "honey-yamuna": "784525",
+          "opal-yamuna": "784526",
+          "moka-yamuna": "784527"
+        }
+      }
+    ],
+    "smart-in-out-r11-ptv": [
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "rice-yamuna": "784532",
+          "honey-yamuna": "784533",
+          "opal-yamuna": "784534",
+          "moka-yamuna": "784535"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {
+    "rice-yamuna": {
+      "matte-r9": {
+        "src": "/media/florim/iconic-life/784512.webp",
+        "swatch": "/media/florim/iconic-life/784512.webp"
+      }
+    },
+    "honey-yamuna": {
+      "matte-r9": {
+        "src": "/media/florim/iconic-life/784513.webp",
+        "swatch": "/media/florim/iconic-life/784513.webp"
+      }
+    },
+    "opal-yamuna": {
+      "matte-r9": {
+        "src": "/media/florim/iconic-life/784514.webp",
+        "swatch": "/media/florim/iconic-life/784514.webp"
+      }
+    },
+    "moka-yamuna": {
+      "matte-r9": {
+        "src": "/media/florim/iconic-life/784515.webp",
+        "swatch": "/media/florim/iconic-life/784515.webp"
+      }
+    }
+  },
+  "applications": [
+    "wall",
+    "floor"
+  ],
+  "thickness": [
+    6,
+    9
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/iconic-life/b1-honey-120x280-moka-120x120.webp",
+      "width": 1067,
+      "height": 1600,
+      "alt": {
+        "el": "Διάδρομος με μακρύ ξύλινο πάγκο κάτω από φωτισμένο τοίχο, με τον τοίχο σε Iconic Life Honey Yamuna 120x280 cm Matte Silk και το δάπεδο σε Moka Yamuna 120x120 cm Matte Silk",
+        "en": "A corridor with a long wooden counter under a lit wall, the wall in Iconic Life Honey Yamuna 120x280 cm Matte Silk and the floor in Moka Yamuna 120x120 cm Matte Silk"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/florim/iconic-life/a1-opal-silk-120x280-opal-silk-120x120.webp",
+      "width": 1600,
+      "height": 1132,
+      "alt": {
+        "el": "Γραφείο κάτω από γυάλινη στέγη με σιδερένιες κολόνες, γυάλινο γραφείο, λευκές καρέκλες και γκρι καναπέ, σε Iconic Life Opal Yamuna 120x120 cm και 120x280 cm Matte Silk",
+        "en": "An office under a glazed roof on iron columns, with a glass desk, white chairs and a grey sofa, in Iconic Life Opal Yamuna 120x120 cm and 120x280 cm Matte Silk"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "6 mm GLOSSY",
+      "6 mm MATTE SILK",
+      "9 mm GLOSSY",
+      "9 mm MATTE",
+      "9 mm GRIP"
+    ],
+    "source": {
+      "el": "Florim, ICONIC LIFE - Technical Features: σελίδα 1, 6 mm (GLOSSY, MATTE SILK)· σελίδα 2, 9 mm (GLOSSY, MATTE, GRIP)",
+      "en": "Florim, ICONIC LIFE - Technical Features: page 1, 6 mm (GLOSSY, MATTE SILK); page 2, 9 mm (GLOSSY, MATTE, GRIP)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+          "en": "Lenght and with: deviation of the average size for each tile from the work size"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+          "en": "Thickness: deviation of the average thickness of each tile form the work size thickness"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+          "en": "Straightness: maximum deviation to the corresonding work sizes"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "0.2%",
+          "0.2%",
+          "0.35%",
+          "0.35%",
+          "0.35%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ποιότητα επιφάνειας",
+          "en": "Surface quality"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση, ποσοστό μάζας",
+          "en": "Water absorption, percent mass fraction"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+          "en": "Breaking strength in N (thickness < 7.5 mm)"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          },
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη σε N/mm2",
+          "en": "Bending strength in N/mm2"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε βαθιά τριβή",
+          "en": "Resistance to deep abrasion"
+        },
+        "norm": "ISO 10545-6",
+        "values": [
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "Thermal shock resistance"
+        },
+        "norm": "ISO 10545-9",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Resistance to staining"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          {
+            "el": "Κλάση 5",
+            "en": "Class 5"
+          },
+          {
+            "el": "Κλάση 5",
+            "en": "Class 5"
+          },
+          {
+            "el": "Κλάση 5",
+            "en": "Class 5"
+          },
+          {
+            "el": "Κλάση 5",
+            "en": "Class 5"
+          },
+          {
+            "el": "Κλάση 5",
+            "en": "Class 5"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to low concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "LB",
+          "LB",
+          "LB",
+          "LA",
+          "LA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to high concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "HB",
+          "HB",
+          "HB",
+          "HA",
+          "HA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+          "en": "Resistance to household chemicals and swimming pool salts"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "ISO 10545-12",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Έκλυση επικίνδυνων ουσιών",
+          "en": "Release of hazardous substances"
+        },
+        "norm": "DM 1-2-2007 Reg. CE 1935-2004",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "METODO BCRA",
+        "values": [
+          "-",
+          "> 0,40",
+          "-",
+          "> 0,40",
+          "> 0,40"
+        ]
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "ANSI-A326.3",
+        "values": [
+          "",
+          "",
+          "-",
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+          "en": "Shod ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX B",
+        "values": [
+          "",
+          "",
+          "-",
+          "R9 (6° < α ≤ 10°)",
+          "R11 (19° < α ≤ 27°)"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, χωρίς υποδήματα",
+          "en": "Barefoot ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX A",
+        "values": [
+          "",
+          "",
+          "-",
+          "-",
+          {
+            "el": "Κλάση C (α > 24°)",
+            "en": "Class C (α > 24°)"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα, δοκιμή εκκρεμούς",
+          "en": "Pendulum test slipperiness"
+        },
+        "norm": "BS EN 16165 ANNEX C",
+        "values": [
+          "",
+          "",
+          "-",
+          "-",
+          "PTV > 36 (slider 96)"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Iconic Life",
+        "en": "Iconic Life catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Iconic Life (αγγλικά)",
+        "en": "Iconic Life technical features (English)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

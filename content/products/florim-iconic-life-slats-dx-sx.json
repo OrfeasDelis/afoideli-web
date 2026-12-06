@@ -1,0 +1,213 @@
+{
+  "id": "florim-iconic-life-slats-dx-sx",
+  "slug": "florim-iconic-life-slats-dx-sx",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Iconic Life - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/ICONIC-LIFE/raw/documents/Cat_ICONIC LIFE .pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/69d1fbed-4508-4d5d-907f-84265f541e9b/pdf/Cat_ICONIC%20LIFE%20.pdf",
+      "page": "PDF pages 9, 16",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, ICONIC LIFE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/ICONIC-LIFE/raw/documents/2479 - ICONIC LIFE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/37ad4613-d0dc-4294-94a8-bc175393a435/pdf/2479%20-%20ICONIC%20LIFE%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Iconic Life (6 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/ICONIC-LIFE/raw/documents/Iconic Life (6 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/37945219-cb04-46a8-aab0-53ec1bcfdbae/pdf/Iconic%20Life%20%286%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Iconic Life (9 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/ICONIC-LIFE/raw/documents/Iconic Life (9 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/fdb8ec44-43fc-4a23-84a8-2d336a516a33/pdf/Iconic%20Life%20%289%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/iconic-life",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Slats Dx/Sx",
+  "brand": "florim",
+  "collection": "florim-iconic-life",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "30x60",
+      "thickness": 6,
+      "codes": {
+        "honey-yamuna-glossy": "785894",
+        "honey-yamuna-matte-silk": "785886",
+        "moka-yamuna-glossy": "785896",
+        "moka-yamuna-matte-silk": "785888",
+        "opal-yamuna-glossy": "785895",
+        "opal-yamuna-matte-silk": "785887",
+        "rice-yamuna-glossy": "785893",
+        "rice-yamuna-matte-silk": "785885"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "honey-yamuna-glossy",
+      "name": "Honey Yamuna",
+      "swatch": "/media/florim/iconic-life/784513.webp",
+      "status": "documented",
+      "note": {
+        "el": "785894",
+        "en": "785894"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "honey-yamuna-matte-silk",
+      "name": "Honey Yamuna",
+      "swatch": "/media/florim/iconic-life/784513.webp",
+      "status": "documented",
+      "note": {
+        "el": "785886",
+        "en": "785886"
+      },
+      "group": {
+        "el": "Matte Silk",
+        "en": "Matte Silk"
+      }
+    },
+    {
+      "id": "moka-yamuna-glossy",
+      "name": "Moka Yamuna",
+      "swatch": "/media/florim/iconic-life/784515.webp",
+      "status": "documented",
+      "note": {
+        "el": "785896",
+        "en": "785896"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "moka-yamuna-matte-silk",
+      "name": "Moka Yamuna",
+      "swatch": "/media/florim/iconic-life/784515.webp",
+      "status": "documented",
+      "note": {
+        "el": "785888",
+        "en": "785888"
+      },
+      "group": {
+        "el": "Matte Silk",
+        "en": "Matte Silk"
+      }
+    },
+    {
+      "id": "opal-yamuna-glossy",
+      "name": "Opal Yamuna",
+      "swatch": "/media/florim/iconic-life/784514.webp",
+      "status": "documented",
+      "note": {
+        "el": "785895",
+        "en": "785895"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "opal-yamuna-matte-silk",
+      "name": "Opal Yamuna",
+      "swatch": "/media/florim/iconic-life/784514.webp",
+      "status": "documented",
+      "note": {
+        "el": "785887",
+        "en": "785887"
+      },
+      "group": {
+        "el": "Matte Silk",
+        "en": "Matte Silk"
+      }
+    },
+    {
+      "id": "rice-yamuna-glossy",
+      "name": "Rice Yamuna",
+      "swatch": "/media/florim/iconic-life/784512.webp",
+      "status": "documented",
+      "note": {
+        "el": "785893",
+        "en": "785893"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "rice-yamuna-matte-silk",
+      "name": "Rice Yamuna",
+      "swatch": "/media/florim/iconic-life/784512.webp",
+      "status": "documented",
+      "note": {
+        "el": "785885",
+        "en": "785885"
+      },
+      "group": {
+        "el": "Matte Silk",
+        "en": "Matte Silk"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "30x60"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [],
+  "media": {
+    "card": {
+      "src": null,
+      "width": null,
+      "height": null,
+      "alt": {
+        "el": "Slats Dx/Sx, διακοσμητικό",
+        "en": "Slats Dx/Sx, decor"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "isolated"
+}
