@@ -302,13 +302,6 @@
         },
         "note": "The 20 mm page prints «Average value 140 N/mm3», a unit that does not fit an abrasion volume (its requirement prints mm3): not shown, as SensiTerre's 20 mm cell (the owner's answer of 2026-11-23 asks Florim about «140 N/mm3»); the cell stays unknown until Florim answers."
       }
-    ],
-    "blanks": [
-      {
-        "label": "Resistance to deep abrasion",
-        "column": "20 mm GRIP",
-        "note": "2602 - EN - SENSIVENEZIA - Technical Features.pdf, PDF page 2 (20 mm GRIP), prints no such row."
-      }
     ]
   },
   "decorProducts": {
