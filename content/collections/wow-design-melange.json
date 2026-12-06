@@ -1,0 +1,373 @@
+{
+  "id": "wow-design-melange",
+  "slug": "wow-design-melange",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, MELANGE, catalogue (PDF)",
+      "file": "scraping/WOW/MELANGE/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/02/MELANGE-CAT-WEB_low.pdf",
+      "page": "PDF pages 2, 4, 9, 16, 17",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, MELANGE PACKING, packing list (PDF)",
+      "file": "scraping/WOW/MELANGE/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/MELANGE_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/melange/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No designer or year of design is printed (the catalogue is ©2023 Tendencias Cerámicas).",
+    "No price, stock or delivery data is shown.",
+    "The page prints no thickness: the 10 mm of the size row is the catalogue's (PDF page 17, the technical drawing «Melange»); the technical table's Dimensional Features (PDF page 16) print length and width only.",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes and colours page (PDF page 4) prints the size and every colour the cards print, Khaki and Khaki Sea as «Kahki» and «Kakhi Sea», and no finish word: the finish «MATT» is the cards'.",
+    "The uses table also marks «Showers & Steam S.», for which the site has no use.",
+    "The photographs print no captions on the page; the card's café is printed in the catalogue (PDF page 4) captioned «Melange Lake 20%, Lake Talc 20%, Talc 20%, Talc Rose 20% & Rose 20%», and the hero's lounge (PDF page 9) captioned «Melange Rose 25%, Talc Rose 25% & Talc 50%», which their alt texts follow; the wide photograph (the page's opening photograph) names no colour.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them. The cards' references (W12) are printed on no packing sheet: the catalogue prints W12 as the model's price code (PDF page 16, «05. PRICE CODE / CODIGO TARIFA»), and the record shows no price data.",
+    "The «Installation» and «Pieces» ZIP files are not collected.",
+    "The catalogue prints the modulus row's cells as «Thinkness ≤ 7,5 mm mínimo 15 N/mm²» and «Thinkness > 7,5 mm mínimo 12 N/mm²»; they are shown as printed.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (WOW, Melange collection page (en) and catalogue MELANGE: the summary from the page's PRODUCT line («WHITE BODY»), the uses table's wall uses and the second block's paragraph, printed also in the catalogue's introduction (PDF page 2): «Discover the new ceramic collection, where colors intertwine in a rainbow of perfect transitions.», «Discover the new» and «perfect» trimmed; the intro is the paragraph's second and third sentences, «is a work of art celebrating» trimmed to «celebrates») and awaits the owner's review."
+  ],
+  "name": "Melange",
+  "brand": "wow-design",
+  "category": "tiles",
+  "sub": null,
+  "summary": {
+    "el": "Κεραμικά πλακάκια τοίχου από λευκή μάζα, όπου τα χρώματα πλέκονται σε ένα ουράνιο τόξο από μεταβάσεις.",
+    "en": "White body ceramic wall tiles, where colors intertwine in a rainbow of transitions."
+  },
+  "intro": {
+    "el": "Κάθε κομμάτι γιορτάζει την αρμονική συνένωση των αποχρώσεων, σαν ένα ηλιοβασίλεμα που σβήνει απαλά μέσα στη νύχτα. Ζήστε την αποδόμηση των χρωμάτων, που αλλάζει την αντίληψη των μεταβάσεων.",
+    "en": "Each piece celebrates the harmonious fusion of shades, like a sunset gently fading into the night. Experience the deconstruction of colors that transforms the perception of transitions."
+  },
+  "facts": [
+    {
+      "el": "15 χρώματα",
+      "en": "15 colours"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "10,7x54,2 cm / 4,2\"x21.3\""
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λευκή μάζα",
+        "en": "White body"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "cream",
+      "name": "Cream",
+      "swatch": "/media/wow-design/melange/132666-melange-creme-313x1536.webp",
+      "status": "documented"
+    },
+    {
+      "id": "cream-earth",
+      "name": "Cream Earth",
+      "swatch": "/media/wow-design/melange/132675-melange-cream-earth-e1708964020310-313x1536.webp",
+      "status": "documented"
+    },
+    {
+      "id": "earth",
+      "name": "Earth",
+      "swatch": "/media/wow-design/melange/132667-melange-earth-313x1536.webp",
+      "status": "documented"
+    },
+    {
+      "id": "earth-sky",
+      "name": "Earth Sky",
+      "swatch": "/media/wow-design/melange/132676-melange-earth-sky-313x1536.webp",
+      "status": "documented"
+    },
+    {
+      "id": "sky",
+      "name": "Sky",
+      "swatch": "/media/wow-design/melange/132668-melange-sky-313x1536.webp",
+      "status": "documented"
+    },
+    {
+      "id": "lake",
+      "name": "Lake",
+      "swatch": "/media/wow-design/melange/132669-melange-lake-313x1536.webp",
+      "status": "documented"
+    },
+    {
+      "id": "lake-talc",
+      "name": "Lake Talc",
+      "swatch": "/media/wow-design/melange/132678-melange-lake-talc-313x1536.webp",
+      "status": "documented"
+    },
+    {
+      "id": "talc",
+      "name": "Talc",
+      "swatch": "/media/wow-design/melange/132670-melange-talc-313x1536.webp",
+      "status": "documented"
+    },
+    {
+      "id": "talc-rose",
+      "name": "Talc Rose",
+      "swatch": "/media/wow-design/melange/132679-melange-talc-rose-e1708963966598-313x1536.webp",
+      "status": "documented"
+    },
+    {
+      "id": "rose",
+      "name": "Rose",
+      "swatch": "/media/wow-design/melange/132671-melange-rose-313x1536.webp",
+      "status": "documented"
+    },
+    {
+      "id": "khaki",
+      "name": "Khaki",
+      "swatch": "/media/wow-design/melange/132672-melange-kahki-313x1536.webp",
+      "status": "documented"
+    },
+    {
+      "id": "khaki-sea",
+      "name": "Khaki Sea",
+      "swatch": "/media/wow-design/melange/132681-melange-kahki-sea-e1708963994549-313x1536.webp",
+      "status": "documented"
+    },
+    {
+      "id": "sea",
+      "name": "Sea",
+      "swatch": "/media/wow-design/melange/132674-melange-sea-313x1536.webp",
+      "status": "documented"
+    },
+    {
+      "id": "sea-cloud",
+      "name": "Sea Cloud",
+      "swatch": "/media/wow-design/melange/133838-melange-cloud-sea.webp",
+      "status": "documented"
+    },
+    {
+      "id": "cloud",
+      "name": "Cloud",
+      "swatch": "/media/wow-design/melange/133837-melange-cloud-313x1536.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matt",
+      "name": "Matt",
+      "thickness": [
+        10
+      ]
+    }
+  ],
+  "formats": {
+    "matt": [
+      {
+        "format": "10,7x54,2 cm / 4,2\"x21.3\"",
+        "thickness": 10,
+        "codes": {
+          "cream": "132666",
+          "cream-earth": "132675",
+          "earth": "132667",
+          "earth-sky": "132676",
+          "sky": "132668",
+          "lake": "132669",
+          "lake-talc": "132678",
+          "talc": "132670",
+          "talc-rose": "132679",
+          "rose": "132671",
+          "khaki": "132672",
+          "khaki-sea": "132681",
+          "sea": "132674",
+          "sea-cloud": "133838",
+          "cloud": "133837"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {},
+  "applications": [
+    "wall"
+  ],
+  "thickness": [
+    10
+  ],
+  "formatGroups": [
+    "brick"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/melange/amb1-rose-talc-rose-talc-lake-talc-lake.webp",
+      "width": 1500,
+      "height": 1500,
+      "alt": {
+        "el": "Καφέ-μπαρ με ψηλά τραπέζια και σκαμπό μπροστά σε τοίχο από κάθετα πλακάκια Melange Lake, Lake Talc, Talc, Talc Rose και Rose, που περνούν από το πράσινο στο δάπεδο στο ροζ στην οροφή",
+        "en": "A café with high tables and stools before a wall of upright Melange tiles in Lake, Lake Talc, Talc, Talc Rose and Rose, passing from green at the floor to pink at the ceiling"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "hero": {
+      "src": "/media/wow-design/melange/amb06-rose-talc-rose-talc.webp",
+      "width": 1500,
+      "height": 1072,
+      "alt": {
+        "el": "Χώρος αναμονής με δερμάτινες πολυθρόνες και ψηλά παράθυρα, με τους τοίχους σε οριζόντια πλακάκια Melange Rose, Talc Rose και Talc",
+        "en": "A lounge with leather armchairs and tall windows, its walls in horizontal Melange Rose, Talc Rose and Talc tiles"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "wide": {
+      "src": "/media/wow-design/melange/melange-paneles-web-scaled.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "Πάνελ με πλακάκια Melange σε διάφορα χρώματα και διαβαθμίσεις, πάνω σε ξύλινη βάση",
+        "en": "Panels of Melange tiles in several colours and gradients, standing on a wooden plinth"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "technical": {
+    "columns": [
+      "MELANGE"
+    ],
+    "source": {
+      "el": "WOW, κατάλογος MELANGE, σελίδα PDF 16 (σελίδα 28 του καταλόγου)",
+      "en": "WOW, catalogue MELANGE, PDF page 16 (catalogue page 28)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Χαρακτηριστικά διαστάσεων",
+          "en": "Dimensional Features"
+        },
+        "norm": "UNE-EN ISO 10545-2:1998",
+        "values": [
+          "107 mm +/- 0,75 mm x 538,5 mm +/- 0,5 %"
+        ]
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση",
+          "en": "Water absorption"
+        },
+        "norm": "UNE-EN ISO 10545-3:1997",
+        "values": [
+          "Eb>10%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη και φορτίο θραύσης",
+          "en": "Modulus of rupture and breaking strength"
+        },
+        "norm": "UNE-EN ISO 10545-4:2012",
+        "values": [
+          "Thinkness ≤ 7,5 mm mínimo 15 N/mm²; Thinkness > 7,5 mm mínimo 12 N/mm²"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη ρηγμάτωση του υαλώματος",
+          "en": "Crazing resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης",
+          "en": "Household products resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "values": [
+          "GA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά",
+          "en": "Chemical resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "values": [
+          "GHA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Stain resistance"
+        },
+        "norm": "UNE-EN ISO 10545-14:1998",
+        "values": [
+          "Class 5"
+        ]
+      },
+      {
+        "label": {
+          "el": "Διαφοροποίηση απόχρωσης",
+          "en": "Tone variation"
+        },
+        "norm": "-",
+        "values": [
+          "V1"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Melange",
+        "en": "Melange catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Συσκευασία Melange",
+        "en": "Melange packing"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

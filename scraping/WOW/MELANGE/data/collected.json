@@ -23,6 +23,11 @@
         "lang": "en",
         "text": "WHITE BODY",
         "sourceUrl": "https://www.wowdesigneu.com/collection/melange/"
+      },
+      {
+        "lang": "en",
+        "text": "Technical features for Dry-Pressed ceramic tiles with water absorption BIII (Eb >10%)",
+        "sourceUrl": "catalogue.pdf#page=16"
       }
     ],
     "colours": [
@@ -145,7 +150,7 @@
       {
         "name": null,
         "size": "10,7x54,2 cm / 4,2\"x21.3\"",
-        "thickness": null,
+        "thickness": "10 mm",
         "realSize": null,
         "surfaces": [
           "Matt"
@@ -212,7 +217,62 @@
       }
     ],
     "decors": [],
-    "technical": [],
+    "technical": [
+      {
+        "label": "Dimensional Features",
+        "norm": "UNE-EN ISO 10545-2:1998",
+        "value": "107 mm +/- 0,75 mm x 538,5 mm +/- 0,5 %",
+        "sourceUrl": "catalogue.pdf#page=16"
+      },
+      {
+        "label": "Water absorption",
+        "norm": "UNE-EN ISO 10545-3:1997",
+        "value": "Eb>10%",
+        "sourceUrl": "catalogue.pdf#page=16"
+      },
+      {
+        "label": "Modulus of rupture and breaking strength",
+        "norm": "UNE-EN ISO 10545-4:2012",
+        "value": "Thinkness ≤ 7,5 mm mínimo 15 N/mm²; Thinkness > 7,5 mm mínimo 12 N/mm²",
+        "sourceUrl": "catalogue.pdf#page=16"
+      },
+      {
+        "label": "Crazing resistance",
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "value": "Pass",
+        "sourceUrl": "catalogue.pdf#page=16"
+      },
+      {
+        "label": "Household products resistance",
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "value": "GA",
+        "sourceUrl": "catalogue.pdf#page=16"
+      },
+      {
+        "label": "Chemical resistance",
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "value": "GHA",
+        "sourceUrl": "catalogue.pdf#page=16"
+      },
+      {
+        "label": "Stain resistance",
+        "norm": "UNE-EN ISO 10545-14:1998",
+        "value": "Class 5",
+        "sourceUrl": "catalogue.pdf#page=16"
+      },
+      {
+        "label": "Tone variation",
+        "norm": "-",
+        "value": "V1",
+        "sourceUrl": "catalogue.pdf#page=16"
+      },
+      {
+        "label": "White body",
+        "norm": "-",
+        "value": "-",
+        "sourceUrl": "catalogue.pdf#page=16"
+      }
+    ],
     "applications": [
       {
         "text": "Indoor Wall (uses table, White Body)",
@@ -864,7 +924,7 @@
       {
         "file": "documents/catalogue.pdf",
         "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/02/MELANGE-CAT-WEB_low.pdf",
-        "title": null,
+        "title": "MELANGE",
         "kind": "catalogue",
         "pages": 19,
         "textFile": "documents/text/catalogue.txt",
@@ -1427,6 +1487,12 @@
           "printed": "Melange        10,7x54,2 cm       10         9,78 kg     0,579 m2         91          52,69 m2"
         }
       }
+    ],
+    "cites": [
+      "catalogue.pdf#page=2",
+      "catalogue.pdf#page=4",
+      "catalogue.pdf#page=9",
+      "catalogue.pdf#page=17"
     ]
   },
   "products": [],
@@ -1440,6 +1506,10 @@
     "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",
     "Photographs: the filters' swatches (kind colour), each card's photograph and its carousel (kind product), the settings gallery (kind ambient) and the head's background (kind page), from raw/photos.json with their pixel sizes read from the saved files (sha256 checked).",
     "Documents: the catalogue behind «Catalog» and the packing sheet behind «Packing», each with its address, sha256 and pages (downloads.jsonl); the catalogue's title is read on its rendered cover in phase 2, the packing sheet's is its first printed line. The «Installations» and «Pieces» ZIP files and the video are listed in links and video, not downloaded.",
-    "robots.txt was not saved with this scrape."
+    "robots.txt was not saved with this scrape.",
+    "Phase 2 (2026-12-06), read on the rendered catalogue (pdftoppm, looked at with the Read tool): the cover's title «MELANGE» (PDF page 1) and the packing sheet's «MELANGE PACKING»; the thickness, 10 mm, on PDF page 17 (catalogue page 30, the drawing «Melange», 10 mm / 0.39 in), since the technical table's Dimensional Features print length and width only; the technical table, PDF page 16 (catalogue page 28), «03. TECHNICAL FEATURES / INFORMACIÓN TÉCNICA», one row per printed feature, the English label, the norm and the specification as printed: the label «Modulus of rupture and breaking strength» wrapped over two lines read as one, its two lines of values joined by «; », as printed («Thinkness», the Spanish «mínimo», the superscript «N/mm²»); the subscript of «Eb» written inline; a norm wrapped over two lines read as one; the row «White body» prints «-» in both cells beside its icon. The table has no frost or non-slip row.",
+    "The bold line above the table, «Technical features for Dry-Pressed ceramic tiles with water absorption BIII (Eb >10%)» (PDF page 16), is collected among the features, as printed.",
+    "The catalogue's PDF page 16 also prints «05. PRICE CODE / CODIGO TARIFA»: MELANGE «W12», the reference every card prints after its code (PDF page 4 prints «W12» beside the size heading with a «$» mark). Not collected: the record shows no price data.",
+    "Cites: PDF page 2 (the catalogue's introduction, the page's paragraph), page 4 (sizes and colours: «MELANGE 10,7x54,2 cm / 4.2”x21.3”» in fifteen colours, Khaki and Khaki Sea printed «Kahki» and «Kakhi Sea»; and the bar photograph the record's card shows, captioned «Melange Lake 20%, Lake Talc 20%, Talc 20%, Talc Rose 20% & Rose 20%»), page 9 (the lounge photograph the record's hero shows, captioned «Melange Rose 25%, Talc Rose 25% & Talc 50%») and page 17 (the drawing's thickness)."
   ]
 }
