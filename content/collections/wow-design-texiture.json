@@ -1,0 +1,305 @@
+{
+  "id": "wow-design-texiture",
+  "slug": "wow-design-texiture",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, TEXITURE, catalogue (PDF)",
+      "file": "scraping/WOW/TEXITURE/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/04/CATALOGO-TEXITURE-1.pdf",
+      "page": "PDF pages 1, 3, 4, 9, 13, 14",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, TEXITURE PACKING, packing list (PDF)",
+      "file": "scraping/WOW/TEXITURE/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/TEXITURE_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/texiture/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No designer is named: the catalogue's back cover prints «Designed by» over the WOW mark (PDF page 15); no year of design is printed (the catalogue is ©2025 WOW Tiles Group, S.L.).",
+    "No price, stock or delivery data is shown.",
+    "The page prints no thickness: the 8,5 mm of both size rows and of Texiture Pattern Mix is the catalogue's (PDF page 14, the drawing «TEXITURE & TEXITURE PATTERN MIX»); its technical table prints the faces only (PDF page 13).",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes, colours and finishes page (PDF page 3) prints every colour and size the cards print, and no other; it prints no finish word, the cards print «MATT» for Dove and Sage and «GLOSS» for Pearl.",
+    "No slip resistance or PEI is printed: the uses table has no such row and the catalogue's table neither (PDF page 13); no floor use is marked.",
+    "The uses table also marks «Showers & Steam S.», for which the site has no use.",
+    "The piece's card prints «All Colous (No metallics)», and the page's paragraph speaks of «metallic hues»; no colour on the page or in the catalogue is called metallic, and the catalogue prints «* Available in all Texiture Colours» (PDF page 3).",
+    "The photographs print no captions on the page; the card's photograph is printed in the catalogue (PDF page 4) with the caption «Texiture Sage - 66,66% / Texiture Pattern Mix Sage - 33,3% / Texiture Edge Sage», and the hero's (PDF page 9) with «Texiture Pattern Mix Pearl», which their alt texts follow without the shares; the wide photograph (the page's opening photograph) names no colour.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them; the catalogue's packing table prints 6,50 kg per box of Texiture and of Texiture Pattern Mix (PDF page 14), the packing sheet 7,07 kg. The cards' references (W07, W10, W12, W21, WS3) are printed on no packing sheet; the catalogue prints them as price codes (PDF page 14, «07. PRICE CODE»).",
+    "The «Installations» and «Pieces» ZIP files are not collected.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (WOW, Texiture collection page (en) and catalogue TEXITURE: the summary from the page's PRODUCT line «WHITE BODY», its size «6,2x25 cm», the series «Texiture Pattern Mix» and the uses table's marked indoor wall; the intro is the page's paragraph (also the catalogue's cover, PDF page 1), its first two sentences, the second trimmed of «interesting» and of «and metallic hues» (no colour of the page or the catalogue is metallic, and the piece's card prints «No metallics»); the tagline «Elegant simplicity.» and «A route into design from a ceramic perspective.» are left out; nothing corrected.) and awaits the owner's review."
+  ],
+  "name": "Texiture",
+  "brand": "wow-design",
+  "category": "tiles",
+  "sub": null,
+  "summary": {
+    "el": "Πλακάκια τοίχου από λευκή μάζα, 6,2x25 cm, μονόχρωμα ή σε μείξη μοτίβων, για εσωτερικούς τοίχους.",
+    "en": "White-body wall tiles in 6,2x25 cm, plain or in a mix of patterns, for indoor walls."
+  },
+  "intro": {
+    "el": "Η συλλογή Texiture συνδέεται με ένα ευρύτερο όραμα ανάμεσα στα μοτίβα και τη μόδα, μια αφήγηση που επιδέχεται ατέλειωτες εκδοχές ανάλογα με το ποιον εκπροσωπεί. Είναι ένας διάλογος ανάμεσα στο σχέδιο, την υφή και το χρώμα.",
+    "en": "Texiture ties into a larger vision between patterns and fashion, storytelling apt for endless revisions depending on who it represents. It is a conversation between design, texture and colour."
+  },
+  "facts": [
+    {
+      "el": "3 χρώματα",
+      "en": "3 colours"
+    },
+    {
+      "el": "Texiture Pattern Mix: εννέα διαφορετικά μοτίβα, ανακατεμένα τυχαία μέσα στο κουτί",
+      "en": "Texiture Pattern Mix: nine different patterns randomly mixed within the box"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "6,2x25 cm / 2.5\"x10\""
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λευκή μάζα",
+        "en": "White body"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "dove",
+      "name": "Dove",
+      "swatch": "/media/wow-design/texiture/127109-e1651140621217-113x450.webp",
+      "status": "documented"
+    },
+    {
+      "id": "sage",
+      "name": "Sage",
+      "swatch": "/media/wow-design/texiture/127121-e1651140582259.webp",
+      "status": "documented"
+    },
+    {
+      "id": "pearl",
+      "name": "Pearl",
+      "swatch": "/media/wow-design/texiture/127119-e1651140529466.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matt",
+      "name": "Matt",
+      "thickness": [
+        8.5
+      ]
+    },
+    {
+      "id": "gloss",
+      "name": "Gloss",
+      "thickness": [
+        8.5
+      ]
+    }
+  ],
+  "formats": {
+    "matt": [
+      {
+        "format": "6,2x25 cm / 2.5\"x10\"",
+        "thickness": 8.5,
+        "codes": {
+          "dove": "127109",
+          "sage": "127121"
+        }
+      }
+    ],
+    "gloss": [
+      {
+        "format": "6,2x25 cm / 2.5\"x10\"",
+        "thickness": 8.5,
+        "codes": {
+          "pearl": "127119"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {},
+  "applications": [
+    "wall"
+  ],
+  "thickness": [
+    8.5
+  ],
+  "formatGroups": [
+    "brick"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/texiture/12-1.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Εσοχή τοίχου με Texiture Sage, Texiture Pattern Mix Sage και Texiture Edge Sage, τα πλακάκια σε κάθετη τοποθέτηση σε κάναβο, πίσω από ένα κρεμαστό ξύλινο ράφι και μια κρεμαστή ξύλινη κονσόλα με συρτάρια, με μια ελιά σε λευκή γλάστρα δίπλα",
+        "en": "A wall alcove in Texiture Sage with Texiture Pattern Mix Sage and Texiture Edge Sage, the tiles laid vertically in a stacked grid behind a floating wooden shelf and a floating wooden console with drawers, an olive tree in a white pot beside it"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "hero": {
+      "src": "/media/wow-design/texiture/18-2.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Τοίχος με Texiture Pattern Mix Pearl, τα πλακάκια σε κάθετη τοποθέτηση σε κάναβο δίπλα σε σκούρο κόκκινο τοίχο, με μαύρο κρεμαστό ράφι με κόκκινο φορητό φωτιστικό και κόκκινη μεταλλική καρέκλα",
+        "en": "A wall in Texiture Pattern Mix Pearl, the tiles laid vertically in a stacked grid beside a dark red wall, with a black floating shelf holding a red lantern lamp and a red metal chair"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "wide": {
+      "src": "/media/wow-design/texiture/texiture-paneles-web-2-scaled.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "Όρθια πάνελ με πλακάκια σε κρεμ, απαλό πράσινο και ανοιχτό γκρι, σε διαφορετικά ύψη, πάνω σε ξύλινη βάση σε μαύρο φόντο",
+        "en": "Upright panels of tiles in cream, soft green and pale grey, of different heights, standing on a wooden plinth against a black ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "technical": {
+    "columns": [
+      "TEXITURE"
+    ],
+    "source": {
+      "el": "WOW, κατάλογος TEXITURE, σελίδα PDF 13 (σελίδα 25 του καταλόγου)",
+      "en": "WOW, catalogue TEXITURE, PDF page 13 (catalogue page 25)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Χαρακτηριστικά διαστάσεων",
+          "en": "Dimensional Features"
+        },
+        "norm": "UNE-EN ISO 10545-2:1998",
+        "values": [
+          "62 mm +/- 0,75 mm x 250 mm +/- 0,75 mm"
+        ]
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση",
+          "en": "Water absorption"
+        },
+        "norm": "UNE-EN ISO 10545-3:1997",
+        "values": [
+          "Eb>10%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη και φορτίο θραύσης",
+          "en": "Modulus of rupture and breaking strength"
+        },
+        "norm": "UNE-EN ISO 10545-4:2012",
+        "values": [
+          {
+            "el": "Πάχος ≥ 7,5 mm ελάχιστο 12 N/mm2· πάχος < 7,5 mm ελάχιστο 15 N/mm2",
+            "en": "Thickness ≥ 7,5 mm mínimo 12 N/mm2; Thickness < 7,5 mm mínimo 15 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη ρηγμάτωση του υαλώματος",
+          "en": "Crazing resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης",
+          "en": "Household products resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "values": [
+          "GA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά",
+          "en": "Chemical resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "values": [
+          "GHA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Stain resistance"
+        },
+        "norm": "UNE-EN ISO 10545-14:1998",
+        "values": [
+          {
+            "el": "Κλάση 5",
+            "en": "Class 5"
+          }
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Texiture",
+        "en": "Texiture catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Συσκευασία Texiture",
+        "en": "Texiture packing"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

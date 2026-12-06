@@ -1,27 +1,48 @@
 {
   "slug": "wow-design-texiture",
   "category": "tiles",
-  "sub": "TODO",
+  "sub": null,
   "options": "colours",
   "copy": {
     "summary": {
-      "el": "TODO",
-      "en": "TODO"
+      "el": "Πλακάκια τοίχου από λευκή μάζα, 6,2x25 cm, μονόχρωμα ή σε μείξη μοτίβων, για εσωτερικούς τοίχους.",
+      "en": "White-body wall tiles in 6,2x25 cm, plain or in a mix of patterns, for indoor walls."
     },
     "intro": {
-      "el": "TODO",
-      "en": "TODO"
+      "el": "Η συλλογή Texiture συνδέεται με ένα ευρύτερο όραμα ανάμεσα στα μοτίβα και τη μόδα, μια αφήγηση που επιδέχεται ατέλειωτες εκδοχές ανάλογα με το ποιον εκπροσωπεί. Είναι ένας διάλογος ανάμεσα στο σχέδιο, την υφή και το χρώμα.",
+      "en": "Texiture ties into a larger vision between patterns and fashion, storytelling apt for endless revisions depending on who it represents. It is a conversation between design, texture and colour."
     },
-    "source": "TODO",
+    "source": "WOW, Texiture collection page (en) and catalogue TEXITURE: the summary from the page's PRODUCT line «WHITE BODY», its size «6,2x25 cm», the series «Texiture Pattern Mix» and the uses table's marked indoor wall; the intro is the page's paragraph (also the catalogue's cover, PDF page 1), its first two sentences, the second trimmed of «interesting» and of «and metallic hues» (no colour of the page or the catalogue is metallic, and the piece's card prints «No metallics»); the tagline «Elegant simplicity.» and «A route into design from a ceramic perspective.» are left out; nothing corrected.",
     "greek": "translated"
   },
   "facts": [
     {
       "el": "3 χρώματα",
       "en": "3 colours"
+    },
+    {
+      "el": "Texiture Pattern Mix: εννέα διαφορετικά μοτίβα, ανακατεμένα τυχαία μέσα στο κουτί",
+      "en": "Texiture Pattern Mix: nine different patterns randomly mixed within the box"
     }
   ],
-  "glossary": {},
+  "glossary": {
+    "Matt": "Ματ",
+    "MATT": "Ματ",
+    "Gloss": "Γυαλιστερό",
+    "GLOSS": "Γυαλιστερό",
+    "GLOSS, MATT": "Γυαλιστερό, ματ",
+    "Edge": "Τελείωμα",
+    "Dimensional Features": "Χαρακτηριστικά διαστάσεων",
+    "Water absorption": "Υδαταπορρόφηση",
+    "Modulus of rupture and breaking strength": "Αντοχή σε κάμψη και φορτίο θραύσης",
+    "Crazing resistance": "Αντοχή στη ρηγμάτωση του υαλώματος",
+    "Household products resistance": "Αντοχή σε χημικά οικιακής χρήσης",
+    "Chemical resistance": "Αντοχή σε χημικά",
+    "Stain resistance": "Αντοχή στους λεκέδες",
+    "Pass": "Επιτυχής",
+    "Class 5": "Κλάση 5",
+    "Thickness ≥ 7,5 mm mínimo 12 N/mm2; Thickness < 7,5 mm mínimo 15 N/mm2": "Πάχος ≥ 7,5 mm ελάχιστο 12 N/mm2· πάχος < 7,5 mm ελάχιστο 15 N/mm2"
+  },
   "surfaces": [
     {
       "name": "Matt",
@@ -72,18 +93,26 @@
   "roles": {},
   "media": {
     "card": {
-      "file": "TODO",
+      "file": "images/settings/12-1.jpg",
       "alt": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Εσοχή τοίχου με Texiture Sage, Texiture Pattern Mix Sage και Texiture Edge Sage, τα πλακάκια σε κάθετη τοποθέτηση σε κάναβο, πίσω από ένα κρεμαστό ξύλινο ράφι και μια κρεμαστή ξύλινη κονσόλα με συρτάρια, με μια ελιά σε λευκή γλάστρα δίπλα",
+        "en": "A wall alcove in Texiture Sage with Texiture Pattern Mix Sage and Texiture Edge Sage, the tiles laid vertically in a stacked grid behind a floating wooden shelf and a floating wooden console with drawers, an olive tree in a white pot beside it"
       },
       "caption": "none"
     },
     "hero": {
-      "file": "TODO",
+      "file": "images/settings/18-2.jpg",
       "alt": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Τοίχος με Texiture Pattern Mix Pearl, τα πλακάκια σε κάθετη τοποθέτηση σε κάναβο δίπλα σε σκούρο κόκκινο τοίχο, με μαύρο κρεμαστό ράφι με κόκκινο φορητό φωτιστικό και κόκκινη μεταλλική καρέκλα",
+        "en": "A wall in Texiture Pattern Mix Pearl, the tiles laid vertically in a stacked grid beside a dark red wall, with a black floating shelf holding a red lantern lamp and a red metal chair"
+      },
+      "caption": "none"
+    },
+    "wide": {
+      "file": "images/page/TEXITURE_PANELES-WEB-2-scaled.jpg",
+      "alt": {
+        "el": "Όρθια πάνελ με πλακάκια σε κρεμ, απαλό πράσινο και ανοιχτό γκρι, σε διαφορετικά ύψη, πάνω σε ξύλινη βάση σε μαύρο φόντο",
+        "en": "Upright panels of tiles in cream, soft green and pale grey, of different heights, standing on a wooden plinth against a black ground"
       },
       "caption": "none"
     }
@@ -92,15 +121,15 @@
     {
       "document": "documents/catalogue.pdf",
       "label": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Κατάλογος Texiture",
+        "en": "Texiture catalogue"
       }
     },
     {
       "document": "documents/packing.pdf",
       "label": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Συσκευασία Texiture",
+        "en": "Texiture packing"
       }
     }
   ],
@@ -108,8 +137,8 @@
     "by": "family",
     "types": {
       "Texiture Pattern Mix": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Διακοσμητικό",
+        "en": "Decor"
       }
     },
     "imageMode": "isolated",
@@ -119,7 +148,7 @@
     "imageMode": "isolated",
     "specs": {
       "COLOURS": {
-        "leaveOut": "TODO"
+        "leaveOut": "The card prints «All Colous (No metallics)» where a tile's colour stands: the piece is made in the collection's colours, which the record lists; the catalogue prints «* Available in all Texiture Colours» beside it (PDF page 3)."
       },
       "FINISHES": {
         "key": "surface",
@@ -133,6 +162,16 @@
         "label": {
           "el": "Μέγεθος",
           "en": "Size"
+        }
+      }
+    },
+    "items": {
+      "Texiture Edge": {
+        "alts": {
+          "images/products/TexitureEdge-1.jpg": {
+            "el": "Texiture Edge, λεπτό τελείωμα με στρογγυλεμένη ράχη, σε λευκό φόντο",
+            "en": "Texiture Edge, a slim finishing strip with a rounded top, on a white ground"
+          }
         }
       }
     }
@@ -175,15 +214,61 @@
     "info"
   ],
   "unknown": [
-    "No designer or year is printed.",
+    "No designer is named: the catalogue's back cover prints «Designed by» over the WOW mark (PDF page 15); no year of design is printed (the catalogue is ©2025 WOW Tiles Group, S.L.).",
     "No price, stock or delivery data is shown.",
-    "The page prints no thickness; TODO (the catalogue's reading, phase 2).",
-    "TODO"
+    "The page prints no thickness: the 8,5 mm of both size rows and of Texiture Pattern Mix is the catalogue's (PDF page 14, the drawing «TEXITURE & TEXITURE PATTERN MIX»); its technical table prints the faces only (PDF page 13).",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes, colours and finishes page (PDF page 3) prints every colour and size the cards print, and no other; it prints no finish word, the cards print «MATT» for Dove and Sage and «GLOSS» for Pearl.",
+    "No slip resistance or PEI is printed: the uses table has no such row and the catalogue's table neither (PDF page 13); no floor use is marked.",
+    "The uses table also marks «Showers & Steam S.», for which the site has no use.",
+    "The piece's card prints «All Colous (No metallics)», and the page's paragraph speaks of «metallic hues»; no colour on the page or in the catalogue is called metallic, and the catalogue prints «* Available in all Texiture Colours» (PDF page 3).",
+    "The photographs print no captions on the page; the card's photograph is printed in the catalogue (PDF page 4) with the caption «Texiture Sage - 66,66% / Texiture Pattern Mix Sage - 33,3% / Texiture Edge Sage», and the hero's (PDF page 9) with «Texiture Pattern Mix Pearl», which their alt texts follow without the shares; the wide photograph (the page's opening photograph) names no colour.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them; the catalogue's packing table prints 6,50 kg per box of Texiture and of Texiture Pattern Mix (PDF page 14), the packing sheet 7,07 kg. The cards' references (W07, W10, W12, W21, WS3) are printed on no packing sheet; the catalogue prints them as price codes (PDF page 14, «07. PRICE CODE»).",
+    "The «Installations» and «Pieces» ZIP files are not collected."
   ],
   "notes": [
     "Skeleton written by /home/claude/wow-build/tools/skeleton.py (2026-12-06) from collected.json: the slug, options, surfaces, option images (proof: the page's colour filters), the uses (Indoor Wall → wall; Outdoor Wall → wall, outdoor; Indoor Floor → floor; Outdoor Floor → floor, outdoor; Pool → pool; Showers & Steam S. → none, the site has no such use), the decor families and their variants, the pieces' spec labels and leftOut are mechanical; every «TODO» needs a reader.",
     "formatGroups computed from the printed sizes by the site's own group words (messages: «Small sizes and mosaics» for a long side up to 20 cm, «Bricks and strips» for a length at least 2.5 times the width, «Tiles» otherwise, «Large slabs» from 100 cm): ['brick']; confirm in phase 2.",
     "The facts line counts the colours of the plain tiles (or, with none, the single-colour labels); the page's COLOURS line may count decors too (Bejmat: «15 COLOURS», its catalogue «nine shaded colours, six decors»): write what the sources print.",
-    "The head's background photograph (collection.images kind «page», note «the head's background photograph») is the page's opening photograph: the natural hero; the settings gallery (kind «ambient») holds the rest."
-  ]
+    "The head's background photograph (collection.images kind «page», note «the head's background photograph») is the page's opening photograph: the natural hero; the settings gallery (kind «ambient») holds the rest.",
+    "Phase 2 (2026-12-06): sub null: neither the page nor the catalogue names a look in the taxonomy's words; «patterns» names the fashion theme («between patterns and fashion») and the Pattern Mix's nine surfaces («9 different patterns», PDF page 3), textured faces in one colour, not a printed pattern. The owner decides (the taxonomy's «patterned» is the nearest word).",
+    "Facts: 3 colours, as the page's «3 COLOURS» and the plain tiles count them (Dove and Sage matt, Pearl gloss); the Pattern Mix's surfaces as the catalogue prints them («*9 different patterns randomly mixed within the box», PDF page 3, under the nine circles of its faces; the plain tiles print none), in the form batch e's Trencadis used; the uses table prints no caveat beside any use.",
+    "Material key fact: the page's PRODUCT line «WHITE BODY» (GLOSSARY.md: «White body», «Λευκή μάζα»).",
+    "Texiture Pattern Mix: the patterned tile in the three colours (127126, 127137, 127135), typed «Decor» (Διακοσμητικό; GLOSSARY.md's «decor mixes, patterned … tiles»): the catalogue calls its faces «patterns», no relief or 3D word; its thickness is the plain tile's, as the drawing «TEXITURE & TEXITURE PATTERN MIX» prints (so no family key). Its labels are colours of the collection, so it has no variants.",
+    "Texiture Edge: the code-less piece, typed «Edge» (Τελείωμα, glossary-c's word for the code-less trims «Skin Edge», «Glow Edge»); its «All Colous (No metallics)» left out with the reason, its «GLOSS, MATT» shown as its finish; its picture (seen: one slim strip with a rounded top, its colour unnamed) takes an alt written for it.",
+    "Media seen 2026-12-06 in a contact sheet of the 13 settings and the head's 2 photographs, matched to the catalogue's captioned pages 4–12, then each choice at 900 px: card 12-1.jpg (a Sage alcove with a floating shelf and console, 2000×2000; PDF page 4, the right-hand photograph the caption's arrow ► points at), hero 18-2.jpg (a Pearl Pattern Mix wall with a black shelf and a red chair, 2000×2000; PDF page 9, «◄ Texiture Pattern Mix Pearl»; every setting is square, so the page sets it beside the head), wide TEXITURE_PANELES-WEB-2-scaled.jpg (the page's opening photograph, 2560×1440, no mark or text on it: the band). The head's other photograph, FOTO_CMYK-1.jpg (1500×1000), is a close-up of loose tiles, not a setting. No other photograph is shown, to keep the pictures few until the owner decides their weight.",
+    "Downloads: the catalogue and the packing sheet, both behind the page's buttons, on request.",
+    "Technical table: one column headed by the catalogue's title, as Bejmat's; «Pass», «Class 5» and the modulus cell take the glossary's Greek (batch b's for the two-line label and «Class 5»); the row «White Body» prints «-» in both cells and is left out, as Bejmat's «Porcelain body».",
+    "Cross-check (per/TEXITURE/crosscheck.json): 6 of 6 codes' colour, size and series printed together on the catalogue's PDF page 3, which prints no finish word. No code is printed in the catalogue.",
+    "Option images: each colour's picture is its own plain tile's card photograph, seen in a contact sheet of the 22 card photographs: each shows its colour as the catalogue's PDF page 3 does (Dove's card photograph is 113×450, the card's only one)."
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λευκή μάζα",
+        "en": "White body"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "WOW, κατάλογος TEXITURE, σελίδα PDF 13 (σελίδα 25 του καταλόγου)",
+      "en": "WOW, catalogue TEXITURE, PDF page 13 (catalogue page 25)"
+    },
+    "columns": [
+      {
+        "heading": "TEXITURE",
+        "value": "value"
+      }
+    ],
+    "leaveOut": [
+      {
+        "label": "White Body",
+        "note": "The row prints «-» in both its cells beside the body's icon; the record's material line states the body."
+      }
+    ]
+  }
 }
