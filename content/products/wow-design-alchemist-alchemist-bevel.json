@@ -1,0 +1,161 @@
+{
+  "id": "wow-design-alchemist-alchemist-bevel",
+  "slug": "wow-design-alchemist-alchemist-bevel",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, ALCHEMIST, catalogue (PDF)",
+      "file": "scraping/WOW/ALCHEMIST/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/02/ALCHEMIST_web-1.pdf",
+      "page": "PDF pages 1, 3, 7, 12, 13",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, ALCHEMIST PACKING, packing list (PDF)",
+      "file": "scraping/WOW/ALCHEMIST/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/ALCHEMIST_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/alchemist/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Alchemist Bevel",
+  "brand": "wow-design",
+  "collection": "wow-design-alchemist",
+  "category": "tiles",
+  "type": {
+    "el": "Τρισδιάστατο διακοσμητικό",
+    "en": "3D decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "5.2x16 cm / 2”x6.3”",
+      "thickness": 11,
+      "codes": {
+        "silk": "124119",
+        "primrose": "124122",
+        "pool": "124123"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "silk",
+      "name": "Silk",
+      "swatch": "/media/wow-design/alchemist/124113-2.webp",
+      "status": "documented",
+      "note": {
+        "el": "124119",
+        "en": "124119"
+      },
+      "image": 0
+    },
+    {
+      "id": "primrose",
+      "name": "Primrose",
+      "swatch": "/media/wow-design/alchemist/124116-scaled.webp",
+      "status": "documented",
+      "note": {
+        "el": "124122",
+        "en": "124122"
+      },
+      "image": 1
+    },
+    {
+      "id": "pool",
+      "name": "Pool",
+      "swatch": "/media/wow-design/alchemist/124117-scaled.webp",
+      "status": "documented",
+      "note": {
+        "el": "124123",
+        "en": "124123"
+      },
+      "image": 2
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "5.2x16 cm / 2”x6.3”"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Γυαλιστερό",
+        "en": "Gloss"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/wow-design/wow-design-alchemist-alchemist-bevel/124119-2.webp",
+      "width": 900,
+      "height": 291,
+      "alt": {
+        "el": "Alchemist Bevel Silk, τρισδιάστατο διακοσμητικό",
+        "en": "Alchemist Bevel Silk, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-alchemist-alchemist-bevel/124122-2.webp",
+      "width": 900,
+      "height": 291,
+      "alt": {
+        "el": "Alchemist Bevel Primrose, τρισδιάστατο διακοσμητικό",
+        "en": "Alchemist Bevel Primrose, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-alchemist-alchemist-bevel/124123-2.webp",
+      "width": 900,
+      "height": 291,
+      "alt": {
+        "el": "Alchemist Bevel Pool, τρισδιάστατο διακοσμητικό",
+        "en": "Alchemist Bevel Pool, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/wow-design-alchemist-alchemist-bevel/124119-2.webp",
+      "width": 900,
+      "height": 291,
+      "alt": {
+        "el": "Alchemist Bevel Silk, τρισδιάστατο διακοσμητικό",
+        "en": "Alchemist Bevel Silk, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "imageMode": "isolated"
+}
