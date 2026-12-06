@@ -1,18 +1,18 @@
 {
   "slug": "wow-design-cottage",
   "category": "tiles",
-  "sub": "TODO",
+  "sub": "terracotta",
   "options": "colours",
   "copy": {
     "summary": {
-      "el": "TODO",
-      "en": "TODO"
+      "el": "Πλακάκια από πορσελανάτο σε χρώματα ασβεστωμένης τερακότας, σε εξάγωνο 14x16 και ορθογώνιο 7x14, για εσωτερικά και εξωτερικά δάπεδα και τοίχους.",
+      "en": "Porcelain tiles in whitewashed coloured terracottas, in a 14x16 hexagon and a 7x14 rectangle, for interior and exterior floors and walls."
     },
     "intro": {
-      "el": "TODO",
-      "en": "TODO"
+      "el": "Μια αναβίωση στη σύγχρονη κατασκευή που θυμίζει τον χαρακτήρα, τη ζεστασιά και τις συνδηλώσεις της υπαίθρου. Η συλλογή Cottage παραπέμπει σε γραφικά σπίτια γεμάτα γοητεία.",
+      "en": "Revival in modern construction to resemble the character, warmth and connotations of the Countryside. Cottage Collection evokes picturesque houses full of charms."
     },
-    "source": "TODO",
+    "source": "WOW, Cottage collection page (en) and catalogue COTTAGE: the summary from the technical features' line («Dry-pressed ceramic tiles … for interior and exterior floors and walls», PDF page 13; the page's PRODUCT line «PORCELAIN BODY»), the introduction's «Whitewashed coloured terracotas» and its two shapes (PDF page 2), the sizes as the cards print them and the page's size icons (hexagon, rectangle); the intro's first sentence is the catalogue introduction's first (PDF page 2), its second the page's first paragraph («In fusion with the actual trends,» trimmed), printed the same in the catalogue; corrected: «terracotas» → «terracottas», the comma after «Cottage Collection» dropped; «Magical inspiration for today´s home to the highest demands» and the slogan left out.",
     "greek": "translated"
   },
   "facts": [
@@ -21,7 +21,24 @@
       "en": "4 colours"
     }
   ],
-  "glossary": {},
+  "glossary": {
+    "Dimensional Features": "Χαρακτηριστικά διαστάσεων",
+    "Water absorption": "Υδαταπορρόφηση",
+    "Modulus of rupture and breaking strength": "Αντοχή σε κάμψη και φορτίο θραύσης",
+    "Abrasive resistance": "Αντοχή σε τριβή",
+    "Crazing resistance": "Αντοχή στη ρηγμάτωση του υαλώματος",
+    "Frost resistance": "Αντοχή στον παγετό",
+    "Household products resistance": "Αντοχή σε χημικά οικιακής χρήσης",
+    "Chemical resistance": "Αντοχή σε χημικά",
+    "Stain resistance": "Αντοχή στους λεκέδες",
+    "Non-slip value": "Αντιολισθηρότητα",
+    "Pass": "Επιτυχής",
+    "Matt": "Ματ",
+    "70,3 mm +/- 0,9 mm x 140,5 mm +/- 0,9 mm x 8,5 mm +/- 5%; 139 mm +/- 0,9 mm x 160 mm +/- 0,6 % x 8,5 mm +/- 5%": "70,3 mm +/- 0,9 mm x 140,5 mm +/- 0,9 mm x 8,5 mm +/- 5%· 139 mm +/- 0,9 mm x 160 mm +/- 0,6 % x 8,5 mm +/- 5%",
+    "Minimum 35 N/mm2; Individual Minimum 32 N/mm2": "Ελάχιστο 35 N/mm2· ατομικό ελάχιστο 32 N/mm2",
+    "2 - 4; According to model": "2 - 4· ανάλογα με το μοντέλο",
+    "R10 / CLASS 2; DCOF >0,42": "R10 / CLASS 2· DCOF >0,42"
+  },
   "surfaces": [
     {
       "name": "Matt",
@@ -99,18 +116,26 @@
   "roles": {},
   "media": {
     "card": {
-      "file": "TODO",
+      "file": "images/settings/7-45.jpg",
       "alt": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Μπάνιο με ελεύθερη μπανιέρα σε δάπεδο από εξάγωνα πλακάκια Hexa Cottage Graphite, με τοίχο από πλακάκια Fez Grey Gloss (συλλογή Fez) και ξύλινο δάπεδο δίπλα",
+        "en": "A bathroom with a freestanding bath on a floor of Hexa Cottage Graphite hexagons, its wall in Fez Grey Gloss tiles (Fez collection), a wooden floor beside it"
       },
       "caption": "none"
     },
     "hero": {
-      "file": "TODO",
+      "file": "images/settings/1-50.jpg",
       "alt": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Χώρος loft με τραπεζαρία και καθιστικό στο βάθος, με δάπεδο από πλακάκια Cottage Cotto σε κλιμακωτή τοποθέτηση",
+        "en": "A loft with a dining table and a living area beyond, its floor in Cottage Cotto tiles laid in staggered rows"
+      },
+      "caption": "none"
+    },
+    "wide": {
+      "file": "images/page/COTTAGE_PANELES_WEB-scaled.jpg",
+      "alt": {
+        "el": "Όρθια πάνελ με εξάγωνα και ορθογώνια πλακάκια σε τερακότα, λευκό και σκούρο γκρι, πάνω σε ξύλινη βάση, σε μαύρο φόντο",
+        "en": "Upright panels of hexagonal and rectangular tiles in terracotta, white and dark grey, standing on a wooden plinth against a black background"
       },
       "caption": "none"
     }
@@ -119,15 +144,15 @@
     {
       "document": "documents/catalogue.pdf",
       "label": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Κατάλογος Cottage",
+        "en": "Cottage catalogue"
       }
     },
     {
       "document": "documents/packing.pdf",
       "label": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Συσκευασία Cottage",
+        "en": "Cottage packing"
       }
     }
   ],
@@ -156,15 +181,56 @@
     "info"
   ],
   "unknown": [
-    "No designer or year is printed.",
+    "No designer is named: the catalogue's last inside page prints «Designed by» over the WOW mark (PDF page 15); no year of design is printed (the catalogue is ©2026 WOW Group).",
     "No price, stock or delivery data is shown.",
-    "The page prints no thickness; TODO (the catalogue's reading, phase 2).",
-    "TODO"
+    "The page prints no thickness: the 8,5 mm of both size rows is the catalogue's (PDF page 13, Dimensional Features, «… x 8,5 mm +/- 5%»; PDF page 14, the technical drawings «COTTAGE» and «HEXA COTTAGE», which print «8.5 mm»).",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes and colours page (PDF page 3) prints every colour and size the cards print, Cottage 7x14 cm and Hexa Cottage 14x16 cm, each in Sand, Cotto, White and Graphite, and no finish word: the cards' «MATT» is the page's.",
+    "The catalogue's introduction names five versions, «sand, cotto, graphite, grey and off white» (PDF page 2); its sizes page (PDF page 3) and the website print four, Sand, Cotto, White and Graphite, which the record shows.",
+    "The uses table prints «>0.64» as the DCOF; the catalogue's technical table prints «R10 / CLASS 2; DCOF >0,42» (PDF page 13), which the record shows.",
+    "The uses table also marks «Showers & Steam S.», for which the site has no use.",
+    "The photographs print no captions on the page; the hero's loft is printed in the catalogue (PDF page 4) with the caption «Cottage Cotto» and the card's bathroom (PDF page 12) with «Hexa Cottage Graphite / Wall tiles: Fez Grey Gloss by Fez Collection», which their alt texts follow; the wide photograph (the page's opening photograph) names no colour.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request, and in the catalogue (PDF page 14); the record has no field for them. The cards' references (W18, W23) are printed on no packing sheet: the catalogue prints them on its sizes page (PDF page 3) and, under a second «06. PACKING» heading (its contents list «07. PRICE CODE / CÓDIGO DE TARIFA», PDF page 2), as the price codes of Cottage and Hexa Cottage (PDF page 14), and the record shows no price data.",
+    "The «Installations» and «Pieces» ZIP files are not collected.",
+    "The catalogue prints the frost-resistance row's norm «UNE-EN ISO 10545-11:1997», the crazing row's; it is shown as printed."
   ],
   "notes": [
     "Skeleton written by /home/claude/wow-build/tools/skeleton.py (2026-12-06) from collected.json: the slug, options, surfaces, option images (proof: the page's colour filters), the uses (Indoor Wall → wall; Outdoor Wall → wall, outdoor; Indoor Floor → floor; Outdoor Floor → floor, outdoor; Pool → pool; Showers & Steam S. → none, the site has no such use), the decor families and their variants, the pieces' spec labels and leftOut are mechanical; every «TODO» needs a reader.",
     "formatGroups computed from the printed sizes by the site's own group words (messages: «Small sizes and mosaics» for a long side up to 20 cm, «Bricks and strips» for a length at least 2.5 times the width, «Tiles» otherwise, «Large slabs» from 100 cm): ['small']; confirm in phase 2.",
     "The facts line counts the colours of the plain tiles (or, with none, the single-colour labels); the page's COLOURS line may count decors too (Bejmat: «15 COLOURS», its catalogue «nine shaded colours, six decors»): write what the sources print.",
-    "The head's background photograph (collection.images kind «page», note «the head's background photograph») is the page's opening photograph: the natural hero; the settings gallery (kind «ambient») holds the rest."
-  ]
+    "The head's background photograph (collection.images kind «page», note «the head's background photograph») is the page's opening photograph: the natural hero; the settings gallery (kind «ambient») holds the rest.",
+    "Phase 2 (2026-12-06): sub «terracotta»: the catalogue's introduction names the look, «Whitewashed coloured terracotas, naturally aged and shaded» (PDF page 2), under the page's «The character, warmth and connotations of the Countryside»; the cards show aged terracotta faces. The owner decides.",
+    "Facts: 4 colours as the page's «4 COLOURS» and the catalogue's sizes page (PDF page 3) print them; the introduction's five versions are in unknown. The uses table marks every use with no caveat and no exception, so none is a fact; its PEI («2-4 Acording to model») is the catalogue's, its DCOF (>0.64) is not (unknown).",
+    "Copy: the summary is composed of printed words (the technical features' floors and walls, the body, the introduction's terracottas, the cards' sizes); the intro is two printed sentences, the second trimmed of «In fusion with the actual trends,».",
+    "Material key fact: the page's PRODUCT line «PORCELAIN BODY», in GLOSSARY.md's form («Porcelain body», «Πορσελανάτο»).",
+    "Media seen 2026-12-06 in a contact sheet of the 10 settings and the head's two photographs, then the three choices at 900 px: hero 1-50.jpg (a loft, 2000×1125, landscape; the catalogue's PDF page 4, captioned «Cottage Cotto»), card 7-45.jpg (a bathroom, 2000×1125: every setting but one is 16:9; the catalogue's PDF page 12, captioned «Hexa Cottage Graphite / Wall tiles: Fez Grey Gloss by Fez Collection»), wide COTTAGE_PANELES_WEB-scaled.jpg (the page's opening photograph, 2560×1440, ratio 1.78: the band; it names no colour, so its alt text names none). The hero shows the 7x14 tile, the card the hexagon.",
+    "Downloads: the catalogue and the packing sheet, both behind the page's buttons, on request.",
+    "Technical table: one column headed by the catalogue's title «COTTAGE»; the labels take GLOSSARY.md's Greek and glossary-b.md's «Modulus of rupture and breaking strength», the non-slip cell glossary-b.md's; the abrasion cell's «According to model» is new (glossary-e.md). No row is left out: the table prints no body row.",
+    "Cross-check (per/COTTAGE/crosscheck.json): 8 of 8 codes' colour, size and series printed together on the catalogue's PDF pages 2-4 (Cottage) and 3 and 8 (Hexa Cottage); the catalogue prints no finish word. No article code is printed in the catalogue.",
+    "Option images: each colour's picture is its own Hexa Cottage card photograph (the skeleton's choice, the largest), seen in the product contact sheet of 8 photographs: each shows its colour.",
+    "The catalogue's English introduction says «both in porcelain for any launch or open space use» (PDF page 2), its Spanish «apto para ser instalado en cualquier espacio interior o exterior»: not used; the uses table gives the uses."
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Πορσελανάτο",
+        "en": "Porcelain body"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "WOW, κατάλογος COTTAGE, σελίδα PDF 13 (σελίδα 25 του καταλόγου)",
+      "en": "WOW, catalogue COTTAGE, PDF page 13 (catalogue page 25)"
+    },
+    "columns": [
+      {
+        "heading": "COTTAGE",
+        "value": "value"
+      }
+    ]
+  }
 }
