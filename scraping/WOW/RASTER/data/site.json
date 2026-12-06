@@ -5,14 +5,14 @@
   "options": "colours",
   "copy": {
     "summary": {
-      "el": "Πλακάκια από πορσελανάτο με μικρά, ομοιόμορφα pixel διατεταγμένα σε κάνναβο, για εσωτερικά και εξωτερικά δάπεδα και τοίχους.",
-      "en": "Porcelain tiles of tiny, uniform sized pixels arranged in a grid, for interior and exterior floors and walls."
+      "el": "Πλακάκια από πορσελανάτο, με τον αρμό μέρος του σχεδίου, για εσωτερικά και εξωτερικά δάπεδα και τοίχους.",
+      "en": "Porcelain tiles whose joint is part of the design, for interior and exterior floors and walls."
     },
     "intro": {
-      "el": "Raster είναι μια δομή δεδομένων σε μορφή πίνακα, φτιαγμένη από μικροσκοπικά pixel ίδιου μεγέθους διατεταγμένα σε κάνναβο, που χρησιμοποιείται για τη δημιουργία σύνθετων συνθέσεων.",
-      "en": "Raster is a matrix data structure, made up of a collection of tiny, uniform sized pixels arranged in a grid, used to create complex compositions."
+      "el": "Στη συλλογή Raster ο αρμός είναι μέρος του σχεδίου· γι’ αυτό συνιστάται αρμόστοκος σε χρώμα που αντιθέτει με το χρώμα των πλακιδίων, ώστε να αναδεικνύεται ο κάναβος.",
+      "en": "In Raster collection, the joint is part of the design, so we recommend choosing a grout that contrasts with the color of the tiles in order to highlight the grid."
     },
-    "source": "WOW, Raster collection page (en) and catalogue RASTER: the summary from the catalogue's technical features (PDF page 23, «Porcelain tiles whith water absorption B Ia ≤ 0,5% for interior and exterior floors and walls») and the page's paragraph («tiny, uniform sized pixels arranged in a grid»); the intro is the page's third sentence, printed also in the catalogue's introduction (PDF page 2), as printed; the slogan («Ongoing design evolution»), «Architecture speaks of space, form, place & function.» and «Teaming up with Wow creative thinking, chromatic choice and an easy installation method, the essence of this collection is revealed.» left out.",
+    "source": "WOW, Raster collection page (en) and catalogue RASTER: the summary from the catalogue's technical features (PDF page 23, «Porcelain tiles whith water absorption B Ia ≤ 0,5% for interior and exterior floors and walls») and the page's paragraph («tiny, uniform sized pixels arranged in a grid»); the intro is the page's third sentence, printed also in the catalogue's introduction (PDF page 2), as printed; the slogan («Ongoing design evolution»), «Architecture speaks of space, form, place & function.» and «Teaming up with Wow creative thinking, chromatic choice and an easy installation method, the essence of this collection is revealed.» left out. Integration (6 Dec), the coordinator's ruling on maker marketing lines and prestige words (CLAUDE.md: material and use): the summary no longer calls the tiles «tiny, uniform sized pixels» (the page's definition of a raster, a metaphor); the intro is now the catalogue's recommendation (PDF page 19).",
     "greek": "translated"
   },
   "facts": [

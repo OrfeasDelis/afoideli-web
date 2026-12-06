@@ -36,19 +36,19 @@
     "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them. The cards' reference in brackets (W20) is WOW's price code, not a packing reference: no packing sheet prints it, and the catalogue prints it as the collection's price code («09. PRICE CODE», PDF page 24); the record shows no price.",
     "The «Installation» and «Pieces» ZIP files and the «Installation Video» are not collected.",
     "The catalogue prints the frost-resistance row's norm «UNE-EN ISO 10545-11:1997», the crazing row's; it is shown as printed.",
-    "The source prints no Greek: the Greek copy of this record translates its English text (WOW, Raster collection page (en) and catalogue RASTER: the summary from the catalogue's technical features (PDF page 23, «Porcelain tiles whith water absorption B Ia ≤ 0,5% for interior and exterior floors and walls») and the page's paragraph («tiny, uniform sized pixels arranged in a grid»); the intro is the page's third sentence, printed also in the catalogue's introduction (PDF page 2), as printed; the slogan («Ongoing design evolution»), «Architecture speaks of space, form, place & function.» and «Teaming up with Wow creative thinking, chromatic choice and an easy installation method, the essence of this collection is revealed.» left out.) and awaits the owner's review."
+    "The source prints no Greek: the Greek copy of this record translates its English text (WOW, Raster collection page (en) and catalogue RASTER: the summary from the catalogue's technical features (PDF page 23, «Porcelain tiles whith water absorption B Ia ≤ 0,5% for interior and exterior floors and walls») and the page's paragraph («tiny, uniform sized pixels arranged in a grid»); the intro is the page's third sentence, printed also in the catalogue's introduction (PDF page 2), as printed; the slogan («Ongoing design evolution»), «Architecture speaks of space, form, place & function.» and «Teaming up with Wow creative thinking, chromatic choice and an easy installation method, the essence of this collection is revealed.» left out. Integration (6 Dec), the coordinator's ruling on maker marketing lines and prestige words (CLAUDE.md: material and use): the summary no longer calls the tiles «tiny, uniform sized pixels» (the page's definition of a raster, a metaphor); the intro is now the catalogue's recommendation (PDF page 19).) and awaits the owner's review."
   ],
   "name": "Raster",
   "brand": "wow-design",
   "category": "tiles",
   "sub": null,
   "summary": {
-    "el": "Πλακάκια από πορσελανάτο με μικρά, ομοιόμορφα pixel διατεταγμένα σε κάνναβο, για εσωτερικά και εξωτερικά δάπεδα και τοίχους.",
-    "en": "Porcelain tiles of tiny, uniform sized pixels arranged in a grid, for interior and exterior floors and walls."
+    "el": "Πλακάκια από πορσελανάτο, με τον αρμό μέρος του σχεδίου, για εσωτερικά και εξωτερικά δάπεδα και τοίχους.",
+    "en": "Porcelain tiles whose joint is part of the design, for interior and exterior floors and walls."
   },
   "intro": {
-    "el": "Raster είναι μια δομή δεδομένων σε μορφή πίνακα, φτιαγμένη από μικροσκοπικά pixel ίδιου μεγέθους διατεταγμένα σε κάνναβο, που χρησιμοποιείται για τη δημιουργία σύνθετων συνθέσεων.",
-    "en": "Raster is a matrix data structure, made up of a collection of tiny, uniform sized pixels arranged in a grid, used to create complex compositions."
+    "el": "Στη συλλογή Raster ο αρμός είναι μέρος του σχεδίου· γι’ αυτό συνιστάται αρμόστοκος σε χρώμα που αντιθέτει με το χρώμα των πλακιδίων, ώστε να αναδεικνύεται ο κάναβος.",
+    "en": "In Raster collection, the joint is part of the design, so we recommend choosing a grout that contrasts with the color of the tiles in order to highlight the grid."
   },
   "facts": [
     {

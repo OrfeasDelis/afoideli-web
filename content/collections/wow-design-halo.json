@@ -33,7 +33,7 @@
     "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them. The cards' reference in brackets (W25) is WOW's price code, not a packing reference: no packing sheet prints it, and the catalogue prints it as each model's price code (PDF page 16, «05. PRICE CODE / CODIGO TARIFA»); the record shows no price.",
     "The «Installation» and «Pieces» ZIP files and the page's video are not collected.",
     "The catalogue prints the frost-resistance row's norm «UNE-EN ISO 10545-11:1997», the crazing row's, and «Middday Sand» in the PEI row; both are shown as printed.",
-    "The source prints no Greek: the Greek copy of this record translates its English text (WOW, Halo collection page (en) and catalogue HALO: the summary from the second block's second paragraph («The colored material embedded in each tile») and the catalogue's technical features (PDF page 16, «Dry-pressed porcelain tiles with water absorption B Ia ≤ 0,5% for interior and exterior floors and walls»); the intro is the second block's first two paragraphs, printed also in the catalogue's introduction (PDF page 2): the first without its opening «From the purest and most vibrant forms of stone,», the second's first sentence without «unparalleled»; corrected: the comma in «embedded in each tile, highlights») and awaits the owner's review."
+    "The source prints no Greek: the Greek copy of this record translates its English text (WOW, Halo collection page (en) and catalogue HALO: the summary from the second block's second paragraph («The colored material embedded in each tile») and the catalogue's technical features (PDF page 16, «Dry-pressed porcelain tiles with water absorption B Ia ≤ 0,5% for interior and exterior floors and walls»); the intro is the second block's first two paragraphs, printed also in the catalogue's introduction (PDF page 2): the first without its opening «From the purest and most vibrant forms of stone,», the second's first sentence without «unparalleled»; corrected: the comma in «embedded in each tile, highlights» Integration (6 Dec), the coordinator's ruling on maker marketing lines and prestige words (CLAUDE.md: material and use): the first sentence («Halo is a collection that merges the strength of nature with design innovation.») left out.) and awaits the owner's review."
   ],
   "name": "Halo",
   "brand": "wow-design",
@@ -44,8 +44,8 @@
     "en": "Porcelain tiles with colored material embedded in each tile, for interior and exterior floors and walls."
   },
   "intro": {
-    "el": "Η συλλογή Halo ενώνει τη δύναμη της φύσης με την καινοτομία στον σχεδιασμό. Το έγχρωμο υλικό που είναι ενσωματωμένο σε κάθε πλακάκι αναδεικνύει τον πλούτο της φυσικής παλέτας και θυμίζει τις αλλαγές στις αποχρώσεις του ουρανού από την αυγή ως το σούρουπο.",
-    "en": "Halo is a collection that merges the strength of nature with design innovation. The colored material embedded in each tile highlights the richness of the natural palette, reminiscent of the changing hues of the sky from dawn to nightfall."
+    "el": "Το χρωματιστό υλικό που ενσωματώνεται σε κάθε πλακάκι αναδεικνύει τον πλούτο της φυσικής παλέτας, θυμίζοντας τις αλλαγές του ουρανού από την αυγή ως το σούρουπο.",
+    "en": "The colored material embedded in each tile highlights the richness of the natural palette, reminiscent of the changing hues of the sky from dawn to nightfall."
   },
   "facts": [
     {

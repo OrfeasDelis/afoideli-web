@@ -33,7 +33,7 @@
     "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them. The cards' reference in brackets (W12) is WOW's price code, not a packing reference: no packing sheet prints it, and the catalogue prints it as the model's price code (PDF page 16, «05. PRICE CODE / CODIGO TARIFA»); the record shows no price.",
     "The «Installation» and «Pieces» ZIP files are not collected.",
     "The catalogue prints the modulus row's cells as «Thinkness ≤ 7,5 mm mínimo 15 N/mm2» and «Thinkness > 7,5 mm mínimo 12 N/mm2» («Thinkness» as printed, the Spanish «mínimo» and a raised 2 in the unit); they are shown as printed, the 2 written inline as in every WOW record.",
-    "The source prints no Greek: the Greek copy of this record translates its English text (WOW, Melange collection page (en) and catalogue MELANGE: the summary from the page's PRODUCT line («WHITE BODY»), the uses table's wall uses and the second block's paragraph, printed also in the catalogue's introduction (PDF page 2): «Discover the new ceramic collection, where colors intertwine in a rainbow of perfect transitions.», «Discover the new» and «perfect» trimmed; the intro is the paragraph's second and third sentences, «is a work of art celebrating» trimmed to «celebrates») and awaits the owner's review."
+    "The source prints no Greek: the Greek copy of this record translates its English text (WOW, Melange collection page (en) and catalogue MELANGE: the summary from the page's PRODUCT line («WHITE BODY»), the uses table's wall uses and the second block's paragraph, printed also in the catalogue's introduction (PDF page 2): «Discover the new ceramic collection, where colors intertwine in a rainbow of perfect transitions.», «Discover the new» and «perfect» trimmed; the intro is the paragraph's second and third sentences, «is a work of art celebrating» trimmed to «celebrates» Integration (6 Dec), the coordinator's ruling on maker marketing lines and prestige words (CLAUDE.md: material and use): «Experience the deconstruction of colors that transforms the perception of transitions.» left out.) and awaits the owner's review."
   ],
   "name": "Melange",
   "brand": "wow-design",
@@ -44,8 +44,8 @@
     "en": "White body ceramic wall tiles, where colors intertwine in a rainbow of transitions."
   },
   "intro": {
-    "el": "Κάθε κομμάτι γιορτάζει την αρμονική συνένωση των αποχρώσεων, σαν ένα ηλιοβασίλεμα που σβήνει απαλά μέσα στη νύχτα. Ζήστε την αποδόμηση των χρωμάτων, που αλλάζει την αντίληψη των μεταβάσεων.",
-    "en": "Each piece celebrates the harmonious fusion of shades, like a sunset gently fading into the night. Experience the deconstruction of colors that transforms the perception of transitions."
+    "el": "Κάθε κομμάτι συνδυάζει αρμονικά τις αποχρώσεις, σαν ηλιοβασίλεμα που σβήνει απαλά στη νύχτα.",
+    "en": "Each piece celebrates the harmonious fusion of shades, like a sunset gently fading into the night."
   },
   "facts": [
     {

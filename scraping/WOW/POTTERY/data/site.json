@@ -5,14 +5,14 @@
   "options": "colours",
   "copy": {
     "summary": {
-      "el": "Πλακάκια από πορσελανάτο με έντονες υφές και λιτά, απλά διακοσμητικά, για εσωτερικά και εξωτερικά δάπεδα και τοίχους.",
+      "el": "Πλακάκια από πορσελανάτο με παχιές υφές και λιτά, απλά διακοσμητικά, για εσωτερικά και εξωτερικά δάπεδα και τοίχους.",
       "en": "Porcelain tiles with thick textures and austere, simple decorations, for interior and exterior floors and walls."
     },
     "intro": {
-      "el": "Εμπνευσμένη από τη χειροτεχνία και από το κομμάτι της ιαπωνικής κουλτούρας που είναι αγκυρωμένο στην κεραμική, η οποία ανέδειξε τις ιδιότητες και τις φυσικές μορφές του πηλού. Καλλιτεχνική καθαρότητα, προτίμηση στα λιγότερο επεξεργασμένα φυσικά υλικά και μια παρθένα φρεσκάδα.",
-      "en": "Inspired in Crafts and the part of the Japanese culture anchored in Pottery, that emphasized the properties and natural forms of clay. Artistic purity, a taste for less treated natural materials and pristine freshness."
+      "el": "Εμπνευσμένη από τη χειροτεχνία και από το κομμάτι της ιαπωνικής κουλτούρας που είναι δεμένο με την κεραμική και ανέδειξε τις ιδιότητες και τις φυσικές μορφές του πηλού.",
+      "en": "Inspired in Crafts and the part of the Japanese culture anchored in Pottery, that emphasized the properties and natural forms of clay."
     },
-    "source": "WOW, catalogue POTTERY and Pottery collection page (en): the summary from the catalogue's technical features (PDF page 12, «Dry-pressed porcelain tiles … for interior and exterior floors and walls») and its introduction («Thick textures, austere and simple decorations», PDF page 2); the intro is the introduction's first two sentences as printed (PDF page 2; the page prints the first), spelling corrected: «porperties» → «properties».",
+    "source": "WOW, catalogue POTTERY and Pottery collection page (en): the summary from the catalogue's technical features (PDF page 12, «Dry-pressed porcelain tiles … for interior and exterior floors and walls») and its introduction («Thick textures, austere and simple decorations», PDF page 2); the intro is the introduction's first two sentences as printed (PDF page 2; the page prints the first), spelling corrected: «porperties» → «properties». Integration (6 Dec), the coordinator's ruling on maker marketing lines and prestige words (CLAUDE.md: material and use): the second sentence («Artistic purity, a taste for less treated natural materials and pristine freshness.») left out; the summary's «thick textures» now reads «παχιές υφές» in Greek.",
     "greek": "translated"
   },
   "facts": [

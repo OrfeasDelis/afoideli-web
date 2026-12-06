@@ -35,7 +35,7 @@
     "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them. The cards' references in brackets (W26, W16, WS3) are WOW's price codes, not packing references: no packing sheet prints them, and the catalogue prints them in its price-code table («05. PRICE CODE», PDF page 14: BITS W26, BITS SQUARE W16, BITS EDGE WS3); the record shows no price.",
     "The «Installation» and «Pieces» ZIP files are not collected.",
     "The catalogue prints the frost-resistance row's norm «UNE-EN ISO 10545-11:1997», the crazing row's; it is shown as printed.",
-    "The source prints no Greek: the Greek copy of this record translates its English text (WOW, Bits collection page (en) and catalogue BITS: the summary from the page's paragraph («Inspired by the minimal unit of construction») and the catalogue's technical features (PDF page 14, «Porcelain tiles whith water absorption B Ia ≤ 0,5% for interior and exterior floors and walls»); the intro is the paragraph's second and third sentences, printed also in the catalogue's introduction (PDF page 1), as printed; its first sentence («The ceramic becomes a canvas of unlimited creativity.») and last two («Discover beauty in simplicity, create your masterpiece with Bits. In every fragment, there is a universe of possibilities.», the second the slogan) left out.) and awaits the owner's review."
+    "The source prints no Greek: the Greek copy of this record translates its English text (WOW, Bits collection page (en) and catalogue BITS: the summary from the page's paragraph («Inspired by the minimal unit of construction») and the catalogue's technical features (PDF page 14, «Porcelain tiles whith water absorption B Ia ≤ 0,5% for interior and exterior floors and walls»); the intro is the paragraph's second and third sentences, printed also in the catalogue's introduction (PDF page 1), as printed; its first sentence («The ceramic becomes a canvas of unlimited creativity.») and last two («Discover beauty in simplicity, create your masterpiece with Bits. In every fragment, there is a universe of possibilities.», the second the slogan) left out. Integration (6 Dec), the coordinator's ruling on maker marketing lines and prestige words (CLAUDE.md: material and use): «ready to create your own space» and the sentence «Vibrant colors and versatile finishes come together for you to be the architect of your environment.» trimmed.) and awaits the owner's review."
   ],
   "name": "Bits",
   "brand": "wow-design",
@@ -46,8 +46,8 @@
     "en": "Porcelain tiles inspired by the minimal unit of construction, for interior and exterior floors and walls."
   },
   "intro": {
-    "el": "Εμπνευσμένο από τη μικρότερη μονάδα κατασκευής, κάθε κομμάτι είναι ένα θραύσμα έτοιμο να συνθέσει τον δικό σας χώρο. Ζωηρά χρώματα και ευέλικτα φινιρίσματα συνδυάζονται ώστε να γίνετε εσείς ο αρχιτέκτονας του περιβάλλοντός σας.",
-    "en": "Inspired by the minimal unit of construction, each piece is a fragment ready to create your own space. Vibrant colors and versatile finishes come together for you to be the architect of your environment."
+    "el": "Εμπνευσμένο από τη μικρότερη μονάδα δόμησης, κάθε κομμάτι είναι ένα θραύσμα.",
+    "en": "Inspired by the minimal unit of construction, each piece is a fragment."
   },
   "facts": [
     {
