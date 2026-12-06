@@ -1,0 +1,368 @@
+{
+  "id": "wow-design-fez",
+  "slug": "wow-design-fez",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, FEZ, catalogue (PDF)",
+      "file": "scraping/WOW/FEZ/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/catalogoFez_.pdf",
+      "page": "PDF pages 3, 4, 5, 8, 19, 20",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, FEZ PACKING, packing list (PDF)",
+      "file": "scraping/WOW/FEZ/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/FEZ_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/fez/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No designer is named: the catalogue's back cover prints «Designed by» over the WOW mark (PDF page 22); no year of design is printed (the catalogue is ©2021 Tendencias Cerámicas, PDF page 21).",
+    "No price, stock or delivery data is shown.",
+    "The page prints no thickness: the 10 mm of every size row is the catalogue's technical drawing «FEZ» (PDF page 20); its technical table's Dimensional Features row (PDF page 19) prints none.",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes, colours and finishes page (PDF page 4) prints every colour, finish and size the cards print, and no other: Copper and Steel in gloss only.",
+    "The uses table marks Indoor Wall and «Showers & Steam S.», for which the site has no use; it marks no outdoor wall, floor or pool use, and prints no slip or PEI row for the white body; the catalogue's technical table (PDF page 19) has none either.",
+    "The photographs print no captions on the page; the hero's bathroom is printed in the catalogue (PDF page 8) with the caption «Fez Ocean Gloss / Floor tiles Cottage White by Cottage Collection» and the card's bathroom (PDF page 5) with «Fez Emerald Gloss / Floor tiles: Cottage Grey by Cottage Collection», which their alt texts follow; the wide photograph (the page's opening photograph) names no colour.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them. The sheet prints 42 pieces, 5,59 kg and 0,328 m² per box and 120 boxes per pallet for Fez, where the catalogue's packing table (2021) prints 62 pieces, 8,25 kg and 0,484 m² per box and 102 boxes per pallet (PDF page 20). The cards' references (W21, W36, WS3) are printed on no packing sheet: the catalogue's «07. PRICE CODE / CÓDIGO DE TARIFA» (PDF page 20) prints them as price codes (Fez W21, Fez Steel & Copper W36, Fez Bullnose WS3), which the record does not show.",
+    "The catalogue states that the collection «has been designed with a strong chromatic variation between pieces» and that the tiles should be checked before installation (PDF page 19), and prints «*Different colour shades randomly mixed within the box.» (PDF page 4).",
+    "The «Installations» and «Pieces» ZIP files are not collected.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (WOW, FEZ collection page (en) and catalogue FEZ: the summary names the page's PRODUCT line («WHITE BODY»), its finishes («GLOSS», «MATT») and its paragraph's «metallics in steel and copper», and the uses table's one wall use («Indoor Wall»); the intro is the page's first paragraph, printed also as the catalogue's introduction (PDF page 3), as printed but for «worldwide famous» before «craft skills», left out as praise; the second paragraph («How to choose between the range of suggestive colours? … Twenty delightful alternatives full of life.») left out.) and awaits the owner's review."
+  ],
+  "name": "FEZ",
+  "brand": "wow-design",
+  "category": "tiles",
+  "sub": null,
+  "summary": {
+    "el": "Πλακάκια λευκής μάζας σε γυαλιστερά, ματ και μεταλλικά φινιρίσματα, για εσωτερικούς τοίχους.",
+    "en": "White body tiles in gloss, matt and metallic finishes, for indoor walls."
+  },
+  "intro": {
+    "el": "Υπόκλιση στην αυτοκρατορική πόλη του Μαρόκου Φεζ και στη χειροτεχνία της, που θεωρείται ζωντανός πολιτιστικός θησαυρός. Σχεδιασμένα με παραδοσιακή προσέγγιση, που συνδυάζει ομορφιά και πρακτικότητα, ταιριάζουν σε κάθε προσεγμένο χώρο.",
+    "en": "Curtsey to the Imperial Moroccan city of Fez and its craft skills, considered as an alive cultural treasure. Designed with a traditional approach, that combines beauty and practicality, they are suitable for any neat environment."
+  },
+  "facts": [
+    {
+      "el": "11 χρώματα",
+      "en": "11 colours"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "6.2x12.5 cm / 2.5\"x5\""
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λευκή μάζα",
+        "en": "White body"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "mint",
+      "name": "Mint",
+      "swatch": "/media/wow-design/fez/115062-2.webp",
+      "status": "documented"
+    },
+    {
+      "id": "emerald",
+      "name": "Emerald",
+      "swatch": "/media/wow-design/fez/117131-2.webp",
+      "status": "documented"
+    },
+    {
+      "id": "aqua",
+      "name": "Aqua",
+      "swatch": "/media/wow-design/fez/114736-2.webp",
+      "status": "documented"
+    },
+    {
+      "id": "ocean",
+      "name": "Ocean",
+      "swatch": "/media/wow-design/fez/114962-2.webp",
+      "status": "documented"
+    },
+    {
+      "id": "mustard",
+      "name": "Mustard",
+      "swatch": "/media/wow-design/fez/115063-2.webp",
+      "status": "documented"
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "swatch": "/media/wow-design/fez/114733-2.webp",
+      "status": "documented"
+    },
+    {
+      "id": "warm",
+      "name": "Warm",
+      "swatch": "/media/wow-design/fez/114735-2.webp",
+      "status": "documented"
+    },
+    {
+      "id": "grey",
+      "name": "Grey",
+      "swatch": "/media/wow-design/fez/114734-2.webp",
+      "status": "documented"
+    },
+    {
+      "id": "graphite",
+      "name": "Graphite",
+      "swatch": "/media/wow-design/fez/115061-2.webp",
+      "status": "documented"
+    },
+    {
+      "id": "copper",
+      "name": "Copper",
+      "swatch": "/media/wow-design/fez/114964-2.webp",
+      "status": "documented"
+    },
+    {
+      "id": "steel",
+      "name": "Steel",
+      "swatch": "/media/wow-design/fez/114963-2.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matt",
+      "name": "Matt",
+      "thickness": [
+        10
+      ]
+    },
+    {
+      "id": "gloss",
+      "name": "Gloss",
+      "thickness": [
+        10
+      ]
+    }
+  ],
+  "formats": {
+    "matt": [
+      {
+        "format": "6.2x12.5 cm / 2.5\"x5\"",
+        "thickness": 10,
+        "codes": {
+          "mint": "115062",
+          "emerald": "117131",
+          "aqua": "114736",
+          "ocean": "114962",
+          "mustard": "115063",
+          "white": "114733",
+          "warm": "114735",
+          "grey": "114734",
+          "graphite": "115061"
+        }
+      }
+    ],
+    "gloss": [
+      {
+        "format": "6.2x12.5 cm / 2.5\"x5\"",
+        "thickness": 10,
+        "codes": {
+          "mint": "114729",
+          "emerald": "117132",
+          "aqua": "114730",
+          "ocean": "114961",
+          "mustard": "114732",
+          "white": "114680",
+          "warm": "114731",
+          "grey": "114728",
+          "graphite": "114727",
+          "copper": "114964",
+          "steel": "114963"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {},
+  "applications": [
+    "wall"
+  ],
+  "thickness": [
+    10
+  ],
+  "formatGroups": [
+    "small"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/fez/10-1.webp",
+      "width": 1200,
+      "height": 1600,
+      "alt": {
+        "el": "Μπάνιο με τοίχο από πλακάκια Fez Emerald Gloss σε κάθετη τοποθέτηση πίσω από έπιπλο με νιπτήρα και στρογγυλό καθρέφτη, και δάπεδο από πλακάκια Cottage Grey (συλλογή Cottage)",
+        "en": "A bathroom with a wall of Fez Emerald Gloss tiles laid upright behind a vanity and a round mirror, and a floor of Cottage Grey tiles (Cottage collection)"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "hero": {
+      "src": "/media/wow-design/fez/7-1.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "Μπάνιο με τοίχο από πλακάκια Fez Ocean Gloss σε οριζόντια, σταυρωτή τοποθέτηση πίσω από ελεύθερη μπανιέρα, και δάπεδο από πλακάκια Cottage White (συλλογή Cottage)",
+        "en": "A bathroom with a wall of Fez Ocean Gloss tiles laid horizontally in a staggered pattern behind a freestanding bath, and a floor of Cottage White tiles (Cottage collection)"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "wide": {
+      "src": "/media/wow-design/fez/paneles-fez-alta-ok-scaled.webp",
+      "width": 1600,
+      "height": 901,
+      "alt": {
+        "el": "Πάνελ με πλακάκια FEZ σε διάφορα χρώματα και μοτίβα τοποθέτησης, πάνω σε ξύλινη βάση",
+        "en": "Panels of FEZ tiles in several colours and laying patterns, standing on a wooden plinth"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "technical": {
+    "columns": [
+      "FEZ"
+    ],
+    "source": {
+      "el": "WOW, κατάλογος FEZ, σελίδα PDF 19 (σελίδα 35 του καταλόγου)",
+      "en": "WOW, catalogue FEZ, PDF page 19 (catalogue page 35)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Χαρακτηριστικά διαστάσεων",
+          "en": "Dimensional Features"
+        },
+        "norm": "UNE-EN ISO 10545-2:1998",
+        "values": [
+          "62 mm +/- 0,75 mm x 125 mm +/- 0,75 mm"
+        ]
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση",
+          "en": "Water absorption"
+        },
+        "norm": "UNE-EN ISO 10545-3:1997",
+        "values": [
+          "Eb>10%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη και φορτίο θραύσης",
+          "en": "Modulus of rupture and breaking strength"
+        },
+        "norm": "UNE-EN ISO 10545-4:2012",
+        "values": [
+          {
+            "el": "Πάχος ≥ 7,5 mm ελάχιστο 12 N/mm2· πάχος < 7,5 mm ελάχιστο 15 N/mm2",
+            "en": "Thickness ≥ 7,5 mm mínimo 12 N/mm2; Thickness < 7,5 mm mínimo 15 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη ρηγμάτωση του υαλώματος",
+          "en": "Crazing resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής· (εκτός από τα μεταλλικά φινιρίσματα)",
+            "en": "Pass; (Except metallic finishes)"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης",
+          "en": "Household products resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "values": [
+          "GA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά",
+          "en": "Chemical resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "values": [
+          {
+            "el": "GHA· (εκτός από τα μεταλλικά φινιρίσματα)",
+            "en": "GHA; (Except metallic finishes)"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Stain resistance"
+        },
+        "norm": "UNE-EN ISO 10545-14:1998",
+        "values": [
+          {
+            "el": "Κλάση 5",
+            "en": "Class 5"
+          }
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος FEZ",
+        "en": "FEZ catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Συσκευασία FEZ",
+        "en": "FEZ packing"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}
