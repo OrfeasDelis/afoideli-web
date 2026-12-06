@@ -1,0 +1,383 @@
+{
+  "id": "florim-elemental-stone-skirting-board",
+  "slug": "florim-elemental-stone-skirting-board",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Elemental Stone - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/ELEMENTAL-STONE/raw/documents/Cat_Elemental Stone .pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/0721f0d2-2372-4bdd-9f55-74b66cee8db2/pdf/Cat_Elemental%20Stone%20.pdf",
+      "page": "PDF pages 7, 11, 35",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, ELEMENTAL STONE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/ELEMENTAL-STONE/raw/documents/2225 - ELEMENTAL STONE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/eaa7a683-ec15-49ed-92a1-316e9374d01b/pdf/2225%20-%20ELEMENTAL%20STONE%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, ISO 14064-1 – Greenhouse Gas Emissions Reporting, certificate (PDF)",
+      "file": "scraping/FLORIM/ELEMENTAL-STONE/raw/documents/FLORIM CERAMICHE Unmodified Opinion CFO.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2a811a68-008c-4ee2-a572-2a745b33b6b0/pdf/FLORIM%20CERAMICHE%20Unmodified%20Opinion%20CFO.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Elemental Stone, certificate (PDF)",
+      "file": "scraping/FLORIM/ELEMENTAL-STONE/raw/documents/Elemental Stone.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/72ecdcbb-27f1-418c-93f5-2b1f4a4b0fad/pdf/Elemental%20Stone.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Elemental Stone Outdoor (20 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/ELEMENTAL-STONE/raw/documents/Elemental Stone (20 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9b55e707-6623-41ca-ac5a-58f56cccf3fa/pdf/Elemental%20Stone%20%2820%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/elemental-stone",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Every Skirting Board row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Skirting Board",
+  "brand": "florim",
+  "collection": "florim-elemental-stone",
+  "category": "tiles",
+  "type": {
+    "el": "Σοβατεπί",
+    "en": "Skirting board"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "4,6x60",
+      "thickness": 9,
+      "codes": {
+        "cream-dolomia-glossy": "767198",
+        "cream-dolomia-matte-naturale": "767193",
+        "cream-limestone-glossy": "767197",
+        "cream-limestone-matte-naturale": "767190",
+        "cream-sandstone-glossy": "767195",
+        "cream-sandstone-matte-naturale": "767187",
+        "grey-dolomia-glossy": "767206",
+        "grey-dolomia-matte-naturale": "767205",
+        "grey-limestone-glossy": "767202",
+        "grey-limestone-matte-naturale": "767201",
+        "grey-sandstone-glossy": "767200",
+        "grey-sandstone-matte-naturale": "767199",
+        "white-dolomia-glossy": "767182",
+        "white-dolomia-matte-naturale": "767180",
+        "white-limestone-glossy": "767181",
+        "white-limestone-matte-naturale": "767179",
+        "white-sandstone-glossy": "767178",
+        "white-sandstone-matte-naturale": "767177"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "cream-dolomia-glossy",
+      "name": "Cream Dolomia",
+      "swatch": "/media/florim/elemental-stone/766953-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "767198",
+        "en": "767198"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "cream-dolomia-matte-naturale",
+      "name": "Cream Dolomia",
+      "swatch": "/media/florim/elemental-stone/766953-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "767193",
+        "en": "767193"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "cream-limestone-glossy",
+      "name": "Cream Limestone",
+      "swatch": "/media/florim/elemental-stone/766952-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "767197",
+        "en": "767197"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "cream-limestone-matte-naturale",
+      "name": "Cream Limestone",
+      "swatch": "/media/florim/elemental-stone/766952-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "767190",
+        "en": "767190"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "cream-sandstone-glossy",
+      "name": "Cream Sandstone",
+      "swatch": "/media/florim/elemental-stone/766951-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "767195",
+        "en": "767195"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "cream-sandstone-matte-naturale",
+      "name": "Cream Sandstone",
+      "swatch": "/media/florim/elemental-stone/766951-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "767187",
+        "en": "767187"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "grey-dolomia-glossy",
+      "name": "Grey Dolomia",
+      "swatch": "/media/florim/elemental-stone/766956-08.webp",
+      "status": "documented",
+      "note": {
+        "el": "767206",
+        "en": "767206"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "grey-dolomia-matte-naturale",
+      "name": "Grey Dolomia",
+      "swatch": "/media/florim/elemental-stone/766956-08.webp",
+      "status": "documented",
+      "note": {
+        "el": "767205",
+        "en": "767205"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "grey-limestone-glossy",
+      "name": "Grey Limestone",
+      "swatch": "/media/florim/elemental-stone/766955-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "767202",
+        "en": "767202"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "grey-limestone-matte-naturale",
+      "name": "Grey Limestone",
+      "swatch": "/media/florim/elemental-stone/766955-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "767201",
+        "en": "767201"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "grey-sandstone-glossy",
+      "name": "Grey Sandstone",
+      "swatch": "/media/florim/elemental-stone/766954-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "767200",
+        "en": "767200"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "grey-sandstone-matte-naturale",
+      "name": "Grey Sandstone",
+      "swatch": "/media/florim/elemental-stone/766954-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "767199",
+        "en": "767199"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "white-dolomia-glossy",
+      "name": "White Dolomia",
+      "swatch": "/media/florim/elemental-stone/766950-06.webp",
+      "status": "documented",
+      "note": {
+        "el": "767182",
+        "en": "767182"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "white-dolomia-matte-naturale",
+      "name": "White Dolomia",
+      "swatch": "/media/florim/elemental-stone/766950-06.webp",
+      "status": "documented",
+      "note": {
+        "el": "767180",
+        "en": "767180"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "white-limestone-glossy",
+      "name": "White Limestone",
+      "swatch": "/media/florim/elemental-stone/766949-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "767181",
+        "en": "767181"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "white-limestone-matte-naturale",
+      "name": "White Limestone",
+      "swatch": "/media/florim/elemental-stone/766949-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "767179",
+        "en": "767179"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "white-sandstone-glossy",
+      "name": "White Sandstone",
+      "swatch": "/media/florim/elemental-stone/766939-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "767178",
+        "en": "767178"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "white-sandstone-matte-naturale",
+      "name": "White Sandstone",
+      "swatch": "/media/florim/elemental-stone/766939-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "767177",
+        "en": "767177"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "4,6x60"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-elemental-stone-skirting-board/battiscopa.webp",
+      "width": 399,
+      "height": 272,
+      "alt": {
+        "el": "Skirting Board, σοβατεπί",
+        "en": "Skirting Board, skirting board"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-elemental-stone-skirting-board/battiscopa.webp",
+      "width": 399,
+      "height": 272,
+      "alt": {
+        "el": "Skirting Board, σοβατεπί",
+        "en": "Skirting Board, skirting board"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

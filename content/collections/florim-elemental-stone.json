@@ -1,0 +1,890 @@
+{
+  "id": "florim-elemental-stone",
+  "slug": "florim-elemental-stone",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Elemental Stone - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/ELEMENTAL-STONE/raw/documents/Cat_Elemental Stone .pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/0721f0d2-2372-4bdd-9f55-74b66cee8db2/pdf/Cat_Elemental%20Stone%20.pdf",
+      "page": "PDF pages 7, 11, 35",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, ELEMENTAL STONE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/ELEMENTAL-STONE/raw/documents/2225 - ELEMENTAL STONE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/eaa7a683-ec15-49ed-92a1-316e9374d01b/pdf/2225%20-%20ELEMENTAL%20STONE%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, ISO 14064-1 – Greenhouse Gas Emissions Reporting, certificate (PDF)",
+      "file": "scraping/FLORIM/ELEMENTAL-STONE/raw/documents/FLORIM CERAMICHE Unmodified Opinion CFO.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2a811a68-008c-4ee2-a572-2a745b33b6b0/pdf/FLORIM%20CERAMICHE%20Unmodified%20Opinion%20CFO.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Elemental Stone, certificate (PDF)",
+      "file": "scraping/FLORIM/ELEMENTAL-STONE/raw/documents/Elemental Stone.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/72ecdcbb-27f1-418c-93f5-2b1f4a4b0fad/pdf/Elemental%20Stone.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Elemental Stone Outdoor (20 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/ELEMENTAL-STONE/raw/documents/Elemental Stone (20 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9b55e707-6623-41ca-ac5a-58f56cccf3fa/pdf/Elemental%20Stone%20%2820%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/elemental-stone",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Contemporary Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for Elemental Stone.",
+    "A photograph names a product only where Florim's list for that photograph names it: the card's bathroom Cream Limestone 60x120 cm (766516); the head's bathroom White Sandstone 60x120 cm (766501).",
+    "Uses: floor and wall as the catalogue's captions print them; outdoor from the catalogue's «ELEMENTAL STONE OUTDOOR» page (PDF page 35), which prints the 20 mm tiles' direct installation on grass, over gravel, on a screed or on raised feet.",
+    "No material is stated: the page data prints «Glazed porcelain stoneware» for the 9 mm Matte - R10 and Glossy tiles to 60x120 cm and the 30x60 cm Grip - R11, and «Fine porcelain stoneware» for the 120x120 cm Matte - R10, the 60x120 and 60x60 cm Grip - R11 and the 20 mm tiles; the catalogue prints «glazed porcelain stoneware» over every 9 mm code table (PDF pages 25 to 34) and «fine porcelain stoneware» over the 20 mm one (PDF page 36); the technical sheet prints «Glazed Porcelain Stoneware» (group BIa GL) on both its pages, 9 mm and 20 mm.",
+    "The technical table is the sheet's (ELEMENTAL STONE - Technical Features), in four columns: 9 mm MATTE, GLOSSY and GRIP, 20 mm GRIP. Its 9 mm page prints the flatness row's label in Italian and its 20 mm page in English, shown as one row under the English label. A cell is empty where its page prints no such row (resistance to surface abrasion: 20 mm GRIP; crazing resistance: 20 mm GRIP; resistance to high concentrations of acids and alkali: 9 mm MATTE, 9 mm GLOSSY, 9 mm GRIP; pendulum test slipperiness: 9 mm MATTE, 9 mm GLOSSY, 9 mm GRIP). The 20 mm page's deep abrasion, printed «Average value 140 N/mm3» beside a requirement in mm3, is not shown: it is the question the owner asked of Florim for SensiTerre's same cell (2026-11-23).",
+    "767173 is not shown: the page data prints it for the 3D mosaic 5x30 in Cream Sandstone, Matte («Mosaic 3D Cream Sandstone - Matte»), while the catalogue's code table prints 760173 in that cell (Cat_Elemental Stone .pdf, PDF page 34, read on the rendered page: its codes are not in the text layer); it waits until the two codes agree.",
+    "767175 is not shown: the page data prints it for the 3D mosaic 5x30 in Cream Limestone, Matte («Mosaic 3D Cream Limestone - Matte»), while the catalogue's code table prints 760175 in that cell (Cat_Elemental Stone .pdf, PDF page 34, read on the rendered page: its codes are not in the text layer); it waits until the two codes agree.",
+    "767184 is not shown: the page data prints it for the 3D mosaic 5x30 in Cream Dolomia, Matte («Mosaic 3D Cream Dolomia - Matte»), while the catalogue's code table prints 760184 in that cell (Cat_Elemental Stone .pdf, PDF page 34, read on the rendered page: its codes are not in the text layer); it waits until the two codes agree.",
+    "767188 is not shown: the page data prints it for the 3D mosaic 5x30 in Grey Sandstone, Matte («Mosaic 3D Grey Sandstone - Matte»), while the catalogue's code table prints 760188 in that cell (Cat_Elemental Stone .pdf, PDF page 34, read on the rendered page: its codes are not in the text layer); it waits until the two codes agree.",
+    "767191 is not shown: the page data prints it for the 3D mosaic 5x30 in Grey Limestone, Matte («Mosaic 3D Grey Limestone - Matte»), while the catalogue's code table prints 760191 in that cell (Cat_Elemental Stone .pdf, PDF page 34, read on the rendered page: its codes are not in the text layer); it waits until the two codes agree.",
+    "767194 is not shown: the page data prints it for the 3D mosaic 5x30 in Grey Dolomia, Matte («Mosaic 3D Grey Dolomia - Matte»), while the catalogue's code table prints 760194 in that cell (Cat_Elemental Stone .pdf, PDF page 34, read on the rendered page: its codes are not in the text layer); it waits until the two codes agree.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Florim, Elemental Stone collection page (en): the summary from the fourth paragraph («Surfaces inspired by sedimentary rocks … composed of granules and limestone elements with different textures and available in various colors») and the articles' production types (glazed and fine porcelain stoneware); the intro is the fourth paragraph as printed and the fifth without «perfectly adapting to any personal choice») and awaits the owner's review."
+  ],
+  "name": "Elemental Stone",
+  "brand": "florim",
+  "category": "tiles",
+  "sub": "stone",
+  "summary": {
+    "el": "Γρες πορσελανάτο εμπνευσμένο από ιζηματογενή πετρώματα, με κόκκους και ασβεστολιθικά στοιχεία διαφορετικής υφής, σε διάφορα χρώματα.",
+    "en": "Porcelain stoneware inspired by sedimentary rocks, of granules and limestone elements with different textures, in various colors."
+  },
+  "intro": {
+    "el": "Επιφάνειες εμπνευσμένες από ιζηματογενή πετρώματα, με απλό χαρακτήρα και πολυεδρική αισθητική, από κόκκους και ασβεστολιθικά στοιχεία διαφορετικής υφής, σε διάφορα χρώματα. Η μινιμαλιστική όψη των επιφανειών, ανάλογα με το φινίρισμα και τον συνδυασμό με την επίπλωση, δημιουργεί χώρους διαφορετικού ύφους, από το κλασικό γούστο ως πιο σύγχρονες τάσεις.",
+    "en": "Surfaces inspired by sedimentary rocks with a simple character and polyhedral aesthetics, composed of granules and limestone elements with different textures and available in various colors. The minimalist appearance of the surfaces, depending on the finish and combination with furniture, can create environments with different styles, from a classic taste to more trendy characteristics."
+  },
+  "facts": [
+    {
+      "el": "9 χρώματα",
+      "en": "9 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "120x120 cm · 60x120 cm · 60x60 cm · 30x60 cm"
+    }
+  ],
+  "colours": [
+    {
+      "id": "cream-sandstone",
+      "name": "Cream Sandstone",
+      "swatch": "/media/florim/elemental-stone/766951-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "cream-limestone",
+      "name": "Cream Limestone",
+      "swatch": "/media/florim/elemental-stone/766952-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "cream-dolomia",
+      "name": "Cream Dolomia",
+      "swatch": "/media/florim/elemental-stone/766953-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "grey-sandstone",
+      "name": "Grey Sandstone",
+      "swatch": "/media/florim/elemental-stone/766954-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "grey-limestone",
+      "name": "Grey Limestone",
+      "swatch": "/media/florim/elemental-stone/766955-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "grey-dolomia",
+      "name": "Grey Dolomia",
+      "swatch": "/media/florim/elemental-stone/766956-08.webp",
+      "status": "documented"
+    },
+    {
+      "id": "white-sandstone",
+      "name": "White Sandstone",
+      "swatch": "/media/florim/elemental-stone/766939-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "white-limestone",
+      "name": "White Limestone",
+      "swatch": "/media/florim/elemental-stone/766949-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "white-dolomia",
+      "name": "White Dolomia",
+      "swatch": "/media/florim/elemental-stone/766950-06.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matte-r10",
+      "name": "Matte - R10",
+      "thickness": [
+        9
+      ]
+    },
+    {
+      "id": "glossy",
+      "name": "Glossy",
+      "thickness": [
+        9
+      ]
+    },
+    {
+      "id": "grip-r11",
+      "name": "Grip - R11",
+      "thickness": [
+        9
+      ]
+    },
+    {
+      "id": "grip-r11-ptv",
+      "name": "Grip - R11 + PTV",
+      "thickness": [
+        20
+      ]
+    }
+  ],
+  "formats": {
+    "matte-r10": [
+      {
+        "format": "120x120 cm",
+        "thickness": 9,
+        "codes": {
+          "white-sandstone": "785769",
+          "cream-sandstone": "785770",
+          "grey-sandstone": "785771",
+          "white-limestone": "785772",
+          "cream-limestone": "785773",
+          "grey-limestone": "785774",
+          "white-dolomia": "785775",
+          "cream-dolomia": "785776",
+          "grey-dolomia": "785777"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "white-sandstone": "766501",
+          "cream-sandstone": "766514",
+          "grey-sandstone": "766520",
+          "white-limestone": "766509",
+          "cream-limestone": "766516",
+          "grey-limestone": "766522",
+          "white-dolomia": "766512",
+          "cream-dolomia": "766518",
+          "grey-dolomia": "766526"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 9,
+        "codes": {
+          "white-sandstone": "766940",
+          "cream-sandstone": "766943",
+          "grey-sandstone": "766946",
+          "white-limestone": "766941",
+          "cream-limestone": "766944",
+          "grey-limestone": "766947",
+          "white-dolomia": "766942",
+          "cream-dolomia": "766945",
+          "grey-dolomia": "766948"
+        }
+      },
+      {
+        "format": "30x60 cm",
+        "thickness": 9,
+        "codes": {
+          "white-sandstone": "766608",
+          "cream-sandstone": "766611",
+          "grey-sandstone": "766615",
+          "white-limestone": "766609",
+          "cream-limestone": "766613",
+          "grey-limestone": "766616",
+          "white-dolomia": "766610",
+          "cream-dolomia": "766614",
+          "grey-dolomia": "766617"
+        }
+      }
+    ],
+    "glossy": [
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "white-sandstone": "766506",
+          "cream-sandstone": "766515",
+          "grey-sandstone": "766521",
+          "white-limestone": "766510",
+          "cream-limestone": "766517",
+          "grey-limestone": "766524",
+          "white-dolomia": "766513",
+          "cream-dolomia": "766519",
+          "grey-dolomia": "766528"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 9,
+        "codes": {
+          "white-sandstone": "766939",
+          "cream-sandstone": "766951",
+          "grey-sandstone": "766954",
+          "white-limestone": "766949",
+          "cream-limestone": "766952",
+          "grey-limestone": "766955",
+          "white-dolomia": "766950",
+          "cream-dolomia": "766953",
+          "grey-dolomia": "766956"
+        }
+      },
+      {
+        "format": "30x60 cm",
+        "thickness": 9,
+        "codes": {
+          "white-sandstone": "766621",
+          "cream-sandstone": "766624",
+          "grey-sandstone": "766628",
+          "white-limestone": "766622",
+          "cream-limestone": "766625",
+          "grey-limestone": "766629",
+          "white-dolomia": "766623",
+          "cream-dolomia": "766626",
+          "grey-dolomia": "766630"
+        }
+      }
+    ],
+    "grip-r11": [
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "white-sandstone": "785035",
+          "cream-sandstone": "785036",
+          "grey-sandstone": "785037"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 9,
+        "codes": {
+          "white-sandstone": "785029",
+          "cream-sandstone": "785030",
+          "grey-sandstone": "785032"
+        }
+      },
+      {
+        "format": "30x60 cm",
+        "thickness": 9,
+        "codes": {
+          "white-sandstone": "766618",
+          "cream-sandstone": "766619",
+          "grey-sandstone": "766620"
+        }
+      }
+    ],
+    "grip-r11-ptv": [
+      {
+        "format": "60x120 cm",
+        "thickness": 20,
+        "codes": {
+          "white-sandstone": "766427",
+          "cream-sandstone": "766429",
+          "grey-sandstone": "766430"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 20,
+        "codes": {
+          "white-sandstone": "766432",
+          "cream-sandstone": "766433",
+          "grey-sandstone": "766434"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {
+    "cream-sandstone": {
+      "glossy": {
+        "src": "/media/florim/elemental-stone/766951-01.webp",
+        "swatch": "/media/florim/elemental-stone/766951-01.webp"
+      }
+    },
+    "cream-limestone": {
+      "glossy": {
+        "src": "/media/florim/elemental-stone/766952-01.webp",
+        "swatch": "/media/florim/elemental-stone/766952-01.webp"
+      }
+    },
+    "cream-dolomia": {
+      "glossy": {
+        "src": "/media/florim/elemental-stone/766953-01.webp",
+        "swatch": "/media/florim/elemental-stone/766953-01.webp"
+      }
+    },
+    "grey-sandstone": {
+      "glossy": {
+        "src": "/media/florim/elemental-stone/766954-01.webp",
+        "swatch": "/media/florim/elemental-stone/766954-01.webp"
+      }
+    },
+    "grey-limestone": {
+      "glossy": {
+        "src": "/media/florim/elemental-stone/766955-01.webp",
+        "swatch": "/media/florim/elemental-stone/766955-01.webp"
+      }
+    },
+    "grey-dolomia": {
+      "glossy": {
+        "src": "/media/florim/elemental-stone/766956-08.webp",
+        "swatch": "/media/florim/elemental-stone/766956-08.webp"
+      }
+    },
+    "white-sandstone": {
+      "glossy": {
+        "src": "/media/florim/elemental-stone/766939-01.webp",
+        "swatch": "/media/florim/elemental-stone/766939-01.webp"
+      }
+    },
+    "white-limestone": {
+      "glossy": {
+        "src": "/media/florim/elemental-stone/766949-01.webp",
+        "swatch": "/media/florim/elemental-stone/766949-01.webp"
+      }
+    },
+    "white-dolomia": {
+      "glossy": {
+        "src": "/media/florim/elemental-stone/766950-06.webp",
+        "swatch": "/media/florim/elemental-stone/766950-06.webp"
+      }
+    }
+  },
+  "applications": [
+    "wall",
+    "floor",
+    "outdoor"
+  ],
+  "thickness": [
+    9,
+    20
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/elemental-stone/2225-008.webp",
+      "width": 1116,
+      "height": 1600,
+      "alt": {
+        "el": "Μπάνιο με καφέ τοίχους, μακρύ πάγκο με δύο νιπτήρες και λευκή καρέκλα, με δάπεδο Elemental Stone Cream Limestone 60x120 cm Matte",
+        "en": "A bathroom with brown walls, a long counter with two basins and a white chair, the floor in Elemental Stone Cream Limestone 60x120 cm Matte"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/florim/elemental-stone/2225-001.webp",
+      "width": 1600,
+      "height": 1143,
+      "alt": {
+        "el": "Μπάνιο με πράσινους τοίχους, ελεύθερη μπανιέρα και νιπτήρα σε μαύρη βάση, σε Elemental Stone White Sandstone 60x120 cm Matte",
+        "en": "A bathroom with green walls, a freestanding bath and a washbasin on a black stand, in Elemental Stone White Sandstone 60x120 cm Matte"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "9 mm MATTE",
+      "9 mm GLOSSY",
+      "9 mm GRIP",
+      "20 mm GRIP"
+    ],
+    "source": {
+      "el": "Florim, ELEMENTAL STONE - Technical Features: σελίδα 1, 9 mm (MATTE, GLOSSY, GRIP)· σελίδα 2, 20 mm (GRIP)",
+      "en": "Florim, ELEMENTAL STONE - Technical Features: page 1, 9 mm (MATTE, GLOSSY, GRIP); page 2, 20 mm (GRIP)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+          "en": "Lenght and with: deviation of the average size for each tile from the work size"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+          "en": "Thickness: deviation of the average thickness of each tile form the work size thickness"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+          "en": "Straightness: maximum deviation to the corresonding work sizes"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "0,35%",
+          "0,35%",
+          "0,35%",
+          "0,35%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ποιότητα επιφάνειας",
+          "en": "Surface quality"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση, ποσοστό μάζας",
+          "en": "Water absorption, percent mass fraction"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+          "en": "Breaking strength in N (thickness < 7.5 mm)"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη σε N/mm2",
+          "en": "Bending strength in N/mm2"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε επιφανειακή τριβή",
+          "en": "Resistance to surface abrasion"
+        },
+        "norm": "ISO 10545-7",
+        "values": [
+          "White Sandst. Class 5 | White Limest. Class 5 | White Dolomia Class 5 | Cream Sandst. Class 5 | Cream Limest. Class 5 | Cream Dolomia Class 5 | Grey Sandst. Class 4 | Grey Limest. Class 4 | Grey Dolomia Class 4",
+          "White Sandst. Class 5 | White Limest. Class 5 | White Dolomia Class 5 | Cream Sandst. Class 5 | Cream Limest. Class 5 | Cream Dolomia Class 5 | Grey Sandst. Class 4 | Grey Limest. Class 4 | Grey Dolomia Class 4",
+          "White Sandst. Class 4 | Cream Sandst. Class 4 | Grey Sandst. Class 4",
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "Thermal shock resistance"
+        },
+        "norm": "ISO 10545-9",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη ρηγμάτωση του υαλώματος",
+          "en": "Crazing resistance"
+        },
+        "norm": "ISO 10545-11",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Resistance to staining"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          {
+            "el": "Κλάση 5",
+            "en": "Class 5"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to low concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "LA",
+          "LB",
+          "LA",
+          "LA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+          "en": "Resistance to household chemicals and swimming pool salts"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "ISO 10545-12",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "ANSI-A326.3",
+        "values": [
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          "-",
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "METODO BCRA",
+        "values": [
+          "> 0,40",
+          "-",
+          "> 0,40",
+          "> 0,40"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+          "en": "Shod ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX B",
+        "values": [
+          "R10 (10° < α ≤ 19°)",
+          "-",
+          "R11 (19° < α ≤ 27°)",
+          "R11 (19° < α ≤ 27°)"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, χωρίς υποδήματα",
+          "en": "Barefoot ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX A",
+        "values": [
+          {
+            "el": "Κλάση B (18° ≤ α < 24°)",
+            "en": "Class B (18° ≤ α < 24°)"
+          },
+          "-",
+          {
+            "el": "Κλάση C (α > 24°)",
+            "en": "Class C (α > 24°)"
+          },
+          {
+            "el": "Κλάση C (α > 24°)",
+            "en": "Class C (α > 24°)"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to high concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "",
+          "",
+          "",
+          "HA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα, δοκιμή εκκρεμούς",
+          "en": "Pendulum test slipperiness"
+        },
+        "norm": "BS EN 16165 ANNEX C",
+        "values": [
+          "",
+          "",
+          "",
+          "PTV > 36 (slider 96)"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Elemental Stone",
+        "en": "Elemental Stone catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Elemental Stone (αγγλικά)",
+        "en": "Elemental Stone technical features (English)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}
