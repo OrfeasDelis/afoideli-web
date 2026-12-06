@@ -1,0 +1,389 @@
+{
+  "id": "wow-design-love-affairs",
+  "slug": "wow-design-love-affairs",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, LOVE AFFAIRS, catalogue (PDF)",
+      "file": "scraping/WOW/LOVE-AFFAIRS/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/catalogoLove-Affairs-1.pdf",
+      "page": "PDF pages 3, 7, 8, 11, 13, 21, 22, 28, 32",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, LOVE AFFAIRS PACKING, packing list (PDF)",
+      "file": "scraping/WOW/LOVE-AFFAIRS/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/LOVE_AFFAIRS_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/love-affairs/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No designer is named: the catalogue's last page prints «Designed by» over the WOW mark (PDF page 40); no year of design is printed (the catalogue is ©2025 WOW Tiles, S.L.).",
+    "No price, stock or delivery data is shown.",
+    "The page prints no thickness: the 8,5 mm of the Strip rows and the 8.5 mm of the Hexagon rows are the catalogue's (PDF page 21, Dimensional Features; PDF page 22, the drawings «STRIP» and «HEXAGON»).",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's materials summary (PDF page 8) prints every series, colour and shape the cards print, and no other; it prints no finish word (every card prints «MATT»).",
+    "The uses table prints «Anti-Slip (DCOF)» per series («>0.70 Aura», «>0.66 Calacatta», «>0.47 Contempo», «>0.71 Patra», «>0.60 Timber», «>0.76 Other», as printed), where the catalogue prints «DCOF >0,42» for every series: the record shows the catalogue's row as printed and not the page's figures.",
+    "The catalogue's non-slip and abrasion rows also name the series Concrete and Aura and the colour Petra Grey, which neither its materials pages nor the page's cards print; its introduction counts «Four shapes, seventeen finishes» (PDF page 3), its last page «TWO SHAPES, SIX FINISHES» (PDF page 39): the record shows the six colours and two shapes the cards print.",
+    "The catalogue prints the chemical-resistance row's norm «UNE-EN ISO 0545-13:1998», the household row's «10545-13:1998» a digit longer; it is shown as printed.",
+    "The uses table also marks «Showers & Steam S.», for which the site has no use.",
+    "The photographs print no captions on the page; the card's bathroom is printed in the catalogue (PDF page 13) with the caption «PETRA Hexagon Charcoal + CONTEMPO Strip Oak», and the hero's floor (PDF pages 10-11) with «TIMBER Strip Brown», which their alt texts follow; the wide photograph (the page's opening photograph) names no colour.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them, and the cards' references (W12, W18) are printed on no packing sheet: the catalogue prints them as price codes (PDF pages 7 and 25).",
+    "The «Installations» and «Pieces» ZIP files are not collected.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (WOW, Love Affairs collection page (en) and catalogue LOVE AFFAIRS: the summary from the cards' finish («MATT»), the page's PRODUCT line («PORCELAIN BODY»), the catalogue's shapes («Strip», «Hexagon», PDF page 7) and introduction («woods, … stones and marbles», PDF page 3) and the uses table (indoor and outdoor walls and floors); the intro's first sentence is the head's paragraph, the stray comma after «Love Affairs» left out; the second is the catalogue's introduction (PDF page 3), «concrete,» (no Concrete is on the page) and «, to create your own fashionable romance around you» trimmed) and awaits the owner's review."
+  ],
+  "name": "Love Affairs",
+  "brand": "wow-design",
+  "category": "tiles",
+  "sub": null,
+  "summary": {
+    "el": "Ματ πλακάκια πορσελανάτου, λωρίδες και εξάγωνα, σε όψη ξύλου, πέτρας και μαρμάρου, για εσωτερικά και εξωτερικά δάπεδα και τοίχους.",
+    "en": "Matt porcelain tiles, strips and hexagons, in woods, stones and marbles, for indoor and outdoor floors and walls."
+  },
+  "intro": {
+    "el": "Love Affairs μάς επανασυνδέει με το πάθος μας να δουλεύουμε με φυσικά υλικά, ιστορίες χειροτεχνίας και ομορφιάς. Περπατήστε πάνω σε ξύλα, πέτρες και μάρμαρα, όλα συνδυαζόμενα μεταξύ τους.",
+    "en": "Love Affairs reconnects us with our passion to work with natural materials, stories of crafts and beauty. Play and walk over woods, stones and marbles all combinable between them."
+  },
+  "facts": [
+    {
+      "el": "6 χρώματα",
+      "en": "6 colours"
+    },
+    {
+      "el": "Διαφοροποίηση απόχρωσης: 30 διαφορετικές αποχρώσεις, ανακατεμένες τυχαία μέσα στο κουτί",
+      "en": "Tone variation: 30 different shades randomly mixed within the box"
+    },
+    {
+      "el": "Timber: έντονη χρωματική διαφοροποίηση",
+      "en": "Timber: strong chromatic variation"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "10x50 cm / 4\"x20\" · 20x23 cm / 8\"x9\""
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Πορσελανάτο",
+        "en": "Porcelain body"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "oak",
+      "name": "Oak",
+      "swatch": "/media/wow-design/love-affairs/114690-e1649054286618.webp",
+      "status": "documented"
+    },
+    {
+      "id": "walnut",
+      "name": "Walnut",
+      "swatch": "/media/wow-design/love-affairs/114691-e1649054214142.webp",
+      "status": "documented"
+    },
+    {
+      "id": "sand",
+      "name": "Sand",
+      "swatch": "/media/wow-design/love-affairs/116989.webp",
+      "status": "documented"
+    },
+    {
+      "id": "charcoal",
+      "name": "Charcoal",
+      "swatch": "/media/wow-design/love-affairs/116991.webp",
+      "status": "documented"
+    },
+    {
+      "id": "calacatta",
+      "name": "Calacatta",
+      "swatch": "/media/wow-design/love-affairs/114702.webp",
+      "status": "documented"
+    },
+    {
+      "id": "brown",
+      "name": "Brown",
+      "swatch": "/media/wow-design/love-affairs/114693-e1649053861128.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matt",
+      "name": "Matt",
+      "thickness": [
+        8.5
+      ]
+    }
+  ],
+  "formats": {
+    "matt": [
+      {
+        "format": "Calacatta Strip: 10x50 cm / 4\"x20\"",
+        "thickness": 8.5,
+        "codes": {
+          "calacatta": "114694"
+        }
+      },
+      {
+        "format": "Calacatta Hexagon: 20x23 cm / 8\"x9\"",
+        "thickness": 8.5,
+        "codes": {
+          "calacatta": "114702"
+        }
+      },
+      {
+        "format": "Contempo Strip: 10x50 cm / 4\"x20\"",
+        "thickness": 8.5,
+        "codes": {
+          "oak": "114690",
+          "walnut": "114691"
+        }
+      },
+      {
+        "format": "Petra Strip: 10x50 cm / 4\"x20\"",
+        "thickness": 8.5,
+        "codes": {
+          "sand": "116978",
+          "charcoal": "116979"
+        }
+      },
+      {
+        "format": "Petra Hexagon: 20x23 cm / 8\"x9\"",
+        "thickness": 8.5,
+        "codes": {
+          "sand": "116989",
+          "charcoal": "116991"
+        }
+      },
+      {
+        "format": "Timber Strip: 10x50 cm / 4\"x20\"",
+        "thickness": 8.5,
+        "codes": {
+          "brown": "114693"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {},
+  "applications": [
+    "wall",
+    "outdoor",
+    "floor",
+    "pool"
+  ],
+  "thickness": [
+    8.5
+  ],
+  "formatGroups": [
+    "tile",
+    "brick"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/love-affairs/7-49.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Μπάνιο με πλακάκια Petra Hexagon Charcoal στον τοίχο και στο δάπεδο πίσω από ελεύθερη μπανιέρα, ανάμεσα σε συρόμενες τζαμόπορτες, και πλακάκια Contempo Strip Oak στο δάπεδο μπροστά",
+        "en": "A bathroom with Petra Hexagon Charcoal tiles on the wall and floor behind a freestanding bath, between glazed sliding doors, and Contempo Strip Oak tiles on the floor in front"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "hero": {
+      "src": "/media/wow-design/love-affairs/28-13.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "Δάπεδο με πλακάκια Timber Strip Brown σε ψαροκόκαλο, με ξύλινη καρέκλα, βάζα και φυτό σε γλάστρα",
+        "en": "A floor in Timber Strip Brown tiles laid in herringbone, with a wooden chair, vases and a potted plant"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "wide": {
+      "src": "/media/wow-design/love-affairs/paneles-loveaffairs-web-scaled.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "Πάνελ με πλακάκια Love Affairs, λωρίδες και εξάγωνα σε διάφορα χρώματα και μοτίβα τοποθέτησης, πάνω σε ξύλινη βάση",
+        "en": "Panels of Love Affairs tiles, strips and hexagons in several colours and laying patterns, standing on a wooden plinth"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "technical": {
+    "columns": [
+      "LOVE AFFAIRS"
+    ],
+    "source": {
+      "el": "WOW, κατάλογος LOVE AFFAIRS, σελίδα PDF 21 (σελίδα 21 του καταλόγου)",
+      "en": "WOW, catalogue LOVE AFFAIRS, PDF page 21 (catalogue page 21)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Χαρακτηριστικά διαστάσεων",
+          "en": "Dimensional Features"
+        },
+        "norm": "UNE-EN ISO 10545-2: 1998",
+        "values": [
+          "Strip (W 98,6 mm +/- 0,9 mm x 500,0 mm +/- 0,6% x h. 8,5 mm +/- 5%) GL; Hexagon (W 200,5 mm +/- 0,6% x 231,0 mm +/- 0,6% x h. 8.5 mm +/- 5%) GL"
+        ]
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση",
+          "en": "Water absorption"
+        },
+        "norm": "UNE-EN ISO 10545-3:1997",
+        "values": [
+          "≤ 0,5%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη και φορτίο θραύσης",
+          "en": "Modulus of rupture and breaking strength"
+        },
+        "norm": "UNE-EN ISO 10545-4: 2012",
+        "values": [
+          {
+            "el": "Ελάχιστο 35 N/mm2· ατομικό ελάχιστο 32 N/mm2",
+            "en": "Minimum 35 N/mm2; Individual Minimum 32 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη ρηγμάτωση του υαλώματος",
+          "en": "Crazing resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Comply"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης",
+          "en": "Household products resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "values": [
+          "GA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά",
+          "en": "Chemical resistance"
+        },
+        "norm": "UNE-EN ISO 0545-13:1998",
+        "values": [
+          "GHA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Stain resistance"
+        },
+        "norm": "UNE-EN ISO 10545-14:1998",
+        "values": [
+          "5"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "UNE-EN ISO 10545-12:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "Non-slip value"
+        },
+        "norm": "DIN 51130:2014 / ANSI A137.1:2012",
+        "values": [
+          {
+            "el": "Contempo, Timber, Concrete, Petra & Aura: R10 - CLASS 2 / DCOF >0,42· Calacatta: R9 - CLASS 2 / DCOF >0,42",
+            "en": "Contempo, Timber, Concrete, Petra & Aura: R10 - CLASS 2 / DCOF >0,42; Calacatta: R9 - CLASS 2 / DCOF >0,42"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε τριβή",
+          "en": "Abrasive resistance"
+        },
+        "norm": "UNE-EN ISO 10545-7:1999",
+        "values": [
+          {
+            "el": "PEI 2: Petra Charcoal· PEI 3: Aura, Concrete, Contempo, Petra Sand & Grey και Timber.· PEI 4: Calacatta",
+            "en": "PEI 2: Petra Charcoal; PEI 3: Aura, Concrete, Contempo, Petra Sand & Grey and Timber.; PEI 4: Calacatta"
+          }
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Love Affairs",
+        "en": "Love Affairs catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Συσκευασία Love Affairs",
+        "en": "Love Affairs packing"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

@@ -1,27 +1,51 @@
 {
   "slug": "wow-design-love-affairs",
   "category": "tiles",
-  "sub": "TODO",
+  "sub": null,
   "options": "colours",
   "copy": {
     "summary": {
-      "el": "TODO",
-      "en": "TODO"
+      "el": "Ματ πλακάκια πορσελανάτου, λωρίδες και εξάγωνα, σε όψη ξύλου, πέτρας και μαρμάρου, για εσωτερικά και εξωτερικά δάπεδα και τοίχους.",
+      "en": "Matt porcelain tiles, strips and hexagons, in woods, stones and marbles, for indoor and outdoor floors and walls."
     },
     "intro": {
-      "el": "TODO",
-      "en": "TODO"
+      "el": "Love Affairs μάς επανασυνδέει με το πάθος μας να δουλεύουμε με φυσικά υλικά, ιστορίες χειροτεχνίας και ομορφιάς. Περπατήστε πάνω σε ξύλα, πέτρες και μάρμαρα, όλα συνδυαζόμενα μεταξύ τους.",
+      "en": "Love Affairs reconnects us with our passion to work with natural materials, stories of crafts and beauty. Play and walk over woods, stones and marbles all combinable between them."
     },
-    "source": "TODO",
+    "source": "WOW, Love Affairs collection page (en) and catalogue LOVE AFFAIRS: the summary from the cards' finish («MATT»), the page's PRODUCT line («PORCELAIN BODY»), the catalogue's shapes («Strip», «Hexagon», PDF page 7) and introduction («woods, … stones and marbles», PDF page 3) and the uses table (indoor and outdoor walls and floors); the intro's first sentence is the head's paragraph, the stray comma after «Love Affairs» left out; the second is the catalogue's introduction (PDF page 3), «concrete,» (no Concrete is on the page) and «, to create your own fashionable romance around you» trimmed",
     "greek": "translated"
   },
   "facts": [
     {
       "el": "6 χρώματα",
       "en": "6 colours"
+    },
+    {
+      "el": "Διαφοροποίηση απόχρωσης: 30 διαφορετικές αποχρώσεις, ανακατεμένες τυχαία μέσα στο κουτί",
+      "en": "Tone variation: 30 different shades randomly mixed within the box"
+    },
+    {
+      "el": "Timber: έντονη χρωματική διαφοροποίηση",
+      "en": "Timber: strong chromatic variation"
     }
   ],
-  "glossary": {},
+  "glossary": {
+    "Dimensional Features": "Χαρακτηριστικά διαστάσεων",
+    "Water absorption": "Υδαταπορρόφηση",
+    "Modulus of rupture and breaking strength": "Αντοχή σε κάμψη και φορτίο θραύσης",
+    "Minimum 35 N/mm2; Individual Minimum 32 N/mm2": "Ελάχιστο 35 N/mm2· ατομικό ελάχιστο 32 N/mm2",
+    "Crazing resistance": "Αντοχή στη ρηγμάτωση του υαλώματος",
+    "Comply": "Συμμορφώνεται",
+    "Household products resistance": "Αντοχή σε χημικά οικιακής χρήσης",
+    "Chemical resistance": "Αντοχή σε χημικά",
+    "Stain resistance": "Αντοχή στους λεκέδες",
+    "Frost resistance": "Αντοχή στον παγετό",
+    "Pass": "Επιτυχής",
+    "Non-slip value": "Αντιολισθηρότητα",
+    "Contempo, Timber, Concrete, Petra & Aura: R10 - CLASS 2 / DCOF >0,42; Calacatta: R9 - CLASS 2 / DCOF >0,42": "Contempo, Timber, Concrete, Petra & Aura: R10 - CLASS 2 / DCOF >0,42· Calacatta: R9 - CLASS 2 / DCOF >0,42",
+    "Abrasive resistance": "Αντοχή σε τριβή",
+    "PEI 2: Petra Charcoal; PEI 3: Aura, Concrete, Contempo, Petra Sand & Grey and Timber.; PEI 4: Calacatta": "PEI 2: Petra Charcoal· PEI 3: Aura, Concrete, Contempo, Petra Sand & Grey και Timber.· PEI 4: Calacatta"
+  },
   "surfaces": [
     {
       "name": "Matt",
@@ -112,18 +136,26 @@
   "roles": {},
   "media": {
     "card": {
-      "file": "TODO",
+      "file": "images/settings/7-49.jpg",
       "alt": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Μπάνιο με πλακάκια Petra Hexagon Charcoal στον τοίχο και στο δάπεδο πίσω από ελεύθερη μπανιέρα, ανάμεσα σε συρόμενες τζαμόπορτες, και πλακάκια Contempo Strip Oak στο δάπεδο μπροστά",
+        "en": "A bathroom with Petra Hexagon Charcoal tiles on the wall and floor behind a freestanding bath, between glazed sliding doors, and Contempo Strip Oak tiles on the floor in front"
       },
       "caption": "none"
     },
     "hero": {
-      "file": "TODO",
+      "file": "images/settings/28-13.jpg",
       "alt": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Δάπεδο με πλακάκια Timber Strip Brown σε ψαροκόκαλο, με ξύλινη καρέκλα, βάζα και φυτό σε γλάστρα",
+        "en": "A floor in Timber Strip Brown tiles laid in herringbone, with a wooden chair, vases and a potted plant"
+      },
+      "caption": "none"
+    },
+    "wide": {
+      "file": "images/page/PANELES_LOVEAFFAIRS_WEB-scaled.jpg",
+      "alt": {
+        "el": "Πάνελ με πλακάκια Love Affairs, λωρίδες και εξάγωνα σε διάφορα χρώματα και μοτίβα τοποθέτησης, πάνω σε ξύλινη βάση",
+        "en": "Panels of Love Affairs tiles, strips and hexagons in several colours and laying patterns, standing on a wooden plinth"
       },
       "caption": "none"
     }
@@ -132,15 +164,15 @@
     {
       "document": "documents/catalogue.pdf",
       "label": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Κατάλογος Love Affairs",
+        "en": "Love Affairs catalogue"
       }
     },
     {
       "document": "documents/packing.pdf",
       "label": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Συσκευασία Love Affairs",
+        "en": "Love Affairs packing"
       }
     }
   ],
@@ -169,15 +201,54 @@
     "info"
   ],
   "unknown": [
-    "No designer or year is printed.",
+    "No designer is named: the catalogue's last page prints «Designed by» over the WOW mark (PDF page 40); no year of design is printed (the catalogue is ©2025 WOW Tiles, S.L.).",
     "No price, stock or delivery data is shown.",
-    "The page prints no thickness; TODO (the catalogue's reading, phase 2).",
-    "TODO"
+    "The page prints no thickness: the 8,5 mm of the Strip rows and the 8.5 mm of the Hexagon rows are the catalogue's (PDF page 21, Dimensional Features; PDF page 22, the drawings «STRIP» and «HEXAGON»).",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's materials summary (PDF page 8) prints every series, colour and shape the cards print, and no other; it prints no finish word (every card prints «MATT»).",
+    "The uses table prints «Anti-Slip (DCOF)» per series («>0.70 Aura», «>0.66 Calacatta», «>0.47 Contempo», «>0.71 Patra», «>0.60 Timber», «>0.76 Other», as printed), where the catalogue prints «DCOF >0,42» for every series: the record shows the catalogue's row as printed and not the page's figures.",
+    "The catalogue's non-slip and abrasion rows also name the series Concrete and Aura and the colour Petra Grey, which neither its materials pages nor the page's cards print; its introduction counts «Four shapes, seventeen finishes» (PDF page 3), its last page «TWO SHAPES, SIX FINISHES» (PDF page 39): the record shows the six colours and two shapes the cards print.",
+    "The catalogue prints the chemical-resistance row's norm «UNE-EN ISO 0545-13:1998», the household row's «10545-13:1998» a digit longer; it is shown as printed.",
+    "The uses table also marks «Showers & Steam S.», for which the site has no use.",
+    "The photographs print no captions on the page; the card's bathroom is printed in the catalogue (PDF page 13) with the caption «PETRA Hexagon Charcoal + CONTEMPO Strip Oak», and the hero's floor (PDF pages 10-11) with «TIMBER Strip Brown», which their alt texts follow; the wide photograph (the page's opening photograph) names no colour.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them, and the cards' references (W12, W18) are printed on no packing sheet: the catalogue prints them as price codes (PDF pages 7 and 25).",
+    "The «Installations» and «Pieces» ZIP files are not collected."
   ],
   "notes": [
     "Skeleton written by /home/claude/wow-build/tools/skeleton.py (2026-12-06) from collected.json: the slug, options, surfaces, option images (proof: the page's colour filters), the uses (Indoor Wall → wall; Outdoor Wall → wall, outdoor; Indoor Floor → floor; Outdoor Floor → floor, outdoor; Pool → pool; Showers & Steam S. → none, the site has no such use), the decor families and their variants, the pieces' spec labels and leftOut are mechanical; every «TODO» needs a reader.",
     "formatGroups computed from the printed sizes by the site's own group words (messages: «Small sizes and mosaics» for a long side up to 20 cm, «Bricks and strips» for a length at least 2.5 times the width, «Tiles» otherwise, «Large slabs» from 100 cm): ['tile', 'brick']; confirm in phase 2.",
     "The facts line counts the colours of the plain tiles (or, with none, the single-colour labels); the page's COLOURS line may count decors too (Bejmat: «15 COLOURS», its catalogue «nine shaded colours, six decors»): write what the sources print.",
-    "The head's background photograph (collection.images kind «page», note «the head's background photograph») is the page's opening photograph: the natural hero; the settings gallery (kind «ambient») holds the rest."
-  ]
+    "The head's background photograph (collection.images kind «page», note «the head's background photograph») is the page's opening photograph: the natural hero; the settings gallery (kind «ambient») holds the rest.",
+    "Phase 2 (2026-12-06): sub null: the catalogue names several looks together («woods, concrete, stones and marbles», PDF page 3) and the record's six colours span three of them (Contempo and Timber woods, Petra stones, Calacatta a marble, by their pictures); no one sub-category fits without a choice the sources do not make. The owner may choose one, or several records.",
+    "Facts: 6 colours, as the page's «6 COLOURS» and the catalogue's «SIX FINISHES» (PDF page 39) print them; the tone-variation note every series' page prints (PDF pages 28-38) and Timber's «Strong chromatic variation» (PDF pages 8 and 32). The uses table marks every use and prints no caveat beside them.",
+    "Material key fact: the page's PRODUCT line «PORCELAIN BODY», in the casing of its own filter («Porcelain body»), Greek as GLOSSARY.md.",
+    "Media seen 2026-12-06 in a contact sheet of the 7 settings and the head's photograph, then each choice at 900 px: card 7-49.jpg (bathroom, square; the catalogue's PDF page 13, captioned «PETRA Hexagon Charcoal + CONTEMPO Strip Oak»), hero 28-13.jpg (a herringbone floor, 2000×1125, landscape: the tile page opens it across its width; the catalogue's PDF pages 10-11, captioned «TIMBER Strip Brown»), wide PANELES_LOVEAFFAIRS_WEB-scaled.jpg (the page's opening photograph, 2560×1440: the band). No other settings photograph is shown.",
+    "Downloads: the catalogue and the packing sheet, both behind the page's buttons, on request.",
+    "Technical table: one column headed by the catalogue's title, as Bejmat's; GLOSSARY.md's labels and values, «Comply» new (glossary-b.md); the non-slip and abrasion cells given whole in the glossary, series names, classes and figures as printed, «and» as «και», the lines joined by «· »; the dimensional cell's shape names «Strip» and «Hexagon» stay as printed (the size rows' names). The table prints no body row.",
+    "Cross-check (per/LOVE-AFFAIRS/crosscheck.json): 9 of 9 codes' colour, size and series printed together in the catalogue: the materials summary (PDF page 8) and each series' page (PDF pages 28-38); no code is printed in the catalogue.",
+    "Option images: each colour's picture is its own tile's card photograph (the skeleton's: the Contempo and Timber strips, the Petra and Calacatta hexagons), each looked at in the product contact sheet: every one shows its colour."
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Πορσελανάτο",
+        "en": "Porcelain body"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "WOW, κατάλογος LOVE AFFAIRS, σελίδα PDF 21 (σελίδα 21 του καταλόγου)",
+      "en": "WOW, catalogue LOVE AFFAIRS, PDF page 21 (catalogue page 21)"
+    },
+    "columns": [
+      {
+        "heading": "LOVE AFFAIRS",
+        "value": "value"
+      }
+    ]
+  }
 }
