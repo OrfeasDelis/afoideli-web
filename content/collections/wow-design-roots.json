@@ -1,0 +1,433 @@
+{
+  "id": "wow-design-roots",
+  "slug": "wow-design-roots",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, ROOTS, catalogue (PDF)",
+      "file": "scraping/WOW/ROOTS/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/07/CATALOGO_ROOTS.pdf",
+      "page": "PDF pages 3, 4, 5, 6, 7, 26, 27",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, ROOTS PACKING, packing list (PDF)",
+      "file": "scraping/WOW/ROOTS/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/ROOTS_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/roots/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No designer is named: the catalogue's back cover prints «Designed by» over the WOW mark (PDF page 28); no year of design is printed (the catalogue is ©2025 WOW Tiles).",
+    "No price, stock or delivery data is shown.",
+    "The page prints no thickness: the 10 mm of every size row is the catalogue's (PDF page 26, Dimensional Features, each format «… x 10 mm +/- 5%»; PDF page 27, the technical drawings «XXL», «XL», «L», «M» and «S»).",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes, colours and finishes page (PDF page 7) prints every colour and size the cards print, and no other, the gloss colours marked «*»; it prints the XL format «44x22 cm / 17.2”x8.6”» where the cards print «22x44 cm / 8.6”x17.2”» (the drawing «XL», PDF page 27: 222 × 446 mm).",
+    "The Abbey Stone page prints three of the S gloss cards too (White, Teal and Honey: 128206, 128211 and 128208), in its S group, and its record shows them as the product «Roots S».",
+    "The uses table marks Indoor Floor and Outdoor Floor with «Except Turques, Honey, Indigo, Olive, Teal – Suitable for selected outdoor floor applications when properly installed. Glossy surfaces may become slippery when wet. Small formats and grout joints may improve traction, but the product is not slip-resistant.»; the record states the exception and the next two sentences, beside the catalogue's non-slip row (R11 / CLASS 3 / DCOF >0,42, except gloss) and its «innovative non-slip surface» (PDF page 4), which the last sentence contradicts.",
+    "The uses table prints «Anti-Slip (DCOF) >0.60 DCOF» and the page's second paragraph «R11/Class 3/DCOF>0.60», a higher figure than the catalogue's «DCOF >0,42» (technical table, PDF page 26) and «DCOF > 0.42» (PDF page 4): the record shows the catalogue's row as printed and not the page's figure.",
+    "The uses table also marks «Showers & Steam S.», for which the site has no use.",
+    "The photographs print no captions on the page; the hero's photograph is printed in the catalogue (PDF page 5) with the caption «Roots L Sand- 66,6 % / Roots M Sand- 33,3 %», and the card's (PDF page 6) with «Roots XXL Cotto - 66,6 % / Roots XL Cotto - 33,3 %», which their alt texts follow; the wide photograph (the page's opening photograph) names no colour.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them. The catalogue prints a packing table of its own (PDF page 27) whose weights per box for Roots L, XL and XXL (16,15, 17,70 and 18,00 kg) differ from the sheet's (15,44, 16,56 and 17,31 kg). The cards' references (W20, W34) are printed on no packing sheet: the catalogue prints them as price codes (PDF page 27, «PRICE CODE»).",
+    "The «Installations» and «Pieces» ZIP files and the page's video are not collected.",
+    "The catalogue prints the frost-resistance row's norm «UNE-EN ISO 10545-11:1997», the crazing row's; it is shown as printed. Its technical table prints no water-absorption row; the line above it states «water absorption B Ia ≤ 0,5%».",
+    "The source prints no Greek: the Greek copy of this record translates its English text (WOW, Roots collection page (en) and catalogue ROOTS: the summary from the head's paragraph («Roots is our vision of terracotta», «our» left out: the maker's voice), the cards' finishes («MATT, R11 NON-SLIP (MATT)», «GLOSS») and the catalogue's technical features (PDF page 26, «Dry-pressed porcelain tiles … for interior and exterior floors and walls»); the intro's first sentence is the head paragraph's second («Organic-looking pieces of art inspired by nature and the authenticity of the gracious aging process.», «of art» trimmed; the catalogue's introduction, PDF page 3, words it otherwise), the second the page's second paragraph (the catalogue's «NO LIMITS!», PDF page 4).) and awaits the owner's review."
+  ],
+  "name": "Roots",
+  "brand": "wow-design",
+  "category": "tiles",
+  "sub": "terracotta",
+  "summary": {
+    "el": "Πλακάκια από πορσελανάτο, μια ερμηνεία της terracotta, σε ματ αντιολισθηρά και σε γυαλιστερά χρώματα, για εσωτερικά και εξωτερικά δάπεδα και τοίχους.",
+    "en": "Porcelain tiles, a vision of terracotta, in matt non-slip and in gloss colours, for interior and exterior floors and walls."
+  },
+  "intro": {
+    "el": "Κομμάτια με οργανική όψη, εμπνευσμένα από τη φύση και από την αυθεντικότητα της όμορφης παλαίωσης. Η συλλογή δημιουργήθηκε με ειδικά διαμορφωμένο ματ σμάλτο, για χρήση τόσο σε εσωτερικούς όσο και σε εξωτερικούς χώρους.",
+    "en": "Organic-looking pieces inspired by nature and the authenticity of the gracious aging process. This collection has been created using a specially formulated matt enamel for use both indoors and outdoors."
+  },
+  "facts": [
+    {
+      "el": "9 χρώματα",
+      "en": "9 colours"
+    },
+    {
+      "el": "Δάπεδα και πισίνα: εκτός από Turques, Honey, Indigo, Olive και Teal",
+      "en": "Floors and pool: except Turques, Honey, Indigo, Olive and Teal"
+    },
+    {
+      "el": "Κατάλληλο για επιλεγμένες εφαρμογές σε εξωτερικά δάπεδα, όταν τοποθετείται σωστά. Οι γυαλιστερές επιφάνειες μπορεί να γίνουν ολισθηρές όταν βραχούν.",
+      "en": "Suitable for selected outdoor floor applications when properly installed. Glossy surfaces may become slippery when wet."
+    },
+    {
+      "el": "Τα γυαλιστερά χρώματα δεν συνιστώνται για πάγκους κουζίνας.",
+      "en": "Glossy colours are not recommended for kitchen countertops."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "44x44 cm / 17.2”x17.2” · 22x44 cm / 8.6”x17.2” · 22x22 cm / 8.6”x8.6” · 11x22 cm / 4.3”x8.6” · 11x11 cm / 4.3”x4.3”"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Πορσελανάτο",
+        "en": "Porcelain body"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "sand",
+      "name": "Sand",
+      "swatch": "/media/wow-design/roots/128197.webp",
+      "status": "documented"
+    },
+    {
+      "id": "cotto",
+      "name": "Cotto",
+      "swatch": "/media/wow-design/roots/131076-b.webp",
+      "status": "documented"
+    },
+    {
+      "id": "rust",
+      "name": "Rust",
+      "swatch": "/media/wow-design/roots/128199.webp",
+      "status": "documented"
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "swatch": "/media/wow-design/roots/128206.webp",
+      "status": "documented"
+    },
+    {
+      "id": "turques",
+      "name": "Turques",
+      "swatch": "/media/wow-design/roots/128207.webp",
+      "status": "documented"
+    },
+    {
+      "id": "honey",
+      "name": "Honey",
+      "swatch": "/media/wow-design/roots/128208.webp",
+      "status": "documented"
+    },
+    {
+      "id": "indigo",
+      "name": "Indigo",
+      "swatch": "/media/wow-design/roots/128209.webp",
+      "status": "documented"
+    },
+    {
+      "id": "olive",
+      "name": "Olive",
+      "swatch": "/media/wow-design/roots/128210.webp",
+      "status": "documented"
+    },
+    {
+      "id": "teal",
+      "name": "Teal",
+      "swatch": "/media/wow-design/roots/128211.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matt-r11-non-slip-matt",
+      "name": "Matt, R11 Non-Slip (Matt)",
+      "thickness": [
+        10
+      ]
+    },
+    {
+      "id": "gloss",
+      "name": "Gloss",
+      "thickness": [
+        10
+      ]
+    }
+  ],
+  "formats": {
+    "matt-r11-non-slip-matt": [
+      {
+        "format": "Roots XXL: 44x44 cm / 17.2”x17.2”",
+        "thickness": 10,
+        "codes": {
+          "sand": "131075",
+          "cotto": "131076",
+          "rust": "131077"
+        }
+      },
+      {
+        "format": "Roots XL: 22x44 cm / 8.6”x17.2”",
+        "thickness": 10,
+        "codes": {
+          "sand": "131078",
+          "cotto": "131079",
+          "rust": "131080"
+        }
+      },
+      {
+        "format": "Roots L: 22x22 cm / 8.6”x8.6”",
+        "thickness": 10,
+        "codes": {
+          "sand": "128197",
+          "cotto": "128198",
+          "rust": "128199"
+        }
+      },
+      {
+        "format": "Roots M: 11x22 cm / 4.3”x8.6”",
+        "thickness": 10,
+        "codes": {
+          "sand": "128200",
+          "cotto": "128201",
+          "rust": "128202"
+        }
+      },
+      {
+        "format": "Roots S: 11x11 cm / 4.3”x4.3”",
+        "thickness": 10,
+        "codes": {
+          "sand": "128203",
+          "cotto": "128204",
+          "rust": "128205"
+        }
+      }
+    ],
+    "gloss": [
+      {
+        "format": "Roots S: 11x11 cm / 4.3”x4.3”",
+        "thickness": 10,
+        "codes": {
+          "white": "128206",
+          "turques": "128207",
+          "honey": "128208",
+          "indigo": "128209",
+          "olive": "128210",
+          "teal": "128211"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {},
+  "applications": [
+    "wall",
+    "outdoor",
+    "floor",
+    "pool"
+  ],
+  "thickness": [
+    10
+  ],
+  "formatGroups": [
+    "tile",
+    "small"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/roots/roots-cotto-xxl-xl-1.webp",
+      "width": 960,
+      "height": 960,
+      "alt": {
+        "el": "Δωμάτιο με θολωτή οροφή, χαμηλό χτιστό ράφι και κάδρα, με συρόμενη τζαμόπορτα προς βεράντα με μικρή πισίνα και δύο πτυσσόμενες καρέκλες· το δάπεδο με πλακάκια Roots XXL και XL Cotto",
+        "en": "A room under a vaulted ceiling, with a low built-in shelf and framed prints, its sliding glass door opening onto a terrace with a small pool and two folding chairs; the floor in Roots XXL and XL Cotto tiles"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "hero": {
+      "src": "/media/wow-design/roots/roots-14-1.webp",
+      "width": 1600,
+      "height": 1143,
+      "alt": {
+        "el": "Καθιστικό που ανοίγει με συρόμενες τζαμόπορτες σε περιφραγμένη αυλή με φυτά· το δάπεδο, μέσα και έξω, με πλακάκια Roots L και M Sand",
+        "en": "A living room opening through sliding glass doors onto a walled garden terrace, its floor, inside and out, in Roots L and M Sand tiles"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "wide": {
+      "src": "/media/wow-design/roots/roots-v4-scaled.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "Πάνελ με πλακάκια σε διάφορα χρώματα και μοτίβα τοποθέτησης πάνω σε ξύλινη βάση, δίπλα σε στρογγυλή ετικέτα με την ένδειξη «IN/OUT COLLECTION R11 - C3»",
+        "en": "Panels of tiles in several colours and laying patterns standing on a wooden plinth, beside a round label printing «IN/OUT COLLECTION R11 - C3»"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "technical": {
+    "columns": [
+      "ROOTS"
+    ],
+    "source": {
+      "el": "WOW, κατάλογος ROOTS, σελίδα PDF 26 (σελίδα 49 του καταλόγου)",
+      "en": "WOW, catalogue ROOTS, PDF page 26 (catalogue page 49)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Χαρακτηριστικά διαστάσεων",
+          "en": "Dimensional Features"
+        },
+        "norm": "UNE-EN ISO 10545-2:1998",
+        "values": [
+          "110 mm +/- 0,9 mm x 110 mm +/- 0,9 mm x 10 mm +/- 5%; 110 mm +/- 0,9 mm x 222 mm +/- 0,6% x 10 mm +/- 5%; 222 mm +/- 0,6% x 222 mm +/- 0,6% x 10 mm +/- 5%; 222 mm +/- 0,6% x 446 mm +/- 0,6% x 10 mm +/- 5%; 446 mm +/- 0,6% x 446 mm +/- 0,6% x 10 mm +/- 5%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη",
+          "en": "Modulus of rupture"
+        },
+        "norm": "UNE-EN ISO 10545-4:2012",
+        "values": [
+          {
+            "el": "Ελάχιστο 35 N/mm2· ατομικό ελάχιστο 32 N/mm2",
+            "en": "Minimum 35 N/mm2; Individual Minimum 32 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε τριβή",
+          "en": "Abrasive resistance"
+        },
+        "norm": "UNE-EN ISO 10545-7:1999",
+        "values": [
+          "PEI 5: White Gloss | PEI 3: Sand, Cotto, Rust | PEI 2: Turques Gloss, Olive Gloss, Teal Gloss, Indigo Gloss, Honey Gloss"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη ρηγμάτωση του υαλώματος",
+          "en": "Crazing resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης",
+          "en": "Household products resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "values": [
+          "GA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά",
+          "en": "Chemical resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "values": [
+          {
+            "el": "GHA (ματ και White Gloss)· GLB (γυαλιστερά)· GHB (γυαλιστερά)",
+            "en": "GHA (Matt & White Gloss); GLB (Gloss); GHB (Gloss)"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Stain resistance"
+        },
+        "norm": "UNE-EN ISO 10545-14:1998",
+        "values": [
+          "5"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "Non-slip value"
+        },
+        "norm": "DIN 51130:2014; ANSI A137.1:2012",
+        "values": [
+          {
+            "el": "R11 / CLASS 3 / DCOF >0,42· (ΕΚΤΟΣ ΑΠΟ ΤΑ ΓΥΑΛΙΣΤΕΡΑ)",
+            "en": "R11 / CLASS 3 / DCOF >0,42; (EXCEPT GLOSS)"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Διαφοροποίηση απόχρωσης",
+          "en": "Tone variation"
+        },
+        "norm": "-",
+        "values": [
+          "V5"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Roots",
+        "en": "Roots catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Συσκευασία Roots",
+        "en": "Roots packing"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}
