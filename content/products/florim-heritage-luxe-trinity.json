@@ -1,0 +1,123 @@
+{
+  "id": "florim-heritage-luxe-trinity",
+  "slug": "florim-heritage-luxe-trinity",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Heritage Luxe - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/HERITAGE-LUXE/raw/documents/Cat_Heritage Luxe .pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e9f45364-40db-4dc5-badf-3061735c0d23/pdf/Cat_Heritage%20Luxe%20.pdf",
+      "page": "PDF pages 8, 52",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, HERITAGE LUXE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/HERITAGE-LUXE/raw/documents/2338 - HERITAGE LUXE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/aeceed7a-db66-4352-8c43-da8bf625d742/pdf/2338%20-%20HERITAGE%20LUXE%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Heritage Luxe, certificate (PDF)",
+      "file": "scraping/FLORIM/HERITAGE-LUXE/raw/documents/Heritage Luxe.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9283d193-b7a2-4056-8693-62c2ea63f17e/pdf/Heritage%20Luxe.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/heritage-luxe",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Its rows name no colour of the collection: each finish is named by the variant its row prints («Trinity»). The rows of «Trinity» print no colour of the collection as the colour list writes it: each title names its row by «Trinity» (collection page data, e.g. «Trinity - Glossy», code 775658).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Trinity",
+  "brand": "florim",
+  "collection": "florim-heritage-luxe",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "30x60",
+      "thickness": 6,
+      "codes": {
+        "trinity": "775658"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "trinity",
+      "name": "Trinity",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "775658",
+        "en": "775658"
+      },
+      "image": 0
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "30x60"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-heritage-luxe-trinity/775658-trinity-3.webp",
+      "width": 874,
+      "height": 1600,
+      "alt": {
+        "el": "Trinity Trinity, διακοσμητικό",
+        "en": "Trinity Trinity, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-heritage-luxe-trinity/775658-trinity-3.webp",
+      "width": 874,
+      "height": 1600,
+      "alt": {
+        "el": "Trinity Trinity, διακοσμητικό",
+        "en": "Trinity Trinity, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}
