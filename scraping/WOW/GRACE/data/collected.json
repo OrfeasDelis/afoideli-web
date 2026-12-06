@@ -23,6 +23,11 @@
         "lang": "en",
         "text": "WHITE BODY",
         "sourceUrl": "https://www.wowdesigneu.com/collection/grace/"
+      },
+      {
+        "lang": "en",
+        "text": "TECHNICAL FEATURES FOR DRY-PRESSED CERAMIC TILES WITH WATER ABSORPTION BIII ( Eb >10%)",
+        "sourceUrl": "catalogue.pdf#page=18"
       }
     ],
     "colours": [
@@ -75,7 +80,7 @@
       {
         "name": null,
         "size": "7.5x30 cm / 3\"x12\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surfaces": [
           "Matt"
@@ -110,7 +115,7 @@
       {
         "name": null,
         "size": "7.5x30 cm / 3\"x12\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surfaces": [
           "Gloss"
@@ -149,7 +154,7 @@
         "family": "Grace O",
         "kind": "variant",
         "size": "7.5x30 cm / 3\"x12\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "124915",
@@ -170,7 +175,7 @@
         "family": "Grace O",
         "kind": "variant",
         "size": "7.5x30 cm / 3\"x12\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "124918",
@@ -191,7 +196,7 @@
         "family": "Grace O",
         "kind": "variant",
         "size": "7.5x30 cm / 3\"x12\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "124920",
@@ -212,7 +217,7 @@
         "family": "Grace O",
         "kind": "variant",
         "size": "7.5x30 cm / 3\"x12\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "124921",
@@ -233,7 +238,7 @@
         "family": "Grace O",
         "kind": "variant",
         "size": "7.5x30 cm / 3\"x12\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "124929",
@@ -254,7 +259,7 @@
         "family": "Grace O",
         "kind": "variant",
         "size": "7.5x30 cm / 3\"x12\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "124932",
@@ -275,7 +280,7 @@
         "family": "Grace O",
         "kind": "variant",
         "size": "7.5x30 cm / 3\"x12\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "124934",
@@ -296,7 +301,7 @@
         "family": "Grace O",
         "kind": "variant",
         "size": "7.5x30 cm / 3\"x12\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "124935",
@@ -313,7 +318,50 @@
         }
       }
     ],
-    "technical": [],
+    "technical": [
+      {
+        "label": "Dimensional Features",
+        "norm": "UNE-EN ISO 10545-2:1998",
+        "value": "(W 74,5 mm +/- 0,75 mm x 300 mm +/- 0,5 %) GL",
+        "sourceUrl": "catalogue.pdf#page=18"
+      },
+      {
+        "label": "Water absorption",
+        "norm": "UNE-EN ISO 10545-3:1997",
+        "value": ">10%",
+        "sourceUrl": "catalogue.pdf#page=18"
+      },
+      {
+        "label": "Modulus of rupture and breaking strength",
+        "norm": "UNE-EN ISO 10545-4:2012",
+        "value": "Minimum 15 N/mm2; Individual Minimum 12 N/mm2",
+        "sourceUrl": "catalogue.pdf#page=18"
+      },
+      {
+        "label": "Crazing resistance",
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "value": "Pass",
+        "sourceUrl": "catalogue.pdf#page=18"
+      },
+      {
+        "label": "Household products resistance",
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "value": "GA",
+        "sourceUrl": "catalogue.pdf#page=18"
+      },
+      {
+        "label": "Chemical resistance",
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "value": "GHA",
+        "sourceUrl": "catalogue.pdf#page=18"
+      },
+      {
+        "label": "Stain resistance",
+        "norm": "UNE-EN ISO 10545-14:1998",
+        "value": "5",
+        "sourceUrl": "catalogue.pdf#page=18"
+      }
+    ],
     "applications": [
       {
         "text": "Indoor Wall (uses table, White Body)",
@@ -893,7 +941,7 @@
       {
         "file": "documents/catalogue.pdf",
         "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/CATALOGO-GRACE_BAJA.pdf",
-        "title": null,
+        "title": "GRACE",
         "kind": "catalogue",
         "pages": 19,
         "textFile": "documents/text/catalogue.txt",
@@ -1562,6 +1610,12 @@
           "printed": "Rounded Edge      1,1x30 cm        10        0,394 kg    3,005 m2          230         691,15 m2"
         }
       }
+    ],
+    "cites": [
+      "catalogue.pdf#page=2",
+      "catalogue.pdf#page=3",
+      "catalogue.pdf#page=16",
+      "catalogue.pdf#page=17"
     ]
   },
   "products": [
@@ -1625,6 +1679,12 @@
     "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",
     "Photographs: the filters' swatches (kind colour), each card's photograph and its carousel (kind product), the settings gallery (kind ambient) and the head's background (kind page), from raw/photos.json with their pixel sizes read from the saved files (sha256 checked).",
     "Documents: the catalogue behind «Catalog» and the packing sheet behind «Packing», each with its address, sha256 and pages (downloads.jsonl); the catalogue's title is read on its rendered cover in phase 2, the packing sheet's is its first printed line. The «Installations» and «Pieces» ZIP files and the video are listed in links and video, not downloaded.",
-    "robots.txt was not saved with this scrape."
+    "robots.txt was not saved with this scrape.",
+    "Phase 2 (2026-12-06), read on the rendered catalogue (pdftoppm, looked at with the Read tool; PDF page 1 is the cover, each later PDF page a spread of two catalogue pages): the cover prints no name, so the title «GRACE» is read at the head of the introduction (PDF page 2); the packing sheet's «GRACE PACKING»; the thickness, 8,5 mm for the two size rows and the eight Grace O rows (all 7,5x30 cm), on PDF page 17 (catalogue page 32, the drawings «Grace O» and «Grace», 8,5 mm / 0.33 in), since the technical table's Dimensional Features prints none; the drawing «Rounded Edge» prints «1,1 mm / 0.43 in» beside its profile, where 0.43 in is 1,1 cm, the width its size prints: not read as a thickness. The drawing «Grace O» shows a 74,5 x 300 mm tile with both ends rounded.",
+    "Technical table, PDF page 18 (catalogue page 35), «Technical Features», one row per printed feature: the English label (two printed lines of a label joined by a space), the norm, the specification as printed: «(W 74,5 mm +/- 0,75 mm x 300 mm +/- 0,5 %) GL» with its brackets and letters, the modulus cell's two lines joined by «; » with the superscripts written inline. The table prints no body or tone-variation row.",
+    "Features: the line above the table, in capitals as printed, «TECHNICAL FEATURES FOR DRY-PRESSED CERAMIC TILES WITH WATER ABSORPTION BIII ( Eb >10%)» (PDF page 18), the subscript written inline.",
+    "The catalogue's «Price code» table (PDF page 18) prints W07 Grace, W14 Grace O and WS3 «Grace Rounde Edge» (as printed), the references the cards print in brackets after the code; the sizes page prints them under each tile; not collected (no price data is shown).",
+    "The sizes page (PDF page 3, catalogue pages 4-5) prints «Grace 7,5x30 cm / 3”x12”» and «Grace O 7,5x30 cm / 3”x12”», each in White, Blush, Sage, Teal and Grey, each Matt and Gloss, and «ROUNDED EDGE 1,1x30 cm / 0.43”x12”», «Available in all Colours / Disponible en todos los colores». The page has no Grey card: Grey is the catalogue's alone (also in the captions «GRACE & GRACE O Grey Matt», PDF pages 5 and 8, and «GRACE ROUNDED EDGE Grey Matt», PDF page 8).",
+    "Cites: PDF page 2 (the introduction the copy quotes, and the photograph the hero shows, captioned «GRACE O Blush Matt / Floor tiles: Drops Collection»), page 3 (sizes, colours and finishes), page 16 (the bathroom the card shows, captioned «GRACE O Sage Matt & Gloss») and page 17 (the drawings' thickness)."
   ]
 }

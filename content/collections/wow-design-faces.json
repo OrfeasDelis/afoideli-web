@@ -1,0 +1,349 @@
+{
+  "id": "wow-design-faces",
+  "slug": "wow-design-faces",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, FACES, catalogue (PDF)",
+      "file": "scraping/WOW/FACES/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/11/FACES-2026-WEB.pdf",
+      "page": "PDF pages 1, 3, 9, 15, 23, 24",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, FACES PACKING, packing list (PDF)",
+      "file": "scraping/WOW/FACES/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/FACES_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/faces/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No designer is named: the catalogue's last page prints «Designed by» over the WOW mark (PDF page 25); no year of design is printed (the catalogue is ©2025 WOW Tiles).",
+    "No price, stock or delivery data is shown.",
+    "The page prints no thickness. The 8,5 mm of LISO, the 11 mm of BARS, the 10,5 mm of VALLEY and COAST and the 15 mm of DUNE and HILL are the catalogue's (PDF page 24, the technical drawings).",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes, colours and finishes page (PDF page 3) prints every shape, size and colour the cards print, and no other («*Available in all shapes»); it prints no finish word but the colour name «White Gloss».",
+    "The catalogue's packing table (PDF page 23) prints other figures for FACES BARS than the packing sheet: 13 pieces, 6,920 kg and 0,406 m² per box and 56,028 m² per pallet, where the sheet prints 14 pieces, 7,247 kg, 0,438 m² and 60,444 m².",
+    "The uses table also marks «Showers & Steam S.», for which the site has no use.",
+    "The photographs print no captions on the page; the card's seating nook is printed in the catalogue (PDF page 15) with the caption «Dune Pine / Liso Pine / Floor Tiles: Grid S & M Chalk (Raster collection)», and the hero's restaurant (PDF page 9, beside its zoom) with «Dune Steel Blue & Tan / Bars Bone», which their alt texts follow; the wide photograph (the page's opening photograph) names no colour.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them, and the cards' references (W05, W26, W32, WS3) are printed on no packing sheet: the catalogue prints them as price codes (PDF pages 3 and 23).",
+    "The catalogue's grouting recommendations and RAL references for each colour (PDF page 22) are not shown.",
+    "The «Installation» and «Pieces» ZIP files are not collected.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (WOW, Faces collection page (en) and catalogue FACES: the summary from the page's PRODUCT line («WHITE BODY»), the catalogue's technical features («Dry-Pressed ceramic tiles», PDF page 23), the introduction's «unconventional shapes», the cards' finishes («MATT», «GLOSS») and the uses table («Indoor Wall»); the intro is the head's paragraph's second and fourth sentences (printed the same in the catalogue's introduction, PDF page 1), trimmed: «staying true to our roots» and «which capture who we are» left out, as are its first sentence («Reshaping the boundaries of ceramic decoration.») and the tagline («Harmony between colour and form.»)) and awaits the owner's review."
+  ],
+  "name": "Faces",
+  "brand": "wow-design",
+  "category": "tiles",
+  "sub": null,
+  "summary": {
+    "el": "Κεραμικά πλακάκια λευκής μάζας, ξηρής συμπίεσης, με αντισυμβατικά σχήματα, ματ και γυαλιστερά, για εσωτερικούς τοίχους.",
+    "en": "Dry-pressed white body ceramic tiles with unconventional shapes, in matt and gloss, for indoor walls."
+  },
+  "intro": {
+    "el": "Σαν τις όψεις της Γης, παρουσιάζουμε τις κεραμικές εκδοχές Coast, Dune, Valley και Hill. Κάθετες επιφάνειες με αντισυμβατικά σχήματα.",
+    "en": "Like the faces of the Earth, we present our Coast, Dune, Valley and Hill ceramic versions. Vertical surfaces with unconventional shapes."
+  },
+  "facts": [
+    {
+      "el": "7 χρώματα",
+      "en": "7 colours"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "5x40 cm / 2\"x16\" · 12,5x25 cm / 5\"X10\""
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λευκή μάζα",
+        "en": "White body"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "bone",
+      "name": "Bone",
+      "swatch": "/media/wow-design/faces/133420-bars-bone.webp",
+      "status": "documented"
+    },
+    {
+      "id": "tan",
+      "name": "Tan",
+      "swatch": "/media/wow-design/faces/133423-bars-tan.webp",
+      "status": "documented"
+    },
+    {
+      "id": "henna",
+      "name": "Henna",
+      "swatch": "/media/wow-design/faces/133424-bars-henna.webp",
+      "status": "documented"
+    },
+    {
+      "id": "pine",
+      "name": "Pine",
+      "swatch": "/media/wow-design/faces/133425-bars-pine.webp",
+      "status": "documented"
+    },
+    {
+      "id": "steel-blue",
+      "name": "Steel Blue",
+      "swatch": "/media/wow-design/faces/133426-bars-steel-blue.webp",
+      "status": "documented"
+    },
+    {
+      "id": "coal",
+      "name": "Coal",
+      "swatch": "/media/wow-design/faces/133427-bars-coal.webp",
+      "status": "documented"
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "swatch": "/media/wow-design/faces/133431-bars-white-gloss.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matt",
+      "name": "Matt",
+      "thickness": [
+        8.5,
+        11
+      ]
+    },
+    {
+      "id": "gloss",
+      "name": "Gloss",
+      "thickness": [
+        8.5,
+        11
+      ]
+    }
+  ],
+  "formats": {
+    "matt": [
+      {
+        "format": "LISO: 5x40 cm / 2\"x16\"",
+        "thickness": 8.5,
+        "codes": {
+          "bone": "131515",
+          "tan": "131519",
+          "henna": "131522",
+          "pine": "131518",
+          "steel-blue": "131520",
+          "coal": "131521"
+        }
+      },
+      {
+        "format": "BARS: 12,5x25 cm / 5\"X10\"",
+        "thickness": 11,
+        "codes": {
+          "bone": "133420",
+          "tan": "133423",
+          "henna": "133424",
+          "pine": "133425",
+          "steel-blue": "133426",
+          "coal": "133427"
+        }
+      }
+    ],
+    "gloss": [
+      {
+        "format": "LISO: 5x40 cm / 2\"x16\"",
+        "thickness": 8.5,
+        "codes": {
+          "white": "131796"
+        }
+      },
+      {
+        "format": "BARS: 12,5x25 cm / 5\"X10\"",
+        "thickness": 11,
+        "codes": {
+          "white": "133432"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {},
+  "applications": [
+    "wall"
+  ],
+  "thickness": [
+    8.5,
+    11
+  ],
+  "formatGroups": [
+    "tile",
+    "brick"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/faces/amb06-faces-dune-liso-pine.webp",
+      "width": 960,
+      "height": 960,
+      "alt": {
+        "el": "Καμπύλος πάγκος σε χώρο εστίασης με επένδυση από ανάγλυφα πλακάκια Dune Pine σε όρθια τοποθέτηση, δίπλα σε τοίχο με πλακάκια Liso Pine σε όρθια τοποθέτηση, με δάπεδο Grid S & M Chalk",
+        "en": "A dining area's curved bench clad in Dune Pine relief tiles laid upright, beside a wall of Liso Pine tiles laid upright, over a Grid S & M Chalk floor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "hero": {
+      "src": "/media/wow-design/faces/amb18-dune-steel-blue-tan-bars-bone-2.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Μακρύ τραπέζι εστιατορίου κάτω από τοίχο με ανάγλυφα πλακάκια Dune Steel Blue σε όρθια τοποθέτηση, με την πλάτη του πάγκου σε πλακάκια Bars Bone και χαμηλό χώρισμα σε Dune Tan, με γκρι δάπεδο",
+        "en": "A restaurant's long table under a wall of Dune Steel Blue relief tiles laid upright, with the bench back in Bars Bone tiles and a low partition in Dune Tan, over a grey floor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "wide": {
+      "src": "/media/wow-design/faces/faces-2026-scaled.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "Πάνελ με πλακάκια Faces σε διάφορα χρώματα και σχήματα, πάνω σε ξύλινη βάση",
+        "en": "Panels of Faces tiles in several colours and shapes, standing on a wooden plinth"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "technical": {
+    "columns": [
+      "FACES"
+    ],
+    "source": {
+      "el": "WOW, κατάλογος FACES, σελίδα PDF 23 (σελίδα 44 του καταλόγου)",
+      "en": "WOW, catalogue FACES, PDF page 23 (catalogue page 44)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Χαρακτηριστικά διαστάσεων",
+          "en": "Dimensional Features"
+        },
+        "norm": "UNE-EN ISO 10545-2:1998",
+        "values": [
+          "50,5 mm +/- 0,75 mm % x 403 mm +/- 0,5 %; 124 mm +/- 0,75 mm % x 249 mm +/- 0,5 %"
+        ]
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση",
+          "en": "Water absorption"
+        },
+        "norm": "UNE-EN ISO 10545-3:1997",
+        "values": [
+          ">10%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη και φορτίο θραύσης",
+          "en": "Modulus of rupture and breaking strength"
+        },
+        "norm": "UNE-EN ISO 10545-4:2012",
+        "values": [
+          {
+            "el": "Πάχος ≥ 7,5 mm ελάχιστο 12 N/mm2· πάχος < 7,5 mm ελάχιστο 15 N/mm2",
+            "en": "Thickness ≥ 7,5 mm mínimo 12 N/mm2; Thickness < 7,5 mm mínimo 15 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη ρηγμάτωση του υαλώματος",
+          "en": "Crazing resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης",
+          "en": "Household products resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "values": [
+          "GA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά",
+          "en": "Chemical resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "values": [
+          "GHA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Stain resistance"
+        },
+        "norm": "UNE-EN ISO 10545-14:1998",
+        "values": [
+          "5"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Faces",
+        "en": "Faces catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Συσκευασία Faces",
+        "en": "Faces packing"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

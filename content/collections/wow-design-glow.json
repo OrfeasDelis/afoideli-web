@@ -1,0 +1,293 @@
+{
+  "id": "wow-design-glow",
+  "slug": "wow-design-glow",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, GLOW, catalogue (PDF)",
+      "file": "scraping/WOW/GLOW/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/GLOW_web-1.pdf",
+      "page": "PDF pages 1, 3, 6, 8, 11, 12",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, GLOW PACKING, packing list (PDF)",
+      "file": "scraping/WOW/GLOW/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/GLOW_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/glow/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No designer is named: the catalogue's back cover prints «Designed by» over the WOW mark (PDF page 13); no year of design is printed (the catalogue is ©2023 Tendencias Cerámicas).",
+    "No price, stock or delivery data is shown.",
+    "The page prints no thickness: the 8,5 mm of the size row and of the four Glow Decor rows is the catalogue's (PDF page 12, the technical drawings «Glow» and «Glow Decor», 8,5 mm / 0.33 in); the technical table's Dimensional Features (PDF page 11) prints no thickness.",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes, colours and finishes page (PDF page 3) prints every colour, size and series the cards print, and no other; it prints no finish word (every card prints «GLOSS»).",
+    "The catalogue's technical table prints no tone-variation row; its sizes page prints «V2» beside the tone-variation icon (PDF page 3), which the record does not show.",
+    "The uses table also marks «Showers & Steam S.», for which the site has no use.",
+    "The photographs print no captions on the page; the card's bathroom is printed in the catalogue (PDF page 6) with the caption «Glow Mint / Glow Decor Mint», and the hero's bathroom (PDF page 8) with «Glow Caramel 90% / Glow Decor Caramel 10% / Glow Edge Caramel / Floor Tiles: Abbey Stone L Rila», which their alt texts follow; the wide photograph (the page's opening photograph) names no colour.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them. The catalogue's own packing table (PDF page 11) prints 0,499 m2 a box and 66,367 m2 a pallet for Glow and Glow Decor, where the sheet prints 0,502 m2 and 66,766 m2. The cards' references (W14, W18, WS3) are printed on no packing sheet: the catalogue prints them as price codes (PDF page 11).",
+    "The «Installation» and «Pieces» ZIP files are not collected.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (WOW, Glow collection page (en) and catalogue GLOW: the summary from the page's PRODUCT line («WHITE BODY»), the catalogue's technical features («Dry-Pressed ceramic tiles», PDF page 11), the cards' finish («GLOSS»), the head's paragraph («translucent shine») and the uses table («Indoor Wall»); the intro is the head's paragraph, printed the same on the catalogue's cover (PDF page 1), its second and third sentences joined and trimmed: «trendy and attractive», «and extreme luminosity to dazzle you», «Anything else? Also» and «to dress with» left out) and awaits the owner's review."
+  ],
+  "name": "Glow",
+  "brand": "wow-design",
+  "category": "tiles",
+  "sub": null,
+  "summary": {
+    "el": "Κεραμικά πλακάκια λευκής μάζας, ξηρής συμπίεσης, γυαλιστερά, με διάφανη λάμψη, για εσωτερικούς τοίχους.",
+    "en": "Dry-pressed white body ceramic tiles in gloss, with translucent shine, for indoor walls."
+  },
+  "intro": {
+    "el": "Μια παλέτα χρωμάτων με διάφανη λάμψη, και σύγχρονα διακοσμητικά με διακριτικές γεωμετρίες, τόνο σε τόνο.",
+    "en": "We propose a colour palette, with translucent shine, and contemporary decors with subtle geometries tone on tone."
+  },
+  "facts": [
+    {
+      "el": "4 χρώματα",
+      "en": "4 colours"
+    },
+    {
+      "el": "Glow Decor: 10 διαφορετικά σχέδια, ανακατεμένα τυχαία μέσα στο κουτί",
+      "en": "Glow Decor: 10 different patterns randomly mixed within the box"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "5,2x16 cm / 2\"x6.3\""
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λευκή μάζα",
+        "en": "White body"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "salt",
+      "name": "Salt",
+      "swatch": "/media/wow-design/glow/129181.webp",
+      "status": "documented"
+    },
+    {
+      "id": "taupe",
+      "name": "Taupe",
+      "swatch": "/media/wow-design/glow/129183.webp",
+      "status": "documented"
+    },
+    {
+      "id": "mint",
+      "name": "Mint",
+      "swatch": "/media/wow-design/glow/129182.webp",
+      "status": "documented"
+    },
+    {
+      "id": "caramel",
+      "name": "Caramel",
+      "swatch": "/media/wow-design/glow/129186.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "gloss",
+      "name": "Gloss",
+      "thickness": [
+        8.5
+      ]
+    }
+  ],
+  "formats": {
+    "gloss": [
+      {
+        "format": "5,2x16 cm / 2\"x6.3\"",
+        "thickness": 8.5,
+        "codes": {
+          "salt": "129181",
+          "taupe": "129183",
+          "mint": "129182",
+          "caramel": "129186"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {},
+  "applications": [
+    "wall"
+  ],
+  "thickness": [
+    8.5
+  ],
+  "formatGroups": [
+    "brick"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/glow/amb11-scaled.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Τοίχος μπάνιου με πλακάκια Glow Mint και ανάμεσά τους Glow Decor Mint, σε όρθια τοποθέτηση επάνω και οριζόντια κάτω, πίσω από ροζ νιπτήρα με μαύρη βρύση τοίχου και στρογγυλό καθρέφτη",
+        "en": "A bathroom wall in Glow Mint tiles with Glow Decor Mint among them, laid upright above and horizontally below, behind a pink basin with a black wall tap and a round mirror"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "hero": {
+      "src": "/media/wow-design/glow/amb05-scaled.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Μπάνιο με πλακάκια Glow Caramel και ανάμεσά τους Glow Decor Caramel, σε όρθια τοποθέτηση στον τοίχο, σε μια εσοχή-ράφι και στη στρογγυλεμένη πρόσοψη της μπανιέρας, με δάπεδο Abbey Stone L Rila",
+        "en": "A bathroom with Glow Caramel tiles and Glow Decor Caramel among them, laid upright on the wall, in a recessed shelf and on the bath's rounded front, over an Abbey Stone L Rila floor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "wide": {
+      "src": "/media/wow-design/glow/glow-2026-scaled.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "Πάνελ με πλακάκια Glow σε διάφορα χρώματα, πάνω σε ξύλινη βάση",
+        "en": "Panels of Glow tiles in several colours, standing on a wooden plinth"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "technical": {
+    "columns": [
+      "GLOW"
+    ],
+    "source": {
+      "el": "WOW, κατάλογος GLOW, σελίδα PDF 11 (σελίδα 20 του καταλόγου)",
+      "en": "WOW, catalogue GLOW, PDF page 11 (catalogue page 20)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Χαρακτηριστικά διαστάσεων",
+          "en": "Dimensional Features"
+        },
+        "norm": "UNE-EN ISO 10545-2:1998",
+        "values": [
+          "52 mm +/- 0,75 mm % x 161 mm +/- 0,5 %"
+        ]
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση",
+          "en": "Water absorption"
+        },
+        "norm": "UNE-EN ISO 10545-3:1997",
+        "values": [
+          ">10%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη και φορτίο θραύσης",
+          "en": "Modulus of rupture and breaking strength"
+        },
+        "norm": "UNE-EN ISO 10545-4:2012",
+        "values": [
+          {
+            "el": "Πάχος ≥ 7,5 mm ελάχιστο 12 N/mm2· πάχος < 7,5 mm ελάχιστο 15 N/mm2",
+            "en": "Thickness ≥ 7,5 mm mínimo 12 N/mm2; Thickness < 7,5 mm mínimo 15 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη ρηγμάτωση του υαλώματος",
+          "en": "Crazing resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης",
+          "en": "Household products resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "values": [
+          "GA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά",
+          "en": "Chemical resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "values": [
+          "GHA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Stain resistance"
+        },
+        "norm": "UNE-EN ISO 10545-14:1998",
+        "values": [
+          "5"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Glow",
+        "en": "Glow catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Συσκευασία Glow",
+        "en": "Glow packing"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

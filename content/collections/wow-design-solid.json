@@ -1,0 +1,384 @@
+{
+  "id": "wow-design-solid",
+  "slug": "wow-design-solid",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, SOLID, catalogue (PDF)",
+      "file": "scraping/WOW/SOLID/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/catalogo_solid_baja-1.pdf",
+      "page": "PDF pages 1, 3, 5, 7, 20, 21",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, SOLID PACKING, packing list (PDF)",
+      "file": "scraping/WOW/SOLID/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/SOLID_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/solid/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No designer is named: the catalogue's back cover prints «Designed by» over the WOW mark (PDF page 22); no year of design is printed (the catalogue is ©2019 Tendencias Cerámicas).",
+    "No price, stock or delivery data is shown.",
+    "The page prints no thickness: the 8,5 mm of every size row is the catalogue's (PDF page 20, Dimensional Features, one line per format; PDF page 21, the five technical drawings).",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes, colours and finishes page (PDF page 3) prints the five colours and the five formats the cards print, and no other; it prints no finish word (every card prints «MATT»).",
+    "The uses table prints «Anti-Slip (DCOF) >0.67 DECOF» (as printed), a higher figure than the catalogue's «DCOF >0,42» (2019): the record shows the catalogue's row as printed and not the page's figure.",
+    "The uses table also marks «Showers & Steam S.», for which the site has no use.",
+    "The photographs print no captions on the page; the card's room is printed in the catalogue (PDF page 5) with the caption «Wall tiles: Solid S Chalk - 14% / Solid XS Cotto - 86% / Floor tiles: Solid S Cotto - 50% / Solid M Chalk - 50%», and the hero's lounge (PDF page 7) with «Wall tiles: Solid S Moss - 100% / Floor tiles: Solid S Moss - 50% / Chalk - 25% & Basalt - 25%», which their alt texts follow; the wide photograph (the page's opening photograph) names no colour.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them. The catalogue's own packing table (PDF page 21) prints other kg a box and boxes a pallet than the sheet. The cards' references (W37 to W45) are printed on no packing sheet: the catalogue prints them as price codes, in one order on its sizes page (PDF page 3) and in the reverse on its price-code table (PDF page 21), which the cards follow.",
+    "The «Installations» and «Pieces» ZIP files are not collected.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (WOW, Solid collection page (en) and catalogue SOLID: the summary from the catalogue's introduction («porcelain, rectified, coloured through body», «5 modular sizes», PDF page 1), the cards' finish («MATT») and the technical features («for interior and exterior floors and walls», PDF page 20); the intro is the catalogue's introduction (PDF page 1; its first sentence also the page's second paragraph): «an elegant range» trimmed to «a range» and «Pushing the boundaries,» left out) and awaits the owner's review."
+  ],
+  "name": "Solid",
+  "brand": "wow-design",
+  "category": "tiles",
+  "sub": null,
+  "summary": {
+    "el": "Πλακάκια πορσελανάτου ρεκτιφιέ, χρωματισμένα σε όλη τη μάζα, ματ, σε 5 αρθρωτά μεγέθη, για εσωτερικά και εξωτερικά δάπεδα και τοίχους.",
+    "en": "Rectified porcelain tiles, coloured through body, matt, in 5 modular sizes for interior and exterior floors and walls."
+  },
+  "intro": {
+    "el": "Ένα εργαλείο που δίνει ελευθερία στον σχεδιασμό, με μια γκάμα χρωμάτων σε 5 αρθρωτά μεγέθη. Τα βασικά συστατικά είναι: πορσελανάτο, ρεκτιφιέ, χρωματισμένο σε όλη τη μάζα, και η αρθρωτότητά του ως έμπνευση για αποτελεσματικό σχεδιασμό.",
+    "en": "A tool to allow freedom of design through a range of colours in 5 modular sizes. The key ingredients are: porcelain, rectified, coloured through body and its modularity as the inspiration for efficient design."
+  },
+  "facts": [
+    {
+      "el": "5 χρώματα",
+      "en": "5 colours"
+    },
+    {
+      "el": "Η συλλογή SOLID παρουσιάζει μικρές διαφορές τόνου λόγω της φύσης της (ολόσωμη, σφραγισμένη μάζα). Γι’ αυτό δεν συνιστούμε την τοποθέτηση ενός μόνο χρώματος, εκτός αν χρησιμοποιηθεί αρμόστοκος σε χρώμα αντίθεσης.",
+      "en": "SOLID collection presents slight tone variations due to its nature (sealed through body). Therefore we do not recommend the installation of a single colour unless a contrast grout is used."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "25x25 cm / 10\"x10\" · 12.5x25 cm / 5\"x10\" · 12.5x12.5 cm / 5\"x5\" · 6.2x12.5 cm / 2.5\"x5\" · 6.2x6.2 cm / 2.5\"x2.5\""
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Πορσελανάτο",
+        "en": "Porcelain body"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "chalk",
+      "name": "Chalk",
+      "swatch": "/media/wow-design/solid/121897.webp",
+      "status": "documented"
+    },
+    {
+      "id": "sky",
+      "name": "Sky",
+      "swatch": "/media/wow-design/solid/121900.webp",
+      "status": "documented"
+    },
+    {
+      "id": "cotto",
+      "name": "Cotto",
+      "swatch": "/media/wow-design/solid/121898.webp",
+      "status": "documented"
+    },
+    {
+      "id": "moss",
+      "name": "Moss",
+      "swatch": "/media/wow-design/solid/121901.webp",
+      "status": "documented"
+    },
+    {
+      "id": "basalt",
+      "name": "Basalt",
+      "swatch": "/media/wow-design/solid/121902.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matt",
+      "name": "Matt",
+      "thickness": [
+        8.5
+      ]
+    }
+  ],
+  "formats": {
+    "matt": [
+      {
+        "format": "Solid XL: 25x25 cm / 10\"x10\"",
+        "thickness": 8.5,
+        "codes": {
+          "chalk": "121897",
+          "sky": "121900",
+          "cotto": "121898",
+          "moss": "121901",
+          "basalt": "121902"
+        }
+      },
+      {
+        "format": "Solid L: 12.5x25 cm / 5\"x10\"",
+        "thickness": 8.5,
+        "codes": {
+          "chalk": "121903",
+          "sky": "121906",
+          "cotto": "121904",
+          "moss": "121907",
+          "basalt": "121908"
+        }
+      },
+      {
+        "format": "Solid M: 12.5x12.5 cm / 5\"x5\"",
+        "thickness": 8.5,
+        "codes": {
+          "chalk": "121913",
+          "sky": "121918",
+          "cotto": "121916",
+          "moss": "121919",
+          "basalt": "121920"
+        }
+      },
+      {
+        "format": "Solid S: 6.2x12.5 cm / 2.5\"x5\"",
+        "thickness": 8.5,
+        "codes": {
+          "chalk": "121921",
+          "sky": "121924",
+          "cotto": "121922",
+          "moss": "121925",
+          "basalt": "121926"
+        }
+      },
+      {
+        "format": "Solid XS: 6.2x6.2 cm / 2.5\"x2.5\"",
+        "thickness": 8.5,
+        "codes": {
+          "chalk": "121927",
+          "sky": "121930",
+          "cotto": "121928",
+          "moss": "121931",
+          "basalt": "121932"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {},
+  "applications": [
+    "wall",
+    "outdoor",
+    "floor",
+    "pool"
+  ],
+  "thickness": [
+    8.5
+  ],
+  "formatGroups": [
+    "tile",
+    "small"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/solid/solid-4.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Χώρος με τοξωτά ανοίγματα, πάγκο επενδυμένο με πλακάκια Solid XS Cotto και ανάμεσά τους Solid S Chalk, και δάπεδο από πλακάκια Solid S Cotto και Solid M Chalk σε διαγώνιο μοτίβο πλέγματος",
+        "en": "A room with arched doorways, a counter clad in Solid XS Cotto tiles with Solid S Chalk among them, and a floor of Solid S Cotto and Solid M Chalk tiles laid diagonally in a lattice pattern"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "hero": {
+      "src": "/media/wow-design/solid/solid-10.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Σαλόνι με λευκές καμάρες, τοίχο από πλακάκια Solid S Moss και δάπεδο από πλακάκια Solid S Moss, Chalk και Basalt σε ρίγες ζιγκ-ζαγκ",
+        "en": "A lounge with white arches, a wall in Solid S Moss tiles and a floor of Solid S Moss, Chalk and Basalt tiles laid in zigzag stripes"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "wide": {
+      "src": "/media/wow-design/solid/solid-2-scaled.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "Πάνελ με πλακάκια Solid σε διάφορα χρώματα και μοτίβα τοποθέτησης, πάνω σε ξύλινη βάση",
+        "en": "Panels of Solid tiles in several colours and laying patterns, standing on a wooden plinth"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "technical": {
+    "columns": [
+      "SOLID"
+    ],
+    "source": {
+      "el": "WOW, κατάλογος SOLID, σελίδα PDF 20 (σελίδα 39 του καταλόγου)",
+      "en": "WOW, catalogue SOLID, PDF page 20 (catalogue page 39)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Χαρακτηριστικά διαστάσεων",
+          "en": "Dimensional Features"
+        },
+        "norm": "UNE-EN ISO 10545-2:1998",
+        "values": [
+          "XL: 251,5mm +/- 0,6 % x 251,5mm +/- 0,6 % x 8,5 mm+/- 5 %; L: 251,5mm +/- 0,6 % x 125mm +/- 0,9 mm x 8,5 mm+/- 5 %; M: 125mm +/- 0,9 mm x 125mm +/- 0,9 mm x 8,5 mm+/- 5 %; S: 125mm +/- 0,9 mm x 61,75mm +/- 0,9 mm x 8,5 mm+/- 5 %; XS: 61,75mm +/- 0,9 mm x 61,75mm +/- 0,9 mm x 8,5 mm+/- 5 %"
+        ]
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση",
+          "en": "Water absorption"
+        },
+        "norm": "UNE-EN ISO 10545-3:1997",
+        "values": [
+          "Eb ≤ 0,5%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη",
+          "en": "Modulus of rupture"
+        },
+        "norm": "UNE-EN ISO 10545-4:2012",
+        "values": [
+          {
+            "el": "Ελάχιστο 35 N/mm2· ατομικό ελάχιστο 32 N/mm2",
+            "en": "Minimum 35 N/mm2; Individual Minimum 32 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε βαθιά τριβή",
+          "en": "Resistance to deep abrasion"
+        },
+        "norm": "UNE-EN ISO 10545-7:1999",
+        "values": [
+          "< 175 mm3"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη ρηγμάτωση του υαλώματος",
+          "en": "Crazing resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης",
+          "en": "Household products resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "values": [
+          "GA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά",
+          "en": "Chemical resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "values": [
+          "GHA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Stain resistance"
+        },
+        "norm": "UNE-EN ISO 10545-14:1998",
+        "values": [
+          ">3"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "Non-slip value"
+        },
+        "norm": "DIN 51130:2014; ANSI A137.1:2012",
+        "values": [
+          {
+            "el": "R10 / CLASS 2· DCOF >0,42",
+            "en": "R10 / CLASS 2; DCOF >0,42"
+          }
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Solid",
+        "en": "Solid catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Συσκευασία Solid",
+        "en": "Solid packing"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

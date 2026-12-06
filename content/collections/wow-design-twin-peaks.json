@@ -1,0 +1,318 @@
+{
+  "id": "wow-design-twin-peaks",
+  "slug": "wow-design-twin-peaks",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, TWIN PEAKS, catalogue (PDF)",
+      "file": "scraping/WOW/TWIN-PEAKS/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/11/TWIN-PEAKS-baja.pdf",
+      "page": "PDF pages 2, 4, 6, 7, 16, 20, 21",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, TWIN PEAKS PACKING, packing list (PDF)",
+      "file": "scraping/WOW/TWIN-PEAKS/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/TWIN_PEAKS_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/twin-peaks/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No designer is named: the catalogue's last text page prints «Designed by» over the WOW mark (PDF page 22); no year of design is printed (the catalogue is ©2026 WOW Group).",
+    "No price, stock or delivery data is shown.",
+    "The page prints no thickness. The 9, 10 and 13 mm of TP LOW, TP MED and TP UP are this catalogue's (PDF page 21, the technical drawings). Its documents print none for LISO XL: the 8,3 mm of the size row is printed for «Liso XL» in WOW's Stripes catalogue (its drawings page, catalogue page 36), the same article by its codes (Dove 123815, Cotto 123816, Sky 123819, Grey 123820 on both pages) and its packing row; that catalogue is not among this record's sources, and the reading awaits the owner's confirmation.",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes, colours and finishes page (PDF page 4) prints every colour, size and series the cards print, and no other; it prints no finish word (every card prints «MATT»).",
+    "The catalogue's technical table prints no tone-variation row; its sizes page prints «V2» beside the tone-variation icon (PDF page 4), which the record does not show.",
+    "The uses table also marks «Showers & Steam S.», for which the site has no use.",
+    "The photographs print no captions on the page; the card's bathroom is printed in the catalogue (PDF page 7) with the caption «TP Up Sky / TP Med Sky / TP Low Sky / Liso XL Sky / Floor Tiles: Color Drops Off White (Drops collection)», and the hero's room (PDF page 6) with «TP Up Cotto / TP Med Cotto / Liso XL Snow / Floor Tiles: Suit Grana (Tesserae Collection)», which their alt texts follow; the wide photograph (the page's opening photograph) names no colour.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them, and the cards' references (W05, W36, WS3) are printed on no packing sheet: the catalogue prints them as price codes (PDF pages 4 and 20).",
+    "The catalogue's grouting recommendations and RAL references for each colour (PDF page 19) are not shown.",
+    "The «Installation» and «Pieces» ZIP files are not collected.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (WOW, Twin Peaks collection page (en) and catalogue TWIN PEAKS: the summary from the page's PRODUCT line («WHITE BODY»), the catalogue's technical features («Dry-Pressed ceramic tiles», PDF page 20) and recommendation («the four different height reliefs», PDF page 16), the cards' finish («MATT») and the uses table («Indoor Wall»); the intro's first sentence is the head's paragraph's first (printed the same in the catalogue's introduction, PDF page 2; the rest, «stunning and extraordinary unique spaces», left out), the second the catalogue's recommendation on its layouts page (PDF page 16), the space before its full stop removed) and awaits the owner's review."
+  ],
+  "name": "Twin Peaks",
+  "brand": "wow-design",
+  "category": "tiles",
+  "sub": null,
+  "summary": {
+    "el": "Κεραμικά πλακάκια λευκής μάζας, ξηρής συμπίεσης, σε τέσσερα ύψη ανάγλυφου, ματ, για εσωτερικούς τοίχους.",
+    "en": "Dry-pressed white body ceramic tiles in four height reliefs, matt, for indoor walls."
+  },
+  "intro": {
+    "el": "Διάλογος σχεδιασμού ανάμεσα σε όγκους και χρωματικές επιλογές ως κοινό νήμα, με σύγχρονη και κοσμοπολίτικη αίσθηση. Όλα τα κομμάτια Twin Peaks έχουν τη μία πλευρά σμαλτωμένη, ώστε να συνδυάζονται στην ίδια τοποθέτηση τα τέσσερα ύψη ανάγλυφου LISO XL, LOW, MED και UP.",
+    "en": "Design dialogue between volumes and chromatic elections as a common thread, with a contemporary and cosmopolitan feel. All Twin Peaks pieces have a side glazed, allowing to combine in the same installation the four different height reliefs LISO XL, LOW, MED and UP."
+  },
+  "facts": [
+    {
+      "el": "8 χρώματα",
+      "en": "8 colours"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "7,5x30 cm / 3\"x12\""
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λευκή μάζα",
+        "en": "White body"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "snow",
+      "name": "Snow",
+      "swatch": "/media/wow-design/twin-peaks/131617-liso-xl-snow-2048x513.webp",
+      "status": "documented"
+    },
+    {
+      "id": "dove",
+      "name": "Dove",
+      "swatch": "/media/wow-design/twin-peaks/123815-tp-liso-xl-dove-2048x513.webp",
+      "status": "documented"
+    },
+    {
+      "id": "grey",
+      "name": "Grey",
+      "swatch": "/media/wow-design/twin-peaks/123820-liso-xl-grey-2048x513.webp",
+      "status": "documented"
+    },
+    {
+      "id": "nero",
+      "name": "Nero",
+      "swatch": "/media/wow-design/twin-peaks/131618-liso-xl-nero-2048x513.webp",
+      "status": "documented"
+    },
+    {
+      "id": "celadon-green",
+      "name": "Celadon Green",
+      "swatch": "/media/wow-design/twin-peaks/121619-liso-xl-celadon-green-2048x513.webp",
+      "status": "documented"
+    },
+    {
+      "id": "cotto",
+      "name": "Cotto",
+      "swatch": "/media/wow-design/twin-peaks/123816-tp-liso-xl-cotto-2048x513.webp",
+      "status": "documented"
+    },
+    {
+      "id": "sky",
+      "name": "Sky",
+      "swatch": "/media/wow-design/twin-peaks/123819-liso-xl-sky-2048x513.webp",
+      "status": "documented"
+    },
+    {
+      "id": "aegean-blue",
+      "name": "Aegean Blue",
+      "swatch": "/media/wow-design/twin-peaks/121620-liso-xl-aegean-blue-2048x513.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matt",
+      "name": "Matt",
+      "thickness": [
+        8.3
+      ]
+    }
+  ],
+  "formats": {
+    "matt": [
+      {
+        "format": "LISO XL: 7,5x30 cm / 3\"x12\"",
+        "thickness": 8.3,
+        "codes": {
+          "snow": "131617",
+          "dove": "123815",
+          "grey": "123820",
+          "nero": "131618",
+          "celadon-green": "131619",
+          "cotto": "123816",
+          "sky": "123819",
+          "aegean-blue": "131620"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {},
+  "applications": [
+    "wall"
+  ],
+  "thickness": [
+    8.3
+  ],
+  "formatGroups": [
+    "brick"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/twin-peaks/amb02-tp-up-med-low-sky-1.webp",
+      "width": 960,
+      "height": 960,
+      "alt": {
+        "el": "Τοίχος μπάνιου σε Twin Peaks Sky: επίπεδα πλακάκια Liso XL οριζόντια πάνω από ζώνες ανάγλυφων πλακιδίων TP Up, TP Med και TP Low σε όρθια τοποθέτηση, πίσω από ελεύθερη μπανιέρα, με δάπεδο Color Drops Off White",
+        "en": "A bathroom wall in Twin Peaks Sky: flat Liso XL tiles laid horizontally above bands of TP Up, TP Med and TP Low relief tiles laid upright, behind a freestanding bath, over a Color Drops Off White floor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "hero": {
+      "src": "/media/wow-design/twin-peaks/amb01-tp-up-med-cotto-1.webp",
+      "width": 960,
+      "height": 960,
+      "alt": {
+        "el": "Τοίχος σαλονιού με ανάγλυφα πλακάκια TP Up και TP Med Cotto σε όρθια τοποθέτηση, πάνω από χτιστό καθιστικό και ζαρντινιέρα με επένδυση από πλακάκια Liso XL Snow, με δάπεδο Suit Grana",
+        "en": "A living-room wall in TP Up and TP Med Cotto relief tiles laid upright, above a built-in seat and planter clad in Liso XL Snow tiles, over a Suit Grana floor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "wide": {
+      "src": "/media/wow-design/twin-peaks/twinpeaks-scaled.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "Πάνελ με πλακάκια Twin Peaks σε διάφορα χρώματα και ανάγλυφα, πάνω σε ξύλινη βάση",
+        "en": "Panels of Twin Peaks tiles in several colours and reliefs, standing on a wooden plinth"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "technical": {
+    "columns": [
+      "TWIN PEAKS"
+    ],
+    "source": {
+      "el": "WOW, κατάλογος TWIN PEAKS, σελίδα PDF 20 (σελίδα 36 του καταλόγου)",
+      "en": "WOW, catalogue TWIN PEAKS, PDF page 20 (catalogue page 36)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Χαρακτηριστικά διαστάσεων",
+          "en": "Dimensional Features"
+        },
+        "norm": "UNE-EN ISO 10545-2:2019",
+        "values": [
+          "74,5 mm +/- 0,75 mm % x 299,5 mm +/- 0,5 %"
+        ]
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση",
+          "en": "Water absorption"
+        },
+        "norm": "UNE-EN ISO 10545-3:2018",
+        "values": [
+          ">10%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη και φορτίο θραύσης",
+          "en": "Modulus of rupture and breaking strength"
+        },
+        "norm": "UNE-EN ISO 10545-4:2019",
+        "values": [
+          {
+            "el": "Πάχος ≥ 7,5 mm ελάχιστο 12 N/mm2· πάχος < 7,5 mm ελάχιστο 15 N/mm2",
+            "en": "Thickness ≥ 7,5 mm mínimo 12 N/mm2; Thickness < 7,5 mm mínimo 15 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη ρηγμάτωση του υαλώματος",
+          "en": "Crazing resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης",
+          "en": "Household products resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "values": [
+          "GA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά",
+          "en": "Chemical resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "values": [
+          "GHA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Stain resistance"
+        },
+        "norm": "UNE-EN ISO 10545-14:2015",
+        "values": [
+          "5"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Twin Peaks",
+        "en": "Twin Peaks catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Συσκευασία Twin Peaks",
+        "en": "Twin Peaks packing"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

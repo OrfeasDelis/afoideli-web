@@ -1,0 +1,298 @@
+{
+  "id": "wow-design-casablanca-cb-o",
+  "slug": "wow-design-casablanca-cb-o",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, Casablanca, catalogue (PDF)",
+      "file": "scraping/WOW/CASABLANCA/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/Casablanca_web.pdf",
+      "page": "PDF pages 2, 4, 9, 11, 20, 21",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, CASABLANCA PACKING, packing list (PDF)",
+      "file": "scraping/WOW/CASABLANCA/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/CASABLANCA_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/casablanca/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "CB O",
+  "brand": "wow-design",
+  "collection": "wow-design-casablanca",
+  "category": "tiles",
+  "type": {
+    "el": "Πλακάκι",
+    "en": "Tile"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "5x15 / 2”x6”",
+      "thickness": 8.5,
+      "codes": {
+        "lime-gloss": "135383",
+        "ash-gloss": "135386",
+        "mint-gloss": "135384",
+        "water-gloss": "135385",
+        "azure-gloss": "135388",
+        "basil-gloss": "135389",
+        "kohl-gloss": "135387",
+        "adobe-matt": "135390"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "lime-gloss",
+      "name": "Lime",
+      "swatch": "/media/wow-design/casablanca/135375-2.webp",
+      "status": "documented",
+      "note": {
+        "el": "135383",
+        "en": "135383"
+      },
+      "group": {
+        "el": "Γυαλιστερό",
+        "en": "Gloss"
+      },
+      "image": 0
+    },
+    {
+      "id": "ash-gloss",
+      "name": "Ash",
+      "swatch": "/media/wow-design/casablanca/135378.webp",
+      "status": "documented",
+      "note": {
+        "el": "135386",
+        "en": "135386"
+      },
+      "group": {
+        "el": "Γυαλιστερό",
+        "en": "Gloss"
+      },
+      "image": 1
+    },
+    {
+      "id": "mint-gloss",
+      "name": "Mint",
+      "swatch": "/media/wow-design/casablanca/135376-2.webp",
+      "status": "documented",
+      "note": {
+        "el": "135384",
+        "en": "135384"
+      },
+      "group": {
+        "el": "Γυαλιστερό",
+        "en": "Gloss"
+      },
+      "image": 2
+    },
+    {
+      "id": "water-gloss",
+      "name": "Water",
+      "swatch": "/media/wow-design/casablanca/135377.webp",
+      "status": "documented",
+      "note": {
+        "el": "135385",
+        "en": "135385"
+      },
+      "group": {
+        "el": "Γυαλιστερό",
+        "en": "Gloss"
+      },
+      "image": 3
+    },
+    {
+      "id": "azure-gloss",
+      "name": "Azure",
+      "swatch": "/media/wow-design/casablanca/135380-2.webp",
+      "status": "documented",
+      "note": {
+        "el": "135388",
+        "en": "135388"
+      },
+      "group": {
+        "el": "Γυαλιστερό",
+        "en": "Gloss"
+      },
+      "image": 4
+    },
+    {
+      "id": "basil-gloss",
+      "name": "Basil",
+      "swatch": "/media/wow-design/casablanca/135381-2.webp",
+      "status": "documented",
+      "note": {
+        "el": "135389",
+        "en": "135389"
+      },
+      "group": {
+        "el": "Γυαλιστερό",
+        "en": "Gloss"
+      },
+      "image": 5
+    },
+    {
+      "id": "kohl-gloss",
+      "name": "Kohl",
+      "swatch": "/media/wow-design/casablanca/135379-2.webp",
+      "status": "documented",
+      "note": {
+        "el": "135387",
+        "en": "135387"
+      },
+      "group": {
+        "el": "Γυαλιστερό",
+        "en": "Gloss"
+      },
+      "image": 6
+    },
+    {
+      "id": "adobe-matt",
+      "name": "Adobe",
+      "swatch": "/media/wow-design/casablanca/135382-2.webp",
+      "status": "documented",
+      "note": {
+        "el": "135390",
+        "en": "135390"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matt"
+      },
+      "image": 7
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "5x15 / 2”x6”"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/wow-design/wow-design-casablanca-cb-o/135383.webp",
+      "width": 229,
+      "height": 684,
+      "alt": {
+        "el": "CB O Lime Gloss, πλακάκι",
+        "en": "CB O Lime Gloss, tile"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-casablanca-cb-o/135386-2.webp",
+      "width": 229,
+      "height": 684,
+      "alt": {
+        "el": "CB O Ash Gloss, πλακάκι",
+        "en": "CB O Ash Gloss, tile"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-casablanca-cb-o/135384-3.webp",
+      "width": 229,
+      "height": 684,
+      "alt": {
+        "el": "CB O Mint Gloss, πλακάκι",
+        "en": "CB O Mint Gloss, tile"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-casablanca-cb-o/135385-3.webp",
+      "width": 229,
+      "height": 684,
+      "alt": {
+        "el": "CB O Water Gloss, πλακάκι",
+        "en": "CB O Water Gloss, tile"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-casablanca-cb-o/135388-3.webp",
+      "width": 229,
+      "height": 684,
+      "alt": {
+        "el": "CB O Azure Gloss, πλακάκι",
+        "en": "CB O Azure Gloss, tile"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-casablanca-cb-o/135389-3.webp",
+      "width": 229,
+      "height": 684,
+      "alt": {
+        "el": "CB O Basil Gloss, πλακάκι",
+        "en": "CB O Basil Gloss, tile"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-casablanca-cb-o/135387.webp",
+      "width": 229,
+      "height": 684,
+      "alt": {
+        "el": "CB O Kohl Gloss, πλακάκι",
+        "en": "CB O Kohl Gloss, tile"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-casablanca-cb-o/135390.webp",
+      "width": 229,
+      "height": 684,
+      "alt": {
+        "el": "CB O Adobe Matt, πλακάκι",
+        "en": "CB O Adobe Matt, tile"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/wow-design-casablanca-cb-o/135383.webp",
+      "width": 229,
+      "height": 684,
+      "alt": {
+        "el": "CB O Lime Gloss, πλακάκι",
+        "en": "CB O Lime Gloss, tile"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "imageMode": "isolated"
+}

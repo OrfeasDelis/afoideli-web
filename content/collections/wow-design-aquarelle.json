@@ -1,0 +1,304 @@
+{
+  "id": "wow-design-aquarelle",
+  "slug": "wow-design-aquarelle",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, AQUARELLE, catalogue (PDF)",
+      "file": "scraping/WOW/AQUARELLE/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/11/AQUARELLE.pdf",
+      "page": "PDF pages 2, 4, 10, 14, 16, 17",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, AQUARELLE PACKING, packing list (PDF)",
+      "file": "scraping/WOW/AQUARELLE/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/AQUARELLE_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/aquarelle/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No designer is named: the catalogue's last text page prints «Designed by» over the WOW mark (PDF page 18); no year of design is printed (the catalogue is ©2025 WOW Tiles).",
+    "No price, stock or delivery data is shown.",
+    "The page prints no thickness: the 8,5 mm of the size row and of the six Aquarelle O rows is the catalogue's (PDF page 17, the technical drawings «Aquarelle O» and «Aquarelle», 8,5 mm / 0.33 in); the technical table's Dimensional Features (PDF page 16) prints no thickness.",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes, colours and finishes page (PDF page 4) prints every colour, size and series the cards print, and no other; it prints no finish word (every card prints «GLOSS»).",
+    "Aquarelle O is shown as a product of the collection, its type «Tile»: the page and the catalogue name it only «Aquarelle O», a 7,5x30 cm tile whose drawing (PDF page 17) has both ends rounded.",
+    "The catalogue's technical table prints no tone-variation row; its sizes page prints «V2» beside the tone-variation icon (PDF page 4), which the record does not show.",
+    "The uses table also marks «Showers & Steam S.», for which the site has no use.",
+    "The photographs print no captions on the page; the card's bathroom is printed in the catalogue (PDF page 10) with the caption «Aquarelle O Vapor / Aquarelle Vapor», and the hero's wall (PDF page 14) with «Aquarelle O Mint Grey - 16,7% / Aquarelle Mint Grey - 83,3% / Floor Tiles: Mud Terra», which their alt texts follow; the wide photograph (the page's opening photograph) names no colour.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them, and the cards' references (W07, W14, WS3) are printed on no packing sheet: the catalogue prints them as price codes (PDF page 16).",
+    "The «Installation» and «Pieces» ZIP files and the page's video are not collected.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (WOW, Aquarelle collection page (en) and catalogue AQUARELLE: the summary from the page's PRODUCT line («WHITE BODY»), the catalogue's technical features («Dry-Pressed ceramic tiles», PDF page 16), the cards' finish («GLOSS»), the head's first paragraph and the uses table («Indoor Wall»); the intro is the page's first two paragraphs, printed the same in the catalogue's introduction (PDF page 2, catalogue page 1, where «movement , its» has a space before the comma)) and awaits the owner's review."
+  ],
+  "name": "Aquarelle",
+  "brand": "wow-design",
+  "category": "tiles",
+  "sub": null,
+  "summary": {
+    "el": "Κεραμικά πλακάκια λευκής μάζας, ξηρής συμπίεσης, γυαλιστερά, σαν χρώματα αραιωμένα σε νερό και απλωμένα σε διάφανες στρώσεις, για εσωτερικούς τοίχους.",
+    "en": "Dry-pressed white body ceramic tiles in gloss, like colours diluted in water and applied in translucent layers, for indoor walls."
+  },
+  "intro": {
+    "el": "Σαν χρώματα αραιωμένα σε νερό και απλωμένα σε διάφανες στρώσεις, που αναδεικνύουν τη γοητεία της ρευστής κίνησης του χρώματος, τη διαφάνεια και το βάθος του. Αποτελεσματικός σχεδιασμός με λειτουργική παλέτα χρωμάτων.",
+    "en": "Like colours diluted in water and applied in translucent layers, enhancing the charms of the fluid colour movement, its transparency and depth. Efficient design with a functional colour palette."
+  },
+  "facts": [
+    {
+      "el": "6 χρώματα",
+      "en": "6 colours"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "7,5x30 cm / 3\"x12\""
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λευκή μάζα",
+        "en": "White body"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "vapor",
+      "name": "Vapor",
+      "swatch": "/media/wow-design/aquarelle/129078.webp",
+      "status": "documented"
+    },
+    {
+      "id": "greige",
+      "name": "Greige",
+      "swatch": "/media/wow-design/aquarelle/129082.webp",
+      "status": "documented"
+    },
+    {
+      "id": "mint-grey",
+      "name": "Mint Grey",
+      "swatch": "/media/wow-design/aquarelle/129081.webp",
+      "status": "documented"
+    },
+    {
+      "id": "toffee",
+      "name": "Toffee",
+      "swatch": "/media/wow-design/aquarelle/129080.webp",
+      "status": "documented"
+    },
+    {
+      "id": "olive",
+      "name": "Olive",
+      "swatch": "/media/wow-design/aquarelle/129083.webp",
+      "status": "documented"
+    },
+    {
+      "id": "titanium-blue",
+      "name": "Titanium Blue",
+      "swatch": "/media/wow-design/aquarelle/129084.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "gloss",
+      "name": "Gloss",
+      "thickness": [
+        8.5
+      ]
+    }
+  ],
+  "formats": {
+    "gloss": [
+      {
+        "format": "7,5x30 cm / 3\"x12\"",
+        "thickness": 8.5,
+        "codes": {
+          "vapor": "129078",
+          "greige": "129082",
+          "mint-grey": "129081",
+          "toffee": "129080",
+          "olive": "129083",
+          "titanium-blue": "129084"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {},
+  "applications": [
+    "wall"
+  ],
+  "thickness": [
+    8.5
+  ],
+  "formatGroups": [
+    "brick"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/aquarelle/3-1.webp",
+      "width": 960,
+      "height": 960,
+      "alt": {
+        "el": "Τοίχος μπάνιου με πλακάκια Aquarelle O Vapor σε όρθια, εναλλασσόμενη τοποθέτηση, πίσω από πάγκο με σκούρο στρογγυλό νιπτήρα και στρογγυλό καθρέφτη, και πλακάκια Aquarelle Vapor σε όρθια τοποθέτηση κάτω από τον πάγκο",
+        "en": "A bathroom wall in Aquarelle O Vapor tiles laid upright and staggered, behind a worktop with a dark round basin and a round mirror, with Aquarelle Vapor tiles laid upright below the worktop"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "hero": {
+      "src": "/media/wow-design/aquarelle/1-1-scaled.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Τοίχος με πλακάκια Aquarelle Mint Grey σε όρθια τοποθέτηση και ανάμεσά τους κάθετες σειρές Aquarelle O Mint Grey, δίπλα σε χτιστό καθιστικό, με δάπεδο Mud Terra",
+        "en": "A wall in Aquarelle Mint Grey tiles laid upright, with vertical rows of Aquarelle O Mint Grey among them, beside a built-in bench, over a Mud Terra floor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "wide": {
+      "src": "/media/wow-design/aquarelle/aquarelle-ok-scaled.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "Πάνελ με πλακάκια Aquarelle σε διάφορα χρώματα και μοτίβα τοποθέτησης, πάνω σε ξύλινη βάση",
+        "en": "Panels of Aquarelle tiles in several colours and laying patterns, standing on a wooden plinth"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "technical": {
+    "columns": [
+      "AQUARELLE"
+    ],
+    "source": {
+      "el": "WOW, κατάλογος AQUARELLE, σελίδα PDF 16 (σελίδα 28 του καταλόγου)",
+      "en": "WOW, catalogue AQUARELLE, PDF page 16 (catalogue page 28)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Χαρακτηριστικά διαστάσεων",
+          "en": "Dimensional Features"
+        },
+        "norm": "UNE-EN ISO 10545-2:1998",
+        "values": [
+          "74,5 mm +/- 0,75 mm % x 300 mm +/- 0,5 %"
+        ]
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση",
+          "en": "Water absorption"
+        },
+        "norm": "UNE-EN ISO 10545-3:1997",
+        "values": [
+          ">10%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη και φορτίο θραύσης",
+          "en": "Modulus of rupture and breaking strength"
+        },
+        "norm": "UNE-EN ISO 10545-4:2012",
+        "values": [
+          {
+            "el": "Πάχος ≥ 7,5 mm ελάχιστο 12 N/mm2· πάχος < 7,5 mm ελάχιστο 15 N/mm2",
+            "en": "Thickness ≥ 7,5 mm mínimo 12 N/mm2; Thickness < 7,5 mm mínimo 15 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη ρηγμάτωση του υαλώματος",
+          "en": "Crazing resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης",
+          "en": "Household products resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "values": [
+          "GA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά",
+          "en": "Chemical resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "values": [
+          "GHA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Stain resistance"
+        },
+        "norm": "UNE-EN ISO 10545-14:1998",
+        "values": [
+          "5"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Aquarelle",
+        "en": "Aquarelle catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Συσκευασία Aquarelle",
+        "en": "Aquarelle packing"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

@@ -1,18 +1,18 @@
 {
   "slug": "wow-design-aquarelle",
   "category": "tiles",
-  "sub": "TODO",
+  "sub": null,
   "options": "colours",
   "copy": {
     "summary": {
-      "el": "TODO",
-      "en": "TODO"
+      "el": "Κεραμικά πλακάκια λευκής μάζας, ξηρής συμπίεσης, γυαλιστερά, σαν χρώματα αραιωμένα σε νερό και απλωμένα σε διάφανες στρώσεις, για εσωτερικούς τοίχους.",
+      "en": "Dry-pressed white body ceramic tiles in gloss, like colours diluted in water and applied in translucent layers, for indoor walls."
     },
     "intro": {
-      "el": "TODO",
-      "en": "TODO"
+      "el": "Σαν χρώματα αραιωμένα σε νερό και απλωμένα σε διάφανες στρώσεις, που αναδεικνύουν τη γοητεία της ρευστής κίνησης του χρώματος, τη διαφάνεια και το βάθος του. Αποτελεσματικός σχεδιασμός με λειτουργική παλέτα χρωμάτων.",
+      "en": "Like colours diluted in water and applied in translucent layers, enhancing the charms of the fluid colour movement, its transparency and depth. Efficient design with a functional colour palette."
     },
-    "source": "TODO",
+    "source": "WOW, Aquarelle collection page (en) and catalogue AQUARELLE: the summary from the page's PRODUCT line («WHITE BODY»), the catalogue's technical features («Dry-Pressed ceramic tiles», PDF page 16), the cards' finish («GLOSS»), the head's first paragraph and the uses table («Indoor Wall»); the intro is the page's first two paragraphs, printed the same in the catalogue's introduction (PDF page 2, catalogue page 1, where «movement , its» has a space before the comma)",
     "greek": "translated"
   },
   "facts": [
@@ -21,7 +21,20 @@
       "en": "6 colours"
     }
   ],
-  "glossary": {},
+  "glossary": {
+    "Dimensional Features": "Χαρακτηριστικά διαστάσεων",
+    "Water absorption": "Υδαταπορρόφηση",
+    "Modulus of rupture and breaking strength": "Αντοχή σε κάμψη και φορτίο θραύσης",
+    "Thickness ≥ 7,5 mm mínimo 12 N/mm2; Thickness < 7,5 mm mínimo 15 N/mm2": "Πάχος ≥ 7,5 mm ελάχιστο 12 N/mm2· πάχος < 7,5 mm ελάχιστο 15 N/mm2",
+    "Crazing resistance": "Αντοχή στη ρηγμάτωση του υαλώματος",
+    "Household products resistance": "Αντοχή σε χημικά οικιακής χρήσης",
+    "Chemical resistance": "Αντοχή σε χημικά",
+    "Stain resistance": "Αντοχή στους λεκέδες",
+    "Pass": "Επιτυχής",
+    "Gloss": "Γυαλιστερό",
+    "GLOSS": "Γυαλιστερό",
+    "Rounded Edge": "Στρογγυλεμένο τελείωμα"
+  },
   "surfaces": [
     {
       "name": "Gloss",
@@ -85,18 +98,26 @@
   "roles": {},
   "media": {
     "card": {
-      "file": "TODO",
+      "file": "images/settings/3-1.jpg",
       "alt": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Τοίχος μπάνιου με πλακάκια Aquarelle O Vapor σε όρθια, εναλλασσόμενη τοποθέτηση, πίσω από πάγκο με σκούρο στρογγυλό νιπτήρα και στρογγυλό καθρέφτη, και πλακάκια Aquarelle Vapor σε όρθια τοποθέτηση κάτω από τον πάγκο",
+        "en": "A bathroom wall in Aquarelle O Vapor tiles laid upright and staggered, behind a worktop with a dark round basin and a round mirror, with Aquarelle Vapor tiles laid upright below the worktop"
       },
       "caption": "none"
     },
     "hero": {
-      "file": "TODO",
+      "file": "images/settings/1-1-scaled.jpg",
       "alt": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Τοίχος με πλακάκια Aquarelle Mint Grey σε όρθια τοποθέτηση και ανάμεσά τους κάθετες σειρές Aquarelle O Mint Grey, δίπλα σε χτιστό καθιστικό, με δάπεδο Mud Terra",
+        "en": "A wall in Aquarelle Mint Grey tiles laid upright, with vertical rows of Aquarelle O Mint Grey among them, beside a built-in bench, over a Mud Terra floor"
+      },
+      "caption": "none"
+    },
+    "wide": {
+      "file": "images/page/AQUARELLE_ok-scaled.jpg",
+      "alt": {
+        "el": "Πάνελ με πλακάκια Aquarelle σε διάφορα χρώματα και μοτίβα τοποθέτησης, πάνω σε ξύλινη βάση",
+        "en": "Panels of Aquarelle tiles in several colours and laying patterns, standing on a wooden plinth"
       },
       "caption": "none"
     }
@@ -105,15 +126,15 @@
     {
       "document": "documents/catalogue.pdf",
       "label": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Κατάλογος Aquarelle",
+        "en": "Aquarelle catalogue"
       }
     },
     {
       "document": "documents/packing.pdf",
       "label": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Συσκευασία Aquarelle",
+        "en": "Aquarelle packing"
       }
     }
   ],
@@ -121,8 +142,8 @@
     "by": "family",
     "types": {
       "Aquarelle O": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Πλακάκι",
+        "en": "Tile"
       }
     },
     "imageMode": "isolated",
@@ -132,7 +153,7 @@
     "imageMode": "isolated",
     "specs": {
       "COLOURS": {
-        "leaveOut": "TODO"
+        "leaveOut": "The card prints «All colours» where a tile's colour stands: the piece is made in the collection's colours, which the record lists (the catalogue: «Available in all Aquarelle Colours», PDF page 4)."
       },
       "FINISHES": {
         "key": "surface",
@@ -146,6 +167,20 @@
         "label": {
           "el": "Μέγεθος",
           "en": "Size"
+        }
+      }
+    },
+    "items": {
+      "Aquarelle Rounded Edge": {
+        "unknown": [
+          "Its photograph is the card's own, a white piece; its file is named «RoundedEdge.jpg», which proves nothing about which colour it shows.",
+          "No thickness is shown for it: the drawing «Rounded Edge» (PDF page 17) prints «1,1 mm / 0.43 in» beside its profile, where 0.43 in is 1,1 cm, the width its size prints."
+        ],
+        "alts": {
+          "images/products/RoundedEdge.jpg": {
+            "el": "Aquarelle Rounded Edge: λευκό γυαλιστερό στρογγυλεμένο τελείωμα",
+            "en": "Aquarelle Rounded Edge: a white gloss rounded edge piece"
+          }
         }
       }
     }
@@ -189,15 +224,61 @@
     "info"
   ],
   "unknown": [
-    "No designer or year is printed.",
+    "No designer is named: the catalogue's last text page prints «Designed by» over the WOW mark (PDF page 18); no year of design is printed (the catalogue is ©2025 WOW Tiles).",
     "No price, stock or delivery data is shown.",
-    "The page prints no thickness; TODO (the catalogue's reading, phase 2).",
-    "TODO"
+    "The page prints no thickness: the 8,5 mm of the size row and of the six Aquarelle O rows is the catalogue's (PDF page 17, the technical drawings «Aquarelle O» and «Aquarelle», 8,5 mm / 0.33 in); the technical table's Dimensional Features (PDF page 16) prints no thickness.",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes, colours and finishes page (PDF page 4) prints every colour, size and series the cards print, and no other; it prints no finish word (every card prints «GLOSS»).",
+    "Aquarelle O is shown as a product of the collection, its type «Tile»: the page and the catalogue name it only «Aquarelle O», a 7,5x30 cm tile whose drawing (PDF page 17) has both ends rounded.",
+    "The catalogue's technical table prints no tone-variation row; its sizes page prints «V2» beside the tone-variation icon (PDF page 4), which the record does not show.",
+    "The uses table also marks «Showers & Steam S.», for which the site has no use.",
+    "The photographs print no captions on the page; the card's bathroom is printed in the catalogue (PDF page 10) with the caption «Aquarelle O Vapor / Aquarelle Vapor», and the hero's wall (PDF page 14) with «Aquarelle O Mint Grey - 16,7% / Aquarelle Mint Grey - 83,3% / Floor Tiles: Mud Terra», which their alt texts follow; the wide photograph (the page's opening photograph) names no colour.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them, and the cards' references (W07, W14, WS3) are printed on no packing sheet: the catalogue prints them as price codes (PDF page 16).",
+    "The «Installation» and «Pieces» ZIP files and the page's video are not collected."
   ],
   "notes": [
     "Skeleton written by /home/claude/wow-build/tools/skeleton.py (2026-12-06) from collected.json: the slug, options, surfaces, option images (proof: the page's colour filters), the uses (Indoor Wall → wall; Outdoor Wall → wall, outdoor; Indoor Floor → floor; Outdoor Floor → floor, outdoor; Pool → pool; Showers & Steam S. → none, the site has no such use), the decor families and their variants, the pieces' spec labels and leftOut are mechanical; every «TODO» needs a reader.",
     "formatGroups computed from the printed sizes by the site's own group words (messages: «Small sizes and mosaics» for a long side up to 20 cm, «Bricks and strips» for a length at least 2.5 times the width, «Tiles» otherwise, «Large slabs» from 100 cm): ['brick']; confirm in phase 2.",
     "The facts line counts the colours of the plain tiles (or, with none, the single-colour labels); the page's COLOURS line may count decors too (Bejmat: «15 COLOURS», its catalogue «nine shaded colours, six decors»): write what the sources print.",
-    "The head's background photograph (collection.images kind «page», note «the head's background photograph») is the page's opening photograph: the natural hero; the settings gallery (kind «ambient») holds the rest."
-  ]
+    "The head's background photograph (collection.images kind «page», note «the head's background photograph») is the page's opening photograph: the natural hero; the settings gallery (kind «ambient») holds the rest.",
+    "Phase 2 (2026-12-06): sub null: the page and the catalogue name no look in the taxonomy's words (a gloss tile «like colours diluted in water and applied in translucent layers»); the owner may choose one.",
+    "Facts: 6 colours, as the page's «6 COLOURS» and the catalogue's sizes page (PDF page 4) print them. No floor use is marked, so no caveat.",
+    "Material key fact: the page's PRODUCT line «WHITE BODY», in the casing of its own filter («White body»), Greek as GLOSSARY.md.",
+    "Media seen 2026-12-06 in a contact sheet of the 14 settings and the head's two page photographs, then each choice at 900 px: card 3-1.jpg (bathroom, square, 960 px; the catalogue's PDF page 10, captioned «Aquarelle O Vapor ► / Aquarelle Vapor»), hero 1-1-scaled.jpg (wall and bench, square, 2560 px: set beside the head; the catalogue's PDF page 14, captioned «Aquarelle O Mint Grey - 16,7% ► / Aquarelle Mint Grey - 83,3% / Floor Tiles: Mud Terra»), wide AQUARELLE_ok-scaled.jpg (the page's opening photograph, 2560×1440: the band). The other page photograph is a 2048 px copy of the hero. No other settings photograph is shown.",
+    "Downloads: the catalogue and the packing sheet, both behind the page's buttons, on request.",
+    "Technical table: one column headed by the catalogue's title, as Bejmat's; «Pass» and the modulus cell take the glossary's Greek; the row «White Body» is left out («-» and no norm).",
+    "Cross-check (per/AQUARELLE/crosscheck.json): 12 of 12 codes' colour, size and series printed together on the catalogue's PDF page 4 (Aquarelle and Aquarelle O, each in six colours); the page prints no finish word, and every card prints «GLOSS»; no code is printed in the catalogue.",
+    "Option images: each colour's picture is its own tile's card photograph (the skeleton's), each looked at in the product contact sheet: every one shows its colour; the Aquarelle O rows' photographs show the rounded tile in their row's colour.",
+    "Aquarelle O's type: «Tile» (Πλακάκι, builder a's word for a plain tile shown as a product), since the page and the catalogue call it no decor: a plain gloss tile in a second shape (glossary-b.md). The owner may prefer another word.",
+    "The piece «Aquarelle Rounded Edge» (WS3) prints «All colours» (COLOURS left out with the reason); its type «Rounded Edge» takes «Στρογγυλεμένο τελείωμα» and its finish «GLOSS» «Γυαλιστερό» (glossary-b.md)."
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λευκή μάζα",
+        "en": "White body"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "WOW, κατάλογος AQUARELLE, σελίδα PDF 16 (σελίδα 28 του καταλόγου)",
+      "en": "WOW, catalogue AQUARELLE, PDF page 16 (catalogue page 28)"
+    },
+    "columns": [
+      {
+        "heading": "AQUARELLE",
+        "value": "value"
+      }
+    ],
+    "leaveOut": [
+      {
+        "label": "White Body",
+        "note": "The row prints «-» and no norm beside the body's icon; the record's material line states the body."
+      }
+    ]
+  }
 }

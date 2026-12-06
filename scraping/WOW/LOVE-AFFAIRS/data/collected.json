@@ -23,6 +23,21 @@
         "lang": "en",
         "text": "PORCELAIN BODY",
         "sourceUrl": "https://www.wowdesigneu.com/collection/love-affairs/"
+      },
+      {
+        "lang": "en",
+        "text": "TECHNICAL FEATURES FOR DRY-PRESSED CERAMIC TILES WITH WATER ABSORPTION B Ia (≤ 0,5 %)",
+        "sourceUrl": "catalogue.pdf#page=21"
+      },
+      {
+        "lang": "en",
+        "text": "Tone Variation: 30 different shades randomly mixed within the box",
+        "sourceUrl": "catalogue.pdf#page=28"
+      },
+      {
+        "lang": "en",
+        "text": "TIMBER: Strong chromatic variation",
+        "sourceUrl": "catalogue.pdf#page=8"
       }
     ],
     "colours": [
@@ -82,7 +97,7 @@
       {
         "name": "Calacatta Strip",
         "size": "10x50 cm / 4\"x20\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surfaces": [
           "Matt"
@@ -108,7 +123,7 @@
       {
         "name": "Calacatta Hexagon",
         "size": "20x23 cm / 8\"x9\"",
-        "thickness": null,
+        "thickness": "8.5 mm",
         "realSize": null,
         "surfaces": [
           "Matt"
@@ -134,7 +149,7 @@
       {
         "name": "Contempo Strip",
         "size": "10x50 cm / 4\"x20\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surfaces": [
           "Matt"
@@ -163,7 +178,7 @@
       {
         "name": "Petra Strip",
         "size": "10x50 cm / 4\"x20\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surfaces": [
           "Matt"
@@ -192,7 +207,7 @@
       {
         "name": "Petra Hexagon",
         "size": "20x23 cm / 8\"x9\"",
-        "thickness": null,
+        "thickness": "8.5 mm",
         "realSize": null,
         "surfaces": [
           "Matt"
@@ -221,7 +236,7 @@
       {
         "name": "Timber Strip",
         "size": "10x50 cm / 4\"x20\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surfaces": [
           "Matt"
@@ -246,7 +261,68 @@
       }
     ],
     "decors": [],
-    "technical": [],
+    "technical": [
+      {
+        "label": "Dimensional Features",
+        "norm": "UNE-EN ISO 10545-2: 1998",
+        "value": "Strip (W 98,6 mm +/- 0,9 mm x 500,0 mm +/- 0,6% x h. 8,5 mm +/- 5%) GL; Hexagon (W 200,5 mm +/- 0,6% x 231,0 mm +/- 0,6% x h. 8.5 mm +/- 5%) GL",
+        "sourceUrl": "catalogue.pdf#page=21"
+      },
+      {
+        "label": "Water absorption",
+        "norm": "UNE-EN ISO 10545-3:1997",
+        "value": "≤ 0,5%",
+        "sourceUrl": "catalogue.pdf#page=21"
+      },
+      {
+        "label": "Modulus of rupture and breaking strength",
+        "norm": "UNE-EN ISO 10545-4: 2012",
+        "value": "Minimum 35 N/mm2; Individual Minimum 32 N/mm2",
+        "sourceUrl": "catalogue.pdf#page=21"
+      },
+      {
+        "label": "Crazing resistance",
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "value": "Comply",
+        "sourceUrl": "catalogue.pdf#page=21"
+      },
+      {
+        "label": "Household products resistance",
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "value": "GA",
+        "sourceUrl": "catalogue.pdf#page=21"
+      },
+      {
+        "label": "Chemical resistance",
+        "norm": "UNE-EN ISO 0545-13:1998",
+        "value": "GHA",
+        "sourceUrl": "catalogue.pdf#page=21"
+      },
+      {
+        "label": "Stain resistance",
+        "norm": "UNE-EN ISO 10545-14:1998",
+        "value": "5",
+        "sourceUrl": "catalogue.pdf#page=21"
+      },
+      {
+        "label": "Frost resistance",
+        "norm": "UNE-EN ISO 10545-12:1997",
+        "value": "Pass",
+        "sourceUrl": "catalogue.pdf#page=21"
+      },
+      {
+        "label": "Non-slip value",
+        "norm": "DIN 51130:2014 / ANSI A137.1:2012",
+        "value": "Contempo, Timber, Concrete, Petra & Aura: R10 - CLASS 2 / DCOF >0,42; Calacatta: R9 - CLASS 2 / DCOF >0,42",
+        "sourceUrl": "catalogue.pdf#page=21"
+      },
+      {
+        "label": "Abrasive resistance",
+        "norm": "UNE-EN ISO 10545-7:1999",
+        "value": "PEI 2: Petra Charcoal; PEI 3: Aura, Concrete, Contempo, Petra Sand & Grey and Timber.; PEI 4: Calacatta",
+        "sourceUrl": "catalogue.pdf#page=21"
+      }
+    ],
     "applications": [
       {
         "text": "Indoor Wall (uses table, Porcelain Body)",
@@ -545,7 +621,7 @@
       {
         "file": "documents/catalogue.pdf",
         "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/catalogoLove-Affairs-1.pdf",
-        "title": null,
+        "title": "LOVE AFFAIRS",
         "kind": "catalogue",
         "pages": 40,
         "textFile": "documents/text/catalogue.txt",
@@ -1015,6 +1091,16 @@
           "printed": "Timber Strip          10x50 cm           16          14,81 kg         0,785 m2                66       51,81 m2"
         }
       }
+    ],
+    "cites": [
+      "catalogue.pdf#page=3",
+      "catalogue.pdf#page=7",
+      "catalogue.pdf#page=8",
+      "catalogue.pdf#page=11",
+      "catalogue.pdf#page=13",
+      "catalogue.pdf#page=22",
+      "catalogue.pdf#page=28",
+      "catalogue.pdf#page=32"
     ]
   },
   "products": [],
@@ -1028,6 +1114,11 @@
     "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",
     "Photographs: the filters' swatches (kind colour), each card's photograph and its carousel (kind product), the settings gallery (kind ambient) and the head's background (kind page), from raw/photos.json with their pixel sizes read from the saved files (sha256 checked).",
     "Documents: the catalogue behind «Catalog» and the packing sheet behind «Packing», each with its address, sha256 and pages (downloads.jsonl); the catalogue's title is read on its rendered cover in phase 2, the packing sheet's is its first printed line. The «Installations» and «Pieces» ZIP files and the video are listed in links and video, not downloaded.",
-    "robots.txt was not saved with this scrape."
+    "robots.txt was not saved with this scrape.",
+    "Phase 2 (2026-12-06), read on the rendered catalogue (pdftoppm, looked at with the Read tool; single pages, each printing its own number): the cover prints only the WOW mark, so the title «LOVE AFFAIRS» is read on the title page (PDF page 2); the packing sheet's «LOVE AFFAIRS PACKING»; the thickness, 8,5 mm for the four Strip rows (10x50 cm) and 8.5 mm for the two Hexagon rows (20x23 cm), as the Dimensional Features row prints each (PDF page 21: «h. 8,5 mm», «h. 8.5 mm») and the drawings «STRIP» and «HEXAGON» (PDF page 22, both 8.5 mm / 0.33 in).",
+    "Technical table, PDF page 21 (catalogue page 21), «Technical features», one row per printed feature: the English label (two printed lines of a label joined by a space), the norm as printed (with its spaces, «10545-2: 1998», «10545-4: 2012»; the chemical row's «UNE-EN ISO  0545-13:1998», a digit short of the household row's «10545-13:1998»), the specification as printed: the dimensional row's two shapes, each its name then its value, joined by «; »; the modulus cell's two lines likewise; the non-slip row's two groups of series, each its names, «: » and its value, joined by «; »; the abrasion row (its icon «PEI») its three lines joined by «; », the second's two printed lines by a space, as they run on. The non-slip and abrasion rows also name Concrete, Aura and Petra Grey, which this catalogue's materials pages and the website's cards do not print.",
+    "Features: the line above the table, in capitals as printed (PDF page 21); the tone-variation note each series' page prints, «Tone Variation / Variación de tono: 30 different shades randomly mixed within the box» (PDF pages 28, 30, 32, 34, 36 and 38, here PDF page 28's); and the note beside TIMBER, «Strong chromatic variation» (PDF pages 8 and 32).",
+    "The catalogue's introduction (PDF page 3) prints «Four shapes, seventeen finishes... FALL IN LOVE!» and «woods, concrete, stones and marbles»; its last page (PDF page 39) «TWO SHAPES, SIX FINISHES... UNLIMITED POSSIBILITIES!»; its shapes page (PDF page 7) Strip 10x50 cm and Hexagon 20x23 cm, porcelain body, with the price codes W12 and W18; its materials summary (PDF page 8) the six finishes the cards print: CONTEMPO Oak and Walnut, TIMBER Brown, PETRA Sand and Charcoal, CALACATTA Calacatta, the Petra and Calacatta finishes as strip and hexagon.",
+    "Cites: PDF page 3 (the introduction the copy quotes), page 7 (the shapes), page 8 (the materials summary, which settles the cross-check), page 11 (the floor the hero shows, captioned «TIMBER Strip Brown»), page 13 (the bathroom the card shows, captioned «PETRA Hexagon Charcoal + CONTEMPO Strip Oak»), page 22 (the drawings' thickness), pages 28 and 32 (the tone-variation and chromatic-variation notes the facts state)."
   ]
 }

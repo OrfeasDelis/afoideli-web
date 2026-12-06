@@ -23,6 +23,11 @@
         "lang": "en",
         "text": "WHITE BODY",
         "sourceUrl": "https://www.wowdesigneu.com/collection/faces/"
+      },
+      {
+        "lang": "en",
+        "text": "Technical features for Dry-Pressed ceramic tiles with water absorption BIII (Eb >10%)",
+        "sourceUrl": "catalogue.pdf#page=23"
       }
     ],
     "colours": [
@@ -96,7 +101,7 @@
       {
         "name": "LISO",
         "size": "5x40 cm / 2\"x16\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surfaces": [
           "Matt"
@@ -137,7 +142,7 @@
       {
         "name": "LISO",
         "size": "5x40 cm / 2\"x16\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surfaces": [
           "Gloss"
@@ -163,7 +168,7 @@
       {
         "name": "BARS",
         "size": "12,5x25 cm / 5\"X10\"",
-        "thickness": null,
+        "thickness": "11 mm",
         "realSize": null,
         "surfaces": [
           "Matt"
@@ -204,7 +209,7 @@
       {
         "name": "BARS",
         "size": "12,5x25 cm / 5\"X10\"",
-        "thickness": null,
+        "thickness": "11 mm",
         "realSize": null,
         "surfaces": [
           "Gloss"
@@ -234,7 +239,7 @@
         "family": "VALLEY",
         "kind": "variant",
         "size": "5x40 cm / 2\"x16\"",
-        "thickness": null,
+        "thickness": "10,5 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "131507",
@@ -255,7 +260,7 @@
         "family": "VALLEY",
         "kind": "variant",
         "size": "5x40 cm / 2\"x16\"",
-        "thickness": null,
+        "thickness": "10,5 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "131511",
@@ -276,7 +281,7 @@
         "family": "VALLEY",
         "kind": "variant",
         "size": "5x40 cm / 2\"x16\"",
-        "thickness": null,
+        "thickness": "10,5 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "131514",
@@ -297,7 +302,7 @@
         "family": "VALLEY",
         "kind": "variant",
         "size": "5x40 cm / 2\"x16\"",
-        "thickness": null,
+        "thickness": "10,5 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "131510",
@@ -318,7 +323,7 @@
         "family": "VALLEY",
         "kind": "variant",
         "size": "5x40 cm / 2\"x16\"",
-        "thickness": null,
+        "thickness": "10,5 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "131512",
@@ -339,7 +344,7 @@
         "family": "VALLEY",
         "kind": "variant",
         "size": "5x40 cm / 2\"x16\"",
-        "thickness": null,
+        "thickness": "10,5 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "131513",
@@ -360,7 +365,7 @@
         "family": "VALLEY",
         "kind": "variant",
         "size": "5x40 cm / 2\"x16\"",
-        "thickness": null,
+        "thickness": "10,5 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "131799",
@@ -381,7 +386,7 @@
         "family": "HILL",
         "kind": "variant",
         "size": "5x40 cm / 2\"x16\"",
-        "thickness": null,
+        "thickness": "15 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "131491",
@@ -402,7 +407,7 @@
         "family": "HILL",
         "kind": "variant",
         "size": "5x40 cm / 2\"x16\"",
-        "thickness": null,
+        "thickness": "15 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "131495",
@@ -423,7 +428,7 @@
         "family": "HILL",
         "kind": "variant",
         "size": "5x40 cm / 2\"x16\"",
-        "thickness": null,
+        "thickness": "15 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "131498",
@@ -444,7 +449,7 @@
         "family": "HILL",
         "kind": "variant",
         "size": "5x40 cm / 2\"x16\"",
-        "thickness": null,
+        "thickness": "15 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "131494",
@@ -465,7 +470,7 @@
         "family": "HILL",
         "kind": "variant",
         "size": "5x40 cm / 2\"x16\"",
-        "thickness": null,
+        "thickness": "15 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "131496",
@@ -486,7 +491,7 @@
         "family": "HILL",
         "kind": "variant",
         "size": "5x40 cm / 2\"x16\"",
-        "thickness": null,
+        "thickness": "15 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "131497",
@@ -507,7 +512,7 @@
         "family": "HILL",
         "kind": "variant",
         "size": "5x40 cm / 2\"x16\"",
-        "thickness": null,
+        "thickness": "15 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "131800",
@@ -528,7 +533,7 @@
         "family": "COAST",
         "kind": "variant",
         "size": "5x40 cm / 2\"x16\"",
-        "thickness": null,
+        "thickness": "10,5 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "131499",
@@ -549,7 +554,7 @@
         "family": "COAST",
         "kind": "variant",
         "size": "5x40 cm / 2\"x16\"",
-        "thickness": null,
+        "thickness": "10,5 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "131503",
@@ -570,7 +575,7 @@
         "family": "COAST",
         "kind": "variant",
         "size": "5x40 cm / 2\"x16\"",
-        "thickness": null,
+        "thickness": "10,5 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "131506",
@@ -591,7 +596,7 @@
         "family": "COAST",
         "kind": "variant",
         "size": "5x40 cm / 2\"x16\"",
-        "thickness": null,
+        "thickness": "10,5 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "131502",
@@ -612,7 +617,7 @@
         "family": "COAST",
         "kind": "variant",
         "size": "5x40 cm / 2\"x16\"",
-        "thickness": null,
+        "thickness": "10,5 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "131504",
@@ -633,7 +638,7 @@
         "family": "COAST",
         "kind": "variant",
         "size": "5x40 cm / 2\"x16\"",
-        "thickness": null,
+        "thickness": "10,5 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "131505",
@@ -654,7 +659,7 @@
         "family": "COAST",
         "kind": "variant",
         "size": "5x40 cm / 2\"x16\"",
-        "thickness": null,
+        "thickness": "10,5 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "131797",
@@ -675,7 +680,7 @@
         "family": "DUNE",
         "kind": "variant",
         "size": "5x40 cm / 2\"x16\"",
-        "thickness": null,
+        "thickness": "15 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "131483",
@@ -696,7 +701,7 @@
         "family": "DUNE",
         "kind": "variant",
         "size": "5x40 cm / 2\"x16\"",
-        "thickness": null,
+        "thickness": "15 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "131487",
@@ -717,7 +722,7 @@
         "family": "DUNE",
         "kind": "variant",
         "size": "5x40 cm / 2\"x16\"",
-        "thickness": null,
+        "thickness": "15 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "131490",
@@ -738,7 +743,7 @@
         "family": "DUNE",
         "kind": "variant",
         "size": "5x40 cm / 2\"x16\"",
-        "thickness": null,
+        "thickness": "15 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "131486",
@@ -759,7 +764,7 @@
         "family": "DUNE",
         "kind": "variant",
         "size": "5x40 cm / 2\"x16\"",
-        "thickness": null,
+        "thickness": "15 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "131488",
@@ -780,7 +785,7 @@
         "family": "DUNE",
         "kind": "variant",
         "size": "5x40 cm / 2\"x16\"",
-        "thickness": null,
+        "thickness": "15 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "131489",
@@ -801,7 +806,7 @@
         "family": "DUNE",
         "kind": "variant",
         "size": "5x40 cm / 2\"x16\"",
-        "thickness": null,
+        "thickness": "15 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "131798",
@@ -818,7 +823,56 @@
         }
       }
     ],
-    "technical": [],
+    "technical": [
+      {
+        "label": "Dimensional Features",
+        "norm": "UNE-EN ISO 10545-2:1998",
+        "value": "50,5 mm +/- 0,75 mm % x 403 mm +/- 0,5 %; 124 mm +/- 0,75 mm % x 249 mm +/- 0,5 %",
+        "sourceUrl": "catalogue.pdf#page=23"
+      },
+      {
+        "label": "Water absorption",
+        "norm": "UNE-EN ISO 10545-3:1997",
+        "value": ">10%",
+        "sourceUrl": "catalogue.pdf#page=23"
+      },
+      {
+        "label": "Modulus of rupture and breaking strength",
+        "norm": "UNE-EN ISO 10545-4:2012",
+        "value": "Thickness ≥ 7,5 mm mínimo 12 N/mm2; Thickness < 7,5 mm mínimo 15 N/mm2",
+        "sourceUrl": "catalogue.pdf#page=23"
+      },
+      {
+        "label": "Crazing resistance",
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "value": "Pass",
+        "sourceUrl": "catalogue.pdf#page=23"
+      },
+      {
+        "label": "Household products resistance",
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "value": "GA",
+        "sourceUrl": "catalogue.pdf#page=23"
+      },
+      {
+        "label": "Chemical resistance",
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "value": "GHA",
+        "sourceUrl": "catalogue.pdf#page=23"
+      },
+      {
+        "label": "Stain resistance",
+        "norm": "UNE-EN ISO 10545-14:1998",
+        "value": "5",
+        "sourceUrl": "catalogue.pdf#page=23"
+      },
+      {
+        "label": "White Body",
+        "norm": "",
+        "value": "-",
+        "sourceUrl": "catalogue.pdf#page=23"
+      }
+    ],
     "applications": [
       {
         "text": "Indoor Wall (uses table, White Body)",
@@ -1801,7 +1855,7 @@
       {
         "file": "documents/catalogue.pdf",
         "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/11/FACES-2026-WEB.pdf",
-        "title": null,
+        "title": "FACES",
         "kind": "catalogue",
         "pages": 25,
         "textFile": "documents/text/catalogue.txt",
@@ -3200,6 +3254,13 @@
         "carousel": [],
         "packing": null
       }
+    ],
+    "cites": [
+      "catalogue.pdf#page=1",
+      "catalogue.pdf#page=3",
+      "catalogue.pdf#page=9",
+      "catalogue.pdf#page=15",
+      "catalogue.pdf#page=24"
     ]
   },
   "products": [
@@ -3259,6 +3320,12 @@
     "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",
     "Photographs: the filters' swatches (kind colour), each card's photograph and its carousel (kind product), the settings gallery (kind ambient) and the head's background (kind page), from raw/photos.json with their pixel sizes read from the saved files (sha256 checked).",
     "Documents: the catalogue behind «Catalog» and the packing sheet behind «Packing», each with its address, sha256 and pages (downloads.jsonl); the catalogue's title is read on its rendered cover in phase 2, the packing sheet's is its first printed line. The «Installations» and «Pieces» ZIP files and the video are listed in links and video, not downloaded.",
-    "robots.txt was not saved with this scrape."
+    "robots.txt was not saved with this scrape.",
+    "Phase 2 (2026-12-06), read on the rendered catalogue (pdftoppm, looked at with the Read tool; PDF page 1 single, each later PDF page a spread of two catalogue pages): the first page's title «FACES» (PDF page 1, a text page: the PDF has no picture cover) and the packing sheet's «FACES PACKING»; the thickness of every piece on PDF page 24 (catalogue page 46, the drawings «LISO» 8,5 mm, «VALLEY» 10,5 mm, «COAST» 10,5 mm, «DUNE» 15 mm, «HILL» 15 mm, «BARS» 11 mm; «FACES ROUNDED EDGE», the code-less trim, 200 mm long, 6,5 mm and 11 mm beside its profile, which the record does not show).",
+    "Technical table, PDF page 23 (catalogue page 44), «FACES | Technical Features», one row per printed feature, the same rows and words as Twin Peaks' table with other norm years: the English label (two printed lines of a label joined by a space), the norm, the specification as printed: the Dimensional Features cell's two lines («50,5 mm +/- 0,75 mm % x 403 mm +/- 0,5 %», the 5x40 cm pieces, and «124 mm +/- 0,75 mm % x 249 mm +/- 0,5 %», BARS, each with its stray «%», the wider space after «50,5» and «124» written as one) and the modulus cell's two lines joined by «; », with the Spanish «mínimo» and the superscript written inline; the row «White Body» prints «-» and no norm beside the body's icon. The table prints no tone-variation row.",
+    "Features: the bold line above the table (PDF page 23), as printed.",
+    "The catalogue's packing table (PDF page 23, catalogue page 45) prints the packing sheet's rows with the same figures but for FACES BARS (the catalogue 13 pieces, 6,920 kg and 0,406 m2 per box, 138 boxes and 56,028 m2 per pallet; the sheet 14 pieces, 7,247 kg, 0,438 m2, 138 boxes, 60,444 m2, looked at on both) and adds FACES ROUNDED EDGE (1,1x20 cm, 10 pieces, 0,240 kg, «2 m» per box, 200 boxes, «400 m» per pallet), which the sheet does not print; collected.json keeps the sheet's rows.",
+    "The catalogue's price-code table (PDF page 23) prints LISO W05; COAST, HILL, VALLEY & DUNE W26; BARS W32; ROUNDED EDGE WS3, the references the cards print in brackets after the code (the sizes page prints them under each shape's name, PDF page 3); not collected (no price data is shown). Its grouting recommendations and RAL references (PDF page 22) and its layouts (PDF pages 20-21) are not collected either.",
+    "Cites: PDF page 1 (the introduction the copy quotes), page 3 (catalogue pages 4-5: SHAPES «LISO», «VALLEY», «HILL», «COAST», «DUNE» 5x40 cm / 2”x16”, «BARS» 12,5x25 cm / 5”x10”, «FACES ROUNDED EDGE» 1,1x20 cm / 0.43”x7.8”; COLOURS Bone, Tan, Henna, Pine, «Steel / Blue», Coal and «White / Gloss», «*Available in all shapes / Disponible en todos los relieves»), page 9 (the restaurant the hero shows, its zoom captioned «Dune Steel Blue & Tan / Bars Bone ►»), page 15 (the seating nook the card shows, captioned «◄ Dune Pine / Liso Pine / Floor Tiles: Grid S & M Chalk (Raster collection)») and page 24 (the drawings' thickness)."
   ]
 }

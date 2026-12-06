@@ -1,0 +1,253 @@
+{
+  "id": "wow-design-casablanca-cb-comb",
+  "slug": "wow-design-casablanca-cb-comb",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, Casablanca, catalogue (PDF)",
+      "file": "scraping/WOW/CASABLANCA/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/Casablanca_web.pdf",
+      "page": "PDF pages 2, 4, 9, 11, 20, 21",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, CASABLANCA PACKING, packing list (PDF)",
+      "file": "scraping/WOW/CASABLANCA/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/CASABLANCA_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/casablanca/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "CB COMB",
+  "brand": "wow-design",
+  "collection": "wow-design-casablanca",
+  "category": "tiles",
+  "type": {
+    "el": "Τρισδιάστατο διακοσμητικό",
+    "en": "3D decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "5x15 / 2”x6”",
+      "thickness": 9,
+      "codes": {
+        "lime": "135391",
+        "ash": "135394",
+        "mint": "135392",
+        "water": "135393",
+        "azure": "135396",
+        "basil": "135397",
+        "kohl": "135395"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "lime",
+      "name": "Lime",
+      "swatch": "/media/wow-design/casablanca/135375-2.webp",
+      "status": "documented",
+      "note": {
+        "el": "135391",
+        "en": "135391"
+      },
+      "image": 0
+    },
+    {
+      "id": "ash",
+      "name": "Ash",
+      "swatch": "/media/wow-design/casablanca/135378.webp",
+      "status": "documented",
+      "note": {
+        "el": "135394",
+        "en": "135394"
+      },
+      "image": 1
+    },
+    {
+      "id": "mint",
+      "name": "Mint",
+      "swatch": "/media/wow-design/casablanca/135376-2.webp",
+      "status": "documented",
+      "note": {
+        "el": "135392",
+        "en": "135392"
+      },
+      "image": 2
+    },
+    {
+      "id": "water",
+      "name": "Water",
+      "swatch": "/media/wow-design/casablanca/135377.webp",
+      "status": "documented",
+      "note": {
+        "el": "135393",
+        "en": "135393"
+      },
+      "image": 3
+    },
+    {
+      "id": "azure",
+      "name": "Azure",
+      "swatch": "/media/wow-design/casablanca/135380-2.webp",
+      "status": "documented",
+      "note": {
+        "el": "135396",
+        "en": "135396"
+      },
+      "image": 4
+    },
+    {
+      "id": "basil",
+      "name": "Basil",
+      "swatch": "/media/wow-design/casablanca/135381-2.webp",
+      "status": "documented",
+      "note": {
+        "el": "135397",
+        "en": "135397"
+      },
+      "image": 5
+    },
+    {
+      "id": "kohl",
+      "name": "Kohl",
+      "swatch": "/media/wow-design/casablanca/135379-2.webp",
+      "status": "documented",
+      "note": {
+        "el": "135395",
+        "en": "135395"
+      },
+      "image": 6
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "5x15 / 2”x6”"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Γυαλιστερό",
+        "en": "Gloss"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/wow-design/wow-design-casablanca-cb-comb/135391-3.webp",
+      "width": 229,
+      "height": 684,
+      "alt": {
+        "el": "CB COMB Lime, τρισδιάστατο διακοσμητικό",
+        "en": "CB COMB Lime, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-casablanca-cb-comb/135394-3.webp",
+      "width": 229,
+      "height": 684,
+      "alt": {
+        "el": "CB COMB Ash, τρισδιάστατο διακοσμητικό",
+        "en": "CB COMB Ash, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-casablanca-cb-comb/135392-3.webp",
+      "width": 229,
+      "height": 684,
+      "alt": {
+        "el": "CB COMB Mint, τρισδιάστατο διακοσμητικό",
+        "en": "CB COMB Mint, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-casablanca-cb-comb/135393-3.webp",
+      "width": 229,
+      "height": 684,
+      "alt": {
+        "el": "CB COMB Water, τρισδιάστατο διακοσμητικό",
+        "en": "CB COMB Water, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-casablanca-cb-comb/135396.webp",
+      "width": 229,
+      "height": 684,
+      "alt": {
+        "el": "CB COMB Azure, τρισδιάστατο διακοσμητικό",
+        "en": "CB COMB Azure, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-casablanca-cb-comb/135397-2.webp",
+      "width": 229,
+      "height": 684,
+      "alt": {
+        "el": "CB COMB Basil, τρισδιάστατο διακοσμητικό",
+        "en": "CB COMB Basil, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-casablanca-cb-comb/135395.webp",
+      "width": 229,
+      "height": 684,
+      "alt": {
+        "el": "CB COMB Kohl, τρισδιάστατο διακοσμητικό",
+        "en": "CB COMB Kohl, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/wow-design-casablanca-cb-comb/135391-3.webp",
+      "width": 229,
+      "height": 684,
+      "alt": {
+        "el": "CB COMB Lime, τρισδιάστατο διακοσμητικό",
+        "en": "CB COMB Lime, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "imageMode": "isolated"
+}

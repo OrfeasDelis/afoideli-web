@@ -1,0 +1,276 @@
+{
+  "id": "wow-design-twin-peaks-tp-low",
+  "slug": "wow-design-twin-peaks-tp-low",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, TWIN PEAKS, catalogue (PDF)",
+      "file": "scraping/WOW/TWIN-PEAKS/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/11/TWIN-PEAKS-baja.pdf",
+      "page": "PDF pages 2, 4, 6, 7, 16, 20, 21",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, TWIN PEAKS PACKING, packing list (PDF)",
+      "file": "scraping/WOW/TWIN-PEAKS/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/TWIN_PEAKS_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/twin-peaks/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "TP LOW",
+  "brand": "wow-design",
+  "collection": "wow-design-twin-peaks",
+  "category": "tiles",
+  "type": {
+    "el": "Τρισδιάστατο διακοσμητικό",
+    "en": "3D decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "7,5x30 cm / 3\"x12\"",
+      "thickness": 9,
+      "codes": {
+        "snow": "131557",
+        "dove": "131558",
+        "grey": "131560",
+        "nero": "131563",
+        "celadon-green": "131562",
+        "cotto": "131561",
+        "sky": "131559",
+        "aegean-blue": "131564"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "snow",
+      "name": "Snow",
+      "swatch": "/media/wow-design/twin-peaks/131617-liso-xl-snow-2048x513.webp",
+      "status": "documented",
+      "note": {
+        "el": "131557",
+        "en": "131557"
+      },
+      "image": 0
+    },
+    {
+      "id": "dove",
+      "name": "Dove",
+      "swatch": "/media/wow-design/twin-peaks/123815-tp-liso-xl-dove-2048x513.webp",
+      "status": "documented",
+      "note": {
+        "el": "131558",
+        "en": "131558"
+      },
+      "image": 1
+    },
+    {
+      "id": "grey",
+      "name": "Grey",
+      "swatch": "/media/wow-design/twin-peaks/123820-liso-xl-grey-2048x513.webp",
+      "status": "documented",
+      "note": {
+        "el": "131560",
+        "en": "131560"
+      },
+      "image": 2
+    },
+    {
+      "id": "nero",
+      "name": "Nero",
+      "swatch": "/media/wow-design/twin-peaks/131618-liso-xl-nero-2048x513.webp",
+      "status": "documented",
+      "note": {
+        "el": "131563",
+        "en": "131563"
+      },
+      "image": 3
+    },
+    {
+      "id": "celadon-green",
+      "name": "Celadon Green",
+      "swatch": "/media/wow-design/twin-peaks/121619-liso-xl-celadon-green-2048x513.webp",
+      "status": "documented",
+      "note": {
+        "el": "131562",
+        "en": "131562"
+      },
+      "image": 4
+    },
+    {
+      "id": "cotto",
+      "name": "Cotto",
+      "swatch": "/media/wow-design/twin-peaks/123816-tp-liso-xl-cotto-2048x513.webp",
+      "status": "documented",
+      "note": {
+        "el": "131561",
+        "en": "131561"
+      },
+      "image": 5
+    },
+    {
+      "id": "sky",
+      "name": "Sky",
+      "swatch": "/media/wow-design/twin-peaks/123819-liso-xl-sky-2048x513.webp",
+      "status": "documented",
+      "note": {
+        "el": "131559",
+        "en": "131559"
+      },
+      "image": 6
+    },
+    {
+      "id": "aegean-blue",
+      "name": "Aegean Blue",
+      "swatch": "/media/wow-design/twin-peaks/121620-liso-xl-aegean-blue-2048x513.webp",
+      "status": "documented",
+      "note": {
+        "el": "131564",
+        "en": "131564"
+      },
+      "image": 7
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "7,5x30 cm / 3\"x12\""
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ",
+        "en": "Matt"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/wow-design/wow-design-twin-peaks-tp-low/131557-tp-low-snow-2048x516.webp",
+      "width": 1600,
+      "height": 403,
+      "alt": {
+        "el": "TP LOW Snow, τρισδιάστατο διακοσμητικό",
+        "en": "TP LOW Snow, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-twin-peaks-tp-low/131558-tp-low-dove-2048x516.webp",
+      "width": 1600,
+      "height": 403,
+      "alt": {
+        "el": "TP LOW Dove, τρισδιάστατο διακοσμητικό",
+        "en": "TP LOW Dove, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-twin-peaks-tp-low/131560-tp-low-grey-2048x516.webp",
+      "width": 1600,
+      "height": 403,
+      "alt": {
+        "el": "TP LOW Grey, τρισδιάστατο διακοσμητικό",
+        "en": "TP LOW Grey, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-twin-peaks-tp-low/131563-tp-low-nero-2048x516.webp",
+      "width": 1600,
+      "height": 403,
+      "alt": {
+        "el": "TP LOW Nero, τρισδιάστατο διακοσμητικό",
+        "en": "TP LOW Nero, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-twin-peaks-tp-low/131562-tp-low-celadon-green-2048x516.webp",
+      "width": 1600,
+      "height": 403,
+      "alt": {
+        "el": "TP LOW Celadon Green, τρισδιάστατο διακοσμητικό",
+        "en": "TP LOW Celadon Green, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-twin-peaks-tp-low/131561-tp-low-cotto-2048x516.webp",
+      "width": 1600,
+      "height": 403,
+      "alt": {
+        "el": "TP LOW Cotto, τρισδιάστατο διακοσμητικό",
+        "en": "TP LOW Cotto, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-twin-peaks-tp-low/131559-tp-low-sky-2048x516.webp",
+      "width": 1600,
+      "height": 403,
+      "alt": {
+        "el": "TP LOW Sky, τρισδιάστατο διακοσμητικό",
+        "en": "TP LOW Sky, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-twin-peaks-tp-low/131564-tp-low-aegean-blue-2048x516.webp",
+      "width": 1600,
+      "height": 403,
+      "alt": {
+        "el": "TP LOW Aegean Blue, τρισδιάστατο διακοσμητικό",
+        "en": "TP LOW Aegean Blue, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/wow-design-twin-peaks-tp-low/131557-tp-low-snow-2048x516.webp",
+      "width": 1600,
+      "height": 403,
+      "alt": {
+        "el": "TP LOW Snow, τρισδιάστατο διακοσμητικό",
+        "en": "TP LOW Snow, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "imageMode": "isolated"
+}

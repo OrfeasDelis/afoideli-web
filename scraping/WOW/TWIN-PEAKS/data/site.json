@@ -1,18 +1,18 @@
 {
   "slug": "wow-design-twin-peaks",
   "category": "tiles",
-  "sub": "TODO",
+  "sub": null,
   "options": "colours",
   "copy": {
     "summary": {
-      "el": "TODO",
-      "en": "TODO"
+      "el": "Κεραμικά πλακάκια λευκής μάζας, ξηρής συμπίεσης, σε τέσσερα ύψη ανάγλυφου, ματ, για εσωτερικούς τοίχους.",
+      "en": "Dry-pressed white body ceramic tiles in four height reliefs, matt, for indoor walls."
     },
     "intro": {
-      "el": "TODO",
-      "en": "TODO"
+      "el": "Διάλογος σχεδιασμού ανάμεσα σε όγκους και χρωματικές επιλογές ως κοινό νήμα, με σύγχρονη και κοσμοπολίτικη αίσθηση. Όλα τα κομμάτια Twin Peaks έχουν τη μία πλευρά σμαλτωμένη, ώστε να συνδυάζονται στην ίδια τοποθέτηση τα τέσσερα ύψη ανάγλυφου LISO XL, LOW, MED και UP.",
+      "en": "Design dialogue between volumes and chromatic elections as a common thread, with a contemporary and cosmopolitan feel. All Twin Peaks pieces have a side glazed, allowing to combine in the same installation the four different height reliefs LISO XL, LOW, MED and UP."
     },
-    "source": "TODO",
+    "source": "WOW, Twin Peaks collection page (en) and catalogue TWIN PEAKS: the summary from the page's PRODUCT line («WHITE BODY»), the catalogue's technical features («Dry-Pressed ceramic tiles», PDF page 20) and recommendation («the four different height reliefs», PDF page 16), the cards' finish («MATT») and the uses table («Indoor Wall»); the intro's first sentence is the head's paragraph's first (printed the same in the catalogue's introduction, PDF page 2; the rest, «stunning and extraordinary unique spaces», left out), the second the catalogue's recommendation on its layouts page (PDF page 16), the space before its full stop removed",
     "greek": "translated"
   },
   "facts": [
@@ -21,7 +21,20 @@
       "en": "8 colours"
     }
   ],
-  "glossary": {},
+  "glossary": {
+    "Dimensional Features": "Χαρακτηριστικά διαστάσεων",
+    "Water absorption": "Υδαταπορρόφηση",
+    "Modulus of rupture and breaking strength": "Αντοχή σε κάμψη και φορτίο θραύσης",
+    "Thickness ≥ 7,5 mm mínimo 12 N/mm2; Thickness < 7,5 mm mínimo 15 N/mm2": "Πάχος ≥ 7,5 mm ελάχιστο 12 N/mm2· πάχος < 7,5 mm ελάχιστο 15 N/mm2",
+    "Crazing resistance": "Αντοχή στη ρηγμάτωση του υαλώματος",
+    "Household products resistance": "Αντοχή σε χημικά οικιακής χρήσης",
+    "Chemical resistance": "Αντοχή σε χημικά",
+    "Stain resistance": "Αντοχή στους λεκέδες",
+    "Pass": "Επιτυχής",
+    "Matt": "Ματ",
+    "MATT": "Ματ",
+    "EDGE XL": "Τελείωμα XL"
+  },
   "surfaces": [
     {
       "name": "Matt",
@@ -97,18 +110,26 @@
   "roles": {},
   "media": {
     "card": {
-      "file": "TODO",
+      "file": "images/settings/Amb02_TP-UP-MED-LOW-Sky-1.jpg",
       "alt": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Τοίχος μπάνιου σε Twin Peaks Sky: επίπεδα πλακάκια Liso XL οριζόντια πάνω από ζώνες ανάγλυφων πλακιδίων TP Up, TP Med και TP Low σε όρθια τοποθέτηση, πίσω από ελεύθερη μπανιέρα, με δάπεδο Color Drops Off White",
+        "en": "A bathroom wall in Twin Peaks Sky: flat Liso XL tiles laid horizontally above bands of TP Up, TP Med and TP Low relief tiles laid upright, behind a freestanding bath, over a Color Drops Off White floor"
       },
       "caption": "none"
     },
     "hero": {
-      "file": "TODO",
+      "file": "images/settings/Amb01_TP-UP-MED-Cotto-1.jpg",
       "alt": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Τοίχος σαλονιού με ανάγλυφα πλακάκια TP Up και TP Med Cotto σε όρθια τοποθέτηση, πάνω από χτιστό καθιστικό και ζαρντινιέρα με επένδυση από πλακάκια Liso XL Snow, με δάπεδο Suit Grana",
+        "en": "A living-room wall in TP Up and TP Med Cotto relief tiles laid upright, above a built-in seat and planter clad in Liso XL Snow tiles, over a Suit Grana floor"
+      },
+      "caption": "none"
+    },
+    "wide": {
+      "file": "images/page/TWINPEAKS_-scaled.jpg",
+      "alt": {
+        "el": "Πάνελ με πλακάκια Twin Peaks σε διάφορα χρώματα και ανάγλυφα, πάνω σε ξύλινη βάση",
+        "en": "Panels of Twin Peaks tiles in several colours and reliefs, standing on a wooden plinth"
       },
       "caption": "none"
     }
@@ -117,15 +138,15 @@
     {
       "document": "documents/catalogue.pdf",
       "label": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Κατάλογος Twin Peaks",
+        "en": "Twin Peaks catalogue"
       }
     },
     {
       "document": "documents/packing.pdf",
       "label": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Συσκευασία Twin Peaks",
+        "en": "Twin Peaks packing"
       }
     }
   ],
@@ -133,16 +154,16 @@
     "by": "family",
     "types": {
       "TP LOW": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Τρισδιάστατο διακοσμητικό",
+        "en": "3D decor"
       },
       "TP MED": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Τρισδιάστατο διακοσμητικό",
+        "en": "3D decor"
       },
       "TP UP": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Τρισδιάστατο διακοσμητικό",
+        "en": "3D decor"
       }
     },
     "imageMode": "isolated",
@@ -152,7 +173,7 @@
     "imageMode": "isolated",
     "specs": {
       "COLOURS": {
-        "leaveOut": "TODO"
+        "leaveOut": "The card prints «All colours» where a tile's colour stands: the piece is made in the collection's colours, which the record lists (the catalogue prints «All colours» too, PDF page 4)."
       },
       "FINISHES": {
         "key": "surface",
@@ -167,6 +188,20 @@
           "el": "Μέγεθος",
           "en": "Size"
         }
+      }
+    },
+    "items": {
+      "TP EDGE XL": {
+        "alts": {
+          "images/products/EdgeXL.jpg": {
+            "el": "TP EDGE XL: λευκό τελείωμα",
+            "en": "TP EDGE XL: a white edge piece"
+          }
+        },
+        "unknown": [
+          "Its photograph is the card's own, a white piece; its file is named «EdgeXL.jpg», which proves nothing about which colour it shows.",
+          "No thickness is shown for it: the drawing «TP EDGE» (PDF page 21) prints 8 mm (0.31 in) beside its profile."
+        ]
       }
     }
   },
@@ -208,15 +243,61 @@
     "info"
   ],
   "unknown": [
-    "No designer or year is printed.",
+    "No designer is named: the catalogue's last text page prints «Designed by» over the WOW mark (PDF page 22); no year of design is printed (the catalogue is ©2026 WOW Group).",
     "No price, stock or delivery data is shown.",
-    "The page prints no thickness; TODO (the catalogue's reading, phase 2).",
-    "TODO"
+    "The page prints no thickness. The 9, 10 and 13 mm of TP LOW, TP MED and TP UP are this catalogue's (PDF page 21, the technical drawings). Its documents print none for LISO XL: the 8,3 mm of the size row is printed for «Liso XL» in WOW's Stripes catalogue (its drawings page, catalogue page 36), the same article by its codes (Dove 123815, Cotto 123816, Sky 123819, Grey 123820 on both pages) and its packing row; that catalogue is not among this record's sources, and the reading awaits the owner's confirmation.",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes, colours and finishes page (PDF page 4) prints every colour, size and series the cards print, and no other; it prints no finish word (every card prints «MATT»).",
+    "The catalogue's technical table prints no tone-variation row; its sizes page prints «V2» beside the tone-variation icon (PDF page 4), which the record does not show.",
+    "The uses table also marks «Showers & Steam S.», for which the site has no use.",
+    "The photographs print no captions on the page; the card's bathroom is printed in the catalogue (PDF page 7) with the caption «TP Up Sky / TP Med Sky / TP Low Sky / Liso XL Sky / Floor Tiles: Color Drops Off White (Drops collection)», and the hero's room (PDF page 6) with «TP Up Cotto / TP Med Cotto / Liso XL Snow / Floor Tiles: Suit Grana (Tesserae Collection)», which their alt texts follow; the wide photograph (the page's opening photograph) names no colour.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them, and the cards' references (W05, W36, WS3) are printed on no packing sheet: the catalogue prints them as price codes (PDF pages 4 and 20).",
+    "The catalogue's grouting recommendations and RAL references for each colour (PDF page 19) are not shown.",
+    "The «Installation» and «Pieces» ZIP files are not collected."
   ],
   "notes": [
     "Skeleton written by /home/claude/wow-build/tools/skeleton.py (2026-12-06) from collected.json: the slug, options, surfaces, option images (proof: the page's colour filters), the uses (Indoor Wall → wall; Outdoor Wall → wall, outdoor; Indoor Floor → floor; Outdoor Floor → floor, outdoor; Pool → pool; Showers & Steam S. → none, the site has no such use), the decor families and their variants, the pieces' spec labels and leftOut are mechanical; every «TODO» needs a reader.",
     "formatGroups computed from the printed sizes by the site's own group words (messages: «Small sizes and mosaics» for a long side up to 20 cm, «Bricks and strips» for a length at least 2.5 times the width, «Tiles» otherwise, «Large slabs» from 100 cm): ['brick']; confirm in phase 2.",
     "The facts line counts the colours of the plain tiles (or, with none, the single-colour labels); the page's COLOURS line may count decors too (Bejmat: «15 COLOURS», its catalogue «nine shaded colours, six decors»): write what the sources print.",
-    "The head's background photograph (collection.images kind «page», note «the head's background photograph») is the page's opening photograph: the natural hero; the settings gallery (kind «ambient») holds the rest."
-  ]
+    "The head's background photograph (collection.images kind «page», note «the head's background photograph») is the page's opening photograph: the natural hero; the settings gallery (kind «ambient») holds the rest.",
+    "Phase 2 (2026-12-06): sub null: the page and the catalogue name no look in the taxonomy's words (flat and relief tiles «in four different height reliefs»); the owner may choose one.",
+    "Facts: 8 colours, as the page's «8 COLOURS» and the catalogue's sizes page (PDF page 4) print them. No floor use is marked, so no caveat.",
+    "Material key fact: the page's PRODUCT line «WHITE BODY», in the casing of its own filter («White body»), Greek as GLOSSARY.md.",
+    "LISO XL's thickness (8,3 mm) is read on WOW's Stripes catalogue, the same article (progress-b.md, reported): the reading is the record's only value from another collection's document, named in unknown; if it is overturned, the collection cannot be digested until a source of its own prints it.",
+    "Media seen 2026-12-06 in a contact sheet of the 23 settings and the head's two page photographs, then each choice at 900 px: card Amb02_TP-UP-MED-LOW-Sky-1.jpg (bathroom, square, 960 px; the catalogue's PDF page 7, captioned «TP Up Sky ► / TP Med Sky / TP Low Sky / Liso XL Sky / Floor Tiles: Color Drops Off White (Drops collection)»), hero Amb01_TP-UP-MED-Cotto-1.jpg (a living room, square, 960 px: set beside the head; the catalogue's PDF page 6, captioned «◄ TP Up Cotto / TP Med Cotto / Liso XL Snow / Floor Tiles: Suit Grana (Tesserae Collection)»), wide TWINPEAKS_-scaled.jpg (the page's opening photograph, 2560×1440: the band). The other page photograph, 4.jpg (1156×1156), is a still life. No other settings photograph is shown.",
+    "Downloads: the catalogue and the packing sheet, both behind the page's buttons, on request.",
+    "Technical table: one column headed by the catalogue's title, as Bejmat's; «Pass» and the modulus cell take the glossary's Greek; the row «White Body» is left out («-» and no norm).",
+    "Cross-check (per/TWIN-PEAKS/crosscheck.json): 32 of 32 codes' colour, size and series printed together on the catalogue's PDF page 4; no code is printed in the catalogue.",
+    "Option images: each colour's picture is its own LISO XL card photograph (the skeleton's), each looked at in the product contact sheet: every one shows its colour; two of their files are named «121619_…» and «121620_…», where the cards print 131619 and 131620 (a file name, no proof); the TP LOW, TP MED and TP UP rows' photographs show their row's colour.",
+    "Types: TP LOW, TP MED and TP UP «3D decor» (GLOSSARY.md), the catalogue's «height reliefs» (PDF page 16); TP EDGE XL's «EDGE XL» «Τελείωμα XL» and its «MATT» «Ματ» (glossary-b.md, glossary-d.md)."
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λευκή μάζα",
+        "en": "White body"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "WOW, κατάλογος TWIN PEAKS, σελίδα PDF 20 (σελίδα 36 του καταλόγου)",
+      "en": "WOW, catalogue TWIN PEAKS, PDF page 20 (catalogue page 36)"
+    },
+    "columns": [
+      {
+        "heading": "TWIN PEAKS",
+        "value": "value"
+      }
+    ],
+    "leaveOut": [
+      {
+        "label": "White Body",
+        "note": "The row prints «-» and no norm beside the body's icon; the record's material line states the body."
+      }
+    ]
+  }
 }

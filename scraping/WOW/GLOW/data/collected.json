@@ -23,6 +23,16 @@
         "lang": "en",
         "text": "WHITE BODY",
         "sourceUrl": "https://www.wowdesigneu.com/collection/glow/"
+      },
+      {
+        "lang": "en",
+        "text": "Technical features for Dry-Pressed ceramic tiles with water absorption BIII (Eb >10%)",
+        "sourceUrl": "catalogue.pdf#page=11"
+      },
+      {
+        "lang": "en",
+        "text": "* 10 different patterns randomly mixed within the box",
+        "sourceUrl": "catalogue.pdf#page=3"
       }
     ],
     "colours": [
@@ -68,7 +78,7 @@
       {
         "name": null,
         "size": "5,2x16 cm / 2\"x6.3\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surfaces": [
           "Gloss"
@@ -107,7 +117,7 @@
         "family": "Glow Decor",
         "kind": "decor",
         "size": "5,2x16 cm / 2\"x6.3\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "129187",
@@ -128,7 +138,7 @@
         "family": "Glow Decor",
         "kind": "decor",
         "size": "5,2x16 cm / 2\"x6.3\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "129189",
@@ -149,7 +159,7 @@
         "family": "Glow Decor",
         "kind": "decor",
         "size": "5,2x16 cm / 2\"x6.3\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "129188",
@@ -170,7 +180,7 @@
         "family": "Glow Decor",
         "kind": "decor",
         "size": "5,2x16 cm / 2\"x6.3\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "129192",
@@ -187,7 +197,56 @@
         }
       }
     ],
-    "technical": [],
+    "technical": [
+      {
+        "label": "Dimensional Features",
+        "norm": "UNE-EN ISO 10545-2:1998",
+        "value": "52 mm +/- 0,75 mm % x 161 mm +/- 0,5 %",
+        "sourceUrl": "catalogue.pdf#page=11"
+      },
+      {
+        "label": "Water absorption",
+        "norm": "UNE-EN ISO 10545-3:1997",
+        "value": ">10%",
+        "sourceUrl": "catalogue.pdf#page=11"
+      },
+      {
+        "label": "Modulus of rupture and breaking strength",
+        "norm": "UNE-EN ISO 10545-4:2012",
+        "value": "Thickness ≥ 7,5 mm mínimo 12 N/mm2; Thickness < 7,5 mm mínimo 15 N/mm2",
+        "sourceUrl": "catalogue.pdf#page=11"
+      },
+      {
+        "label": "Crazing resistance",
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "value": "Pass",
+        "sourceUrl": "catalogue.pdf#page=11"
+      },
+      {
+        "label": "Household products resistance",
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "value": "GA",
+        "sourceUrl": "catalogue.pdf#page=11"
+      },
+      {
+        "label": "Chemical resistance",
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "value": "GHA",
+        "sourceUrl": "catalogue.pdf#page=11"
+      },
+      {
+        "label": "Stain resistance",
+        "norm": "UNE-EN ISO 10545-14:1998",
+        "value": "5",
+        "sourceUrl": "catalogue.pdf#page=11"
+      },
+      {
+        "label": "White Body",
+        "norm": "",
+        "value": "-",
+        "sourceUrl": "catalogue.pdf#page=11"
+      }
+    ],
     "applications": [
       {
         "text": "Indoor Wall (uses table, White Body)",
@@ -1118,7 +1177,7 @@
       {
         "file": "documents/catalogue.pdf",
         "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/03/GLOW_web-1.pdf",
-        "title": null,
+        "title": "GLOW",
         "kind": "catalogue",
         "pages": 13,
         "textFile": "documents/text/catalogue.txt",
@@ -1578,6 +1637,13 @@
           "printed": "Glow Edge        0,8x16          10        0,240 kg     1,60 m            200             320 m"
         }
       }
+    ],
+    "cites": [
+      "catalogue.pdf#page=1",
+      "catalogue.pdf#page=3",
+      "catalogue.pdf#page=6",
+      "catalogue.pdf#page=8",
+      "catalogue.pdf#page=12"
     ]
   },
   "products": [
@@ -1627,6 +1693,11 @@
     "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",
     "Photographs: the filters' swatches (kind colour), each card's photograph and its carousel (kind product), the settings gallery (kind ambient) and the head's background (kind page), from raw/photos.json with their pixel sizes read from the saved files (sha256 checked).",
     "Documents: the catalogue behind «Catalog» and the packing sheet behind «Packing», each with its address, sha256 and pages (downloads.jsonl); the catalogue's title is read on its rendered cover in phase 2, the packing sheet's is its first printed line. The «Installations» and «Pieces» ZIP files and the video are listed in links and video, not downloaded.",
-    "robots.txt was not saved with this scrape."
+    "robots.txt was not saved with this scrape.",
+    "Phase 2 (2026-12-06), read on the rendered catalogue (pdftoppm, looked at with the Read tool; each PDF page after the cover is a spread of two catalogue pages): the cover's title «GLOW» (PDF page 1) and the packing sheet's «GLOW PACKING»; the thickness, 8,5 mm for the size row and the four Glow Decor rows (all 5,2x16 cm), on PDF page 12 (catalogue page 22, the drawings «Glow» and «Glow Decor», 8,5 mm / 0.33 in), since the technical table's Dimensional Features prints none; the drawing «Glow Edge» prints 8 mm (0.31 in) for the code-less edge, which shows no thickness.",
+    "Technical table, PDF page 11 (catalogue page 20), «GLOW | Technical Features», one row per printed feature: the English label (two printed lines of a label joined by a space), the norm, the specification as printed: «52 mm +/- 0,75 mm % x 161 mm +/- 0,5 %» with its stray «%»; the modulus cell's two lines joined by «; », each as printed with the Spanish «mínimo» and the superscript written inline; the row «White Body» prints «-» and no norm beside the body's icon. The table prints no tone-variation row; the sizes page prints «V2» beside the tone-variation icon (PDF page 3).",
+    "Features: the bold line above the table, «Technical features for Dry-Pressed ceramic tiles with water absorption BIII (Eb >10%)» (PDF page 11), and the note under «GLOW DECOR*» on the sizes page, «* 10 different patterns randomly mixed within the box» (PDF page 3), as printed.",
+    "The catalogue's «Price code - Código de tarifa» table (PDF page 11) prints GLOW W14, GLOW DECOR W18, GLOW EDGE WS3, the references the cards print in brackets after the code; not collected (no price data is shown). Its packing table prints 0,499 m2 a box and 66,367 m2 a pallet for Glow and Glow Decor, where the packing sheet prints 0,502 m2 and 66,766 m2.",
+    "Cites: PDF page 1 (the introduction, the same text as the page's paragraph, which the copy quotes), page 3 (catalogue pages 4-5, sizes, colours and finishes: «GLOW 5,2x16 cm / 2”x6.3”» and «GLOW DECOR* 5,2x16 cm / 2”x6.3”», each in Salt, Taupe, Mint and Caramel; the decor's note; «GLOW EDGE* 0,8 x 16 cm / 0.31” x 6.3”», «* Available in all Glow Colours»), page 6 (the bathroom photograph the record's card shows, captioned «◄ Glow Mint / Glow Decor Mint»), page 8 (the bathroom the hero shows, captioned «Glow Caramel 90% / Glow Decor Caramel 10% / Glow Edge Caramel ► / Floor Tiles: Abbey Stone L Rila») and page 12 (the drawings' thickness)."
   ]
 }

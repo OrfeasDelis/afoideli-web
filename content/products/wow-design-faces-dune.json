@@ -1,0 +1,271 @@
+{
+  "id": "wow-design-faces-dune",
+  "slug": "wow-design-faces-dune",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, FACES, catalogue (PDF)",
+      "file": "scraping/WOW/FACES/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/11/FACES-2026-WEB.pdf",
+      "page": "PDF pages 1, 3, 9, 15, 23, 24",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, FACES PACKING, packing list (PDF)",
+      "file": "scraping/WOW/FACES/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/FACES_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/faces/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "DUNE",
+  "brand": "wow-design",
+  "collection": "wow-design-faces",
+  "category": "tiles",
+  "type": {
+    "el": "Τρισδιάστατο διακοσμητικό",
+    "en": "3D decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "5x40 cm / 2\"x16\"",
+      "thickness": 15,
+      "codes": {
+        "bone-matt": "131483",
+        "tan-matt": "131487",
+        "henna-matt": "131490",
+        "pine-matt": "131486",
+        "steel-blue-matt": "131488",
+        "coal-matt": "131489",
+        "white-gloss": "131798"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "bone-matt",
+      "name": "Bone",
+      "swatch": "/media/wow-design/faces/133420-bars-bone.webp",
+      "status": "documented",
+      "note": {
+        "el": "131483",
+        "en": "131483"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matt"
+      },
+      "image": 0
+    },
+    {
+      "id": "tan-matt",
+      "name": "Tan",
+      "swatch": "/media/wow-design/faces/133423-bars-tan.webp",
+      "status": "documented",
+      "note": {
+        "el": "131487",
+        "en": "131487"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matt"
+      },
+      "image": 1
+    },
+    {
+      "id": "henna-matt",
+      "name": "Henna",
+      "swatch": "/media/wow-design/faces/133424-bars-henna.webp",
+      "status": "documented",
+      "note": {
+        "el": "131490",
+        "en": "131490"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matt"
+      },
+      "image": 2
+    },
+    {
+      "id": "pine-matt",
+      "name": "Pine",
+      "swatch": "/media/wow-design/faces/133425-bars-pine.webp",
+      "status": "documented",
+      "note": {
+        "el": "131486",
+        "en": "131486"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matt"
+      },
+      "image": 3
+    },
+    {
+      "id": "steel-blue-matt",
+      "name": "Steel Blue",
+      "swatch": "/media/wow-design/faces/133426-bars-steel-blue.webp",
+      "status": "documented",
+      "note": {
+        "el": "131488",
+        "en": "131488"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matt"
+      },
+      "image": 4
+    },
+    {
+      "id": "coal-matt",
+      "name": "Coal",
+      "swatch": "/media/wow-design/faces/133427-bars-coal.webp",
+      "status": "documented",
+      "note": {
+        "el": "131489",
+        "en": "131489"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matt"
+      },
+      "image": 5
+    },
+    {
+      "id": "white-gloss",
+      "name": "White",
+      "swatch": "/media/wow-design/faces/133431-bars-white-gloss.webp",
+      "status": "documented",
+      "note": {
+        "el": "131798",
+        "en": "131798"
+      },
+      "group": {
+        "el": "Γυαλιστερό",
+        "en": "Gloss"
+      },
+      "image": 6
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "5x40 cm / 2\"x16\""
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/wow-design/wow-design-faces-dune/131483-dune-bone-57x450.webp",
+      "width": 57,
+      "height": 450,
+      "alt": {
+        "el": "DUNE Bone Matt, τρισδιάστατο διακοσμητικό",
+        "en": "DUNE Bone Matt, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-faces-dune/131487-dune-tan-57x450.webp",
+      "width": 57,
+      "height": 450,
+      "alt": {
+        "el": "DUNE Tan Matt, τρισδιάστατο διακοσμητικό",
+        "en": "DUNE Tan Matt, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-faces-dune/131490-dune-henna-57x450.webp",
+      "width": 57,
+      "height": 450,
+      "alt": {
+        "el": "DUNE Henna Matt, τρισδιάστατο διακοσμητικό",
+        "en": "DUNE Henna Matt, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-faces-dune/131486-dune-pine-57x450.webp",
+      "width": 57,
+      "height": 450,
+      "alt": {
+        "el": "DUNE Pine Matt, τρισδιάστατο διακοσμητικό",
+        "en": "DUNE Pine Matt, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-faces-dune/131488-dune-steel-blue-57x450.webp",
+      "width": 57,
+      "height": 450,
+      "alt": {
+        "el": "DUNE Steel Blue Matt, τρισδιάστατο διακοσμητικό",
+        "en": "DUNE Steel Blue Matt, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-faces-dune/131489-dune-coal-57x450.webp",
+      "width": 57,
+      "height": 450,
+      "alt": {
+        "el": "DUNE Coal Matt, τρισδιάστατο διακοσμητικό",
+        "en": "DUNE Coal Matt, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-faces-dune/131798-dune-white-gloss-57x450.webp",
+      "width": 57,
+      "height": 450,
+      "alt": {
+        "el": "DUNE White Gloss, τρισδιάστατο διακοσμητικό",
+        "en": "DUNE White Gloss, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/wow-design-faces-dune/131483-dune-bone-57x450.webp",
+      "width": 57,
+      "height": 450,
+      "alt": {
+        "el": "DUNE Bone Matt, τρισδιάστατο διακοσμητικό",
+        "en": "DUNE Bone Matt, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "imageMode": "isolated"
+}

@@ -1,0 +1,325 @@
+{
+  "id": "wow-design-3d-bars-3db-diamond",
+  "slug": "wow-design-3d-bars-3db-diamond",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, 3D BARS, catalogue (PDF)",
+      "file": "scraping/WOW/3D-BARS/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2025/01/3DBARS-CAT_low.pdf",
+      "page": "PDF pages 2, 4, 7, 8, 17, 18, 19",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, 3D BARS PACKING, packing list (PDF)",
+      "file": "scraping/WOW/3D-BARS/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/3D_BARS_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/3d-bars/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "3DB Diamond",
+  "brand": "wow-design",
+  "collection": "wow-design-3d-bars",
+  "category": "tiles",
+  "type": {
+    "el": "Τρισδιάστατο διακοσμητικό",
+    "en": "3D decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "12,5x25 / 5”x10”",
+      "thickness": 11,
+      "codes": {
+        "quartz-matt": "135537",
+        "quartz-gloss": "135538",
+        "jade-gloss": "135541",
+        "pearl-gloss": "135544",
+        "topaz-matt": "135545",
+        "saphire-gloss": "135542",
+        "emerald-gloss": "135543",
+        "onix-gloss": "135540",
+        "onix-matt": "135539"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "quartz-matt",
+      "name": "Quartz",
+      "swatch": "/media/wow-design/3d-bars/135537.webp",
+      "status": "documented",
+      "note": {
+        "el": "135537",
+        "en": "135537"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matt"
+      },
+      "image": 0
+    },
+    {
+      "id": "quartz-gloss",
+      "name": "Quartz",
+      "swatch": "/media/wow-design/3d-bars/135537.webp",
+      "status": "documented",
+      "note": {
+        "el": "135538",
+        "en": "135538"
+      },
+      "group": {
+        "el": "Γυαλιστερό",
+        "en": "Gloss"
+      },
+      "image": 1
+    },
+    {
+      "id": "jade-gloss",
+      "name": "Jade",
+      "swatch": "/media/wow-design/3d-bars/135541.webp",
+      "status": "documented",
+      "note": {
+        "el": "135541",
+        "en": "135541"
+      },
+      "group": {
+        "el": "Γυαλιστερό",
+        "en": "Gloss"
+      },
+      "image": 2
+    },
+    {
+      "id": "pearl-gloss",
+      "name": "Pearl",
+      "swatch": "/media/wow-design/3d-bars/135544.webp",
+      "status": "documented",
+      "note": {
+        "el": "135544",
+        "en": "135544"
+      },
+      "group": {
+        "el": "Γυαλιστερό",
+        "en": "Gloss"
+      },
+      "image": 3
+    },
+    {
+      "id": "topaz-matt",
+      "name": "Topaz",
+      "swatch": "/media/wow-design/3d-bars/135545.webp",
+      "status": "documented",
+      "note": {
+        "el": "135545",
+        "en": "135545"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matt"
+      },
+      "image": 4
+    },
+    {
+      "id": "saphire-gloss",
+      "name": "Saphire",
+      "swatch": "/media/wow-design/3d-bars/135542.webp",
+      "status": "documented",
+      "note": {
+        "el": "135542",
+        "en": "135542"
+      },
+      "group": {
+        "el": "Γυαλιστερό",
+        "en": "Gloss"
+      },
+      "image": 5
+    },
+    {
+      "id": "emerald-gloss",
+      "name": "Emerald",
+      "swatch": "/media/wow-design/3d-bars/135543.webp",
+      "status": "documented",
+      "note": {
+        "el": "135543",
+        "en": "135543"
+      },
+      "group": {
+        "el": "Γυαλιστερό",
+        "en": "Gloss"
+      },
+      "image": 6
+    },
+    {
+      "id": "onix-gloss",
+      "name": "Onix",
+      "swatch": "/media/wow-design/3d-bars/135540.webp",
+      "status": "documented",
+      "note": {
+        "el": "135540",
+        "en": "135540"
+      },
+      "group": {
+        "el": "Γυαλιστερό",
+        "en": "Gloss"
+      },
+      "image": 7
+    },
+    {
+      "id": "onix-matt",
+      "name": "Onix",
+      "swatch": "/media/wow-design/3d-bars/135540.webp",
+      "status": "documented",
+      "note": {
+        "el": "135539",
+        "en": "135539"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matt"
+      },
+      "image": 8
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "12,5x25 / 5”x10”"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/wow-design/3d-bars/135537.webp",
+      "width": 903,
+      "height": 446,
+      "alt": {
+        "el": "3DB Diamond Quartz Matt, τρισδιάστατο διακοσμητικό",
+        "en": "3DB Diamond Quartz Matt, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-3d-bars-3db-diamond/135538.webp",
+      "width": 903,
+      "height": 446,
+      "alt": {
+        "el": "3DB Diamond Quartz Gloss, τρισδιάστατο διακοσμητικό",
+        "en": "3DB Diamond Quartz Gloss, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/3d-bars/135541.webp",
+      "width": 903,
+      "height": 446,
+      "alt": {
+        "el": "3DB Diamond Jade Gloss, τρισδιάστατο διακοσμητικό",
+        "en": "3DB Diamond Jade Gloss, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/3d-bars/135544.webp",
+      "width": 903,
+      "height": 446,
+      "alt": {
+        "el": "3DB Diamond Pearl Gloss, τρισδιάστατο διακοσμητικό",
+        "en": "3DB Diamond Pearl Gloss, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/3d-bars/135545.webp",
+      "width": 903,
+      "height": 446,
+      "alt": {
+        "el": "3DB Diamond Topaz Matt, τρισδιάστατο διακοσμητικό",
+        "en": "3DB Diamond Topaz Matt, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/3d-bars/135542.webp",
+      "width": 903,
+      "height": 446,
+      "alt": {
+        "el": "3DB Diamond Saphire Gloss, τρισδιάστατο διακοσμητικό",
+        "en": "3DB Diamond Saphire Gloss, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/3d-bars/135543.webp",
+      "width": 903,
+      "height": 446,
+      "alt": {
+        "el": "3DB Diamond Emerald Gloss, τρισδιάστατο διακοσμητικό",
+        "en": "3DB Diamond Emerald Gloss, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/3d-bars/135540.webp",
+      "width": 903,
+      "height": 446,
+      "alt": {
+        "el": "3DB Diamond Onix Gloss, τρισδιάστατο διακοσμητικό",
+        "en": "3DB Diamond Onix Gloss, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-3d-bars-3db-diamond/135539.webp",
+      "width": 903,
+      "height": 446,
+      "alt": {
+        "el": "3DB Diamond Onix Matt, τρισδιάστατο διακοσμητικό",
+        "en": "3DB Diamond Onix Matt, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/3d-bars/135537.webp",
+      "width": 903,
+      "height": 446,
+      "alt": {
+        "el": "3DB Diamond Quartz Matt, τρισδιάστατο διακοσμητικό",
+        "en": "3DB Diamond Quartz Matt, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "imageMode": "isolated"
+}
