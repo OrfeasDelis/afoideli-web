@@ -33,6 +33,11 @@
         "lang": "en",
         "text": "WHITE BODY",
         "sourceUrl": "https://www.wowdesigneu.com/collection/colour-notes/"
+      },
+      {
+        "lang": "en",
+        "text": "Technical features for Dry-Pressed ceramic tiles with water absorption BIII (Eb >10%)",
+        "sourceUrl": "catalogue.pdf#page=17"
       }
     ],
     "colours": [
@@ -106,7 +111,7 @@
       {
         "name": "CN",
         "size": "4X12,5 cm / 1,6”x5”",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surfaces": [
           "Gloss"
@@ -153,7 +158,7 @@
       {
         "name": "CN Bars",
         "size": "12,5X25 cm / 5”x10”",
-        "thickness": null,
+        "thickness": "10,5 mm",
         "realSize": null,
         "surfaces": [
           "Gloss"
@@ -199,7 +204,62 @@
       }
     ],
     "decors": [],
-    "technical": [],
+    "technical": [
+      {
+        "label": "Dimensional Features",
+        "norm": "UNE-EN ISO 10545-2:2019",
+        "value": "CN; 40 mm +/- 0,75 mm x 124 mm +/- 0,75 mm; CN Bars; 124 mm +/- 0,75 mm x 249 mm +/- 1,25 mm",
+        "sourceUrl": "catalogue.pdf#page=17"
+      },
+      {
+        "label": "Water absorption",
+        "norm": "UNE-EN ISO 10545-3:2018",
+        "value": "Eb>10%",
+        "sourceUrl": "catalogue.pdf#page=17"
+      },
+      {
+        "label": "Modulus of rupture",
+        "norm": "UNE-EN ISO 10545-4:2019",
+        "value": "≥ 12 N/mm²; ≥ 600 N",
+        "sourceUrl": "catalogue.pdf#page=17"
+      },
+      {
+        "label": "Crazing resistance",
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "value": "Pass",
+        "sourceUrl": "catalogue.pdf#page=17"
+      },
+      {
+        "label": "Household products resistance",
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "value": "GA",
+        "sourceUrl": "catalogue.pdf#page=17"
+      },
+      {
+        "label": "Chemical resistance",
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "value": "GHA",
+        "sourceUrl": "catalogue.pdf#page=17"
+      },
+      {
+        "label": "Stain resistance",
+        "norm": "UNE-EN ISO 10545-14:2015",
+        "value": "5",
+        "sourceUrl": "catalogue.pdf#page=17"
+      },
+      {
+        "label": "Tone variation",
+        "norm": "-",
+        "value": "V3",
+        "sourceUrl": "catalogue.pdf#page=17"
+      },
+      {
+        "label": "White body ceramic",
+        "norm": "-",
+        "value": "-",
+        "sourceUrl": "catalogue.pdf#page=17"
+      }
+    ],
     "applications": [
       {
         "text": "Indoor Wall (uses table, White Body)",
@@ -1584,7 +1644,7 @@
       {
         "file": "documents/catalogue.pdf",
         "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/03/COLOUR-NOTES-baja-1.pdf",
-        "title": null,
+        "title": "Colour Notes",
         "kind": "catalogue",
         "pages": 21,
         "textFile": "documents/text/catalogue.txt",
@@ -2270,6 +2330,14 @@
         "carousel": [],
         "packing": null
       }
+    ],
+    "cites": [
+      "catalogue.pdf#page=2",
+      "catalogue.pdf#page=4",
+      "catalogue.pdf#page=14",
+      "catalogue.pdf#page=16",
+      "catalogue.pdf#page=18",
+      "catalogue.pdf#page=19"
     ]
   },
   "products": [
@@ -2329,6 +2397,10 @@
     "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",
     "Photographs: the filters' swatches (kind colour), each card's photograph and its carousel (kind product), the settings gallery (kind ambient) and the head's background (kind page), from raw/photos.json with their pixel sizes read from the saved files (sha256 checked).",
     "Documents: the catalogue behind «Catalog» and the packing sheet behind «Packing», each with its address, sha256 and pages (downloads.jsonl); the catalogue's title is read on its rendered cover in phase 2, the packing sheet's is its first printed line. The «Installations» and «Pieces» ZIP files and the video are listed in links and video, not downloaded.",
-    "robots.txt was not saved with this scrape."
+    "robots.txt was not saved with this scrape.",
+    "Phase 2 (2026-12-06), read on the rendered catalogue (pdftoppm, looked at with the Read tool): the cover's title «Colour Notes» (PDF page 1, in script) and the packing sheet's «COLOUR NOTES PACKING»; the thickness on PDF page 19 (catalogue page 34, the drawings «CN» 8,5 mm / 0.33 in and «CN Bars» 10,5 mm / 0.41 in), since the technical table's Dimensional Features print length and width only; the technical table, PDF page 17 (catalogue page 30), «03. TECHNICAL FEATURES / INFORMACIÓN TÉCNICA», one row per printed feature, the English label, the norm and the specification as printed: the Dimensional Features cell prints four lines, the bold «CN», its size, the bold «CN Bars» and its size, joined by «; »; the two lines of Modulus of rupture joined by «; », the superscript «N/mm²» as printed; the subscript of «Eb» written inline; a norm wrapped over two lines read as one; the row «White body ceramic» prints «-» in both cells beside its icon. The table has no frost or non-slip row.",
+    "The bold line above the table, «Technical features for Dry-Pressed ceramic tiles with water absorption BIII (Eb >10%)» (PDF page 17), is collected among the features, as printed.",
+    "The sizes page (PDF page 4) prints «CN 4x12,5 cm / 1,6”x5”» and «CN BARS 12,5x25 cm / 5”x10”» in Oat, Kiwi, Azur, Agata, Fennel, Indigo, Viola and Rosemist, and «CN ROUNDED EDGE 1,1x25 cm / 0.5”x10”» «Available in all colours.»; beside each heading a «$» mark and «W23», «W32» and «WS3», the references the cards print after their codes. The catalogue's packing table (PDF page 18) prints «CN ROUNDED EDGE 1,1x12,5 cm», and the drawing «CN Rounded Edge» (PDF page 19) 124 mm long, 11 mm and 6,5 mm across, as the card's «1,1x12,5cm / 0.43\"x5\"»; the packing sheet prints no row for it.",
+    "Cites: PDF page 2 (the catalogue's introduction, the page's paragraphs), page 4 (sizes, colours and the rounded edge), page 14 (the café the record's hero shows, captioned «CN Oat 40,35%, Agata 29,62%, Rosemist 14,19% & Indigo 15,84%»), page 16 (the kitchen the record's card shows, captioned «CN Indigo / CN Bars Indigo»), page 18 (the catalogue's packing table, the rounded edge's 1,1x12,5 cm) and page 19 (the drawings' thickness and the rounded edge's length)."
   ]
 }
