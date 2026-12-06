@@ -1,0 +1,183 @@
+{
+  "id": "florim-eccentric-luxe-skirting-board",
+  "slug": "florim-eccentric-luxe-skirting-board",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Eccentric Luxe - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/ECCENTRIC-LUXE/raw/documents/Cat_Eccentric Luxe.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bb8f04df-95d7-4be0-a5c5-ab5c1644f7ed/pdf/Cat_Eccentric%20Luxe.pdf",
+      "page": "PDF pages 9, 27",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, ECCENTRIC LUXE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/ECCENTRIC-LUXE/raw/documents/2405 - ECCENTRIC LUXE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e9a12c15-cb08-4dcd-9950-af5c3d0b7ba9/pdf/2405%20-%20ECCENTRIC%20LUXE%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Eccentric Luxe 9mm, certificate (PDF)",
+      "file": "scraping/FLORIM/ECCENTRIC-LUXE/raw/documents/LEED Eccentric Luxe (9mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/70c3e765-bbba-41c5-9044-a265c58cc72f/pdf/LEED%20Eccentric%20Luxe%20%289mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Eccentric Luxe 6mm, certificate (PDF)",
+      "file": "scraping/FLORIM/ECCENTRIC-LUXE/raw/documents/LEED Eccentric Luxe (6mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2d334b80-9653-4796-bb95-4635d9613d7a/pdf/LEED%20Eccentric%20Luxe%20%286mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/eccentric-luxe",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Every Skirting Board row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Skirting Board",
+  "brand": "florim",
+  "collection": "florim-eccentric-luxe",
+  "category": "tiles",
+  "type": {
+    "el": "Σοβατεπί",
+    "en": "Skirting board"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "4,6x120",
+      "thickness": 9,
+      "codes": {
+        "almond": "779589",
+        "caramel": "779590",
+        "cloudy-white": "779591",
+        "mint": "779592",
+        "sage": "779593",
+        "smoky-black": "779594"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "almond",
+      "name": "Almond",
+      "swatch": "/media/florim/eccentric-luxe/778838.webp",
+      "status": "documented",
+      "note": {
+        "el": "779589",
+        "en": "779589"
+      }
+    },
+    {
+      "id": "caramel",
+      "name": "Caramel",
+      "swatch": "/media/florim/eccentric-luxe/778840-08.webp",
+      "status": "documented",
+      "note": {
+        "el": "779590",
+        "en": "779590"
+      }
+    },
+    {
+      "id": "cloudy-white",
+      "name": "Cloudy White",
+      "swatch": "/media/florim/eccentric-luxe/778831.webp",
+      "status": "documented",
+      "note": {
+        "el": "779591",
+        "en": "779591"
+      }
+    },
+    {
+      "id": "mint",
+      "name": "Mint",
+      "swatch": "/media/florim/eccentric-luxe/778841-07.webp",
+      "status": "documented",
+      "note": {
+        "el": "779592",
+        "en": "779592"
+      }
+    },
+    {
+      "id": "sage",
+      "name": "Sage",
+      "swatch": "/media/florim/eccentric-luxe/778839-03.webp",
+      "status": "documented",
+      "note": {
+        "el": "779593",
+        "en": "779593"
+      }
+    },
+    {
+      "id": "smoky-black",
+      "name": "Smoky Black",
+      "swatch": "/media/florim/eccentric-luxe/778830.webp",
+      "status": "documented",
+      "note": {
+        "el": "779594",
+        "en": "779594"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "4,6x120"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-eccentric-luxe-skirting-board/battiscopa.webp",
+      "width": 399,
+      "height": 272,
+      "alt": {
+        "el": "Skirting Board, σοβατεπί",
+        "en": "Skirting Board, skirting board"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-eccentric-luxe-skirting-board/battiscopa.webp",
+      "width": 399,
+      "height": 272,
+      "alt": {
+        "el": "Skirting Board, σοβατεπί",
+        "en": "Skirting Board, skirting board"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}
