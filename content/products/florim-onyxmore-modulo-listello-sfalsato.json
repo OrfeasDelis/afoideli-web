@@ -1,0 +1,506 @@
+{
+  "id": "florim-onyxmore-modulo-listello-sfalsato",
+  "slug": "florim-onyxmore-modulo-listello-sfalsato",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Onyx&More - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/ONYXMORE/raw/documents/Cat_Onyx&More.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3d7b055c-34c4-4d9b-849f-bb6ce8025c06/pdf/Cat_Onyx%26More.pdf",
+      "page": "PDF pages 7, 24, 43",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, ONYX&MORE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/ONYXMORE/raw/documents/1894 - ONYX&MORE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/500eb2e5-b1f8-4aa9-9b03-6001e54f4815/pdf/1894%20-%20ONYX%26MORE%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2, 3",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Onyx&More Outdoor (20mm), certificate (PDF)",
+      "file": "scraping/FLORIM/ONYXMORE/raw/documents/Onyx & More (20 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b2a06fee-16f6-4bd5-ad27-adbaf253e065/pdf/Onyx%20%26%20More%20%2820%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Onyx&More Magnum (6 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/ONYXMORE/raw/documents/Onyx & More (Magnum).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2232df3a-a640-4fac-b870-0efab883ef84/pdf/Onyx%20%26%20More%20%28Magnum%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Onyx&More, certificate (PDF)",
+      "file": "scraping/FLORIM/ONYXMORE/raw/documents/Onyx & More (9 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4f66d4ef-2afc-4689-8f7d-21de510f3c66/pdf/Onyx%20%26%20More%20%289%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/onyxmore",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Modulo listello sfalsato",
+  "brand": "florim",
+  "collection": "florim-onyxmore",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "30x60",
+      "thickness": 9,
+      "codes": {
+        "golden-blend-glossy": "767771",
+        "golden-blend-satin": "767773",
+        "golden-onyx-glossy": "767671",
+        "golden-onyx-satin": "767675",
+        "golden-porphyry-matte-ptv-r10-ptv": "767679",
+        "silver-blend-glossy": "767673",
+        "silver-blend-satin": "767677",
+        "silver-onyx-glossy": "767672",
+        "silver-onyx-satin": "767676",
+        "silver-porphyry-matte-ptv-r10-ptv": "767680",
+        "white-blend-glossy": "767772",
+        "white-blend-satin": "767774",
+        "white-onyx-glossy": "767670",
+        "white-onyx-satin": "767674",
+        "white-porphyry-matte-ptv-r10-ptv": "767678"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "golden-blend-glossy",
+      "name": "Golden Blend",
+      "swatch": "/media/florim/onyxmore/765921-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "767771",
+        "en": "767771"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 0
+    },
+    {
+      "id": "golden-blend-satin",
+      "name": "Golden Blend",
+      "swatch": "/media/florim/onyxmore/765921-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "767773",
+        "en": "767773"
+      },
+      "group": {
+        "el": "Σατινέ",
+        "en": "Satin"
+      },
+      "image": 1
+    },
+    {
+      "id": "golden-onyx-glossy",
+      "name": "Golden Onyx",
+      "swatch": "/media/florim/onyxmore/765926-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "767671",
+        "en": "767671"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 2
+    },
+    {
+      "id": "golden-onyx-satin",
+      "name": "Golden Onyx",
+      "swatch": "/media/florim/onyxmore/765926-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "767675",
+        "en": "767675"
+      },
+      "group": {
+        "el": "Σατινέ",
+        "en": "Satin"
+      },
+      "image": 3
+    },
+    {
+      "id": "golden-porphyry-matte-ptv-r10-ptv",
+      "name": "Golden Porphyry",
+      "swatch": "/media/florim/onyxmore/765933-06.webp",
+      "status": "documented",
+      "note": {
+        "el": "767679",
+        "en": "767679"
+      },
+      "group": {
+        "el": "Ματ PTV - R10 + PTV",
+        "en": "Matte PTV - R10 + PTV"
+      },
+      "image": 4
+    },
+    {
+      "id": "silver-blend-glossy",
+      "name": "Silver Blend",
+      "swatch": "/media/florim/onyxmore/765923-04.webp",
+      "status": "documented",
+      "note": {
+        "el": "767673",
+        "en": "767673"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 5
+    },
+    {
+      "id": "silver-blend-satin",
+      "name": "Silver Blend",
+      "swatch": "/media/florim/onyxmore/765923-04.webp",
+      "status": "documented",
+      "note": {
+        "el": "767677",
+        "en": "767677"
+      },
+      "group": {
+        "el": "Σατινέ",
+        "en": "Satin"
+      },
+      "image": 6
+    },
+    {
+      "id": "silver-onyx-glossy",
+      "name": "Silver Onyx",
+      "swatch": "/media/florim/onyxmore/765929-05.webp",
+      "status": "documented",
+      "note": {
+        "el": "767672",
+        "en": "767672"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 7
+    },
+    {
+      "id": "silver-onyx-satin",
+      "name": "Silver Onyx",
+      "swatch": "/media/florim/onyxmore/765929-05.webp",
+      "status": "documented",
+      "note": {
+        "el": "767676",
+        "en": "767676"
+      },
+      "group": {
+        "el": "Σατινέ",
+        "en": "Satin"
+      },
+      "image": 8
+    },
+    {
+      "id": "silver-porphyry-matte-ptv-r10-ptv",
+      "name": "Silver Porphyry",
+      "swatch": "/media/florim/onyxmore/765936-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "767680",
+        "en": "767680"
+      },
+      "group": {
+        "el": "Ματ PTV - R10 + PTV",
+        "en": "Matte PTV - R10 + PTV"
+      },
+      "image": 9
+    },
+    {
+      "id": "white-blend-glossy",
+      "name": "White Blend",
+      "swatch": "/media/florim/onyxmore/765915-02.webp",
+      "status": "documented",
+      "note": {
+        "el": "767772",
+        "en": "767772"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 10
+    },
+    {
+      "id": "white-blend-satin",
+      "name": "White Blend",
+      "swatch": "/media/florim/onyxmore/765915-02.webp",
+      "status": "documented",
+      "note": {
+        "el": "767774",
+        "en": "767774"
+      },
+      "group": {
+        "el": "Σατινέ",
+        "en": "Satin"
+      },
+      "image": 11
+    },
+    {
+      "id": "white-onyx-glossy",
+      "name": "White Onyx",
+      "swatch": "/media/florim/onyxmore/765924-03.webp",
+      "status": "documented",
+      "note": {
+        "el": "767670",
+        "en": "767670"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 12
+    },
+    {
+      "id": "white-onyx-satin",
+      "name": "White Onyx",
+      "swatch": "/media/florim/onyxmore/765924-03.webp",
+      "status": "documented",
+      "note": {
+        "el": "767674",
+        "en": "767674"
+      },
+      "group": {
+        "el": "Σατινέ",
+        "en": "Satin"
+      },
+      "image": 13
+    },
+    {
+      "id": "white-porphyry-matte-ptv-r10-ptv",
+      "name": "White Porphyry",
+      "swatch": "/media/florim/onyxmore/765931-06.webp",
+      "status": "documented",
+      "note": {
+        "el": "767678",
+        "en": "767678"
+      },
+      "group": {
+        "el": "Ματ PTV - R10 + PTV",
+        "en": "Matte PTV - R10 + PTV"
+      },
+      "image": 14
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "30x60"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-onyxmore-modulo-listello-sfalsato/767771.webp",
+      "width": 1600,
+      "height": 803,
+      "alt": {
+        "el": "Modulo listello sfalsato Golden Blend Glossy, διακοσμητικό",
+        "en": "Modulo listello sfalsato Golden Blend Glossy, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-onyxmore-modulo-listello-sfalsato/767771.webp",
+      "width": 1600,
+      "height": 803,
+      "alt": {
+        "el": "Modulo listello sfalsato Golden Blend Satin, διακοσμητικό",
+        "en": "Modulo listello sfalsato Golden Blend Satin, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-onyxmore-modulo-listello-sfalsato/767671.webp",
+      "width": 1600,
+      "height": 803,
+      "alt": {
+        "el": "Modulo listello sfalsato Golden Onyx Glossy, διακοσμητικό",
+        "en": "Modulo listello sfalsato Golden Onyx Glossy, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-onyxmore-modulo-listello-sfalsato/767671.webp",
+      "width": 1600,
+      "height": 803,
+      "alt": {
+        "el": "Modulo listello sfalsato Golden Onyx Satin, διακοσμητικό",
+        "en": "Modulo listello sfalsato Golden Onyx Satin, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-onyxmore-modulo-listello-sfalsato/767679.webp",
+      "width": 1600,
+      "height": 803,
+      "alt": {
+        "el": "Modulo listello sfalsato Golden Porphyry Matte PTV - R10 + PTV, διακοσμητικό",
+        "en": "Modulo listello sfalsato Golden Porphyry Matte PTV - R10 + PTV, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-onyxmore-modulo-listello-sfalsato/767673.webp",
+      "width": 1600,
+      "height": 805,
+      "alt": {
+        "el": "Modulo listello sfalsato Silver Blend Glossy, διακοσμητικό",
+        "en": "Modulo listello sfalsato Silver Blend Glossy, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-onyxmore-modulo-listello-sfalsato/767673.webp",
+      "width": 1600,
+      "height": 805,
+      "alt": {
+        "el": "Modulo listello sfalsato Silver Blend Satin, διακοσμητικό",
+        "en": "Modulo listello sfalsato Silver Blend Satin, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-onyxmore-modulo-listello-sfalsato/767672.webp",
+      "width": 1600,
+      "height": 805,
+      "alt": {
+        "el": "Modulo listello sfalsato Silver Onyx Glossy, διακοσμητικό",
+        "en": "Modulo listello sfalsato Silver Onyx Glossy, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-onyxmore-modulo-listello-sfalsato/767672.webp",
+      "width": 1600,
+      "height": 805,
+      "alt": {
+        "el": "Modulo listello sfalsato Silver Onyx Satin, διακοσμητικό",
+        "en": "Modulo listello sfalsato Silver Onyx Satin, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-onyxmore-modulo-listello-sfalsato/767680.webp",
+      "width": 1600,
+      "height": 803,
+      "alt": {
+        "el": "Modulo listello sfalsato Silver Porphyry Matte PTV - R10 + PTV, διακοσμητικό",
+        "en": "Modulo listello sfalsato Silver Porphyry Matte PTV - R10 + PTV, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-onyxmore-modulo-listello-sfalsato/767772.webp",
+      "width": 1600,
+      "height": 805,
+      "alt": {
+        "el": "Modulo listello sfalsato White Blend Glossy, διακοσμητικό",
+        "en": "Modulo listello sfalsato White Blend Glossy, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-onyxmore-modulo-listello-sfalsato/767772.webp",
+      "width": 1600,
+      "height": 805,
+      "alt": {
+        "el": "Modulo listello sfalsato White Blend Satin, διακοσμητικό",
+        "en": "Modulo listello sfalsato White Blend Satin, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-onyxmore-modulo-listello-sfalsato/767670.webp",
+      "width": 1600,
+      "height": 805,
+      "alt": {
+        "el": "Modulo listello sfalsato White Onyx Glossy, διακοσμητικό",
+        "en": "Modulo listello sfalsato White Onyx Glossy, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-onyxmore-modulo-listello-sfalsato/767670.webp",
+      "width": 1600,
+      "height": 805,
+      "alt": {
+        "el": "Modulo listello sfalsato White Onyx Satin, διακοσμητικό",
+        "en": "Modulo listello sfalsato White Onyx Satin, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-onyxmore-modulo-listello-sfalsato/767678.webp",
+      "width": 1600,
+      "height": 805,
+      "alt": {
+        "el": "Modulo listello sfalsato White Porphyry Matte PTV - R10 + PTV, διακοσμητικό",
+        "en": "Modulo listello sfalsato White Porphyry Matte PTV - R10 + PTV, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-onyxmore-modulo-listello-sfalsato/767771.webp",
+      "width": 1600,
+      "height": 803,
+      "alt": {
+        "el": "Modulo listello sfalsato Golden Blend Glossy, διακοσμητικό",
+        "en": "Modulo listello sfalsato Golden Blend Glossy, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}
