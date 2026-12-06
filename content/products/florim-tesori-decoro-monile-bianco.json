@@ -1,0 +1,204 @@
+{
+  "id": "florim-tesori-decoro-monile-bianco",
+  "slug": "florim-tesori-decoro-monile-bianco",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Florim, Tesori - Author's Book, catalogue (PDF)",
+      "file": "scraping/FLORIM/TESORI/raw/documents/CEDIT_libro-autore-TESORI_2021.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e4dbc797-218a-4fde-9226-0e48180948e6/pdf/CEDIT_libro-autore-TESORI_2021.pdf",
+      "page": "PDF page 59",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, Tesori - Examples of composition layouts, document (PDF)",
+      "file": "scraping/FLORIM/TESORI/raw/documents/tesori-composizioni.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f0f7ea85-bbf7-4553-b7e1-e86b1d863f90/pdf/tesori-composizioni.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, TESORI - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/TESORI/raw/documents/2087 - TESORI - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9b7440ad-163a-4a9b-bf83-5581ed445c83/pdf/2087%20-%20TESORI%20-%20Technical%20Features.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, Tesori - Warnings - decors, document (PDF)",
+      "file": "scraping/FLORIM/TESORI/raw/documents/avvertenze-decori_tesori.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ba4679f5-e425-4c2a-881c-b9a16fdd8ef1/pdf/avvertenze-decori_tesori.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, LEED Tesori, certificate (PDF)",
+      "file": "scraping/FLORIM/TESORI/raw/documents/leed_tesori.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/24fe20d7-f405-4415-a633-8add28ebd0d0/pdf/leed_tesori.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/tesori",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Its rows name no colour of the collection: each finish is named by the variant its row prints («Argento», «Bronzo», «Oro», «Semplice»). The rows of «Decoro monile bianco» print no colour of the collection as the colour list writes it: each title names its row by «Argento», «Bronzo», «Oro», «Semplice» (collection page data, e.g. «Decor Monile bianco Argento - Matte», code 752610).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Decoro monile bianco",
+  "brand": "florim",
+  "collection": "florim-tesori",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "120x240",
+      "thickness": 6,
+      "codes": {
+        "argento": "752610",
+        "bronzo": "752611",
+        "oro": "752609",
+        "semplice": "752608"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "argento",
+      "name": "Argento",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "752610",
+        "en": "752610"
+      },
+      "image": 0
+    },
+    {
+      "id": "bronzo",
+      "name": "Bronzo",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "752611",
+        "en": "752611"
+      },
+      "image": 1
+    },
+    {
+      "id": "oro",
+      "name": "Oro",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "752609",
+        "en": "752609"
+      },
+      "image": 2
+    },
+    {
+      "id": "semplice",
+      "name": "Semplice",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "752608",
+        "en": "752608"
+      },
+      "image": 3
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "120x240"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ",
+        "en": "Matte"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-tesori-decoro-monile-bianco/752610.webp",
+      "width": 800,
+      "height": 1600,
+      "alt": {
+        "el": "Decoro monile bianco Argento, διακοσμητικό",
+        "en": "Decoro monile bianco Argento, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-tesori-decoro-monile-bianco/752611.webp",
+      "width": 800,
+      "height": 1600,
+      "alt": {
+        "el": "Decoro monile bianco Bronzo, διακοσμητικό",
+        "en": "Decoro monile bianco Bronzo, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-tesori-decoro-monile-bianco/752609.webp",
+      "width": 800,
+      "height": 1600,
+      "alt": {
+        "el": "Decoro monile bianco Oro, διακοσμητικό",
+        "en": "Decoro monile bianco Oro, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-tesori-decoro-monile-bianco/752608.webp",
+      "width": 800,
+      "height": 1600,
+      "alt": {
+        "el": "Decoro monile bianco Semplice, διακοσμητικό",
+        "en": "Decoro monile bianco Semplice, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-tesori-decoro-monile-bianco/752610.webp",
+      "width": 800,
+      "height": 1600,
+      "alt": {
+        "el": "Decoro monile bianco Argento, διακοσμητικό",
+        "en": "Decoro monile bianco Argento, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

@@ -1,0 +1,204 @@
+{
+  "id": "florim-tesori-decoro-anelli-grigio",
+  "slug": "florim-tesori-decoro-anelli-grigio",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Florim, Tesori - Author's Book, catalogue (PDF)",
+      "file": "scraping/FLORIM/TESORI/raw/documents/CEDIT_libro-autore-TESORI_2021.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e4dbc797-218a-4fde-9226-0e48180948e6/pdf/CEDIT_libro-autore-TESORI_2021.pdf",
+      "page": "PDF page 59",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, Tesori - Examples of composition layouts, document (PDF)",
+      "file": "scraping/FLORIM/TESORI/raw/documents/tesori-composizioni.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f0f7ea85-bbf7-4553-b7e1-e86b1d863f90/pdf/tesori-composizioni.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, TESORI - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/TESORI/raw/documents/2087 - TESORI - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9b7440ad-163a-4a9b-bf83-5581ed445c83/pdf/2087%20-%20TESORI%20-%20Technical%20Features.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, Tesori - Warnings - decors, document (PDF)",
+      "file": "scraping/FLORIM/TESORI/raw/documents/avvertenze-decori_tesori.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ba4679f5-e425-4c2a-881c-b9a16fdd8ef1/pdf/avvertenze-decori_tesori.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, LEED Tesori, certificate (PDF)",
+      "file": "scraping/FLORIM/TESORI/raw/documents/leed_tesori.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/24fe20d7-f405-4415-a633-8add28ebd0d0/pdf/leed_tesori.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/tesori",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Its rows name no colour of the collection: each finish is named by the variant its row prints («Argento», «Bronzo», «Oro», «Semplice»). The rows of «Decoro anelli grigio» print no colour of the collection as the colour list writes it: each title names its row by «Argento», «Bronzo», «Oro», «Semplice» (collection page data, e.g. «Decor Anelli grigio Argento - Matte», code 752606).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Decoro anelli grigio",
+  "brand": "florim",
+  "collection": "florim-tesori",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "120x240",
+      "thickness": 6,
+      "codes": {
+        "argento": "752606",
+        "bronzo": "752607",
+        "oro": "752605",
+        "semplice": "752604"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "argento",
+      "name": "Argento",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "752606",
+        "en": "752606"
+      },
+      "image": 0
+    },
+    {
+      "id": "bronzo",
+      "name": "Bronzo",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "752607",
+        "en": "752607"
+      },
+      "image": 1
+    },
+    {
+      "id": "oro",
+      "name": "Oro",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "752605",
+        "en": "752605"
+      },
+      "image": 2
+    },
+    {
+      "id": "semplice",
+      "name": "Semplice",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "752604",
+        "en": "752604"
+      },
+      "image": 3
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "120x240"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ",
+        "en": "Matte"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-tesori-decoro-anelli-grigio/752606.webp",
+      "width": 800,
+      "height": 1600,
+      "alt": {
+        "el": "Decoro anelli grigio Argento, διακοσμητικό",
+        "en": "Decoro anelli grigio Argento, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-tesori-decoro-anelli-grigio/752607.webp",
+      "width": 800,
+      "height": 1600,
+      "alt": {
+        "el": "Decoro anelli grigio Bronzo, διακοσμητικό",
+        "en": "Decoro anelli grigio Bronzo, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-tesori-decoro-anelli-grigio/752605.webp",
+      "width": 800,
+      "height": 1600,
+      "alt": {
+        "el": "Decoro anelli grigio Oro, διακοσμητικό",
+        "en": "Decoro anelli grigio Oro, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-tesori-decoro-anelli-grigio/752604.webp",
+      "width": 800,
+      "height": 1600,
+      "alt": {
+        "el": "Decoro anelli grigio Semplice, διακοσμητικό",
+        "en": "Decoro anelli grigio Semplice, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-tesori-decoro-anelli-grigio/752606.webp",
+      "width": 800,
+      "height": 1600,
+      "alt": {
+        "el": "Decoro anelli grigio Argento, διακοσμητικό",
+        "en": "Decoro anelli grigio Argento, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}
