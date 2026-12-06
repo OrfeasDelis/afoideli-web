@@ -1,0 +1,258 @@
+{
+  "id": "florim-atmospheres-step",
+  "slug": "florim-atmospheres-step",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Atmosphères - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/ATMOSPHERES/raw/documents/Cat_Atmosphères.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/20687f80-48d5-401a-bf84-f079ac85ce48/pdf/Cat_Atmosph%C3%A8res.pdf",
+      "page": "PDF pages 7, 11, 17, 21, 87",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, ATMOSPHÈRES - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/ATMOSPHERES/raw/documents/2323 - ATMOSPHÈRES - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/dd626789-df45-4f51-945a-fbaae98a7dbb/pdf/2323%20-%20ATMOSPH%C3%88RES%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2, 3",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Atmosphères Magnum (6 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/ATMOSPHERES/raw/documents/Atmospheres (Magnum).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3c198580-ee61-4b10-95ca-60db01170e7f/pdf/Atmospheres%20%28Magnum%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Atmosphères, certificate (PDF)",
+      "file": "scraping/FLORIM/ATMOSPHERES/raw/documents/Atmospheres.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/af477c31-bab7-4c19-a0b2-bdc3cd77638d/pdf/Atmospheres.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/atmospheres",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Every Step row prints the same drawing (gradino.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+    "Its rows name no colour of the collection: each finish is named by the variant its row prints («Desir», «Mystere»). The rows of «Step» print no colour of the collection as the colour list writes it: each title names its row by «Desir», «Mystere» (collection page data, e.g. «Step Desir - Matte Naturale», code 773922).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Step",
+  "brand": "florim",
+  "collection": "florim-atmospheres",
+  "category": "tiles",
+  "type": {
+    "el": "Σκαλοπάτι",
+    "en": "Step"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "33x120x3",
+      "thickness": 9,
+      "codes": {
+        "aurore-matte-naturale": "773920",
+        "aurore-matte-soft": "773904",
+        "charme-matte-naturale": "773921",
+        "charme-matte-soft": "773905",
+        "desir-matte-naturale": "773922",
+        "desir-matte-soft": "773906",
+        "harmonie-matte-naturale": "773919",
+        "harmonie-matte-soft": "773903",
+        "mystere-matte-naturale": "773923",
+        "mystere-matte-soft": "773907"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "aurore-matte-naturale",
+      "name": "Aurore",
+      "swatch": "/media/florim/atmospheres/773378-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "773920",
+        "en": "773920"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "aurore-matte-soft",
+      "name": "Aurore",
+      "swatch": "/media/florim/atmospheres/773378-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "773904",
+        "en": "773904"
+      },
+      "group": {
+        "el": "Matte Soft",
+        "en": "Matte Soft"
+      }
+    },
+    {
+      "id": "charme-matte-naturale",
+      "name": "Charme",
+      "swatch": "/media/florim/atmospheres/773379-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "773921",
+        "en": "773921"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "charme-matte-soft",
+      "name": "Charme",
+      "swatch": "/media/florim/atmospheres/773379-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "773905",
+        "en": "773905"
+      },
+      "group": {
+        "el": "Matte Soft",
+        "en": "Matte Soft"
+      }
+    },
+    {
+      "id": "desir-matte-naturale",
+      "name": "Desir",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "773922",
+        "en": "773922"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "desir-matte-soft",
+      "name": "Desir",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "773906",
+        "en": "773906"
+      },
+      "group": {
+        "el": "Matte Soft",
+        "en": "Matte Soft"
+      }
+    },
+    {
+      "id": "harmonie-matte-naturale",
+      "name": "Harmonie",
+      "swatch": "/media/florim/atmospheres/773377-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "773919",
+        "en": "773919"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "harmonie-matte-soft",
+      "name": "Harmonie",
+      "swatch": "/media/florim/atmospheres/773377-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "773903",
+        "en": "773903"
+      },
+      "group": {
+        "el": "Matte Soft",
+        "en": "Matte Soft"
+      }
+    },
+    {
+      "id": "mystere-matte-naturale",
+      "name": "Mystere",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "773923",
+        "en": "773923"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "mystere-matte-soft",
+      "name": "Mystere",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "773907",
+        "en": "773907"
+      },
+      "group": {
+        "el": "Matte Soft",
+        "en": "Matte Soft"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "33x120x3"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-atmospheres-step/gradino.webp",
+      "width": 570,
+      "height": 148,
+      "alt": {
+        "el": "Step, σκαλοπάτι",
+        "en": "Step, step"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-atmospheres-step/gradino.webp",
+      "width": 570,
+      "height": 148,
+      "alt": {
+        "el": "Step, σκαλοπάτι",
+        "en": "Step, step"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

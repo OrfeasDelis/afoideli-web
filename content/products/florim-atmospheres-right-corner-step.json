@@ -1,0 +1,258 @@
+{
+  "id": "florim-atmospheres-right-corner-step",
+  "slug": "florim-atmospheres-right-corner-step",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Atmosphères - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/ATMOSPHERES/raw/documents/Cat_Atmosphères.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/20687f80-48d5-401a-bf84-f079ac85ce48/pdf/Cat_Atmosph%C3%A8res.pdf",
+      "page": "PDF pages 7, 11, 17, 21, 87",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, ATMOSPHÈRES - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/ATMOSPHERES/raw/documents/2323 - ATMOSPHÈRES - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/dd626789-df45-4f51-945a-fbaae98a7dbb/pdf/2323%20-%20ATMOSPH%C3%88RES%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2, 3",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Atmosphères Magnum (6 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/ATMOSPHERES/raw/documents/Atmospheres (Magnum).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3c198580-ee61-4b10-95ca-60db01170e7f/pdf/Atmospheres%20%28Magnum%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Atmosphères, certificate (PDF)",
+      "file": "scraping/FLORIM/ATMOSPHERES/raw/documents/Atmospheres.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/af477c31-bab7-4c19-a0b2-bdc3cd77638d/pdf/Atmospheres.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/atmospheres",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Every Right Corner Step row prints the same drawing (gradino angolo destra.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+    "Its rows name no colour of the collection: each finish is named by the variant its row prints («Desir», «Mystere»). The rows of «Right Corner Step» print no colour of the collection as the colour list writes it: each title names its row by «Desir», «Mystere» (collection page data, e.g. «Right Corner Step Desir - Matte Naturale», code 773927).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Right Corner Step",
+  "brand": "florim",
+  "collection": "florim-atmospheres",
+  "category": "tiles",
+  "type": {
+    "el": "Δεξί γωνιακό σκαλοπάτι",
+    "en": "Right corner step"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "33x120x3",
+      "thickness": 9,
+      "codes": {
+        "aurore-matte-naturale": "773925",
+        "aurore-matte-soft": "773909",
+        "charme-matte-naturale": "773926",
+        "charme-matte-soft": "773910",
+        "desir-matte-naturale": "773927",
+        "desir-matte-soft": "773911",
+        "harmonie-matte-naturale": "773924",
+        "harmonie-matte-soft": "773908",
+        "mystere-matte-naturale": "773928",
+        "mystere-matte-soft": "773912"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "aurore-matte-naturale",
+      "name": "Aurore",
+      "swatch": "/media/florim/atmospheres/773378-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "773925",
+        "en": "773925"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "aurore-matte-soft",
+      "name": "Aurore",
+      "swatch": "/media/florim/atmospheres/773378-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "773909",
+        "en": "773909"
+      },
+      "group": {
+        "el": "Matte Soft",
+        "en": "Matte Soft"
+      }
+    },
+    {
+      "id": "charme-matte-naturale",
+      "name": "Charme",
+      "swatch": "/media/florim/atmospheres/773379-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "773926",
+        "en": "773926"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "charme-matte-soft",
+      "name": "Charme",
+      "swatch": "/media/florim/atmospheres/773379-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "773910",
+        "en": "773910"
+      },
+      "group": {
+        "el": "Matte Soft",
+        "en": "Matte Soft"
+      }
+    },
+    {
+      "id": "desir-matte-naturale",
+      "name": "Desir",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "773927",
+        "en": "773927"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "desir-matte-soft",
+      "name": "Desir",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "773911",
+        "en": "773911"
+      },
+      "group": {
+        "el": "Matte Soft",
+        "en": "Matte Soft"
+      }
+    },
+    {
+      "id": "harmonie-matte-naturale",
+      "name": "Harmonie",
+      "swatch": "/media/florim/atmospheres/773377-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "773924",
+        "en": "773924"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "harmonie-matte-soft",
+      "name": "Harmonie",
+      "swatch": "/media/florim/atmospheres/773377-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "773908",
+        "en": "773908"
+      },
+      "group": {
+        "el": "Matte Soft",
+        "en": "Matte Soft"
+      }
+    },
+    {
+      "id": "mystere-matte-naturale",
+      "name": "Mystere",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "773928",
+        "en": "773928"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "mystere-matte-soft",
+      "name": "Mystere",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "773912",
+        "en": "773912"
+      },
+      "group": {
+        "el": "Matte Soft",
+        "en": "Matte Soft"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "33x120x3"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-atmospheres-right-corner-step/gradino-angolo-destra.webp",
+      "width": 1134,
+      "height": 284,
+      "alt": {
+        "el": "Right Corner Step, δεξί γωνιακό σκαλοπάτι",
+        "en": "Right Corner Step, right corner step"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-atmospheres-right-corner-step/gradino-angolo-destra.webp",
+      "width": 1134,
+      "height": 284,
+      "alt": {
+        "el": "Right Corner Step, δεξί γωνιακό σκαλοπάτι",
+        "en": "Right Corner Step, right corner step"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

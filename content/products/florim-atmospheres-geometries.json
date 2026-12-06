@@ -1,0 +1,148 @@
+{
+  "id": "florim-atmospheres-geometries",
+  "slug": "florim-atmospheres-geometries",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Atmosphères - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/ATMOSPHERES/raw/documents/Cat_Atmosphères.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/20687f80-48d5-401a-bf84-f079ac85ce48/pdf/Cat_Atmosph%C3%A8res.pdf",
+      "page": "PDF pages 7, 11, 17, 21, 87",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, ATMOSPHÈRES - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/ATMOSPHERES/raw/documents/2323 - ATMOSPHÈRES - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/dd626789-df45-4f51-945a-fbaae98a7dbb/pdf/2323%20-%20ATMOSPH%C3%88RES%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2, 3",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Atmosphères Magnum (6 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/ATMOSPHERES/raw/documents/Atmospheres (Magnum).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3c198580-ee61-4b10-95ca-60db01170e7f/pdf/Atmospheres%20%28Magnum%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Atmosphères, certificate (PDF)",
+      "file": "scraping/FLORIM/ATMOSPHERES/raw/documents/Atmospheres.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/af477c31-bab7-4c19-a0b2-bdc3cd77638d/pdf/Atmospheres.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/atmospheres",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Geometries",
+  "brand": "florim",
+  "collection": "florim-atmospheres",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "30x30",
+      "thickness": 9,
+      "codes": {
+        "charme": "773947",
+        "harmonie": "773946"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "charme",
+      "name": "Charme",
+      "swatch": "/media/florim/atmospheres/773379-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "773947",
+        "en": "773947"
+      },
+      "image": 0
+    },
+    {
+      "id": "harmonie",
+      "name": "Harmonie",
+      "swatch": "/media/florim/atmospheres/773377-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "773946",
+        "en": "773946"
+      },
+      "image": 1
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "30x30"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": "Mix"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-atmospheres-geometries/773947.webp",
+      "width": 1596,
+      "height": 1600,
+      "alt": {
+        "el": "Geometries Charme, διακοσμητικό",
+        "en": "Geometries Charme, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-atmospheres-geometries/773946.webp",
+      "width": 1596,
+      "height": 1600,
+      "alt": {
+        "el": "Geometries Harmonie, διακοσμητικό",
+        "en": "Geometries Harmonie, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-atmospheres-geometries/773947.webp",
+      "width": 1596,
+      "height": 1600,
+      "alt": {
+        "el": "Geometries Charme, διακοσμητικό",
+        "en": "Geometries Charme, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}
