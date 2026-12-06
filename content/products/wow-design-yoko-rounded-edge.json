@@ -1,0 +1,83 @@
+{
+  "id": "wow-design-yoko-rounded-edge",
+  "slug": "wow-design-yoko-rounded-edge",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/yoko/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Its card prints the series «Yōko» under the group heading «Rounded Edge»; the catalogue names it «YOKO ROUNDED EDGE» (PDF page 4). The packing sheet prints no row for it; the catalogue's packing table prints «ROUNDED EDGE 1,1x12,5 cm» (PDF page 14).",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "Rounded Edge",
+  "brand": "wow-design",
+  "collection": "wow-design-yoko",
+  "category": "tiles",
+  "type": {
+    "el": "Στρογγυλεμένο τελείωμα",
+    "en": "Rounded Edge"
+  },
+  "summary": null,
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Φινίρισμα",
+        "en": "Finish"
+      },
+      "value": {
+        "el": "Γυαλιστερό",
+        "en": "GLOSS"
+      }
+    },
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "1,1x12,5 cm / / 0.43”x5”"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/wow-design/wow-design-yoko-rounded-edge/roundededge-15.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Στρογγυλεμένο τελείωμα Yōko: μια λεπτή στρογγυλεμένη λωρίδα με γυαλιστερό σμάλτο, σε λευκό φόντο",
+        "en": "A Yōko Rounded Edge trim: a slim rounded strip with a gloss glaze, on a white ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/wow-design-yoko-rounded-edge/roundededge-15.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Στρογγυλεμένο τελείωμα Yōko: μια λεπτή στρογγυλεμένη λωρίδα με γυαλιστερό σμάλτο, σε λευκό φόντο",
+        "en": "A Yōko Rounded Edge trim: a slim rounded strip with a gloss glaze, on a white ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "imageMode": "isolated"
+}

@@ -1,0 +1,313 @@
+{
+  "id": "wow-design-yoko",
+  "slug": "wow-design-yoko",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, YŌKO, catalogue (PDF)",
+      "file": "scraping/WOW/YOKO/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/09/yoko_web_baja.pdf",
+      "page": "PDF pages 2, 4, 7, 13, 14, 15",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, YŌKO PACKING, packing list (PDF)",
+      "file": "scraping/WOW/YOKO/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/YOKO_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/yoko/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No designer is named: the catalogue's back cover prints «Designed by» over the WOW mark (PDF page 16); no year of design is printed (the catalogue is ©2024 Tendencias Cerámicas).",
+    "No price, stock or delivery data is shown.",
+    "The page prints no thickness: the 8,5 mm of Yōko and the 9,5 mm of Origami (its body 8,5 mm, its raised fold 9,5 mm) are the catalogue's (PDF page 15, the technical drawings «Yōko» and «Origami»).",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes and colours page (PDF page 4) prints every series and colour the cards print, and no finish word (the finish «GLOSS» is the cards'); it prints the size «6,25x12,5 cm» where the cards and the packing sheet print «6,2x12,5 cm», and its dimensional features measure 62,0 mm by 125,0 mm (PDF page 14). The cards print «6,2x12,5 cm / / 2.5”x5”», with a doubled slash, shown as printed.",
+    "The uses table also marks «Showers & Steam S.», for which the site has no use.",
+    "The photographs print no captions on the page; the card's bathroom is printed in the catalogue (PDF page 7) captioned «Yōko Daisy / Wall: Origami Pewter», and the hero's café (PDF page 13) beside a close view of its bench captioned «Yōko Bordo 60% / Origami Bordo 40% / Floor: Abbey Stone XXL Rila (Abbey Stone Collection)», which their alt texts follow; the wide photograph (the page's opening photograph) names no colour.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them, and the sheet prints no row for the rounded edge. The cards' references (W18, W21, WS3) are printed on no packing sheet: the catalogue prints them as the price codes of YŌKO, ORIGAMI and the rounded edge (PDF page 14, «06. PRICE CODE»), and the record shows no price data.",
+    "The «Installation» and «Pieces» ZIP files are not collected.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (WOW, Yōko collection page (en) and catalogue YŌKO: the summary from the page's PRODUCT line («WHITE BODY»), the uses table's wall uses and the second paragraph («The decorations in this series, inspired by paper folds, combined with crystalline glazes»); the intro is the page's two paragraphs, printed also in the catalogue's introduction (PDF page 2): the first's first sentence, «new» trimmed, and the second whole) and awaits the owner's review."
+  ],
+  "name": "Yōko",
+  "brand": "wow-design",
+  "category": "tiles",
+  "sub": null,
+  "summary": {
+    "el": "Κεραμικά πλακάκια τοίχου από λευκή μάζα, με κρυσταλλικά σμάλτα και διακοσμητικά εμπνευσμένα από τις πτυχώσεις του χαρτιού.",
+    "en": "White body ceramic wall tiles with crystalline glazes and decorations inspired by paper folds."
+  },
+  "intro": {
+    "el": "Το Yoko, ένα συνηθισμένο ιαπωνικό όνομα με ποιητική σημασία που σχετίζεται με τη φύση και τη θάλασσα, εμπνέει τη συλλογή, που τιμά τη λεπτότητα και την ευθραυστότητα της τέχνης του origami. Τα διακοσμητικά της σειράς, εμπνευσμένα από τις πτυχώσεις του χαρτιού και συνδυασμένα με κρυσταλλικά σμάλτα, αποκτούν ανοιχτότερες αποχρώσεις στις άκρες κάθε κομματιού.",
+    "en": "Yoko, a common Japanese name with a poetic meaning related to nature and the sea, inspires the collection that celebrates the delicacy and fragility of the art of origami. The decorations in this series, inspired by paper folds, combined with crystalline glazes, achieve lighter shades on the edges of each piece."
+  },
+  "facts": [
+    {
+      "el": "6 χρώματα",
+      "en": "6 colours"
+    },
+    {
+      "el": "Origami: 8 διαφορετικά σχέδια, ανακατεμένα τυχαία μέσα στο κουτί.",
+      "en": "Origami: 8 different patterns randomly mixed within the box."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "6,2x12,5 cm / / 2.5”x5”"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λευκή μάζα",
+        "en": "White body"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "daisy",
+      "name": "Daisy",
+      "swatch": "/media/wow-design/yoko/134627-yoko-daisy.webp",
+      "status": "documented"
+    },
+    {
+      "id": "pewter",
+      "name": "Pewter",
+      "swatch": "/media/wow-design/yoko/134626-yoko-pewter.webp",
+      "status": "documented"
+    },
+    {
+      "id": "moss",
+      "name": "Moss",
+      "swatch": "/media/wow-design/yoko/134624-yoko-moss.webp",
+      "status": "documented"
+    },
+    {
+      "id": "bordo",
+      "name": "Bordo",
+      "swatch": "/media/wow-design/yoko/134623-yoko-bordo.webp",
+      "status": "documented"
+    },
+    {
+      "id": "marine",
+      "name": "Marine",
+      "swatch": "/media/wow-design/yoko/134625-yoko-marine.webp",
+      "status": "documented"
+    },
+    {
+      "id": "onix",
+      "name": "Onix",
+      "swatch": "/media/wow-design/yoko/134628-yoko-onyx.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "gloss",
+      "name": "Gloss",
+      "thickness": [
+        8.5
+      ]
+    }
+  ],
+  "formats": {
+    "gloss": [
+      {
+        "format": "6,2x12,5 cm / / 2.5”x5”",
+        "thickness": 8.5,
+        "codes": {
+          "daisy": "134627",
+          "pewter": "134626",
+          "moss": "134624",
+          "bordo": "134623",
+          "marine": "134625",
+          "onix": "134628"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {},
+  "applications": [
+    "wall"
+  ],
+  "thickness": [
+    8.5
+  ],
+  "formatGroups": [
+    "small"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/yoko/0017-amb09-yoko-daisy-origami-pewter.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Μπάνιο με εντοιχισμένη μπανιέρα και μπαμπού, με πλακάκια Yōko Daisy στο περίβλημα της μπανιέρας και Origami Pewter στον τοίχο πίσω της",
+        "en": "A bathroom with a built-in bath and bamboo, with Yōko Daisy tiles on the bath surround and Origami Pewter tiles on the wall behind it"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "hero": {
+      "src": "/media/wow-design/yoko/0002-amb05-yoko-origami-bordo.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": {
+        "el": "Καφέ με καμπύλο ξύλινο πάγκο και καναπέ σε εσοχή, με πλακάκια Yōko Bordo και Origami Bordo στην πρόσοψη του πάγκου και στους τοίχους της εσοχής",
+        "en": "A café with a curved wooden counter and a sofa in an alcove, with Yōko Bordo and Origami Bordo tiles on the counter's front and the alcove's walls"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "wide": {
+      "src": "/media/wow-design/yoko/yoko-paneles-web-scaled.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "Πάνελ με πλακάκια Yōko και Origami σε έξι χρώματα, πάνω σε ξύλινη βάση",
+        "en": "Panels of Yōko and Origami tiles in six colours, standing on a wooden plinth"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "technical": {
+    "columns": [
+      "YŌKO"
+    ],
+    "source": {
+      "el": "WOW, κατάλογος YŌKO, σελίδα PDF 14 (σελίδα 24 του καταλόγου)",
+      "en": "WOW, catalogue YŌKO, PDF page 14 (catalogue page 24)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Χαρακτηριστικά διαστάσεων",
+          "en": "Dimensional Features"
+        },
+        "norm": "UNE-EN ISO 10545-2:2019",
+        "values": [
+          "Yōko; 62,0 mm +/- 0,75 mm x 125,0 mm +/- 0,75 mm; Origami; 62,0 mm +/- 0,75 mm x 125,0 mm +/- 0,75 mm"
+        ]
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση",
+          "en": "Water absorption"
+        },
+        "norm": "UNE-EN ISO 10545-3:2018",
+        "values": [
+          "Eb>10%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη και φορτίο θραύσης",
+          "en": "Modulus of rupture and breaking strength"
+        },
+        "norm": "UNE-EN ISO 10545-4:2019",
+        "values": [
+          "≥ 12 N/mm²; ≥ 600 N"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη ρηγμάτωση του υαλώματος",
+          "en": "Crazing resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης",
+          "en": "Household products resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "values": [
+          "GA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά",
+          "en": "Chemical resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "values": [
+          "GHA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Stain resistance"
+        },
+        "norm": "UNE-EN ISO 10545-14:2017",
+        "values": [
+          "Class 5"
+        ]
+      },
+      {
+        "label": {
+          "el": "Διαφοροποίηση απόχρωσης",
+          "en": "Tone variation"
+        },
+        "norm": "-",
+        "values": [
+          "V2"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Yōko",
+        "en": "Yōko catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Συσκευασία Yōko",
+        "en": "Yōko packing"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}
