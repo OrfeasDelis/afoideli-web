@@ -1,0 +1,184 @@
+{
+  "id": "wow-design-gea-gea-carved",
+  "slug": "wow-design-gea-gea-carved",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, GEA, catalogue (PDF)",
+      "file": "scraping/WOW/GEA/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/catalogoGea.pdf",
+      "page": "PDF pages 2, 4, 8, 11, 16, 17",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, GEA PACKING, packing list (PDF)",
+      "file": "scraping/WOW/GEA/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/GEA_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/gea/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Gea Carved",
+  "brand": "wow-design",
+  "collection": "wow-design-gea",
+  "category": "tiles",
+  "type": {
+    "el": "Τρισδιάστατο διακοσμητικό",
+    "en": "3D decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "12x12 cm / 4.7\"x4.7\"",
+      "thickness": 8.5,
+      "codes": {
+        "calacatta": "120288",
+        "linen": "120289",
+        "grey": "120290",
+        "charcoal": "120291"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "calacatta",
+      "name": "Calacatta",
+      "swatch": "/media/wow-design/gea/120284.webp",
+      "status": "documented",
+      "note": {
+        "el": "120288",
+        "en": "120288"
+      },
+      "image": 0
+    },
+    {
+      "id": "linen",
+      "name": "Linen",
+      "swatch": "/media/wow-design/gea/120285.webp",
+      "status": "documented",
+      "note": {
+        "el": "120289",
+        "en": "120289"
+      },
+      "image": 1
+    },
+    {
+      "id": "grey",
+      "name": "Grey",
+      "swatch": "/media/wow-design/gea/120286.webp",
+      "status": "documented",
+      "note": {
+        "el": "120290",
+        "en": "120290"
+      },
+      "image": 2
+    },
+    {
+      "id": "charcoal",
+      "name": "Charcoal",
+      "swatch": "/media/wow-design/gea/120287.webp",
+      "status": "documented",
+      "note": {
+        "el": "120291",
+        "en": "120291"
+      },
+      "image": 3
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "12x12 cm / 4.7\"x4.7\""
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ",
+        "en": "Matt"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/wow-design/wow-design-gea-gea-carved/120288.webp",
+      "width": 900,
+      "height": 902,
+      "alt": {
+        "el": "Gea Carved Calacatta, τρισδιάστατο διακοσμητικό",
+        "en": "Gea Carved Calacatta, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-gea-gea-carved/120289.webp",
+      "width": 900,
+      "height": 902,
+      "alt": {
+        "el": "Gea Carved Linen, τρισδιάστατο διακοσμητικό",
+        "en": "Gea Carved Linen, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-gea-gea-carved/120290.webp",
+      "width": 900,
+      "height": 902,
+      "alt": {
+        "el": "Gea Carved Grey, τρισδιάστατο διακοσμητικό",
+        "en": "Gea Carved Grey, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-gea-gea-carved/120291.webp",
+      "width": 900,
+      "height": 902,
+      "alt": {
+        "el": "Gea Carved Charcoal, τρισδιάστατο διακοσμητικό",
+        "en": "Gea Carved Charcoal, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/wow-design-gea-gea-carved/120288.webp",
+      "width": 900,
+      "height": 902,
+      "alt": {
+        "el": "Gea Carved Calacatta, τρισδιάστατο διακοσμητικό",
+        "en": "Gea Carved Calacatta, 3D decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "imageMode": "isolated"
+}

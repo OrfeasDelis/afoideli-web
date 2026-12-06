@@ -23,6 +23,11 @@
         "lang": "en",
         "text": "PORCELAIN BODY",
         "sourceUrl": "https://www.wowdesigneu.com/collection/gea/"
+      },
+      {
+        "lang": "en",
+        "text": "Dry-pressed ceramic tiles whith water absorption B Ia ≤ 0,5% for interior and exterior floors and walls.",
+        "sourceUrl": "catalogue.pdf#page=16"
       }
     ],
     "colours": [
@@ -68,7 +73,7 @@
       {
         "name": null,
         "size": "12x12 cm / 4.7\"x4.7\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surfaces": [
           "Matt"
@@ -107,7 +112,7 @@
         "family": "Gea Carved",
         "kind": "variant",
         "size": "12x12 cm / 4.7\"x4.7\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "120288",
@@ -128,7 +133,7 @@
         "family": "Gea Carved",
         "kind": "variant",
         "size": "12x12 cm / 4.7\"x4.7\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "120289",
@@ -149,7 +154,7 @@
         "family": "Gea Carved",
         "kind": "variant",
         "size": "12x12 cm / 4.7\"x4.7\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "120290",
@@ -170,7 +175,7 @@
         "family": "Gea Carved",
         "kind": "variant",
         "size": "12x12 cm / 4.7\"x4.7\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "120291",
@@ -187,7 +192,80 @@
         }
       }
     ],
-    "technical": [],
+    "technical": [
+      {
+        "label": "Dimensional Features",
+        "norm": "UNE-EN ISO 10545-2:1998",
+        "value": "120,7 mm +/- 0,9 mm x 120,7 mm +/- 0,9 mm x 8,5 mm+/- 5 %",
+        "sourceUrl": "catalogue.pdf#page=16"
+      },
+      {
+        "label": "Water absorption",
+        "norm": "UNE-EN ISO 10545-3:1997",
+        "value": "Eb ≤ 0,5%",
+        "sourceUrl": "catalogue.pdf#page=16"
+      },
+      {
+        "label": "Modulus of rupture",
+        "norm": "UNE-EN ISO 10545-4:2012",
+        "value": "Minimum 35 N/mm2; Individual Minimum 32 N/mm2",
+        "sourceUrl": "catalogue.pdf#page=16"
+      },
+      {
+        "label": "Abrasive resistance",
+        "norm": "UNE-EN ISO 10545-7:1999",
+        "value": "PEI 2: Charcoal; PEI 3: Linen & Grey; PEI 4: Calacatta",
+        "sourceUrl": "catalogue.pdf#page=16"
+      },
+      {
+        "label": "Crazing resistance",
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "value": "Pass",
+        "sourceUrl": "catalogue.pdf#page=16"
+      },
+      {
+        "label": "Frost resistance",
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "value": "Pass",
+        "sourceUrl": "catalogue.pdf#page=16"
+      },
+      {
+        "label": "Household products resistance",
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "value": "GA",
+        "sourceUrl": "catalogue.pdf#page=16"
+      },
+      {
+        "label": "Chemical resistance",
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "value": "GHA",
+        "sourceUrl": "catalogue.pdf#page=16"
+      },
+      {
+        "label": "Stain resistance",
+        "norm": "UNE-EN ISO 10545-14:1998",
+        "value": ">3",
+        "sourceUrl": "catalogue.pdf#page=16"
+      },
+      {
+        "label": "Non-slip value",
+        "norm": "DIN 51130:2014; ANSI A137.1:2012",
+        "value": "R10 / CLASS 2; DCOF >0,42",
+        "sourceUrl": "catalogue.pdf#page=16"
+      },
+      {
+        "label": "Tone variation",
+        "norm": "-",
+        "value": "Medium",
+        "sourceUrl": "catalogue.pdf#page=16"
+      },
+      {
+        "label": "Porcelain body",
+        "norm": "-",
+        "value": "-",
+        "sourceUrl": "catalogue.pdf#page=16"
+      }
+    ],
     "applications": [
       {
         "text": "Indoor Wall (uses table, Porcelain Body)",
@@ -649,7 +727,7 @@
       {
         "file": "documents/catalogue.pdf",
         "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/catalogoGea.pdf",
-        "title": null,
+        "title": "GEA",
         "kind": "catalogue",
         "pages": 19,
         "textFile": "documents/text/catalogue.txt",
@@ -1081,6 +1159,13 @@
           "printed": "1,1x12          10        0,235 kg     1,21 m            200            242 m / Rounded Edge"
         }
       }
+    ],
+    "cites": [
+      "catalogue.pdf#page=2",
+      "catalogue.pdf#page=4",
+      "catalogue.pdf#page=8",
+      "catalogue.pdf#page=11",
+      "catalogue.pdf#page=17"
     ]
   },
   "products": [
@@ -1144,6 +1229,10 @@
     "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",
     "Photographs: the filters' swatches (kind colour), each card's photograph and its carousel (kind product), the settings gallery (kind ambient) and the head's background (kind page), from raw/photos.json with their pixel sizes read from the saved files (sha256 checked).",
     "Documents: the catalogue behind «Catalog» and the packing sheet behind «Packing», each with its address, sha256 and pages (downloads.jsonl); the catalogue's title is read on its rendered cover in phase 2, the packing sheet's is its first printed line. The «Installations» and «Pieces» ZIP files and the video are listed in links and video, not downloaded.",
-    "robots.txt was not saved with this scrape."
+    "robots.txt was not saved with this scrape.",
+    "Phase 2 (2026-12-06), read on the rendered catalogue (pdftoppm, looked at with the Read tool): the cover's title «GEA» (PDF page 1) and the packing sheet's «GEA PACKING»; the thickness, 8,5 mm for the size row and the Gea Carved rows alike, on PDF page 16 (Dimensional Features, «… x 8,5 mm+/- 5 %») and PDF page 17 (the drawing «GEA & GEA CARVED», 8,5 mm / 0,33 in; «GEA ROUNDED EDGE» 11 mm, a code-less piece that takes no thickness); the technical table, PDF page 16 (catalogue page 31), «04. TECHNICAL FEATURES / INFORMACIÓN TÉCNICA», twelve rows, one row per printed feature: the English label, the norm and the specification as printed, the lines of one cell joined by «; » (Modulus of rupture, Abrasive resistance's three, Non-slip value's two and its two norms), a norm wrapped over two lines joined by a space; the subscript of «Eb» written inline; «8,5 mm+/- 5 %» with its spacing as printed; the frost row's norm printed «10545-11:1997», as the crazing row's; the row «Porcelain body» prints «-» in both cells beside the body's icon.",
+    "The bold line above the table, «Dry-pressed ceramic tiles whith water absorption B Ia ≤ 0,5% for interior and exterior floors and walls.» (PDF page 16), is collected among the features, as printed («whith»).",
+    "The catalogue's PDF page 8 carries a stray text layer «COTTAGE» beside its header; rendered, the page prints «GEA».",
+    "Cites: PDF page 2 (the introduction the copy quotes: «Inspired in natural stones Piasentina and Calacatta», «apt for floors, walls and even exterior use», «matching soft carved pieces»), page 4 (sizes, colours and finishes: GEA and GEA CARVED 12x12 cm in Calacatta, Linen, Grey and Charcoal, «Each colour has 49 different patterns and 3 different reliefs …», GEA ROUNDED EDGE «Available in all Gea colours.»), page 8 (the photograph the record's card shows, captioned «Gea Carved Charcoal»), page 11 (the photograph the record's hero shows, captioned «Wall tiles: Gea Grey / Floor tiles: Timber Crayon (Love Affairs Collection)») and page 17 (the drawing's thickness)."
   ]
 }
