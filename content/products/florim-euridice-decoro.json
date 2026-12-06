@@ -1,0 +1,215 @@
+{
+  "id": "florim-euridice-decoro",
+  "slug": "florim-euridice-decoro",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Florim, Euridice - Author's Book, catalogue (PDF)",
+      "file": "scraping/FLORIM/EURIDICE/raw/documents/CEDIT_libro-autore-EURIDICE_2021.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/fb969067-e6ce-435a-ba56-57d78e18a484/pdf/CEDIT_libro-autore-EURIDICE_2021.pdf",
+      "page": "PDF page 54",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, EURIDICE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/EURIDICE/raw/documents/2089 - EURIDICE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f0bc8b90-0739-4942-816f-e4619251aae6/pdf/2089%20-%20EURIDICE%20-%20Technical%20Features.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, LEED Euridice, certificate (PDF)",
+      "file": "scraping/FLORIM/EURIDICE/raw/documents/leed_euridice.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/90b8100c-b3fe-4675-87ec-1ce053f09f2c/pdf/leed_euridice.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/euridice",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Its rows name no colour of the collection: each finish is named by the variant its row prints («Discendente», «Obliquo», «Obliquo verticale», «Orizzontale lungo», «Orizzontale quadrato»). The rows of «Decoro» print no colour of the collection as the colour list writes it: each title names its row by «Discendente», «Obliquo», «Obliquo verticale», «Orizzontale lungo», «Orizzontale quadrato» (collection page data, e.g. «Discendente - Matte», code 752573).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Decoro",
+  "brand": "florim",
+  "collection": "florim-euridice",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "120x240",
+      "thickness": 6,
+      "codes": {
+        "discendente": "752573",
+        "obliquo": "752571",
+        "obliquo-verticale": "752568",
+        "orizzontale-lungo": "752572",
+        "orizzontale-quadrato": "752557"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "discendente",
+      "name": "Discendente",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "752573",
+        "en": "752573"
+      },
+      "image": 0
+    },
+    {
+      "id": "obliquo",
+      "name": "Obliquo",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "752571",
+        "en": "752571"
+      },
+      "image": 1
+    },
+    {
+      "id": "obliquo-verticale",
+      "name": "Obliquo verticale",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "752568",
+        "en": "752568"
+      },
+      "image": 2
+    },
+    {
+      "id": "orizzontale-lungo",
+      "name": "Orizzontale lungo",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "752572",
+        "en": "752572"
+      },
+      "image": 3
+    },
+    {
+      "id": "orizzontale-quadrato",
+      "name": "Orizzontale quadrato",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "752557",
+        "en": "752557"
+      },
+      "image": 4
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "120x240"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ",
+        "en": "Matte"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-euridice-decoro/752573.webp",
+      "width": 800,
+      "height": 1600,
+      "alt": {
+        "el": "Decoro Discendente, διακοσμητικό",
+        "en": "Decoro Discendente, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-euridice-decoro/752571.webp",
+      "width": 800,
+      "height": 1600,
+      "alt": {
+        "el": "Decoro Obliquo, διακοσμητικό",
+        "en": "Decoro Obliquo, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-euridice-decoro/752568.webp",
+      "width": 800,
+      "height": 1600,
+      "alt": {
+        "el": "Decoro Obliquo verticale, διακοσμητικό",
+        "en": "Decoro Obliquo verticale, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-euridice-decoro/752572.webp",
+      "width": 800,
+      "height": 1600,
+      "alt": {
+        "el": "Decoro Orizzontale lungo, διακοσμητικό",
+        "en": "Decoro Orizzontale lungo, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-euridice-decoro/752557.webp",
+      "width": 800,
+      "height": 1600,
+      "alt": {
+        "el": "Decoro Orizzontale quadrato, διακοσμητικό",
+        "en": "Decoro Orizzontale quadrato, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-euridice-decoro/752573.webp",
+      "width": 800,
+      "height": 1600,
+      "alt": {
+        "el": "Decoro Discendente, διακοσμητικό",
+        "en": "Decoro Discendente, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}
