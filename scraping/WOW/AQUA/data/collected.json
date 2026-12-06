@@ -43,6 +43,11 @@
         "lang": "en",
         "text": "PORCELAIN BODY",
         "sourceUrl": "https://www.wowdesigneu.com/collection/aqua/"
+      },
+      {
+        "lang": "en",
+        "text": "Dry-pressed porcelain tiles whith water absorption B Ia ≤ 0,5% for interior and exterior floors and walls.",
+        "sourceUrl": "catalogue.pdf#page=12"
       }
     ],
     "colours": [
@@ -81,7 +86,7 @@
       {
         "name": "Aqua S",
         "size": "11x11 cm / 4.3\"x4.3\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surfaces": [
           "Matt, R11 Non-Slip (Matt)"
@@ -113,7 +118,7 @@
       {
         "name": "Aqua M",
         "size": "11x22 cm / 4.3\"x8.6\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surfaces": [
           "Matt, R11 Non-Slip (Matt)"
@@ -149,7 +154,7 @@
         "family": "Aqua Decor",
         "kind": "decor",
         "size": "11x11 cm / 4.3\"x4.3\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Matt, R11 Non-Slip (Matt)",
         "code": "132904",
@@ -170,7 +175,7 @@
         "family": "Aqua Decor",
         "kind": "decor",
         "size": "11x11 cm / 4.3\"x4.3\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Matt, R11 Non-Slip (Matt)",
         "code": "132906",
@@ -191,7 +196,7 @@
         "family": "Aqua Decor",
         "kind": "decor",
         "size": "11x11 cm / 4.3\"x4.3\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Matt, R11 Non-Slip (Matt)",
         "code": "132905",
@@ -208,7 +213,68 @@
         }
       }
     ],
-    "technical": [],
+    "technical": [
+      {
+        "label": "Dimensional Features",
+        "norm": "UNE-EN ISO 10545-2:2019",
+        "value": "S: 110 mm +/- 0,9 mm x 110 mm +/- 0,9 mm x 8,5 mm +/- 0,5 mm; M: 110 mm +/- 0,9 mm x 222 mm +/- 1,3 mm x 8,5 mm +/- 0,5 mm",
+        "sourceUrl": "catalogue.pdf#page=12"
+      },
+      {
+        "label": "Modulus of rupture and breaking strength",
+        "norm": "UNE-EN ISO 10545-4:2019",
+        "value": "≥ 35 N/mm2; ≥ 1300 N",
+        "sourceUrl": "catalogue.pdf#page=12"
+      },
+      {
+        "label": "Abrasive resistance",
+        "norm": "UNE-EN ISO 10545-7:1999",
+        "value": "PEI: 3 (Grey, Green & Decor) - PEI: 4 (Sand)",
+        "sourceUrl": "catalogue.pdf#page=12"
+      },
+      {
+        "label": "Crazing resistance",
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "value": "Pass",
+        "sourceUrl": "catalogue.pdf#page=12"
+      },
+      {
+        "label": "Frost resistance",
+        "norm": "UNE-EN ISO 10545-12:1997",
+        "value": "Pass",
+        "sourceUrl": "catalogue.pdf#page=12"
+      },
+      {
+        "label": "Household products resistance",
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "value": "GA",
+        "sourceUrl": "catalogue.pdf#page=12"
+      },
+      {
+        "label": "Chemical resistance",
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "value": "GHA",
+        "sourceUrl": "catalogue.pdf#page=12"
+      },
+      {
+        "label": "Stain resistance",
+        "norm": "UNE-EN ISO 10545-14:2015",
+        "value": "5",
+        "sourceUrl": "catalogue.pdf#page=12"
+      },
+      {
+        "label": "Non-slip value",
+        "norm": "UNE-EN 16165:2022; ANSI A137.1:2012",
+        "value": "R11 / CLASS 3; DCOF >0,60",
+        "sourceUrl": "catalogue.pdf#page=12"
+      },
+      {
+        "label": "Tone variation",
+        "norm": "-",
+        "value": "V5",
+        "sourceUrl": "catalogue.pdf#page=12"
+      }
+    ],
     "applications": [
       {
         "text": "Indoor Wall (uses table, Porcelain Body)",
@@ -601,7 +667,7 @@
       {
         "file": "documents/catalogue.pdf",
         "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/01/AQUA_web_low-1.pdf",
-        "title": null,
+        "title": "AQUA | WELLNESS",
         "kind": "catalogue",
         "pages": 15,
         "textFile": "documents/text/catalogue.txt",
@@ -1044,6 +1110,14 @@
           "printed": "DECOR             11x11 cm         34         7,77 kg     0,411 m2             125         51,243 m2"
         }
       }
+    ],
+    "cites": [
+      "catalogue.pdf#page=3",
+      "catalogue.pdf#page=4",
+      "catalogue.pdf#page=6",
+      "catalogue.pdf#page=8",
+      "catalogue.pdf#page=11",
+      "catalogue.pdf#page=13"
     ]
   },
   "products": [],
@@ -1057,6 +1131,9 @@
     "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",
     "Photographs: the filters' swatches (kind colour), each card's photograph and its carousel (kind product), the settings gallery (kind ambient) and the head's background (kind page), from raw/photos.json with their pixel sizes read from the saved files (sha256 checked).",
     "Documents: the catalogue behind «Catalog» and the packing sheet behind «Packing», each with its address, sha256 and pages (downloads.jsonl); the catalogue's title is read on its rendered cover in phase 2, the packing sheet's is its first printed line. The «Installations» and «Pieces» ZIP files and the video are listed in links and video, not downloaded.",
-    "robots.txt was not saved with this scrape."
+    "robots.txt was not saved with this scrape.",
+    "Phase 2 (2026-12-06), builder d, read on the rendered catalogue (pdftoppm, looked at with the Read tool; the table cropped at 220 dpi): the cover's title «AQUA | WELLNESS» (PDF page 1) and the packing sheet's «WELLNESS AQUA PACKING»; the thickness, 8,5 mm for both sizes, on PDF page 12 (Dimensional Features, a line per size, «S:» and «M:») and PDF page 13 (the drawings «S» and «M», both 8,5 mm / 0.33″); Aqua Decor, printed in the S size, takes the S size's 8,5 mm.",
+    "Technical table: PDF page 12 (catalogue page 21), «05. TECHNICAL FEATURES / INFORMACIÓN TÉCNICA», one row per printed feature, the English label, the specification and the norm as printed; a norm printed on two lines («UNE-EN ISO» over «10545-2:2019») read as one norm, the non-slip row's two norms («UNE-EN 16165:2022», «ANSI A137.1:2012») joined by «; »; the cells printed on two lines (dimensions per size, modulus, non-slip) joined by «; »; the superscript of «N/mm2» written inline. The label printed on two lines «Modulus of rupture and / breaking strength» read as one label. The table prints no water-absorption row and no body row; the frost row's norm is «10545-12:1997» here.",
+    "Cites: PDF page 3 (the catalogue's introduction, which the intro quotes: «Each color is enhanced with a decor that evokes the silhouettes of leaves floating on water …»), page 4 («NO LIMITS!»: «This collection has been created using a specially formulated matt enamel for use both indoors and outdoors.»), page 6 (sizes and colours: «AQUA S 11X11 cm», «AQUA DECOR 11X11 cm», «AQUA M 11X22 cm», each in Sand, Grey, Green; «R11/ CLASS 3», «DCOF >0,60», «V5»), page 8 (the card's indoor pool, «Aqua M Sand / Aqua S Sand / Aqua S Green»), page 11 (the outdoor shower and pool of the hero, «Aqua S Green / Aqua M Green / Aqua Decor Green») and page 13 (the drawings' thickness; the packing table; «08. PRICE CODE / CÒDICO DE TARIFA»: W14)."
   ]
 }

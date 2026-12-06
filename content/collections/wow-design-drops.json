@@ -1,0 +1,297 @@
+{
+  "id": "wow-design-drops",
+  "slug": "wow-design-drops",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, DROPS, catalogue (PDF)",
+      "file": "scraping/WOW/DROPS/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/CATALOGO_drops_web.pdf",
+      "page": "PDF page 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/drops/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No designer or year is printed: the catalogue's back cover (PDF page 3) prints only the WOW mark and «www.wowdesigneu.com».",
+    "No price, stock or delivery data is shown.",
+    "The page prints no thickness: the 9,5 mm of the size row is the catalogue's (PDF page 2, Dimensional Features); the catalogue prints no technical drawing.",
+    "No catalogue page prints an article code: the code is the website's card's; the catalogue's sizes, colours and finishes block (PDF page 2) prints the card's series, size and colour («Color Drops», «7\"x7\" / 18,5x18,5 cm», «Off White») and no finish word, where the card prints «MATT».",
+    "The uses table prints «DCOF >0.53», a higher figure than the catalogue's «DCOF >0,50» (PDF page 2): the record shows the catalogue's row as printed and not the page's figure.",
+    "The uses table also marks «Showers & Steam S.», for which the site has no use.",
+    "The photographs print no captions on the page, and the catalogue's photographs (PDF page 2) none either: the alt texts name the collection's one colour by the collection's name; the pink wall tiles of the card's room are of no collection the page names.",
+    "The page offers no packing sheet: the packing figures (pieces, kg and m² per box, boxes and m² per pallet) are printed in the catalogue offered on request (PDF page 2, «PACKING»); the record has no field for them. The card's reference «W16» is printed beside the size there, after a «$» mark (seen at 300 dpi), the mark the WOW catalogues give their price codes; the record shows no price data.",
+    "The «Installations» and «Pieces» ZIP files are not collected.",
+    "The catalogue prints the frost-resistance row's norm «UNE-EN ISO 10545-11:1997», the crazing row's; it is shown as printed.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (WOW, Drops collection page (en) and catalogue DROPS: the summary from the page's paragraph («with embedded glass looking fragments within a porcelain body») and the catalogue's technical features (PDF page 2, «Dry-pressed porcelain tiles … for interior and exterior floors and walls.»); the intro is the page's paragraph, its first sentence as printed («Inspired in», kept), its second trimmed of «We present you a state of the art» and of «, visual continuity for a perfect match to any space»; no spelling corrected.) and awaits the owner's review."
+  ],
+  "name": "Drops",
+  "brand": "wow-design",
+  "category": "tiles",
+  "sub": "terrazzo",
+  "summary": {
+    "el": "Πλακάκια από πορσελανάτο με ενσωματωμένα θραύσματα που μοιάζουν με γυαλί, για εσωτερικά και εξωτερικά δάπεδα και τοίχους.",
+    "en": "Porcelain tiles with embedded glass looking fragments, for interior and exterior floors and walls."
+  },
+  "intro": {
+    "el": "Εμπνευσμένο από το αυθεντικό terrazzo της Βενετίας του 15ου αιώνα. Ένα προϊόν με ενσωματωμένα θραύσματα που μοιάζουν με γυαλί, μέσα σε σώμα από πορσελανάτο.",
+    "en": "Inspired in the Terrazzo original from Venice XV century. A product with embedded glass looking fragments within a porcelain body."
+  },
+  "facts": [
+    {
+      "el": "1 χρώμα",
+      "en": "1 colour"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "18.5x18.5 / 7\"x7\""
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Πορσελανάτο",
+        "en": "Porcelain body"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "off-white",
+      "name": "Off White",
+      "swatch": "/media/wow-design/drops/108794.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matt",
+      "name": "Matt",
+      "thickness": [
+        9.5
+      ]
+    }
+  ],
+  "formats": {
+    "matt": [
+      {
+        "format": "Color Drops: 18.5x18.5 / 7\"x7\"",
+        "thickness": 9.5,
+        "codes": {
+          "off-white": "108794"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {},
+  "applications": [
+    "wall",
+    "outdoor",
+    "floor",
+    "pool"
+  ],
+  "thickness": [
+    9.5
+  ],
+  "formatGroups": [
+    "small"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/drops/06-3.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Δωμάτιο με καθιστικό στο παράθυρο, μικρό τραπέζι και γκρι χαλί, με ροζ πλακάκια με στρογγυλεμένα άκρα στους τοίχους και πλακάκια Drops στο δάπεδο, σε ευθεία τοποθέτηση· πίσω από γυάλινο χώρισμα, ένα κρεβάτι",
+        "en": "A room with a window seat, a small table and a grey rug, pink tiles with rounded ends on its walls and Drops tiles on its floor, laid straight; a bed behind a glazed partition"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "hero": {
+      "src": "/media/wow-design/drops/drops-2-1.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "Χώρος από ψηλά: λευκό τραπέζι με δύο μαύρα βάζα και κίτρινες καρέκλες, πάνω σε δάπεδο από πλακάκια Drops σε ευθεία τοποθέτηση",
+        "en": "A room seen from above: a white table with two black vases and yellow chairs, on a floor of Drops tiles laid straight"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "wide": {
+      "src": "/media/wow-design/drops/drops-2-scaled.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "Πάνελ με πλακάκια Drops σε ευθεία τοποθέτηση, πάνω σε ξύλινη βάση",
+        "en": "A panel of Drops tiles laid straight, standing on a wooden plinth"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "technical": {
+    "columns": [
+      "DROPS"
+    ],
+    "source": {
+      "el": "WOW, κατάλογος DROPS, σελίδα PDF 2 (ο κατάλογος δεν τυπώνει αριθμό σελίδας)",
+      "en": "WOW, catalogue DROPS, PDF page 2 (the catalogue prints no page number)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Χαρακτηριστικά διαστάσεων",
+          "en": "Dimensional Features"
+        },
+        "norm": "UNE-EN ISO 10545-2:2019",
+        "values": [
+          "186 mm +/- 0,6% x 186 mm +/- 0,6% x 9,5 mm+/- 5%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση",
+          "en": "Water absorption"
+        },
+        "norm": "UNE-EN ISO 10545-3:2018",
+        "values": [
+          "Eb ≤ 0,5%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη",
+          "en": "Modulus of rupture"
+        },
+        "norm": "UNE-EN ISO 10545-4:2019",
+        "values": [
+          {
+            "el": "Ελάχιστο 35 N/mm2· ατομικό ελάχιστο 32 N/mm2",
+            "en": "Minimum 35 N/mm2; Individual Minimum 32 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε τριβή",
+          "en": "Abrasive resistance"
+        },
+        "norm": "UNE-EN ISO 10545-7:1999",
+        "values": [
+          "PEI 4"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη ρηγμάτωση του υαλώματος",
+          "en": "Crazing resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης",
+          "en": "Household products resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "values": [
+          "GA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά",
+          "en": "Chemical resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "values": [
+          "GHA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Stain resistance"
+        },
+        "norm": "UNE-EN ISO 10545-14:2015",
+        "values": [
+          ">3"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "Non-slip value"
+        },
+        "norm": "UNE-EN ISO 16165:2022; ANSI A137.1:2012",
+        "values": [
+          "R9 / CLASS 2 / DCOF >0,50"
+        ]
+      },
+      {
+        "label": {
+          "el": "Διαφοροποίηση απόχρωσης",
+          "en": "Tone variation"
+        },
+        "norm": "-",
+        "values": [
+          "V5"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Drops",
+        "en": "Drops catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

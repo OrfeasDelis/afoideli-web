@@ -1,18 +1,18 @@
 {
   "slug": "wow-design-gradient",
   "category": "tiles",
-  "sub": "TODO",
+  "sub": null,
   "options": "colours",
   "copy": {
     "summary": {
-      "el": "TODO",
-      "en": "TODO"
+      "el": "Κεραμικά πλακάκια λευκής μάζας, ξηρής συμπίεσης, σε γυαλιστερό και ματ, με διαφορές τόνου από κομμάτι σε κομμάτι σε κάθε χρώμα.",
+      "en": "Dry-pressed white body ceramic tiles, in gloss and matt, each colour with variations of tone between the pieces."
     },
     "intro": {
-      "el": "TODO",
-      "en": "TODO"
+      "el": "Συνδυασμός χρωματικών εντάσεων. Κάθε χρώμα παρουσιάζει διαφορές τόνου από κομμάτι σε κομμάτι, που έχουν αναζητηθεί σκόπιμα.",
+      "en": "Blend of chromatic intensities. Each color presents variations of tone between the pieces, which have been searched on purpose."
     },
-    "source": "TODO",
+    "source": "WOW, catalogue GRADIENT (the page prints no paragraph): the summary from the page's PRODUCT line («WHITE BODY»), the catalogue's technical features («Dry-Pressed ceramic tiles», PDF page 13), the cards' finishes («GLOSS», «MATT») and the catalogue's note (PDF page 2, «Each color presents variations of tone between the pieces»); the intro is the catalogue's introduction (PDF page 2): «Blend of chromatic intensities.» as printed, and its note trimmed of «to create the effect that can be seen in the following pages».",
     "greek": "translated"
   },
   "facts": [
@@ -21,7 +21,21 @@
       "en": "5 colours"
     }
   ],
-  "glossary": {},
+  "glossary": {
+    "Dimensional Features": "Χαρακτηριστικά διαστάσεων",
+    "Water absorption": "Υδαταπορρόφηση",
+    "Modulus of rupture and breaking strength": "Αντοχή σε κάμψη και φορτίο θραύσης",
+    "Crazing resistance": "Αντοχή στη ρηγμάτωση του υαλώματος",
+    "Household products resistance": "Αντοχή σε χημικά οικιακής χρήσης",
+    "Chemical resistance": "Αντοχή σε χημικά",
+    "Stain resistance": "Αντοχή στους λεκέδες",
+    "Pass": "Επιτυχής",
+    "Class 5": "Κλάση 5",
+    "Thickness ≤ 7,5 mm mínimo 15 N/mm2; Thickness > 7,5 mm mínimo 12 N/mm2": "Πάχος ≤ 7,5 mm ελάχιστο 15 N/mm2· πάχος > 7,5 mm ελάχιστο 12 N/mm2",
+    "Rounded Edge": "Στρογγυλεμένο τελείωμα",
+    "Rounded Edge Corner": "Γωνιακό στρογγυλεμένο τελείωμα",
+    "GLOSS, MATT": "Γυαλιστερό, ματ"
+  },
   "surfaces": [
     {
       "name": "Gloss",
@@ -73,18 +87,26 @@
   "roles": {},
   "media": {
     "card": {
-      "file": "TODO",
+      "file": "images/settings/25-1.jpg",
       "alt": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Γωνιά γραφείου σε υπνοδωμάτιο: λευκό γραφείο και καρέκλα μπροστά σε τοίχο με πλακάκια Gradient Crayon Indigo Gloss σε όρθια τοποθέτηση",
+        "en": "A desk corner in a bedroom: a white desk and chair against a wall of Gradient Crayon Indigo Gloss tiles laid upright"
       },
       "caption": "none"
     },
     "hero": {
-      "file": "TODO",
+      "file": "images/settings/1-1.jpg",
       "alt": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Μπάνιο με ελεύθερη μπανιέρα και ξύλινο σκαμπό, με τον τοίχο σε πλακάκια Gradient Greige Gloss σε οριζόντιες σειρές, σε διαφορετικούς τόνους",
+        "en": "A bathroom with a free-standing bath and a wooden stool, its wall in Gradient Greige Gloss tiles laid in horizontal rows, in varying tones"
+      },
+      "caption": "none"
+    },
+    "wide": {
+      "file": "images/page/GRADIENT_PANELES_WEB-scaled.jpg",
+      "alt": {
+        "el": "Πάνελ με πλακάκια Gradient σε διάφορα χρώματα και μοτίβα τοποθέτησης, πάνω σε ξύλινη βάση",
+        "en": "Panels of Gradient tiles in several colours and laying patterns, standing on a wooden plinth"
       },
       "caption": "none"
     }
@@ -93,8 +115,8 @@
     {
       "document": "documents/catalogue.pdf",
       "label": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Κατάλογος Gradient",
+        "en": "Gradient catalogue"
       }
     }
   ],
@@ -102,7 +124,7 @@
     "imageMode": "isolated",
     "specs": {
       "COLOURS": {
-        "leaveOut": "TODO"
+        "leaveOut": "The card prints «All colours» where a tile's colour stands, and the catalogue its «Available colours», White Matt, White Gloss, Indigo Gloss and Greige Gloss (PDF page 11): the piece is made in the collection's colours, which the record lists."
       },
       "FINISHES": {
         "key": "surface",
@@ -117,6 +139,31 @@
           "el": "Μέγεθος",
           "en": "Size"
         }
+      }
+    },
+    "items": {
+      "Rounded Edge": {
+        "alts": {
+          "images/products/GraceRounded.jpg": {
+            "el": "Στρογγυλεμένο τελείωμα Gradient: μια λεπτή στρογγυλεμένη λωρίδα με γυαλιστερό λευκό σμάλτο, σε λευκό φόντο",
+            "en": "A Gradient Rounded Edge trim: a slim rounded strip in a white gloss glaze, on a white ground"
+          }
+        },
+        "unknown": [
+          "Its photograph is the card's own, a white gloss strip; its file is named «GraceRounded.jpg», which proves nothing about what it shows.",
+          "Its thickness is not shown: the drawing «GRADIENT ROUNDED EDGE» (PDF page 12) prints it 300 mm long and 11 mm (0.43 in) across."
+        ]
+      },
+      "Rounded Edge Corner": {
+        "alts": {
+          "images/products/104795.jpg": {
+            "el": "Γωνιακό στρογγυλεμένο τελείωμα Gradient: ένα μικρό κομμάτι σε σχήμα τεταρτημορίου σφαίρας, σε ματ ανοιχτόχρωμο σμάλτο, σε λευκό φόντο",
+            "en": "A Gradient Rounded Edge Corner: a small quarter-sphere piece in a pale matt glaze, on a white ground"
+          }
+        },
+        "unknown": [
+          "The catalogue prints it «0.43\"x0.43\" / 1,1x1,1 cm» (PDF page 2) and «0,43”x0,43”x0,43” / 1,1x1,1x1,1 cm» (PDF page 11), its three equal sides; the card prints «1,1x1,1 cm / 0.43\"x0.43\"»."
+        ]
       }
     }
   },
@@ -148,15 +195,60 @@
     "info"
   ],
   "unknown": [
-    "No designer or year is printed.",
+    "No designer is named: the catalogue's back cover prints «Designed by» over the WOW mark (PDF page 14); no year of design is printed (the catalogue is ©2026 WOW Tiles, S.L.).",
     "No price, stock or delivery data is shown.",
-    "The page prints no thickness; TODO (the catalogue's reading, phase 2).",
-    "TODO"
+    "The page prints no paragraph, no uses table and no packing sheet; the catalogue states no use: the record shows no application, and its copy is the catalogue's.",
+    "The page prints no thickness: the 9,5 mm of every size row is the catalogue's (PDF page 12, the drawings «GRADIENT / GRADIENT DECOR» and «GRADIENT CRAYON», 9,5 mm / 0.37 in); the technical table's Dimensional Features (PDF page 13) prints no thickness.",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue (PDF pages 2, 4 and 8) prints every colour, finish and size the cards print.",
+    "The page's characteristics block prints «4 COLOURS», and the catalogue four colours in each format: White Matt, White Gloss, Greige Gloss and Indigo Gloss (PDF page 2). The record lists five names because the page labels its white tiles «White Gloss» and «White Matt» on the Gradient cards and the matt white «White» on the Gradient Crayon card, and prints Greige and Indigo without a finish: those labels are kept as printed.",
+    "The Gradient Crayon cards print «4.3x24.3 cm / 1.7\"x9.5\"», as the catalogue does (4,3x24,3 cm, PDF page 2); the page's group heading prints «4,3x24,5cm / 1.7\"x9.5\"».",
+    "The catalogue also prints «GRADIENT DECOR» (PDF pages 4 and 12; price code W12, PDF page 13), which the page prints no card of: the record shows none.",
+    "The photographs print no captions on the page; the hero's bathroom is printed in the catalogue (PDF page 5) with the caption «GRADIENT Greige Gloss», and the card's desk corner (PDF page 9) with «GRADIENT CRAYON Indigo Gloss», which their alt texts follow; the wide photograph (the page's opening photograph) names no colour.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are printed in the catalogue offered on request (PDF page 12); the record has no field for them. The cards' references (W07, W21, WS3, WS5) are the catalogue's price codes («Price Code», PDF page 13: W07 Gradient Matt / Gloss, W12 Gradient Decor, W21 Crayon, WS3 Rounded Edge, WS5 Edge Corner); the record shows no price data.",
+    "The «Installation» and «Pieces» ZIP files are not collected."
   ],
   "notes": [
     "Skeleton written by /home/claude/wow-build/tools/skeleton.py (2026-12-06) from collected.json: the slug, options, surfaces, option images (proof: the page's colour filters), the uses (Indoor Wall → wall; Outdoor Wall → wall, outdoor; Indoor Floor → floor; Outdoor Floor → floor, outdoor; Pool → pool; Showers & Steam S. → none, the site has no such use), the decor families and their variants, the pieces' spec labels and leftOut are mechanical; every «TODO» needs a reader.",
-    "formatGroups computed from the printed sizes by the site's own group words (messages: «Small sizes and mosaics» for a long side up to 20 cm, «Bricks and strips» for a length at least 2.5 times the width, «Tiles» otherwise, «Large slabs» from 100 cm): ['brick']; confirm in phase 2.",
-    "The facts line counts the colours of the plain tiles (or, with none, the single-colour labels); the page's COLOURS line may count decors too (Bejmat: «15 COLOURS», its catalogue «nine shaded colours, six decors»): write what the sources print.",
-    "The head's background photograph (collection.images kind «page», note «the head's background photograph») is the page's opening photograph: the natural hero; the settings gallery (kind «ambient») holds the rest."
-  ]
+    "formatGroups computed from the printed sizes by the site's own group words (messages: «Small sizes and mosaics» for a long side up to 20 cm, «Bricks and strips» for a length at least 2.5 times the width, «Tiles» otherwise, «Large slabs» from 100 cm): ['brick']; confirmed in phase 2 (7,5x30, 4.3x24.3).",
+    "Phase 2 (2026-12-06), builder d: sub null, as Bejmat's: the catalogue speaks of tones and «gradient harmony», and names none of the site's looks.",
+    "Facts: «5 colours», the record's five option names (BRIEF-2: the facts state what the record shows; unknown names the page's «4 COLOURS» and the catalogue's four colours per format). The labels «White Gloss» and «White Matt» carry the finish and are kept as printed colour names, as are «Greige», «Indigo» and the Crayon's «White»; coloursBySurface cannot read them, since «Greige» and «Indigo» print no finish.",
+    "Material key fact: the page's PRODUCT line «WHITE BODY», in the casing of its own filter («White body»).",
+    "Withheld: 109249, printed on the Crayon Greige and Crayon Indigo cards (photographs 109249-113x450.jpg and 109325-113x450.jpg; the second file's name proves nothing): the Crayon gloss row keeps White Gloss 109248 only.",
+    "Media seen 2026-12-06 in a contact sheet of the 9 settings and the head's photograph, matched with the catalogue's composition pages (PDF pages 4 to 11), then each choice at 900 px: hero 1-1.jpg (a bathroom in Gradient Greige Gloss, 2000×1125, PDF page 5: the tile page opens it across its width), card 25-1.jpg (a desk corner in Gradient Crayon Indigo Gloss, square, PDF page 9; the Crayon Indigo code is withheld, the colour and its photograph are the catalogue's), wide GRADIENT_PANELES_WEB-scaled.jpg (the page's opening photograph, 2560×1440: the band).",
+    "Pieces: «Rounded Edge» and «Rounded Edge Corner», code-less; types in glossary-b.md's Greek and glossary-a.md's («Γωνιακό στρογγυλεμένο τελείωμα», written for Crafted's «Rounded edge corner»); their alts written (items.alts), since the digest's own reads «rounded Edge»; photographs seen: a white gloss strip (GraceRounded.jpg) and a pale matt quarter-sphere corner (104795.jpg).",
+    "Downloads: the catalogue, behind the page's button, on request; the page offers no packing sheet.",
+    "Technical table: one column headed by the catalogue's title, as Bejmat's; labels in GLOSSARY.md's Greek and glossary-b.md's for the two-line modulus label, «Class 5» glossary-b.md's; the modulus cell (≤ 7,5 mm 15, > 7,5 mm 12, unlike Casbah's ≥ and <) in glossary-d.md.",
+    "Cross-check (per/GRADIENT/crosscheck.json): 8 of 8 rows' colour, finish, size and series printed together on PDF pages 2, 4 and 8; no code is printed in the catalogue.",
+    "Option images: each colour's picture is its own tile's card photograph (all 113×450): White Gloss 109155, White Matt 109159, Greige 109160 and Indigo 109324 (Gradient 7,5x30 cards), White 109245 (the Crayon matt card); seen: each a tile in its colour."
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λευκή μάζα",
+        "en": "White body"
+      }
+    }
+  ],
+  "withheld": [
+    {
+      "code": "109249",
+      "note": "The page prints 109249 on two cards of its group «Crayon»: «Gradient Crayon / Greige», 4.3x24.3 cm, GLOSS, whose photograph is 109249-113x450.jpg, and «Gradient Crayon / Indigo», 4.3x24.3 cm, GLOSS, whose photograph is 109325-113x450.jpg; the catalogue prints no code (it prints both colours, Greige Gloss and Indigo Gloss, for Gradient Crayon: PDF pages 2 and 8). Not shown until the maker confirms each card's code."
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "WOW, κατάλογος GRADIENT, σελίδα PDF 13 (σελίδα 24 του καταλόγου)",
+      "en": "WOW, catalogue GRADIENT, PDF page 13 (catalogue page 24)"
+    },
+    "columns": [
+      {
+        "heading": "GRADIENT",
+        "value": "value"
+      }
+    ]
+  }
 }

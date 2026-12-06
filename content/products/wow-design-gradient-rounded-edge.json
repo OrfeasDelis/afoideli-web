@@ -1,0 +1,84 @@
+{
+  "id": "wow-design-gradient-rounded-edge",
+  "slug": "wow-design-gradient-rounded-edge",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/gradient/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Its photograph is the card's own, a white gloss strip; its file is named «GraceRounded.jpg», which proves nothing about what it shows.",
+    "Its thickness is not shown: the drawing «GRADIENT ROUNDED EDGE» (PDF page 12) prints it 300 mm long and 11 mm (0.43 in) across.",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "Rounded Edge",
+  "brand": "wow-design",
+  "collection": "wow-design-gradient",
+  "category": "tiles",
+  "type": {
+    "el": "Στρογγυλεμένο τελείωμα",
+    "en": "Rounded Edge"
+  },
+  "summary": null,
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Φινίρισμα",
+        "en": "Finish"
+      },
+      "value": {
+        "el": "Γυαλιστερό, ματ",
+        "en": "GLOSS, MATT"
+      }
+    },
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "1,1x30cm / 0.43\"x12\""
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/wow-design/wow-design-gradient-rounded-edge/gracerounded.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Στρογγυλεμένο τελείωμα Gradient: μια λεπτή στρογγυλεμένη λωρίδα με γυαλιστερό λευκό σμάλτο, σε λευκό φόντο",
+        "en": "A Gradient Rounded Edge trim: a slim rounded strip in a white gloss glaze, on a white ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/wow-design-gradient-rounded-edge/gracerounded.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Στρογγυλεμένο τελείωμα Gradient: μια λεπτή στρογγυλεμένη λωρίδα με γυαλιστερό λευκό σμάλτο, σε λευκό φόντο",
+        "en": "A Gradient Rounded Edge trim: a slim rounded strip in a white gloss glaze, on a white ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "imageMode": "isolated"
+}

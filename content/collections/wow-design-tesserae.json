@@ -1,0 +1,349 @@
+{
+  "id": "wow-design-tesserae",
+  "slug": "wow-design-tesserae",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, TESSERAE, catalogue (PDF)",
+      "file": "scraping/WOW/TESSERAE/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/06/CATALOGOTESSERAE.pdf",
+      "page": "PDF pages 1, 3, 4, 9, 15, 25, 26",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, TESSERAE PACKING, packing list (PDF)",
+      "file": "scraping/WOW/TESSERAE/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/TESSERAE_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/tesserae/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No designer is named: the catalogue's back cover prints «Designed by» over the WOW mark (PDF page 27); no year of design is printed (the catalogue is ©2025 WOW Tiles, S.L.).",
+    "No price, stock or delivery data is shown.",
+    "The page prints no thickness: the 8,5 mm of every row is the catalogue's (PDF page 25, Dimensional Features; PDF page 26, the drawings «SUIT» and «LIKE», 8,5 mm / 0.33 in).",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes and colours pages (PDF pages 3 and 4) print every model the cards print, «Like Blanc» to «Suit Grana», each «Porcelain tiles» in 28x28 cm, and no finish word (the cards print «MATT»).",
+    "The page's characteristics block prints «13 COLOURS», counting the thirteen models of Like and Suit; the record counts 9 colours, the single-colour names those models print (Blanc, Grana, Marino and B&W in both).",
+    "The uses table prints «>0.58 DCOF», a higher figure than the catalogue's «DCOF >0,42»: the record shows the catalogue's row as printed and not the page's figure.",
+    "The uses table's PEI row lists «4 Blanc, Grana, Marino, Moss, Ona»; the catalogue's PEI row prints «PEI 4: Blanc, Grana & Marino» and names neither Moss nor Ona (PDF page 25).",
+    "The uses table also marks «Showers & Steam S.» («(Only with epoxy grout)»), for which the site has no use.",
+    "The photographs print no captions on the page; the card's café is printed in the catalogue (PDF page 15) with the caption «Wall Tile: Stripes Cotto / Floor Tile: Like Grana», and the hero's (PDF page 9) with «Wall Tile: Fayenza Greige / Floor Tile: Like Grana», which their alt texts follow; the wide photograph (the page's opening photograph) names no colour.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request, and in the catalogue (PDF page 26); the record has no field for them. The cards' reference «W20» is printed on no packing sheet: the catalogue prints it as the collection's price code («07. PRICE CODE / CÓDIGO DE TARIFA», PDF page 26); the record shows no price data.",
+    "The «Installation» and «Pieces» ZIP files and the «Installation Video» are not collected.",
+    "The catalogue prints the frost-resistance row's norm «UNE-EN ISO 10545-11:1997», the crazing row's; it is shown as printed.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (WOW, Tesserae collection page (en) and catalogue TESSERAE: the summary from the catalogue's technical features (PDF page 25, «Porcelain tiles … for interior and exterior floors and walls.») and its introduction (PDF page 1, «Matt surfaces … the endless mosaic patterns»); the intro's first sentence is the page's paragraph, printed the same in the catalogue's introduction (PDF page 1), its second the catalogue's introduction; both as printed («Inspired in», «one piece at the time» kept).) and awaits the owner's review."
+  ],
+  "name": "Tesserae",
+  "brand": "wow-design",
+  "category": "tiles",
+  "sub": null,
+  "summary": {
+    "el": "Πλακάκια από πορσελανάτο με ματ επιφάνειες και μοτίβα ψηφιδωτού, για εσωτερικά και εξωτερικά δάπεδα και τοίχους.",
+    "en": "Porcelain tiles with matt surfaces and mosaic patterns, for interior and exterior floors and walls."
+  },
+  "intro": {
+    "el": "Εμπνευσμένη από τα χειροποίητα τσιμεντοπλακίδια του 19ου αιώνα, γεμάτα χαρακτήρα, θυμίζει τη μαεστρία των τεχνιτών του ψηφιδωτού, που συνέθεταν τα σχέδιά τους κομμάτι κομμάτι. Ματ επιφάνειες που αποφεύγουν την αντανάκλαση του φωτός και αναδεικνύουν ταυτόχρονα τα ατέλειωτα μοτίβα ψηφιδωτού.",
+    "en": "Inspired in the nineteenth century by the hand made cement tiles full of character and recalling the mastery of the mosaic artisans, who composed their designs one piece at the time. Matt surfaces avoiding the light reflection and enhancing the endless mosaic patterns at the same time."
+  },
+  "facts": [
+    {
+      "el": "9 χρώματα",
+      "en": "9 colours"
+    },
+    {
+      "el": "Κάθε μοντέλο έχει διαφορετικές αποχρώσεις, ανακατεμένες τυχαία μέσα στο κουτί.",
+      "en": "Each model has different colour shades randomly mixed within the box."
+    },
+    {
+      "el": "Ντους και πισίνα: μόνο με εποξειδικό αρμόστοκο",
+      "en": "Showers and pool: only with epoxy grout"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Πορσελανάτο",
+        "en": "Porcelain body"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "blanc",
+      "name": "Blanc",
+      "swatch": "/media/wow-design/tesserae/127401.webp",
+      "status": "documented"
+    },
+    {
+      "id": "grana",
+      "name": "Grana",
+      "swatch": "/media/wow-design/tesserae/127402.webp",
+      "status": "documented"
+    },
+    {
+      "id": "grana-plus",
+      "name": "Grana Plus",
+      "swatch": "/media/wow-design/tesserae/127403.webp",
+      "status": "documented"
+    },
+    {
+      "id": "marino",
+      "name": "Marino",
+      "swatch": "/media/wow-design/tesserae/127404.webp",
+      "status": "documented"
+    },
+    {
+      "id": "marino-plus",
+      "name": "Marino Plus",
+      "swatch": "/media/wow-design/tesserae/127405.webp",
+      "status": "documented"
+    },
+    {
+      "id": "b-w",
+      "name": "B&W",
+      "swatch": "/media/wow-design/tesserae/130014.webp",
+      "status": "documented"
+    },
+    {
+      "id": "ona",
+      "name": "Ona",
+      "swatch": "/media/wow-design/tesserae/127477.webp",
+      "status": "documented"
+    },
+    {
+      "id": "moss",
+      "name": "Moss",
+      "swatch": "/media/wow-design/tesserae/127935.webp",
+      "status": "documented"
+    },
+    {
+      "id": "b-w-plus",
+      "name": "B&W Plus",
+      "swatch": "/media/wow-design/tesserae/130013.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [],
+  "formats": {},
+  "formatLegend": [],
+  "material": {},
+  "applications": [
+    "wall",
+    "outdoor",
+    "floor",
+    "pool"
+  ],
+  "thickness": [],
+  "formatGroups": [
+    "tile"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/tesserae/01.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Καφέ με λευκές καρέκλες και στρογγυλά τραπέζια: ο καμπύλος τοίχος σε πλακάκια Stripes Cotto και το δάπεδο σε πλακάκια Like Grana",
+        "en": "A café with white chairs and round tables: its curved wall in Stripes Cotto tiles and its floor in Like Grana tiles"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "hero": {
+      "src": "/media/wow-design/tesserae/03.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Καφέ με τοξωτά παράθυρα και στρογγυλά τραπέζια: ένας καμπύλος πάγκος επενδυμένος με πλακάκια Fayenza Greige και το δάπεδο σε πλακάκια Like Grana",
+        "en": "A café with arched windows and round tables: a curved counter clad in Fayenza Greige tiles and a floor in Like Grana tiles"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "wide": {
+      "src": "/media/wow-design/tesserae/tesserae-paneles-web-scaled.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "Πάνελ με πλακάκια Tesserae σε διάφορα μοτίβα και χρώματα, πάνω σε ξύλινη βάση",
+        "en": "Panels of Tesserae tiles in several patterns and colours, standing on a wooden plinth"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "technical": {
+    "columns": [
+      "TESSERAE"
+    ],
+    "source": {
+      "el": "WOW, κατάλογος TESSERAE, σελίδα PDF 25 (σελίδα 48 του καταλόγου)",
+      "en": "WOW, catalogue TESSERAE, PDF page 25 (catalogue page 48)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Χαρακτηριστικά διαστάσεων",
+          "en": "Dimensional Features"
+        },
+        "norm": "UNE-EN ISO 10545-2:1998",
+        "values": [
+          "280 mm +/- 0,6% x 280 mm +/- 0,6% x 8,5 mm+/- 5 %"
+        ]
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση",
+          "en": "Water absorption"
+        },
+        "norm": "UNE-EN ISO 10545-3:1997",
+        "values": [
+          "Eb ≤ 0,5%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη και φορτίο θραύσης",
+          "en": "Modulus of rupture and breaking strength"
+        },
+        "norm": "UNE-EN ISO 10545-4:2012",
+        "values": [
+          {
+            "el": "Ελάχιστο 35 N/mm2· ατομικό ελάχιστο 32 N/mm2",
+            "en": "Minimum 35 N/mm2; Individual Minimum 32 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη ρηγμάτωση του υαλώματος",
+          "en": "Crazing resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης",
+          "en": "Household products resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "values": [
+          "GA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά",
+          "en": "Chemical resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "values": [
+          "GHA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Stain resistance"
+        },
+        "norm": "UNE-EN ISO 10545-14:1998",
+        "values": [
+          {
+            "el": "Κλάση 5",
+            "en": "Class 5"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε τριβή",
+          "en": "Abrasive resistance"
+        },
+        "norm": "UNE-EN ISO 10545-7:1999",
+        "values": [
+          "PEI 4: Blanc, Grana & Marino; PEI 3: Grana Plus, Marino Plus, Like B&W, Suit B&W & Suit B&W Plus"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "Non-slip value"
+        },
+        "norm": "DIN 51130:2014; ANSI A137.1:2012",
+        "values": [
+          "R10 / CLASS 2; DCOF >0,42"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Διαφοροποίηση απόχρωσης",
+          "en": "Tone Variation"
+        },
+        "norm": "-",
+        "values": [
+          "V3"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Tesserae",
+        "en": "Tesserae catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Συσκευασία Tesserae",
+        "en": "Tesserae packing"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

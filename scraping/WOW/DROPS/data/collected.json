@@ -23,6 +23,11 @@
         "lang": "en",
         "text": "PORCELAIN BODY",
         "sourceUrl": "https://www.wowdesigneu.com/collection/drops/"
+      },
+      {
+        "lang": "en",
+        "text": "Dry-pressed porcelain tiles with water absorption B Ia ≤ 0,5% for interior and exterior floors and walls.",
+        "sourceUrl": "catalogue.pdf#page=2"
       }
     ],
     "colours": [
@@ -47,7 +52,7 @@
       {
         "name": "Color Drops",
         "size": "18.5x18.5 / 7\"x7\"",
-        "thickness": null,
+        "thickness": "9,5 mm",
         "realSize": null,
         "surfaces": [
           "Matt"
@@ -68,7 +73,80 @@
       }
     ],
     "decors": [],
-    "technical": [],
+    "technical": [
+      {
+        "label": "Dimensional Features",
+        "norm": "UNE-EN ISO 10545-2:2019",
+        "value": "186 mm +/- 0,6% x 186 mm +/- 0,6% x 9,5 mm+/- 5%",
+        "sourceUrl": "catalogue.pdf#page=2"
+      },
+      {
+        "label": "Water absorption",
+        "norm": "UNE-EN ISO 10545-3:2018",
+        "value": "Eb ≤ 0,5%",
+        "sourceUrl": "catalogue.pdf#page=2"
+      },
+      {
+        "label": "Modulus of rupture",
+        "norm": "UNE-EN ISO 10545-4:2019",
+        "value": "Minimum 35 N/mm2; Individual Minimum 32 N/mm2",
+        "sourceUrl": "catalogue.pdf#page=2"
+      },
+      {
+        "label": "Abrasive resistance",
+        "norm": "UNE-EN ISO 10545-7:1999",
+        "value": "PEI 4",
+        "sourceUrl": "catalogue.pdf#page=2"
+      },
+      {
+        "label": "Crazing resistance",
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "value": "Pass",
+        "sourceUrl": "catalogue.pdf#page=2"
+      },
+      {
+        "label": "Frost resistance",
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "value": "Pass",
+        "sourceUrl": "catalogue.pdf#page=2"
+      },
+      {
+        "label": "Household products resistance",
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "value": "GA",
+        "sourceUrl": "catalogue.pdf#page=2"
+      },
+      {
+        "label": "Chemical resistance",
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "value": "GHA",
+        "sourceUrl": "catalogue.pdf#page=2"
+      },
+      {
+        "label": "Stain resistance",
+        "norm": "UNE-EN ISO 10545-14:2015",
+        "value": ">3",
+        "sourceUrl": "catalogue.pdf#page=2"
+      },
+      {
+        "label": "Non-slip value",
+        "norm": "UNE-EN ISO 16165:2022; ANSI A137.1:2012",
+        "value": "R9 / CLASS 2 / DCOF >0,50",
+        "sourceUrl": "catalogue.pdf#page=2"
+      },
+      {
+        "label": "Tone variation",
+        "norm": "-",
+        "value": "V5",
+        "sourceUrl": "catalogue.pdf#page=2"
+      },
+      {
+        "label": "Porcelain tile",
+        "norm": "-",
+        "value": "-",
+        "sourceUrl": "catalogue.pdf#page=2"
+      }
+    ],
     "applications": [
       {
         "text": "Indoor Wall (uses table, Porcelain Body)",
@@ -191,7 +269,7 @@
       {
         "file": "documents/catalogue.pdf",
         "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/CATALOGO_drops_web.pdf",
-        "title": null,
+        "title": "DROPS",
         "kind": "catalogue",
         "pages": 3,
         "textFile": "documents/text/catalogue.txt",
@@ -328,6 +406,9 @@
         "carousel": [],
         "packing": null
       }
+    ],
+    "cites": [
+      "catalogue.pdf#page=2"
     ]
   },
   "products": [],
@@ -341,6 +422,11 @@
     "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",
     "Photographs: the filters' swatches (kind colour), each card's photograph and its carousel (kind product), the settings gallery (kind ambient) and the head's background (kind page), from raw/photos.json with their pixel sizes read from the saved files (sha256 checked).",
     "Documents: the catalogue behind «Catalog» and the packing sheet behind «Packing», each with its address, sha256 and pages (downloads.jsonl); the catalogue's title is read on its rendered cover in phase 2, the packing sheet's is its first printed line. The «Installations» and «Pieces» ZIP files and the video are listed in links and video, not downloaded.",
-    "robots.txt was not saved with this scrape."
+    "robots.txt was not saved with this scrape.",
+    "Phase 2 (2026-12-06), read on the rendered catalogue (pdftoppm, looked at with the Read tool; the table cropped at 220 dpi): the cover's title «DROPS» (PDF page 1); there is no packing sheet. The catalogue has three pages: the cover, one inside spread (PDF page 2) and the back cover; PDF page 2 prints, side by side, «SIZE, COLOURS AND FINISHES» («Color Drops», «7\"x7\" / 18,5x18,5 cm», two icons and «W16», the tile «Off White»), «GET INSPIRED» (four photographs), «TECHNICAL FEATURES / INFORMACIÓN TÉCNICA», a «PACKING» table and «RECOMMENDATIONS»; no page number is printed on it.",
+    "Thickness: 9,5 mm for the one size row, read in the technical table's Dimensional Features (PDF page 2), «186 mm +/- 0,6% x 186 mm +/- 0,6% x 9,5 mm+/- 5%»; the catalogue prints no technical drawing.",
+    "Technical table (PDF page 2): one row per printed feature, the English label, the specification and the norm as printed; the norm printed on two lines («UNE-EN ISO» over «10545-2:2019») read as one norm, the two norms of the non-slip row («UNE-EN ISO 16165:2022», «ANSI A137.1:2012») joined by «; », as Bejmat's; the two lines of the modulus cell joined by «; »; the subscript of «Eb» written inline; «9,5 mm+/- 5%» as printed, with no space; the frost row's norm printed «10545-11:1997», as the crazing row's; the row «Porcelain tile» prints «-» in both cells beside its icon.",
+    "The bold line above the table, «Dry-pressed porcelain tiles with water absorption B Ia ≤ 0,5% for interior and exterior floors and walls.» (PDF page 2), is collected among the features, as printed.",
+    "Cites: PDF page 2, the spread the record rests on: the sizes, colours and finishes block that settles the cross-check («Color Drops», «7\"x7\" / 18,5x18,5 cm», «Off White»), the technical features and the line above them, which the summary follows."
   ]
 }

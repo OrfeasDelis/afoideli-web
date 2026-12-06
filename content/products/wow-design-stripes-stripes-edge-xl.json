@@ -1,0 +1,81 @@
+{
+  "id": "wow-design-stripes-stripes-edge-xl",
+  "slug": "wow-design-stripes-stripes-edge-xl",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/stripes/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The card prints «All colours»; the catalogue prints the piece «Edge XL 0,8X30 cm / 0.3”x12”» under its shapes, with no colour (PDF page 4).",
+    "Its thickness is not shown: the drawing «Edge XL» (PDF page 20) prints it 300 mm long and 8 mm (0.31 in) across, its profile without a measure.",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "Stripes Edge XL",
+  "brand": "wow-design",
+  "collection": "wow-design-stripes",
+  "category": "tiles",
+  "type": {
+    "el": "Τελείωμα XL",
+    "en": "Edge XL"
+  },
+  "summary": null,
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Φινίρισμα",
+        "en": "Finish"
+      },
+      "value": "MATT"
+    },
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "0.8x30 cm / 0.3\"x12\""
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/wow-design/wow-design-stripes-stripes-edge-xl/stripesedge.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Τελείωμα XL Stripes: μια λεπτή λευκή λωρίδα με λοξό προφίλ, σε λευκό φόντο",
+        "en": "A Stripes Edge XL trim: a slim white strip with a sloped profile, on a white ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/wow-design-stripes-stripes-edge-xl/stripesedge.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Τελείωμα XL Stripes: μια λεπτή λευκή λωρίδα με λοξό προφίλ, σε λευκό φόντο",
+        "en": "A Stripes Edge XL trim: a slim white strip with a sloped profile, on a white ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "imageMode": "isolated"
+}

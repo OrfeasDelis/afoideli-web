@@ -23,6 +23,11 @@
         "lang": "en",
         "text": "WHITE BODY",
         "sourceUrl": "https://www.wowdesigneu.com/collection/stripes/"
+      },
+      {
+        "lang": "en",
+        "text": "TECHNICAL FEATURES FOR DRY-PRESSED CERAMIC TILES WITH WATER ABSORPTION BIII ( Eb >10%)",
+        "sourceUrl": "catalogue.pdf#page=21"
       }
     ],
     "colours": [
@@ -124,7 +129,7 @@
       {
         "name": null,
         "size": "7.5x30 cm / 3\"x12\"",
-        "thickness": null,
+        "thickness": "15 mm",
         "realSize": null,
         "surfaces": [
           "Matt"
@@ -180,7 +185,7 @@
       {
         "name": null,
         "size": "7.5x30 cm / 3\"x12\"",
-        "thickness": null,
+        "thickness": "15 mm",
         "realSize": null,
         "surfaces": [
           "Gloss"
@@ -206,7 +211,7 @@
       {
         "name": "Liso XL",
         "size": "7.5x30 cm / 3\"x12\"",
-        "thickness": null,
+        "thickness": "8,3 mm",
         "realSize": null,
         "surfaces": [
           "Matt"
@@ -262,7 +267,7 @@
       {
         "name": "Liso XL",
         "size": "7.5x30 cm / 3\"x12\"",
-        "thickness": null,
+        "thickness": "8,3 mm",
         "realSize": null,
         "surfaces": [
           "Gloss"
@@ -292,7 +297,7 @@
         "family": "Stripes Transition",
         "kind": "variant",
         "size": "7.5x30 cm / 3\"x12\"",
-        "thickness": null,
+        "thickness": "15 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "123809",
@@ -313,7 +318,7 @@
         "family": "Stripes Transition",
         "kind": "variant",
         "size": "7.5x30 cm / 3\"x12\"",
-        "thickness": null,
+        "thickness": "15 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "123812",
@@ -334,7 +339,7 @@
         "family": "Stripes Transition",
         "kind": "variant",
         "size": "7.5x30 cm / 3\"x12\"",
-        "thickness": null,
+        "thickness": "15 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "123810",
@@ -355,7 +360,7 @@
         "family": "Stripes Transition",
         "kind": "variant",
         "size": "7.5x30 cm / 3\"x12\"",
-        "thickness": null,
+        "thickness": "15 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "123811",
@@ -376,7 +381,7 @@
         "family": "Stripes Transition",
         "kind": "variant",
         "size": "7.5x30 cm / 3\"x12\"",
-        "thickness": null,
+        "thickness": "15 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "123813",
@@ -397,7 +402,7 @@
         "family": "Stripes Transition",
         "kind": "variant",
         "size": "7.5x30 cm / 3\"x12\"",
-        "thickness": null,
+        "thickness": "15 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "108931",
@@ -418,7 +423,7 @@
         "family": "Stripes Transition",
         "kind": "variant",
         "size": "7.5x30 cm / 3\"x12\"",
-        "thickness": null,
+        "thickness": "15 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "108930",
@@ -439,7 +444,7 @@
         "family": "Stripes Transition",
         "kind": "variant",
         "size": "7.5x30 cm / 3\"x12\"",
-        "thickness": null,
+        "thickness": "15 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "123814",
@@ -460,7 +465,7 @@
         "family": "Stripes Transition",
         "kind": "variant",
         "size": "7.5x30 cm / 3\"x12\"",
-        "thickness": null,
+        "thickness": "15 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "108932",
@@ -481,7 +486,7 @@
         "family": "Stripes Transition",
         "kind": "variant",
         "size": "7.5x30 cm / 3\"x12\"",
-        "thickness": null,
+        "thickness": "15 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "108933",
@@ -502,7 +507,7 @@
         "family": "Stripes Transition",
         "kind": "variant",
         "size": "7.5x30 cm / 3\"x12\"",
-        "thickness": null,
+        "thickness": "15 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "108934",
@@ -523,7 +528,7 @@
         "family": "Stripes Transition",
         "kind": "variant",
         "size": "7.5x30 cm / 3\"x12\"",
-        "thickness": null,
+        "thickness": "15 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "108935",
@@ -540,7 +545,50 @@
         }
       }
     ],
-    "technical": [],
+    "technical": [
+      {
+        "label": "Dimensional Features",
+        "norm": "UNE-EN ISO 10545-2:2019",
+        "value": "(W 74 mm +/- 0,75 mm x 300 mm +/- 0,5 %) GL",
+        "sourceUrl": "catalogue.pdf#page=21"
+      },
+      {
+        "label": "Water absorption",
+        "norm": "UNE-EN ISO 10545-3:2018",
+        "value": ">10%",
+        "sourceUrl": "catalogue.pdf#page=21"
+      },
+      {
+        "label": "Modulus of rupture and breaking strength",
+        "norm": "UNE-EN ISO 10545-4:2019",
+        "value": "Minimum 15 N/mm2; Individual Minimum 12 N/mm2",
+        "sourceUrl": "catalogue.pdf#page=21"
+      },
+      {
+        "label": "Crazing resistance",
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "value": "Pass",
+        "sourceUrl": "catalogue.pdf#page=21"
+      },
+      {
+        "label": "Household products resistance",
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "value": "GA",
+        "sourceUrl": "catalogue.pdf#page=21"
+      },
+      {
+        "label": "Chemical resistance",
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "value": "GHA",
+        "sourceUrl": "catalogue.pdf#page=21"
+      },
+      {
+        "label": "Stain resistance",
+        "norm": "UNE-EN ISO 10545-14:2015",
+        "value": "5",
+        "sourceUrl": "catalogue.pdf#page=21"
+      }
+    ],
     "applications": [
       {
         "text": "Indoor Wall (uses table, White Body)",
@@ -1527,7 +1575,7 @@
       {
         "file": "documents/catalogue.pdf",
         "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/CATALOGO-STRIPES.pdf",
-        "title": null,
+        "title": "STRIPES",
         "kind": "catalogue",
         "pages": 23,
         "textFile": "documents/text/catalogue.txt",
@@ -2775,6 +2823,16 @@
           "printed": "Edge Corner           0,8x0,8 cm        -             - / -             -              -"
         }
       }
+    ],
+    "cites": [
+      "catalogue.pdf#page=1",
+      "catalogue.pdf#page=3",
+      "catalogue.pdf#page=4",
+      "catalogue.pdf#page=10",
+      "catalogue.pdf#page=12",
+      "catalogue.pdf#page=20",
+      "catalogue.pdf#page=21",
+      "catalogue.pdf#page=22"
     ]
   },
   "products": [
@@ -2887,6 +2945,10 @@
     "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",
     "Photographs: the filters' swatches (kind colour), each card's photograph and its carousel (kind product), the settings gallery (kind ambient) and the head's background (kind page), from raw/photos.json with their pixel sizes read from the saved files (sha256 checked).",
     "Documents: the catalogue behind «Catalog» and the packing sheet behind «Packing», each with its address, sha256 and pages (downloads.jsonl); the catalogue's title is read on its rendered cover in phase 2, the packing sheet's is its first printed line. The «Installations» and «Pieces» ZIP files and the video are listed in links and video, not downloaded.",
-    "robots.txt was not saved with this scrape."
+    "robots.txt was not saved with this scrape.",
+    "Phase 2 (2026-12-06), builder d, read on the rendered catalogue (pdftoppm, looked at with the Read tool; the profiles cropped at 300 dpi): the cover's title «STRIPES» (PDF page 1) and the packing sheet's «STRIPES PACKING»; the thickness on PDF page 20 (catalogue page 36), «STRIPES | Dimensional Features»: «Stripes» and «Stripes Transition» each 74,5 mm by 300 mm, their profiles 8,3 mm (0.33 in) through the body and 15 mm (0.59 in) over the zigzag, read at the larger, as the other relief pieces of the WOW import are read; «Liso XL» 74,5 mm by 300 mm, 8,3 mm flat; «Edge XL» 300 mm by 8 mm (0.31 in) and «Edge Corner» «8x8 mm / 0.31x0.31 in» (pieces without codes: no size row takes them).",
+    "Technical table: PDF page 21 (catalogue page 39), «Technical Features», under the line in capitals «TECHNICAL FEATURES FOR DRY-PRESSED CERAMIC TILES WITH WATER ABSORPTION BIII ( Eb >10%)» (collected among the features, its subscript «b» written inline, its space after the bracket kept); seven rows, the English label, the specification and the norm as printed; the labels printed on two lines («Modulus of rupture and / breaking strength», «Household products / resistance») read as one; the modulus cell's two lines joined by «; », the superscript «2» of «N/mm2» written inline. No body, tone, frost or non-slip row is printed.",
+    "Cites: PDF page 1 (the cover: the title and the card's bedroom), page 3 (the introduction the copy follows: «Perfect transition from dimension to flat surfaces.» … «Goodbye flat walls!»), page 4 («SHAPES 3”X12” | 7,5X30 cm»: Stripes, Stripes Transition, Liso XL, «Edge XL 0,8X30 cm», «Edge Corner 0,8X0,8cm»; «COLOURS Available in the three shapes»: Dove, Garnet, Cotto, Ice White Gloss, Teal, Sky, Ice White Matt, Grey, Graphite Matt, White Stone, Greige Stone, Graphite Stone), page 10 (the hero's restaurant, «STRIPES Sky»), page 12 (the card's bedroom, «STRIPES Cotto & Garnet»), page 20 (the drawings' thickness), page 21 (the packing table, the price code table and the technical table) and page 22 («Designed by» over the WOW mark, «©2026 WOW Tiles»).",
+    "Packing: the packing sheet prints «Edge Corner 0,8x0,8 cm» with «-» for pieces per box; the catalogue's packing table (PDF page 21) prints 10 pieces and 0,011 kg per box for EDGE CORNER. The record has no packing field; noted only."
   ]
 }

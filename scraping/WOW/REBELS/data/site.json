@@ -1,27 +1,49 @@
 {
   "slug": "wow-design-rebels",
   "category": "tiles",
-  "sub": "TODO",
+  "sub": null,
   "options": "colours",
   "copy": {
     "summary": {
-      "el": "TODO",
-      "en": "TODO"
+      "el": "Πλακάκια από πορσελανάτο, ξηρής συμπίεσης, σε γυαλιστερό και ματ, για εσωτερικά και εξωτερικά δάπεδα και τοίχους.",
+      "en": "Dry-pressed porcelain tiles in gloss and matt, for interior and exterior floors and walls."
     },
     "intro": {
-      "el": "TODO",
-      "en": "TODO"
+      "el": "Ζήστε τις δροσερές χρωματικές νότες, τις αντιθέσεις γυαλιστερού και ματ, και παρουσιάστε τους χώρους σας όπως είστε. Επαναστατήστε και σκεφτείτε μόνοι σας.",
+      "en": "Experience our cool colour notes, contrasts in gloss and matt and present your spaces the way you are. Rebel and think for yourself."
     },
-    "source": "TODO",
+    "source": "WOW, Rebels collection page (en) and catalogue REBELS: the summary from the catalogue's technical features (PDF page 32, «Dry-pressed porcelain tiles … for interior and exterior floors and walls.») and the page's paragraph («contrasts in gloss and matt»); the intro is the page's paragraph, printed the same in the catalogue's introduction (PDF page 2): its second and third sentences, as printed.",
     "greek": "translated"
   },
   "facts": [
     {
       "el": "9 χρώματα",
       "en": "9 colours"
+    },
+    {
+      "el": "Κατάλληλο για επιλεγμένες εφαρμογές σε εξωτερικά δάπεδα, όταν τοποθετείται σωστά. Οι γυαλιστερές επιφάνειες μπορεί να γίνουν ολισθηρές όταν βραχούν.",
+      "en": "Suitable for selected outdoor floor applications when properly installed. Glossy surfaces may become slippery when wet."
     }
   ],
-  "glossary": {},
+  "glossary": {
+    "Dimensional Features": "Χαρακτηριστικά διαστάσεων",
+    "Water absorption": "Υδαταπορρόφηση",
+    "Modulus of rupture": "Αντοχή σε κάμψη",
+    "Abrasive resistance": "Αντοχή σε τριβή",
+    "Crazing resistance": "Αντοχή στη ρηγμάτωση του υαλώματος",
+    "Frost resistance": "Αντοχή στον παγετό",
+    "Household products resistance": "Αντοχή σε χημικά οικιακής χρήσης",
+    "Chemical resistance": "Αντοχή σε χημικά",
+    "Stain resistance": "Αντοχή στους λεκέδες",
+    "Non-slip value": "Αντιολισθηρότητα",
+    "Tone variation": "Διαφοροποίηση απόχρωσης",
+    "Pass": "Επιτυχής",
+    "Medium": "Μέτρια",
+    "Minimum 35 N/mm2; Individual Minimum 32 N/mm2": "Ελάχιστο 35 N/mm2· ατομικό ελάχιστο 32 N/mm2",
+    "Matt Colours: R10 / CLASS 2 / DCOF >0,42; Glossy Colours: Not Comply": "Ματ χρώματα: R10 / CLASS 2 / DCOF >0,42· γυαλιστερά χρώματα: δεν συμμορφώνονται",
+    "Edge": "Τελείωμα",
+    "GLOSS, MATT": "Γυαλιστερό, ματ"
+  },
   "surfaces": [
     {
       "name": "Matt",
@@ -134,18 +156,26 @@
   "roles": {},
   "media": {
     "card": {
-      "file": "TODO",
+      "file": "images/settings/2-scaled.jpg",
       "alt": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Τραπεζαρία με στρογγυλό τραπέζι και τέσσερις καρέκλες: μια τοξωτή εσοχή στον τοίχο, επενδυμένη με πλακάκια Rebels Moss Gloss και Moss Matt σε όρθια τοποθέτηση, και κρεμαστό φωτιστικό· δάπεδο Tanka Graphite",
+        "en": "A dining room with a round table and four chairs: an arched wall niche lined with Rebels Moss Gloss and Moss Matt tiles laid upright, and a pendant lamp; the floor in Tanka Graphite"
       },
       "caption": "none"
     },
     "hero": {
-      "file": "TODO",
+      "file": "images/settings/12-scaled.jpg",
       "alt": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Δωμάτιο με κονσόλα και πικάπ: ο τοίχος ως τη μέση σε πλακάκια Rebels Terracotta Gloss, Popcorn Matt και Nero Matt σε όρθια τοποθέτηση, σε καρό σχέδιο, και το δάπεδο σε Rebels Terracotta Matt",
+        "en": "A room with a console table and a record player: its wall, to half height, in Rebels Terracotta Gloss, Popcorn Matt and Nero Matt tiles laid upright in a checked pattern, and its floor in Rebels Terracotta Matt"
+      },
+      "caption": "none"
+    },
+    "wide": {
+      "file": "images/page/REBELS_PANELES_WEB-1-scaled.jpg",
+      "alt": {
+        "el": "Πάνελ με πλακάκια Rebels σε διάφορα χρώματα και μοτίβα τοποθέτησης, πάνω σε ξύλινη βάση",
+        "en": "Panels of Rebels tiles in several colours and laying patterns, standing on a wooden plinth"
       },
       "caption": "none"
     }
@@ -154,15 +184,15 @@
     {
       "document": "documents/catalogue.pdf",
       "label": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Κατάλογος Rebels",
+        "en": "Rebels catalogue"
       }
     },
     {
       "document": "documents/packing.pdf",
       "label": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Συσκευασία Rebels",
+        "en": "Rebels packing"
       }
     }
   ],
@@ -170,7 +200,7 @@
     "imageMode": "isolated",
     "specs": {
       "COLOURS": {
-        "leaveOut": "TODO"
+        "leaveOut": "The card prints «All colours» where a tile's colour stands, and the catalogue «Available in all colours / Disponible en todos los colores.» (PDF page 5): the piece is made in the collection's colours, which the record lists."
       },
       "FINISHES": {
         "key": "surface",
@@ -185,6 +215,15 @@
           "el": "Μέγεθος",
           "en": "Size"
         }
+      }
+    },
+    "items": {
+      "Rebels Edge": {
+        "unknown": [
+          "The card prints no photograph, and the record shows none.",
+          "The card prints «0.8x15 cm / 0.33\"x6\"»; the catalogue prints «REBELS EDGE 0,8x15 cm / 0.31”x6”» (PDF page 5) and, in its packing table, «0,8x15 cm» and «0.33”x6”» (PDF page 30).",
+          "Its thickness is not shown: the drawing «REBELS EDGE» (PDF page 29) prints it 148 mm long, 8 mm (0.31″) by 8 mm."
+        ]
       }
     }
   },
@@ -217,15 +256,59 @@
     "info"
   ],
   "unknown": [
-    "No designer or year is printed.",
+    "No designer is named: the catalogue's back cover prints «Designed by» over the WOW mark (PDF page 33); no year of design is printed (the catalogue is ©2022 Tendencias Cerámicas).",
     "No price, stock or delivery data is shown.",
-    "The page prints no thickness; TODO (the catalogue's reading, phase 2).",
-    "TODO"
+    "The page prints no thickness: the 8,5 mm of both size rows is the catalogue's (PDF page 32, Dimensional Features; PDF page 29, the drawing «REBELS», 8,5 mm / 0.33″).",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes, colours and finishes page (PDF page 5) prints each of the nine colours over «Matt» and over «Gloss», in the one size the cards print, and no other.",
+    "The uses table marks Indoor Floor and Outdoor Floor with «Suitable for selected outdoor floor applications when properly installed. Glossy surfaces may become slippery when wet. Small formats and grout joints may improve traction, but the product is not slip-resistant.»; the record states its first two sentences, beside the catalogue's non-slip row (matt colours R10 / CLASS 2 / DCOF >0,42; glossy colours «Not Comply»).",
+    "The uses table prints «>0.55 DCOF», a higher figure than the catalogue's «DCOF >0,42»: the record shows the catalogue's row as printed and not the page's figure.",
+    "The uses table also marks «Showers & Steam S.», for which the site has no use.",
+    "The photographs print no captions on the page; the card's dining room is printed in the catalogue (PDF page 11) with the caption, on the facing page 12, «Rebels Moss Gloss - 50% / Rebels Moss Matt - 50%» and «Floor Tiles: Tanka Graphite (EnsŌ Collection)», and the hero's room (PDF page 10) with, on page 9, «Rebels Terracotta Gloss - 50% / Rebels Popcorn Matt - 33,33% / Rebels Nero Matt - 16,67%» and «Floor Tiles: Rebels Terracotta Matt», which their alt texts follow; the wide photograph (the page's opening photograph) names no colour.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request, and in the catalogue (PDF page 30); the record has no field for them. The cards' references (W25, WS3) are printed on no packing sheet: the catalogue prints them as price codes («05. PRICE CODE», PDF page 30: W25 Rebels, WS3 Rebels Edge); the record shows no price data.",
+    "The «Installation» and «Pieces» ZIP files are not collected.",
+    "The catalogue prints the frost-resistance row's norm «UNE-EN ISO 10545-11:1997», the crazing row's; it is shown as printed."
   ],
   "notes": [
     "Skeleton written by /home/claude/wow-build/tools/skeleton.py (2026-12-06) from collected.json: the slug, options, surfaces, option images (proof: the page's colour filters), the uses (Indoor Wall → wall; Outdoor Wall → wall, outdoor; Indoor Floor → floor; Outdoor Floor → floor, outdoor; Pool → pool; Showers & Steam S. → none, the site has no such use), the decor families and their variants, the pieces' spec labels and leftOut are mechanical; every «TODO» needs a reader.",
-    "formatGroups computed from the printed sizes by the site's own group words (messages: «Small sizes and mosaics» for a long side up to 20 cm, «Bricks and strips» for a length at least 2.5 times the width, «Tiles» otherwise, «Large slabs» from 100 cm): ['brick']; confirm in phase 2.",
-    "The facts line counts the colours of the plain tiles (or, with none, the single-colour labels); the page's COLOURS line may count decors too (Bejmat: «15 COLOURS», its catalogue «nine shaded colours, six decors»): write what the sources print.",
-    "The head's background photograph (collection.images kind «page», note «the head's background photograph») is the page's opening photograph: the natural hero; the settings gallery (kind «ambient») holds the rest."
-  ]
+    "formatGroups computed from the printed sizes by the site's own group words (messages: «Small sizes and mosaics» for a long side up to 20 cm, «Bricks and strips» for a length at least 2.5 times the width, «Tiles» otherwise, «Large slabs» from 100 cm): ['brick']; confirmed in phase 2 (5x15).",
+    "Phase 2 (2026-12-06), builder d: sub null, as Bejmat's: the page and the catalogue speak of colour notes and gloss and matt contrasts, and name none of the site's looks.",
+    "Facts: 9 colours (the page's «9 COLOURS»; the catalogue's nine, each in Matt and Gloss, PDF page 5); the floor caveat's first two sentences as the page prints them; the third («… the product is not slip-resistant») left to unknown, since the catalogue classes the matt colours R10 / CLASS 2, as Bejmat's. The uses table's PEI («4 Popcorn», «3 Grey, Topo, Taupe, Sage», «2 Nero, Moss, Terracotta, Mustard») agrees with the catalogue's.",
+    "Material key fact: the page's PRODUCT line «PORCELAIN BODY», in the casing of its own filter («Porcelain body»).",
+    "Media seen 2026-12-06 in a contact sheet of the 16 settings and the head's and the page's photographs (six of them copies of settings at 2048 px), matched with the catalogue's captioned pages (PDF pages 6 to 28), then each choice at 900 px: card 2-scaled.jpg (a dining room with a green arched niche, PDF page 11), hero 12-scaled.jpg (a room with a checked wall, PDF page 10), both 2560 px square; wide REBELS_PANELES_WEB-1-scaled.jpg (the page's opening photograph, 2560×1440: the band).",
+    "Rebels Edge: the code-less trim, type «Edge» in glossary-b.md's Greek; its card prints no photograph, so the product shows none (a line of its name on the page).",
+    "Downloads: the catalogue and the packing sheet, both behind the page's buttons, on request.",
+    "Technical table: one column headed by the catalogue's title, as Bejmat's; «Pass», «Medium» and the modulus cell take GLOSSARY.md's Greek; the non-slip cell (Bejmat's without «& Decors») in glossary-d.md; the PEI cell as printed (colour names); the row «Porcelain body» left out as Bejmat's.",
+    "Cross-check (per/REBELS/crosscheck.json): 18 of 18 codes' colour, finish, size and series printed together on the catalogue's PDF page 5. The one «finish differs», 129063 Topo Gloss, is layout, seen on the rendered page: PDF page 5 prints «Topo» over «Gloss» as it prints it over «Matt», and only the captions of PDF pages 8 and 22 print «Topo Matt». No code is withheld; no code is printed in the catalogue.",
+    "Option images: each colour's picture is its own matt card photograph (129048 … 129055, 862×282), seen: a 5x15 tile in its colour."
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Πορσελανάτο",
+        "en": "Porcelain body"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "WOW, κατάλογος REBELS, σελίδα PDF 32 (σελίδα 31 του καταλόγου)",
+      "en": "WOW, catalogue REBELS, PDF page 32 (catalogue page 31)"
+    },
+    "columns": [
+      {
+        "heading": "REBELS",
+        "value": "value"
+      }
+    ],
+    "leaveOut": [
+      {
+        "label": "Porcelain body",
+        "note": "The row prints «-» in both its cells beside the body's icon; the record's material line states the body."
+      }
+    ]
+  }
 }

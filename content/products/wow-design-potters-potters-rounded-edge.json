@@ -1,0 +1,78 @@
+{
+  "id": "wow-design-potters-potters-rounded-edge",
+  "slug": "wow-design-potters-potters-rounded-edge",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/potters/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Its size is not shown while the maker's sources disagree: the page's card prints «1,1x24cm / 0.43\"x9.8\"», the catalogue «1,1x25 cm / 0.5”x10”» (PDF page 4) and its packing table «1,1x25 cm» (PDF page 20), its drawing «Potters Rounded Edge» 249 mm long (PDF page 21); the packing sheet prints no row for it.",
+    "Its thickness is not shown: the drawing «Potters Rounded Edge» (PDF page 21) prints its profile 11 mm (0.43 in) by 6,5 mm (0.26 in).",
+    "The card prints «All colours»; the catalogue prints «Available in all colours.» under «POTTERS ROUNDED EDGE» (PDF page 4).",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "Potters Rounded Edge",
+  "brand": "wow-design",
+  "collection": "wow-design-potters",
+  "category": "tiles",
+  "type": {
+    "el": "Στρογγυλεμένο τελείωμα",
+    "en": "Rounded Edge"
+  },
+  "summary": null,
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Φινίρισμα",
+        "en": "Finish"
+      },
+      "value": {
+        "el": "Γυαλιστερό",
+        "en": "GLOSS"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/wow-design/wow-design-potters-potters-rounded-edge/roundededge-15.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Στρογγυλεμένο τελείωμα Potters: μια λεπτή στρογγυλεμένη λωρίδα με γυαλιστερό λευκό σμάλτο, σε λευκό φόντο",
+        "en": "A Potters Rounded Edge trim: a slim rounded strip in a white gloss glaze, on a white ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/wow-design-potters-potters-rounded-edge/roundededge-15.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Στρογγυλεμένο τελείωμα Potters: μια λεπτή στρογγυλεμένη λωρίδα με γυαλιστερό λευκό σμάλτο, σε λευκό φόντο",
+        "en": "A Potters Rounded Edge trim: a slim rounded strip in a white gloss glaze, on a white ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "imageMode": "isolated"
+}

@@ -1,0 +1,317 @@
+{
+  "id": "wow-design-aqua",
+  "slug": "wow-design-aqua",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, AQUA | WELLNESS, catalogue (PDF)",
+      "file": "scraping/WOW/AQUA/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/01/AQUA_web_low-1.pdf",
+      "page": "PDF pages 3, 4, 6, 8, 11, 12, 13",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, WELLNESS AQUA PACKING, packing list (PDF)",
+      "file": "scraping/WOW/AQUA/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/WELLNESS_AQUA_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/aqua/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No designer is named: the catalogue's back cover prints «Designed by» over the WOW mark (PDF page 14); no year of design is printed (the catalogue is ©2024 Tendencias Cerámicas).",
+    "No price, stock or delivery data is shown.",
+    "The page prints no thickness: the 8,5 mm of every size and decor row is the catalogue's (PDF page 12, Dimensional Features, a line for each size, «S:» and «M:»; PDF page 13, the drawings «S» and «M», 8,5 mm / 0.33″).",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes, colours and finishes page (PDF page 6) prints every colour and size the cards print («AQUA S 11X11 cm», «AQUA DECOR 11X11 cm», «AQUA M 11X22 cm», each in Sand, Grey and Green), and no other, with «R11/ CLASS 3», «DCOF >0,60» and no finish word.",
+    "The catalogue's technical table prints no water-absorption row; the line above it states «water absorption B Ia ≤ 0,5%» (PDF page 12).",
+    "The uses table also marks «Showers & Steam S.», for which the site has no use.",
+    "The photographs print no captions on the page; the card's indoor pool is printed in the catalogue (PDF page 8) with the caption «Aqua M Sand / Aqua S Sand / Aqua S Green», and the hero, the page's opening photograph (filed «marble_bien_…», though it shows a pool, not marble), is a wider view of the outdoor shower and pool the catalogue prints on PDF page 11 with «Aqua S Green / Aqua M Green / Aqua Decor Green»: their alt texts follow those captions.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request, and in the catalogue (PDF page 13); the record has no field for them. The cards' reference «W14» is printed on no packing sheet: the catalogue prints it as the collection's one price code («08. PRICE CODE / CÒDICO DE TARIFA», PDF page 13); the record shows no price data.",
+    "The «Installation» and «Pieces» ZIP files are not collected.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (WOW, Aqua collection page (en) and catalogue AQUA | WELLNESS: the summary from the page's last paragraph («a specially formulated matt enamel», «Soft-touch non-slip surface») and the catalogue's technical features (PDF page 12, «Dry-pressed porcelain tiles … for interior and exterior floors and walls.»); the intro's first sentence is the page's last paragraph, printed the same in the catalogue (PDF page 4, «NO LIMITS!»), its second the catalogue's introduction (PDF page 3); no spelling corrected.) and awaits the owner's review."
+  ],
+  "name": "Aqua",
+  "brand": "wow-design",
+  "category": "tiles",
+  "sub": null,
+  "summary": {
+    "el": "Πλακάκια από πορσελανάτο με ειδικά διαμορφωμένο ματ σμάλτο και αντιολισθητική επιφάνεια απαλή στην αφή, για εσωτερικά και εξωτερικά δάπεδα και τοίχους.",
+    "en": "Porcelain tiles with a specially formulated matt enamel and a soft-touch non-slip surface, for interior and exterior floors and walls."
+  },
+  "intro": {
+    "el": "Η συλλογή έχει δημιουργηθεί με ειδικά διαμορφωμένο ματ σμάλτο, για χρήση σε εσωτερικούς και εξωτερικούς χώρους. Κάθε χρώμα συνοδεύεται από ένα διακοσμητικό που θυμίζει σιλουέτες φύλλων που επιπλέουν στο νερό, σε διαφορετικούς τόνους και εντάσεις.",
+    "en": "This collection has been created using a specially formulated matt enamel for use both indoors and outdoors. Each color is enhanced with a decor that evokes the silhouettes of leaves floating on water, reflecting different tones and intensities."
+  },
+  "facts": [
+    {
+      "el": "3 χρώματα",
+      "en": "3 colours"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "11x11 cm / 4.3\"x4.3\" · 11x22 cm / 4.3\"x8.6\""
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Πορσελανάτο",
+        "en": "Porcelain body"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "sand",
+      "name": "Sand",
+      "swatch": "/media/wow-design/aqua/132899-aqua-s-sand.webp",
+      "status": "documented"
+    },
+    {
+      "id": "grey",
+      "name": "Grey",
+      "swatch": "/media/wow-design/aqua/132901-aqua-s-grey.webp",
+      "status": "documented"
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "swatch": "/media/wow-design/aqua/132900-aqua-s-green.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matt-r11-non-slip-matt",
+      "name": "Matt, R11 Non-Slip (Matt)",
+      "thickness": [
+        8.5
+      ]
+    }
+  ],
+  "formats": {
+    "matt-r11-non-slip-matt": [
+      {
+        "format": "Aqua S: 11x11 cm / 4.3\"x4.3\"",
+        "thickness": 8.5,
+        "codes": {
+          "sand": "132899",
+          "grey": "132901",
+          "green": "132900"
+        }
+      },
+      {
+        "format": "Aqua M: 11x22 cm / 4.3\"x8.6\"",
+        "thickness": 8.5,
+        "codes": {
+          "sand": "132909",
+          "grey": "132911",
+          "green": "132910"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {},
+  "applications": [
+    "wall",
+    "outdoor",
+    "floor",
+    "pool"
+  ],
+  "thickness": [
+    8.5
+  ],
+  "formatGroups": [
+    "tile",
+    "small"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/aqua/0000-amb07-cmyk.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Εσωτερική πισίνα με ξύλινο σκαμπό και μπουρνούζι, με το δάπεδο και το σοβατεπί σε πλακάκια Aqua S Sand και Aqua M Sand και την πισίνα επενδυμένη με πλακάκια Aqua S Green, σε ευθεία τοποθέτηση",
+        "en": "An indoor pool with a wooden stool and a bathrobe, its floor and skirting in Aqua S Sand and Aqua M Sand tiles and the pool lined in Aqua S Green tiles, laid straight"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "hero": {
+      "src": "/media/wow-design/aqua/marble-bien-0002-amb05-verde-cmyk.webp",
+      "width": 1600,
+      "height": 1065,
+      "alt": {
+        "el": "Τα σκαλιά και το χείλος μιας εξωτερικής πισίνας κάτω από το νερό και, πίσω τους, ένα ντους εξωτερικού χώρου, σε πλακάκια Aqua S Green, Aqua M Green και Aqua Decor Green, σε ευθεία τοποθέτηση",
+        "en": "The steps and edge of an outdoor pool under water and, behind them, an outdoor shower, in Aqua S Green, Aqua M Green and Aqua Decor Green tiles, laid straight"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "technical": {
+    "columns": [
+      "AQUA | WELLNESS"
+    ],
+    "source": {
+      "el": "WOW, κατάλογος AQUA | WELLNESS, σελίδα PDF 12 (σελίδα 21 του καταλόγου)",
+      "en": "WOW, catalogue AQUA | WELLNESS, PDF page 12 (catalogue page 21)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Χαρακτηριστικά διαστάσεων",
+          "en": "Dimensional Features"
+        },
+        "norm": "UNE-EN ISO 10545-2:2019",
+        "values": [
+          "S: 110 mm +/- 0,9 mm x 110 mm +/- 0,9 mm x 8,5 mm +/- 0,5 mm; M: 110 mm +/- 0,9 mm x 222 mm +/- 1,3 mm x 8,5 mm +/- 0,5 mm"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη και φορτίο θραύσης",
+          "en": "Modulus of rupture and breaking strength"
+        },
+        "norm": "UNE-EN ISO 10545-4:2019",
+        "values": [
+          "≥ 35 N/mm2; ≥ 1300 N"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε τριβή",
+          "en": "Abrasive resistance"
+        },
+        "norm": "UNE-EN ISO 10545-7:1999",
+        "values": [
+          {
+            "el": "PEI: 3 (Grey, Green και διακοσμητικά) - PEI: 4 (Sand)",
+            "en": "PEI: 3 (Grey, Green & Decor) - PEI: 4 (Sand)"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη ρηγμάτωση του υαλώματος",
+          "en": "Crazing resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "UNE-EN ISO 10545-12:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης",
+          "en": "Household products resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "values": [
+          "GA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά",
+          "en": "Chemical resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "values": [
+          "GHA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Stain resistance"
+        },
+        "norm": "UNE-EN ISO 10545-14:2015",
+        "values": [
+          "5"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "Non-slip value"
+        },
+        "norm": "UNE-EN 16165:2022; ANSI A137.1:2012",
+        "values": [
+          "R11 / CLASS 3; DCOF >0,60"
+        ]
+      },
+      {
+        "label": {
+          "el": "Διαφοροποίηση απόχρωσης",
+          "en": "Tone variation"
+        },
+        "norm": "-",
+        "values": [
+          "V5"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Aqua",
+        "en": "Aqua catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Συσκευασία Aqua",
+        "en": "Aqua packing"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

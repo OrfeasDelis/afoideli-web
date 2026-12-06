@@ -17,6 +17,11 @@
         "lang": "en",
         "text": "WHITE BODY",
         "sourceUrl": "https://www.wowdesigneu.com/collection/gradient/"
+      },
+      {
+        "lang": "en",
+        "text": "Technical features for Dry-Pressed ceramic tiles with water absorption BIII (Eb >10%)",
+        "sourceUrl": "catalogue.pdf#page=13"
       }
     ],
     "colours": [
@@ -76,7 +81,7 @@
       {
         "name": null,
         "size": "7,5x30cm / 3\"x12\"",
-        "thickness": null,
+        "thickness": "9,5 mm",
         "realSize": null,
         "surfaces": [
           "Gloss"
@@ -104,7 +109,7 @@
       {
         "name": null,
         "size": "7,5x30cm / 3\"x12\"",
-        "thickness": null,
+        "thickness": "9,5 mm",
         "realSize": null,
         "surfaces": [
           "Matt"
@@ -126,7 +131,7 @@
       {
         "name": "Gradient Crayon",
         "size": "4.3x24.3 cm / 1.7\"x9.5\"",
-        "thickness": null,
+        "thickness": "9,5 mm",
         "realSize": null,
         "surfaces": [
           "Gloss"
@@ -154,7 +159,7 @@
       {
         "name": "Gradient Crayon",
         "size": "4.3x24.3 cm / 1.7\"x9.5\"",
-        "thickness": null,
+        "thickness": "9,5 mm",
         "realSize": null,
         "surfaces": [
           "Matt"
@@ -175,7 +180,50 @@
       }
     ],
     "decors": [],
-    "technical": [],
+    "technical": [
+      {
+        "label": "Dimensional Features",
+        "norm": "UNE-EN ISO 10545-2:1998",
+        "value": "74 mm +/- 0,5 % x 300 mm +/- 0,5 %; 43 mm +/- 0,5 % x 243 mm+/- 0,5 %",
+        "sourceUrl": "catalogue.pdf#page=13"
+      },
+      {
+        "label": "Water absorption",
+        "norm": "UNE-EN ISO 10545-3:1997",
+        "value": ">10%",
+        "sourceUrl": "catalogue.pdf#page=13"
+      },
+      {
+        "label": "Modulus of rupture and breaking strength",
+        "norm": "UNE-EN ISO 10545-4:2012",
+        "value": "Thickness ≤ 7,5 mm mínimo 15 N/mm2; Thickness > 7,5 mm mínimo 12 N/mm2",
+        "sourceUrl": "catalogue.pdf#page=13"
+      },
+      {
+        "label": "Crazing resistance",
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "value": "Pass",
+        "sourceUrl": "catalogue.pdf#page=13"
+      },
+      {
+        "label": "Household products resistance",
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "value": "GA",
+        "sourceUrl": "catalogue.pdf#page=13"
+      },
+      {
+        "label": "Chemical resistance",
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "value": "GHA",
+        "sourceUrl": "catalogue.pdf#page=13"
+      },
+      {
+        "label": "Stain resistance",
+        "norm": "UNE-EN ISO 10545-14:1998",
+        "value": "Class 5",
+        "sourceUrl": "catalogue.pdf#page=13"
+      }
+    ],
     "applications": [],
     "images": [
       {
@@ -470,7 +518,7 @@
       {
         "file": "documents/catalogue.pdf",
         "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/GRADIENT_2025-web.pdf",
-        "title": null,
+        "title": "GRADIENT",
         "kind": "catalogue",
         "pages": 14,
         "textFile": "documents/text/catalogue.txt",
@@ -714,6 +762,14 @@
         "carousel": [],
         "packing": null
       }
+    ],
+    "cites": [
+      "catalogue.pdf#page=2",
+      "catalogue.pdf#page=5",
+      "catalogue.pdf#page=8",
+      "catalogue.pdf#page=9",
+      "catalogue.pdf#page=11",
+      "catalogue.pdf#page=12"
     ]
   },
   "products": [
@@ -818,6 +874,9 @@
     "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",
     "Photographs: the filters' swatches (kind colour), each card's photograph and its carousel (kind product), the settings gallery (kind ambient) and the head's background (kind page), from raw/photos.json with their pixel sizes read from the saved files (sha256 checked).",
     "Documents: the catalogue behind «Catalog» and the packing sheet behind «Packing», each with its address, sha256 and pages (downloads.jsonl); the catalogue's title is read on its rendered cover in phase 2, the packing sheet's is its first printed line. The «Installations» and «Pieces» ZIP files and the video are listed in links and video, not downloaded.",
-    "robots.txt was not saved with this scrape."
+    "robots.txt was not saved with this scrape.",
+    "Phase 2 (2026-12-06), builder d, read on the rendered catalogue (pdftoppm, looked at with the Read tool; the table cropped at 220 dpi): the cover's title «GRADIENT» (PDF page 1); there is no packing sheet. The thickness on PDF page 12 (catalogue pages 22 and 23), the technical drawings: «GRADIENT / GRADIENT DECOR» and «GRADIENT CRAYON» both 9,5 mm (0.37 in); «GRADIENT ROUNDED EDGE» 300 mm long, 11 mm (0.43 in); «GRADIENT ROUNDED EDGE CORNER» 11 mm (pieces without a code: no size row takes them).",
+    "Technical table: PDF page 13 (catalogue page 24), «Technical Features / Información Técnica», under the bold line «Technical features for Dry-Pressed ceramic tiles with water absorption BIII (Eb >10%)» (collected among the features); one row per printed feature, the English label, the specification and the norm as printed; the cells printed on two lines (dimensions per format, modulus) joined by «; », with the modulus cell's Spanish «mínimo» and the superscript «2» of «N/mm2» written inline; the label printed on two lines «Modulus of rupture and / breaking strength» read as one label. The table prints no frost, non-slip, tone or body row.",
+    "Cites: PDF page 2 (the introduction the copy quotes; «Product introduction»: «Gradient 3\"x12\" / 7,5x30 cm» and «Gradient Crayon 1,7\"x9,5\" / 4,3x24,3 cm», each in White Matt, White Gloss, Greige Gloss, Indigo Gloss; «Complementary Pieces»: Rounded Edge 0.43\"x12\" / 1,1x30 cm, Rounded Edge Corner 0.43\"x0.43\" / 1,1x1,1 cm), page 5 (the hero's bathroom, «GRADIENT Greige Gloss»), page 8 (Gradient Crayon's colours, «White Matt», «White Gloss», «Greige Gloss», «Indigo Gloss»), page 9 (the card's desk, «GRADIENT CRAYON Indigo Gloss»), page 11 (the pieces and their colours) and page 12 (the drawings' thickness; the packing table)."
   ]
 }

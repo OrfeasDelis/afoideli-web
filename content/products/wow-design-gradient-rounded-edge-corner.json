@@ -1,0 +1,83 @@
+{
+  "id": "wow-design-gradient-rounded-edge-corner",
+  "slug": "wow-design-gradient-rounded-edge-corner",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/gradient/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The catalogue prints it «0.43\"x0.43\" / 1,1x1,1 cm» (PDF page 2) and «0,43”x0,43”x0,43” / 1,1x1,1x1,1 cm» (PDF page 11), its three equal sides; the card prints «1,1x1,1 cm / 0.43\"x0.43\"».",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "Rounded Edge Corner",
+  "brand": "wow-design",
+  "collection": "wow-design-gradient",
+  "category": "tiles",
+  "type": {
+    "el": "Γωνιακό στρογγυλεμένο τελείωμα",
+    "en": "Rounded Edge Corner"
+  },
+  "summary": null,
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Φινίρισμα",
+        "en": "Finish"
+      },
+      "value": {
+        "el": "Γυαλιστερό, ματ",
+        "en": "GLOSS, MATT"
+      }
+    },
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "1,1x1,1 cm / 0.43\"x0.43\""
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/wow-design/wow-design-gradient-rounded-edge-corner/104795.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Γωνιακό στρογγυλεμένο τελείωμα Gradient: ένα μικρό κομμάτι σε σχήμα τεταρτημορίου σφαίρας, σε ματ ανοιχτόχρωμο σμάλτο, σε λευκό φόντο",
+        "en": "A Gradient Rounded Edge Corner: a small quarter-sphere piece in a pale matt glaze, on a white ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/wow-design-gradient-rounded-edge-corner/104795.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Γωνιακό στρογγυλεμένο τελείωμα Gradient: ένα μικρό κομμάτι σε σχήμα τεταρτημορίου σφαίρας, σε ματ ανοιχτόχρωμο σμάλτο, σε λευκό φόντο",
+        "en": "A Gradient Rounded Edge Corner: a small quarter-sphere piece in a pale matt glaze, on a white ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "imageMode": "isolated"
+}

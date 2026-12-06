@@ -23,6 +23,11 @@
         "lang": "en",
         "text": "WHITE BODY",
         "sourceUrl": "https://www.wowdesigneu.com/collection/potters/"
+      },
+      {
+        "lang": "en",
+        "text": "Technical features for Dry-Pressed ceramic tiles with water absorption BIII (Eb >10%)",
+        "sourceUrl": "catalogue.pdf#page=19"
       }
     ],
     "colours": [
@@ -96,7 +101,7 @@
       {
         "name": null,
         "size": "5x25 cm / 2\"x10\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surfaces": [
           "Gloss"
@@ -143,7 +148,7 @@
       {
         "name": "Potters Bars",
         "size": "12.5x25 cm / 5\"x10\"",
-        "thickness": null,
+        "thickness": "10,5 mm",
         "realSize": null,
         "surfaces": [
           "Gloss"
@@ -189,7 +194,62 @@
       }
     ],
     "decors": [],
-    "technical": [],
+    "technical": [
+      {
+        "label": "Dimensional Features",
+        "norm": "UNE-EN ISO 10545-2:2019",
+        "value": "Potters 48,5 mm +/- 0,75 mm x 248,5 mm +/- 1,20 mm; Potters Bars 124,0 mm +/- 0,75 mm x 249,0 mm +/- 1,20 mm",
+        "sourceUrl": "catalogue.pdf#page=19"
+      },
+      {
+        "label": "Water absorption",
+        "norm": "UNE-EN ISO 10545-3:2018",
+        "value": "Eb>10%",
+        "sourceUrl": "catalogue.pdf#page=19"
+      },
+      {
+        "label": "Modulus of rupture and breaking strength",
+        "norm": "UNE-EN ISO 10545-4:2019",
+        "value": "≥ 12 N/mm2; ≥ 600 N",
+        "sourceUrl": "catalogue.pdf#page=19"
+      },
+      {
+        "label": "Crazing resistance",
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "value": "Pass",
+        "sourceUrl": "catalogue.pdf#page=19"
+      },
+      {
+        "label": "Household products resistance",
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "value": "GA",
+        "sourceUrl": "catalogue.pdf#page=19"
+      },
+      {
+        "label": "Chemical resistance",
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "value": "GHA",
+        "sourceUrl": "catalogue.pdf#page=19"
+      },
+      {
+        "label": "Stain resistance",
+        "norm": "UNE-EN ISO 10545-14:2017",
+        "value": "Class 5",
+        "sourceUrl": "catalogue.pdf#page=19"
+      },
+      {
+        "label": "Tone variation",
+        "norm": "-",
+        "value": "V4",
+        "sourceUrl": "catalogue.pdf#page=19"
+      },
+      {
+        "label": "White body",
+        "norm": "-",
+        "value": "-",
+        "sourceUrl": "catalogue.pdf#page=19"
+      }
+    ],
     "applications": [
       {
         "text": "Indoor Wall (uses table, White Body)",
@@ -1146,7 +1206,7 @@
       {
         "file": "documents/catalogue.pdf",
         "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/03/POTTERS-baja-2.pdf",
-        "title": null,
+        "title": "Potters",
         "kind": "catalogue",
         "pages": 23,
         "textFile": "documents/text/catalogue.txt",
@@ -1803,6 +1863,14 @@
         "carousel": [],
         "packing": null
       }
+    ],
+    "cites": [
+      "catalogue.pdf#page=2",
+      "catalogue.pdf#page=4",
+      "catalogue.pdf#page=7",
+      "catalogue.pdf#page=17",
+      "catalogue.pdf#page=20",
+      "catalogue.pdf#page=21"
     ]
   },
   "products": [
@@ -1862,6 +1930,9 @@
     "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",
     "Photographs: the filters' swatches (kind colour), each card's photograph and its carousel (kind product), the settings gallery (kind ambient) and the head's background (kind page), from raw/photos.json with their pixel sizes read from the saved files (sha256 checked).",
     "Documents: the catalogue behind «Catalog» and the packing sheet behind «Packing», each with its address, sha256 and pages (downloads.jsonl); the catalogue's title is read on its rendered cover in phase 2, the packing sheet's is its first printed line. The «Installations» and «Pieces» ZIP files and the video are listed in links and video, not downloaded.",
-    "robots.txt was not saved with this scrape."
+    "robots.txt was not saved with this scrape.",
+    "Phase 2 (2026-12-06), builder d, read on the rendered catalogue (pdftoppm, looked at with the Read tool; the table and the drawings' figures cropped at 220 dpi): the cover's title «Potters» (PDF page 1, mixed case) and the packing sheet's «POTTERS PACKING»; the thickness on the drawings of PDF page 21 (catalogue page 38): «Potters» 8,5 mm (0.33 in), «Potters Bars» 10,5 mm, printed beside «0.34 in», which does not convert to it (the millimetres taken as printed), «Potters Rounded Edge» 249 mm long, its profile 11 mm (0.43 in) and 6,5 mm (0.26 in) (a piece without a code: no size row takes it).",
+    "Technical table: PDF page 19 (catalogue page 34), «04. TECHNICAL FEATURES / INFORMACIÓN TÉCNICA», under the bold line «Technical features for Dry-Pressed ceramic tiles with water absorption BIII (Eb >10%)» (collected among the features); one row per printed feature, the English label, the specification and the norm as printed; the Dimensional Features cell prints each format's name in bold over its dimensions: each name and its line joined by a space, the two formats by «; »; the modulus cell's two lines joined by «; »; the subscript of «Eb» and the superscript of «N/mm2» written inline; the label printed on two lines «Modulus of rupture and / breaking strength» read as one label; the row «White body» prints «-» in both cells. No frost or non-slip row is printed.",
+    "Cites: PDF page 2 (the catalogue's introduction, which the copy quotes), page 4 (sizes and colours: «POTTERS 5x25 cm / 2”x10”» and «POTTERS BARS 12,5x25 cm / 5”x10”», each in Swan, Agave, Azur, Fossil, Forest, Prusian, Umber, Wine; «POTTERS ROUNDED EDGE 1,1x25 cm / 0.5”x10”», «Available in all colours.»), page 7 (the hero's kitchen, «Potters Azur / Potters Bars Azur», «Floor: Contempo Strip Oak (Love Affairs Collection)»), page 17 (the card's fireplace, «Potters Swan / Potters Bars Swan»), page 20 (the packing table, which prints «POTTERS ROUNDED EDGE 1,1x25 cm»; «06. PRICE CODE»: W12 Potters, W32 Potters Bars, WS3 Potters Rounded Edge) and page 21 (the drawings' thickness)."
   ]
 }

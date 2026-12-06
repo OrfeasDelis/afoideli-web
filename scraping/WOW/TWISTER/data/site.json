@@ -1,18 +1,18 @@
 {
   "slug": "wow-design-twister",
   "category": "tiles",
-  "sub": "TODO",
+  "sub": null,
   "options": "colours",
   "copy": {
     "summary": {
-      "el": "TODO",
-      "en": "TODO"
+      "el": "Κεραμικά πλακάκια λευκής μάζας, ξηρής συμπίεσης, σε γυαλιστερό, για τους δικούς σας συνδυασμούς μοτίβων σε εσωτερικούς τοίχους και ντους.",
+      "en": "Dry-pressed white body ceramic tiles in gloss, allowing your personal pattern combination, for indoor walls and showers."
     },
     "intro": {
-      "el": "TODO",
-      "en": "TODO"
+      "el": "Η συλλογή σας επιτρέπει να συνδυάσετε τα μοτίβα όπως θέλετε, ανοίγοντας μια νέα διάσταση στο σχέδιό σας. Στρίψτε το σχέδιό σας ώσπου να γίνει πραγματικότητα!",
+      "en": "Twister allows your personal pattern combination, opening a new dimension in your design plan. Twist your design until your plan comes true!"
     },
-    "source": "TODO",
+    "source": "WOW, Twister collection page (en) and catalogue TWISTER: the summary from the page's PRODUCT line («WHITE BODY»), the catalogue's technical features («Dry-Pressed ceramic tiles», PDF page 14), the cards' finish («GLOSS»), the page's paragraph («allows your personal pattern combination») and the uses table («Indoor Wall», «Showers & Steam S.»); the intro is the page's paragraph, printed the same on the catalogue's cover (PDF page 1): its second and fourth sentences; spelling corrected: «dimention» → «dimension».",
     "greek": "translated"
   },
   "facts": [
@@ -21,7 +21,20 @@
       "en": "5 colours"
     }
   ],
-  "glossary": {},
+  "glossary": {
+    "Dimensional Features": "Χαρακτηριστικά διαστάσεων",
+    "Water absorption": "Υδαταπορρόφηση",
+    "Modulus of rupture and breaking strength": "Αντοχή σε κάμψη και φορτίο θραύσης",
+    "Crazing resistance": "Αντοχή στη ρηγμάτωση του υαλώματος",
+    "Household products resistance": "Αντοχή σε χημικά οικιακής χρήσης",
+    "Chemical resistance": "Αντοχή σε χημικά",
+    "Stain resistance": "Αντοχή στους λεκέδες",
+    "Pass": "Επιτυχής",
+    "Gloss": "Γυαλιστερό",
+    "Edge": "Τελείωμα",
+    "GLOSS, MATT": "Γυαλιστερό, ματ",
+    "Thickness ≥ 7,5 mm mínimo 12 N/mm2; Thickness < 7,5 mm mínimo 15 N/mm2": "Πάχος ≥ 7,5 mm ελάχιστο 12 N/mm2· πάχος < 7,5 mm ελάχιστο 15 N/mm2"
+  },
   "surfaces": [
     {
       "name": "Gloss",
@@ -79,18 +92,26 @@
   "roles": {},
   "media": {
     "card": {
-      "file": "TODO",
+      "file": "images/settings/Amb01.jpg",
       "alt": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Γωνιά με πολυθρόνα και βοηθητικό τραπέζι: ο τοίχος σε πλακάκια T Vapor, με πλακάκια Twist και Er Vapor Toffee και Vapor Mint Grey που σχηματίζουν γραμμές που διασταυρώνονται",
+        "en": "A corner with an armchair and a side table: its wall in T Vapor tiles, with Twist and Er tiles in Vapor Toffee and Vapor Mint Grey drawing crossing lines"
       },
       "caption": "none"
     },
     "hero": {
-      "file": "TODO",
+      "file": "images/settings/Amb06.jpg",
       "alt": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Κουζίνα με μπλε ντουλάπια και στρογγυλό τραπέζι: ο τοίχος σε πλακάκια T Vapor, με πλακάκια Twist Vapor Toffee και Er Vapor Toffee που σχηματίζουν καμάρες",
+        "en": "A kitchen with blue cabinets and a round table: its wall in T Vapor tiles, with Twist Vapor Toffee and Er Vapor Toffee tiles drawing arches"
+      },
+      "caption": "none"
+    },
+    "wide": {
+      "file": "images/page/TWISTER_PANELES-WEB-2-scaled.jpg",
+      "alt": {
+        "el": "Πάνελ με πλακάκια Twister, λεία και με μοτίβα, σε διάφορα χρώματα και μοτίβα τοποθέτησης, πάνω σε ξύλινη βάση",
+        "en": "Panels of Twister tiles, plain and patterned, in several colours and laying patterns, standing on a wooden plinth"
       },
       "caption": "none"
     }
@@ -99,15 +120,15 @@
     {
       "document": "documents/catalogue.pdf",
       "label": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Κατάλογος Twister",
+        "en": "Twister catalogue"
       }
     },
     {
       "document": "documents/packing.pdf",
       "label": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Συσκευασία Twister",
+        "en": "Twister packing"
       }
     }
   ],
@@ -115,12 +136,12 @@
     "by": "family",
     "types": {
       "Twist": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Διακοσμητικό",
+        "en": "Decor"
       },
       "Er": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Διακοσμητικό",
+        "en": "Decor"
       }
     },
     "imageMode": "isolated",
@@ -150,7 +171,7 @@
     "imageMode": "isolated",
     "specs": {
       "COLOURS": {
-        "leaveOut": "TODO"
+        "leaveOut": "The card prints «All colours» where a tile's colour stands, and the catalogue «* Available in all T Colours» (PDF page 3): the piece is made in the colours of the plain tile T, which the record lists."
       },
       "FINISHES": {
         "key": "surface",
@@ -165,6 +186,22 @@
           "el": "Μέγεθος",
           "en": "Size"
         }
+      }
+    },
+    "items": {
+      "Edge": {
+        "alts": {
+          "images/products/RebelsEdge-e1669287031721.jpg": {
+            "el": "Τελείωμα Twister Edge: μια λεπτή λευκή λωρίδα με λοξό προφίλ, σε λευκό φόντο",
+            "en": "A Twister Edge trim: a slim white strip with a sloped profile, on a white ground"
+          }
+        },
+        "unknown": [
+          "The card prints «Edge»; the catalogue names it «TWISTER EDGE*», 0,8 x 12,5 cm / 0.31” x 5”, «* Available in all T Colours» (PDF page 3).",
+          "Its photograph is the card's own, a white strip; its file is named «RebelsEdge-…», which proves nothing about what it shows.",
+          "The card prints the finishes «GLOSS, MATT», where every T, Twist and Er card prints «GLOSS»; the catalogue prints no finish for it.",
+          "Its thickness is not shown: the drawing «Twister Edge» (PDF page 15) prints it 125 mm long, 8 mm (0.31 in) by 8 mm."
+        ]
       }
     }
   },
@@ -207,15 +244,58 @@
     "info"
   ],
   "unknown": [
-    "No designer or year is printed.",
+    "No designer is named: the catalogue's back cover prints «Designed by» over the WOW mark (PDF page 16); no year of design is printed (the catalogue is ©2023 Tendencias Cerámicas).",
     "No price, stock or delivery data is shown.",
-    "The page prints no thickness; TODO (the catalogue's reading, phase 2).",
-    "TODO"
+    "The page prints no thickness: the 8,5 mm of the size row and of the Twist and Er rows is the catalogue's (PDF page 15, the drawings «T», «Twist» and «Er», 8,5 mm / 0.33 in); the technical table's Dimensional Features (PDF page 14) prints no thickness.",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes, colours and finishes page (PDF page 3) prints every colour, variant and size the cards print, and no other, with no finish word (the cards print «GLOSS»).",
+    "The page's characteristics block prints the finishes «GLOSS» and «MATT»: every tile and decor card prints «GLOSS», and only the Edge card «GLOSS, MATT».",
+    "The uses table also marks «Showers & Steam S.», for which the site has no use.",
+    "The photographs print no captions on the page; the card's corner is printed in the catalogue (PDF page 4) with the caption «T Vapor / Twist Vapor Toffee & Mint Grey / Er Vapor Toffee & Mint Grey», and the hero's kitchen (PDF page 8) with «T Vapor / Twist Vapor Toffee / Er Vapor Toffee», which their alt texts follow; the wide photograph (the page's opening photograph) names no colour.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request, and in the catalogue (PDF page 14); the record has no field for them. The cards' references (W14, W21, WS3) are printed on no packing sheet: the catalogue prints them as price codes («Price code», PDF page 14: T W14, TWIST W21, ER W21, TWISTER EDGE WS3); the record shows no price data.",
+    "The «Installation» and «Pieces» ZIP files and the page's video are not collected."
   ],
   "notes": [
     "Skeleton written by /home/claude/wow-build/tools/skeleton.py (2026-12-06) from collected.json: the slug, options, surfaces, option images (proof: the page's colour filters), the uses (Indoor Wall → wall; Outdoor Wall → wall, outdoor; Indoor Floor → floor; Outdoor Floor → floor, outdoor; Pool → pool; Showers & Steam S. → none, the site has no such use), the decor families and their variants, the pieces' spec labels and leftOut are mechanical; every «TODO» needs a reader.",
-    "formatGroups computed from the printed sizes by the site's own group words (messages: «Small sizes and mosaics» for a long side up to 20 cm, «Bricks and strips» for a length at least 2.5 times the width, «Tiles» otherwise, «Large slabs» from 100 cm): ['small']; confirm in phase 2.",
-    "The facts line counts the colours of the plain tiles (or, with none, the single-colour labels); the page's COLOURS line may count decors too (Bejmat: «15 COLOURS», its catalogue «nine shaded colours, six decors»): write what the sources print.",
-    "The head's background photograph (collection.images kind «page», note «the head's background photograph») is the page's opening photograph: the natural hero; the settings gallery (kind «ambient») holds the rest."
-  ]
+    "formatGroups computed from the printed sizes by the site's own group words (messages: «Small sizes and mosaics» for a long side up to 20 cm, «Bricks and strips» for a length at least 2.5 times the width, «Tiles» otherwise, «Large slabs» from 100 cm): ['small']; confirmed in phase 2 (12,5x12,5).",
+    "Phase 2 (2026-12-06), builder d: sub null, as Bejmat's: the page and the catalogue speak of «pattern combination», and name none of the site's looks («decorative» and «patterned» are the site's own words, not the maker's).",
+    "Facts: 5 colours (the page's «5 COLOURS»; the catalogue's T in Vapor, Greige, Mint Grey, Toffee and Titanium Blue, PDF page 3). Twist and Er are two products of four variants each («Vapor Greige» …, the skeleton's variants, kept). The uses table prints no caveat.",
+    "Material key fact: the page's PRODUCT line «WHITE BODY», in the casing of its own filter («White body»).",
+    "Decor types: «Decor» for Twist and Er (the page: «Decoration that becomes a piece of art»); the drawings show their relief, but neither source calls them relief or 3D.",
+    "Media seen 2026-12-06 in a contact sheet of the 9 settings (960×960) and the head's photograph, matched with the catalogue's captioned pages (PDF pages 4 to 10), then each choice at 900 px: card Amb01.jpg (a corner with an armchair; PDF page 4), hero Amb06.jpg (a kitchen; PDF page 8), wide TWISTER_PANELES-WEB-2-scaled.jpg (the page's opening photograph, 2560×1439: the band).",
+    "Edge: the code-less trim, type «Edge» in glossary-b.md's Greek; its alt written (items.alts); its photograph (RebelsEdge-e1669287031721.jpg) seen: a white strip with a sloped profile.",
+    "Downloads: the catalogue and the packing sheet, both behind the page's buttons, on request.",
+    "Technical table: one column headed by the catalogue's title, as Bejmat's; labels in GLOSSARY.md's Greek and glossary-b.md's for the two-line modulus label; the modulus cell in glossary-d.md (Casbah's, the same print); the row «White Body» («-», no norm) left out as Bejmat's «Porcelain body».",
+    "Cross-check (per/TWISTER/crosscheck.json): 13 of 13 codes' colour or variant, size and series printed together on the catalogue's PDF page 3; no code is printed in the catalogue, and no finish word.",
+    "Option images: each colour's picture is its own T card photograph (129143, 129145, 129141, 129142, 129144), seen: a plain gloss tile in its colour. The decor rows' photographs each show a Twist (quarter circles) or Er (stripes) tile in the row's variant."
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λευκή μάζα",
+        "en": "White body"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "WOW, κατάλογος TWISTER, σελίδα PDF 14 (σελίδα 26 του καταλόγου)",
+      "en": "WOW, catalogue TWISTER, PDF page 14 (catalogue page 26)"
+    },
+    "columns": [
+      {
+        "heading": "TWISTER",
+        "value": "value"
+      }
+    ],
+    "leaveOut": [
+      {
+        "label": "White Body",
+        "note": "The row prints «-» beside the body's icon, and no norm; the record's material line states the body."
+      }
+    ]
+  }
 }

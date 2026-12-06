@@ -23,6 +23,11 @@
         "lang": "en",
         "text": "PORCELAIN BODY",
         "sourceUrl": "https://www.wowdesigneu.com/collection/rebels/"
+      },
+      {
+        "lang": "en",
+        "text": "Dry-pressed porcelain tiles whith water absorption B Ia ≤ 0,5% for interior and exterior floors and walls.",
+        "sourceUrl": "catalogue.pdf#page=32"
       }
     ],
     "colours": [
@@ -110,7 +115,7 @@
       {
         "name": null,
         "size": "5x15 cm / 2\"x6\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surfaces": [
           "Matt"
@@ -160,7 +165,7 @@
       {
         "name": null,
         "size": "5x15 cm / 2\"x6\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surfaces": [
           "Gloss"
@@ -209,7 +214,80 @@
       }
     ],
     "decors": [],
-    "technical": [],
+    "technical": [
+      {
+        "label": "Dimensional Features",
+        "norm": "UNE-EN ISO 10545-2:1998",
+        "value": "48 mm +/- 0,9 mm x 148 mm +/- 0,6% x 8,5 mm",
+        "sourceUrl": "catalogue.pdf#page=32"
+      },
+      {
+        "label": "Water absorption",
+        "norm": "UNE-EN ISO 10545-3:1997",
+        "value": "Eb ≤ 0,5%",
+        "sourceUrl": "catalogue.pdf#page=32"
+      },
+      {
+        "label": "Modulus of rupture",
+        "norm": "UNE-EN ISO 10545-4:2012",
+        "value": "Minimum 35 N/mm2; Individual Minimum 32 N/mm2",
+        "sourceUrl": "catalogue.pdf#page=32"
+      },
+      {
+        "label": "Abrasive resistance",
+        "norm": "UNE-EN ISO 10545-7:1999",
+        "value": "PEI 4: Popcorn; PEI 3: Grey, Topo, Taupe & Sage; PEI 2: Nero , Moss, Terracotta & Mustard",
+        "sourceUrl": "catalogue.pdf#page=32"
+      },
+      {
+        "label": "Crazing resistance",
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "value": "Pass",
+        "sourceUrl": "catalogue.pdf#page=32"
+      },
+      {
+        "label": "Frost resistance",
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "value": "Pass",
+        "sourceUrl": "catalogue.pdf#page=32"
+      },
+      {
+        "label": "Household products resistance",
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "value": "GA",
+        "sourceUrl": "catalogue.pdf#page=32"
+      },
+      {
+        "label": "Chemical resistance",
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "value": "GHA",
+        "sourceUrl": "catalogue.pdf#page=32"
+      },
+      {
+        "label": "Stain resistance",
+        "norm": "UNE-EN ISO 10545-14:1998",
+        "value": "5",
+        "sourceUrl": "catalogue.pdf#page=32"
+      },
+      {
+        "label": "Non-slip value",
+        "norm": "DIN 51130:2014; ANSI A137.1:2012",
+        "value": "Matt Colours: R10 / CLASS 2 / DCOF >0,42; Glossy Colours: Not Comply",
+        "sourceUrl": "catalogue.pdf#page=32"
+      },
+      {
+        "label": "Tone variation",
+        "norm": "-",
+        "value": "Medium",
+        "sourceUrl": "catalogue.pdf#page=32"
+      },
+      {
+        "label": "Porcelain body",
+        "norm": "-",
+        "value": "-",
+        "sourceUrl": "catalogue.pdf#page=32"
+      }
+    ],
     "applications": [
       {
         "text": "Indoor Wall (uses table, Porcelain Body)",
@@ -868,7 +946,7 @@
       {
         "file": "documents/catalogue.pdf",
         "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/11/Rebels-Catalog.pdf",
-        "title": null,
+        "title": "REBELS",
         "kind": "catalogue",
         "pages": 34,
         "textFile": "documents/text/catalogue.txt",
@@ -1573,6 +1651,16 @@
           "printed": "Rebels Edge        0,8x15 cm        10        0,24 kg    1,475 m          200         295,000 m2"
         }
       }
+    ],
+    "cites": [
+      "catalogue.pdf#page=2",
+      "catalogue.pdf#page=5",
+      "catalogue.pdf#page=9",
+      "catalogue.pdf#page=10",
+      "catalogue.pdf#page=11",
+      "catalogue.pdf#page=12",
+      "catalogue.pdf#page=29",
+      "catalogue.pdf#page=30"
     ]
   },
   "products": [
@@ -1622,6 +1710,10 @@
     "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",
     "Photographs: the filters' swatches (kind colour), each card's photograph and its carousel (kind product), the settings gallery (kind ambient) and the head's background (kind page), from raw/photos.json with their pixel sizes read from the saved files (sha256 checked).",
     "Documents: the catalogue behind «Catalog» and the packing sheet behind «Packing», each with its address, sha256 and pages (downloads.jsonl); the catalogue's title is read on its rendered cover in phase 2, the packing sheet's is its first printed line. The «Installations» and «Pieces» ZIP files and the video are listed in links and video, not downloaded.",
-    "robots.txt was not saved with this scrape."
+    "robots.txt was not saved with this scrape.",
+    "Phase 2 (2026-12-06), builder d, read on the rendered catalogue (pdftoppm, looked at with the Read tool; the table cropped at 220 dpi): the cover's title «REBELS» (PDF page 1) and the packing sheet's «REBELS PACKING»; the thickness, 8,5 mm, on PDF page 32 (Dimensional Features) and PDF page 29 (the drawing «REBELS», 8,5 mm / 0.33″); the drawing «REBELS EDGE» prints it 148 mm long, 8 mm (0.31″) by 8 mm (a piece without a code: no size row takes it).",
+    "Technical table: PDF page 32 (catalogue page 31), «07. TECHNICAL FEATURES / INFORMACIÓN TÉCNICA», one row per printed feature, the English label, the specification and the norm as printed; the norm printed on two lines («UNE-EN ISO» over «10545-2:1998») read as one norm, the non-slip row's two norms joined by «; »; the cells printed on several lines (modulus, PEI, non-slip) joined by «; », the PEI cell's «Nero ,» as printed; the subscript of «Eb» written inline; the frost row's norm printed «10545-11:1997», as the crazing row's; the row «Porcelain body» prints «-» in both cells.",
+    "The bold line above the table, «Dry-pressed porcelain tiles whith water absorption B Ia ≤ 0,5% for interior and exterior floors and walls.» (PDF page 32), is collected among the features, as printed («whith»).",
+    "Cites: PDF page 2 (the introduction the copy quotes), page 5 (sizes, colours and finishes: «REBELS 5x15 cm / 2”x6”», each of the nine colours named over «Matt» and over «Gloss»; «REBELS EDGE 0,8x15 cm / 0.31”x6”», «Available in all colours»), pages 9 and 10 (the hero's room, PDF page 10, captioned on PDF page 9 «Rebels Terracotta Gloss - 50% / Rebels Popcorn Matt - 33,33% / Rebels Nero Matt - 16,67%», «Floor Tiles: Rebels Terracotta Matt»), pages 11 and 12 (the card's dining room, PDF page 11, captioned on PDF page 12 «Rebels Moss Gloss - 50% / Rebels Moss Matt - 50%», «Floor Tiles: Tanka Graphite (EnsŌ Collection)»), page 29 (the drawings' thickness) and page 30 (the packing table; «05. PRICE CODE»: W25 Rebels, WS3 Rebels Edge)."
   ]
 }

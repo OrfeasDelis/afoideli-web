@@ -1,0 +1,161 @@
+{
+  "id": "wow-design-casbah-casbah-decor-mix",
+  "slug": "wow-design-casbah-casbah-decor-mix",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, CASBAH, catalogue (PDF)",
+      "file": "scraping/WOW/CASBAH/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/04/CASBAH.pdf",
+      "page": "PDF pages 1, 3, 6, 7, 13, 14",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, CASBAH PACKING, packing list (PDF)",
+      "file": "scraping/WOW/CASBAH/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/CASBAH_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/casbah/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Casbah Decor Mix",
+  "brand": "wow-design",
+  "collection": "wow-design-casbah",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "12,5x12,5cm / 5\"x5\"",
+      "thickness": 10,
+      "codes": {
+        "talc": "129486",
+        "sand": "129487",
+        "terracotta": "129488"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "talc",
+      "name": "Talc",
+      "swatch": "/media/wow-design/casbah/129480-talc-liso.webp",
+      "status": "documented",
+      "note": {
+        "el": "129486",
+        "en": "129486"
+      },
+      "image": 0
+    },
+    {
+      "id": "sand",
+      "name": "Sand",
+      "swatch": "/media/wow-design/casbah/129481-sand-liso.webp",
+      "status": "documented",
+      "note": {
+        "el": "129487",
+        "en": "129487"
+      },
+      "image": 1
+    },
+    {
+      "id": "terracotta",
+      "name": "Terracotta",
+      "swatch": "/media/wow-design/casbah/129482.webp",
+      "status": "documented",
+      "note": {
+        "el": "129488",
+        "en": "129488"
+      },
+      "image": 2
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "12,5x12,5cm / 5\"x5\""
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ",
+        "en": "Matt"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/wow-design/wow-design-casbah-casbah-decor-mix/129486-talc-4.webp",
+      "width": 906,
+      "height": 908,
+      "alt": {
+        "el": "Casbah Decor Mix Talc, διακοσμητικό",
+        "en": "Casbah Decor Mix Talc, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-casbah-casbah-decor-mix/casbah-0029-casbah-decor-sand-1.webp",
+      "width": 900,
+      "height": 892,
+      "alt": {
+        "el": "Casbah Decor Mix Sand, διακοσμητικό",
+        "en": "Casbah Decor Mix Sand, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-casbah-casbah-decor-mix/129488-terracota-6.webp",
+      "width": 906,
+      "height": 908,
+      "alt": {
+        "el": "Casbah Decor Mix Terracotta, διακοσμητικό",
+        "en": "Casbah Decor Mix Terracotta, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/wow-design-casbah-casbah-decor-mix/129486-talc-4.webp",
+      "width": 906,
+      "height": 908,
+      "alt": {
+        "el": "Casbah Decor Mix Talc, διακοσμητικό",
+        "en": "Casbah Decor Mix Talc, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "imageMode": "isolated"
+}
