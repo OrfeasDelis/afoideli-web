@@ -1,27 +1,51 @@
 {
   "slug": "wow-design-enso",
   "category": "tiles",
-  "sub": "TODO",
+  "sub": null,
   "options": "colours",
   "copy": {
     "summary": {
-      "el": "TODO",
-      "en": "TODO"
+      "el": "Κεραμικά πλακάκια τοίχου από λευκή μάζα: η σειρά Nakama και τα διακοσμητικά της Wabi και Kintsugi.",
+      "en": "White body ceramic wall tiles: Nakama and its decors Wabi and Kintsugi."
     },
     "intro": {
-      "el": "TODO",
-      "en": "TODO"
+      "el": "Η σειρά Nakama και τα διακοσμητικά της Wabi και Kintsugi εμπνέονται από την αγροτική απλότητα, την ηρεμία και την ατελή ποιότητα κάθε αντικειμένου. Ensō: ένα πανάρχαιο σύμβολο του Ζεν Βουδισμού που σημαίνει «κύκλος».",
+      "en": "Nakama and its decors Wabi and Kintsugi are inspired by the rustic simplicity, stillness and the imperfect quality of any object. Ensō is an ancestral symbol within the Zen Buddhism that means: Circle."
     },
-    "source": "TODO",
+    "source": "WOW, Ensō collection page (en) and catalogue ENSŌ: the summary from the page's PRODUCT line («WHITE BODY»), the uses table's wall uses and the catalogue's introduction (PDF page 2, «“Nakama” and its decors “Wabi” and “Kintsugi”»); the intro's first sentence is that introduction's, «that gives elegance to the whole» trimmed, the quotation marks and the comma before «are» left out and «inspired in» corrected to «inspired by»; the second is the page's slogan, also PDF page 2 («Ensō, ancestral symbol within the Zen Buddhism that means: Circle.»), «Ensō,» read «Ensō is an»",
     "greek": "translated"
   },
   "facts": [
     {
       "el": "3 χρώματα",
       "en": "3 colours"
+    },
+    {
+      "el": "Nakama: 24 διαφορετικά σχέδια, ανακατεμένα τυχαία μέσα στο κουτί.",
+      "en": "Nakama: 24 different patterns randomly mixed within the box."
+    },
+    {
+      "el": "Wabi: 8 διαφορετικά σχέδια, ανακατεμένα τυχαία μέσα στο κουτί.",
+      "en": "Wabi: 8 different patterns randomly mixed within the box."
+    },
+    {
+      "el": "Kintsugi: 20 διαφορετικά σχέδια, ανακατεμένα τυχαία μέσα στο κουτί.",
+      "en": "Kintsugi: 20 different patterns randomly mixed within the box."
     }
   ],
-  "glossary": {},
+  "glossary": {
+    "Matt": "Ματ",
+    "MATT": "Ματ",
+    "Rounded Edge": "Στρογγυλεμένο τελείωμα",
+    "Dimensional Features": "Χαρακτηριστικά διαστάσεων",
+    "Water absorption": "Υδαταπορρόφηση",
+    "Modulus of rupture": "Αντοχή σε κάμψη",
+    "Crazing resistance": "Αντοχή στη ρηγμάτωση του υαλώματος",
+    "Household products resistance": "Αντοχή σε χημικά οικιακής χρήσης",
+    "Chemical resistance": "Αντοχή σε χημικά",
+    "Stain resistance": "Αντοχή στους λεκέδες",
+    "Pass": "Επιτυχής"
+  },
   "optionImages": [
     {
       "option": "Ivory",
@@ -60,18 +84,26 @@
   "roles": {},
   "media": {
     "card": {
-      "file": "TODO",
+      "file": "images/settings/01-12.jpg",
       "alt": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Μπάνιο με επιτραπέζιο νιπτήρα σε μαύρο μεταλλικό έπιπλο και στρογγυλό καθρέφτη, με πλακάκια Nakama Blue και Wabi Blue στον τοίχο",
+        "en": "A bathroom with a countertop basin on a black metal stand and a round mirror, with Nakama Blue and Wabi Blue tiles on the wall"
       },
       "caption": "none"
     },
     "hero": {
-      "file": "TODO",
+      "file": "images/settings/03-12.jpg",
       "alt": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Καθιστικό με ψηλά παράθυρα, ψηλό τραπέζι με σκαμπό και δύο πολυθρόνες, με πλακάκια Nakama Green στον τοίχο",
+        "en": "A lounge with tall windows, a high table with stools and two armchairs, with Nakama Green tiles on the wall"
+      },
+      "caption": "none"
+    },
+    "wide": {
+      "file": "images/page/enso-1-scaled.jpg",
+      "alt": {
+        "el": "Τρία πάνελ με πλακάκια Ensō σε τρία χρώματα, πάνω σε ξύλινη βάση",
+        "en": "Three panels of Ensō tiles in three colours, standing on a wooden plinth"
       },
       "caption": "none"
     }
@@ -80,15 +112,15 @@
     {
       "document": "documents/catalogue.pdf",
       "label": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Κατάλογος Ensō",
+        "en": "Ensō catalogue"
       }
     },
     {
       "document": "documents/packing.pdf",
       "label": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Συσκευασία Ensō",
+        "en": "Ensō packing"
       }
     }
   ],
@@ -96,42 +128,20 @@
     "by": "family",
     "types": {
       "Nakama": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Πλακάκι",
+        "en": "Tile"
       },
       "Wabi": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Διακοσμητικό",
+        "en": "Decor"
       },
       "Kintsugi": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Διακοσμητικό",
+        "en": "Decor"
       }
     },
     "imageMode": "isolated",
     "proof": "Each card on the collection page prints its own photograph above its series, colour, size, finish and code; collected.json ties each decor row to that card's photograph (the card's <img>, saved under images/products/), checked by build_wow.py."
-  },
-  "products": {
-    "imageMode": "isolated",
-    "specs": {
-      "COLOURS": {
-        "leaveOut": "TODO"
-      },
-      "FINISHES": {
-        "key": "surface",
-        "label": {
-          "el": "Φινίρισμα",
-          "en": "Finish"
-        }
-      },
-      "SIZES": {
-        "key": "nominalSize",
-        "label": {
-          "el": "Μέγεθος",
-          "en": "Size"
-        }
-      }
-    }
   },
   "leftOut": {
     "collection.heading": "The page's characteristics block as printed (PRODUCT, COLOURS, FINISHES, SIZES): the record states the sizes and finishes from the cards, the body and counts in its facts.",
@@ -166,15 +176,89 @@
     "info"
   ],
   "unknown": [
-    "No designer or year is printed.",
+    "No designer is named: the catalogue's back cover prints «Designed by» over the WOW mark (PDF page 12); no year of design is printed (the catalogue is ©2025 WOW Tiles, S.L.).",
     "No price, stock or delivery data is shown.",
-    "The page prints no thickness; TODO (the catalogue's reading, phase 2).",
-    "TODO"
+    "The page prints no thickness: the 8,5 mm of every piece is the catalogue's (PDF page 10, Dimensional Features; PDF page 11, the technical drawing «WHITE BODY»).",
+    "The page prints no plain tile of the collection: Nakama, the tile, and «its decors» Wabi and Kintsugi (catalogue PDF page 2) are its products, and its colours are their labels.",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes and colours pages (PDF pages 4 and 5) print every family, size and colour the cards print, and no other, and no finish word: the finish «MATT» is the cards'.",
+    "The uses table also marks «Showers & Steam S.», for which the site has no use.",
+    "The photographs print no captions on the page; the card's bathroom is printed in the catalogue (PDF page 9) captioned «Nakama Blue / Wabi Blue», and the hero's lounge (PDF page 7) captioned «Nakama Green», which their alt texts follow; the wide photograph (the page's opening photograph) names no colour.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them, and the sheet prints no row for the rounded edge. The cards' references (W18, W21, WS6, WS3) are printed on no packing sheet: the catalogue prints them as the price codes of Nakama, Wabi, Kintsugi and the rounded edge (PDF page 10, «09. PRICE CODE / CÓDIGO DE TARIFA»), and the record shows no price data.",
+    "The «Installation» and «Pieces» ZIP files are not collected."
   ],
   "notes": [
-    "Skeleton written by /home/claude/wow-build/tools/skeleton.py (2026-12-06) from collected.json: the slug, options, surfaces, option images (proof: the page's colour filters), the uses (Indoor Wall → wall; Outdoor Wall → wall, outdoor; Indoor Floor → floor; Outdoor Floor → floor, outdoor; Pool → pool; Showers & Steam S. → none, the site has no such use), the decor families and their variants, the pieces' spec labels and leftOut are mechanical; every «TODO» needs a reader.",
+    "Skeleton written by /home/claude/wow-build/tools/skeleton.py (2026-12-06) from collected.json: the slug, options, surfaces, option images (proof: each colour's card), the uses (Indoor Wall → wall; Outdoor Wall → wall, outdoor; Indoor Floor → floor; Outdoor Floor → floor, outdoor; Pool → pool; Showers & Steam S. → none, the site has no such use), the decor families and their variants, the pieces' spec labels and leftOut are mechanical; every «TODO» needs a reader.",
     "formatGroups computed from the printed sizes by the site's own group words (messages: «Small sizes and mosaics» for a long side up to 20 cm, «Bricks and strips» for a length at least 2.5 times the width, «Tiles» otherwise, «Large slabs» from 100 cm): ['small']; confirm in phase 2.",
     "The facts line counts the colours of the plain tiles (or, with none, the single-colour labels); the page's COLOURS line may count decors too (Bejmat: «15 COLOURS», its catalogue «nine shaded colours, six decors»): write what the sources print.",
-    "The head's background photograph (collection.images kind «page», note «the head's background photograph») is the page's opening photograph: the natural hero; the settings gallery (kind «ambient») holds the rest."
-  ]
+    "The head's background photograph (collection.images kind «page», note «the head's background photograph») is the page's opening photograph: the natural hero; the settings gallery (kind «ambient») holds the rest.",
+    "Phase 2 (2026-12-06): sub null, as Bejmat's: a glazed white-body wall tile with its decors, which the sources tie to Zen ideas (rustic simplicity, stillness, the imperfect), naming none of the site's looks.",
+    "Facts: 3 colours, as the page's characteristics block prints «3 COLOURS» and each family prints Ivory, Green and Blue; and each family's pattern count as the catalogue prints it under its heading (PDF pages 4 and 5), collected among the features, «whitin» corrected to «within». The uses table marks Indoor Wall and Showers & Steam S. only, with no caveat, DCOF or PEI row.",
+    "Material key fact: the page's PRODUCT line «WHITE BODY», in the casing of its own filter («White body»).",
+    "Product types: Nakama «Tile» (builder a's word, glossary-a.md): the catalogue calls it the collection's tile with «its decors» Wabi and Kintsugi (PDF page 2), and Nakama prints no relief or ornament; Wabi (incised arcs) and Kintsugi (gold seams) «Decor», as the catalogue calls them; neither is called 3D or relief.",
+    "Media seen 2026-12-06 in a contact sheet of the 9 settings and the page's two photographs, then each choice at 900 px: card 01-12.jpg (bathroom, square; the catalogue's PDF page 9 prints it captioned «Nakama Blue / Wabi Blue»), hero 03-12.jpg (lounge, square, beside the head; PDF page 7 prints it captioned «Nakama Green»), wide enso-1-scaled.jpg (the head's photograph, 2560×1440). The second block's 0011_f_enso.jpg (865×431) is too small for a band. No other settings photograph is shown.",
+    "Downloads: the catalogue and the packing sheet, both behind the page's buttons, on request.",
+    "Technical table: one column headed by the catalogue's title («ENSŌ»); «Pass» takes the glossary's Greek; the modulus cells are shown as printed.",
+    "Cross-check (per/ENSO/crosscheck.json): 9 of 9 codes' family, colour and size printed together on the catalogue's PDF pages 4 and 5; the catalogue prints no finish word and no code.",
+    "Option images: the colours' pictures are the skeleton's (collected.json's swatches, the largest card photograph of each colour): Ivory Nakama's 120839-1.jpg, Green and Blue Wabi's 120845_animacion-4.jpg and 120846-animacion-1.jpg, seen 2026-12-06: each shows its colour, the Wabi pair with their incised arcs; Nakama's own Green and Blue (900×891) would be plainer, but an option image must be collected.json's swatch.",
+    "The piece «Rounded Edge Nakama»: type «Rounded Edge», batch b's Greek; its photograph (EnsoRounded.jpg) shows a pale rounded strip; its size 1.1x12.5 cm agrees with the catalogue (PDF page 4) and the drawing's 124,3 mm (PDF page 11)."
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λευκή μάζα",
+        "en": "White body"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "WOW, κατάλογος ENSŌ, σελίδα PDF 10 (σελίδα 18 του καταλόγου)",
+      "en": "WOW, catalogue ENSŌ, PDF page 10 (catalogue page 18)"
+    },
+    "columns": [
+      {
+        "heading": "ENSŌ",
+        "value": "value"
+      }
+    ]
+  },
+  "products": {
+    "imageMode": "isolated",
+    "specs": {
+      "COLOURS": {
+        "leaveOut": "The card prints «All colours» where a tile's colour stands, and the catalogue «Available in all Nakama Colours.» (PDF page 4): the piece is made in Nakama's colours, which the record lists."
+      },
+      "FINISHES": {
+        "key": "surface",
+        "label": {
+          "el": "Φινίρισμα",
+          "en": "Finish"
+        }
+      },
+      "SIZES": {
+        "key": "nominalSize",
+        "label": {
+          "el": "Μέγεθος",
+          "en": "Size"
+        }
+      }
+    },
+    "items": {
+      "Rounded Edge Nakama": {
+        "alts": {
+          "images/products/EnsoRounded.jpg": {
+            "el": "Στρογγυλεμένο τελείωμα Nakama: μια λεπτή στρογγυλεμένη λωρίδα, σε λευκό φόντο",
+            "en": "A Rounded Edge Nakama trim: a slim rounded strip, on a white ground"
+          }
+        },
+        "unknown": [
+          "The packing sheet prints no row for it; the catalogue's packing table prints «Nakama Rounded Edge 1,1x12,5 cm» (PDF page 10)."
+        ]
+      }
+    }
+  }
 }
