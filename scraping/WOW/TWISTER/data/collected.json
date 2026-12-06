@@ -23,6 +23,11 @@
         "lang": "en",
         "text": "WHITE BODY",
         "sourceUrl": "https://www.wowdesigneu.com/collection/twister/"
+      },
+      {
+        "lang": "en",
+        "text": "Technical features for Dry-Pressed ceramic tiles with water absorption BIII (Eb >10%)",
+        "sourceUrl": "catalogue.pdf#page=14"
       }
     ],
     "colours": [
@@ -75,7 +80,7 @@
       {
         "name": "T",
         "size": "12,5x12,5cm / 5\"x5\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surfaces": [
           "Gloss"
@@ -117,7 +122,7 @@
         "family": "Twist",
         "kind": "variant",
         "size": "12,5x12,5cm / 5\"x5\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "129323",
@@ -138,7 +143,7 @@
         "family": "Twist",
         "kind": "variant",
         "size": "12,5x12,5cm / 5\"x5\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "129324",
@@ -159,7 +164,7 @@
         "family": "Twist",
         "kind": "variant",
         "size": "12,5x12,5cm / 5\"x5\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "129326",
@@ -180,7 +185,7 @@
         "family": "Twist",
         "kind": "variant",
         "size": "12,5x12,5cm / 5\"x5\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "129325",
@@ -201,7 +206,7 @@
         "family": "Er",
         "kind": "variant",
         "size": "12,5x12,5cm / 5\"x5\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "129327",
@@ -222,7 +227,7 @@
         "family": "Er",
         "kind": "variant",
         "size": "12,5x12,5cm / 5\"x5\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "129328",
@@ -243,7 +248,7 @@
         "family": "Er",
         "kind": "variant",
         "size": "12,5x12,5cm / 5\"x5\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "129330",
@@ -264,7 +269,7 @@
         "family": "Er",
         "kind": "variant",
         "size": "12,5x12,5cm / 5\"x5\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "129329",
@@ -281,7 +286,56 @@
         }
       }
     ],
-    "technical": [],
+    "technical": [
+      {
+        "label": "Dimensional Features",
+        "norm": "UNE-EN ISO 10545-2:1998",
+        "value": "124,3 mm +/- 0,75 mm % x 124,3 mm +/- 0,75 mm",
+        "sourceUrl": "catalogue.pdf#page=14"
+      },
+      {
+        "label": "Water absorption",
+        "norm": "UNE-EN ISO 10545-3:1997",
+        "value": ">10%",
+        "sourceUrl": "catalogue.pdf#page=14"
+      },
+      {
+        "label": "Modulus of rupture and breaking strength",
+        "norm": "UNE-EN ISO 10545-4:2012",
+        "value": "Thickness ≥ 7,5 mm mínimo 12 N/mm2; Thickness < 7,5 mm mínimo 15 N/mm2",
+        "sourceUrl": "catalogue.pdf#page=14"
+      },
+      {
+        "label": "Crazing resistance",
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "value": "Pass",
+        "sourceUrl": "catalogue.pdf#page=14"
+      },
+      {
+        "label": "Household products resistance",
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "value": "GA",
+        "sourceUrl": "catalogue.pdf#page=14"
+      },
+      {
+        "label": "Chemical resistance",
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "value": "GHA",
+        "sourceUrl": "catalogue.pdf#page=14"
+      },
+      {
+        "label": "Stain resistance",
+        "norm": "UNE-EN ISO 10545-14:1998",
+        "value": "5",
+        "sourceUrl": "catalogue.pdf#page=14"
+      },
+      {
+        "label": "White Body",
+        "norm": "",
+        "value": "-",
+        "sourceUrl": "catalogue.pdf#page=14"
+      }
+    ],
     "applications": [
       {
         "text": "Indoor Wall (uses table, White Body)",
@@ -716,7 +770,7 @@
       {
         "file": "documents/catalogue.pdf",
         "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/02/TWIST.pdf",
-        "title": null,
+        "title": "TWISTER",
         "kind": "catalogue",
         "pages": 16,
         "textFile": "documents/text/catalogue.txt",
@@ -1287,6 +1341,14 @@
           "printed": "TWISTER EDGE     0,8x12,5 cm        10        0,219 kg      1,24 m            200           248 m"
         }
       }
+    ],
+    "cites": [
+      "catalogue.pdf#page=1",
+      "catalogue.pdf#page=3",
+      "catalogue.pdf#page=4",
+      "catalogue.pdf#page=8",
+      "catalogue.pdf#page=14",
+      "catalogue.pdf#page=15"
     ]
   },
   "products": [
@@ -1350,6 +1412,9 @@
     "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",
     "Photographs: the filters' swatches (kind colour), each card's photograph and its carousel (kind product), the settings gallery (kind ambient) and the head's background (kind page), from raw/photos.json with their pixel sizes read from the saved files (sha256 checked).",
     "Documents: the catalogue behind «Catalog» and the packing sheet behind «Packing», each with its address, sha256 and pages (downloads.jsonl); the catalogue's title is read on its rendered cover in phase 2, the packing sheet's is its first printed line. The «Installations» and «Pieces» ZIP files and the video are listed in links and video, not downloaded.",
-    "robots.txt was not saved with this scrape."
+    "robots.txt was not saved with this scrape.",
+    "Phase 2 (2026-12-06), builder d, read on the rendered catalogue (pdftoppm, looked at with the Read tool; the table cropped at 220 dpi): the cover's title «TWISTER» (PDF page 1, which prints the introduction under it) and the packing sheet's «TWISTER PACKING»; the thickness on PDF page 15 (catalogue page 28), the drawings «T», «Twist» and «Er», each 8,5 mm (0.33 in; Twist and Er drawn with their relief), and «Twister Edge» 125 mm by 8 mm (0.31 in) (a piece without a code: no size row takes it).",
+    "Technical table: PDF page 14 (catalogue page 26), «TWISTER | Technical Features - Características técnicas», under the bold line «Technical features for Dry-Pressed ceramic tiles with water absorption BIII (Eb >10%)» (collected among the features); one row per printed feature, the English label, the specification and the norm as printed; the Dimensional Features cell as printed, its stray «%» kept («124,3 mm +/- 0,75 mm % x 124,3 mm +/- 0,75 mm»); the modulus cell's two lines joined by «; », with their Spanish «mínimo» and the superscript «2» of «N/mm2» written inline; the label printed on two lines «Modulus of rupture and / breaking strength» read as one label; the row «White Body» prints «-» and no norm. No tone-variation row is printed (the sizes page prints «V1»), nor a frost or non-slip row.",
+    "Cites: PDF page 1 (the introduction the copy quotes), page 3 (sizes and colours: «T 12,5x12,5 cm / 5”x5”» in Vapor, Greige, Mint Grey, Toffee, Titanium Blue; «TWIST» and «ER 12,5x12,5 cm / 5”x5”» in Vapor Greige, Vapor Mint Grey, Vapor Toffee, Vapor Titanium Blue; «TWISTER EDGE* 0,8 x 12,5 cm / 0.31” x 5”», «* Available in all T Colours»), page 4 (the card's corner, «T Vapor / Twist Vapor Toffee & Mint Grey / Er Vapor Toffee & Mint Grey»), page 8 (the hero's kitchen, «T Vapor / Twist Vapor Toffee / Er Vapor Toffee»), page 14 (the packing table; «Price code»: T W14, TWIST W21, ER W21, TWISTER EDGE WS3) and page 15 (the drawings' thickness)."
   ]
 }

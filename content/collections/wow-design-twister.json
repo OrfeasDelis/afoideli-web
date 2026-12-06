@@ -1,0 +1,296 @@
+{
+  "id": "wow-design-twister",
+  "slug": "wow-design-twister",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, TWISTER, catalogue (PDF)",
+      "file": "scraping/WOW/TWISTER/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/02/TWIST.pdf",
+      "page": "PDF pages 1, 3, 4, 8, 14, 15",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, TWISTER PACKING, packing list (PDF)",
+      "file": "scraping/WOW/TWISTER/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/TWISTER_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/twister/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No designer is named: the catalogue's back cover prints «Designed by» over the WOW mark (PDF page 16); no year of design is printed (the catalogue is ©2023 Tendencias Cerámicas).",
+    "No price, stock or delivery data is shown.",
+    "The page prints no thickness: the 8,5 mm of the size row and of the Twist and Er rows is the catalogue's (PDF page 15, the drawings «T», «Twist» and «Er», 8,5 mm / 0.33 in); the technical table's Dimensional Features (PDF page 14) prints no thickness.",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes, colours and finishes page (PDF page 3) prints every colour, variant and size the cards print, and no other, with no finish word (the cards print «GLOSS»).",
+    "The page's characteristics block prints the finishes «GLOSS» and «MATT»: every tile and decor card prints «GLOSS», and only the Edge card «GLOSS, MATT».",
+    "The uses table also marks «Showers & Steam S.», for which the site has no use.",
+    "The photographs print no captions on the page; the card's corner is printed in the catalogue (PDF page 4) with the caption «T Vapor / Twist Vapor Toffee & Mint Grey / Er Vapor Toffee & Mint Grey», and the hero's kitchen (PDF page 8) with «T Vapor / Twist Vapor Toffee / Er Vapor Toffee», which their alt texts follow; the wide photograph (the page's opening photograph) names no colour.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request, and in the catalogue (PDF page 14); the record has no field for them. The cards' references (W14, W21, WS3) are printed on no packing sheet: the catalogue prints them as price codes («Price code», PDF page 14: T W14, TWIST W21, ER W21, TWISTER EDGE WS3); the record shows no price data.",
+    "The «Installation» and «Pieces» ZIP files and the page's video are not collected.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (WOW, Twister collection page (en) and catalogue TWISTER: the summary from the page's PRODUCT line («WHITE BODY»), the catalogue's technical features («Dry-Pressed ceramic tiles», PDF page 14), the cards' finish («GLOSS»), the page's paragraph («allows your personal pattern combination») and the uses table («Indoor Wall», «Showers & Steam S.»); the intro is the page's paragraph, printed the same on the catalogue's cover (PDF page 1): its second and fourth sentences; spelling corrected: «dimention» → «dimension».) and awaits the owner's review."
+  ],
+  "name": "Twister",
+  "brand": "wow-design",
+  "category": "tiles",
+  "sub": null,
+  "summary": {
+    "el": "Κεραμικά πλακάκια λευκής μάζας, ξηρής συμπίεσης, σε γυαλιστερό, για τους δικούς σας συνδυασμούς μοτίβων σε εσωτερικούς τοίχους και ντους.",
+    "en": "Dry-pressed white body ceramic tiles in gloss, allowing your personal pattern combination, for indoor walls and showers."
+  },
+  "intro": {
+    "el": "Η συλλογή σας επιτρέπει να συνδυάσετε τα μοτίβα όπως θέλετε, ανοίγοντας μια νέα διάσταση στο σχέδιό σας. Στρίψτε το σχέδιό σας ώσπου να γίνει πραγματικότητα!",
+    "en": "Twister allows your personal pattern combination, opening a new dimension in your design plan. Twist your design until your plan comes true!"
+  },
+  "facts": [
+    {
+      "el": "5 χρώματα",
+      "en": "5 colours"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "12,5x12,5cm / 5\"x5\""
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λευκή μάζα",
+        "en": "White body"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "vapor",
+      "name": "Vapor",
+      "swatch": "/media/wow-design/twister/129143.webp",
+      "status": "documented"
+    },
+    {
+      "id": "greige",
+      "name": "Greige",
+      "swatch": "/media/wow-design/twister/129145.webp",
+      "status": "documented"
+    },
+    {
+      "id": "mint-grey",
+      "name": "Mint Grey",
+      "swatch": "/media/wow-design/twister/129141.webp",
+      "status": "documented"
+    },
+    {
+      "id": "toffee",
+      "name": "Toffee",
+      "swatch": "/media/wow-design/twister/129142.webp",
+      "status": "documented"
+    },
+    {
+      "id": "titanium-blue",
+      "name": "Titanium Blue",
+      "swatch": "/media/wow-design/twister/129144.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "gloss",
+      "name": "Gloss",
+      "thickness": [
+        8.5
+      ]
+    }
+  ],
+  "formats": {
+    "gloss": [
+      {
+        "format": "T: 12,5x12,5cm / 5\"x5\"",
+        "thickness": 8.5,
+        "codes": {
+          "vapor": "129143",
+          "greige": "129145",
+          "mint-grey": "129141",
+          "toffee": "129142",
+          "titanium-blue": "129144"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {},
+  "applications": [
+    "wall"
+  ],
+  "thickness": [
+    8.5
+  ],
+  "formatGroups": [
+    "small"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/twister/amb01.webp",
+      "width": 960,
+      "height": 960,
+      "alt": {
+        "el": "Γωνιά με πολυθρόνα και βοηθητικό τραπέζι: ο τοίχος σε πλακάκια T Vapor, με πλακάκια Twist και Er Vapor Toffee και Vapor Mint Grey που σχηματίζουν γραμμές που διασταυρώνονται",
+        "en": "A corner with an armchair and a side table: its wall in T Vapor tiles, with Twist and Er tiles in Vapor Toffee and Vapor Mint Grey drawing crossing lines"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "hero": {
+      "src": "/media/wow-design/twister/amb06.webp",
+      "width": 960,
+      "height": 960,
+      "alt": {
+        "el": "Κουζίνα με μπλε ντουλάπια και στρογγυλό τραπέζι: ο τοίχος σε πλακάκια T Vapor, με πλακάκια Twist Vapor Toffee και Er Vapor Toffee που σχηματίζουν καμάρες",
+        "en": "A kitchen with blue cabinets and a round table: its wall in T Vapor tiles, with Twist Vapor Toffee and Er Vapor Toffee tiles drawing arches"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "wide": {
+      "src": "/media/wow-design/twister/twister-paneles-web-2-scaled.webp",
+      "width": 1600,
+      "height": 899,
+      "alt": {
+        "el": "Πάνελ με πλακάκια Twister, λεία και με μοτίβα, σε διάφορα χρώματα και μοτίβα τοποθέτησης, πάνω σε ξύλινη βάση",
+        "en": "Panels of Twister tiles, plain and patterned, in several colours and laying patterns, standing on a wooden plinth"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "technical": {
+    "columns": [
+      "TWISTER"
+    ],
+    "source": {
+      "el": "WOW, κατάλογος TWISTER, σελίδα PDF 14 (σελίδα 26 του καταλόγου)",
+      "en": "WOW, catalogue TWISTER, PDF page 14 (catalogue page 26)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Χαρακτηριστικά διαστάσεων",
+          "en": "Dimensional Features"
+        },
+        "norm": "UNE-EN ISO 10545-2:1998",
+        "values": [
+          "124,3 mm +/- 0,75 mm % x 124,3 mm +/- 0,75 mm"
+        ]
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση",
+          "en": "Water absorption"
+        },
+        "norm": "UNE-EN ISO 10545-3:1997",
+        "values": [
+          ">10%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη και φορτίο θραύσης",
+          "en": "Modulus of rupture and breaking strength"
+        },
+        "norm": "UNE-EN ISO 10545-4:2012",
+        "values": [
+          {
+            "el": "Πάχος ≥ 7,5 mm ελάχιστο 12 N/mm2· πάχος < 7,5 mm ελάχιστο 15 N/mm2",
+            "en": "Thickness ≥ 7,5 mm mínimo 12 N/mm2; Thickness < 7,5 mm mínimo 15 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη ρηγμάτωση του υαλώματος",
+          "en": "Crazing resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης",
+          "en": "Household products resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "values": [
+          "GA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά",
+          "en": "Chemical resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "values": [
+          "GHA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Stain resistance"
+        },
+        "norm": "UNE-EN ISO 10545-14:1998",
+        "values": [
+          "5"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Twister",
+        "en": "Twister catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Συσκευασία Twister",
+        "en": "Twister packing"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

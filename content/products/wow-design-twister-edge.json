@@ -1,0 +1,86 @@
+{
+  "id": "wow-design-twister-edge",
+  "slug": "wow-design-twister-edge",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/twister/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The card prints «Edge»; the catalogue names it «TWISTER EDGE*», 0,8 x 12,5 cm / 0.31” x 5”, «* Available in all T Colours» (PDF page 3).",
+    "Its photograph is the card's own, a white strip; its file is named «RebelsEdge-…», which proves nothing about what it shows.",
+    "The card prints the finishes «GLOSS, MATT», where every T, Twist and Er card prints «GLOSS»; the catalogue prints no finish for it.",
+    "Its thickness is not shown: the drawing «Twister Edge» (PDF page 15) prints it 125 mm long, 8 mm (0.31 in) by 8 mm.",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "Edge",
+  "brand": "wow-design",
+  "collection": "wow-design-twister",
+  "category": "tiles",
+  "type": {
+    "el": "Τελείωμα",
+    "en": "Edge"
+  },
+  "summary": null,
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Φινίρισμα",
+        "en": "Finish"
+      },
+      "value": {
+        "el": "Γυαλιστερό, ματ",
+        "en": "GLOSS, MATT"
+      }
+    },
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "0,8x12,5cm / 0.31\"x5\""
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/wow-design/wow-design-twister-edge/rebelsedge-e1669287031721.webp",
+      "width": 600,
+      "height": 600,
+      "alt": {
+        "el": "Τελείωμα Twister Edge: μια λεπτή λευκή λωρίδα με λοξό προφίλ, σε λευκό φόντο",
+        "en": "A Twister Edge trim: a slim white strip with a sloped profile, on a white ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/wow-design-twister-edge/rebelsedge-e1669287031721.webp",
+      "width": 600,
+      "height": 600,
+      "alt": {
+        "el": "Τελείωμα Twister Edge: μια λεπτή λευκή λωρίδα με λοξό προφίλ, σε λευκό φόντο",
+        "en": "A Twister Edge trim: a slim white strip with a sloped profile, on a white ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "imageMode": "isolated"
+}
