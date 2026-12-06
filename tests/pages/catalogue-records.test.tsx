@@ -40,6 +40,17 @@ function tileSubs(): readonly string[] {
   return [...new Set(subs)];
 }
 
+/** The brands the tile collection records name, read from content/, each once, with the name its brand record gives it. */
+function tileBrands(): ReadonlyMap<string, string> {
+  const dir = join(process.cwd(), "content");
+  const ids = readdirSync(join(dir, "collections"))
+    .filter((file) => file.endsWith(".json"))
+    .map((file) => JSON.parse(readFileSync(join(dir, "collections", file), "utf8")) as { category?: string; brand?: string })
+    .filter((record) => record.category === "tiles" && typeof record.brand === "string")
+    .map((record) => record.brand as string);
+  return new Map([...new Set(ids)].map((id) => [id, (JSON.parse(readFileSync(join(dir, "brands", `${id}.json`), "utf8")) as { name: string }).name]));
+}
+
 interface TaxonomyCategory {
   readonly id: string;
   readonly subs?: readonly { readonly id: string; readonly label: { readonly el: string } }[];
@@ -141,13 +152,17 @@ describe("the tile listing's filters", () => {
     const frame = element.type as (props: Record<string, unknown>) => Promise<ReactElement>;
     const { container } = renderClient(await frame(element.props));
     const facets = facetOptions(container);
-    expect(facets.Brand).toEqual(["Kronos", "Mutina", "Provenza", "Florim", "Ceramica Sant'Agostino"]);
     // The looks are read from the tile records, so that a new import that files a tile under another look needs no edit here.
     const filed = tileSubs();
     expect([...(facets["Όψη"] ?? [])].sort()).toEqual(filed.map((sub) => subLabel(sub)).sort());
     const items = await tileItems("el");
-    const brands = new Set(items.flatMap((item) => item.values?.brand ?? []));
-    expect([...brands].sort()).toEqual(["ceramica-sant-agostino", "florim", "kronos", "mutina", "provenza"]);
+    // So are the brands, for a new import's brand: the facet offers each brand of the tile records once, under its
+    // record's name, in the order the listing first lists one of its collections.
+    const brands = [...new Set(items.flatMap((item) => item.values?.brand ?? []))];
+    const named = tileBrands();
+    expect([...brands].sort()).toEqual([...named.keys()].sort());
+    expect(facets.Brand).toEqual(brands.map((id) => named.get(id)));
+    expect([...named.keys()]).toEqual(expect.arrayContaining(["ceramica-sant-agostino", "florim", "kronos", "mutina", "provenza"]));
     const looks = new Set(items.flatMap((item) => item.values?.look ?? []));
     expect([...looks].sort()).toEqual([...filed].sort());
     expect(filed).toEqual(expect.arrayContaining(["bricklane", "marble", "stone", "terracotta"]));
