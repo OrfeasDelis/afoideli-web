@@ -79,6 +79,11 @@ describe("pictureDigest", () => {
       expect(await pictureDigest(commented)).toBe(await pictureDigest(plain));
       expect(await pictureDigest(other)).not.toBe(await pictureDigest(plain));
       expect(await pictureDigest(turned)).not.toBe(await pictureDigest(plain));
+      // A file saved under another colour profile is another picture; two saved alike under it are one.
+      const profiled = file("profiled.jpg", await sharp(jpeg).withIccProfile("p3").jpeg().toBuffer());
+      const repeated = file("repeated.jpg", await sharp(jpeg).withIccProfile("p3").jpeg().toBuffer());
+      expect(await pictureDigest(profiled)).toBe(await pictureDigest(repeated));
+      expect(await pictureDigest(profiled)).not.toBe(await pictureDigest(await sharp(jpeg).jpeg().toBuffer().then((bytes) => file("again.jpg", bytes))));
     } finally {
       rmSync(folder, { recursive: true, force: true });
     }

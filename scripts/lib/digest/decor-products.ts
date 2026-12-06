@@ -188,9 +188,12 @@ export function mapDecorProducts(ctx: Context, sources: readonly Source[]): Deco
   checkVariants(ctx, spec.by, decors, shown.map(({ decor }) => decor));
   const rows = shown.map(({ decor, index }) => readRow(ctx, spec.by, names, decor, index));
   spec.untied.forEach((entry, at) => {
-    const row = rows.find((candidate) => candidate.code === entry.code);
-    if (row === undefined) refuse(ctx.files.site, `decorProducts.untied[${at}].code`, `no decor row the record shows prints the code ${entry.code}`);
-    if (row.decor.image !== entry.image) refuse(ctx.files.site, `decorProducts.untied[${at}].image`, `collection.decors[${row.index}] (${entry.code}) prints ${row.decor.image ?? "no photograph"}, not ${entry.image}`);
+    // Every row that prints the code is untied, so each must be printed with the image the entry names.
+    const named = rows.filter((candidate) => candidate.code === entry.code);
+    if (named.length === 0) refuse(ctx.files.site, `decorProducts.untied[${at}].code`, `no decor row the record shows prints the code ${entry.code}`);
+    for (const row of named) {
+      if (row.decor.image !== entry.image) refuse(ctx.files.site, `decorProducts.untied[${at}].image`, `collection.decors[${row.index}] (${entry.code}) prints ${row.decor.image ?? "no photograph"}, not ${entry.image}`);
+    }
   });
   const groups = unique(rows.map((row) => row.group));
   const stray = Object.keys(spec.shared).find((family) => !groups.includes(family));

@@ -66,6 +66,13 @@ describe("a decor row the sidecar unties from the photograph it is printed with"
   ])("refuses %s", (_, untied, message) => {
     expect(() => tile(COLLECTED, sidecar(untied))).toThrow(message);
   });
+
+  it("refuses an image that a second row printing the code is not printed with", () => {
+    const twice = edited(COLLECTED, (c) => {
+      (c.collection.decors as unknown[]).push({ ...row("Tessera Riga Notte", "TR02", "images/riga-notte-glossy.jpg"), size: "20x30" });
+    });
+    expect(() => tile(twice, sidecar(UNTIED))).toThrow(/site\.json: decorProducts\.untied\[0\]\.image: collection\.decors\[3\] \(TR02\) prints images\/riga-notte-glossy\.jpg, not images\/riga-alba\.jpg/);
+  });
 });
 
 describe("a decor's alt text", () => {

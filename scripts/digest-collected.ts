@@ -7,8 +7,9 @@
 //   content/brands/<brand>.json          only when the brand has no record yet
 //   content/products/<slug>.json         one per collected product, if any
 //   public/media/<brand>/<folder>/*.webp the chosen pictures, under their own file names, each picture once: one that
-//                                        several records show, or that two collected files hold byte for byte, is
-//                                        written once and every record names that file (scripts/lib/digest/share.ts)
+//                                        several records show, or that two collected files hold to the pixel (their
+//                                        decoded pixels as shown and their colour profile: pictureDigest), is written
+//                                        once and every record names that file (scripts/lib/digest/share.ts)
 // A rerun writes the same files and removes the pictures and product records of this collection it no longer produces,
 // and a product's picture folder it leaves empty. Nothing else is touched. A picture's rights are the brand file's.
 //
