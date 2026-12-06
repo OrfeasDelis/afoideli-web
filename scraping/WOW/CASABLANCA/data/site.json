@@ -25,6 +25,10 @@
       "en": "Suitable for selected outdoor floor applications when properly installed. Glossy surfaces may become slippery when wet."
     },
     {
+      "el": "Δάπεδα: η αντιολισθηρότητα του καταλόγου, R10 / CLASS 2 / DCOF >0,42, εξαιρεί τα γυαλιστερά και τα COMB.",
+      "en": "Floors: the catalogue's non-slip value, R10 / CLASS 2 / DCOF >0,42, excepts GLOSS and COMB."
+    },
+    {
       "el": "Η συλλογή αναπαράγει παραδοσιακά χειροποίητα πλακάκια· γι’ αυτό τα κομμάτια έχουν μικρές διαφορές διαστάσεων (μεταβλητά μήκη και πλάτη), που αποτελούν μέρος της επιδιωκόμενης αισθητικής. Συνιστάται να προσαρμόζεται κάθε κομμάτι κατά την τοποθέτηση, λόγω των διαφορών διαστάσεων, αντί να χρησιμοποιούνται αποστάτες.",
       "en": "This collection reproduces traditional hand made tiles, this is the reason why there are slight dimensional differences between pieces (variable lengths and widths), which are part of the intended aesthetic. It is advised to adjust each one of the pieces in the process of installation due to the dimensional differences, instead of using spacers."
     }
@@ -310,7 +314,8 @@
     "Cross-check (per/CASABLANCA/crosscheck.json): 23 of 23 codes' colour, size and series printed together on the catalogue's PDF page 4; the page prints no finish word; no code is printed in the catalogue.",
     "Option images: each colour's picture is its own CB tile's card photograph (the skeleton's), each looked at in the product contact sheet: every one shows its colour («Lime» is a cream white); the CB O and CB COMB rows' photographs show their row's colour.",
     "Types: CB O «Tile» (Πλακάκι), as Aquarelle O and Grace O (glossary-b.md); CB COMB «3D decor» (GLOSSARY.md), the introduction's «dune-like relief», its drawing's relief 9 mm.",
-    "The piece «CB Rounded Edge» (WS3) prints «All colours» (COLOURS left out with the reason); its type «Rounded Edge» takes «Στρογγυλεμένο τελείωμα» and its finishes «GLOSS, MATT» «Γυαλιστερό, ματ» (glossary-b.md); its photograph (a white piece) is given a seen alt."
+    "The piece «CB Rounded Edge» (WS3) prints «All colours» (COLOURS left out with the reason); its type «Rounded Edge» takes «Στρογγυλεμένο τελείωμα» and its finishes «GLOSS, MATT» «Γυαλιστερό, ματ» (glossary-b.md); its photograph (a white piece) is given a seen alt.",
+    "Floors (integration, 6 Dec, the independent check's AB-M1): the page marks floors and pool for every colour with no exception, and the catalogue's floor captions print gloss colours too («Floor: CB Adobe 93% & Mint 7%», PDF page 5; «CB Basil 50% & Adobe 50%», PDF page 7), so the uses are not restricted; the catalogue's non-slip row, which excepts GLOSS and COMB (PDF page 20), is stated as a fact beside the page's caveat, in Pure's form."
   ],
   "keyFacts": [
     {
