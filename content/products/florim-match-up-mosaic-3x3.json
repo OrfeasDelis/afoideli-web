@@ -1,0 +1,387 @@
+{
+  "id": "florim-match-up-mosaic-3x3",
+  "slug": "florim-match-up-mosaic-3x3",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Match-Up - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/MATCH-UP/raw/documents/Cat_Match-Up.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/67fcdea8-8d58-4ebc-84c7-823934026ffd/pdf/Cat_Match-Up.pdf",
+      "page": "PDF pages 8, 11, 79",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, MATCH-UP - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/MATCH-UP/raw/documents/2305 - MATCH-UP - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8d607626-9612-413c-9751-4c0062b007da/pdf/2305%20-%20MATCH-UP%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2, 3",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Match-Up Magnum (6mm), certificate (PDF)",
+      "file": "scraping/FLORIM/MATCH-UP/raw/documents/Match up (6 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d0e8b5f5-e883-4369-bae0-41525e958334/pdf/Match%20up%20%286%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Match-Up Outdoor (20 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/MATCH-UP/raw/documents/Match up (20 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/fbd96a82-e533-46fe-8b28-6a8ea00a7038/pdf/Match%20up%20%2820%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Match-Up, certificate (PDF)",
+      "file": "scraping/FLORIM/MATCH-UP/raw/documents/Match up (9 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/31efd93a-496c-4d13-9898-22d0052e348d/pdf/Match%20up%20%289%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/match-up",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Mosaic 3x3",
+  "brand": "florim",
+  "collection": "florim-match-up",
+  "category": "tiles",
+  "type": {
+    "el": "Ψηφιδωτό",
+    "en": "Mosaic"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "30x30",
+      "thickness": 9,
+      "codes": {
+        "blueberry": "772270",
+        "cinnamon": "772269",
+        "coffee": "772266",
+        "coffee-mix": "772273",
+        "cookie": "772265",
+        "cookie-mix": "772272",
+        "earl-grey": "772267",
+        "earl-grey-mix": "772274",
+        "liquorice": "772268",
+        "liquorice-mix": "772275",
+        "sugar": "772264",
+        "sugar-mix": "772271"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "blueberry",
+      "name": "Blueberry",
+      "swatch": "/media/florim/match-up/772241-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772270",
+        "en": "772270"
+      },
+      "image": 0
+    },
+    {
+      "id": "cinnamon",
+      "name": "Cinnamon",
+      "swatch": "/media/florim/match-up/772240-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772269",
+        "en": "772269"
+      },
+      "image": 1
+    },
+    {
+      "id": "coffee",
+      "name": "Coffee",
+      "swatch": "/media/florim/match-up/772237-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772266",
+        "en": "772266"
+      },
+      "image": 2
+    },
+    {
+      "id": "coffee-mix",
+      "name": "Coffee Mix",
+      "swatch": "/media/florim/match-up/772244-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772273",
+        "en": "772273"
+      },
+      "image": 3
+    },
+    {
+      "id": "cookie",
+      "name": "Cookie",
+      "swatch": "/media/florim/match-up/772236-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772265",
+        "en": "772265"
+      },
+      "image": 4
+    },
+    {
+      "id": "cookie-mix",
+      "name": "Cookie Mix",
+      "swatch": "/media/florim/match-up/772243-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772272",
+        "en": "772272"
+      },
+      "image": 5
+    },
+    {
+      "id": "earl-grey",
+      "name": "Earl Grey",
+      "swatch": "/media/florim/match-up/772238-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772267",
+        "en": "772267"
+      },
+      "image": 6
+    },
+    {
+      "id": "earl-grey-mix",
+      "name": "Earl Grey Mix",
+      "swatch": "/media/florim/match-up/772245-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772274",
+        "en": "772274"
+      },
+      "image": 7
+    },
+    {
+      "id": "liquorice",
+      "name": "Liquorice",
+      "swatch": "/media/florim/match-up/772239-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772268",
+        "en": "772268"
+      },
+      "image": 8
+    },
+    {
+      "id": "liquorice-mix",
+      "name": "Liquorice Mix",
+      "swatch": "/media/florim/match-up/772246-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772275",
+        "en": "772275"
+      },
+      "image": 9
+    },
+    {
+      "id": "sugar",
+      "name": "Sugar",
+      "swatch": "/media/florim/match-up/772235-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772264",
+        "en": "772264"
+      },
+      "image": 10
+    },
+    {
+      "id": "sugar-mix",
+      "name": "Sugar Mix",
+      "swatch": "/media/florim/match-up/772242-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772271",
+        "en": "772271"
+      },
+      "image": 11
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "30x30"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-match-up-mosaic-3x3/772270.webp",
+      "width": 1600,
+      "height": 1596,
+      "alt": {
+        "el": "Mosaic 3x3 Blueberry, ψηφιδωτό",
+        "en": "Mosaic 3x3 Blueberry, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-match-up-mosaic-3x3/772269.webp",
+      "width": 1600,
+      "height": 1594,
+      "alt": {
+        "el": "Mosaic 3x3 Cinnamon, ψηφιδωτό",
+        "en": "Mosaic 3x3 Cinnamon, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-match-up-mosaic-3x3/772266.webp",
+      "width": 1600,
+      "height": 1595,
+      "alt": {
+        "el": "Mosaic 3x3 Coffee, ψηφιδωτό",
+        "en": "Mosaic 3x3 Coffee, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-match-up-mosaic-3x3/772273.webp",
+      "width": 1600,
+      "height": 1596,
+      "alt": {
+        "el": "Mosaic 3x3 Coffee Mix, ψηφιδωτό",
+        "en": "Mosaic 3x3 Coffee Mix, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-match-up-mosaic-3x3/772265.webp",
+      "width": 1600,
+      "height": 1594,
+      "alt": {
+        "el": "Mosaic 3x3 Cookie, ψηφιδωτό",
+        "en": "Mosaic 3x3 Cookie, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-match-up-mosaic-3x3/772272.webp",
+      "width": 1600,
+      "height": 1599,
+      "alt": {
+        "el": "Mosaic 3x3 Cookie Mix, ψηφιδωτό",
+        "en": "Mosaic 3x3 Cookie Mix, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-match-up-mosaic-3x3/772267.webp",
+      "width": 1600,
+      "height": 1593,
+      "alt": {
+        "el": "Mosaic 3x3 Earl Grey, ψηφιδωτό",
+        "en": "Mosaic 3x3 Earl Grey, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-match-up-mosaic-3x3/772274.webp",
+      "width": 1600,
+      "height": 1596,
+      "alt": {
+        "el": "Mosaic 3x3 Earl Grey Mix, ψηφιδωτό",
+        "en": "Mosaic 3x3 Earl Grey Mix, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-match-up-mosaic-3x3/772268.webp",
+      "width": 1600,
+      "height": 1594,
+      "alt": {
+        "el": "Mosaic 3x3 Liquorice, ψηφιδωτό",
+        "en": "Mosaic 3x3 Liquorice, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-match-up-mosaic-3x3/772275.webp",
+      "width": 1600,
+      "height": 1596,
+      "alt": {
+        "el": "Mosaic 3x3 Liquorice Mix, ψηφιδωτό",
+        "en": "Mosaic 3x3 Liquorice Mix, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-match-up-mosaic-3x3/772264.webp",
+      "width": 1600,
+      "height": 1596,
+      "alt": {
+        "el": "Mosaic 3x3 Sugar, ψηφιδωτό",
+        "en": "Mosaic 3x3 Sugar, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-match-up-mosaic-3x3/772271.webp",
+      "width": 1600,
+      "height": 1594,
+      "alt": {
+        "el": "Mosaic 3x3 Sugar Mix, ψηφιδωτό",
+        "en": "Mosaic 3x3 Sugar Mix, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-match-up-mosaic-3x3/772270.webp",
+      "width": 1600,
+      "height": 1596,
+      "alt": {
+        "el": "Mosaic 3x3 Blueberry, ψηφιδωτό",
+        "en": "Mosaic 3x3 Blueberry, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

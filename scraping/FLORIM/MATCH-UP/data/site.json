@@ -1,0 +1,566 @@
+{
+  "slug": "florim-match-up",
+  "category": "tiles",
+  "sub": "concrete",
+  "options": "colours",
+  "copy": {
+    "summary": {
+      "el": "Γρες πορσελανάτο σε δύο όψεις για ελεύθερους συνδυασμούς: όψη τσιμέντου και όψη terrazzo με στοιχεία τόνο σε τόνο, ακανόνιστων σχημάτων και διαφορετικών μεγεθών.",
+      "en": "Porcelain stoneware in two looks to mix and match: a cement effect and a terrazzo effect of tone-on-tone elements in irregular shapes and varying sizes."
+    },
+    "intro": {
+      "el": "Δύο αρχικές επιφάνειες για πολλούς συνδυασμούς: μια όψη τσιμέντου, με αστική και βιομηχανική αισθητική, και μια όψη terrazzo που αναμειγνύει, τόνο σε τόνο, στοιχεία ακανόνιστων σχημάτων και διαφορετικών μεγεθών. Δύο υλικά που μοιάζουν πολύ διαφορετικά συνυπάρχουν σε ένα έργο που ευνοεί τη συμβατότητα όχι μόνο ανάμεσα στις επιφάνειες και τους τόνους της σειράς αλλά και με όλα τα άλλα στοιχεία που ορίζουν τον χώρο: χρώματα, βαφές, υφάσματα, έπιπλα και διάφορα υλικά.",
+      "en": "There are two starting surfaces with which to create multiple combinations: a cement effect, with an urban and industrial aesthetic, and a terrazzo effect that blends tone-on-tone material elements of irregular shapes and varying sizes. Two materials that appear very different coexist in a project that promotes compatibility not only between surfaces and tones in the range but also with all other elements that contribute to defining the space: colors, paints, fabrics, furnishings, and various materials."
+    },
+    "source": "Florim, Match-Up collection page (en): the summary from the storytelling title («A balanced mix and match of surfaces, styles and colours»), the articles' production type («Fine porcelain stoneware») and the fifth paragraph («… a cement effect, with an urban and industrial aesthetic, and an original terrazzo effect that blends tone-on-tone material elements of irregular shapes and varying sizes»); the intro is the fifth paragraph without «that stay true to lifestyle trends and fashions» and «original», and the sixth without its clause between dashes and «unique»",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "12 χρώματα",
+      "en": "12 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο",
+        "en": "Fine porcelain stoneware"
+      }
+    }
+  ],
+  "glossary": {
+    "Matte PTV": "Ματ PTV",
+    "Glossy": "Γυαλιστερή",
+    "Matte": "Ματ",
+    "Lenght and with: deviation of the average size for each tile from the work size": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+    "Thickness: deviation of the average thickness of each tile form the work size thickness": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+    "Straightness: maximum deviation to the corresonding work sizes": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+    "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Surface quality": "Ποιότητα επιφάνειας",
+    "Compliant": "Συμμορφώνεται",
+    "Water absorption, percent mass fraction": "Υδαταπορρόφηση, ποσοστό μάζας",
+    "Average value 0,08%": "Μέση τιμή 0,08%",
+    "Breaking strength in N (thickness < 7.5 mm)": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+    "Average value 1350 N": "Μέση τιμή 1350 N",
+    "Bending strength in N/mm2": "Αντοχή σε κάμψη σε N/mm2",
+    "Average value 52 N/mm2": "Μέση τιμή 52 N/mm2",
+    "Resistance to deep abrasion": "Αντοχή σε βαθιά τριβή",
+    "Average value 140 mm3": "Μέση τιμή 140 mm3",
+    "Thermal shock resistance": "Αντοχή σε θερμικό σοκ",
+    "Resistant": "Ανθεκτικό",
+    "Resistance to staining": "Αντοχή στους λεκέδες",
+    "Class 5": "Κλάση 5",
+    "Class 4": "Κλάση 4",
+    "Resistance to low concentrations of acids and alkali": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+    "Resistance to household chemicals and swimming pool salts": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+    "Frost resistance": "Αντοχή στον παγετό",
+    "Release of hazardous substances": "Έκλυση επικίνδυνων ουσιών",
+    "Dynamic coefficient of friction": "Δυναμικός συντελεστής τριβής",
+    "Shod ramp slipperiness": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+    "Barefoot ramp slipperiness": "Ολισθηρότητα σε κεκλιμένο επίπεδο, χωρίς υποδήματα",
+    "Class B (18° ≤ α < 24°)": "Κλάση B (18° ≤ α < 24°)",
+    "Pendulum test slipperiness": "Ολισθηρότητα, δοκιμή εκκρεμούς",
+    "Average value 2200 N": "Μέση τιμή 2200 N",
+    "Average value 50 N/mm2": "Μέση τιμή 50 N/mm2",
+    "≥ 0,42 wet": "≥ 0,42 σε υγρή κατάσταση",
+    "Class C (α > 24°)": "Κλάση C (α > 24°)"
+  },
+  "surfaces": [
+    {
+      "name": "Matte PTV - R10 + PTV",
+      "id": "matte-ptv-r10-ptv",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Glossy",
+      "id": "glossy",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Grip - R11 + PTV",
+      "id": "grip-r11-ptv",
+      "codeKey": "{colour}"
+    }
+  ],
+  "optionImages": [
+    {
+      "option": "Sugar",
+      "image": "raw/images/products/Sugar/772235_01.jpg",
+      "surfaces": [
+        "Matte PTV - R10 + PTV"
+      ],
+      "proof": "Collection page data: the colour card «Sugar» shows this photograph, titled «Match-Up Sugar 60X60 Comfort 772235»; it is the photograph of article 772235 («Sugar 60x60 cm - Matte PTV»), the size table's 60x60 cm 9 mm Matte PTV - R10 + PTV code of Sugar. Checked by build_florim.py."
+    },
+    {
+      "option": "Sugar Mix",
+      "image": "raw/images/products/Sugar Mix/772242_01.jpg",
+      "surfaces": [
+        "Matte PTV - R10 + PTV"
+      ],
+      "proof": "Collection page data: the colour card «Sugar Mix» shows this photograph, titled «Match-Up Sugar Mix 60X60 Comfort 772242»; it is the photograph of article 772242 («Sugar Mix 60x60 cm - Matte PTV»), the size table's 60x60 cm 9 mm Matte PTV - R10 + PTV code of Sugar Mix. Checked by build_florim.py."
+    },
+    {
+      "option": "Cookie",
+      "image": "raw/images/products/Cookie/772236_01.jpg",
+      "surfaces": [
+        "Matte PTV - R10 + PTV"
+      ],
+      "proof": "Collection page data: the colour card «Cookie» shows this photograph, titled «Match-Up Cookie 60X60 Comfort 772236»; it is the photograph of article 772236 («Cookie 60x60 cm - Matte PTV»), the size table's 60x60 cm 9 mm Matte PTV - R10 + PTV code of Cookie. Checked by build_florim.py."
+    },
+    {
+      "option": "Cookie Mix",
+      "image": "raw/images/products/Cookie Mix/772243_01.jpg",
+      "surfaces": [
+        "Matte PTV - R10 + PTV"
+      ],
+      "proof": "Collection page data: the colour card «Cookie Mix» shows this photograph, titled «Match-Up Cookie Mix 60X60 Comfort 772243»; it is the photograph of article 772243 («Cookie Mix 60x60 cm - Matte PTV»), the size table's 60x60 cm 9 mm Matte PTV - R10 + PTV code of Cookie Mix. Checked by build_florim.py."
+    },
+    {
+      "option": "Earl Grey",
+      "image": "raw/images/products/Earl Grey/772238_01.jpg",
+      "surfaces": [
+        "Matte PTV - R10 + PTV"
+      ],
+      "proof": "Collection page data: the colour card «Earl Grey» shows this photograph, titled «Match-Up Earl Grey 60X60 Comfort 772238»; it is the photograph of article 772238 («Earl Grey 60x60 cm - Matte PTV»), the size table's 60x60 cm 9 mm Matte PTV - R10 + PTV code of Earl Grey. Checked by build_florim.py."
+    },
+    {
+      "option": "Earl Grey Mix",
+      "image": "raw/images/products/Earl Grey Mix/772245_01.jpg",
+      "surfaces": [
+        "Matte PTV - R10 + PTV"
+      ],
+      "proof": "Collection page data: the colour card «Earl Grey Mix» shows this photograph, titled «Match-Up Earl Grey Mix 60X60 Comfort 772245»; it is the photograph of article 772245 («Earl Grey Mix 60x60 cm - Matte PTV»), the size table's 60x60 cm 9 mm Matte PTV - R10 + PTV code of Earl Grey Mix. Checked by build_florim.py."
+    },
+    {
+      "option": "Coffee",
+      "image": "raw/images/products/Coffee/772237_01.jpg",
+      "surfaces": [
+        "Matte PTV - R10 + PTV"
+      ],
+      "proof": "Collection page data: the colour card «Coffee» shows this photograph, titled «Match-Up Coffee 60X60 Comfort 772237»; it is the photograph of article 772237 («Coffee 60x60 cm - Matte PTV»), the size table's 60x60 cm 9 mm Matte PTV - R10 + PTV code of Coffee. Checked by build_florim.py."
+    },
+    {
+      "option": "Coffee Mix",
+      "image": "raw/images/products/Coffee Mix/772244_01.jpg",
+      "surfaces": [
+        "Matte PTV - R10 + PTV"
+      ],
+      "proof": "Collection page data: the colour card «Coffee Mix» shows this photograph, titled «Match-Up Coffee Mix 60X60 Comfort 772244»; it is the photograph of article 772244 («Coffee Mix 60x60 cm - Matte PTV»), the size table's 60x60 cm 9 mm Matte PTV - R10 + PTV code of Coffee Mix. Checked by build_florim.py."
+    },
+    {
+      "option": "Liquorice",
+      "image": "raw/images/products/Liquorice/772239_01.jpg",
+      "surfaces": [
+        "Matte PTV - R10 + PTV"
+      ],
+      "proof": "Collection page data: the colour card «Liquorice» shows this photograph, titled «Match-Up Liquorice 60X60 Comfort 772239»; it is the photograph of article 772239 («Liquorice 60x60 cm - Matte PTV»), the size table's 60x60 cm 9 mm Matte PTV - R10 + PTV code of Liquorice. Checked by build_florim.py."
+    },
+    {
+      "option": "Liquorice Mix",
+      "image": "raw/images/products/Liquorice Mix/772246_01.jpg",
+      "surfaces": [
+        "Matte PTV - R10 + PTV"
+      ],
+      "proof": "Collection page data: the colour card «Liquorice Mix» shows this photograph, titled «Match-Up Liquorice Mix 60X60 Comfort 772246»; it is the photograph of article 772246 («Liquorice Mix 60x60 cm - Matte PTV»), the size table's 60x60 cm 9 mm Matte PTV - R10 + PTV code of Liquorice Mix. Checked by build_florim.py."
+    },
+    {
+      "option": "Blueberry",
+      "image": "raw/images/products/Blueberry/772241_01.jpg",
+      "surfaces": [
+        "Matte PTV - R10 + PTV"
+      ],
+      "proof": "Collection page data: the colour card «Blueberry» shows this photograph, titled «Match-Up Blueberry 60X60 Comfort 772241»; it is the photograph of article 772241 («Blueberry 60x60 cm - Matte PTV»), the size table's 60x60 cm 9 mm Matte PTV - R10 + PTV code of Blueberry. Checked by build_florim.py."
+    },
+    {
+      "option": "Cinnamon",
+      "image": "raw/images/products/Cinnamon/772240_01.jpg",
+      "surfaces": [
+        "Matte PTV - R10 + PTV"
+      ],
+      "proof": "Collection page data: the colour card «Cinnamon» shows this photograph, titled «Match-Up Cinnamon 60X60 Comfort 772240»; it is the photograph of article 772240 («Cinnamon 60x60 cm - Matte PTV»), the size table's 60x60 cm 9 mm Matte PTV - R10 + PTV code of Cinnamon. Checked by build_florim.py."
+    }
+  ],
+  "applications": [
+    {
+      "from": "wall (catalogue captions, PDF pages 8, 9, 13, 15, 17, 21, 23, 27, 29, 31, 33, 36, 37, 47, 49, 51, 53, 55 and 57)",
+      "as": [
+        "wall"
+      ]
+    },
+    {
+      "from": "floor (catalogue captions, PDF pages 11, 13, 17, 19, 25, 29, 53 and 57)",
+      "as": [
+        "floor"
+      ]
+    },
+    {
+      "from": "Direct installation on grass (Cat_Match-Up.pdf, PDF page 79)",
+      "as": [
+        "floor",
+        "outdoor"
+      ]
+    }
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "file": "raw/images/settings/07_2305_07_sld.jpg",
+      "alt": {
+        "el": "Καθιστικό με μπεζ καναπέ, φορητό υπολογιστή και τρία κάδρα, σε Match-Up: το δάπεδο σε Liquorice Mix 60x60 cm Matte PTV, ο μεγάλος τοίχος σε Sugar 120x240 cm Matte PTV και ο τοίχος αριστερά σε Blueberry 60x120 cm Matte PTV",
+        "en": "A living room with a beige sofa, a laptop and three framed prints, in Match-Up: the floor in Liquorice Mix 60x60 cm Matte PTV, the large wall in Sugar 120x240 cm Matte PTV and the wall at left in Blueberry 60x120 cm Matte PTV"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "raw/images/settings/match-up_cop.jpg",
+      "alt": {
+        "el": "Καθιστικό με λευκό καναπέ, μαύρη πολυθρόνα, σφαιρικό φωτιστικό δαπέδου και τζάκι στον τοίχο, με δάπεδο Match-Up Coffee 60x120 cm Matte PTV και τον τοίχο αριστερά σε Decor Tropico 120x280 cm Matte",
+        "en": "A living room with a white sofa, a black armchair, a globe floor lamp and a fireplace set in the wall, the floor in Match-Up Coffee 60x120 cm Matte PTV and the wall at left in Decor Tropico 120x280 cm Matte"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [
+    {
+      "document": "raw/documents/Cat_Match-Up.pdf",
+      "label": {
+        "el": "Κατάλογος Match-Up",
+        "en": "Match-Up catalogue"
+      }
+    },
+    {
+      "document": "raw/documents/2305 - MATCH-UP - Technical Features.pdf",
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Match-Up (αγγλικά)",
+        "en": "Match-Up technical features (English)"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "Florim, MATCH-UP - Technical Features: σελίδα 1, 6 mm (MATTE PTV, GLOSSY)· σελίδα 2, 9 mm (MATTE PTV, GRIP)· σελίδα 3, 20 mm (GRIP)",
+      "en": "Florim, MATCH-UP - Technical Features: page 1, 6 mm (MATTE PTV, GLOSSY); page 2, 9 mm (MATTE PTV, GRIP); page 3, 20 mm (GRIP)"
+    },
+    "columns": [
+      {
+        "heading": "6 mm MATTE PTV",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "MATTE PTV"
+          ]
+        }
+      },
+      {
+        "heading": "6 mm GLOSSY",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "GLOSSY"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm MATTE PTV",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "MATTE PTV"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm GRIP",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "GRIP"
+          ]
+        }
+      },
+      {
+        "heading": "20 mm GRIP",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 3"
+          ],
+          "column": [
+            "GRIP"
+          ]
+        }
+      }
+    ],
+    "leaveOut": [
+      {
+        "label": "Resistance to deep abrasion",
+        "rows": {
+          "sheet": [
+            "page 3"
+          ]
+        },
+        "note": "The 20 mm page prints «Average value 140 N/mm3», a unit that does not fit an abrasion volume (its requirement prints mm3): not shown, as SensiTerre's 20 mm cell (the owner's answer of 2026-11-23 asks Florim about «140 N/mm3»); the cell stays unknown until Florim answers."
+      }
+    ],
+    "blanks": [
+      {
+        "label": "Release of hazardous substances",
+        "column": "9 mm MATTE PTV",
+        "note": "2305 - MATCH-UP - Technical Features.pdf, PDF page 2 (9 mm MATTE PTV), prints no such row."
+      },
+      {
+        "label": "Release of hazardous substances",
+        "column": "9 mm GRIP",
+        "note": "2305 - MATCH-UP - Technical Features.pdf, PDF page 2 (9 mm GRIP), prints no such row."
+      },
+      {
+        "label": "Release of hazardous substances",
+        "column": "20 mm GRIP",
+        "note": "2305 - MATCH-UP - Technical Features.pdf, PDF page 3 (20 mm GRIP), prints no such row."
+      },
+      {
+        "label": "Dynamic coefficient of friction",
+        "norm": "ANSI-A326.3",
+        "column": "6 mm MATTE PTV",
+        "note": "2305 - MATCH-UP - Technical Features.pdf, PDF page 1 (6 mm MATTE PTV), prints no such row."
+      },
+      {
+        "label": "Dynamic coefficient of friction",
+        "norm": "ANSI-A326.3",
+        "column": "6 mm GLOSSY",
+        "note": "2305 - MATCH-UP - Technical Features.pdf, PDF page 1 (6 mm GLOSSY), prints no such row."
+      }
+    ]
+  },
+  "decorProducts": {
+    "by": "product",
+    "types": {
+      "Mosaic 3x3": {
+        "el": "Ψηφιδωτό",
+        "en": "Mosaic"
+      },
+      "Mosaico magnum 7,5x7,5": {
+        "el": "Ψηφιδωτό",
+        "en": "Mosaic"
+      },
+      "Staggered wall module Magnum 7,5x15": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Decoro Tropico 120x280": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Decoro Tropico 60x120": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Decoro Waves 120x280": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Decoro Waves 60x120": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Decoro Shapes": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Decoro Lock": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Decoro Zig Zag": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Skirting Board 9 mm": {
+        "el": "Σοβατεπί",
+        "en": "Skirting board"
+      },
+      "Skirting Board 6 mm": {
+        "el": "Σοβατεπί",
+        "en": "Skirting board"
+      },
+      "Left Corner Step": {
+        "el": "Αριστερό γωνιακό σκαλοπάτι",
+        "en": "Left corner step"
+      },
+      "Step": {
+        "el": "Σκαλοπάτι",
+        "en": "Step"
+      },
+      "Right Corner Step": {
+        "el": "Δεξί γωνιακό σκαλοπάτι",
+        "en": "Right corner step"
+      }
+    },
+    "imageMode": "isolated",
+    "proof": "The page data gives each decor article its own photograph, titled with the article's colour, size and code (e.g. «Match-Up Blueberry Mosaico_3X3-30X30 Comfort 772270»), collected as the row's image; checked for every decor row by build_florim.py.",
+    "shared": {
+      "Skirting Board 9 mm": "Every Skirting Board 9 mm row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+      "Skirting Board 6 mm": "Every Skirting Board 6 mm row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+      "Left Corner Step": "Every Left Corner Step row prints the same drawing (gradino angolo sinistro.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+      "Step": "Every Step row prints the same drawing (gradino.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+      "Right Corner Step": "Every Right Corner Step row prints the same drawing (gradino angolo destra.png): it shows the piece's shape, not its colour, so no finish is tied to it."
+    },
+    "variants": {
+      "Decoro Tropico 120x280": {
+        "names": [
+          "Decor Tropico"
+        ],
+        "proof": "The rows of «Decoro Tropico 120x280» print no colour of the collection as the colour list writes it: each title names its row by «Decor Tropico» (collection page data, e.g. «Decor Tropico - Matte», code 772834)."
+      },
+      "Decoro Tropico 60x120": {
+        "names": [
+          "Decor Tropico"
+        ],
+        "proof": "The rows of «Decoro Tropico 60x120» print no colour of the collection as the colour list writes it: each title names its row by «Decor Tropico» (collection page data, e.g. «Decor Tropico - Matte», code 772835)."
+      },
+      "Decoro Waves 120x280": {
+        "names": [
+          "Decor Waves"
+        ],
+        "proof": "The rows of «Decoro Waves 120x280» print no colour of the collection as the colour list writes it: each title names its row by «Decor Waves» (collection page data, e.g. «Decor Waves - Matte», code 772823)."
+      },
+      "Decoro Waves 60x120": {
+        "names": [
+          "Decor Waves"
+        ],
+        "proof": "The rows of «Decoro Waves 60x120» print no colour of the collection as the colour list writes it: each title names its row by «Decor Waves» (collection page data, e.g. «Decor Waves - Matte», code 772831)."
+      },
+      "Decoro Shapes": {
+        "names": [
+          "Decor Shapes"
+        ],
+        "proof": "The rows of «Decoro Shapes» print no colour of the collection as the colour list writes it: each title names its row by «Decor Shapes» (collection page data, e.g. «Decor Shapes - Matte PTV», code 772836)."
+      },
+      "Decoro Lock": {
+        "names": [
+          "Decor Lock"
+        ],
+        "proof": "The rows of «Decoro Lock» print no colour of the collection as the colour list writes it: each title names its row by «Decor Lock» (collection page data, e.g. «Decor Lock - Matte PTV», code 772840)."
+      },
+      "Decoro Zig Zag": {
+        "names": [
+          "Decor Zig Zag"
+        ],
+        "proof": "The rows of «Decoro Zig Zag» print no colour of the collection as the colour list writes it: each title names its row by «Decor Zig Zag» (collection page data, e.g. «Decor Zig Zag - Matte PTV», code 772838)."
+      }
+    }
+  },
+  "leftOut": {
+    "collection.brandLine": "The page prints the collection under one of Florim's design lines; the record names the brand only.",
+    "collection.code": "Florim's collection code, printed in the page data and in the technical sheet's file name; no visitor needs it.",
+    "collection.articles": "One entry per code as the page data prints it (title, internal name, description, size and inch size, thickness, surface, edge, production type, photograph, number of photographs), kept for checking; the size and decor rows carry the codes.",
+    "collection.technicalSheets": "Each technical sheet page's header as printed (title, thickness and inch, production type, edge, the standard's heading line, the result columns, the notes under the table); its rows are collection.technical.",
+    "collection.sharedDocuments": "The documents the page prints for Florim's whole range or design line (the design line's organizer, the outdoor system catalogues, the technical guide, company certificates), saved once under _SHARED: not this collection's own, so neither a source nor a download.",
+    "collection.webLinks": "The page's certification links that are web pages (UL, CSTB, NSF listings), not files: not collected.",
+    "collection.awards": "The page prints award and certification logos; the content rules keep prize claims off the record.",
+    "collection.videos": "The page's videos (YouTube), not collected.",
+    "collection.colours[].group": "The colour list's heading a colour sits under; each colour is one option of the record.",
+    "collection.colours[].colourPage": "Florim's own page for the colour; the record links the collection page.",
+    "collection.colours[].previewTitle": "The title of the colour card's photograph in Florim's media library, which proves the tie (optionImages).",
+    "collection.sizes[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.sizes[].edge": "The edge each row prints, as the page's size table does; the record states it in its facts where every row prints one.",
+    "collection.sizes[].productionType": "The production type each row prints; the record states it in its key facts.",
+    "collection.decors[].title": "The row's title as the page data prints it; the row's name is the title, or the short name where two rows of a family print one title.",
+    "collection.decors[].family": "The table heading a row is printed under; split by size into collection.decors[].product, which names the record's product.",
+    "collection.decors[].kind": "Whether a row is a decor or a special piece, as the page's tabs print it; each family's product names its type.",
+    "collection.decors[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.decors[].colour": "The row's colour as the page data gives it («Mix» for a decor in several colours); the finish is named by what the row's title prints.",
+    "collection.decors[].articleName": "Florim's internal article name (a decor's short name), kept for checking.",
+    "collection.decors[].description": "The page data's Italian description of a special piece, kept for checking.",
+    "collection.technical[].thickness": "The thickness the sheet's page is printed for; the column headings name it.",
+    "collection.technical[].class": "The tile class a dimensional row is printed for (Squadrato ISO 13006); not shown.",
+    "collection.technical[].requirement": "The standard's requirement column is not shown: the table shows the declared values only.",
+    "collection.technical[].requirementMm": "The standard's requirement in mm, of the dimensional rows; not shown.",
+    "collection.images[].title": "The file's title in Florim's media library, used to prove the ties.",
+    "collection.images[].codes": "The article codes whose photograph this is; the colour cards and decor rows tie their own.",
+    "collection.images[].family": "The family a decor photograph or special-piece drawing belongs to; the decor products show it.",
+    "collection.images[].note": "Where on the page the photograph is (the cover, the gallery, beside the text).",
+    "collection.images[].shown": "Florim's list of the products each setting photograph shows; the alt texts of the chosen photographs name only these."
+  },
+  "withheld": [
+    {
+      "code": "772553",
+      "note": "772553 is not shown: the page data titles it «Mosaic Magnum Sugar - Glossy», naming Sugar, while its article name and colour read «Sugar Mix», and the catalogue's code table prints it under SUGAR MIX, GLOSSY (Cat_Match-Up.pdf, PDF page 74); its photograph shows the Mix's terrazzo. The record would name it Sugar, so it waits until Florim's title and colour agree."
+    },
+    {
+      "code": "772554",
+      "note": "772554 is not shown: the page data titles it «Mosaic Magnum Cookie - Glossy», naming Cookie, while its article name and colour read «Cookie Mix», and the catalogue's code table prints it under COOKIE MIX, GLOSSY (Cat_Match-Up.pdf, PDF page 74); its photograph shows the Mix's terrazzo. The record would name it Cookie, so it waits until Florim's title and colour agree."
+    },
+    {
+      "code": "772555",
+      "note": "772555 is not shown: the page data titles it «Mosaic Magnum Earl Grey - Glossy», naming Earl Grey, while its article name and colour read «Earl Grey Mix», and the catalogue's code table prints it under EARL GREY MIX, GLOSSY (Cat_Match-Up.pdf, PDF page 74); its photograph shows the Mix's terrazzo. The record would name it Earl Grey, so it waits until Florim's title and colour agree."
+    },
+    {
+      "code": "772562",
+      "note": "772562 is not shown: the page data titles it «Staggered Brick Module Magnum Sugar - Glossy», naming Sugar, while its article name and colour read «Sugar Mix», and the catalogue's code table prints it under SUGAR MIX, GLOSSY (Cat_Match-Up.pdf, PDF page 74); its photograph shows the Mix's terrazzo. The record would name it Sugar, so it waits until Florim's title and colour agree."
+    },
+    {
+      "code": "772563",
+      "note": "772563 is not shown: the page data titles it «Staggered Brick Module Magnum Cookie - Glossy», naming Cookie, while its article name and colour read «Cookie Mix», and the catalogue's code table prints it under COOKIE MIX, GLOSSY (Cat_Match-Up.pdf, PDF page 74); its photograph shows the Mix's terrazzo. The record would name it Cookie, so it waits until Florim's title and colour agree."
+    },
+    {
+      "code": "772564",
+      "note": "772564 is not shown: the page data titles it «Staggered Brick Module Magnum Earl Grey - Glossy», naming Earl Grey, while its article name and colour read «Earl Grey Mix», and the catalogue's code table prints it under EARL GREY MIX, GLOSSY (Cat_Match-Up.pdf, PDF page 74); its photograph shows the Mix's terrazzo. The record would name it Earl Grey, so it waits until Florim's title and colour agree."
+    }
+  ],
+  "enquiry": [
+    "samples",
+    "info"
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Contemporary Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for Match-Up.",
+    "A photograph names a product only where Florim's list for that photograph names it: the card's living room Liquorice Mix 60x60 cm (772246), Sugar 120x240 cm (772301) and Blueberry 60x120 cm (772197); the head's room Coffee 60x120 cm (772189) and Decor Tropico 120x280 cm (772834).",
+    "Uses: floor and wall as the catalogue's captions print them; outdoor from the catalogue's «MATCH-UP OUTDOOR» page (PDF page 79), which prints the 20 mm tile's direct installation on grass, over gravel, on a screed or on raised feet.",
+    "The technical table is the sheet's (MATCH-UP - Technical Features), in five columns: 6 mm MATTE PTV and GLOSSY, 9 mm MATTE PTV and GRIP, 20 mm GRIP. A cell is empty where its page prints no such row (release of hazardous substances on the 9 mm and 20 mm pages, the ANSI dynamic coefficient of friction on the 6 mm page); the 6 mm page prints «-» in the Glossy column for the slip and friction rows, shown as printed. The 20 mm page's deep abrasion, printed «Average value 140 N/mm3» beside a requirement in mm3, is not shown: it is the question the owner asked of Florim for SensiTerre's same cell (2026-11-23).",
+    "The page data prints the inch sizes of three decors from the digits of their cm sizes without the comma: Decor Shapes (772836) 48,28x49,99 cm beside «1900 ¹³⁄₁₆″x1968¹⁄₈″», Decor Lock (772840) 38,69x38,69 cm beside «1523¹⁄₄″x1523¹⁄₄″» and Decor Zig Zag (772838) 48,08x48,64 cm beside «1892 ¹⁵⁄₁₆″x1914 ¹⁵⁄₁₆″». The catalogue draws the same sizes in mm (Cat_Match-Up.pdf, PDF pages 77 and 78: 499,9 and 482,8; 386,9; 480,8 and 243,2, half of 486,4). The record shows the cm sizes as the size field prints them and no inch size, on the owner's word of 2026-12-06, 21:50: «Go on, i dont care about inches at all to be honest in the website».",
+    "The catalogue's page for Shapes, Zig Zag and Lock (PDF page 78) also prints a code «on demand» for each in other colours (772837, 772839, 772841) and a 6 mm version of each (774073, 774074, 774049), which the page does not list: they are not shown."
+  ],
+  "notes": [
+    "Skeleton written by /home/claude/florim/tools/build_florim.py from collected.json: slug, options, surfaces, option images (each colour card's photograph, with the article it shows), the decor and special-piece families (types, shared drawings, variants), the technical columns and blank cells, downloads and leftOut are mechanical; the rest needs a reader (TODO).",
+    "formatGroups proposed from the printed sizes: «slab» where both sides are 120 cm or more (Florim's Glam Luxe and SensiTerre), «small» to 20 cm, «brick» for strips to 60 cm at least 2.5 times as long as wide, «tile» otherwise.",
+    "Every size row prints the edge ['Rectified (single caliber)*']; production types by thickness: {'Fine porcelain stoneware': ['6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '9 mm', '9 mm', '9 mm', '9 mm', '20 mm']}.",
+    "Batch d, 2026-12-06: setting photographs seen on per/MATCH-UP/contact.jpg and each choice at 700 to 1,100 px. Card 07_2305_07_sld.jpg (portrait; Florim's list names Sugar 120x240 cm, Liquorice Mix 60x60 cm and Blueberry 60x120 cm, placed in the alt text as the photograph shows them: the dark terrazzo floor, the light slab wall, the blue wall); hero match-up_cop.jpg, the page's cover (Coffee 60x120 cm and Decor Tropico 120x280 cm). No band: the cover (4096×2304, 1.78) is the only setting photograph at least 1.75 times as wide as tall, and it opens the page.",
+    "Look: concrete, the first of the page's «two starting surfaces» («a cement effect … and an original terrazzo effect»); the five «Mix» colours are the terrazzo effect, which a record of one look cannot also file.",
+    "Cross-check: the seven «differ» codes looked at on the rendered catalogue. Waves and Tropico (772823, 772831, 772834, 772835; PDF page 75) are printed by the decor's name where the page data's colour reads «Mix»; Shapes, Zig Zag and Lock (772836, 772838, 772840; PDF pages 77 and 78) print their sizes in mm on their drawings (499,9 and 482,8; 480,8 and 243,2, half of 486,4; 386,9): no disagreement.",
+    "Catalogue captions the tool could not name: «cflooonrt:» and «conftleomorp:» are «floor:» set through the page's vertical running head; «fireplace:» (PDF pages 41 and 45) names the tile on a fireplace wall; «und breite:» is the technical page's German. Floor and wall stand already.",
+    "Withheld: the six glossy decor rows whose titles name the colour without «Mix» (772553 to 772555, 772562 to 772564): their article names, colours, the catalogue (PDF page 74) and their photographs say the Mix colour. The rows of one title in two colours (Cookie and Cookie Mix …) take their article names, as the tool renames them; these glossy rows print one title each, so the tool keeps it.",
+    "Blank cells: the skeleton's blank for the 20 mm deep abrasion is removed, as ARTIFACT's sidecar has none: that cell is left out (N/mm3), unknown, not printed blank."
+  ]
+}

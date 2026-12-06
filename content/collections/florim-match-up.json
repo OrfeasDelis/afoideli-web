@@ -1,0 +1,969 @@
+{
+  "id": "florim-match-up",
+  "slug": "florim-match-up",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Match-Up - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/MATCH-UP/raw/documents/Cat_Match-Up.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/67fcdea8-8d58-4ebc-84c7-823934026ffd/pdf/Cat_Match-Up.pdf",
+      "page": "PDF pages 8, 11, 79",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, MATCH-UP - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/MATCH-UP/raw/documents/2305 - MATCH-UP - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8d607626-9612-413c-9751-4c0062b007da/pdf/2305%20-%20MATCH-UP%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2, 3",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Match-Up Magnum (6mm), certificate (PDF)",
+      "file": "scraping/FLORIM/MATCH-UP/raw/documents/Match up (6 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d0e8b5f5-e883-4369-bae0-41525e958334/pdf/Match%20up%20%286%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Match-Up Outdoor (20 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/MATCH-UP/raw/documents/Match up (20 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/fbd96a82-e533-46fe-8b28-6a8ea00a7038/pdf/Match%20up%20%2820%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Match-Up, certificate (PDF)",
+      "file": "scraping/FLORIM/MATCH-UP/raw/documents/Match up (9 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/31efd93a-496c-4d13-9898-22d0052e348d/pdf/Match%20up%20%289%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/match-up",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Contemporary Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for Match-Up.",
+    "A photograph names a product only where Florim's list for that photograph names it: the card's living room Liquorice Mix 60x60 cm (772246), Sugar 120x240 cm (772301) and Blueberry 60x120 cm (772197); the head's room Coffee 60x120 cm (772189) and Decor Tropico 120x280 cm (772834).",
+    "Uses: floor and wall as the catalogue's captions print them; outdoor from the catalogue's «MATCH-UP OUTDOOR» page (PDF page 79), which prints the 20 mm tile's direct installation on grass, over gravel, on a screed or on raised feet.",
+    "The technical table is the sheet's (MATCH-UP - Technical Features), in five columns: 6 mm MATTE PTV and GLOSSY, 9 mm MATTE PTV and GRIP, 20 mm GRIP. A cell is empty where its page prints no such row (release of hazardous substances on the 9 mm and 20 mm pages, the ANSI dynamic coefficient of friction on the 6 mm page); the 6 mm page prints «-» in the Glossy column for the slip and friction rows, shown as printed. The 20 mm page's deep abrasion, printed «Average value 140 N/mm3» beside a requirement in mm3, is not shown: it is the question the owner asked of Florim for SensiTerre's same cell (2026-11-23).",
+    "The page data prints the inch sizes of three decors from the digits of their cm sizes without the comma: Decor Shapes (772836) 48,28x49,99 cm beside «1900 ¹³⁄₁₆″x1968¹⁄₈″», Decor Lock (772840) 38,69x38,69 cm beside «1523¹⁄₄″x1523¹⁄₄″» and Decor Zig Zag (772838) 48,08x48,64 cm beside «1892 ¹⁵⁄₁₆″x1914 ¹⁵⁄₁₆″». The catalogue draws the same sizes in mm (Cat_Match-Up.pdf, PDF pages 77 and 78: 499,9 and 482,8; 386,9; 480,8 and 243,2, half of 486,4). The record shows the cm sizes as the size field prints them and no inch size, on the owner's word of 2026-12-06, 21:50: «Go on, i dont care about inches at all to be honest in the website».",
+    "The catalogue's page for Shapes, Zig Zag and Lock (PDF page 78) also prints a code «on demand» for each in other colours (772837, 772839, 772841) and a 6 mm version of each (774073, 774074, 774049), which the page does not list: they are not shown.",
+    "772553 is not shown: the page data titles it «Mosaic Magnum Sugar - Glossy», naming Sugar, while its article name and colour read «Sugar Mix», and the catalogue's code table prints it under SUGAR MIX, GLOSSY (Cat_Match-Up.pdf, PDF page 74); its photograph shows the Mix's terrazzo. The record would name it Sugar, so it waits until Florim's title and colour agree.",
+    "772554 is not shown: the page data titles it «Mosaic Magnum Cookie - Glossy», naming Cookie, while its article name and colour read «Cookie Mix», and the catalogue's code table prints it under COOKIE MIX, GLOSSY (Cat_Match-Up.pdf, PDF page 74); its photograph shows the Mix's terrazzo. The record would name it Cookie, so it waits until Florim's title and colour agree.",
+    "772555 is not shown: the page data titles it «Mosaic Magnum Earl Grey - Glossy», naming Earl Grey, while its article name and colour read «Earl Grey Mix», and the catalogue's code table prints it under EARL GREY MIX, GLOSSY (Cat_Match-Up.pdf, PDF page 74); its photograph shows the Mix's terrazzo. The record would name it Earl Grey, so it waits until Florim's title and colour agree.",
+    "772562 is not shown: the page data titles it «Staggered Brick Module Magnum Sugar - Glossy», naming Sugar, while its article name and colour read «Sugar Mix», and the catalogue's code table prints it under SUGAR MIX, GLOSSY (Cat_Match-Up.pdf, PDF page 74); its photograph shows the Mix's terrazzo. The record would name it Sugar, so it waits until Florim's title and colour agree.",
+    "772563 is not shown: the page data titles it «Staggered Brick Module Magnum Cookie - Glossy», naming Cookie, while its article name and colour read «Cookie Mix», and the catalogue's code table prints it under COOKIE MIX, GLOSSY (Cat_Match-Up.pdf, PDF page 74); its photograph shows the Mix's terrazzo. The record would name it Cookie, so it waits until Florim's title and colour agree.",
+    "772564 is not shown: the page data titles it «Staggered Brick Module Magnum Earl Grey - Glossy», naming Earl Grey, while its article name and colour read «Earl Grey Mix», and the catalogue's code table prints it under EARL GREY MIX, GLOSSY (Cat_Match-Up.pdf, PDF page 74); its photograph shows the Mix's terrazzo. The record would name it Earl Grey, so it waits until Florim's title and colour agree.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Florim, Match-Up collection page (en): the summary from the storytelling title («A balanced mix and match of surfaces, styles and colours»), the articles' production type («Fine porcelain stoneware») and the fifth paragraph («… a cement effect, with an urban and industrial aesthetic, and an original terrazzo effect that blends tone-on-tone material elements of irregular shapes and varying sizes»); the intro is the fifth paragraph without «that stay true to lifestyle trends and fashions» and «original», and the sixth without its clause between dashes and «unique») and awaits the owner's review."
+  ],
+  "name": "Match-Up",
+  "brand": "florim",
+  "category": "tiles",
+  "sub": "concrete",
+  "summary": {
+    "el": "Γρες πορσελανάτο σε δύο όψεις για ελεύθερους συνδυασμούς: όψη τσιμέντου και όψη terrazzo με στοιχεία τόνο σε τόνο, ακανόνιστων σχημάτων και διαφορετικών μεγεθών.",
+    "en": "Porcelain stoneware in two looks to mix and match: a cement effect and a terrazzo effect of tone-on-tone elements in irregular shapes and varying sizes."
+  },
+  "intro": {
+    "el": "Δύο αρχικές επιφάνειες για πολλούς συνδυασμούς: μια όψη τσιμέντου, με αστική και βιομηχανική αισθητική, και μια όψη terrazzo που αναμειγνύει, τόνο σε τόνο, στοιχεία ακανόνιστων σχημάτων και διαφορετικών μεγεθών. Δύο υλικά που μοιάζουν πολύ διαφορετικά συνυπάρχουν σε ένα έργο που ευνοεί τη συμβατότητα όχι μόνο ανάμεσα στις επιφάνειες και τους τόνους της σειράς αλλά και με όλα τα άλλα στοιχεία που ορίζουν τον χώρο: χρώματα, βαφές, υφάσματα, έπιπλα και διάφορα υλικά.",
+    "en": "There are two starting surfaces with which to create multiple combinations: a cement effect, with an urban and industrial aesthetic, and a terrazzo effect that blends tone-on-tone material elements of irregular shapes and varying sizes. Two materials that appear very different coexist in a project that promotes compatibility not only between surfaces and tones in the range but also with all other elements that contribute to defining the space: colors, paints, fabrics, furnishings, and various materials."
+  },
+  "facts": [
+    {
+      "el": "12 χρώματα",
+      "en": "12 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "120x240 cm · 120x120 cm · 60x120 cm · 30x60 cm · 60x60 cm"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο",
+        "en": "Fine porcelain stoneware"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "sugar",
+      "name": "Sugar",
+      "swatch": "/media/florim/match-up/772235-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "sugar-mix",
+      "name": "Sugar Mix",
+      "swatch": "/media/florim/match-up/772242-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "cookie",
+      "name": "Cookie",
+      "swatch": "/media/florim/match-up/772236-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "cookie-mix",
+      "name": "Cookie Mix",
+      "swatch": "/media/florim/match-up/772243-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "earl-grey",
+      "name": "Earl Grey",
+      "swatch": "/media/florim/match-up/772238-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "earl-grey-mix",
+      "name": "Earl Grey Mix",
+      "swatch": "/media/florim/match-up/772245-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "coffee",
+      "name": "Coffee",
+      "swatch": "/media/florim/match-up/772237-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "coffee-mix",
+      "name": "Coffee Mix",
+      "swatch": "/media/florim/match-up/772244-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "liquorice",
+      "name": "Liquorice",
+      "swatch": "/media/florim/match-up/772239-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "liquorice-mix",
+      "name": "Liquorice Mix",
+      "swatch": "/media/florim/match-up/772246-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "blueberry",
+      "name": "Blueberry",
+      "swatch": "/media/florim/match-up/772241-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "cinnamon",
+      "name": "Cinnamon",
+      "swatch": "/media/florim/match-up/772240-01.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matte-ptv-r10-ptv",
+      "name": "Matte PTV - R10 + PTV",
+      "thickness": [
+        6,
+        9
+      ]
+    },
+    {
+      "id": "glossy",
+      "name": "Glossy",
+      "thickness": [
+        6
+      ]
+    },
+    {
+      "id": "grip-r11-ptv",
+      "name": "Grip - R11 + PTV",
+      "thickness": [
+        9,
+        20
+      ]
+    }
+  ],
+  "formats": {
+    "matte-ptv-r10-ptv": [
+      {
+        "format": "120x240 cm",
+        "thickness": 6,
+        "codes": {
+          "sugar": "772301",
+          "sugar-mix": "772318",
+          "cookie": "772316",
+          "cookie-mix": "772319",
+          "earl-grey": "772317",
+          "earl-grey-mix": "772320"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "sugar": "772302",
+          "sugar-mix": "772325",
+          "cookie": "772323",
+          "cookie-mix": "772326",
+          "earl-grey": "772324",
+          "earl-grey-mix": "772327"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "sugar": "772303",
+          "sugar-mix": "772332",
+          "cookie": "772330",
+          "cookie-mix": "772333",
+          "earl-grey": "772331",
+          "earl-grey-mix": "772340"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "sugar": "772185",
+          "sugar-mix": "772199",
+          "cookie": "772187",
+          "cookie-mix": "772201",
+          "earl-grey": "772191",
+          "earl-grey-mix": "772205",
+          "coffee": "772189",
+          "coffee-mix": "772203",
+          "liquorice": "772193",
+          "liquorice-mix": "772207",
+          "blueberry": "772197",
+          "cinnamon": "772195"
+        }
+      },
+      {
+        "format": "30x60 cm",
+        "thickness": 9,
+        "codes": {
+          "sugar": "772223",
+          "sugar-mix": "772230",
+          "cookie": "772224",
+          "cookie-mix": "772231",
+          "earl-grey": "772226",
+          "earl-grey-mix": "772233",
+          "coffee": "772225",
+          "coffee-mix": "772232",
+          "liquorice": "772227",
+          "liquorice-mix": "772234",
+          "blueberry": "772229",
+          "cinnamon": "772228"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 9,
+        "codes": {
+          "sugar": "772235",
+          "sugar-mix": "772242",
+          "cookie": "772236",
+          "cookie-mix": "772243",
+          "earl-grey": "772238",
+          "earl-grey-mix": "772245",
+          "coffee": "772237",
+          "coffee-mix": "772244",
+          "liquorice": "772239",
+          "liquorice-mix": "772246",
+          "blueberry": "772241",
+          "cinnamon": "772240"
+        }
+      }
+    ],
+    "glossy": [
+      {
+        "format": "120x240 cm",
+        "thickness": 6,
+        "codes": {
+          "sugar-mix": "772306",
+          "cookie-mix": "772321",
+          "earl-grey-mix": "772322"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "sugar-mix": "772307",
+          "cookie-mix": "772328",
+          "earl-grey-mix": "772329"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "sugar-mix": "772308",
+          "cookie-mix": "772341",
+          "earl-grey-mix": "772342"
+        }
+      }
+    ],
+    "grip-r11-ptv": [
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "sugar": "772186",
+          "sugar-mix": "772200",
+          "cookie": "772188",
+          "cookie-mix": "772202",
+          "earl-grey": "772192",
+          "earl-grey-mix": "772206",
+          "coffee": "772190",
+          "coffee-mix": "772204",
+          "liquorice": "772194",
+          "liquorice-mix": "772208",
+          "blueberry": "772198",
+          "cinnamon": "772196"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 20,
+        "codes": {
+          "sugar": "772150",
+          "sugar-mix": "772156",
+          "cookie": "772152",
+          "cookie-mix": "772157",
+          "earl-grey": "772155",
+          "earl-grey-mix": "772158"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {
+    "sugar": {
+      "matte-ptv-r10-ptv": {
+        "src": "/media/florim/match-up/772235-01.webp",
+        "swatch": "/media/florim/match-up/772235-01.webp"
+      }
+    },
+    "sugar-mix": {
+      "matte-ptv-r10-ptv": {
+        "src": "/media/florim/match-up/772242-01.webp",
+        "swatch": "/media/florim/match-up/772242-01.webp"
+      }
+    },
+    "cookie": {
+      "matte-ptv-r10-ptv": {
+        "src": "/media/florim/match-up/772236-01.webp",
+        "swatch": "/media/florim/match-up/772236-01.webp"
+      }
+    },
+    "cookie-mix": {
+      "matte-ptv-r10-ptv": {
+        "src": "/media/florim/match-up/772243-01.webp",
+        "swatch": "/media/florim/match-up/772243-01.webp"
+      }
+    },
+    "earl-grey": {
+      "matte-ptv-r10-ptv": {
+        "src": "/media/florim/match-up/772238-01.webp",
+        "swatch": "/media/florim/match-up/772238-01.webp"
+      }
+    },
+    "earl-grey-mix": {
+      "matte-ptv-r10-ptv": {
+        "src": "/media/florim/match-up/772245-01.webp",
+        "swatch": "/media/florim/match-up/772245-01.webp"
+      }
+    },
+    "coffee": {
+      "matte-ptv-r10-ptv": {
+        "src": "/media/florim/match-up/772237-01.webp",
+        "swatch": "/media/florim/match-up/772237-01.webp"
+      }
+    },
+    "coffee-mix": {
+      "matte-ptv-r10-ptv": {
+        "src": "/media/florim/match-up/772244-01.webp",
+        "swatch": "/media/florim/match-up/772244-01.webp"
+      }
+    },
+    "liquorice": {
+      "matte-ptv-r10-ptv": {
+        "src": "/media/florim/match-up/772239-01.webp",
+        "swatch": "/media/florim/match-up/772239-01.webp"
+      }
+    },
+    "liquorice-mix": {
+      "matte-ptv-r10-ptv": {
+        "src": "/media/florim/match-up/772246-01.webp",
+        "swatch": "/media/florim/match-up/772246-01.webp"
+      }
+    },
+    "blueberry": {
+      "matte-ptv-r10-ptv": {
+        "src": "/media/florim/match-up/772241-01.webp",
+        "swatch": "/media/florim/match-up/772241-01.webp"
+      }
+    },
+    "cinnamon": {
+      "matte-ptv-r10-ptv": {
+        "src": "/media/florim/match-up/772240-01.webp",
+        "swatch": "/media/florim/match-up/772240-01.webp"
+      }
+    }
+  },
+  "applications": [
+    "wall",
+    "floor",
+    "outdoor"
+  ],
+  "thickness": [
+    6,
+    9,
+    20
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/match-up/07-2305-07-sld.webp",
+      "width": 1113,
+      "height": 1600,
+      "alt": {
+        "el": "Καθιστικό με μπεζ καναπέ, φορητό υπολογιστή και τρία κάδρα, σε Match-Up: το δάπεδο σε Liquorice Mix 60x60 cm Matte PTV, ο μεγάλος τοίχος σε Sugar 120x240 cm Matte PTV και ο τοίχος αριστερά σε Blueberry 60x120 cm Matte PTV",
+        "en": "A living room with a beige sofa, a laptop and three framed prints, in Match-Up: the floor in Liquorice Mix 60x60 cm Matte PTV, the large wall in Sugar 120x240 cm Matte PTV and the wall at left in Blueberry 60x120 cm Matte PTV"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/florim/match-up/match-up-cop.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "Καθιστικό με λευκό καναπέ, μαύρη πολυθρόνα, σφαιρικό φωτιστικό δαπέδου και τζάκι στον τοίχο, με δάπεδο Match-Up Coffee 60x120 cm Matte PTV και τον τοίχο αριστερά σε Decor Tropico 120x280 cm Matte",
+        "en": "A living room with a white sofa, a black armchair, a globe floor lamp and a fireplace set in the wall, the floor in Match-Up Coffee 60x120 cm Matte PTV and the wall at left in Decor Tropico 120x280 cm Matte"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "6 mm MATTE PTV",
+      "6 mm GLOSSY",
+      "9 mm MATTE PTV",
+      "9 mm GRIP",
+      "20 mm GRIP"
+    ],
+    "source": {
+      "el": "Florim, MATCH-UP - Technical Features: σελίδα 1, 6 mm (MATTE PTV, GLOSSY)· σελίδα 2, 9 mm (MATTE PTV, GRIP)· σελίδα 3, 20 mm (GRIP)",
+      "en": "Florim, MATCH-UP - Technical Features: page 1, 6 mm (MATTE PTV, GLOSSY); page 2, 9 mm (MATTE PTV, GRIP); page 3, 20 mm (GRIP)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+          "en": "Lenght and with: deviation of the average size for each tile from the work size"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+          "en": "Thickness: deviation of the average thickness of each tile form the work size thickness"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+          "en": "Straightness: maximum deviation to the corresonding work sizes"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "0,20%",
+          "0,20%",
+          "0,35%",
+          "0,35%",
+          "0,35%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ποιότητα επιφάνειας",
+          "en": "Surface quality"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση, ποσοστό μάζας",
+          "en": "Water absorption, percent mass fraction"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+          "en": "Breaking strength in N (thickness < 7.5 mm)"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          },
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη σε N/mm2",
+          "en": "Bending strength in N/mm2"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε βαθιά τριβή",
+          "en": "Resistance to deep abrasion"
+        },
+        "norm": "ISO 10545-6",
+        "values": [
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          null
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "Thermal shock resistance"
+        },
+        "norm": "ISO 10545-9",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Resistance to staining"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          {
+            "el": "Κλάση 5",
+            "en": "Class 5"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 5",
+            "en": "Class 5"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to low concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "LA",
+          "LB",
+          "LA",
+          "LA",
+          "LA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+          "en": "Resistance to household chemicals and swimming pool salts"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "ISO 10545-12",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Έκλυση επικίνδυνων ουσιών",
+          "en": "Release of hazardous substances"
+        },
+        "norm": "DM 1-2-2007 Reg. CE 1935-2004",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "METODO BCRA",
+        "values": [
+          "> 0,40",
+          "-",
+          "> 0,40",
+          "> 0,40",
+          "> 0,40"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+          "en": "Shod ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX B",
+        "values": [
+          "R10 (10° < α ≤ 19°)",
+          "-",
+          "R10 (10° < α ≤ 19°)",
+          "R11 (19° < α ≤ 27°)",
+          "R11 (19° < α ≤ 27°)"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, χωρίς υποδήματα",
+          "en": "Barefoot ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX A",
+        "values": [
+          {
+            "el": "Κλάση B (18° ≤ α < 24°)",
+            "en": "Class B (18° ≤ α < 24°)"
+          },
+          "-",
+          {
+            "el": "Κλάση B (18° ≤ α < 24°)",
+            "en": "Class B (18° ≤ α < 24°)"
+          },
+          {
+            "el": "Κλάση C (α > 24°)",
+            "en": "Class C (α > 24°)"
+          },
+          {
+            "el": "Κλάση C (α > 24°)",
+            "en": "Class C (α > 24°)"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα, δοκιμή εκκρεμούς",
+          "en": "Pendulum test slipperiness"
+        },
+        "norm": "BS EN 16165 ANNEX C",
+        "values": [
+          "PTV > 36 (slider 96)",
+          "-",
+          "PTV > 36 (slider 96)",
+          "PTV > 36 (slider 96)",
+          "PTV > 36 (slider 96)"
+        ]
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "ANSI-A326.3",
+        "values": [
+          "",
+          "",
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          }
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Match-Up",
+        "en": "Match-Up catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Match-Up (αγγλικά)",
+        "en": "Match-Up technical features (English)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

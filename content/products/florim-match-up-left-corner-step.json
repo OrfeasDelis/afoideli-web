@@ -1,0 +1,255 @@
+{
+  "id": "florim-match-up-left-corner-step",
+  "slug": "florim-match-up-left-corner-step",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Match-Up - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/MATCH-UP/raw/documents/Cat_Match-Up.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/67fcdea8-8d58-4ebc-84c7-823934026ffd/pdf/Cat_Match-Up.pdf",
+      "page": "PDF pages 8, 11, 79",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, MATCH-UP - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/MATCH-UP/raw/documents/2305 - MATCH-UP - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8d607626-9612-413c-9751-4c0062b007da/pdf/2305%20-%20MATCH-UP%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2, 3",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Match-Up Magnum (6mm), certificate (PDF)",
+      "file": "scraping/FLORIM/MATCH-UP/raw/documents/Match up (6 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d0e8b5f5-e883-4369-bae0-41525e958334/pdf/Match%20up%20%286%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Match-Up Outdoor (20 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/MATCH-UP/raw/documents/Match up (20 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/fbd96a82-e533-46fe-8b28-6a8ea00a7038/pdf/Match%20up%20%2820%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Match-Up, certificate (PDF)",
+      "file": "scraping/FLORIM/MATCH-UP/raw/documents/Match up (9 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/31efd93a-496c-4d13-9898-22d0052e348d/pdf/Match%20up%20%289%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/match-up",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Every Left Corner Step row prints the same drawing (gradino angolo sinistro.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Left Corner Step",
+  "brand": "florim",
+  "collection": "florim-match-up",
+  "category": "tiles",
+  "type": {
+    "el": "Αριστερό γωνιακό σκαλοπάτι",
+    "en": "Left corner step"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "33x120x3",
+      "thickness": 9,
+      "codes": {
+        "blueberry": "772354",
+        "cinnamon": "772353",
+        "coffee": "772350",
+        "coffee-mix": "772357",
+        "cookie": "772349",
+        "cookie-mix": "772356",
+        "earl-grey": "772351",
+        "earl-grey-mix": "772358",
+        "liquorice": "772352",
+        "liquorice-mix": "772359",
+        "sugar": "772348",
+        "sugar-mix": "772355"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "blueberry",
+      "name": "Blueberry",
+      "swatch": "/media/florim/match-up/772241-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772354",
+        "en": "772354"
+      }
+    },
+    {
+      "id": "cinnamon",
+      "name": "Cinnamon",
+      "swatch": "/media/florim/match-up/772240-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772353",
+        "en": "772353"
+      }
+    },
+    {
+      "id": "coffee",
+      "name": "Coffee",
+      "swatch": "/media/florim/match-up/772237-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772350",
+        "en": "772350"
+      }
+    },
+    {
+      "id": "coffee-mix",
+      "name": "Coffee Mix",
+      "swatch": "/media/florim/match-up/772244-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772357",
+        "en": "772357"
+      }
+    },
+    {
+      "id": "cookie",
+      "name": "Cookie",
+      "swatch": "/media/florim/match-up/772236-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772349",
+        "en": "772349"
+      }
+    },
+    {
+      "id": "cookie-mix",
+      "name": "Cookie Mix",
+      "swatch": "/media/florim/match-up/772243-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772356",
+        "en": "772356"
+      }
+    },
+    {
+      "id": "earl-grey",
+      "name": "Earl Grey",
+      "swatch": "/media/florim/match-up/772238-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772351",
+        "en": "772351"
+      }
+    },
+    {
+      "id": "earl-grey-mix",
+      "name": "Earl Grey Mix",
+      "swatch": "/media/florim/match-up/772245-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772358",
+        "en": "772358"
+      }
+    },
+    {
+      "id": "liquorice",
+      "name": "Liquorice",
+      "swatch": "/media/florim/match-up/772239-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772352",
+        "en": "772352"
+      }
+    },
+    {
+      "id": "liquorice-mix",
+      "name": "Liquorice Mix",
+      "swatch": "/media/florim/match-up/772246-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772359",
+        "en": "772359"
+      }
+    },
+    {
+      "id": "sugar",
+      "name": "Sugar",
+      "swatch": "/media/florim/match-up/772235-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772348",
+        "en": "772348"
+      }
+    },
+    {
+      "id": "sugar-mix",
+      "name": "Sugar Mix",
+      "swatch": "/media/florim/match-up/772242-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772355",
+        "en": "772355"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "33x120x3"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-match-up-left-corner-step/gradino-angolo-sinistro.webp",
+      "width": 1134,
+      "height": 285,
+      "alt": {
+        "el": "Left Corner Step, αριστερό γωνιακό σκαλοπάτι",
+        "en": "Left Corner Step, left corner step"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-match-up-left-corner-step/gradino-angolo-sinistro.webp",
+      "width": 1134,
+      "height": 285,
+      "alt": {
+        "el": "Left Corner Step, αριστερό γωνιακό σκαλοπάτι",
+        "en": "Left Corner Step, left corner step"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}
