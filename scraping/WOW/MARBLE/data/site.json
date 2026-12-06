@@ -1,18 +1,18 @@
 {
   "slug": "wow-design-marble",
   "category": "tiles",
-  "sub": "TODO",
+  "sub": "marble",
   "options": "colours",
   "copy": {
     "summary": {
-      "el": "TODO",
-      "en": "TODO"
+      "el": "Πλακάκια από πορσελανάτο με αντιολισθητική επιφάνεια απαλή στην αφή, για χώρους ευεξίας και πισίνες.",
+      "en": "Porcelain tiles with a soft-touch non-slip surface, for wellness spaces and pools."
     },
     "intro": {
-      "el": "TODO",
-      "en": "TODO"
+      "el": "Η παλέτα ‘Sand’, ‘Green’ και ‘Graphite’ αντανακλά τα γαλήνια χρώματα της ίδιας της φύσης, καθένα επιλεγμένο για να αποδώσει μια ξεχωριστή πτυχή της φυσικής ηρεμίας. Η συλλογή έχει δημιουργηθεί με ειδικά διαμορφωμένο ματ σμάλτο, για χρήση σε εσωτερικούς και εξωτερικούς χώρους.",
+      "en": "The palette ‘Sand’, ‘Green’, and ‘Graphite’ reflects nature’s own serene colors, each chosen to evoke a unique aspect of natural calm. This collection has been created using a specially formulated matt enamel for use both indoors and outdoors."
     },
-    "source": "TODO",
+    "source": "WOW, Marble collection page (en) and catalogue MARBLE | WELLNESS: the summary from the technical features' «Dry-pressed porcelain tiles» (PDF page 14; the page's PRODUCT line «PORCELAIN BODY»), the page's last paragraph («Soft-touch non-slip surface») and its first («a series specially curated for wellness spaces and pools»); the intro's first sentence is the catalogue introduction's third (PDF page 3), its second the page's last paragraph, printed the same in the catalogue (PDF page 4, «NO LIMITS!»); no spelling corrected («colors» as printed).",
     "greek": "translated"
   },
   "facts": [
@@ -21,7 +21,24 @@
       "en": "3 colours"
     }
   ],
-  "glossary": {},
+  "glossary": {
+    "Dimensional Features": "Χαρακτηριστικά διαστάσεων",
+    "Water absorption": "Υδαταπορρόφηση",
+    "Modulus of rupture": "Αντοχή σε κάμψη",
+    "Abrasive resistance": "Αντοχή σε τριβή",
+    "Crazing resistance": "Αντοχή στη ρηγμάτωση του υαλώματος",
+    "Frost resistance": "Αντοχή στον παγετό",
+    "Household products resistance": "Αντοχή σε χημικά οικιακής χρήσης",
+    "Chemical resistance": "Αντοχή σε χημικά",
+    "Stain resistance": "Αντοχή στους λεκέδες",
+    "Non-slip value": "Αντιολισθηρότητα",
+    "Tone variation": "Διαφοροποίηση απόχρωσης",
+    "Pass": "Επιτυχής",
+    "Matt, R11 Non-Slip (Matt)": "Ματ, αντιολισθητικό R11 (ματ)",
+    "110,0 mm +/- 0,9 mm x 110,0 mm +/- 0,9 mm x 8,5 mm+/- 0,5 mm; Pixel: 148 mm +/- 0,9 mm x 148 mm +/- 0,9 mm x 8,5 mm+/- 0,5 mm": "110,0 mm +/- 0,9 mm x 110,0 mm +/- 0,9 mm x 8,5 mm+/- 0,5 mm· Pixel: 148 mm +/- 0,9 mm x 148 mm +/- 0,9 mm x 8,5 mm+/- 0,5 mm",
+    "≥ 35 N/mm2; ≥ 1300 N": "≥ 35 N/mm2· ≥ 1300 N",
+    "PEI 2: Graphite; PEI 3: Green; PEI 4: Sand": "PEI 2: Graphite· PEI 3: Green· PEI 4: Sand"
+  },
   "surfaces": [
     {
       "name": "Matt, R11 Non-Slip (Matt)",
@@ -93,18 +110,18 @@
   "roles": {},
   "media": {
     "card": {
-      "file": "TODO",
+      "file": "images/settings/0002_Amb13_MARBLE-GREEN.jpg",
       "alt": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Υπερυψωμένη μπανιέρα με στόμιο τοίχου δίπλα σε κήπο με μπαμπού· η μπανιέρα και ο τοίχος πίσω της επενδυμένα με πλακάκια Marble Green σε ίσια τοποθέτηση, με βότσαλα γύρω της σε ξύλινο δάπεδο",
+        "en": "A raised bath with a wall spout beside a bamboo garden, the bath and the wall behind it clad in Marble Green tiles laid straight, with pebbles around it on a wooden floor"
       },
       "caption": "none"
     },
     "hero": {
-      "file": "TODO",
+      "file": "images/page/marble_0000_Amb2_CMYK.jpg",
       "alt": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Βεράντα με ξαπλώστρες δίπλα σε πισίνα υπερχείλισης με επένδυση από πλακάκια Marble Graphite, με λόφους στο βάθος",
+        "en": "A terrace with sun loungers beside an infinity pool lined with Marble Graphite tiles, hills beyond"
       },
       "caption": "none"
     }
@@ -113,15 +130,15 @@
     {
       "document": "documents/catalogue.pdf",
       "label": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Κατάλογος Marble",
+        "en": "Marble catalogue"
       }
     },
     {
       "document": "documents/packing.pdf",
       "label": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Συσκευασία Marble",
+        "en": "Marble packing"
       }
     }
   ],
@@ -129,8 +146,8 @@
     "by": "family",
     "types": {
       "Marble Pixel": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Ψηφιδωτό",
+        "en": "Mosaic"
       }
     },
     "imageMode": "isolated",
@@ -167,15 +184,61 @@
     "info"
   ],
   "unknown": [
-    "No designer or year is printed.",
+    "No designer is named: the catalogue's last inside page prints «Designed by» over the WOW mark (PDF page 16); no year of design is printed (the catalogue is ©2026 WOW Group).",
     "No price, stock or delivery data is shown.",
-    "The page prints no thickness; TODO (the catalogue's reading, phase 2).",
-    "TODO"
+    "The page prints no thickness: the 8,5 mm of the size row and of Marble Pixel is the catalogue's (PDF page 14, Dimensional Features; PDF page 15, the technical drawings «MARBLE» and «MARBLE PIXEL»).",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes and colours page (PDF page 6) prints every colour and size the cards print, Marble 11x11 cm in Sand, Green and Graphite and Marble Pixel 15x15 cm in Green, and no finish word; its PDF page 4 names a «specially formulated matt enamel» and a «non-slip surface R11 / Class 3 / DCOF > 0.60», which the cards' «MATT, R11 NON-SLIP (MATT)» matches.",
+    "The uses table also marks «Showers & Steam S.», for which the site has no use.",
+    "The photographs print no captions on the page; the card's bath is printed in the catalogue (PDF page 8) with the caption «Marble Green», and the hero, the page's opening photograph, is the pool the catalogue prints on PDF page 9 with «Marble Graphite»: their alt texts follow those captions.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them. The sheet and the catalogue's packing table (PDF page 14) differ for Marble Pixel (10,55 kg a box and 100 boxes a pallet in the sheet, 10,67 kg and 75 in the catalogue) and in Marble's m² a pallet (51,243 against 51,375). The cards' references (W14, W18) are printed on no packing sheet: the catalogue prints them on its sizes page (PDF page 6) and as the price codes of MARBLE and MARBLE PIXEL (PDF page 14, «05. PRICE CODE»), and the record shows no price data.",
+    "The «Installation» and «Pieces» ZIP files are not collected.",
+    "The catalogue prints the frost-resistance row's norm «UNE-EN ISO 10545-11:1997», the crazing row's; it is shown as printed."
   ],
   "notes": [
     "Skeleton written by /home/claude/wow-build/tools/skeleton.py (2026-12-06) from collected.json: the slug, options, surfaces, option images (proof: the page's colour filters), the uses (Indoor Wall → wall; Outdoor Wall → wall, outdoor; Indoor Floor → floor; Outdoor Floor → floor, outdoor; Pool → pool; Showers & Steam S. → none, the site has no such use), the decor families and their variants, the pieces' spec labels and leftOut are mechanical; every «TODO» needs a reader.",
     "formatGroups computed from the printed sizes by the site's own group words (messages: «Small sizes and mosaics» for a long side up to 20 cm, «Bricks and strips» for a length at least 2.5 times the width, «Tiles» otherwise, «Large slabs» from 100 cm): ['small']; confirm in phase 2.",
     "The facts line counts the colours of the plain tiles (or, with none, the single-colour labels); the page's COLOURS line may count decors too (Bejmat: «15 COLOURS», its catalogue «nine shaded colours, six decors»): write what the sources print.",
-    "The head's background photograph (collection.images kind «page», note «the head's background photograph») is the page's opening photograph: the natural hero; the settings gallery (kind «ambient») holds the rest."
-  ]
+    "The head's background photograph (collection.images kind «page», note «the head's background photograph») is the page's opening photograph: the natural hero; the settings gallery (kind «ambient») holds the rest.",
+    "Phase 2 (2026-12-06): sub «marble»: the page's tagline and first paragraph print «This series is a poetic tribute to the serene elegance of marble», as the catalogue's introduction does (PDF page 3), under the name «Marble» and the catalogue's «“Serenity in Stone”» (PDF page 2); the cards and the sizes page (PDF page 6) show veined faces. The owner decides.",
+    "Facts: 3 colours as the page's «3 COLOURS», the catalogue's sizes page (PDF page 6) and its introduction («The palette ‘Sand’, ‘Green’, and ‘Graphite’», PDF page 3) print them. The uses table marks every use with no caveat and no exception, so none is a fact; its DCOF (>0.60) and PEI (2 Graphite, 3 Green, 4 Sand) are the catalogue's.",
+    "Copy: the summary is composed of printed words (the technical features' porcelain tiles, the page's soft-touch non-slip surface and wellness spaces and pools); the intro is two printed sentences, «serene elegance» and «poetic tribute» left out.",
+    "Material key fact: the page's PRODUCT line «PORCELAIN BODY», in GLOSSARY.md's form («Porcelain body», «Πορσελανάτο»).",
+    "Decor type: «Marble Pixel», the page's group «15×15 cm / 6”×6” grid-cut format with 3.5×3.5 cm / 1.5”×1.5” mosaic tile» and the catalogue's drawing of a grid of sixteen squares (PDF page 15): «Mosaic» (Ψηφιδωτό) by GLOSSARY.md's rule for «… Pixel», as batch c's Sukabumi Pixel.",
+    "Media seen 2026-12-06 in a contact sheet of the 15 settings and the head's three photographs, then the two choices at 900 px: hero the head's photograph marble_0000_Amb2_CMYK.jpg (2560×1704, landscape; the pool of the catalogue's PDF page 9, captioned «Marble Graphite»), card 0002_Amb13_MARBLE-GREEN.jpg (a bath beside a bamboo garden, square 2000 px; the catalogue's PDF page 8, captioned «Marble Green ▸», the arrow pointing to it). No wide: the one photograph of ratio 1.75 or more, 0000_f_marble.jpg (a tile dropped into water), is 865×431, too small for the band.",
+    "Downloads: the catalogue and the packing sheet, both behind the page's buttons, on request.",
+    "Technical table: one column headed by the catalogue's title «MARBLE | WELLNESS», as batch c's Sukabumi; the labels take GLOSSARY.md's Greek, the cells' «;» becomes «·»; «Porcelain tile», a row of «-», is left out.",
+    "Cross-check (per/MARBLE/crosscheck.json): 4 of 4 codes' colour, size and series printed together on the catalogue's PDF pages 6 and 14; the catalogue prints no finish word (PDF page 4 names the matt enamel and the R11 surface). No article code is printed in the catalogue.",
+    "Option images: each colour's picture is its own tile's card photograph (the skeleton's choice), seen in the product contact sheet of 8 photographs: each shows its colour (four veined tiles). The cards' second photographs are water simulations, not shown.",
+    "The catalogue's recommendations (PDF page 15) also print a «CHROMATIC VARIATION» paragraph naming the «Sukabumi Collection» and a «WARNING!» that the collection «reproduces traditional hand made tiles», both apparently carried over from other catalogues; the record shows neither."
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Πορσελανάτο",
+        "en": "Porcelain body"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "WOW, κατάλογος MARBLE | WELLNESS, σελίδα PDF 14 (σελίδα 24 του καταλόγου)",
+      "en": "WOW, catalogue MARBLE | WELLNESS, PDF page 14 (catalogue page 24)"
+    },
+    "columns": [
+      {
+        "heading": "MARBLE | WELLNESS",
+        "value": "value"
+      }
+    ],
+    "leaveOut": [
+      {
+        "label": "Porcelain tile",
+        "note": "The row prints «-» in both its cells beside the body's icon; the record's material line states the body."
+      }
+    ]
+  }
 }

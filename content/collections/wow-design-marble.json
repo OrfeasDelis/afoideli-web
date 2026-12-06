@@ -1,0 +1,323 @@
+{
+  "id": "wow-design-marble",
+  "slug": "wow-design-marble",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, MARBLE | WELLNESS, catalogue (PDF)",
+      "file": "scraping/WOW/MARBLE/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/01/MARBLE-web-baja.pdf",
+      "page": "PDF pages 1, 3, 4, 6, 8, 9, 14, 15",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, WELLNESS MARBLE PACKING, packing list (PDF)",
+      "file": "scraping/WOW/MARBLE/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/WELLNESS_MARBLE_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/marble/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No designer is named: the catalogue's last inside page prints «Designed by» over the WOW mark (PDF page 16); no year of design is printed (the catalogue is ©2026 WOW Group).",
+    "No price, stock or delivery data is shown.",
+    "The page prints no thickness: the 8,5 mm of the size row and of Marble Pixel is the catalogue's (PDF page 14, Dimensional Features; PDF page 15, the technical drawings «MARBLE» and «MARBLE PIXEL»).",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes and colours page (PDF page 6) prints every colour and size the cards print, Marble 11x11 cm in Sand, Green and Graphite and Marble Pixel 15x15 cm in Green, and no finish word; its PDF page 4 names a «specially formulated matt enamel» and a «non-slip surface R11 / Class 3 / DCOF > 0.60», which the cards' «MATT, R11 NON-SLIP (MATT)» matches.",
+    "The uses table also marks «Showers & Steam S.», for which the site has no use.",
+    "The photographs print no captions on the page; the card's bath is printed in the catalogue (PDF page 8) with the caption «Marble Green», and the hero, the page's opening photograph, is the pool the catalogue prints on PDF page 9 with «Marble Graphite»: their alt texts follow those captions.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them. The sheet and the catalogue's packing table (PDF page 14) differ for Marble Pixel (10,55 kg a box and 100 boxes a pallet in the sheet, 10,67 kg and 75 in the catalogue) and in Marble's m² a pallet (51,243 against 51,375). The cards' references (W14, W18) are printed on no packing sheet: the catalogue prints them on its sizes page (PDF page 6) and as the price codes of MARBLE and MARBLE PIXEL (PDF page 14, «05. PRICE CODE»), and the record shows no price data.",
+    "The «Installation» and «Pieces» ZIP files are not collected.",
+    "The catalogue prints the frost-resistance row's norm «UNE-EN ISO 10545-11:1997», the crazing row's; it is shown as printed.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (WOW, Marble collection page (en) and catalogue MARBLE | WELLNESS: the summary from the technical features' «Dry-pressed porcelain tiles» (PDF page 14; the page's PRODUCT line «PORCELAIN BODY»), the page's last paragraph («Soft-touch non-slip surface») and its first («a series specially curated for wellness spaces and pools»); the intro's first sentence is the catalogue introduction's third (PDF page 3), its second the page's last paragraph, printed the same in the catalogue (PDF page 4, «NO LIMITS!»); no spelling corrected («colors» as printed).) and awaits the owner's review."
+  ],
+  "name": "Marble",
+  "brand": "wow-design",
+  "category": "tiles",
+  "sub": "marble",
+  "summary": {
+    "el": "Πλακάκια από πορσελανάτο με αντιολισθητική επιφάνεια απαλή στην αφή, για χώρους ευεξίας και πισίνες.",
+    "en": "Porcelain tiles with a soft-touch non-slip surface, for wellness spaces and pools."
+  },
+  "intro": {
+    "el": "Η παλέτα ‘Sand’, ‘Green’ και ‘Graphite’ αντανακλά τα γαλήνια χρώματα της ίδιας της φύσης, καθένα επιλεγμένο για να αποδώσει μια ξεχωριστή πτυχή της φυσικής ηρεμίας. Η συλλογή έχει δημιουργηθεί με ειδικά διαμορφωμένο ματ σμάλτο, για χρήση σε εσωτερικούς και εξωτερικούς χώρους.",
+    "en": "The palette ‘Sand’, ‘Green’, and ‘Graphite’ reflects nature’s own serene colors, each chosen to evoke a unique aspect of natural calm. This collection has been created using a specially formulated matt enamel for use both indoors and outdoors."
+  },
+  "facts": [
+    {
+      "el": "3 χρώματα",
+      "en": "3 colours"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "11x11 cm / 4.3\"x4.3\""
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Πορσελανάτο",
+        "en": "Porcelain body"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "sand",
+      "name": "Sand",
+      "swatch": "/media/wow-design/marble/132924-marble-sand.webp",
+      "status": "documented"
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "swatch": "/media/wow-design/marble/132925-marble-green.webp",
+      "status": "documented"
+    },
+    {
+      "id": "graphite",
+      "name": "Graphite",
+      "swatch": "/media/wow-design/marble/132926-marble-graphite.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matt-r11-non-slip-matt",
+      "name": "Matt, R11 Non-Slip (Matt)",
+      "thickness": [
+        8.5
+      ]
+    }
+  ],
+  "formats": {
+    "matt-r11-non-slip-matt": [
+      {
+        "format": "11x11 cm / 4.3\"x4.3\"",
+        "thickness": 8.5,
+        "codes": {
+          "sand": "132924",
+          "green": "132925",
+          "graphite": "132926"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {},
+  "applications": [
+    "wall",
+    "outdoor",
+    "floor",
+    "pool"
+  ],
+  "thickness": [
+    8.5
+  ],
+  "formatGroups": [
+    "small"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/marble/0002-amb13-marble-green.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Υπερυψωμένη μπανιέρα με στόμιο τοίχου δίπλα σε κήπο με μπαμπού· η μπανιέρα και ο τοίχος πίσω της επενδυμένα με πλακάκια Marble Green σε ίσια τοποθέτηση, με βότσαλα γύρω της σε ξύλινο δάπεδο",
+        "en": "A raised bath with a wall spout beside a bamboo garden, the bath and the wall behind it clad in Marble Green tiles laid straight, with pebbles around it on a wooden floor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "hero": {
+      "src": "/media/wow-design/marble/marble-0000-amb2-cmyk.webp",
+      "width": 1600,
+      "height": 1065,
+      "alt": {
+        "el": "Βεράντα με ξαπλώστρες δίπλα σε πισίνα υπερχείλισης με επένδυση από πλακάκια Marble Graphite, με λόφους στο βάθος",
+        "en": "A terrace with sun loungers beside an infinity pool lined with Marble Graphite tiles, hills beyond"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "technical": {
+    "columns": [
+      "MARBLE | WELLNESS"
+    ],
+    "source": {
+      "el": "WOW, κατάλογος MARBLE | WELLNESS, σελίδα PDF 14 (σελίδα 24 του καταλόγου)",
+      "en": "WOW, catalogue MARBLE | WELLNESS, PDF page 14 (catalogue page 24)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Χαρακτηριστικά διαστάσεων",
+          "en": "Dimensional Features"
+        },
+        "norm": "UNE-EN ISO 10545-2:2019",
+        "values": [
+          {
+            "el": "110,0 mm +/- 0,9 mm x 110,0 mm +/- 0,9 mm x 8,5 mm+/- 0,5 mm· Pixel: 148 mm +/- 0,9 mm x 148 mm +/- 0,9 mm x 8,5 mm+/- 0,5 mm",
+            "en": "110,0 mm +/- 0,9 mm x 110,0 mm +/- 0,9 mm x 8,5 mm+/- 0,5 mm; Pixel: 148 mm +/- 0,9 mm x 148 mm +/- 0,9 mm x 8,5 mm+/- 0,5 mm"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση",
+          "en": "Water absorption"
+        },
+        "norm": "UNE-EN ISO 10545-3:2018",
+        "values": [
+          "Eb ≤ 0,5%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη",
+          "en": "Modulus of rupture"
+        },
+        "norm": "UNE-EN ISO 10545-4:2019",
+        "values": [
+          {
+            "el": "≥ 35 N/mm2· ≥ 1300 N",
+            "en": "≥ 35 N/mm2; ≥ 1300 N"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε τριβή",
+          "en": "Abrasive resistance"
+        },
+        "norm": "UNE-EN ISO 10545-7:1999",
+        "values": [
+          {
+            "el": "PEI 2: Graphite· PEI 3: Green· PEI 4: Sand",
+            "en": "PEI 2: Graphite; PEI 3: Green; PEI 4: Sand"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη ρηγμάτωση του υαλώματος",
+          "en": "Crazing resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης",
+          "en": "Household products resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "values": [
+          "GA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά",
+          "en": "Chemical resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "values": [
+          "GHA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Stain resistance"
+        },
+        "norm": "UNE-EN ISO 10545-14:2015",
+        "values": [
+          "5"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "Non-slip value"
+        },
+        "norm": "UNE-EN ISO 16165:2022; ANSI A137.1:2012",
+        "values": [
+          "R11 / CLASS 3 / DCOF >0,60"
+        ]
+      },
+      {
+        "label": {
+          "el": "Διαφοροποίηση απόχρωσης",
+          "en": "Tone variation"
+        },
+        "norm": "-",
+        "values": [
+          "V5"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Marble",
+        "en": "Marble catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Συσκευασία Marble",
+        "en": "Marble packing"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}
