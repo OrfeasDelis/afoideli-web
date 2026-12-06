@@ -1,0 +1,188 @@
+{
+  "id": "florim-easy-life-craggy-brick",
+  "slug": "florim-easy-life-craggy-brick",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Easy Life - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/EASY-LIFE/raw/documents/Cat_Easy Life.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e719740a-ed4f-4ed0-a3a5-c6cc572aa430/pdf/Cat_Easy%20Life.pdf",
+      "page": "PDF pages 12, 15, 39, 67",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, EASY LIFE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/EASY-LIFE/raw/documents/2439 - EASY LIFE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2e42c195-9118-47cb-9640-04a790d08660/pdf/2439%20-%20EASY%20LIFE%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Easy Life 20mm, certificate (PDF)",
+      "file": "scraping/FLORIM/EASY-LIFE/raw/documents/Leed Letter Easy Life (20 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/682dbf62-8447-41c6-8fcf-e86f87191a00/pdf/Leed%20Letter%20Easy%20Life%20%2820%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Easy Life 9mm, certificate (PDF)",
+      "file": "scraping/FLORIM/EASY-LIFE/raw/documents/Leed Letter Easy Life (9 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/fe7021a7-3226-4440-adfb-7719fa9353ee/pdf/Leed%20Letter%20Easy%20Life%20%289%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/easy-life",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Craggy Brick",
+  "brand": "florim",
+  "collection": "florim-easy-life",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "7,5x30",
+      "thickness": 9,
+      "codes": {
+        "barley": "781633",
+        "blue-corn": "781634",
+        "caffelatte": "781631",
+        "grey-salt": "781628",
+        "mushroom": "781632",
+        "porridge": "781630",
+        "truffle": "781629",
+        "vanilla": "781627"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "barley",
+      "name": "Barley",
+      "swatch": "/media/florim/easy-life/780800.webp",
+      "status": "documented",
+      "note": {
+        "el": "781633",
+        "en": "781633"
+      }
+    },
+    {
+      "id": "blue-corn",
+      "name": "Blue Corn",
+      "swatch": "/media/florim/easy-life/780804.webp",
+      "status": "documented",
+      "note": {
+        "el": "781634",
+        "en": "781634"
+      }
+    },
+    {
+      "id": "caffelatte",
+      "name": "Caffelatte",
+      "swatch": "/media/florim/easy-life/780801.webp",
+      "status": "documented",
+      "note": {
+        "el": "781631",
+        "en": "781631"
+      }
+    },
+    {
+      "id": "grey-salt",
+      "name": "Grey Salt",
+      "swatch": "/media/florim/easy-life/780803.webp",
+      "status": "documented",
+      "note": {
+        "el": "781628",
+        "en": "781628"
+      }
+    },
+    {
+      "id": "mushroom",
+      "name": "Mushroom",
+      "swatch": "/media/florim/easy-life/780802.webp",
+      "status": "documented",
+      "note": {
+        "el": "781632",
+        "en": "781632"
+      }
+    },
+    {
+      "id": "porridge",
+      "name": "Porridge",
+      "swatch": "/media/florim/easy-life/780799.webp",
+      "status": "documented",
+      "note": {
+        "el": "781630",
+        "en": "781630"
+      }
+    },
+    {
+      "id": "truffle",
+      "name": "Truffle",
+      "swatch": "/media/florim/easy-life/780805.webp",
+      "status": "documented",
+      "note": {
+        "el": "781629",
+        "en": "781629"
+      }
+    },
+    {
+      "id": "vanilla",
+      "name": "Vanilla",
+      "swatch": "/media/florim/easy-life/780798.webp",
+      "status": "documented",
+      "note": {
+        "el": "781627",
+        "en": "781627"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "7,5x30"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": "Matte Soft"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [],
+  "media": {
+    "card": {
+      "src": null,
+      "width": null,
+      "height": null,
+      "alt": {
+        "el": "Craggy Brick, διακοσμητικό",
+        "en": "Craggy Brick, decor"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "isolated"
+}

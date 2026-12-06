@@ -1,0 +1,920 @@
+{
+  "id": "florim-easy-life",
+  "slug": "florim-easy-life",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Easy Life - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/EASY-LIFE/raw/documents/Cat_Easy Life.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e719740a-ed4f-4ed0-a3a5-c6cc572aa430/pdf/Cat_Easy%20Life.pdf",
+      "page": "PDF pages 12, 15, 39, 67",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, EASY LIFE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/EASY-LIFE/raw/documents/2439 - EASY LIFE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2e42c195-9118-47cb-9640-04a790d08660/pdf/2439%20-%20EASY%20LIFE%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Easy Life 20mm, certificate (PDF)",
+      "file": "scraping/FLORIM/EASY-LIFE/raw/documents/Leed Letter Easy Life (20 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/682dbf62-8447-41c6-8fcf-e86f87191a00/pdf/Leed%20Letter%20Easy%20Life%20%2820%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Easy Life 9mm, certificate (PDF)",
+      "file": "scraping/FLORIM/EASY-LIFE/raw/documents/Leed Letter Easy Life (9 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/fe7021a7-3226-4440-adfb-7719fa9353ee/pdf/Leed%20Letter%20Easy%20Life%20%289%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/easy-life",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Contemporary Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for Easy Life.",
+    "A photograph names a product only where Florim's list for that photograph names it: the card's room Caffelatte 80x80 cm (780876); the head's room Truffle 60x120 cm (780805) and Cool Springs (780881).",
+    "Uses: floor and wall as the catalogue's captions print them; outdoor from the catalogue's «EASY LIFE OUTDOOR» page (PDF page 67), which prints the 20 mm tiles' direct installation on grass, over gravel, on a screed or on raised feet. A «washbasin» caption (PDF page 39) names no use of the site's.",
+    "The technical table is the sheet's (EASY LIFE - Technical Features), in four columns: 9 mm MATTE SOFT, MATTE PTV and GRIP, 20 mm GRIP; the 9 mm page prints «-» in the Matte Soft column for the barefoot ramp and pendulum rows, shown as printed. The 20 mm page's deep abrasion, printed «Average value 140 N/mm3» beside a requirement in mm3, is not shown: it is the question the owner asked of Florim for SensiTerre's same cell (2026-11-23).",
+    "The 20 mm tiles' surface is shown as the page data's surface list prints it, «Smart In&Out - R11 + PTV», as SensiTerre's; their titles, the catalogue's 20 mm code table (PDF page 68) and the technical sheet's 20 mm page print «Grip».",
+    "Prism and Craggy Brick have no photograph: the page data gives their rows none, so their cards show no picture, as Kronos's Piasentina Stone Mosaico Mix.",
+    "The page data prints the inch size of the 7,5x30 cm Craggy Brick (781627 to 781634) from the cm digits without the comma, «29¹⁄₂″x11 ¹³⁄₁₆″»; the catalogue prints 7,5x30 cm with «3\"x11 4/5\"» (PDF page 66). The record shows the cm size as printed and no inch size, on the owner's word of 2026-12-06, 21:50: «Go on, i dont care about inches at all to be honest in the website».",
+    "The catalogue names the two Springs decors «COOL SPRING» and «WARM SPRING» (PDF pages 63 and 64); the record names them as the page does, «Cool Springs» and «Warm Springs».",
+    "781635 is not shown: the page data prints the 10x60 cm Craggy Brick in Vanilla in Matte PTV («Craggy Brick Vanilla - Matte PTV»), the catalogue's code table in MATTE SOFT, the one surface it prints for both Craggy Brick sizes (Cat_Easy Life.pdf, PDF page 66); it waits until the two agree.",
+    "781636 is not shown: the page data prints the 10x60 cm Craggy Brick in Grey Salt in Matte PTV («Craggy Brick Grey Salt - Matte PTV»), the catalogue's code table in MATTE SOFT, the one surface it prints for both Craggy Brick sizes (Cat_Easy Life.pdf, PDF page 66); it waits until the two agree.",
+    "781637 is not shown: the page data prints the 10x60 cm Craggy Brick in Truffle in Matte PTV («Craggy Brick Truffle - Matte PTV»), the catalogue's code table in MATTE SOFT, the one surface it prints for both Craggy Brick sizes (Cat_Easy Life.pdf, PDF page 66); it waits until the two agree.",
+    "781638 is not shown: the page data prints the 10x60 cm Craggy Brick in Porridge in Matte PTV («Craggy Brick Porridge - Matte PTV»), the catalogue's code table in MATTE SOFT, the one surface it prints for both Craggy Brick sizes (Cat_Easy Life.pdf, PDF page 66); it waits until the two agree.",
+    "781639 is not shown: the page data prints the 10x60 cm Craggy Brick in Caffelatte in Matte PTV («Craggy Brick Caffelatte - Matte PTV»), the catalogue's code table in MATTE SOFT, the one surface it prints for both Craggy Brick sizes (Cat_Easy Life.pdf, PDF page 66); it waits until the two agree.",
+    "781640 is not shown: the page data prints the 10x60 cm Craggy Brick in Mushroom in Matte PTV («Craggy Brick Mushroom - Matte PTV»), the catalogue's code table in MATTE SOFT, the one surface it prints for both Craggy Brick sizes (Cat_Easy Life.pdf, PDF page 66); it waits until the two agree.",
+    "781641 is not shown: the page data prints the 10x60 cm Craggy Brick in Barley in Matte PTV («Craggy Brick Barley - Matte PTV»), the catalogue's code table in MATTE SOFT, the one surface it prints for both Craggy Brick sizes (Cat_Easy Life.pdf, PDF page 66); it waits until the two agree.",
+    "781642 is not shown: the page data prints the 10x60 cm Craggy Brick in Blue Corn in Matte PTV («Craggy Brick Blue Corn - Matte PTV»), the catalogue's code table in MATTE SOFT, the one surface it prints for both Craggy Brick sizes (Cat_Easy Life.pdf, PDF page 66); it waits until the two agree.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Florim, Easy Life collection page (en): the summary from the second paragraph («The meeting between natural stone, with its eternal charm, and concrete, a symbol of modern architecture»), the articles' production type («Fine porcelain stoneware») and the fourth («Neutral, compact shades with subtle hues and color variations …»); the intro joins the second paragraph without «with its eternal charm» to the fourth's opening, then the fifth's opening («The collection is inspired by the Japanese Wabi Sabi style») and its «embraces imperfection, avoids the perfect and the uniform») and awaits the owner's review."
+  ],
+  "name": "Easy Life",
+  "brand": "florim",
+  "category": "tiles",
+  "sub": "concrete",
+  "summary": {
+    "el": "Γρες πορσελανάτο όπου η φυσική πέτρα συναντά το τσιμέντο, σε ουδέτερες, συμπαγείς αποχρώσεις με διακριτικούς τόνους και χρωματικές διακυμάνσεις.",
+    "en": "Porcelain stoneware where natural stone meets concrete, in neutral, compact shades with subtle hues and color variations."
+  },
+  "intro": {
+    "el": "Η συνάντηση της φυσικής πέτρας με το τσιμέντο, σύμβολο της σύγχρονης αρχιτεκτονικής, σε ουδέτερες, συμπαγείς αποχρώσεις με διακριτικούς τόνους και χρωματικές διακυμάνσεις. Η συλλογή εμπνέεται από το ιαπωνικό ύφος Wabi Sabi, που αγκαλιάζει την ατέλεια και αποφεύγει το τέλειο και το ομοιόμορφο.",
+    "en": "The meeting between natural stone and concrete, a symbol of modern architecture, in neutral, compact shades with subtle hues and color variations. The collection is inspired by the Japanese Wabi Sabi style, which embraces imperfection and avoids the perfect and the uniform."
+  },
+  "facts": [
+    {
+      "el": "8 χρώματα",
+      "en": "8 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "120x120 cm · 80x80 cm · 60x120 cm · 60x60 cm · 30x60 cm"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο",
+        "en": "Fine porcelain stoneware"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "vanilla",
+      "name": "Vanilla",
+      "swatch": "/media/florim/easy-life/780798.webp",
+      "status": "documented"
+    },
+    {
+      "id": "grey-salt",
+      "name": "Grey Salt",
+      "swatch": "/media/florim/easy-life/780803.webp",
+      "status": "documented"
+    },
+    {
+      "id": "truffle",
+      "name": "Truffle",
+      "swatch": "/media/florim/easy-life/780805.webp",
+      "status": "documented"
+    },
+    {
+      "id": "blue-corn",
+      "name": "Blue Corn",
+      "swatch": "/media/florim/easy-life/780804.webp",
+      "status": "documented"
+    },
+    {
+      "id": "porridge",
+      "name": "Porridge",
+      "swatch": "/media/florim/easy-life/780799.webp",
+      "status": "documented"
+    },
+    {
+      "id": "caffelatte",
+      "name": "Caffelatte",
+      "swatch": "/media/florim/easy-life/780801.webp",
+      "status": "documented"
+    },
+    {
+      "id": "mushroom",
+      "name": "Mushroom",
+      "swatch": "/media/florim/easy-life/780802.webp",
+      "status": "documented"
+    },
+    {
+      "id": "barley",
+      "name": "Barley",
+      "swatch": "/media/florim/easy-life/780800.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matte-soft-r9",
+      "name": "Matte Soft - R9",
+      "thickness": [
+        9
+      ]
+    },
+    {
+      "id": "matte-ptv-r10-ptv",
+      "name": "Matte PTV - R10 + PTV",
+      "thickness": [
+        9
+      ]
+    },
+    {
+      "id": "grip-r11-ptv",
+      "name": "Grip - R11 + PTV",
+      "thickness": [
+        9
+      ]
+    },
+    {
+      "id": "smart-in-out-r11-ptv",
+      "name": "Smart In&Out - R11 + PTV",
+      "thickness": [
+        20
+      ]
+    }
+  ],
+  "formats": {
+    "matte-soft-r9": [
+      {
+        "format": "120x120 cm",
+        "thickness": 9,
+        "codes": {
+          "vanilla": "781062",
+          "grey-salt": "781067",
+          "truffle": "781069",
+          "blue-corn": "781068",
+          "porridge": "781063",
+          "caffelatte": "781065",
+          "mushroom": "781066",
+          "barley": "781064"
+        }
+      },
+      {
+        "format": "80x80 cm",
+        "thickness": 9,
+        "codes": {
+          "vanilla": "780872",
+          "grey-salt": "780878",
+          "truffle": "780880",
+          "blue-corn": "780879",
+          "porridge": "780874",
+          "caffelatte": "780876",
+          "mushroom": "780877",
+          "barley": "780875"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "vanilla": "780806",
+          "grey-salt": "780812",
+          "truffle": "780814",
+          "blue-corn": "780813",
+          "porridge": "780807",
+          "caffelatte": "780810",
+          "mushroom": "780811",
+          "barley": "780809"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 9,
+        "codes": {
+          "vanilla": "780823",
+          "grey-salt": "780828",
+          "truffle": "780830",
+          "blue-corn": "780829",
+          "porridge": "780824",
+          "caffelatte": "780826",
+          "mushroom": "780827",
+          "barley": "780825"
+        }
+      },
+      {
+        "format": "30x60 cm",
+        "thickness": 9,
+        "codes": {
+          "vanilla": "780839",
+          "grey-salt": "780844",
+          "truffle": "780846",
+          "blue-corn": "780845",
+          "porridge": "780840",
+          "caffelatte": "780842",
+          "mushroom": "780843",
+          "barley": "780841"
+        }
+      }
+    ],
+    "matte-ptv-r10-ptv": [
+      {
+        "format": "120x120 cm",
+        "thickness": 9,
+        "codes": {
+          "vanilla": "781047",
+          "grey-salt": "781059",
+          "truffle": "781061",
+          "blue-corn": "781060",
+          "porridge": "781055",
+          "caffelatte": "781057",
+          "mushroom": "781058",
+          "barley": "781056"
+        }
+      },
+      {
+        "format": "80x80 cm",
+        "thickness": 9,
+        "codes": {
+          "vanilla": "780864",
+          "grey-salt": "780869",
+          "truffle": "780871",
+          "blue-corn": "780870",
+          "porridge": "780865",
+          "caffelatte": "780867",
+          "mushroom": "780868",
+          "barley": "780866"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "vanilla": "780798",
+          "grey-salt": "780803",
+          "truffle": "780805",
+          "blue-corn": "780804",
+          "porridge": "780799",
+          "caffelatte": "780801",
+          "mushroom": "780802",
+          "barley": "780800"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 9,
+        "codes": {
+          "vanilla": "780815",
+          "grey-salt": "780820",
+          "truffle": "780822",
+          "blue-corn": "780821",
+          "porridge": "780816",
+          "caffelatte": "780818",
+          "mushroom": "780819",
+          "barley": "780817"
+        }
+      },
+      {
+        "format": "30x60 cm",
+        "thickness": 9,
+        "codes": {
+          "vanilla": "780831",
+          "grey-salt": "780836",
+          "truffle": "780838",
+          "blue-corn": "780837",
+          "porridge": "780832",
+          "caffelatte": "780834",
+          "mushroom": "780835",
+          "barley": "780833"
+        }
+      }
+    ],
+    "grip-r11-ptv": [
+      {
+        "format": "60x60 cm",
+        "thickness": 9,
+        "codes": {
+          "vanilla": "780847",
+          "grey-salt": "780852",
+          "truffle": "780854",
+          "blue-corn": "780853",
+          "porridge": "780848",
+          "caffelatte": "780850",
+          "mushroom": "780851",
+          "barley": "780849"
+        }
+      },
+      {
+        "format": "30x60 cm",
+        "thickness": 9,
+        "codes": {
+          "vanilla": "780855",
+          "grey-salt": "780860",
+          "truffle": "780862",
+          "blue-corn": "780861",
+          "porridge": "780856",
+          "caffelatte": "780858",
+          "mushroom": "780859",
+          "barley": "780857"
+        }
+      }
+    ],
+    "smart-in-out-r11-ptv": [
+      {
+        "format": "60x120 cm",
+        "thickness": 20,
+        "codes": {
+          "vanilla": "780883",
+          "grey-salt": "780886",
+          "porridge": "780884",
+          "caffelatte": "780885",
+          "barley": "781271"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 20,
+        "codes": {
+          "vanilla": "785000",
+          "grey-salt": "785003",
+          "porridge": "785001",
+          "caffelatte": "785002",
+          "barley": "785004"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {
+    "vanilla": {
+      "matte-ptv-r10-ptv": {
+        "src": "/media/florim/easy-life/780798.webp",
+        "swatch": "/media/florim/easy-life/780798.webp"
+      }
+    },
+    "grey-salt": {
+      "matte-ptv-r10-ptv": {
+        "src": "/media/florim/easy-life/780803.webp",
+        "swatch": "/media/florim/easy-life/780803.webp"
+      }
+    },
+    "truffle": {
+      "matte-ptv-r10-ptv": {
+        "src": "/media/florim/easy-life/780805.webp",
+        "swatch": "/media/florim/easy-life/780805.webp"
+      }
+    },
+    "blue-corn": {
+      "matte-ptv-r10-ptv": {
+        "src": "/media/florim/easy-life/780804.webp",
+        "swatch": "/media/florim/easy-life/780804.webp"
+      }
+    },
+    "porridge": {
+      "matte-ptv-r10-ptv": {
+        "src": "/media/florim/easy-life/780799.webp",
+        "swatch": "/media/florim/easy-life/780799.webp"
+      }
+    },
+    "caffelatte": {
+      "matte-ptv-r10-ptv": {
+        "src": "/media/florim/easy-life/780801.webp",
+        "swatch": "/media/florim/easy-life/780801.webp"
+      }
+    },
+    "mushroom": {
+      "matte-ptv-r10-ptv": {
+        "src": "/media/florim/easy-life/780802.webp",
+        "swatch": "/media/florim/easy-life/780802.webp"
+      }
+    },
+    "barley": {
+      "matte-ptv-r10-ptv": {
+        "src": "/media/florim/easy-life/780800.webp",
+        "swatch": "/media/florim/easy-life/780800.webp"
+      }
+    }
+  },
+  "applications": [
+    "wall",
+    "floor",
+    "outdoor"
+  ],
+  "thickness": [
+    9,
+    20
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/easy-life/easy-life-01-a1-caffelatte-80x80.webp",
+      "width": 1014,
+      "height": 1600,
+      "alt": {
+        "el": "Χώρος με γκρι ανάκλιντρο, μονστέρα σε γυάλινο βάζο και τοίχο με ξύλινες περσίδες, με δάπεδο Easy Life Caffelatte 80x80 cm Matte Soft",
+        "en": "A room with a grey daybed, a monstera in a glass vase and a slatted wooden wall, the floor in Easy Life Caffelatte 80x80 cm Matte Soft"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/florim/easy-life/easy-life-14-b1-color-springs-60x120-legno-465u-truffle-60x120-1.webp",
+      "width": 1600,
+      "height": 1067,
+      "alt": {
+        "el": "Καθιστικό με γκρι καναπέ bouclé και ψάθινη πολυθρόνα, με δάπεδο Easy Life Truffle 60x120 cm Matte PTV και το πάνελ πίσω από τον καναπέ σε Cool Springs 60x120 cm Matte Soft",
+        "en": "A living room with a grey bouclé sofa and a rattan armchair, the floor in Easy Life Truffle 60x120 cm Matte PTV and the panel behind the sofa in Cool Springs 60x120 cm Matte Soft"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "9 mm MATTE SOFT",
+      "9 mm MATTE PTV",
+      "9 mm GRIP",
+      "20 mm GRIP"
+    ],
+    "source": {
+      "el": "Florim, EASY LIFE - Technical Features: σελίδα 1, 9 mm (MATTE SOFT, MATTE PTV, GRIP)· σελίδα 2, 20 mm (GRIP)",
+      "en": "Florim, EASY LIFE - Technical Features: page 1, 9 mm (MATTE SOFT, MATTE PTV, GRIP); page 2, 20 mm (GRIP)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+          "en": "Lenght and with: deviation of the average size for each tile from the work size"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+          "en": "Thickness: deviation of the average thickness of each tile form the work size thickness"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+          "en": "Straightness: maximum deviation to the corresonding work sizes"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "0,35%",
+          "0,35%",
+          "0,35%",
+          "0,35%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ποιότητα επιφάνειας",
+          "en": "Surface quality"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση, ποσοστό μάζας",
+          "en": "Water absorption, percent mass fraction"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+          "en": "Breaking strength in N (thickness < 7.5 mm)"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη σε N/mm2",
+          "en": "Bending strength in N/mm2"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε βαθιά τριβή",
+          "en": "Resistance to deep abrasion"
+        },
+        "norm": "ISO 10545-6",
+        "values": [
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          null
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "Thermal shock resistance"
+        },
+        "norm": "ISO 10545-9",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Resistance to staining"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to low concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "LB",
+          "LA",
+          "LA",
+          "LA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to high concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "HB",
+          "HA",
+          "HA",
+          "HA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+          "en": "Resistance to household chemicals and swimming pool salts"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "ISO 10545-12",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "ANSI-A326.3",
+        "values": [
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "METODO BCRA",
+        "values": [
+          "> 0,40",
+          "> 0,40",
+          "> 0,40",
+          "> 0,40"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+          "en": "Shod ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX B",
+        "values": [
+          "R9 (6° < α ≤ 10°)",
+          "R10 (10° < α ≤ 19°)",
+          "R11 (19° < α ≤ 27°)",
+          "R11 (19° < α ≤ 27°)"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, χωρίς υποδήματα",
+          "en": "Barefoot ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX A",
+        "values": [
+          "-",
+          {
+            "el": "Κλάση B (18° ≤ α < 24°)",
+            "en": "Class B (18° ≤ α < 24°)"
+          },
+          {
+            "el": "Κλάση C (α > 24°)",
+            "en": "Class C (α > 24°)"
+          },
+          {
+            "el": "Κλάση C (α > 24°)",
+            "en": "Class C (α > 24°)"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα, δοκιμή εκκρεμούς",
+          "en": "Pendulum test slipperiness"
+        },
+        "norm": "BS EN 16165 ANNEX C",
+        "values": [
+          "-",
+          "PTV > 36 (slider 96)",
+          "PTV > 36 (slider 96)",
+          "PTV > 36 (slider 96)"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Easy Life",
+        "en": "Easy Life catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Easy Life (αγγλικά)",
+        "en": "Easy Life technical features (English)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

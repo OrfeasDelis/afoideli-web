@@ -1,0 +1,347 @@
+{
+  "id": "florim-easy-life-step",
+  "slug": "florim-easy-life-step",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Easy Life - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/EASY-LIFE/raw/documents/Cat_Easy Life.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e719740a-ed4f-4ed0-a3a5-c6cc572aa430/pdf/Cat_Easy%20Life.pdf",
+      "page": "PDF pages 12, 15, 39, 67",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, EASY LIFE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/EASY-LIFE/raw/documents/2439 - EASY LIFE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2e42c195-9118-47cb-9640-04a790d08660/pdf/2439%20-%20EASY%20LIFE%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Easy Life 20mm, certificate (PDF)",
+      "file": "scraping/FLORIM/EASY-LIFE/raw/documents/Leed Letter Easy Life (20 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/682dbf62-8447-41c6-8fcf-e86f87191a00/pdf/Leed%20Letter%20Easy%20Life%20%2820%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Easy Life 9mm, certificate (PDF)",
+      "file": "scraping/FLORIM/EASY-LIFE/raw/documents/Leed Letter Easy Life (9 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/fe7021a7-3226-4440-adfb-7719fa9353ee/pdf/Leed%20Letter%20Easy%20Life%20%289%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/easy-life",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Every Step row prints the same drawing (gradino.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Step",
+  "brand": "florim",
+  "collection": "florim-easy-life",
+  "category": "tiles",
+  "type": {
+    "el": "Σκαλοπάτι",
+    "en": "Step"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "33x120x3",
+      "thickness": 9,
+      "codes": {
+        "barley-matte-ptv": "781385",
+        "barley-matte-soft": "781393",
+        "blue-corn-matte-ptv": "781386",
+        "blue-corn-matte-soft": "781394",
+        "caffelatte-matte-ptv": "781383",
+        "caffelatte-matte-soft": "781391",
+        "grey-salt-matte-ptv": "781380",
+        "grey-salt-matte-soft": "781388",
+        "mushroom-matte-ptv": "781384",
+        "mushroom-matte-soft": "781392",
+        "porridge-matte-ptv": "781382",
+        "porridge-matte-soft": "781390",
+        "truffle-matte-ptv": "781381",
+        "truffle-matte-soft": "781389",
+        "vanilla-matte-ptv": "781379",
+        "vanilla-matte-soft": "781387"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "barley-matte-ptv",
+      "name": "Barley",
+      "swatch": "/media/florim/easy-life/780800.webp",
+      "status": "documented",
+      "note": {
+        "el": "781385",
+        "en": "781385"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      }
+    },
+    {
+      "id": "barley-matte-soft",
+      "name": "Barley",
+      "swatch": "/media/florim/easy-life/780800.webp",
+      "status": "documented",
+      "note": {
+        "el": "781393",
+        "en": "781393"
+      },
+      "group": {
+        "el": "Matte Soft",
+        "en": "Matte Soft"
+      }
+    },
+    {
+      "id": "blue-corn-matte-ptv",
+      "name": "Blue Corn",
+      "swatch": "/media/florim/easy-life/780804.webp",
+      "status": "documented",
+      "note": {
+        "el": "781386",
+        "en": "781386"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      }
+    },
+    {
+      "id": "blue-corn-matte-soft",
+      "name": "Blue Corn",
+      "swatch": "/media/florim/easy-life/780804.webp",
+      "status": "documented",
+      "note": {
+        "el": "781394",
+        "en": "781394"
+      },
+      "group": {
+        "el": "Matte Soft",
+        "en": "Matte Soft"
+      }
+    },
+    {
+      "id": "caffelatte-matte-ptv",
+      "name": "Caffelatte",
+      "swatch": "/media/florim/easy-life/780801.webp",
+      "status": "documented",
+      "note": {
+        "el": "781383",
+        "en": "781383"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      }
+    },
+    {
+      "id": "caffelatte-matte-soft",
+      "name": "Caffelatte",
+      "swatch": "/media/florim/easy-life/780801.webp",
+      "status": "documented",
+      "note": {
+        "el": "781391",
+        "en": "781391"
+      },
+      "group": {
+        "el": "Matte Soft",
+        "en": "Matte Soft"
+      }
+    },
+    {
+      "id": "grey-salt-matte-ptv",
+      "name": "Grey Salt",
+      "swatch": "/media/florim/easy-life/780803.webp",
+      "status": "documented",
+      "note": {
+        "el": "781380",
+        "en": "781380"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      }
+    },
+    {
+      "id": "grey-salt-matte-soft",
+      "name": "Grey Salt",
+      "swatch": "/media/florim/easy-life/780803.webp",
+      "status": "documented",
+      "note": {
+        "el": "781388",
+        "en": "781388"
+      },
+      "group": {
+        "el": "Matte Soft",
+        "en": "Matte Soft"
+      }
+    },
+    {
+      "id": "mushroom-matte-ptv",
+      "name": "Mushroom",
+      "swatch": "/media/florim/easy-life/780802.webp",
+      "status": "documented",
+      "note": {
+        "el": "781384",
+        "en": "781384"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      }
+    },
+    {
+      "id": "mushroom-matte-soft",
+      "name": "Mushroom",
+      "swatch": "/media/florim/easy-life/780802.webp",
+      "status": "documented",
+      "note": {
+        "el": "781392",
+        "en": "781392"
+      },
+      "group": {
+        "el": "Matte Soft",
+        "en": "Matte Soft"
+      }
+    },
+    {
+      "id": "porridge-matte-ptv",
+      "name": "Porridge",
+      "swatch": "/media/florim/easy-life/780799.webp",
+      "status": "documented",
+      "note": {
+        "el": "781382",
+        "en": "781382"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      }
+    },
+    {
+      "id": "porridge-matte-soft",
+      "name": "Porridge",
+      "swatch": "/media/florim/easy-life/780799.webp",
+      "status": "documented",
+      "note": {
+        "el": "781390",
+        "en": "781390"
+      },
+      "group": {
+        "el": "Matte Soft",
+        "en": "Matte Soft"
+      }
+    },
+    {
+      "id": "truffle-matte-ptv",
+      "name": "Truffle",
+      "swatch": "/media/florim/easy-life/780805.webp",
+      "status": "documented",
+      "note": {
+        "el": "781381",
+        "en": "781381"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      }
+    },
+    {
+      "id": "truffle-matte-soft",
+      "name": "Truffle",
+      "swatch": "/media/florim/easy-life/780805.webp",
+      "status": "documented",
+      "note": {
+        "el": "781389",
+        "en": "781389"
+      },
+      "group": {
+        "el": "Matte Soft",
+        "en": "Matte Soft"
+      }
+    },
+    {
+      "id": "vanilla-matte-ptv",
+      "name": "Vanilla",
+      "swatch": "/media/florim/easy-life/780798.webp",
+      "status": "documented",
+      "note": {
+        "el": "781379",
+        "en": "781379"
+      },
+      "group": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      }
+    },
+    {
+      "id": "vanilla-matte-soft",
+      "name": "Vanilla",
+      "swatch": "/media/florim/easy-life/780798.webp",
+      "status": "documented",
+      "note": {
+        "el": "781387",
+        "en": "781387"
+      },
+      "group": {
+        "el": "Matte Soft",
+        "en": "Matte Soft"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "33x120x3"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-easy-life-step/gradino.webp",
+      "width": 570,
+      "height": 148,
+      "alt": {
+        "el": "Step, σκαλοπάτι",
+        "en": "Step, step"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-easy-life-step/gradino.webp",
+      "width": 570,
+      "height": 148,
+      "alt": {
+        "el": "Step, σκαλοπάτι",
+        "en": "Step, step"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}
