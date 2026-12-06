@@ -1,0 +1,406 @@
+{
+  "id": "wow-design-rebels",
+  "slug": "wow-design-rebels",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, REBELS, catalogue (PDF)",
+      "file": "scraping/WOW/REBELS/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/11/Rebels-Catalog.pdf",
+      "page": "PDF pages 2, 5, 9, 10, 11, 12, 29, 30, 32",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, REBELS PACKING, packing list (PDF)",
+      "file": "scraping/WOW/REBELS/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/REBELS_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/rebels/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No designer is named: the catalogue's back cover prints «Designed by» over the WOW mark (PDF page 33); no year of design is printed (the catalogue is ©2022 Tendencias Cerámicas).",
+    "No price, stock or delivery data is shown.",
+    "The page prints no thickness: the 8,5 mm of both size rows is the catalogue's (PDF page 32, Dimensional Features; PDF page 29, the drawing «REBELS», 8,5 mm / 0.33″).",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes, colours and finishes page (PDF page 5) prints each of the nine colours over «Matt» and over «Gloss», in the one size the cards print, and no other.",
+    "The uses table marks Indoor Floor and Outdoor Floor with «Suitable for selected outdoor floor applications when properly installed. Glossy surfaces may become slippery when wet. Small formats and grout joints may improve traction, but the product is not slip-resistant.»; the record states its first two sentences, beside the catalogue's non-slip row (matt colours R10 / CLASS 2 / DCOF >0,42; glossy colours «Not Comply»).",
+    "The uses table prints «>0.55 DCOF», a higher figure than the catalogue's «DCOF >0,42»: the record shows the catalogue's row as printed and not the page's figure.",
+    "The uses table also marks «Showers & Steam S.», for which the site has no use.",
+    "The photographs print no captions on the page; the card's dining room is printed in the catalogue (PDF page 11) with the caption, on the facing page 12, «Rebels Moss Gloss - 50% / Rebels Moss Matt - 50%» and «Floor Tiles: Tanka Graphite (EnsŌ Collection)», and the hero's room (PDF page 10) with, on page 9, «Rebels Terracotta Gloss - 50% / Rebels Popcorn Matt - 33,33% / Rebels Nero Matt - 16,67%» and «Floor Tiles: Rebels Terracotta Matt», which their alt texts follow; the wide photograph (the page's opening photograph) names no colour.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request, and in the catalogue (PDF page 30); the record has no field for them. The cards' references (W25, WS3) are printed on no packing sheet: the catalogue prints them as price codes («05. PRICE CODE», PDF page 30: W25 Rebels, WS3 Rebels Edge); the record shows no price data.",
+    "The «Installation» and «Pieces» ZIP files are not collected.",
+    "The catalogue prints the frost-resistance row's norm «UNE-EN ISO 10545-11:1997», the crazing row's; it is shown as printed.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (WOW, Rebels collection page (en) and catalogue REBELS: the summary from the catalogue's technical features (PDF page 32, «Dry-pressed porcelain tiles … for interior and exterior floors and walls.») and the page's paragraph («contrasts in gloss and matt»); the intro is the page's paragraph, printed the same in the catalogue's introduction (PDF page 2): its second and third sentences, as printed.) and awaits the owner's review."
+  ],
+  "name": "Rebels",
+  "brand": "wow-design",
+  "category": "tiles",
+  "sub": null,
+  "summary": {
+    "el": "Πλακάκια από πορσελανάτο, ξηρής συμπίεσης, σε γυαλιστερό και ματ, για εσωτερικά και εξωτερικά δάπεδα και τοίχους.",
+    "en": "Dry-pressed porcelain tiles in gloss and matt, for interior and exterior floors and walls."
+  },
+  "intro": {
+    "el": "Ζήστε τις δροσερές χρωματικές νότες, τις αντιθέσεις γυαλιστερού και ματ, και παρουσιάστε τους χώρους σας όπως είστε. Επαναστατήστε και σκεφτείτε μόνοι σας.",
+    "en": "Experience our cool colour notes, contrasts in gloss and matt and present your spaces the way you are. Rebel and think for yourself."
+  },
+  "facts": [
+    {
+      "el": "9 χρώματα",
+      "en": "9 colours"
+    },
+    {
+      "el": "Κατάλληλο για επιλεγμένες εφαρμογές σε εξωτερικά δάπεδα, όταν τοποθετείται σωστά. Οι γυαλιστερές επιφάνειες μπορεί να γίνουν ολισθηρές όταν βραχούν.",
+      "en": "Suitable for selected outdoor floor applications when properly installed. Glossy surfaces may become slippery when wet."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "5x15 cm / 2\"x6\""
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Πορσελανάτο",
+        "en": "Porcelain body"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "popcorn",
+      "name": "Popcorn",
+      "swatch": "/media/wow-design/rebels/129048.webp",
+      "status": "documented"
+    },
+    {
+      "id": "taupe",
+      "name": "Taupe",
+      "swatch": "/media/wow-design/rebels/129050.webp",
+      "status": "documented"
+    },
+    {
+      "id": "topo",
+      "name": "Topo",
+      "swatch": "/media/wow-design/rebels/129054.webp",
+      "status": "documented"
+    },
+    {
+      "id": "terracotta",
+      "name": "Terracotta",
+      "swatch": "/media/wow-design/rebels/129053.webp",
+      "status": "documented"
+    },
+    {
+      "id": "grey",
+      "name": "Grey",
+      "swatch": "/media/wow-design/rebels/129049.webp",
+      "status": "documented"
+    },
+    {
+      "id": "sage",
+      "name": "Sage",
+      "swatch": "/media/wow-design/rebels/129051.webp",
+      "status": "documented"
+    },
+    {
+      "id": "mustard",
+      "name": "Mustard",
+      "swatch": "/media/wow-design/rebels/129056.webp",
+      "status": "documented"
+    },
+    {
+      "id": "moss",
+      "name": "Moss",
+      "swatch": "/media/wow-design/rebels/129052.webp",
+      "status": "documented"
+    },
+    {
+      "id": "nero",
+      "name": "Nero",
+      "swatch": "/media/wow-design/rebels/129055.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matt",
+      "name": "Matt",
+      "thickness": [
+        8.5
+      ]
+    },
+    {
+      "id": "gloss",
+      "name": "Gloss",
+      "thickness": [
+        8.5
+      ]
+    }
+  ],
+  "formats": {
+    "matt": [
+      {
+        "format": "5x15 cm / 2\"x6\"",
+        "thickness": 8.5,
+        "codes": {
+          "popcorn": "129048",
+          "taupe": "129050",
+          "topo": "129054",
+          "terracotta": "129053",
+          "grey": "129049",
+          "sage": "129051",
+          "mustard": "129056",
+          "moss": "129052",
+          "nero": "129055"
+        }
+      }
+    ],
+    "gloss": [
+      {
+        "format": "5x15 cm / 2\"x6\"",
+        "thickness": 8.5,
+        "codes": {
+          "popcorn": "129057",
+          "taupe": "129059",
+          "topo": "129063",
+          "terracotta": "129062",
+          "grey": "129058",
+          "sage": "129060",
+          "mustard": "129065",
+          "moss": "129061",
+          "nero": "129064"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {},
+  "applications": [
+    "wall",
+    "outdoor",
+    "floor",
+    "pool"
+  ],
+  "thickness": [
+    8.5
+  ],
+  "formatGroups": [
+    "brick"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/rebels/2-scaled.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Τραπεζαρία με στρογγυλό τραπέζι και τέσσερις καρέκλες: μια τοξωτή εσοχή στον τοίχο, επενδυμένη με πλακάκια Rebels Moss Gloss και Moss Matt σε όρθια τοποθέτηση, και κρεμαστό φωτιστικό· δάπεδο Tanka Graphite",
+        "en": "A dining room with a round table and four chairs: an arched wall niche lined with Rebels Moss Gloss and Moss Matt tiles laid upright, and a pendant lamp; the floor in Tanka Graphite"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "hero": {
+      "src": "/media/wow-design/rebels/12-scaled.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Δωμάτιο με κονσόλα και πικάπ: ο τοίχος ως τη μέση σε πλακάκια Rebels Terracotta Gloss, Popcorn Matt και Nero Matt σε όρθια τοποθέτηση, σε καρό σχέδιο, και το δάπεδο σε Rebels Terracotta Matt",
+        "en": "A room with a console table and a record player: its wall, to half height, in Rebels Terracotta Gloss, Popcorn Matt and Nero Matt tiles laid upright in a checked pattern, and its floor in Rebels Terracotta Matt"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "wide": {
+      "src": "/media/wow-design/rebels/rebels-paneles-web-1-scaled.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "Πάνελ με πλακάκια Rebels σε διάφορα χρώματα και μοτίβα τοποθέτησης, πάνω σε ξύλινη βάση",
+        "en": "Panels of Rebels tiles in several colours and laying patterns, standing on a wooden plinth"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "technical": {
+    "columns": [
+      "REBELS"
+    ],
+    "source": {
+      "el": "WOW, κατάλογος REBELS, σελίδα PDF 32 (σελίδα 31 του καταλόγου)",
+      "en": "WOW, catalogue REBELS, PDF page 32 (catalogue page 31)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Χαρακτηριστικά διαστάσεων",
+          "en": "Dimensional Features"
+        },
+        "norm": "UNE-EN ISO 10545-2:1998",
+        "values": [
+          "48 mm +/- 0,9 mm x 148 mm +/- 0,6% x 8,5 mm"
+        ]
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση",
+          "en": "Water absorption"
+        },
+        "norm": "UNE-EN ISO 10545-3:1997",
+        "values": [
+          "Eb ≤ 0,5%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη",
+          "en": "Modulus of rupture"
+        },
+        "norm": "UNE-EN ISO 10545-4:2012",
+        "values": [
+          {
+            "el": "Ελάχιστο 35 N/mm2· ατομικό ελάχιστο 32 N/mm2",
+            "en": "Minimum 35 N/mm2; Individual Minimum 32 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε τριβή",
+          "en": "Abrasive resistance"
+        },
+        "norm": "UNE-EN ISO 10545-7:1999",
+        "values": [
+          "PEI 4: Popcorn; PEI 3: Grey, Topo, Taupe & Sage; PEI 2: Nero , Moss, Terracotta & Mustard"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη ρηγμάτωση του υαλώματος",
+          "en": "Crazing resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης",
+          "en": "Household products resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "values": [
+          "GA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά",
+          "en": "Chemical resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "values": [
+          "GHA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Stain resistance"
+        },
+        "norm": "UNE-EN ISO 10545-14:1998",
+        "values": [
+          "5"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "Non-slip value"
+        },
+        "norm": "DIN 51130:2014; ANSI A137.1:2012",
+        "values": [
+          {
+            "el": "Ματ χρώματα: R10 / CLASS 2 / DCOF >0,42· γυαλιστερά χρώματα: δεν συμμορφώνονται",
+            "en": "Matt Colours: R10 / CLASS 2 / DCOF >0,42; Glossy Colours: Not Comply"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Διαφοροποίηση απόχρωσης",
+          "en": "Tone variation"
+        },
+        "norm": "-",
+        "values": [
+          {
+            "el": "Μέτρια",
+            "en": "Medium"
+          }
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Rebels",
+        "en": "Rebels catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Συσκευασία Rebels",
+        "en": "Rebels packing"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

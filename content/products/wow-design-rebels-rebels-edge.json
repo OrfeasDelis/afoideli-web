@@ -1,0 +1,72 @@
+{
+  "id": "wow-design-rebels-rebels-edge",
+  "slug": "wow-design-rebels-rebels-edge",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/rebels/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The card prints no photograph, and the record shows none.",
+    "The card prints «0.8x15 cm / 0.33\"x6\"»; the catalogue prints «REBELS EDGE 0,8x15 cm / 0.31”x6”» (PDF page 5) and, in its packing table, «0,8x15 cm» and «0.33”x6”» (PDF page 30).",
+    "Its thickness is not shown: the drawing «REBELS EDGE» (PDF page 29) prints it 148 mm long, 8 mm (0.31″) by 8 mm.",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "Rebels Edge",
+  "brand": "wow-design",
+  "collection": "wow-design-rebels",
+  "category": "tiles",
+  "type": {
+    "el": "Τελείωμα",
+    "en": "Edge"
+  },
+  "summary": null,
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Φινίρισμα",
+        "en": "Finish"
+      },
+      "value": {
+        "el": "Γυαλιστερό, ματ",
+        "en": "GLOSS, MATT"
+      }
+    },
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "0.8x15 cm / 0.33\"x6\""
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [],
+  "media": {
+    "card": {
+      "src": null,
+      "width": null,
+      "height": null,
+      "alt": {
+        "el": "Rebels Edge, τελείωμα",
+        "en": "Rebels Edge, edge"
+      },
+      "rights": "review"
+    }
+  },
+  "imageMode": "isolated"
+}
