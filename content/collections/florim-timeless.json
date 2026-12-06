@@ -1,0 +1,701 @@
+{
+  "id": "florim-timeless",
+  "slug": "florim-timeless",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Timeless - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/TIMELESS/raw/documents/Cat_Timeless.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/635e5421-9872-4229-8a28-a9fae6c4377e/pdf/Cat_Timeless.pdf",
+      "page": "PDF page 8",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, TIMELESS - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/TIMELESS/raw/documents/2055 - TIMELESS - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/5a50ba92-a18c-4c21-8c6f-0bd1b24dd89b/pdf/2055%20-%20TIMELESS%20-%20Technical%20Features.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/timeless",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Contemporary Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for Timeless.",
+    "A photograph names a product only where Florim's list for that photograph names it: the card's bathroom Calacatta 60x120 cm (746376) and Mosaic 3D Calacatta (747379); the head's room Black Deep 60x60 cm (744874).",
+    "Uses: floor and wall as the catalogue's captions print them.",
+    "The technical table is the sheet's (TIMELESS - Technical Features), one page in three columns: 9 mm MATTE, GLOSSY and GRIP. Its flatness row is labelled in Italian («Planarità curvatura del centro, dello spigolo e svergolamento»), shown as printed: no source of Timeless prints its English label, so it cannot be merged into the English row as Artifact's is; the Greek of the label is ours.",
+    "The decors and special pieces print «Ceppo Di Grè» and «Ceppo Di Gre'» where the colour list prints «Ceppo di Grè»; their finishes are named as their rows print them.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Florim, Timeless collection page (en): the summary from the third paragraph («Inspired by fascinating marble surfaces, the porcelain stoneware collection …»), the articles' production type («Glazed porcelain stoneware») and the fourth («… with shades ranging from white to beige, from gray to desaturated black»); the intro joins the third paragraph's opening, without «fascinating», to the fourth from «offers different finishes and formats») and awaits the owner's review."
+  ],
+  "name": "Timeless",
+  "brand": "florim",
+  "category": "tiles",
+  "sub": "marble",
+  "summary": {
+    "el": "Εφυαλωμένο γρες πορσελανάτο εμπνευσμένο από επιφάνειες μαρμάρου, σε αποχρώσεις από το λευκό ως το μπεζ και από το γκρι ως το αποκορεσμένο μαύρο.",
+    "en": "Glazed porcelain stoneware inspired by marble surfaces, in shades ranging from white to beige, from gray to desaturated black."
+  },
+  "intro": {
+    "el": "Εμπνευσμένη από επιφάνειες μαρμάρου, η συλλογή γρες πορσελανάτου προσφέρει διαφορετικά φινιρίσματα και μεγέθη για ιδιωτικούς χώρους και επαγγελματικά περιβάλλοντα, σε αποχρώσεις από το λευκό ως το μπεζ και από το γκρι ως το αποκορεσμένο μαύρο.",
+    "en": "Inspired by marble surfaces, the porcelain stoneware collection offers different finishes and formats suitable for private spaces and commercial environments, with shades ranging from white to beige, from gray to desaturated black."
+  },
+  "facts": [
+    {
+      "el": "6 χρώματα",
+      "en": "6 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "60x120 cm · 60x60 cm · 30x60 cm"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Εφυαλωμένο γρες πορσελανάτο",
+        "en": "Glazed porcelain stoneware"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "calacatta",
+      "name": "Calacatta",
+      "swatch": "/media/florim/timeless/746855-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "marfil",
+      "name": "Marfil",
+      "swatch": "/media/florim/timeless/746854-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "travertino",
+      "name": "Travertino",
+      "swatch": "/media/florim/timeless/744877-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "ceppo-di-gr",
+      "name": "Ceppo di Grè",
+      "swatch": "/media/florim/timeless/744875-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "amani-grey",
+      "name": "Amani Grey",
+      "swatch": "/media/florim/timeless/744872-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "black-deep",
+      "name": "Black Deep",
+      "swatch": "/media/florim/timeless/744874-01.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "glossy",
+      "name": "Glossy",
+      "thickness": [
+        9
+      ]
+    },
+    {
+      "id": "matte-r9",
+      "name": "Matte - R9",
+      "thickness": [
+        9
+      ]
+    },
+    {
+      "id": "grip-r11-ptv",
+      "name": "Grip - R11 + PTV",
+      "thickness": [
+        9
+      ]
+    }
+  ],
+  "formats": {
+    "glossy": [
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "calacatta": "744884",
+          "marfil": "744879",
+          "travertino": "744885",
+          "ceppo-di-gr": "744887",
+          "amani-grey": "746377",
+          "black-deep": "744889"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 9,
+        "codes": {
+          "calacatta": "746855",
+          "marfil": "746854",
+          "travertino": "744877",
+          "ceppo-di-gr": "744875",
+          "amani-grey": "744872",
+          "black-deep": "744874"
+        }
+      },
+      {
+        "format": "30x60 cm",
+        "thickness": 9,
+        "codes": {
+          "calacatta": "746808",
+          "marfil": "746805",
+          "travertino": "746799",
+          "ceppo-di-gr": "744865",
+          "amani-grey": "744856",
+          "black-deep": "744862"
+        }
+      }
+    ],
+    "matte-r9": [
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "calacatta": "746376",
+          "marfil": "744886",
+          "travertino": "744882",
+          "ceppo-di-gr": "744881",
+          "amani-grey": "744878",
+          "black-deep": "744883"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 9,
+        "codes": {
+          "calacatta": "746853",
+          "marfil": "746852",
+          "travertino": "744871",
+          "ceppo-di-gr": "744869",
+          "amani-grey": "744866",
+          "black-deep": "744868"
+        }
+      },
+      {
+        "format": "30x60 cm",
+        "thickness": 9,
+        "codes": {
+          "calacatta": "746806",
+          "marfil": "746802",
+          "travertino": "746797",
+          "ceppo-di-gr": "744863",
+          "amani-grey": "744849",
+          "black-deep": "744860"
+        }
+      }
+    ],
+    "grip-r11-ptv": [
+      {
+        "format": "30x60 cm",
+        "thickness": 9,
+        "codes": {
+          "calacatta": "746807",
+          "marfil": "746803",
+          "travertino": "746798",
+          "ceppo-di-gr": "744864",
+          "amani-grey": "744855",
+          "black-deep": "744861"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {
+    "calacatta": {
+      "glossy": {
+        "src": "/media/florim/timeless/746855-01.webp",
+        "swatch": "/media/florim/timeless/746855-01.webp"
+      }
+    },
+    "marfil": {
+      "glossy": {
+        "src": "/media/florim/timeless/746854-01.webp",
+        "swatch": "/media/florim/timeless/746854-01.webp"
+      }
+    },
+    "travertino": {
+      "glossy": {
+        "src": "/media/florim/timeless/744877-01.webp",
+        "swatch": "/media/florim/timeless/744877-01.webp"
+      }
+    },
+    "ceppo-di-gr": {
+      "glossy": {
+        "src": "/media/florim/timeless/744875-01.webp",
+        "swatch": "/media/florim/timeless/744875-01.webp"
+      }
+    },
+    "amani-grey": {
+      "glossy": {
+        "src": "/media/florim/timeless/744872-01.webp",
+        "swatch": "/media/florim/timeless/744872-01.webp"
+      }
+    },
+    "black-deep": {
+      "glossy": {
+        "src": "/media/florim/timeless/744874-01.webp",
+        "swatch": "/media/florim/timeless/744874-01.webp"
+      }
+    }
+  },
+  "applications": [
+    "wall",
+    "floor"
+  ],
+  "thickness": [
+    9
+  ],
+  "formatGroups": [
+    "tile"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/timeless/2055-012.webp",
+      "width": 1030,
+      "height": 1600,
+      "alt": {
+        "el": "Μπάνιο με θερμαντικό σώμα πετσετών, μπανιέρα με γκρι επένδυση και μπολ με πετσέτες, με δάπεδο και τοίχους σε Timeless Calacatta 60x120 cm Matte και Mosaic 3D Calacatta Matte στον τοίχο αριστερά",
+        "en": "A bathroom with a towel rail, a bath clad in grey and a bowl of towels, the floor and walls in Timeless Calacatta 60x120 cm Matte, with Mosaic 3D Calacatta Matte on the wall at left"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/florim/timeless/2055-015.webp",
+      "width": 1600,
+      "height": 1064,
+      "alt": {
+        "el": "Χώρος με ψηλά τοξωτά παράθυρα, λευκές πολυθρόνες και στρογγυλό τραπέζι με λευκές καρέκλες, με δάπεδο Timeless Black Deep 60x60 cm Glossy",
+        "en": "A room with tall arched windows, white armchairs and a round table with white chairs, the floor in Timeless Black Deep 60x60 cm Glossy"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "9 mm MATTE",
+      "9 mm GLOSSY",
+      "9 mm GRIP"
+    ],
+    "source": {
+      "el": "Florim, TIMELESS - Technical Features: σελίδα 1, 9 mm (MATTE, GLOSSY, GRIP)",
+      "en": "Florim, TIMELESS - Technical Features: page 1, 9 mm (MATTE, GLOSSY, GRIP)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+          "en": "Lenght and with: deviation of the average size for each tile from the work size"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+          "en": "Thickness: deviation of the average thickness of each tile form the work size thickness"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 5%",
+          "± 5%",
+          "± 5%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+          "en": "Straightness: maximum deviation to the corresonding work sizes"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση",
+          "en": "Planarità curvatura del centro, dello spigolo e svergolamento"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "0,35%",
+          "0,35%",
+          "0,35%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ποιότητα επιφάνειας",
+          "en": "Surface quality"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση, ποσοστό μάζας",
+          "en": "Water absorption, percent mass fraction"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+          "en": "Breaking strength in N (thickness < 7.5 mm)"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη σε N/mm2",
+          "en": "Bending strength in N/mm2"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε επιφανειακή τριβή",
+          "en": "Resistance to surface abrasion"
+        },
+        "norm": "ISO 10545-7",
+        "values": [
+          "Calacatta Class 5 | Travertino Class 4 | Marfil Class 4 | Ceppo Di Grè Class 4 | Amany Grey Class 3 | Black Deep Class 3",
+          "Calacatta Class 5 | Travertino Class 4 | Marfil Class 4 | Ceppo Di Grè Class 4 | Amany Grey Class 3 | Black Deep Class 3",
+          "Calacatta Class 5 | Travertino Class 4 | Marfil Class 4 | Ceppo Di Grè Class 4 | Amany Grey Class 3 | Black Deep Class 3"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "Thermal shock resistance"
+        },
+        "norm": "ISO 10545-9",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη ρηγμάτωση του υαλώματος",
+          "en": "Crazing resistance"
+        },
+        "norm": "ISO 10545-11",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Resistance to staining"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 3",
+            "en": "Class 3"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to low concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "LA",
+          "LB",
+          "LA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+          "en": "Resistance to household chemicals and swimming pool salts"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "A",
+          "A",
+          "A"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "ISO 10545-12",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "ANSI-A326.3",
+        "values": [
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          "-",
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "METODO BCRA",
+        "values": [
+          "> 0,40",
+          "-",
+          "> 0,40"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+          "en": "Shod ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX B",
+        "values": [
+          "R9 (6° < α ≤ 10°)",
+          "-",
+          "R11 (19° < α ≤ 27°)"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, χωρίς υποδήματα",
+          "en": "Barefoot ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX A",
+        "values": [
+          "-",
+          "-",
+          {
+            "el": "Κλάση C (α > 24°)",
+            "en": "Class C (α > 24°)"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα, δοκιμή εκκρεμούς",
+          "en": "Pendulum test slipperiness"
+        },
+        "norm": "BS EN 16165 ANNEX C",
+        "values": [
+          "-",
+          "-",
+          "PTV > 36 (slider 96)"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Timeless",
+        "en": "Timeless catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Timeless (αγγλικά)",
+        "en": "Timeless technical features (English)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

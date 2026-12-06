@@ -1,0 +1,717 @@
+{
+  "id": "florim-maps",
+  "slug": "florim-maps",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Maps - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/MAPS/raw/documents/Cat_Maps.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7ef062b8-2dcd-4469-b0b3-9b7fe79cd521/pdf/Cat_Maps.pdf",
+      "page": "PDF pages 11, 43",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, MAPS - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/MAPS/raw/documents/0232 - MAPS - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/119ca8b2-dc90-4b0e-b297-5a20eb282e01/pdf/0232%20-%20MAPS%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Maps Outdoor (20mm), certificate (PDF)",
+      "file": "scraping/FLORIM/MAPS/raw/documents/Maps (20 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/885b141b-f790-4d88-bfa1-e45e48d973d1/pdf/Maps%20%2820%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Maps Magnum (6mm), certificate (PDF)",
+      "file": "scraping/FLORIM/MAPS/raw/documents/leed_maps_magnum.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4f39a249-4aa5-41c2-af0b-cd75e6c45349/pdf/leed_maps_magnum.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Maps, certificate (PDF)",
+      "file": "scraping/FLORIM/MAPS/raw/documents/Maps.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/6be830e5-725e-48df-ab7b-77d64a089b94/pdf/Maps.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/maps",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Contemporary Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for Maps.",
+    "A photograph names a product only where Florim's list for that photograph names it: the card's bathroom White 60x60 cm (747134) and Mosaic White (747464); the head's shop Beige 60x120 cm (747141); the band's courtyard Light Grey 60x60 cm Grip (747714, 20 mm).",
+    "Uses: floor and wall as the catalogue's captions print them; outdoor from the catalogue's «MAPS OUTDOOR» page (PDF page 43), which prints the 20 mm tiles' direct installation on grass, over gravel, on a screed or on raised feet.",
+    "The material of the 20 mm tiles is not stated: the page data and the catalogue's 20 mm code table (PDF page 44) print «Fine porcelain stoneware», the technical sheet's 20 mm page «Glazed Porcelain Stoneware» (group BIa GL), as its 9 mm page does. The 9 mm tiles are glazed porcelain stoneware in all three.",
+    "The technical table is the sheet's (MAPS - Technical Features), in three columns: 9 mm MATTE and GRIP, 20 mm GRIP. Its 9 mm page prints the flatness row's label in Italian and its 20 mm page in English, shown as one row under the English label. A cell is empty where its page prints no such row (resistance to surface abrasion: 20 mm GRIP; crazing resistance: 20 mm GRIP; resistance to high concentrations of acids and alkali: 9 mm MATTE, 9 mm GRIP; pendulum test slipperiness: 9 mm MATTE, 9 mm GRIP). The 20 mm page's deep abrasion, printed «Average value 140 N/mm3» beside a requirement in mm3, the sheet's only deep-abrasion row, is not shown: it is the question the owner asked of Florim for SensiTerre's same cell (2026-11-23).",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Florim, Maps collection page (en): the summary from the second paragraph («The cement reinterpreted from a more contemporary perspective.»), the fourth («… the clean and light lines of the industrial simplicity of cement …») and the articles' production types (porcelain stoneware); the intro is the second and the fourth paragraphs as printed) and awaits the owner's review."
+  ],
+  "name": "Maps",
+  "brand": "florim",
+  "category": "tiles",
+  "sub": "concrete",
+  "summary": {
+    "el": "Γρες πορσελανάτο που ερμηνεύει ξανά το τσιμέντο με σύγχρονη ματιά, με τις καθαρές, ανάλαφρες γραμμές της βιομηχανικής του απλότητας.",
+    "en": "Porcelain stoneware that reinterprets cement from a contemporary perspective, with the clean and light lines of its industrial simplicity."
+  },
+  "intro": {
+    "el": "Το τσιμέντο ιδωμένο με πιο σύγχρονη ματιά. Στη Maps η υφή της εμπειρίας δένει με τις καθαρές, ανάλαφρες γραμμές της βιομηχανικής απλότητας του τσιμέντου, δίνοντας στους χώρους πιο άνετη και εκλεπτυσμένη όψη.",
+    "en": "The cement reinterpreted from a more contemporary perspective. The texture of experience blends in Maps with the clean and light lines of the industrial simplicity of cement, giving spaces a more informal and refined appearance."
+  },
+  "facts": [
+    {
+      "el": "5 χρώματα",
+      "en": "5 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "80x80 cm · 60x120 cm · 60x60 cm · 30x60 cm"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Εφυαλωμένο γρες πορσελανάτο (9 mm)",
+        "en": "Glazed porcelain stoneware (9 mm)"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "white",
+      "name": "White",
+      "swatch": "/media/florim/maps/754072-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "light-grey",
+      "name": "Light Grey",
+      "swatch": "/media/florim/maps/753938-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "beige",
+      "name": "Beige",
+      "swatch": "/media/florim/maps/754073-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "dark-grey",
+      "name": "Dark Grey",
+      "swatch": "/media/florim/maps/754074-02.webp",
+      "status": "documented"
+    },
+    {
+      "id": "graphite",
+      "name": "Graphite",
+      "swatch": "/media/florim/maps/753939-01.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matte-r10",
+      "name": "Matte - R10",
+      "thickness": [
+        9
+      ]
+    },
+    {
+      "id": "grip-r11",
+      "name": "Grip - R11",
+      "thickness": [
+        9
+      ]
+    },
+    {
+      "id": "grip-r11-ptv",
+      "name": "Grip - R11 + PTV",
+      "thickness": [
+        20
+      ]
+    }
+  ],
+  "formats": {
+    "matte-r10": [
+      {
+        "format": "80x80 cm",
+        "thickness": 9,
+        "codes": {
+          "white": "754072",
+          "light-grey": "753938",
+          "beige": "754073",
+          "dark-grey": "754074",
+          "graphite": "753939"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "white": "747140",
+          "light-grey": "747142",
+          "beige": "747141",
+          "dark-grey": "747143",
+          "graphite": "747145"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 9,
+        "codes": {
+          "white": "747134",
+          "light-grey": "747137",
+          "beige": "747136",
+          "dark-grey": "747138",
+          "graphite": "747139"
+        }
+      },
+      {
+        "format": "30x60 cm",
+        "thickness": 9,
+        "codes": {
+          "white": "747129",
+          "light-grey": "747131",
+          "beige": "747130",
+          "dark-grey": "747132",
+          "graphite": "747133"
+        }
+      }
+    ],
+    "grip-r11": [
+      {
+        "format": "30x60 cm",
+        "thickness": 9,
+        "codes": {
+          "white": "747123",
+          "light-grey": "747125",
+          "beige": "747124",
+          "dark-grey": "747126",
+          "graphite": "747127"
+        }
+      }
+    ],
+    "grip-r11-ptv": [
+      {
+        "format": "60x60 cm",
+        "thickness": 20,
+        "codes": {
+          "light-grey": "747714",
+          "beige": "747135"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {
+    "white": {
+      "matte-r10": {
+        "src": "/media/florim/maps/754072-01.webp",
+        "swatch": "/media/florim/maps/754072-01.webp"
+      }
+    },
+    "light-grey": {
+      "matte-r10": {
+        "src": "/media/florim/maps/753938-01.webp",
+        "swatch": "/media/florim/maps/753938-01.webp"
+      }
+    },
+    "beige": {
+      "matte-r10": {
+        "src": "/media/florim/maps/754073-01.webp",
+        "swatch": "/media/florim/maps/754073-01.webp"
+      }
+    },
+    "dark-grey": {
+      "matte-r10": {
+        "src": "/media/florim/maps/754074-02.webp",
+        "swatch": "/media/florim/maps/754074-02.webp"
+      }
+    },
+    "graphite": {
+      "matte-r10": {
+        "src": "/media/florim/maps/753939-01.webp",
+        "swatch": "/media/florim/maps/753939-01.webp"
+      }
+    }
+  },
+  "applications": [
+    "wall",
+    "floor",
+    "outdoor"
+  ],
+  "thickness": [
+    9,
+    20
+  ],
+  "formatGroups": [
+    "tile"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/maps/0232-021.webp",
+      "width": 1055,
+      "height": 1600,
+      "alt": {
+        "el": "Μπάνιο με ελεύθερη μπανιέρα και πτυσσόμενο τραπεζάκι, με τους τοίχους σε Maps Mosaic White Matte και το δάπεδο σε White 60x60 cm Matte",
+        "en": "A bathroom with a freestanding bath and a folding stand, the walls in Maps Mosaic White Matte and the floor in White 60x60 cm Matte"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/florim/maps/0232-012.webp",
+      "width": 1600,
+      "height": 1029,
+      "alt": {
+        "el": "Κατάστημα ρούχων με ράφια και κρεμάστρες στον τοίχο, σε Maps Beige 60x120 cm Matte",
+        "en": "A clothes shop with shelves and hanging rails on the wall, in Maps Beige 60x120 cm Matte"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "wide": {
+      "src": "/media/florim/maps/maps-light-grey.webp",
+      "width": 1600,
+      "height": 894,
+      "alt": {
+        "el": "Αίθριο με δέντρα σε ξύλινα βαρέλια μπροστά σε γυάλινη πρόσοψη, με πλακόστρωση Maps Light Grey 60x60 cm Grip και γρασίδι στους αρμούς",
+        "en": "A courtyard with trees in wooden barrel planters before a glass front, paved in Maps Light Grey 60x60 cm Grip with grass in the joints"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "9 mm MATTE",
+      "9 mm GRIP",
+      "20 mm GRIP"
+    ],
+    "source": {
+      "el": "Florim, MAPS - Technical Features: σελίδα 1, 9 mm (MATTE, GRIP)· σελίδα 2, 20 mm (GRIP)",
+      "en": "Florim, MAPS - Technical Features: page 1, 9 mm (MATTE, GRIP); page 2, 20 mm (GRIP)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+          "en": "Lenght and with: deviation of the average size for each tile from the work size"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+          "en": "Thickness: deviation of the average thickness of each tile form the work size thickness"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 5%",
+          "± 5%",
+          "± 5%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+          "en": "Straightness: maximum deviation to the corresonding work sizes"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "0,35%",
+          "0,35%",
+          "0,35%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ποιότητα επιφάνειας",
+          "en": "Surface quality"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση, ποσοστό μάζας",
+          "en": "Water absorption, percent mass fraction"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+          "en": "Breaking strength in N (thickness < 7.5 mm)"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη σε N/mm2",
+          "en": "Bending strength in N/mm2"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε επιφανειακή τριβή",
+          "en": "Resistance to surface abrasion"
+        },
+        "norm": "ISO 10545-7",
+        "values": [
+          "White Class 4 | Light Grey Class 3 | Beige Class 3 | Graphite Class 3 | Dark Grey Class 3",
+          "White Class 4 | Light Grey Class 3 | Beige Class 3 | Graphite Class 3 | Dark Grey Class 3",
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "Thermal shock resistance"
+        },
+        "norm": "ISO 10545-9",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη ρηγμάτωση του υαλώματος",
+          "en": "Crazing resistance"
+        },
+        "norm": "ISO 10545-11",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Resistance to staining"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to low concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "LA",
+          "LA",
+          "LA"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+          "en": "Resistance to household chemicals and swimming pool salts"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "A",
+          "A",
+          "A"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "ISO 10545-12",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "ANSI-A326.3",
+        "values": [
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "METODO BCRA",
+        "values": [
+          "> 0,40",
+          "> 0,40",
+          "> 0,40"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+          "en": "Shod ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX B",
+        "values": [
+          "R10 (10° < α ≤ 19°)",
+          "R11 (19° < α ≤ 27°)",
+          "R11 (19° < α ≤ 27°)"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, χωρίς υποδήματα",
+          "en": "Barefoot ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX A",
+        "values": [
+          {
+            "el": "Κλάση A (12° ≤ α < 18°)",
+            "en": "Class A (12° ≤ α < 18°)"
+          },
+          {
+            "el": "Κλάση C (α > 24°)",
+            "en": "Class C (α > 24°)"
+          },
+          {
+            "el": "Κλάση C (α > 24°)",
+            "en": "Class C (α > 24°)"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to high concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "",
+          "",
+          "HA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα, δοκιμή εκκρεμούς",
+          "en": "Pendulum test slipperiness"
+        },
+        "norm": "BS EN 16165 ANNEX C",
+        "values": [
+          "",
+          "",
+          "PTV > 36 (slider 96)"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Maps",
+        "en": "Maps catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Maps (αγγλικά)",
+        "en": "Maps technical features (English)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

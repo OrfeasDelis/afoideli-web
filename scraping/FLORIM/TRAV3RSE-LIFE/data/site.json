@@ -1,0 +1,446 @@
+{
+  "slug": "florim-trav3rse-life",
+  "category": "tiles",
+  "sub": "stone",
+  "options": "colours",
+  "copy": {
+    "summary": {
+      "el": "Γρες πορσελανάτο σε τρεις ερμηνείες της φυσικής πέτρας: Vein, τραβερτίνης με κατευθυντικά νερά· Cross, τραβερτίνης σε εγκάρσια κοπή· Clast, συσσωματωμένη πέτρα εμπνευσμένη από λατυποπαγή πετρώματα.",
+      "en": "Porcelain stoneware in three interpretations of natural stone: Vein, directional travertine; Cross, cross-cut travertine; Clast, an aggregate stone inspired by breccia-like formations."
+    },
+    "intro": {
+      "el": "Η Trav3rse Life συγκεντρώνει τρεις διαφορετικές ερμηνείες της φυσικής πέτρας, που αποτυπώνονται στο ίδιο το όνομα της συλλογής: Vein, τραβερτίνης με κατευθυντικά νερά· Cross, τραβερτίνης σε εγκάρσια κοπή· Clast, συσσωματωμένη πέτρα εμπνευσμένη από τον κόσμο των λατυποπαγών πετρωμάτων. Οι Vein, Cross και Clast συνομιλούν μέσα από τα χρώματα, τα νερά και τις λεπτομέρειες της ύλης, από τον γραμμικό χαρακτήρα του κατευθυντικού τραβερτίνη ως την εγκάρσια κοπή και τα συσσωματώματα που εμπνέονται από το Ceppo Senese.",
+      "en": "Trav3rse Life brings together three different interpretations of natural stone, reflected in the very name of the collection: Vein, directional travertine; Cross, cross-cut travertine; Clast, an aggregate stone inspired by the world of breccia-like stone formations. Vein, Cross and Clast interact through colours, veining and material details, from the linear character of directional travertine to the cross-cut effect and the aggregates inspired by Ceppo Senese."
+    },
+    "source": "Florim, Trav3rse Life collection page (en): the summary from the third paragraph («Trav3rse Life brings together three different interpretations of natural stone … Vein, directional travertine; Cross, cross-cut travertine; Clast, an aggregate stone inspired by the world of breccia-like stone formations») and the articles' production type («Fine porcelain stoneware»); the intro is the third paragraph as printed and the fifth's two sentences joined, ending at «Ceppo Senese»",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "10 χρώματα",
+      "en": "10 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο",
+        "en": "Fine porcelain stoneware"
+      }
+    }
+  ],
+  "glossary": {
+    "Canneté": "Canneté",
+    "Matte": "Ματ",
+    "Lenght and with: deviation of the average size for each tile from the work size": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+    "Thickness: deviation of the average thickness of each tile form the work size thickness": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+    "Straightness: maximum deviation to the corresonding work sizes": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+    "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Surface quality": "Ποιότητα επιφάνειας",
+    "Compliant": "Συμμορφώνεται",
+    "Water absorption, percent mass fraction": "Υδαταπορρόφηση, ποσοστό μάζας",
+    "Average value 0,08%": "Μέση τιμή 0,08%",
+    "Breaking strength in N (thickness < 7.5 mm)": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+    "Average value 1350 N": "Μέση τιμή 1350 N",
+    "Bending strength in N/mm2": "Αντοχή σε κάμψη σε N/mm2",
+    "Average value 52 N/mm2": "Μέση τιμή 52 N/mm2",
+    "Resistance to deep abrasion": "Αντοχή σε βαθιά τριβή",
+    "Average value 140 mm3": "Μέση τιμή 140 mm3",
+    "Thermal shock resistance": "Αντοχή σε θερμικό σοκ",
+    "Resistant": "Ανθεκτικό",
+    "Resistance to staining": "Αντοχή στους λεκέδες",
+    "Class 4": "Κλάση 4",
+    "Resistance to low concentrations of acids and alkali": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+    "Resistance to high concentrations of acids and alkali": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων",
+    "Resistance to household chemicals and swimming pool salts": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+    "Frost resistance": "Αντοχή στον παγετό",
+    "Release of hazardous substances": "Έκλυση επικίνδυνων ουσιών",
+    "Dynamic coefficient of friction": "Δυναμικός συντελεστής τριβής",
+    "≥ 0,42 wet": "≥ 0,42 σε υγρή κατάσταση",
+    "Shod ramp slipperiness": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+    "Barefoot ramp slipperiness": "Ολισθηρότητα σε κεκλιμένο επίπεδο, χωρίς υποδήματα",
+    "Class B (18° ≤ α < 24°)": "Κλάση B (18° ≤ α < 24°)",
+    "Average value 2200 N": "Μέση τιμή 2200 N",
+    "Average value 50 N/mm2": "Μέση τιμή 50 N/mm2",
+    "Class C (α > 24°)": "Κλάση C (α > 24°)",
+    "Pendulum test slipperiness": "Ολισθηρότητα, δοκιμή εκκρεμούς"
+  },
+  "surfaces": [
+    {
+      "name": "Matte Leather - R10",
+      "id": "matte-leather-r10",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Smart In&Out - R11 + PTV",
+      "id": "smart-in-out-r11-ptv",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Matte - R10",
+      "id": "matte-r10",
+      "codeKey": "{colour}"
+    }
+  ],
+  "optionImages": [
+    {
+      "option": "Bone Vein",
+      "image": "raw/images/products/Bone Vein/792530 TRAV3RSE BONE VEIN MAT M0 14 120X120 CMYNW UIM RIP A.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Bone Vein» shows this photograph, titled «Trav3rse Life Bone Vein 120X120 Matte 9 mm - 792530 faccia 14»; it is the photograph of article 792530 («Bone Vein 120x120 cm - Matte»), the size table's 120x120 cm 9 mm Matte - R10 code of Bone Vein. Checked by build_florim.py."
+    },
+    {
+      "option": "Hay Vein",
+      "image": "raw/images/products/Hay Vein/792531 TRAV3RSE HAY VEIN MAT M3 2 120X120 CMYNW UIM RIP A_1.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Hay Vein» shows this photograph, titled «Trav3rse Life Hay Vein 120X120 Matte 9 mm - 792531 faccia 2»; it is the photograph of article 792531 («Hay Vein 120x120 cm - Matte»), the size table's 120x120 cm 9 mm Matte - R10 code of Hay Vein. Checked by build_florim.py."
+    },
+    {
+      "option": "Bark Vein",
+      "image": "raw/images/products/Bark Vein/792532 TRAV3RSE BARK VEIN MAT 120X120 M1 06 RGB_1.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Bark Vein» shows this photograph, titled «Trav3rse Life Bark Vein 120X120 Matte 9 mm - 792532 лицо 6»; it is the photograph of article 792532 («Bark Vein 120x120 cm - Matte»), the size table's 120x120 cm 9 mm Matte - R10 code of Bark Vein. Checked by build_florim.py."
+    },
+    {
+      "option": "Flint Vein",
+      "image": "raw/images/products/Flint Vein/792533 TRAV3RSE FLINT VEIN MAT 120X120 M3 08 CMYNW UIM RIP A_1.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Flint Vein» shows this photograph, titled «Trav3rse Life Flint Vein 120X120 Matte 9 mm - 792533 face 8»; it is the photograph of article 792533 («Flint Vein 120x120 cm - Matte»), the size table's 120x120 cm 9 mm Matte - R10 code of Flint Vein. Checked by build_florim.py."
+    },
+    {
+      "option": "Bone Cross",
+      "image": "raw/images/products/Bone Cross/792534 TRAV3RSE BONE CROSS MAT M3 1 120X120 CMYNW UIM RIP A_1.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Bone Cross» shows this photograph, titled «Trav3rse Life Bone Cross 120X120 Matte 9 mm - 792534 Fläche 1»; it is the photograph of article 792534 («Bone Cross 120x120 cm - Matte»), the size table's 120x120 cm 9 mm Matte - R10 code of Bone Cross. Checked by build_florim.py."
+    },
+    {
+      "option": "Hay Cross",
+      "image": "raw/images/products/Hay Cross/792535 TRAV3RSE HAY CROSS MAT M3 1 120X120 CMYNW UIM RIP A_1.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Hay Cross» shows this photograph, titled «Trav3rse Life Hay Cross 120X120 Matte 9 mm - 792535 faccia 1»; it is the photograph of article 792535 («Hay Cross 120x120 cm - Matte»), the size table's 120x120 cm 9 mm Matte - R10 code of Hay Cross. Checked by build_florim.py."
+    },
+    {
+      "option": "Bark Cross",
+      "image": "raw/images/products/Bark Cross/792536 TRAV3RSE BARK CROSS MAT 120X120 M2 07 CMYN UIM RIP A.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Bark Cross» shows this photograph, titled «Trav3rse Life Bark Cross 120X120 Matte 9 mm - 792536 Fläche 7»; it is the photograph of article 792536 («Bark Cross 120x120 cm - Matte»), the size table's 120x120 cm 9 mm Matte - R10 code of Bark Cross. Checked by build_florim.py."
+    },
+    {
+      "option": "Flint Cross",
+      "image": "raw/images/products/Flint Cross/792537 TRAV3RSE FLINT CROSS MAT 120X120 M3 08 CMYN UIM RIP A_1.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Flint Cross» shows this photograph, titled «Trav3rse Life Flint Cross 120X120 Matte 9 mm - 792537 Fläche 8»; it is the photograph of article 792537 («Flint Cross 120x120 cm - Matte»), the size table's 120x120 cm 9 mm Matte - R10 code of Flint Cross. Checked by build_florim.py."
+    },
+    {
+      "option": "Warm White Clast",
+      "image": "raw/images/products/Warm White Clast/792538 TRAV3RSE WAWHI CLAST MAT 120X120 M0 12 CMYNW UIM RIP A_1.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Warm White Clast» shows this photograph, titled «Trav3rse Life Warm White Clast 120X120 Matte 9 mm - 792538 Fläche 12»; it is the photograph of article 792538 («Warm White Clast 120x120 cm - Matte»), the size table's 120x120 cm 9 mm Matte - R10 code of Warm White Clast. Checked by build_florim.py."
+    },
+    {
+      "option": "Warm Grey Clast",
+      "image": "raw/images/products/Warm Grey Clast/792539 TRAV3RSE WAGRE CLAST MAT 120X120 M1 07 CMYNW UIM RIP A.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Warm Grey Clast» shows this photograph, titled «Trav3rse Life Warm Grey Clast 120X120 Matte 9 mm - 792539 face 7»; it is the photograph of article 792539 («Warm Grey Clast 120x120 cm - Matte»), the size table's 120x120 cm 9 mm Matte - R10 code of Warm Grey Clast. Checked by build_florim.py."
+    }
+  ],
+  "applications": [
+    {
+      "from": "wall (catalogue captions, PDF pages 26, 28, 30, 36, 38, 50, 52, 58 and 60)",
+      "as": [
+        "wall"
+      ]
+    },
+    {
+      "from": "floor (catalogue captions, PDF pages 26, 28, 30, 36, 38, 42, 44 and 58)",
+      "as": [
+        "floor"
+      ]
+    },
+    {
+      "from": "table/island: bark vein matte leather 120x280 (Trav3rse-cat-09-2026.pdf, PDF page 16)",
+      "as": [
+        "worktop"
+      ]
+    },
+    {
+      "from": "Direct installation on grass (Trav3rse-cat-09-2026.pdf, PDF page 74)",
+      "as": [
+        "floor",
+        "outdoor"
+      ]
+    }
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "file": "raw/images/settings/Trav3rse-Life_E_A2_Flint vein 120x280_flint cross 120x120.jpg",
+      "alt": {
+        "el": "Δύο γκρι πολυθρόνες και ένα φωτιστικό μπροστά σε τοίχο με λευκά ράφια, με τον τοίχο σε Trav3rse Life Flint Vein 120x280 cm Matte και το δάπεδο σε Flint Cross 120x120 cm Matte",
+        "en": "Two grey armchairs and a lamp before a wall with white shelves, the wall in Trav3rse Life Flint Vein 120x280 cm Matte and the floor in Flint Cross 120x120 cm Matte"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "raw/images/settings/Trav3rse-Life_A1_Hay vein 120x280_Warm grey clast 120x120.jpg",
+      "alt": {
+        "el": "Καθιστικό ανοιχτό προς κήπο, με δύο πολυθρόνες, λευκό καναπέ και κάκτους σε κονσόλα, με τους τοίχους σε Trav3rse Life Hay Vein 120x280 cm Matte και το δάπεδο σε Warm Grey Clast 120x120 cm Matte",
+        "en": "A living room opening onto a garden, with two armchairs, a white sofa and cacti on a console, the walls in Trav3rse Life Hay Vein 120x280 cm Matte and the floor in Warm Grey Clast 120x120 cm Matte"
+      },
+      "caption": "none"
+    },
+    "wide": {
+      "file": "raw/images/settings/Trav3rse-Life_C_A1_Vein bark 120x280_Bark cross 120x120.jpg",
+      "alt": {
+        "el": "Νησίδα κουζίνας επενδυμένη με Trav3rse Life Bark Vein 120x280 cm Matte μπροστά σε τοίχο με ξύλινα πάνελ, με Bark Cross 120x120 cm Matte",
+        "en": "A kitchen island clad in Trav3rse Life Bark Vein 120x280 cm Matte before a wall of wooden panels, with Bark Cross 120x120 cm Matte"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [
+    {
+      "document": "raw/documents/Trav3rse-cat-09-2026.pdf",
+      "label": {
+        "el": "Κατάλογος Trav3rse Life",
+        "en": "Trav3rse Life catalogue"
+      }
+    },
+    {
+      "document": "raw/documents/2603 - EN - TRAV3RSE LIFE - Technical Features.pdf",
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Trav3rse Life (αγγλικά)",
+        "en": "Trav3rse Life technical features (English)"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "Florim, TRAV3RSE LIFE - Technical Features: σελίδα 1, 6 mm (MATTE LEATHER)· σελίδα 2, 9 mm (MATTE, GRIP, CANNETÉ)· σελίδα 3, 20 mm (GRIP)",
+      "en": "Florim, TRAV3RSE LIFE - Technical Features: page 1, 6 mm (MATTE LEATHER); page 2, 9 mm (MATTE, GRIP, CANNETÉ); page 3, 20 mm (GRIP)"
+    },
+    "columns": [
+      {
+        "heading": "6 mm MATTE LEATHER",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "MATTE LEATHER"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm MATTE",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "MATTE"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm GRIP",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "GRIP"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm CANNETÉ",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "CANNETÉ"
+          ]
+        }
+      },
+      {
+        "heading": "20 mm GRIP",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 3"
+          ],
+          "column": [
+            "GRIP"
+          ]
+        }
+      }
+    ],
+    "leaveOut": [
+      {
+        "label": "Resistance to deep abrasion",
+        "rows": {
+          "sheet": [
+            "page 3"
+          ]
+        },
+        "note": "The 20 mm page prints «Average value 140 N/mm3», a unit that does not fit an abrasion volume (its requirement prints mm3): not shown, as SensiTerre's 20 mm cell (the owner's answer of 2026-11-23 asks Florim about «140 N/mm3»); the cell stays unknown until Florim answers."
+      }
+    ],
+    "blanks": [
+      {
+        "label": "Release of hazardous substances",
+        "column": "9 mm MATTE",
+        "note": "2603 - EN - TRAV3RSE LIFE - Technical Features.pdf, PDF page 2 (9 mm MATTE), prints no such row."
+      },
+      {
+        "label": "Release of hazardous substances",
+        "column": "9 mm GRIP",
+        "note": "2603 - EN - TRAV3RSE LIFE - Technical Features.pdf, PDF page 2 (9 mm GRIP), prints no such row."
+      },
+      {
+        "label": "Release of hazardous substances",
+        "column": "9 mm CANNETÉ",
+        "note": "2603 - EN - TRAV3RSE LIFE - Technical Features.pdf, PDF page 2 (9 mm CANNETÉ), prints no such row."
+      },
+      {
+        "label": "Release of hazardous substances",
+        "column": "20 mm GRIP",
+        "note": "2603 - EN - TRAV3RSE LIFE - Technical Features.pdf, PDF page 3 (20 mm GRIP), prints no such row."
+      },
+      {
+        "label": "Pendulum test slipperiness",
+        "column": "6 mm MATTE LEATHER",
+        "note": "2603 - EN - TRAV3RSE LIFE - Technical Features.pdf, PDF page 1 (6 mm MATTE LEATHER), prints no such row."
+      }
+    ]
+  },
+  "decorProducts": {
+    "by": "family",
+    "types": {
+      "Wavy": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Step": {
+        "el": "Σκαλοπάτι",
+        "en": "Step"
+      },
+      "Skirting Board": {
+        "el": "Σοβατεπί",
+        "en": "Skirting board"
+      }
+    },
+    "imageMode": "isolated",
+    "proof": "The page data gives each decor article its own photograph, titled with the article's colour, size and code (e.g. «Trav3rse Life Bark Wavy 60X120 Cannete 9 mm - 792616 Fläche 1»), collected as the row's image; checked for every decor row by build_florim.py.",
+    "shared": {
+      "Step": "Every Step row prints the same drawing (gradino.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+      "Skirting Board": "Every Skirting Board row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it."
+    },
+    "variants": {
+      "Wavy": {
+        "names": [
+          "Bark Wavy",
+          "Bone Wavy",
+          "Flint Wavy",
+          "Hay Wavy"
+        ],
+        "proof": "The rows of «Wavy» print no colour of the collection as the colour list writes it: each title names its row by «Bark Wavy», «Bone Wavy», «Flint Wavy», «Hay Wavy» (collection page data, e.g. «Bark Wavy - Canneté», code 792616)."
+      }
+    }
+  },
+  "leftOut": {
+    "collection.brandLine": "The page prints the collection under one of Florim's design lines; the record names the brand only.",
+    "collection.code": "Florim's collection code, printed in the page data and in the technical sheet's file name; no visitor needs it.",
+    "collection.articles": "One entry per code as the page data prints it (title, internal name, description, size and inch size, thickness, surface, edge, production type, photograph, number of photographs), kept for checking; the size and decor rows carry the codes.",
+    "collection.technicalSheets": "Each technical sheet page's header as printed (title, thickness and inch, production type, edge, the standard's heading line, the result columns, the notes under the table); its rows are collection.technical.",
+    "collection.sharedDocuments": "The documents the page prints for Florim's whole range or design line (the design line's organizer, the outdoor system catalogues, the technical guide, company certificates), saved once under _SHARED: not this collection's own, so neither a source nor a download.",
+    "collection.videos": "The page's videos (YouTube), not collected.",
+    "collection.colours[].group": "The colour list's heading a colour sits under; each colour is one option of the record.",
+    "collection.colours[].colourPage": "Florim's own page for the colour; the record links the collection page.",
+    "collection.colours[].previewTitle": "The title of the colour card's photograph in Florim's media library, which proves the tie (optionImages).",
+    "collection.sizes[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.sizes[].edge": "The edge each row prints, as the page's size table does; the record states it in its facts where every row prints one.",
+    "collection.sizes[].productionType": "The production type each row prints; the record states it in its key facts.",
+    "collection.decors[].title": "The row's title as the page data prints it; the row's name is the title, or the short name where two rows of a family print one title.",
+    "collection.decors[].kind": "Whether a row is a decor or a special piece, as the page's tabs print it; each family's product names its type.",
+    "collection.decors[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.decors[].colour": "The row's colour as the page data gives it («Mix» for a decor in several colours); the finish is named by what the row's title prints.",
+    "collection.decors[].articleName": "Florim's internal article name (a decor's short name), kept for checking.",
+    "collection.decors[].description": "The page data's Italian description of a special piece, kept for checking.",
+    "collection.technical[].thickness": "The thickness the sheet's page is printed for; the column headings name it.",
+    "collection.technical[].class": "The tile class a dimensional row is printed for (Squadrato ISO 13006); not shown.",
+    "collection.technical[].requirement": "The standard's requirement column is not shown: the table shows the declared values only.",
+    "collection.technical[].requirementMm": "The standard's requirement in mm, of the dimensional rows; not shown.",
+    "collection.images[].title": "The file's title in Florim's media library, used to prove the ties.",
+    "collection.images[].codes": "The article codes whose photograph this is; the colour cards and decor rows tie their own.",
+    "collection.images[].family": "The family a decor photograph or special-piece drawing belongs to; the decor products show it.",
+    "collection.images[].note": "Where on the page the photograph is (the cover, the gallery, beside the text).",
+    "collection.images[].shown": "Florim's list of the products each setting photograph shows; the alt texts of the chosen photographs name only these."
+  },
+  "enquiry": [
+    "samples",
+    "info"
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Contemporary Design» design line; the record names the brand only.",
+    "No designer is named: the page data prints neither a designer nor an author for Trav3rse Life.",
+    "A photograph names a product only where Florim's list for that photograph names it: the card's room Flint Vein 120x280 cm (792664) and Flint Cross 120x120 cm (792537); the head's room Hay Vein 120x280 cm (792662) and Warm Grey Clast 120x120 cm (792539); the band's kitchen Bark Vein 120x280 cm (792663) and Bark Cross 120x120 cm (792536).",
+    "Uses: floor and wall as the catalogue's captions print them; worktop from its «table/island» and «island» captions for Bark Vein 120x280 cm (PDF pages 16, 18 and 20); outdoor from its «TRAV3RSE LIFE OUTDOOR» page (PDF page 74), which prints the 20 mm tiles' direct installation on grass, over gravel, on a screed or on raised feet.",
+    "The 9 mm and 20 mm Grip tiles' surface is shown as the page data's surface list prints it, «Smart In&Out - R11 + PTV», as SensiTerre's; their titles, the catalogue's captions and the technical sheet print «Grip».",
+    "The technical table is the sheet's (TRAV3RSE LIFE - Technical Features), in five columns: 6 mm MATTE LEATHER, 9 mm MATTE, GRIP and CANNETÉ, 20 mm GRIP. A cell is empty where its page prints no such row (release of hazardous substances: 9 mm MATTE, 9 mm GRIP, 9 mm CANNETÉ, 20 mm GRIP; pendulum test slipperiness: 6 mm MATTE LEATHER). The 20 mm page's deep abrasion, printed «Average value 140 N/mm3» beside a requirement in mm3, is not shown: it is the question the owner asked of Florim for SensiTerre's same cell (2026-11-23)."
+  ],
+  "notes": [
+    "Skeleton written by /home/claude/florim/tools/build_florim.py from collected.json: slug, options, surfaces, option images (each colour card's photograph, with the article it shows), the decor and special-piece families (types, shared drawings, variants), the technical columns and blank cells, downloads and leftOut are mechanical; the rest needs a reader (TODO).",
+    "formatGroups proposed from the printed sizes: «slab» where both sides are 120 cm or more (Florim's Glam Luxe and SensiTerre), «small» to 20 cm, «brick» for strips to 60 cm at least 2.5 times as long as wide, «tile» otherwise.",
+    "Every size row prints the edge ['Rectified (single caliber)*']; production types by thickness: {'Fine porcelain stoneware': ['6 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '20 mm']}.",
+    "Batch d, 2026-12-06: setting photographs seen on per/TRAV3RSE-LIFE/contact.jpg and each choice at 600 to 800 px. Card «E_A2» (portrait; Florim's list names Flint Vein 120x280 cm and Flint Cross 120x120 cm, placed as the photograph shows them: the veined wall, the floor); hero «A1», the page's cover (Hay Vein on the walls, Warm Grey Clast on the floor); band «C_A1» (4096×2322, 1.76), the Bark Vein island, the only setting photograph wide enough, its file name, title and list agreeing.",
+    "Look: stone (travertine and an aggregate stone, «three interpretations of natural stone»).",
+    "Cross-check: the four «differ» codes (792614 to 792617, Wavy) are printed by their decor names («BONE WAVY» …), size and surface as the page's (PDF page 72): no disagreement. A surface check of every code's catalogue line found none. 64 tiles print no photograph; the record pictures each colour by its colour card.",
+    "Catalogue captions the tool could not name: «flcooorn:» and «cflcoo oonrn:» are «floor:» set through the page's vertical running head; «island:» and «table/island:» (PDF pages 16, 18 and 20) are read as worktop (per/TRAV3RSE-LIFE/readings.json).",
+    "The page data's fourth paragraph carries «<strong>» markup (around «travertine» and «directional veining»); the copy does not use that paragraph.",
+    "Blank cells: the skeleton's blank for the 20 mm deep abrasion is removed, as ARTIFACT's sidecar has none: that cell is left out (N/mm3), unknown, not printed blank."
+  ]
+}

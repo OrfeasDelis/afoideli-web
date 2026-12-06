@@ -1,0 +1,276 @@
+{
+  "id": "florim-timeless-skirting-board",
+  "slug": "florim-timeless-skirting-board",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Timeless - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/TIMELESS/raw/documents/Cat_Timeless.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/635e5421-9872-4229-8a28-a9fae6c4377e/pdf/Cat_Timeless.pdf",
+      "page": "PDF page 8",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, TIMELESS - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/TIMELESS/raw/documents/2055 - TIMELESS - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/5a50ba92-a18c-4c21-8c6f-0bd1b24dd89b/pdf/2055%20-%20TIMELESS%20-%20Technical%20Features.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/timeless",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Every Skirting Board row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+    "Its rows name no colour of the collection: each finish is named by the variant its row prints («Ceppo Di Gre'»). The rows of «Skirting Board» print no colour of the collection as the colour list writes it: each title names its row by «Ceppo Di Gre'» (collection page data, e.g. «Skirting Ceppo Di Gre' - Glossy», code 747258).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Skirting Board",
+  "brand": "florim",
+  "collection": "florim-timeless",
+  "category": "tiles",
+  "type": {
+    "el": "Σοβατεπί",
+    "en": "Skirting board"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "4,6x60",
+      "thickness": 9,
+      "codes": {
+        "amani-grey-glossy": "747257",
+        "amani-grey-matte-naturale": "747243",
+        "black-deep-matte-naturale": "747245",
+        "black-deep-glossy": "747259",
+        "calacatta-glossy": "747255",
+        "calacatta-matte-naturale": "747241",
+        "ceppo-di-gre-glossy": "747258",
+        "ceppo-di-gre-matte-naturale": "747244",
+        "marfil-glossy": "747261",
+        "marfil-matte-naturale": "747247",
+        "travertino-glossy": "747260",
+        "travertino-matte-naturale": "747246"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "amani-grey-glossy",
+      "name": "Amani Grey",
+      "swatch": "/media/florim/timeless/744872-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "747257",
+        "en": "747257"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "amani-grey-matte-naturale",
+      "name": "Amani Grey",
+      "swatch": "/media/florim/timeless/744872-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "747243",
+        "en": "747243"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "black-deep-matte-naturale",
+      "name": "Black Deep",
+      "swatch": "/media/florim/timeless/744874-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "747245",
+        "en": "747245"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "black-deep-glossy",
+      "name": "Black Deep",
+      "swatch": "/media/florim/timeless/744874-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "747259",
+        "en": "747259"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "calacatta-glossy",
+      "name": "Calacatta",
+      "swatch": "/media/florim/timeless/746855-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "747255",
+        "en": "747255"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "calacatta-matte-naturale",
+      "name": "Calacatta",
+      "swatch": "/media/florim/timeless/746855-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "747241",
+        "en": "747241"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "ceppo-di-gre-glossy",
+      "name": "Ceppo Di Gre'",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "747258",
+        "en": "747258"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "ceppo-di-gre-matte-naturale",
+      "name": "Ceppo Di Gre'",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "747244",
+        "en": "747244"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "marfil-glossy",
+      "name": "Marfil",
+      "swatch": "/media/florim/timeless/746854-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "747261",
+        "en": "747261"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "marfil-matte-naturale",
+      "name": "Marfil",
+      "swatch": "/media/florim/timeless/746854-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "747247",
+        "en": "747247"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "travertino-glossy",
+      "name": "Travertino",
+      "swatch": "/media/florim/timeless/744877-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "747260",
+        "en": "747260"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "travertino-matte-naturale",
+      "name": "Travertino",
+      "swatch": "/media/florim/timeless/744877-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "747246",
+        "en": "747246"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "4,6x60"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-timeless-skirting-board/battiscopa.webp",
+      "width": 399,
+      "height": 272,
+      "alt": {
+        "el": "Skirting Board, σοβατεπί",
+        "en": "Skirting Board, skirting board"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-timeless-skirting-board/battiscopa.webp",
+      "width": 399,
+      "height": 272,
+      "alt": {
+        "el": "Skirting Board, σοβατεπί",
+        "en": "Skirting Board, skirting board"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

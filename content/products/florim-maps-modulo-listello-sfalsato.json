@@ -1,0 +1,226 @@
+{
+  "id": "florim-maps-modulo-listello-sfalsato",
+  "slug": "florim-maps-modulo-listello-sfalsato",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Maps - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/MAPS/raw/documents/Cat_Maps.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7ef062b8-2dcd-4469-b0b3-9b7fe79cd521/pdf/Cat_Maps.pdf",
+      "page": "PDF pages 11, 43",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, MAPS - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/MAPS/raw/documents/0232 - MAPS - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/119ca8b2-dc90-4b0e-b297-5a20eb282e01/pdf/0232%20-%20MAPS%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Maps Outdoor (20mm), certificate (PDF)",
+      "file": "scraping/FLORIM/MAPS/raw/documents/Maps (20 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/885b141b-f790-4d88-bfa1-e45e48d973d1/pdf/Maps%20%2820%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Maps Magnum (6mm), certificate (PDF)",
+      "file": "scraping/FLORIM/MAPS/raw/documents/leed_maps_magnum.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4f39a249-4aa5-41c2-af0b-cd75e6c45349/pdf/leed_maps_magnum.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Maps, certificate (PDF)",
+      "file": "scraping/FLORIM/MAPS/raw/documents/Maps.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/6be830e5-725e-48df-ab7b-77d64a089b94/pdf/Maps.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/maps",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Modulo listello sfalsato",
+  "brand": "florim",
+  "collection": "florim-maps",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "21x40",
+      "thickness": 9,
+      "codes": {
+        "beige": "747476",
+        "dark-grey": "747478",
+        "graphite": "747479",
+        "light-grey": "747477",
+        "white": "747475"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "beige",
+      "name": "Beige",
+      "swatch": "/media/florim/maps/754073-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "747476",
+        "en": "747476"
+      },
+      "image": 0
+    },
+    {
+      "id": "dark-grey",
+      "name": "Dark Grey",
+      "swatch": "/media/florim/maps/754074-02.webp",
+      "status": "documented",
+      "note": {
+        "el": "747478",
+        "en": "747478"
+      },
+      "image": 1
+    },
+    {
+      "id": "graphite",
+      "name": "Graphite",
+      "swatch": "/media/florim/maps/753939-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "747479",
+        "en": "747479"
+      },
+      "image": 2
+    },
+    {
+      "id": "light-grey",
+      "name": "Light Grey",
+      "swatch": "/media/florim/maps/753938-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "747477",
+        "en": "747477"
+      },
+      "image": 3
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "swatch": "/media/florim/maps/754072-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "747475",
+        "en": "747475"
+      },
+      "image": 4
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "21x40"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ",
+        "en": "Matte"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-maps-modulo-listello-sfalsato/747476.webp",
+      "width": 1600,
+      "height": 604,
+      "alt": {
+        "el": "Modulo listello sfalsato Beige, διακοσμητικό",
+        "en": "Modulo listello sfalsato Beige, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-maps-modulo-listello-sfalsato/747478.webp",
+      "width": 1600,
+      "height": 604,
+      "alt": {
+        "el": "Modulo listello sfalsato Dark Grey, διακοσμητικό",
+        "en": "Modulo listello sfalsato Dark Grey, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-maps-modulo-listello-sfalsato/747479.webp",
+      "width": 1600,
+      "height": 604,
+      "alt": {
+        "el": "Modulo listello sfalsato Graphite, διακοσμητικό",
+        "en": "Modulo listello sfalsato Graphite, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-maps-modulo-listello-sfalsato/747477.webp",
+      "width": 1600,
+      "height": 604,
+      "alt": {
+        "el": "Modulo listello sfalsato Light Grey, διακοσμητικό",
+        "en": "Modulo listello sfalsato Light Grey, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-maps-modulo-listello-sfalsato/747475.webp",
+      "width": 1600,
+      "height": 604,
+      "alt": {
+        "el": "Modulo listello sfalsato White, διακοσμητικό",
+        "en": "Modulo listello sfalsato White, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-maps-modulo-listello-sfalsato/747476.webp",
+      "width": 1600,
+      "height": 604,
+      "alt": {
+        "el": "Modulo listello sfalsato Beige, διακοσμητικό",
+        "en": "Modulo listello sfalsato Beige, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

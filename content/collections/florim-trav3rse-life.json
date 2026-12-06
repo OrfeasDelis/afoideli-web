@@ -1,0 +1,928 @@
+{
+  "id": "florim-trav3rse-life",
+  "slug": "florim-trav3rse-life",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Trav3rse - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/TRAV3RSE-LIFE/raw/documents/Trav3rse-cat-09-2026.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4803056f-7cd9-4133-9187-d75ae423adb5/pdf/Trav3rse-cat-09-2026.pdf",
+      "page": "PDF pages 16, 26, 74",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, TRAV3RSE LIFE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/TRAV3RSE-LIFE/raw/documents/2603 - EN - TRAV3RSE LIFE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4c0093d3-2f24-4282-b51f-dcee1a512cac/pdf/2603%20-%20EN%20-%20TRAV3RSE%20LIFE%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2, 3",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/trav3rse-life",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Contemporary Design» design line; the record names the brand only.",
+    "No designer is named: the page data prints neither a designer nor an author for Trav3rse Life.",
+    "A photograph names a product only where Florim's list for that photograph names it: the card's room Flint Vein 120x280 cm (792664) and Flint Cross 120x120 cm (792537); the head's room Hay Vein 120x280 cm (792662) and Warm Grey Clast 120x120 cm (792539); the band's kitchen Bark Vein 120x280 cm (792663) and Bark Cross 120x120 cm (792536).",
+    "Uses: floor and wall as the catalogue's captions print them; worktop from its «table/island» and «island» captions for Bark Vein 120x280 cm (PDF pages 16, 18 and 20); outdoor from its «TRAV3RSE LIFE OUTDOOR» page (PDF page 74), which prints the 20 mm tiles' direct installation on grass, over gravel, on a screed or on raised feet.",
+    "The 9 mm and 20 mm Grip tiles' surface is shown as the page data's surface list prints it, «Smart In&Out - R11 + PTV», as SensiTerre's; their titles, the catalogue's captions and the technical sheet print «Grip».",
+    "The technical table is the sheet's (TRAV3RSE LIFE - Technical Features), in five columns: 6 mm MATTE LEATHER, 9 mm MATTE, GRIP and CANNETÉ, 20 mm GRIP. A cell is empty where its page prints no such row (release of hazardous substances: 9 mm MATTE, 9 mm GRIP, 9 mm CANNETÉ, 20 mm GRIP; pendulum test slipperiness: 6 mm MATTE LEATHER). The 20 mm page's deep abrasion, printed «Average value 140 N/mm3» beside a requirement in mm3, is not shown: it is the question the owner asked of Florim for SensiTerre's same cell (2026-11-23).",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Florim, Trav3rse Life collection page (en): the summary from the third paragraph («Trav3rse Life brings together three different interpretations of natural stone … Vein, directional travertine; Cross, cross-cut travertine; Clast, an aggregate stone inspired by the world of breccia-like stone formations») and the articles' production type («Fine porcelain stoneware»); the intro is the third paragraph as printed and the fifth's two sentences joined, ending at «Ceppo Senese») and awaits the owner's review."
+  ],
+  "name": "Trav3rse Life",
+  "brand": "florim",
+  "category": "tiles",
+  "sub": "stone",
+  "summary": {
+    "el": "Γρες πορσελανάτο σε τρεις ερμηνείες της φυσικής πέτρας: Vein, τραβερτίνης με κατευθυντικά νερά· Cross, τραβερτίνης σε εγκάρσια κοπή· Clast, συσσωματωμένη πέτρα εμπνευσμένη από λατυποπαγή πετρώματα.",
+    "en": "Porcelain stoneware in three interpretations of natural stone: Vein, directional travertine; Cross, cross-cut travertine; Clast, an aggregate stone inspired by breccia-like formations."
+  },
+  "intro": {
+    "el": "Η Trav3rse Life συγκεντρώνει τρεις διαφορετικές ερμηνείες της φυσικής πέτρας, που αποτυπώνονται στο ίδιο το όνομα της συλλογής: Vein, τραβερτίνης με κατευθυντικά νερά· Cross, τραβερτίνης σε εγκάρσια κοπή· Clast, συσσωματωμένη πέτρα εμπνευσμένη από τον κόσμο των λατυποπαγών πετρωμάτων. Οι Vein, Cross και Clast συνομιλούν μέσα από τα χρώματα, τα νερά και τις λεπτομέρειες της ύλης, από τον γραμμικό χαρακτήρα του κατευθυντικού τραβερτίνη ως την εγκάρσια κοπή και τα συσσωματώματα που εμπνέονται από το Ceppo Senese.",
+    "en": "Trav3rse Life brings together three different interpretations of natural stone, reflected in the very name of the collection: Vein, directional travertine; Cross, cross-cut travertine; Clast, an aggregate stone inspired by the world of breccia-like stone formations. Vein, Cross and Clast interact through colours, veining and material details, from the linear character of directional travertine to the cross-cut effect and the aggregates inspired by Ceppo Senese."
+  },
+  "facts": [
+    {
+      "el": "10 χρώματα",
+      "en": "10 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "120x280 cm · 60x60 cm · 60x120 cm · 30x60 cm · 120x120 cm"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο",
+        "en": "Fine porcelain stoneware"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "bone-vein",
+      "name": "Bone Vein",
+      "swatch": "/media/florim/trav3rse-life/792530-trav3rse-bone-vein-mat-m0-14-120x120-cmynw-uim-rip-a.webp",
+      "status": "documented"
+    },
+    {
+      "id": "hay-vein",
+      "name": "Hay Vein",
+      "swatch": "/media/florim/trav3rse-life/792531-trav3rse-hay-vein-mat-m3-2-120x120-cmynw-uim-rip-a-1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "bark-vein",
+      "name": "Bark Vein",
+      "swatch": "/media/florim/trav3rse-life/792532-trav3rse-bark-vein-mat-120x120-m1-06-rgb-1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "flint-vein",
+      "name": "Flint Vein",
+      "swatch": "/media/florim/trav3rse-life/792533-trav3rse-flint-vein-mat-120x120-m3-08-cmynw-uim-rip-a-1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "bone-cross",
+      "name": "Bone Cross",
+      "swatch": "/media/florim/trav3rse-life/792534-trav3rse-bone-cross-mat-m3-1-120x120-cmynw-uim-rip-a-1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "hay-cross",
+      "name": "Hay Cross",
+      "swatch": "/media/florim/trav3rse-life/792535-trav3rse-hay-cross-mat-m3-1-120x120-cmynw-uim-rip-a-1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "bark-cross",
+      "name": "Bark Cross",
+      "swatch": "/media/florim/trav3rse-life/792536-trav3rse-bark-cross-mat-120x120-m2-07-cmyn-uim-rip-a.webp",
+      "status": "documented"
+    },
+    {
+      "id": "flint-cross",
+      "name": "Flint Cross",
+      "swatch": "/media/florim/trav3rse-life/792537-trav3rse-flint-cross-mat-120x120-m3-08-cmyn-uim-rip-a-1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "warm-white-clast",
+      "name": "Warm White Clast",
+      "swatch": "/media/florim/trav3rse-life/792538-trav3rse-wawhi-clast-mat-120x120-m0-12-cmynw-uim-rip-a-1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "warm-grey-clast",
+      "name": "Warm Grey Clast",
+      "swatch": "/media/florim/trav3rse-life/792539-trav3rse-wagre-clast-mat-120x120-m1-07-cmynw-uim-rip-a.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matte-leather-r10",
+      "name": "Matte Leather - R10",
+      "thickness": [
+        6
+      ]
+    },
+    {
+      "id": "smart-in-out-r11-ptv",
+      "name": "Smart In&Out - R11 + PTV",
+      "thickness": [
+        9,
+        20
+      ]
+    },
+    {
+      "id": "matte-r10",
+      "name": "Matte - R10",
+      "thickness": [
+        9
+      ]
+    }
+  ],
+  "formats": {
+    "matte-leather-r10": [
+      {
+        "format": "120x280 cm",
+        "thickness": 6,
+        "codes": {
+          "bone-vein": "792661",
+          "hay-vein": "792662",
+          "bark-vein": "792663",
+          "flint-vein": "792664",
+          "bone-cross": "792665",
+          "hay-cross": "792666",
+          "bark-cross": "792667",
+          "flint-cross": "792668",
+          "warm-white-clast": "792669",
+          "warm-grey-clast": "792670"
+        }
+      }
+    ],
+    "smart-in-out-r11-ptv": [
+      {
+        "format": "60x60 cm",
+        "thickness": 9,
+        "codes": {
+          "bone-vein": "792628",
+          "hay-vein": "792629",
+          "bark-vein": "792630",
+          "flint-vein": "792631",
+          "bone-cross": "792632",
+          "hay-cross": "792633",
+          "bark-cross": "792634",
+          "flint-cross": "792635",
+          "warm-white-clast": "792636",
+          "warm-grey-clast": "792637"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "bone-vein": "792618",
+          "hay-vein": "792619",
+          "bark-vein": "792620",
+          "flint-vein": "792621",
+          "bone-cross": "792622",
+          "hay-cross": "792623",
+          "bark-cross": "792624",
+          "flint-cross": "792625",
+          "warm-white-clast": "792626",
+          "warm-grey-clast": "792627"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 20,
+        "codes": {
+          "bone-vein": "792638",
+          "hay-vein": "792639",
+          "bark-vein": "792640",
+          "flint-vein": "792641",
+          "bone-cross": "792642",
+          "hay-cross": "792643",
+          "bark-cross": "792644",
+          "flint-cross": "792645",
+          "warm-white-clast": "792646",
+          "warm-grey-clast": "792647"
+        }
+      }
+    ],
+    "matte-r10": [
+      {
+        "format": "60x60 cm",
+        "thickness": 9,
+        "codes": {
+          "bone-vein": "792594",
+          "hay-vein": "792595",
+          "bark-vein": "792596",
+          "flint-vein": "792597",
+          "bone-cross": "792598",
+          "hay-cross": "792599",
+          "bark-cross": "792600",
+          "flint-cross": "792601",
+          "warm-white-clast": "792602",
+          "warm-grey-clast": "792603"
+        }
+      },
+      {
+        "format": "30x60 cm",
+        "thickness": 9,
+        "codes": {
+          "bone-vein": "792604",
+          "hay-vein": "792605",
+          "bark-vein": "792606",
+          "flint-vein": "792607",
+          "bone-cross": "792608",
+          "hay-cross": "792609",
+          "bark-cross": "792610",
+          "flint-cross": "792611",
+          "warm-white-clast": "792612",
+          "warm-grey-clast": "792613"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 9,
+        "codes": {
+          "bone-vein": "792530",
+          "hay-vein": "792531",
+          "bark-vein": "792532",
+          "flint-vein": "792533",
+          "bone-cross": "792534",
+          "hay-cross": "792535",
+          "bark-cross": "792536",
+          "flint-cross": "792537",
+          "warm-white-clast": "792538",
+          "warm-grey-clast": "792539"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "bone-vein": "792540",
+          "hay-vein": "792541",
+          "bark-vein": "792542",
+          "flint-vein": "792543",
+          "bone-cross": "792544",
+          "hay-cross": "792545",
+          "bark-cross": "792546",
+          "flint-cross": "792547",
+          "warm-white-clast": "792548",
+          "warm-grey-clast": "792549"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {
+    "bone-vein": {
+      "matte-r10": {
+        "src": "/media/florim/trav3rse-life/792530-trav3rse-bone-vein-mat-m0-14-120x120-cmynw-uim-rip-a.webp",
+        "swatch": "/media/florim/trav3rse-life/792530-trav3rse-bone-vein-mat-m0-14-120x120-cmynw-uim-rip-a.webp"
+      }
+    },
+    "hay-vein": {
+      "matte-r10": {
+        "src": "/media/florim/trav3rse-life/792531-trav3rse-hay-vein-mat-m3-2-120x120-cmynw-uim-rip-a-1.webp",
+        "swatch": "/media/florim/trav3rse-life/792531-trav3rse-hay-vein-mat-m3-2-120x120-cmynw-uim-rip-a-1.webp"
+      }
+    },
+    "bark-vein": {
+      "matte-r10": {
+        "src": "/media/florim/trav3rse-life/792532-trav3rse-bark-vein-mat-120x120-m1-06-rgb-1.webp",
+        "swatch": "/media/florim/trav3rse-life/792532-trav3rse-bark-vein-mat-120x120-m1-06-rgb-1.webp"
+      }
+    },
+    "flint-vein": {
+      "matte-r10": {
+        "src": "/media/florim/trav3rse-life/792533-trav3rse-flint-vein-mat-120x120-m3-08-cmynw-uim-rip-a-1.webp",
+        "swatch": "/media/florim/trav3rse-life/792533-trav3rse-flint-vein-mat-120x120-m3-08-cmynw-uim-rip-a-1.webp"
+      }
+    },
+    "bone-cross": {
+      "matte-r10": {
+        "src": "/media/florim/trav3rse-life/792534-trav3rse-bone-cross-mat-m3-1-120x120-cmynw-uim-rip-a-1.webp",
+        "swatch": "/media/florim/trav3rse-life/792534-trav3rse-bone-cross-mat-m3-1-120x120-cmynw-uim-rip-a-1.webp"
+      }
+    },
+    "hay-cross": {
+      "matte-r10": {
+        "src": "/media/florim/trav3rse-life/792535-trav3rse-hay-cross-mat-m3-1-120x120-cmynw-uim-rip-a-1.webp",
+        "swatch": "/media/florim/trav3rse-life/792535-trav3rse-hay-cross-mat-m3-1-120x120-cmynw-uim-rip-a-1.webp"
+      }
+    },
+    "bark-cross": {
+      "matte-r10": {
+        "src": "/media/florim/trav3rse-life/792536-trav3rse-bark-cross-mat-120x120-m2-07-cmyn-uim-rip-a.webp",
+        "swatch": "/media/florim/trav3rse-life/792536-trav3rse-bark-cross-mat-120x120-m2-07-cmyn-uim-rip-a.webp"
+      }
+    },
+    "flint-cross": {
+      "matte-r10": {
+        "src": "/media/florim/trav3rse-life/792537-trav3rse-flint-cross-mat-120x120-m3-08-cmyn-uim-rip-a-1.webp",
+        "swatch": "/media/florim/trav3rse-life/792537-trav3rse-flint-cross-mat-120x120-m3-08-cmyn-uim-rip-a-1.webp"
+      }
+    },
+    "warm-white-clast": {
+      "matte-r10": {
+        "src": "/media/florim/trav3rse-life/792538-trav3rse-wawhi-clast-mat-120x120-m0-12-cmynw-uim-rip-a-1.webp",
+        "swatch": "/media/florim/trav3rse-life/792538-trav3rse-wawhi-clast-mat-120x120-m0-12-cmynw-uim-rip-a-1.webp"
+      }
+    },
+    "warm-grey-clast": {
+      "matte-r10": {
+        "src": "/media/florim/trav3rse-life/792539-trav3rse-wagre-clast-mat-120x120-m1-07-cmynw-uim-rip-a.webp",
+        "swatch": "/media/florim/trav3rse-life/792539-trav3rse-wagre-clast-mat-120x120-m1-07-cmynw-uim-rip-a.webp"
+      }
+    }
+  },
+  "applications": [
+    "wall",
+    "floor",
+    "worktop",
+    "outdoor"
+  ],
+  "thickness": [
+    6,
+    9,
+    20
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/trav3rse-life/trav3rse-life-e-a2-flint-vein-120x280-flint-cross-120x120.webp",
+      "width": 1055,
+      "height": 1600,
+      "alt": {
+        "el": "Δύο γκρι πολυθρόνες και ένα φωτιστικό μπροστά σε τοίχο με λευκά ράφια, με τον τοίχο σε Trav3rse Life Flint Vein 120x280 cm Matte και το δάπεδο σε Flint Cross 120x120 cm Matte",
+        "en": "Two grey armchairs and a lamp before a wall with white shelves, the wall in Trav3rse Life Flint Vein 120x280 cm Matte and the floor in Flint Cross 120x120 cm Matte"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/florim/trav3rse-life/trav3rse-life-a1-hay-vein-120x280-warm-grey-clast-120x120.webp",
+      "width": 1600,
+      "height": 1128,
+      "alt": {
+        "el": "Καθιστικό ανοιχτό προς κήπο, με δύο πολυθρόνες, λευκό καναπέ και κάκτους σε κονσόλα, με τους τοίχους σε Trav3rse Life Hay Vein 120x280 cm Matte και το δάπεδο σε Warm Grey Clast 120x120 cm Matte",
+        "en": "A living room opening onto a garden, with two armchairs, a white sofa and cacti on a console, the walls in Trav3rse Life Hay Vein 120x280 cm Matte and the floor in Warm Grey Clast 120x120 cm Matte"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "wide": {
+      "src": "/media/florim/trav3rse-life/trav3rse-life-c-a1-vein-bark-120x280-bark-cross-120x120.webp",
+      "width": 1600,
+      "height": 907,
+      "alt": {
+        "el": "Νησίδα κουζίνας επενδυμένη με Trav3rse Life Bark Vein 120x280 cm Matte μπροστά σε τοίχο με ξύλινα πάνελ, με Bark Cross 120x120 cm Matte",
+        "en": "A kitchen island clad in Trav3rse Life Bark Vein 120x280 cm Matte before a wall of wooden panels, with Bark Cross 120x120 cm Matte"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "6 mm MATTE LEATHER",
+      "9 mm MATTE",
+      "9 mm GRIP",
+      "9 mm CANNETÉ",
+      "20 mm GRIP"
+    ],
+    "source": {
+      "el": "Florim, TRAV3RSE LIFE - Technical Features: σελίδα 1, 6 mm (MATTE LEATHER)· σελίδα 2, 9 mm (MATTE, GRIP, CANNETÉ)· σελίδα 3, 20 mm (GRIP)",
+      "en": "Florim, TRAV3RSE LIFE - Technical Features: page 1, 6 mm (MATTE LEATHER); page 2, 9 mm (MATTE, GRIP, CANNETÉ); page 3, 20 mm (GRIP)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+          "en": "Lenght and with: deviation of the average size for each tile from the work size"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+          "en": "Thickness: deviation of the average thickness of each tile form the work size thickness"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+          "en": "Straightness: maximum deviation to the corresonding work sizes"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,20%",
+          "± 0,35%",
+          "± 0,35%",
+          "± 0,35%",
+          "± 0,35%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ποιότητα επιφάνειας",
+          "en": "Surface quality"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση, ποσοστό μάζας",
+          "en": "Water absorption, percent mass fraction"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+          "en": "Breaking strength in N (thickness < 7.5 mm)"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη σε N/mm2",
+          "en": "Bending strength in N/mm2"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε βαθιά τριβή",
+          "en": "Resistance to deep abrasion"
+        },
+        "norm": "ISO 10545-6",
+        "values": [
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          null
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "Thermal shock resistance"
+        },
+        "norm": "ISO 10545-9",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Resistance to staining"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to low concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "LA",
+          "LA",
+          "LA",
+          "LA",
+          "LA"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to high concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "HA",
+          "HA",
+          "HA",
+          "HA",
+          "HA"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+          "en": "Resistance to household chemicals and swimming pool salts"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "ISO 10545-12",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Έκλυση επικίνδυνων ουσιών",
+          "en": "Release of hazardous substances"
+        },
+        "norm": "DM 1-2-2007 Reg. CE 1935-2004",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "ANSI-A326.3",
+        "values": [
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          "-",
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "METODO BCRA",
+        "values": [
+          "> 0,40",
+          "> 0,40",
+          "> 0,40",
+          "-",
+          "> 0,40"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+          "en": "Shod ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX B",
+        "values": [
+          "R10 (10° < α ≤ 19°)",
+          "R10 (10° < α ≤ 19°)",
+          "R11 (19° < α ≤ 27°)",
+          "-",
+          "R11 (19° < α ≤ 27°)"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, χωρίς υποδήματα",
+          "en": "Barefoot ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX A",
+        "values": [
+          {
+            "el": "Κλάση B (18° ≤ α < 24°)",
+            "en": "Class B (18° ≤ α < 24°)"
+          },
+          {
+            "el": "Κλάση B (18° ≤ α < 24°)",
+            "en": "Class B (18° ≤ α < 24°)"
+          },
+          {
+            "el": "Κλάση C (α > 24°)",
+            "en": "Class C (α > 24°)"
+          },
+          "-",
+          {
+            "el": "Κλάση C (α > 24°)",
+            "en": "Class C (α > 24°)"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα, δοκιμή εκκρεμούς",
+          "en": "Pendulum test slipperiness"
+        },
+        "norm": "BS EN 16165 ANNEX C",
+        "values": [
+          "",
+          "-",
+          "PTV > 36 (slider 96)",
+          "-",
+          "PTV > 36 (slider 96)"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Trav3rse Life",
+        "en": "Trav3rse Life catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Trav3rse Life (αγγλικά)",
+        "en": "Trav3rse Life technical features (English)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

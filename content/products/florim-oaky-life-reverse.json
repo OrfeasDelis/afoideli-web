@@ -1,0 +1,191 @@
+{
+  "id": "florim-oaky-life-reverse",
+  "slug": "florim-oaky-life-reverse",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Oaky Life - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/OAKY-LIFE/raw/documents/Cat_Oaky Life.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1eb3b0af-4061-4541-a50b-c4b4b9b64761/pdf/Cat_Oaky%20Life.pdf",
+      "page": "PDF page 13",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, OAKY LIFE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/OAKY-LIFE/raw/documents/2444 - OAKY LIFE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/974cdf21-d376-4386-9c19-1726a2fc15da/pdf/2444%20-%20OAKY%20LIFE%20-%20Technical%20Features.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Oaky Life 9mm, certificate (PDF)",
+      "file": "scraping/FLORIM/OAKY-LIFE/raw/documents/Oaky Life.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/13d188ac-dcea-43c3-84b0-0a51ce651afc/pdf/Oaky%20Life.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/oaky-life",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Reverse",
+  "brand": "florim",
+  "collection": "florim-oaky-life",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "30x30",
+      "thickness": 9,
+      "codes": {
+        "golden-oak": "781650",
+        "natural-oak": "781649",
+        "pure-oak": "781648",
+        "rustic-oak": "781647"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "golden-oak",
+      "name": "Golden Oak",
+      "swatch": "/media/florim/oaky-life/781406-03.webp",
+      "status": "documented",
+      "note": {
+        "el": "781650",
+        "en": "781650"
+      },
+      "image": 0
+    },
+    {
+      "id": "natural-oak",
+      "name": "Natural Oak",
+      "swatch": "/media/florim/oaky-life/781405-02.webp",
+      "status": "documented",
+      "note": {
+        "el": "781649",
+        "en": "781649"
+      },
+      "image": 1
+    },
+    {
+      "id": "pure-oak",
+      "name": "Pure Oak",
+      "swatch": "/media/florim/oaky-life/781404.webp",
+      "status": "documented",
+      "note": {
+        "el": "781648",
+        "en": "781648"
+      },
+      "image": 2
+    },
+    {
+      "id": "rustic-oak",
+      "name": "Rustic Oak",
+      "swatch": "/media/florim/oaky-life/781407-04.webp",
+      "status": "documented",
+      "note": {
+        "el": "781647",
+        "en": "781647"
+      },
+      "image": 3
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "30x30"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ",
+        "en": "Matte"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-oaky-life-reverse/781650.webp",
+      "width": 354,
+      "height": 354,
+      "alt": {
+        "el": "Reverse Golden Oak, διακοσμητικό",
+        "en": "Reverse Golden Oak, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-oaky-life-reverse/781649.webp",
+      "width": 354,
+      "height": 354,
+      "alt": {
+        "el": "Reverse Natural Oak, διακοσμητικό",
+        "en": "Reverse Natural Oak, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-oaky-life-reverse/781648.webp",
+      "width": 354,
+      "height": 354,
+      "alt": {
+        "el": "Reverse Pure Oak, διακοσμητικό",
+        "en": "Reverse Pure Oak, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-oaky-life-reverse/781647.webp",
+      "width": 354,
+      "height": 354,
+      "alt": {
+        "el": "Reverse Rustic Oak, διακοσμητικό",
+        "en": "Reverse Rustic Oak, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-oaky-life-reverse/781650.webp",
+      "width": 354,
+      "height": 354,
+      "alt": {
+        "el": "Reverse Golden Oak, διακοσμητικό",
+        "en": "Reverse Golden Oak, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

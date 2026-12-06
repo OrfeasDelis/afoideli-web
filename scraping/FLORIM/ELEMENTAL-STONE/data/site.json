@@ -1,0 +1,458 @@
+{
+  "slug": "florim-elemental-stone",
+  "category": "tiles",
+  "sub": "stone",
+  "options": "colours",
+  "copy": {
+    "summary": {
+      "el": "Γρες πορσελανάτο εμπνευσμένο από ιζηματογενή πετρώματα, με κόκκους και ασβεστολιθικά στοιχεία διαφορετικής υφής, σε διάφορα χρώματα.",
+      "en": "Porcelain stoneware inspired by sedimentary rocks, of granules and limestone elements with different textures, in various colors."
+    },
+    "intro": {
+      "el": "Επιφάνειες εμπνευσμένες από ιζηματογενή πετρώματα, με απλό χαρακτήρα και πολυεδρική αισθητική, από κόκκους και ασβεστολιθικά στοιχεία διαφορετικής υφής, σε διάφορα χρώματα. Η μινιμαλιστική όψη των επιφανειών, ανάλογα με το φινίρισμα και τον συνδυασμό με την επίπλωση, δημιουργεί χώρους διαφορετικού ύφους, από το κλασικό γούστο ως πιο σύγχρονες τάσεις.",
+      "en": "Surfaces inspired by sedimentary rocks with a simple character and polyhedral aesthetics, composed of granules and limestone elements with different textures and available in various colors. The minimalist appearance of the surfaces, depending on the finish and combination with furniture, can create environments with different styles, from a classic taste to more trendy characteristics."
+    },
+    "source": "Florim, Elemental Stone collection page (en): the summary from the fourth paragraph («Surfaces inspired by sedimentary rocks … composed of granules and limestone elements with different textures and available in various colors») and the articles' production types (glazed and fine porcelain stoneware); the intro is the fourth paragraph as printed and the fifth without «perfectly adapting to any personal choice»",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "9 χρώματα",
+      "en": "9 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [],
+  "glossary": {
+    "Glossy": "Γυαλιστερή",
+    "Matte": "Ματ",
+    "Mix": "Mix",
+    "Matte - Naturale": "Ματ - Naturale",
+    "Lenght and with: deviation of the average size for each tile from the work size": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+    "Thickness: deviation of the average thickness of each tile form the work size thickness": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+    "Straightness: maximum deviation to the corresonding work sizes": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+    "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Surface quality": "Ποιότητα επιφάνειας",
+    "Compliant": "Συμμορφώνεται",
+    "Water absorption, percent mass fraction": "Υδαταπορρόφηση, ποσοστό μάζας",
+    "Average value 0,08%": "Μέση τιμή 0,08%",
+    "Breaking strength in N (thickness < 7.5 mm)": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+    "Average value 2200 N": "Μέση τιμή 2200 N",
+    "Bending strength in N/mm2": "Αντοχή σε κάμψη σε N/mm2",
+    "Average value 50 N/mm2": "Μέση τιμή 50 N/mm2",
+    "Resistance to surface abrasion": "Αντοχή σε επιφανειακή τριβή",
+    "Thermal shock resistance": "Αντοχή σε θερμικό σοκ",
+    "Resistant": "Ανθεκτικό",
+    "Crazing resistance": "Αντοχή στη ρηγμάτωση του υαλώματος",
+    "Resistance to staining": "Αντοχή στους λεκέδες",
+    "Class 5": "Κλάση 5",
+    "Class 4": "Κλάση 4",
+    "Resistance to low concentrations of acids and alkali": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+    "Resistance to household chemicals and swimming pool salts": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+    "Frost resistance": "Αντοχή στον παγετό",
+    "Dynamic coefficient of friction": "Δυναμικός συντελεστής τριβής",
+    "≥ 0,42 wet": "≥ 0,42 σε υγρή κατάσταση",
+    "Shod ramp slipperiness": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+    "Barefoot ramp slipperiness": "Ολισθηρότητα σε κεκλιμένο επίπεδο, χωρίς υποδήματα",
+    "Class B (18° ≤ α < 24°)": "Κλάση B (18° ≤ α < 24°)",
+    "Class C (α > 24°)": "Κλάση C (α > 24°)",
+    "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Average value 52 N/mm2": "Μέση τιμή 52 N/mm2",
+    "Resistance to deep abrasion": "Αντοχή σε βαθιά τριβή",
+    "Resistance to high concentrations of acids and alkali": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων",
+    "Pendulum test slipperiness": "Ολισθηρότητα, δοκιμή εκκρεμούς"
+  },
+  "surfaces": [
+    {
+      "name": "Matte - R10",
+      "id": "matte-r10",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Glossy",
+      "id": "glossy",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Grip - R11",
+      "id": "grip-r11",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Grip - R11 + PTV",
+      "id": "grip-r11-ptv",
+      "codeKey": "{colour}"
+    }
+  ],
+  "optionImages": [
+    {
+      "option": "Cream Sandstone",
+      "image": "raw/images/products/Cream Sandstone/766951_01.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Cream Sandstone» shows this photograph, titled «Elemental Stone Cream Sandstone 60X60 Lucida - 766951»; it is the photograph of article 766951 («Cream Sandstone 60x60 cm - Glossy»), the size table's 60x60 cm 9 mm Glossy code of Cream Sandstone. Checked by build_florim.py."
+    },
+    {
+      "option": "Cream Limestone",
+      "image": "raw/images/products/Cream Limestone/766952_01.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Cream Limestone» shows this photograph, titled «Elemental Stone Cream Limestone 60X60 Lucida - 766952»; it is the photograph of article 766952 («Cream Limestone 60x60 cm - Glossy»), the size table's 60x60 cm 9 mm Glossy code of Cream Limestone. Checked by build_florim.py."
+    },
+    {
+      "option": "Cream Dolomia",
+      "image": "raw/images/products/Cream Dolomia/766953_01.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Cream Dolomia» shows this photograph, titled «Elemental Stone Cream Dolomia 60X60 Lucida - 766953»; it is the photograph of article 766953 («Cream Dolomia 60x60 cm - Glossy»), the size table's 60x60 cm 9 mm Glossy code of Cream Dolomia. Checked by build_florim.py."
+    },
+    {
+      "option": "Grey Sandstone",
+      "image": "raw/images/products/Grey Sandstone/766954_01.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Grey Sandstone» shows this photograph, titled «Elemental Stone Grey Sandstone 60X60 Lucida - 766954»; it is the photograph of article 766954 («Grey Sandstone 60x60 cm - Glossy»), the size table's 60x60 cm 9 mm Glossy code of Grey Sandstone. Checked by build_florim.py."
+    },
+    {
+      "option": "Grey Limestone",
+      "image": "raw/images/products/Grey Limestone/766955_01.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Grey Limestone» shows this photograph, titled «Elemental Stone Grey Limestone 60X60 Lucida - 766955»; it is the photograph of article 766955 («Grey Limestone 60x60 cm - Glossy»), the size table's 60x60 cm 9 mm Glossy code of Grey Limestone. Checked by build_florim.py."
+    },
+    {
+      "option": "Grey Dolomia",
+      "image": "raw/images/products/Grey Dolomia/766956_08.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «Grey Dolomia» shows this photograph, titled «Elemental Stone Grey Dolomia 60X60 Lucida - 766956 faccia 8»; it is the photograph of article 766956 («Grey Dolomia 60x60 cm - Glossy»), the size table's 60x60 cm 9 mm Glossy code of Grey Dolomia. Checked by build_florim.py."
+    },
+    {
+      "option": "White Sandstone",
+      "image": "raw/images/products/White Sandstone/766939_01.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «White Sandstone» shows this photograph, titled «Elemental Stone White Sandstone 60X60 Lucida - 766939»; it is the photograph of article 766939 («White Sandstone 60x60 cm - Glossy»), the size table's 60x60 cm 9 mm Glossy code of White Sandstone. Checked by build_florim.py."
+    },
+    {
+      "option": "White Limestone",
+      "image": "raw/images/products/White Limestone/766949_01.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «White Limestone» shows this photograph, titled «Elemental Stone White Limestone 60X60 Lucida - 766949»; it is the photograph of article 766949 («White Limestone 60x60 cm - Glossy»), the size table's 60x60 cm 9 mm Glossy code of White Limestone. Checked by build_florim.py."
+    },
+    {
+      "option": "White Dolomia",
+      "image": "raw/images/products/White Dolomia/766950_06.jpg",
+      "surfaces": [
+        "Glossy"
+      ],
+      "proof": "Collection page data: the colour card «White Dolomia» shows this photograph, titled «Elemental Stone White Dolomia 60X60 Lucida - 766950 faccia 6»; it is the photograph of article 766950 («White Dolomia 60x60 cm - Glossy»), the size table's 60x60 cm 9 mm Glossy code of White Dolomia. Checked by build_florim.py."
+    }
+  ],
+  "applications": [
+    {
+      "from": "wall (catalogue captions, PDF pages 7, 9, 11, 13, 15, 17, 19 and 21)",
+      "as": [
+        "wall"
+      ]
+    },
+    {
+      "from": "floor (catalogue captions, PDF pages 11, 13 and 15)",
+      "as": [
+        "floor"
+      ]
+    },
+    {
+      "from": "Direct installation on grass (Cat_Elemental Stone .pdf, PDF page 35)",
+      "as": [
+        "floor",
+        "outdoor"
+      ]
+    }
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "file": "raw/images/settings/2225_008.jpg",
+      "alt": {
+        "el": "Μπάνιο με καφέ τοίχους, μακρύ πάγκο με δύο νιπτήρες και λευκή καρέκλα, με δάπεδο Elemental Stone Cream Limestone 60x120 cm Matte",
+        "en": "A bathroom with brown walls, a long counter with two basins and a white chair, the floor in Elemental Stone Cream Limestone 60x120 cm Matte"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "raw/images/settings/2225_001.jpg",
+      "alt": {
+        "el": "Μπάνιο με πράσινους τοίχους, ελεύθερη μπανιέρα και νιπτήρα σε μαύρη βάση, σε Elemental Stone White Sandstone 60x120 cm Matte",
+        "en": "A bathroom with green walls, a freestanding bath and a washbasin on a black stand, in Elemental Stone White Sandstone 60x120 cm Matte"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [
+    {
+      "document": "raw/documents/Cat_Elemental Stone .pdf",
+      "label": {
+        "el": "Κατάλογος Elemental Stone",
+        "en": "Elemental Stone catalogue"
+      }
+    },
+    {
+      "document": "raw/documents/2225 - ELEMENTAL STONE - Technical Features.pdf",
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Elemental Stone (αγγλικά)",
+        "en": "Elemental Stone technical features (English)"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "Florim, ELEMENTAL STONE - Technical Features: σελίδα 1, 9 mm (MATTE, GLOSSY, GRIP)· σελίδα 2, 20 mm (GRIP)",
+      "en": "Florim, ELEMENTAL STONE - Technical Features: page 1, 9 mm (MATTE, GLOSSY, GRIP); page 2, 20 mm (GRIP)"
+    },
+    "columns": [
+      {
+        "heading": "9 mm MATTE",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "MATTE"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm GLOSSY",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "GLOSSY"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm GRIP",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "GRIP"
+          ]
+        }
+      },
+      {
+        "heading": "20 mm GRIP",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "GRIP"
+          ]
+        }
+      }
+    ],
+    "fixes": [
+      {
+        "label": "Planarità curvatura del centro, dello spigolo e svergolamento",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ]
+        },
+        "field": "label",
+        "printed": "Planarità curvatura del centro, dello spigolo e svergolamento",
+        "use": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions",
+        "note": "PDF page 1 prints the flatness row's label in Italian, PDF page 2 in English, each between the orthogonality and the surface-quality rows under ISO 10545-2: one row, shown under the English label."
+      }
+    ],
+    "leaveOut": [
+      {
+        "label": "Resistance to deep abrasion",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ]
+        },
+        "note": "The 20 mm page prints «Average value 140 N/mm3», a unit that does not fit an abrasion volume (its requirement prints mm3): not shown, as SensiTerre's 20 mm cell (the owner's answer of 2026-11-23 asks Florim about «140 N/mm3»); the cell stays unknown until Florim answers."
+      }
+    ],
+    "blanks": [
+      {
+        "label": "Resistance to surface abrasion",
+        "column": "20 mm GRIP",
+        "note": "2225 - ELEMENTAL STONE - Technical Features.pdf, PDF page 2 (20 mm GRIP), prints no such row."
+      },
+      {
+        "label": "Crazing resistance",
+        "column": "20 mm GRIP",
+        "note": "2225 - ELEMENTAL STONE - Technical Features.pdf, PDF page 2 (20 mm GRIP), prints no such row."
+      },
+      {
+        "label": "Resistance to high concentrations of acids and alkali",
+        "column": "9 mm MATTE",
+        "note": "2225 - ELEMENTAL STONE - Technical Features.pdf, PDF page 1 (9 mm MATTE), prints no such row."
+      },
+      {
+        "label": "Resistance to high concentrations of acids and alkali",
+        "column": "9 mm GLOSSY",
+        "note": "2225 - ELEMENTAL STONE - Technical Features.pdf, PDF page 1 (9 mm GLOSSY), prints no such row."
+      },
+      {
+        "label": "Resistance to high concentrations of acids and alkali",
+        "column": "9 mm GRIP",
+        "note": "2225 - ELEMENTAL STONE - Technical Features.pdf, PDF page 1 (9 mm GRIP), prints no such row."
+      },
+      {
+        "label": "Pendulum test slipperiness",
+        "column": "9 mm MATTE",
+        "note": "2225 - ELEMENTAL STONE - Technical Features.pdf, PDF page 1 (9 mm MATTE), prints no such row."
+      },
+      {
+        "label": "Pendulum test slipperiness",
+        "column": "9 mm GLOSSY",
+        "note": "2225 - ELEMENTAL STONE - Technical Features.pdf, PDF page 1 (9 mm GLOSSY), prints no such row."
+      },
+      {
+        "label": "Pendulum test slipperiness",
+        "column": "9 mm GRIP",
+        "note": "2225 - ELEMENTAL STONE - Technical Features.pdf, PDF page 1 (9 mm GRIP), prints no such row."
+      }
+    ]
+  },
+  "decorProducts": {
+    "by": "family",
+    "types": {
+      "Mosaic 3x3": {
+        "el": "Ψηφιδωτό",
+        "en": "Mosaic"
+      },
+      "Modulo listello sfalsato mix": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "3D mosaic 5x30": {
+        "el": "Ψηφιδωτό",
+        "en": "Mosaic"
+      },
+      "Skirting Board": {
+        "el": "Σοβατεπί",
+        "en": "Skirting board"
+      }
+    },
+    "imageMode": "isolated",
+    "proof": "The page data gives each decor article its own photograph, titled with the article's colour, size and code (e.g. «Elemental Stone Cream Dolomia Mosaico_3X3-30X30 Lucida 767151»), collected as the row's image; checked for every decor row by build_florim.py.",
+    "shared": {
+      "Skirting Board": "Every Skirting Board row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it."
+    }
+  },
+  "leftOut": {
+    "collection.brandLine": "The page prints the collection under one of Florim's design lines; the record names the brand only.",
+    "collection.code": "Florim's collection code, printed in the page data and in the technical sheet's file name; no visitor needs it.",
+    "collection.articles": "One entry per code as the page data prints it (title, internal name, description, size and inch size, thickness, surface, edge, production type, photograph, number of photographs), kept for checking; the size and decor rows carry the codes.",
+    "collection.technicalSheets": "Each technical sheet page's header as printed (title, thickness and inch, production type, edge, the standard's heading line, the result columns, the notes under the table); its rows are collection.technical.",
+    "collection.sharedDocuments": "The documents the page prints for Florim's whole range or design line (the design line's organizer, the outdoor system catalogues, the technical guide, company certificates), saved once under _SHARED: not this collection's own, so neither a source nor a download.",
+    "collection.webLinks": "The page's certification links that are web pages (UL, CSTB, NSF listings), not files: not collected.",
+    "collection.awards": "The page prints award and certification logos; the content rules keep prize claims off the record.",
+    "collection.videos": "The page's videos (YouTube), not collected.",
+    "collection.colours[].group": "The colour list's heading a colour sits under; each colour is one option of the record.",
+    "collection.colours[].colourPage": "Florim's own page for the colour; the record links the collection page.",
+    "collection.colours[].previewTitle": "The title of the colour card's photograph in Florim's media library, which proves the tie (optionImages).",
+    "collection.sizes[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.sizes[].edge": "The edge each row prints, as the page's size table does; the record states it in its facts where every row prints one.",
+    "collection.sizes[].productionType": "The production type each row prints; the record states it in its key facts.",
+    "collection.decors[].title": "The row's title as the page data prints it; the row's name is the title, or the short name where two rows of a family print one title.",
+    "collection.decors[].kind": "Whether a row is a decor or a special piece, as the page's tabs print it; each family's product names its type.",
+    "collection.decors[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.decors[].colour": "The row's colour as the page data gives it («Mix» for a decor in several colours); the finish is named by what the row's title prints.",
+    "collection.decors[].articleName": "Florim's internal article name (a decor's short name), kept for checking.",
+    "collection.decors[].description": "The page data's Italian description of a special piece, kept for checking.",
+    "collection.technical[].thickness": "The thickness the sheet's page is printed for; the column headings name it.",
+    "collection.technical[].class": "The tile class a dimensional row is printed for (Squadrato ISO 13006); not shown.",
+    "collection.technical[].requirement": "The standard's requirement column is not shown: the table shows the declared values only.",
+    "collection.technical[].requirementMm": "The standard's requirement in mm, of the dimensional rows; not shown.",
+    "collection.images[].title": "The file's title in Florim's media library, used to prove the ties.",
+    "collection.images[].codes": "The article codes whose photograph this is; the colour cards and decor rows tie their own.",
+    "collection.images[].family": "The family a decor photograph or special-piece drawing belongs to; the decor products show it.",
+    "collection.images[].note": "Where on the page the photograph is (the cover, the gallery, beside the text).",
+    "collection.images[].shown": "Florim's list of the products each setting photograph shows; the alt texts of the chosen photographs name only these."
+  },
+  "withheld": [
+    {
+      "code": "767173",
+      "note": "767173 is not shown: the page data prints it for the 3D mosaic 5x30 in Cream Sandstone, Matte («Mosaic 3D Cream Sandstone - Matte»), while the catalogue's code table prints 760173 in that cell (Cat_Elemental Stone .pdf, PDF page 34, read on the rendered page: its codes are not in the text layer); it waits until the two codes agree."
+    },
+    {
+      "code": "767175",
+      "note": "767175 is not shown: the page data prints it for the 3D mosaic 5x30 in Cream Limestone, Matte («Mosaic 3D Cream Limestone - Matte»), while the catalogue's code table prints 760175 in that cell (Cat_Elemental Stone .pdf, PDF page 34, read on the rendered page: its codes are not in the text layer); it waits until the two codes agree."
+    },
+    {
+      "code": "767184",
+      "note": "767184 is not shown: the page data prints it for the 3D mosaic 5x30 in Cream Dolomia, Matte («Mosaic 3D Cream Dolomia - Matte»), while the catalogue's code table prints 760184 in that cell (Cat_Elemental Stone .pdf, PDF page 34, read on the rendered page: its codes are not in the text layer); it waits until the two codes agree."
+    },
+    {
+      "code": "767188",
+      "note": "767188 is not shown: the page data prints it for the 3D mosaic 5x30 in Grey Sandstone, Matte («Mosaic 3D Grey Sandstone - Matte»), while the catalogue's code table prints 760188 in that cell (Cat_Elemental Stone .pdf, PDF page 34, read on the rendered page: its codes are not in the text layer); it waits until the two codes agree."
+    },
+    {
+      "code": "767191",
+      "note": "767191 is not shown: the page data prints it for the 3D mosaic 5x30 in Grey Limestone, Matte («Mosaic 3D Grey Limestone - Matte»), while the catalogue's code table prints 760191 in that cell (Cat_Elemental Stone .pdf, PDF page 34, read on the rendered page: its codes are not in the text layer); it waits until the two codes agree."
+    },
+    {
+      "code": "767194",
+      "note": "767194 is not shown: the page data prints it for the 3D mosaic 5x30 in Grey Dolomia, Matte («Mosaic 3D Grey Dolomia - Matte»), while the catalogue's code table prints 760194 in that cell (Cat_Elemental Stone .pdf, PDF page 34, read on the rendered page: its codes are not in the text layer); it waits until the two codes agree."
+    }
+  ],
+  "enquiry": [
+    "samples",
+    "info"
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Contemporary Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for Elemental Stone.",
+    "A photograph names a product only where Florim's list for that photograph names it: the card's bathroom Cream Limestone 60x120 cm (766516); the head's bathroom White Sandstone 60x120 cm (766501).",
+    "Uses: floor and wall as the catalogue's captions print them; outdoor from the catalogue's «ELEMENTAL STONE OUTDOOR» page (PDF page 35), which prints the 20 mm tiles' direct installation on grass, over gravel, on a screed or on raised feet.",
+    "No material is stated: the page data prints «Glazed porcelain stoneware» for the 9 mm Matte - R10 and Glossy tiles to 60x120 cm and the 30x60 cm Grip - R11, and «Fine porcelain stoneware» for the 120x120 cm Matte - R10, the 60x120 and 60x60 cm Grip - R11 and the 20 mm tiles; the catalogue prints «glazed porcelain stoneware» over every 9 mm code table (PDF pages 25 to 34) and «fine porcelain stoneware» over the 20 mm one (PDF page 36); the technical sheet prints «Glazed Porcelain Stoneware» (group BIa GL) on both its pages, 9 mm and 20 mm.",
+    "The technical table is the sheet's (ELEMENTAL STONE - Technical Features), in four columns: 9 mm MATTE, GLOSSY and GRIP, 20 mm GRIP. Its 9 mm page prints the flatness row's label in Italian and its 20 mm page in English, shown as one row under the English label. A cell is empty where its page prints no such row (resistance to surface abrasion: 20 mm GRIP; crazing resistance: 20 mm GRIP; resistance to high concentrations of acids and alkali: 9 mm MATTE, 9 mm GLOSSY, 9 mm GRIP; pendulum test slipperiness: 9 mm MATTE, 9 mm GLOSSY, 9 mm GRIP). The 20 mm page's deep abrasion, printed «Average value 140 N/mm3» beside a requirement in mm3, is not shown: it is the question the owner asked of Florim for SensiTerre's same cell (2026-11-23)."
+  ],
+  "notes": [
+    "Skeleton written by /home/claude/florim/tools/build_florim.py from collected.json: slug, options, surfaces, option images (each colour card's photograph, with the article it shows), the decor and special-piece families (types, shared drawings, variants), the technical columns and blank cells, downloads and leftOut are mechanical; the rest needs a reader (TODO).",
+    "formatGroups proposed from the printed sizes: «slab» where both sides are 120 cm or more (Florim's Glam Luxe and SensiTerre), «small» to 20 cm, «brick» for strips to 60 cm at least 2.5 times as long as wide, «tile» otherwise.",
+    "Every size row prints the edge ['Rectified (single caliber)*']; production types by thickness: {'Fine porcelain stoneware': ['9 mm', '9 mm', '9 mm', '20 mm', '20 mm'], 'Glazed porcelain stoneware': ['9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm']}.",
+    "Batch d, 2026-12-06: setting photographs seen on per/ELEMENTAL-STONE/contact.jpg and each choice at 760 px. Card 2225_008.jpg (portrait; Florim's list names Cream Limestone 60x120 cm); hero 2225_001.jpg, the page's cover (White Sandstone 60x120 cm). No band: the only setting photograph wide enough (elemental.stone.creamsanstone.60x120.120x120.matcthupwaves.jpg, 1.76) is filed with Match-Up's Waves decor, which it shows on its right wall, and Florim's list for it names only Cream Sandstone 60x120 cm: not shown.",
+    "Look: stone («sedimentary rocks», «the clean aesthetics of stone»).",
+    "Cross-check: the six «not printed» codes are the 3D mosaic's Matte cells in the Cream and Grey colours; the rendered code table (PDF page 34) prints 760173, 760175, 760184, 760188, 760191 and 760194 where the page prints 767173 … 767194: withheld. A surface check of every code's catalogue line found no disagreement (9 lines print no surface). A production check found the catalogue's «glazed» heading over the page's «Fine porcelain stoneware» rows (unknown).",
+    "Catalogue captions the tool could not name: «cflooonrt:» is «floor:» set through the page's vertical running head, «t:» (PDF page 37) a fragment of the outdoor page. Floor and wall stand already.",
+    "Key facts: no material, as unknown says. Blank cells: the skeleton's blanks for the flatness rows are removed, the Italian and English rows being one (technical.fixes); the 9 mm page prints no deep-abrasion row, so the table has none once the 20 mm cell is left out.",
+    "Nine tiles print no photograph (785030, 785036, 785770, 785771, 785773 to 785777); the record pictures each colour by its colour card."
+  ]
+}

@@ -1,0 +1,989 @@
+{
+  "id": "florim-rock-salt",
+  "slug": "florim-rock-salt",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Rock Salt - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/ROCK-SALT/raw/documents/Cat_Rock_Salt.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/73548f95-3bfe-4c6a-a499-711463cfbe6e/pdf/Cat_Rock_Salt.pdf",
+      "page": "PDF pages 7, 9, 31",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, ROCK SALT - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/ROCK-SALT/raw/documents/2015 - ROCK SALT - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/383828ef-9243-4d28-bbf9-936c0bcb5624/pdf/2015%20-%20ROCK%20SALT%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2, 3",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Rock Salt Outdoor (20mm), certificate (PDF)",
+      "file": "scraping/FLORIM/ROCK-SALT/raw/documents/Rock Salt (20 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a5f97226-8725-40b5-ad4d-d43a90759c1a/pdf/Rock%20Salt%20%2820%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Rock Salt, certificate (PDF)",
+      "file": "scraping/FLORIM/ROCK-SALT/raw/documents/Rock Salt (9 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4a229135-4939-42f8-bcb6-b78d6f27625d/pdf/Rock%20Salt%20%289%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Rock Salt Magnum (6mm), certificate (PDF)",
+      "file": "scraping/FLORIM/ROCK-SALT/raw/documents/Rock Salt (6 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/43d0b404-49b7-49f3-b0ed-2eeb83dab213/pdf/Rock%20Salt%20%286%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/rock-salt",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Contemporary Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for Rock Salt.",
+    "A photograph names a product only where Florim's list for that photograph names it: the card's bathroom Celtic Grey 120x120 cm (766919); the head's room Maui Green 60x120 cm (765858).",
+    "Uses: floor and wall as the catalogue's captions print them; outdoor from the catalogue's «ROCK SALT OUTDOOR» page (PDF page 31), which prints the 20 mm tiles' direct installation on grass, over gravel, on a screed or on raised feet.",
+    "The material of the 20 mm tiles is not stated: the page data and the catalogue's 20 mm code table (PDF page 32) print «Fine porcelain stoneware», the technical sheet's 20 mm page «Glazed Porcelain Stoneware» (group BIa GL), as its 6 mm and 9 mm pages do. The 6 mm and 9 mm tiles are glazed porcelain stoneware in all three.",
+    "The technical table is the sheet's (ROCK SALT - Technical Features), in six columns: 6 mm GLOSSY and MATTE, 9 mm GLOSSY, MATTE and GRIP, 20 mm GRIP. Its 9 mm page prints the flatness row's label in Italian and its 6 mm and 20 mm pages in English, shown as one row under the English label. A cell is empty where its page prints no such row (resistance to surface abrasion: 20 mm GRIP; crazing resistance: 20 mm GRIP; release of hazardous substances: 9 mm GLOSSY, 9 mm MATTE, 9 mm GRIP, 20 mm GRIP; dynamic coefficient of friction (METODO BCRA): 20 mm GRIP; resistance to high concentrations of acids and alkali: 6 mm GLOSSY, 6 mm MATTE, 9 mm GLOSSY, 9 mm MATTE, 9 mm GRIP; pendulum test slipperiness: 6 mm GLOSSY, 6 mm MATTE, 9 mm GLOSSY, 9 mm MATTE, 9 mm GRIP). The 20 mm page's deep abrasion, printed «Average value 140 N/mm3» beside a requirement in mm3, the only deep-abrasion row of the sheet, is not shown: it is the question the owner asked of Florim for SensiTerre's same cell (2026-11-23).",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Florim, Rock Salt collection page (en): the summary from the third paragraph («Inspired by the aesthetics of large rock salt blocks …»), the articles' production types («Glazed porcelain stoneware», «Fine porcelain stoneware») and the fourth («The range offers different color variations enriched with desaturated, deep, and defined veins»); the intro joins the third paragraph's opening, without «and used for the construction of walls and salt crystals», to the fourth, then the fifth as printed) and awaits the owner's review."
+  ],
+  "name": "Rock Salt",
+  "brand": "florim",
+  "category": "tiles",
+  "sub": "stone",
+  "summary": {
+    "el": "Γρες πορσελανάτο εμπνευσμένο από μεγάλους όγκους ορυκτού αλατιού, σε χρωματικές παραλλαγές με αποκορεσμένες, βαθιές και καθαρές φλέβες.",
+    "en": "Porcelain stoneware inspired by large rock salt blocks, in color variations with desaturated, deep and defined veins."
+  },
+  "intro": {
+    "el": "Εμπνευσμένη από την αισθητική των μεγάλων όγκων ορυκτού αλατιού που εξορύσσονται από υπόγεια ορυχεία, η σειρά προσφέρει διάφορες χρωματικές παραλλαγές με αποκορεσμένες, βαθιές και καθαρές φλέβες. Δροσεροί τόνοι, όπως το λευκό, το γκρι και το φασκομηλί, συνοδεύονται από θερμότερα χρώματα, όπως το taupe και το κόκκινο, που θυμίζουν τη λάμψη ή την απτή υφή των φυσικών κρυστάλλων, ανάλογα με το φινίρισμα.",
+    "en": "Inspired by the aesthetics of large rock salt blocks extracted from underground mines, the range offers different color variations enriched with desaturated, deep, and defined veins. Fresh tones, such as white, gray, and sage, are accompanied by warmer colors, such as taupe and red, evoking the brilliance or tactile materiality of natural crystals, depending on the finish."
+  },
+  "facts": [
+    {
+      "el": "5 χρώματα",
+      "en": "5 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "120x240 cm · 120x120 cm · 60x120 cm · 60x60 cm · 30x60 cm"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Εφυαλωμένο γρες πορσελανάτο (6 mm, 9 mm)",
+        "en": "Glazed porcelain stoneware (6 mm, 9 mm)"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "white-gold",
+      "name": "White Gold",
+      "swatch": "/media/florim/rock-salt/766923-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "danish-smoke",
+      "name": "Danish Smoke",
+      "swatch": "/media/florim/rock-salt/766920-03.webp",
+      "status": "documented"
+    },
+    {
+      "id": "celtic-grey",
+      "name": "Celtic Grey",
+      "swatch": "/media/florim/rock-salt/766919-02.webp",
+      "status": "documented"
+    },
+    {
+      "id": "maui-green",
+      "name": "Maui Green",
+      "swatch": "/media/florim/rock-salt/766927-08.webp",
+      "status": "documented"
+    },
+    {
+      "id": "hawaiian-red",
+      "name": "Hawaiian Red",
+      "swatch": "/media/florim/rock-salt/765853-01.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "glossy",
+      "name": "Glossy",
+      "thickness": [
+        6,
+        9
+      ]
+    },
+    {
+      "id": "matte-r10",
+      "name": "Matte - R10",
+      "thickness": [
+        6,
+        9
+      ]
+    },
+    {
+      "id": "glossy-r10",
+      "name": "Glossy - R10",
+      "thickness": [
+        6
+      ]
+    },
+    {
+      "id": "grip-r11",
+      "name": "Grip - R11",
+      "thickness": [
+        9
+      ]
+    },
+    {
+      "id": "grip-r11-ptv",
+      "name": "Grip - R11 + PTV",
+      "thickness": [
+        20
+      ]
+    }
+  ],
+  "formats": {
+    "glossy": [
+      {
+        "format": "120x240 cm",
+        "thickness": 6,
+        "codes": {
+          "white-gold": "766912",
+          "danish-smoke": "766914",
+          "celtic-grey": "766913",
+          "maui-green": "766915"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "danish-smoke": "766925",
+          "celtic-grey": "766924",
+          "maui-green": "766927"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "white-gold": "766934",
+          "danish-smoke": "766936",
+          "celtic-grey": "766935",
+          "maui-green": "766937"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "white-gold": "765855",
+          "danish-smoke": "765857",
+          "celtic-grey": "765856",
+          "maui-green": "765858",
+          "hawaiian-red": "765859"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 9,
+        "codes": {
+          "white-gold": "765891",
+          "danish-smoke": "765896",
+          "celtic-grey": "765895",
+          "maui-green": "765897",
+          "hawaiian-red": "765898"
+        }
+      },
+      {
+        "format": "30x60 cm",
+        "thickness": 9,
+        "codes": {
+          "white-gold": "765914",
+          "danish-smoke": "765917",
+          "celtic-grey": "765916",
+          "maui-green": "765918",
+          "hawaiian-red": "765919"
+        }
+      }
+    ],
+    "matte-r10": [
+      {
+        "format": "120x240 cm",
+        "thickness": 6,
+        "codes": {
+          "white-gold": "766907",
+          "danish-smoke": "766909",
+          "celtic-grey": "766908",
+          "maui-green": "766910"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "white-gold": "766917",
+          "danish-smoke": "766920",
+          "celtic-grey": "766919",
+          "maui-green": "766921"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "white-gold": "766929",
+          "danish-smoke": "766931",
+          "celtic-grey": "766930",
+          "maui-green": "766932"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "white-gold": "765849",
+          "danish-smoke": "765851",
+          "celtic-grey": "765850",
+          "maui-green": "765852",
+          "hawaiian-red": "765853"
+        }
+      },
+      {
+        "format": "30x60 cm",
+        "thickness": 9,
+        "codes": {
+          "white-gold": "765905",
+          "danish-smoke": "765910",
+          "celtic-grey": "765909",
+          "maui-green": "765911",
+          "hawaiian-red": "765912"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 9,
+        "codes": {
+          "white-gold": "765883",
+          "danish-smoke": "765885",
+          "celtic-grey": "765884",
+          "maui-green": "765887",
+          "hawaiian-red": "765889"
+        }
+      }
+    ],
+    "glossy-r10": [
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "white-gold": "766923"
+        }
+      }
+    ],
+    "grip-r11": [
+      {
+        "format": "30x60 cm",
+        "thickness": 9,
+        "codes": {
+          "white-gold": "767930",
+          "danish-smoke": "767933",
+          "celtic-grey": "767932",
+          "maui-green": "767934",
+          "hawaiian-red": "767935"
+        }
+      }
+    ],
+    "grip-r11-ptv": [
+      {
+        "format": "60x120 cm",
+        "thickness": 20,
+        "codes": {
+          "white-gold": "765928",
+          "danish-smoke": "768498",
+          "celtic-grey": "765932"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 20,
+        "codes": {
+          "white-gold": "765934",
+          "danish-smoke": "768500",
+          "celtic-grey": "765937"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {
+    "white-gold": {
+      "glossy-r10": {
+        "src": "/media/florim/rock-salt/766923-01.webp",
+        "swatch": "/media/florim/rock-salt/766923-01.webp"
+      }
+    },
+    "danish-smoke": {
+      "matte-r10": {
+        "src": "/media/florim/rock-salt/766920-03.webp",
+        "swatch": "/media/florim/rock-salt/766920-03.webp"
+      }
+    },
+    "celtic-grey": {
+      "matte-r10": {
+        "src": "/media/florim/rock-salt/766919-02.webp",
+        "swatch": "/media/florim/rock-salt/766919-02.webp"
+      }
+    },
+    "maui-green": {
+      "glossy": {
+        "src": "/media/florim/rock-salt/766927-08.webp",
+        "swatch": "/media/florim/rock-salt/766927-08.webp"
+      }
+    },
+    "hawaiian-red": {
+      "matte-r10": {
+        "src": "/media/florim/rock-salt/765853-01.webp",
+        "swatch": "/media/florim/rock-salt/765853-01.webp"
+      }
+    }
+  },
+  "applications": [
+    "wall",
+    "floor",
+    "outdoor"
+  ],
+  "thickness": [
+    6,
+    9,
+    20
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/rock-salt/2230-009.webp",
+      "width": 1200,
+      "height": 1600,
+      "alt": {
+        "el": "Μπάνιο με πέτρινο νιπτήρα-μπολ σε λευκό κρεμαστό έπιπλο, μπλε τοίχους και γυάλινη ντουζιέρα, με το δάπεδο και δύο πάνελ τοίχου σε Rock Salt Celtic Grey 120x120 cm Matte",
+        "en": "A bathroom with a stone bowl basin on a white floating unit, blue walls and a glass shower, the floor and two wall panels in Rock Salt Celtic Grey 120x120 cm Matte"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/florim/rock-salt/2015-001.webp",
+      "width": 1600,
+      "height": 1067,
+      "alt": {
+        "el": "Σοφίτα με λευκά δοκάρια και φεγγίτες, λευκό τραπέζι, καρέκλες με πράσινα καθίσματα και πράσινους τοίχους, με δάπεδο Rock Salt Maui Green 60x120 cm Glossy",
+        "en": "An attic room under white beams and skylights, with a white table, green-seated chairs and green walls, the floor in Rock Salt Maui Green 60x120 cm Glossy"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "6 mm GLOSSY",
+      "6 mm MATTE",
+      "9 mm GLOSSY",
+      "9 mm MATTE",
+      "9 mm GRIP",
+      "20 mm GRIP"
+    ],
+    "source": {
+      "el": "Florim, ROCK SALT - Technical Features: σελίδα 1, 6 mm (GLOSSY, MATTE)· σελίδα 2, 9 mm (GLOSSY, MATTE, GRIP)· σελίδα 3, 20 mm (GRIP)",
+      "en": "Florim, ROCK SALT - Technical Features: page 1, 6 mm (GLOSSY, MATTE); page 2, 9 mm (GLOSSY, MATTE, GRIP); page 3, 20 mm (GRIP)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+          "en": "Lenght and with: deviation of the average size for each tile from the work size"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+          "en": "Thickness: deviation of the average thickness of each tile form the work size thickness"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+          "en": "Straightness: maximum deviation to the corresonding work sizes"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "0,20%",
+          "0,20%",
+          "0,35%",
+          "0,35%",
+          "0,35%",
+          "0,35%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ποιότητα επιφάνειας",
+          "en": "Surface quality"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση, ποσοστό μάζας",
+          "en": "Water absorption, percent mass fraction"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+          "en": "Breaking strength in N (thickness < 7.5 mm)"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          },
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη σε N/mm2",
+          "en": "Bending strength in N/mm2"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε επιφανειακή τριβή",
+          "en": "Resistance to surface abrasion"
+        },
+        "norm": "ISO 10545-7",
+        "values": [
+          "White Gold Class 5 | Celtic Grey Class 4 | Danish Smoke Class 4 | Maui Green Class 4",
+          "White Gold Class 5 | Celtic Grey Class 4 | Danish Smoke Class 4 | Maui Green Class 4",
+          "White Gold Class 5 | Celtic Grey Class 4 | Danish Smoke Class 4 | Maui Green Class 4 | Hawaiian Red 3",
+          "White Gold Class 5 | Celtic Grey Class 4 | Danish Smoke Class 4 | Maui Green Class 4 | Hawaiian Red 3",
+          "White Gold Class 4 | Celtic Grey Class 4 | Danish Smoke Class 4 | Maui Green Class 4 | Hawaiian Red 3",
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "Thermal shock resistance"
+        },
+        "norm": "ISO 10545-9",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη ρηγμάτωση του υαλώματος",
+          "en": "Crazing resistance"
+        },
+        "norm": "ISO 10545-11",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Resistance to staining"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 5",
+            "en": "Class 5"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 5",
+            "en": "Class 5"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to low concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "LB",
+          "LA",
+          "LB",
+          "LA",
+          "LA",
+          "LA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+          "en": "Resistance to household chemicals and swimming pool salts"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "ISO 10545-12",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Έκλυση επικίνδυνων ουσιών",
+          "en": "Release of hazardous substances"
+        },
+        "norm": "DM 1-2-2007 Reg. CE 1935-2004",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          "",
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "ANSI-A326.3",
+        "values": [
+          "-",
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          "-",
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "METODO BCRA",
+        "values": [
+          "-",
+          "> 0,40",
+          "> 0,40",
+          "> 0,40",
+          "> 0,40",
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+          "en": "Shod ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX B",
+        "values": [
+          "-",
+          "R10 (10° < α ≤ 19°)",
+          "-",
+          "R10 (10° < α ≤ 19°)",
+          "R11 (19° < α ≤ 27°)",
+          "R11 (19° < α ≤ 27°)"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, χωρίς υποδήματα",
+          "en": "Barefoot ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX A",
+        "values": [
+          "-",
+          {
+            "el": "Κλάση B (18° ≤ α < 24°)",
+            "en": "Class B (18° ≤ α < 24°)"
+          },
+          "-",
+          {
+            "el": "Κλάση B (18° ≤ α < 24°)",
+            "en": "Class B (18° ≤ α < 24°)"
+          },
+          {
+            "el": "Κλάση C (α > 24°)",
+            "en": "Class C (α > 24°)"
+          },
+          {
+            "el": "Κλάση C (α > 24°)",
+            "en": "Class C (α > 24°)"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to high concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "HA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα, δοκιμή εκκρεμούς",
+          "en": "Pendulum test slipperiness"
+        },
+        "norm": "BS EN 16165 ANNEX C",
+        "values": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "PTV > 36 (slider 96)"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Rock Salt",
+        "en": "Rock Salt catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Rock Salt (αγγλικά)",
+        "en": "Rock Salt technical features (English)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

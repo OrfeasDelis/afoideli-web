@@ -1,0 +1,197 @@
+{
+  "id": "florim-casual-life-split-wall",
+  "slug": "florim-casual-life-split-wall",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Casual Life - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/CASUAL-LIFE/raw/documents/Cat_CASUAL LIFE .pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/23a4be59-86fe-4043-a06b-ca28100ef184/pdf/Cat_CASUAL%20LIFE%20.pdf",
+      "page": "PDF pages 11, 13, 43",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, CASUAL LIFE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/CASUAL-LIFE/raw/documents/2478 - CASUAL LIFE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7354f1c4-9cbc-4b41-97d1-670efea68f99/pdf/2478%20-%20CASUAL%20LIFE%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Casual Life (9 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/CASUAL-LIFE/raw/documents/Casual Life (9 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bc411bb3-3bb9-48b3-b757-fcd049e86c23/pdf/Casual%20Life%20%289%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Casual Life (20 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/CASUAL-LIFE/raw/documents/Casual Life (20 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/942b1cc0-8e44-4367-a8fa-684595fc5716/pdf/Casual%20Life%20%2820%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/casual-life",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Split wall",
+  "brand": "florim",
+  "collection": "florim-casual-life",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "60x120",
+      "thickness": 9,
+      "codes": {
+        "champagne": "785975",
+        "dove-grey": "785976",
+        "iron": "785977",
+        "talc": "785974"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "champagne",
+      "name": "Champagne",
+      "swatch": "/media/florim/casual-life/784393.webp",
+      "status": "documented",
+      "note": {
+        "el": "785975",
+        "en": "785975"
+      },
+      "image": 0
+    },
+    {
+      "id": "dove-grey",
+      "name": "Dove Grey",
+      "swatch": "/media/florim/casual-life/784395.webp",
+      "status": "documented",
+      "note": {
+        "el": "785976",
+        "en": "785976"
+      },
+      "image": 1
+    },
+    {
+      "id": "iron",
+      "name": "Iron",
+      "swatch": "/media/florim/casual-life/784397.webp",
+      "status": "documented",
+      "note": {
+        "el": "785977",
+        "en": "785977"
+      },
+      "image": 2
+    },
+    {
+      "id": "talc",
+      "name": "Talc",
+      "swatch": "/media/florim/casual-life/784392.webp",
+      "status": "documented",
+      "note": {
+        "el": "785974",
+        "en": "785974"
+      },
+      "image": 3
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "60x120"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ - R10",
+        "en": "Matte - R10"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-casual-life-split-wall/785975.webp",
+      "width": 1600,
+      "height": 800,
+      "alt": {
+        "el": "Split wall Champagne, διακοσμητικό",
+        "en": "Split wall Champagne, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-casual-life-split-wall/785976.webp",
+      "width": 1600,
+      "height": 800,
+      "alt": {
+        "el": "Split wall Dove Grey, διακοσμητικό",
+        "en": "Split wall Dove Grey, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-casual-life-split-wall/785977.webp",
+      "width": 1600,
+      "height": 800,
+      "alt": {
+        "el": "Split wall Iron, διακοσμητικό",
+        "en": "Split wall Iron, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-casual-life-split-wall/785974.webp",
+      "width": 1600,
+      "height": 800,
+      "alt": {
+        "el": "Split wall Talc, διακοσμητικό",
+        "en": "Split wall Talc, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-casual-life-split-wall/785975.webp",
+      "width": 1600,
+      "height": 800,
+      "alt": {
+        "el": "Split wall Champagne, διακοσμητικό",
+        "en": "Split wall Champagne, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

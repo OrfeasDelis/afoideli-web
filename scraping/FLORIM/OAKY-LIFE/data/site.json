@@ -1,0 +1,283 @@
+{
+  "slug": "florim-oaky-life",
+  "category": "tiles",
+  "sub": "wood",
+  "options": "colours",
+  "copy": {
+    "summary": {
+      "el": "Γρες πορσελανάτο εμπνευσμένο από τη δρυ, σε τέσσερις παραλλαγές, από τον ανοιχτό τόνο της λευκασμένης δρυός ως τον σκουρότερο τόνο της ρουστίκ δρυός.",
+      "en": "Porcelain stoneware inspired by oak, in four oak variations, from the light tone of bleached oak to the darker tone of rustic oak."
+    },
+    "intro": {
+      "el": "Εμπνευσμένη από τη δρυ, συνδυάζει τη ζεστασιά και την ευελιξία του ξύλου με την αντοχή και τη λειτουργικότητα του γρες πορσελανάτου. Οι επεξεργασίες της πρώτης ύλης ορίζουν και ξεχωρίζουν τις διαφορετικές αποχρώσεις του ξύλου, από τον ανοιχτό, φωτεινό τόνο της λευκασμένης δρυός ως τον σκουρότερο, πιο έντονο τόνο της ρουστίκ δρυός.",
+      "en": "Inspired by oak, it combines the warmth and versatility of wood with the resistance and functionality of porcelain stoneware. The processes applied to the raw material are what define and distinguish the different shades of wood, from the light and bright tone of bleached oak to the darker and more robust tone of rustic oak."
+    },
+    "source": "Florim, Oaky Life collection page (en): the summary from the second paragraph («Inspired by oak …»), the fourth («Four oak variations …») and the fifth («… from the light and bright tone of bleached oak to the darker and more robust tone of rustic oak»); the intro is the second paragraph without «timeless» and the fifth as printed",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "4 χρώματα",
+      "en": "4 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο",
+        "en": "Fine porcelain stoneware"
+      }
+    }
+  ],
+  "glossary": {
+    "Matte": "Ματ",
+    "Matte - Naturale": "Ματ - Naturale",
+    "Lenght and with: deviation of the average size for each tile from the work size": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+    "Thickness: deviation of the average thickness of each tile form the work size thickness": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+    "Straightness: maximum deviation to the corresonding work sizes": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+    "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Surface quality": "Ποιότητα επιφάνειας",
+    "Compliant": "Συμμορφώνεται",
+    "Water absorption, percent mass fraction": "Υδαταπορρόφηση, ποσοστό μάζας",
+    "Average value 0,08%": "Μέση τιμή 0,08%",
+    "Breaking strength in N (thickness < 7.5 mm)": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+    "Average value 2200 N": "Μέση τιμή 2200 N",
+    "Bending strength in N/mm2": "Αντοχή σε κάμψη σε N/mm2",
+    "Average value 50 N/mm2": "Μέση τιμή 50 N/mm2",
+    "Resistance to deep abrasion": "Αντοχή σε βαθιά τριβή",
+    "Average value 140 mm3": "Μέση τιμή 140 mm3",
+    "Thermal shock resistance": "Αντοχή σε θερμικό σοκ",
+    "Resistant": "Ανθεκτικό",
+    "Resistance to staining": "Αντοχή στους λεκέδες",
+    "Class 4": "Κλάση 4",
+    "Resistance to low concentrations of acids and alkali": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+    "Resistance to high concentrations of acids and alkali": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων",
+    "Resistance to household chemicals and swimming pool salts": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+    "Frost resistance": "Αντοχή στον παγετό",
+    "Dynamic coefficient of friction": "Δυναμικός συντελεστής τριβής",
+    "≥ 0,42 wet": "≥ 0,42 σε υγρή κατάσταση",
+    "Shod ramp slipperiness": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+    "Barefoot ramp slipperiness": "Ολισθηρότητα σε κεκλιμένο επίπεδο, χωρίς υποδήματα",
+    "Class B (18° ≤ α < 24°)": "Κλάση B (18° ≤ α < 24°)",
+    "Class C (α > 24°)": "Κλάση C (α > 24°)",
+    "Pendulum test slipperiness": "Ολισθηρότητα, δοκιμή εκκρεμούς"
+  },
+  "surfaces": [
+    {
+      "name": "Grip - R11 + PTV",
+      "id": "grip-r11-ptv",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Matte - R10",
+      "id": "matte-r10",
+      "codeKey": "{colour}"
+    }
+  ],
+  "optionImages": [
+    {
+      "option": "Pure Oak",
+      "image": "raw/images/products/Pure Oak/781404.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Pure Oak» shows this photograph, titled «Oaky Life Pure Oak 20x120 Matte 9mm - 781404»; it is the photograph of article 781404 («Pure Oak 20x120 cm - Matte»), the size table's 20x120 cm 9 mm Matte - R10 code of Pure Oak. Checked by build_florim.py."
+    },
+    {
+      "option": "Natural Oak",
+      "image": "raw/images/products/Natural Oak/781405_02.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Natural Oak» shows this photograph, titled «Oaky Life Natural Oak 20x120 Matte 9mm - 781405 faccia 02»; it is the photograph of article 781405 («Natural Oak 20x120 cm - Matte»), the size table's 20x120 cm 9 mm Matte - R10 code of Natural Oak. Checked by build_florim.py."
+    },
+    {
+      "option": "Golden Oak",
+      "image": "raw/images/products/Golden Oak/781406_03.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Golden Oak» shows this photograph, titled «Oaky Life Golden Oak 20x120 Matte 9mm - 781406 faccia 03»; it is the photograph of article 781406 («Golden Oak 20x120 cm - Matte»), the size table's 20x120 cm 9 mm Matte - R10 code of Golden Oak. Checked by build_florim.py."
+    },
+    {
+      "option": "Rustic Oak",
+      "image": "raw/images/products/Rustic Oak/781407_04.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Rustic Oak» shows this photograph, titled «Oaky Life Rustic Oak 20x120 Matte 9mm - 781407 faccia 04»; it is the photograph of article 781407 («Rustic Oak 20x120 cm - Matte»), the size table's 20x120 cm 9 mm Matte - R10 code of Rustic Oak. Checked by build_florim.py."
+    }
+  ],
+  "applications": [
+    {
+      "from": "wall (catalogue captions, PDF pages 13, 16, 17, 19, 21, 23, 33, 35, 37, 39, 41 and 47)",
+      "as": [
+        "wall"
+      ]
+    },
+    {
+      "from": "floor (catalogue captions, PDF pages 13, 19, 25, 27, 37, 41, 43, 45 and 47)",
+      "as": [
+        "floor"
+      ]
+    }
+  ],
+  "formatGroups": [
+    "tile"
+  ],
+  "media": {
+    "card": {
+      "file": "raw/images/settings/Oaky-life-02-A2_RUSTIC_OAK_465U_20x120.jpg",
+      "alt": {
+        "el": "Μαύρη μεταλλική κάβα κρασιών μπροστά σε γυάλινο τοίχο, με δάπεδο Oaky Life Rustic Oak 20x120 cm Matte",
+        "en": "A black metal wine rack before a glass wall, the floor in Oaky Life Rustic Oak 20x120 cm Matte"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "raw/images/settings/Oaky-life-16-E3_Tropico 120x280_Pure oak 20x120.jpg",
+      "alt": {
+        "el": "Καθιστικό από ψηλά, με καμπύλο καναπέ, πολυθρόνα και οβάλ χαμηλό τραπέζι σε χαλί, με δάπεδο Oaky Life Pure Oak 20x120 cm Matte",
+        "en": "A living room seen from above, with a curved sofa, an armchair and a low oval table on a rug, the floor in Oaky Life Pure Oak 20x120 cm Matte"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [
+    {
+      "document": "raw/documents/Cat_Oaky Life.pdf",
+      "label": {
+        "el": "Κατάλογος Oaky Life",
+        "en": "Oaky Life catalogue"
+      }
+    },
+    {
+      "document": "raw/documents/2444 - OAKY LIFE - Technical Features.pdf",
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Oaky Life (αγγλικά)",
+        "en": "Oaky Life technical features (English)"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "Florim, OAKY LIFE - Technical Features: σελίδα 1, 9 mm (MATTE, GRIP)",
+      "en": "Florim, OAKY LIFE - Technical Features: page 1, 9 mm (MATTE, GRIP)"
+    },
+    "columns": [
+      {
+        "heading": "9 mm MATTE",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "MATTE"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm GRIP",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "GRIP"
+          ]
+        }
+      }
+    ]
+  },
+  "decorProducts": {
+    "by": "family",
+    "types": {
+      "Herringbone": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Reverse": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Skirting Board": {
+        "el": "Σοβατεπί",
+        "en": "Skirting board"
+      }
+    },
+    "imageMode": "isolated",
+    "proof": "The page data gives each decor article its own photograph, titled with the article's colour, size and code (e.g. «Oaky Life Herringbone Pure Oak 28x21 Matte 9 mm - 781644»), collected as the row's image; checked for every decor row by build_florim.py.",
+    "shared": {
+      "Skirting Board": "Every Skirting Board row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it."
+    }
+  },
+  "leftOut": {
+    "collection.brandLine": "The page prints the collection under one of Florim's design lines; the record names the brand only.",
+    "collection.code": "Florim's collection code, printed in the page data and in the technical sheet's file name; no visitor needs it.",
+    "collection.articles": "One entry per code as the page data prints it (title, internal name, description, size and inch size, thickness, surface, edge, production type, photograph, number of photographs), kept for checking; the size and decor rows carry the codes.",
+    "collection.technicalSheets": "Each technical sheet page's header as printed (title, thickness and inch, production type, edge, the standard's heading line, the result columns, the notes under the table); its rows are collection.technical.",
+    "collection.sharedDocuments": "The documents the page prints for Florim's whole range or design line (the design line's organizer, the outdoor system catalogues, the technical guide, company certificates), saved once under _SHARED: not this collection's own, so neither a source nor a download.",
+    "collection.webLinks": "The page's certification links that are web pages (UL, CSTB, NSF listings), not files: not collected.",
+    "collection.awards": "The page prints award and certification logos; the content rules keep prize claims off the record.",
+    "collection.videos": "The page's videos (YouTube), not collected.",
+    "collection.colours[].group": "The colour list's heading a colour sits under; each colour is one option of the record.",
+    "collection.colours[].colourPage": "Florim's own page for the colour; the record links the collection page.",
+    "collection.colours[].previewTitle": "The title of the colour card's photograph in Florim's media library, which proves the tie (optionImages).",
+    "collection.sizes[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.sizes[].edge": "The edge each row prints, as the page's size table does; the record states it in its facts where every row prints one.",
+    "collection.sizes[].productionType": "The production type each row prints; the record states it in its key facts.",
+    "collection.decors[].title": "The row's title as the page data prints it; the row's name is the title, or the short name where two rows of a family print one title.",
+    "collection.decors[].kind": "Whether a row is a decor or a special piece, as the page's tabs print it; each family's product names its type.",
+    "collection.decors[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.decors[].colour": "The row's colour as the page data gives it («Mix» for a decor in several colours); the finish is named by what the row's title prints.",
+    "collection.decors[].articleName": "Florim's internal article name (a decor's short name), kept for checking.",
+    "collection.decors[].description": "The page data's Italian description of a special piece, kept for checking.",
+    "collection.technical[].thickness": "The thickness the sheet's page is printed for; the column headings name it.",
+    "collection.technical[].class": "The tile class a dimensional row is printed for (Squadrato ISO 13006); not shown.",
+    "collection.technical[].requirement": "The standard's requirement column is not shown: the table shows the declared values only.",
+    "collection.technical[].requirementMm": "The standard's requirement in mm, of the dimensional rows; not shown.",
+    "collection.images[].title": "The file's title in Florim's media library, used to prove the ties.",
+    "collection.images[].codes": "The article codes whose photograph this is; the colour cards and decor rows tie their own.",
+    "collection.images[].family": "The family a decor photograph or special-piece drawing belongs to; the decor products show it.",
+    "collection.images[].note": "Where on the page the photograph is (the cover, the gallery, beside the text).",
+    "collection.images[].shown": "Florim's list of the products each setting photograph shows; the alt texts of the chosen photographs name only these."
+  },
+  "enquiry": [
+    "samples",
+    "info"
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Contemporary Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for Oaky Life.",
+    "A photograph names a product only where Florim's list for that photograph names it: the card's room Rustic Oak 20x120 cm (781407); the head's room Pure Oak 20x120 cm (781404). The head's file name also names «Tropico 120x280», the decor on its wall, which is no article of Oaky Life: it is not named.",
+    "Uses: floor and wall as the catalogue's captions print them.",
+    "Three of the four Herringbone rows (781643, 781645, 781646) have no photograph: the page data gives them none, so those finishes show no picture.",
+    "The technical table is the sheet's (OAKY LIFE - Technical Features), one page in two columns: 9 mm MATTE and GRIP."
+  ],
+  "notes": [
+    "Skeleton written by /home/claude/florim/tools/build_florim.py from collected.json: slug, options, surfaces, option images (each colour card's photograph, with the article it shows), the decor and special-piece families (types, shared drawings, variants), the technical columns and blank cells, downloads and leftOut are mechanical; the rest needs a reader (TODO).",
+    "formatGroups proposed from the printed sizes: «slab» where both sides are 120 cm or more (Florim's Glam Luxe and SensiTerre), «small» to 20 cm, «brick» for strips to 60 cm at least 2.5 times as long as wide, «tile» otherwise.",
+    "Every size row prints the edge ['Rectified (single caliber)*']; production types by thickness: {'Fine porcelain stoneware': ['9 mm', '9 mm']}.",
+    "Batch d, 2026-12-06: setting photographs seen on per/OAKY-LIFE/contact.jpg and each choice at 720 px. Card «A2» (portrait; Florim's list names Rustic Oak 20x120 cm, as its file name does); hero «E3», the page's cover (Pure Oak 20x120 cm). No band: no setting photograph is 1.75 times as wide as tall (the widest, 1.59). Several file names name other collections' products (Match-Up's Tropico, a Statuario marble, Easy Life's Cool Spring, Blue Corn and Vanilla) that Florim's lists do not: none is named.",
+    "Look: wood («Inspired by oak»).",
+    "Cross-check: the four «differ» codes (781643 to 781646, Herringbone) print their size on the piece's drawing in mm (280,439 and 210,647, PDF page 54): no disagreement. A surface check found none; production types agree with the catalogue and the sheet (fine porcelain stoneware, BIa UGL).",
+    "Catalogue captions the tool could not name: «flcooorn:» is «floor:» set through the page's vertical running head. Floor and wall stand already."
+  ]
+}

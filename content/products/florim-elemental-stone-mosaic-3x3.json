@@ -1,0 +1,587 @@
+{
+  "id": "florim-elemental-stone-mosaic-3x3",
+  "slug": "florim-elemental-stone-mosaic-3x3",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Elemental Stone - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/ELEMENTAL-STONE/raw/documents/Cat_Elemental Stone .pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/0721f0d2-2372-4bdd-9f55-74b66cee8db2/pdf/Cat_Elemental%20Stone%20.pdf",
+      "page": "PDF pages 7, 11, 35",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, ELEMENTAL STONE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/ELEMENTAL-STONE/raw/documents/2225 - ELEMENTAL STONE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/eaa7a683-ec15-49ed-92a1-316e9374d01b/pdf/2225%20-%20ELEMENTAL%20STONE%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, ISO 14064-1 – Greenhouse Gas Emissions Reporting, certificate (PDF)",
+      "file": "scraping/FLORIM/ELEMENTAL-STONE/raw/documents/FLORIM CERAMICHE Unmodified Opinion CFO.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2a811a68-008c-4ee2-a572-2a745b33b6b0/pdf/FLORIM%20CERAMICHE%20Unmodified%20Opinion%20CFO.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Elemental Stone, certificate (PDF)",
+      "file": "scraping/FLORIM/ELEMENTAL-STONE/raw/documents/Elemental Stone.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/72ecdcbb-27f1-418c-93f5-2b1f4a4b0fad/pdf/Elemental%20Stone.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Elemental Stone Outdoor (20 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/ELEMENTAL-STONE/raw/documents/Elemental Stone (20 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9b55e707-6623-41ca-ac5a-58f56cccf3fa/pdf/Elemental%20Stone%20%2820%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/elemental-stone",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Mosaic 3x3",
+  "brand": "florim",
+  "collection": "florim-elemental-stone",
+  "category": "tiles",
+  "type": {
+    "el": "Ψηφιδωτό",
+    "en": "Mosaic"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "30x30",
+      "thickness": 9,
+      "codes": {
+        "cream-dolomia-glossy": "767151",
+        "cream-dolomia-matte": "767150",
+        "cream-limestone-glossy": "767149",
+        "cream-limestone-matte": "767147",
+        "cream-sandstone-glossy": "767148",
+        "cream-sandstone-matte": "767034",
+        "grey-dolomia-glossy": "767157",
+        "grey-dolomia-matte": "767156",
+        "grey-limestone-glossy": "767155",
+        "grey-limestone-matte": "767154",
+        "grey-sandstone-glossy": "767153",
+        "grey-sandstone-matte": "767152",
+        "white-dolomia-glossy": "767033",
+        "white-dolomia-matte": "767032",
+        "white-limestone-glossy": "767031",
+        "white-limestone-matte": "767030",
+        "white-sandstone-glossy": "767029",
+        "white-sandstone-matte": "767026"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "cream-dolomia-glossy",
+      "name": "Cream Dolomia",
+      "swatch": "/media/florim/elemental-stone/766953-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "767151",
+        "en": "767151"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 0
+    },
+    {
+      "id": "cream-dolomia-matte",
+      "name": "Cream Dolomia",
+      "swatch": "/media/florim/elemental-stone/766953-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "767150",
+        "en": "767150"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 1
+    },
+    {
+      "id": "cream-limestone-glossy",
+      "name": "Cream Limestone",
+      "swatch": "/media/florim/elemental-stone/766952-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "767149",
+        "en": "767149"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 2
+    },
+    {
+      "id": "cream-limestone-matte",
+      "name": "Cream Limestone",
+      "swatch": "/media/florim/elemental-stone/766952-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "767147",
+        "en": "767147"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 3
+    },
+    {
+      "id": "cream-sandstone-glossy",
+      "name": "Cream Sandstone",
+      "swatch": "/media/florim/elemental-stone/766951-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "767148",
+        "en": "767148"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 4
+    },
+    {
+      "id": "cream-sandstone-matte",
+      "name": "Cream Sandstone",
+      "swatch": "/media/florim/elemental-stone/766951-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "767034",
+        "en": "767034"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 5
+    },
+    {
+      "id": "grey-dolomia-glossy",
+      "name": "Grey Dolomia",
+      "swatch": "/media/florim/elemental-stone/766956-08.webp",
+      "status": "documented",
+      "note": {
+        "el": "767157",
+        "en": "767157"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 6
+    },
+    {
+      "id": "grey-dolomia-matte",
+      "name": "Grey Dolomia",
+      "swatch": "/media/florim/elemental-stone/766956-08.webp",
+      "status": "documented",
+      "note": {
+        "el": "767156",
+        "en": "767156"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 7
+    },
+    {
+      "id": "grey-limestone-glossy",
+      "name": "Grey Limestone",
+      "swatch": "/media/florim/elemental-stone/766955-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "767155",
+        "en": "767155"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 8
+    },
+    {
+      "id": "grey-limestone-matte",
+      "name": "Grey Limestone",
+      "swatch": "/media/florim/elemental-stone/766955-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "767154",
+        "en": "767154"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 9
+    },
+    {
+      "id": "grey-sandstone-glossy",
+      "name": "Grey Sandstone",
+      "swatch": "/media/florim/elemental-stone/766954-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "767153",
+        "en": "767153"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 10
+    },
+    {
+      "id": "grey-sandstone-matte",
+      "name": "Grey Sandstone",
+      "swatch": "/media/florim/elemental-stone/766954-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "767152",
+        "en": "767152"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 11
+    },
+    {
+      "id": "white-dolomia-glossy",
+      "name": "White Dolomia",
+      "swatch": "/media/florim/elemental-stone/766950-06.webp",
+      "status": "documented",
+      "note": {
+        "el": "767033",
+        "en": "767033"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 12
+    },
+    {
+      "id": "white-dolomia-matte",
+      "name": "White Dolomia",
+      "swatch": "/media/florim/elemental-stone/766950-06.webp",
+      "status": "documented",
+      "note": {
+        "el": "767032",
+        "en": "767032"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 13
+    },
+    {
+      "id": "white-limestone-glossy",
+      "name": "White Limestone",
+      "swatch": "/media/florim/elemental-stone/766949-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "767031",
+        "en": "767031"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 14
+    },
+    {
+      "id": "white-limestone-matte",
+      "name": "White Limestone",
+      "swatch": "/media/florim/elemental-stone/766949-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "767030",
+        "en": "767030"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 15
+    },
+    {
+      "id": "white-sandstone-glossy",
+      "name": "White Sandstone",
+      "swatch": "/media/florim/elemental-stone/766939-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "767029",
+        "en": "767029"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 16
+    },
+    {
+      "id": "white-sandstone-matte",
+      "name": "White Sandstone",
+      "swatch": "/media/florim/elemental-stone/766939-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "767026",
+        "en": "767026"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 17
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "30x30"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-elemental-stone-mosaic-3x3/767151.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaic 3x3 Cream Dolomia Glossy, ψηφιδωτό",
+        "en": "Mosaic 3x3 Cream Dolomia Glossy, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-elemental-stone-mosaic-3x3/767150.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaic 3x3 Cream Dolomia Matte, ψηφιδωτό",
+        "en": "Mosaic 3x3 Cream Dolomia Matte, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-elemental-stone-mosaic-3x3/767149.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaic 3x3 Cream Limestone Glossy, ψηφιδωτό",
+        "en": "Mosaic 3x3 Cream Limestone Glossy, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-elemental-stone-mosaic-3x3/767147.webp",
+      "width": 1599,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaic 3x3 Cream Limestone Matte, ψηφιδωτό",
+        "en": "Mosaic 3x3 Cream Limestone Matte, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-elemental-stone-mosaic-3x3/767148.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaic 3x3 Cream Sandstone Glossy, ψηφιδωτό",
+        "en": "Mosaic 3x3 Cream Sandstone Glossy, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-elemental-stone-mosaic-3x3/767034.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaic 3x3 Cream Sandstone Matte, ψηφιδωτό",
+        "en": "Mosaic 3x3 Cream Sandstone Matte, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-elemental-stone-mosaic-3x3/767157.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaic 3x3 Grey Dolomia Glossy, ψηφιδωτό",
+        "en": "Mosaic 3x3 Grey Dolomia Glossy, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-elemental-stone-mosaic-3x3/767156.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaic 3x3 Grey Dolomia Matte, ψηφιδωτό",
+        "en": "Mosaic 3x3 Grey Dolomia Matte, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-elemental-stone-mosaic-3x3/767154.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaic 3x3 Grey Limestone Glossy, ψηφιδωτό",
+        "en": "Mosaic 3x3 Grey Limestone Glossy, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-elemental-stone-mosaic-3x3/767154.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaic 3x3 Grey Limestone Matte, ψηφιδωτό",
+        "en": "Mosaic 3x3 Grey Limestone Matte, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-elemental-stone-mosaic-3x3/767153.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaic 3x3 Grey Sandstone Glossy, ψηφιδωτό",
+        "en": "Mosaic 3x3 Grey Sandstone Glossy, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-elemental-stone-mosaic-3x3/767152.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaic 3x3 Grey Sandstone Matte, ψηφιδωτό",
+        "en": "Mosaic 3x3 Grey Sandstone Matte, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-elemental-stone-mosaic-3x3/767033.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaic 3x3 White Dolomia Glossy, ψηφιδωτό",
+        "en": "Mosaic 3x3 White Dolomia Glossy, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-elemental-stone-mosaic-3x3/767032.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaic 3x3 White Dolomia Matte, ψηφιδωτό",
+        "en": "Mosaic 3x3 White Dolomia Matte, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-elemental-stone-mosaic-3x3/767031.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaic 3x3 White Limestone Glossy, ψηφιδωτό",
+        "en": "Mosaic 3x3 White Limestone Glossy, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-elemental-stone-mosaic-3x3/767030.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaic 3x3 White Limestone Matte, ψηφιδωτό",
+        "en": "Mosaic 3x3 White Limestone Matte, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-elemental-stone-mosaic-3x3/767029.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaic 3x3 White Sandstone Glossy, ψηφιδωτό",
+        "en": "Mosaic 3x3 White Sandstone Glossy, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-elemental-stone-mosaic-3x3/767026.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaic 3x3 White Sandstone Matte, ψηφιδωτό",
+        "en": "Mosaic 3x3 White Sandstone Matte, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-elemental-stone-mosaic-3x3/767151.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaic 3x3 Cream Dolomia Glossy, ψηφιδωτό",
+        "en": "Mosaic 3x3 Cream Dolomia Glossy, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

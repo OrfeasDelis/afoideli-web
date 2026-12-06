@@ -1,0 +1,205 @@
+{
+  "id": "florim-woodslate-life-skirting-board-9-mm",
+  "slug": "florim-woodslate-life-skirting-board-9-mm",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Woodslate Life - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/WOODSLATE-LIFE/raw/documents/Cat_Wood Slate life.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e058ac2a-b207-4037-9b1a-afb1aa5f6b37/pdf/Cat_Wood%20Slate%20life.pdf",
+      "page": "PDF pages 8, 11, 15, 103",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, WOODSLATE LIFE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/WOODSLATE-LIFE/raw/documents/2373 - WOODSLATE LIFE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/93fc8cfa-49db-438f-b33b-c8925cf008c6/pdf/2373%20-%20WOODSLATE%20LIFE%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2, 3",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Woodslate Life, certificate (PDF)",
+      "file": "scraping/FLORIM/WOODSLATE-LIFE/raw/documents/Woodslate Life.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/10c5ae23-3181-472b-80eb-d69b393df160/pdf/Woodslate%20Life.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Woodslate Life Outdoor (20 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/WOODSLATE-LIFE/raw/documents/Woodslate Life (20 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8935c228-efaa-4969-9612-597999f9ae9d/pdf/Woodslate%20Life%20%2820%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/woodslate-life",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Every Skirting Board 9 mm row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Skirting Board 9 mm",
+  "brand": "florim",
+  "collection": "florim-woodslate-life",
+  "category": "tiles",
+  "type": {
+    "el": "Σοβατεπί",
+    "en": "Skirting board"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "4,6x60",
+      "thickness": 9,
+      "codes": {
+        "bark": "776719",
+        "champagne": "776713",
+        "cotton": "776716",
+        "dove": "776717",
+        "dune": "776712",
+        "nutmeg": "776714",
+        "storm": "776718",
+        "woodchunk": "776715"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "bark",
+      "name": "Bark",
+      "swatch": "/media/florim/woodslate-life/776544-02.webp",
+      "status": "documented",
+      "note": {
+        "el": "776719",
+        "en": "776719"
+      }
+    },
+    {
+      "id": "champagne",
+      "name": "Champagne",
+      "swatch": "/media/florim/woodslate-life/776420-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "776713",
+        "en": "776713"
+      }
+    },
+    {
+      "id": "cotton",
+      "name": "Cotton",
+      "swatch": "/media/florim/woodslate-life/776532-03.webp",
+      "status": "documented",
+      "note": {
+        "el": "776716",
+        "en": "776716"
+      }
+    },
+    {
+      "id": "dove",
+      "name": "Dove",
+      "swatch": "/media/florim/woodslate-life/776534-06.webp",
+      "status": "documented",
+      "note": {
+        "el": "776717",
+        "en": "776717"
+      }
+    },
+    {
+      "id": "dune",
+      "name": "Dune",
+      "swatch": "/media/florim/woodslate-life/776411-02.webp",
+      "status": "documented",
+      "note": {
+        "el": "776712",
+        "en": "776712"
+      }
+    },
+    {
+      "id": "nutmeg",
+      "name": "Nutmeg",
+      "swatch": "/media/florim/woodslate-life/776421-06.webp",
+      "status": "documented",
+      "note": {
+        "el": "776714",
+        "en": "776714"
+      }
+    },
+    {
+      "id": "storm",
+      "name": "Storm",
+      "swatch": "/media/florim/woodslate-life/776543-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "776718",
+        "en": "776718"
+      }
+    },
+    {
+      "id": "woodchunk",
+      "name": "Woodchunk",
+      "swatch": "/media/florim/woodslate-life/776422-08.webp",
+      "status": "documented",
+      "note": {
+        "el": "776715",
+        "en": "776715"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "4,6x60"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/woodslate-life/battiscopa.webp",
+      "width": 399,
+      "height": 272,
+      "alt": {
+        "el": "Skirting Board 9 mm, σοβατεπί",
+        "en": "Skirting Board 9 mm, skirting board"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/woodslate-life/battiscopa.webp",
+      "width": 399,
+      "height": 272,
+      "alt": {
+        "el": "Skirting Board 9 mm, σοβατεπί",
+        "en": "Skirting Board 9 mm, skirting board"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

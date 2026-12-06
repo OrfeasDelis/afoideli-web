@@ -1,0 +1,255 @@
+{
+  "id": "florim-match-up-skirting-board-9-mm",
+  "slug": "florim-match-up-skirting-board-9-mm",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Match-Up - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/MATCH-UP/raw/documents/Cat_Match-Up.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/67fcdea8-8d58-4ebc-84c7-823934026ffd/pdf/Cat_Match-Up.pdf",
+      "page": "PDF pages 8, 11, 79",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, MATCH-UP - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/MATCH-UP/raw/documents/2305 - MATCH-UP - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8d607626-9612-413c-9751-4c0062b007da/pdf/2305%20-%20MATCH-UP%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2, 3",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Match-Up Magnum (6mm), certificate (PDF)",
+      "file": "scraping/FLORIM/MATCH-UP/raw/documents/Match up (6 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d0e8b5f5-e883-4369-bae0-41525e958334/pdf/Match%20up%20%286%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Match-Up Outdoor (20 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/MATCH-UP/raw/documents/Match up (20 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/fbd96a82-e533-46fe-8b28-6a8ea00a7038/pdf/Match%20up%20%2820%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Match-Up, certificate (PDF)",
+      "file": "scraping/FLORIM/MATCH-UP/raw/documents/Match up (9 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/31efd93a-496c-4d13-9898-22d0052e348d/pdf/Match%20up%20%289%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/match-up",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Every Skirting Board 9 mm row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Skirting Board 9 mm",
+  "brand": "florim",
+  "collection": "florim-match-up",
+  "category": "tiles",
+  "type": {
+    "el": "Σοβατεπί",
+    "en": "Skirting board"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "4,6x60",
+      "thickness": 9,
+      "codes": {
+        "blueberry": "772257",
+        "cinnamon": "772256",
+        "coffee": "772253",
+        "coffee-mix": "772260",
+        "cookie": "772252",
+        "cookie-mix": "772259",
+        "earl-grey": "772254",
+        "earl-grey-mix": "772261",
+        "liquorice": "772255",
+        "liquorice-mix": "772262",
+        "sugar": "772251",
+        "sugar-mix": "772258"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "blueberry",
+      "name": "Blueberry",
+      "swatch": "/media/florim/match-up/772241-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772257",
+        "en": "772257"
+      }
+    },
+    {
+      "id": "cinnamon",
+      "name": "Cinnamon",
+      "swatch": "/media/florim/match-up/772240-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772256",
+        "en": "772256"
+      }
+    },
+    {
+      "id": "coffee",
+      "name": "Coffee",
+      "swatch": "/media/florim/match-up/772237-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772253",
+        "en": "772253"
+      }
+    },
+    {
+      "id": "coffee-mix",
+      "name": "Coffee Mix",
+      "swatch": "/media/florim/match-up/772244-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772260",
+        "en": "772260"
+      }
+    },
+    {
+      "id": "cookie",
+      "name": "Cookie",
+      "swatch": "/media/florim/match-up/772236-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772252",
+        "en": "772252"
+      }
+    },
+    {
+      "id": "cookie-mix",
+      "name": "Cookie Mix",
+      "swatch": "/media/florim/match-up/772243-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772259",
+        "en": "772259"
+      }
+    },
+    {
+      "id": "earl-grey",
+      "name": "Earl Grey",
+      "swatch": "/media/florim/match-up/772238-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772254",
+        "en": "772254"
+      }
+    },
+    {
+      "id": "earl-grey-mix",
+      "name": "Earl Grey Mix",
+      "swatch": "/media/florim/match-up/772245-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772261",
+        "en": "772261"
+      }
+    },
+    {
+      "id": "liquorice",
+      "name": "Liquorice",
+      "swatch": "/media/florim/match-up/772239-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772255",
+        "en": "772255"
+      }
+    },
+    {
+      "id": "liquorice-mix",
+      "name": "Liquorice Mix",
+      "swatch": "/media/florim/match-up/772246-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772262",
+        "en": "772262"
+      }
+    },
+    {
+      "id": "sugar",
+      "name": "Sugar",
+      "swatch": "/media/florim/match-up/772235-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772251",
+        "en": "772251"
+      }
+    },
+    {
+      "id": "sugar-mix",
+      "name": "Sugar Mix",
+      "swatch": "/media/florim/match-up/772242-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772258",
+        "en": "772258"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "4,6x60"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/match-up/battiscopa.webp",
+      "width": 399,
+      "height": 272,
+      "alt": {
+        "el": "Skirting Board 9 mm, σοβατεπί",
+        "en": "Skirting Board 9 mm, skirting board"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/match-up/battiscopa.webp",
+      "width": 399,
+      "height": 272,
+      "alt": {
+        "el": "Skirting Board 9 mm, σοβατεπί",
+        "en": "Skirting Board 9 mm, skirting board"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

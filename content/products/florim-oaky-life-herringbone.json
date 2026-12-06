@@ -1,0 +1,155 @@
+{
+  "id": "florim-oaky-life-herringbone",
+  "slug": "florim-oaky-life-herringbone",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Oaky Life - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/OAKY-LIFE/raw/documents/Cat_Oaky Life.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1eb3b0af-4061-4541-a50b-c4b4b9b64761/pdf/Cat_Oaky%20Life.pdf",
+      "page": "PDF page 13",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, OAKY LIFE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/OAKY-LIFE/raw/documents/2444 - OAKY LIFE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/974cdf21-d376-4386-9c19-1726a2fc15da/pdf/2444%20-%20OAKY%20LIFE%20-%20Technical%20Features.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Oaky Life 9mm, certificate (PDF)",
+      "file": "scraping/FLORIM/OAKY-LIFE/raw/documents/Oaky Life.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/13d188ac-dcea-43c3-84b0-0a51ce651afc/pdf/Oaky%20Life.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/oaky-life",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Herringbone",
+  "brand": "florim",
+  "collection": "florim-oaky-life",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "28x21",
+      "thickness": 9,
+      "codes": {
+        "golden-oak": "781646",
+        "natural-oak": "781645",
+        "pure-oak": "781644",
+        "rustic-oak": "781643"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "golden-oak",
+      "name": "Golden Oak",
+      "swatch": "/media/florim/oaky-life/781406-03.webp",
+      "status": "documented",
+      "note": {
+        "el": "781646",
+        "en": "781646"
+      }
+    },
+    {
+      "id": "natural-oak",
+      "name": "Natural Oak",
+      "swatch": "/media/florim/oaky-life/781405-02.webp",
+      "status": "documented",
+      "note": {
+        "el": "781645",
+        "en": "781645"
+      }
+    },
+    {
+      "id": "pure-oak",
+      "name": "Pure Oak",
+      "swatch": "/media/florim/oaky-life/781404.webp",
+      "status": "documented",
+      "note": {
+        "el": "781644",
+        "en": "781644"
+      },
+      "image": 0
+    },
+    {
+      "id": "rustic-oak",
+      "name": "Rustic Oak",
+      "swatch": "/media/florim/oaky-life/781407-04.webp",
+      "status": "documented",
+      "note": {
+        "el": "781643",
+        "en": "781643"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "28x21"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ",
+        "en": "Matte"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-oaky-life-herringbone/781644.webp",
+      "width": 1492,
+      "height": 1600,
+      "alt": {
+        "el": "Herringbone Pure Oak, διακοσμητικό",
+        "en": "Herringbone Pure Oak, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-oaky-life-herringbone/781644.webp",
+      "width": 1492,
+      "height": 1600,
+      "alt": {
+        "el": "Herringbone Pure Oak, διακοσμητικό",
+        "en": "Herringbone Pure Oak, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

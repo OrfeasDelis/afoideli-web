@@ -1,0 +1,5016 @@
+{
+  "retrieved": "2026-12-06",
+  "brand": {
+    "name": "FLORIM",
+    "site": "https://www.florim.com",
+    "about": null,
+    "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+  },
+  "collection": {
+    "name": "Timeless",
+    "category": "tiles",
+    "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+    "designer": null,
+    "intro": [
+      {
+        "lang": "en",
+        "text": "Immortal beauty",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "lang": "en",
+        "text": "The synthesis of purity, modernity, and elegance.",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "lang": "en",
+        "text": "Inspired by fascinating marble surfaces, the porcelain stoneware collection reinterprets a style of timeless beauty.",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "lang": "en",
+        "text": "The collection offers different finishes and formats suitable for private spaces and commercial environments, with shades ranging from white to beige, from gray to desaturated black.",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      }
+    ],
+    "features": [
+      {
+        "lang": "en",
+        "text": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats.",
+        "sourceUrl": "2055 - TIMELESS - Technical Features.pdf#page=1"
+      }
+    ],
+    "colours": [
+      {
+        "name": "Calacatta",
+        "code": null,
+        "swatch": "raw/images/products/Calacatta/746855_01.jpg",
+        "group": "Base",
+        "colourPage": "https://www.florim.com/en/products/all-collections/timeless/calacatta",
+        "previewTitle": "Timeless Calacatta 60X60 Lucida 746855",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "name": "Marfil",
+        "code": null,
+        "swatch": "raw/images/products/Marfil/746854_01.jpg",
+        "group": "Base",
+        "colourPage": "https://www.florim.com/en/products/all-collections/timeless/marfil",
+        "previewTitle": "Timeless Marfil 60X60 Lucida 746854",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "name": "Travertino",
+        "code": null,
+        "swatch": "raw/images/products/Travertino/744877_01.jpg",
+        "group": "Base",
+        "colourPage": "https://www.florim.com/en/products/all-collections/timeless/travertino",
+        "previewTitle": "Timeless Travertino 60X60 Lucida 744877",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "name": "Ceppo di Grè",
+        "code": null,
+        "swatch": "raw/images/products/Ceppo di Grè/744875_01.jpg",
+        "group": "Base",
+        "colourPage": "https://www.florim.com/en/products/all-collections/timeless/ceppo-di-gre",
+        "previewTitle": "Timeless Ceppo Di Grè 60X60 Lucida 744875",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "name": "Amani Grey",
+        "code": null,
+        "swatch": "raw/images/products/Amani Grey/744872_01.jpg",
+        "group": "Base",
+        "colourPage": "https://www.florim.com/en/products/all-collections/timeless/amani-grey",
+        "previewTitle": "Timeless Amani Grey 60X60 Lucida 744872",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "name": "Black Deep",
+        "code": null,
+        "swatch": "raw/images/products/Black Deep/744874_01.jpg",
+        "group": "Base",
+        "colourPage": "https://www.florim.com/en/products/all-collections/timeless/black-deep",
+        "previewTitle": "Timeless Black Deep 60X60 Lucida 744874",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      }
+    ],
+    "surfaces": [
+      {
+        "name": "Glossy",
+        "description": null,
+        "swatch": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "name": "Matte - R9",
+        "description": null,
+        "swatch": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "name": "Grip - R11 + PTV",
+        "description": null,
+        "swatch": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "name": "Matte",
+        "description": null,
+        "swatch": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "name": "Matte - Naturale",
+        "description": null,
+        "swatch": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      }
+    ],
+    "sizes": [
+      {
+        "name": null,
+        "size": "60x120 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Glossy"
+        ],
+        "colours": [
+          "Calacatta",
+          "Marfil",
+          "Travertino",
+          "Ceppo di Grè",
+          "Amani Grey",
+          "Black Deep"
+        ],
+        "codes": {
+          "Calacatta": "744884",
+          "Marfil": "744879",
+          "Travertino": "744885",
+          "Ceppo di Grè": "744887",
+          "Amani Grey": "746377",
+          "Black Deep": "744889"
+        },
+        "sizeInch": [
+          "23⁵⁄₈″x47¹⁄₄″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "name": null,
+        "size": "60x120 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte - R9"
+        ],
+        "colours": [
+          "Calacatta",
+          "Marfil",
+          "Travertino",
+          "Ceppo di Grè",
+          "Amani Grey",
+          "Black Deep"
+        ],
+        "codes": {
+          "Calacatta": "746376",
+          "Marfil": "744886",
+          "Travertino": "744882",
+          "Ceppo di Grè": "744881",
+          "Amani Grey": "744878",
+          "Black Deep": "744883"
+        },
+        "sizeInch": [
+          "23⁵⁄₈″x47¹⁄₄″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "name": null,
+        "size": "60x60 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Glossy"
+        ],
+        "colours": [
+          "Calacatta",
+          "Marfil",
+          "Travertino",
+          "Ceppo di Grè",
+          "Amani Grey",
+          "Black Deep"
+        ],
+        "codes": {
+          "Calacatta": "746855",
+          "Marfil": "746854",
+          "Travertino": "744877",
+          "Ceppo di Grè": "744875",
+          "Amani Grey": "744872",
+          "Black Deep": "744874"
+        },
+        "sizeInch": [
+          "23⁵⁄₈″x23⁵⁄₈″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "name": null,
+        "size": "60x60 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte - R9"
+        ],
+        "colours": [
+          "Calacatta",
+          "Marfil",
+          "Travertino",
+          "Ceppo di Grè",
+          "Amani Grey",
+          "Black Deep"
+        ],
+        "codes": {
+          "Calacatta": "746853",
+          "Marfil": "746852",
+          "Travertino": "744871",
+          "Ceppo di Grè": "744869",
+          "Amani Grey": "744866",
+          "Black Deep": "744868"
+        },
+        "sizeInch": [
+          "23⁵⁄₈″x23⁵⁄₈″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "name": null,
+        "size": "30x60 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Glossy"
+        ],
+        "colours": [
+          "Calacatta",
+          "Marfil",
+          "Travertino",
+          "Ceppo di Grè",
+          "Amani Grey",
+          "Black Deep"
+        ],
+        "codes": {
+          "Calacatta": "746808",
+          "Marfil": "746805",
+          "Travertino": "746799",
+          "Ceppo di Grè": "744865",
+          "Amani Grey": "744856",
+          "Black Deep": "744862"
+        },
+        "sizeInch": [
+          "11 ¹³⁄₁₆″x23⁵⁄₈″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "name": null,
+        "size": "30x60 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte - R9"
+        ],
+        "colours": [
+          "Calacatta",
+          "Marfil",
+          "Travertino",
+          "Ceppo di Grè",
+          "Amani Grey",
+          "Black Deep"
+        ],
+        "codes": {
+          "Calacatta": "746806",
+          "Marfil": "746802",
+          "Travertino": "746797",
+          "Ceppo di Grè": "744863",
+          "Amani Grey": "744849",
+          "Black Deep": "744860"
+        },
+        "sizeInch": [
+          "11 ¹³⁄₁₆″x23⁵⁄₈″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "name": null,
+        "size": "30x60 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Grip - R11 + PTV"
+        ],
+        "colours": [
+          "Calacatta",
+          "Marfil",
+          "Travertino",
+          "Ceppo di Grè",
+          "Amani Grey",
+          "Black Deep"
+        ],
+        "codes": {
+          "Calacatta": "746807",
+          "Marfil": "746803",
+          "Travertino": "746798",
+          "Ceppo di Grè": "744864",
+          "Amani Grey": "744855",
+          "Black Deep": "744861"
+        },
+        "sizeInch": [
+          "11 ¹³⁄₁₆″x23⁵⁄₈″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      }
+    ],
+    "decors": [
+      {
+        "name": "Staggered Strip Module Amani Grey - Glossy",
+        "title": "Staggered Strip Module Amani Grey - Glossy",
+        "family": "Modulo listello sfalsato",
+        "kind": "decor",
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Glossy",
+        "colour": "Amani Grey",
+        "code": "747415",
+        "image": "raw/images/decors/747415.jpg",
+        "articleName": "Amani Grey",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "name": "Staggered Strip Module Amani Grey - Matte",
+        "title": "Staggered Strip Module Amani Grey - Matte",
+        "family": "Modulo listello sfalsato",
+        "kind": "decor",
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Amani Grey",
+        "code": "747399",
+        "image": "raw/images/decors/747399.jpg",
+        "articleName": "Amani Grey",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "name": "Staggered Strip Module Black Deep - Glossy",
+        "title": "Staggered Strip Module Black Deep - Glossy",
+        "family": "Modulo listello sfalsato",
+        "kind": "decor",
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Glossy",
+        "colour": "Black Deep",
+        "code": "747417",
+        "image": "raw/images/decors/747417.jpg",
+        "articleName": "Black Deep",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "name": "Staggered Strip Module Black Deep - Matte",
+        "title": "Staggered Strip Module Black Deep - Matte",
+        "family": "Modulo listello sfalsato",
+        "kind": "decor",
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Black Deep",
+        "code": "747401",
+        "image": "raw/images/decors/747401.jpg",
+        "articleName": "Black Deep",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "name": "Staggered Strip Module Calacatta - Glossy",
+        "title": "Staggered Strip Module Calacatta - Glossy",
+        "family": "Modulo listello sfalsato",
+        "kind": "decor",
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Glossy",
+        "colour": "Calacatta",
+        "code": "747413",
+        "image": "raw/images/decors/747413.jpg",
+        "articleName": "Calacatta",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "name": "Staggered Strip Module Calacatta - Matte",
+        "title": "Staggered Strip Module Calacatta - Matte",
+        "family": "Modulo listello sfalsato",
+        "kind": "decor",
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Calacatta",
+        "code": "747390",
+        "image": "raw/images/decors/747390.jpg",
+        "articleName": "Calacatta",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "name": "Staggered Strip Module Ceppo Di Grè - Glossy",
+        "title": "Staggered Strip Module Ceppo Di Grè - Glossy",
+        "family": "Modulo listello sfalsato",
+        "kind": "decor",
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Glossy",
+        "colour": "Ceppo di Grè",
+        "code": "747416",
+        "image": "raw/images/decors/747416.jpg",
+        "articleName": "Ceppo di Grè",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "name": "Staggered Strip Module Ceppo Di Grè - Matte",
+        "title": "Staggered Strip Module Ceppo Di Grè - Matte",
+        "family": "Modulo listello sfalsato",
+        "kind": "decor",
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Ceppo di Grè",
+        "code": "747400",
+        "image": "raw/images/decors/747400.jpg",
+        "articleName": "Ceppo di Grè",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "name": "Staggered Strip Module Marfil - Glossy",
+        "title": "Staggered Strip Module Marfil - Glossy",
+        "family": "Modulo listello sfalsato",
+        "kind": "decor",
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Glossy",
+        "colour": "Marfil",
+        "code": "747419",
+        "image": "raw/images/decors/747419.jpg",
+        "articleName": "Marfil",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "name": "Staggered Strip Module Marfil - Matte",
+        "title": "Staggered Strip Module Marfil - Matte",
+        "family": "Modulo listello sfalsato",
+        "kind": "decor",
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Marfil",
+        "code": "747403",
+        "image": "raw/images/decors/747403.jpg",
+        "articleName": "Marfil",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "name": "Staggered Strip Module Travertino - Glossy",
+        "title": "Staggered Strip Module Travertino - Glossy",
+        "family": "Modulo listello sfalsato",
+        "kind": "decor",
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Glossy",
+        "colour": "Travertino",
+        "code": "747418",
+        "image": "raw/images/decors/747418.jpg",
+        "articleName": "Travertino",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "name": "Staggered Strip Module Travertino - Matte",
+        "title": "Staggered Strip Module Travertino - Matte",
+        "family": "Modulo listello sfalsato",
+        "kind": "decor",
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Travertino",
+        "code": "747402",
+        "image": "raw/images/decors/747402.jpg",
+        "articleName": "Travertino",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "name": "Mosaic Amani Grey - Glossy",
+        "title": "Mosaic Amani Grey - Glossy",
+        "family": "Mosaic 3x3",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Glossy",
+        "colour": "Amani Grey",
+        "code": "747407",
+        "image": "raw/images/decors/747407.jpg",
+        "articleName": "Amani Grey",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "name": "Mosaic Amani Grey - Matte",
+        "title": "Mosaic Amani Grey - Matte",
+        "family": "Mosaic 3x3",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Amani Grey",
+        "code": "747392",
+        "image": "raw/images/decors/747392.jpg",
+        "articleName": "Amani Grey",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "name": "Mosaic Black Deep - Glossy",
+        "title": "Mosaic Black Deep - Glossy",
+        "family": "Mosaic 3x3",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Glossy",
+        "colour": "Black Deep",
+        "code": "747409",
+        "image": "raw/images/decors/747409.jpg",
+        "articleName": "Black Deep",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "name": "Mosaic Black Deep - Matte",
+        "title": "Mosaic Black Deep - Matte",
+        "family": "Mosaic 3x3",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Black Deep",
+        "code": "747394",
+        "image": "raw/images/decors/747394.jpg",
+        "articleName": "Black Deep",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "name": "Mosaic Calacatta - Glossy",
+        "title": "Mosaic Calacatta - Glossy",
+        "family": "Mosaic 3x3",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Glossy",
+        "colour": "Calacatta",
+        "code": "747405",
+        "image": "raw/images/decors/747405.jpg",
+        "articleName": "Calacatta",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "name": "Mosaic Calacatta - Matte",
+        "title": "Mosaic Calacatta - Matte",
+        "family": "Mosaic 3x3",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Calacatta",
+        "code": "747389",
+        "image": "raw/images/decors/747389.jpg",
+        "articleName": "Calacatta",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "name": "Mosaic Ceppo Di Grè - Glossy",
+        "title": "Mosaic Ceppo Di Grè - Glossy",
+        "family": "Mosaic 3x3",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Glossy",
+        "colour": "Ceppo di Grè",
+        "code": "747408",
+        "image": "raw/images/decors/747408.jpg",
+        "articleName": "Ceppo di Grè",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "name": "Mosaic Ceppo Di Grè - Matte",
+        "title": "Mosaic Ceppo Di Grè - Matte",
+        "family": "Mosaic 3x3",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Ceppo di Grè",
+        "code": "747393",
+        "image": "raw/images/decors/747393.jpg",
+        "articleName": "Ceppo di Grè",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "name": "Mosaic Marfil - Glossy",
+        "title": "Mosaic Marfil - Glossy",
+        "family": "Mosaic 3x3",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Glossy",
+        "colour": "Marfil",
+        "code": "747411",
+        "image": "raw/images/decors/747411.jpg",
+        "articleName": "Marfil",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "name": "Mosaic Marfil - Matte",
+        "title": "Mosaic Marfil - Matte",
+        "family": "Mosaic 3x3",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Marfil",
+        "code": "747396",
+        "image": "raw/images/decors/747396.jpg",
+        "articleName": "Marfil",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "name": "Mosaic Travertino - Glossy",
+        "title": "Mosaic Travertino - Glossy",
+        "family": "Mosaic 3x3",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Glossy",
+        "colour": "Travertino",
+        "code": "747410",
+        "image": "raw/images/decors/747410.jpg",
+        "articleName": "Travertino",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "name": "Mosaic Travertino - Matte",
+        "title": "Mosaic Travertino - Matte",
+        "family": "Mosaic 3x3",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Travertino",
+        "code": "747395",
+        "image": "raw/images/decors/747395.jpg",
+        "articleName": "Travertino",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "name": "Mosaic 3D Amani Grey - Glossy",
+        "title": "Mosaic 3D Amani Grey - Glossy",
+        "family": "3D mosaic 5x30",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Glossy",
+        "colour": "Amani Grey",
+        "code": "747373",
+        "image": "raw/images/decors/747373.jpg",
+        "articleName": "Amani Grey",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "name": "Mosaic 3D Amani Grey - Matte",
+        "title": "Mosaic 3D Amani Grey - Matte",
+        "family": "3D mosaic 5x30",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Amani Grey",
+        "code": "747381",
+        "image": "raw/images/decors/747381.jpg",
+        "articleName": "Amani Grey",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "name": "Mosaic 3D Black Deep - Glossy",
+        "title": "Mosaic 3D Black Deep - Glossy",
+        "family": "3D mosaic 5x30",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Glossy",
+        "colour": "Black Deep",
+        "code": "747375",
+        "image": "raw/images/decors/747375.jpg",
+        "articleName": "Black Deep",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "name": "Mosaic 3D Black Deep - Matte",
+        "title": "Mosaic 3D Black Deep - Matte",
+        "family": "3D mosaic 5x30",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Black Deep",
+        "code": "747383",
+        "image": "raw/images/decors/747383.jpg",
+        "articleName": "Black Deep",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "name": "Mosaic 3D Calacatta - Glossy",
+        "title": "Mosaic 3D Calacatta - Glossy",
+        "family": "3D mosaic 5x30",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Glossy",
+        "colour": "Calacatta",
+        "code": "747371",
+        "image": "raw/images/decors/747371.jpg",
+        "articleName": "Calacatta",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "name": "Mosaic 3D Calacatta - Matte",
+        "title": "Mosaic 3D Calacatta - Matte",
+        "family": "3D mosaic 5x30",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Calacatta",
+        "code": "747379",
+        "image": "raw/images/decors/747379.jpg",
+        "articleName": "Calacatta",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "name": "Mosaic 3D Ceppo Di Grè - Glossy",
+        "title": "Mosaic 3D Ceppo Di Grè - Glossy",
+        "family": "3D mosaic 5x30",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Glossy",
+        "colour": "Ceppo di Grè",
+        "code": "747374",
+        "image": "raw/images/decors/747374.jpg",
+        "articleName": "Ceppo di Grè",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "name": "Mosaic 3D Ceppo Di Grè - Matte",
+        "title": "Mosaic 3D Ceppo Di Grè - Matte",
+        "family": "3D mosaic 5x30",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Ceppo di Grè",
+        "code": "747382",
+        "image": "raw/images/decors/747382.jpg",
+        "articleName": "Ceppo di Grè",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "name": "Mosaic 3D Marfil - Glossy",
+        "title": "Mosaic 3D Marfil - Glossy",
+        "family": "3D mosaic 5x30",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Glossy",
+        "colour": "Marfil",
+        "code": "747377",
+        "image": "raw/images/decors/747377.jpg",
+        "articleName": "Marfil",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "name": "Mosaic 3D Marfil - Matte",
+        "title": "Mosaic 3D Marfil - Matte",
+        "family": "3D mosaic 5x30",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Marfil",
+        "code": "747385",
+        "image": "raw/images/decors/747385.jpg",
+        "articleName": "Marfil",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "name": "Mosaic 3D Travertino - Glossy",
+        "title": "Mosaic 3D Travertino - Glossy",
+        "family": "3D mosaic 5x30",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Glossy",
+        "colour": "Travertino",
+        "code": "747376",
+        "image": "raw/images/decors/747376.jpg",
+        "articleName": "Travertino",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "name": "Mosaic 3D Travertino - Matte",
+        "title": "Mosaic 3D Travertino - Matte",
+        "family": "3D mosaic 5x30",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Travertino",
+        "code": "747384",
+        "image": "raw/images/decors/747384.jpg",
+        "articleName": "Travertino",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "name": "Skirting Amani Grey - Glossy",
+        "title": "Skirting Amani Grey - Glossy",
+        "family": "Skirting Board",
+        "kind": "special",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Glossy",
+        "colour": "Amani Grey",
+        "code": "747257",
+        "image": "raw/images/special-pieces/battiscopa.png",
+        "articleName": "TIMELESS AMANI GREY GLO BS 4,6X60",
+        "description": "Battiscopa Amani Grey Glossy",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "name": "Skirting Amani Grey - Matte Naturale",
+        "title": "Skirting Amani Grey - Matte Naturale",
+        "family": "Skirting Board",
+        "kind": "special",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Amani Grey",
+        "code": "747243",
+        "image": "raw/images/special-pieces/battiscopa.png",
+        "articleName": "TIMELESS AMANI GREY MAT BS 4,6X60",
+        "description": "Battiscopa Amani Grey Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "name": "Skirting Black Deep - Matte Naturale",
+        "title": "Skirting Black Deep - Matte Naturale",
+        "family": "Skirting Board",
+        "kind": "special",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Black Deep",
+        "code": "747245",
+        "image": "raw/images/special-pieces/battiscopa.png",
+        "articleName": "TIMELESS BLACK DEEP MAT BS 4,6X60",
+        "description": "Battiscopa Black Deep Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "name": "Skirting Black Deep - Glossy",
+        "title": "Skirting Black Deep - Glossy",
+        "family": "Skirting Board",
+        "kind": "special",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Glossy",
+        "colour": "Black Deep",
+        "code": "747259",
+        "image": "raw/images/special-pieces/battiscopa.png",
+        "articleName": "TIMELESS BLACK DEEP GLO BS 4,6X60",
+        "description": "Battiscopa Black DeepGlossy",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "name": "Skirting Calacatta - Glossy",
+        "title": "Skirting Calacatta - Glossy",
+        "family": "Skirting Board",
+        "kind": "special",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Glossy",
+        "colour": "Calacatta",
+        "code": "747255",
+        "image": "raw/images/special-pieces/battiscopa.png",
+        "articleName": "TIMELESS CALACATTA GLO BS 4,6X60",
+        "description": "Battiscopa Calacatta Glossy",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "name": "Skirting Calacatta - Matte Naturale",
+        "title": "Skirting Calacatta - Matte Naturale",
+        "family": "Skirting Board",
+        "kind": "special",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Calacatta",
+        "code": "747241",
+        "image": "raw/images/special-pieces/battiscopa.png",
+        "articleName": "TIMELESS CALACATTA MAT BS 4,6X60",
+        "description": "Battiscopa Calacatta Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "name": "Skirting Ceppo Di Gre' - Glossy",
+        "title": "Skirting Ceppo Di Gre' - Glossy",
+        "family": "Skirting Board",
+        "kind": "special",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Glossy",
+        "colour": "Ceppo di Grè",
+        "code": "747258",
+        "image": "raw/images/special-pieces/battiscopa.png",
+        "articleName": "TIMELESS CEPPO DIGRE' GLO BS 4,6X60",
+        "description": "Battiscopa Ceppo Di Gre' Glossy",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "name": "Skirting Ceppo Di Gre' - Matte Naturale",
+        "title": "Skirting Ceppo Di Gre' - Matte Naturale",
+        "family": "Skirting Board",
+        "kind": "special",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Ceppo di Grè",
+        "code": "747244",
+        "image": "raw/images/special-pieces/battiscopa.png",
+        "articleName": "TIMELESS CEPPO DIGRE' MAT BS 4,6X60",
+        "description": "Battiscopa Ceppo Di Gre' Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "name": "Skirting Marfil - Glossy",
+        "title": "Skirting Marfil - Glossy",
+        "family": "Skirting Board",
+        "kind": "special",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Glossy",
+        "colour": "Marfil",
+        "code": "747261",
+        "image": "raw/images/special-pieces/battiscopa.png",
+        "articleName": "TIMELESS MARFIL GLO BS 4,6X60",
+        "description": "Battiscopa Marfil Glossy",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "name": "Skirting Marfil - Matte Naturale",
+        "title": "Skirting Marfil - Matte Naturale",
+        "family": "Skirting Board",
+        "kind": "special",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Marfil",
+        "code": "747247",
+        "image": "raw/images/special-pieces/battiscopa.png",
+        "articleName": "TIMELESS MARFIL MAT BS 4,6X60",
+        "description": "Battiscopa Marfil Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "name": "Skirting Travertino - Glossy",
+        "title": "Skirting Travertino - Glossy",
+        "family": "Skirting Board",
+        "kind": "special",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Glossy",
+        "colour": "Travertino",
+        "code": "747260",
+        "image": "raw/images/special-pieces/battiscopa.png",
+        "articleName": "TIMELESS TRAVERTI  GLO BS 4,6X60",
+        "description": "Battiscopa Travertino Glossy",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "name": "Skirting Travertino - Matte Naturale",
+        "title": "Skirting Travertino - Matte Naturale",
+        "family": "Skirting Board",
+        "kind": "special",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Travertino",
+        "code": "747246",
+        "image": "raw/images/special-pieces/battiscopa.png",
+        "articleName": "TIMELESS TRAVERTI  MAT BS 4,6X60",
+        "description": "Battiscopa Travertino Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      }
+    ],
+    "technical": [
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GLOSSY",
+          "GRIP"
+        ],
+        "label": "Lenght and with: deviation of the average size for each tile from the work size",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 1 mm",
+        "value": "± 0,15%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2055 - TIMELESS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GLOSSY",
+          "GRIP"
+        ],
+        "label": "Thickness: deviation of the average thickness of each tile form the work size thickness",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 5%",
+        "requirementMm": "± 0,5 mm",
+        "value": "± 5%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2055 - TIMELESS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GLOSSY",
+          "GRIP"
+        ],
+        "label": "Straightness: maximum deviation to the corresonding work sizes",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 0,8 mm",
+        "value": "± 0,10%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2055 - TIMELESS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GLOSSY",
+          "GRIP"
+        ],
+        "label": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 1,5 mm",
+        "value": "± 0,20%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2055 - TIMELESS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GLOSSY",
+          "GRIP"
+        ],
+        "label": "Planarità curvatura del centro, dello spigolo e svergolamento",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,4%",
+        "requirementMm": "± 1,8 mm",
+        "value": "0,35%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2055 - TIMELESS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GLOSSY",
+          "GRIP"
+        ],
+        "label": "Surface quality",
+        "class": null,
+        "requirement": "A minimun of 95% of the tiles are to be free from visible defects",
+        "requirementMm": null,
+        "value": "Compliant",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "2055 - TIMELESS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GLOSSY",
+          "GRIP"
+        ],
+        "label": "Water absorption, percent mass fraction",
+        "class": null,
+        "requirement": "≤ 0,5%",
+        "requirementMm": null,
+        "value": "Average value 0,08%",
+        "norm": "ISO 10545-3",
+        "sourceUrl": "2055 - TIMELESS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GLOSSY",
+          "GRIP"
+        ],
+        "label": "Breaking strength in N (thickness < 7.5 mm)",
+        "class": null,
+        "requirement": "≥ 1300",
+        "requirementMm": null,
+        "value": "Average value 2200 N",
+        "norm": "ISO 10545-4",
+        "sourceUrl": "2055 - TIMELESS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GLOSSY",
+          "GRIP"
+        ],
+        "label": "Bending strength in N/mm2",
+        "class": null,
+        "requirement": "≥ 35",
+        "requirementMm": null,
+        "value": "Average value 50 N/mm2",
+        "norm": "ISO 10545-4",
+        "sourceUrl": "2055 - TIMELESS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GLOSSY",
+          "GRIP"
+        ],
+        "label": "Resistance to surface abrasion",
+        "class": null,
+        "requirement": "Available testing method",
+        "requirementMm": null,
+        "value": "Calacatta Class 5 | Travertino Class 4 | Marfil Class 4 | Ceppo Di Grè Class 4 | Amany Grey Class 3 | Black Deep Class 3",
+        "norm": "ISO 10545-7",
+        "sourceUrl": "2055 - TIMELESS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GLOSSY",
+          "GRIP"
+        ],
+        "label": "Thermal shock resistance",
+        "class": null,
+        "requirement": "Available testing method",
+        "requirementMm": null,
+        "value": "Resistant",
+        "norm": "ISO 10545-9",
+        "sourceUrl": "2055 - TIMELESS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GLOSSY",
+          "GRIP"
+        ],
+        "label": "Crazing resistance",
+        "class": null,
+        "requirement": "Required",
+        "requirementMm": null,
+        "value": "Resistant",
+        "norm": "ISO 10545-11",
+        "sourceUrl": "2055 - TIMELESS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": "MATTE",
+        "label": "Resistance to staining",
+        "class": null,
+        "requirement": "Minimum class 3",
+        "requirementMm": null,
+        "value": "Class 4",
+        "norm": "ISO 10545-14",
+        "sourceUrl": "2055 - TIMELESS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": "GLOSSY",
+        "label": "Resistance to staining",
+        "class": null,
+        "requirement": "Minimum class 3",
+        "requirementMm": null,
+        "value": "Class 3",
+        "norm": "ISO 10545-14",
+        "sourceUrl": "2055 - TIMELESS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": "GRIP",
+        "label": "Resistance to staining",
+        "class": null,
+        "requirement": "Minimum class 3",
+        "requirementMm": null,
+        "value": "Class 4",
+        "norm": "ISO 10545-14",
+        "sourceUrl": "2055 - TIMELESS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": "MATTE",
+        "label": "Resistance to low concentrations of acids and alkali",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "LA",
+        "norm": "ISO 10545-13",
+        "sourceUrl": "2055 - TIMELESS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": "GLOSSY",
+        "label": "Resistance to low concentrations of acids and alkali",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "LB",
+        "norm": "ISO 10545-13",
+        "sourceUrl": "2055 - TIMELESS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": "GRIP",
+        "label": "Resistance to low concentrations of acids and alkali",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "LA",
+        "norm": "ISO 10545-13",
+        "sourceUrl": "2055 - TIMELESS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GLOSSY",
+          "GRIP"
+        ],
+        "label": "Resistance to household chemicals and swimming pool salts",
+        "class": null,
+        "requirement": "Minimum class B",
+        "requirementMm": null,
+        "value": "A",
+        "norm": "ISO 10545-13",
+        "sourceUrl": "2055 - TIMELESS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GLOSSY",
+          "GRIP"
+        ],
+        "label": "Frost resistance",
+        "class": null,
+        "requirement": "Required",
+        "requirementMm": null,
+        "value": "Resistant",
+        "norm": "ISO 10545-12",
+        "sourceUrl": "2055 - TIMELESS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": "MATTE",
+        "label": "Dynamic coefficient of friction",
+        "class": null,
+        "requirement": "≥ 0,42",
+        "requirementMm": null,
+        "value": "≥ 0,42 wet",
+        "norm": "ANSI-A326.3",
+        "sourceUrl": "2055 - TIMELESS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": "GLOSSY",
+        "label": "Dynamic coefficient of friction",
+        "class": null,
+        "requirement": "≥ 0,42",
+        "requirementMm": null,
+        "value": "-",
+        "norm": "ANSI-A326.3",
+        "sourceUrl": "2055 - TIMELESS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": "GRIP",
+        "label": "Dynamic coefficient of friction",
+        "class": null,
+        "requirement": "≥ 0,42",
+        "requirementMm": null,
+        "value": "≥ 0,42 wet",
+        "norm": "ANSI-A326.3",
+        "sourceUrl": "2055 - TIMELESS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": "MATTE",
+        "label": "Dynamic coefficient of friction",
+        "class": null,
+        "requirement": "> 0,40",
+        "requirementMm": null,
+        "value": "> 0,40",
+        "norm": "METODO BCRA",
+        "sourceUrl": "2055 - TIMELESS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": "GLOSSY",
+        "label": "Dynamic coefficient of friction",
+        "class": null,
+        "requirement": "> 0,40",
+        "requirementMm": null,
+        "value": "-",
+        "norm": "METODO BCRA",
+        "sourceUrl": "2055 - TIMELESS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": "GRIP",
+        "label": "Dynamic coefficient of friction",
+        "class": null,
+        "requirement": "> 0,40",
+        "requirementMm": null,
+        "value": "> 0,40",
+        "norm": "METODO BCRA",
+        "sourceUrl": "2055 - TIMELESS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": "MATTE",
+        "label": "Shod ramp slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "R9 (6° < α ≤ 10°)",
+        "norm": "DIN EN 16165 ANNEX B",
+        "sourceUrl": "2055 - TIMELESS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": "GLOSSY",
+        "label": "Shod ramp slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "-",
+        "norm": "DIN EN 16165 ANNEX B",
+        "sourceUrl": "2055 - TIMELESS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": "GRIP",
+        "label": "Shod ramp slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "R11 (19° < α ≤ 27°)",
+        "norm": "DIN EN 16165 ANNEX B",
+        "sourceUrl": "2055 - TIMELESS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GLOSSY"
+        ],
+        "label": "Barefoot ramp slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "-",
+        "norm": "DIN EN 16165 ANNEX A",
+        "sourceUrl": "2055 - TIMELESS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": "GRIP",
+        "label": "Barefoot ramp slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "Class C (α > 24°)",
+        "norm": "DIN EN 16165 ANNEX A",
+        "sourceUrl": "2055 - TIMELESS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GLOSSY"
+        ],
+        "label": "Pendulum test slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "-",
+        "norm": "BS EN 16165 ANNEX C",
+        "sourceUrl": "2055 - TIMELESS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": "GRIP",
+        "label": "Pendulum test slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "PTV > 36 (slider 96)",
+        "norm": "BS EN 16165 ANNEX C",
+        "sourceUrl": "2055 - TIMELESS - Technical Features.pdf#page=1"
+      }
+    ],
+    "applications": [
+      {
+        "text": "wall (catalogue captions, PDF pages 8, 9, 11 and 28)",
+        "sourceUrl": "Cat_Timeless.pdf#page=8"
+      },
+      {
+        "text": "floor (catalogue captions, PDF pages 8, 9, 11, 13, 29 and 34)",
+        "sourceUrl": "Cat_Timeless.pdf#page=8"
+      }
+    ],
+    "images": [
+      {
+        "file": "raw/images/products/Calacatta/746855_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e66a0f3b-e0a7-403e-ad8e-d7759bb7fd71/image/746855_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "swatch",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Calacatta 60X60 Lucida 746855",
+        "codes": [
+          "746855"
+        ]
+      },
+      {
+        "file": "raw/images/products/Marfil/746854_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/42790b36-5f67-4c39-9cf9-910946812378/image/746854_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "swatch",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Marfil 60X60 Lucida 746854",
+        "codes": [
+          "746854"
+        ]
+      },
+      {
+        "file": "raw/images/products/Travertino/744877_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b5962ee7-1536-453d-bd1f-8504d150e563/image/744877_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "swatch",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Travertino 60X60 Lucida 744877",
+        "codes": [
+          "744877"
+        ]
+      },
+      {
+        "file": "raw/images/products/Ceppo di Grè/744875_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/48874640-b172-4a54-8046-edc878f1aefe/image/744875_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "swatch",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Ceppo Di Grè 60X60 Lucida 744875",
+        "codes": [
+          "744875"
+        ]
+      },
+      {
+        "file": "raw/images/products/Amani Grey/744872_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/21a8abf0-2444-4abc-a788-9b64b572aaf9/image/744872_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "swatch",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Amani Grey 60X60 Lucida 744872",
+        "codes": [
+          "744872"
+        ]
+      },
+      {
+        "file": "raw/images/products/Black Deep/744874_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/209df4fa-67d0-48b9-920b-324fee26f14c/image/744874_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "swatch",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Black Deep 60X60 Lucida 744874"
+      },
+      {
+        "file": "raw/images/products/Calacatta/746853_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/800aa2df-240e-47df-a190-a873e6187464/image/746853_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Calacatta 60X60 Naturale 746853",
+        "codes": [
+          "746853"
+        ]
+      },
+      {
+        "file": "raw/images/products/Calacatta/746806_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d670ada0-4ee0-4224-87c3-43ae4f8cf7e5/image/746806_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Calacatta 30X60 Naturale 746806",
+        "codes": [
+          "746806"
+        ]
+      },
+      {
+        "file": "raw/images/products/Calacatta/746808_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/140d7967-63da-429d-8445-de10fae5ed73/image/746808_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Calacatta 30X60 Lucida 746808",
+        "codes": [
+          "746808"
+        ]
+      },
+      {
+        "file": "raw/images/products/Calacatta/746807_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3213628e-a244-4e0a-b192-962769393023/image/746807_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Calacatta 30X60 Grip 746807",
+        "codes": [
+          "746807"
+        ]
+      },
+      {
+        "file": "raw/images/products/Calacatta/746376_03.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/24f831fa-20dc-4c8c-8597-5f730bfbfc18/image/746376_03.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Calacatta 60X120 Naturale 746376 faccia 3",
+        "codes": [
+          "746376"
+        ]
+      },
+      {
+        "file": "raw/images/products/Calacatta/744884_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/63f1ce9c-10b3-47fc-9ec9-01adb474dafa/image/744884_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Calacatta 60X120 Lucida 744884",
+        "codes": [
+          "744884"
+        ]
+      },
+      {
+        "file": "raw/images/products/Marfil/746802_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1d52165a-ca45-448c-bdaa-79e6c6e9fa15/image/746802_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Marfil 30X60 Naturale 746802",
+        "codes": [
+          "746802"
+        ]
+      },
+      {
+        "file": "raw/images/products/Marfil/746805_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b06d1385-fe7a-4b13-a295-4072ac0c8692/image/746805_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Marfil 30X60 Lucida 746805",
+        "codes": [
+          "746805"
+        ]
+      },
+      {
+        "file": "raw/images/products/Marfil/746852_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/42cc195b-b624-4509-86d0-73dceee0f16a/image/746852_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Marfil 60X60 Naturale 746852",
+        "codes": [
+          "746852"
+        ]
+      },
+      {
+        "file": "raw/images/products/Marfil/744879_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c51ae97e-d595-47e2-9bc9-3c7c14d76f07/image/744879_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Marfil 60X120 Lucida 744879",
+        "codes": [
+          "744879"
+        ]
+      },
+      {
+        "file": "raw/images/products/Marfil/746803_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f6eff6ce-a50e-4a3d-921e-9e8c44e23a7d/image/746803_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Marfil 30X60 Grip 746803",
+        "codes": [
+          "746803"
+        ]
+      },
+      {
+        "file": "raw/images/products/Marfil/744886_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2170611b-af9a-4167-a086-e0c8a9da0473/image/744886_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Marfil 60X120 Naturale 744886",
+        "codes": [
+          "744886"
+        ]
+      },
+      {
+        "file": "raw/images/products/Travertino/746797_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ed3fc02e-d661-4b24-a796-1a5780935bf5/image/746797_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Travertino 30X60 Naturale 746797",
+        "codes": [
+          "746797"
+        ]
+      },
+      {
+        "file": "raw/images/products/Travertino/746799_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/45615aef-21b6-4164-96df-bff34165cd58/image/746799_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Travertino 30X60 Lucida 746799",
+        "codes": [
+          "746799"
+        ]
+      },
+      {
+        "file": "raw/images/products/Travertino/746798_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4b230836-9523-438a-a9fe-f88bbe4fd420/image/746798_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Travertino 30X60 Grip 746798",
+        "codes": [
+          "746798"
+        ]
+      },
+      {
+        "file": "raw/images/products/Travertino/744885_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/6bf07d84-1464-4140-92f7-adaf812f935b/image/744885_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Travertino 60X120 Lucida 744885",
+        "codes": [
+          "744885"
+        ]
+      },
+      {
+        "file": "raw/images/products/Travertino/744882_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/fa6ca1c3-b01d-4bd5-a9a7-4f623ce0cae9/image/744882_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Travertino 60X120 Naturale 744882",
+        "codes": [
+          "744882"
+        ]
+      },
+      {
+        "file": "raw/images/products/Travertino/744871_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b9ecf54c-0b2d-450b-86ef-e67746a1342b/image/744871_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Travertino 60X60 Naturale 744871",
+        "codes": [
+          "744871"
+        ]
+      },
+      {
+        "file": "raw/images/products/Ceppo di Grè/744863_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/0a5ca4e2-4600-4cd8-b1d2-a518b15fca34/image/744863_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Ceppo Di Grè 30X60 Naturale 744863",
+        "codes": [
+          "744863"
+        ]
+      },
+      {
+        "file": "raw/images/products/Ceppo di Grè/744865_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e88e0453-cd51-4b6b-b19e-8e44f75d55cd/image/744865_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Ceppo Di Grè 30X60 Lucida 744865",
+        "codes": [
+          "744865"
+        ]
+      },
+      {
+        "file": "raw/images/products/Ceppo di Grè/744864_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/51bf70a8-3022-4b31-abd2-b68528ce6e93/image/744864_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Ceppo Di Grè 30X60 Grip 744864",
+        "codes": [
+          "744864"
+        ]
+      },
+      {
+        "file": "raw/images/products/Ceppo di Grè/744887_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/6b02e385-66ea-4ac2-a2bf-f1b3e20651bf/image/744887_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Ceppo Di Grè 60X120 Lucida 744887",
+        "codes": [
+          "744887"
+        ]
+      },
+      {
+        "file": "raw/images/products/Ceppo di Grè/744881_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3bfe0114-3ab2-41d4-9cc0-f5ea981320a4/image/744881_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Ceppo Di Grè 60X120 Naturale 744881",
+        "codes": [
+          "744881"
+        ]
+      },
+      {
+        "file": "raw/images/products/Ceppo di Grè/744869_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/222c215b-bb3f-4d41-93d4-afb4c0e3cc8e/image/744869_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Ceppo Di Grè 60X60 Naturale 744869",
+        "codes": [
+          "744869"
+        ]
+      },
+      {
+        "file": "raw/images/products/Amani Grey/744866_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bfbc153a-1eed-4a90-92c6-fc51f68ffa67/image/744866_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Amani Grey 60X60 Naturale 744866",
+        "codes": [
+          "744866"
+        ]
+      },
+      {
+        "file": "raw/images/products/Amani Grey/744855_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4ba74dd0-9fba-40fd-8d03-4d63ca3d5f10/image/744855_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Amani Grey 30X60 Grip 744855",
+        "codes": [
+          "744855"
+        ]
+      },
+      {
+        "file": "raw/images/products/Amani Grey/746377_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2f4d9ee2-1201-43d3-b33f-a2795368e3dd/image/746377_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Amani Grey 60X120 Lucida 746377",
+        "codes": [
+          "746377"
+        ]
+      },
+      {
+        "file": "raw/images/products/Amani Grey/744878_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7eb74564-6f69-429a-81c0-6e1964965b5b/image/744878_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Amani Grey 60X120 Naturale 744878",
+        "codes": [
+          "744878"
+        ]
+      },
+      {
+        "file": "raw/images/products/Amani Grey/744849_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3b35e7d4-e9c0-4ca4-995a-aa46fcef69c3/image/744849_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Amani Grey 30X60 Naturale 744849",
+        "codes": [
+          "744849"
+        ]
+      },
+      {
+        "file": "raw/images/products/Amani Grey/744856_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/98fb1a26-1992-4220-a75e-629bb5a2a8ed/image/744856_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Amani Grey 30X60 Lucida 744856",
+        "codes": [
+          "744856"
+        ]
+      },
+      {
+        "file": "raw/images/products/Black Deep/744861_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c9d92e71-a712-4989-b727-1c13de41ae87/image/744861_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Black Deep 30X60 Grip 744861",
+        "codes": [
+          "744861"
+        ]
+      },
+      {
+        "file": "raw/images/products/Black Deep/744889_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/20faf645-5520-455e-b56c-d3a1b3889031/image/744889_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Black Deep 60X120 Lucida 744889",
+        "codes": [
+          "744889"
+        ]
+      },
+      {
+        "file": "raw/images/products/Black Deep/744883_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8ea5f2bc-887f-4892-af53-f733cece33da/image/744883_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Black Deep 60X120 Naturale 744883",
+        "codes": [
+          "744883"
+        ]
+      },
+      {
+        "file": "raw/images/products/Black Deep/744862_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9b156a13-95b0-4283-afe4-eecbc5fedc19/image/744862_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Black Deep 30X60 Lucida 744862",
+        "codes": [
+          "744862"
+        ]
+      },
+      {
+        "file": "raw/images/products/Black Deep/744868_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a0fbb8a4-f909-4e9f-ad9e-d3a0790bfe51/image/744868_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Black Deep 60X60 Naturale 744868",
+        "codes": [
+          "744868"
+        ]
+      },
+      {
+        "file": "raw/images/products/Black Deep/744860_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/89325681-1b2f-4ef0-aa8f-bfbc0f22a6c5/image/744860_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Black Deep 30X60 Naturale 744860",
+        "codes": [
+          "744860"
+        ]
+      },
+      {
+        "file": "raw/images/products/Black Deep/744874_06.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ae1ddb9d-db09-433f-abb5-daaaa58d92d1/image/744874_06.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Black Deep 60X60 Lucida 744874 faccia 6",
+        "codes": [
+          "744874"
+        ]
+      },
+      {
+        "file": "raw/images/decors/747415.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/17324f1e-ce76-4df2-aef9-6439850ae347/image/747415.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Amani Grey Modulo Listello Sfalsato-21X40 Lucida 747415",
+        "codes": [
+          "747415"
+        ],
+        "family": "Modulo listello sfalsato"
+      },
+      {
+        "file": "raw/images/decors/747399.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/0fa33a36-e1f9-4349-a106-8567d8d5dfa5/image/747399.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Amani Grey Modulo Listello Sfalsato-21X40 Naturale 747399",
+        "codes": [
+          "747399"
+        ],
+        "family": "Modulo listello sfalsato"
+      },
+      {
+        "file": "raw/images/decors/747417.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ceb9453f-d270-46f3-815c-132e9d4ec3ff/image/747417.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Black Deep Modulo Listello Sfalsato-21X40 Lucida 747417",
+        "codes": [
+          "747417"
+        ],
+        "family": "Modulo listello sfalsato"
+      },
+      {
+        "file": "raw/images/decors/747401.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/724ac398-e9bc-41c4-bb8c-0bb7f3b0d4b3/image/747401.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Black Deep Modulo Listello Sfalsato-21X40 Naturale 747401",
+        "codes": [
+          "747401"
+        ],
+        "family": "Modulo listello sfalsato"
+      },
+      {
+        "file": "raw/images/decors/747413.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4699e01e-449e-4a41-9fcb-9b48c5b375a8/image/747413.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Calacatta Modulo Listello Sfalsato-21X40 Lucida 747413",
+        "codes": [
+          "747413"
+        ],
+        "family": "Modulo listello sfalsato"
+      },
+      {
+        "file": "raw/images/decors/747390.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f3c00396-9a01-4e04-8859-c93ab59ede0a/image/747390.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Calacatta Modulo Listello Sfalsato-21X40 Naturale 747390",
+        "codes": [
+          "747390"
+        ],
+        "family": "Modulo listello sfalsato"
+      },
+      {
+        "file": "raw/images/decors/747416.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f4a14010-9b0f-4158-bc20-740da01ee6f5/image/747416.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Ceppo Di Grè Modulo Listello Sfalsato-21X40 Lucida 747416",
+        "codes": [
+          "747416"
+        ],
+        "family": "Modulo listello sfalsato"
+      },
+      {
+        "file": "raw/images/decors/747400.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b9e6a7a6-6e24-4114-8547-3f62334864b0/image/747400.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Ceppo Di Grè Modulo Listello Sfalsato-21X40 Naturale 747400",
+        "codes": [
+          "747400"
+        ],
+        "family": "Modulo listello sfalsato"
+      },
+      {
+        "file": "raw/images/decors/747419.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/73e9d4c4-4183-40f7-8220-598d0d78c8c0/image/747419.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Marfil Modulo Listello Sfalsato-21X40 Lucida 747419",
+        "codes": [
+          "747419"
+        ],
+        "family": "Modulo listello sfalsato"
+      },
+      {
+        "file": "raw/images/decors/747403.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/eeaa6f07-ae0e-4f58-9ce8-af09dc5317f0/image/747403.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Marfil Modulo Listello Sfalsato-21X40 Naturale 747403",
+        "codes": [
+          "747403"
+        ],
+        "family": "Modulo listello sfalsato"
+      },
+      {
+        "file": "raw/images/decors/747418.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2ca0b76d-3359-4051-b5b6-203de9f11cfc/image/747418.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Travertino Modulo Listello Sfalsato-21X40 Lucida 747418",
+        "codes": [
+          "747418"
+        ],
+        "family": "Modulo listello sfalsato"
+      },
+      {
+        "file": "raw/images/decors/747402.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/0a40f5be-1daa-44ac-95f9-fe5169630906/image/747402.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Travertino Modulo Listello Sfalsato-21X40 Naturale 747402",
+        "codes": [
+          "747402"
+        ],
+        "family": "Modulo listello sfalsato"
+      },
+      {
+        "file": "raw/images/decors/747407.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/393627bd-b0c6-4949-a8a7-db3bef653066/image/747407.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Amani Grey Mosaico_3X3-30X30 Lucida 747407",
+        "codes": [
+          "747407"
+        ],
+        "family": "Mosaic 3x3"
+      },
+      {
+        "file": "raw/images/decors/747392.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/21e0d397-e625-4b54-87cd-0a37d5e6c253/image/747392.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Amani Grey Mosaico_3X3-30X30 Naturale 747392",
+        "codes": [
+          "747392"
+        ],
+        "family": "Mosaic 3x3"
+      },
+      {
+        "file": "raw/images/decors/747409.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a4909f0a-1a13-4810-9c4a-b949c00a2420/image/747409.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Black Deep Mosaico_3X3-30X30 Lucida 747409",
+        "codes": [
+          "747409"
+        ],
+        "family": "Mosaic 3x3"
+      },
+      {
+        "file": "raw/images/decors/747394.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3eec1aab-f2df-4dfb-8e38-dc283fe45d60/image/747394.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Black Deep Mosaico_3X3-30X30 Naturale 747394",
+        "codes": [
+          "747394"
+        ],
+        "family": "Mosaic 3x3"
+      },
+      {
+        "file": "raw/images/decors/747405.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ffe27df2-6e45-46a9-bfe9-dcbe0569f73f/image/747405.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Calacatta Mosaico_3X3-30X30 Lucida 747405",
+        "codes": [
+          "747405"
+        ],
+        "family": "Mosaic 3x3"
+      },
+      {
+        "file": "raw/images/decors/747389.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/03e6f7da-8783-4900-96aa-f95e24fd9466/image/747389.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Calacatta Mosaico_3X3-30X30 Naturale 747389",
+        "codes": [
+          "747389"
+        ],
+        "family": "Mosaic 3x3"
+      },
+      {
+        "file": "raw/images/decors/747408.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/fb08168e-e86c-454e-943a-c42e55b629a8/image/747408.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Ceppo Di Grè Mosaico_3X3-30X30 Lucida 747408",
+        "codes": [
+          "747408"
+        ],
+        "family": "Mosaic 3x3"
+      },
+      {
+        "file": "raw/images/decors/747393.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1762ca5f-28c6-4510-812e-748de101aa0a/image/747393.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Ceppo Di Grè Mosaico_3X3-30X30 Naturale 747393",
+        "codes": [
+          "747393"
+        ],
+        "family": "Mosaic 3x3"
+      },
+      {
+        "file": "raw/images/decors/747411.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a4d93fa4-b90d-44ef-a952-4f116279de10/image/747411.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Marfil Mosaico_3X3-30X30 Lucida 747411",
+        "codes": [
+          "747411"
+        ],
+        "family": "Mosaic 3x3"
+      },
+      {
+        "file": "raw/images/decors/747396.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4e462400-09a0-4638-b0a2-e14c1b996053/image/747396.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Marfil Mosaico_3X3-30X30 Naturale 747396",
+        "codes": [
+          "747396"
+        ],
+        "family": "Mosaic 3x3"
+      },
+      {
+        "file": "raw/images/decors/747410.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/fd664b34-6137-48c9-af3b-c5c376e9cc62/image/747410.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Travertino Mosaico_3X3-30X30 Lucida 747410",
+        "codes": [
+          "747410"
+        ],
+        "family": "Mosaic 3x3"
+      },
+      {
+        "file": "raw/images/decors/747395.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2bfd3eb3-9128-4143-b7c0-ba2a4aa5e5bf/image/747395.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Travertino Mosaico_3X3-30X30 Naturale 747395",
+        "codes": [
+          "747395"
+        ],
+        "family": "Mosaic 3x3"
+      },
+      {
+        "file": "raw/images/decors/747373.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/adbe2079-e6d2-4ae0-a5e8-6f675739b5f4/image/747373.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Amani Grey Mosaico 3d_5X30-30X30 Lucida 747373",
+        "codes": [
+          "747373"
+        ],
+        "family": "3D mosaic 5x30"
+      },
+      {
+        "file": "raw/images/decors/747381.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/08aa897a-f554-45dd-9759-7b0f5905c792/image/747381.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Amani Grey Mosaico 3d_5X30-30X30 Naturale 747381",
+        "codes": [
+          "747381"
+        ],
+        "family": "3D mosaic 5x30"
+      },
+      {
+        "file": "raw/images/decors/747375.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8c7fe89e-33c8-4d5a-bbbd-ff447aaaab99/image/747375.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Black Deep Mosaico 3d_5X30-30X30 Lucida 747375",
+        "codes": [
+          "747375"
+        ],
+        "family": "3D mosaic 5x30"
+      },
+      {
+        "file": "raw/images/decors/747383.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/436a7abb-ba77-4498-af56-9e1d16b1b7da/image/747383.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Black Deep Mosaico 3d_5X30-30X30 Naturale 747383",
+        "codes": [
+          "747383"
+        ],
+        "family": "3D mosaic 5x30"
+      },
+      {
+        "file": "raw/images/decors/747371.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/cb854455-c52a-4425-bb3a-97618a15d40c/image/747371.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Calacatta Mosaico 3d_5X30-30X30 Lucida 747371",
+        "codes": [
+          "747371"
+        ],
+        "family": "3D mosaic 5x30"
+      },
+      {
+        "file": "raw/images/decors/747379.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2c07c352-b984-49a7-ae75-a41e35d34fd8/image/747379.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Calacatta Mosaico 3d_5X30-30X30 Naturale 747379",
+        "codes": [
+          "747379"
+        ],
+        "family": "3D mosaic 5x30"
+      },
+      {
+        "file": "raw/images/decors/747374.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d1c8ad61-521f-455c-9cea-54315b6c54ab/image/747374.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Ceppo Di Grè Mosaico 3d_5X30-30X30 Lucida 747374",
+        "codes": [
+          "747374"
+        ],
+        "family": "3D mosaic 5x30"
+      },
+      {
+        "file": "raw/images/decors/747382.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/5f427b3f-7040-4837-9be0-06cafa34f836/image/747382.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Ceppo Di Grè Mosaico 3d_5X30-30X30 Naturale 747382",
+        "codes": [
+          "747382"
+        ],
+        "family": "3D mosaic 5x30"
+      },
+      {
+        "file": "raw/images/decors/747377.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e95f2dab-85f1-47be-b9d4-88979b212edb/image/747377.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Marfil Mosaico 3d_5X30-30X30 Lucida 747377",
+        "codes": [
+          "747377"
+        ],
+        "family": "3D mosaic 5x30"
+      },
+      {
+        "file": "raw/images/decors/747385.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/51a577d5-ee84-4b34-914c-22a7cc8e1647/image/747385.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Marfil Mosaico 3d_5X30-30X30 Naturale 747385",
+        "codes": [
+          "747385"
+        ],
+        "family": "3D mosaic 5x30"
+      },
+      {
+        "file": "raw/images/decors/747376.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1649a4e4-e833-49c6-afd8-e462e65ec9aa/image/747376.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Travertino Mosaico 3d_5X30-30X30 Lucida 747376",
+        "codes": [
+          "747376"
+        ],
+        "family": "3D mosaic 5x30"
+      },
+      {
+        "file": "raw/images/decors/747384.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d76dd8d1-7a96-4fce-8319-754c738d49da/image/747384.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless Travertino Mosaico 3d_5X30-30X30 Naturale 747384",
+        "codes": [
+          "747384"
+        ],
+        "family": "3D mosaic 5x30"
+      },
+      {
+        "file": "raw/images/special-pieces/battiscopa.png",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "drawing",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Stilisiertes Bild von Fußleisten",
+        "codes": [
+          "747257",
+          "747243",
+          "747245",
+          "747259",
+          "747255",
+          "747241",
+          "747258",
+          "747244",
+          "747261",
+          "747247",
+          "747260",
+          "747246"
+        ],
+        "family": "Skirting Board"
+      },
+      {
+        "file": "raw/images/settings/2055_015.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/001f41a1-7822-4b05-ae38-49147d2da3bc/image/2055_015.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless - ambientata 05",
+        "note": "the page's cover photograph, at the head of the page",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "TIMELESS BLACK DEEP LUC 60X60 RET",
+            "description": "Black Deep",
+            "surface": "Glossy",
+            "code": "744874"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/2055_011.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e750516a-6f32-4412-9ee8-8c7a935dfc71/image/2055_011.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless - ambientata 11",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "TIMELESS AMANI GREY NAT 60X60 RET",
+            "description": "Amani Grey",
+            "surface": "Matte",
+            "code": "744866"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/2055_003.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c493d19e-0a60-42c9-b0c1-e442b983644e/image/2055_003.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless - ambientata 03",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "TIMELESS AMANI GREY NAT 60X60 RET",
+            "description": "Amani Grey",
+            "surface": "Matte",
+            "code": "744866"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/2055_006.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/682086e5-be67-436e-b313-c49338d9fd00/image/2055_006.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM - Timeless - 06",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "TIMELESS CALACATTA NAT 60X120 RET",
+            "description": "Calacatta",
+            "surface": "Matte",
+            "code": "746376"
+          },
+          {
+            "kind": "decor",
+            "name": "TIMELESS CALACATTA 3x3 MOSAICO 30X30 NAT",
+            "description": "Mosaico Calacatta Naturale",
+            "surface": "Matte",
+            "code": "747389"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/2055_012.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/62219081-9d99-4661-ad81-1edf635c92c5/image/2055_012.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM - Timeless - 12",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "TIMELESS CALACATTA NAT 60X120 RET",
+            "description": "Calacatta",
+            "surface": "Matte",
+            "code": "746376"
+          },
+          {
+            "kind": "decor",
+            "name": "TIMELESS CALACATTA  MOS 3D NAT 30X30",
+            "description": "Mosaico 3D Calacatta Naturale",
+            "surface": "Matte",
+            "code": "747379"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/2055_028.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b2ce8f97-2903-4e3d-9b8e-63ac337365bb/image/2055_028.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM - Timeless - 28",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "TIMELESS CALACATTA NAT 60X120 RET",
+            "description": "Calacatta",
+            "surface": "Matte",
+            "code": "746376"
+          },
+          {
+            "kind": "decor",
+            "name": "TIMELESS CALACATTA  MOS 3D NAT 30X30",
+            "description": "Mosaico 3D Calacatta Naturale",
+            "surface": "Matte",
+            "code": "747379"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/2055_030.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/6d5ffe06-cb30-4392-b5b7-1db130c6db9d/image/2055_030.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM - Timeless - 30",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "TIMELESS CALACATTA NAT 60X120 RET",
+            "description": "Calacatta",
+            "surface": "Matte",
+            "code": "746376"
+          },
+          {
+            "kind": "decor",
+            "name": "TIMELESS CALACATTA  MOS 3D NAT 30X30",
+            "description": "Mosaico 3D Calacatta Naturale",
+            "surface": "Matte",
+            "code": "747379"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/2055_002.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7768c848-b741-4750-83a0-9bba2a4d7729/image/2055_002.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless ambientata 02",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "TIMELESS TRAVERTINO LUC 60X120 RET",
+            "description": "Travertino",
+            "surface": "Glossy",
+            "code": "744885"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/2055_022.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d055ed5d-98a5-47c6-a95d-a8ff38b82da5/image/2055_022.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless - ambientata 22",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "TIMELESS TRAVERTINO LUC 60X120 RET",
+            "description": "Travertino",
+            "surface": "Glossy",
+            "code": "744885"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/2055_029.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/faed3030-503b-41ec-b098-7cf51df03a62/image/2055_029.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless - ambientata 29",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "TIMELESS TRAVERTINO LUC 60X120 RET",
+            "description": "Travertino",
+            "surface": "Glossy",
+            "code": "744885"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/13_2055_004_sld.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/100228af-12e6-447a-a9b9-8693dd9993e0/image/13_2055_004_sld.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless - ambientata 04",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "decor",
+            "name": "TIMELESS CALAC  MOD.LIST.SFAL. 21X40 LUC",
+            "description": "Modulo Listello Sfalsato Calacatta Lucida",
+            "surface": "Glossy",
+            "code": "747413"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/2055_025.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/5a06c92a-deaf-45e5-a0e1-80c2cd400159/image/2055_025.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless ambientata 25",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "TIMELESS BLACK DEEP LUC 60X60 RET",
+            "description": "Black Deep",
+            "surface": "Glossy",
+            "code": "744874"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/2055_018.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/036b87f7-2b29-4e64-8e2c-4587269310ec/image/2055_018.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless ambientata 18",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "TIMELESS BLACK DEEP LUC 60X60 RET",
+            "description": "Black Deep",
+            "surface": "Glossy",
+            "code": "744874"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/2055_009.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d7749b57-ca4d-47b8-b273-2278e19d9271/image/2055_009.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless - ambientata 09",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "TIMELESS MARFIL LUC 60X120 RET",
+            "description": "Marfil",
+            "surface": "Glossy",
+            "code": "744879"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/2055_017.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/39040338-c748-4b84-a944-70708ba3697c/image/2055_017.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless - ambientata 17",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "TIMELESS MARFIL LUC 60X120 RET",
+            "description": "Marfil",
+            "surface": "Glossy",
+            "code": "744879"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/2055_010.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f9af5467-65d7-426a-b72d-78abef8b20d9/image/2055_010.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless - ambientata 10",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "TIMELESS MARFIL LUC 60X120 RET",
+            "description": "Marfil",
+            "surface": "Glossy",
+            "code": "744879"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/2055_016.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/18f8b337-7370-43f0-a433-64eb4c709f39/image/2055_016.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless - ambientata 16",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "TIMELESS CEPPO DI GRE' NAT 60X60 RET",
+            "description": "Ceppo Di Grè",
+            "surface": "Matte",
+            "code": "744869"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/2055_023.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/5b714c64-0509-462a-a15c-a5c678b9ca9a/image/2055_023.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless - ambientata 23",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "TIMELESS CEPPO DI GRE' NAT 60X60 RET",
+            "description": "Ceppo Di Grè",
+            "surface": "Matte",
+            "code": "744869"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/2055_008.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/0bbf3492-94d7-447f-a89f-b82fe9937955/image/2055_008.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless - ambientata 08",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "TIMELESS BLACK DEEP LUC 60X60 RET",
+            "description": "Black Deep",
+            "surface": "Glossy",
+            "code": "744874"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/2055_019.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/acc7665e-23c4-4885-9f2e-48d70d4573d1/image/2055_019.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Timeless - ambientata 19",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "TIMELESS CEPPO DI GRE' NAT 60X60 RET",
+            "description": "Ceppo Di Grè",
+            "surface": "Matte",
+            "code": "744869"
+          }
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "file": "raw/documents/Cat_Timeless.pdf",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/635e5421-9872-4229-8a28-a9fae6c4377e/pdf/Cat_Timeless.pdf",
+        "title": "Timeless - Catalog",
+        "kind": "catalogue",
+        "pages": 47,
+        "textFile": "raw/documents/text/Cat_Timeless.txt",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      },
+      {
+        "file": "raw/documents/2055 - TIMELESS - Technical Features.pdf",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/5a50ba92-a18c-4c21-8c6f-0bd1b24dd89b/pdf/2055%20-%20TIMELESS%20-%20Technical%20Features.pdf",
+        "title": "TIMELESS - Technical Features",
+        "kind": "technical",
+        "pages": 1,
+        "textFile": "raw/documents/text/2055 - TIMELESS - Technical Features.txt",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/timeless"
+      }
+    ],
+    "brandLine": "Contemporary Design",
+    "code": "2055",
+    "articles": [
+      {
+        "code": "746855",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Calacatta",
+        "title": "Calacatta 60x60 cm - Glossy",
+        "name": "TIMELESS CALACATTA LUC 60X60 RET",
+        "description": "Calacatta",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Glossy",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e66a0f3b-e0a7-403e-ad8e-d7759bb7fd71/image/746855_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "746853",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Calacatta",
+        "title": "Calacatta 60x60 cm - Matte",
+        "name": "TIMELESS CALACATTA NAT 60X60 RET",
+        "description": "Calacatta",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/800aa2df-240e-47df-a190-a873e6187464/image/746853_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "746806",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Calacatta",
+        "title": "Calacatta 30x60 cm - Matte",
+        "name": "TIMELESS CALACATTA NAT 30X60 RET",
+        "description": "Calacatta",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d670ada0-4ee0-4224-87c3-43ae4f8cf7e5/image/746806_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "746808",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Calacatta",
+        "title": "Calacatta 30x60 cm - Glossy",
+        "name": "TIMELESS CALACATTA LUC 30X60 RET",
+        "description": "Calacatta",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Glossy",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/140d7967-63da-429d-8445-de10fae5ed73/image/746808_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "746807",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Calacatta",
+        "title": "Calacatta 30x60 cm - Grip",
+        "name": "TIMELESS CALACATTA GRIP 30X60 RET",
+        "description": "Calacatta",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip - R11 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3213628e-a244-4e0a-b192-962769393023/image/746807_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "746376",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Calacatta",
+        "title": "Calacatta 60x120 cm - Matte",
+        "name": "TIMELESS CALACATTA NAT 60X120 RET",
+        "description": "Calacatta",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/24f831fa-20dc-4c8c-8597-5f730bfbfc18/image/746376_03.jpg",
+        "faces": 6
+      },
+      {
+        "code": "744884",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Calacatta",
+        "title": "Calacatta 60x120 cm - Glossy",
+        "name": "TIMELESS CALACATTA LUC 60X120 RET",
+        "description": "Calacatta",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Glossy",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/63f1ce9c-10b3-47fc-9ec9-01adb474dafa/image/744884_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "746854",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Marfil",
+        "title": "Marfil 60x60 cm - Glossy",
+        "name": "TIMELESS MARFIL LUC 60X60 RET",
+        "description": "Marfil",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Glossy",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/42790b36-5f67-4c39-9cf9-910946812378/image/746854_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "746802",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Marfil",
+        "title": "Marfil 30x60 cm - Matte",
+        "name": "TIMELESS MARFIL NAT 30X60 RET",
+        "description": "Marfil",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1d52165a-ca45-448c-bdaa-79e6c6e9fa15/image/746802_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "746805",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Marfil",
+        "title": "Marfil 30x60 cm - Glossy",
+        "name": "TIMELESS MARFIL LUC 30X60 RET",
+        "description": "Marfil",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Glossy",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b06d1385-fe7a-4b13-a295-4072ac0c8692/image/746805_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "746852",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Marfil",
+        "title": "Marfil 60x60 cm - Matte",
+        "name": "TIMELESS MARFIL NAT 60X60 RET",
+        "description": "Marfil",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/42cc195b-b624-4509-86d0-73dceee0f16a/image/746852_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "744879",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Marfil",
+        "title": "Marfil 60x120 cm - Glossy",
+        "name": "TIMELESS MARFIL LUC 60X120 RET",
+        "description": "Marfil",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Glossy",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c51ae97e-d595-47e2-9bc9-3c7c14d76f07/image/744879_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "746803",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Marfil",
+        "title": "Marfil 30x60 cm - Grip",
+        "name": "TIMELESS MARFIL GRIP 30X60 RET",
+        "description": "Marfil",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip - R11 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f6eff6ce-a50e-4a3d-921e-9e8c44e23a7d/image/746803_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "744886",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Marfil",
+        "title": "Marfil 60x120 cm - Matte",
+        "name": "TIMELESS MARFIL NAT 60X120 RET",
+        "description": "Marfil",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2170611b-af9a-4167-a086-e0c8a9da0473/image/744886_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "746797",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Travertino",
+        "title": "Travertino 30x60 cm - Matte",
+        "name": "TIMELESS TRAVERTINO NAT 30X60 RET",
+        "description": "Travertino",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ed3fc02e-d661-4b24-a796-1a5780935bf5/image/746797_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "746799",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Travertino",
+        "title": "Travertino 30x60 cm - Glossy",
+        "name": "TIMELESS TRAVERTINO  LUC 30X60 RET",
+        "description": "Travertino",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Glossy",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/45615aef-21b6-4164-96df-bff34165cd58/image/746799_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "746798",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Travertino",
+        "title": "Travertino 30x60 cm - Grip",
+        "name": "TIMELESS TRAVERTINO GRIP 30X60 RET",
+        "description": "Travertino",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip - R11 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4b230836-9523-438a-a9fe-f88bbe4fd420/image/746798_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "744885",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Travertino",
+        "title": "Travertino 60x120 cm - Glossy",
+        "name": "TIMELESS TRAVERTINO LUC 60X120 RET",
+        "description": "Travertino",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Glossy",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/6bf07d84-1464-4140-92f7-adaf812f935b/image/744885_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "744882",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Travertino",
+        "title": "Travertino 60x120 cm - Matte",
+        "name": "TIMELESS TRAVERTINO NAT 60X120 RET",
+        "description": "Travertino",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/fa6ca1c3-b01d-4bd5-a9a7-4f623ce0cae9/image/744882_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "744871",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Travertino",
+        "title": "Travertino 60x60 cm - Matte",
+        "name": "TIMELESS TRAVERTINO NAT 60X60 RET",
+        "description": "Travertino",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b9ecf54c-0b2d-450b-86ef-e67746a1342b/image/744871_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "744877",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Travertino",
+        "title": "Travertino 60x60 cm - Glossy",
+        "name": "TIMELESS TRAVERTINO LUC 60X60 RET",
+        "description": "Travertino",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Glossy",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b5962ee7-1536-453d-bd1f-8504d150e563/image/744877_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "744863",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Ceppo di Grè",
+        "title": "Ceppo Di Grè 30x60 cm - Matte",
+        "name": "TIMELESS CEPPO DI GRE' NAT 30X60 RET",
+        "description": "Ceppo Di Grè",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/0a5ca4e2-4600-4cd8-b1d2-a518b15fca34/image/744863_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "744865",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Ceppo di Grè",
+        "title": "Ceppo Di Grè 30x60 cm - Glossy",
+        "name": "TIMELESS CEPPO DI GRE' LUC 30X60 RET",
+        "description": "Ceppo Di Grè",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Glossy",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e88e0453-cd51-4b6b-b19e-8e44f75d55cd/image/744865_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "744864",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Ceppo di Grè",
+        "title": "Ceppo Di Grè 30x60 cm - Grip",
+        "name": "TIMELESS CEPPO DI GRE' GRIP 30X60 RET",
+        "description": "Ceppo Di Grè",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip - R11 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/51bf70a8-3022-4b31-abd2-b68528ce6e93/image/744864_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "744887",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Ceppo di Grè",
+        "title": "Ceppo Di Grè 60x120 cm - Glossy",
+        "name": "TIMELESS CEPPO DI GRE' LUC 60X120 RET",
+        "description": "Ceppo Di Grè",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Glossy",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/6b02e385-66ea-4ac2-a2bf-f1b3e20651bf/image/744887_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "744881",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Ceppo di Grè",
+        "title": "Ceppo Di Grè 60x120 cm - Matte",
+        "name": "TIMELESS CEPPO DI GRE' NAT 60X120 RET",
+        "description": "Ceppo Di Grè",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3bfe0114-3ab2-41d4-9cc0-f5ea981320a4/image/744881_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "744869",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Ceppo di Grè",
+        "title": "Ceppo Di Grè 60x60 cm - Matte",
+        "name": "TIMELESS CEPPO DI GRE' NAT 60X60 RET",
+        "description": "Ceppo Di Grè",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/222c215b-bb3f-4d41-93d4-afb4c0e3cc8e/image/744869_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "744875",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Ceppo di Grè",
+        "title": "Ceppo Di Grè 60x60 cm - Glossy",
+        "name": "TIMELESS CEPPO DI GRE' LUC 60X60 RET",
+        "description": "Ceppo Di Grè",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Glossy",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/48874640-b172-4a54-8046-edc878f1aefe/image/744875_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "744866",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Amani Grey",
+        "title": "Amani Grey 60x60 cm - Matte",
+        "name": "TIMELESS AMANI GREY NAT 60X60 RET",
+        "description": "Amani Grey",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bfbc153a-1eed-4a90-92c6-fc51f68ffa67/image/744866_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "744855",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Amani Grey",
+        "title": "Amani Grey 30x60 cm - Grip",
+        "name": "TIMELESS AMANI GREY GRIP 30X60 RET",
+        "description": "Amani Grey",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip - R11 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4ba74dd0-9fba-40fd-8d03-4d63ca3d5f10/image/744855_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "746377",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Amani Grey",
+        "title": "Amani Grey 60x120 cm - Glossy",
+        "name": "TIMELESS AMANI GREY LUC 60X120 RET",
+        "description": "Amani Grey",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Glossy",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2f4d9ee2-1201-43d3-b33f-a2795368e3dd/image/746377_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "744878",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Amani Grey",
+        "title": "Amani Grey 60x120 cm - Matte",
+        "name": "TIMELESS AMANI GREY NAT 60X120 RET",
+        "description": "Amani Grey",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7eb74564-6f69-429a-81c0-6e1964965b5b/image/744878_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "744849",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Amani Grey",
+        "title": "Amani Grey 30x60 cm - Matte",
+        "name": "TIMELESS AMANI GREY NAT 30X60 RET",
+        "description": "Amani Grey",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3b35e7d4-e9c0-4ca4-995a-aa46fcef69c3/image/744849_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "744856",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Amani Grey",
+        "title": "Amani Grey 30x60 cm - Glossy",
+        "name": "TIMELESS AMANI GREY LUC  30X60 RET",
+        "description": "Amani Grey",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Glossy",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/98fb1a26-1992-4220-a75e-629bb5a2a8ed/image/744856_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "744872",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Amani Grey",
+        "title": "Amani Grey 60x60 cm - Glossy",
+        "name": "TIMELESS AMANI GREY LUC 60X60 RET",
+        "description": "Amani Grey",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Glossy",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/21a8abf0-2444-4abc-a788-9b64b572aaf9/image/744872_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "744861",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Black Deep",
+        "title": "Black Deep 30x60 cm - Grip",
+        "name": "TIMELESS BLACK DEEP GRIP 30X60 RET",
+        "description": "Black Deep",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip - R11 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c9d92e71-a712-4989-b727-1c13de41ae87/image/744861_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "744889",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Black Deep",
+        "title": "Black Deep 60x120 cm - Glossy",
+        "name": "TIMELESS BLACK DEEP LUC 60X120 RET",
+        "description": "Black Deep",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Glossy",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/20faf645-5520-455e-b56c-d3a1b3889031/image/744889_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "744883",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Black Deep",
+        "title": "Black Deep 60x120 cm - Matte",
+        "name": "TIMELESS BLACK DEEP NAT 60X120 RET",
+        "description": "Black Deep",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8ea5f2bc-887f-4892-af53-f733cece33da/image/744883_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "744862",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Black Deep",
+        "title": "Black Deep 30x60 cm - Glossy",
+        "name": "TIMELESS BLACK DEEP LUC 30X60 RET",
+        "description": "Black Deep",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Glossy",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9b156a13-95b0-4283-afe4-eecbc5fedc19/image/744862_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "744868",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Black Deep",
+        "title": "Black Deep 60x60 cm - Matte",
+        "name": "TIMELESS BLACK DEEP NAT 60X60 RET",
+        "description": "Black Deep",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a0fbb8a4-f909-4e9f-ad9e-d3a0790bfe51/image/744868_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "744860",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Black Deep",
+        "title": "Black Deep 30x60 cm - Matte",
+        "name": "TIMELESS BLACK DEEP NAT 30X60 RET",
+        "description": "Black Deep",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R9",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/89325681-1b2f-4ef0-aa8f-bfbc0f22a6c5/image/744860_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "744874",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Black Deep",
+        "title": "Black Deep 60x60 cm - Glossy",
+        "name": "TIMELESS BLACK DEEP LUC 60X60 RET",
+        "description": "Black Deep",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Glossy",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ae1ddb9d-db09-433f-abb5-daaaa58d92d1/image/744874_06.jpg",
+        "faces": 6
+      },
+      {
+        "code": "747415",
+        "table": "Decors",
+        "family": "Modulo listello sfalsato",
+        "colour": "Amani Grey",
+        "title": "Staggered Strip Module Amani Grey - Glossy",
+        "name": "Amani Grey",
+        "description": null,
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Glossy",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/17324f1e-ce76-4df2-aef9-6439850ae347/image/747415.jpg",
+        "faces": 1
+      },
+      {
+        "code": "747399",
+        "table": "Decors",
+        "family": "Modulo listello sfalsato",
+        "colour": "Amani Grey",
+        "title": "Staggered Strip Module Amani Grey - Matte",
+        "name": "Amani Grey",
+        "description": null,
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/0fa33a36-e1f9-4349-a106-8567d8d5dfa5/image/747399.jpg",
+        "faces": 1
+      },
+      {
+        "code": "747417",
+        "table": "Decors",
+        "family": "Modulo listello sfalsato",
+        "colour": "Black Deep",
+        "title": "Staggered Strip Module Black Deep - Glossy",
+        "name": "Black Deep",
+        "description": null,
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Glossy",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ceb9453f-d270-46f3-815c-132e9d4ec3ff/image/747417.jpg",
+        "faces": 1
+      },
+      {
+        "code": "747401",
+        "table": "Decors",
+        "family": "Modulo listello sfalsato",
+        "colour": "Black Deep",
+        "title": "Staggered Strip Module Black Deep - Matte",
+        "name": "Black Deep",
+        "description": null,
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/724ac398-e9bc-41c4-bb8c-0bb7f3b0d4b3/image/747401.jpg",
+        "faces": 1
+      },
+      {
+        "code": "747413",
+        "table": "Decors",
+        "family": "Modulo listello sfalsato",
+        "colour": "Calacatta",
+        "title": "Staggered Strip Module Calacatta - Glossy",
+        "name": "Calacatta",
+        "description": null,
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Glossy",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4699e01e-449e-4a41-9fcb-9b48c5b375a8/image/747413.jpg",
+        "faces": 1
+      },
+      {
+        "code": "747390",
+        "table": "Decors",
+        "family": "Modulo listello sfalsato",
+        "colour": "Calacatta",
+        "title": "Staggered Strip Module Calacatta - Matte",
+        "name": "Calacatta",
+        "description": null,
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f3c00396-9a01-4e04-8859-c93ab59ede0a/image/747390.jpg",
+        "faces": 1
+      },
+      {
+        "code": "747416",
+        "table": "Decors",
+        "family": "Modulo listello sfalsato",
+        "colour": "Ceppo di Grè",
+        "title": "Staggered Strip Module Ceppo Di Grè - Glossy",
+        "name": "Ceppo di Grè",
+        "description": null,
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Glossy",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f4a14010-9b0f-4158-bc20-740da01ee6f5/image/747416.jpg",
+        "faces": 1
+      },
+      {
+        "code": "747400",
+        "table": "Decors",
+        "family": "Modulo listello sfalsato",
+        "colour": "Ceppo di Grè",
+        "title": "Staggered Strip Module Ceppo Di Grè - Matte",
+        "name": "Ceppo di Grè",
+        "description": null,
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b9e6a7a6-6e24-4114-8547-3f62334864b0/image/747400.jpg",
+        "faces": 1
+      },
+      {
+        "code": "747419",
+        "table": "Decors",
+        "family": "Modulo listello sfalsato",
+        "colour": "Marfil",
+        "title": "Staggered Strip Module Marfil - Glossy",
+        "name": "Marfil",
+        "description": null,
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Glossy",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/73e9d4c4-4183-40f7-8220-598d0d78c8c0/image/747419.jpg",
+        "faces": 1
+      },
+      {
+        "code": "747403",
+        "table": "Decors",
+        "family": "Modulo listello sfalsato",
+        "colour": "Marfil",
+        "title": "Staggered Strip Module Marfil - Matte",
+        "name": "Marfil",
+        "description": null,
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/eeaa6f07-ae0e-4f58-9ce8-af09dc5317f0/image/747403.jpg",
+        "faces": 1
+      },
+      {
+        "code": "747418",
+        "table": "Decors",
+        "family": "Modulo listello sfalsato",
+        "colour": "Travertino",
+        "title": "Staggered Strip Module Travertino - Glossy",
+        "name": "Travertino",
+        "description": null,
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Glossy",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2ca0b76d-3359-4051-b5b6-203de9f11cfc/image/747418.jpg",
+        "faces": 1
+      },
+      {
+        "code": "747402",
+        "table": "Decors",
+        "family": "Modulo listello sfalsato",
+        "colour": "Travertino",
+        "title": "Staggered Strip Module Travertino - Matte",
+        "name": "Travertino",
+        "description": null,
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/0a40f5be-1daa-44ac-95f9-fe5169630906/image/747402.jpg",
+        "faces": 1
+      },
+      {
+        "code": "747407",
+        "table": "Decors",
+        "family": "Mosaic 3x3",
+        "colour": "Amani Grey",
+        "title": "Mosaic Amani Grey - Glossy",
+        "name": "Amani Grey",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Glossy",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/393627bd-b0c6-4949-a8a7-db3bef653066/image/747407.jpg",
+        "faces": 1
+      },
+      {
+        "code": "747392",
+        "table": "Decors",
+        "family": "Mosaic 3x3",
+        "colour": "Amani Grey",
+        "title": "Mosaic Amani Grey - Matte",
+        "name": "Amani Grey",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/21e0d397-e625-4b54-87cd-0a37d5e6c253/image/747392.jpg",
+        "faces": 1
+      },
+      {
+        "code": "747409",
+        "table": "Decors",
+        "family": "Mosaic 3x3",
+        "colour": "Black Deep",
+        "title": "Mosaic Black Deep - Glossy",
+        "name": "Black Deep",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Glossy",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a4909f0a-1a13-4810-9c4a-b949c00a2420/image/747409.jpg",
+        "faces": 1
+      },
+      {
+        "code": "747394",
+        "table": "Decors",
+        "family": "Mosaic 3x3",
+        "colour": "Black Deep",
+        "title": "Mosaic Black Deep - Matte",
+        "name": "Black Deep",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3eec1aab-f2df-4dfb-8e38-dc283fe45d60/image/747394.jpg",
+        "faces": 1
+      },
+      {
+        "code": "747405",
+        "table": "Decors",
+        "family": "Mosaic 3x3",
+        "colour": "Calacatta",
+        "title": "Mosaic Calacatta - Glossy",
+        "name": "Calacatta",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Glossy",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ffe27df2-6e45-46a9-bfe9-dcbe0569f73f/image/747405.jpg",
+        "faces": 1
+      },
+      {
+        "code": "747389",
+        "table": "Decors",
+        "family": "Mosaic 3x3",
+        "colour": "Calacatta",
+        "title": "Mosaic Calacatta - Matte",
+        "name": "Calacatta",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/03e6f7da-8783-4900-96aa-f95e24fd9466/image/747389.jpg",
+        "faces": 1
+      },
+      {
+        "code": "747408",
+        "table": "Decors",
+        "family": "Mosaic 3x3",
+        "colour": "Ceppo di Grè",
+        "title": "Mosaic Ceppo Di Grè - Glossy",
+        "name": "Ceppo di Grè",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Glossy",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/fb08168e-e86c-454e-943a-c42e55b629a8/image/747408.jpg",
+        "faces": 1
+      },
+      {
+        "code": "747393",
+        "table": "Decors",
+        "family": "Mosaic 3x3",
+        "colour": "Ceppo di Grè",
+        "title": "Mosaic Ceppo Di Grè - Matte",
+        "name": "Ceppo di Grè",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1762ca5f-28c6-4510-812e-748de101aa0a/image/747393.jpg",
+        "faces": 1
+      },
+      {
+        "code": "747411",
+        "table": "Decors",
+        "family": "Mosaic 3x3",
+        "colour": "Marfil",
+        "title": "Mosaic Marfil - Glossy",
+        "name": "Marfil",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Glossy",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a4d93fa4-b90d-44ef-a952-4f116279de10/image/747411.jpg",
+        "faces": 1
+      },
+      {
+        "code": "747396",
+        "table": "Decors",
+        "family": "Mosaic 3x3",
+        "colour": "Marfil",
+        "title": "Mosaic Marfil - Matte",
+        "name": "Marfil",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4e462400-09a0-4638-b0a2-e14c1b996053/image/747396.jpg",
+        "faces": 1
+      },
+      {
+        "code": "747410",
+        "table": "Decors",
+        "family": "Mosaic 3x3",
+        "colour": "Travertino",
+        "title": "Mosaic Travertino - Glossy",
+        "name": "Travertino",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Glossy",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/fd664b34-6137-48c9-af3b-c5c376e9cc62/image/747410.jpg",
+        "faces": 1
+      },
+      {
+        "code": "747395",
+        "table": "Decors",
+        "family": "Mosaic 3x3",
+        "colour": "Travertino",
+        "title": "Mosaic Travertino - Matte",
+        "name": "Travertino",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2bfd3eb3-9128-4143-b7c0-ba2a4aa5e5bf/image/747395.jpg",
+        "faces": 1
+      },
+      {
+        "code": "747373",
+        "table": "Decors",
+        "family": "3D mosaic 5x30",
+        "colour": "Amani Grey",
+        "title": "Mosaic 3D Amani Grey - Glossy",
+        "name": "Amani Grey",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Glossy",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/adbe2079-e6d2-4ae0-a5e8-6f675739b5f4/image/747373.jpg",
+        "faces": 1
+      },
+      {
+        "code": "747381",
+        "table": "Decors",
+        "family": "3D mosaic 5x30",
+        "colour": "Amani Grey",
+        "title": "Mosaic 3D Amani Grey - Matte",
+        "name": "Amani Grey",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/08aa897a-f554-45dd-9759-7b0f5905c792/image/747381.jpg",
+        "faces": 1
+      },
+      {
+        "code": "747375",
+        "table": "Decors",
+        "family": "3D mosaic 5x30",
+        "colour": "Black Deep",
+        "title": "Mosaic 3D Black Deep - Glossy",
+        "name": "Black Deep",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Glossy",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8c7fe89e-33c8-4d5a-bbbd-ff447aaaab99/image/747375.jpg",
+        "faces": 1
+      },
+      {
+        "code": "747383",
+        "table": "Decors",
+        "family": "3D mosaic 5x30",
+        "colour": "Black Deep",
+        "title": "Mosaic 3D Black Deep - Matte",
+        "name": "Black Deep",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/436a7abb-ba77-4498-af56-9e1d16b1b7da/image/747383.jpg",
+        "faces": 1
+      },
+      {
+        "code": "747371",
+        "table": "Decors",
+        "family": "3D mosaic 5x30",
+        "colour": "Calacatta",
+        "title": "Mosaic 3D Calacatta - Glossy",
+        "name": "Calacatta",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Glossy",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/cb854455-c52a-4425-bb3a-97618a15d40c/image/747371.jpg",
+        "faces": 1
+      },
+      {
+        "code": "747379",
+        "table": "Decors",
+        "family": "3D mosaic 5x30",
+        "colour": "Calacatta",
+        "title": "Mosaic 3D Calacatta - Matte",
+        "name": "Calacatta",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2c07c352-b984-49a7-ae75-a41e35d34fd8/image/747379.jpg",
+        "faces": 1
+      },
+      {
+        "code": "747374",
+        "table": "Decors",
+        "family": "3D mosaic 5x30",
+        "colour": "Ceppo di Grè",
+        "title": "Mosaic 3D Ceppo Di Grè - Glossy",
+        "name": "Ceppo di Grè",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Glossy",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d1c8ad61-521f-455c-9cea-54315b6c54ab/image/747374.jpg",
+        "faces": 1
+      },
+      {
+        "code": "747382",
+        "table": "Decors",
+        "family": "3D mosaic 5x30",
+        "colour": "Ceppo di Grè",
+        "title": "Mosaic 3D Ceppo Di Grè - Matte",
+        "name": "Ceppo di Grè",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/5f427b3f-7040-4837-9be0-06cafa34f836/image/747382.jpg",
+        "faces": 1
+      },
+      {
+        "code": "747377",
+        "table": "Decors",
+        "family": "3D mosaic 5x30",
+        "colour": "Marfil",
+        "title": "Mosaic 3D Marfil - Glossy",
+        "name": "Marfil",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Glossy",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e95f2dab-85f1-47be-b9d4-88979b212edb/image/747377.jpg",
+        "faces": 1
+      },
+      {
+        "code": "747385",
+        "table": "Decors",
+        "family": "3D mosaic 5x30",
+        "colour": "Marfil",
+        "title": "Mosaic 3D Marfil - Matte",
+        "name": "Marfil",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/51a577d5-ee84-4b34-914c-22a7cc8e1647/image/747385.jpg",
+        "faces": 1
+      },
+      {
+        "code": "747376",
+        "table": "Decors",
+        "family": "3D mosaic 5x30",
+        "colour": "Travertino",
+        "title": "Mosaic 3D Travertino - Glossy",
+        "name": "Travertino",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Glossy",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1649a4e4-e833-49c6-afd8-e462e65ec9aa/image/747376.jpg",
+        "faces": 1
+      },
+      {
+        "code": "747384",
+        "table": "Decors",
+        "family": "3D mosaic 5x30",
+        "colour": "Travertino",
+        "title": "Mosaic 3D Travertino - Matte",
+        "name": "Travertino",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d76dd8d1-7a96-4fce-8319-754c738d49da/image/747384.jpg",
+        "faces": 1
+      },
+      {
+        "code": "747257",
+        "table": "Special pieces",
+        "family": "Skirting Board",
+        "colour": "Amani Grey",
+        "title": "Skirting Amani Grey - Glossy",
+        "name": "TIMELESS AMANI GREY GLO BS 4,6X60",
+        "description": "Battiscopa Amani Grey Glossy",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Glossy",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "faces": 1
+      },
+      {
+        "code": "747243",
+        "table": "Special pieces",
+        "family": "Skirting Board",
+        "colour": "Amani Grey",
+        "title": "Skirting Amani Grey - Matte Naturale",
+        "name": "TIMELESS AMANI GREY MAT BS 4,6X60",
+        "description": "Battiscopa Amani Grey Matte Naturale",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "faces": 1
+      },
+      {
+        "code": "747245",
+        "table": "Special pieces",
+        "family": "Skirting Board",
+        "colour": "Black Deep",
+        "title": "Skirting Black Deep - Matte Naturale",
+        "name": "TIMELESS BLACK DEEP MAT BS 4,6X60",
+        "description": "Battiscopa Black Deep Matte Naturale",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "faces": 1
+      },
+      {
+        "code": "747259",
+        "table": "Special pieces",
+        "family": "Skirting Board",
+        "colour": "Black Deep",
+        "title": "Skirting Black Deep - Glossy",
+        "name": "TIMELESS BLACK DEEP GLO BS 4,6X60",
+        "description": "Battiscopa Black DeepGlossy",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Glossy",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "faces": 1
+      },
+      {
+        "code": "747255",
+        "table": "Special pieces",
+        "family": "Skirting Board",
+        "colour": "Calacatta",
+        "title": "Skirting Calacatta - Glossy",
+        "name": "TIMELESS CALACATTA GLO BS 4,6X60",
+        "description": "Battiscopa Calacatta Glossy",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Glossy",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "faces": 1
+      },
+      {
+        "code": "747241",
+        "table": "Special pieces",
+        "family": "Skirting Board",
+        "colour": "Calacatta",
+        "title": "Skirting Calacatta - Matte Naturale",
+        "name": "TIMELESS CALACATTA MAT BS 4,6X60",
+        "description": "Battiscopa Calacatta Matte Naturale",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "faces": 1
+      },
+      {
+        "code": "747258",
+        "table": "Special pieces",
+        "family": "Skirting Board",
+        "colour": "Ceppo di Grè",
+        "title": "Skirting Ceppo Di Gre' - Glossy",
+        "name": "TIMELESS CEPPO DIGRE' GLO BS 4,6X60",
+        "description": "Battiscopa Ceppo Di Gre' Glossy",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Glossy",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "faces": 1
+      },
+      {
+        "code": "747244",
+        "table": "Special pieces",
+        "family": "Skirting Board",
+        "colour": "Ceppo di Grè",
+        "title": "Skirting Ceppo Di Gre' - Matte Naturale",
+        "name": "TIMELESS CEPPO DIGRE' MAT BS 4,6X60",
+        "description": "Battiscopa Ceppo Di Gre' Matte Naturale",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "faces": 1
+      },
+      {
+        "code": "747261",
+        "table": "Special pieces",
+        "family": "Skirting Board",
+        "colour": "Marfil",
+        "title": "Skirting Marfil - Glossy",
+        "name": "TIMELESS MARFIL GLO BS 4,6X60",
+        "description": "Battiscopa Marfil Glossy",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Glossy",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "faces": 1
+      },
+      {
+        "code": "747247",
+        "table": "Special pieces",
+        "family": "Skirting Board",
+        "colour": "Marfil",
+        "title": "Skirting Marfil - Matte Naturale",
+        "name": "TIMELESS MARFIL MAT BS 4,6X60",
+        "description": "Battiscopa Marfil Matte Naturale",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "faces": 1
+      },
+      {
+        "code": "747260",
+        "table": "Special pieces",
+        "family": "Skirting Board",
+        "colour": "Travertino",
+        "title": "Skirting Travertino - Glossy",
+        "name": "TIMELESS TRAVERTI  GLO BS 4,6X60",
+        "description": "Battiscopa Travertino Glossy",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Glossy",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "faces": 1
+      },
+      {
+        "code": "747246",
+        "table": "Special pieces",
+        "family": "Skirting Board",
+        "colour": "Travertino",
+        "title": "Skirting Travertino - Matte Naturale",
+        "name": "TIMELESS TRAVERTI  MAT BS 4,6X60",
+        "description": "Battiscopa Travertino Matte Naturale",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "faces": 1
+      }
+    ],
+    "technicalSheets": [
+      {
+        "document": "raw/documents/2055 - TIMELESS - Technical Features.pdf",
+        "page": 1,
+        "title": "TIMELESS / FLORIM",
+        "thickness": "9 mm",
+        "inch": "3/8\"",
+        "lines": [
+          "Glazed Porcelain Stoneware",
+          "Rectified"
+        ],
+        "classification": "Quality specifications, according to control tests of EN 14411-ISO 13006 Appendix G group Bla GL",
+        "columns": [
+          "MATTE",
+          "GLOSSY",
+          "GRIP"
+        ],
+        "notes": [
+          "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+        ]
+      }
+    ],
+    "sharedDocuments": [
+      {
+        "title": "Contemporary Design - Organizer",
+        "kind": "catalogue",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d08637a5-91f3-4657-bbfe-623510ac0071/pdf/organizer%20Contemporary%20Design%202026.pdf",
+        "saved": "_SHARED/raw/documents/organizer Contemporary Design 2026.pdf"
+      },
+      {
+        "title": "Magnum Oversize - general catalog extra-large sizes",
+        "kind": "catalogue",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9572d952-37d8-49ca-99c5-08db202d1cd7/pdf/generale%20magnum%202026.pdf",
+        "saved": "_SHARED/raw/documents/generale magnum 2026.pdf"
+      },
+      {
+        "title": "Florim Outdoor System (Italian, English)",
+        "kind": "catalogue",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bd11222d-2966-4468-9ed0-8e5c5f27d725/pdf/Florim-outdoor-system.pdf",
+        "saved": "_SHARED/raw/documents/Florim-outdoor-system.pdf"
+      },
+      {
+        "title": "Florim Outdoor System (French, German)",
+        "kind": "catalogue",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/56950fde-49b9-4386-b228-3d0d572caeed/pdf/FR_TED_FLORIM-catalogo%20outdoor%20system_lingue.pdf",
+        "saved": "_SHARED/raw/documents/FR_TED_FLORIM-catalogo outdoor system_lingue.pdf"
+      },
+      {
+        "title": "Florim Outdoor System (English, Spanish)",
+        "kind": "catalogue",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/06b93710-8520-42ab-85ae-0a9e5b46a239/pdf/EN_ES_FLORIM-catalogo%20outdoor%20system_lingue.pdf",
+        "saved": "_SHARED/raw/documents/EN_ES_FLORIM-catalogo outdoor system_lingue.pdf"
+      },
+      {
+        "title": "FLORIM - Ceramic materials technical guide",
+        "kind": "document",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/796f9ed7-f029-4257-969f-5ee7b00e13a9/pdf/Guida%20tecnica%20Florim%202022_EN.pdf",
+        "saved": "_SHARED/raw/documents/Guida tecnica Florim 2022_EN.pdf"
+      },
+      {
+        "title": "B Corp Certification",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a35a8d48-089e-4ce0-8187-b29e4a2a90da/pdf/CERTIFICATO%20B%20CORP%20V2%20FLORIM%20SPA%20SB.pdf",
+        "saved": "_SHARED/raw/documents/CERTIFICATO B CORP V2 FLORIM SPA SB.pdf"
+      },
+      {
+        "title": "ISO 45001 - Occupational health and safety system",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/addd9ee0-5f80-4a3a-b59a-7d7349c34af5/pdf/ISO45001%20TUV%20FLORIM%20SB%202025.pdf",
+        "saved": "_SHARED/raw/documents/ISO45001 TUV FLORIM SB 2025.pdf"
+      },
+      {
+        "title": "ISO 14001 - Environmental management system",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8b2d5cfc-8f4e-4ebe-ab47-bcb1b60330bb/pdf/ISO14001%20TUV%20FLORIM%20SB%202025.pdf",
+        "saved": "_SHARED/raw/documents/ISO14001 TUV FLORIM SB 2025.pdf"
+      },
+      {
+        "title": "ISO 50001 - Energy management system",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7da6d3c0-ce9c-47c1-887a-95b6ba1c4b0c/pdf/ISO50001%20TUV%20FLORIM%20SB%202026.pdf",
+        "saved": "_SHARED/raw/documents/ISO50001 TUV FLORIM SB 2026.pdf"
+      },
+      {
+        "title": "ISO 9001 - Quality System",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4fc1820f-2347-4a9c-8ccd-1f2e3986e079/pdf/ISO9001%20TUV%20FLORIM%20SB%202025.pdf",
+        "saved": "_SHARED/raw/documents/ISO9001 TUV FLORIM SB 2025.pdf"
+      },
+      {
+        "title": "AEO certification",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/201e2495-a72d-424d-8820-2ac969480726/pdf/aeo.pdf",
+        "saved": "_SHARED/raw/documents/aeo.pdf"
+      },
+      {
+        "title": "IMO MED USCG – Certification for marine use",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bed6c2c9-1466-487b-bdf0-e2aa22522c18/pdf/Certificato%20RINA.pdf",
+        "saved": "_SHARED/raw/documents/Certificato RINA.pdf"
+      }
+    ],
+    "awards": [
+      {
+        "name": "Certificazione contenuto riciclato",
+        "logo": "https://www.florim.com/media/filer_public/f7/25/f7256242-41b0-4f2d-9336-b5a14978356c/bureau-veritas-logo_1.png"
+      }
+    ]
+  },
+  "products": [],
+  "notes": [
+    "Read on 2026-12-06 by /home/claude/florim/tools/build_florim.py from the collection page saved by the scraping session (raw/next.json, the page's embedded data `props.pageProps.item`, scrape 01a24c30-a2ad-70ff-ab1d-c97ceb798a0e; page.md for the size table's column order and the thickness list), the scraping session's index of saved files (downloads-saved.jsonl) and the collection's own PDFs; nothing typed.",
+    "Names as printed: the colours as the colour list prints them (with their underscores where Florim writes them so); a size row is the page data's formatoPulito with «cm», as the articles' titles print it, and its thickness the page data's spessore with «mm», as the page's thickness list prints it; a decor or special piece's name is its title as printed (titoloProdottoPreferiti).",
+    "Size rows: one per size, thickness, surface, edge and production type, each colour's code as the page data prints it. Decors and special pieces: one row per article, grouped by the family the page prints them under; collection.articles keeps every article as printed.",
+    "Photographs: the first photograph of each article (the one the scraping session saved: «one photograph per article»), each colour card's photograph, and every setting photograph (the cover, the gallery, the pictures beside the text). Pixel sizes are left to the digest, which measures the files. A file saved once under another collection (the special pieces' drawings) is named at this collection's planned path; place_files.py copies it there.",
+    "Documents: the collection's own files (its catalogue, its technical features sheet, its certificates); the documents Florim prints for its whole range or design line are listed in collection.sharedDocuments and are neither sources nor downloads.",
+    "Technical table: 2055 - TIMELESS - Technical Features.pdf read by tech_sheet.py from the PDF's rulings and text layer, one row per label, page and result column (a value printed once across two surface columns lists both in «column»; a norm printed once beside several rows is given to each).",
+    "Uses: the catalogue's role captions («floor: …», «wall: …»), read by catalogue.py from the PDF's text layer, each role once with the PDF pages that print it."
+  ]
+}

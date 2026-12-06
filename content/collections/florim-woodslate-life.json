@@ -1,0 +1,831 @@
+{
+  "id": "florim-woodslate-life",
+  "slug": "florim-woodslate-life",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Woodslate Life - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/WOODSLATE-LIFE/raw/documents/Cat_Wood Slate life.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e058ac2a-b207-4037-9b1a-afb1aa5f6b37/pdf/Cat_Wood%20Slate%20life.pdf",
+      "page": "PDF pages 8, 11, 15, 103",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, WOODSLATE LIFE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/WOODSLATE-LIFE/raw/documents/2373 - WOODSLATE LIFE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/93fc8cfa-49db-438f-b33b-c8925cf008c6/pdf/2373%20-%20WOODSLATE%20LIFE%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2, 3",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Woodslate Life, certificate (PDF)",
+      "file": "scraping/FLORIM/WOODSLATE-LIFE/raw/documents/Woodslate Life.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/10c5ae23-3181-472b-80eb-d69b393df160/pdf/Woodslate%20Life.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Woodslate Life Outdoor (20 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/WOODSLATE-LIFE/raw/documents/Woodslate Life (20 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8935c228-efaa-4969-9612-597999f9ae9d/pdf/Woodslate%20Life%20%2820%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/woodslate-life",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Contemporary Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for Woodslate Life.",
+    "A photograph names a product only where Florim's list for that photograph names it: the card's mezzanine Woodchunk 20x120 cm (776422); the head's room Dove 120x120 cm (776534), Arrow Cotton / Dove (776740), Slats 3D Woodchunk (776745) and Wood Arrow Dx and Sx Dune (776732, 776733).",
+    "Uses: floor and wall as the catalogue's captions print them; worktop from its «table top» captions (PDF pages 15 and 27), beside which it prints «kitchen top: bark matte» (PDF pages 21 and 23); outdoor from its «WOODSLATE LIFE OUTDOOR» page (PDF page 103), which prints the 20 mm tile's direct installation on grass, over gravel, on a screed or on raised feet.",
+    "The technical table is the sheet's (WOODSLATE LIFE - Technical Features), in four columns: 6 mm MATTE, 9 mm MATTE and GRIP, 20 mm GRIP. A cell is empty where its page prints no such row (release of hazardous substances: 9 mm MATTE, 9 mm GRIP, 20 mm GRIP; pendulum test slipperiness: 6 mm MATTE; resistance to high concentrations of acids and alkali: 6 mm MATTE, 9 mm MATTE, 9 mm GRIP). The 20 mm page's deep abrasion, printed «Average value 140 N/mm3» beside a requirement in mm3, is not shown: it is the question the owner asked of Florim for SensiTerre's same cell (2026-11-23).",
+    "The page data prints the inch size of the two Arrow mix decors (776740, 776741) from the cm digits without the comma, «176³⁄₈″x273⁵⁄₈″»; the catalogue draws the piece at 448.2 and 694.7 mm (PDF page 102), the page's 44,8x69,5 cm. The record shows the cm size as printed and no inch size, on the owner's word of 2026-12-06, 21:50: «Go on, i dont care about inches at all to be honest in the website».",
+    "A caption of the catalogue (PDF page 23) prints the wood arrow «10x60»; its code table (PDF page 101) prints 9x60, as the page does, which the record shows.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Florim, Woodslate Life collection page (en): the summary from the storytelling title («Slate and oak wood.»), the articles' production type («Fine porcelain stoneware») and the fourth paragraph («… slate and oak wood, interpreted on a versatile and appealing color scale, from gray to hazelnut …»); the intro is the fourth paragraph's first sentence without «versatile and appealing», and the fifth's opening without «then») and awaits the owner's review."
+  ],
+  "name": "Woodslate Life",
+  "brand": "florim",
+  "category": "tiles",
+  "sub": "stone",
+  "summary": {
+    "el": "Γρες πορσελανάτο με την όψη του σχιστόλιθου και του δρυός, σε χρωματική κλίμακα από το γκρι ως το φουντουκί.",
+    "en": "Porcelain stoneware in the looks of slate and oak wood, on a color scale from gray to hazelnut."
+  },
+  "intro": {
+    "el": "Η συλλογή παίζει με τα αυθεντικά υλικά του σχιστόλιθου και του δρυός, σε χρωματική κλίμακα από το γκρι ως το φουντουκί, ώστε να συνδυάζονται εύκολα διαφορετικές φυσικές εμπνεύσεις. Τα λεπτά νερά του σχιστόλιθου και οι απαλοί ρόζοι του ξύλου ταιριάζουν εύκολα στο εσωτερικό, δένοντας με διαφορετικά στυλ επίπλωσης.",
+    "en": "The collection plays with the native materials of slate and oak wood, interpreted on a color scale from gray to hazelnut, allowing different natural inspirations to be combined with ease. The delicate grain of the slate and the gentle knots of the wood fit easily into the interior, blending with different furniture styles."
+  },
+  "facts": [
+    {
+      "el": "8 χρώματα",
+      "en": "8 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "120x280 cm · 120x240 cm · 120x120 cm · 60x120 cm · 20x120 cm · 60x60 cm · 30x60 cm"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο",
+        "en": "Fine porcelain stoneware"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "dune",
+      "name": "Dune",
+      "swatch": "/media/florim/woodslate-life/776411-02.webp",
+      "status": "documented"
+    },
+    {
+      "id": "champagne",
+      "name": "Champagne",
+      "swatch": "/media/florim/woodslate-life/776420-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "nutmeg",
+      "name": "Nutmeg",
+      "swatch": "/media/florim/woodslate-life/776421-06.webp",
+      "status": "documented"
+    },
+    {
+      "id": "woodchunk",
+      "name": "Woodchunk",
+      "swatch": "/media/florim/woodslate-life/776422-08.webp",
+      "status": "documented"
+    },
+    {
+      "id": "cotton",
+      "name": "Cotton",
+      "swatch": "/media/florim/woodslate-life/776532-03.webp",
+      "status": "documented"
+    },
+    {
+      "id": "dove",
+      "name": "Dove",
+      "swatch": "/media/florim/woodslate-life/776534-06.webp",
+      "status": "documented"
+    },
+    {
+      "id": "storm",
+      "name": "Storm",
+      "swatch": "/media/florim/woodslate-life/776543-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "bark",
+      "name": "Bark",
+      "swatch": "/media/florim/woodslate-life/776544-02.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matte-r10",
+      "name": "Matte - R10",
+      "thickness": [
+        6,
+        9
+      ]
+    },
+    {
+      "id": "grip-r11-ptv",
+      "name": "Grip - R11 + PTV",
+      "thickness": [
+        9,
+        20
+      ]
+    }
+  ],
+  "formats": {
+    "matte-r10": [
+      {
+        "format": "120x280 cm",
+        "thickness": 6,
+        "codes": {
+          "cotton": "776443",
+          "dove": "776444",
+          "storm": "776447",
+          "bark": "776445"
+        }
+      },
+      {
+        "format": "120x240 cm",
+        "thickness": 6,
+        "codes": {
+          "cotton": "776518",
+          "dove": "776521",
+          "storm": "776530",
+          "bark": "776531"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "cotton": "776532",
+          "dove": "776534",
+          "storm": "776543",
+          "bark": "776544"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "cotton": "776545",
+          "dove": "776546",
+          "storm": "776547",
+          "bark": "776548"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "cotton": "776451",
+          "dove": "776452",
+          "storm": "776453",
+          "bark": "776454"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 9,
+        "codes": {
+          "cotton": "776474",
+          "dove": "776475",
+          "storm": "776476",
+          "bark": "776477"
+        }
+      },
+      {
+        "format": "30x60 cm",
+        "thickness": 9,
+        "codes": {
+          "cotton": "776470",
+          "dove": "776471",
+          "storm": "776472",
+          "bark": "776473"
+        }
+      },
+      {
+        "format": "20x120 cm",
+        "thickness": 9,
+        "codes": {
+          "dune": "776411",
+          "champagne": "776420",
+          "nutmeg": "776421",
+          "woodchunk": "776422"
+        }
+      }
+    ],
+    "grip-r11-ptv": [
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "cotton": "776455",
+          "dove": "776456",
+          "storm": "776457",
+          "bark": "776458"
+        }
+      },
+      {
+        "format": "20x120 cm",
+        "thickness": 9,
+        "codes": {
+          "dune": "776428",
+          "champagne": "776429",
+          "nutmeg": "776430",
+          "woodchunk": "776431"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 20,
+        "codes": {
+          "cotton": "776387",
+          "dove": "776388",
+          "storm": "776389",
+          "bark": "776390"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {
+    "dune": {
+      "matte-r10": {
+        "src": "/media/florim/woodslate-life/776411-02.webp",
+        "swatch": "/media/florim/woodslate-life/776411-02.webp"
+      }
+    },
+    "champagne": {
+      "matte-r10": {
+        "src": "/media/florim/woodslate-life/776420-01.webp",
+        "swatch": "/media/florim/woodslate-life/776420-01.webp"
+      }
+    },
+    "nutmeg": {
+      "matte-r10": {
+        "src": "/media/florim/woodslate-life/776421-06.webp",
+        "swatch": "/media/florim/woodslate-life/776421-06.webp"
+      }
+    },
+    "woodchunk": {
+      "matte-r10": {
+        "src": "/media/florim/woodslate-life/776422-08.webp",
+        "swatch": "/media/florim/woodslate-life/776422-08.webp"
+      }
+    },
+    "cotton": {
+      "matte-r10": {
+        "src": "/media/florim/woodslate-life/776532-03.webp",
+        "swatch": "/media/florim/woodslate-life/776532-03.webp"
+      }
+    },
+    "dove": {
+      "matte-r10": {
+        "src": "/media/florim/woodslate-life/776534-06.webp",
+        "swatch": "/media/florim/woodslate-life/776534-06.webp"
+      }
+    },
+    "storm": {
+      "matte-r10": {
+        "src": "/media/florim/woodslate-life/776543-01.webp",
+        "swatch": "/media/florim/woodslate-life/776543-01.webp"
+      }
+    },
+    "bark": {
+      "matte-r10": {
+        "src": "/media/florim/woodslate-life/776544-02.webp",
+        "swatch": "/media/florim/woodslate-life/776544-02.webp"
+      }
+    }
+  },
+  "applications": [
+    "wall",
+    "floor",
+    "worktop",
+    "outdoor"
+  ],
+  "thickness": [
+    6,
+    9,
+    20
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/woodslate-life/woodslate-life-2a-20x120-woodchunk.webp",
+      "width": 1139,
+      "height": 1600,
+      "alt": {
+        "el": "Κρεβάτι σε πατάρι με μαύρο κιγκλίδωμα και επιτραπέζιο φωτιστικό, με δάπεδο Woodslate Life Woodchunk 20x120 cm Matte",
+        "en": "A bed on a mezzanine with a black railing and a table lamp, the floor in Woodslate Life Woodchunk 20x120 cm Matte"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/florim/woodslate-life/woodslate-life-3n-dove-120x120-boiserie-woodchunk-lisca-dove.webp",
+      "width": 1600,
+      "height": 1067,
+      "alt": {
+        "el": "Καθιστικό και τραπεζαρία από ψηλά, με σκούρο καναπέ και τραπέζι, σε Woodslate Life: το δάπεδο σε Dove 120x120 cm Matte, ο τοίχος δεξιά σε Arrow Cotton / Dove Matte, η βεράντα σε Wood Arrow Dx και Sx Dune Matte, με Slats 3D Woodchunk Matte",
+        "en": "A living and dining room seen from above, with a dark sofa and a dining table, in Woodslate Life: the floor in Dove 120x120 cm Matte, the wall at right in Arrow Cotton / Dove Matte, the terrace in Wood Arrow Dx and Sx Dune Matte, with Slats 3D Woodchunk Matte"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "6 mm MATTE",
+      "9 mm MATTE",
+      "9 mm GRIP",
+      "20 mm GRIP"
+    ],
+    "source": {
+      "el": "Florim, WOODSLATE LIFE - Technical Features: σελίδα 1, 6 mm (MATTE)· σελίδα 2, 9 mm (MATTE, GRIP)· σελίδα 3, 20 mm (GRIP)",
+      "en": "Florim, WOODSLATE LIFE - Technical Features: page 1, 6 mm (MATTE); page 2, 9 mm (MATTE, GRIP); page 3, 20 mm (GRIP)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+          "en": "Lenght and with: deviation of the average size for each tile from the work size"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+          "en": "Thickness: deviation of the average thickness of each tile form the work size thickness"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+          "en": "Straightness: maximum deviation to the corresonding work sizes"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "0,20%",
+          "0,35%",
+          "0,35%",
+          "0,35%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ποιότητα επιφάνειας",
+          "en": "Surface quality"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση, ποσοστό μάζας",
+          "en": "Water absorption, percent mass fraction"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+          "en": "Breaking strength in N (thickness < 7.5 mm)"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη σε N/mm2",
+          "en": "Bending strength in N/mm2"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε βαθιά τριβή",
+          "en": "Resistance to deep abrasion"
+        },
+        "norm": "ISO 10545-6",
+        "values": [
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          null
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "Thermal shock resistance"
+        },
+        "norm": "ISO 10545-9",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Resistance to staining"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to low concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "LA",
+          "LA",
+          "LA",
+          "LA"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+          "en": "Resistance to household chemicals and swimming pool salts"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "ISO 10545-12",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Έκλυση επικίνδυνων ουσιών",
+          "en": "Release of hazardous substances"
+        },
+        "norm": "DM 1-2-2007 Reg. CE 1935-2004",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "ANSI-A326.3",
+        "values": [
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "METODO BCRA",
+        "values": [
+          "> 0,40",
+          "> 0,40",
+          "> 0,40",
+          "> 0,40"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+          "en": "Shod ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX B",
+        "values": [
+          "R10 (10° < α ≤ 19°)",
+          "R10 (10° < α ≤ 19°)",
+          "R11 (19° < α ≤ 27°)",
+          "R11 (19° < α ≤ 27°)"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, χωρίς υποδήματα",
+          "en": "Barefoot ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX A",
+        "values": [
+          {
+            "el": "Κλάση B (18° ≤ α < 24°)",
+            "en": "Class B (18° ≤ α < 24°)"
+          },
+          {
+            "el": "Κλάση B (18° ≤ α < 24°)",
+            "en": "Class B (18° ≤ α < 24°)"
+          },
+          {
+            "el": "Κλάση C (α > 24°)",
+            "en": "Class C (α > 24°)"
+          },
+          {
+            "el": "Κλάση C (α > 24°)",
+            "en": "Class C (α > 24°)"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα, δοκιμή εκκρεμούς",
+          "en": "Pendulum test slipperiness"
+        },
+        "norm": "BS EN 16165 ANNEX C",
+        "values": [
+          "",
+          "-",
+          "PTV > 36 (slider 96)",
+          "PTV > 36 (slider 96)"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to high concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "",
+          "",
+          "",
+          "HA"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Woodslate Life",
+        "en": "Woodslate Life catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Woodslate Life (αγγλικά)",
+        "en": "Woodslate Life technical features (English)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

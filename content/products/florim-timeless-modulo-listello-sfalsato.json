@@ -1,0 +1,408 @@
+{
+  "id": "florim-timeless-modulo-listello-sfalsato",
+  "slug": "florim-timeless-modulo-listello-sfalsato",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Timeless - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/TIMELESS/raw/documents/Cat_Timeless.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/635e5421-9872-4229-8a28-a9fae6c4377e/pdf/Cat_Timeless.pdf",
+      "page": "PDF page 8",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, TIMELESS - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/TIMELESS/raw/documents/2055 - TIMELESS - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/5a50ba92-a18c-4c21-8c6f-0bd1b24dd89b/pdf/2055%20-%20TIMELESS%20-%20Technical%20Features.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/timeless",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Its rows name no colour of the collection: each finish is named by the variant its row prints («Ceppo Di Grè»). The rows of «Modulo listello sfalsato» print no colour of the collection as the colour list writes it: each title names its row by «Ceppo Di Grè» (collection page data, e.g. «Staggered Strip Module Ceppo Di Grè - Glossy», code 747416).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Modulo listello sfalsato",
+  "brand": "florim",
+  "collection": "florim-timeless",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "21x40",
+      "thickness": 9,
+      "codes": {
+        "amani-grey-glossy": "747415",
+        "amani-grey-matte": "747399",
+        "black-deep-glossy": "747417",
+        "black-deep-matte": "747401",
+        "calacatta-glossy": "747413",
+        "calacatta-matte": "747390",
+        "ceppo-di-gr-glossy": "747416",
+        "ceppo-di-gr-matte": "747400",
+        "marfil-glossy": "747419",
+        "marfil-matte": "747403",
+        "travertino-glossy": "747418",
+        "travertino-matte": "747402"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "amani-grey-glossy",
+      "name": "Amani Grey",
+      "swatch": "/media/florim/timeless/744872-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "747415",
+        "en": "747415"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 0
+    },
+    {
+      "id": "amani-grey-matte",
+      "name": "Amani Grey",
+      "swatch": "/media/florim/timeless/744872-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "747399",
+        "en": "747399"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 1
+    },
+    {
+      "id": "black-deep-glossy",
+      "name": "Black Deep",
+      "swatch": "/media/florim/timeless/744874-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "747417",
+        "en": "747417"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 2
+    },
+    {
+      "id": "black-deep-matte",
+      "name": "Black Deep",
+      "swatch": "/media/florim/timeless/744874-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "747401",
+        "en": "747401"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 3
+    },
+    {
+      "id": "calacatta-glossy",
+      "name": "Calacatta",
+      "swatch": "/media/florim/timeless/746855-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "747413",
+        "en": "747413"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 4
+    },
+    {
+      "id": "calacatta-matte",
+      "name": "Calacatta",
+      "swatch": "/media/florim/timeless/746855-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "747390",
+        "en": "747390"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 5
+    },
+    {
+      "id": "ceppo-di-gr-glossy",
+      "name": "Ceppo Di Grè",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "747416",
+        "en": "747416"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 6
+    },
+    {
+      "id": "ceppo-di-gr-matte",
+      "name": "Ceppo Di Grè",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "747400",
+        "en": "747400"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 7
+    },
+    {
+      "id": "marfil-glossy",
+      "name": "Marfil",
+      "swatch": "/media/florim/timeless/746854-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "747419",
+        "en": "747419"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 8
+    },
+    {
+      "id": "marfil-matte",
+      "name": "Marfil",
+      "swatch": "/media/florim/timeless/746854-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "747403",
+        "en": "747403"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 9
+    },
+    {
+      "id": "travertino-glossy",
+      "name": "Travertino",
+      "swatch": "/media/florim/timeless/744877-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "747418",
+        "en": "747418"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 10
+    },
+    {
+      "id": "travertino-matte",
+      "name": "Travertino",
+      "swatch": "/media/florim/timeless/744877-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "747402",
+        "en": "747402"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 11
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "21x40"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-timeless-modulo-listello-sfalsato/747415.webp",
+      "width": 1600,
+      "height": 604,
+      "alt": {
+        "el": "Modulo listello sfalsato Amani Grey Glossy, διακοσμητικό",
+        "en": "Modulo listello sfalsato Amani Grey Glossy, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-timeless-modulo-listello-sfalsato/747399.webp",
+      "width": 1600,
+      "height": 604,
+      "alt": {
+        "el": "Modulo listello sfalsato Amani Grey Matte, διακοσμητικό",
+        "en": "Modulo listello sfalsato Amani Grey Matte, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-timeless-modulo-listello-sfalsato/747417.webp",
+      "width": 1600,
+      "height": 604,
+      "alt": {
+        "el": "Modulo listello sfalsato Black Deep Glossy, διακοσμητικό",
+        "en": "Modulo listello sfalsato Black Deep Glossy, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-timeless-modulo-listello-sfalsato/747401.webp",
+      "width": 1600,
+      "height": 604,
+      "alt": {
+        "el": "Modulo listello sfalsato Black Deep Matte, διακοσμητικό",
+        "en": "Modulo listello sfalsato Black Deep Matte, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-timeless-modulo-listello-sfalsato/747413.webp",
+      "width": 1600,
+      "height": 604,
+      "alt": {
+        "el": "Modulo listello sfalsato Calacatta Glossy, διακοσμητικό",
+        "en": "Modulo listello sfalsato Calacatta Glossy, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-timeless-modulo-listello-sfalsato/747390.webp",
+      "width": 1600,
+      "height": 604,
+      "alt": {
+        "el": "Modulo listello sfalsato Calacatta Matte, διακοσμητικό",
+        "en": "Modulo listello sfalsato Calacatta Matte, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-timeless-modulo-listello-sfalsato/747416.webp",
+      "width": 1600,
+      "height": 604,
+      "alt": {
+        "el": "Modulo listello sfalsato Ceppo Di Grè Glossy, διακοσμητικό",
+        "en": "Modulo listello sfalsato Ceppo Di Grè Glossy, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-timeless-modulo-listello-sfalsato/747400.webp",
+      "width": 1600,
+      "height": 604,
+      "alt": {
+        "el": "Modulo listello sfalsato Ceppo Di Grè Matte, διακοσμητικό",
+        "en": "Modulo listello sfalsato Ceppo Di Grè Matte, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-timeless-modulo-listello-sfalsato/747419.webp",
+      "width": 1600,
+      "height": 604,
+      "alt": {
+        "el": "Modulo listello sfalsato Marfil Glossy, διακοσμητικό",
+        "en": "Modulo listello sfalsato Marfil Glossy, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-timeless-modulo-listello-sfalsato/747403.webp",
+      "width": 1600,
+      "height": 604,
+      "alt": {
+        "el": "Modulo listello sfalsato Marfil Matte, διακοσμητικό",
+        "en": "Modulo listello sfalsato Marfil Matte, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-timeless-modulo-listello-sfalsato/747418.webp",
+      "width": 1600,
+      "height": 604,
+      "alt": {
+        "el": "Modulo listello sfalsato Travertino Glossy, διακοσμητικό",
+        "en": "Modulo listello sfalsato Travertino Glossy, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-timeless-modulo-listello-sfalsato/747402.webp",
+      "width": 1600,
+      "height": 604,
+      "alt": {
+        "el": "Modulo listello sfalsato Travertino Matte, διακοσμητικό",
+        "en": "Modulo listello sfalsato Travertino Matte, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-timeless-modulo-listello-sfalsato/747415.webp",
+      "width": 1600,
+      "height": 604,
+      "alt": {
+        "el": "Modulo listello sfalsato Amani Grey Glossy, διακοσμητικό",
+        "en": "Modulo listello sfalsato Amani Grey Glossy, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

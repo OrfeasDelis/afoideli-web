@@ -1,0 +1,399 @@
+{
+  "slug": "florim-iconic-life",
+  "category": "tiles",
+  "sub": "stone",
+  "options": "colours",
+  "copy": {
+    "summary": {
+      "el": "Γρες πορσελανάτο που θυμίζει τον χαλαζίτη Taj Mahal, με κεχριμπαρένιους τόνους και νερά που διαπλέκονται, σε γυαλιστερά και ματ φινιρίσματα.",
+      "en": "Porcelain stoneware evoking Taj Mahal quartzite, with amber tones and intertwining veins, in glossy and matte finishes."
+    },
+    "intro": {
+      "el": "Κεχριμπαρένιοι τόνοι εναλλάσσονται στην επιφάνεια· μια ζεστή, περιβάλλουσα χρωματική παλέτα αλληλεπιδρά με το φως και αναδεικνύει την απαλή, κυματιστή υφή, πλούσια σε νερά που διαπλέκονται. Στις τέσσερις χρωματικές παραλλαγές, οι αποχρώσεις και τα νερά θυμίζουν την καθίζηση μετάλλων και ορυκτών με τον χρόνο.",
+      "en": "Amber tones alternate across the surface, a warm and enveloping color palette interacts with the light, enhancing the soft and undulating texture, rich in intertwining veins. Across the four color variations, chromatic shades and veining evoke the sedimentation of metals and minerals over time."
+    },
+    "source": "Florim, Iconic Life collection page (en): the summary from the fifth paragraph («… Taj Mahal quartzite … Both glossy and matte finishes …»), the third («Amber tones … intertwining veins») and the articles' production type («Fine porcelain stoneware»); the intro is the third paragraph without «that create an elegant graphic interplay» and the fourth's second sentence without «fascinating» and «precious»",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "4 χρώματα",
+      "en": "4 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο",
+        "en": "Fine porcelain stoneware"
+      }
+    }
+  ],
+  "glossary": {
+    "Matte Silk": "Matte Silk",
+    "Glossy": "Γυαλιστερή",
+    "Matte - Naturale": "Ματ - Naturale",
+    "Lenght and with: deviation of the average size for each tile from the work size": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+    "Thickness: deviation of the average thickness of each tile form the work size thickness": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+    "Straightness: maximum deviation to the corresonding work sizes": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+    "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Surface quality": "Ποιότητα επιφάνειας",
+    "Compliant": "Συμμορφώνεται",
+    "Water absorption, percent mass fraction": "Υδαταπορρόφηση, ποσοστό μάζας",
+    "Average value 0,08%": "Μέση τιμή 0,08%",
+    "Breaking strength in N (thickness < 7.5 mm)": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+    "Average value 1350 N": "Μέση τιμή 1350 N",
+    "Bending strength in N/mm2": "Αντοχή σε κάμψη σε N/mm2",
+    "Average value 52 N/mm2": "Μέση τιμή 52 N/mm2",
+    "Resistance to deep abrasion": "Αντοχή σε βαθιά τριβή",
+    "Average value 140 mm3": "Μέση τιμή 140 mm3",
+    "Thermal shock resistance": "Αντοχή σε θερμικό σοκ",
+    "Resistant": "Ανθεκτικό",
+    "Resistance to staining": "Αντοχή στους λεκέδες",
+    "Class 5": "Κλάση 5",
+    "Resistance to low concentrations of acids and alkali": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+    "Resistance to high concentrations of acids and alkali": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων",
+    "Resistance to household chemicals and swimming pool salts": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+    "Frost resistance": "Αντοχή στον παγετό",
+    "Release of hazardous substances": "Έκλυση επικίνδυνων ουσιών",
+    "Dynamic coefficient of friction": "Δυναμικός συντελεστής τριβής",
+    "Average value 2200 N": "Μέση τιμή 2200 N",
+    "Average value 50 N/mm2": "Μέση τιμή 50 N/mm2",
+    "≥ 0,42 wet": "≥ 0,42 σε υγρή κατάσταση",
+    "Shod ramp slipperiness": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+    "Barefoot ramp slipperiness": "Ολισθηρότητα σε κεκλιμένο επίπεδο, χωρίς υποδήματα",
+    "Class C (α > 24°)": "Κλάση C (α > 24°)",
+    "Pendulum test slipperiness": "Ολισθηρότητα, δοκιμή εκκρεμούς"
+  },
+  "surfaces": [
+    {
+      "name": "Glossy",
+      "id": "glossy",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Matte Silk",
+      "id": "matte-silk",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Matte - R9",
+      "id": "matte-r9",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Smart In&Out - R11 + PTV",
+      "id": "smart-in-out-r11-ptv",
+      "codeKey": "{colour}"
+    }
+  ],
+  "optionImages": [
+    {
+      "option": "Rice Yamuna",
+      "image": "raw/images/products/Rice Yamuna/784512.jpg",
+      "surfaces": [
+        "Matte - R9"
+      ],
+      "proof": "Collection page data: the colour card «Rice Yamuna» shows this photograph, titled «Iconic Life Rice Yamuna 120x120 Matte 9mm»; it is the photograph of article 784512 («Rice Yamuna 120x120 cm - Matte»), the size table's 120x120 cm 9 mm Matte - R9 code of Rice Yamuna. Checked by build_florim.py."
+    },
+    {
+      "option": "Honey Yamuna",
+      "image": "raw/images/products/Honey Yamuna/784513.jpg",
+      "surfaces": [
+        "Matte - R9"
+      ],
+      "proof": "Collection page data: the colour card «Honey Yamuna» shows this photograph, titled «Iconic Life Honey Yamuna 120x120 Matte 9mm»; it is the photograph of article 784513 («Honey Yamuna 120x120 cm - Matte»), the size table's 120x120 cm 9 mm Matte - R9 code of Honey Yamuna. Checked by build_florim.py."
+    },
+    {
+      "option": "Opal Yamuna",
+      "image": "raw/images/products/Opal Yamuna/784514.jpg",
+      "surfaces": [
+        "Matte - R9"
+      ],
+      "proof": "Collection page data: the colour card «Opal Yamuna» shows this photograph, titled «Iconic Life Opal Yamuna 120x120 Matte 9mm»; it is the photograph of article 784514 («Opal Yamuna 120x120 cm - Matte»), the size table's 120x120 cm 9 mm Matte - R9 code of Opal Yamuna. Checked by build_florim.py."
+    },
+    {
+      "option": "Moka Yamuna",
+      "image": "raw/images/products/Moka Yamuna/784515.jpg",
+      "surfaces": [
+        "Matte - R9"
+      ],
+      "proof": "Collection page data: the colour card «Moka Yamuna» shows this photograph, titled «Iconic Life Moka Yamuna 120x120 Matte 9mm»; it is the photograph of article 784515 («Moka Yamuna 120x120 cm - Matte»), the size table's 120x120 cm 9 mm Matte - R9 code of Moka Yamuna. Checked by build_florim.py."
+    }
+  ],
+  "applications": [
+    {
+      "from": "wall (catalogue captions, PDF pages 9, 10, 12, 14, 16, 18, 20, 24, 26, 28, 30 and 32)",
+      "as": [
+        "wall"
+      ]
+    },
+    {
+      "from": "floor (catalogue captions, PDF pages 16, 22 and 26)",
+      "as": [
+        "floor"
+      ]
+    }
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "file": "raw/images/settings/B1_Honey 120x280_Moka 120x120.jpg",
+      "alt": {
+        "el": "Διάδρομος με μακρύ ξύλινο πάγκο κάτω από φωτισμένο τοίχο, με τον τοίχο σε Iconic Life Honey Yamuna 120x280 cm Matte Silk και το δάπεδο σε Moka Yamuna 120x120 cm Matte Silk",
+        "en": "A corridor with a long wooden counter under a lit wall, the wall in Iconic Life Honey Yamuna 120x280 cm Matte Silk and the floor in Moka Yamuna 120x120 cm Matte Silk"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "raw/images/settings/A1_opal silk 120x280_opal silk 120x120.jpg",
+      "alt": {
+        "el": "Γραφείο κάτω από γυάλινη στέγη με σιδερένιες κολόνες, γυάλινο γραφείο, λευκές καρέκλες και γκρι καναπέ, σε Iconic Life Opal Yamuna 120x120 cm και 120x280 cm Matte Silk",
+        "en": "An office under a glazed roof on iron columns, with a glass desk, white chairs and a grey sofa, in Iconic Life Opal Yamuna 120x120 cm and 120x280 cm Matte Silk"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [
+    {
+      "document": "raw/documents/Cat_ICONIC LIFE .pdf",
+      "label": {
+        "el": "Κατάλογος Iconic Life",
+        "en": "Iconic Life catalogue"
+      }
+    },
+    {
+      "document": "raw/documents/2479 - ICONIC LIFE - Technical Features.pdf",
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Iconic Life (αγγλικά)",
+        "en": "Iconic Life technical features (English)"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "Florim, ICONIC LIFE - Technical Features: σελίδα 1, 6 mm (GLOSSY, MATTE SILK)· σελίδα 2, 9 mm (GLOSSY, MATTE, GRIP)",
+      "en": "Florim, ICONIC LIFE - Technical Features: page 1, 6 mm (GLOSSY, MATTE SILK); page 2, 9 mm (GLOSSY, MATTE, GRIP)"
+    },
+    "columns": [
+      {
+        "heading": "6 mm GLOSSY",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "GLOSSY"
+          ]
+        }
+      },
+      {
+        "heading": "6 mm MATTE SILK",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "MATTE SILK"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm GLOSSY",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "GLOSSY"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm MATTE",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "MATTE"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm GRIP",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "GRIP"
+          ]
+        }
+      }
+    ],
+    "blanks": [
+      {
+        "label": "Release of hazardous substances",
+        "column": "9 mm GLOSSY",
+        "note": "2479 - ICONIC LIFE - Technical Features.pdf, PDF page 2 (9 mm GLOSSY), prints no such row."
+      },
+      {
+        "label": "Release of hazardous substances",
+        "column": "9 mm MATTE",
+        "note": "2479 - ICONIC LIFE - Technical Features.pdf, PDF page 2 (9 mm MATTE), prints no such row."
+      },
+      {
+        "label": "Release of hazardous substances",
+        "column": "9 mm GRIP",
+        "note": "2479 - ICONIC LIFE - Technical Features.pdf, PDF page 2 (9 mm GRIP), prints no such row."
+      },
+      {
+        "label": "Dynamic coefficient of friction",
+        "norm": "ANSI-A326.3",
+        "column": "6 mm GLOSSY",
+        "note": "2479 - ICONIC LIFE - Technical Features.pdf, PDF page 1 (6 mm GLOSSY), prints no such row."
+      },
+      {
+        "label": "Dynamic coefficient of friction",
+        "norm": "ANSI-A326.3",
+        "column": "6 mm MATTE SILK",
+        "note": "2479 - ICONIC LIFE - Technical Features.pdf, PDF page 1 (6 mm MATTE SILK), prints no such row."
+      },
+      {
+        "label": "Shod ramp slipperiness",
+        "column": "6 mm GLOSSY",
+        "note": "2479 - ICONIC LIFE - Technical Features.pdf, PDF page 1 (6 mm GLOSSY), prints no such row."
+      },
+      {
+        "label": "Shod ramp slipperiness",
+        "column": "6 mm MATTE SILK",
+        "note": "2479 - ICONIC LIFE - Technical Features.pdf, PDF page 1 (6 mm MATTE SILK), prints no such row."
+      },
+      {
+        "label": "Barefoot ramp slipperiness",
+        "column": "6 mm GLOSSY",
+        "note": "2479 - ICONIC LIFE - Technical Features.pdf, PDF page 1 (6 mm GLOSSY), prints no such row."
+      },
+      {
+        "label": "Barefoot ramp slipperiness",
+        "column": "6 mm MATTE SILK",
+        "note": "2479 - ICONIC LIFE - Technical Features.pdf, PDF page 1 (6 mm MATTE SILK), prints no such row."
+      },
+      {
+        "label": "Pendulum test slipperiness",
+        "column": "6 mm GLOSSY",
+        "note": "2479 - ICONIC LIFE - Technical Features.pdf, PDF page 1 (6 mm GLOSSY), prints no such row."
+      },
+      {
+        "label": "Pendulum test slipperiness",
+        "column": "6 mm MATTE SILK",
+        "note": "2479 - ICONIC LIFE - Technical Features.pdf, PDF page 1 (6 mm MATTE SILK), prints no such row."
+      }
+    ]
+  },
+  "decorProducts": {
+    "by": "family",
+    "types": {
+      "Slats": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Slats Dx/Sx": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Skirting Board": {
+        "el": "Σοβατεπί",
+        "en": "Skirting board"
+      },
+      "Step": {
+        "el": "Σκαλοπάτι",
+        "en": "Step"
+      }
+    },
+    "imageMode": "isolated",
+    "proof": "The page data gives each decor article its own photograph, titled with the article's colour, size and code, collected as the row's image; checked for every decor row by build_florim.py.",
+    "shared": {
+      "Skirting Board": "Every Skirting Board row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+      "Step": "Every Step row prints the same drawing (gradino.png): it shows the piece's shape, not its colour, so no finish is tied to it."
+    }
+  },
+  "leftOut": {
+    "collection.brandLine": "The page prints the collection under one of Florim's design lines; the record names the brand only.",
+    "collection.code": "Florim's collection code, printed in the page data and in the technical sheet's file name; no visitor needs it.",
+    "collection.articles": "One entry per code as the page data prints it (title, internal name, description, size and inch size, thickness, surface, edge, production type, photograph, number of photographs), kept for checking; the size and decor rows carry the codes.",
+    "collection.technicalSheets": "Each technical sheet page's header as printed (title, thickness and inch, production type, edge, the standard's heading line, the result columns, the notes under the table); its rows are collection.technical.",
+    "collection.sharedDocuments": "The documents the page prints for Florim's whole range or design line (the design line's organizer, the outdoor system catalogues, the technical guide, company certificates), saved once under _SHARED: not this collection's own, so neither a source nor a download.",
+    "collection.webLinks": "The page's certification links that are web pages (UL, CSTB, NSF listings), not files: not collected.",
+    "collection.awards": "The page prints award and certification logos; the content rules keep prize claims off the record.",
+    "collection.videos": "The page's videos (YouTube), not collected.",
+    "collection.colours[].group": "The colour list's heading a colour sits under; each colour is one option of the record.",
+    "collection.colours[].colourPage": "Florim's own page for the colour; the record links the collection page.",
+    "collection.colours[].previewTitle": "The title of the colour card's photograph in Florim's media library, which proves the tie (optionImages).",
+    "collection.sizes[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.sizes[].edge": "The edge each row prints, as the page's size table does; the record states it in its facts where every row prints one.",
+    "collection.sizes[].productionType": "The production type each row prints; the record states it in its key facts.",
+    "collection.decors[].title": "The row's title as the page data prints it; the row's name is the title, or the short name where two rows of a family print one title.",
+    "collection.decors[].kind": "Whether a row is a decor or a special piece, as the page's tabs print it; each family's product names its type.",
+    "collection.decors[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.decors[].colour": "The row's colour as the page data gives it («Mix» for a decor in several colours); the finish is named by what the row's title prints.",
+    "collection.decors[].articleName": "Florim's internal article name (a decor's short name), kept for checking.",
+    "collection.decors[].description": "The page data's Italian description of a special piece, kept for checking.",
+    "collection.technical[].thickness": "The thickness the sheet's page is printed for; the column headings name it.",
+    "collection.technical[].class": "The tile class a dimensional row is printed for (Squadrato ISO 13006); not shown.",
+    "collection.technical[].requirement": "The standard's requirement column is not shown: the table shows the declared values only.",
+    "collection.technical[].requirementMm": "The standard's requirement in mm, of the dimensional rows; not shown.",
+    "collection.images[].title": "The file's title in Florim's media library, used to prove the ties.",
+    "collection.images[].codes": "The article codes whose photograph this is; the colour cards and decor rows tie their own.",
+    "collection.images[].family": "The family a decor photograph or special-piece drawing belongs to; the decor products show it.",
+    "collection.images[].note": "Where on the page the photograph is (the cover, the gallery, beside the text).",
+    "collection.images[].shown": "Florim's list of the products each setting photograph shows; the alt texts of the chosen photographs name only these."
+  },
+  "enquiry": [
+    "samples",
+    "info"
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Contemporary Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for Iconic Life.",
+    "A photograph names a product only where Florim's list for that photograph names it: the card's corridor Honey Yamuna 120x280 cm (785042) and Moka Yamuna 120x120 cm (785077); the head's room Opal Yamuna 120x120 cm (785076) and 120x280 cm (785043).",
+    "Uses: floor and wall as the catalogue's captions print them.",
+    "The 60x120 cm Grip tiles' surface is shown as the page data's surface list prints it, «Smart In&Out - R11 + PTV», as SensiTerre's; their titles and the technical sheet's 9 mm page print «Grip».",
+    "Slats and Slats Dx/Sx have no photograph: the page data gives their rows none, so their cards show no picture, as Kronos's Piasentina Stone Mosaico Mix.",
+    "The technical table is the sheet's (ICONIC LIFE - Technical Features), in five columns: 6 mm GLOSSY and MATTE SILK, 9 mm GLOSSY, MATTE and GRIP. A cell is empty where its page prints no such row (release of hazardous substances: 9 mm GLOSSY, 9 mm MATTE, 9 mm GRIP; dynamic coefficient of friction (ANSI-A326.3): 6 mm GLOSSY, 6 mm MATTE SILK; shod ramp slipperiness: 6 mm GLOSSY, 6 mm MATTE SILK; barefoot ramp slipperiness: 6 mm GLOSSY, 6 mm MATTE SILK; pendulum test slipperiness: 6 mm GLOSSY, 6 mm MATTE SILK)."
+  ],
+  "notes": [
+    "Skeleton written by /home/claude/florim/tools/build_florim.py from collected.json: slug, options, surfaces, option images (each colour card's photograph, with the article it shows), the decor and special-piece families (types, shared drawings, variants), the technical columns and blank cells, downloads and leftOut are mechanical; the rest needs a reader (TODO).",
+    "formatGroups proposed from the printed sizes: «slab» where both sides are 120 cm or more (Florim's Glam Luxe and SensiTerre), «small» to 20 cm, «brick» for strips to 60 cm at least 2.5 times as long as wide, «tile» otherwise.",
+    "Every size row prints the edge ['Rectified (single caliber)*']; production types by thickness: {'Fine porcelain stoneware': ['6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '6 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm']}.",
+    "Batch d, 2026-12-06: setting photographs seen on per/ICONIC-LIFE/contact.jpg and each choice at 760 px. Card «B1» (portrait; Florim's list names Honey Yamuna 120x280 cm and Moka Yamuna 120x120 cm, as its file name does; the lit wall is the large slab, the floor the square tile); hero «A1», the page's cover (Opal Yamuna 120x120 and 120x280 cm). No band: no setting photograph is 1.75 times as wide as tall (the widest, 1.41). Bagno_opal_03 and Bagno_opal_08 are tagged with FLORIM stone's Marble Yamuna Opal 160x320 (another collection), and «A2», filed «opal silk», is listed as Moka Yamuna: not chosen.",
+    "Look: stone, from the page's «Taj Mahal quartzite» (a quartzite, not a marble), though its veining reads as marble's.",
+    "Cross-check: 100 of 100 codes printed with their colour and size; a surface check of every code's catalogue line found no disagreement; production types agree with the catalogue's headings and the sheet (fine porcelain stoneware, BIa UGL).",
+    "Catalogue captions the tool could not name: «flcooorn:» is «floor:» set through the page's vertical running head. Floor and wall stand already.",
+    "The page prints no photograph for the tile 784555; the record pictures each colour by its colour card."
+  ]
+}

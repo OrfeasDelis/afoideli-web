@@ -1,0 +1,227 @@
+{
+  "id": "florim-iconic-life-step",
+  "slug": "florim-iconic-life-step",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Iconic Life - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/ICONIC-LIFE/raw/documents/Cat_ICONIC LIFE .pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/69d1fbed-4508-4d5d-907f-84265f541e9b/pdf/Cat_ICONIC%20LIFE%20.pdf",
+      "page": "PDF pages 9, 16",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, ICONIC LIFE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/ICONIC-LIFE/raw/documents/2479 - ICONIC LIFE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/37ad4613-d0dc-4294-94a8-bc175393a435/pdf/2479%20-%20ICONIC%20LIFE%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Iconic Life (6 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/ICONIC-LIFE/raw/documents/Iconic Life (6 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/37945219-cb04-46a8-aab0-53ec1bcfdbae/pdf/Iconic%20Life%20%286%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Iconic Life (9 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/ICONIC-LIFE/raw/documents/Iconic Life (9 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/fdb8ec44-43fc-4a23-84a8-2d336a516a33/pdf/Iconic%20Life%20%289%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/iconic-life",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Every Step row prints the same drawing (gradino.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Step",
+  "brand": "florim",
+  "collection": "florim-iconic-life",
+  "category": "tiles",
+  "type": {
+    "el": "Σκαλοπάτι",
+    "en": "Step"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "33x120x3",
+      "thickness": 9,
+      "codes": {
+        "honey-yamuna-glossy": "785149",
+        "honey-yamuna-matte-naturale": "785145",
+        "moka-yamuna-glossy": "785151",
+        "moka-yamuna-matte-naturale": "785147",
+        "opal-yamuna-glossy": "785150",
+        "opal-yamuna-matte-naturale": "785146",
+        "rice-yamuna-glossy": "785148",
+        "rice-yamuna-matte-naturale": "785144"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "honey-yamuna-glossy",
+      "name": "Honey Yamuna",
+      "swatch": "/media/florim/iconic-life/784513.webp",
+      "status": "documented",
+      "note": {
+        "el": "785149",
+        "en": "785149"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "honey-yamuna-matte-naturale",
+      "name": "Honey Yamuna",
+      "swatch": "/media/florim/iconic-life/784513.webp",
+      "status": "documented",
+      "note": {
+        "el": "785145",
+        "en": "785145"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "moka-yamuna-glossy",
+      "name": "Moka Yamuna",
+      "swatch": "/media/florim/iconic-life/784515.webp",
+      "status": "documented",
+      "note": {
+        "el": "785151",
+        "en": "785151"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "moka-yamuna-matte-naturale",
+      "name": "Moka Yamuna",
+      "swatch": "/media/florim/iconic-life/784515.webp",
+      "status": "documented",
+      "note": {
+        "el": "785147",
+        "en": "785147"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "opal-yamuna-glossy",
+      "name": "Opal Yamuna",
+      "swatch": "/media/florim/iconic-life/784514.webp",
+      "status": "documented",
+      "note": {
+        "el": "785150",
+        "en": "785150"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "opal-yamuna-matte-naturale",
+      "name": "Opal Yamuna",
+      "swatch": "/media/florim/iconic-life/784514.webp",
+      "status": "documented",
+      "note": {
+        "el": "785146",
+        "en": "785146"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "rice-yamuna-glossy",
+      "name": "Rice Yamuna",
+      "swatch": "/media/florim/iconic-life/784512.webp",
+      "status": "documented",
+      "note": {
+        "el": "785148",
+        "en": "785148"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "rice-yamuna-matte-naturale",
+      "name": "Rice Yamuna",
+      "swatch": "/media/florim/iconic-life/784512.webp",
+      "status": "documented",
+      "note": {
+        "el": "785144",
+        "en": "785144"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "33x120x3"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-iconic-life-step/gradino.webp",
+      "width": 570,
+      "height": 148,
+      "alt": {
+        "el": "Step, σκαλοπάτι",
+        "en": "Step, step"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-iconic-life-step/gradino.webp",
+      "width": 570,
+      "height": 148,
+      "alt": {
+        "el": "Step, σκαλοπάτι",
+        "en": "Step, step"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

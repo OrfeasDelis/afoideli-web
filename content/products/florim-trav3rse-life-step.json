@@ -1,0 +1,215 @@
+{
+  "id": "florim-trav3rse-life-step",
+  "slug": "florim-trav3rse-life-step",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Trav3rse - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/TRAV3RSE-LIFE/raw/documents/Trav3rse-cat-09-2026.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4803056f-7cd9-4133-9187-d75ae423adb5/pdf/Trav3rse-cat-09-2026.pdf",
+      "page": "PDF pages 16, 26, 74",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, TRAV3RSE LIFE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/TRAV3RSE-LIFE/raw/documents/2603 - EN - TRAV3RSE LIFE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4c0093d3-2f24-4282-b51f-dcee1a512cac/pdf/2603%20-%20EN%20-%20TRAV3RSE%20LIFE%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2, 3",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/trav3rse-life",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Every Step row prints the same drawing (gradino.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Step",
+  "brand": "florim",
+  "collection": "florim-trav3rse-life",
+  "category": "tiles",
+  "type": {
+    "el": "Σκαλοπάτι",
+    "en": "Step"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "33x120x3",
+      "thickness": 9,
+      "codes": {
+        "bark-cross": "793428",
+        "bark-vein": "793424",
+        "bone-cross": "793426",
+        "bone-vein": "793422",
+        "flint-cross": "793430",
+        "flint-vein": "793425",
+        "hay-cross": "793427",
+        "hay-vein": "793423",
+        "warm-grey-clast": "793432",
+        "warm-white-clast": "793431"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "bark-cross",
+      "name": "Bark Cross",
+      "swatch": "/media/florim/trav3rse-life/792536-trav3rse-bark-cross-mat-120x120-m2-07-cmyn-uim-rip-a.webp",
+      "status": "documented",
+      "note": {
+        "el": "793428",
+        "en": "793428"
+      }
+    },
+    {
+      "id": "bark-vein",
+      "name": "Bark Vein",
+      "swatch": "/media/florim/trav3rse-life/792532-trav3rse-bark-vein-mat-120x120-m1-06-rgb-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "793424",
+        "en": "793424"
+      }
+    },
+    {
+      "id": "bone-cross",
+      "name": "Bone Cross",
+      "swatch": "/media/florim/trav3rse-life/792534-trav3rse-bone-cross-mat-m3-1-120x120-cmynw-uim-rip-a-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "793426",
+        "en": "793426"
+      }
+    },
+    {
+      "id": "bone-vein",
+      "name": "Bone Vein",
+      "swatch": "/media/florim/trav3rse-life/792530-trav3rse-bone-vein-mat-m0-14-120x120-cmynw-uim-rip-a.webp",
+      "status": "documented",
+      "note": {
+        "el": "793422",
+        "en": "793422"
+      }
+    },
+    {
+      "id": "flint-cross",
+      "name": "Flint Cross",
+      "swatch": "/media/florim/trav3rse-life/792537-trav3rse-flint-cross-mat-120x120-m3-08-cmyn-uim-rip-a-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "793430",
+        "en": "793430"
+      }
+    },
+    {
+      "id": "flint-vein",
+      "name": "Flint Vein",
+      "swatch": "/media/florim/trav3rse-life/792533-trav3rse-flint-vein-mat-120x120-m3-08-cmynw-uim-rip-a-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "793425",
+        "en": "793425"
+      }
+    },
+    {
+      "id": "hay-cross",
+      "name": "Hay Cross",
+      "swatch": "/media/florim/trav3rse-life/792535-trav3rse-hay-cross-mat-m3-1-120x120-cmynw-uim-rip-a-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "793427",
+        "en": "793427"
+      }
+    },
+    {
+      "id": "hay-vein",
+      "name": "Hay Vein",
+      "swatch": "/media/florim/trav3rse-life/792531-trav3rse-hay-vein-mat-m3-2-120x120-cmynw-uim-rip-a-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "793423",
+        "en": "793423"
+      }
+    },
+    {
+      "id": "warm-grey-clast",
+      "name": "Warm Grey Clast",
+      "swatch": "/media/florim/trav3rse-life/792539-trav3rse-wagre-clast-mat-120x120-m1-07-cmynw-uim-rip-a.webp",
+      "status": "documented",
+      "note": {
+        "el": "793432",
+        "en": "793432"
+      }
+    },
+    {
+      "id": "warm-white-clast",
+      "name": "Warm White Clast",
+      "swatch": "/media/florim/trav3rse-life/792538-trav3rse-wawhi-clast-mat-120x120-m0-12-cmynw-uim-rip-a-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "793431",
+        "en": "793431"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "33x120x3"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ",
+        "en": "Matte"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-trav3rse-life-step/gradino.webp",
+      "width": 570,
+      "height": 148,
+      "alt": {
+        "el": "Step, σκαλοπάτι",
+        "en": "Step, step"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-trav3rse-life-step/gradino.webp",
+      "width": 570,
+      "height": 148,
+      "alt": {
+        "el": "Step, σκαλοπάτι",
+        "en": "Step, step"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

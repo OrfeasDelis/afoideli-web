@@ -1,0 +1,3422 @@
+{
+  "retrieved": "2026-12-06",
+  "brand": {
+    "name": "FLORIM",
+    "site": "https://www.florim.com",
+    "about": null,
+    "sourceUrl": "https://www.florim.com/en/products/all-collections/maps"
+  },
+  "collection": {
+    "name": "Maps",
+    "category": "tiles",
+    "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+    "designer": null,
+    "intro": [
+      {
+        "lang": "en",
+        "text": "The austerity of cement",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps"
+      },
+      {
+        "lang": "en",
+        "text": "The cement reinterpreted from a more contemporary perspective.",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps"
+      },
+      {
+        "lang": "en",
+        "text": "A collection in constant evolution with the design of living spaces and the needs of architecture.",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps"
+      },
+      {
+        "lang": "en",
+        "text": "The texture of experience blends in Maps with the clean and light lines of the industrial simplicity of cement, giving spaces a more informal and refined appearance.",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps"
+      }
+    ],
+    "features": [
+      {
+        "lang": "en",
+        "text": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats.",
+        "sourceUrl": "0232 - MAPS - Technical Features.pdf#page=1"
+      }
+    ],
+    "colours": [
+      {
+        "name": "White",
+        "code": null,
+        "swatch": "raw/images/products/White/754072_01.jpg",
+        "group": "Base",
+        "colourPage": "https://www.florim.com/en/products/all-collections/maps/white",
+        "previewTitle": "Maps White 80X80 Naturale 754072",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps"
+      },
+      {
+        "name": "Light Grey",
+        "code": null,
+        "swatch": "raw/images/products/Light Grey/753938_01.jpg",
+        "group": "Base",
+        "colourPage": "https://www.florim.com/en/products/all-collections/maps/light-grey",
+        "previewTitle": "Maps Light Grey 80X80 Naturale 753938",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps"
+      },
+      {
+        "name": "Beige",
+        "code": null,
+        "swatch": "raw/images/products/Beige/754073_01.jpg",
+        "group": "Base",
+        "colourPage": "https://www.florim.com/en/products/all-collections/maps/beige",
+        "previewTitle": "Maps Beige 80X80 Naturale 754073",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps"
+      },
+      {
+        "name": "Dark Grey",
+        "code": null,
+        "swatch": "raw/images/products/Dark Grey/754074_02.jpg",
+        "group": "Base",
+        "colourPage": "https://www.florim.com/en/products/all-collections/maps/dark-grey",
+        "previewTitle": "Maps Dark Grey 80X80 Naturale 754074 faccia 2",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps"
+      },
+      {
+        "name": "Graphite",
+        "code": null,
+        "swatch": "raw/images/products/Graphite/753939_01.jpg",
+        "group": "Base",
+        "colourPage": "https://www.florim.com/en/products/all-collections/maps/graphite",
+        "previewTitle": "Maps Graphite 80X80 Naturale 753939",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps"
+      }
+    ],
+    "surfaces": [
+      {
+        "name": "Matte - R10",
+        "description": null,
+        "swatch": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps"
+      },
+      {
+        "name": "Grip - R11",
+        "description": null,
+        "swatch": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps"
+      },
+      {
+        "name": "Grip - R11 + PTV",
+        "description": null,
+        "swatch": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps"
+      },
+      {
+        "name": "Matte",
+        "description": null,
+        "swatch": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps"
+      },
+      {
+        "name": "Matte - Naturale",
+        "description": null,
+        "swatch": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps"
+      }
+    ],
+    "sizes": [
+      {
+        "name": null,
+        "size": "80x80 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte - R10"
+        ],
+        "colours": [
+          "White",
+          "Light Grey",
+          "Beige",
+          "Dark Grey",
+          "Graphite"
+        ],
+        "codes": {
+          "White": "754072",
+          "Light Grey": "753938",
+          "Beige": "754073",
+          "Dark Grey": "754074",
+          "Graphite": "753939"
+        },
+        "sizeInch": [
+          "31¹⁄₂″x31¹⁄₂″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps"
+      },
+      {
+        "name": null,
+        "size": "60x120 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte - R10"
+        ],
+        "colours": [
+          "White",
+          "Light Grey",
+          "Beige",
+          "Dark Grey",
+          "Graphite"
+        ],
+        "codes": {
+          "White": "747140",
+          "Light Grey": "747142",
+          "Beige": "747141",
+          "Dark Grey": "747143",
+          "Graphite": "747145"
+        },
+        "sizeInch": [
+          "23⁵⁄₈″x47¹⁄₄″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps"
+      },
+      {
+        "name": null,
+        "size": "60x60 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte - R10"
+        ],
+        "colours": [
+          "White",
+          "Light Grey",
+          "Beige",
+          "Dark Grey",
+          "Graphite"
+        ],
+        "codes": {
+          "White": "747134",
+          "Light Grey": "747137",
+          "Beige": "747136",
+          "Dark Grey": "747138",
+          "Graphite": "747139"
+        },
+        "sizeInch": [
+          "23⁵⁄₈″x23⁵⁄₈″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps"
+      },
+      {
+        "name": null,
+        "size": "30x60 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Grip - R11"
+        ],
+        "colours": [
+          "White",
+          "Light Grey",
+          "Beige",
+          "Dark Grey",
+          "Graphite"
+        ],
+        "codes": {
+          "White": "747123",
+          "Light Grey": "747125",
+          "Beige": "747124",
+          "Dark Grey": "747126",
+          "Graphite": "747127"
+        },
+        "sizeInch": [
+          "11 ¹³⁄₁₆″x23⁵⁄₈″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps"
+      },
+      {
+        "name": null,
+        "size": "30x60 cm",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surfaces": [
+          "Matte - R10"
+        ],
+        "colours": [
+          "White",
+          "Light Grey",
+          "Beige",
+          "Dark Grey",
+          "Graphite"
+        ],
+        "codes": {
+          "White": "747129",
+          "Light Grey": "747131",
+          "Beige": "747130",
+          "Dark Grey": "747132",
+          "Graphite": "747133"
+        },
+        "sizeInch": [
+          "11 ¹³⁄₁₆″x23⁵⁄₈″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps"
+      },
+      {
+        "name": null,
+        "size": "60x60 cm",
+        "thickness": "20 mm",
+        "realSize": null,
+        "surfaces": [
+          "Grip - R11 + PTV"
+        ],
+        "colours": [
+          "Light Grey",
+          "Beige"
+        ],
+        "codes": {
+          "Light Grey": "747714",
+          "Beige": "747135"
+        },
+        "sizeInch": [
+          "23⁵⁄₈″x23⁵⁄₈″"
+        ],
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps"
+      }
+    ],
+    "decors": [
+      {
+        "name": "Mosaic Beige - Matte",
+        "title": "Mosaic Beige - Matte",
+        "family": "Mosaic 3x3",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Beige",
+        "code": "747465",
+        "image": "raw/images/decors/747465.jpg",
+        "articleName": "Beige",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps"
+      },
+      {
+        "name": "Mosaic Dark Grey - Matte",
+        "title": "Mosaic Dark Grey - Matte",
+        "family": "Mosaic 3x3",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Dark Grey",
+        "code": "747467",
+        "image": "raw/images/decors/747467.jpg",
+        "articleName": "Dark Grey",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps"
+      },
+      {
+        "name": "Mosaic Graphite - Matte",
+        "title": "Mosaic Graphite - Matte",
+        "family": "Mosaic 3x3",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Graphite",
+        "code": "747469",
+        "image": "raw/images/decors/747469.jpg",
+        "articleName": "Graphite",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps"
+      },
+      {
+        "name": "Mosaic Light Grey - Matte",
+        "title": "Mosaic Light Grey - Matte",
+        "family": "Mosaic 3x3",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Light Grey",
+        "code": "747466",
+        "image": "raw/images/decors/747466.jpg",
+        "articleName": "Light Grey",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps"
+      },
+      {
+        "name": "Mosaic White - Matte",
+        "title": "Mosaic White - Matte",
+        "family": "Mosaic 3x3",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "White",
+        "code": "747464",
+        "image": "raw/images/decors/747464.jpg",
+        "articleName": "White",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps"
+      },
+      {
+        "name": "Staggered Strip Module Beige - Matte",
+        "title": "Staggered Strip Module Beige - Matte",
+        "family": "Modulo listello sfalsato",
+        "kind": "decor",
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Beige",
+        "code": "747476",
+        "image": "raw/images/decors/747476.jpg",
+        "articleName": "Beige",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps"
+      },
+      {
+        "name": "Staggered Strip Module Dark Grey - Matte",
+        "title": "Staggered Strip Module Dark Grey - Matte",
+        "family": "Modulo listello sfalsato",
+        "kind": "decor",
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Dark Grey",
+        "code": "747478",
+        "image": "raw/images/decors/747478.jpg",
+        "articleName": "Dark Grey",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps"
+      },
+      {
+        "name": "Staggered Strip Module Graphite - Matte",
+        "title": "Staggered Strip Module Graphite - Matte",
+        "family": "Modulo listello sfalsato",
+        "kind": "decor",
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Graphite",
+        "code": "747479",
+        "image": "raw/images/decors/747479.jpg",
+        "articleName": "Graphite",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps"
+      },
+      {
+        "name": "Staggered Strip Module Light Grey - Matte",
+        "title": "Staggered Strip Module Light Grey - Matte",
+        "family": "Modulo listello sfalsato",
+        "kind": "decor",
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Light Grey",
+        "code": "747477",
+        "image": "raw/images/decors/747477.jpg",
+        "articleName": "Light Grey",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps"
+      },
+      {
+        "name": "Staggered Strip Module White - Matte",
+        "title": "Staggered Strip Module White - Matte",
+        "family": "Modulo listello sfalsato",
+        "kind": "decor",
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "White",
+        "code": "747475",
+        "image": "raw/images/decors/747475.jpg",
+        "articleName": "White",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps"
+      },
+      {
+        "name": "Mosaic 3D Beige - Matte",
+        "title": "Mosaic 3D Beige - Matte",
+        "family": "3D mosaic 5x5",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Beige",
+        "code": "747471",
+        "image": "raw/images/decors/747471.jpg",
+        "articleName": "Beige",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps"
+      },
+      {
+        "name": "Mosaic 3D Dark Grey - Matte",
+        "title": "Mosaic 3D Dark Grey - Matte",
+        "family": "3D mosaic 5x5",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Dark Grey",
+        "code": "747472",
+        "image": "raw/images/decors/747472.jpg",
+        "articleName": "Dark Grey",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps"
+      },
+      {
+        "name": "Mosaic 3D Graphite - Matte",
+        "title": "Mosaic 3D Graphite - Matte",
+        "family": "3D mosaic 5x5",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Graphite",
+        "code": "747473",
+        "image": "raw/images/decors/747473.jpg",
+        "articleName": "Graphite",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps"
+      },
+      {
+        "name": "Mosaic 3D Light Grey - Matte",
+        "title": "Mosaic 3D Light Grey - Matte",
+        "family": "3D mosaic 5x5",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "Light Grey",
+        "code": "747452",
+        "image": "raw/images/decors/747452.jpg",
+        "articleName": "Light Grey",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps"
+      },
+      {
+        "name": "Mosaic 3D White - Matte",
+        "title": "Mosaic 3D White - Matte",
+        "family": "3D mosaic 5x5",
+        "kind": "decor",
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte",
+        "colour": "White",
+        "code": "747470",
+        "image": "raw/images/decors/747470.jpg",
+        "articleName": "White",
+        "description": null,
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps"
+      },
+      {
+        "name": "Skirting Beige - Matte Naturale",
+        "title": "Skirting Beige - Matte Naturale",
+        "family": "Skirting Board",
+        "kind": "special",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Beige",
+        "code": "747481",
+        "image": "raw/images/special-pieces/battiscopa.png",
+        "articleName": "MAPS BEIGE MAT BS 4,6X60",
+        "description": "Battiscopa Beige Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps"
+      },
+      {
+        "name": "Skirting Dark Grey - Matte Naturale",
+        "title": "Skirting Dark Grey - Matte Naturale",
+        "family": "Skirting Board",
+        "kind": "special",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Dark Grey",
+        "code": "747483",
+        "image": "raw/images/special-pieces/battiscopa.png",
+        "articleName": "MAPS DARK GREY MAT BS 4,6X60",
+        "description": "Battiscopa Dark Grey Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps"
+      },
+      {
+        "name": "Skirting Graphite - Matte Naturale",
+        "title": "Skirting Graphite - Matte Naturale",
+        "family": "Skirting Board",
+        "kind": "special",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Graphite",
+        "code": "747484",
+        "image": "raw/images/special-pieces/battiscopa.png",
+        "articleName": "MAPS GRAPHITE MAT BS 4,6X60",
+        "description": "Battiscopa Graphite Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps"
+      },
+      {
+        "name": "Skirting Light Grey - Matte Naturale",
+        "title": "Skirting Light Grey - Matte Naturale",
+        "family": "Skirting Board",
+        "kind": "special",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "Light Grey",
+        "code": "747482",
+        "image": "raw/images/special-pieces/battiscopa.png",
+        "articleName": "MAPS LIGHT GREY MAT BS 4,6X60",
+        "description": "Battiscopa Light Grey Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps"
+      },
+      {
+        "name": "Skirting White - Matte Naturale",
+        "title": "Skirting White - Matte Naturale",
+        "family": "Skirting Board",
+        "kind": "special",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9 mm",
+        "realSize": null,
+        "surface": "Matte - Naturale",
+        "colour": "White",
+        "code": "747480",
+        "image": "raw/images/special-pieces/battiscopa.png",
+        "articleName": "MAPS WHITE MAT BS 4,6X60",
+        "description": "Battiscopa White Matte Naturale",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps"
+      }
+    ],
+    "technical": [
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Lenght and with: deviation of the average size for each tile from the work size",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 1 mm",
+        "value": "± 0,15%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "0232 - MAPS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Thickness: deviation of the average thickness of each tile form the work size thickness",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 5%",
+        "requirementMm": "± 0,5 mm",
+        "value": "± 5%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "0232 - MAPS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Straightness: maximum deviation to the corresonding work sizes",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 0,8 mm",
+        "value": "± 0,10%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "0232 - MAPS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 1,5 mm",
+        "value": "± 0,20%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "0232 - MAPS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Planarità curvatura del centro, dello spigolo e svergolamento",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,4%",
+        "requirementMm": "± 1,8 mm",
+        "value": "0,35%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "0232 - MAPS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Surface quality",
+        "class": null,
+        "requirement": "A minimun of 95% of the tiles are to be free from visible defects",
+        "requirementMm": null,
+        "value": "Compliant",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "0232 - MAPS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Water absorption, percent mass fraction",
+        "class": null,
+        "requirement": "≤ 0,5%",
+        "requirementMm": null,
+        "value": "Average value 0,08%",
+        "norm": "ISO 10545-3",
+        "sourceUrl": "0232 - MAPS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Breaking strength in N (thickness < 7.5 mm)",
+        "class": null,
+        "requirement": "≥ 1300",
+        "requirementMm": null,
+        "value": "Average value 2200 N",
+        "norm": "ISO 10545-4",
+        "sourceUrl": "0232 - MAPS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Bending strength in N/mm2",
+        "class": null,
+        "requirement": "≥ 35",
+        "requirementMm": null,
+        "value": "Average value 50 N/mm2",
+        "norm": "ISO 10545-4",
+        "sourceUrl": "0232 - MAPS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Resistance to surface abrasion",
+        "class": null,
+        "requirement": "Available testing method",
+        "requirementMm": null,
+        "value": "White Class 4 | Light Grey Class 3 | Beige Class 3 | Graphite Class 3 | Dark Grey Class 3",
+        "norm": "ISO 10545-7",
+        "sourceUrl": "0232 - MAPS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Thermal shock resistance",
+        "class": null,
+        "requirement": "Available testing method",
+        "requirementMm": null,
+        "value": "Resistant",
+        "norm": "ISO 10545-9",
+        "sourceUrl": "0232 - MAPS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Crazing resistance",
+        "class": null,
+        "requirement": "Required",
+        "requirementMm": null,
+        "value": "Resistant",
+        "norm": "ISO 10545-11",
+        "sourceUrl": "0232 - MAPS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Resistance to staining",
+        "class": null,
+        "requirement": "Minimum class 3",
+        "requirementMm": null,
+        "value": "Class 4",
+        "norm": "ISO 10545-14",
+        "sourceUrl": "0232 - MAPS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Resistance to low concentrations of acids and alkali",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "LA",
+        "norm": "ISO 10545-13",
+        "sourceUrl": "0232 - MAPS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Resistance to household chemicals and swimming pool salts",
+        "class": null,
+        "requirement": "Minimum class B",
+        "requirementMm": null,
+        "value": "A",
+        "norm": "ISO 10545-13",
+        "sourceUrl": "0232 - MAPS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Frost resistance",
+        "class": null,
+        "requirement": "Required",
+        "requirementMm": null,
+        "value": "Resistant",
+        "norm": "ISO 10545-12",
+        "sourceUrl": "0232 - MAPS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Dynamic coefficient of friction",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "≥ 0,42 wet",
+        "norm": "ANSI-A326.3",
+        "sourceUrl": "0232 - MAPS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": [
+          "MATTE",
+          "GRIP"
+        ],
+        "label": "Dynamic coefficient of friction",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "> 0,40",
+        "norm": "METODO BCRA",
+        "sourceUrl": "0232 - MAPS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": "MATTE",
+        "label": "Shod ramp slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "R10 (10° < α ≤ 19°)",
+        "norm": "DIN EN 16165 ANNEX B",
+        "sourceUrl": "0232 - MAPS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": "GRIP",
+        "label": "Shod ramp slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "R11 (19° < α ≤ 27°)",
+        "norm": "DIN EN 16165 ANNEX B",
+        "sourceUrl": "0232 - MAPS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": "MATTE",
+        "label": "Barefoot ramp slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "Class A (12° ≤ α < 18°)",
+        "norm": "DIN EN 16165 ANNEX A",
+        "sourceUrl": "0232 - MAPS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 1",
+        "thickness": "9 mm",
+        "column": "GRIP",
+        "label": "Barefoot ramp slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "Class C (α > 24°)",
+        "norm": "DIN EN 16165 ANNEX A",
+        "sourceUrl": "0232 - MAPS - Technical Features.pdf#page=1"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Lenght and with: deviation of the average size for each tile from the work size",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 1 mm",
+        "value": "± 0,15%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "0232 - MAPS - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Thickness: deviation of the average thickness of each tile form the work size thickness",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 5%",
+        "requirementMm": "± 0,5 mm",
+        "value": "± 5%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "0232 - MAPS - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Straightness: maximum deviation to the corresonding work sizes",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 0,8 mm",
+        "value": "± 0,10%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "0232 - MAPS - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,3%",
+        "requirementMm": "± 1,5 mm",
+        "value": "± 0,20%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "0232 - MAPS - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions",
+        "class": "Squadrato ISO 13006",
+        "requirement": "± 0,4%",
+        "requirementMm": "± 1,8 mm",
+        "value": "0,35%",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "0232 - MAPS - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Surface quality",
+        "class": null,
+        "requirement": "A minimun of 95% of the tiles are to be free from visible defects",
+        "requirementMm": null,
+        "value": "Compliant",
+        "norm": "ISO 10545-2",
+        "sourceUrl": "0232 - MAPS - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Water absorption, percent mass fraction",
+        "class": null,
+        "requirement": "≤ 0,5%",
+        "requirementMm": null,
+        "value": "Average value 0,08%",
+        "norm": "ISO 10545-3",
+        "sourceUrl": "0232 - MAPS - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Breaking strength in N (thickness < 7.5 mm)",
+        "class": null,
+        "requirement": "≥ 1300",
+        "requirementMm": null,
+        "value": "Compliant",
+        "norm": "ISO 10545-4",
+        "sourceUrl": "0232 - MAPS - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Bending strength in N/mm2",
+        "class": null,
+        "requirement": "≥ 35",
+        "requirementMm": null,
+        "value": "Average value 52 N/mm2",
+        "norm": "ISO 10545-4",
+        "sourceUrl": "0232 - MAPS - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Resistance to deep abrasion",
+        "class": null,
+        "requirement": "≤ 175 mm3",
+        "requirementMm": null,
+        "value": "Average value 140 N/mm3",
+        "norm": "ISO 10545-6",
+        "sourceUrl": "0232 - MAPS - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Thermal shock resistance",
+        "class": null,
+        "requirement": "Available testing method",
+        "requirementMm": null,
+        "value": "Resistant",
+        "norm": "ISO 10545-9",
+        "sourceUrl": "0232 - MAPS - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Resistance to staining",
+        "class": null,
+        "requirement": "Available testing method",
+        "requirementMm": null,
+        "value": "Class 4",
+        "norm": "ISO 10545-14",
+        "sourceUrl": "0232 - MAPS - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Resistance to low concentrations of acids and alkali",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "LA",
+        "norm": "ISO 10545-13",
+        "sourceUrl": "0232 - MAPS - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Resistance to high concentrations of acids and alkali",
+        "class": null,
+        "requirement": "Available testing method",
+        "requirementMm": null,
+        "value": "HA",
+        "norm": "ISO 10545-13",
+        "sourceUrl": "0232 - MAPS - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Resistance to household chemicals and swimming pool salts",
+        "class": null,
+        "requirement": "Minimum class B",
+        "requirementMm": null,
+        "value": "A",
+        "norm": "ISO 10545-13",
+        "sourceUrl": "0232 - MAPS - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Frost resistance",
+        "class": null,
+        "requirement": "Required",
+        "requirementMm": null,
+        "value": "Resistant",
+        "norm": "ISO 10545-12",
+        "sourceUrl": "0232 - MAPS - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Dynamic coefficient of friction",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "≥ 0,42 wet",
+        "norm": "ANSI-A326.3",
+        "sourceUrl": "0232 - MAPS - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Dynamic coefficient of friction",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "> 0,40",
+        "norm": "METODO BCRA",
+        "sourceUrl": "0232 - MAPS - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Shod ramp slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "R11 (19° < α ≤ 27°)",
+        "norm": "DIN EN 16165 ANNEX B",
+        "sourceUrl": "0232 - MAPS - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Barefoot ramp slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "Class C (α > 24°)",
+        "norm": "DIN EN 16165 ANNEX A",
+        "sourceUrl": "0232 - MAPS - Technical Features.pdf#page=2"
+      },
+      {
+        "sheet": "page 2",
+        "thickness": "20 mm",
+        "column": "GRIP",
+        "label": "Pendulum test slipperiness",
+        "class": null,
+        "requirement": "See manufacturer’s declaration",
+        "requirementMm": null,
+        "value": "PTV > 36 (slider 96)",
+        "norm": "BS EN 16165 ANNEX C",
+        "sourceUrl": "0232 - MAPS - Technical Features.pdf#page=2"
+      }
+    ],
+    "applications": [
+      {
+        "text": "wall (catalogue captions, PDF pages 11, 13, 15 and 17)",
+        "sourceUrl": "Cat_Maps.pdf#page=11"
+      },
+      {
+        "text": "floor (catalogue captions, PDF pages 11 and 25)",
+        "sourceUrl": "Cat_Maps.pdf#page=11"
+      },
+      {
+        "text": "Direct installation on grass (Cat_Maps.pdf, PDF page 43)",
+        "sourceUrl": "Cat_Maps.pdf#page=43"
+      }
+    ],
+    "images": [
+      {
+        "file": "raw/images/products/White/754072_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/097f86b4-e0a7-4d82-86b3-9b93bd2a8c8c/image/754072_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "swatch",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps White 80X80 Naturale 754072"
+      },
+      {
+        "file": "raw/images/products/Light Grey/753938_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2306cf78-e068-4d2b-ab74-b36e885961c3/image/753938_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "swatch",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps Light Grey 80X80 Naturale 753938"
+      },
+      {
+        "file": "raw/images/products/Beige/754073_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/710b4a2d-93cd-4ddc-8237-91b392756565/image/754073_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "swatch",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps Beige 80X80 Naturale 754073"
+      },
+      {
+        "file": "raw/images/products/Dark Grey/754074_02.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/22979788-47b6-4d53-90da-1c46bd9fdfe7/image/754074_02.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "swatch",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps Dark Grey 80X80 Naturale 754074 faccia 2"
+      },
+      {
+        "file": "raw/images/products/Graphite/753939_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/dd1353f5-fb45-4606-bbee-9629fae767a4/image/753939_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "swatch",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps Graphite 80X80 Naturale 753939"
+      },
+      {
+        "file": "raw/images/products/White/747123_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e1c9ab0b-62e1-4d6c-912e-985076d65af0/image/747123_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps White 30X60 Bocciardata 747123",
+        "codes": [
+          "747123"
+        ]
+      },
+      {
+        "file": "raw/images/products/White/747140_04.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/19dcdcba-8100-40db-a3ea-df071a62e0d6/image/747140_04.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps White 60X120 Naturale 747140 faccia 4",
+        "codes": [
+          "747140"
+        ]
+      },
+      {
+        "file": "raw/images/products/White/747134_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/6a223f9e-210b-4083-90fa-731a91fcab2a/image/747134_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps White 60X60 Naturale 747134",
+        "codes": [
+          "747134"
+        ]
+      },
+      {
+        "file": "raw/images/products/White/747129_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e03eef84-c68d-44c6-98c6-effad0508ef9/image/747129_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps White 30X60 Naturale 747129",
+        "codes": [
+          "747129"
+        ]
+      },
+      {
+        "file": "raw/images/products/White/754072_04.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7209c894-d0f1-4ee0-9577-23ec819178d0/image/754072_04.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps White 80X80 Naturale 754072 faccia 4",
+        "codes": [
+          "754072"
+        ]
+      },
+      {
+        "file": "raw/images/products/Light Grey/753938_04.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ddeb45fc-4b16-4339-9a84-163feaaa6c9f/image/753938_04.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps Light Grey 80X80 Naturale 753938 faccia 4",
+        "codes": [
+          "753938"
+        ]
+      },
+      {
+        "file": "raw/images/products/Light Grey/747714_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/133199c8-b476-4d73-8cca-49345c65475b/image/747714_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps Light Grey 60X60 Bocciardata 747714",
+        "codes": [
+          "747714"
+        ]
+      },
+      {
+        "file": "raw/images/products/Light Grey/747137.1.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f1bbd1dd-71c7-4e78-bd00-e1b28cf6292b/image/747137.1.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps Light Grey 60X60 Naturale 747137",
+        "codes": [
+          "747137"
+        ]
+      },
+      {
+        "file": "raw/images/products/Light Grey/747131_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/03086364-3076-441f-962e-e070fad655bc/image/747131_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps Light Grey 30X60 Naturale 747131",
+        "codes": [
+          "747131"
+        ]
+      },
+      {
+        "file": "raw/images/products/Light Grey/747142_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9f271e0d-1ed9-4a7f-bfd4-700159c42e2c/image/747142_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps Light Grey 60X120 Naturale 747142",
+        "codes": [
+          "747142"
+        ]
+      },
+      {
+        "file": "raw/images/products/Light Grey/747125_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e231cecc-9eda-4203-a396-d9d40c056403/image/747125_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps Light Grey 30X60 Bocciardata 747125",
+        "codes": [
+          "747125"
+        ]
+      },
+      {
+        "file": "raw/images/products/Beige/747136_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2abf87b8-60c1-47d6-9cde-ab81cc0928c7/image/747136_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps Beige 60X60 Naturale 747136",
+        "codes": [
+          "747136"
+        ]
+      },
+      {
+        "file": "raw/images/products/Beige/747130_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/181c3647-55a0-47c0-839e-f79a5739bbca/image/747130_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps Beige 30X60 Naturale 747130",
+        "codes": [
+          "747130"
+        ]
+      },
+      {
+        "file": "raw/images/products/Beige/747135_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a6ec5e1a-dc6b-44a8-a6e4-1390bcd56c17/image/747135_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps Beige 60X60 Bocciardata 747135",
+        "codes": [
+          "747135"
+        ]
+      },
+      {
+        "file": "raw/images/products/Beige/747141.1.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/31eae1d7-51b7-4b06-9bd9-976e9fc53af4/image/747141.1.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps Beige 60X120 Naturale 747141",
+        "codes": [
+          "747141"
+        ]
+      },
+      {
+        "file": "raw/images/products/Beige/747124_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/25b33281-f0d2-4fb5-92f1-556c059d448d/image/747124_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps Beige 30X60 Bocciardata 747124",
+        "codes": [
+          "747124"
+        ]
+      },
+      {
+        "file": "raw/images/products/Beige/754073_04.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2aa9b462-7592-403b-a89b-63a8619d1717/image/754073_04.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps Beige 80X80 Naturale 754073 faccia 4",
+        "codes": [
+          "754073"
+        ]
+      },
+      {
+        "file": "raw/images/products/Dark Grey/747138_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/13879af8-8ba5-458b-aa5b-b5ac28db650e/image/747138_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps Dark Grey 60X60 Naturale 747138",
+        "codes": [
+          "747138"
+        ]
+      },
+      {
+        "file": "raw/images/products/Dark Grey/747132_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/786a982a-8c82-4525-af11-bd1271eab9c7/image/747132_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps Dark Grey 30X60 Naturale 747132",
+        "codes": [
+          "747132"
+        ]
+      },
+      {
+        "file": "raw/images/products/Dark Grey/747143_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de089014-2fee-4d53-870c-7ca6c12c936f/image/747143_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps Dark Grey 60X120 Naturale 747143",
+        "codes": [
+          "747143"
+        ]
+      },
+      {
+        "file": "raw/images/products/Dark Grey/747126_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8c858f0b-4233-45c5-a343-52ff4d4c3ee0/image/747126_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps Dark Grey 30X60 Bocciardata 747126",
+        "codes": [
+          "747126"
+        ]
+      },
+      {
+        "file": "raw/images/products/Dark Grey/754074_04.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de2c8151-5757-4111-b3f7-6daf2363bded/image/754074_04.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps Dark Grey 80X80 Naturale 754074 faccia 4",
+        "codes": [
+          "754074"
+        ]
+      },
+      {
+        "file": "raw/images/products/Graphite/753939_04.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7ef6cb2d-5fe6-4997-bead-ee74b5c8be8a/image/753939_04.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps Graphite 80X80 Naturale 753939 faccia 4",
+        "codes": [
+          "753939"
+        ]
+      },
+      {
+        "file": "raw/images/products/Graphite/747133_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/72b87db4-d823-4e75-a03f-e34ee216f43c/image/747133_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps Graphite 30X60 Naturale 747133",
+        "codes": [
+          "747133"
+        ]
+      },
+      {
+        "file": "raw/images/products/Graphite/747139_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c0951092-8223-443b-a868-0467331082fa/image/747139_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps Graphite 60X60 Naturale 747139",
+        "codes": [
+          "747139"
+        ]
+      },
+      {
+        "file": "raw/images/products/Graphite/747145_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/98976eb0-7c43-4036-bc6a-d7c565941faa/image/747145_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps Graphite 60X120 Naturale 747145",
+        "codes": [
+          "747145"
+        ]
+      },
+      {
+        "file": "raw/images/products/Graphite/747127_01.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7662f92c-8e9d-4a6c-b777-67d3d67d5e8a/image/747127_01.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "tile",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps Graphite 30X60 Bocciardata 747127",
+        "codes": [
+          "747127"
+        ]
+      },
+      {
+        "file": "raw/images/decors/747465.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/5c62de29-ec7b-467c-82ff-36fa6096751f/image/747465.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps Beige Mosaico_3X3-30X30 Naturale 747465",
+        "codes": [
+          "747465"
+        ],
+        "family": "Mosaic 3x3"
+      },
+      {
+        "file": "raw/images/decors/747467.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/376d5f8c-2ed6-449f-b08a-6c235e0d9d55/image/747467.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps Dark Grey Mosaico_3X3-30X30 Naturale 747467",
+        "codes": [
+          "747467"
+        ],
+        "family": "Mosaic 3x3"
+      },
+      {
+        "file": "raw/images/decors/747469.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/80a1c0dd-4d77-4f74-a32e-c3875abd34b0/image/747469.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps Graphite Mosaico_3X3-30X30 Naturale 747469",
+        "codes": [
+          "747469"
+        ],
+        "family": "Mosaic 3x3"
+      },
+      {
+        "file": "raw/images/decors/747466.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a8e1e5bc-d9cf-4ee3-ac8b-07d152726342/image/747466.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps Light Grey Mosaico_3X3-30X30 Naturale 747466",
+        "codes": [
+          "747466"
+        ],
+        "family": "Mosaic 3x3"
+      },
+      {
+        "file": "raw/images/decors/747464.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/6023b627-dac4-4472-a729-a02f1da9c90e/image/747464.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps White Mosaico_3X3-30X30 Naturale 747464",
+        "codes": [
+          "747464"
+        ],
+        "family": "Mosaic 3x3"
+      },
+      {
+        "file": "raw/images/decors/747476.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bf1bf8b4-a0eb-45fe-b85d-d853b595b42e/image/747476.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps Beige Modulo Listello Sfalsato-21X40 Naturale 747476",
+        "codes": [
+          "747476"
+        ],
+        "family": "Modulo listello sfalsato"
+      },
+      {
+        "file": "raw/images/decors/747478.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ba806eee-90a3-4e42-a80d-ed028d810e55/image/747478.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps Dark Grey Modulo Listello Sfalsato-21X40 Naturale 747478",
+        "codes": [
+          "747478"
+        ],
+        "family": "Modulo listello sfalsato"
+      },
+      {
+        "file": "raw/images/decors/747479.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/400d16ae-b25f-4845-9bdb-2fff828956b7/image/747479.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps Graphite Modulo Listello Sfalsato-21X40 Naturale 747479",
+        "codes": [
+          "747479"
+        ],
+        "family": "Modulo listello sfalsato"
+      },
+      {
+        "file": "raw/images/decors/747477.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/cf325e2f-1274-4640-8a0e-78e85c3efcb4/image/747477.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps Light Grey Modulo Listello Sfalsato-21X40 Naturale 747477",
+        "codes": [
+          "747477"
+        ],
+        "family": "Modulo listello sfalsato"
+      },
+      {
+        "file": "raw/images/decors/747475.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c38b76cc-05c2-4950-b88a-7bddb092e23d/image/747475.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps White Modulo Listello Sfalsato-21X40 Naturale 747475",
+        "codes": [
+          "747475"
+        ],
+        "family": "Modulo listello sfalsato"
+      },
+      {
+        "file": "raw/images/decors/747471.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/fdd3dd88-6886-4359-805b-3b2e2369ec7a/image/747471.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps Beige Mosaico 3d_5X5-30X30 Naturale 747471",
+        "codes": [
+          "747471"
+        ],
+        "family": "3D mosaic 5x5"
+      },
+      {
+        "file": "raw/images/decors/747472.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f0fc797b-6fac-4646-99fe-b8feee08f418/image/747472.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps Dark Grey Mosaico 3d_5X5-30X30 Naturale 747472",
+        "codes": [
+          "747472"
+        ],
+        "family": "3D mosaic 5x5"
+      },
+      {
+        "file": "raw/images/decors/747473.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b258cd2c-2648-44c6-a63f-af9f4e54c3ce/image/747473.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps Graphite Mosaico 3d_5X5-30X30 Naturale 747473",
+        "codes": [
+          "747473"
+        ],
+        "family": "3D mosaic 5x5"
+      },
+      {
+        "file": "raw/images/decors/747452.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f077f3ce-4e98-4e7a-8d9f-aaeabc1a4d10/image/747452.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps Light Grey Mosaico 3d_5X5-30X30 Naturale 747452",
+        "codes": [
+          "747452"
+        ],
+        "family": "3D mosaic 5x5"
+      },
+      {
+        "file": "raw/images/decors/747470.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/0ab2c6e6-880e-4a7e-8f0c-28ce48cc68a4/image/747470.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "decor",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps White Mosaico 3d_5X5-30X30 Naturale 747470",
+        "codes": [
+          "747470"
+        ],
+        "family": "3D mosaic 5x5"
+      },
+      {
+        "file": "raw/images/special-pieces/battiscopa.png",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "drawing",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Stilisiertes Bild von Fußleisten",
+        "codes": [
+          "747481",
+          "747483",
+          "747484",
+          "747482",
+          "747480"
+        ],
+        "family": "Skirting Board"
+      },
+      {
+        "file": "raw/images/settings/0232_012.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4e259f08-6338-4eed-bbe8-c318a6113afd/image/0232_012.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps - ambientata 12",
+        "note": "the page's cover photograph, at the head of the page",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "MAPS OF CERIM BEIGE NAT 60X120 RET",
+            "description": "Beige",
+            "surface": "Matte",
+            "code": "747141"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/0232_001.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/dcd8b2ed-d235-49d6-b80e-4a2635407ed3/image/0232_001.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps - ambientata 01",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "MAPS OF CERIM DARK GREY NAT 60X120 RET",
+            "description": "Dark Grey",
+            "surface": "Matte",
+            "code": "747143"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/0232_011.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/dd4af2d9-f144-479a-b7ed-fdf6ceb728df/image/0232_011.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps - ambientata 11",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "MAPS OF CERIM DARK GREY NAT 60X120 RET",
+            "description": "Dark Grey",
+            "surface": "Matte",
+            "code": "747143"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/0232_017.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/88dcaa4c-b768-492b-8982-c94a4890a7ac/image/0232_017.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps - ambientata 17",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "MAPS OF CERIM DARK GREY NAT 60X120 RET",
+            "description": "Dark Grey",
+            "surface": "Matte",
+            "code": "747143"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/0232_009.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/aabd2e9a-3bf6-4201-8892-179677eb2ddc/image/0232_009.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps - ambientata 09",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "MAPS OF CERIM WHITE NAT 60X120 RET",
+            "description": "White",
+            "surface": "Matte",
+            "code": "747140"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/0232_004.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/5c0f4f75-fe69-4267-881f-3905c02ac4df/image/0232_004.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps - ambientata 04",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "MAPS OF CERIM WHITE NAT 60X120 RET",
+            "description": "White",
+            "surface": "Matte",
+            "code": "747140"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/0232_005.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/82c6f6d8-1482-4172-95e1-e9c9c7a3fa1c/image/0232_005.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps - ambientata 05",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "MAPS OF CERIM GRAPHITE NAT 60X60 RET",
+            "description": "Graphite",
+            "surface": "Matte",
+            "code": "747139"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/0232_019.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/390b881f-d5a1-43e7-9bfe-c4802983bdee/image/0232_019.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps - ambientata 19",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "MAPS OF CERIM GRAPHITE NAT 60X60 RET",
+            "description": "Graphite",
+            "surface": "Matte",
+            "code": "747139"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/0232_020.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/6b401f9a-bd80-4676-921b-652fec3a688c/image/0232_020.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps - ambientata 20",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "MAPS OF CERIM WHITE NAT 60X60 RET",
+            "description": "White",
+            "surface": "Matte",
+            "code": "747134"
+          },
+          {
+            "kind": "decor",
+            "name": "MAPS OF CERIM WHITE LIST SFAL 21X40",
+            "description": "Modulo Listello Sfalsato White",
+            "surface": "Matte",
+            "code": "747475"
+          },
+          {
+            "kind": "decor",
+            "name": "MAPS OF CERIM WHITE 30x30 MOS 3X3",
+            "description": "Mosaico White",
+            "surface": "Matte",
+            "code": "747464"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/0232_021.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e22f1984-e61e-4d09-a604-ee4b3b15d0da/image/0232_021.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps - ambientata 21",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "MAPS OF CERIM WHITE NAT 60X60 RET",
+            "description": "White",
+            "surface": "Matte",
+            "code": "747134"
+          },
+          {
+            "kind": "decor",
+            "name": "MAPS OF CERIM WHITE 30x30 MOS 3X3",
+            "description": "Mosaico White",
+            "surface": "Matte",
+            "code": "747464"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/0232_002.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d2f87668-3d1f-40b9-ad53-81a5b639601f/image/0232_002.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps - ambientata 02",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "MAPS OF CERIM BEIGE NAT 60X120 RET",
+            "description": "Beige",
+            "surface": "Matte",
+            "code": "747141"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/0232_007.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/26472748-91cb-4111-9885-e6bd4658710b/image/0232_007.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps - ambientata 07",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "MAPS OF CERIM BEIGE NAT 60X120 RET",
+            "description": "Beige",
+            "surface": "Matte",
+            "code": "747141"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/0232_016.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/266d133b-b8fd-4ed8-9ddf-5410061505f8/image/0232_016.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps - ambientata 16",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "MAPS OF CERIM BEIGE NAT 60X120 RET",
+            "description": "Beige",
+            "surface": "Matte",
+            "code": "747141"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/0232_008.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/83e4015e-d66e-4707-a1a5-602b2ede45cc/image/0232_008.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps - ambientata 08",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "MAPS OF CERIM WHITE NAT 60X120 RET",
+            "description": "White",
+            "surface": "Matte",
+            "code": "747140"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/0232_014.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/3219cc16-bec6-4fdd-8ce3-fd932b8f04c9/image/0232_014.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps - ambientata 14",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "MAPS OF CERIM WHITE NAT 60X120 RET",
+            "description": "White",
+            "surface": "Matte",
+            "code": "747140"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/0232_015.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f787f7c7-d7e6-478d-ab97-716daba40d85/image/0232_015.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps - ambientata 15",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "MAPS OF CERIM GRAPHITE NAT 60X60 RET",
+            "description": "Graphite",
+            "surface": "Matte",
+            "code": "747139"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/0232_018.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1aee3bf2-44f0-453b-b610-4a730370094c/image/0232_018.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps - ambientata 18",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "MAPS OF CERIM GRAPHITE NAT 60X60 RET",
+            "description": "Graphite",
+            "surface": "Matte",
+            "code": "747139"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/0232_006.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/6728d56e-081a-4d58-b0cd-9c4f944dbe31/image/0232_006.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps - ambientata 03",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "MAPS OF CERIM DARK GREY NAT 60X120 RET",
+            "description": "Dark Grey",
+            "surface": "Matte",
+            "code": "747143"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/maps.light.grey.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bd14ce12-4bee-4adc-80e1-1c30e5e7a4d3/image/maps.light.grey.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "FLORIM - Maps - 01",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "MAPS OF CERIM LIGHT GREY BOC 20MM60X60 R",
+            "description": "Light Grey",
+            "surface": "Grip",
+            "code": "747714"
+          }
+        ]
+      },
+      {
+        "file": "raw/images/settings/0232_013.jpg",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/955735e9-f324-4bde-905b-81ddaf70a6e0/image/0232_013.jpg",
+        "pageUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps",
+        "kind": "ambient",
+        "caption": null,
+        "width": null,
+        "height": null,
+        "title": "Maps - ambientata 13",
+        "note": "the page's gallery",
+        "shown": [
+          {
+            "kind": "tile",
+            "name": "MAPS OF CERIM WHITE NAT 60X120 RET",
+            "description": "White",
+            "surface": "Matte",
+            "code": "747140"
+          }
+        ]
+      }
+    ],
+    "documents": [
+      {
+        "file": "raw/documents/Cat_Maps.pdf",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7ef062b8-2dcd-4469-b0b3-9b7fe79cd521/pdf/Cat_Maps.pdf",
+        "title": "Maps - Catalog",
+        "kind": "catalogue",
+        "pages": 51,
+        "textFile": "raw/documents/text/Cat_Maps.txt",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps"
+      },
+      {
+        "file": "raw/documents/0232 - MAPS - Technical Features.pdf",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/119ca8b2-dc90-4b0e-b297-5a20eb282e01/pdf/0232%20-%20MAPS%20-%20Technical%20Features.pdf",
+        "title": "MAPS - Technical Features",
+        "kind": "technical",
+        "pages": 2,
+        "textFile": "raw/documents/text/0232 - MAPS - Technical Features.txt",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps"
+      },
+      {
+        "file": "raw/documents/Maps (20 mm).pdf",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/885b141b-f790-4d88-bfa1-e45e48d973d1/pdf/Maps%20%2820%20mm%29.pdf",
+        "title": "LEED Maps Outdoor (20mm)",
+        "kind": "certificate",
+        "pages": 1,
+        "textFile": "raw/documents/text/Maps (20 mm).txt",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps"
+      },
+      {
+        "file": "raw/documents/leed_maps_magnum.pdf",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4f39a249-4aa5-41c2-af0b-cd75e6c45349/pdf/leed_maps_magnum.pdf",
+        "title": "LEED Maps Magnum (6mm)",
+        "kind": "certificate",
+        "pages": 1,
+        "textFile": "raw/documents/text/leed_maps_magnum.txt",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps"
+      },
+      {
+        "file": "raw/documents/Maps.pdf",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/6be830e5-725e-48df-ab7b-77d64a089b94/pdf/Maps.pdf",
+        "title": "LEED Maps",
+        "kind": "certificate",
+        "pages": 1,
+        "textFile": "raw/documents/text/Maps.txt",
+        "sourceUrl": "https://www.florim.com/en/products/all-collections/maps"
+      }
+    ],
+    "brandLine": "Contemporary Design",
+    "code": "0232",
+    "articles": [
+      {
+        "code": "747123",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "White",
+        "title": "White 30x60 cm - Grip",
+        "name": "MAPS OF CERIM WHITE BOCCIARDAT 30X60 RET",
+        "description": "White",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip - R11",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e1c9ab0b-62e1-4d6c-912e-985076d65af0/image/747123_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "747140",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "White",
+        "title": "White 60x120 cm - Matte",
+        "name": "MAPS OF CERIM WHITE NAT 60X120 RET",
+        "description": "White",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/19dcdcba-8100-40db-a3ea-df071a62e0d6/image/747140_04.jpg",
+        "faces": 6
+      },
+      {
+        "code": "747134",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "White",
+        "title": "White 60x60 cm - Matte",
+        "name": "MAPS OF CERIM WHITE NAT 60X60 RET",
+        "description": "White",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/6a223f9e-210b-4083-90fa-731a91fcab2a/image/747134_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "747129",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "White",
+        "title": "White 30x60 cm - Matte",
+        "name": "MAPS OF CERIM WHITE NAT 30X60 RET",
+        "description": "White",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e03eef84-c68d-44c6-98c6-effad0508ef9/image/747129_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "754072",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "White",
+        "title": "White 80x80 cm - Matte",
+        "name": "MAPS OF CERIM WHITE NAT 80x80 RETT",
+        "description": "White",
+        "size": "80x80",
+        "sizeInch": "31¹⁄₂″x31¹⁄₂″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7209c894-d0f1-4ee0-9577-23ec819178d0/image/754072_04.jpg",
+        "faces": 4
+      },
+      {
+        "code": "753938",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Light Grey",
+        "title": "Light Grey 80x80 cm - Matte",
+        "name": "MAPS OF CERIM LIGHT GREY NAT 80x80 RETT",
+        "description": "Light Grey",
+        "size": "80x80",
+        "sizeInch": "31¹⁄₂″x31¹⁄₂″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ddeb45fc-4b16-4339-9a84-163feaaa6c9f/image/753938_04.jpg",
+        "faces": 4
+      },
+      {
+        "code": "747714",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Light Grey",
+        "title": "Light Grey 60x60 cm - Grip",
+        "name": "MAPS OF CERIM LIGHT GREY BOC 20MM60X60 R",
+        "description": "Light Grey",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "20",
+        "thicknessInch": "3/4",
+        "surface": "Grip - R11 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/133199c8-b476-4d73-8cca-49345c65475b/image/747714_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "747137",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Light Grey",
+        "title": "Light Grey 60x60 cm - Matte",
+        "name": "MAPS OF CERIM LIGHT GREY NAT 60X60 RET",
+        "description": "Light Grey",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f1bbd1dd-71c7-4e78-bd00-e1b28cf6292b/image/747137.1.jpg",
+        "faces": 6
+      },
+      {
+        "code": "747131",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Light Grey",
+        "title": "Light Grey 30x60 cm - Matte",
+        "name": "MAPS OF CERIM LIGHT GREY NAT 30X60 RET",
+        "description": "Light Grey",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/03086364-3076-441f-962e-e070fad655bc/image/747131_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "747142",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Light Grey",
+        "title": "Light Grey 60x120 cm - Matte",
+        "name": "MAPS OF CERIM LIGHT GREY NAT 60X120 RET",
+        "description": "Light Grey",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/9f271e0d-1ed9-4a7f-bfd4-700159c42e2c/image/747142_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "747125",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Light Grey",
+        "title": "Light Grey 30x60 cm - Grip",
+        "name": "MAPS OF CERIM LIGHT GREY BOCC 30X60 RET",
+        "description": "Light Grey",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip - R11",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e231cecc-9eda-4203-a396-d9d40c056403/image/747125_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "747136",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Beige",
+        "title": "Beige 60x60 cm - Matte",
+        "name": "MAPS OF CERIM BEIGE NAT 60X60 RET",
+        "description": "Beige",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2abf87b8-60c1-47d6-9cde-ab81cc0928c7/image/747136_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "747130",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Beige",
+        "title": "Beige 30x60 cm - Matte",
+        "name": "MAPS OF CERIM BEIGE NAT 30X60 RET",
+        "description": "Beige",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/181c3647-55a0-47c0-839e-f79a5739bbca/image/747130_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "747135",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Beige",
+        "title": "Beige 60x60 cm - Grip",
+        "name": "MAPS OF CERIM BEIGE BOC 20MM 60X60 RET",
+        "description": "Beige",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "20",
+        "thicknessInch": "3/4",
+        "surface": "Grip - R11 + PTV",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Fine porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a6ec5e1a-dc6b-44a8-a6e4-1390bcd56c17/image/747135_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "747141",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Beige",
+        "title": "Beige 60x120 cm - Matte",
+        "name": "MAPS OF CERIM BEIGE NAT 60X120 RET",
+        "description": "Beige",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/31eae1d7-51b7-4b06-9bd9-976e9fc53af4/image/747141.1.jpg",
+        "faces": 6
+      },
+      {
+        "code": "747124",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Beige",
+        "title": "Beige 30x60 cm - Grip",
+        "name": "MAPS OF CERIM BEIGE BOCCIARDAT 30X60 RET",
+        "description": "Beige",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip - R11",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/25b33281-f0d2-4fb5-92f1-556c059d448d/image/747124_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "754073",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Beige",
+        "title": "Beige 80x80 cm - Matte",
+        "name": "MAPS OF CERIM BEIGE NAT 80x80 RETT",
+        "description": "Beige",
+        "size": "80x80",
+        "sizeInch": "31¹⁄₂″x31¹⁄₂″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2aa9b462-7592-403b-a89b-63a8619d1717/image/754073_04.jpg",
+        "faces": 4
+      },
+      {
+        "code": "747138",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Dark Grey",
+        "title": "Dark Grey 60x60 cm - Matte",
+        "name": "MAPS OF CERIM DARK GREY NAT 60X60 RET",
+        "description": "Dark Grey",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/13879af8-8ba5-458b-aa5b-b5ac28db650e/image/747138_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "747132",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Dark Grey",
+        "title": "Dark Grey 30x60 cm - Matte",
+        "name": "MAPS OF CERIM DARK GREY NAT 30X60 RET",
+        "description": "Dark Grey",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/786a982a-8c82-4525-af11-bd1271eab9c7/image/747132_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "747143",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Dark Grey",
+        "title": "Dark Grey 60x120 cm - Matte",
+        "name": "MAPS OF CERIM DARK GREY NAT 60X120 RET",
+        "description": "Dark Grey",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de089014-2fee-4d53-870c-7ca6c12c936f/image/747143_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "747126",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Dark Grey",
+        "title": "Dark Grey 30x60 cm - Grip",
+        "name": "MAPS OF CERIM DARK GREY BOCC 30X60 RET",
+        "description": "Dark Grey",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip - R11",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8c858f0b-4233-45c5-a343-52ff4d4c3ee0/image/747126_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "754074",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Dark Grey",
+        "title": "Dark Grey 80x80 cm - Matte",
+        "name": "MAPS OF CERIM DARK GREY NAT 80x80 RETT",
+        "description": "Dark Grey",
+        "size": "80x80",
+        "sizeInch": "31¹⁄₂″x31¹⁄₂″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de2c8151-5757-4111-b3f7-6daf2363bded/image/754074_04.jpg",
+        "faces": 4
+      },
+      {
+        "code": "753939",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Graphite",
+        "title": "Graphite 80x80 cm - Matte",
+        "name": "MAPS OF CERIM GRAPHITE NAT 80X80 RET",
+        "description": "Graphite",
+        "size": "80x80",
+        "sizeInch": "31¹⁄₂″x31¹⁄₂″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7ef6cb2d-5fe6-4997-bead-ee74b5c8be8a/image/753939_04.jpg",
+        "faces": 4
+      },
+      {
+        "code": "747133",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Graphite",
+        "title": "Graphite 30x60 cm - Matte",
+        "name": "MAPS OF CERIM GRAPHITE NAT 30X60 RET",
+        "description": "Graphite",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/72b87db4-d823-4e75-a03f-e34ee216f43c/image/747133_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "747139",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Graphite",
+        "title": "Graphite 60x60 cm - Matte",
+        "name": "MAPS OF CERIM GRAPHITE NAT 60X60 RET",
+        "description": "Graphite",
+        "size": "60x60",
+        "sizeInch": "23⁵⁄₈″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c0951092-8223-443b-a868-0467331082fa/image/747139_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "747145",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Graphite",
+        "title": "Graphite 60x120 cm - Matte",
+        "name": "MAPS OF CERIM GRAPHITE NAT 60X120 RET",
+        "description": "Graphite",
+        "size": "60x120",
+        "sizeInch": "23⁵⁄₈″x47¹⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - R10",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/98976eb0-7c43-4036-bc6a-d7c565941faa/image/747145_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "747127",
+        "table": "Background tiles",
+        "family": null,
+        "colour": "Graphite",
+        "title": "Graphite 30x60 cm - Grip",
+        "name": "MAPS OF CERIM GRAPHITE BOCC 30X60 RET",
+        "description": "Graphite",
+        "size": "30x60",
+        "sizeInch": "11 ¹³⁄₁₆″x23⁵⁄₈″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Grip - R11",
+        "edge": "Rectified (single caliber)*",
+        "productionType": "Glazed porcelain stoneware",
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7662f92c-8e9d-4a6c-b777-67d3d67d5e8a/image/747127_01.jpg",
+        "faces": 6
+      },
+      {
+        "code": "747465",
+        "table": "Decors",
+        "family": "Mosaic 3x3",
+        "colour": "Beige",
+        "title": "Mosaic Beige - Matte",
+        "name": "Beige",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/5c62de29-ec7b-467c-82ff-36fa6096751f/image/747465.jpg",
+        "faces": 1
+      },
+      {
+        "code": "747467",
+        "table": "Decors",
+        "family": "Mosaic 3x3",
+        "colour": "Dark Grey",
+        "title": "Mosaic Dark Grey - Matte",
+        "name": "Dark Grey",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/376d5f8c-2ed6-449f-b08a-6c235e0d9d55/image/747467.jpg",
+        "faces": 1
+      },
+      {
+        "code": "747469",
+        "table": "Decors",
+        "family": "Mosaic 3x3",
+        "colour": "Graphite",
+        "title": "Mosaic Graphite - Matte",
+        "name": "Graphite",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/80a1c0dd-4d77-4f74-a32e-c3875abd34b0/image/747469.jpg",
+        "faces": 1
+      },
+      {
+        "code": "747466",
+        "table": "Decors",
+        "family": "Mosaic 3x3",
+        "colour": "Light Grey",
+        "title": "Mosaic Light Grey - Matte",
+        "name": "Light Grey",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a8e1e5bc-d9cf-4ee3-ac8b-07d152726342/image/747466.jpg",
+        "faces": 1
+      },
+      {
+        "code": "747464",
+        "table": "Decors",
+        "family": "Mosaic 3x3",
+        "colour": "White",
+        "title": "Mosaic White - Matte",
+        "name": "White",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/6023b627-dac4-4472-a729-a02f1da9c90e/image/747464.jpg",
+        "faces": 1
+      },
+      {
+        "code": "747476",
+        "table": "Decors",
+        "family": "Modulo listello sfalsato",
+        "colour": "Beige",
+        "title": "Staggered Strip Module Beige - Matte",
+        "name": "Beige",
+        "description": null,
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bf1bf8b4-a0eb-45fe-b85d-d853b595b42e/image/747476.jpg",
+        "faces": 1
+      },
+      {
+        "code": "747478",
+        "table": "Decors",
+        "family": "Modulo listello sfalsato",
+        "colour": "Dark Grey",
+        "title": "Staggered Strip Module Dark Grey - Matte",
+        "name": "Dark Grey",
+        "description": null,
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ba806eee-90a3-4e42-a80d-ed028d810e55/image/747478.jpg",
+        "faces": 1
+      },
+      {
+        "code": "747479",
+        "table": "Decors",
+        "family": "Modulo listello sfalsato",
+        "colour": "Graphite",
+        "title": "Staggered Strip Module Graphite - Matte",
+        "name": "Graphite",
+        "description": null,
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/400d16ae-b25f-4845-9bdb-2fff828956b7/image/747479.jpg",
+        "faces": 1
+      },
+      {
+        "code": "747477",
+        "table": "Decors",
+        "family": "Modulo listello sfalsato",
+        "colour": "Light Grey",
+        "title": "Staggered Strip Module Light Grey - Matte",
+        "name": "Light Grey",
+        "description": null,
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/cf325e2f-1274-4640-8a0e-78e85c3efcb4/image/747477.jpg",
+        "faces": 1
+      },
+      {
+        "code": "747475",
+        "table": "Decors",
+        "family": "Modulo listello sfalsato",
+        "colour": "White",
+        "title": "Staggered Strip Module White - Matte",
+        "name": "White",
+        "description": null,
+        "size": "21x40",
+        "sizeInch": "8¹⁄₄″x15³⁄₄″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c38b76cc-05c2-4950-b88a-7bddb092e23d/image/747475.jpg",
+        "faces": 1
+      },
+      {
+        "code": "747471",
+        "table": "Decors",
+        "family": "3D mosaic 5x5",
+        "colour": "Beige",
+        "title": "Mosaic 3D Beige - Matte",
+        "name": "Beige",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/fdd3dd88-6886-4359-805b-3b2e2369ec7a/image/747471.jpg",
+        "faces": 1
+      },
+      {
+        "code": "747472",
+        "table": "Decors",
+        "family": "3D mosaic 5x5",
+        "colour": "Dark Grey",
+        "title": "Mosaic 3D Dark Grey - Matte",
+        "name": "Dark Grey",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f0fc797b-6fac-4646-99fe-b8feee08f418/image/747472.jpg",
+        "faces": 1
+      },
+      {
+        "code": "747473",
+        "table": "Decors",
+        "family": "3D mosaic 5x5",
+        "colour": "Graphite",
+        "title": "Mosaic 3D Graphite - Matte",
+        "name": "Graphite",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/b258cd2c-2648-44c6-a63f-af9f4e54c3ce/image/747473.jpg",
+        "faces": 1
+      },
+      {
+        "code": "747452",
+        "table": "Decors",
+        "family": "3D mosaic 5x5",
+        "colour": "Light Grey",
+        "title": "Mosaic 3D Light Grey - Matte",
+        "name": "Light Grey",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/f077f3ce-4e98-4e7a-8d9f-aaeabc1a4d10/image/747452.jpg",
+        "faces": 1
+      },
+      {
+        "code": "747470",
+        "table": "Decors",
+        "family": "3D mosaic 5x5",
+        "colour": "White",
+        "title": "Mosaic 3D White - Matte",
+        "name": "White",
+        "description": null,
+        "size": "30x30",
+        "sizeInch": "11 ¹³⁄₁₆″x11 ¹³⁄₁₆″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/0ab2c6e6-880e-4a7e-8f0c-28ce48cc68a4/image/747470.jpg",
+        "faces": 1
+      },
+      {
+        "code": "747481",
+        "table": "Special pieces",
+        "family": "Skirting Board",
+        "colour": "Beige",
+        "title": "Skirting Beige - Matte Naturale",
+        "name": "MAPS BEIGE MAT BS 4,6X60",
+        "description": "Battiscopa Beige Matte Naturale",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "faces": 1
+      },
+      {
+        "code": "747483",
+        "table": "Special pieces",
+        "family": "Skirting Board",
+        "colour": "Dark Grey",
+        "title": "Skirting Dark Grey - Matte Naturale",
+        "name": "MAPS DARK GREY MAT BS 4,6X60",
+        "description": "Battiscopa Dark Grey Matte Naturale",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "faces": 1
+      },
+      {
+        "code": "747484",
+        "table": "Special pieces",
+        "family": "Skirting Board",
+        "colour": "Graphite",
+        "title": "Skirting Graphite - Matte Naturale",
+        "name": "MAPS GRAPHITE MAT BS 4,6X60",
+        "description": "Battiscopa Graphite Matte Naturale",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "faces": 1
+      },
+      {
+        "code": "747482",
+        "table": "Special pieces",
+        "family": "Skirting Board",
+        "colour": "Light Grey",
+        "title": "Skirting Light Grey - Matte Naturale",
+        "name": "MAPS LIGHT GREY MAT BS 4,6X60",
+        "description": "Battiscopa Light Grey Matte Naturale",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "faces": 1
+      },
+      {
+        "code": "747480",
+        "table": "Special pieces",
+        "family": "Skirting Board",
+        "colour": "White",
+        "title": "Skirting White - Matte Naturale",
+        "name": "MAPS WHITE MAT BS 4,6X60",
+        "description": "Battiscopa White Matte Naturale",
+        "size": "4,6x60",
+        "sizeInch": "1 13/16″x23⅝″",
+        "thickness": "9",
+        "thicknessInch": "3/8",
+        "surface": "Matte - Naturale",
+        "edge": null,
+        "productionType": null,
+        "image": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/de72c16e-42a8-4da1-8658-0426a87d4617/image/battiscopa.png",
+        "faces": 1
+      }
+    ],
+    "technicalSheets": [
+      {
+        "document": "raw/documents/0232 - MAPS - Technical Features.pdf",
+        "page": 1,
+        "title": "MAPS / FLORIM",
+        "thickness": "9 mm",
+        "inch": "3/8\"",
+        "lines": [
+          "Glazed Porcelain Stoneware",
+          "Rectified"
+        ],
+        "classification": "Quality specifications, according to control tests of EN 14411-ISO 13006 Appendix G group Bla GL",
+        "columns": [
+          "MATTE",
+          "GRIP"
+        ],
+        "notes": [
+          "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+        ]
+      },
+      {
+        "document": "raw/documents/0232 - MAPS - Technical Features.pdf",
+        "page": 2,
+        "title": "MAPS / FLORIM",
+        "thickness": "20 mm",
+        "inch": "6/8\"",
+        "lines": [
+          "Glazed Porcelain Stoneware",
+          "Rectified"
+        ],
+        "classification": "Quality specifications, according to control tests of EN 14411-ISO 13006 Appendix G group Bla GL",
+        "columns": [
+          "GRIP"
+        ],
+        "notes": [
+          "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+        ]
+      }
+    ],
+    "sharedDocuments": [
+      {
+        "title": "Contemporary Design - Organizer",
+        "kind": "catalogue",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d08637a5-91f3-4657-bbfe-623510ac0071/pdf/organizer%20Contemporary%20Design%202026.pdf",
+        "saved": "_SHARED/raw/documents/organizer Contemporary Design 2026.pdf"
+      },
+      {
+        "title": "Florim Outdoor System (Italian, English)",
+        "kind": "catalogue",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bd11222d-2966-4468-9ed0-8e5c5f27d725/pdf/Florim-outdoor-system.pdf",
+        "saved": "_SHARED/raw/documents/Florim-outdoor-system.pdf"
+      },
+      {
+        "title": "Florim Outdoor System (French, German)",
+        "kind": "catalogue",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/56950fde-49b9-4386-b228-3d0d572caeed/pdf/FR_TED_FLORIM-catalogo%20outdoor%20system_lingue.pdf",
+        "saved": "_SHARED/raw/documents/FR_TED_FLORIM-catalogo outdoor system_lingue.pdf"
+      },
+      {
+        "title": "Florim Outdoor System (English, Spanish)",
+        "kind": "catalogue",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/06b93710-8520-42ab-85ae-0a9e5b46a239/pdf/EN_ES_FLORIM-catalogo%20outdoor%20system_lingue.pdf",
+        "saved": "_SHARED/raw/documents/EN_ES_FLORIM-catalogo outdoor system_lingue.pdf"
+      },
+      {
+        "title": "FLORIM - Ceramic materials technical guide",
+        "kind": "document",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/796f9ed7-f029-4257-969f-5ee7b00e13a9/pdf/Guida%20tecnica%20Florim%202022_EN.pdf",
+        "saved": "_SHARED/raw/documents/Guida tecnica Florim 2022_EN.pdf"
+      },
+      {
+        "title": "B Corp Certification",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a35a8d48-089e-4ce0-8187-b29e4a2a90da/pdf/CERTIFICATO%20B%20CORP%20V2%20FLORIM%20SPA%20SB.pdf",
+        "saved": "_SHARED/raw/documents/CERTIFICATO B CORP V2 FLORIM SPA SB.pdf"
+      },
+      {
+        "title": "CAM - Criteri Ambientali Minimi",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1158a1fe-dabf-48f3-896a-9c9db0fea0ba/pdf/TUV-722356615-240709-PUG-M028_signed.pdf",
+        "saved": "_SHARED/raw/documents/TUV-722356615-240709-PUG-M028_signed.pdf"
+      },
+      {
+        "title": "Declaration of performance (CE) | FLORIM - Contemporary design - 001",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/13fdbb8b-84ac-4c1f-b6b5-07eb7f7bb7e1/pdf/CON-001-en.pdf",
+        "saved": "_SHARED/raw/documents/CON-001-en.pdf"
+      },
+      {
+        "title": "ISO 45001 - Occupational health and safety system",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/addd9ee0-5f80-4a3a-b59a-7d7349c34af5/pdf/ISO45001%20TUV%20FLORIM%20SB%202025.pdf",
+        "saved": "_SHARED/raw/documents/ISO45001 TUV FLORIM SB 2025.pdf"
+      },
+      {
+        "title": "Recycled Content Certification | Florim",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7fa37f8c-d26d-4696-8e25-5cffcb26e290/pdf/1299_001_REV3_florimMO.pdf",
+        "saved": "_SHARED/raw/documents/1299_001_REV3_florimMO.pdf"
+      },
+      {
+        "title": "Declaration of performance (CE) | FLORIM - Contemporary design Magnum (6 mm) - 003",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/41c7abb3-b9de-44ab-8fbd-d67a42ddf67b/pdf/CON-003-en.pdf",
+        "saved": "_SHARED/raw/documents/CON-003-en.pdf"
+      },
+      {
+        "title": "ISO 14001 - Environmental management system",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8b2d5cfc-8f4e-4ebe-ab47-bcb1b60330bb/pdf/ISO14001%20TUV%20FLORIM%20SB%202025.pdf",
+        "saved": "_SHARED/raw/documents/ISO14001 TUV FLORIM SB 2025.pdf"
+      },
+      {
+        "title": "Recycled Content Certification | Florim Outdoor (20 mm)",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/cf48cc21-5cb5-49a1-aae3-ea169a297948/pdf/1299_003_REV3_outdoorMO.pdf",
+        "saved": "_SHARED/raw/documents/1299_003_REV3_outdoorMO.pdf"
+      },
+      {
+        "title": "ISO 50001 - Energy management system",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/7da6d3c0-ce9c-47c1-887a-95b6ba1c4b0c/pdf/ISO50001%20TUV%20FLORIM%20SB%202026.pdf",
+        "saved": "_SHARED/raw/documents/ISO50001 TUV FLORIM SB 2026.pdf"
+      },
+      {
+        "title": "EPD Florim Spa SB",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/0fed74e4-e717-400e-a3f6-ad0edbdd5361/pdf/EPD%20Florim%20Spa%20SB%20-%2001.pdf",
+        "saved": null
+      },
+      {
+        "title": "ISO 9001 - Quality System",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4fc1820f-2347-4a9c-8ccd-1f2e3986e079/pdf/ISO9001%20TUV%20FLORIM%20SB%202025.pdf",
+        "saved": "_SHARED/raw/documents/ISO9001 TUV FLORIM SB 2025.pdf"
+      },
+      {
+        "title": "AEO certification",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/201e2495-a72d-424d-8820-2ac969480726/pdf/aeo.pdf",
+        "saved": "_SHARED/raw/documents/aeo.pdf"
+      },
+      {
+        "title": "ISO 17889-1",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/62ec98ca-de5e-493b-b6fc-3be6123c8510/pdf/TUVIT-SPC-0001.pdf",
+        "saved": "_SHARED/raw/documents/TUVIT-SPC-0001.pdf"
+      },
+      {
+        "title": "Florim SGBP",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1a3036ef-8b53-432e-92e4-baf44da08dea/pdf/SGBP%203759%20%5BFlorim%20Ceramiche%20S.p.A%20SB%5D.pdf",
+        "saved": "_SHARED/raw/documents/SGBP 3759 [Florim Ceramiche S.p.A SB].pdf"
+      },
+      {
+        "title": "IMO MED USCG – Certification for marine use",
+        "kind": "certificate",
+        "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bed6c2c9-1466-487b-bdf0-e2aa22522c18/pdf/Certificato%20RINA.pdf",
+        "saved": "_SHARED/raw/documents/Certificato RINA.pdf"
+      }
+    ],
+    "webLinks": [
+      {
+        "kind": "certification",
+        "title": "Greenguard Florim",
+        "url": "https://spot.ul.com/main-app/products/catalog/?filter=Manufacturer%2520/%2520Brands:Florim%2520Ceramiche%2520S.P.A.&sort=name&order=asc"
+      }
+    ],
+    "awards": [
+      {
+        "name": "Certificazione contenuto riciclato",
+        "logo": "https://www.florim.com/media/filer_public/f7/25/f7256242-41b0-4f2d-9336-b5a14978356c/bureau-veritas-logo_1.png"
+      }
+    ]
+  },
+  "products": [],
+  "notes": [
+    "Read on 2026-12-06 by /home/claude/florim/tools/build_florim.py from the collection page saved by the scraping session (raw/next.json, the page's embedded data `props.pageProps.item`, scrape 01a24c30-336f-7428-9150-91c418170f39; page.md for the size table's column order and the thickness list), the scraping session's index of saved files (downloads-saved.jsonl) and the collection's own PDFs; nothing typed.",
+    "Names as printed: the colours as the colour list prints them (with their underscores where Florim writes them so); a size row is the page data's formatoPulito with «cm», as the articles' titles print it, and its thickness the page data's spessore with «mm», as the page's thickness list prints it; a decor or special piece's name is its title as printed (titoloProdottoPreferiti).",
+    "Size rows: one per size, thickness, surface, edge and production type, each colour's code as the page data prints it. Decors and special pieces: one row per article, grouped by the family the page prints them under; collection.articles keeps every article as printed.",
+    "Photographs: the first photograph of each article (the one the scraping session saved: «one photograph per article»), each colour card's photograph, and every setting photograph (the cover, the gallery, the pictures beside the text). Pixel sizes are left to the digest, which measures the files. A file saved once under another collection (the special pieces' drawings) is named at this collection's planned path; place_files.py copies it there.",
+    "Documents: the collection's own files (its catalogue, its technical features sheet, its certificates); the documents Florim prints for its whole range or design line are listed in collection.sharedDocuments and are neither sources nor downloads.",
+    "Technical table: 0232 - MAPS - Technical Features.pdf read by tech_sheet.py from the PDF's rulings and text layer, one row per label, page and result column (a value printed once across two surface columns lists both in «column»; a norm printed once beside several rows is given to each).",
+    "Uses: the catalogue's role captions («floor: …», «wall: …»), read by catalogue.py from the PDF's text layer, each role once with the PDF pages that print it."
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "id": "florim-rock-salt-skirting-board-9-mm",
+  "slug": "florim-rock-salt-skirting-board-9-mm",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Rock Salt - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/ROCK-SALT/raw/documents/Cat_Rock_Salt.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/73548f95-3bfe-4c6a-a499-711463cfbe6e/pdf/Cat_Rock_Salt.pdf",
+      "page": "PDF pages 7, 9, 31",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, ROCK SALT - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/ROCK-SALT/raw/documents/2015 - ROCK SALT - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/383828ef-9243-4d28-bbf9-936c0bcb5624/pdf/2015%20-%20ROCK%20SALT%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2, 3",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Rock Salt Outdoor (20mm), certificate (PDF)",
+      "file": "scraping/FLORIM/ROCK-SALT/raw/documents/Rock Salt (20 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a5f97226-8725-40b5-ad4d-d43a90759c1a/pdf/Rock%20Salt%20%2820%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Rock Salt, certificate (PDF)",
+      "file": "scraping/FLORIM/ROCK-SALT/raw/documents/Rock Salt (9 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/4a229135-4939-42f8-bcb6-b78d6f27625d/pdf/Rock%20Salt%20%289%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Rock Salt Magnum (6mm), certificate (PDF)",
+      "file": "scraping/FLORIM/ROCK-SALT/raw/documents/Rock Salt (6 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/43d0b404-49b7-49f3-b0ed-2eeb83dab213/pdf/Rock%20Salt%20%286%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/rock-salt",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Every Skirting Board 9 mm row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Skirting Board 9 mm",
+  "brand": "florim",
+  "collection": "florim-rock-salt",
+  "category": "tiles",
+  "type": {
+    "el": "Σοβατεπί",
+    "en": "Skirting board"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "4,6x60",
+      "thickness": 9,
+      "codes": {
+        "celtic-grey-glossy": "766739",
+        "celtic-grey-matte-naturale": "766720",
+        "danish-smoke-glossy": "766742",
+        "danish-smoke-matte-naturale": "766721",
+        "hawaiian-red-glossy": "766745",
+        "hawaiian-red-matte-naturale": "766723",
+        "maui-green-glossy": "766744",
+        "maui-green-matte-naturale": "766722",
+        "white-gold-glossy": "766719",
+        "white-gold-matte-naturale": "766718"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "celtic-grey-glossy",
+      "name": "Celtic Grey",
+      "swatch": "/media/florim/rock-salt/766919-02.webp",
+      "status": "documented",
+      "note": {
+        "el": "766739",
+        "en": "766739"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "celtic-grey-matte-naturale",
+      "name": "Celtic Grey",
+      "swatch": "/media/florim/rock-salt/766919-02.webp",
+      "status": "documented",
+      "note": {
+        "el": "766720",
+        "en": "766720"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "danish-smoke-glossy",
+      "name": "Danish Smoke",
+      "swatch": "/media/florim/rock-salt/766920-03.webp",
+      "status": "documented",
+      "note": {
+        "el": "766742",
+        "en": "766742"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "danish-smoke-matte-naturale",
+      "name": "Danish Smoke",
+      "swatch": "/media/florim/rock-salt/766920-03.webp",
+      "status": "documented",
+      "note": {
+        "el": "766721",
+        "en": "766721"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "hawaiian-red-glossy",
+      "name": "Hawaiian Red",
+      "swatch": "/media/florim/rock-salt/765853-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "766745",
+        "en": "766745"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "hawaiian-red-matte-naturale",
+      "name": "Hawaiian Red",
+      "swatch": "/media/florim/rock-salt/765853-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "766723",
+        "en": "766723"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "maui-green-glossy",
+      "name": "Maui Green",
+      "swatch": "/media/florim/rock-salt/766927-08.webp",
+      "status": "documented",
+      "note": {
+        "el": "766744",
+        "en": "766744"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "maui-green-matte-naturale",
+      "name": "Maui Green",
+      "swatch": "/media/florim/rock-salt/766927-08.webp",
+      "status": "documented",
+      "note": {
+        "el": "766722",
+        "en": "766722"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "white-gold-glossy",
+      "name": "White Gold",
+      "swatch": "/media/florim/rock-salt/766923-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "766719",
+        "en": "766719"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "white-gold-matte-naturale",
+      "name": "White Gold",
+      "swatch": "/media/florim/rock-salt/766923-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "766718",
+        "en": "766718"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "4,6x60"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/rock-salt/battiscopa.webp",
+      "width": 399,
+      "height": 272,
+      "alt": {
+        "el": "Skirting Board 9 mm, σοβατεπί",
+        "en": "Skirting Board 9 mm, skirting board"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/rock-salt/battiscopa.webp",
+      "width": 399,
+      "height": 272,
+      "alt": {
+        "el": "Skirting Board 9 mm, σοβατεπί",
+        "en": "Skirting Board 9 mm, skirting board"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

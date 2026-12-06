@@ -1,0 +1,197 @@
+{
+  "id": "florim-woodslate-life-slats-3d",
+  "slug": "florim-woodslate-life-slats-3d",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Woodslate Life - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/WOODSLATE-LIFE/raw/documents/Cat_Wood Slate life.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e058ac2a-b207-4037-9b1a-afb1aa5f6b37/pdf/Cat_Wood%20Slate%20life.pdf",
+      "page": "PDF pages 8, 11, 15, 103",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, WOODSLATE LIFE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/WOODSLATE-LIFE/raw/documents/2373 - WOODSLATE LIFE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/93fc8cfa-49db-438f-b33b-c8925cf008c6/pdf/2373%20-%20WOODSLATE%20LIFE%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2, 3",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Woodslate Life, certificate (PDF)",
+      "file": "scraping/FLORIM/WOODSLATE-LIFE/raw/documents/Woodslate Life.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/10c5ae23-3181-472b-80eb-d69b393df160/pdf/Woodslate%20Life.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Woodslate Life Outdoor (20 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/WOODSLATE-LIFE/raw/documents/Woodslate Life (20 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8935c228-efaa-4969-9612-597999f9ae9d/pdf/Woodslate%20Life%20%2820%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/woodslate-life",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Slats 3d",
+  "brand": "florim",
+  "collection": "florim-woodslate-life",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "30x120",
+      "thickness": 9,
+      "codes": {
+        "champagne": "776743",
+        "dune": "776742",
+        "nutmeg": "776744",
+        "woodchunk": "776745"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "champagne",
+      "name": "Champagne",
+      "swatch": "/media/florim/woodslate-life/776420-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "776743",
+        "en": "776743"
+      },
+      "image": 0
+    },
+    {
+      "id": "dune",
+      "name": "Dune",
+      "swatch": "/media/florim/woodslate-life/776411-02.webp",
+      "status": "documented",
+      "note": {
+        "el": "776742",
+        "en": "776742"
+      },
+      "image": 1
+    },
+    {
+      "id": "nutmeg",
+      "name": "Nutmeg",
+      "swatch": "/media/florim/woodslate-life/776421-06.webp",
+      "status": "documented",
+      "note": {
+        "el": "776744",
+        "en": "776744"
+      },
+      "image": 2
+    },
+    {
+      "id": "woodchunk",
+      "name": "Woodchunk",
+      "swatch": "/media/florim/woodslate-life/776422-08.webp",
+      "status": "documented",
+      "note": {
+        "el": "776745",
+        "en": "776745"
+      },
+      "image": 3
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "30x120"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ",
+        "en": "Matte"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-woodslate-life-slats-3d/776743.webp",
+      "width": 1600,
+      "height": 305,
+      "alt": {
+        "el": "Slats 3d Champagne, διακοσμητικό",
+        "en": "Slats 3d Champagne, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-woodslate-life-slats-3d/776742.webp",
+      "width": 1600,
+      "height": 305,
+      "alt": {
+        "el": "Slats 3d Dune, διακοσμητικό",
+        "en": "Slats 3d Dune, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-woodslate-life-slats-3d/776744.webp",
+      "width": 1600,
+      "height": 305,
+      "alt": {
+        "el": "Slats 3d Nutmeg, διακοσμητικό",
+        "en": "Slats 3d Nutmeg, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-woodslate-life-slats-3d/776745.webp",
+      "width": 1600,
+      "height": 305,
+      "alt": {
+        "el": "Slats 3d Woodchunk, διακοσμητικό",
+        "en": "Slats 3d Woodchunk, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-woodslate-life-slats-3d/776743.webp",
+      "width": 1600,
+      "height": 305,
+      "alt": {
+        "el": "Slats 3d Champagne, διακοσμητικό",
+        "en": "Slats 3d Champagne, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

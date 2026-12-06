@@ -1,0 +1,334 @@
+{
+  "slug": "florim-casual-life",
+  "category": "tiles",
+  "sub": "stone",
+  "options": "colours",
+  "copy": {
+    "summary": {
+      "el": "Γρες πορσελανάτο εμπνευσμένο από τον ασβεστόλιθο Beaumanière, με μονόχρωμη όψη και διακριτικά νερά, σε τέσσερα ζεστά, βασικά χρώματα.",
+      "en": "Porcelain stoneware inspired by Beaumanière limestone, with a monochrome look and subtle veining, in four warm, essential colors."
+    },
+    "intro": {
+      "el": "Αυθεντική και απτή, η συλλογή Casual Life έχει χαρακτηριστική μονόχρωμη όψη και διακριτικά νερά, σε σταθερή ισορροπία ανάμεσα σε τόνους της άμμου και φυσικές αποχρώσεις. Τα 4 ζεστά, βασικά χρώματά της, εμπνευσμένα από τον ασβεστόλιθο Beaumanière, σχηματίζουν ένα διακριτικό μοτίβο που αγκαλιάζει τον χώρο.",
+      "en": "Authentic and tactile, the Casual Life collection has a distinctive monochrome look and subtle veining, maintaining a constant balance between sandy tones and natural shades. Its 4 warm and essential colors, inspired by Beaumanière limestone, create a subtle pattern that embraces the space."
+    },
+    "source": "Florim, Casual Life collection page (en): the summary from the fourth paragraph («Its 4 warm and essential colors, inspired by Beaumanière limestone …»), the third («… distinctive monochrome look, and subtle veining …») and the articles' production type («Fine porcelain stoneware»); the intro is the third paragraph without «captivates with its freshness» and «that makes it versatile and adaptable to a variety of design styles. It takes center stage across different design languages», and the fourth's first sentence to «embraces the space»",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "4 χρώματα",
+      "en": "4 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο",
+        "en": "Fine porcelain stoneware"
+      }
+    }
+  ],
+  "glossary": {
+    "Matte - R10": "Ματ - R10",
+    "Canneté": "Canneté",
+    "Matte - Naturale": "Ματ - Naturale",
+    "Lenght and with: deviation of the average size for each tile from the work size": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+    "Thickness: deviation of the average thickness of each tile form the work size thickness": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+    "Straightness: maximum deviation to the corresonding work sizes": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+    "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Surface quality": "Ποιότητα επιφάνειας",
+    "Compliant": "Συμμορφώνεται",
+    "Water absorption, percent mass fraction": "Υδαταπορρόφηση, ποσοστό μάζας",
+    "Average value 0,08%": "Μέση τιμή 0,08%",
+    "Breaking strength in N (thickness < 7.5 mm)": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+    "Average value 2200 N": "Μέση τιμή 2200 N",
+    "Bending strength in N/mm2": "Αντοχή σε κάμψη σε N/mm2",
+    "Average value 50 N/mm2": "Μέση τιμή 50 N/mm2",
+    "Resistance to deep abrasion": "Αντοχή σε βαθιά τριβή",
+    "Average value 140 mm3": "Μέση τιμή 140 mm3",
+    "Thermal shock resistance": "Αντοχή σε θερμικό σοκ",
+    "Resistant": "Ανθεκτικό",
+    "Resistance to staining": "Αντοχή στους λεκέδες",
+    "Class 4": "Κλάση 4",
+    "Resistance to low concentrations of acids and alkali": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+    "Resistance to high concentrations of acids and alkali": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων",
+    "Resistance to household chemicals and swimming pool salts": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+    "Frost resistance": "Αντοχή στον παγετό",
+    "Dynamic coefficient of friction": "Δυναμικός συντελεστής τριβής",
+    "≥ 0,42 wet": "≥ 0,42 σε υγρή κατάσταση",
+    "Shod ramp slipperiness": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+    "Barefoot ramp slipperiness": "Ολισθηρότητα σε κεκλιμένο επίπεδο, χωρίς υποδήματα",
+    "Class B (18° ≤ α < 24°)": "Κλάση B (18° ≤ α < 24°)",
+    "Class C (α > 24°)": "Κλάση C (α > 24°)",
+    "Pendulum test slipperiness": "Ολισθηρότητα, δοκιμή εκκρεμούς",
+    "Average value 52 N/mm2": "Μέση τιμή 52 N/mm2"
+  },
+  "surfaces": [
+    {
+      "name": "Matte - R10",
+      "id": "matte-r10",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Smart In&Out - R11 + PTV",
+      "id": "smart-in-out-r11-ptv",
+      "codeKey": "{colour}"
+    }
+  ],
+  "optionImages": [
+    {
+      "option": "Talc",
+      "image": "raw/images/products/Talc/784392.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Talc» shows this photograph, titled «Casual Life Talc 120x120 Matte 9mm»; it is the photograph of article 784392 («Talc 120x120 cm - Matte»), the size table's 120x120 cm 9 mm Matte - R10 code of Talc. Checked by build_florim.py."
+    },
+    {
+      "option": "Champagne",
+      "image": "raw/images/products/Champagne/784393.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Champagne» shows this photograph, titled «Casual Life Champagne 120x120 Matte 9 mm -784393»; it is the photograph of article 784393 («Champagne 120x120 cm - Matte»), the size table's 120x120 cm 9 mm Matte - R10 code of Champagne. Checked by build_florim.py."
+    },
+    {
+      "option": "Dove Grey",
+      "image": "raw/images/products/Dove Grey/784395.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Dove Grey» shows this photograph, titled «Casual Life Dove Grey 120x120 Matte 9mm»; it is the photograph of article 784395 («Dove Grey 120x120 cm - Matte»), the size table's 120x120 cm 9 mm Matte - R10 code of Dove Grey. Checked by build_florim.py."
+    },
+    {
+      "option": "Iron",
+      "image": "raw/images/products/Iron/784397.jpg",
+      "surfaces": [
+        "Matte - R10"
+      ],
+      "proof": "Collection page data: the colour card «Iron» shows this photograph, titled «Casual Life Iron 120x120 Matte 9mm»; it is the photograph of article 784397 («Iron 120x120 cm - Matte»), the size table's 120x120 cm 9 mm Matte - R10 code of Iron. Checked by build_florim.py."
+    }
+  ],
+  "applications": [
+    {
+      "from": "wall (catalogue captions, PDF pages 11, 17, 19, 21 and 23)",
+      "as": [
+        "wall"
+      ]
+    },
+    {
+      "from": "floor (catalogue captions, PDF pages 13, 15, 17, 19, 21 and 25)",
+      "as": [
+        "floor"
+      ]
+    },
+    {
+      "from": "Direct installation on grass (Cat_CASUAL LIFE .pdf, PDF page 43)",
+      "as": [
+        "floor",
+        "outdoor"
+      ]
+    }
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "file": "raw/images/settings/B1_Dove grey 120x120_Canettato Dove grey 60x120.jpg",
+      "alt": {
+        "el": "Ντουζιέρα με ντους οροφής και φωτισμένη κόγχη, σε Casual Life Dove Grey 120x120 cm Matte, με το ραβδωτό Dove Grey Canneté στον πλαϊνό τοίχο",
+        "en": "A walk-in shower with a ceiling shower head and a lit niche, in Casual Life Dove Grey 120x120 cm Matte, with the fluted Dove Grey Canneté on the side wall"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "raw/images/settings/A4_Talc 120x120.jpg",
+      "alt": {
+        "el": "Καθιστικό με δύο λευκούς δερμάτινους καναπέδες, μαύρο χαμηλό τραπέζι και τσιμεντένια σκάλα, με δάπεδο Casual Life Talc 120x120 cm Matte",
+        "en": "A living room with two white leather sofas, a black low table and a concrete staircase, the floor in Casual Life Talc 120x120 cm Matte"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [
+    {
+      "document": "raw/documents/Cat_CASUAL LIFE .pdf",
+      "label": {
+        "el": "Κατάλογος Casual Life",
+        "en": "Casual Life catalogue"
+      }
+    },
+    {
+      "document": "raw/documents/2478 - CASUAL LIFE - Technical Features.pdf",
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Casual Life (αγγλικά)",
+        "en": "Casual Life technical features (English)"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "Florim, CASUAL LIFE - Technical Features: σελίδα 1, 9 mm (MATTE, GRIP, CANNETÉ)· σελίδα 2, 20 mm (GRIP)",
+      "en": "Florim, CASUAL LIFE - Technical Features: page 1, 9 mm (MATTE, GRIP, CANNETÉ); page 2, 20 mm (GRIP)"
+    },
+    "columns": [
+      {
+        "heading": "9 mm MATTE",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "MATTE"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm GRIP",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "GRIP"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm CANNETÉ",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "CANNETÉ"
+          ]
+        }
+      },
+      {
+        "heading": "20 mm GRIP",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "GRIP"
+          ]
+        }
+      }
+    ],
+    "leaveOut": [
+      {
+        "label": "Resistance to deep abrasion",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ]
+        },
+        "note": "The 20 mm page prints «Average value 140 N/mm3», a unit that does not fit an abrasion volume (its requirement prints mm3): not shown, as SensiTerre's 20 mm cell (the owner's answer of 2026-11-23 asks Florim about «140 N/mm3»); the cell stays unknown until Florim answers."
+      }
+    ]
+  },
+  "decorProducts": {
+    "by": "family",
+    "types": {
+      "Split wall": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Cannettato": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Skirting Board": {
+        "el": "Σοβατεπί",
+        "en": "Skirting board"
+      },
+      "Step": {
+        "el": "Σκαλοπάτι",
+        "en": "Step"
+      }
+    },
+    "imageMode": "isolated",
+    "proof": "The page data gives each decor article its own photograph, titled with the article's colour, size and code (e.g. «Casual Life Champagne Split Wall 60x120 Canneté 9mm»), collected as the row's image; checked for every decor row by build_florim.py.",
+    "shared": {
+      "Skirting Board": "Every Skirting Board row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+      "Step": "Every Step row prints the same drawing (gradino.png): it shows the piece's shape, not its colour, so no finish is tied to it."
+    }
+  },
+  "leftOut": {
+    "collection.brandLine": "The page prints the collection under one of Florim's design lines; the record names the brand only.",
+    "collection.code": "Florim's collection code, printed in the page data and in the technical sheet's file name; no visitor needs it.",
+    "collection.articles": "One entry per code as the page data prints it (title, internal name, description, size and inch size, thickness, surface, edge, production type, photograph, number of photographs), kept for checking; the size and decor rows carry the codes.",
+    "collection.technicalSheets": "Each technical sheet page's header as printed (title, thickness and inch, production type, edge, the standard's heading line, the result columns, the notes under the table); its rows are collection.technical.",
+    "collection.sharedDocuments": "The documents the page prints for Florim's whole range or design line (the design line's organizer, the outdoor system catalogues, the technical guide, company certificates), saved once under _SHARED: not this collection's own, so neither a source nor a download.",
+    "collection.webLinks": "The page's certification links that are web pages (UL, CSTB, NSF listings), not files: not collected.",
+    "collection.awards": "The page prints award and certification logos; the content rules keep prize claims off the record.",
+    "collection.videos": "The page's videos (YouTube), not collected.",
+    "collection.colours[].group": "The colour list's heading a colour sits under; each colour is one option of the record.",
+    "collection.colours[].colourPage": "Florim's own page for the colour; the record links the collection page.",
+    "collection.colours[].previewTitle": "The title of the colour card's photograph in Florim's media library, which proves the tie (optionImages).",
+    "collection.sizes[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.sizes[].edge": "The edge each row prints, as the page's size table does; the record states it in its facts where every row prints one.",
+    "collection.sizes[].productionType": "The production type each row prints; the record states it in its key facts.",
+    "collection.decors[].title": "The row's title as the page data prints it; the row's name is the title, or the short name where two rows of a family print one title.",
+    "collection.decors[].kind": "Whether a row is a decor or a special piece, as the page's tabs print it; each family's product names its type.",
+    "collection.decors[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.decors[].colour": "The row's colour as the page data gives it («Mix» for a decor in several colours); the finish is named by what the row's title prints.",
+    "collection.decors[].articleName": "Florim's internal article name (a decor's short name), kept for checking.",
+    "collection.decors[].description": "The page data's Italian description of a special piece, kept for checking.",
+    "collection.technical[].thickness": "The thickness the sheet's page is printed for; the column headings name it.",
+    "collection.technical[].class": "The tile class a dimensional row is printed for (Squadrato ISO 13006); not shown.",
+    "collection.technical[].requirement": "The standard's requirement column is not shown: the table shows the declared values only.",
+    "collection.technical[].requirementMm": "The standard's requirement in mm, of the dimensional rows; not shown.",
+    "collection.images[].title": "The file's title in Florim's media library, used to prove the ties.",
+    "collection.images[].codes": "The article codes whose photograph this is; the colour cards and decor rows tie their own.",
+    "collection.images[].family": "The family a decor photograph or special-piece drawing belongs to; the decor products show it.",
+    "collection.images[].note": "Where on the page the photograph is (the cover, the gallery, beside the text).",
+    "collection.images[].shown": "Florim's list of the products each setting photograph shows; the alt texts of the chosen photographs name only these."
+  },
+  "enquiry": [
+    "samples",
+    "info"
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Contemporary Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for Casual Life.",
+    "A photograph names a product only where Florim's list for that photograph names it: the card's shower Dove Grey 120x120 cm (784395) and Dove Grey Canneté (784442); the head's room Talc 120x120 cm (784392).",
+    "Uses: floor and wall as the catalogue's captions print them; outdoor from the catalogue's «CASUAL LIFE OUTDOOR» page (PDF page 43), which prints the 20 mm tiles' direct installation on grass, over gravel, on a screed or on raised feet.",
+    "The Grip tiles' surface (60x120 and 60x60 cm at 9 and 20 mm) is shown as the page data's surface list prints it, «Smart In&Out - R11 + PTV», as SensiTerre's; their titles and the technical sheet print «Grip».",
+    "The technical table is the sheet's (CASUAL LIFE - Technical Features), in four columns: 9 mm MATTE, GRIP and CANNETÉ, 20 mm GRIP.  The 20 mm page's deep abrasion, printed «Average value 140 N/mm3» beside a requirement in mm3, is not shown: it is the question the owner asked of Florim for SensiTerre's same cell (2026-11-23)."
+  ],
+  "notes": [
+    "Skeleton written by /home/claude/florim/tools/build_florim.py from collected.json: slug, options, surfaces, option images (each colour card's photograph, with the article it shows), the decor and special-piece families (types, shared drawings, variants), the technical columns and blank cells, downloads and leftOut are mechanical; the rest needs a reader (TODO).",
+    "formatGroups proposed from the printed sizes: «slab» where both sides are 120 cm or more (Florim's Glam Luxe and SensiTerre), «small» to 20 cm, «brick» for strips to 60 cm at least 2.5 times as long as wide, «tile» otherwise.",
+    "Every size row prints the edge ['Rectified (single caliber)*']; production types by thickness: {'Fine porcelain stoneware': ['9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '9 mm', '20 mm', '20 mm']}.",
+    "Batch d, 2026-12-06: setting photographs seen on per/CASUAL-LIFE/contact.jpg and each choice at 700 px. Card «B1» (portrait; Florim's list names Dove Grey 120x120 cm and Dove Grey Canneté, as its file name does); hero «A4», the page's cover (Talc 120x120 cm). No band: no setting photograph is 1.75 times as wide as tall (the widest, «C1», 1.58).",
+    "Look: stone («inspired by Beaumanière limestone»).",
+    "Cross-check: 52 of 52 codes printed with their colour and size; a surface check found no disagreement (16 lines print no surface); production types agree with the catalogue's headings and the sheet (fine porcelain stoneware, BIa UGL).",
+    "Catalogue captions the tool could not name: «flcooorn:» and «contemflpooorr:» are «floor:» set through the page's vertical running head. Floor and wall stand already.",
+    "Blank cells: the skeleton's blank for the 20 mm deep abrasion is removed, as ARTIFACT's sidecar has none: that cell is left out (N/mm3), unknown, not printed blank."
+  ]
+}

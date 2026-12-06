@@ -1,0 +1,249 @@
+{
+  "id": "florim-match-up-staggered-wall-module-magnum-7-5x15",
+  "slug": "florim-match-up-staggered-wall-module-magnum-7-5x15",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Match-Up - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/MATCH-UP/raw/documents/Cat_Match-Up.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/67fcdea8-8d58-4ebc-84c7-823934026ffd/pdf/Cat_Match-Up.pdf",
+      "page": "PDF pages 8, 11, 79",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, MATCH-UP - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/MATCH-UP/raw/documents/2305 - MATCH-UP - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8d607626-9612-413c-9751-4c0062b007da/pdf/2305%20-%20MATCH-UP%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2, 3",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Match-Up Magnum (6mm), certificate (PDF)",
+      "file": "scraping/FLORIM/MATCH-UP/raw/documents/Match up (6 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/d0e8b5f5-e883-4369-bae0-41525e958334/pdf/Match%20up%20%286%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Match-Up Outdoor (20 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/MATCH-UP/raw/documents/Match up (20 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/fbd96a82-e533-46fe-8b28-6a8ea00a7038/pdf/Match%20up%20%2820%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Match-Up, certificate (PDF)",
+      "file": "scraping/FLORIM/MATCH-UP/raw/documents/Match up (9 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/31efd93a-496c-4d13-9898-22d0052e348d/pdf/Match%20up%20%289%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/match-up",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Staggered wall module Magnum 7,5x15",
+  "brand": "florim",
+  "collection": "florim-match-up",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "30x30",
+      "thickness": 6,
+      "codes": {
+        "cookie": "772557",
+        "cookie-mix": "772560",
+        "earl-grey": "772558",
+        "earl-grey-mix": "772561",
+        "sugar": "772556",
+        "sugar-mix": "772559"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "cookie",
+      "name": "Cookie",
+      "swatch": "/media/florim/match-up/772236-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772557",
+        "en": "772557"
+      },
+      "image": 0
+    },
+    {
+      "id": "cookie-mix",
+      "name": "Cookie Mix",
+      "swatch": "/media/florim/match-up/772243-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772560",
+        "en": "772560"
+      },
+      "image": 1
+    },
+    {
+      "id": "earl-grey",
+      "name": "Earl Grey",
+      "swatch": "/media/florim/match-up/772238-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772558",
+        "en": "772558"
+      },
+      "image": 2
+    },
+    {
+      "id": "earl-grey-mix",
+      "name": "Earl Grey Mix",
+      "swatch": "/media/florim/match-up/772245-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772561",
+        "en": "772561"
+      },
+      "image": 3
+    },
+    {
+      "id": "sugar",
+      "name": "Sugar",
+      "swatch": "/media/florim/match-up/772235-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772556",
+        "en": "772556"
+      },
+      "image": 4
+    },
+    {
+      "id": "sugar-mix",
+      "name": "Sugar Mix",
+      "swatch": "/media/florim/match-up/772242-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "772559",
+        "en": "772559"
+      },
+      "image": 5
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "30x30"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ PTV",
+        "en": "Matte PTV"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-match-up-staggered-wall-module-magnum-7-5x15/772557.webp",
+      "width": 150,
+      "height": 128,
+      "alt": {
+        "el": "Staggered wall module Magnum 7,5x15 Cookie, διακοσμητικό",
+        "en": "Staggered wall module Magnum 7,5x15 Cookie, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-match-up-staggered-wall-module-magnum-7-5x15/772560.webp",
+      "width": 1600,
+      "height": 1363,
+      "alt": {
+        "el": "Staggered wall module Magnum 7,5x15 Cookie Mix, διακοσμητικό",
+        "en": "Staggered wall module Magnum 7,5x15 Cookie Mix, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-match-up-staggered-wall-module-magnum-7-5x15/772558.webp",
+      "width": 1600,
+      "height": 1364,
+      "alt": {
+        "el": "Staggered wall module Magnum 7,5x15 Earl Grey, διακοσμητικό",
+        "en": "Staggered wall module Magnum 7,5x15 Earl Grey, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-match-up-staggered-wall-module-magnum-7-5x15/772561.webp",
+      "width": 1600,
+      "height": 1363,
+      "alt": {
+        "el": "Staggered wall module Magnum 7,5x15 Earl Grey Mix, διακοσμητικό",
+        "en": "Staggered wall module Magnum 7,5x15 Earl Grey Mix, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-match-up-staggered-wall-module-magnum-7-5x15/772556.webp",
+      "width": 1600,
+      "height": 1366,
+      "alt": {
+        "el": "Staggered wall module Magnum 7,5x15 Sugar, διακοσμητικό",
+        "en": "Staggered wall module Magnum 7,5x15 Sugar, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-match-up-staggered-wall-module-magnum-7-5x15/772559.webp",
+      "width": 1600,
+      "height": 1363,
+      "alt": {
+        "el": "Staggered wall module Magnum 7,5x15 Sugar Mix, διακοσμητικό",
+        "en": "Staggered wall module Magnum 7,5x15 Sugar Mix, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-match-up-staggered-wall-module-magnum-7-5x15/772557.webp",
+      "width": 150,
+      "height": 128,
+      "alt": {
+        "el": "Staggered wall module Magnum 7,5x15 Cookie, διακοσμητικό",
+        "en": "Staggered wall module Magnum 7,5x15 Cookie, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

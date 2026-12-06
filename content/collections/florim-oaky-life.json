@@ -1,0 +1,571 @@
+{
+  "id": "florim-oaky-life",
+  "slug": "florim-oaky-life",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Oaky Life - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/OAKY-LIFE/raw/documents/Cat_Oaky Life.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1eb3b0af-4061-4541-a50b-c4b4b9b64761/pdf/Cat_Oaky%20Life.pdf",
+      "page": "PDF page 13",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, OAKY LIFE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/OAKY-LIFE/raw/documents/2444 - OAKY LIFE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/974cdf21-d376-4386-9c19-1726a2fc15da/pdf/2444%20-%20OAKY%20LIFE%20-%20Technical%20Features.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Oaky Life 9mm, certificate (PDF)",
+      "file": "scraping/FLORIM/OAKY-LIFE/raw/documents/Oaky Life.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/13d188ac-dcea-43c3-84b0-0a51ce651afc/pdf/Oaky%20Life.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/oaky-life",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Contemporary Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for Oaky Life.",
+    "A photograph names a product only where Florim's list for that photograph names it: the card's room Rustic Oak 20x120 cm (781407); the head's room Pure Oak 20x120 cm (781404). The head's file name also names «Tropico 120x280», the decor on its wall, which is no article of Oaky Life: it is not named.",
+    "Uses: floor and wall as the catalogue's captions print them.",
+    "Three of the four Herringbone rows (781643, 781645, 781646) have no photograph: the page data gives them none, so those finishes show no picture.",
+    "The technical table is the sheet's (OAKY LIFE - Technical Features), one page in two columns: 9 mm MATTE and GRIP.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Florim, Oaky Life collection page (en): the summary from the second paragraph («Inspired by oak …»), the fourth («Four oak variations …») and the fifth («… from the light and bright tone of bleached oak to the darker and more robust tone of rustic oak»); the intro is the second paragraph without «timeless» and the fifth as printed) and awaits the owner's review."
+  ],
+  "name": "Oaky Life",
+  "brand": "florim",
+  "category": "tiles",
+  "sub": "wood",
+  "summary": {
+    "el": "Γρες πορσελανάτο εμπνευσμένο από τη δρυ, σε τέσσερις παραλλαγές, από τον ανοιχτό τόνο της λευκασμένης δρυός ως τον σκουρότερο τόνο της ρουστίκ δρυός.",
+    "en": "Porcelain stoneware inspired by oak, in four oak variations, from the light tone of bleached oak to the darker tone of rustic oak."
+  },
+  "intro": {
+    "el": "Εμπνευσμένη από τη δρυ, συνδυάζει τη ζεστασιά και την ευελιξία του ξύλου με την αντοχή και τη λειτουργικότητα του γρες πορσελανάτου. Οι επεξεργασίες της πρώτης ύλης ορίζουν και ξεχωρίζουν τις διαφορετικές αποχρώσεις του ξύλου, από τον ανοιχτό, φωτεινό τόνο της λευκασμένης δρυός ως τον σκουρότερο, πιο έντονο τόνο της ρουστίκ δρυός.",
+    "en": "Inspired by oak, it combines the warmth and versatility of wood with the resistance and functionality of porcelain stoneware. The processes applied to the raw material are what define and distinguish the different shades of wood, from the light and bright tone of bleached oak to the darker and more robust tone of rustic oak."
+  },
+  "facts": [
+    {
+      "el": "4 χρώματα",
+      "en": "4 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "20x120 cm"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο",
+        "en": "Fine porcelain stoneware"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "pure-oak",
+      "name": "Pure Oak",
+      "swatch": "/media/florim/oaky-life/781404.webp",
+      "status": "documented"
+    },
+    {
+      "id": "natural-oak",
+      "name": "Natural Oak",
+      "swatch": "/media/florim/oaky-life/781405-02.webp",
+      "status": "documented"
+    },
+    {
+      "id": "golden-oak",
+      "name": "Golden Oak",
+      "swatch": "/media/florim/oaky-life/781406-03.webp",
+      "status": "documented"
+    },
+    {
+      "id": "rustic-oak",
+      "name": "Rustic Oak",
+      "swatch": "/media/florim/oaky-life/781407-04.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "grip-r11-ptv",
+      "name": "Grip - R11 + PTV",
+      "thickness": [
+        9
+      ]
+    },
+    {
+      "id": "matte-r10",
+      "name": "Matte - R10",
+      "thickness": [
+        9
+      ]
+    }
+  ],
+  "formats": {
+    "grip-r11-ptv": [
+      {
+        "format": "20x120 cm",
+        "thickness": 9,
+        "codes": {
+          "pure-oak": "781409",
+          "natural-oak": "781410",
+          "golden-oak": "781411",
+          "rustic-oak": "781412"
+        }
+      }
+    ],
+    "matte-r10": [
+      {
+        "format": "20x120 cm",
+        "thickness": 9,
+        "codes": {
+          "pure-oak": "781404",
+          "natural-oak": "781405",
+          "golden-oak": "781406",
+          "rustic-oak": "781407"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {
+    "pure-oak": {
+      "matte-r10": {
+        "src": "/media/florim/oaky-life/781404.webp",
+        "swatch": "/media/florim/oaky-life/781404.webp"
+      }
+    },
+    "natural-oak": {
+      "matte-r10": {
+        "src": "/media/florim/oaky-life/781405-02.webp",
+        "swatch": "/media/florim/oaky-life/781405-02.webp"
+      }
+    },
+    "golden-oak": {
+      "matte-r10": {
+        "src": "/media/florim/oaky-life/781406-03.webp",
+        "swatch": "/media/florim/oaky-life/781406-03.webp"
+      }
+    },
+    "rustic-oak": {
+      "matte-r10": {
+        "src": "/media/florim/oaky-life/781407-04.webp",
+        "swatch": "/media/florim/oaky-life/781407-04.webp"
+      }
+    }
+  },
+  "applications": [
+    "wall",
+    "floor"
+  ],
+  "thickness": [
+    9
+  ],
+  "formatGroups": [
+    "tile"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/oaky-life/oaky-life-02-a2-rustic-oak-465u-20x120.webp",
+      "width": 1104,
+      "height": 1600,
+      "alt": {
+        "el": "Μαύρη μεταλλική κάβα κρασιών μπροστά σε γυάλινο τοίχο, με δάπεδο Oaky Life Rustic Oak 20x120 cm Matte",
+        "en": "A black metal wine rack before a glass wall, the floor in Oaky Life Rustic Oak 20x120 cm Matte"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/florim/oaky-life/oaky-life-16-e3-tropico-120x280-pure-oak-20x120.webp",
+      "width": 1600,
+      "height": 1007,
+      "alt": {
+        "el": "Καθιστικό από ψηλά, με καμπύλο καναπέ, πολυθρόνα και οβάλ χαμηλό τραπέζι σε χαλί, με δάπεδο Oaky Life Pure Oak 20x120 cm Matte",
+        "en": "A living room seen from above, with a curved sofa, an armchair and a low oval table on a rug, the floor in Oaky Life Pure Oak 20x120 cm Matte"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "9 mm MATTE",
+      "9 mm GRIP"
+    ],
+    "source": {
+      "el": "Florim, OAKY LIFE - Technical Features: σελίδα 1, 9 mm (MATTE, GRIP)",
+      "en": "Florim, OAKY LIFE - Technical Features: page 1, 9 mm (MATTE, GRIP)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+          "en": "Lenght and with: deviation of the average size for each tile from the work size"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,15%",
+          "± 0,15%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+          "en": "Thickness: deviation of the average thickness of each tile form the work size thickness"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 5%",
+          "± 5%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+          "en": "Straightness: maximum deviation to the corresonding work sizes"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,10%",
+          "± 0,10%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,20%",
+          "± 0,20%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "0,35%",
+          "0,35%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ποιότητα επιφάνειας",
+          "en": "Surface quality"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση, ποσοστό μάζας",
+          "en": "Water absorption, percent mass fraction"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+          "en": "Breaking strength in N (thickness < 7.5 mm)"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη σε N/mm2",
+          "en": "Bending strength in N/mm2"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε βαθιά τριβή",
+          "en": "Resistance to deep abrasion"
+        },
+        "norm": "ISO 10545-6",
+        "values": [
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "Thermal shock resistance"
+        },
+        "norm": "ISO 10545-9",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Resistance to staining"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to low concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "LA",
+          "LA"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to high concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "HA",
+          "HA"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+          "en": "Resistance to household chemicals and swimming pool salts"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "A",
+          "A"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "ISO 10545-12",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "ANSI-A326.3",
+        "values": [
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "METODO BCRA",
+        "values": [
+          "> 0,40",
+          "> 0,40"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+          "en": "Shod ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX B",
+        "values": [
+          "R10 (10° < α ≤ 19°)",
+          "R11 (19° < α ≤ 27°)"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, χωρίς υποδήματα",
+          "en": "Barefoot ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX A",
+        "values": [
+          {
+            "el": "Κλάση B (18° ≤ α < 24°)",
+            "en": "Class B (18° ≤ α < 24°)"
+          },
+          {
+            "el": "Κλάση C (α > 24°)",
+            "en": "Class C (α > 24°)"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα, δοκιμή εκκρεμούς",
+          "en": "Pendulum test slipperiness"
+        },
+        "norm": "BS EN 16165 ANNEX C",
+        "values": [
+          "-",
+          "PTV > 36 (slider 96)"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Oaky Life",
+        "en": "Oaky Life catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Oaky Life (αγγλικά)",
+        "en": "Oaky Life technical features (English)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}
