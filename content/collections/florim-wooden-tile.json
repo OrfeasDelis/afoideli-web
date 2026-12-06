@@ -1,0 +1,676 @@
+{
+  "id": "florim-wooden-tile",
+  "slug": "florim-wooden-tile",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Wooden Tile - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/WOODEN-TILE/raw/documents/cat_wooden_tile_of_cdc.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/37a37967-4f4c-4acd-8b1a-07812671fea0/pdf/cat_wooden_tile_of_cdc.pdf",
+      "page": "PDF page 13",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, WOODEN TILE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/WOODEN-TILE/raw/documents/1753 - EN - WOODEN TILE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1fcd3204-bf97-42c0-acb1-47846bab7342/pdf/1753%20-%20EN%20-%20WOODEN%20TILE%20-%20Technical%20Features.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Wooden Tile, certificate (PDF)",
+      "file": "scraping/FLORIM/WOODEN-TILE/raw/documents/Wooden Tile.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/87554872-8811-4c66-b8c5-9a9bb127cd2c/pdf/Wooden%20Tile.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/wooden-tile",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Creative Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for Wooden Tile.",
+    "Look: wood, from the catalogue's «… reclaimed wood in strong contrasting hues» and the colours' names (Wooden White to Wooden Brown).",
+    "A photograph names a product only where Florim's list for that photograph names it: the head's attic room Wooden White 20x120 cm (741873), the card's room Wooden Brown 20x120 cm (741877). No setting photograph is wide enough for the tile page's band (the widest is 1.50 times as wide as tall), so the record has no band photograph. The page's cover photograph (02_1753_041_amb_sld.jpg) is tagged with Stones & More 2.0's Amani Bronze 3D strip module beside Wooden Gray, so another heads the record.",
+    "The five planks' titles and inch sizes print 265x180 cm where the size field, the catalogue and Florim's photograph lists print 26,5x180: shown at the size field's value and flagged, by the owner's ruling of 6 December (the record's flags).",
+    "Uses: floor and wall as the catalogue's captions print them.",
+    "The technical table is the sheet's (WOODEN TILE - Technical Features), in three columns at 9 mm: the sheet prints its matte values for two groups of colours (Wooden Walnut and Wooden Brown; Wooden White, Wooden Almond and Wooden Gray) and a grip column.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Florim, Wooden Tile collection page (en): the summary from the second paragraph («Neutral colors with a delicate design of Nordic inspiration.»), the catalogue's opening text («Neutral colours with a delicate Nordic design combined with reclaimed wood in strong contrasting hues.») and the articles' production type (fine porcelain stoneware); the intro is the page's second and fourth paragraphs, as printed) and awaits the owner's review."
+  ],
+  "flags": [
+    "The page data prints the five 26,5x180 cm planks at 9 mm with a size field of «26,5x180» but titles and an inch size that print the same figures without the comma: 741863 «Wooden White 265x180 cm - Matte», 741864 «Wooden Gray 265x180 cm - Matte», 741865 «Wooden Almond 265x180 cm - Matte», 741866 «Wooden Walnut 265x180 cm - Matte», 741867 «Wooden Brown 265x180 cm - Matte», each with the inch size «104 ⁵⁄₁₆″x70⁷⁄₈″» (265x180 cm). The catalogue prints «WOODEN GRAY 26,5x180» with an inch size of 10 7/16″x70 7/8″, and Florim's lists for the setting photographs name the planks «… 26,5X180». The record shows the size field's 26,5x180 cm, by the owner's ruling of 6 December on these codes («Show 26,5x180, flagged»), and this flag keeps the record unpublished, with its products, which cannot be published while their collection is not, until Florim corrects the titles or the owner rules otherwise."
+  ],
+  "name": "Wooden Tile",
+  "brand": "florim",
+  "category": "tiles",
+  "sub": "wood",
+  "summary": {
+    "el": "Λεπτόκοκκο γρες πορσελανάτο με όψη ξύλου: ουδέτερα χρώματα σκανδιναβικής έμπνευσης και ξύλο ανάκτησης σε έντονες χρωματικές αντιθέσεις.",
+    "en": "Fine porcelain stoneware with the look of wood: neutral colours of Nordic inspiration and reclaimed wood in strong contrasting hues."
+  },
+  "intro": {
+    "el": "Ουδέτερα χρώματα με λεπτό σχέδιο σκανδιναβικής έμπνευσης. Οι ανοιχτοί τόνοι ταιριάζουν σε διαχρονικά ύφη και δίνουν απαλό φως, ενώ τα έντονα φινιρίσματα των σκούρων τόνων ξεχωρίζουν με τολμηρό ύφος, παίζοντας με συνδυασμούς απλών γεωμετρικών γραμμών και νέα χρωματικά εφέ.",
+    "en": "Neutral colors with a delicate design of Nordic inspiration. The lighter tones favor timeless styles, offering a soft light, while the pronounced finishes of the darker tones stand out to impart a bold style, playing with combinations of simple geometric lines and new chromatic effects."
+  },
+  "facts": [
+    {
+      "el": "5 χρώματα",
+      "en": "5 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "26,5x180 cm · 20x120 cm"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο (9 mm)",
+        "en": "Fine porcelain stoneware (9 mm)"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "wooden-white",
+      "name": "Wooden White",
+      "swatch": "/media/florim/wooden-tile/741873-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "wooden-almond",
+      "name": "Wooden Almond",
+      "swatch": "/media/florim/wooden-tile/741875-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "wooden-gray",
+      "name": "Wooden Gray",
+      "swatch": "/media/florim/wooden-tile/741874-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "wooden-walnut",
+      "name": "Wooden Walnut",
+      "swatch": "/media/florim/wooden-tile/741876-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "wooden-brown",
+      "name": "Wooden Brown",
+      "swatch": "/media/florim/wooden-tile/741877-01.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matte-r10",
+      "name": "Matte - R10",
+      "thickness": [
+        9
+      ]
+    },
+    {
+      "id": "matte",
+      "name": "Matte",
+      "thickness": [
+        9
+      ]
+    },
+    {
+      "id": "matte-r9",
+      "name": "Matte - R9",
+      "thickness": [
+        9
+      ]
+    },
+    {
+      "id": "grip-r11",
+      "name": "Grip - R11",
+      "thickness": [
+        9
+      ]
+    }
+  ],
+  "formats": {
+    "matte-r10": [
+      {
+        "format": "26,5x180 cm",
+        "thickness": 9,
+        "codes": {
+          "wooden-white": "741863",
+          "wooden-gray": "741864",
+          "wooden-brown": "741867"
+        }
+      },
+      {
+        "format": "20x120 cm",
+        "thickness": 9,
+        "codes": {
+          "wooden-white": "741873",
+          "wooden-almond": "741875",
+          "wooden-gray": "741874",
+          "wooden-brown": "741877"
+        }
+      }
+    ],
+    "matte": [
+      {
+        "format": "26,5x180 cm",
+        "thickness": 9,
+        "codes": {
+          "wooden-almond": "741865"
+        }
+      }
+    ],
+    "matte-r9": [
+      {
+        "format": "26,5x180 cm",
+        "thickness": 9,
+        "codes": {
+          "wooden-walnut": "741866"
+        }
+      },
+      {
+        "format": "20x120 cm",
+        "thickness": 9,
+        "codes": {
+          "wooden-walnut": "741876"
+        }
+      }
+    ],
+    "grip-r11": [
+      {
+        "format": "20x120 cm",
+        "thickness": 9,
+        "codes": {
+          "wooden-white": "742719",
+          "wooden-almond": "742721",
+          "wooden-gray": "742720",
+          "wooden-walnut": "742722",
+          "wooden-brown": "742723"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {
+    "wooden-white": {
+      "matte-r10": {
+        "src": "/media/florim/wooden-tile/741873-01.webp",
+        "swatch": "/media/florim/wooden-tile/741873-01.webp"
+      }
+    },
+    "wooden-almond": {
+      "matte-r10": {
+        "src": "/media/florim/wooden-tile/741875-01.webp",
+        "swatch": "/media/florim/wooden-tile/741875-01.webp"
+      }
+    },
+    "wooden-gray": {
+      "matte-r10": {
+        "src": "/media/florim/wooden-tile/741874-01.webp",
+        "swatch": "/media/florim/wooden-tile/741874-01.webp"
+      }
+    },
+    "wooden-walnut": {
+      "matte-r9": {
+        "src": "/media/florim/wooden-tile/741876-01.webp",
+        "swatch": "/media/florim/wooden-tile/741876-01.webp"
+      }
+    },
+    "wooden-brown": {
+      "matte-r10": {
+        "src": "/media/florim/wooden-tile/741877-01.webp",
+        "swatch": "/media/florim/wooden-tile/741877-01.webp"
+      }
+    }
+  },
+  "applications": [
+    "floor",
+    "wall"
+  ],
+  "thickness": [
+    9
+  ],
+  "formatGroups": [
+    "tile"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/wooden-tile/18-1753-031-sld.webp",
+      "width": 1410,
+      "height": 1600,
+      "alt": {
+        "el": "Καρέκλα με κέλυφος και μεγάλος αφηρημένος πίνακας σε δάπεδο Wooden Tile Wooden Brown 20x120 cm Matte",
+        "en": "A shell chair and a large abstract canvas on a floor in Wooden Tile Wooden Brown 20x120 cm Matte"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/florim/wooden-tile/02-1753-010-sto.webp",
+      "width": 1440,
+      "height": 960,
+      "alt": {
+        "el": "Σοφίτα με μακρύ λευκό πάγκο, πράσινο καναπέ και λευκό γραφείο, με δάπεδο Wooden Tile Wooden White 20x120 cm Matte",
+        "en": "An attic room with a long white bench, a green sofa and a white desk, the floor in Wooden Tile Wooden White 20x120 cm Matte"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "9 mm MATTE (Wooden Walnut, Wooden Brown)",
+      "9 mm MATTE (Wooden White, Wooden Almond, Wooden Gray)",
+      "9 mm GRIP"
+    ],
+    "source": {
+      "el": "Florim, WOODEN TILE - Technical Features: σελίδα 1, 9 mm (MATTE (Wooden Walnut, Wooden Brown), MATTE (Wooden White, Wooden Almond, Wooden Gray), GRIP)",
+      "en": "Florim, WOODEN TILE - Technical Features: page 1, 9 mm (MATTE (Wooden Walnut, Wooden Brown), MATTE (Wooden White, Wooden Almond, Wooden Gray), GRIP)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+          "en": "Lenght and with: deviation of the average size for each tile from the work size"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+          "en": "Thickness: deviation of the average thickness of each tile form the work size thickness"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 5%",
+          "± 5%",
+          "± 5%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+          "en": "Straightness: maximum deviation to the corresonding work sizes"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "0,35%",
+          "0,35%",
+          "0,35%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ποιότητα επιφάνειας",
+          "en": "Surface quality"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση, ποσοστό μάζας",
+          "en": "Water absorption, percent mass fraction"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+          "en": "Breaking strength in N (thickness < 7.5 mm)"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη σε N/mm2",
+          "en": "Bending strength in N/mm2"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε βαθιά τριβή",
+          "en": "Resistance to deep abrasion"
+        },
+        "norm": "ISO 10545-6",
+        "values": [
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          },
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "Thermal shock resistance"
+        },
+        "norm": "ISO 10545-9",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Resistance to staining"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to low concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "LA",
+          "LA",
+          "LA"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to high concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "HA",
+          "HA",
+          "HA"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+          "en": "Resistance to household chemicals and swimming pool salts"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "A",
+          "A",
+          "A"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "ISO 10545-12",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "ANSI-A326.3",
+        "values": [
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "METODO BCRA",
+        "values": [
+          "> 0,40",
+          "> 0,40",
+          "> 0,40"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, με υποδήματα",
+          "en": "Shod ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX B",
+        "values": [
+          "R9 (6° < α ≤ 10°)",
+          "R10 (10° < α ≤ 19°)",
+          "R11 (19° < α ≤ 27°)"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ολισθηρότητα σε κεκλιμένο επίπεδο, χωρίς υποδήματα",
+          "en": "Barefoot ramp slipperiness"
+        },
+        "norm": "DIN EN 16165 ANNEX A",
+        "values": [
+          {
+            "el": "Κλάση A (12° ≤ α < 18°)",
+            "en": "Class A (12° ≤ α < 18°)"
+          },
+          {
+            "el": "Κλάση A (12° ≤ α < 18°)",
+            "en": "Class A (12° ≤ α < 18°)"
+          },
+          {
+            "el": "Κλάση B (18° ≤ α < 24°)",
+            "en": "Class B (18° ≤ α < 24°)"
+          }
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Wooden Tile",
+        "en": "Wooden Tile catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Wooden Tile (αγγλικά)",
+        "en": "Wooden Tile technical features (English)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

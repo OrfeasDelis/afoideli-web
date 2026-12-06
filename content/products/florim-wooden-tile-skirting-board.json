@@ -1,0 +1,166 @@
+{
+  "id": "florim-wooden-tile-skirting-board",
+  "slug": "florim-wooden-tile-skirting-board",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Wooden Tile - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/WOODEN-TILE/raw/documents/cat_wooden_tile_of_cdc.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/37a37967-4f4c-4acd-8b1a-07812671fea0/pdf/cat_wooden_tile_of_cdc.pdf",
+      "page": "PDF page 13",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, WOODEN TILE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/WOODEN-TILE/raw/documents/1753 - EN - WOODEN TILE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1fcd3204-bf97-42c0-acb1-47846bab7342/pdf/1753%20-%20EN%20-%20WOODEN%20TILE%20-%20Technical%20Features.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Wooden Tile, certificate (PDF)",
+      "file": "scraping/FLORIM/WOODEN-TILE/raw/documents/Wooden Tile.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/87554872-8811-4c66-b8c5-9a9bb127cd2c/pdf/Wooden%20Tile.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/wooden-tile",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Every Skirting Board row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Skirting Board",
+  "brand": "florim",
+  "collection": "florim-wooden-tile",
+  "category": "tiles",
+  "type": {
+    "el": "Σοβατεπί",
+    "en": "Skirting board"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "4,6x60",
+      "thickness": 9,
+      "codes": {
+        "wooden-almond": "745612",
+        "wooden-brown": "745613",
+        "wooden-gray": "745614",
+        "wooden-walnut": "745615",
+        "wooden-white": "745616"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "wooden-almond",
+      "name": "Wooden Almond",
+      "swatch": "/media/florim/wooden-tile/741875-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "745612",
+        "en": "745612"
+      }
+    },
+    {
+      "id": "wooden-brown",
+      "name": "Wooden Brown",
+      "swatch": "/media/florim/wooden-tile/741877-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "745613",
+        "en": "745613"
+      }
+    },
+    {
+      "id": "wooden-gray",
+      "name": "Wooden Gray",
+      "swatch": "/media/florim/wooden-tile/741874-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "745614",
+        "en": "745614"
+      }
+    },
+    {
+      "id": "wooden-walnut",
+      "name": "Wooden Walnut",
+      "swatch": "/media/florim/wooden-tile/741876-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "745615",
+        "en": "745615"
+      }
+    },
+    {
+      "id": "wooden-white",
+      "name": "Wooden White",
+      "swatch": "/media/florim/wooden-tile/741873-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "745616",
+        "en": "745616"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "4,6x60"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-wooden-tile-skirting-board/battiscopa.webp",
+      "width": 399,
+      "height": 272,
+      "alt": {
+        "el": "Skirting Board, σοβατεπί",
+        "en": "Skirting Board, skirting board"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-wooden-tile-skirting-board/battiscopa.webp",
+      "width": 399,
+      "height": 272,
+      "alt": {
+        "el": "Skirting Board, σοβατεπί",
+        "en": "Skirting Board, skirting board"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}
