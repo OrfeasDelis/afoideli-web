@@ -36,7 +36,8 @@ import { CategoryView, tileItems } from "@/components/pages/CategoryViews";
 import { collectionTrail } from "@/components/pages/trails";
 import { siteTranslator } from "@/components/pages/messages";
 import { productsPanelColumns, subCategoryLabel } from "@/components/pages/nav";
-import { siteSearchIndex } from "@/components/pages/site-search";
+import { siteSearchDocument, siteSearchIndex } from "@/components/pages/site-search";
+import { findAll, prepareSearch } from "@/lib/search/match";
 import { servedPagePaths } from "@/components/pages/site-pages";
 import { spaceById } from "@/components/pages/spaces";
 import { subShown } from "@/components/pages/catalogue-records";
@@ -211,16 +212,19 @@ describe("the search", () => {
   });
 
   it("finds a tile collection by its look, as the menu files it", async () => {
-    // The stone look's collections are read from the records. The search shows twelve matches at most, in the index's
-    // order, and in English «stone» also matches «stoneware» (a limitation of the search, listed for the developer),
-    // so the look's words show some of them, and each is found by the look's words with its name.
+    // The stone look's collections are read from the records. The component gallery's panel shows twelve matches at
+    // most, in the index's order, and in English «stone» also matches «stoneware» (a limitation listed for the
+    // developer), so there the look's words show some of them. The site's own fields and results page (lib/search)
+    // list every match, and there each is found by the look's words with its name, even a collection named by the
+    // look's own word (Florim's «Stone»), which the gallery's twelve cannot reach.
     const stone = tilesFiledUnder("stone");
     expect(stone.length).toBeGreaterThan(0);
     for (const locale of LOCALES) {
       const look = locale === "el" ? "όψη πέτρας" : "stone look";
       const pages = stone.map(({ slug }) => `${prefix(locale)}/collections/${slug}`);
       expect((await found(locale, look)).filter((href) => pages.includes(href)).length).toBeGreaterThan(0);
-      for (const { slug, name } of stone) expect(await found(locale, `${look} ${name}`)).toContain(`${prefix(locale)}/collections/${slug}`);
+      const site = prepareSearch(await siteSearchDocument(locale));
+      for (const { slug, name } of stone) expect(findAll(site, `${look} ${name}`).map((entry) => entry.href)).toContain(`${prefix(locale)}/collections/${slug}`);
     }
   });
 });
