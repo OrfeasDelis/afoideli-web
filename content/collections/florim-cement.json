@@ -1,0 +1,216 @@
+{
+  "id": "florim-cement",
+  "slug": "florim-cement",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Florim, LEED Cement, certificate (PDF)",
+      "file": "scraping/FLORIM/CEMENT/raw/documents/Cement.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/c02ac9fd-e220-43a4-b8a8-2caade67db62/pdf/Cement.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, florimstone-001-enTOTUK, certificate (PDF)",
+      "file": "scraping/FLORIM/CEMENT/raw/documents/florimstone-001-enTOTUK.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/16a9c46e-1495-419a-b6a6-ba30f044ee3d/pdf/florimstone-001-enTOTUK.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, florimstone-003-enTOTUK, certificate (PDF)",
+      "file": "scraping/FLORIM/CEMENT/raw/documents/florimstone-003-enTOTUK.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/6d6dbc33-d64d-458f-b793-e32ea8b5e178/pdf/florimstone-003-enTOTUK.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/cement",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «FLORIM stone» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for Cement.",
+    "No technical table: the collection has no technical sheet of its own, and FLORIM stone's shared «Technical features» sheet is another template, not read here.",
+    "No catalogue of its own: FLORIM stone's catalogue covers the whole line and is not this collection's source, so the codes have no second source beyond the page data. The page names no use the site lists either, so the record states none.",
+    "A photograph names a product only where Florim's list for that photograph names it: the head's kitchen Cement Dark Gray 160x320 cm Matte Soft (751296), the card's washbasin Cement Ivory 160x320 cm Matte Soft (759792).",
+    "No setting photograph is at least 1.75 times as wide as tall (1.70 at most), so the page has no band.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Florim, Cement collection page (en): the summary from the first paragraph («… the safety and functionality of porcelain stoneware») and the second («Cement stands out for its contemporary aesthetic, perfect for modern and minimalist spaces»); the intro is the third paragraph, its second sentence without «For those seeking a clean and minimalist environment without interruptions,») and awaits the owner's review."
+  ],
+  "name": "Cement",
+  "brand": "florim",
+  "category": "tiles",
+  "sub": "concrete",
+  "summary": {
+    "el": "Πλάκες γρες πορσελανάτου με την όψη του τσιμέντου, για μοντέρνους και μινιμαλιστικούς χώρους.",
+    "en": "Porcelain stoneware slabs in the look of cement, for modern and minimalist spaces."
+  },
+  "intro": {
+    "el": "Η συνέχεια της επιφάνειας εξασφαλίζεται από το αρχικό μέγεθος της πλάκας, που ξεπερνά τα 3 μέτρα σε μήκος. Η FLORIM stone προσφέρει διάφορα πάχη που επιτρέπουν να ολοκληρωθεί κάθε μέρος της κουζίνας (πάγκοι, μέτωπα, πλάτη, τραπέζι) και του μπάνιου (πάγκοι και στοιχεία).",
+    "en": "The continuity of the surface is ensured by the initial size of the slab, which exceeds 3 meters in length. FLORIM stone offers various thicknesses that allow for the completion of every part of the kitchen (countertops, fronts, backsplash, table) and the bathroom (countertops and elements)."
+  },
+  "facts": [
+    {
+      "el": "3 χρώματα",
+      "en": "3 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη με φυσική (πρεσαριστή) ακμή",
+      "en": "Every size with a natural (pressed) edge"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "160x320 cm"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Πορσελανάτο πλακίδιο με οπλισμό υαλοπιλήματος (6 mm, 12 mm)",
+        "en": "Porcelain tile with glass fibre mat backing (6 mm, 12 mm)"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "cement-ivory",
+      "name": "Cement Ivory",
+      "swatch": "/media/florim/cement/759792-cement-ivory-matte.webp",
+      "status": "documented"
+    },
+    {
+      "id": "cement-light-gray",
+      "name": "Cement Light Gray",
+      "swatch": "/media/florim/cement/751290-cement-light-gray-matte-b0bd3daf.webp",
+      "status": "documented"
+    },
+    {
+      "id": "cement-dark-gray",
+      "name": "Cement Dark Gray",
+      "swatch": "/media/florim/cement/751295-cement-dark-gray-velvet-24b6743b.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matte-soft",
+      "name": "Matte Soft",
+      "thickness": [
+        6,
+        12
+      ]
+    },
+    {
+      "id": "matte-naturale",
+      "name": "Matte - Naturale",
+      "thickness": [
+        6,
+        12
+      ]
+    }
+  ],
+  "formats": {
+    "matte-soft": [
+      {
+        "format": "160x320 cm",
+        "thickness": 6,
+        "codes": {
+          "cement-dark-gray": "751295"
+        }
+      },
+      {
+        "format": "160x320 cm",
+        "thickness": 12,
+        "codes": {
+          "cement-ivory": "759792",
+          "cement-dark-gray": "751296"
+        }
+      }
+    ],
+    "matte-naturale": [
+      {
+        "format": "160x320 cm",
+        "thickness": 6,
+        "codes": {
+          "cement-light-gray": "751289"
+        }
+      },
+      {
+        "format": "160x320 cm",
+        "thickness": 12,
+        "codes": {
+          "cement-light-gray": "751290"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {
+    "cement-ivory": {
+      "matte-soft": {
+        "src": "/media/florim/cement/759792-cement-ivory-matte.webp",
+        "swatch": "/media/florim/cement/759792-cement-ivory-matte.webp"
+      }
+    },
+    "cement-light-gray": {
+      "matte-naturale": {
+        "src": "/media/florim/cement/751290-cement-light-gray-matte-b0bd3daf.webp",
+        "swatch": "/media/florim/cement/751290-cement-light-gray-matte-b0bd3daf.webp"
+      }
+    },
+    "cement-dark-gray": {
+      "matte-soft": {
+        "src": "/media/florim/cement/751295-cement-dark-gray-velvet-24b6743b.webp",
+        "swatch": "/media/florim/cement/751295-cement-dark-gray-velvet-24b6743b.webp"
+      }
+    }
+  },
+  "applications": [],
+  "thickness": [
+    6,
+    12
+  ],
+  "formatGroups": [
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/cement/cement-ivory-1-160x320.webp",
+      "width": 1600,
+      "height": 943,
+      "alt": {
+        "el": "Νιπτήρας με ενσωματωμένη λεκάνη και μαύρες μπαταρίες, σε Cement Ivory 160x320 cm Matte Soft",
+        "en": "A washbasin with a built-in basin and black taps, in Cement Ivory 160x320 cm Matte Soft"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/florim/cement/1837-010.webp",
+      "width": 1600,
+      "height": 1066,
+      "alt": {
+        "el": "Κουζίνα με νεροχύτη σε σκούρο γκρι πάγκο, μπροστά σε διάστικτο τοίχο με ράφια με αρωματικά φυτά, ο πάγκος σε Cement Dark Gray 160x320 cm Matte Soft",
+        "en": "A kitchen with a sink in a dark grey worktop, before a speckled wall with shelves of herbs, the worktop in Cement Dark Gray 160x320 cm Matte Soft"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

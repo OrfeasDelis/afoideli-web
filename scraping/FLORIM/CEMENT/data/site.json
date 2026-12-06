@@ -1,0 +1,141 @@
+{
+  "slug": "florim-cement",
+  "category": "tiles",
+  "sub": "concrete",
+  "options": "colours",
+  "copy": {
+    "summary": {
+      "el": "Πλάκες γρες πορσελανάτου με την όψη του τσιμέντου, για μοντέρνους και μινιμαλιστικούς χώρους.",
+      "en": "Porcelain stoneware slabs in the look of cement, for modern and minimalist spaces."
+    },
+    "intro": {
+      "el": "Η συνέχεια της επιφάνειας εξασφαλίζεται από το αρχικό μέγεθος της πλάκας, που ξεπερνά τα 3 μέτρα σε μήκος. Η FLORIM stone προσφέρει διάφορα πάχη που επιτρέπουν να ολοκληρωθεί κάθε μέρος της κουζίνας (πάγκοι, μέτωπα, πλάτη, τραπέζι) και του μπάνιου (πάγκοι και στοιχεία).",
+      "en": "The continuity of the surface is ensured by the initial size of the slab, which exceeds 3 meters in length. FLORIM stone offers various thicknesses that allow for the completion of every part of the kitchen (countertops, fronts, backsplash, table) and the bathroom (countertops and elements)."
+    },
+    "source": "Florim, Cement collection page (en): the summary from the first paragraph («… the safety and functionality of porcelain stoneware») and the second («Cement stands out for its contemporary aesthetic, perfect for modern and minimalist spaces»); the intro is the third paragraph, its second sentence without «For those seeking a clean and minimalist environment without interruptions,»",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "3 χρώματα",
+      "en": "3 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη με φυσική (πρεσαριστή) ακμή",
+      "en": "Every size with a natural (pressed) edge"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Πορσελανάτο πλακίδιο με οπλισμό υαλοπιλήματος (6 mm, 12 mm)",
+        "en": "Porcelain tile with glass fibre mat backing (6 mm, 12 mm)"
+      }
+    }
+  ],
+  "glossary": {},
+  "surfaces": [
+    {
+      "name": "Matte Soft",
+      "id": "matte-soft",
+      "codeKey": "{colour}"
+    },
+    {
+      "name": "Matte - Naturale",
+      "id": "matte-naturale",
+      "codeKey": "{colour}"
+    }
+  ],
+  "optionImages": [
+    {
+      "option": "Cement Ivory",
+      "image": "raw/images/products/Cement Ivory/759792_cement.ivory.matte.jpg",
+      "surfaces": [
+        "Matte Soft"
+      ],
+      "proof": "Collection page data: the colour card «Cement Ivory» shows this photograph, titled «Cement Cement Ivory** 160X320 Velvet - 759792»; it is the photograph of article 759792 («Cement Ivory 160x320 cm - Matte Soft»), the size table's 160x320 cm 12 mm Matte Soft code of Cement Ivory. Checked by build_florim.py."
+    },
+    {
+      "option": "Cement Light Gray",
+      "image": "raw/images/products/Cement Light Gray/751290_cement.light.gray.matte__b0bd3daf.jpg",
+      "surfaces": [
+        "Matte - Naturale"
+      ],
+      "proof": "Collection page data: the colour card «Cement Light Gray» shows this photograph, titled «Cement light gray** 160X320 matte - 751290»; it is the photograph of article 751290 («Cement Light Gray 160x320 cm - Matte Naturale»), the size table's 160x320 cm 12 mm Matte - Naturale code of Cement Light Gray. Checked by build_florim.py."
+    },
+    {
+      "option": "Cement Dark Gray",
+      "image": "raw/images/products/Cement Dark Gray/751295_cement.dark.gray.velvet__24b6743b.jpg",
+      "surfaces": [
+        "Matte Soft"
+      ],
+      "proof": "Collection page data: the colour card «Cement Dark Gray» shows this photograph, titled «Cement dark gray** 160X320 velvet - 751295»; it is the photograph of article 751295 («Cement Dark Gray 160x320 cm - Matte Soft»), the size table's 160x320 cm 6 mm Matte Soft code of Cement Dark Gray. Checked by build_florim.py."
+    }
+  ],
+  "applications": [],
+  "formatGroups": [
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "file": "raw/images/settings/Cement_Ivory_1_160x320.jpg",
+      "alt": {
+        "el": "Νιπτήρας με ενσωματωμένη λεκάνη και μαύρες μπαταρίες, σε Cement Ivory 160x320 cm Matte Soft",
+        "en": "A washbasin with a built-in basin and black taps, in Cement Ivory 160x320 cm Matte Soft"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "raw/images/settings/1837_010.jpg",
+      "alt": {
+        "el": "Κουζίνα με νεροχύτη σε σκούρο γκρι πάγκο, μπροστά σε διάστικτο τοίχο με ράφια με αρωματικά φυτά, ο πάγκος σε Cement Dark Gray 160x320 cm Matte Soft",
+        "en": "A kitchen with a sink in a dark grey worktop, before a speckled wall with shelves of herbs, the worktop in Cement Dark Gray 160x320 cm Matte Soft"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [],
+  "leftOut": {
+    "collection.brandLine": "The page prints the collection under one of Florim's design lines; the record names the brand only.",
+    "collection.code": "Florim's collection code, printed in the page data and in the technical sheet's file name; no visitor needs it.",
+    "collection.articles": "One entry per code as the page data prints it (title, internal name, description, size and inch size, thickness, surface, edge, production type, photograph, number of photographs), kept for checking; the size and decor rows carry the codes.",
+    "collection.sharedDocuments": "The documents the page prints for Florim's whole range or design line (the design line's organizer, the outdoor system catalogues, the technical guide, company certificates), saved once under _SHARED: not this collection's own, so neither a source nor a download.",
+    "collection.webLinks": "The page's certification links that are web pages (UL, CSTB, NSF listings), not files: not collected.",
+    "collection.awards": "The page prints award and certification logos; the content rules keep prize claims off the record.",
+    "collection.colours[].group": "The colour list's heading a colour sits under; each colour is one option of the record.",
+    "collection.colours[].colourPage": "Florim's own page for the colour; the record links the collection page.",
+    "collection.colours[].previewTitle": "The title of the colour card's photograph in Florim's media library, which proves the tie (optionImages).",
+    "collection.sizes[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.sizes[].edge": "The edge each row prints, as the page's size table does; the record states it in its facts where every row prints one.",
+    "collection.sizes[].productionType": "The production type each row prints; the record states it in its key facts.",
+    "collection.images[].title": "The file's title in Florim's media library, used to prove the ties.",
+    "collection.images[].codes": "The article codes whose photograph this is; the colour cards and decor rows tie their own.",
+    "collection.images[].note": "Where on the page the photograph is (the cover, the gallery, beside the text).",
+    "collection.images[].shown": "Florim's list of the products each setting photograph shows; the alt texts of the chosen photographs name only these."
+  },
+  "enquiry": [
+    "samples",
+    "info"
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «FLORIM stone» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for Cement.",
+    "No technical table: the collection has no technical sheet of its own, and FLORIM stone's shared «Technical features» sheet is another template, not read here.",
+    "No catalogue of its own: FLORIM stone's catalogue covers the whole line and is not this collection's source, so the codes have no second source beyond the page data. The page names no use the site lists either, so the record states none.",
+    "A photograph names a product only where Florim's list for that photograph names it: the head's kitchen Cement Dark Gray 160x320 cm Matte Soft (751296), the card's washbasin Cement Ivory 160x320 cm Matte Soft (759792).",
+    "No setting photograph is at least 1.75 times as wide as tall (1.70 at most), so the page has no band."
+  ],
+  "notes": [
+    "Skeleton written by /home/claude/florim/tools/build_florim.py from collected.json: slug, options, surfaces, option images (each colour card's photograph, with the article it shows), the decor and special-piece families (types, shared drawings, variants), the technical columns and blank cells, downloads and leftOut are mechanical; the rest needs a reader (TODO).",
+    "formatGroups proposed from the printed sizes: «slab» where both sides are 120 cm or more (Florim's Glam Luxe and SensiTerre), «small» to 20 cm, «brick» for strips to 60 cm at least 2.5 times as long as wide, «tile» otherwise.",
+    "Every size row prints the edge ['Natural (pressed)']; production types by thickness: {'Porcelain tile with glass fibre mat backing': ['6 mm', '6 mm', '12 mm', '12 mm']}.",
+    "Batch f, 2026-12-06: setting photographs seen on per/CEMENT/contact.jpg and at 300 px; head = the page's cover (Cement Dark Gray kitchen; its speckled wall is not named, Florim's list naming the worktop's tile only), card Cement_Ivory_1_160x320.jpg, a second colour, rather than the skeleton's portrait 1837_017.jpg of the same kitchen.",
+    "Sub «concrete», the taxonomy's look for the page's cement. The intro's «3 meters» is the page's, the slab's 320 cm."
+  ]
+}
