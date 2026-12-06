@@ -38,6 +38,11 @@
         "lang": "en",
         "text": "PORCELAIN BODY",
         "sourceUrl": "https://www.wowdesigneu.com/collection/cross-cut/"
+      },
+      {
+        "lang": "en",
+        "text": "Dry-pressed porcelain tiles with water absorption B Ia ≤ 0,5% for interior and exterior floors and walls.",
+        "sourceUrl": "catalogue.pdf#page=18"
       }
     ],
     "colours": [
@@ -76,7 +81,7 @@
       {
         "name": "Cross Cut XXL",
         "size": "44x44 cm / 17.2”x17.2”",
-        "thickness": null,
+        "thickness": "10 mm",
         "realSize": null,
         "surfaces": [
           "Matt, R11 Non-Slip (Matt)"
@@ -108,7 +113,7 @@
       {
         "name": "Cross Cut XL",
         "size": "22x44 cm / 8.6”x17.2”",
-        "thickness": null,
+        "thickness": "10 mm",
         "realSize": null,
         "surfaces": [
           "Matt, R11 Non-Slip (Matt)"
@@ -140,7 +145,7 @@
       {
         "name": null,
         "size": "4,6x37,5 cm / 1.8”x14.5”",
-        "thickness": null,
+        "thickness": "10 mm",
         "realSize": null,
         "surfaces": [
           "Matt, R11 Non-Slip (Matt)"
@@ -172,7 +177,7 @@
       {
         "name": "Cross Cut S",
         "size": "11x11 cm / 4.3”x4.3”",
-        "thickness": null,
+        "thickness": "10 mm",
         "realSize": null,
         "surfaces": [
           "Matt, R11 Non-Slip (Matt)"
@@ -208,7 +213,7 @@
         "family": "Cross Cut O",
         "kind": "variant",
         "size": "5x15 cm / 2”x6”",
-        "thickness": null,
+        "thickness": "10 mm",
         "realSize": null,
         "surface": "Matt, R11 Non-Slip (Matt)",
         "code": "136579",
@@ -229,7 +234,7 @@
         "family": "Cross Cut O",
         "kind": "variant",
         "size": "5x15 cm / 2”x6”",
-        "thickness": null,
+        "thickness": "10 mm",
         "realSize": null,
         "surface": "Matt, R11 Non-Slip (Matt)",
         "code": "136580",
@@ -250,7 +255,7 @@
         "family": "Cross Cut O",
         "kind": "variant",
         "size": "5x15 cm / 2”x6”",
-        "thickness": null,
+        "thickness": "10 mm",
         "realSize": null,
         "surface": "Matt, R11 Non-Slip (Matt)",
         "code": "136578",
@@ -267,7 +272,80 @@
         }
       }
     ],
-    "technical": [],
+    "technical": [
+      {
+        "label": "Dimensional Features",
+        "norm": "UNE-EN ISO 10545-2:2019",
+        "value": "48,0 mm +/- 0,5 mm x 148,0 mm +/- 0,9 mm; 110,0 mm +/- 0,9 mm x 110,0 mm +/- 0,9 mm; 47,0 mm +/- 0,5 mm x 374,0 mm +/- 2 mm; 222,0 mm +/- 1,3 mm x 446,0 mm +/- 2 mm; 446,0 mm +/- 2 mm x 446,0 mm +/- 2 mm",
+        "sourceUrl": "catalogue.pdf#page=18"
+      },
+      {
+        "label": "Water absorption",
+        "norm": "UNE-EN ISO 10545-3:2018",
+        "value": "Eb ≤ 0,5%",
+        "sourceUrl": "catalogue.pdf#page=18"
+      },
+      {
+        "label": "Modulus of rupture",
+        "norm": "UNE-EN ISO 10545-4:2019",
+        "value": "Minimum 35 N/mm2; Individual Minimum 32 N/mm2",
+        "sourceUrl": "catalogue.pdf#page=18"
+      },
+      {
+        "label": "Abrasive resistance",
+        "norm": "UNE-EN ISO 10545-7:1999",
+        "value": "PEI 4",
+        "sourceUrl": "catalogue.pdf#page=18"
+      },
+      {
+        "label": "Crazing resistance",
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "value": "Pass",
+        "sourceUrl": "catalogue.pdf#page=18"
+      },
+      {
+        "label": "Frost resistance",
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "value": "Pass",
+        "sourceUrl": "catalogue.pdf#page=18"
+      },
+      {
+        "label": "Household products resistance",
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "value": "GA",
+        "sourceUrl": "catalogue.pdf#page=18"
+      },
+      {
+        "label": "Chemical resistance",
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "value": "GHA",
+        "sourceUrl": "catalogue.pdf#page=18"
+      },
+      {
+        "label": "Stain resistance",
+        "norm": "UNE-EN ISO 10545-14:2015",
+        "value": "5",
+        "sourceUrl": "catalogue.pdf#page=18"
+      },
+      {
+        "label": "Non-slip value",
+        "norm": "UNE-EN ISO 16165:2022; ANSI A137.1:2012",
+        "value": "R11 / CLASS 3 / DCOF >0,60",
+        "sourceUrl": "catalogue.pdf#page=18"
+      },
+      {
+        "label": "Tone variation",
+        "norm": "-",
+        "value": "V5",
+        "sourceUrl": "catalogue.pdf#page=18"
+      },
+      {
+        "label": "Porcelain tile",
+        "norm": "-",
+        "value": "-",
+        "sourceUrl": "catalogue.pdf#page=18"
+      }
+    ],
     "applications": [
       {
         "text": "Indoor Wall (uses table, Porcelain Body)",
@@ -834,7 +912,7 @@
       {
         "file": "documents/catalogue.pdf",
         "url": "https://www.wowdesigneu.com/wp-content/uploads/2025/01/Catalogo-CROSS-CUT-baja.pdf",
-        "title": null,
+        "title": "CROSS CUT",
         "kind": "catalogue",
         "pages": 21,
         "textFile": "documents/text/catalogue.txt",
@@ -1471,6 +1549,14 @@
           "printed": "Cross Cut O       5x15 cm         66         9,27 kg      0,469 m2           100         46,900 m2"
         }
       }
+    ],
+    "cites": [
+      "catalogue.pdf#page=2",
+      "catalogue.pdf#page=4",
+      "catalogue.pdf#page=5",
+      "catalogue.pdf#page=7",
+      "catalogue.pdf#page=8",
+      "catalogue.pdf#page=19"
     ]
   },
   "products": [],
@@ -1484,6 +1570,11 @@
     "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",
     "Photographs: the filters' swatches (kind colour), each card's photograph and its carousel (kind product), the settings gallery (kind ambient) and the head's background (kind page), from raw/photos.json with their pixel sizes read from the saved files (sha256 checked).",
     "Documents: the catalogue behind «Catalog» and the packing sheet behind «Packing», each with its address, sha256 and pages (downloads.jsonl); the catalogue's title is read on its rendered cover in phase 2, the packing sheet's is its first printed line. The «Installations» and «Pieces» ZIP files and the video are listed in links and video, not downloaded.",
-    "robots.txt was not saved with this scrape."
+    "robots.txt was not saved with this scrape.",
+    "Phase 2 (2026-12-06), read on the rendered catalogue (pdftoppm, looked at with the Read tool): the cover's title «CROSS CUT» (PDF page 1) and the packing sheet's «CROSS CUT PACKING»; the thickness from the drawings of PDF page 19, since the technical table prints the faces only: 10 mm (0.39 in) for «CROSS CUT XXL», «CROSS CUT XL», «CROSS CUT», «CROSS CUT S» and «CROSS CUT O»; the technical table, PDF page 18 (catalogue page 32), «03. TECHNICAL FEATURES / INFORMACIÓN TÉCNICA», twelve rows, one row per printed feature: the English label, the norm and the specification as printed, the lines of one cell joined by «; » (Dimensional Features' five, the modulus row's two, the non-slip row's two norms, «UNE-EN ISO» / «16165:2022» / «ANSI A137.1:2012», the first wrapped over two lines and joined by a space); the subscript of «Eb» written inline; the frost row's norm printed «10545-11:1997», as the crazing row's; the row «Porcelain tile» prints «-» in both cells beside the body's icon.",
+    "The bold line above the table, «Dry-pressed porcelain tiles with water absorption B Ia ≤ 0,5% for interior and exterior floors and walls.» (PDF page 18), is collected among the features, as printed.",
+    "DCOF: the table's non-slip row prints «R11 / CLASS 3 / DCOF >0,60» (PDF page 18), as the page's uses table («>0,60 DCOF») and its second paragraph («R11/Class 3/DCOF>0.60») do; the catalogue's «NO LIMITS!» page prints «R11 / Class 3 / DCOF > 0.75» (PDF page 5). Read, not collected as a value.",
+    "The catalogue's «05. PRICE CODE» table (PDF page 18) and the «$» marks of its sizes page (PDF page 4) print W20 for Cross Cut XXL, XL, S and the 4,6x37,5 cm tile and W27 for Cross Cut O: the references the cards print in brackets.",
+    "Cites: PDF page 2 (the introduction the intro quotes), page 4 (sizes, colours and finishes: Cross Cut XXL, XL, S, the 4,6x37,5 cm tile and Cross Cut O in Tuscan, Walnut and Silver), page 5 (the «NO LIMITS!» text: matt enamel, non-slip surface), page 7 (the photograph the record's hero shows, captioned «Cross Cut XXL Tuscan / Pool: Cross Cut S Tuscan»), page 8 (the photograph the record's card shows, captioned «Cross Cut S Walnut / Floor: Cross Cut XXL Walnut») and page 19 (the drawings' thickness)."
   ]
 }

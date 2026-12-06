@@ -1,0 +1,358 @@
+{
+  "id": "wow-design-cross-cut",
+  "slug": "wow-design-cross-cut",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, CROSS CUT, catalogue (PDF)",
+      "file": "scraping/WOW/CROSS-CUT/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2025/01/Catalogo-CROSS-CUT-baja.pdf",
+      "page": "PDF pages 2, 4, 5, 7, 8, 18, 19",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, CROSS CUT PACKING, packing list (PDF)",
+      "file": "scraping/WOW/CROSS-CUT/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/CROSS_CUT_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/cross-cut/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No designer is named: the catalogue's back cover prints «Designed by» over the WOW mark (PDF page 20); no year of design is printed (the catalogue is ©2025 WOW Tiles, S.L.).",
+    "No price, stock or delivery data is shown.",
+    "The page prints no thickness, and the catalogue's technical table prints the faces only (PDF page 18): the 10 mm of every size row and of Cross Cut O is the drawings' (PDF page 19, «CROSS CUT XXL», «CROSS CUT XL», «CROSS CUT», «CROSS CUT S», «CROSS CUT O»).",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes, colours and finishes page (PDF page 4) prints every colour and size the cards print, and no other.",
+    "The catalogue's «NO LIMITS!» page prints «R11 / Class 3 / DCOF > 0.75» (PDF page 5), a higher figure than its technical table's «R11 / CLASS 3 / DCOF >0,60» (PDF page 18), which the page's uses table («>0,60 DCOF») and its second paragraph print too: the record shows the table's row as printed.",
+    "The uses table also marks «Showers & Steam S.», for which the site has no use.",
+    "The photographs print no captions on the page; the card's photograph is printed in the catalogue (PDF page 8) with the caption «Cross Cut S Walnut / Floor: Cross Cut XXL Walnut», and the hero's (PDF page 7) with «Cross Cut XXL Tuscan / Pool: Cross Cut S Tuscan», which their alt texts follow; the wide photograph (the page's opening photograph) names no colour.",
+    "The page's opening photograph is filed «ROOTS_V5-scaled.jpg»; seen, it shows panels of this collection's stone-textured tiles, a herringbone and a Cross Cut O panel among them, beside an «IN/OUT COLLECTION R11 - C3» label, and no Roots tile.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them. The cards' references (W20, W27) are printed on no packing sheet: the catalogue prints them as price codes (PDF page 18, «PRICE CODE»).",
+    "The «Installation» and «Pieces» ZIP files are not collected.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (WOW, Cross Cut collection page (en) and catalogue CROSS CUT: the summary from the page's paragraphs («crafted in three tones and various formats», «a specially formulated matt enamel», «Soft-touch non-slip surface») and the catalogue's technical features (PDF page 18, «Dry-pressed porcelain tiles … for interior and exterior floors and walls»); the intro's first sentence is the head's paragraph, «unique» trimmed (also the catalogue's introduction, PDF page 2), the second the page's last paragraph (the catalogue's «NO LIMITS!», PDF page 5); «We love designing interiors …», «elegance» and «perfectly» are left out.) and awaits the owner's review."
+  ],
+  "name": "Cross Cut",
+  "brand": "wow-design",
+  "category": "tiles",
+  "sub": "stone",
+  "summary": {
+    "el": "Πλακάκια από πορσελανάτο σε τρεις τόνους και διάφορα μεγέθη, με ματ σμάλτο και απαλή στην αφή αντιολισθηρή επιφάνεια, για εσωτερικά και εξωτερικά δάπεδα και τοίχους.",
+    "en": "Porcelain tiles in three tones and various formats, in a matt enamel with a soft-touch non-slip surface, for interior and exterior floors and walls."
+  },
+  "intro": {
+    "el": "Η τεχνική cross cut δημιουργεί μια υφή με πλούσια γραφική λεπτομέρεια, με τομές κάθετες στη διεύθυνση της στρωμάτωσης της πέτρας. Η συλλογή δημιουργήθηκε με ειδικά διαμορφωμένο ματ σμάλτο, για χρήση τόσο σε εσωτερικούς όσο και σε εξωτερικούς χώρους.",
+    "en": "The cross cut technique allows for the creation of a texture with rich graphic detail, by making cuts perpendicular to the stone’s sedimentation direction. This collection has been created using a specially formulated matt enamel for use both indoors and outdoors."
+  },
+  "facts": [
+    {
+      "el": "3 χρώματα",
+      "en": "3 colours"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "44x44 cm / 17.2”x17.2” · 22x44 cm / 8.6”x17.2” · 4,6x37,5 cm / 1.8”x14.5” · 11x11 cm / 4.3”x4.3”"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Πορσελανάτο",
+        "en": "Porcelain body"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "tuscan",
+      "name": "Tuscan",
+      "swatch": "/media/wow-design/cross-cut/136566.webp",
+      "status": "documented"
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "swatch": "/media/wow-design/cross-cut/136567.webp",
+      "status": "documented"
+    },
+    {
+      "id": "walnut",
+      "name": "Walnut",
+      "swatch": "/media/wow-design/cross-cut/136565.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matt-r11-non-slip-matt",
+      "name": "Matt, R11 Non-Slip (Matt)",
+      "thickness": [
+        10
+      ]
+    }
+  ],
+  "formats": {
+    "matt-r11-non-slip-matt": [
+      {
+        "format": "Cross Cut XXL: 44x44 cm / 17.2”x17.2”",
+        "thickness": 10,
+        "codes": {
+          "tuscan": "136566",
+          "silver": "136567",
+          "walnut": "136565"
+        }
+      },
+      {
+        "format": "Cross Cut XL: 22x44 cm / 8.6”x17.2”",
+        "thickness": 10,
+        "codes": {
+          "tuscan": "136569",
+          "silver": "136570",
+          "walnut": "136568"
+        }
+      },
+      {
+        "format": "4,6x37,5 cm / 1.8”x14.5”",
+        "thickness": 10,
+        "codes": {
+          "tuscan": "136589",
+          "silver": "136590",
+          "walnut": "136588"
+        }
+      },
+      {
+        "format": "Cross Cut S: 11x11 cm / 4.3”x4.3”",
+        "thickness": 10,
+        "codes": {
+          "tuscan": "136575",
+          "silver": "136576",
+          "walnut": "136574"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {},
+  "applications": [
+    "wall",
+    "outdoor",
+    "floor",
+    "pool"
+  ],
+  "thickness": [
+    10
+  ],
+  "formatGroups": [
+    "tile",
+    "small",
+    "brick"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/cross-cut/amb06-cross-cut-s-xxl-walnut.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Μπάνιο με πλακάκια Cross Cut S Walnut στους τοίχους και σε τοξωτή κόγχη με ράφια, και Cross Cut XXL Walnut στο δάπεδο, με νιπτήρα σε ξύλινη βάση και ελεύθερη μπανιέρα",
+        "en": "A bathroom with Cross Cut S Walnut tiles on the walls and in an arched niche with shelves, and Cross Cut XXL Walnut on the floor, with a basin on a wooden stand and a freestanding bath"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "hero": {
+      "src": "/media/wow-design/cross-cut/amb08-cross-cut-xxl-s-tuscan.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Τοξωτά περάσματα γύρω από μια μακρόστενη ρηχή πισίνα, με δάπεδο από πλακάκια Cross Cut XXL Tuscan και επένδυση της πισίνας από Cross Cut S Tuscan, και χτιστά καθιστικά με μαξιλάρια",
+        "en": "Arched passages around a long shallow pool, with Cross Cut XXL Tuscan tiles on the floor and Cross Cut S Tuscan lining the pool, and built-in seats with cushions"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "wide": {
+      "src": "/media/wow-design/cross-cut/roots-v5-scaled.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "Πάνελ με πλακάκια σε διάφορους τόνους και μοτίβα τοποθέτησης πάνω σε ξύλινη βάση, δίπλα σε στρογγυλή ετικέτα με την ένδειξη «IN/OUT COLLECTION R11 - C3»",
+        "en": "Panels of tiles in several tones and laying patterns standing on a wooden plinth, beside a round label printing «IN/OUT COLLECTION R11 - C3»"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "technical": {
+    "columns": [
+      "CROSS CUT"
+    ],
+    "source": {
+      "el": "WOW, κατάλογος CROSS CUT, σελίδα PDF 18 (σελίδα 32 του καταλόγου)",
+      "en": "WOW, catalogue CROSS CUT, PDF page 18 (catalogue page 32)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Χαρακτηριστικά διαστάσεων",
+          "en": "Dimensional Features"
+        },
+        "norm": "UNE-EN ISO 10545-2:2019",
+        "values": [
+          "48,0 mm +/- 0,5 mm x 148,0 mm +/- 0,9 mm; 110,0 mm +/- 0,9 mm x 110,0 mm +/- 0,9 mm; 47,0 mm +/- 0,5 mm x 374,0 mm +/- 2 mm; 222,0 mm +/- 1,3 mm x 446,0 mm +/- 2 mm; 446,0 mm +/- 2 mm x 446,0 mm +/- 2 mm"
+        ]
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση",
+          "en": "Water absorption"
+        },
+        "norm": "UNE-EN ISO 10545-3:2018",
+        "values": [
+          "Eb ≤ 0,5%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη",
+          "en": "Modulus of rupture"
+        },
+        "norm": "UNE-EN ISO 10545-4:2019",
+        "values": [
+          {
+            "el": "Ελάχιστο 35 N/mm2· ατομικό ελάχιστο 32 N/mm2",
+            "en": "Minimum 35 N/mm2; Individual Minimum 32 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε τριβή",
+          "en": "Abrasive resistance"
+        },
+        "norm": "UNE-EN ISO 10545-7:1999",
+        "values": [
+          "PEI 4"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη ρηγμάτωση του υαλώματος",
+          "en": "Crazing resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης",
+          "en": "Household products resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "values": [
+          "GA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά",
+          "en": "Chemical resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "values": [
+          "GHA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Stain resistance"
+        },
+        "norm": "UNE-EN ISO 10545-14:2015",
+        "values": [
+          "5"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "Non-slip value"
+        },
+        "norm": "UNE-EN ISO 16165:2022; ANSI A137.1:2012",
+        "values": [
+          "R11 / CLASS 3 / DCOF >0,60"
+        ]
+      },
+      {
+        "label": {
+          "el": "Διαφοροποίηση απόχρωσης",
+          "en": "Tone variation"
+        },
+        "norm": "-",
+        "values": [
+          "V5"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Cross Cut",
+        "en": "Cross Cut catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Συσκευασία Cross Cut",
+        "en": "Cross Cut packing"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}
