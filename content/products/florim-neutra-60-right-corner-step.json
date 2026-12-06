@@ -1,0 +1,223 @@
+{
+  "id": "florim-neutra-60-right-corner-step",
+  "slug": "florim-neutra-60-right-corner-step",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Neutra 6.0 - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/NEUTRA-60/raw/documents/Cat_Neutra 6.0.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ebc7a143-92b8-4adf-9156-ad54d697c47b/pdf/Cat_Neutra%206.0.pdf",
+      "page": "PDF pages 7, 25",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, Neutra 6.0 - Technical sheet painting, document (PDF)",
+      "file": "scraping/FLORIM/NEUTRA-60/raw/documents/tecnica_pittura_en.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/43c0c8bc-d2dc-4119-80ac-6c9ee55c6a7b/pdf/tecnica_pittura_en.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, NEUTRA 6.0 - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/NEUTRA-60/raw/documents/1829 - EN - NEUTRA 6.0 - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/cb346bb1-c8b8-4eb4-8787-9b500ba7dcf5/pdf/1829%20-%20EN%20-%20NEUTRA%206.0%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2, 3",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, Neutra 6.0 - Safety sheet paint, document (PDF)",
+      "file": "scraping/FLORIM/NEUTRA-60/raw/documents/sicurezza_pittura_en.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/da833ee4-1268-4123-b494-8884629daa7f/pdf/sicurezza_pittura_en.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, Neutra 6.0 - Instructions for products 11-12-13-14, document (PDF)",
+      "file": "scraping/FLORIM/NEUTRA-60/raw/documents/pag 59.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1acb73c4-ba9f-4992-863e-22898ca56d0c/pdf/pag%2059.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Neutra 6.0 (6mm), certificate (PDF)",
+      "file": "scraping/FLORIM/NEUTRA-60/raw/documents/Neutra 6.0 (6 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/13da138f-3593-4666-a11f-740e13a745cd/pdf/Neutra%206.0%20%286%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Neutra 6.0, certificate (PDF)",
+      "file": "scraping/FLORIM/NEUTRA-60/raw/documents/Neutra 6.0 (9 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/55a893e3-5cb4-446f-afad-b5ff9ea909bd/pdf/Neutra%206.0%20%289%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/neutra-60",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Every Right Corner Step row prints the same drawing (gradino angolo destra.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Right Corner Step",
+  "brand": "florim",
+  "collection": "florim-neutra-60",
+  "category": "tiles",
+  "type": {
+    "el": "Δεξί γωνιακό σκαλοπάτι",
+    "en": "Right corner step"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "33x120x3",
+      "thickness": 9,
+      "codes": {
+        "01-bianco": "754039",
+        "02-polvere": "754040",
+        "03-perla": "754041",
+        "04-ferro": "754042",
+        "05-quarzo": "754043",
+        "06-grafite": "754044",
+        "07-petrolio": "758133",
+        "08-avio": "758132"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "01-bianco",
+      "name": "01 Bianco",
+      "swatch": "/media/florim/neutra-60/748493-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "754039",
+        "en": "754039"
+      }
+    },
+    {
+      "id": "02-polvere",
+      "name": "02 Polvere",
+      "swatch": "/media/florim/neutra-60/748494-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "754040",
+        "en": "754040"
+      }
+    },
+    {
+      "id": "03-perla",
+      "name": "03 Perla",
+      "swatch": "/media/florim/neutra-60/748495-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "754041",
+        "en": "754041"
+      }
+    },
+    {
+      "id": "04-ferro",
+      "name": "04 Ferro",
+      "swatch": "/media/florim/neutra-60/748496-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "754042",
+        "en": "754042"
+      }
+    },
+    {
+      "id": "05-quarzo",
+      "name": "05 Quarzo",
+      "swatch": "/media/florim/neutra-60/748497-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "754043",
+        "en": "754043"
+      }
+    },
+    {
+      "id": "06-grafite",
+      "name": "06 Grafite",
+      "swatch": "/media/florim/neutra-60/748498-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "754044",
+        "en": "754044"
+      }
+    },
+    {
+      "id": "07-petrolio",
+      "name": "07 Petrolio",
+      "swatch": "/media/florim/neutra-60/752890-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "758133",
+        "en": "758133"
+      }
+    },
+    {
+      "id": "08-avio",
+      "name": "08 Avio",
+      "swatch": "/media/florim/neutra-60/752891-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "758132",
+        "en": "758132"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "33x120x3"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-neutra-60-right-corner-step/gradino-angolo-destra.webp",
+      "width": 1134,
+      "height": 284,
+      "alt": {
+        "el": "Right Corner Step, δεξί γωνιακό σκαλοπάτι",
+        "en": "Right Corner Step, right corner step"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-neutra-60-right-corner-step/gradino-angolo-destra.webp",
+      "width": 1134,
+      "height": 284,
+      "alt": {
+        "el": "Right Corner Step, δεξί γωνιακό σκαλοπάτι",
+        "en": "Right Corner Step, right corner step"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

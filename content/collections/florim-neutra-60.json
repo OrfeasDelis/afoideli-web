@@ -1,0 +1,742 @@
+{
+  "id": "florim-neutra-60",
+  "slug": "florim-neutra-60",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Neutra 6.0 - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/NEUTRA-60/raw/documents/Cat_Neutra 6.0.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/ebc7a143-92b8-4adf-9156-ad54d697c47b/pdf/Cat_Neutra%206.0.pdf",
+      "page": "PDF pages 7, 25",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, Neutra 6.0 - Technical sheet painting, document (PDF)",
+      "file": "scraping/FLORIM/NEUTRA-60/raw/documents/tecnica_pittura_en.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/43c0c8bc-d2dc-4119-80ac-6c9ee55c6a7b/pdf/tecnica_pittura_en.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, NEUTRA 6.0 - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/NEUTRA-60/raw/documents/1829 - EN - NEUTRA 6.0 - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/cb346bb1-c8b8-4eb4-8787-9b500ba7dcf5/pdf/1829%20-%20EN%20-%20NEUTRA%206.0%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2, 3",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, Neutra 6.0 - Safety sheet paint, document (PDF)",
+      "file": "scraping/FLORIM/NEUTRA-60/raw/documents/sicurezza_pittura_en.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/da833ee4-1268-4123-b494-8884629daa7f/pdf/sicurezza_pittura_en.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, Neutra 6.0 - Instructions for products 11-12-13-14, document (PDF)",
+      "file": "scraping/FLORIM/NEUTRA-60/raw/documents/pag 59.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/1acb73c4-ba9f-4992-863e-22898ca56d0c/pdf/pag%2059.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Neutra 6.0 (6mm), certificate (PDF)",
+      "file": "scraping/FLORIM/NEUTRA-60/raw/documents/Neutra 6.0 (6 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/13da138f-3593-4666-a11f-740e13a745cd/pdf/Neutra%206.0%20%286%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Neutra 6.0, certificate (PDF)",
+      "file": "scraping/FLORIM/NEUTRA-60/raw/documents/Neutra 6.0 (9 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/55a893e3-5cb4-446f-afad-b5ff9ea909bd/pdf/Neutra%206.0%20%289%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/neutra-60",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Creative Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for Neutra 6.0.",
+    "A photograph names a product only where Florim's list for that photograph names it: the head's cover 01 Bianco 120x240 cm (748487) and the 02 Shades Decor (752905); the card's room 03 Perla, 12 Malva and 11 Melanzana 120x240 cm (748489, 749561, 749560). No other setting photograph is wide enough for the tile page's band (the cover, 1.80, heads the page; the next widest is 1.50), so the record has no band photograph.",
+    "The 120x240 cm 6 mm size is printed for two production types, «Fine porcelain stoneware» (01 Bianco to 10 Acquamarina) and «Decorated porcelain stoneware» (11 Melanzana to 14 Arancio): two rows, each named by its type. The page data prints no production type for 09 Oliva and 10 Acquamarina at 120x120 and 60x120 cm 6 mm (778168 to 778171), where it prints «Fine porcelain stoneware» for the other colours of those sizes: those four codes stand in rows of their own, unnamed, and the key fact does not count them.",
+    "The decorated slabs' use is printed in Italian under the technical sheet's 6 mm page («Lastre decorate destinate esclusivamente al rivestimento di pareti interne.»), the Shades decors' in the catalogue (PDF page 51: «These items are to be used only for tiling interior walls in buildings.»); the facts line says both in our words. The catalogue also advises against laying tiles of different thicknesses side by side (PDF page 49), and the sheet «Instructions for products 11-12-13-14» against laying the decorated and the traditional porcelain stoneware in one room (differences in surface and colour); neither is in the facts.",
+    "The technical table is the sheet's (NEUTRA 6.0 - Technical Features): its 6 mm page is the decorated slabs' (its column «MATTE (11 Melanzana - 12 Malva - 13 Corallo - 14 Arancio)»), its 9 mm page the fine porcelain stoneware's; the sheet prints no page for the 6 mm fine porcelain stoneware tiles (01 Bianco to 10 Acquamarina at 120x240, 120x120 and 60x120 cm), so no column is theirs. Its PDF page 3 repeats PDF page 1 word for word and is shown once. A cell is empty where its page prints no such row (reaction to fire on the 9 mm page; deep abrasion, thermal shock, staining, acids and alkali, frost and the dynamic coefficient of friction on the 6 mm page).",
+    "Uses: wall and floor as the catalogue's captions print them (PDF pages 7 to 33).",
+    "The catalogue prints the six mosaics in 01 Bianco to 06 Grafite and the 4,6x60 skirting in ten colours (PDF page 49); the record shows only the codes the page data prints (01 Bianco to 04 Ferro for the mosaics; eight colours for each skirting). The catalogue's matching paint (PDF page 52) and the paint's technical and safety sheets are not articles of the page and are not part of the record.",
+    "749586 is not shown: the page data prints «Mosaic Trapezio 01 Bianco - Matte» (Mosaico trapezio 7) as 7,5x15 cm with the inch size «29¹⁄₂″x5⁷⁄₈″» (75x15 cm), while the catalogue's code table (Cat_Neutra 6.0.pdf, PDF page 49) prints the code under «30x30 - 11 4/5″x11 4/5″», the sheet, beside «mosaico C esagono 7,5x15», the piece. The page's size is the catalogue's piece, not its sheet: it waits for Florim's correction.",
+    "749587 is not shown: the page data prints «Mosaic Trapezio 02 Polvere - Matte» (Mosaico trapezio 7) as 7,5x15 cm with the inch size «29¹⁄₂″x5⁷⁄₈″» (75x15 cm), while the catalogue's code table (Cat_Neutra 6.0.pdf, PDF page 49) prints the code under «30x30 - 11 4/5″x11 4/5″», the sheet, beside «mosaico C esagono 7,5x15», the piece. The page's size is the catalogue's piece, not its sheet: it waits for Florim's correction.",
+    "749588 is not shown: the page data prints «Mosaic Trapezio 03 Perla - Matte» (Mosaico trapezio 7) as 7,5x15 cm with the inch size «29¹⁄₂″x5⁷⁄₈″» (75x15 cm), while the catalogue's code table (Cat_Neutra 6.0.pdf, PDF page 49) prints the code under «30x30 - 11 4/5″x11 4/5″», the sheet, beside «mosaico C esagono 7,5x15», the piece. The page's size is the catalogue's piece, not its sheet: it waits for Florim's correction.",
+    "749589 is not shown: the page data prints «Mosaic Trapezio 04 Ferro - Matte» (Mosaico trapezio 7) as 7,5x15 cm with the inch size «29¹⁄₂″x5⁷⁄₈″» (75x15 cm), while the catalogue's code table (Cat_Neutra 6.0.pdf, PDF page 49) prints the code under «30x30 - 11 4/5″x11 4/5″», the sheet, beside «mosaico C esagono 7,5x15», the piece. The page's size is the catalogue's piece, not its sheet: it waits for Florim's correction.",
+    "749580 is not shown: the page data prints «Mosaic Esagono 01 Bianco - Matte» (Mosaico esagono) as 10x10 cm (3 ¹⁵⁄₁₆″x3 ¹⁵⁄₁₆″), while the catalogue's code table (Cat_Neutra 6.0.pdf, PDF page 49) prints the code under «30x26 - 11 4/5″x10 1/4″», the sheet, beside «mosaico B esagono 10x10», the piece. The page's size is the catalogue's piece, not its sheet: it waits for Florim's correction.",
+    "749581 is not shown: the page data prints «Mosaic Esagono 02 Polvere - Matte» (Mosaico esagono) as 10x10 cm (3 ¹⁵⁄₁₆″x3 ¹⁵⁄₁₆″), while the catalogue's code table (Cat_Neutra 6.0.pdf, PDF page 49) prints the code under «30x26 - 11 4/5″x10 1/4″», the sheet, beside «mosaico B esagono 10x10», the piece. The page's size is the catalogue's piece, not its sheet: it waits for Florim's correction.",
+    "749582 is not shown: the page data prints «Mosaic Esagono 03 Perla - Matte» (Mosaico esagono) as 10x10 cm (3 ¹⁵⁄₁₆″x3 ¹⁵⁄₁₆″), while the catalogue's code table (Cat_Neutra 6.0.pdf, PDF page 49) prints the code under «30x26 - 11 4/5″x10 1/4″», the sheet, beside «mosaico B esagono 10x10», the piece. The page's size is the catalogue's piece, not its sheet: it waits for Florim's correction.",
+    "749583 is not shown: the page data prints «Mosaic Esagono 04 Ferro - Matte» (Mosaico esagono) as 10x10 cm (3 ¹⁵⁄₁₆″x3 ¹⁵⁄₁₆″), while the catalogue's code table (Cat_Neutra 6.0.pdf, PDF page 49) prints the code under «30x26 - 11 4/5″x10 1/4″», the sheet, beside «mosaico B esagono 10x10», the piece. The page's size is the catalogue's piece, not its sheet: it waits for Florim's correction.",
+    "749604 is not shown: the page data prints «Triangle Module 01 Bianco - Matte» (Modulo triangolo) as 10x15 cm (3 ¹⁵⁄₁₆″x5⁷⁄₈″), while the catalogue's code table (Cat_Neutra 6.0.pdf, PDF page 49) prints the code under «30x35 - 11 4/5″x13 7/9″», the sheet, beside «mosaico F triangolo 10x15», the piece. The page's size is the catalogue's piece, not its sheet: it waits for Florim's correction.",
+    "749605 is not shown: the page data prints «Triangle Module 02 Polvere - Matte» (Modulo triangolo) as 10x15 cm (3 ¹⁵⁄₁₆″x5⁷⁄₈″), while the catalogue's code table (Cat_Neutra 6.0.pdf, PDF page 49) prints the code under «30x35 - 11 4/5″x13 7/9″», the sheet, beside «mosaico F triangolo 10x15», the piece. The page's size is the catalogue's piece, not its sheet: it waits for Florim's correction.",
+    "749606 is not shown: the page data prints «Triangle Module 03 Perla - Matte» (Modulo triangolo) as 10x15 cm (3 ¹⁵⁄₁₆″x5⁷⁄₈″), while the catalogue's code table (Cat_Neutra 6.0.pdf, PDF page 49) prints the code under «30x35 - 11 4/5″x13 7/9″», the sheet, beside «mosaico F triangolo 10x15», the piece. The page's size is the catalogue's piece, not its sheet: it waits for Florim's correction.",
+    "749607 is not shown: the page data prints «Triangle Module 04 Ferro - Matte» (Modulo triangolo) as 10x15 cm (3 ¹⁵⁄₁₆″x5⁷⁄₈″), while the catalogue's code table (Cat_Neutra 6.0.pdf, PDF page 49) prints the code under «30x35 - 11 4/5″x13 7/9″», the sheet, beside «mosaico F triangolo 10x15», the piece. The page's size is the catalogue's piece, not its sheet: it waits for Florim's correction.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Florim, Neutra 6.0 collection page (en): the summary from the third paragraph («Neutra 6.0 offers vibrant hues in different formats and thicknesses, …») and the articles' production types (fine and decorated porcelain stoneware); the intro is the third paragraph up to «thicknesses» and the fourth paragraph's second sentence up to «expression», as printed, without their closing clauses («confirming its unique and easily recognizable identity», «with powerful communicative properties, …»)) and awaits the owner's review."
+  ],
+  "flags": [
+    "The page data prints the four Shades decors (752904 to 752907) as 70,8x61,4 cm with the inch size «278¾″x241¾″», the same figures without their decimal comma (708x614 cm); the catalogue prints them as 70,8x61,4 with «27⁷⁄₈″x24¹⁄₆″» (Cat_Neutra 6.0.pdf, PDF page 51), and Florim's list for the cover photograph names 02 Shades Decor «61,4x70,8». The record shows the size field's 70,8x61,4 cm, as the owner ruled on 6 December for Florim's sizes whose inch size reads the figures without the comma («Show 26,5x180, flagged»), and this flag keeps the record unpublished, with the Shades decor product, which cannot be published while its collection is not, until Florim or the owner settles the inch size."
+  ],
+  "name": "Neutra 6.0",
+  "brand": "florim",
+  "category": "tiles",
+  "sub": null,
+  "summary": {
+    "el": "Γρες πορσελανάτο σε ζωντανές αποχρώσεις, σε διάφορα μεγέθη και πάχη.",
+    "en": "Porcelain stoneware in vibrant hues, in different formats and thicknesses."
+  },
+  "intro": {
+    "el": "Η Neutra 6.0 προσφέρει ζωντανές αποχρώσεις σε διάφορα μεγέθη και πάχη. Οι τοίχοι γίνονται τεράστιοι καμβάδες, όπου το χρώμα είναι το κύριο στοιχείο έκφρασης.",
+    "en": "Neutra 6.0 offers vibrant hues in different formats and thicknesses. The walls become enormous canvases where color is understood as the main element of expression."
+  },
+  "facts": [
+    {
+      "el": "14 χρώματα",
+      "en": "14 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Οι διακοσμημένες πλάκες (11 Melanzana, 12 Malva, 13 Corallo, 14 Arancio) και τα διακοσμητικά Shades είναι μόνο για εσωτερικούς τοίχους.",
+      "en": "The decorated slabs (11 Melanzana, 12 Malva, 13 Corallo, 14 Arancio) and the Shades decors are for interior walls only."
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "120x240 cm · 120x120 cm · 60x120 cm · 80x80 cm"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο (6 mm, 9 mm) · διακοσμημένο γρες πορσελανάτο (6 mm)",
+        "en": "Fine porcelain stoneware (6 mm, 9 mm) · Decorated porcelain stoneware (6 mm)"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "01-bianco",
+      "name": "01 Bianco",
+      "swatch": "/media/florim/neutra-60/748493-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "02-polvere",
+      "name": "02 Polvere",
+      "swatch": "/media/florim/neutra-60/748494-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "03-perla",
+      "name": "03 Perla",
+      "swatch": "/media/florim/neutra-60/748495-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "04-ferro",
+      "name": "04 Ferro",
+      "swatch": "/media/florim/neutra-60/748496-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "05-quarzo",
+      "name": "05 Quarzo",
+      "swatch": "/media/florim/neutra-60/748497-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "06-grafite",
+      "name": "06 Grafite",
+      "swatch": "/media/florim/neutra-60/748498-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "07-petrolio",
+      "name": "07 Petrolio",
+      "swatch": "/media/florim/neutra-60/752890-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "08-avio",
+      "name": "08 Avio",
+      "swatch": "/media/florim/neutra-60/752891-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "09-oliva",
+      "name": "09 Oliva",
+      "swatch": "/media/florim/neutra-60/778168.webp",
+      "status": "documented"
+    },
+    {
+      "id": "10-acquamarina",
+      "name": "10 Acquamarina",
+      "swatch": "/media/florim/neutra-60/778169.webp",
+      "status": "documented"
+    },
+    {
+      "id": "11-melanzana",
+      "name": "11 Melanzana",
+      "swatch": "/media/florim/neutra-60/749560-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "12-malva",
+      "name": "12 Malva",
+      "swatch": "/media/florim/neutra-60/749561-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "13-corallo",
+      "name": "13 Corallo",
+      "swatch": "/media/florim/neutra-60/752898-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "14-arancio",
+      "name": "14 Arancio",
+      "swatch": "/media/florim/neutra-60/752899-01.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matte",
+      "name": "Matte",
+      "thickness": [
+        6,
+        9
+      ]
+    }
+  ],
+  "formats": {
+    "matte": [
+      {
+        "format": "Fine porcelain stoneware: 120x240 cm",
+        "thickness": 6,
+        "codes": {
+          "01-bianco": "748487",
+          "02-polvere": "748488",
+          "03-perla": "748489",
+          "04-ferro": "748490",
+          "05-quarzo": "748491",
+          "06-grafite": "748492",
+          "07-petrolio": "749556",
+          "08-avio": "749557",
+          "09-oliva": "749558",
+          "10-acquamarina": "749559"
+        }
+      },
+      {
+        "format": "Decorated porcelain stoneware: 120x240 cm",
+        "thickness": 6,
+        "codes": {
+          "11-melanzana": "749560",
+          "12-malva": "749561",
+          "13-corallo": "752898",
+          "14-arancio": "752899"
+        }
+      },
+      {
+        "format": "Fine porcelain stoneware: 120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "01-bianco": "748493",
+          "02-polvere": "748494",
+          "03-perla": "748495",
+          "04-ferro": "748496",
+          "05-quarzo": "748497",
+          "06-grafite": "748498",
+          "07-petrolio": "752890",
+          "08-avio": "752891"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "09-oliva": "778168",
+          "10-acquamarina": "778169"
+        }
+      },
+      {
+        "format": "Fine porcelain stoneware: 60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "01-bianco": "749161",
+          "02-polvere": "749162",
+          "03-perla": "749163",
+          "04-ferro": "749164",
+          "05-quarzo": "749165",
+          "06-grafite": "749166",
+          "07-petrolio": "752892",
+          "08-avio": "752893"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "09-oliva": "778170",
+          "10-acquamarina": "778171"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "01-bianco": "734749",
+          "02-polvere": "754016",
+          "03-perla": "754017",
+          "04-ferro": "754018",
+          "05-quarzo": "754019",
+          "06-grafite": "754020",
+          "07-petrolio": "758125",
+          "08-avio": "758124"
+        }
+      },
+      {
+        "format": "80x80 cm",
+        "thickness": 9,
+        "codes": {
+          "01-bianco": "734677",
+          "02-polvere": "754005",
+          "03-perla": "754006",
+          "04-ferro": "754007",
+          "05-quarzo": "754008",
+          "06-grafite": "754009",
+          "07-petrolio": "758119",
+          "08-avio": "758118"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {
+    "01-bianco": {
+      "matte": {
+        "src": "/media/florim/neutra-60/748493-01.webp",
+        "swatch": "/media/florim/neutra-60/748493-01.webp"
+      }
+    },
+    "02-polvere": {
+      "matte": {
+        "src": "/media/florim/neutra-60/748494-01.webp",
+        "swatch": "/media/florim/neutra-60/748494-01.webp"
+      }
+    },
+    "03-perla": {
+      "matte": {
+        "src": "/media/florim/neutra-60/748495-01.webp",
+        "swatch": "/media/florim/neutra-60/748495-01.webp"
+      }
+    },
+    "04-ferro": {
+      "matte": {
+        "src": "/media/florim/neutra-60/748496-01.webp",
+        "swatch": "/media/florim/neutra-60/748496-01.webp"
+      }
+    },
+    "05-quarzo": {
+      "matte": {
+        "src": "/media/florim/neutra-60/748497-01.webp",
+        "swatch": "/media/florim/neutra-60/748497-01.webp"
+      }
+    },
+    "06-grafite": {
+      "matte": {
+        "src": "/media/florim/neutra-60/748498-01.webp",
+        "swatch": "/media/florim/neutra-60/748498-01.webp"
+      }
+    },
+    "07-petrolio": {
+      "matte": {
+        "src": "/media/florim/neutra-60/752890-01.webp",
+        "swatch": "/media/florim/neutra-60/752890-01.webp"
+      }
+    },
+    "08-avio": {
+      "matte": {
+        "src": "/media/florim/neutra-60/752891-01.webp",
+        "swatch": "/media/florim/neutra-60/752891-01.webp"
+      }
+    },
+    "09-oliva": {
+      "matte": {
+        "src": "/media/florim/neutra-60/778168.webp",
+        "swatch": "/media/florim/neutra-60/778168.webp"
+      }
+    },
+    "10-acquamarina": {
+      "matte": {
+        "src": "/media/florim/neutra-60/778169.webp",
+        "swatch": "/media/florim/neutra-60/778169.webp"
+      }
+    },
+    "11-melanzana": {
+      "matte": {
+        "src": "/media/florim/neutra-60/749560-01.webp",
+        "swatch": "/media/florim/neutra-60/749560-01.webp"
+      }
+    },
+    "12-malva": {
+      "matte": {
+        "src": "/media/florim/neutra-60/749561-01.webp",
+        "swatch": "/media/florim/neutra-60/749561-01.webp"
+      }
+    },
+    "13-corallo": {
+      "matte": {
+        "src": "/media/florim/neutra-60/752898-01.webp",
+        "swatch": "/media/florim/neutra-60/752898-01.webp"
+      }
+    },
+    "14-arancio": {
+      "matte": {
+        "src": "/media/florim/neutra-60/752899-01.webp",
+        "swatch": "/media/florim/neutra-60/752899-01.webp"
+      }
+    }
+  },
+  "applications": [
+    "wall",
+    "floor"
+  ],
+  "thickness": [
+    6,
+    9
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/neutra-60/1829-002.webp",
+      "width": 924,
+      "height": 1600,
+      "alt": {
+        "el": "Μαύρη στήλη βιβλίων και δύο κρεμ καρέκλες, σε Neutra 6.0 03 Perla, 12 Malva και 11 Melanzana 120x240 cm Matte",
+        "en": "A black book tower and two cream shell chairs, in Neutra 6.0 03 Perla, 12 Malva and 11 Melanzana 120x240 cm Matte"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/florim/neutra-60/neutra6-0-cop.webp",
+      "width": 1600,
+      "height": 889,
+      "alt": {
+        "el": "Μπουφές σε χρώμα μέντας με βάζα και λευκό φωτιστικό γραφείου μπροστά σε τοίχο με Neutra 6.0 01 Bianco 120x240 cm Matte και το 02 Shades Decor",
+        "en": "A mint-green sideboard with vases and a white desk lamp before a wall in Neutra 6.0 01 Bianco 120x240 cm Matte and the 02 Shades Decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "6 mm MATTE (11 Melanzana - 12 Malva - 13 Corallo - 14 Arancio)",
+      "9 mm MATTE"
+    ],
+    "source": {
+      "el": "Florim, NEUTRA 6.0 - Technical Features: σελίδα 1, 6 mm (MATTE (11 Melanzana - 12 Malva - 13 Corallo - 14 Arancio))· σελίδα 2, 9 mm (MATTE)",
+      "en": "Florim, NEUTRA 6.0 - Technical Features: page 1, 6 mm (MATTE (11 Melanzana - 12 Malva - 13 Corallo - 14 Arancio)); page 2, 9 mm (MATTE)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+          "en": "Lenght and with: deviation of the average size for each tile from the work size"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,15%",
+          "± 0,15%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+          "en": "Thickness: deviation of the average thickness of each tile form the work size thickness"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 5%",
+          "± 5%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+          "en": "Straightness: maximum deviation to the corresonding work sizes"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,10%",
+          "± 0,10%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,20%",
+          "± 0,20%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,20%",
+          "0,35%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ποιότητα επιφάνειας",
+          "en": "Surface quality"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση, ποσοστό μάζας",
+          "en": "Water absorption, percent mass fraction"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          },
+          {
+            "el": "Μέση τιμή 0,08%",
+            "en": "Average value 0,08%"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+          "en": "Breaking strength in N (thickness < 7.5 mm)"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη σε N/mm2",
+          "en": "Bending strength in N/mm2"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+          "en": "Resistance to household chemicals and swimming pool salts"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "B",
+          "A"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντίδραση στη φωτιά",
+          "en": "Reaction-to-fire performance"
+        },
+        "norm": "UNI EN 13501-1",
+        "values": [
+          "Class B",
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε βαθιά τριβή",
+          "en": "Resistance to deep abrasion"
+        },
+        "norm": "ISO 10545-6",
+        "values": [
+          "",
+          {
+            "el": "Μέση τιμή 140 mm3",
+            "en": "Average value 140 mm3"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "Thermal shock resistance"
+        },
+        "norm": "ISO 10545-9",
+        "values": [
+          "",
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Resistance to staining"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          "",
+          {
+            "el": "Κλάση 3",
+            "en": "Class 3"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to low concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "",
+          "LB"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to high concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "",
+          "HB"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "ISO 10545-12",
+        "values": [
+          "",
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "ANSI-A326.3",
+        "values": [
+          "",
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          }
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Neutra 6.0",
+        "en": "Neutra 6.0 catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Neutra 6.0 (αγγλικά)",
+        "en": "Neutra 6.0 technical features (English)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

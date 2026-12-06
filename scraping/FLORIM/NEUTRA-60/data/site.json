@@ -1,0 +1,610 @@
+{
+  "slug": "florim-neutra-60",
+  "category": "tiles",
+  "sub": null,
+  "options": "colours",
+  "copy": {
+    "summary": {
+      "el": "Γρες πορσελανάτο σε ζωντανές αποχρώσεις, σε διάφορα μεγέθη και πάχη.",
+      "en": "Porcelain stoneware in vibrant hues, in different formats and thicknesses."
+    },
+    "intro": {
+      "el": "Η Neutra 6.0 προσφέρει ζωντανές αποχρώσεις σε διάφορα μεγέθη και πάχη. Οι τοίχοι γίνονται τεράστιοι καμβάδες, όπου το χρώμα είναι το κύριο στοιχείο έκφρασης.",
+      "en": "Neutra 6.0 offers vibrant hues in different formats and thicknesses. The walls become enormous canvases where color is understood as the main element of expression."
+    },
+    "source": "Florim, Neutra 6.0 collection page (en): the summary from the third paragraph («Neutra 6.0 offers vibrant hues in different formats and thicknesses, …») and the articles' production types (fine and decorated porcelain stoneware); the intro is the third paragraph up to «thicknesses» and the fourth paragraph's second sentence up to «expression», as printed, without their closing clauses («confirming its unique and easily recognizable identity», «with powerful communicative properties, …»)",
+    "greek": "translated"
+  },
+  "facts": [
+    {
+      "el": "14 χρώματα",
+      "en": "14 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Οι διακοσμημένες πλάκες (11 Melanzana, 12 Malva, 13 Corallo, 14 Arancio) και τα διακοσμητικά Shades είναι μόνο για εσωτερικούς τοίχους.",
+      "en": "The decorated slabs (11 Melanzana, 12 Malva, 13 Corallo, 14 Arancio) and the Shades decors are for interior walls only."
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λεπτόκοκκο γρες πορσελανάτο (6 mm, 9 mm) · διακοσμημένο γρες πορσελανάτο (6 mm)",
+        "en": "Fine porcelain stoneware (6 mm, 9 mm) · Decorated porcelain stoneware (6 mm)"
+      }
+    }
+  ],
+  "glossary": {
+    "Matte": "Ματ",
+    "Matte - Naturale": "Ματ - Naturale",
+    "Lenght and with: deviation of the average size for each tile from the work size": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+    "Thickness: deviation of the average thickness of each tile form the work size thickness": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+    "Straightness: maximum deviation to the corresonding work sizes": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+    "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+    "Surface quality": "Ποιότητα επιφάνειας",
+    "Compliant": "Συμμορφώνεται",
+    "Water absorption, percent mass fraction": "Υδαταπορρόφηση, ποσοστό μάζας",
+    "Average value 0,08%": "Μέση τιμή 0,08%",
+    "Breaking strength in N (thickness < 7.5 mm)": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+    "Average value 1350 N": "Μέση τιμή 1350 N",
+    "Bending strength in N/mm2": "Αντοχή σε κάμψη σε N/mm2",
+    "Average value 52 N/mm2": "Μέση τιμή 52 N/mm2",
+    "Resistance to household chemicals and swimming pool salts": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+    "Reaction-to-fire performance": "Αντίδραση στη φωτιά",
+    "Average value 2200 N": "Μέση τιμή 2200 N",
+    "Average value 50 N/mm2": "Μέση τιμή 50 N/mm2",
+    "Resistance to deep abrasion": "Αντοχή σε βαθιά τριβή",
+    "Average value 140 mm3": "Μέση τιμή 140 mm3",
+    "Thermal shock resistance": "Αντοχή σε θερμικό σοκ",
+    "Resistant": "Ανθεκτικό",
+    "Resistance to staining": "Αντοχή στους λεκέδες",
+    "Class 3": "Κλάση 3",
+    "Resistance to low concentrations of acids and alkali": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+    "Resistance to high concentrations of acids and alkali": "Αντοχή σε υψηλές συγκεντρώσεις οξέων και αλκαλίων",
+    "Frost resistance": "Αντοχή στον παγετό",
+    "Dynamic coefficient of friction": "Δυναμικός συντελεστής τριβής",
+    "≥ 0,42 wet": "≥ 0,42 σε υγρή κατάσταση"
+  },
+  "surfaces": [
+    {
+      "name": "Matte",
+      "id": "matte",
+      "codeKey": "{colour}"
+    }
+  ],
+  "optionImages": [
+    {
+      "option": "01 Bianco",
+      "image": "raw/images/products/01 Bianco/748493_01.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «01 Bianco» shows this photograph, titled «Neutra 6.0 01 Bianco 120X120 Naturale 748493»; it is the photograph of article 748493 («01 Bianco 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte code of 01 Bianco. Checked by build_florim.py."
+    },
+    {
+      "option": "02 Polvere",
+      "image": "raw/images/products/02 Polvere/748494_01.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «02 Polvere» shows this photograph, titled «Neutra 6.0 02 Polvere 120X120 Naturale 748494»; it is the photograph of article 748494 («02 Polvere 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte code of 02 Polvere. Checked by build_florim.py."
+    },
+    {
+      "option": "03 Perla",
+      "image": "raw/images/products/03 Perla/748495_01.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «03 Perla» shows this photograph, titled «Neutra 6.0 03 Perla 120X120 Naturale 748495»; it is the photograph of article 748495 («03 Perla 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte code of 03 Perla. Checked by build_florim.py."
+    },
+    {
+      "option": "04 Ferro",
+      "image": "raw/images/products/04 Ferro/748496_01.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «04 Ferro» shows this photograph, titled «Neutra 6.0 04 Ferro 120X120 Naturale 748496»; it is the photograph of article 748496 («04 Ferro 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte code of 04 Ferro. Checked by build_florim.py."
+    },
+    {
+      "option": "05 Quarzo",
+      "image": "raw/images/products/05 Quarzo/748497_01.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «05 Quarzo» shows this photograph, titled «Neutra 6.0 05 Quarzo 120X120 Naturale 748497»; it is the photograph of article 748497 («05 Quarzo 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte code of 05 Quarzo. Checked by build_florim.py."
+    },
+    {
+      "option": "06 Grafite",
+      "image": "raw/images/products/06 Grafite/748498_01.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «06 Grafite» shows this photograph, titled «Neutra 6.0 06 Grafite 120X120 Naturale 748498»; it is the photograph of article 748498 («06 Grafite 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte code of 06 Grafite. Checked by build_florim.py."
+    },
+    {
+      "option": "07 Petrolio",
+      "image": "raw/images/products/07 Petrolio/752890_01.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «07 Petrolio» shows this photograph, titled «Neutra 6.0 07 Petrolio 120X120 Naturale 752890»; it is the photograph of article 752890 («07 Petrolio 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte code of 07 Petrolio. Checked by build_florim.py."
+    },
+    {
+      "option": "08 Avio",
+      "image": "raw/images/products/08 Avio/752891_01.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «08 Avio» shows this photograph, titled «Neutra 6.0 08 Avio 120X120 Naturale 752891»; it is the photograph of article 752891 («08 Avio 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte code of 08 Avio. Checked by build_florim.py."
+    },
+    {
+      "option": "09 Oliva",
+      "image": "raw/images/products/09 Oliva/778168.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «09 Oliva» shows this photograph, titled «Neutra 6.0 09 Oliva 120X120 Naturale 778168»; it is the photograph of article 778168 («09 Oliva 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte code of 09 Oliva. Checked by build_florim.py."
+    },
+    {
+      "option": "10 Acquamarina",
+      "image": "raw/images/products/10 Acquamarina/778169.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «10 Acquamarina» shows this photograph, titled «Neutra 6.0 10 Acquamarina 120X120 Naturale 778169»; it is the photograph of article 778169 («10 Acquamarina 120x120 cm - Matte»), the size table's 120x120 cm 6 mm Matte code of 10 Acquamarina. Checked by build_florim.py."
+    },
+    {
+      "option": "11 Melanzana",
+      "image": "raw/images/products/11 Melanzana/749560_01.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «11 Melanzana» shows this photograph, titled «Neutra 6.0 11 Melanzana 120X240 Naturale 749560»; it is the photograph of article 749560 («11 Melanzana 120x240 cm - Matte»), the size table's 120x240 cm 6 mm Matte code of 11 Melanzana. Checked by build_florim.py."
+    },
+    {
+      "option": "12 Malva",
+      "image": "raw/images/products/12 Malva/749561_01.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «12 Malva» shows this photograph, titled «Neutra 6.0 12 Malva 120X240 Naturale 749561»; it is the photograph of article 749561 («12 Malva 120x240 cm - Matte»), the size table's 120x240 cm 6 mm Matte code of 12 Malva. Checked by build_florim.py."
+    },
+    {
+      "option": "13 Corallo",
+      "image": "raw/images/products/13 Corallo/752898_01.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «13 Corallo» shows this photograph, titled «Neutra 6.0 13 Corallo 120X240 Naturale 752898»; it is the photograph of article 752898 («13 Corallo 120x240 cm - Matte»), the size table's 120x240 cm 6 mm Matte code of 13 Corallo. Checked by build_florim.py."
+    },
+    {
+      "option": "14 Arancio",
+      "image": "raw/images/products/14 Arancio/752899_01.jpg",
+      "surfaces": [
+        "Matte"
+      ],
+      "proof": "Collection page data: the colour card «14 Arancio» shows this photograph, titled «Neutra 6.0 14 Arancio 120X240 Naturale 752899»; it is the photograph of article 752899 («14 Arancio 120x240 cm - Matte»), the size table's 120x240 cm 6 mm Matte code of 14 Arancio. Checked by build_florim.py."
+    }
+  ],
+  "applications": [
+    {
+      "from": "wall (catalogue captions, PDF pages 7, 9, 12, 13, 15, 17, 20, 21, 23, 25, 27, 29, 32 and 33)",
+      "as": [
+        "wall"
+      ]
+    },
+    {
+      "from": "floor (catalogue captions, PDF pages 25, 27, 29, 32 and 33)",
+      "as": [
+        "floor"
+      ]
+    }
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "file": "raw/images/settings/1829_002.jpg",
+      "alt": {
+        "el": "Μαύρη στήλη βιβλίων και δύο κρεμ καρέκλες, σε Neutra 6.0 03 Perla, 12 Malva και 11 Melanzana 120x240 cm Matte",
+        "en": "A black book tower and two cream shell chairs, in Neutra 6.0 03 Perla, 12 Malva and 11 Melanzana 120x240 cm Matte"
+      },
+      "caption": "none"
+    },
+    "hero": {
+      "file": "raw/images/settings/neutra6.0_cop.jpg",
+      "alt": {
+        "el": "Μπουφές σε χρώμα μέντας με βάζα και λευκό φωτιστικό γραφείου μπροστά σε τοίχο με Neutra 6.0 01 Bianco 120x240 cm Matte και το 02 Shades Decor",
+        "en": "A mint-green sideboard with vases and a white desk lamp before a wall in Neutra 6.0 01 Bianco 120x240 cm Matte and the 02 Shades Decor"
+      },
+      "caption": "none"
+    }
+  },
+  "downloads": [
+    {
+      "document": "raw/documents/Cat_Neutra 6.0.pdf",
+      "label": {
+        "el": "Κατάλογος Neutra 6.0",
+        "en": "Neutra 6.0 catalogue"
+      }
+    },
+    {
+      "document": "raw/documents/1829 - EN - NEUTRA 6.0 - Technical Features.pdf",
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά Neutra 6.0 (αγγλικά)",
+        "en": "Neutra 6.0 technical features (English)"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "Florim, NEUTRA 6.0 - Technical Features: σελίδα 1, 6 mm (MATTE (11 Melanzana - 12 Malva - 13 Corallo - 14 Arancio))· σελίδα 2, 9 mm (MATTE)",
+      "en": "Florim, NEUTRA 6.0 - Technical Features: page 1, 6 mm (MATTE (11 Melanzana - 12 Malva - 13 Corallo - 14 Arancio)); page 2, 9 mm (MATTE)"
+    },
+    "columns": [
+      {
+        "heading": "6 mm MATTE (11 Melanzana - 12 Malva - 13 Corallo - 14 Arancio)",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 1"
+          ],
+          "column": [
+            "MATTE (11 Melanzana - 12 Malva - 13 Corallo - 14 Arancio)"
+          ]
+        }
+      },
+      {
+        "heading": "9 mm MATTE",
+        "value": "value",
+        "rows": {
+          "sheet": [
+            "page 2"
+          ],
+          "column": [
+            "MATTE"
+          ]
+        }
+      }
+    ],
+    "blanks": [
+      {
+        "label": "Reaction-to-fire performance",
+        "column": "9 mm MATTE",
+        "note": "1829 - EN - NEUTRA 6.0 - Technical Features.pdf, PDF page 2 (9 mm MATTE), prints no such row."
+      },
+      {
+        "label": "Resistance to deep abrasion",
+        "column": "6 mm MATTE (11 Melanzana - 12 Malva - 13 Corallo - 14 Arancio)",
+        "note": "1829 - EN - NEUTRA 6.0 - Technical Features.pdf, PDF page 1 (6 mm MATTE (11 Melanzana - 12 Malva - 13 Corallo - 14 Arancio)), prints no such row."
+      },
+      {
+        "label": "Thermal shock resistance",
+        "column": "6 mm MATTE (11 Melanzana - 12 Malva - 13 Corallo - 14 Arancio)",
+        "note": "1829 - EN - NEUTRA 6.0 - Technical Features.pdf, PDF page 1 (6 mm MATTE (11 Melanzana - 12 Malva - 13 Corallo - 14 Arancio)), prints no such row."
+      },
+      {
+        "label": "Resistance to staining",
+        "column": "6 mm MATTE (11 Melanzana - 12 Malva - 13 Corallo - 14 Arancio)",
+        "note": "1829 - EN - NEUTRA 6.0 - Technical Features.pdf, PDF page 1 (6 mm MATTE (11 Melanzana - 12 Malva - 13 Corallo - 14 Arancio)), prints no such row."
+      },
+      {
+        "label": "Resistance to low concentrations of acids and alkali",
+        "column": "6 mm MATTE (11 Melanzana - 12 Malva - 13 Corallo - 14 Arancio)",
+        "note": "1829 - EN - NEUTRA 6.0 - Technical Features.pdf, PDF page 1 (6 mm MATTE (11 Melanzana - 12 Malva - 13 Corallo - 14 Arancio)), prints no such row."
+      },
+      {
+        "label": "Resistance to high concentrations of acids and alkali",
+        "column": "6 mm MATTE (11 Melanzana - 12 Malva - 13 Corallo - 14 Arancio)",
+        "note": "1829 - EN - NEUTRA 6.0 - Technical Features.pdf, PDF page 1 (6 mm MATTE (11 Melanzana - 12 Malva - 13 Corallo - 14 Arancio)), prints no such row."
+      },
+      {
+        "label": "Frost resistance",
+        "column": "6 mm MATTE (11 Melanzana - 12 Malva - 13 Corallo - 14 Arancio)",
+        "note": "1829 - EN - NEUTRA 6.0 - Technical Features.pdf, PDF page 1 (6 mm MATTE (11 Melanzana - 12 Malva - 13 Corallo - 14 Arancio)), prints no such row."
+      },
+      {
+        "label": "Dynamic coefficient of friction",
+        "column": "6 mm MATTE (11 Melanzana - 12 Malva - 13 Corallo - 14 Arancio)",
+        "note": "1829 - EN - NEUTRA 6.0 - Technical Features.pdf, PDF page 1 (6 mm MATTE (11 Melanzana - 12 Malva - 13 Corallo - 14 Arancio)), prints no such row."
+      }
+    ],
+    "leaveOut": [
+      {
+        "label": "Lenght and with: deviation of the average size for each tile from the work size",
+        "rows": {
+          "sheet": [
+            "page 3"
+          ]
+        },
+        "note": "PDF page 3 of NEUTRA 6.0 - Technical Features repeats PDF page 1 word for word (6 mm, MATTE (11 Melanzana - 12 Malva - 13 Corallo - 14 Arancio)): its rows are shown once, from page 1."
+      },
+      {
+        "label": "Thickness: deviation of the average thickness of each tile form the work size thickness",
+        "rows": {
+          "sheet": [
+            "page 3"
+          ]
+        },
+        "note": "PDF page 3 of NEUTRA 6.0 - Technical Features repeats PDF page 1 word for word (6 mm, MATTE (11 Melanzana - 12 Malva - 13 Corallo - 14 Arancio)): its rows are shown once, from page 1."
+      },
+      {
+        "label": "Straightness: maximum deviation to the corresonding work sizes",
+        "rows": {
+          "sheet": [
+            "page 3"
+          ]
+        },
+        "note": "PDF page 3 of NEUTRA 6.0 - Technical Features repeats PDF page 1 word for word (6 mm, MATTE (11 Melanzana - 12 Malva - 13 Corallo - 14 Arancio)): its rows are shown once, from page 1."
+      },
+      {
+        "label": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions",
+        "rows": {
+          "sheet": [
+            "page 3"
+          ]
+        },
+        "note": "PDF page 3 of NEUTRA 6.0 - Technical Features repeats PDF page 1 word for word (6 mm, MATTE (11 Melanzana - 12 Malva - 13 Corallo - 14 Arancio)): its rows are shown once, from page 1."
+      },
+      {
+        "label": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions",
+        "rows": {
+          "sheet": [
+            "page 3"
+          ]
+        },
+        "note": "PDF page 3 of NEUTRA 6.0 - Technical Features repeats PDF page 1 word for word (6 mm, MATTE (11 Melanzana - 12 Malva - 13 Corallo - 14 Arancio)): its rows are shown once, from page 1."
+      },
+      {
+        "label": "Surface quality",
+        "rows": {
+          "sheet": [
+            "page 3"
+          ]
+        },
+        "note": "PDF page 3 of NEUTRA 6.0 - Technical Features repeats PDF page 1 word for word (6 mm, MATTE (11 Melanzana - 12 Malva - 13 Corallo - 14 Arancio)): its rows are shown once, from page 1."
+      },
+      {
+        "label": "Water absorption, percent mass fraction",
+        "rows": {
+          "sheet": [
+            "page 3"
+          ]
+        },
+        "note": "PDF page 3 of NEUTRA 6.0 - Technical Features repeats PDF page 1 word for word (6 mm, MATTE (11 Melanzana - 12 Malva - 13 Corallo - 14 Arancio)): its rows are shown once, from page 1."
+      },
+      {
+        "label": "Breaking strength in N (thickness < 7.5 mm)",
+        "rows": {
+          "sheet": [
+            "page 3"
+          ]
+        },
+        "note": "PDF page 3 of NEUTRA 6.0 - Technical Features repeats PDF page 1 word for word (6 mm, MATTE (11 Melanzana - 12 Malva - 13 Corallo - 14 Arancio)): its rows are shown once, from page 1."
+      },
+      {
+        "label": "Bending strength in N/mm2",
+        "rows": {
+          "sheet": [
+            "page 3"
+          ]
+        },
+        "note": "PDF page 3 of NEUTRA 6.0 - Technical Features repeats PDF page 1 word for word (6 mm, MATTE (11 Melanzana - 12 Malva - 13 Corallo - 14 Arancio)): its rows are shown once, from page 1."
+      },
+      {
+        "label": "Resistance to household chemicals and swimming pool salts",
+        "rows": {
+          "sheet": [
+            "page 3"
+          ]
+        },
+        "note": "PDF page 3 of NEUTRA 6.0 - Technical Features repeats PDF page 1 word for word (6 mm, MATTE (11 Melanzana - 12 Malva - 13 Corallo - 14 Arancio)): its rows are shown once, from page 1."
+      },
+      {
+        "label": "Reaction-to-fire performance",
+        "rows": {
+          "sheet": [
+            "page 3"
+          ]
+        },
+        "note": "PDF page 3 of NEUTRA 6.0 - Technical Features repeats PDF page 1 word for word (6 mm, MATTE (11 Melanzana - 12 Malva - 13 Corallo - 14 Arancio)): its rows are shown once, from page 1."
+      }
+    ]
+  },
+  "decorProducts": {
+    "by": "product",
+    "types": {
+      "Mosaic 3x3": {
+        "el": "Ψηφιδωτό",
+        "en": "Mosaic"
+      },
+      "Mosaico trapezio 7": {
+        "el": "Ψηφιδωτό",
+        "en": "Mosaic"
+      },
+      "Modulo muretto sfalsato 10x15": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Mosaico esagono": {
+        "el": "Ψηφιδωτό",
+        "en": "Mosaic"
+      },
+      "Modulo muretto 10x15": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Modulo triangolo": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Shades decor": {
+        "el": "Διακοσμητικό",
+        "en": "Decor"
+      },
+      "Skirting Board 4,6x80": {
+        "el": "Σοβατεπί",
+        "en": "Skirting board"
+      },
+      "Skirting Board 4,6x60": {
+        "el": "Σοβατεπί",
+        "en": "Skirting board"
+      },
+      "Left Corner Step": {
+        "el": "Αριστερό γωνιακό σκαλοπάτι",
+        "en": "Left corner step"
+      },
+      "Step": {
+        "el": "Σκαλοπάτι",
+        "en": "Step"
+      },
+      "Right Corner Step": {
+        "el": "Δεξί γωνιακό σκαλοπάτι",
+        "en": "Right corner step"
+      }
+    },
+    "imageMode": "isolated",
+    "proof": "The page data gives each decor article its own photograph, titled with the article's colour, size and code (e.g. «Neutra 6.0 01 Bianco Mosaico_3X3-30X30 Naturale 749574»), collected as the row's image; checked for every decor row by build_florim.py.",
+    "shared": {
+      "Skirting Board 4,6x80": "Every Skirting Board 4,6x80 row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+      "Skirting Board 4,6x60": "Every Skirting Board 4,6x60 row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+      "Left Corner Step": "Every Left Corner Step row prints the same drawing (gradino angolo sinistro.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+      "Step": "Every Step row prints the same drawing (gradino.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+      "Right Corner Step": "Every Right Corner Step row prints the same drawing (gradino angolo destra.png): it shows the piece's shape, not its colour, so no finish is tied to it."
+    },
+    "variants": {
+      "Shades decor": {
+        "names": [
+          "01 Shades Decor",
+          "02 Shades Decor",
+          "03 Shades Decor",
+          "04 Shades Decor"
+        ],
+        "proof": "The rows of «Shades decor» print no colour of the collection as the colour list writes it: each title names its row by «01 Shades Decor», «02 Shades Decor», «03 Shades Decor», «04 Shades Decor» (collection page data, e.g. «01 Shades Decor - Matte», code 752904)."
+      }
+    }
+  },
+  "withheld": [
+    {
+      "code": "749586",
+      "note": "749586 is not shown: the page data prints «Mosaic Trapezio 01 Bianco - Matte» (Mosaico trapezio 7) as 7,5x15 cm with the inch size «29¹⁄₂″x5⁷⁄₈″» (75x15 cm), while the catalogue's code table (Cat_Neutra 6.0.pdf, PDF page 49) prints the code under «30x30 - 11 4/5″x11 4/5″», the sheet, beside «mosaico C esagono 7,5x15», the piece. The page's size is the catalogue's piece, not its sheet: it waits for Florim's correction."
+    },
+    {
+      "code": "749587",
+      "note": "749587 is not shown: the page data prints «Mosaic Trapezio 02 Polvere - Matte» (Mosaico trapezio 7) as 7,5x15 cm with the inch size «29¹⁄₂″x5⁷⁄₈″» (75x15 cm), while the catalogue's code table (Cat_Neutra 6.0.pdf, PDF page 49) prints the code under «30x30 - 11 4/5″x11 4/5″», the sheet, beside «mosaico C esagono 7,5x15», the piece. The page's size is the catalogue's piece, not its sheet: it waits for Florim's correction."
+    },
+    {
+      "code": "749588",
+      "note": "749588 is not shown: the page data prints «Mosaic Trapezio 03 Perla - Matte» (Mosaico trapezio 7) as 7,5x15 cm with the inch size «29¹⁄₂″x5⁷⁄₈″» (75x15 cm), while the catalogue's code table (Cat_Neutra 6.0.pdf, PDF page 49) prints the code under «30x30 - 11 4/5″x11 4/5″», the sheet, beside «mosaico C esagono 7,5x15», the piece. The page's size is the catalogue's piece, not its sheet: it waits for Florim's correction."
+    },
+    {
+      "code": "749589",
+      "note": "749589 is not shown: the page data prints «Mosaic Trapezio 04 Ferro - Matte» (Mosaico trapezio 7) as 7,5x15 cm with the inch size «29¹⁄₂″x5⁷⁄₈″» (75x15 cm), while the catalogue's code table (Cat_Neutra 6.0.pdf, PDF page 49) prints the code under «30x30 - 11 4/5″x11 4/5″», the sheet, beside «mosaico C esagono 7,5x15», the piece. The page's size is the catalogue's piece, not its sheet: it waits for Florim's correction."
+    },
+    {
+      "code": "749580",
+      "note": "749580 is not shown: the page data prints «Mosaic Esagono 01 Bianco - Matte» (Mosaico esagono) as 10x10 cm (3 ¹⁵⁄₁₆″x3 ¹⁵⁄₁₆″), while the catalogue's code table (Cat_Neutra 6.0.pdf, PDF page 49) prints the code under «30x26 - 11 4/5″x10 1/4″», the sheet, beside «mosaico B esagono 10x10», the piece. The page's size is the catalogue's piece, not its sheet: it waits for Florim's correction."
+    },
+    {
+      "code": "749581",
+      "note": "749581 is not shown: the page data prints «Mosaic Esagono 02 Polvere - Matte» (Mosaico esagono) as 10x10 cm (3 ¹⁵⁄₁₆″x3 ¹⁵⁄₁₆″), while the catalogue's code table (Cat_Neutra 6.0.pdf, PDF page 49) prints the code under «30x26 - 11 4/5″x10 1/4″», the sheet, beside «mosaico B esagono 10x10», the piece. The page's size is the catalogue's piece, not its sheet: it waits for Florim's correction."
+    },
+    {
+      "code": "749582",
+      "note": "749582 is not shown: the page data prints «Mosaic Esagono 03 Perla - Matte» (Mosaico esagono) as 10x10 cm (3 ¹⁵⁄₁₆″x3 ¹⁵⁄₁₆″), while the catalogue's code table (Cat_Neutra 6.0.pdf, PDF page 49) prints the code under «30x26 - 11 4/5″x10 1/4″», the sheet, beside «mosaico B esagono 10x10», the piece. The page's size is the catalogue's piece, not its sheet: it waits for Florim's correction."
+    },
+    {
+      "code": "749583",
+      "note": "749583 is not shown: the page data prints «Mosaic Esagono 04 Ferro - Matte» (Mosaico esagono) as 10x10 cm (3 ¹⁵⁄₁₆″x3 ¹⁵⁄₁₆″), while the catalogue's code table (Cat_Neutra 6.0.pdf, PDF page 49) prints the code under «30x26 - 11 4/5″x10 1/4″», the sheet, beside «mosaico B esagono 10x10», the piece. The page's size is the catalogue's piece, not its sheet: it waits for Florim's correction."
+    },
+    {
+      "code": "749604",
+      "note": "749604 is not shown: the page data prints «Triangle Module 01 Bianco - Matte» (Modulo triangolo) as 10x15 cm (3 ¹⁵⁄₁₆″x5⁷⁄₈″), while the catalogue's code table (Cat_Neutra 6.0.pdf, PDF page 49) prints the code under «30x35 - 11 4/5″x13 7/9″», the sheet, beside «mosaico F triangolo 10x15», the piece. The page's size is the catalogue's piece, not its sheet: it waits for Florim's correction."
+    },
+    {
+      "code": "749605",
+      "note": "749605 is not shown: the page data prints «Triangle Module 02 Polvere - Matte» (Modulo triangolo) as 10x15 cm (3 ¹⁵⁄₁₆″x5⁷⁄₈″), while the catalogue's code table (Cat_Neutra 6.0.pdf, PDF page 49) prints the code under «30x35 - 11 4/5″x13 7/9″», the sheet, beside «mosaico F triangolo 10x15», the piece. The page's size is the catalogue's piece, not its sheet: it waits for Florim's correction."
+    },
+    {
+      "code": "749606",
+      "note": "749606 is not shown: the page data prints «Triangle Module 03 Perla - Matte» (Modulo triangolo) as 10x15 cm (3 ¹⁵⁄₁₆″x5⁷⁄₈″), while the catalogue's code table (Cat_Neutra 6.0.pdf, PDF page 49) prints the code under «30x35 - 11 4/5″x13 7/9″», the sheet, beside «mosaico F triangolo 10x15», the piece. The page's size is the catalogue's piece, not its sheet: it waits for Florim's correction."
+    },
+    {
+      "code": "749607",
+      "note": "749607 is not shown: the page data prints «Triangle Module 04 Ferro - Matte» (Modulo triangolo) as 10x15 cm (3 ¹⁵⁄₁₆″x5⁷⁄₈″), while the catalogue's code table (Cat_Neutra 6.0.pdf, PDF page 49) prints the code under «30x35 - 11 4/5″x13 7/9″», the sheet, beside «mosaico F triangolo 10x15», the piece. The page's size is the catalogue's piece, not its sheet: it waits for Florim's correction."
+    }
+  ],
+  "flags": [
+    "The page data prints the four Shades decors (752904 to 752907) as 70,8x61,4 cm with the inch size «278¾″x241¾″», the same figures without their decimal comma (708x614 cm); the catalogue prints them as 70,8x61,4 with «27⁷⁄₈″x24¹⁄₆″» (Cat_Neutra 6.0.pdf, PDF page 51), and Florim's list for the cover photograph names 02 Shades Decor «61,4x70,8». The record shows the size field's 70,8x61,4 cm, as the owner ruled on 6 December for Florim's sizes whose inch size reads the figures without the comma («Show 26,5x180, flagged»), and this flag keeps the record unpublished, with the Shades decor product, which cannot be published while its collection is not, until Florim or the owner settles the inch size."
+  ],
+  "leftOut": {
+    "collection.brandLine": "The page prints the collection under one of Florim's design lines; the record names the brand only.",
+    "collection.code": "Florim's collection code, printed in the page data and in the technical sheet's file name; no visitor needs it.",
+    "collection.articles": "One entry per code as the page data prints it (title, internal name, description, size and inch size, thickness, surface, edge, production type, photograph, number of photographs), kept for checking; the size and decor rows carry the codes.",
+    "collection.technicalSheets": "Each technical sheet page's header as printed (title, thickness and inch, production type, edge, the standard's heading line, the result columns, the notes under the table); its rows are collection.technical.",
+    "collection.sharedDocuments": "The documents the page prints for Florim's whole range or design line (the design line's organizer, the outdoor system catalogues, the technical guide, company certificates), saved once under _SHARED: not this collection's own, so neither a source nor a download.",
+    "collection.webLinks": "The page's certification links that are web pages (UL, CSTB, NSF listings), not files: not collected.",
+    "collection.awards": "The page prints award and certification logos; the content rules keep prize claims off the record.",
+    "collection.colours[].group": "The colour list's heading a colour sits under; each colour is one option of the record.",
+    "collection.colours[].colourPage": "Florim's own page for the colour; the record links the collection page.",
+    "collection.colours[].previewTitle": "The title of the colour card's photograph in Florim's media library, which proves the tie (optionImages).",
+    "collection.sizes[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.sizes[].edge": "The edge each row prints, as the page's size table does; the record states it in its facts where every row prints one.",
+    "collection.sizes[].productionType": "The production type each row prints; the record states it in its key facts.",
+    "collection.decors[].title": "The row's title as the page data prints it; the row's name is the title, or the short name where two rows of a family print one title.",
+    "collection.decors[].family": "The table heading a row is printed under; split by size into collection.decors[].product, which names the record's product.",
+    "collection.decors[].kind": "Whether a row is a decor or a special piece, as the page's tabs print it; each family's product names its type.",
+    "collection.decors[].sizeInch": "The inch size printed beside the cm size; the record shows the cm size.",
+    "collection.decors[].colour": "The row's colour as the page data gives it («Mix» for a decor in several colours); the finish is named by what the row's title prints.",
+    "collection.decors[].articleName": "Florim's internal article name (a decor's short name), kept for checking.",
+    "collection.decors[].description": "The page data's Italian description of a special piece, kept for checking.",
+    "collection.technical[].thickness": "The thickness the sheet's page is printed for; the column headings name it.",
+    "collection.technical[].class": "The tile class a dimensional row is printed for (Squadrato ISO 13006); not shown.",
+    "collection.technical[].requirement": "The standard's requirement column is not shown: the table shows the declared values only.",
+    "collection.technical[].requirementMm": "The standard's requirement in mm, of the dimensional rows; not shown.",
+    "collection.images[].title": "The file's title in Florim's media library, used to prove the ties.",
+    "collection.images[].codes": "The article codes whose photograph this is; the colour cards and decor rows tie their own.",
+    "collection.images[].family": "The family a decor photograph or special-piece drawing belongs to; the decor products show it.",
+    "collection.images[].note": "Where on the page the photograph is (the cover, the gallery, beside the text).",
+    "collection.images[].shown": "Florim's list of the products each setting photograph shows; the alt texts of the chosen photographs name only these."
+  },
+  "enquiry": [
+    "samples",
+    "info"
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Creative Design» design line; the record names the brand only.",
+    "The page prints award and certification logos; the record does not list them.",
+    "No designer is named: the page data prints neither a designer nor an author for Neutra 6.0.",
+    "A photograph names a product only where Florim's list for that photograph names it: the head's cover 01 Bianco 120x240 cm (748487) and the 02 Shades Decor (752905); the card's room 03 Perla, 12 Malva and 11 Melanzana 120x240 cm (748489, 749561, 749560). No other setting photograph is wide enough for the tile page's band (the cover, 1.80, heads the page; the next widest is 1.50), so the record has no band photograph.",
+    "The 120x240 cm 6 mm size is printed for two production types, «Fine porcelain stoneware» (01 Bianco to 10 Acquamarina) and «Decorated porcelain stoneware» (11 Melanzana to 14 Arancio): two rows, each named by its type. The page data prints no production type for 09 Oliva and 10 Acquamarina at 120x120 and 60x120 cm 6 mm (778168 to 778171), where it prints «Fine porcelain stoneware» for the other colours of those sizes: those four codes stand in rows of their own, unnamed, and the key fact does not count them.",
+    "The decorated slabs' use is printed in Italian under the technical sheet's 6 mm page («Lastre decorate destinate esclusivamente al rivestimento di pareti interne.»), the Shades decors' in the catalogue (PDF page 51: «These items are to be used only for tiling interior walls in buildings.»); the facts line says both in our words. The catalogue also advises against laying tiles of different thicknesses side by side (PDF page 49), and the sheet «Instructions for products 11-12-13-14» against laying the decorated and the traditional porcelain stoneware in one room (differences in surface and colour); neither is in the facts.",
+    "The technical table is the sheet's (NEUTRA 6.0 - Technical Features): its 6 mm page is the decorated slabs' (its column «MATTE (11 Melanzana - 12 Malva - 13 Corallo - 14 Arancio)»), its 9 mm page the fine porcelain stoneware's; the sheet prints no page for the 6 mm fine porcelain stoneware tiles (01 Bianco to 10 Acquamarina at 120x240, 120x120 and 60x120 cm), so no column is theirs. Its PDF page 3 repeats PDF page 1 word for word and is shown once. A cell is empty where its page prints no such row (reaction to fire on the 9 mm page; deep abrasion, thermal shock, staining, acids and alkali, frost and the dynamic coefficient of friction on the 6 mm page).",
+    "Uses: wall and floor as the catalogue's captions print them (PDF pages 7 to 33).",
+    "The catalogue prints the six mosaics in 01 Bianco to 06 Grafite and the 4,6x60 skirting in ten colours (PDF page 49); the record shows only the codes the page data prints (01 Bianco to 04 Ferro for the mosaics; eight colours for each skirting). The catalogue's matching paint (PDF page 52) and the paint's technical and safety sheets are not articles of the page and are not part of the record."
+  ],
+  "notes": [
+    "Skeleton written by /home/claude/florim/tools/build_florim.py from collected.json: slug, options, surfaces, option images (each colour card's photograph, with the article it shows), the decor and special-piece families (types, shared drawings, variants), the technical columns and blank cells, downloads and leftOut are mechanical; the rest needs a reader (TODO).",
+    "formatGroups proposed from the printed sizes: «slab» where both sides are 120 cm or more (Florim's Glam Luxe and SensiTerre), «small» to 20 cm, «brick» for strips to 60 cm at least 2.5 times as long as wide, «tile» otherwise.",
+    "Every size row prints the edge ['Rectified (single caliber)*']; production types by thickness: {'Fine porcelain stoneware': ['6 mm', '6 mm', '6 mm', '9 mm', '9 mm'], 'Decorated porcelain stoneware': ['6 mm']}.",
+    "Batch b, 2026-12-06: setting photographs seen on per/NEUTRA-60/contact.jpg and each choice at 700 to 1100 px; hero neutra6.0_cop.jpg (the page's cover; 1920x1067, the only setting photograph at least 1.75 times as wide as tall, so it cannot also be the band), card 1829_002.jpg (Florim's list names 03 Perla, 12 Malva and 11 Melanzana 120x240 cm, all three visible as the wall's stripes), preferred to the skeleton's 1829_001.jpg, whose list names 07 Petrolio and 04 Ferro for a room where a mosaic wall, unnamed, stands beside them.",
+    "Withheld: the twelve codes of Mosaico esagono, Mosaico trapezio 7 and Modulo triangolo, whose page size (10x10, 7,5x15, 10x15) is the piece the catalogue names under each sheet (30x26, 30x30, 30x35; Cat_Neutra 6.0.pdf, PDF page 49, read rendered at 200 dpi); the build's cross-check found the same twelve as «differ». Mosaic 3x3 and the two Modulo muretto families agree with the catalogue (30x30).",
+    "Flagged: the Shades decors' inch size (the figures without the comma), by the owner's ruling of 6 December on the same pattern in the title–size codes; the catalogue's PDF page 51 (rendered) prints 70,8x61,4 and 27⁷⁄₈″x24¹⁄₆″. An inch size that reads a decimal size without its comma is a pattern of Florim's page data across the range (batch b's check of the 72 dry runs found it in 13 collections).",
+    "Copy: the summary's «porcelain stoneware», since the tiles are fine porcelain stoneware and the 11 to 14 slabs decorated porcelain stoneware; the intro keeps the page's sentences up to the clauses that describe prestige rather than material."
+  ]
+}
