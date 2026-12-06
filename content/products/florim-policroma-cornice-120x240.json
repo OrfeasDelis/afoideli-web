@@ -1,0 +1,285 @@
+{
+  "id": "florim-policroma-cornice-120x240",
+  "slug": "florim-policroma-cornice-120x240",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Florim, Policroma - Author's Book, catalogue (PDF)",
+      "file": "scraping/FLORIM/POLICROMA/raw/documents/CEDIT_libro-autore-POLICROMA_2021.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/862b3df0-f627-43a0-9789-1f4ab7aef43e/pdf/CEDIT_libro-autore-POLICROMA_2021.pdf",
+      "page": "PDF page 59",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, Policroma - Examples of composition layouts, document (PDF)",
+      "file": "scraping/FLORIM/POLICROMA/raw/documents/composizioni-elementi-gamma-policroma.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/91a22021-d993-41c8-b3bc-ac4bfcd4458c/pdf/composizioni-elementi-gamma-policroma.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, POLICROMA - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/POLICROMA/raw/documents/0854 - POLICROMA - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bd806f11-f890-4461-aaae-43040a7ad0a3/pdf/0854%20-%20POLICROMA%20-%20Technical%20Features.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, LEED Policroma, certificate (PDF)",
+      "file": "scraping/FLORIM/POLICROMA/raw/documents/LEED Certification Letter POLICROMA.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a75a6943-b24e-4c25-97e5-18f0f2d2aaf4/pdf/LEED%20Certification%20Letter%20POLICROMA.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/policroma",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Its rows name no colour of the collection: each finish is named by the variant its row prints («Alpi», «Conifera»). The rows of «Cornice 120x240» print no colour of the collection as the colour list writes it: each title names its row by «Alpi», «Conifera» (collection page data, e.g. «Cornice Alpi - Matte», code 764091).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Cornice 120x240",
+  "brand": "florim",
+  "collection": "florim-policroma",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "120x240",
+      "thickness": 6,
+      "codes": {
+        "alpi-matte-r9": "764091",
+        "breccia-matte-r9": "764090",
+        "cipollino-matte-r9": "764092",
+        "cipria-matte-r9": "764094",
+        "conifera-matte": "764097",
+        "lichene-matte-r9": "764095",
+        "valtoce-matte-r9": "764093"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "alpi-matte-r9",
+      "name": "Alpi",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "764091",
+        "en": "764091"
+      },
+      "group": {
+        "el": "Ματ - R9",
+        "en": "Matte - R9"
+      },
+      "image": 0
+    },
+    {
+      "id": "breccia-matte-r9",
+      "name": "Breccia",
+      "swatch": "/media/florim/policroma/764053-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "764090",
+        "en": "764090"
+      },
+      "group": {
+        "el": "Ματ - R9",
+        "en": "Matte - R9"
+      },
+      "image": 1
+    },
+    {
+      "id": "cipollino-matte-r9",
+      "name": "Cipollino",
+      "swatch": "/media/florim/policroma/764055-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "764092",
+        "en": "764092"
+      },
+      "group": {
+        "el": "Ματ - R9",
+        "en": "Matte - R9"
+      },
+      "image": 2
+    },
+    {
+      "id": "cipria-matte-r9",
+      "name": "Cipria",
+      "swatch": "/media/florim/policroma/764057-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "764094",
+        "en": "764094"
+      },
+      "group": {
+        "el": "Ματ - R9",
+        "en": "Matte - R9"
+      },
+      "image": 3
+    },
+    {
+      "id": "conifera-matte",
+      "name": "Conifera",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "764097",
+        "en": "764097"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 4
+    },
+    {
+      "id": "lichene-matte-r9",
+      "name": "Lichene",
+      "swatch": "/media/florim/policroma/764058-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "764095",
+        "en": "764095"
+      },
+      "group": {
+        "el": "Ματ - R9",
+        "en": "Matte - R9"
+      },
+      "image": 5
+    },
+    {
+      "id": "valtoce-matte-r9",
+      "name": "Valtoce",
+      "swatch": "/media/florim/policroma/764056-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "764093",
+        "en": "764093"
+      },
+      "group": {
+        "el": "Ματ - R9",
+        "en": "Matte - R9"
+      },
+      "image": 6
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "120x240"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-policroma-cornice-120x240/764091-01.webp",
+      "width": 801,
+      "height": 1600,
+      "alt": {
+        "el": "Cornice 120x240 Alpi Matte - R9, διακοσμητικό",
+        "en": "Cornice 120x240 Alpi Matte - R9, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-policroma-cornice-120x240/764090-01.webp",
+      "width": 801,
+      "height": 1600,
+      "alt": {
+        "el": "Cornice 120x240 Breccia Matte - R9, διακοσμητικό",
+        "en": "Cornice 120x240 Breccia Matte - R9, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-policroma-cornice-120x240/764092-01.webp",
+      "width": 801,
+      "height": 1600,
+      "alt": {
+        "el": "Cornice 120x240 Cipollino Matte - R9, διακοσμητικό",
+        "en": "Cornice 120x240 Cipollino Matte - R9, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-policroma-cornice-120x240/764094.webp",
+      "width": 801,
+      "height": 1600,
+      "alt": {
+        "el": "Cornice 120x240 Cipria Matte - R9, διακοσμητικό",
+        "en": "Cornice 120x240 Cipria Matte - R9, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-policroma-cornice-120x240/764097.webp",
+      "width": 801,
+      "height": 1600,
+      "alt": {
+        "el": "Cornice 120x240 Conifera Matte, διακοσμητικό",
+        "en": "Cornice 120x240 Conifera Matte, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-policroma-cornice-120x240/764095.webp",
+      "width": 801,
+      "height": 1600,
+      "alt": {
+        "el": "Cornice 120x240 Lichene Matte - R9, διακοσμητικό",
+        "en": "Cornice 120x240 Lichene Matte - R9, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-policroma-cornice-120x240/764093-01.webp",
+      "width": 801,
+      "height": 1600,
+      "alt": {
+        "el": "Cornice 120x240 Valtoce Matte - R9, διακοσμητικό",
+        "en": "Cornice 120x240 Valtoce Matte - R9, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-policroma-cornice-120x240/764091-01.webp",
+      "width": 801,
+      "height": 1600,
+      "alt": {
+        "el": "Cornice 120x240 Alpi Matte - R9, διακοσμητικό",
+        "en": "Cornice 120x240 Alpi Matte - R9, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

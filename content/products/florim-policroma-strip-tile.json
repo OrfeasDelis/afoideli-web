@@ -1,0 +1,151 @@
+{
+  "id": "florim-policroma-strip-tile",
+  "slug": "florim-policroma-strip-tile",
+  "status": "review",
+  "sources": [
+    {
+      "label": "Florim, Policroma - Author's Book, catalogue (PDF)",
+      "file": "scraping/FLORIM/POLICROMA/raw/documents/CEDIT_libro-autore-POLICROMA_2021.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/862b3df0-f627-43a0-9789-1f4ab7aef43e/pdf/CEDIT_libro-autore-POLICROMA_2021.pdf",
+      "page": "PDF page 59",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, Policroma - Examples of composition layouts, document (PDF)",
+      "file": "scraping/FLORIM/POLICROMA/raw/documents/composizioni-elementi-gamma-policroma.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/91a22021-d993-41c8-b3bc-ac4bfcd4458c/pdf/composizioni-elementi-gamma-policroma.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, POLICROMA - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/POLICROMA/raw/documents/0854 - POLICROMA - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/bd806f11-f890-4461-aaae-43040a7ad0a3/pdf/0854%20-%20POLICROMA%20-%20Technical%20Features.pdf",
+      "page": "PDF page 1",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, LEED Policroma, certificate (PDF)",
+      "file": "scraping/FLORIM/POLICROMA/raw/documents/LEED Certification Letter POLICROMA.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/a75a6943-b24e-4c25-97e5-18f0f2d2aaf4/pdf/LEED%20Certification%20Letter%20POLICROMA.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "Florim, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/policroma",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Strip tile",
+  "brand": "florim",
+  "collection": "florim-policroma",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "12x120",
+      "thickness": 6,
+      "codes": {
+        "cipria": "764147",
+        "lichene": "764146"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "cipria",
+      "name": "Cipria",
+      "swatch": "/media/florim/policroma/764057-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "764147",
+        "en": "764147"
+      },
+      "image": 0
+    },
+    {
+      "id": "lichene",
+      "name": "Lichene",
+      "swatch": "/media/florim/policroma/764058-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "764146",
+        "en": "764146"
+      },
+      "image": 1
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "12x120"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ",
+        "en": "Matte"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-policroma-strip-tile/764147-01.webp",
+      "width": 1600,
+      "height": 168,
+      "alt": {
+        "el": "Strip tile Cipria, διακοσμητικό",
+        "en": "Strip tile Cipria, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-policroma-strip-tile/764146-01.webp",
+      "width": 1600,
+      "height": 168,
+      "alt": {
+        "el": "Strip tile Lichene, διακοσμητικό",
+        "en": "Strip tile Lichene, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-policroma-strip-tile/764147-01.webp",
+      "width": 1600,
+      "height": 168,
+      "alt": {
+        "el": "Strip tile Cipria, διακοσμητικό",
+        "en": "Strip tile Cipria, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}
