@@ -1,0 +1,290 @@
+{
+  "id": "florim-woodslate-life-arrow",
+  "slug": "florim-woodslate-life-arrow",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Woodslate Life - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/WOODSLATE-LIFE/raw/documents/Cat_Wood Slate life.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e058ac2a-b207-4037-9b1a-afb1aa5f6b37/pdf/Cat_Wood%20Slate%20life.pdf",
+      "page": "PDF pages 8, 11, 15, 103",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, WOODSLATE LIFE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/WOODSLATE-LIFE/raw/documents/2373 - WOODSLATE LIFE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/93fc8cfa-49db-438f-b33b-c8925cf008c6/pdf/2373%20-%20WOODSLATE%20LIFE%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2, 3",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Woodslate Life, certificate (PDF)",
+      "file": "scraping/FLORIM/WOODSLATE-LIFE/raw/documents/Woodslate Life.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/10c5ae23-3181-472b-80eb-d69b393df160/pdf/Woodslate%20Life.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Woodslate Life Outdoor (20 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/WOODSLATE-LIFE/raw/documents/Woodslate Life (20 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8935c228-efaa-4969-9612-597999f9ae9d/pdf/Woodslate%20Life%20%2820%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/woodslate-life",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Its rows name no colour of the collection: each finish is named by the variant its row prints («Dx Champagne», «Sx Champagne», «Dx Dune», «Sx Dune», «Dx Nutmeg», «Sx Nutmeg», «Dx Woodchunk», «Sx Woodchunk»). The rows of «Arrow» print no colour of the collection as the colour list writes it: each title names its row by «Dx Champagne», «Sx Champagne», «Dx Dune», «Sx Dune», «Dx Nutmeg», «Sx Nutmeg», «Dx Woodchunk», «Sx Woodchunk» (collection page data, e.g. «Wood Arrow Dx Champagne - Matte», code 776734).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Arrow",
+  "brand": "florim",
+  "collection": "florim-woodslate-life",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "9x60",
+      "thickness": 9,
+      "codes": {
+        "dx-champagne": "776734",
+        "dx-dune": "776732",
+        "dx-nutmeg": "776736",
+        "dx-woodchunk": "776738",
+        "sx-champagne": "776735",
+        "sx-dune": "776733",
+        "sx-nutmeg": "776737",
+        "sx-woodchunk": "776739"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "dx-champagne",
+      "name": "Dx Champagne",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "776734",
+        "en": "776734"
+      },
+      "image": 0
+    },
+    {
+      "id": "dx-dune",
+      "name": "Dx Dune",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "776732",
+        "en": "776732"
+      },
+      "image": 1
+    },
+    {
+      "id": "dx-nutmeg",
+      "name": "Dx Nutmeg",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "776736",
+        "en": "776736"
+      },
+      "image": 2
+    },
+    {
+      "id": "dx-woodchunk",
+      "name": "Dx Woodchunk",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "776738",
+        "en": "776738"
+      },
+      "image": 3
+    },
+    {
+      "id": "sx-champagne",
+      "name": "Sx Champagne",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "776735",
+        "en": "776735"
+      },
+      "image": 4
+    },
+    {
+      "id": "sx-dune",
+      "name": "Sx Dune",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "776733",
+        "en": "776733"
+      },
+      "image": 5
+    },
+    {
+      "id": "sx-nutmeg",
+      "name": "Sx Nutmeg",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "776737",
+        "en": "776737"
+      },
+      "image": 6
+    },
+    {
+      "id": "sx-woodchunk",
+      "name": "Sx Woodchunk",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "776739",
+        "en": "776739"
+      },
+      "image": 7
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "9x60"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ",
+        "en": "Matte"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-woodslate-life-arrow/776734.webp",
+      "width": 1600,
+      "height": 248,
+      "alt": {
+        "el": "Arrow Dx Champagne, διακοσμητικό",
+        "en": "Arrow Dx Champagne, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-woodslate-life-arrow/776732.webp",
+      "width": 1600,
+      "height": 248,
+      "alt": {
+        "el": "Arrow Dx Dune, διακοσμητικό",
+        "en": "Arrow Dx Dune, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-woodslate-life-arrow/776736.webp",
+      "width": 1600,
+      "height": 248,
+      "alt": {
+        "el": "Arrow Dx Nutmeg, διακοσμητικό",
+        "en": "Arrow Dx Nutmeg, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-woodslate-life-arrow/776738.webp",
+      "width": 1600,
+      "height": 248,
+      "alt": {
+        "el": "Arrow Dx Woodchunk, διακοσμητικό",
+        "en": "Arrow Dx Woodchunk, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-woodslate-life-arrow/776735.webp",
+      "width": 1600,
+      "height": 250,
+      "alt": {
+        "el": "Arrow Sx Champagne, διακοσμητικό",
+        "en": "Arrow Sx Champagne, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-woodslate-life-arrow/776733.webp",
+      "width": 1600,
+      "height": 250,
+      "alt": {
+        "el": "Arrow Sx Dune, διακοσμητικό",
+        "en": "Arrow Sx Dune, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-woodslate-life-arrow/776737.webp",
+      "width": 1600,
+      "height": 252,
+      "alt": {
+        "el": "Arrow Sx Nutmeg, διακοσμητικό",
+        "en": "Arrow Sx Nutmeg, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-woodslate-life-arrow/776739.webp",
+      "width": 1600,
+      "height": 250,
+      "alt": {
+        "el": "Arrow Sx Woodchunk, διακοσμητικό",
+        "en": "Arrow Sx Woodchunk, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-woodslate-life-arrow/776734.webp",
+      "width": 1600,
+      "height": 248,
+      "alt": {
+        "el": "Arrow Dx Champagne, διακοσμητικό",
+        "en": "Arrow Dx Champagne, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

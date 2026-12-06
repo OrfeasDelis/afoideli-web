@@ -1,0 +1,197 @@
+{
+  "id": "florim-woodslate-life-muretto-sfalsato-3d",
+  "slug": "florim-woodslate-life-muretto-sfalsato-3d",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Woodslate Life - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/WOODSLATE-LIFE/raw/documents/Cat_Wood Slate life.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e058ac2a-b207-4037-9b1a-afb1aa5f6b37/pdf/Cat_Wood%20Slate%20life.pdf",
+      "page": "PDF pages 8, 11, 15, 103",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, WOODSLATE LIFE - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/WOODSLATE-LIFE/raw/documents/2373 - WOODSLATE LIFE - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/93fc8cfa-49db-438f-b33b-c8925cf008c6/pdf/2373%20-%20WOODSLATE%20LIFE%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2, 3",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Woodslate Life, certificate (PDF)",
+      "file": "scraping/FLORIM/WOODSLATE-LIFE/raw/documents/Woodslate Life.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/10c5ae23-3181-472b-80eb-d69b393df160/pdf/Woodslate%20Life.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Woodslate Life Outdoor (20 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/WOODSLATE-LIFE/raw/documents/Woodslate Life (20 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/8935c228-efaa-4969-9612-597999f9ae9d/pdf/Woodslate%20Life%20%2820%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/woodslate-life",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Muretto sfalsato 3d",
+  "brand": "florim",
+  "collection": "florim-woodslate-life",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "30x60",
+      "thickness": 9,
+      "codes": {
+        "bark": "776750",
+        "cotton": "776746",
+        "dove": "776747",
+        "storm": "776749"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "bark",
+      "name": "Bark",
+      "swatch": "/media/florim/woodslate-life/776544-02.webp",
+      "status": "documented",
+      "note": {
+        "el": "776750",
+        "en": "776750"
+      },
+      "image": 0
+    },
+    {
+      "id": "cotton",
+      "name": "Cotton",
+      "swatch": "/media/florim/woodslate-life/776532-03.webp",
+      "status": "documented",
+      "note": {
+        "el": "776746",
+        "en": "776746"
+      },
+      "image": 1
+    },
+    {
+      "id": "dove",
+      "name": "Dove",
+      "swatch": "/media/florim/woodslate-life/776534-06.webp",
+      "status": "documented",
+      "note": {
+        "el": "776747",
+        "en": "776747"
+      },
+      "image": 2
+    },
+    {
+      "id": "storm",
+      "name": "Storm",
+      "swatch": "/media/florim/woodslate-life/776543-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "776749",
+        "en": "776749"
+      },
+      "image": 3
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "30x60"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ - R10",
+        "en": "Matte - R10"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-woodslate-life-muretto-sfalsato-3d/776750.webp",
+      "width": 1600,
+      "height": 649,
+      "alt": {
+        "el": "Muretto sfalsato 3d Bark, διακοσμητικό",
+        "en": "Muretto sfalsato 3d Bark, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-woodslate-life-muretto-sfalsato-3d/776746.webp",
+      "width": 1600,
+      "height": 649,
+      "alt": {
+        "el": "Muretto sfalsato 3d Cotton, διακοσμητικό",
+        "en": "Muretto sfalsato 3d Cotton, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-woodslate-life-muretto-sfalsato-3d/776747.webp",
+      "width": 1600,
+      "height": 649,
+      "alt": {
+        "el": "Muretto sfalsato 3d Dove, διακοσμητικό",
+        "en": "Muretto sfalsato 3d Dove, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-woodslate-life-muretto-sfalsato-3d/776749.webp",
+      "width": 1600,
+      "height": 649,
+      "alt": {
+        "el": "Muretto sfalsato 3d Storm, διακοσμητικό",
+        "en": "Muretto sfalsato 3d Storm, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-woodslate-life-muretto-sfalsato-3d/776750.webp",
+      "width": 1600,
+      "height": 649,
+      "alt": {
+        "el": "Muretto sfalsato 3d Bark, διακοσμητικό",
+        "en": "Muretto sfalsato 3d Bark, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}
