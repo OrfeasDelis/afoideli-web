@@ -53,13 +53,13 @@ the developer who works on it: how to run it, where things are, and what will su
 | Topic | In short |
 | --- | --- |
 | **What it is** | A catalogue of the makers the business carries, with each collection's and product's technical data and files, the two showrooms, and enquiry forms that send one email to the shop. |
-| **Stage** | Built and browsable in both languages; in review, not launched. All 829 records have the status `review`; none is `published`. |
+| **Stage** | Built and browsable in both languages; in review, not launched. All 1,248 records have the status `review`; none is `published`. |
 | **Languages** | Greek at the root, English under `/en`. Every text exists in both. |
 | **What a visitor does** | Browses by category, by space (bathroom, kitchen, floors and walls, outdoors), by brand or by collection; searches; keeps a list; asks for information, samples, help with a project or a showroom visit. |
 | **What it does not do** | No prices, no cart, no stock, no delivery times, no discounts, no ratings. Nothing a visitor sends is kept on the server: an enquiry is one email. |
-| **The catalogue** | 22 brands, 111 collections and 694 products, filed in 14 categories; 2 showrooms. |
-| **Pages** | 1,716 pages, 858 in each language, as the site check (`npm run verify`) crawls a build. |
-| **Tests** | 5,921 unit tests in 431 files, 28 browser test files (Playwright), and the crawl of the build. |
+| **The catalogue** | 22 brands, 181 collections and 1,043 products, filed in 14 categories; 2 showrooms. |
+| **Pages** | 2,560 pages, 1,280 in each language, as the site check (`npm run verify`) crawls a build. |
+| **Tests** | 5,991 unit tests in 431 files, 28 browser test files (Playwright), and the crawl of the build. |
 | **Stack** | Next.js 16 (App Router), React 19 and TypeScript; next-intl; Zod; plain CSS; the content as JSON files, with no database and no CMS; eight runtime dependencies. |
 | **Where it will run** | On the owner's own server, behind a site password first and open on launch day. Today it runs on his computer; the server is not set up yet. |
 
@@ -92,12 +92,12 @@ Screens of a production build of this repository, in Greek, at the review stage.
 
 ### Scope
 
-**Built**, in Greek and in English, 858 pages each:
+**Built**, in Greek and in English, 1,280 pages each:
 
 - **Home**: the opener with five product worlds, the categories by kind and by space, the company band with its line of
   brands, the services, the two showrooms.
-- **The catalogue**: 14 category pages and the 11 sub-category pages that hold something; 4 spaces; the Collections
-  index and 111 collection pages, each in the layout of its product family; 685 product sheets; the Brands index and 22
+- **The catalogue**: 14 category pages and the 14 sub-category pages that hold something; 4 spaces; the Collections
+  index and 181 collection pages, each in the layout of its product family; 1,034 product sheets; the Brands index and 22
   brand pages. Two configurators stand inside their collection pages: Ceramica Cielo Itaca and Zucchetti Octo X.
 - **Visiting and asking**: the Showrooms index and a page for each showroom; Contact, with four kinds of request
   (information, samples, a project, a showroom visit); the request band on every collection and product page; the
@@ -280,11 +280,11 @@ should build one.
 
 ### The catalogue
 
-22 brands, 111 collections and 694 products. Every figure below is counted from the records in `content/`.
+22 brands, 181 collections and 1,043 products. Every figure below is counted from the records in `content/`.
 
 | Category | Κατηγορία | Collection layout | Collections | Products |
 | --- | --- | --- | ---: | ---: |
-| Tiles | Πλακάκια | tile | 79 | 202 |
+| Tiles | Πλακάκια | tile | 149 | 551 |
 | Natural materials | Φυσικά υλικά | tile | 1 | 0 |
 | Sanitary ware | Είδη υγιεινής | fittings | 4 | 47 |
 | Taps | Μπαταρίες | fittings | 6 | 256 |
@@ -298,31 +298,31 @@ should build one.
 | Wall panels | Πάνελ τοίχου | tile | 7 | 88 |
 | Sunbreaks | Σκίαστρα | tile | 1 | 1 |
 | Accessories | Αξεσουάρ | fittings | 3 | 29 |
-| **14 categories** | | | **111** | **690** |
+| **14 categories** | | | **181** | **1,039** |
 
 The categories stand in the menu's order. A product is counted under its own category: four of Itaca's fittings name
-none, which makes 694, and 50 of Zucchetti's taps and accessories belong to no collection. Eighteen collections have no
-product records of their own; their pages show the range, sizes and codes the collection record holds. The 9 kitchen
-products are Poetica's compositions, which have no page of their own. The labels «Φυσικά υλικά» and «Πάνελ τοίχου», and
-14 of the 27 sub-category labels, await the owner's confirmation.
+none, which makes 1,043, and 50 of Zucchetti's taps and accessories belong to no collection. Twenty-nine collections
+have no product records of their own; their pages show the range, sizes and codes the collection record holds. The 9
+kitchen products are Poetica's compositions, which have no page of their own. The labels «Φυσικά υλικά» and «Πάνελ
+τοίχου», and 14 of the 27 sub-category labels, await the owner's confirmation.
 
 <details>
 <summary>The 27 sub-categories, and what each holds</summary>
 
 | Category | Sub-category | Υποκατηγορία | Collections | Products |
 | --- | --- | --- | ---: | ---: |
-| Tiles | Concrete look | Όψη τσιμέντου | 4 | |
-| Tiles | Wood look | Όψη ξύλου | 3 | |
-| Tiles | Stone look | Όψη πέτρας | 11 | |
-| Tiles | Marble look | Όψη μαρμάρου | 4 | |
-| Tiles | Metal look | Όψη μετάλλου | 2 | |
+| Tiles | Concrete look | Όψη τσιμέντου | 13 | |
+| Tiles | Wood look | Όψη ξύλου | 5 | |
+| Tiles | Stone look | Όψη πέτρας | 34 | |
+| Tiles | Marble look | Όψη μαρμάρου | 13 | |
+| Tiles | Metal look | Όψη μετάλλου | 4 | |
 | Tiles | Terracotta look | Όψη terracotta | 4 | |
-| Tiles | Terrazzo look | Όψη terrazzo | 1 | |
+| Tiles | Terrazzo look | Όψη terrazzo | 2 | |
 | Tiles | Wallpaper look | Όψη ταπετσαρίας | 0 | |
-| Tiles | Artistic surfaces | Καλλιτεχνικές επιφάνειες | 0 | |
+| Tiles | Artistic surfaces | Καλλιτεχνικές επιφάνειες | 2 | |
 | Tiles | Bricklane | Bricklane | 1 | |
-| Tiles | Decorative | Διακοσμητικά | 0 | |
-| Tiles | Patterned | Μοτίβα | 0 | |
+| Tiles | Decorative | Διακοσμητικά | 4 | |
+| Tiles | Patterned | Μοτίβα | 1 | |
 | Natural materials | Natural terrazzo | Φυσικό terrazzo | 1 | |
 | Natural materials | Surfaces | Επιφάνειες | 0 | |
 | Sanitary ware | Toilets and bidets | Λεκάνες – Μπιντέ | 0 | 17 |
@@ -341,7 +341,7 @@ products are Poetica's compositions, which have no page of their own. The labels
 
 A collection names its own sub-category; a sanitary product is filed by the words of its type line. Only the
 sub-categories of tiles, sanitary ware and natural materials have pages, and only while they hold something; an empty
-one is hidden from the menu. Of the 79 tile collections, 49 name no look.
+one is hidden from the menu. Of the 149 tile collections, 66 name no look.
 </details>
 
 **Families and layouts.** A collection's page takes the layout of its record's category (`FAMILIES` in
@@ -350,7 +350,7 @@ brand.
 
 | Layout | Families | Collections | What leads the page |
 | --- | --- | ---: | --- |
-| tile | tiles, natural materials, wellness, radiators, parquet, wall panels, sunbreaks | 91 | The material. An opener photograph (natural materials open on their name), a sideways row of photographs, the options as 4:5 slabs on the range band (parquet: whole planks in the widest frame), then the products. |
+| tile | tiles, natural materials, wellness, radiators, parquet, wall panels, sunbreaks | 161 | The material. An opener photograph (natural materials open on their name), a sideways row of photographs, the options as 4:5 slabs on the range band (parquet: whole planks in the widest frame), then the products. |
 | fittings | taps, sanitary ware, bathroom furniture, mirrors, accessories | 19 | The products. A head with the designer and the finishes, then product cells four across, grouped by use (taps) or by piece (sanitary ware), each group showing its first eight, then «Εμφάνιση όλων (n)». |
 | kitchen | kitchens | 1 | The compositions, two across, then the door types and the words. Kitchens are made to measure, so nothing is picked on the page, and the action books a design appointment. |
 | standard | any category without a family; today only shower enclosures, which holds nothing | 0 | The standard sections in one order: range, sizes, products, configurations, codes, configurator, editorial, documents. |
@@ -376,7 +376,7 @@ without a page.
 | Euval | Matheria | 0 |
 | Fantini | Nostromo | 42 |
 | Fima | Slide, Snap | 88 |
-| Florim | Glam Luxe, SensiTerre | 15 |
+| Florim | Araldica, Archeologie, Ardoise, Artifact, Atmosphères, Authentic Luxe, B&W_Marble, Biotech, Buildtech/2.0, Casual Life, Cement, Chimera, Color, Compatta, Coretech, Crayons, Cromatica, Earthtech, Easy Life, Eccentric Luxe, Elemental Stone, Essential Mood, Euridice, FLORIM skin, Flowtech, Formatech, Glam Luxe, Heritage Luxe, I Filati, I Marmi, Iconic Life, Industrial, La Roche, Lapis, Les Origines, Maps, Marble, Match-Up, Matières, Matrice, Metal, Mystic Luxe, Natural Stone, Nature Mood, Neutra 6.0, Oaky Life, Onyx&More, Plimatech, Policroma, Rawtech, Rêves, Rilievi, Rinascenza, Rock Salt, Segnature, Sensi, SensiColore, SensiEtna, SensiTerre, SensiVenezia, Stone, Stone Life, Stones & More 2.0, Stontech/4.0, Storie, Tesori, Timeless, Tonalia, Trav3rse Life, Walks/1.0, Wooden Tile, Woodslate Life | 364 |
 | Inda | Testadura | 21 |
 | Kronos | Block, Carrière du Kronos, Crush, Essence, Giant, Kore, Le Reverse, Les Bois, Materia, Metallique, Nativa, Piasentina Stone, Pierre Vive, Prima Materia, Rocks, Talco, Terra Crea, Wood Side | 72 |
 | Mutina | DIN, Emisferi, Faces & Figures | 9 |
@@ -388,7 +388,7 @@ without a page.
 | WOW Design | 3D Bars, Abbey Stone, Alchemist, Aqua, Aquarelle, Bejmat, Bits, Casablanca, Casbah, Colour Notes, Cottage, Crafted, Cross Cut, Drops, Ensō, Faces, Fayenza, FEZ, Gea, Glow, Grace, Gradient, Halo, Icon, London Calling, Love Affairs, Marble, Melange, Mestizaje, Micare, Nagare, Nouvelle, Potters, Pottery, Pure, Raster, Rebels, Reef, Roots, Sabil, Skin, Solid, Stardust, Stripes, Sukabumi, Sweet Bars, Terre, Tesserae, Texiture, Trencadis, Twin Peaks, Twister, Vestige, Yōko, Zellige Hexa | 93 |
 | Zebis | Smile | 20 |
 | Zucchetti | Octo X, Veloce | 133 |
-| **22 brands** | **111 collections** | **694** |
+| **22 brands** | **181 collections** | **1,043** |
 
 ### Architecture
 
@@ -693,7 +693,7 @@ scraping/
   _fetch/fetch.py          downloads the files the collectors list, politely
 ```
 
-**Collected so far.** 104 collection folders under 23 brand folders. 107 collections are digested; 4 are kept by hand
+**Collected so far.** 174 collection folders under 23 brand folders. 177 collections are digested; 4 are kept by hand
 until they are collected again; 3 folders have no record yet.
 
 | Folder under `scraping/` | Collections | Family | Products | How it is kept |
@@ -713,8 +713,78 @@ until they are collected again; 3 folders have no record yet.
 | `FIMA/SLIDE/` | Fima Slide | Taps | 59 | digested |
 | `FIMA/SNAP/` | Fima Snap | Taps | 29 | digested |
 | `FLAMINIA/APP/` | Ceramica Flaminia APP - APPLIGHT | Sanitary ware | 13 | digested |
+| `FLORIM/ARALDICA/` | Florim Araldica | Tiles | 4 | digested |
+| `FLORIM/ARCHEOLOGIE/` | Florim Archeologie | Tiles | 2 | digested |
+| `FLORIM/ARDOISE/` | Florim Ardoise | Tiles | 12 | digested |
+| `FLORIM/ARTIFACT/` | Florim Artifact | Tiles | 4 | digested |
+| `FLORIM/ATMOSPHERES/` | Florim Atmosphères | Tiles | 5 | digested |
+| `FLORIM/AUTHENTIC-LUXE/` | Florim Authentic Luxe | Tiles | 6 | digested |
+| `FLORIM/BIOTECH/` | Florim Biotech | Tiles | 6 | digested |
+| `FLORIM/BUILDTECH20/` | Florim Buildtech/2.0 | Tiles | 9 | digested |
+| `FLORIM/BW_MARBLE/` | Florim B&W_Marble | Tiles | 10 | digested |
+| `FLORIM/CASUAL-LIFE/` | Florim Casual Life | Tiles | 4 | digested |
+| `FLORIM/CEMENT/` | Florim Cement | Tiles | 0 | digested |
+| `FLORIM/CHIMERA/` | Florim Chimera | Tiles | 8 | digested |
+| `FLORIM/COLOR/` | Florim Color | Tiles | 0 | digested |
+| `FLORIM/COMPATTA/` | Florim Compatta | Tiles | 3 | digested |
+| `FLORIM/CORETECH/` | Florim Coretech | Tiles | 2 | digested |
+| `FLORIM/CRAYONS/` | Florim Crayons | Tiles | 0 | digested |
+| `FLORIM/CROMATICA/` | Florim Cromatica | Tiles | 1 | digested |
+| `FLORIM/EARTHTECH/` | Florim Earthtech | Tiles | 13 | digested |
+| `FLORIM/EASY-LIFE/` | Florim Easy Life | Tiles | 5 | digested |
+| `FLORIM/ECCENTRIC-LUXE/` | Florim Eccentric Luxe | Tiles | 3 | digested |
+| `FLORIM/ELEMENTAL-STONE/` | Florim Elemental Stone | Tiles | 4 | digested |
+| `FLORIM/ESSENTIAL-MOOD/` | Florim Essential Mood | Tiles | 3 | digested |
+| `FLORIM/EURIDICE/` | Florim Euridice | Tiles | 2 | digested |
+| `FLORIM/FLORIM-SKIN/` | Florim FLORIM skin | Tiles | 0 | digested |
+| `FLORIM/FLOWTECH/` | Florim Flowtech | Tiles | 8 | digested |
+| `FLORIM/FORMATECH/` | Florim Formatech | Tiles | 2 | digested |
 | `FLORIM/GLAM-LUXE/` | Florim Glam Luxe | Tiles | 4 | digested |
+| `FLORIM/HERITAGE-LUXE/` | Florim Heritage Luxe | Tiles | 6 | digested |
+| `FLORIM/I-FILATI/` | Florim I Filati | Tiles | 0 | digested |
+| `FLORIM/I-MARMI/` | Florim I Marmi | Tiles | 8 | digested |
+| `FLORIM/ICONIC-LIFE/` | Florim Iconic Life | Tiles | 4 | digested |
+| `FLORIM/INDUSTRIAL/` | Florim Industrial | Tiles | 14 | digested |
+| `FLORIM/LA-ROCHE/` | Florim La Roche | Tiles | 11 | digested |
+| `FLORIM/LAPIS/` | Florim Lapis | Tiles | 0 | digested |
+| `FLORIM/LES-ORIGINES/` | Florim Les Origines | Tiles | 7 | digested |
+| `FLORIM/MAPS/` | Florim Maps | Tiles | 4 | digested |
+| `FLORIM/MARBLE/` | Florim Marble | Tiles | 0 | digested |
+| `FLORIM/MATCH-UP/` | Florim Match-Up | Tiles | 15 | digested |
+| `FLORIM/MATIERES/` | Florim Matières | Tiles | 12 | digested |
+| `FLORIM/MATRICE/` | Florim Matrice | Tiles | 4 | digested |
+| `FLORIM/METAL/` | Florim Metal | Tiles | 0 | digested |
+| `FLORIM/MYSTIC-LUXE/` | Florim Mystic Luxe | Tiles | 0 | digested |
+| `FLORIM/NATURAL-STONE/` | Florim Natural Stone | Tiles | 2 | digested |
+| `FLORIM/NATURE-MOOD/` | Florim Nature Mood | Tiles | 7 | digested |
+| `FLORIM/NEUTRA-60/` | Florim Neutra 6.0 | Tiles | 9 | digested |
+| `FLORIM/OAKY-LIFE/` | Florim Oaky Life | Tiles | 3 | digested |
+| `FLORIM/ONYXMORE/` | Florim Onyx&More | Tiles | 6 | digested |
+| `FLORIM/PLIMATECH/` | Florim Plimatech | Tiles | 5 | digested |
+| `FLORIM/POLICROMA/` | Florim Policroma | Tiles | 7 | digested |
+| `FLORIM/RAWTECH/` | Florim Rawtech | Tiles | 7 | digested |
+| `FLORIM/REVES/` | Florim Rêves | Tiles | 7 | digested |
+| `FLORIM/RILIEVI/` | Florim Rilievi | Tiles | 3 | digested |
+| `FLORIM/RINASCENZA/` | Florim Rinascenza | Tiles | 4 | digested |
+| `FLORIM/ROCK-SALT/` | Florim Rock Salt | Tiles | 7 | digested |
+| `FLORIM/SEGNATURE/` | Florim Segnature | Tiles | 5 | digested |
+| `FLORIM/SENSI/` | Florim Sensi | Tiles | 6 | digested |
+| `FLORIM/SENSICOLORE/` | Florim SensiColore | Tiles | 3 | digested |
+| `FLORIM/SENSIETNA/` | Florim SensiEtna | Tiles | 0 | digested |
 | `FLORIM/SENSITERRE/` | Florim SensiTerre | Tiles | 11 | digested |
+| `FLORIM/SENSIVENEZIA/` | Florim SensiVenezia | Tiles | 4 | digested |
+| `FLORIM/STONE-LIFE/` | Florim Stone Life | Tiles | 5 | digested |
+| `FLORIM/STONE/` | Florim Stone | Tiles | 0 | digested |
+| `FLORIM/STONES-MORE-20/` | Florim Stones & More 2.0 | Tiles | 9 | digested |
+| `FLORIM/STONTECH40/` | Florim Stontech/4.0 | Tiles | 10 | digested |
+| `FLORIM/STORIE/` | Florim Storie | Tiles | 1 | digested |
+| `FLORIM/TESORI/` | Florim Tesori | Tiles | 7 | digested |
+| `FLORIM/TIMELESS/` | Florim Timeless | Tiles | 4 | digested |
+| `FLORIM/TONALIA/` | Florim Tonalia | Tiles | 2 | digested |
+| `FLORIM/TRAV3RSE-LIFE/` | Florim Trav3rse Life | Tiles | 3 | digested |
+| `FLORIM/WALKS10/` | Florim Walks/1.0 | Tiles | 6 | digested |
+| `FLORIM/WOODEN-TILE/` | Florim Wooden Tile | Tiles | 9 | digested |
+| `FLORIM/WOODSLATE-LIFE/` | Florim Woodslate Life | Tiles | 7 | digested |
 | `INDA/TESTADURA/` | Inda Testadura | Bathroom furniture | 21 | digested |
 | `KRONOS/BLOCK-2-0/` | Kronos Block | Tiles | 0 | digested |
 | `KRONOS/CARRIERE-DU-KRONOS/` | Kronos Carrière du Kronos | Tiles | 8 | digested |
@@ -823,7 +893,7 @@ field's path from the collected file to the page.
   field the record leaves out without a reason.
 - **Unknown and contradicted facts.** A value no source gives is `null`, with a sentence in `unknown`. Where two sources
   disagree, the conflict goes in `flags` or the value is withheld, and a flagged record is not published: ten
-  products and two collections are flagged today.
+  products and nine collections are flagged today.
 - **Rights to pictures.** Each brand file states who cleared the maker's pictures and when (the owner's statement); a
   picture without that statement stays `review`. Downloaded photographs and documents are never committed; only the
   pictures the digest writes for the site are.
@@ -1066,7 +1136,7 @@ Nothing else is needed. Without a `.env.local`:
 | `npm run start` | Serves the build on `localhost`, port 3000, for this machine only. |
 | `npm run lint` | ESLint, with the content boundary, and Stylelint on `styles/**/*.css`. |
 | `npm run typecheck` | Next.js's route types (`next typegen`), then `tsc --noEmit`. |
-| `npm test` | The unit suite: about 5,920 Vitest tests in 431 files, about six minutes on an idle machine. |
+| `npm test` | The unit suite: about 5,990 Vitest tests in 431 files, about six minutes on an idle machine. |
 | `npm run e2e` | Playwright on Chromium against the build. Run `npm run build` first, and `npx playwright install chromium` once; it starts its own server on port 3100. |
 | `npm run content:check` | Every file in `content/` against its schema and the integrity rules, in about a second. `-- --stage=production` adds the publish gates. |
 | `npm run verify` | After a build: every record has a page, or a redirect to one, in both languages; every internal link leads somewhere; no colour or font family is written outside the token files; every spec value has a source. Under a minute. |
@@ -1206,8 +1276,8 @@ and of `docs/styling.md`. In short:
   ΓΕΜΗ); where the Home, showroom and wordmark photographs come from, and the logo as vector files; the mail account
   that sends the enquiries and the address that receives them; the privacy notice and the consent sentence; the server,
   domain, DNS and mail facts and the current site's addresses; the Google and Meta tag ids for tracking.
-- **Still to build:** publishing the records once what stops it is cleared (twelve records whose sources contradict
-  themselves, three empty technical cells, a skirting whose catalogue prints no thickness, the placeholder texts of the
+- **Still to build:** publishing the records once what stops it is cleared (nineteen records whose sources contradict
+  themselves, twenty-six empty technical cells, a skirting whose catalogue prints no thickness, the placeholder texts of the
   site record and the two showroom records), then
   rewriting `/credits`; moving the facts that still sit in components into content records; redirects from the current
   site's addresses (the mechanism is `content/site/redirects.json`); share tags and images, and the company's
