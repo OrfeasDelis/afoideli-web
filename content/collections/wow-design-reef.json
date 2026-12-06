@@ -1,0 +1,263 @@
+{
+  "id": "wow-design-reef",
+  "slug": "wow-design-reef",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, REEF, catalogue (PDF)",
+      "file": "scraping/WOW/REEF/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/12/catalogo-REEF-baja.pdf",
+      "page": "PDF pages 2, 4, 15, 17, 21, 22, 24, 25",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, REEF PACKING, packing list (PDF)",
+      "file": "scraping/WOW/REEF/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/REEF_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/reef/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No designer is named: the catalogue's back cover prints «Designed by» over the WOW mark (PDF page 26); no year of design is printed.",
+    "No price, stock or delivery data is shown.",
+    "The page prints no thickness: the 112 mm of Reef and the 45 mm of Reef Narrow are each block's depth, as the catalogue's drawings «REEF» and «NARROW REEF» print it in their side views (PDF page 25) and the printed sizes 11,2x11,2x11,2 cm and 11,2x11,2x4,5 cm state it.",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes and colours page (PDF page 4) prints both pieces, «NARROW REEF» and «REEF», in Sand and no other, and prints no finish: the «MATT» of both cards is the page's.",
+    "The page prints no uses table: the record's uses are the two applications the catalogue's placement advice names (PDF page 22), on the facade and in interiors.",
+    "The page's group heading prints «Narrow Reef» over the card's series «Reef Narrow», and the catalogue prints «NARROW REEF»: the product is named by the card's series.",
+    "The catalogue's technical table (PDF page 24) prints the water-absorption norm «UNE-EN ISO 10545-3:2018» under REEF and «UNE-EN ISO 10545-3:1997» under NARROW REEF: the record shows both rows as printed, each with the other column empty.",
+    "The photographs print no captions on the page; the hero's hotel entrance is printed in the catalogue (PDF page 15) with the caption «Reef Sand / Floor: Abbey Stone XL Rila (Abbey Stone Collection)» and the card's room (PDF page 17) with «Reef Sand», which their alt texts follow; the wide photograph (the page's opening photograph) names no piece.",
+    "The packing figures are in the packing sheet offered on request; the record has no field for them. The sheet prints 1,344 m and 3,366 m per box under its «m2/box» heading, where the catalogue's packing table prints 0,150 m2 and 0,151 m2 (PDF page 25). The cards' references (W4.2, W4.1) are printed on no packing sheet; the catalogue prints the price codes «WS4.2» and «WS4.1» for the two pieces (PDF pages 4 and 25), which the record does not show.",
+    "The page's paragraph opens with «Available in the USA - Summer 2025», a notice the record does not show.",
+    "The «Pieces» and «Installation» ZIP files and the two videos (the «Installation Guide» and the page's loop) are not collected.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (WOW, catalogue REEF and Reef collection page (en): the summary names the page's PRODUCT line («STONEWARE»), the catalogue's opening quote («Designed to play with light», PDF page 2) and the two applications its placement advice names («the lattices on the facade», «lattices in interiors», PDF page 22); the intro is the catalogue's introduction (PDF page 2): its quote as printed (the page's slogan prints «inspirating») and its sentence «Each piece in this collection speaks to that artisanal heritage …», trimmed of «that» (its heritage is named nowhere before it) and of «, making them the centerpiece of any space» (praise).) and awaits the owner's review."
+  ],
+  "name": "Reef",
+  "brand": "wow-design",
+  "category": "tiles",
+  "sub": null,
+  "summary": {
+    "el": "Διάτρητα στοιχεία από γρες, σχεδιασμένα για να παίζουν με το φως, για προσόψεις και εσωτερικούς χώρους.",
+    "en": "Stoneware lattices designed to play with light, for facades and interiors."
+  },
+  "intro": {
+    "el": "Σχεδιασμένη για να παίζει με το φως και να δημιουργεί χώρους που εμπνέουν. Κάθε κομμάτι της συλλογής μιλά για την παράδοση της χειροτεχνίας, αλλά με επανερμηνεία και σύγχρονη προσέγγιση.",
+    "en": "Designed to play with light and create inspiring spaces. Each piece in this collection speaks to artisanal heritage, but in a reinterpreted way with a modern approach."
+  },
+  "facts": [
+    {
+      "el": "1 χρώμα",
+      "en": "1 colour"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Γρες",
+        "en": "Stoneware"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "sand",
+      "name": "Sand",
+      "swatch": "/media/wow-design/reef/136497.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [],
+  "formats": {},
+  "formatLegend": [],
+  "material": {},
+  "applications": [
+    "wall",
+    "outdoor"
+  ],
+  "thickness": [],
+  "formatGroups": [
+    "small"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/reef/0020-amb11-reef.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Γωνία δωματίου με τοίχο από διάτρητα στοιχεία Reef Sand που αφήνουν το φως να περνά και ρίχνουν σκιές στο δάπεδο, και μια πολυθρόνα",
+        "en": "A corner of a room with a wall of Reef Sand lattice blocks letting light through and casting shadows on the floor, and an armchair"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "hero": {
+      "src": "/media/wow-design/reef/0002-amb12-reef.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Είσοδος ξενοδοχείου με ψηλά πετάσματα από διάτρητα στοιχεία Reef Sand που ρίχνουν μοτίβα φωτός στο δάπεδο από πλακάκια Abbey Stone XL Rila (συλλογή Abbey Stone)",
+        "en": "A hotel entrance with tall screens of Reef Sand lattice blocks casting patterns of light on a floor of Abbey Stone XL Rila tiles (Abbey Stone collection)"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "wide": {
+      "src": "/media/wow-design/reef/reef-copia-1-scaled.webp",
+      "width": 1600,
+      "height": 901,
+      "alt": {
+        "el": "Πάνελ από διάτρητα στοιχεία Reef, μερικά με χρωματιστά πλακάκια στα ανοίγματα, πάνω σε ξύλινη βάση",
+        "en": "Panels of Reef lattice blocks, some with coloured tiles in their openings, standing on a wooden plinth"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "technical": {
+    "columns": [
+      "REEF",
+      "NARROW REEF"
+    ],
+    "source": {
+      "el": "WOW, κατάλογος REEF, σελίδα PDF 24 (σελίδα 45 του καταλόγου)",
+      "en": "WOW, catalogue REEF, PDF page 24 (catalogue page 45)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση.",
+          "en": "Water absorption."
+        },
+        "norm": "UNE-EN ISO 10545-3:2018",
+        "values": [
+          "1,5% – 3%",
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση.",
+          "en": "Water absorption."
+        },
+        "norm": "UNE-EN ISO 10545-3:1997",
+        "values": [
+          "",
+          "1,5% – 3%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά / οξέα και αλκάλια υψηλής συγκέντρωσης.",
+          "en": "Resistance to chemical agents / Acids and alkalis of high concentrations."
+        },
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "values": [
+          {
+            "el": "Χημικά οικιακής χρήσης και άλατα πισίνας. UA· οξέα και αλκάλια χαμηλής συγκέντρωσης. ULA· οξέα και αλκάλια υψηλής συγκέντρωσης. UHA",
+            "en": "Household chemicals and pool salts. UA; Acids and alkalis of low concentrations. ULA; Acids and alkalis of high concentrations. UHA"
+          },
+          {
+            "el": "Χημικά οικιακής χρήσης και άλατα πισίνας. UA· οξέα και αλκάλια χαμηλής συγκέντρωσης. ULA· οξέα και αλκάλια υψηλής συγκέντρωσης. UHA",
+            "en": "Household chemicals and pool salts. UA; Acids and alkalis of low concentrations. ULA; Acids and alkalis of high concentrations. UHA"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Γραμμική θερμική διαστολή.",
+          "en": "Linear thermal expansion."
+        },
+        "norm": "UNE – EN ISO 10545 – 8 : 2014",
+        "values": [
+          {
+            "el": "Κατά μήκος. 4,7x10-6/0C· κατά πλάτος. 5x10-6/0C",
+            "en": "Longitudinal direction. 4,7x10-6/0C; Transversal direction. 5x10-6/0C"
+          },
+          {
+            "el": "Κατά μήκος. 4,7x10-6/0C· κατά πλάτος. 5x10-6/0C",
+            "en": "Longitudinal direction. 4,7x10-6/0C; Transversal direction. 5x10-6/0C"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε τριβή.",
+          "en": "Resistance to abrasion."
+        },
+        "norm": "UNE-EN ISO 10545-7:1999",
+        "values": [
+          {
+            "el": "ΣΥΜΜΟΡΦΩΝΕΤΑΙ.",
+            "en": "COMPLIES."
+          },
+          {
+            "el": "ΣΥΜΜΟΡΦΩΝΕΤΑΙ.",
+            "en": "COMPLIES."
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό.",
+          "en": "Frost resistance."
+        },
+        "norm": "UNE-EN ISO 10545-12:1997",
+        "values": [
+          {
+            "el": "ΑΝΘΕΚΤΙΚΟ.",
+            "en": "RESIST."
+          },
+          {
+            "el": "ΑΝΘΕΚΤΙΚΟ.",
+            "en": "RESIST."
+          }
+        ],
+        "span": true
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Reef",
+        "en": "Reef catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Συσκευασία Reef",
+        "en": "Reef packing"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

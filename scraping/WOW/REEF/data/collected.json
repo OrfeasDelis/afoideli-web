@@ -28,6 +28,21 @@
         "lang": "en",
         "text": "STONEWARE",
         "sourceUrl": "https://www.wowdesigneu.com/collection/reef/"
+      },
+      {
+        "lang": "en",
+        "text": "Each piece in this collection speaks to that artisanal heritage, but in a reinterpreted way with a modern approach, making them the centerpiece of any space.",
+        "sourceUrl": "catalogue.pdf#page=2"
+      },
+      {
+        "lang": "en",
+        "text": "The terracotta or stoneware pieces may also present certain defects or cracks typical of the artisan nature of production of these pieces (see photos on page 38). These imperfections are characteristic of handcrafted products, but they do not alter the quality of the piece and in no case will be a reason for complaint.",
+        "sourceUrl": "catalogue.pdf#page=21"
+      },
+      {
+        "lang": "en",
+        "text": "The Narrow Reef lattice has been designed to be installed alongside the 4.3”x4.3” tiles available in the WOW catalog.",
+        "sourceUrl": "catalogue.pdf#page=24"
       }
     ],
     "colours": [
@@ -47,7 +62,7 @@
         "family": "Reef",
         "kind": "variant",
         "size": "11,2x11,2x11,2 cm / 4.3”x4.3”x4.3”",
-        "thickness": null,
+        "thickness": "112 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "136497",
@@ -68,7 +83,7 @@
         "family": "Reef Narrow",
         "kind": "variant",
         "size": "11,2x11,2x4,5 cm / 4.3”x4.3”x1.8”",
-        "thickness": null,
+        "thickness": "45 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "136498",
@@ -85,8 +100,88 @@
         }
       }
     ],
-    "technical": [],
-    "applications": [],
+    "technical": [
+      {
+        "sheet": "REEF",
+        "label": "Water absorption.",
+        "norm": "UNE-EN ISO 10545-3:2018",
+        "value": "1,5% – 3%",
+        "sourceUrl": "catalogue.pdf#page=24"
+      },
+      {
+        "sheet": "NARROW REEF",
+        "label": "Water absorption.",
+        "norm": "UNE-EN ISO 10545-3:1997",
+        "value": "1,5% – 3%",
+        "sourceUrl": "catalogue.pdf#page=24"
+      },
+      {
+        "sheet": "REEF",
+        "label": "Resistance to chemical agents / Acids and alkalis of high concentrations.",
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "value": "Household chemicals and pool salts. UA; Acids and alkalis of low concentrations. ULA; Acids and alkalis of high concentrations. UHA",
+        "sourceUrl": "catalogue.pdf#page=24"
+      },
+      {
+        "sheet": "NARROW REEF",
+        "label": "Resistance to chemical agents / Acids and alkalis of high concentrations.",
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "value": "Household chemicals and pool salts. UA; Acids and alkalis of low concentrations. ULA; Acids and alkalis of high concentrations. UHA",
+        "sourceUrl": "catalogue.pdf#page=24"
+      },
+      {
+        "sheet": "REEF",
+        "label": "Linear thermal expansion.",
+        "norm": "UNE – EN ISO 10545 – 8 : 2014",
+        "value": "Longitudinal direction. 4,7x10-6/0C; Transversal direction. 5x10-6/0C",
+        "sourceUrl": "catalogue.pdf#page=24"
+      },
+      {
+        "sheet": "NARROW REEF",
+        "label": "Linear thermal expansion.",
+        "norm": "UNE – EN ISO 10545 – 8 : 2014",
+        "value": "Longitudinal direction. 4,7x10-6/0C; Transversal direction. 5x10-6/0C",
+        "sourceUrl": "catalogue.pdf#page=24"
+      },
+      {
+        "sheet": "REEF",
+        "label": "Resistance to abrasion.",
+        "norm": "UNE-EN ISO 10545-7:1999",
+        "value": "COMPLIES.",
+        "sourceUrl": "catalogue.pdf#page=24"
+      },
+      {
+        "sheet": "NARROW REEF",
+        "label": "Resistance to abrasion.",
+        "norm": "UNE-EN ISO 10545-7:1999",
+        "value": "COMPLIES.",
+        "sourceUrl": "catalogue.pdf#page=24"
+      },
+      {
+        "sheet": "REEF",
+        "label": "Frost resistance.",
+        "norm": "UNE-EN ISO 10545-12:1997",
+        "value": "RESIST.",
+        "sourceUrl": "catalogue.pdf#page=24"
+      },
+      {
+        "sheet": "NARROW REEF",
+        "label": "Frost resistance.",
+        "norm": "UNE-EN ISO 10545-12:1997",
+        "value": "RESIST.",
+        "sourceUrl": "catalogue.pdf#page=24"
+      }
+    ],
+    "applications": [
+      {
+        "text": "For the application of the lattices on the facade (catalogue)",
+        "sourceUrl": "catalogue.pdf#page=22"
+      },
+      {
+        "text": "For the application of lattices in interiors (catalogue)",
+        "sourceUrl": "catalogue.pdf#page=22"
+      }
+    ],
     "images": [
       {
         "file": "images/products/136497.jpg",
@@ -396,7 +491,7 @@
       {
         "file": "documents/catalogue.pdf",
         "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/12/catalogo-REEF-baja.pdf",
-        "title": null,
+        "title": "REEF",
         "kind": "catalogue",
         "pages": 27,
         "textFile": "documents/text/catalogue.txt",
@@ -557,6 +652,13 @@
           "printed": "Narrow Reef     11,2x11,2x4,5 cm        30        18,28 kg    3,366 m           30        100,98 m"
         }
       }
+    ],
+    "cites": [
+      "catalogue.pdf#page=2",
+      "catalogue.pdf#page=4",
+      "catalogue.pdf#page=15",
+      "catalogue.pdf#page=17",
+      "catalogue.pdf#page=25"
     ]
   },
   "products": [],
@@ -570,6 +672,11 @@
     "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",
     "Photographs: the filters' swatches (kind colour), each card's photograph and its carousel (kind product), the settings gallery (kind ambient) and the head's background (kind page), from raw/photos.json with their pixel sizes read from the saved files (sha256 checked).",
     "Documents: the catalogue behind «Catalog» and the packing sheet behind «Packing», each with its address, sha256 and pages (downloads.jsonl); the catalogue's title is read on its rendered cover in phase 2, the packing sheet's is its first printed line. The «Installations» and «Pieces» ZIP files and the video are listed in links and video, not downloaded.",
-    "robots.txt was not saved with this scrape."
+    "robots.txt was not saved with this scrape.",
+    "Phase 2 (2026-12-06), read on the rendered catalogue (pdftoppm, looked at with the Read tool): the cover's title «REEF» (PDF page 1) and the packing sheet's «REEF PACKING»; the thickness of each block is its depth, which the drawings print in their side views on PDF page 25 (catalogue page 47): «REEF» 112 mm / 4.3 in, «NARROW REEF» 45 mm / 1.8 in, both 112 mm × 112 mm in front, as the printed sizes 11,2x11,2x11,2 cm and 11,2x11,2x4,5 cm.",
+    "Technical table: PDF page 24 (catalogue page 45), «07. TECHNICAL FEATURES / INFORMACIÓN TÉCNICA», two columns headed «REEF» and «NARROW REEF», read into rows with a «sheet» key naming the column; each bullet one row: its English label as printed (with its full stop; the Spanish line under it left out), its norm as printed (the thermal row's «UNE – EN ISO 10545 – 8 : 2014» with its spaces), and the bullet's English value lines joined by «; », each sub-line's label before its value (the chemical bullet's three lines, the thermal bullet's two directions); the superscript «-6/0» of «4,7x10 -6/0C» written inline («0» stands where a degree sign is printed raised); «COMPLIES.» and «RESIST.» as printed, their Spanish «CUMPLE», «RESISTE» left out. The chemical bullet's label prints «Resistance to chemical agents / Acids and alkalis of high concentrations.», as printed. The water-absorption norm is «UNE-EN ISO 10545-3:2018» under REEF and «UNE-EN ISO 10545-3:1997» under NARROW REEF; every other row is printed alike in both columns.",
+    "Uses: the page prints no uses table; the catalogue's placement advice (PDF page 22) names two applications, «For the application of the lattices on the facade, we recommend the use of MURFOR type anchors …» and «For the application of lattices in interiors, we can use 3 mm diameter stainless steel or fiberglass threaded rod …», collected as printed up to the comma.",
+    "Features collected: the introduction's sentence (PDF page 2), the general information on the cracks of handcrafted pieces (PDF page 21) and the Narrow Reef's installation with the 4.3”x4.3” tiles (PDF page 24), as printed.",
+    "Cites: PDF page 2 (the catalogue's introduction, which the intro quotes), page 4 (catalogue pages 4–5, «01. SIZES, COLOURS AND FINISHES»: «NARROW REEF 11,2x11,2x4,5 cm 4.3”x4.3”x1.8” WS4.1 Sand» and «REEF 11,2x11,2x11,2 cm 4.3”x4.3”x4.3” WS4.2 Sand»), page 15 (the hotel entrance the record's hero shows, captioned «Reef Sand / Floor: Abbey Stone XL Rila (Abbey Stone Collection)»), page 17 (the room the record's card shows, captioned «Reef Sand») and page 25 (the drawings' depths)."
   ]
 }

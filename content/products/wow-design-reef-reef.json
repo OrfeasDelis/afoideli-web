@@ -1,0 +1,115 @@
+{
+  "id": "wow-design-reef-reef",
+  "slug": "wow-design-reef-reef",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, REEF, catalogue (PDF)",
+      "file": "scraping/WOW/REEF/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/12/catalogo-REEF-baja.pdf",
+      "page": "PDF pages 2, 4, 15, 17, 21, 22, 24, 25",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, REEF PACKING, packing list (PDF)",
+      "file": "scraping/WOW/REEF/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/REEF_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/reef/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Reef",
+  "brand": "wow-design",
+  "collection": "wow-design-reef",
+  "category": "tiles",
+  "type": {
+    "el": "Διάτρητο στοιχείο",
+    "en": "Lattice"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "11,2x11,2x11,2 cm / 4.3”x4.3”x4.3”",
+      "thickness": 112,
+      "codes": {
+        "sand": "136497"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "sand",
+      "name": "Sand",
+      "swatch": "/media/wow-design/reef/136497.webp",
+      "status": "documented",
+      "note": {
+        "el": "136497",
+        "en": "136497"
+      },
+      "image": 0
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "11,2x11,2x11,2 cm / 4.3”x4.3”x4.3”"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ",
+        "en": "Matt"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/wow-design/reef/136497.webp",
+      "width": 737,
+      "height": 708,
+      "alt": {
+        "el": "Reef Sand, διάτρητο στοιχείο",
+        "en": "Reef Sand, lattice"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/reef/136497.webp",
+      "width": 737,
+      "height": 708,
+      "alt": {
+        "el": "Reef Sand, διάτρητο στοιχείο",
+        "en": "Reef Sand, lattice"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "imageMode": "isolated"
+}
