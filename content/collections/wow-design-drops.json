@@ -24,7 +24,7 @@
     "No catalogue page prints an article code: the code is the website's card's; the catalogue's sizes, colours and finishes block (PDF page 2) prints the card's series, size and colour («Color Drops», «7\"x7\" / 18,5x18,5 cm», «Off White») and no finish word, where the card prints «MATT».",
     "The uses table prints «DCOF >0.53», a higher figure than the catalogue's «DCOF >0,50» (PDF page 2): the record shows the catalogue's row as printed and not the page's figure.",
     "The uses table also marks «Showers & Steam S.», for which the site has no use.",
-    "The photographs print no captions on the page, and the catalogue's photographs (PDF page 2) none either: the alt texts name the collection's one colour by the collection's name; the pink wall tiles of the card's room are of no collection the page names.",
+    "The photographs print no captions on the page, and the catalogue's photographs (PDF page 2) none either: the alt texts name the collection's one colour by the collection's name.",
     "The page offers no packing sheet: the packing figures (pieces, kg and m² per box, boxes and m² per pallet) are printed in the catalogue offered on request (PDF page 2, «PACKING»); the record has no field for them. The card's reference in brackets (W16) is WOW's price code, not a packing reference: the page offers no packing sheet, and the catalogue prints it beside the size, after a «$» mark (PDF page 2, seen at 300 dpi), the mark the WOW catalogues give their price codes; the record shows no price.",
     "The «Installations» and «Pieces» ZIP files are not collected.",
     "The catalogue prints the frost-resistance row's norm «UNE-EN ISO 10545-11:1997», the crazing row's; it is shown as printed.",
@@ -111,12 +111,12 @@
   ],
   "media": {
     "card": {
-      "src": "/media/wow-design/drops/06-3.webp",
+      "src": "/media/wow-design/drops/drops-1-1.webp",
       "width": 1600,
-      "height": 1600,
+      "height": 900,
       "alt": {
-        "el": "Δωμάτιο με καθιστικό στο παράθυρο, μικρό τραπέζι και γκρι χαλί, με ροζ πλακάκια με στρογγυλεμένα άκρα στους τοίχους και πλακάκια Drops στο δάπεδο, σε ευθεία τοποθέτηση· πίσω από γυάλινο χώρισμα, ένα κρεβάτι",
-        "en": "A room with a window seat, a small table and a grey rug, pink tiles with rounded ends on its walls and Drops tiles on its floor, laid straight; a bed behind a glazed partition"
+        "el": "Δάπεδο από πλακάκια Drops σε ευθεία τοποθέτηση, λευκά με χρωματιστά θραύσματα, με μια φωτογραφική μηχανή πάνω του",
+        "en": "A floor of Drops tiles laid straight, white with coloured fragments, a camera standing on it"
       },
       "rights": "cleared",
       "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
