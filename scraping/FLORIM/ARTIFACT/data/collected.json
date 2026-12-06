@@ -290,6 +290,7 @@
     "decors": [
       {
         "name": "Mosaic 3D Aged_White - Matte",
+        "title": "Mosaic 3D Aged_White - Matte",
         "family": "3D mosaic 5x5",
         "kind": "decor",
         "size": "30x30",
@@ -306,6 +307,7 @@
       },
       {
         "name": "Mosaic 3D Used_Grey - Matte",
+        "title": "Mosaic 3D Used_Grey - Matte",
         "family": "3D mosaic 5x5",
         "kind": "decor",
         "size": "30x30",
@@ -322,6 +324,7 @@
       },
       {
         "name": "Mosaic 3D Vintage_Taupe - Matte",
+        "title": "Mosaic 3D Vintage_Taupe - Matte",
         "family": "3D mosaic 5x5",
         "kind": "decor",
         "size": "30x30",
@@ -338,6 +341,7 @@
       },
       {
         "name": "Mosaic 3D Worked_Charcoal - Matte",
+        "title": "Mosaic 3D Worked_Charcoal - Matte",
         "family": "3D mosaic 5x5",
         "kind": "decor",
         "size": "30x30",
@@ -354,6 +358,7 @@
       },
       {
         "name": "Mosaic 3D Worn_Sand - Matte",
+        "title": "Mosaic 3D Worn_Sand - Matte",
         "family": "3D mosaic 5x5",
         "kind": "decor",
         "size": "30x30",
@@ -370,6 +375,7 @@
       },
       {
         "name": "Staggered Strip Module Aged_White - Matte",
+        "title": "Staggered Strip Module Aged_White - Matte",
         "family": "Modulo listello sfalsato",
         "kind": "decor",
         "size": "21x40",
@@ -386,6 +392,7 @@
       },
       {
         "name": "Staggered Strip Module Used_Grey - Matte",
+        "title": "Staggered Strip Module Used_Grey - Matte",
         "family": "Modulo listello sfalsato",
         "kind": "decor",
         "size": "21x40",
@@ -402,6 +409,7 @@
       },
       {
         "name": "Staggered Strip Module Vintage_Taupe - Matte",
+        "title": "Staggered Strip Module Vintage_Taupe - Matte",
         "family": "Modulo listello sfalsato",
         "kind": "decor",
         "size": "21x40",
@@ -418,6 +426,7 @@
       },
       {
         "name": "Staggered Strip Module Worked_Charcoal - Matte",
+        "title": "Staggered Strip Module Worked_Charcoal - Matte",
         "family": "Modulo listello sfalsato",
         "kind": "decor",
         "size": "21x40",
@@ -434,6 +443,7 @@
       },
       {
         "name": "Staggered Strip Module Worn_Sand - Matte",
+        "title": "Staggered Strip Module Worn_Sand - Matte",
         "family": "Modulo listello sfalsato",
         "kind": "decor",
         "size": "21x40",
@@ -450,6 +460,7 @@
       },
       {
         "name": "Mosaic Aged_White - Matte",
+        "title": "Mosaic Aged_White - Matte",
         "family": "Mosaic 3x3",
         "kind": "decor",
         "size": "30x30",
@@ -466,6 +477,7 @@
       },
       {
         "name": "Mosaic Used_Grey - Matte",
+        "title": "Mosaic Used_Grey - Matte",
         "family": "Mosaic 3x3",
         "kind": "decor",
         "size": "30x30",
@@ -482,6 +494,7 @@
       },
       {
         "name": "Mosaic Vintage_Taupe - Matte",
+        "title": "Mosaic Vintage_Taupe - Matte",
         "family": "Mosaic 3x3",
         "kind": "decor",
         "size": "30x30",
@@ -498,6 +511,7 @@
       },
       {
         "name": "Mosaic Worked_Charcoal - Matte",
+        "title": "Mosaic Worked_Charcoal - Matte",
         "family": "Mosaic 3x3",
         "kind": "decor",
         "size": "30x30",
@@ -514,6 +528,7 @@
       },
       {
         "name": "Mosaic Worn_Sand - Matte",
+        "title": "Mosaic Worn_Sand - Matte",
         "family": "Mosaic 3x3",
         "kind": "decor",
         "size": "30x30",
@@ -530,6 +545,7 @@
       },
       {
         "name": "Skirting Aged White - Matte Naturale",
+        "title": "Skirting Aged White - Matte Naturale",
         "family": "Skirting Board",
         "kind": "special",
         "size": "4,6x60",
@@ -546,6 +562,7 @@
       },
       {
         "name": "Skirting Used Grey - Matte Naturale",
+        "title": "Skirting Used Grey - Matte Naturale",
         "family": "Skirting Board",
         "kind": "special",
         "size": "4,6x60",
@@ -562,6 +579,7 @@
       },
       {
         "name": "Skirting Vintage Taupe - Matte Naturale",
+        "title": "Skirting Vintage Taupe - Matte Naturale",
         "family": "Skirting Board",
         "kind": "special",
         "size": "4,6x60",
@@ -578,6 +596,7 @@
       },
       {
         "name": "Skirting Worked Charcoal - Matte Naturale",
+        "title": "Skirting Worked Charcoal - Matte Naturale",
         "family": "Skirting Board",
         "kind": "special",
         "size": "4,6x60",
@@ -594,6 +613,7 @@
       },
       {
         "name": "Skirting Worn Sand - Matte Naturale",
+        "title": "Skirting Worn Sand - Matte Naturale",
         "family": "Skirting Board",
         "kind": "special",
         "size": "4,6x60",
