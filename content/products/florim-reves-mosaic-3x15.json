@@ -1,0 +1,311 @@
+{
+  "id": "florim-reves-mosaic-3x15",
+  "slug": "florim-reves-mosaic-3x15",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Rêves - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/REVES/raw/documents/Cat_Reves.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2be2b5cb-0ef1-4c42-bc49-f8ed03774bd3/pdf/Cat_Reves.pdf",
+      "page": "PDF pages 7, 25",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, RÊVES - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/REVES/raw/documents/2273 - EN - RÊVES - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/da3a6b01-d061-4ed4-850b-54497e0b3b7b/pdf/2273%20-%20EN%20-%20R%C3%8AVES%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Rêves, certificate (PDF)",
+      "file": "scraping/FLORIM/REVES/raw/documents/Reves (9 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/74aa5444-2666-4bb9-9017-f49299e613de/pdf/Reves%20%289%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Rêves Magnum (6 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/REVES/raw/documents/Reves (Magnum).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e14563ac-8150-42ed-b639-496d85bb01b2/pdf/Reves%20%28Magnum%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/reves",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Mosaic 3x15",
+  "brand": "florim",
+  "collection": "florim-reves",
+  "category": "tiles",
+  "type": {
+    "el": "Ψηφιδωτό",
+    "en": "Mosaic"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "30x30",
+      "thickness": 9,
+      "codes": {
+        "r-ve-bleu-glossy": "770254",
+        "r-ve-bleu-matte": "770250",
+        "r-ve-choco-glossy": "770255",
+        "r-ve-choco-matte": "770251",
+        "r-ve-noisette-glossy": "770256",
+        "r-ve-noisette-matte": "770252",
+        "r-ve-perle-glossy": "770257",
+        "r-ve-perle-matte": "770253"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "r-ve-bleu-glossy",
+      "name": "Rêve Bleu",
+      "swatch": "/media/florim/reves/769907-08.webp",
+      "status": "documented",
+      "note": {
+        "el": "770254",
+        "en": "770254"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 0
+    },
+    {
+      "id": "r-ve-bleu-matte",
+      "name": "Rêve Bleu",
+      "swatch": "/media/florim/reves/769907-08.webp",
+      "status": "documented",
+      "note": {
+        "el": "770250",
+        "en": "770250"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 1
+    },
+    {
+      "id": "r-ve-choco-glossy",
+      "name": "Rêve Choco",
+      "swatch": "/media/florim/reves/769908-02.webp",
+      "status": "documented",
+      "note": {
+        "el": "770255",
+        "en": "770255"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 2
+    },
+    {
+      "id": "r-ve-choco-matte",
+      "name": "Rêve Choco",
+      "swatch": "/media/florim/reves/769908-02.webp",
+      "status": "documented",
+      "note": {
+        "el": "770251",
+        "en": "770251"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 3
+    },
+    {
+      "id": "r-ve-noisette-glossy",
+      "name": "Rêve Noisette",
+      "swatch": "/media/florim/reves/769909-04.webp",
+      "status": "documented",
+      "note": {
+        "el": "770256",
+        "en": "770256"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 4
+    },
+    {
+      "id": "r-ve-noisette-matte",
+      "name": "Rêve Noisette",
+      "swatch": "/media/florim/reves/769909-04.webp",
+      "status": "documented",
+      "note": {
+        "el": "770252",
+        "en": "770252"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 5
+    },
+    {
+      "id": "r-ve-perle-glossy",
+      "name": "Rêve Perle",
+      "swatch": "/media/florim/reves/769910-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "770257",
+        "en": "770257"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 6
+    },
+    {
+      "id": "r-ve-perle-matte",
+      "name": "Rêve Perle",
+      "swatch": "/media/florim/reves/769910-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "770253",
+        "en": "770253"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 7
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "30x30"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-reves-mosaic-3x15/770250.webp",
+      "width": 1546,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaic 3x15 Rêve Bleu Glossy, ψηφιδωτό",
+        "en": "Mosaic 3x15 Rêve Bleu Glossy, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-reves-mosaic-3x15/770250.webp",
+      "width": 1546,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaic 3x15 Rêve Bleu Matte, ψηφιδωτό",
+        "en": "Mosaic 3x15 Rêve Bleu Matte, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-reves-mosaic-3x15/770251.webp",
+      "width": 1542,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaic 3x15 Rêve Choco Glossy, ψηφιδωτό",
+        "en": "Mosaic 3x15 Rêve Choco Glossy, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-reves-mosaic-3x15/770251.webp",
+      "width": 1542,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaic 3x15 Rêve Choco Matte, ψηφιδωτό",
+        "en": "Mosaic 3x15 Rêve Choco Matte, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-reves-mosaic-3x15/770252.webp",
+      "width": 1542,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaic 3x15 Rêve Noisette Glossy, ψηφιδωτό",
+        "en": "Mosaic 3x15 Rêve Noisette Glossy, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-reves-mosaic-3x15/770252.webp",
+      "width": 1542,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaic 3x15 Rêve Noisette Matte, ψηφιδωτό",
+        "en": "Mosaic 3x15 Rêve Noisette Matte, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-reves-mosaic-3x15/770253.webp",
+      "width": 1543,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaic 3x15 Rêve Perle Glossy, ψηφιδωτό",
+        "en": "Mosaic 3x15 Rêve Perle Glossy, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-reves-mosaic-3x15/770253.webp",
+      "width": 1543,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaic 3x15 Rêve Perle Matte, ψηφιδωτό",
+        "en": "Mosaic 3x15 Rêve Perle Matte, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-reves-mosaic-3x15/770250.webp",
+      "width": 1546,
+      "height": 1600,
+      "alt": {
+        "el": "Mosaic 3x15 Rêve Bleu Glossy, ψηφιδωτό",
+        "en": "Mosaic 3x15 Rêve Bleu Glossy, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}

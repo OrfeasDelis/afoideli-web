@@ -1,0 +1,347 @@
+{
+  "id": "florim-reves-skirting-board-6-mm",
+  "slug": "florim-reves-skirting-board-6-mm",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, Rêves - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/REVES/raw/documents/Cat_Reves.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/2be2b5cb-0ef1-4c42-bc49-f8ed03774bd3/pdf/Cat_Reves.pdf",
+      "page": "PDF pages 7, 25",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, RÊVES - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/REVES/raw/documents/2273 - EN - RÊVES - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/da3a6b01-d061-4ed4-850b-54497e0b3b7b/pdf/2273%20-%20EN%20-%20R%C3%8AVES%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Rêves, certificate (PDF)",
+      "file": "scraping/FLORIM/REVES/raw/documents/Reves (9 mm).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/74aa5444-2666-4bb9-9017-f49299e613de/pdf/Reves%20%289%20mm%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Rêves Magnum (6 mm), certificate (PDF)",
+      "file": "scraping/FLORIM/REVES/raw/documents/Reves (Magnum).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/e14563ac-8150-42ed-b639-496d85bb01b2/pdf/Reves%20%28Magnum%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/reves",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Every Skirting Board 6 mm row prints the same drawing (battiscopa.png): it shows the piece's shape, not its colour, so no finish is tied to it.",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Skirting Board 6 mm",
+  "brand": "florim",
+  "collection": "florim-reves",
+  "category": "tiles",
+  "type": {
+    "el": "Σοβατεπί",
+    "en": "Skirting board"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "4,6x60",
+      "thickness": 6,
+      "codes": {
+        "r-ve-bleu-glossy": "770295",
+        "r-ve-bleu-matte-naturale": "770291",
+        "r-ve-choco-glossy": "770296",
+        "r-ve-choco-matte-naturale": "770292",
+        "r-ve-dor-glossy": "794158",
+        "r-ve-dor-matte": "794159",
+        "r-ve-eucalypto-glossy": "794160",
+        "r-ve-eucalypto-matte": "794161",
+        "r-ve-jade-glossy": "776195",
+        "r-ve-jade-matte-naturale": "776196",
+        "r-ve-noisette-glossy": "770297",
+        "r-ve-noisette-matte-naturale": "770293",
+        "r-ve-perle-glossy": "770298",
+        "r-ve-perle-matte-naturale": "770294",
+        "r-ve-rose-glossy": "776197",
+        "r-ve-rose-matte-naturale": "776198"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "r-ve-bleu-glossy",
+      "name": "Rêve Bleu",
+      "swatch": "/media/florim/reves/769907-08.webp",
+      "status": "documented",
+      "note": {
+        "el": "770295",
+        "en": "770295"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "r-ve-bleu-matte-naturale",
+      "name": "Rêve Bleu",
+      "swatch": "/media/florim/reves/769907-08.webp",
+      "status": "documented",
+      "note": {
+        "el": "770291",
+        "en": "770291"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "r-ve-choco-glossy",
+      "name": "Rêve Choco",
+      "swatch": "/media/florim/reves/769908-02.webp",
+      "status": "documented",
+      "note": {
+        "el": "770296",
+        "en": "770296"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "r-ve-choco-matte-naturale",
+      "name": "Rêve Choco",
+      "swatch": "/media/florim/reves/769908-02.webp",
+      "status": "documented",
+      "note": {
+        "el": "770292",
+        "en": "770292"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "r-ve-dor-glossy",
+      "name": "Rêve Doré",
+      "swatch": "/media/florim/reves/reve-dore-b-mgp-1400x3100-t6-m0-cmykh-ens24.webp",
+      "status": "documented",
+      "note": {
+        "el": "794158",
+        "en": "794158"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "r-ve-dor-matte",
+      "name": "Rêve Doré",
+      "swatch": "/media/florim/reves/reve-dore-b-mgp-1400x3100-t6-m0-cmykh-ens24.webp",
+      "status": "documented",
+      "note": {
+        "el": "794159",
+        "en": "794159"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      }
+    },
+    {
+      "id": "r-ve-eucalypto-glossy",
+      "name": "Rêve Eucalypto",
+      "swatch": "/media/florim/reves/reve-eucalyptus-h-mgp-1400x3120-t7-m0-cmyk-ens24.webp",
+      "status": "documented",
+      "note": {
+        "el": "794160",
+        "en": "794160"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "r-ve-eucalypto-matte",
+      "name": "Rêve Eucalypto",
+      "swatch": "/media/florim/reves/reve-eucalyptus-h-mgp-1400x3120-t7-m0-cmyk-ens24.webp",
+      "status": "documented",
+      "note": {
+        "el": "794161",
+        "en": "794161"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      }
+    },
+    {
+      "id": "r-ve-jade-glossy",
+      "name": "Rêve Jade",
+      "swatch": "/media/florim/reves/774495-03.webp",
+      "status": "documented",
+      "note": {
+        "el": "776195",
+        "en": "776195"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "r-ve-jade-matte-naturale",
+      "name": "Rêve Jade",
+      "swatch": "/media/florim/reves/774495-03.webp",
+      "status": "documented",
+      "note": {
+        "el": "776196",
+        "en": "776196"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "r-ve-noisette-glossy",
+      "name": "Rêve Noisette",
+      "swatch": "/media/florim/reves/769909-04.webp",
+      "status": "documented",
+      "note": {
+        "el": "770297",
+        "en": "770297"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "r-ve-noisette-matte-naturale",
+      "name": "Rêve Noisette",
+      "swatch": "/media/florim/reves/769909-04.webp",
+      "status": "documented",
+      "note": {
+        "el": "770293",
+        "en": "770293"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "r-ve-perle-glossy",
+      "name": "Rêve Perle",
+      "swatch": "/media/florim/reves/769910-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "770298",
+        "en": "770298"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "r-ve-perle-matte-naturale",
+      "name": "Rêve Perle",
+      "swatch": "/media/florim/reves/769910-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "770294",
+        "en": "770294"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    },
+    {
+      "id": "r-ve-rose-glossy",
+      "name": "Rêve Rose",
+      "swatch": "/media/florim/reves/774497-06.webp",
+      "status": "documented",
+      "note": {
+        "el": "776197",
+        "en": "776197"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      }
+    },
+    {
+      "id": "r-ve-rose-matte-naturale",
+      "name": "Rêve Rose",
+      "swatch": "/media/florim/reves/774497-06.webp",
+      "status": "documented",
+      "note": {
+        "el": "776198",
+        "en": "776198"
+      },
+      "group": {
+        "el": "Ματ - Naturale",
+        "en": "Matte - Naturale"
+      }
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "4,6x60"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/reves/battiscopa.webp",
+      "width": 399,
+      "height": 272,
+      "alt": {
+        "el": "Skirting Board 6 mm, σοβατεπί",
+        "en": "Skirting Board 6 mm, skirting board"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/reves/battiscopa.webp",
+      "width": 399,
+      "height": 272,
+      "alt": {
+        "el": "Skirting Board 6 mm, σοβατεπί",
+        "en": "Skirting Board 6 mm, skirting board"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}
