@@ -38,6 +38,11 @@
         "lang": "en",
         "text": "PORCELAIN BODY",
         "sourceUrl": "https://www.wowdesigneu.com/collection/abbey-stone/"
+      },
+      {
+        "lang": "en",
+        "text": "Dry-pressed porcelain tiles whith water absorption B Ia ≤ 0,5% for interior and exterior floors and walls.",
+        "sourceUrl": "catalogue.pdf#page=18"
       }
     ],
     "colours": [
@@ -76,7 +81,7 @@
       {
         "name": "Abbey Stone XXL",
         "size": "44x44 cm / 17.2\"x17.2\"",
-        "thickness": null,
+        "thickness": "10 mm",
         "realSize": null,
         "surfaces": [
           "Matt, R11 Non-Slip (Matt)"
@@ -108,7 +113,7 @@
       {
         "name": "Abbey Stone XL",
         "size": "22x44 cm / 8.6\"x17.2\"",
-        "thickness": null,
+        "thickness": "10 mm",
         "realSize": null,
         "surfaces": [
           "Matt, R11 Non-Slip (Matt)"
@@ -140,7 +145,7 @@
       {
         "name": "Abbey Stone L",
         "size": "22x22 cm / 8.6\"x8.6\"",
-        "thickness": null,
+        "thickness": "10 mm",
         "realSize": null,
         "surfaces": [
           "Matt, R11 Non-Slip (Matt)"
@@ -172,7 +177,7 @@
       {
         "name": "Abbey Stone M",
         "size": "11x22 cm / 4.3\"x8.6\"",
-        "thickness": null,
+        "thickness": "10 mm",
         "realSize": null,
         "surfaces": [
           "Matt, R11 Non-Slip (Matt)"
@@ -204,7 +209,7 @@
       {
         "name": "Abbey Stone S",
         "size": "11x11 cm / 4.3”x4.3”",
-        "thickness": null,
+        "thickness": "10 mm",
         "realSize": null,
         "surfaces": [
           "Matt, R11 Non-Slip (Matt)"
@@ -240,7 +245,7 @@
         "family": "Roots S",
         "kind": "variant",
         "size": "11x11 cm / 4.3”x4.3”",
-        "thickness": null,
+        "thickness": "10 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "128206",
@@ -261,7 +266,7 @@
         "family": "Roots S",
         "kind": "variant",
         "size": "11x11 cm / 4.3”x4.3”",
-        "thickness": null,
+        "thickness": "10 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "128211",
@@ -282,7 +287,7 @@
         "family": "Roots S",
         "kind": "variant",
         "size": "11x11 cm / 4.3”x4.3”",
-        "thickness": null,
+        "thickness": "10 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "128208",
@@ -299,7 +304,68 @@
         }
       }
     ],
-    "technical": [],
+    "technical": [
+      {
+        "label": "Dimensional Features",
+        "norm": "UNE-EN ISO 10545-2:2019",
+        "value": "110 mm +/- 0,9 mm x 110 mm +/- 0,9 mm x 10 mm +/- 5%; 110 mm +/- 0,9 mm x 222 mm +/- 0,6% x 10 mm +/- 5%; 222 mm +/- 0,6% x 222 mm +/- 0,6% x 10 mm +/- 5%; 222 mm +/- 0,6% x 446 mm +/- 0,6% x 10 mm +/- 5%; 446 mm +/- 0,6% x 446 mm +/- 0,6% x 10 mm +/- 5%",
+        "sourceUrl": "catalogue.pdf#page=18"
+      },
+      {
+        "label": "Modulus of rupture",
+        "norm": "UNE-EN ISO 10545-4:2019",
+        "value": "Minimum 35 N/mm2; Individual Minimum 32 N/mm2",
+        "sourceUrl": "catalogue.pdf#page=18"
+      },
+      {
+        "label": "Abrasive resistance",
+        "norm": "UNE-EN ISO 10545-7:1999",
+        "value": "PEI 5: White Gloss | PEI 4: Sintra, Rila & Cluny; PEI 2: Teal Gloss & Honey Gloss",
+        "sourceUrl": "catalogue.pdf#page=18"
+      },
+      {
+        "label": "Crazing resistance",
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "value": "Pass",
+        "sourceUrl": "catalogue.pdf#page=18"
+      },
+      {
+        "label": "Frost resistance",
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "value": "Pass",
+        "sourceUrl": "catalogue.pdf#page=18"
+      },
+      {
+        "label": "Household products resistance",
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "value": "GA",
+        "sourceUrl": "catalogue.pdf#page=18"
+      },
+      {
+        "label": "Chemical resistance",
+        "norm": "UNE-EN ISO 10545-13:2019",
+        "value": "GHA (Matt & White Gloss); GLB (Gloss); GHB (Gloss)",
+        "sourceUrl": "catalogue.pdf#page=18"
+      },
+      {
+        "label": "Stain resistance",
+        "norm": "UNE-EN ISO 10545-14:2015",
+        "value": "5",
+        "sourceUrl": "catalogue.pdf#page=18"
+      },
+      {
+        "label": "Non-slip value",
+        "norm": "DIN 51130:2014; ANSI A137.1:2012",
+        "value": "R11 / CLASS 3 / DCOF >0,60; (EXCEPT GLOSS)",
+        "sourceUrl": "catalogue.pdf#page=18"
+      },
+      {
+        "label": "Tone variation",
+        "norm": "-",
+        "value": "V5",
+        "sourceUrl": "catalogue.pdf#page=18"
+      }
+    ],
     "applications": [
       {
         "text": "Indoor Wall (uses table, Porcelain Body)",
@@ -868,7 +934,7 @@
       {
         "file": "documents/catalogue.pdf",
         "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/01/Catalogo-ABBEY_STONE-baja.pdf",
-        "title": null,
+        "title": "ABBEY STONE",
         "kind": "catalogue",
         "pages": 21,
         "textFile": "documents/text/catalogue.txt",
@@ -1603,6 +1669,14 @@
           "printed": "Abbey Stone S      11x11 cm         30         8,04 kg     0,363 m2           125         45,375 m2"
         }
       }
+    ],
+    "cites": [
+      "catalogue.pdf#page=2",
+      "catalogue.pdf#page=3",
+      "catalogue.pdf#page=5",
+      "catalogue.pdf#page=11",
+      "catalogue.pdf#page=15",
+      "catalogue.pdf#page=19"
     ]
   },
   "products": [],
@@ -1616,6 +1690,10 @@
     "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",
     "Photographs: the filters' swatches (kind colour), each card's photograph and its carousel (kind product), the settings gallery (kind ambient) and the head's background (kind page), from raw/photos.json with their pixel sizes read from the saved files (sha256 checked).",
     "Documents: the catalogue behind «Catalog» and the packing sheet behind «Packing», each with its address, sha256 and pages (downloads.jsonl); the catalogue's title is read on its rendered cover in phase 2, the packing sheet's is its first printed line. The «Installations» and «Pieces» ZIP files and the video are listed in links and video, not downloaded.",
-    "robots.txt was not saved with this scrape."
+    "robots.txt was not saved with this scrape.",
+    "Phase 2 (2026-12-06), read on the rendered catalogue (pdftoppm, looked at with the Read tool): the cover's title «ABBEY STONE» (PDF page 1) and the packing sheet's «ABBEY STONE PACKING»; the thickness, 10 mm for every size and for the Roots S rows, on PDF page 18 (Dimensional Features, each of the five formats «… x 10 mm +/- 5%») and PDF page 19 (the drawings «XXL», «XL», «L», «M» and «S», each 10 mm / 0.39″); the technical table, PDF page 18 (catalogue page 33), «05. TECHNICAL FEATURES / INFORMACIÓN TÉCNICA», ten rows (it prints no water-absorption row: the line above the table states B Ia ≤ 0,5%), one row per printed feature: the English label, the norm and the specification as printed, the lines of one cell joined by «; » (Dimensional Features' five lines, Modulus of rupture, Abrasive resistance, Chemical resistance's three, Non-slip value and its two norms), a norm wrapped over two lines («UNE-EN ISO» / «10545-2:2019») joined by a space; the frost row's norm printed «10545-11:1997», as the crazing row's.",
+    "The bold line above the table, «Dry-pressed porcelain tiles whith water absorption B Ia ≤ 0,5% for interior and exterior floors and walls.» (PDF page 18), is collected among the features, as printed («whith»).",
+    "The warning under the technical table (PDF page 18) names «Turques Gloss, Honey Gloss, Olive Gloss, Teal Gloss and Indigo Gloss», the Roots collection's gloss colours; the sizes page's warning (PDF page 5) names «Honey Gloss and Teal Gloss», the two gloss colours of this page: read, not collected as a value.",
+    "Cites: PDF page 2 (the introduction the intro's first sentence quotes), page 3 («NO LIMITS!»: the matt enamel for use indoors and outdoors, the non-slip surface R11 / Class 3 / DCOF 0.60), page 5 (sizes, colours and finishes: XXL, XL, L, M and S in Sintra, Rila and Cluny, and Roots S White, Teal and Honey Gloss under S), page 11 (the photograph the record's card shows, captioned «Abbey Stone L Sintra - 66,66 % / Abbey Stone M Sintra - 33,34 %»), page 15 (the photograph the record's hero shows, captioned «Abbey Stone XL Rila - 100% / Abbey Stone XXL Rila - 100% / Baseboard: Sweet Bars SB Honey») and page 19 (the drawings' thickness)."
   ]
 }

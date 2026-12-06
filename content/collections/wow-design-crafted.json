@@ -1,0 +1,338 @@
+{
+  "id": "wow-design-crafted",
+  "slug": "wow-design-crafted",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, crafted, catalogue (PDF)",
+      "file": "scraping/WOW/CRAFTED/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/catalogoCrafted.pdf",
+      "page": "PDF pages 1, 3, 6, 9, 13, 16, 17, 20, 21",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, CRAFTED PACKING, packing list (PDF)",
+      "file": "scraping/WOW/CRAFTED/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/CRAFTED_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/crafted/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No designer is named: the catalogue's back cover prints «Designed by» over the WOW mark (PDF page 23); no year of design is printed (the catalogue is ©2022 Tendencias Cerámicas).",
+    "No price, stock or delivery data is shown.",
+    "The page prints no thickness: the 10 mm of every size row is the catalogue's (PDF page 20, Dimensional Features; its drawings, PDF page 21, print the faces only), and the 11 mm of the Rounded Edge Corner its drawing's (PDF page 21, «Rounded Edge Corner 0,43\"x0,43\"x0,43\" / 1,1x1,1x1,1 cm»). Dimensional Features also prints «48.0 mm +/- 0.75 mm x 500 mm +/- 0.5% x 10mm», a size no other page prints for Crafted; it is shown as printed.",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's colour pages (PDF pages 3, 6, 9 and 17) print every colour and size the cards print, and no other, the Handmade colours without a finish word and the Brick's «White Matt»; the cards print GLOSS for the Handmade tiles and MATT for the Brick.",
+    "The catalogue prints one Rounded Edge, «0,43\"x10\" / 1x25 cm» (PDF page 16), drawn and priced at «1,1x25 cm» (PDF pages 21 and 22), and a photograph captioned «ROUNDED EDGE 0,3\"x10\" / 0,8x25 cm» (PDF page 16); the page's three code-less Rounded Edge HM pieces, 1,1x15, 1,1x25 and 1,1x30 cm, are the packing sheet's three «Rounded Edge Handmade» rows.",
+    "The modulus row prints «mínimo» (Spanish) in its English column; the English page shows it as printed.",
+    "The page's video slot prints a photograph (4-59.jpg) of a basin before picket-shaped tiles, a shape no Crafted card or catalogue page prints: it is not shown.",
+    "The uses table also marks «Showers & Steam S.», for which the site has no use.",
+    "The photographs print no captions on the page; the card's photograph is printed in the catalogue (PDF page 3) with the caption «HANDMADE 3\"x6\" / 7,5x15 cm . White», and the hero's (PDF page 13) with «HANDMADE 2\"x10\" / 5x25 cm . Snow . Sage . Nude», which their alt texts follow; the wide photograph (the page's opening photograph) names no colour.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them. The cards' references (W07, W10, WS3, WS5) are printed on no packing sheet: the catalogue prints them as price codes (PDF page 22, «Price Code»).",
+    "The «Installations» and «Pieces» ZIP files and the page's video are not collected.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (WOW, Crafted collection page (en) and catalogue crafted: the summary from the catalogue's technical features (PDF page 20, «Dry-Pressed ceramic tiles»), the page's PRODUCT line «WHITE BODY», the cards' series «Handmade» and «Brick» and the uses table (Indoor Wall); the intro's first sentence is the page's paragraph (also the catalogue's cover, PDF page 1), «, the charm of timeless bricks and our passion on display» trimmed to «and the charm of timeless bricks», the second the cover's «Subway style , fusion of tradition and cosmopolitan touches.», its space before the comma removed.) and awaits the owner's review."
+  ],
+  "name": "Crafted",
+  "brand": "wow-design",
+  "category": "tiles",
+  "sub": null,
+  "summary": {
+    "el": "Κεραμικά πλακάκια λευκής μάζας, ξηρής συμπίεσης, στις σειρές Handmade και Brick, για εσωτερικούς τοίχους.",
+    "en": "Dry-pressed white-body ceramic tiles in the Handmade and Brick series, for indoor walls."
+  },
+  "intro": {
+    "el": "Η ομορφιά του χειροποίητου πηλού και η γοητεία των διαχρονικών τούβλων. Στυλ subway, συνδυασμός παράδοσης με κοσμοπολίτικες πινελιές.",
+    "en": "The beauty of hand crafted clay and the charm of timeless bricks. Subway style, fusion of tradition and cosmopolitan touches."
+  },
+  "facts": [
+    {
+      "el": "6 χρώματα",
+      "en": "6 colours"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "5x25 cm / 2\"x10\" · 7.5x15 cm / 3\"x6\" · 7.5x30 cm / 3\"x12\""
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λευκή μάζα",
+        "en": "White body"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "white",
+      "name": "White",
+      "swatch": "/media/wow-design/crafted/99288.webp",
+      "status": "documented"
+    },
+    {
+      "id": "grey",
+      "name": "Grey",
+      "swatch": "/media/wow-design/crafted/99300-113x450.webp",
+      "status": "documented"
+    },
+    {
+      "id": "cream",
+      "name": "Cream",
+      "swatch": "/media/wow-design/crafted/99302-113x450.webp",
+      "status": "documented"
+    },
+    {
+      "id": "snow",
+      "name": "Snow",
+      "swatch": "/media/wow-design/crafted/104738-92x450.webp",
+      "status": "documented"
+    },
+    {
+      "id": "nude",
+      "name": "Nude",
+      "swatch": "/media/wow-design/crafted/104739-92x450.webp",
+      "status": "documented"
+    },
+    {
+      "id": "sage",
+      "name": "Sage",
+      "swatch": "/media/wow-design/crafted/104741-92x450.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matt",
+      "name": "Matt",
+      "thickness": [
+        10
+      ]
+    },
+    {
+      "id": "gloss",
+      "name": "Gloss",
+      "thickness": [
+        10
+      ]
+    }
+  ],
+  "formats": {
+    "matt": [
+      {
+        "format": "Brick: 5x25 cm / 2\"x10\"",
+        "thickness": 10,
+        "codes": {
+          "white": "104748"
+        }
+      }
+    ],
+    "gloss": [
+      {
+        "format": "HANDMADE 15: 7.5x15 cm / 3\"x6\"",
+        "thickness": 10,
+        "codes": {
+          "white": "99288"
+        }
+      },
+      {
+        "format": "HANDMADE 30: 7.5x30 cm / 3\"x12\"",
+        "thickness": 10,
+        "codes": {
+          "white": "99296",
+          "grey": "99300",
+          "cream": "99302"
+        }
+      },
+      {
+        "format": "HANDMADE 25: 5x25 cm / 2\"x10\"",
+        "thickness": 10,
+        "codes": {
+          "snow": "104738",
+          "nude": "104739",
+          "sage": "104741"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {},
+  "applications": [
+    "wall"
+  ],
+  "thickness": [
+    10
+  ],
+  "formatGroups": [
+    "small",
+    "brick"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/crafted/17-43.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Πλάτη πάγκου κουζίνας με πλακάκια Handmade 7,5x15 cm White σε κάθετη τοποθέτηση, σε στοιχισμένες σειρές, πίσω από πάγκο με ξύλα κοπής και γλάστρες με μυρωδικά, κάτω από ράφι και ντουλάπι",
+        "en": "A kitchen backsplash in Handmade 7,5x15 cm White tiles laid upright in stacked rows, behind a worktop with chopping boards and potted herbs, under a shelf and a wall cabinet"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "hero": {
+      "src": "/media/wow-design/crafted/03-10.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "Ανοιχτά ξύλινα ράφια με σερβίτσια μπροστά σε τοίχο με πλακάκια Handmade 5x25 cm σε Snow, Sage και Nude, σε κάθετη κλιμακωτή τοποθέτηση",
+        "en": "Open wooden shelves with tableware against a wall of Handmade 5x25 cm tiles in Snow, Sage and Nude, laid upright and staggered"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "wide": {
+      "src": "/media/wow-design/crafted/crafted-ok-v2-1-scaled.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "Πάνελ με πλακάκια σε διάφορα χρώματα και μοτίβα τοποθέτησης πάνω σε ξύλινη βάση",
+        "en": "Panels of tiles in several colours and laying patterns standing on a wooden plinth"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "technical": {
+    "columns": [
+      "crafted"
+    ],
+    "source": {
+      "el": "WOW, κατάλογος crafted, σελίδα PDF 20 (σελίδα 38 του καταλόγου)",
+      "en": "WOW, catalogue crafted, PDF page 20 (catalogue page 38)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Χαρακτηριστικά διαστάσεων",
+          "en": "Dimensional Features"
+        },
+        "norm": "UNE-EN ISO 10545-2:1998",
+        "values": [
+          "74.0 mm +/- 0.75 mm x 149.5 mm +/- 0.5% x 10 mm; 74.0 mm +/- 0.75 mm x 300 mm +/- 0.5% x 10 mm; 48.0 mm +/- 0.75 mm x 248 mm +/- 0.5% x 10 mm; 48.0 mm +/- 0.75 mm x 500 mm +/- 0.5% x 10mm"
+        ]
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση",
+          "en": "Water absorption"
+        },
+        "norm": "UNE-EN ISO 10545-3:1997",
+        "values": [
+          "Eb>10%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη",
+          "en": "Modulus of rupture"
+        },
+        "norm": "UNE-EN ISO 10545-4:2012",
+        "values": [
+          {
+            "el": "Πάχος ≥ 7,5 mm ελάχιστο 12 N/mm2· πάχος < 7,5 mm ελάχιστο 15 N/mm2",
+            "en": "Thickness ≥ 7,5 mm mínimo 12 N/mm2; Thickness < 7,5 mm mínimo 15 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη ρηγμάτωση του υαλώματος",
+          "en": "Crazing resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης",
+          "en": "Household products resistance."
+        },
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "values": [
+          "GA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά",
+          "en": "Chemical resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "values": [
+          "GHA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Stain resistance"
+        },
+        "norm": "UNE-EN ISO 10545-14:1998",
+        "values": [
+          {
+            "el": "Κλάση 5",
+            "en": "Class 5"
+          }
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Crafted",
+        "en": "Crafted catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Συσκευασία Crafted",
+        "en": "Crafted packing"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

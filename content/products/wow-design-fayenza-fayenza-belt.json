@@ -1,0 +1,276 @@
+{
+  "id": "wow-design-fayenza-fayenza-belt",
+  "slug": "wow-design-fayenza-fayenza-belt",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, FAYENZA, catalogue (PDF)",
+      "file": "scraping/WOW/FAYENZA/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/CATALOGO-FAYENZA.pdf",
+      "page": "PDF pages 2, 4, 6, 9, 18, 19",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, FAYENZA PACKING, packing list (PDF)",
+      "file": "scraping/WOW/FAYENZA/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/FAYENZA_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/fayenza/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Fayenza Belt",
+  "brand": "wow-design",
+  "collection": "wow-design-fayenza",
+  "category": "tiles",
+  "type": {
+    "el": "Διακοσμητικό",
+    "en": "Decor"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "6.2x12.5 cm / 2.5\"x5\"",
+      "thickness": 11.5,
+      "codes": {
+        "deep-white": "127293",
+        "greige": "127291",
+        "fern": "127928",
+        "mineral-grey": "127292",
+        "coral": "127290",
+        "peacock-blue": "127294",
+        "royal-green": "127295",
+        "ebony": "127929"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "deep-white",
+      "name": "Deep White",
+      "swatch": "/media/wow-design/fayenza/126991-2.webp",
+      "status": "documented",
+      "note": {
+        "el": "127293",
+        "en": "127293"
+      },
+      "image": 0
+    },
+    {
+      "id": "greige",
+      "name": "Greige",
+      "swatch": "/media/wow-design/fayenza/126992-2.webp",
+      "status": "documented",
+      "note": {
+        "el": "127291",
+        "en": "127291"
+      },
+      "image": 1
+    },
+    {
+      "id": "fern",
+      "name": "Fern",
+      "swatch": "/media/wow-design/fayenza/127924-2.webp",
+      "status": "documented",
+      "note": {
+        "el": "127928",
+        "en": "127928"
+      },
+      "image": 2
+    },
+    {
+      "id": "mineral-grey",
+      "name": "Mineral Grey",
+      "swatch": "/media/wow-design/fayenza/126993-2.webp",
+      "status": "documented",
+      "note": {
+        "el": "127292",
+        "en": "127292"
+      },
+      "image": 3
+    },
+    {
+      "id": "coral",
+      "name": "Coral",
+      "swatch": "/media/wow-design/fayenza/126994-2.webp",
+      "status": "documented",
+      "note": {
+        "el": "127290",
+        "en": "127290"
+      },
+      "image": 4
+    },
+    {
+      "id": "peacock-blue",
+      "name": "Peacock Blue",
+      "swatch": "/media/wow-design/fayenza/126995-2.webp",
+      "status": "documented",
+      "note": {
+        "el": "127294",
+        "en": "127294"
+      },
+      "image": 5
+    },
+    {
+      "id": "royal-green",
+      "name": "Royal Green",
+      "swatch": "/media/wow-design/fayenza/126996-2.webp",
+      "status": "documented",
+      "note": {
+        "el": "127295",
+        "en": "127295"
+      },
+      "image": 6
+    },
+    {
+      "id": "ebony",
+      "name": "Ebony",
+      "swatch": "/media/wow-design/fayenza/127925-2.webp",
+      "status": "documented",
+      "note": {
+        "el": "127929",
+        "en": "127929"
+      },
+      "image": 7
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "6.2x12.5 cm / 2.5\"x5\""
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Γυαλιστερό",
+        "en": "Gloss"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/wow-design/wow-design-fayenza-fayenza-belt/127293-2.webp",
+      "width": 900,
+      "height": 447,
+      "alt": {
+        "el": "Fayenza Belt Deep White, διακοσμητικό",
+        "en": "Fayenza Belt Deep White, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-fayenza-fayenza-belt/127291-2.webp",
+      "width": 900,
+      "height": 447,
+      "alt": {
+        "el": "Fayenza Belt Greige, διακοσμητικό",
+        "en": "Fayenza Belt Greige, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-fayenza-fayenza-belt/127928-2.webp",
+      "width": 900,
+      "height": 448,
+      "alt": {
+        "el": "Fayenza Belt Fern, διακοσμητικό",
+        "en": "Fayenza Belt Fern, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-fayenza-fayenza-belt/127292-2.webp",
+      "width": 900,
+      "height": 447,
+      "alt": {
+        "el": "Fayenza Belt Mineral Grey, διακοσμητικό",
+        "en": "Fayenza Belt Mineral Grey, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-fayenza-fayenza-belt/127290-2.webp",
+      "width": 900,
+      "height": 447,
+      "alt": {
+        "el": "Fayenza Belt Coral, διακοσμητικό",
+        "en": "Fayenza Belt Coral, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-fayenza-fayenza-belt/127294-2.webp",
+      "width": 900,
+      "height": 447,
+      "alt": {
+        "el": "Fayenza Belt Peacock Blue, διακοσμητικό",
+        "en": "Fayenza Belt Peacock Blue, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-fayenza-fayenza-belt/127295-2.webp",
+      "width": 900,
+      "height": 447,
+      "alt": {
+        "el": "Fayenza Belt Royal Green, διακοσμητικό",
+        "en": "Fayenza Belt Royal Green, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-fayenza-fayenza-belt/127929-2.webp",
+      "width": 900,
+      "height": 447,
+      "alt": {
+        "el": "Fayenza Belt Ebony, διακοσμητικό",
+        "en": "Fayenza Belt Ebony, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/wow-design-fayenza-fayenza-belt/127293-2.webp",
+      "width": 900,
+      "height": 447,
+      "alt": {
+        "el": "Fayenza Belt Deep White, διακοσμητικό",
+        "en": "Fayenza Belt Deep White, decor"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "imageMode": "isolated"
+}

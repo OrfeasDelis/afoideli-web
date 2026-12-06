@@ -1,0 +1,162 @@
+{
+  "id": "wow-design-abbey-stone-roots-s",
+  "slug": "wow-design-abbey-stone-roots-s",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, ABBEY STONE, catalogue (PDF)",
+      "file": "scraping/WOW/ABBEY-STONE/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/01/Catalogo-ABBEY_STONE-baja.pdf",
+      "page": "PDF pages 2, 3, 5, 11, 15, 18, 19",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, ABBEY STONE PACKING, packing list (PDF)",
+      "file": "scraping/WOW/ABBEY-STONE/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/ABBEY_STONE_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/abbey-stone/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "Its rows name no colour of the collection: each finish is named by the variant its row prints («White», «Teal», «Honey»). The cards of the group «Abbey Stone S» print the labels «White», «Teal», «Honey», which are not colours of the collection's plain tiles: each is the finish's own name (collection page, the cards' colour line).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Roots S",
+  "brand": "wow-design",
+  "collection": "wow-design-abbey-stone",
+  "category": "tiles",
+  "type": {
+    "el": "Πλακάκι",
+    "en": "Tile"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "11x11 cm / 4.3”x4.3”",
+      "thickness": 10,
+      "codes": {
+        "white": "128206",
+        "teal": "128211",
+        "honey": "128208"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "white",
+      "name": "White",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "128206",
+        "en": "128206"
+      },
+      "image": 0
+    },
+    {
+      "id": "teal",
+      "name": "Teal",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "128211",
+        "en": "128211"
+      },
+      "image": 1
+    },
+    {
+      "id": "honey",
+      "name": "Honey",
+      "swatch": null,
+      "status": "documented",
+      "note": {
+        "el": "128208",
+        "en": "128208"
+      },
+      "image": 2
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "11x11 cm / 4.3”x4.3”"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Γυαλιστερό",
+        "en": "Gloss"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/wow-design/wow-design-abbey-stone-roots-s/128206.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Roots S White, πλακάκι",
+        "en": "Roots S White, tile"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-abbey-stone-roots-s/128211.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Roots S Teal, πλακάκι",
+        "en": "Roots S Teal, tile"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-abbey-stone-roots-s/128208.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Roots S Honey, πλακάκι",
+        "en": "Roots S Honey, tile"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/wow-design-abbey-stone-roots-s/128206.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Roots S White, πλακάκι",
+        "en": "Roots S White, tile"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "imageMode": "isolated"
+}

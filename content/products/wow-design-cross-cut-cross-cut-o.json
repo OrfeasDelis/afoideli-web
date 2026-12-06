@@ -1,0 +1,161 @@
+{
+  "id": "wow-design-cross-cut-cross-cut-o",
+  "slug": "wow-design-cross-cut-cross-cut-o",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, CROSS CUT, catalogue (PDF)",
+      "file": "scraping/WOW/CROSS-CUT/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2025/01/Catalogo-CROSS-CUT-baja.pdf",
+      "page": "PDF pages 2, 4, 5, 7, 8, 18, 19",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, CROSS CUT PACKING, packing list (PDF)",
+      "file": "scraping/WOW/CROSS-CUT/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/CROSS_CUT_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/cross-cut/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Cross Cut O",
+  "brand": "wow-design",
+  "collection": "wow-design-cross-cut",
+  "category": "tiles",
+  "type": {
+    "el": "Πλακάκι",
+    "en": "Tile"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "5x15 cm / 2”x6”",
+      "thickness": 10,
+      "codes": {
+        "tuscan": "136579",
+        "silver": "136580",
+        "walnut": "136578"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "tuscan",
+      "name": "Tuscan",
+      "swatch": "/media/wow-design/cross-cut/136566.webp",
+      "status": "documented",
+      "note": {
+        "el": "136579",
+        "en": "136579"
+      },
+      "image": 0
+    },
+    {
+      "id": "silver",
+      "name": "Silver",
+      "swatch": "/media/wow-design/cross-cut/136567.webp",
+      "status": "documented",
+      "note": {
+        "el": "136580",
+        "en": "136580"
+      },
+      "image": 1
+    },
+    {
+      "id": "walnut",
+      "name": "Walnut",
+      "swatch": "/media/wow-design/cross-cut/136565.webp",
+      "status": "documented",
+      "note": {
+        "el": "136578",
+        "en": "136578"
+      },
+      "image": 2
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "5x15 cm / 2”x6”"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ, αντιολισθητικό R11 (ματ)",
+        "en": "Matt, R11 Non-Slip (Matt)"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/wow-design/wow-design-cross-cut-cross-cut-o/136579-1.webp",
+      "width": 229,
+      "height": 684,
+      "alt": {
+        "el": "Cross Cut O Tuscan, πλακάκι",
+        "en": "Cross Cut O Tuscan, tile"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-cross-cut-cross-cut-o/136580-1.webp",
+      "width": 229,
+      "height": 684,
+      "alt": {
+        "el": "Cross Cut O Silver, πλακάκι",
+        "en": "Cross Cut O Silver, tile"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/wow-design-cross-cut-cross-cut-o/136578-1.webp",
+      "width": 229,
+      "height": 684,
+      "alt": {
+        "el": "Cross Cut O Walnut, πλακάκι",
+        "en": "Cross Cut O Walnut, tile"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/wow-design-cross-cut-cross-cut-o/136579-1.webp",
+      "width": 229,
+      "height": 684,
+      "alt": {
+        "el": "Cross Cut O Tuscan, πλακάκι",
+        "en": "Cross Cut O Tuscan, tile"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "imageMode": "isolated"
+}

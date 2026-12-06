@@ -28,6 +28,11 @@
         "lang": "en",
         "text": "WHITE BODY",
         "sourceUrl": "https://www.wowdesigneu.com/collection/fayenza/"
+      },
+      {
+        "lang": "en",
+        "text": "TECHNICAL FEATURES FOR DRY-PRESSED CERAMIC TILES WITH WATER ABSORPTION BIII ( Eb >10%)",
+        "sourceUrl": "catalogue.pdf#page=18"
       }
     ],
     "colours": [
@@ -101,7 +106,7 @@
       {
         "name": null,
         "size": "6.2x12.5 cm / 2.5\"x5\"",
-        "thickness": null,
+        "thickness": "10 mm",
         "realSize": null,
         "surfaces": [
           "Gloss"
@@ -148,7 +153,7 @@
       {
         "name": "Fayenza Square",
         "size": "12.5x12.5 cm / 5\"x5\"",
-        "thickness": null,
+        "thickness": "10 mm",
         "realSize": null,
         "surfaces": [
           "Gloss"
@@ -199,7 +204,7 @@
         "family": "Fayenza Belt",
         "kind": "variant",
         "size": "6.2x12.5 cm / 2.5\"x5\"",
-        "thickness": null,
+        "thickness": "11,5 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "127293",
@@ -220,7 +225,7 @@
         "family": "Fayenza Belt",
         "kind": "variant",
         "size": "6.2x12.5 cm / 2.5\"x5\"",
-        "thickness": null,
+        "thickness": "11,5 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "127291",
@@ -241,7 +246,7 @@
         "family": "Fayenza Belt",
         "kind": "variant",
         "size": "6.2x12.5 cm / 2.5\"x5\"",
-        "thickness": null,
+        "thickness": "11,5 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "127928",
@@ -262,7 +267,7 @@
         "family": "Fayenza Belt",
         "kind": "variant",
         "size": "6.2x12.5 cm / 2.5\"x5\"",
-        "thickness": null,
+        "thickness": "11,5 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "127292",
@@ -283,7 +288,7 @@
         "family": "Fayenza Belt",
         "kind": "variant",
         "size": "6.2x12.5 cm / 2.5\"x5\"",
-        "thickness": null,
+        "thickness": "11,5 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "127290",
@@ -304,7 +309,7 @@
         "family": "Fayenza Belt",
         "kind": "variant",
         "size": "6.2x12.5 cm / 2.5\"x5\"",
-        "thickness": null,
+        "thickness": "11,5 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "127294",
@@ -325,7 +330,7 @@
         "family": "Fayenza Belt",
         "kind": "variant",
         "size": "6.2x12.5 cm / 2.5\"x5\"",
-        "thickness": null,
+        "thickness": "11,5 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "127295",
@@ -346,7 +351,7 @@
         "family": "Fayenza Belt",
         "kind": "variant",
         "size": "6.2x12.5 cm / 2.5\"x5\"",
-        "thickness": null,
+        "thickness": "11,5 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "127929",
@@ -363,7 +368,50 @@
         }
       }
     ],
-    "technical": [],
+    "technical": [
+      {
+        "label": "Dimensional Features",
+        "norm": "UNE-EN ISO 10545-2:1998",
+        "value": "(W 124 mm +/- 0,5% x 124 mm +/- 0,5%) GL; (W 61,5 mm +/- 0,75 mm x 124 mm +/- 0,5%) GL",
+        "sourceUrl": "catalogue.pdf#page=18"
+      },
+      {
+        "label": "Water absorption",
+        "norm": "UNE-EN ISO 10545-3:1997",
+        "value": ">10%",
+        "sourceUrl": "catalogue.pdf#page=18"
+      },
+      {
+        "label": "Modulus of rupture and breaking strength",
+        "norm": "UNE-EN ISO 10545-4:2012",
+        "value": "Minimum 15 N/mm2; Individual Minimum 12 N/mm2",
+        "sourceUrl": "catalogue.pdf#page=18"
+      },
+      {
+        "label": "Crazing resistance",
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "value": "Pass",
+        "sourceUrl": "catalogue.pdf#page=18"
+      },
+      {
+        "label": "Household products resistance",
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "value": "GA",
+        "sourceUrl": "catalogue.pdf#page=18"
+      },
+      {
+        "label": "Chemical resistance",
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "value": "GHA",
+        "sourceUrl": "catalogue.pdf#page=18"
+      },
+      {
+        "label": "Stain resistance",
+        "norm": "UNE-EN ISO 10545-14:1998",
+        "value": "5",
+        "sourceUrl": "catalogue.pdf#page=18"
+      }
+    ],
     "applications": [
       {
         "text": "Indoor Wall (uses table, White Body)",
@@ -1064,7 +1112,7 @@
       {
         "file": "documents/catalogue.pdf",
         "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/CATALOGO-FAYENZA.pdf",
-        "title": null,
+        "title": "FAYENZA",
         "kind": "catalogue",
         "pages": 20,
         "textFile": "documents/text/catalogue.txt",
@@ -1942,6 +1990,13 @@
           "printed": "Fayenza Rounded Edge   1,1x12,5 cm        10        0,21 kg    1,24 m            200          248 m2"
         }
       }
+    ],
+    "cites": [
+      "catalogue.pdf#page=2",
+      "catalogue.pdf#page=4",
+      "catalogue.pdf#page=6",
+      "catalogue.pdf#page=9",
+      "catalogue.pdf#page=19"
     ]
   },
   "products": [
@@ -2005,6 +2060,10 @@
     "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",
     "Photographs: the filters' swatches (kind colour), each card's photograph and its carousel (kind product), the settings gallery (kind ambient) and the head's background (kind page), from raw/photos.json with their pixel sizes read from the saved files (sha256 checked).",
     "Documents: the catalogue behind «Catalog» and the packing sheet behind «Packing», each with its address, sha256 and pages (downloads.jsonl); the catalogue's title is read on its rendered cover in phase 2, the packing sheet's is its first printed line. The «Installations» and «Pieces» ZIP files and the video are listed in links and video, not downloaded.",
-    "robots.txt was not saved with this scrape."
+    "robots.txt was not saved with this scrape.",
+    "Phase 2 (2026-12-06), read on the rendered catalogue (pdftoppm, looked at with the Read tool): the cover's title «FAYENZA» (PDF page 1) and the packing sheet's «FAYENZA PACKING»; the thickness from the drawings of PDF page 19 («FAYENZA | Dimensional Features»), since the technical table prints the faces only: 10 mm for «Fayenza» and «Fayenza Square», and for «Fayenza Belt» (key «Fayenza Belt|6.2x12.5») 11,5 mm, the profile's full thickness over its ribs (10 mm at the body); the drawing «Fayenza Rounded Edge» prints «1,1 mm / 0.43 in», a slip for 1,1 cm (0.43 in is 11 mm), a code-less piece that takes no thickness. The technical table, PDF page 18 (catalogue page 33), «Technical Features», seven rows, one row per printed feature: the English label as printed (wrapped labels read whole), the norm and the specification as printed, the lines of one cell joined by «; » (Dimensional Features' two, the modulus row's two), the superscript of «N/mm²» written inline.",
+    "The heading of the table, «TECHNICAL FEATURES FOR DRY-PRESSED CERAMIC TILES WITH WATER ABSORPTION BIII ( Eb >10%)» (PDF page 18), is collected among the features, as printed (capitals, the space after the bracket).",
+    "The catalogue's price-code row (PDF page 18) prints W18 «Fayenza», W14 «Fayenza Square», W21 «Fayenza Belt» and WS3 «Fayenza Rounded Edge»: the references the cards print in brackets.",
+    "Cites: PDF page 2 (the introduction the intro quotes), page 4 (sizes, colours and finishes: Fayenza 6,2x12,5 cm, Fayenza Square 12,5x12,5 cm and Fayenza Belt 6,2x12,5 cm in eight colours, Fayenza Rounded Edge 1,1x12,5 cm «* Available in all Fayenza Colours»), page 6 (the photograph the record's card shows, captioned «Fayenza Square Coral / Fayenza Rounded Edge Coral», the arrow pointing to it), page 9 (the cover's photograph, the record's hero, captioned «Fayenza Mineral Grey - 50% / Fayenza Square Mineral Grey - 50%») and page 19 (the drawings' thickness)."
   ]
 }

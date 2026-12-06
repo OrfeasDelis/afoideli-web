@@ -28,6 +28,11 @@
         "lang": "en",
         "text": "PORCELAIN BODY",
         "sourceUrl": "https://www.wowdesigneu.com/collection/roots/"
+      },
+      {
+        "lang": "en",
+        "text": "Dry-pressed porcelain tiles whith water absorption B Ia ≤ 0,5% for interior and exterior floors and walls.",
+        "sourceUrl": "catalogue.pdf#page=26"
       }
     ],
     "colours": [
@@ -115,7 +120,7 @@
       {
         "name": "Roots XXL",
         "size": "44x44 cm / 17.2”x17.2”",
-        "thickness": null,
+        "thickness": "10 mm",
         "realSize": null,
         "surfaces": [
           "Matt, R11 Non-Slip (Matt)"
@@ -147,7 +152,7 @@
       {
         "name": "Roots XL",
         "size": "22x44 cm / 8.6”x17.2”",
-        "thickness": null,
+        "thickness": "10 mm",
         "realSize": null,
         "surfaces": [
           "Matt, R11 Non-Slip (Matt)"
@@ -179,7 +184,7 @@
       {
         "name": "Roots L",
         "size": "22x22 cm / 8.6”x8.6”",
-        "thickness": null,
+        "thickness": "10 mm",
         "realSize": null,
         "surfaces": [
           "Matt, R11 Non-Slip (Matt)"
@@ -211,7 +216,7 @@
       {
         "name": "Roots M",
         "size": "11x22 cm / 4.3”x8.6”",
-        "thickness": null,
+        "thickness": "10 mm",
         "realSize": null,
         "surfaces": [
           "Matt, R11 Non-Slip (Matt)"
@@ -243,7 +248,7 @@
       {
         "name": "Roots S",
         "size": "11x11 cm / 4.3”x4.3”",
-        "thickness": null,
+        "thickness": "10 mm",
         "realSize": null,
         "surfaces": [
           "Matt, R11 Non-Slip (Matt)"
@@ -275,7 +280,7 @@
       {
         "name": "Roots S",
         "size": "11x11 cm / 4.3”x4.3”",
-        "thickness": null,
+        "thickness": "10 mm",
         "realSize": null,
         "surfaces": [
           "Gloss"
@@ -315,7 +320,68 @@
       }
     ],
     "decors": [],
-    "technical": [],
+    "technical": [
+      {
+        "label": "Dimensional Features",
+        "norm": "UNE-EN ISO 10545-2:1998",
+        "value": "110 mm +/- 0,9 mm x 110 mm +/- 0,9 mm x 10 mm +/- 5%; 110 mm +/- 0,9 mm x 222 mm +/- 0,6% x 10 mm +/- 5%; 222 mm +/- 0,6% x 222 mm +/- 0,6% x 10 mm +/- 5%; 222 mm +/- 0,6% x 446 mm +/- 0,6% x 10 mm +/- 5%; 446 mm +/- 0,6% x 446 mm +/- 0,6% x 10 mm +/- 5%",
+        "sourceUrl": "catalogue.pdf#page=26"
+      },
+      {
+        "label": "Modulus of rupture",
+        "norm": "UNE-EN ISO 10545-4:2012",
+        "value": "Minimum 35 N/mm2; Individual Minimum 32 N/mm2",
+        "sourceUrl": "catalogue.pdf#page=26"
+      },
+      {
+        "label": "Abrasive resistance",
+        "norm": "UNE-EN ISO 10545-7:1999",
+        "value": "PEI 5: White Gloss | PEI 3: Sand, Cotto, Rust | PEI 2: Turques Gloss, Olive Gloss, Teal Gloss, Indigo Gloss, Honey Gloss",
+        "sourceUrl": "catalogue.pdf#page=26"
+      },
+      {
+        "label": "Crazing resistance",
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "value": "Pass",
+        "sourceUrl": "catalogue.pdf#page=26"
+      },
+      {
+        "label": "Frost resistance",
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "value": "Pass",
+        "sourceUrl": "catalogue.pdf#page=26"
+      },
+      {
+        "label": "Household products resistance",
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "value": "GA",
+        "sourceUrl": "catalogue.pdf#page=26"
+      },
+      {
+        "label": "Chemical resistance",
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "value": "GHA (Matt & White Gloss); GLB (Gloss); GHB (Gloss)",
+        "sourceUrl": "catalogue.pdf#page=26"
+      },
+      {
+        "label": "Stain resistance",
+        "norm": "UNE-EN ISO 10545-14:1998",
+        "value": "5",
+        "sourceUrl": "catalogue.pdf#page=26"
+      },
+      {
+        "label": "Non-slip value",
+        "norm": "DIN 51130:2014; ANSI A137.1:2012",
+        "value": "R11 / CLASS 3 / DCOF >0,42; (EXCEPT GLOSS)",
+        "sourceUrl": "catalogue.pdf#page=26"
+      },
+      {
+        "label": "Tone variation",
+        "norm": "-",
+        "value": "V5",
+        "sourceUrl": "catalogue.pdf#page=26"
+      }
+    ],
     "applications": [
       {
         "text": "Indoor Wall (uses table, Porcelain Body)",
@@ -1056,7 +1122,7 @@
       {
         "file": "documents/catalogue.pdf",
         "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/07/CATALOGO_ROOTS.pdf",
-        "title": null,
+        "title": "ROOTS",
         "kind": "catalogue",
         "pages": 29,
         "textFile": "documents/text/catalogue.txt",
@@ -1874,6 +1940,14 @@
           "printed": "Roots S             11x11 cm         30         8,04 kg     0,363 m2           125         45,375 m2"
         }
       }
+    ],
+    "cites": [
+      "catalogue.pdf#page=3",
+      "catalogue.pdf#page=4",
+      "catalogue.pdf#page=5",
+      "catalogue.pdf#page=6",
+      "catalogue.pdf#page=7",
+      "catalogue.pdf#page=27"
     ]
   },
   "products": [],
@@ -1887,6 +1961,10 @@
     "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",
     "Photographs: the filters' swatches (kind colour), each card's photograph and its carousel (kind product), the settings gallery (kind ambient) and the head's background (kind page), from raw/photos.json with their pixel sizes read from the saved files (sha256 checked).",
     "Documents: the catalogue behind «Catalog» and the packing sheet behind «Packing», each with its address, sha256 and pages (downloads.jsonl); the catalogue's title is read on its rendered cover in phase 2, the packing sheet's is its first printed line. The «Installations» and «Pieces» ZIP files and the video are listed in links and video, not downloaded.",
-    "robots.txt was not saved with this scrape."
+    "robots.txt was not saved with this scrape.",
+    "Phase 2 (2026-12-06), read on the rendered catalogue (pdftoppm, looked at with the Read tool): the cover's title «ROOTS» (PDF page 1) and the packing sheet's «ROOTS PACKING»; the thickness, 10 mm for every size, on PDF page 26 (Dimensional Features, each of the five formats «… x 10 mm +/- 5%») and PDF page 27 (the drawings «XXL», «XL», «L», «M» and «S», each 10 mm / 0.39″); the technical table, PDF page 26 (catalogue page 49), «05. TECHNICAL FEATURES / INFORMACIÓN TÉCNICA», ten rows (no water-absorption row: the line above the table states B Ia ≤ 0,5%), one row per printed feature: the English label, the norm and the specification as printed, the lines of one cell joined by «; » (Dimensional Features' five lines, Modulus of rupture, Chemical resistance's three, Non-slip value and its two norms), the PEI cell's second line, which runs on in the middle of its list («PEI 2: Turques Gloss,» / «Olive Gloss, …»), by a space, as Bejmat's; a norm wrapped over two lines joined by a space; the frost row's norm printed «10545-11:1997», as the crazing row's.",
+    "The bold line above the table, «Dry-pressed porcelain tiles whith water absorption B Ia ≤ 0,5% for interior and exterior floors and walls.» (PDF page 26), is collected among the features, as printed («whith»).",
+    "The catalogue's own packing table (PDF page 27, «07. PACKING») prints other weights per box than the packing sheet for Roots L, XL and XXL (16,15, 17,70 and 18,00 kg against the sheet's 15,44, 16,56 and 17,31 kg); collection.packing keeps the sheet's, as for every collection.",
+    "Cites: PDF page 3 (the catalogue's introduction: «Roots is our vision of the Terracota.»), page 4 («NO LIMITS!»: the matt enamel for use indoors and outdoors, the non-slip surface «R11 / Class 3 / DCOF > 0.42»), page 5 (the photograph the record's hero shows, captioned «Roots L Sand- 66,6 % / Roots M Sand- 33,3 %»), page 6 (the photograph the record's card shows, captioned «Roots XXL Cotto - 66,6 % / Roots XL Cotto - 33,3 %»), page 7 (sizes, colours and finishes: XXL, XL, L, M and S in Sand, Cotto and Rust, and the S gloss colours) and page 27 (the drawings' thickness)."
   ]
 }

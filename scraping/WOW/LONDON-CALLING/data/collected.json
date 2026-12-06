@@ -33,6 +33,11 @@
         "lang": "en",
         "text": "PORCELAIN BODY",
         "sourceUrl": "https://www.wowdesigneu.com/collection/london-calling/"
+      },
+      {
+        "lang": "en",
+        "text": "Dry-pressed porcelain tiles with water absorption B Ia ≤ 0,5% for interior and exterior floors and walls.",
+        "sourceUrl": "catalogue.pdf#page=14"
       }
     ],
     "colours": [
@@ -92,7 +97,7 @@
       {
         "name": "LC",
         "size": "3,7x11,6 / 1.5”x4.6”",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surfaces": [
           "Matt"
@@ -124,7 +129,7 @@
       {
         "name": "LC",
         "size": "3,7x11,6 / 1.5”x4.6”",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surfaces": [
           "Gloss"
@@ -153,7 +158,7 @@
       {
         "name": "LC Bars",
         "size": "11,6x11,6 / 4.6”x4.6”",
-        "thickness": null,
+        "thickness": "9,5 mm",
         "realSize": null,
         "surfaces": [
           "Gloss"
@@ -181,7 +186,80 @@
       }
     ],
     "decors": [],
-    "technical": [],
+    "technical": [
+      {
+        "label": "Dimensional Features",
+        "norm": "UNE-EN ISO 10545-2:2019",
+        "value": "LC: 37,2 mm +/- 0,5 mm x 115,5 mm +/- 0,9 mm; LC BARS: 115,5 mm +/- 0,9 mm x 115,5 mm +/- 0,9 mm",
+        "sourceUrl": "catalogue.pdf#page=14"
+      },
+      {
+        "label": "Water absorption",
+        "norm": "UNE-EN ISO 10545-3:2018",
+        "value": "Eb ≤ 0,5%",
+        "sourceUrl": "catalogue.pdf#page=14"
+      },
+      {
+        "label": "Modulus of rupture",
+        "norm": "UNE-EN ISO 10545-4:2019",
+        "value": "Minimum 35 N/mm2",
+        "sourceUrl": "catalogue.pdf#page=14"
+      },
+      {
+        "label": "Abrasive resistance",
+        "norm": "UNE-EN ISO 10545-7:1999",
+        "value": "PEI 4: White; PEI 3: Bone; PEI 2: Black; Golden & Silver: N/A",
+        "sourceUrl": "catalogue.pdf#page=14"
+      },
+      {
+        "label": "Crazing resistance",
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "value": "Pass",
+        "sourceUrl": "catalogue.pdf#page=14"
+      },
+      {
+        "label": "Frost resistance",
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "value": "Pass",
+        "sourceUrl": "catalogue.pdf#page=14"
+      },
+      {
+        "label": "Household products resistance",
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "value": "GA",
+        "sourceUrl": "catalogue.pdf#page=14"
+      },
+      {
+        "label": "Chemical resistance",
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "value": "GHA: White, Bone & Black; GHC: Silver & Golden",
+        "sourceUrl": "catalogue.pdf#page=14"
+      },
+      {
+        "label": "Stain resistance",
+        "norm": "UNE-EN ISO 10545-14:2015",
+        "value": "5",
+        "sourceUrl": "catalogue.pdf#page=14"
+      },
+      {
+        "label": "Non-slip value",
+        "norm": "UNE-EN ISO 16165:2022; ANSI A137.1:2012",
+        "value": "R9 / CLASS 1 / DCOF <0,42; Except: Silver & Golden",
+        "sourceUrl": "catalogue.pdf#page=14"
+      },
+      {
+        "label": "Tone variation",
+        "norm": "-",
+        "value": "V1",
+        "sourceUrl": "catalogue.pdf#page=14"
+      },
+      {
+        "label": "Porcelain tile",
+        "norm": "-",
+        "value": "-",
+        "sourceUrl": "catalogue.pdf#page=14"
+      }
+    ],
     "applications": [
       {
         "text": "Indoor Wall (uses table, Porcelain Body)",
@@ -652,7 +730,7 @@
       {
         "file": "documents/catalogue.pdf",
         "url": "https://www.wowdesigneu.com/wp-content/uploads/2024/11/LONDON-CALLING.pdf",
-        "title": null,
+        "title": "LONDON CALLING",
         "kind": "catalogue",
         "pages": 16,
         "textFile": "documents/text/catalogue.txt",
@@ -1039,6 +1117,13 @@
           "printed": "LC BARS            11,6x11,6 cm       30        8,10 kg     0,400 m    2 / 95           38 m2"
         }
       }
+    ],
+    "cites": [
+      "catalogue.pdf#page=2",
+      "catalogue.pdf#page=4",
+      "catalogue.pdf#page=5",
+      "catalogue.pdf#page=8",
+      "catalogue.pdf#page=15"
     ]
   },
   "products": [],
@@ -1052,6 +1137,10 @@
     "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",
     "Photographs: the filters' swatches (kind colour), each card's photograph and its carousel (kind product), the settings gallery (kind ambient) and the head's background (kind page), from raw/photos.json with their pixel sizes read from the saved files (sha256 checked).",
     "Documents: the catalogue behind «Catalog» and the packing sheet behind «Packing», each with its address, sha256 and pages (downloads.jsonl); the catalogue's title is read on its rendered cover in phase 2, the packing sheet's is its first printed line. The «Installations» and «Pieces» ZIP files and the video are listed in links and video, not downloaded.",
-    "robots.txt was not saved with this scrape."
+    "robots.txt was not saved with this scrape.",
+    "Phase 2 (2026-12-06), read on the rendered catalogue (pdftoppm, looked at with the Read tool): the cover's title «LONDON CALLING» (PDF page 1, small capitals) and the packing sheet's «LONDON CALLING PACKING»; the thickness on PDF page 15 (the drawings «LC», 8,5 mm / 0.33 in, and «LC Bars», 9,5 mm / 0.37 in over the bars, 8,5 mm / 0.33 in below them), since the technical table prints the faces only; the technical table, PDF page 14 (catalogue page 24), «03. TECHNICAL FEATURES / INFORMACIÓN TÉCNICA», twelve rows, one row per printed feature: the English label, the norm and the specification as printed, the lines of one cell joined by «; » (Dimensional Features' two, Abrasive resistance's four, Chemical resistance's two, Non-slip value's two and its two norms), a norm wrapped over two lines joined by a space; the subscript of «Eb» written inline; the frost row's norm printed «10545-11:1997», as the crazing row's; the row «Porcelain tile» prints «-» in both cells beside the body's icon.",
+    "The bold line above the table, «Dry-pressed porcelain tiles with water absorption B Ia ≤ 0,5% for interior and exterior floors and walls.» (PDF page 14, wrapped over two lines, joined by a space), is collected among the features, as printed.",
+    "The right half of the spread (PDF page 14, catalogue page 25) prints «04. PACKING» (the packing sheet's figures) and «05. PRICE CODE»: LC BONE, BLACK & WHITE W26, LC SILVER & GOLDEN W30, LC BARS W41, the references the cards print.",
+    "Cites: PDF page 2 (the introduction the copy quotes), page 4 (sizes, colours and finishes: LC 3,7x11,6 cm / 1.5”x4.6” in White, Bone, Black, Silver and Golden; LC BARS 11,6x11,6 cm / 4.6”x4.6” in Silver and Golden), page 5 (the photograph the record's hero shows, captioned «LC Black 85% & Silver 15%»), page 8 (the photograph the record's card shows, captioned «▲ LC White / LC Bars Silver») and page 15 (the drawings' thickness, and the recommendations: «Metal tiles scratch easily …», «the special materials it is made with (metal, gold, silver, etc.)»)."
   ]
 }

@@ -1,0 +1,371 @@
+{
+  "id": "wow-design-nouvelle",
+  "slug": "wow-design-nouvelle",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, Nouvelle, catalogue (PDF)",
+      "file": "scraping/WOW/NOUVELLE/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2025/09/Catalogo-Nouvelle-baja.pdf",
+      "page": "PDF pages 2, 4, 5, 7, 8, 15, 22, 23",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, NOUVELLE PACKING, packing list (PDF)",
+      "file": "scraping/WOW/NOUVELLE/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/NOUVELLE_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/nouvelle/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No designer is named: the catalogue's back cover prints «Designed by» over the WOW mark (PDF page 24); no year of design is printed (the catalogue is ©2026 WOW Tiles, S.L.).",
+    "No price, stock or delivery data is shown.",
+    "The page prints no thickness: the 8,5 mm of the Nouvelle size rows and the 10,5 mm of Nouvelle Vague are the catalogue's (PDF page 22, Dimensional Features under «Nouvelle» and «Nouvelle Vague»; PDF page 23, the drawings «NOUVELLE» and «NOUVELLE VAGUE»). The drawings print the pieces 30,5 × 159,5 mm, the table 30,0 × 158,0 mm; the record shows the table's row.",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes, colours and finishes pages (PDF pages 4 and 5) print every colour the cards print, each with its finish («Biscuit Matt», «Talc Matt», «Old White Gloss» …), the 3x16 cm of Nouvelle and Nouvelle Vague and the 1,1x16 cm of the Rounded Edge, and no other.",
+    "The cards print the colour «Talc Matt» with its finish word, as the catalogue prints «Talc Matt» beside «Biscuit Matt» (PDF page 4): the record keeps «Talc Matt» as the colour's printed name.",
+    "The Nouvelle Vague Old White card (139389, GLOSS) prints the photograph of the Nouvelle Vague Talc Matt card (139388-3.jpg), which shows the matt tile: the page shows no photograph of Nouvelle Vague Old White, and the product shows that photograph for Old White, as the page does.",
+    "The uses table also marks «Showers & Steam S.», for which the site has no use.",
+    "The photographs print no captions on the page; the card's photograph is printed in the catalogue (PDF page 15) with the caption «Nouvelle Old Rose Gloss / Nouvelle Rounded Edge Old Rose Gloss», and the hero's (PDF page 8, the same room as the caption's photograph on the facing page) with «Nouvelle Dijon Gloss 70% & Old White Gloss / Nouvelle Vague Dijon Gloss 30% / Nouvelle Rounded Edge Dijon Gloss», which their alt texts follow; the wide photograph (the page's opening photograph) names no colour.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them. The catalogue prints a packing table of its own (PDF page 22) whose figures for the Rounded Edge (200 boxes and 638 ml a pallet) differ from the sheet's (429 and 1.368,51 m). The cards' references (W25, W30, WS3) are printed on no packing sheet: the catalogue prints them as price codes (PDF page 22, «PRICE CODE»).",
+    "The «Installations» and «Pieces» ZIP files are not collected.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (WOW, Nouvelle collection page (en) and catalogue Nouvelle: the summary from the head's paragraph («Inspired by the ornamental essence of Art Deco»), the page's PRODUCT line «WHITE BODY» and the catalogue's technical features (PDF page 22, «Dry-Pressed ceramic tiles»), the use from the uses table (Indoor Wall); the intro's first sentence is the head paragraph's second, its parenthesis on the movement («-a movement that revolutionized the late 19th century by weaving art into every aspect of life-,») trimmed, the second the page's next paragraph, its close («, where each piece becomes a gesture of sophistication») trimmed (also the catalogue's introduction, PDF page 2); the opening «Art beats within our DNA.» and the third paragraph («elegant formats», «luxury», «noble materials») are left out.) and awaits the owner's review."
+  ],
+  "name": "Nouvelle",
+  "brand": "wow-design",
+  "category": "tiles",
+  "sub": null,
+  "summary": {
+    "el": "Κεραμικά πλακάκια λευκής μάζας, ξηρής συμπίεσης, εμπνευσμένα από τη διακοσμητική ουσία του Art Deco, για εσωτερικούς τοίχους.",
+    "en": "Dry-pressed white-body ceramic tiles inspired by the ornamental essence of Art Deco, for indoor walls."
+  },
+  "intro": {
+    "el": "Η συλλογή Nouvelle, εμπνευσμένη από τη διακοσμητική ουσία του Art Deco, ερμηνεύει εκ νέου το πνεύμα του με σύγχρονη ματιά. Ανοίγει έναν διάλογο ανάμεσα στη διακοσμητική παράδοση και στην εκφραστική γλώσσα της σύγχρονης κεραμικής.",
+    "en": "Inspired by the ornamental essence of Art Deco, Nouvelle reinterprets its spirit through a contemporary lens. The collection sparks a dialogue between decorative tradition and the expressive language of modern ceramics."
+  },
+  "facts": [
+    {
+      "el": "12 χρώματα",
+      "en": "12 colours"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "3x16 / 1.2”x6.3”"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Λευκή μάζα",
+        "en": "White body"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "biscuit",
+      "name": "Biscuit",
+      "swatch": "/media/wow-design/nouvelle/139387-1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "talc-matt",
+      "name": "Talc Matt",
+      "swatch": "/media/wow-design/nouvelle/139376-1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "old-white",
+      "name": "Old White",
+      "swatch": "/media/wow-design/nouvelle/139377-2.webp",
+      "status": "documented"
+    },
+    {
+      "id": "almond",
+      "name": "Almond",
+      "swatch": "/media/wow-design/nouvelle/139378-3.webp",
+      "status": "documented"
+    },
+    {
+      "id": "dijon",
+      "name": "Dijon",
+      "swatch": "/media/wow-design/nouvelle/139379-1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "toffee",
+      "name": "Toffee",
+      "swatch": "/media/wow-design/nouvelle/139380-1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "old-rose",
+      "name": "Old Rose",
+      "swatch": "/media/wow-design/nouvelle/139383-1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "sage",
+      "name": "Sage",
+      "swatch": "/media/wow-design/nouvelle/139381-1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "liquen",
+      "name": "Liquen",
+      "swatch": "/media/wow-design/nouvelle/139382-1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "palladian-blue",
+      "name": "Palladian Blue",
+      "swatch": "/media/wow-design/nouvelle/139385-1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "storm-blue",
+      "name": "Storm Blue",
+      "swatch": "/media/wow-design/nouvelle/139386-1.webp",
+      "status": "documented"
+    },
+    {
+      "id": "charcoal",
+      "name": "Charcoal",
+      "swatch": "/media/wow-design/nouvelle/139384-1.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matt",
+      "name": "Matt",
+      "thickness": [
+        8.5
+      ]
+    },
+    {
+      "id": "gloss",
+      "name": "Gloss",
+      "thickness": [
+        8.5
+      ]
+    }
+  ],
+  "formats": {
+    "matt": [
+      {
+        "format": "3x16 / 1.2”x6.3”",
+        "thickness": 8.5,
+        "codes": {
+          "biscuit": "139387",
+          "talc-matt": "139376"
+        }
+      }
+    ],
+    "gloss": [
+      {
+        "format": "3x16 / 1.2”x6.3”",
+        "thickness": 8.5,
+        "codes": {
+          "old-white": "139377",
+          "almond": "139378",
+          "dijon": "139379",
+          "toffee": "139380",
+          "old-rose": "139383",
+          "sage": "139381",
+          "liquen": "139382",
+          "palladian-blue": "139385",
+          "storm-blue": "139386",
+          "charcoal": "139384"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {},
+  "applications": [
+    "wall"
+  ],
+  "thickness": [
+    8.5
+  ],
+  "formatGroups": [
+    "brick"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/nouvelle/amb-nouvelle16-old-rose-1-scaled.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Πλάτη πάγκου κουζίνας με πλακάκια Nouvelle Old Rose Gloss σε ψαροκόκαλο και τελείωμα Nouvelle Rounded Edge Old Rose Gloss, πίσω από εστία γκαζιού, κάτω από λευκό απορροφητήρα",
+        "en": "A kitchen backsplash in Nouvelle Old Rose Gloss tiles laid in herringbone and finished with Nouvelle Rounded Edge Old Rose Gloss, behind a gas hob under a white hood"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "hero": {
+      "src": "/media/wow-design/nouvelle/amb-nouvelle11-dijon-decor-dijon-scaled.webp",
+      "width": 1600,
+      "height": 1600,
+      "alt": {
+        "el": "Τρεις καμπύλες κόγχες με γυάλινα ράφια και σκούρα ξύλινα ντουλάπια, επενδυμένες με πλακάκια Nouvelle Dijon Gloss και Nouvelle Vague Dijon Gloss σε κάθετη τοποθέτηση, ανάμεσα σε καμάρες με Nouvelle Old White Gloss· δίπλα τους ένας καναπές",
+        "en": "Three curved niches with glass shelves and dark wooden cabinets, lined in Nouvelle Dijon Gloss and Nouvelle Vague Dijon Gloss tiles laid upright, between arches in Nouvelle Old White Gloss; a sofa stands beside them"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "wide": {
+      "src": "/media/wow-design/nouvelle/nouvelle-paneles-web-scaled.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "Πάνελ με πλακάκια σε διάφορα χρώματα και μοτίβα τοποθέτησης πάνω σε ξύλινη βάση",
+        "en": "Panels of tiles in several colours and laying patterns standing on a wooden plinth"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "technical": {
+    "columns": [
+      "Nouvelle"
+    ],
+    "source": {
+      "el": "WOW, κατάλογος Nouvelle, σελίδα PDF 22 (σελίδα 40 του καταλόγου)",
+      "en": "WOW, catalogue Nouvelle, PDF page 22 (catalogue page 40)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Χαρακτηριστικά διαστάσεων",
+          "en": "Dimensional Features"
+        },
+        "norm": "UNE-EN ISO 10545-2:2019",
+        "values": [
+          "Nouvelle; 30,0 mm +/- 0,5 mm x 158,0 mm +/- 0,9 mm x 8,5 mm +/- 0,5 mm; Nouvelle Vague; 30,0 mm +/- 0,5 mm x 158,0 mm +/- 0,9 mm x 10,5 mm +/- 0,5 mm"
+        ]
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση",
+          "en": "Water absorption"
+        },
+        "norm": "UNE-EN ISO 10545-3:2018",
+        "values": [
+          "Eb>10%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη και φορτίο θραύσης",
+          "en": "Modulus of rupture and breaking strength"
+        },
+        "norm": "UNE-EN ISO 10545-4:2019",
+        "values": [
+          "≥ 12 N/mm2; ≥ 600 N"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη ρηγμάτωση του υαλώματος",
+          "en": "Crazing resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης",
+          "en": "Household products resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "values": [
+          "GA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά",
+          "en": "Chemical resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "values": [
+          "GHA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Stain resistance"
+        },
+        "norm": "UNE-EN ISO 10545-14:2017",
+        "values": [
+          {
+            "el": "Κλάση 5",
+            "en": "Class 5"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Διαφοροποίηση απόχρωσης",
+          "en": "Tone variation"
+        },
+        "norm": "-",
+        "values": [
+          "V3"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Nouvelle",
+        "en": "Nouvelle catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Συσκευασία Nouvelle",
+        "en": "Nouvelle packing"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

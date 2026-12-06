@@ -1,27 +1,56 @@
 {
   "slug": "wow-design-abbey-stone",
   "category": "tiles",
-  "sub": "TODO",
+  "sub": null,
   "options": "colours",
   "copy": {
     "summary": {
-      "el": "TODO",
-      "en": "TODO"
+      "el": "Πλακάκια από πορσελανάτο με ειδικά διαμορφωμένο ματ σμάλτο και απαλή στην αφή αντιολισθηρή επιφάνεια, για εσωτερικά και εξωτερικά δάπεδα και τοίχους.",
+      "en": "Porcelain tiles in a specially formulated matt enamel with a soft-touch non-slip surface, for interior and exterior floors and walls."
     },
     "intro": {
-      "el": "TODO",
-      "en": "TODO"
+      "el": "Η συλλογή Abbey Stone αποτυπώνει τον τρόπο με τον οποίο ο χρόνος αλλοιώνει και διαμορφώνει την όψη, προσθέτοντας μέσα στους αιώνες τη δική του πατίνα. Δημιουργήθηκε με ειδικά διαμορφωμένο ματ σμάλτο, για χρήση τόσο σε εσωτερικούς όσο και σε εξωτερικούς χώρους.",
+      "en": "Abbey Stone embodies the way time alters and shapes the appearance by adding its special patina over the centuries. This collection has been created using a specially formulated matt enamel for use both indoors and outdoors."
     },
-    "source": "TODO",
+    "source": "WOW, Abbey Stone collection page (en) and catalogue ABBEY STONE: the summary from the page's second paragraph («created using a specially formulated matt enamel», «Soft-touch non-slip surface») and the catalogue's technical features (PDF page 18, «Dry-pressed porcelain tiles … for interior and exterior floors and walls»); the intro's first sentence is the head's paragraph (also the catalogue's introduction, PDF page 2), the second the page's second paragraph (the catalogue's «NO LIMITS!», PDF page 3); the page's double spaces («alters and  shapes  the appearance») collapsed.",
     "greek": "translated"
   },
   "facts": [
     {
       "el": "3 χρώματα",
       "en": "3 colours"
+    },
+    {
+      "el": "Δάπεδα και πισίνα: εκτός από Honey και Teal",
+      "en": "Floors and pool: except Honey and Teal"
+    },
+    {
+      "el": "Κατάλληλο για επιλεγμένες εφαρμογές σε εξωτερικά δάπεδα, όταν τοποθετείται σωστά. Οι γυαλιστερές επιφάνειες μπορεί να γίνουν ολισθηρές όταν βραχούν.",
+      "en": "Suitable for selected outdoor floor applications when properly installed. Glossy surfaces may become slippery when wet."
+    },
+    {
+      "el": "Τα Honey και Teal δεν συνιστώνται για πάγκους κουζίνας.",
+      "en": "Honey and Teal are not recommended for kitchen countertops."
     }
   ],
-  "glossary": {},
+  "glossary": {
+    "Gloss": "Γυαλιστερό",
+    "Dimensional Features": "Χαρακτηριστικά διαστάσεων",
+    "Modulus of rupture": "Αντοχή σε κάμψη",
+    "Abrasive resistance": "Αντοχή σε τριβή",
+    "Crazing resistance": "Αντοχή στη ρηγμάτωση του υαλώματος",
+    "Frost resistance": "Αντοχή στον παγετό",
+    "Household products resistance": "Αντοχή σε χημικά οικιακής χρήσης",
+    "Chemical resistance": "Αντοχή σε χημικά",
+    "Stain resistance": "Αντοχή στους λεκέδες",
+    "Non-slip value": "Αντιολισθηρότητα",
+    "Tone variation": "Διαφοροποίηση απόχρωσης",
+    "Pass": "Επιτυχής",
+    "Minimum 35 N/mm2; Individual Minimum 32 N/mm2": "Ελάχιστο 35 N/mm2· ατομικό ελάχιστο 32 N/mm2",
+    "PEI 5: White Gloss | PEI 4: Sintra, Rila & Cluny; PEI 2: Teal Gloss & Honey Gloss": "PEI 5: White Gloss | PEI 4: Sintra, Rila & Cluny· PEI 2: Teal Gloss & Honey Gloss",
+    "GHA (Matt & White Gloss); GLB (Gloss); GHB (Gloss)": "GHA (ματ και White Gloss)· GLB (γυαλιστερά)· GHB (γυαλιστερά)",
+    "R11 / CLASS 3 / DCOF >0,60; (EXCEPT GLOSS)": "R11 / CLASS 3 / DCOF >0,60· (ΕΚΤΟΣ ΑΠΟ ΤΑ ΓΥΑΛΙΣΤΕΡΑ)"
+  },
   "surfaces": [
     {
       "name": "Matt, R11 Non-Slip (Matt)",
@@ -94,18 +123,26 @@
   "roles": {},
   "media": {
     "card": {
-      "file": "TODO",
+      "file": "images/settings/1-2.jpg",
       "alt": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Τοξωτή γυάλινη πόρτα, ανοιχτή προς ένα υπνοδωμάτιο, με ένα δέντρο σε γλάστρα δίπλα της· το δάπεδο, μπροστά από την πόρτα και μέσα στο υπνοδωμάτιο, με πλακάκια Abbey Stone L και M Sintra τοποθετημένα μαζί",
+        "en": "An arched glass door, open onto a bedroom, with a potted tree beside it; the floor, before the door and in the bedroom, in Abbey Stone L and M Sintra tiles laid together"
       },
       "caption": "none"
     },
     "hero": {
-      "file": "TODO",
+      "file": "images/settings/AbbeyStone_16.jpg",
       "alt": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Σκεπαστή αυλή με τραπέζια και καρέκλες με ψάθα, με δάπεδο και πίσω τοίχο από πλακάκια Abbey Stone XL και XXL Rila",
+        "en": "A covered courtyard with café tables and cane chairs, its floor and back wall in Abbey Stone XL and XXL Rila tiles"
+      },
+      "caption": "none"
+    },
+    "wide": {
+      "file": "images/page/Abbey_stone_V5-scaled.jpg",
+      "alt": {
+        "el": "Πάνελ με πλακάκια σε διάφορα μεγέθη και χρώματα πάνω σε ξύλινη βάση, δίπλα σε στρογγυλή ετικέτα με την ένδειξη «IN/OUT COLLECTION R11 - C3»",
+        "en": "Panels of tiles in several sizes and colours standing on a wooden plinth, beside a round label printing «IN/OUT COLLECTION R11 - C3»"
       },
       "caption": "none"
     }
@@ -114,15 +151,15 @@
     {
       "document": "documents/catalogue.pdf",
       "label": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Κατάλογος Abbey Stone",
+        "en": "Abbey Stone catalogue"
       }
     },
     {
       "document": "documents/packing.pdf",
       "label": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Συσκευασία Abbey Stone",
+        "en": "Abbey Stone packing"
       }
     }
   ],
@@ -130,8 +167,8 @@
     "by": "family",
     "types": {
       "Roots S": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Πλακάκι",
+        "en": "Tile"
       }
     },
     "imageMode": "isolated",
@@ -179,15 +216,57 @@
     "info"
   ],
   "unknown": [
-    "No designer or year is printed.",
+    "No designer is named: the catalogue's back cover prints «Designed by» over the WOW mark (PDF page 20); no year of design is printed (the catalogue is ©2026 WOW Group).",
     "No price, stock or delivery data is shown.",
-    "The page prints no thickness; TODO (the catalogue's reading, phase 2).",
-    "TODO"
+    "The page prints no thickness: the 10 mm of every size row and of the Roots S rows is the catalogue's (PDF page 18, Dimensional Features, each format «… x 10 mm +/- 5%»; PDF page 19, the technical drawings «XXL», «XL», «L», «M» and «S»).",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes, colours and finishes page (PDF page 5) prints every colour and size the cards print, and no other; it prints the XL format «44x22 cm / 17.2”x8.6”» where the cards print «22x44 cm / 8.6\"x17.2\"» (the drawing «XL», PDF page 19: 222 × 446 mm).",
+    "The cards «Roots S» White, Teal and Honey (gloss, 11x11 cm, 128206, 128211 and 128208) are the Roots collection's: the Roots page prints them too, with the same codes, and its record shows them.",
+    "The uses table marks Indoor Floor and Outdoor Floor with «Except Honey & Teal. Suitable for selected outdoor floor applications when properly installed. Glossy surfaces may become slippery when wet. Small formats and grout joints may improve traction, but the product is not slip-resistant.»; the record states the exception and the next two sentences, beside the catalogue's non-slip row (R11 / CLASS 3 / DCOF >0,60, except gloss) and its «innovative non-slip surface» (PDF page 3), which the last sentence contradicts.",
+    "The uses table's PEI row prints «5 White Gloss», «4 Sintra,», «3 Rila, Cluny» and «2 Teal, Honey»; the catalogue prints PEI 4 for Sintra, Rila & Cluny (PDF page 18): the record shows the catalogue's row as printed and not the page's PEI 3 for Rila and Cluny.",
+    "The warning under the catalogue's technical table (PDF page 18) names Turques, Honey, Olive, Teal and Indigo Gloss, the Roots collection's gloss colours; the sizes page (PDF page 5) and the page's uses table name Honey and Teal: the record follows them.",
+    "The uses table also marks «Showers & Steam S.», for which the site has no use.",
+    "The photographs print no captions on the page; the card's photograph is printed in the catalogue (PDF page 11) with the caption «Abbey Stone L Sintra - 66,66 % / Abbey Stone M Sintra - 33,34 %», and the hero's (PDF page 15) with «Abbey Stone XL Rila - 100% / Abbey Stone XXL Rila - 100% / Baseboard: Sweet Bars SB Honey», which their alt texts follow; the wide photograph (the page's opening photograph) names no colour.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them. The cards' references (W20, W34) are printed on no packing sheet: the catalogue prints them as price codes (PDF page 19, «PRICE CODE»).",
+    "The «Installations» and «Pieces» ZIP files and the page's video are not collected.",
+    "The catalogue prints the frost-resistance row's norm «UNE-EN ISO 10545-11:1997», the crazing row's; it is shown as printed. Its technical table prints no water-absorption row; the line above it states «water absorption B Ia ≤ 0,5%»."
   ],
   "notes": [
     "Skeleton written by /home/claude/wow-build/tools/skeleton.py (2026-12-06) from collected.json: the slug, options, surfaces, option images (proof: the page's colour filters), the uses (Indoor Wall → wall; Outdoor Wall → wall, outdoor; Indoor Floor → floor; Outdoor Floor → floor, outdoor; Pool → pool; Showers & Steam S. → none, the site has no such use), the decor families and their variants, the pieces' spec labels and leftOut are mechanical; every «TODO» needs a reader.",
     "formatGroups computed from the printed sizes by the site's own group words (messages: «Small sizes and mosaics» for a long side up to 20 cm, «Bricks and strips» for a length at least 2.5 times the width, «Tiles» otherwise, «Large slabs» from 100 cm): ['tile', 'small']; confirm in phase 2.",
     "The facts line counts the colours of the plain tiles (or, with none, the single-colour labels); the page's COLOURS line may count decors too (Bejmat: «15 COLOURS», its catalogue «nine shaded colours, six decors»): write what the sources print.",
-    "The head's background photograph (collection.images kind «page», note «the head's background photograph») is the page's opening photograph: the natural hero; the settings gallery (kind «ambient») holds the rest."
-  ]
+    "The head's background photograph (collection.images kind «page», note «the head's background photograph») is the page's opening photograph: the natural hero; the settings gallery (kind «ambient») holds the rest.",
+    "Phase 2 (2026-12-06): sub null, as Bejmat's: the page and the catalogue name no look in the site's words; the name prints «Stone», the cover a photograph of a rock face, and the site-wide search form lists a «Stone» look, which this page does not tick (unchecked checkboxes of every page). The owner may want «stone».",
+    "Facts: 3 colours, as the page's «3 COLOURS» and the plain tiles count them; the uses' exception «Except Honey & Teal» (Indoor Floor, Outdoor Floor, Pool) in the page's words, «&» read «and»; the floor caveat's first two sentences as the page prints them, the third («… the product is not slip-resistant») left to unknown, since the catalogue classes the matt tiles R11 / CLASS 3; the walls' note «Honey and teal are not recommended for kitchen countertops.» as printed, «teal» written «Teal» as its cards name the colour.",
+    "Material key fact: the page's PRODUCT line «PORCELAIN BODY», in the casing of its own filter («Porcelain Body»).",
+    "Media seen 2026-12-06 in a contact sheet of the 18 settings and the head's photograph, matched to the catalogue's captioned pages 6–17, then each choice at 900 px: card 1-2.jpg (arched glass door and bedroom, square; catalogue PDF page 11, its caption on the facing page marked ►), hero AbbeyStone_16.jpg (covered courtyard café, square: the tile page sets it beside the head; PDF page 15), wide Abbey_stone_V5-scaled.jpg (the page's opening photograph, 2560×1440: the band; its panels include gloss tiles, so its alt names no series). No other settings photograph is shown, to keep the pictures few until the owner decides their weight.",
+    "Downloads: the catalogue and the packing sheet, both behind the page's buttons, on request.",
+    "Technical table: one column headed by the catalogue's title, as Bejmat's; the PEI row is kept whole as printed in both languages (colour names); «Pass» and the joined cells take the glossary's Greek; «GA», «5» and «V5» print no English word.",
+    "Cross-check (per/ABBEY-STONE/crosscheck.json): 15 «ok» and 3 «size or series not on the colour's pages» (131084, 131158, 131083, the XL row): layout, not conflict: the catalogue's PDF page 5 prints the XL heading «XL 44x22 cm / 17.2”x8.6”», the cards «22x44 cm / 8.6\"x17.2\"», the same tile (drawing «XL», 222 × 446 mm, PDF page 19), with Sintra, Rila and Cluny under it; so 18 of 18 codes' colour, size and series are printed together on PDF page 5 (Roots S White, Teal and Honey under «S 11x11 cm», marked Gloss). No code is printed in the catalogue.",
+    "Roots S: the three gloss cards in the group «Abbey Stone S» are a product of their own, typed «Tile» (Πλακάκι): the page and the catalogue call them neither decor nor mosaic, and the Roots page prints them among its plain S tiles; their variants are the skeleton's (White, Teal, Honey).",
+    "Option images: each colour's picture is its own tile's photograph on the card that prints the colour (the largest of its cards: L for Sintra and Cluny, XXL for Rila), seen in a contact sheet of the 18 card photographs: Sintra the lightest, Rila beige, Cluny the darkest, as the catalogue's PDF page 5 shows them."
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Πορσελανάτο",
+        "en": "Porcelain body"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "WOW, κατάλογος ABBEY STONE, σελίδα PDF 18 (σελίδα 33 του καταλόγου)",
+      "en": "WOW, catalogue ABBEY STONE, PDF page 18 (catalogue page 33)"
+    },
+    "columns": [
+      {
+        "heading": "ABBEY STONE",
+        "value": "value"
+      }
+    ]
+  }
 }

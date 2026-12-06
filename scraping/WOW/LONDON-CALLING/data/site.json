@@ -1,27 +1,60 @@
 {
   "slug": "wow-design-london-calling",
   "category": "tiles",
-  "sub": "TODO",
+  "sub": "metal",
   "options": "colours",
   "copy": {
     "summary": {
-      "el": "TODO",
-      "en": "TODO"
+      "el": "Πλακάκια τοίχου από πορσελανάτο σε ματ White, Bone και Black και μεταλλικά Silver και Golden· τα ματ χρώματα και για δάπεδα και πισίνες.",
+      "en": "Porcelain wall tiles in matt White, Bone and Black and metallic Silver and Golden; the matt colours for floors and pools too."
     },
     "intro": {
-      "el": "TODO",
-      "en": "TODO"
+      "el": "Η συλλογή αποτυπώνει τον τολμηρό, αυστηρό χαρακτήρα της ιστορικής αρχιτεκτονικής των κτιρίων του Λονδίνου. Το μαύρο του σφυρήλατου σιδήρου, σε συνδυασμό με μεταλλικούς τόνους, θυμίζει τις προσόψεις της πόλης.",
+      "en": "This collection captures the bold, austere character of London’s historic building architecture. The black of wrought iron, combined with metallic tones, evokes the city’s facades."
     },
-    "source": "TODO",
+    "source": "WOW, London Calling collection page (en) and catalogue LONDON CALLING: the summary from the page's PRODUCT line «PORCELAIN BODY», its cards' colours and finishes (MATT White, Bone, Black; GLOSS Silver, Golden), the paragraph's «metallic tones» and the uses table with its «(Except Golden and Silver finishes)» beside both floors and the pool; the intro is the page's paragraph (also the catalogue's introduction, PDF page 2), «the elegance and», «unique» and «iconic» trimmed; the notice «Available in the USA - Summer 2025» and the tagline «London’s architectural legacy.» are left out; nothing corrected.",
     "greek": "translated"
   },
   "facts": [
     {
       "el": "5 χρώματα",
       "en": "5 colours"
+    },
+    {
+      "el": "Δάπεδα και πισίνα: εκτός από τα φινιρίσματα Golden και Silver",
+      "en": "Floors and pool: except Golden and Silver finishes"
+    },
+    {
+      "el": "Προσοχή: η παρατεταμένη επαφή με όξινες συνθήκες μπορεί να φθείρει τα φινιρίσματα Golden και Silver (εξωτερικοί τοίχοι).",
+      "en": "Caution: Prolonged contact with acidic conditions may damage Golden and Silver finishes (outdoor walls)."
+    },
+    {
+      "el": "Προσοχή: η παρατεταμένη επαφή με όξινα προϊόντα μπορεί να φθείρει τα φινιρίσματα Golden και Silver (ντους και ντους ατμού).",
+      "en": "Caution: Prolonged contact with acidic products may damage Golden and Silver finishes (showers and steam showers)."
     }
   ],
-  "glossary": {},
+  "glossary": {
+    "Matt": "Ματ",
+    "MATT": "Ματ",
+    "Gloss": "Γυαλιστερό",
+    "GLOSS": "Γυαλιστερό",
+    "Dimensional Features": "Χαρακτηριστικά διαστάσεων",
+    "Water absorption": "Υδαταπορρόφηση",
+    "Modulus of rupture": "Αντοχή σε κάμψη",
+    "Abrasive resistance": "Αντοχή σε τριβή",
+    "Crazing resistance": "Αντοχή στη ρηγμάτωση του υαλώματος",
+    "Frost resistance": "Αντοχή στον παγετό",
+    "Household products resistance": "Αντοχή σε χημικά οικιακής χρήσης",
+    "Chemical resistance": "Αντοχή σε χημικά",
+    "Stain resistance": "Αντοχή στους λεκέδες",
+    "Non-slip value": "Αντιολισθηρότητα",
+    "Tone variation": "Διαφοροποίηση απόχρωσης",
+    "Pass": "Επιτυχής",
+    "Minimum 35 N/mm2": "Ελάχιστο 35 N/mm2",
+    "PEI 4: White; PEI 3: Bone; PEI 2: Black; Golden & Silver: N/A": "PEI 4: White· PEI 3: Bone· PEI 2: Black· Golden και Silver: N/A",
+    "GHA: White, Bone & Black; GHC: Silver & Golden": "GHA: White, Bone και Black· GHC: Silver και Golden",
+    "R9 / CLASS 1 / DCOF <0,42; Except: Silver & Golden": "R9 / CLASS 1 / DCOF <0,42· εκτός από: Silver και Golden"
+  },
   "surfaces": [
     {
       "name": "Matt",
@@ -111,18 +144,26 @@
   "roles": {},
   "media": {
     "card": {
-      "file": "TODO",
+      "file": "images/settings/Amb03_BARS-SILVER-WHITE.jpg",
       "alt": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Τοίχος με LC White σε κάθετη τοποθέτηση σε κάναβο με σκούρους αρμούς, πάνω από ξύλινο ράφι σε κονσόλα επενδυμένη με LC Bars Silver, με κορνίζες με ασπρόμαυρες φωτογραφίες, φωτιστικό-σφαίρα και μολυβοθήκη",
+        "en": "A wall in LC White laid vertically in a stacked grid with dark joints, above a wooden shelf on a console clad in LC Bars Silver, with framed black-and-white photographs, a globe lamp and a pen pot"
       },
       "caption": "none"
     },
     "hero": {
-      "file": "TODO",
+      "file": "images/settings/0001_Amb10_cmyk.jpg",
       "alt": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Καμπύλος τοίχος σαλονιού με LC Black και κάθετες γραμμές από LC Silver, σε κάθετη τοποθέτηση σε κάναβο, πίσω από ροζ βελούδινες πολυθρόνες, ένα στρογγυλό σκούρο τραπεζάκι και ένα φωτιστικό δαπέδου-σφαίρα",
+        "en": "A curved lounge wall in LC Black with vertical lines of LC Silver, laid vertically in a stacked grid, behind pink velvet armchairs, a round dark side table and a globe floor lamp"
+      },
+      "caption": "none"
+    },
+    "wide": {
+      "file": "images/page/lc-3-scaled.jpg",
+      "alt": {
+        "el": "Όρθια πάνελ με πλακάκια σε λευκό, κρεμ, μαύρο, ασημί και χρυσό, σε διαφορετικά ύψη σαν σειρά από πύργους, πάνω σε ξύλινη βάση σε μαύρο φόντο",
+        "en": "Upright panels of tiles in white, cream, black, silver and gold, of different heights like a row of towers, standing on a wooden plinth against a black ground"
       },
       "caption": "none"
     }
@@ -131,15 +172,15 @@
     {
       "document": "documents/catalogue.pdf",
       "label": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Κατάλογος London Calling",
+        "en": "London Calling catalogue"
       }
     },
     {
       "document": "documents/packing.pdf",
       "label": {
-        "el": "TODO",
-        "en": "TODO"
+        "el": "Συσκευασία London Calling",
+        "en": "London Calling packing"
       }
     }
   ],
@@ -168,15 +209,61 @@
     "info"
   ],
   "unknown": [
-    "No designer or year is printed.",
+    "No designer is named: the catalogue's back cover prints «Designed by» over the WOW mark (PDF page 16); no year of design is printed (the catalogue is ©2024 WOW Tiles).",
     "No price, stock or delivery data is shown.",
-    "The page prints no thickness; TODO (the catalogue's reading, phase 2).",
-    "TODO"
+    "The page prints no thickness: the 8,5 mm of LC and the 9,5 mm of LC Bars are the catalogue's (PDF page 15, the drawings «LC» and «LC Bars»; LC Bars measures 8,5 mm below its bars); its technical table prints the faces only (PDF page 14).",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes, colours and finishes page (PDF page 4) prints every colour and size the cards print, and no other; it prints no finish word, the cards print «MATT» for White, Bone and Black and «GLOSS» for Silver and Golden.",
+    "The uses table prints PEI «4 White», «4 Bone», «0 Black» and «N/A Golden & Silver»; the catalogue prints «PEI 4: White», «PEI 3: Bone», «PEI 2: Black», «Golden & Silver: N/A» (PDF page 14): the record shows the catalogue's row as printed and not the page's figures. Both print «DCOF <0,42».",
+    "The uses table also marks «Showers & Steam S.», for which the site has no use.",
+    "The page opens with the notice «Available in the USA - Summer 2025»; the record does not state availability.",
+    "The catalogue's recommendations (PDF page 15), that metal tiles scratch easily and are cleaned with a soft cloth, water and neutral soap, never acidic or abrasive products, and that the artisanal manufacture with metal, gold and silver gives variations in calibre, texture, design and shade, are not stated by the record.",
+    "The photographs print no captions on the page; the card's photograph is printed in the catalogue (PDF page 8) with the caption «▲ LC White / LC Bars Silver», and the hero's (PDF page 5) with «LC Black 85% & Silver 15%», which their alt texts follow without the shares; the wide photograph (the page's opening photograph) names no colour. The page's settings also hold seven collages of London motifs around the tiles, not shown.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them. The cards' references (W26, W30, W41) are printed on no packing sheet; the catalogue prints them as price codes (PDF page 14, «05. PRICE CODE»).",
+    "The «Installation» and «Pieces» ZIP files are not collected."
   ],
   "notes": [
     "Skeleton written by /home/claude/wow-build/tools/skeleton.py (2026-12-06) from collected.json: the slug, options, surfaces, option images (proof: the page's colour filters), the uses (Indoor Wall → wall; Outdoor Wall → wall, outdoor; Indoor Floor → floor; Outdoor Floor → floor, outdoor; Pool → pool; Showers & Steam S. → none, the site has no such use), the decor families and their variants, the pieces' spec labels and leftOut are mechanical; every «TODO» needs a reader.",
     "formatGroups computed from the printed sizes by the site's own group words (messages: «Small sizes and mosaics» for a long side up to 20 cm, «Bricks and strips» for a length at least 2.5 times the width, «Tiles» otherwise, «Large slabs» from 100 cm): ['small', 'brick']; confirm in phase 2.",
     "The facts line counts the colours of the plain tiles (or, with none, the single-colour labels); the page's COLOURS line may count decors too (Bejmat: «15 COLOURS», its catalogue «nine shaded colours, six decors»): write what the sources print.",
-    "The head's background photograph (collection.images kind «page», note «the head's background photograph») is the page's opening photograph: the natural hero; the settings gallery (kind «ambient») holds the rest."
-  ]
+    "The head's background photograph (collection.images kind «page», note «the head's background photograph») is the page's opening photograph: the natural hero; the settings gallery (kind «ambient») holds the rest.",
+    "Phase 2 (2026-12-06): sub «metal»: the page's paragraph and the catalogue's introduction (PDF page 2) print «The unique black of wrought iron, combined with metallic tones», the catalogue's recommendations «Metal tiles scratch easily» and «the special materials it is made with (metal, gold, silver, etc.)» (PDF page 15): the site's tile look «Metal look» in the source's own word. Three of the five colours are matt White, Bone and Black, so the owner may prefer null.",
+    "Facts: 5 colours, as the page's «5 COLOURS» and the size rows count them (White, Bone and Black matt; Silver and Golden gloss); the uses' exception «(Except Golden and Silver finishes)», printed beside Indoor Floor, Outdoor Floor and Pool, as «Floors and pool: except Golden and Silver finishes» (the brief's form); the two cautions printed whole beside Outdoor Wall («… acidic conditions …») and Showers & Steam S. («… acidic products …»), each with its use in brackets («Steam S.» read as the catalogue's «steam showers», PDF page 15).",
+    "Material key fact: the page's PRODUCT line «PORCELAIN BODY», in the casing of its own filter («Porcelain Body»).",
+    "Size rows: LC 3,7x11,6 in matt (White, Bone, Black) and in gloss (Silver, Golden), and LC Bars 11,6x11,6 in gloss (Silver, Golden): LC Bars is a size row of its own (its cards print no other series), 9,5 mm over its bars as the drawing prints (PDF page 15).",
+    "Media seen 2026-12-06 in a contact sheet of the 18 settings and the head's 2 photographs, matched to the catalogue's captioned pages 5–13, then each choice at 900 px: card Amb03_BARS-SILVER-WHITE.jpg (a White wall above a console clad in LC Bars Silver, 1280×1280; PDF page 8, the right-hand photograph the caption's arrow ▲ points at), hero 0001_Amb10_cmyk.jpg (a curved Black and Silver lounge wall, 1280×1280; PDF page 5, the spread's only photograph; every setting is square, so the page sets it beside the head), wide lc-3-scaled.jpg (the page's opening photograph, 2560×1441, ratio 1.78, no mark or text on it: the band). The head's other photograph, 0000_LC.jpg, is 865×431. Seven settings are collages of London motifs (an Underground sign, Big Ben, a telephone box, a bus) around the tiles, not chosen. No other photograph is shown, to keep the pictures few until the owner decides their weight.",
+    "Downloads: the catalogue and the packing sheet, both behind the page's buttons, on request.",
+    "Technical table: one column headed by the catalogue's title, as Bejmat's; «Pass», the modulus cell and the PEI, chemical and non-slip cells take the glossary's Greek («&» as «και», «Except:» as «εκτός από:»; colour names, classes and figures kept); the row «Porcelain tile» prints «-» in both cells and is left out, as Bejmat's «Porcelain body».",
+    "Cross-check (per/LONDON-CALLING/crosscheck.json): 7 of 7 codes' colour, size and series printed together on the catalogue's PDF page 4, which prints no finish word. No code is printed in the catalogue.",
+    "Option images: each colour's picture is its own tile's card photograph (the skeleton's, the largest), seen in a contact sheet of the 11 card photographs: White, Bone and Black the LC cards' photographs, Silver and Golden the LC Bars cards' (596×605, the bars in their metal glaze), each showing its colour as the catalogue's PDF page 4 does; the LC Silver and Golden cards' photographs (134902_3.jpg, 134903_3.jpg, 206×605) show the same colours."
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Πορσελανάτο",
+        "en": "Porcelain body"
+      }
+    }
+  ],
+  "technical": {
+    "source": {
+      "el": "WOW, κατάλογος LONDON CALLING, σελίδα PDF 14 (σελίδα 24 του καταλόγου)",
+      "en": "WOW, catalogue LONDON CALLING, PDF page 14 (catalogue page 24)"
+    },
+    "columns": [
+      {
+        "heading": "LONDON CALLING",
+        "value": "value"
+      }
+    ],
+    "leaveOut": [
+      {
+        "label": "Porcelain tile",
+        "note": "The row prints «-» in both its cells beside the body's icon; the record's material line states the body."
+      }
+    ]
+  }
 }

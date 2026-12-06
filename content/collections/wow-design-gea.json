@@ -1,0 +1,346 @@
+{
+  "id": "wow-design-gea",
+  "slug": "wow-design-gea",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, GEA, catalogue (PDF)",
+      "file": "scraping/WOW/GEA/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/catalogoGea.pdf",
+      "page": "PDF pages 2, 4, 8, 11, 16, 17",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, GEA PACKING, packing list (PDF)",
+      "file": "scraping/WOW/GEA/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/GEA_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/gea/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No designer is named: the catalogue's back cover prints «Designed by» over the WOW mark (PDF page 18); no year of design is printed (the catalogue is ©2019 Tendencias Cerámicas).",
+    "No price, stock or delivery data is shown.",
+    "The page prints no thickness: the 8,5 mm of the size row and of Gea Carved is the catalogue's (PDF page 16, Dimensional Features; PDF page 17, the drawing «GEA & GEA CARVED»).",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes, colours and finishes page (PDF page 4) prints every colour and size the cards print, and no other.",
+    "The uses table prints «Anti-Slip (DCOF) >0.49 DCOF», a higher figure than the catalogue's «DCOF >0,42» (PDF page 16): the record shows the catalogue's row as printed and not the page's figure.",
+    "The uses table also marks «Showers & Steam S.», for which the site has no use.",
+    "The photographs print no captions on the page; the card's photograph is printed in the catalogue (PDF page 8) with the caption «Gea Carved Charcoal», and the hero's (PDF page 11) with «Wall tiles: Gea Grey / Floor tiles: Timber Crayon (Love Affairs Collection)», which their alt texts follow; the wide photograph (the page's opening photograph) names no colour.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them. The cards' references (W12, W16, WS3) are printed on no packing sheet and on no catalogue page.",
+    "The «Installations» and «Pieces» ZIP files are not collected.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (WOW, Gea collection page (en) and catalogue GEA: the summary from the page's paragraph («Inspired in natural stones Piasentina and Calacatta»), its PRODUCT line «PORCELAIN BODY» and the catalogue's introduction («apt for floors, walls and even exterior use», PDF page 2); the intro's first sentence is the paragraph's second, trimmed before «highly valued for their aesthetics …», the second the catalogue's introduction (PDF page 2), «trendy» and «for an outstanding decoration approach» trimmed; spelling corrected: «Inspired in» → «Inspired by»; «Brings an edge to the formal yet actual homes.» is left out.) and awaits the owner's review."
+  ],
+  "name": "Gea",
+  "brand": "wow-design",
+  "category": "tiles",
+  "sub": "stone",
+  "summary": {
+    "el": "Πλακάκια από πορσελανάτο εμπνευσμένα από τις φυσικές πέτρες Piasentina και Calacatta, για δάπεδα, τοίχους και εξωτερικούς χώρους.",
+    "en": "Porcelain tiles inspired by the natural stones Piasentina and Calacatta, for floors, walls and exterior use."
+  },
+  "intro": {
+    "el": "Εμπνευσμένη από τις φυσικές πέτρες Piasentina και Calacatta. Ουδέτερη χρωματική παλέτα: τόνοι Calacatta, Linen, Grey και Charcoal, με ταιριαστά κομμάτια με απαλό ανάγλυφο.",
+    "en": "Inspired by natural stones Piasentina and Calacatta. Neutral chromatic palette: Calacatta, Linen, Grey and Charcoal tones; with matching soft carved pieces."
+  },
+  "facts": [
+    {
+      "el": "4 χρώματα",
+      "en": "4 colours"
+    },
+    {
+      "el": "Gea: 49 διαφορετικά σχέδια σε κάθε χρώμα, ανακατεμένα τυχαία μέσα στο κουτί",
+      "en": "Gea: 49 different patterns in each colour, randomly mixed within the box"
+    },
+    {
+      "el": "Gea Carved: 49 διαφορετικά σχέδια και τρία διαφορετικά ανάγλυφα σε κάθε χρώμα, ανακατεμένα τυχαία μέσα στο κουτί",
+      "en": "Gea Carved: 49 different patterns and three different reliefs in each colour, randomly mixed within the box"
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "12x12 cm / 4.7\"x4.7\""
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Πορσελανάτο",
+        "en": "Porcelain body"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "calacatta",
+      "name": "Calacatta",
+      "swatch": "/media/wow-design/gea/120284.webp",
+      "status": "documented"
+    },
+    {
+      "id": "linen",
+      "name": "Linen",
+      "swatch": "/media/wow-design/gea/120285.webp",
+      "status": "documented"
+    },
+    {
+      "id": "grey",
+      "name": "Grey",
+      "swatch": "/media/wow-design/gea/120286.webp",
+      "status": "documented"
+    },
+    {
+      "id": "charcoal",
+      "name": "Charcoal",
+      "swatch": "/media/wow-design/gea/120287.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matt",
+      "name": "Matt",
+      "thickness": [
+        8.5
+      ]
+    }
+  ],
+  "formats": {
+    "matt": [
+      {
+        "format": "12x12 cm / 4.7\"x4.7\"",
+        "thickness": 8.5,
+        "codes": {
+          "calacatta": "120284",
+          "linen": "120285",
+          "grey": "120286",
+          "charcoal": "120287"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {},
+  "applications": [
+    "wall",
+    "outdoor",
+    "floor",
+    "pool"
+  ],
+  "thickness": [
+    8.5
+  ],
+  "formatGroups": [
+    "small"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/gea/9-40.webp",
+      "width": 1600,
+      "height": 1066,
+      "alt": {
+        "el": "Πλάτη πάγκου κουζίνας με πλακάκια Gea Carved Charcoal σε διαγώνια τοποθέτηση, κάτω από τρία μαύρα κρεμαστά φωτιστικά, πίσω από ξύλινο πάγκο με ξύλα κοπής",
+        "en": "A kitchen backsplash in Gea Carved Charcoal tiles laid diagonally, under three black pendant lamps, behind a wooden worktop with chopping boards"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "hero": {
+      "src": "/media/wow-design/gea/17-29.webp",
+      "width": 1600,
+      "height": 1158,
+      "alt": {
+        "el": "Περιτοιχισμένη αυλή με χτιστή ζαρντινιέρα και δύο ξύλινες καρέκλες, με τοίχους και ζαρντινιέρα από πλακάκια Gea Grey και δάπεδο από Timber Crayon (συλλογή Love Affairs)",
+        "en": "A walled patio with a raised planter and two slatted wooden chairs, its walls and planter in Gea Grey tiles and its floor in Timber Crayon (Love Affairs collection)"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "wide": {
+      "src": "/media/wow-design/gea/gea-paneles-web-scaled.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "Πάνελ με πλακάκια σε διάφορους τόνους και μοτίβα τοποθέτησης πάνω σε ξύλινη βάση",
+        "en": "Panels of tiles in several tones and laying patterns standing on a wooden plinth"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "technical": {
+    "columns": [
+      "GEA"
+    ],
+    "source": {
+      "el": "WOW, κατάλογος GEA, σελίδα PDF 16 (σελίδα 31 του καταλόγου)",
+      "en": "WOW, catalogue GEA, PDF page 16 (catalogue page 31)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Χαρακτηριστικά διαστάσεων",
+          "en": "Dimensional Features"
+        },
+        "norm": "UNE-EN ISO 10545-2:1998",
+        "values": [
+          "120,7 mm +/- 0,9 mm x 120,7 mm +/- 0,9 mm x 8,5 mm+/- 5 %"
+        ]
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση",
+          "en": "Water absorption"
+        },
+        "norm": "UNE-EN ISO 10545-3:1997",
+        "values": [
+          "Eb ≤ 0,5%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη",
+          "en": "Modulus of rupture"
+        },
+        "norm": "UNE-EN ISO 10545-4:2012",
+        "values": [
+          {
+            "el": "Ελάχιστο 35 N/mm2· ατομικό ελάχιστο 32 N/mm2",
+            "en": "Minimum 35 N/mm2; Individual Minimum 32 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε τριβή",
+          "en": "Abrasive resistance"
+        },
+        "norm": "UNE-EN ISO 10545-7:1999",
+        "values": [
+          "PEI 2: Charcoal; PEI 3: Linen & Grey; PEI 4: Calacatta"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη ρηγμάτωση του υαλώματος",
+          "en": "Crazing resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης",
+          "en": "Household products resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "values": [
+          "GA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά",
+          "en": "Chemical resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "values": [
+          "GHA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Stain resistance"
+        },
+        "norm": "UNE-EN ISO 10545-14:1998",
+        "values": [
+          ">3"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "Non-slip value"
+        },
+        "norm": "DIN 51130:2014; ANSI A137.1:2012",
+        "values": [
+          "R10 / CLASS 2; DCOF >0,42"
+        ]
+      },
+      {
+        "label": {
+          "el": "Διαφοροποίηση απόχρωσης",
+          "en": "Tone variation"
+        },
+        "norm": "-",
+        "values": [
+          {
+            "el": "Μέτρια",
+            "en": "Medium"
+          }
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Gea",
+        "en": "Gea catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Συσκευασία Gea",
+        "en": "Gea packing"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

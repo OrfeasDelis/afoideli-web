@@ -1,0 +1,380 @@
+{
+  "id": "wow-design-abbey-stone",
+  "slug": "wow-design-abbey-stone",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, ABBEY STONE, catalogue (PDF)",
+      "file": "scraping/WOW/ABBEY-STONE/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/01/Catalogo-ABBEY_STONE-baja.pdf",
+      "page": "PDF pages 2, 3, 5, 11, 15, 18, 19",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, ABBEY STONE PACKING, packing list (PDF)",
+      "file": "scraping/WOW/ABBEY-STONE/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/ABBEY_STONE_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/abbey-stone/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No designer is named: the catalogue's back cover prints «Designed by» over the WOW mark (PDF page 20); no year of design is printed (the catalogue is ©2026 WOW Group).",
+    "No price, stock or delivery data is shown.",
+    "The page prints no thickness: the 10 mm of every size row and of the Roots S rows is the catalogue's (PDF page 18, Dimensional Features, each format «… x 10 mm +/- 5%»; PDF page 19, the technical drawings «XXL», «XL», «L», «M» and «S»).",
+    "No catalogue page prints an article code: the codes are the website's cards'; the catalogue's sizes, colours and finishes page (PDF page 5) prints every colour and size the cards print, and no other; it prints the XL format «44x22 cm / 17.2”x8.6”» where the cards print «22x44 cm / 8.6\"x17.2\"» (the drawing «XL», PDF page 19: 222 × 446 mm).",
+    "The cards «Roots S» White, Teal and Honey (gloss, 11x11 cm, 128206, 128211 and 128208) are the Roots collection's: the Roots page prints them too, with the same codes, and its record shows them.",
+    "The uses table marks Indoor Floor and Outdoor Floor with «Except Honey & Teal. Suitable for selected outdoor floor applications when properly installed. Glossy surfaces may become slippery when wet. Small formats and grout joints may improve traction, but the product is not slip-resistant.»; the record states the exception and the next two sentences, beside the catalogue's non-slip row (R11 / CLASS 3 / DCOF >0,60, except gloss) and its «innovative non-slip surface» (PDF page 3), which the last sentence contradicts.",
+    "The uses table's PEI row prints «5 White Gloss», «4 Sintra,», «3 Rila, Cluny» and «2 Teal, Honey»; the catalogue prints PEI 4 for Sintra, Rila & Cluny (PDF page 18): the record shows the catalogue's row as printed and not the page's PEI 3 for Rila and Cluny.",
+    "The warning under the catalogue's technical table (PDF page 18) names Turques, Honey, Olive, Teal and Indigo Gloss, the Roots collection's gloss colours; the sizes page (PDF page 5) and the page's uses table name Honey and Teal: the record follows them.",
+    "The uses table also marks «Showers & Steam S.», for which the site has no use.",
+    "The photographs print no captions on the page; the card's photograph is printed in the catalogue (PDF page 11) with the caption «Abbey Stone L Sintra - 66,66 % / Abbey Stone M Sintra - 33,34 %», and the hero's (PDF page 15) with «Abbey Stone XL Rila - 100% / Abbey Stone XXL Rila - 100% / Baseboard: Sweet Bars SB Honey», which their alt texts follow; the wide photograph (the page's opening photograph) names no colour.",
+    "The packing figures (pieces, kg and m² per box, boxes and m² per pallet) are in the packing sheet offered on request; the record has no field for them. The cards' references (W20, W34) are printed on no packing sheet: the catalogue prints them as price codes (PDF page 19, «PRICE CODE»).",
+    "The «Installations» and «Pieces» ZIP files and the page's video are not collected.",
+    "The catalogue prints the frost-resistance row's norm «UNE-EN ISO 10545-11:1997», the crazing row's; it is shown as printed. Its technical table prints no water-absorption row; the line above it states «water absorption B Ia ≤ 0,5%».",
+    "The source prints no Greek: the Greek copy of this record translates its English text (WOW, Abbey Stone collection page (en) and catalogue ABBEY STONE: the summary from the page's second paragraph («created using a specially formulated matt enamel», «Soft-touch non-slip surface») and the catalogue's technical features (PDF page 18, «Dry-pressed porcelain tiles … for interior and exterior floors and walls»); the intro's first sentence is the head's paragraph (also the catalogue's introduction, PDF page 2), the second the page's second paragraph (the catalogue's «NO LIMITS!», PDF page 3); the page's double spaces («alters and  shapes  the appearance») collapsed.) and awaits the owner's review."
+  ],
+  "name": "Abbey Stone",
+  "brand": "wow-design",
+  "category": "tiles",
+  "sub": null,
+  "summary": {
+    "el": "Πλακάκια από πορσελανάτο με ειδικά διαμορφωμένο ματ σμάλτο και απαλή στην αφή αντιολισθηρή επιφάνεια, για εσωτερικά και εξωτερικά δάπεδα και τοίχους.",
+    "en": "Porcelain tiles in a specially formulated matt enamel with a soft-touch non-slip surface, for interior and exterior floors and walls."
+  },
+  "intro": {
+    "el": "Η συλλογή Abbey Stone αποτυπώνει τον τρόπο με τον οποίο ο χρόνος αλλοιώνει και διαμορφώνει την όψη, προσθέτοντας μέσα στους αιώνες τη δική του πατίνα. Δημιουργήθηκε με ειδικά διαμορφωμένο ματ σμάλτο, για χρήση τόσο σε εσωτερικούς όσο και σε εξωτερικούς χώρους.",
+    "en": "Abbey Stone embodies the way time alters and shapes the appearance by adding its special patina over the centuries. This collection has been created using a specially formulated matt enamel for use both indoors and outdoors."
+  },
+  "facts": [
+    {
+      "el": "3 χρώματα",
+      "en": "3 colours"
+    },
+    {
+      "el": "Δάπεδα και πισίνα: εκτός από Honey και Teal",
+      "en": "Floors and pool: except Honey and Teal"
+    },
+    {
+      "el": "Κατάλληλο για επιλεγμένες εφαρμογές σε εξωτερικά δάπεδα, όταν τοποθετείται σωστά. Οι γυαλιστερές επιφάνειες μπορεί να γίνουν ολισθηρές όταν βραχούν.",
+      "en": "Suitable for selected outdoor floor applications when properly installed. Glossy surfaces may become slippery when wet."
+    },
+    {
+      "el": "Τα Honey και Teal δεν συνιστώνται για πάγκους κουζίνας.",
+      "en": "Honey and Teal are not recommended for kitchen countertops."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "44x44 cm / 17.2\"x17.2\" · 22x44 cm / 8.6\"x17.2\" · 22x22 cm / 8.6\"x8.6\" · 11x22 cm / 4.3\"x8.6\" · 11x11 cm / 4.3”x4.3”"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Πορσελανάτο",
+        "en": "Porcelain body"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "sintra",
+      "name": "Sintra",
+      "swatch": "/media/wow-design/abbey-stone/sintra-l.webp",
+      "status": "documented"
+    },
+    {
+      "id": "rila",
+      "name": "Rila",
+      "swatch": "/media/wow-design/abbey-stone/131157-v2.webp",
+      "status": "documented"
+    },
+    {
+      "id": "cluny",
+      "name": "Cluny",
+      "swatch": "/media/wow-design/abbey-stone/cluny-l.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "matt-r11-non-slip-matt",
+      "name": "Matt, R11 Non-Slip (Matt)",
+      "thickness": [
+        10
+      ]
+    }
+  ],
+  "formats": {
+    "matt-r11-non-slip-matt": [
+      {
+        "format": "Abbey Stone XXL: 44x44 cm / 17.2\"x17.2\"",
+        "thickness": 10,
+        "codes": {
+          "sintra": "131082",
+          "rila": "131157",
+          "cluny": "131081"
+        }
+      },
+      {
+        "format": "Abbey Stone XL: 22x44 cm / 8.6\"x17.2\"",
+        "thickness": 10,
+        "codes": {
+          "sintra": "131084",
+          "rila": "131158",
+          "cluny": "131083"
+        }
+      },
+      {
+        "format": "Abbey Stone L: 22x22 cm / 8.6\"x8.6\"",
+        "thickness": 10,
+        "codes": {
+          "sintra": "129126",
+          "rila": "129128",
+          "cluny": "129127"
+        }
+      },
+      {
+        "format": "Abbey Stone M: 11x22 cm / 4.3\"x8.6\"",
+        "thickness": 10,
+        "codes": {
+          "sintra": "129123",
+          "rila": "129125",
+          "cluny": "129124"
+        }
+      },
+      {
+        "format": "Abbey Stone S: 11x11 cm / 4.3”x4.3”",
+        "thickness": 10,
+        "codes": {
+          "sintra": "129118",
+          "rila": "129122",
+          "cluny": "129121"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {},
+  "applications": [
+    "wall",
+    "outdoor",
+    "floor",
+    "pool"
+  ],
+  "thickness": [
+    10
+  ],
+  "formatGroups": [
+    "tile",
+    "small"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/abbey-stone/1-2.webp",
+      "width": 960,
+      "height": 960,
+      "alt": {
+        "el": "Τοξωτή γυάλινη πόρτα, ανοιχτή προς ένα υπνοδωμάτιο, με ένα δέντρο σε γλάστρα δίπλα της· το δάπεδο, μπροστά από την πόρτα και μέσα στο υπνοδωμάτιο, με πλακάκια Abbey Stone L και M Sintra τοποθετημένα μαζί",
+        "en": "An arched glass door, open onto a bedroom, with a potted tree beside it; the floor, before the door and in the bedroom, in Abbey Stone L and M Sintra tiles laid together"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "hero": {
+      "src": "/media/wow-design/abbey-stone/abbeystone-16.webp",
+      "width": 960,
+      "height": 960,
+      "alt": {
+        "el": "Σκεπαστή αυλή με τραπέζια και καρέκλες με ψάθα, με δάπεδο και πίσω τοίχο από πλακάκια Abbey Stone XL και XXL Rila",
+        "en": "A covered courtyard with café tables and cane chairs, its floor and back wall in Abbey Stone XL and XXL Rila tiles"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    "wide": {
+      "src": "/media/wow-design/abbey-stone/abbey-stone-v5-scaled.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": {
+        "el": "Πάνελ με πλακάκια σε διάφορα μεγέθη και χρώματα πάνω σε ξύλινη βάση, δίπλα σε στρογγυλή ετικέτα με την ένδειξη «IN/OUT COLLECTION R11 - C3»",
+        "en": "Panels of tiles in several sizes and colours standing on a wooden plinth, beside a round label printing «IN/OUT COLLECTION R11 - C3»"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "technical": {
+    "columns": [
+      "ABBEY STONE"
+    ],
+    "source": {
+      "el": "WOW, κατάλογος ABBEY STONE, σελίδα PDF 18 (σελίδα 33 του καταλόγου)",
+      "en": "WOW, catalogue ABBEY STONE, PDF page 18 (catalogue page 33)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Χαρακτηριστικά διαστάσεων",
+          "en": "Dimensional Features"
+        },
+        "norm": "UNE-EN ISO 10545-2:2019",
+        "values": [
+          "110 mm +/- 0,9 mm x 110 mm +/- 0,9 mm x 10 mm +/- 5%; 110 mm +/- 0,9 mm x 222 mm +/- 0,6% x 10 mm +/- 5%; 222 mm +/- 0,6% x 222 mm +/- 0,6% x 10 mm +/- 5%; 222 mm +/- 0,6% x 446 mm +/- 0,6% x 10 mm +/- 5%; 446 mm +/- 0,6% x 446 mm +/- 0,6% x 10 mm +/- 5%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη",
+          "en": "Modulus of rupture"
+        },
+        "norm": "UNE-EN ISO 10545-4:2019",
+        "values": [
+          {
+            "el": "Ελάχιστο 35 N/mm2· ατομικό ελάχιστο 32 N/mm2",
+            "en": "Minimum 35 N/mm2; Individual Minimum 32 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε τριβή",
+          "en": "Abrasive resistance"
+        },
+        "norm": "UNE-EN ISO 10545-7:1999",
+        "values": [
+          {
+            "el": "PEI 5: White Gloss | PEI 4: Sintra, Rila & Cluny· PEI 2: Teal Gloss & Honey Gloss",
+            "en": "PEI 5: White Gloss | PEI 4: Sintra, Rila & Cluny; PEI 2: Teal Gloss & Honey Gloss"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη ρηγμάτωση του υαλώματος",
+          "en": "Crazing resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "values": [
+          {
+            "el": "Επιτυχής",
+            "en": "Pass"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης",
+          "en": "Household products resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:2017",
+        "values": [
+          "GA"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά",
+          "en": "Chemical resistance"
+        },
+        "norm": "UNE-EN ISO 10545-13:2019",
+        "values": [
+          {
+            "el": "GHA (ματ και White Gloss)· GLB (γυαλιστερά)· GHB (γυαλιστερά)",
+            "en": "GHA (Matt & White Gloss); GLB (Gloss); GHB (Gloss)"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Stain resistance"
+        },
+        "norm": "UNE-EN ISO 10545-14:2015",
+        "values": [
+          "5"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντιολισθηρότητα",
+          "en": "Non-slip value"
+        },
+        "norm": "DIN 51130:2014; ANSI A137.1:2012",
+        "values": [
+          {
+            "el": "R11 / CLASS 3 / DCOF >0,60· (ΕΚΤΟΣ ΑΠΟ ΤΑ ΓΥΑΛΙΣΤΕΡΑ)",
+            "en": "R11 / CLASS 3 / DCOF >0,60; (EXCEPT GLOSS)"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Διαφοροποίηση απόχρωσης",
+          "en": "Tone variation"
+        },
+        "norm": "-",
+        "values": [
+          "V5"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος Abbey Stone",
+        "en": "Abbey Stone catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Συσκευασία Abbey Stone",
+        "en": "Abbey Stone packing"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "WOW Tiles S.L.",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

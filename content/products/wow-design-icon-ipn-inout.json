@@ -1,0 +1,138 @@
+{
+  "id": "wow-design-icon-ipn-inout",
+  "slug": "wow-design-icon-ipn-inout",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, ICON, catalogue (PDF)",
+      "file": "scraping/WOW/ICON/documents/catalogue.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2023/02/CATALOGO-ICON-INOUT.pdf",
+      "page": "PDF pages 2, 3, 4, 5, 7, 15, 19, 21",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, ICON PACKING, packing list (PDF)",
+      "file": "scraping/WOW/ICON/documents/packing.pdf",
+      "url": "https://www.wowdesigneu.com/wp-content/uploads/2026/10/ICON_Packing.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/icon/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "IPN INOUT",
+  "brand": "wow-design",
+  "collection": "wow-design-icon",
+  "category": "tiles",
+  "type": {
+    "el": "Διάτρητο στοιχείο",
+    "en": "Lattice"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "10x20x10 cm / 4”x8”x4”",
+      "thickness": "10 cm",
+      "codes": {
+        "sand": "132080",
+        "cotto": "133254"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "sand",
+      "name": "Sand",
+      "swatch": "/media/wow-design/icon/132080-1.webp",
+      "status": "documented",
+      "note": {
+        "el": "132080",
+        "en": "132080"
+      },
+      "image": 0
+    },
+    {
+      "id": "cotto",
+      "name": "Cotto",
+      "swatch": "/media/wow-design/icon/133254.webp",
+      "status": "documented",
+      "note": {
+        "el": "133254",
+        "en": "133254"
+      },
+      "image": 1
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "10x20x10 cm / 4”x8”x4”"
+    },
+    {
+      "label": {
+        "el": "Επιφάνεια",
+        "en": "Surface"
+      },
+      "value": {
+        "el": "Ματ",
+        "en": "Matt"
+      }
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/wow-design/icon/132080-1.webp",
+      "width": 1181,
+      "height": 1576,
+      "alt": {
+        "el": "IPN INOUT Sand, διάτρητο στοιχείο",
+        "en": "IPN INOUT Sand, lattice"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    },
+    {
+      "src": "/media/wow-design/icon/133254.webp",
+      "width": 1181,
+      "height": 1576,
+      "alt": {
+        "el": "IPN INOUT Cotto, διάτρητο στοιχείο",
+        "en": "IPN INOUT Cotto, lattice"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/icon/132080-1.webp",
+      "width": 1181,
+      "height": 1576,
+      "alt": {
+        "el": "IPN INOUT Sand, διάτρητο στοιχείο",
+        "en": "IPN INOUT Sand, lattice"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "imageMode": "isolated"
+}

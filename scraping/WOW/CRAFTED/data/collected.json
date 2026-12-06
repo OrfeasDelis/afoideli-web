@@ -23,6 +23,11 @@
         "lang": "en",
         "text": "WHITE BODY",
         "sourceUrl": "https://www.wowdesigneu.com/collection/crafted/"
+      },
+      {
+        "lang": "en",
+        "text": "Technical features for Dry-Pressed ceramic tiles with water absorption BIII (Eb >10%)",
+        "sourceUrl": "catalogue.pdf#page=20"
       }
     ],
     "colours": [
@@ -89,7 +94,7 @@
       {
         "name": "Brick",
         "size": "5x25 cm / 2\"x10\"",
-        "thickness": null,
+        "thickness": "10 mm",
         "realSize": null,
         "surfaces": [
           "Matt"
@@ -115,7 +120,7 @@
       {
         "name": "HANDMADE 15",
         "size": "7.5x15 cm / 3\"x6\"",
-        "thickness": null,
+        "thickness": "10 mm",
         "realSize": null,
         "surfaces": [
           "Gloss"
@@ -141,7 +146,7 @@
       {
         "name": "HANDMADE 30",
         "size": "7.5x30 cm / 3\"x12\"",
-        "thickness": null,
+        "thickness": "10 mm",
         "realSize": null,
         "surfaces": [
           "Gloss"
@@ -173,7 +178,7 @@
       {
         "name": "HANDMADE 25",
         "size": "5x25 cm / 2\"x10\"",
-        "thickness": null,
+        "thickness": "10 mm",
         "realSize": null,
         "surfaces": [
           "Gloss"
@@ -209,7 +214,7 @@
         "family": "Rounded Edge Corner",
         "kind": "trim",
         "size": "1,1x1,1 cm / 0.43\"x0.43\"",
-        "thickness": null,
+        "thickness": "11 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "104793",
@@ -230,7 +235,7 @@
         "family": "Rounded Edge Corner",
         "kind": "trim",
         "size": "1,1x1,1 cm / 0.43\"x0.43\"",
-        "thickness": null,
+        "thickness": "11 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "104792",
@@ -251,7 +256,7 @@
         "family": "Rounded Edge Corner",
         "kind": "trim",
         "size": "1,1x1,1 cm / 0.43\"x0.43\"",
-        "thickness": null,
+        "thickness": "11 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "104795",
@@ -268,7 +273,50 @@
         }
       }
     ],
-    "technical": [],
+    "technical": [
+      {
+        "label": "Dimensional Features",
+        "norm": "UNE-EN ISO 10545-2:1998",
+        "value": "74.0 mm +/- 0.75 mm x 149.5 mm +/- 0.5% x 10 mm; 74.0 mm +/- 0.75 mm x 300 mm +/- 0.5% x 10 mm; 48.0 mm +/- 0.75 mm x 248 mm +/- 0.5% x 10 mm; 48.0 mm +/- 0.75 mm x 500 mm +/- 0.5% x 10mm",
+        "sourceUrl": "catalogue.pdf#page=20"
+      },
+      {
+        "label": "Water absorption",
+        "norm": "UNE-EN ISO 10545-3:1997",
+        "value": "Eb>10%",
+        "sourceUrl": "catalogue.pdf#page=20"
+      },
+      {
+        "label": "Modulus of rupture",
+        "norm": "UNE-EN ISO 10545-4:2012",
+        "value": "Thickness ≥ 7,5 mm mínimo 12 N/mm2; Thickness < 7,5 mm mínimo 15 N/mm2",
+        "sourceUrl": "catalogue.pdf#page=20"
+      },
+      {
+        "label": "Crazing resistance",
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "value": "Pass",
+        "sourceUrl": "catalogue.pdf#page=20"
+      },
+      {
+        "label": "Household products resistance.",
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "value": "GA",
+        "sourceUrl": "catalogue.pdf#page=20"
+      },
+      {
+        "label": "Chemical resistance",
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "value": "GHA",
+        "sourceUrl": "catalogue.pdf#page=20"
+      },
+      {
+        "label": "Stain resistance",
+        "norm": "UNE-EN ISO 10545-14:1998",
+        "value": "Class 5",
+        "sourceUrl": "catalogue.pdf#page=20"
+      }
+    ],
     "applications": [
       {
         "text": "Indoor Wall (uses table, White Body)",
@@ -797,7 +845,7 @@
       {
         "file": "documents/catalogue.pdf",
         "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/03/catalogoCrafted.pdf",
-        "title": null,
+        "title": "crafted",
         "kind": "catalogue",
         "pages": 23,
         "textFile": "documents/text/catalogue.txt",
@@ -1418,6 +1466,16 @@
           "printed": "Rounded Edge Corner     1,1x1,1x1,1           -            -                -                  -              -"
         }
       }
+    ],
+    "cites": [
+      "catalogue.pdf#page=1",
+      "catalogue.pdf#page=3",
+      "catalogue.pdf#page=6",
+      "catalogue.pdf#page=9",
+      "catalogue.pdf#page=13",
+      "catalogue.pdf#page=16",
+      "catalogue.pdf#page=17",
+      "catalogue.pdf#page=21"
     ]
   },
   "products": [
@@ -1579,6 +1637,11 @@
     "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",
     "Photographs: the filters' swatches (kind colour), each card's photograph and its carousel (kind product), the settings gallery (kind ambient) and the head's background (kind page), from raw/photos.json with their pixel sizes read from the saved files (sha256 checked).",
     "Documents: the catalogue behind «Catalog» and the packing sheet behind «Packing», each with its address, sha256 and pages (downloads.jsonl); the catalogue's title is read on its rendered cover in phase 2, the packing sheet's is its first printed line. The «Installations» and «Pieces» ZIP files and the video are listed in links and video, not downloaded.",
-    "robots.txt was not saved with this scrape."
+    "robots.txt was not saved with this scrape.",
+    "Phase 2 (2026-12-06), read on the rendered catalogue (pdftoppm, looked at with the Read tool): the cover's title «crafted» (PDF page 1, printed in lower case) and the packing sheet's «CRAFTED PACKING»; the thickness, 10 mm for every size row, on PDF page 20 (Dimensional Features: 74.0 × 149.5, 74.0 × 300 and 48.0 × 248 mm, each «x 10 mm»; the drawings of PDF page 21 print the faces only), and 11 mm for the Rounded Edge Corner rows (key «1.1x1.1»), the drawing «Rounded Edge Corner 0,43\"x0,43\"x0,43\" / 1,1x1,1x1,1 cm» on PDF page 21; the technical table, PDF page 20 (catalogue page 38), «CRAFTED | Technical Features», seven rows, one row per printed feature: the English label as printed (the household row's «Household products» / «resistance.» read whole, its full stop kept), the norm and the specification as printed, the lines of one cell joined by «; » (Dimensional Features' four lines, the modulus row's two, each printing «Thickness … mínimo …», English and Spanish words as printed), the subscript of «Eb» and the superscript of «N/mm²» written inline.",
+    "The line above the table, «Technical features for Dry-Pressed ceramic tiles with water absorption BIII (Eb >10%)» (PDF page 20), is collected among the features, as printed.",
+    "Dimensional Features prints a fourth line, «48.0 mm +/- 0.75 mm x 500 mm +/- 0.5% x 10mm», a 5 × 50 cm size that no page, card, colour page, drawing or packing row prints for Crafted; it is read as printed.",
+    "The catalogue's price-code list (PDF page 22, «Price Code / Código de tarifa») prints «Brick White Matt 5x25 cm» W10, «Handmade 5x25 cm» W10, «Handmade 7,5x15 cm» W07, «Handmade 7,5x30 cm» W07, «Rounded Edge 1,1x25 cm» WS3 and «Rounded Edge Corner 1,1x1,1x1,1 cm» WS5: the references the cards print in brackets.",
+    "Cites: PDF page 1 (the cover's text, which the intro quotes), pages 3, 6, 9 and 17 (the available colours: Handmade 7,5x15 cm White; Handmade 7,5x30 cm White, Grey and Cream; Handmade 5x25 cm Snow, Nude and Sage; Brick 5x25 cm White Matt), page 13 (the photograph the record's hero shows, captioned «HANDMADE 2\"x10\" / 5x25 cm . Snow . Sage . Nude»), page 16 (the complementary pieces: Rounded Edge and Rounded Edge Corner in Snow, Nude and Sage) and page 21 (the drawings); the card's photograph is the one printed on PDF page 3, captioned «HANDMADE 3\"x6\" / 7,5x15 cm . White», a page cited with the colours."
   ]
 }

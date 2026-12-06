@@ -38,6 +38,11 @@
         "lang": "en",
         "text": "WHITE BODY",
         "sourceUrl": "https://www.wowdesigneu.com/collection/texiture/"
+      },
+      {
+        "lang": "en",
+        "text": "Technical features for Dry-Pressed ceramic tiles with water absorption BIII (Eb >10%)",
+        "sourceUrl": "catalogue.pdf#page=13"
       }
     ],
     "colours": [
@@ -83,7 +88,7 @@
       {
         "name": null,
         "size": "6,2x25 cm / 2.5\"x10\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surfaces": [
           "Matt"
@@ -112,7 +117,7 @@
       {
         "name": null,
         "size": "6,2x25 cm / 2.5\"x10\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surfaces": [
           "Gloss"
@@ -142,7 +147,7 @@
         "family": "Texiture Pattern Mix",
         "kind": "variant",
         "size": "6,2x25 cm / 2.5\"x10\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "127126",
@@ -163,7 +168,7 @@
         "family": "Texiture Pattern Mix",
         "kind": "variant",
         "size": "6,2x25 cm / 2.5\"x10\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Matt",
         "code": "127137",
@@ -184,7 +189,7 @@
         "family": "Texiture Pattern Mix",
         "kind": "variant",
         "size": "6,2x25 cm / 2.5\"x10\"",
-        "thickness": null,
+        "thickness": "8,5 mm",
         "realSize": null,
         "surface": "Gloss",
         "code": "127135",
@@ -201,7 +206,56 @@
         }
       }
     ],
-    "technical": [],
+    "technical": [
+      {
+        "label": "Dimensional Features",
+        "norm": "UNE-EN ISO 10545-2:1998",
+        "value": "62 mm +/- 0,75 mm x 250 mm +/- 0,75 mm",
+        "sourceUrl": "catalogue.pdf#page=13"
+      },
+      {
+        "label": "Water absorption",
+        "norm": "UNE-EN ISO 10545-3:1997",
+        "value": "Eb>10%",
+        "sourceUrl": "catalogue.pdf#page=13"
+      },
+      {
+        "label": "Modulus of rupture and breaking strength",
+        "norm": "UNE-EN ISO 10545-4:2012",
+        "value": "Thickness ≥ 7,5 mm mínimo 12 N/mm2; Thickness < 7,5 mm mínimo 15 N/mm2",
+        "sourceUrl": "catalogue.pdf#page=13"
+      },
+      {
+        "label": "Crazing resistance",
+        "norm": "UNE-EN ISO 10545-11:1997",
+        "value": "Pass",
+        "sourceUrl": "catalogue.pdf#page=13"
+      },
+      {
+        "label": "Household products resistance",
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "value": "GA",
+        "sourceUrl": "catalogue.pdf#page=13"
+      },
+      {
+        "label": "Chemical resistance",
+        "norm": "UNE-EN ISO 10545-13:1998",
+        "value": "GHA",
+        "sourceUrl": "catalogue.pdf#page=13"
+      },
+      {
+        "label": "Stain resistance",
+        "norm": "UNE-EN ISO 10545-14:1998",
+        "value": "Class 5",
+        "sourceUrl": "catalogue.pdf#page=13"
+      },
+      {
+        "label": "White Body",
+        "norm": "-",
+        "value": "-",
+        "sourceUrl": "catalogue.pdf#page=13"
+      }
+    ],
     "applications": [
       {
         "text": "Indoor Wall (uses table, White Body)",
@@ -728,7 +782,7 @@
       {
         "file": "documents/catalogue.pdf",
         "url": "https://www.wowdesigneu.com/wp-content/uploads/2022/04/CATALOGO-TEXITURE-1.pdf",
-        "title": null,
+        "title": "TEXITURE",
         "kind": "catalogue",
         "pages": 15,
         "textFile": "documents/text/catalogue.txt",
@@ -1111,6 +1165,13 @@
           "printed": "Edge                    0,8x25 cm        10        0,390 kg     2,495 m          230          573,85 m"
         }
       }
+    ],
+    "cites": [
+      "catalogue.pdf#page=1",
+      "catalogue.pdf#page=3",
+      "catalogue.pdf#page=4",
+      "catalogue.pdf#page=9",
+      "catalogue.pdf#page=14"
     ]
   },
   "products": [
@@ -1174,6 +1235,10 @@
     "Packing: the sheet prints rows by model and size, never the cards' references (W25, WS3); its metric table is read as printed into collection.packing and each card's row into articles[].packing (matched by size and model), for later: the record has no field for it.",
     "Photographs: the filters' swatches (kind colour), each card's photograph and its carousel (kind product), the settings gallery (kind ambient) and the head's background (kind page), from raw/photos.json with their pixel sizes read from the saved files (sha256 checked).",
     "Documents: the catalogue behind «Catalog» and the packing sheet behind «Packing», each with its address, sha256 and pages (downloads.jsonl); the catalogue's title is read on its rendered cover in phase 2, the packing sheet's is its first printed line. The «Installations» and «Pieces» ZIP files and the video are listed in links and video, not downloaded.",
-    "robots.txt was not saved with this scrape."
+    "robots.txt was not saved with this scrape.",
+    "Phase 2 (2026-12-06), read on the rendered catalogue (pdftoppm, looked at with the Read tool): the cover's title «TEXITURE» (PDF page 1, over the introduction; no photograph) and the packing sheet's «TEXITURE PACKING»; the thickness, 8,5 mm for both size rows and the Pattern Mix rows alike, on PDF page 14 (the drawing «TEXITURE & TEXITURE PATTERN MIX», 8,5mm / 0.33in; «TEXITURE EDGE» 8mm / 0.31in, a code-less piece that takes no thickness), since the technical table prints the faces only; the technical table, PDF page 13 (catalogue page 25), «04. TECHNICAL FEATURES / INFORMACIÓN TÉCNICA», eight rows, one row per printed feature: the English label, the norm and the specification as printed, the label «Modulus of rupture and breaking strength» printed on two lines joined by a space, the two lines of its cell joined by «; » with the Spanish «mínimo» as printed and the superscript of «N/mm²» written inline; each norm wrapped over two lines joined by a space; the subscript of «Eb>10%» written inline, without spaces as printed; the row «White Body» prints «-» in both cells beside the body's icon. The table prints no frost, abrasion or slip row.",
+    "The line above the table, «Technical features for Dry-Pressed ceramic tiles with water absorption BIII (Eb >10%)» (PDF page 13), is collected among the features, as printed.",
+    "The right half of the drawings spread (PDF page 14, catalogue page 27) prints «06. PACKING» (6,50 kg per box of Texiture and of Texiture Pattern Mix; the packing sheet prints 7,07 kg) and «07. PRICE CODE»: Texiture W07, Texiture Pearl W10, Texiture Pattern Mix W12, Texiture Pattern Mix Pearl W21, Texiture Edge WS3, the references the cards print.",
+    "Cites: PDF page 1 (the introduction the copy quotes), page 3 (sizes, colours and finishes: TEXITURE and TEXITURE PATTERN MIX 6,2x25 cm / 2.5”x10” in Dove, Sage and Pearl; nine circles of the Pattern Mix's surfaces over «*9 different patterns randomly mixed within the box»; TEXITURE EDGE 0.31” x 9.8” / 0,8 x 25 cm, «* Available in all Texiture Colours»; White Body), page 4 (the photograph the record's card shows, captioned «Texiture Sage - 66,66% / Texiture Pattern Mix Sage - 33,3% / Texiture Edge Sage», the arrow ► pointing at it), page 9 (the photograph the record's hero shows, captioned «◄ Texiture Pattern Mix Pearl») and page 14 (the drawing's thickness)."
   ]
 }
