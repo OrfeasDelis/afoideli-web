@@ -1,0 +1,977 @@
+{
+  "id": "florim-i-marmi",
+  "slug": "florim-i-marmi",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, I Marmi - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/I-MARMI/raw/documents/I Marmi-cat-09-2026.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/42e1959d-591d-4f8d-adcc-c4bacd2aea50/pdf/I%20Marmi-cat-09-2026.pdf",
+      "page": "PDF pages 12, 18, 51",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, I MARMI - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/I-MARMI/raw/documents/2615 - EN - I MARMI - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/fc260400-ed9b-4c7b-bf73-eb97822d84b5/pdf/2615%20-%20EN%20-%20I%20MARMI%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Étoile, certificate (PDF)",
+      "file": "scraping/FLORIM/I-MARMI/raw/documents/Etoile.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/544ab713-79fa-424b-b3a7-98e8a4085ca6/pdf/Etoile.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Étoile Magnum (6mm), certificate (PDF)",
+      "file": "scraping/FLORIM/I-MARMI/raw/documents/Etoile (Magnum).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/99bde337-6aa8-4875-ad7d-2c64a75c257d/pdf/Etoile%20%28Magnum%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/i-marmi",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "No price, stock or delivery data is shown.",
+    "The page prints the collection under Florim's «Luxury Design» design line; the record names the brand only.",
+    "No designer is named: the page data prints neither a designer nor an author for I Marmi.",
+    "The catalogue (I Marmi-cat-09-2026.pdf) prints no 80x80 cm tile and no 6 mm skirting board: Statuario's 746587 and 746591, Calacatta Gold's 750715 and 753297, and Brèche Capraia's 4,6x80 cm skirting board 767634 have no second source; the page prints them.",
+    "The special pieces' titles print «Breche Capraia» where the colour list prints «Brèche Capraia», and «I Marmi Creme» for «Étoile Crème»: those finishes are named as their titles print them, as Artifact's «Aged White» pieces are.",
+    "The page data gives Mosaico mix 3d 3x3 (Charming Amber, Étoile Crème) and Mosaico 3D 3x3's Calacatta Gold no photograph: the first shows a card without a picture, as Kronos's Piasentina Stone Mosaico Mix and WOW's Glow Edge do, and the second's Calacatta Gold finish shows none.",
+    "A photograph names a product only where Florim's list for that photograph names it: the card's wall, I Marmi Étoile Illusion 120x240 cm Glossy (761742). The head's photograph, the page's cover, is one for which Florim lists no product: its alt text names the collection only. No setting photograph but the cover is at least 1.75 times as wide as tall, so the record has no band.",
+    "Uses: wall and floor as the catalogue's captions print them; its «washbasin» (PDF page 51) and «bathtub» (PDF page 48) captions name no use of the site, as SensiTerre's do not.",
+    "The technical table is the sheet's (I MARMI - Technical Features): page 1, 6 mm, and page 2, 9 mm, each in MATTE, MATTE SOFT and GLOSSY. The 9 mm page prints the flatness row's label in Italian and the 6 mm page in English, shown as one row under the English label; a cell is empty where its page prints no such row (the release of hazardous substances on the 9 mm page). The surface abrasion is printed as a class per colour, in capitals, and shown as printed (the 9 mm MATTE cell's «CALACATTA GOLD 4» without «CLASS»); «-» and the water absorption's «Compliant» are shown as printed.",
+    "794153: the page data prints it among the special pieces as «Skirting Breche Capraia - Glossy» (description «Battiscopa Breche Capraia Glossy», the skirting board's drawing), in a family «Fondo» (background tile) at 60x60 cm 9 mm, a size its size table prints for no Brèche Capraia tile; the catalogue's code table (I Marmi-cat-09-2026.pdf, PDF page 63) prints it as the 60x60 cm Glossy tile of Brèche Capraia, beside the 60x120 cm 766333. Withheld until Florim says what the article is.",
+    "The source prints no Greek: the Greek copy of this record translates its English text (Florim, I Marmi collection page (en): the summary from the second paragraph («Marbles with different origins, characters and expressive intensity …») and the articles' production type («Glazed porcelain stoneware»); the intro is the fourth paragraph as printed) and awaits the owner's review."
+  ],
+  "name": "I Marmi",
+  "brand": "florim",
+  "category": "tiles",
+  "sub": "marble",
+  "summary": {
+    "el": "Μάρμαρα με διαφορετική προέλευση, χαρακτήρα και εκφραστική ένταση, σε εφυαλωμένο γρες πορσελανάτο.",
+    "en": "Marbles with different origins, characters and expressive intensity, in glazed porcelain stoneware."
+  },
+  "intro": {
+    "el": "Έντονες φλεβώσεις, φωτεινά φόντα, βαθιές χρωματικές πινελιές και γραφικές κινήσεις φέρνουν διαφορετικές ταυτότητες μαζί σε μια ενιαία αφήγηση. Κάθε πρόταση διατηρεί τη δική της προσωπικότητα, ενώ ισορροπεί με τις άλλες μέσα από αντιθέσεις, συγγένειες και δυνατότητες συνδυασμού.",
+    "en": "Bold veining, luminous backgrounds, deep chromatic accents and graphic movements bring different identities together within a single narrative. Each proposal retains its own personality, while finding balance with the others through contrasts, affinities and pairing possibilities."
+  },
+  "facts": [
+    {
+      "el": "7 χρώματα",
+      "en": "7 colours"
+    },
+    {
+      "el": "Όλα τα μεγέθη ρεκτιφιέ (ενιαίο καλιμπράρισμα)",
+      "en": "Every size rectified (single caliber)"
+    },
+    {
+      "el": "Για το καλύτερο αποτέλεσμα, η Florim συνιστά αρμό 2 mm όταν τοποθετείται ένα μέγεθος και 3 mm όταν συνδυάζονται μεγέθη.",
+      "en": "For optimal installation results, Florim recommends maintaining a joint of 2 mm 1/12\" for single format installations and 3 mm 1/8\" to combine mixed formats."
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μεγέθη",
+        "en": "Sizes"
+      },
+      "value": "120x280 cm · 120x240 cm · 120x120 cm · 60x120 cm · 60x60 cm · 80x80 cm"
+    },
+    {
+      "label": {
+        "el": "Υλικό",
+        "en": "Material"
+      },
+      "value": {
+        "el": "Εφυαλωμένο γρες πορσελανάτο",
+        "en": "Glazed porcelain stoneware"
+      }
+    }
+  ],
+  "colours": [
+    {
+      "id": "statuario",
+      "name": "Statuario",
+      "swatch": "/media/florim/i-marmi/746604-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "calacatta-gold",
+      "name": "Calacatta Gold",
+      "swatch": "/media/florim/i-marmi/750702-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "br-che-capraia",
+      "name": "Brèche Capraia",
+      "swatch": "/media/florim/i-marmi/765762-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "toile-cr-me",
+      "name": "Étoile Crème",
+      "swatch": "/media/florim/i-marmi/761751-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "toile-symphonie",
+      "name": "Étoile Symphonie",
+      "swatch": "/media/florim/i-marmi/761753-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "charming-amber",
+      "name": "Charming Amber",
+      "swatch": "/media/florim/i-marmi/756392-01.webp",
+      "status": "documented"
+    },
+    {
+      "id": "toile-illusion",
+      "name": "Étoile Illusion",
+      "swatch": "/media/florim/i-marmi/761754-01.webp",
+      "status": "documented"
+    }
+  ],
+  "surfaces": [
+    {
+      "id": "glossy",
+      "name": "Glossy",
+      "thickness": [
+        6,
+        9
+      ]
+    },
+    {
+      "id": "matte-soft",
+      "name": "Matte Soft",
+      "thickness": [
+        6,
+        9
+      ]
+    },
+    {
+      "id": "matte",
+      "name": "Matte",
+      "thickness": [
+        6,
+        9
+      ]
+    }
+  ],
+  "formats": {
+    "glossy": [
+      {
+        "format": "120x280 cm",
+        "thickness": 6,
+        "codes": {
+          "statuario": "757833",
+          "calacatta-gold": "757835",
+          "br-che-capraia": "765699",
+          "toile-cr-me": "761729",
+          "charming-amber": "757739"
+        }
+      },
+      {
+        "format": "120x240 cm",
+        "thickness": 6,
+        "codes": {
+          "statuario": "746605",
+          "calacatta-gold": "750682",
+          "br-che-capraia": "765724",
+          "toile-cr-me": "761739",
+          "toile-symphonie": "761741",
+          "charming-amber": "755840",
+          "toile-illusion": "761742"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "statuario": "746604",
+          "calacatta-gold": "750702",
+          "br-che-capraia": "765762",
+          "toile-cr-me": "761751",
+          "toile-symphonie": "761753",
+          "charming-amber": "756392",
+          "toile-illusion": "761754"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "statuario": "746602",
+          "calacatta-gold": "750703",
+          "br-che-capraia": "765783",
+          "toile-cr-me": "761775",
+          "toile-symphonie": "761777",
+          "charming-amber": "756404",
+          "toile-illusion": "761778"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "statuario": "746592",
+          "calacatta-gold": "750714",
+          "br-che-capraia": "766333",
+          "toile-cr-me": "761681",
+          "charming-amber": "755845"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 9,
+        "codes": {
+          "statuario": "746590",
+          "calacatta-gold": "750719",
+          "toile-cr-me": "761697",
+          "charming-amber": "755869"
+        }
+      },
+      {
+        "format": "80x80 cm",
+        "thickness": 9,
+        "codes": {
+          "statuario": "746591",
+          "calacatta-gold": "750715"
+        }
+      }
+    ],
+    "matte-soft": [
+      {
+        "format": "120x280 cm",
+        "thickness": 6,
+        "codes": {
+          "statuario": "757832"
+        }
+      },
+      {
+        "format": "120x240 cm",
+        "thickness": 6,
+        "codes": {
+          "statuario": "746598"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "statuario": "746597"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "statuario": "746595"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "statuario": "746588"
+        }
+      },
+      {
+        "format": "80x80 cm",
+        "thickness": 9,
+        "codes": {
+          "statuario": "746587"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 9,
+        "codes": {
+          "statuario": "746585"
+        }
+      }
+    ],
+    "matte": [
+      {
+        "format": "120x280 cm",
+        "thickness": 6,
+        "codes": {
+          "calacatta-gold": "757834",
+          "toile-cr-me": "761725",
+          "charming-amber": "757733"
+        }
+      },
+      {
+        "format": "120x240 cm",
+        "thickness": 6,
+        "codes": {
+          "calacatta-gold": "753280",
+          "toile-cr-me": "761733",
+          "toile-symphonie": "761735",
+          "charming-amber": "756294",
+          "toile-illusion": "761736"
+        }
+      },
+      {
+        "format": "120x120 cm",
+        "thickness": 6,
+        "codes": {
+          "calacatta-gold": "753292",
+          "toile-cr-me": "761745",
+          "toile-symphonie": "761747",
+          "charming-amber": "756386",
+          "toile-illusion": "761748"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 6,
+        "codes": {
+          "calacatta-gold": "753293",
+          "toile-cr-me": "761769",
+          "toile-symphonie": "761771",
+          "charming-amber": "756398",
+          "toile-illusion": "761772"
+        }
+      },
+      {
+        "format": "60x120 cm",
+        "thickness": 9,
+        "codes": {
+          "calacatta-gold": "753296",
+          "toile-cr-me": "761677",
+          "charming-amber": "755835"
+        }
+      },
+      {
+        "format": "80x80 cm",
+        "thickness": 9,
+        "codes": {
+          "calacatta-gold": "753297"
+        }
+      },
+      {
+        "format": "60x60 cm",
+        "thickness": 9,
+        "codes": {
+          "calacatta-gold": "753298",
+          "toile-cr-me": "761693",
+          "charming-amber": "755863"
+        }
+      }
+    ]
+  },
+  "formatLegend": [],
+  "material": {
+    "statuario": {
+      "glossy": {
+        "src": "/media/florim/i-marmi/746604-01.webp",
+        "swatch": "/media/florim/i-marmi/746604-01.webp"
+      }
+    },
+    "calacatta-gold": {
+      "glossy": {
+        "src": "/media/florim/i-marmi/750702-01.webp",
+        "swatch": "/media/florim/i-marmi/750702-01.webp"
+      }
+    },
+    "br-che-capraia": {
+      "glossy": {
+        "src": "/media/florim/i-marmi/765762-01.webp",
+        "swatch": "/media/florim/i-marmi/765762-01.webp"
+      }
+    },
+    "toile-cr-me": {
+      "glossy": {
+        "src": "/media/florim/i-marmi/761751-01.webp",
+        "swatch": "/media/florim/i-marmi/761751-01.webp"
+      }
+    },
+    "toile-symphonie": {
+      "glossy": {
+        "src": "/media/florim/i-marmi/761753-01.webp",
+        "swatch": "/media/florim/i-marmi/761753-01.webp"
+      }
+    },
+    "charming-amber": {
+      "glossy": {
+        "src": "/media/florim/i-marmi/756392-01.webp",
+        "swatch": "/media/florim/i-marmi/756392-01.webp"
+      }
+    },
+    "toile-illusion": {
+      "glossy": {
+        "src": "/media/florim/i-marmi/761754-01.webp",
+        "swatch": "/media/florim/i-marmi/761754-01.webp"
+      }
+    }
+  },
+  "applications": [
+    "wall",
+    "floor"
+  ],
+  "thickness": [
+    6,
+    9
+  ],
+  "formatGroups": [
+    "tile",
+    "slab"
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/i-marmi/014-amb.webp",
+      "width": 1067,
+      "height": 1600,
+      "alt": {
+        "el": "Τοίχος σε I Marmi Étoile Illusion 120x240 cm Γυαλιστερή με φωτισμένη εσοχή-ράφι με μαύρα βάζα",
+        "en": "A wall in I Marmi Étoile Illusion 120x240 cm Glossy with a lit shelf recess holding black vases"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    "hero": {
+      "src": "/media/florim/i-marmi/etoile-de-rex-cop.webp",
+      "width": 1440,
+      "height": 550,
+      "alt": {
+        "el": "Υπνοδωμάτιο με τοίχους από λευκό μάρμαρο με φλεβώσεις, κρεβάτι με κίτρινα μαξιλάρια και μαύρο αρθρωτό φωτιστικό, σε I Marmi",
+        "en": "A bedroom with white veined marble walls, a bed with yellow cushions and a black jointed lamp, in I Marmi"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "technical": {
+    "columns": [
+      "6 mm MATTE",
+      "6 mm MATTE SOFT",
+      "6 mm GLOSSY",
+      "9 mm MATTE",
+      "9 mm MATTE SOFT",
+      "9 mm GLOSSY"
+    ],
+    "source": {
+      "el": "Florim, I MARMI - Technical Features: σελίδα 1, 6 mm (MATTE, MATTE SOFT, GLOSSY)· σελίδα 2, 9 mm (MATTE, MATTE SOFT, GLOSSY)",
+      "en": "Florim, I MARMI - Technical Features: page 1, 6 mm (MATTE, MATTE SOFT, GLOSSY); page 2, 9 mm (MATTE, MATTE SOFT, GLOSSY)"
+    },
+    "rows": [
+      {
+        "label": {
+          "el": "Μήκος και πλάτος: απόκλιση του μέσου μεγέθους κάθε πλακιδίου από το μέγεθος εργασίας",
+          "en": "Lenght and with: deviation of the average size for each tile from the work size"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%",
+          "± 0,15%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Πάχος: απόκλιση του μέσου πάχους κάθε πλακιδίου από το πάχος εργασίας",
+          "en": "Thickness: deviation of the average thickness of each tile form the work size thickness"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%",
+          "± 5%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ευθύτητα: μέγιστη απόκλιση από τα αντίστοιχα μεγέθη εργασίας",
+          "en": "Straightness: maximum deviation to the corresonding work sizes"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%",
+          "± 0,10%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Ορθογωνιότητα: επιτρεπόμενη απόκλιση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Orthogonality: permissible deviation in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Επιπεδότητα: καμπυλότητα κέντρου και άκρων και στρέβλωση σε σχέση με τις αντίστοιχες διαστάσεις παραγωγής",
+          "en": "Flatness: center curvature, edge curvature, and warpage in relation to the corresponding manufacturing dimensions"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,20%",
+          "± 0,35%",
+          "± 0,35%",
+          "± 0,35%"
+        ]
+      },
+      {
+        "label": {
+          "el": "Ποιότητα επιφάνειας",
+          "en": "Surface quality"
+        },
+        "norm": "ISO 10545-2",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Υδαταπορρόφηση, ποσοστό μάζας",
+          "en": "Water absorption, percent mass fraction"
+        },
+        "norm": "ISO 10545-3",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη θραύση σε N (πάχος < 7.5 mm)",
+          "en": "Breaking strength in N (thickness < 7.5 mm)"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          },
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          },
+          {
+            "el": "Μέση τιμή 1350 N",
+            "en": "Average value 1350 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          },
+          {
+            "el": "Μέση τιμή 2200 N",
+            "en": "Average value 2200 N"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε κάμψη σε N/mm2",
+          "en": "Bending strength in N/mm2"
+        },
+        "norm": "ISO 10545-4",
+        "values": [
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 52 N/mm2",
+            "en": "Average value 52 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          },
+          {
+            "el": "Μέση τιμή 50 N/mm2",
+            "en": "Average value 50 N/mm2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε επιφανειακή τριβή",
+          "en": "Resistance to surface abrasion"
+        },
+        "norm": "ISO 10545-7",
+        "values": [
+          {
+            "el": "CALACATTA GOLD ΚΛΑΣΗ 4 | ETOILE CREME ΚΛΑΣΗ 4 | ETOILE ILLUSION ΚΛΑΣΗ 4 | ETOILE SYMPHONIE ΚΛΑΣΗ 3 | CHARMING AMBER ΚΛΑΣΗ 2",
+            "en": "CALACATTA GOLD CLASS 4 | ETOILE CREME CLASS 4 | ETOILE ILLUSION CLASS 4 | ETOILE SYMPHONIE CLASS 3 | CHARMING AMBER CLASS 2"
+          },
+          {
+            "el": "STATUARIO ΚΛΑΣΗ 4",
+            "en": "STATUARIO CLASS 4"
+          },
+          {
+            "el": "ETOILE CREME ΚΛΑΣΗ 4 | ETOILE ILLUSION ΚΛΑΣΗ 4 | ETOILE SYMPHONIE ΚΛΑΣΗ 3 | STATUARIO ΚΛΑΣΗ 4 | CALACATTA GOLD ΚΛΑΣΗ 4 | BRECHE CAPRAIA ΚΛΑΣΗ 4 | CHARMING AMBER ΚΛΑΣΗ 2",
+            "en": "ETOILE CREME CLASS 4 | ETOILE ILLUSION CLASS 4 | ETOILE SYMPHONIE CLASS 3 | STATUARIO CLASS 4 | CALACATTA GOLD CLASS 4 | BRECHE CAPRAIA CLASS 4 | CHARMING AMBER CLASS 2"
+          },
+          {
+            "el": "CALACATTA GOLD 4 | ETOILE CREME ΚΛΑΣΗ 4 | CHARMING AMBER ΚΛΑΣΗ 2",
+            "en": "CALACATTA GOLD 4 | ETOILE CREME CLASS 4 | CHARMING AMBER CLASS 2"
+          },
+          {
+            "el": "STATUARIO ΚΛΑΣΗ 4",
+            "en": "STATUARIO CLASS 4"
+          },
+          {
+            "el": "ETOILE CREME ΚΛΑΣΗ 4 | STATUARIO ΚΛΑΣΗ 4 | CALACATTA GOLD ΚΛΑΣΗ 4 | BRECHE CAPRAIA ΚΛΑΣΗ 4 | CHARMING AMBER ΚΛΑΣΗ 2",
+            "en": "ETOILE CREME CLASS 4 | STATUARIO CLASS 4 | CALACATTA GOLD CLASS 4 | BRECHE CAPRAIA CLASS 4 | CHARMING AMBER CLASS 2"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε θερμικό σοκ",
+          "en": "Thermal shock resistance"
+        },
+        "norm": "ISO 10545-9",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στη ρηγμάτωση του υαλώματος",
+          "en": "Crazing resistance"
+        },
+        "norm": "ISO 10545-11",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στους λεκέδες",
+          "en": "Resistance to staining"
+        },
+        "norm": "ISO 10545-14",
+        "values": [
+          {
+            "el": "Κλάση 4",
+            "en": "Class 4"
+          },
+          {
+            "el": "Κλάση 3",
+            "en": "Class 3"
+          },
+          {
+            "el": "Κλάση 3",
+            "en": "Class 3"
+          },
+          {
+            "el": "Κλάση 3",
+            "en": "Class 3"
+          },
+          {
+            "el": "Κλάση 3",
+            "en": "Class 3"
+          },
+          {
+            "el": "Κλάση 3",
+            "en": "Class 3"
+          }
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χαμηλές συγκεντρώσεις οξέων και αλκαλίων",
+          "en": "Resistance to low concentrations of acids and alkali"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "LA",
+          "LB",
+          "LB",
+          "LB",
+          "LB",
+          "LB"
+        ]
+      },
+      {
+        "label": {
+          "el": "Αντοχή σε χημικά οικιακής χρήσης και άλατα πισίνας",
+          "en": "Resistance to household chemicals and swimming pool salts"
+        },
+        "norm": "ISO 10545-13",
+        "values": [
+          "A",
+          "A",
+          "A",
+          "A",
+          "A",
+          "A"
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Αντοχή στον παγετό",
+          "en": "Frost resistance"
+        },
+        "norm": "ISO 10545-12",
+        "values": [
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          },
+          {
+            "el": "Ανθεκτικό",
+            "en": "Resistant"
+          }
+        ],
+        "span": true
+      },
+      {
+        "label": {
+          "el": "Έκλυση επικίνδυνων ουσιών",
+          "en": "Release of hazardous substances"
+        },
+        "norm": "DM 1-2-2007 Reg. CE 1935-2004",
+        "values": [
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          {
+            "el": "Συμμορφώνεται",
+            "en": "Compliant"
+          },
+          "",
+          "",
+          ""
+        ]
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "ANSI-A326.3",
+        "values": [
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          "-",
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          {
+            "el": "≥ 0,42 σε υγρή κατάσταση",
+            "en": "≥ 0,42 wet"
+          },
+          "-"
+        ]
+      },
+      {
+        "label": {
+          "el": "Δυναμικός συντελεστής τριβής",
+          "en": "Dynamic coefficient of friction"
+        },
+        "norm": "METODO BCRA",
+        "values": [
+          "> 0,40",
+          "-",
+          "-",
+          "> 0,40",
+          "> 0,40",
+          "-"
+        ]
+      }
+    ]
+  },
+  "downloads": [
+    {
+      "label": {
+        "el": "Κατάλογος I Marmi",
+        "en": "I Marmi catalogue"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    },
+    {
+      "label": {
+        "el": "Τεχνικά χαρακτηριστικά I Marmi (αγγλικά)",
+        "en": "I Marmi technical features (English)"
+      },
+      "type": "PDF",
+      "sizeBytes": null,
+      "languages": [],
+      "source": "Florim S.p.A. SB",
+      "status": "request",
+      "file": null
+    }
+  ],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  }
+}

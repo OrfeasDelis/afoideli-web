@@ -1,0 +1,419 @@
+{
+  "id": "florim-i-marmi-mosaico-magnum-7-5x7-5",
+  "slug": "florim-i-marmi-mosaico-magnum-7-5x7-5",
+  "status": "review",
+  "sources": [
+    {
+      "label": "FLORIM, I Marmi - Catalog, catalogue (PDF)",
+      "file": "scraping/FLORIM/I-MARMI/raw/documents/I Marmi-cat-09-2026.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/42e1959d-591d-4f8d-adcc-c4bacd2aea50/pdf/I%20Marmi-cat-09-2026.pdf",
+      "page": "PDF pages 12, 18, 51",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, I MARMI - Technical Features, technical (PDF)",
+      "file": "scraping/FLORIM/I-MARMI/raw/documents/2615 - EN - I MARMI - Technical Features.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/fc260400-ed9b-4c7b-bf73-eb97822d84b5/pdf/2615%20-%20EN%20-%20I%20MARMI%20-%20Technical%20Features.pdf",
+      "page": "PDF pages 1, 2",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Étoile, certificate (PDF)",
+      "file": "scraping/FLORIM/I-MARMI/raw/documents/Etoile.pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/544ab713-79fa-424b-b3a7-98e8a4085ca6/pdf/Etoile.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, LEED Étoile Magnum (6mm), certificate (PDF)",
+      "file": "scraping/FLORIM/I-MARMI/raw/documents/Etoile (Magnum).pdf",
+      "url": "https://florim-cdn.thron.com/api/v1/content-delivery/shares/rf8vac/contents/99bde337-6aa8-4875-ad7d-2c64a75c257d/pdf/Etoile%20%28Magnum%29.pdf",
+      "retrieved": "2026-12-06"
+    },
+    {
+      "label": "FLORIM, website",
+      "file": null,
+      "url": "https://www.florim.com/en/products/all-collections/i-marmi",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The source prints no Greek: this record's type and surface names are translated (data/site.json) and await the owner's review."
+  ],
+  "name": "Mosaico magnum 7,5x7,5",
+  "brand": "florim",
+  "collection": "florim-i-marmi",
+  "category": "tiles",
+  "type": {
+    "el": "Ψηφιδωτό",
+    "en": "Mosaic"
+  },
+  "summary": null,
+  "formats": [
+    {
+      "format": "30x30",
+      "thickness": 6,
+      "codes": {
+        "calacatta-gold-glossy": "750869",
+        "calacatta-gold-matte": "753302",
+        "charming-amber-glossy": "756366",
+        "charming-amber-matte": "756360",
+        "statuario-glossy": "747773",
+        "statuario-matte-soft": "747772",
+        "toile-cr-me-glossy": "761827",
+        "toile-cr-me-matte": "761821",
+        "toile-illusion-glossy": "761830",
+        "toile-illusion-matte": "761824",
+        "toile-symphonie-glossy": "761829",
+        "toile-symphonie-matte": "761823"
+      }
+    }
+  ],
+  "formatLegend": [],
+  "finishes": [
+    {
+      "id": "calacatta-gold-glossy",
+      "name": "Calacatta Gold",
+      "swatch": "/media/florim/i-marmi/750702-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "750869",
+        "en": "750869"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 0
+    },
+    {
+      "id": "calacatta-gold-matte",
+      "name": "Calacatta Gold",
+      "swatch": "/media/florim/i-marmi/750702-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "753302",
+        "en": "753302"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 1
+    },
+    {
+      "id": "charming-amber-glossy",
+      "name": "Charming Amber",
+      "swatch": "/media/florim/i-marmi/756392-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "756366",
+        "en": "756366"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 2
+    },
+    {
+      "id": "charming-amber-matte",
+      "name": "Charming Amber",
+      "swatch": "/media/florim/i-marmi/756392-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "756360",
+        "en": "756360"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 3
+    },
+    {
+      "id": "statuario-glossy",
+      "name": "Statuario",
+      "swatch": "/media/florim/i-marmi/746604-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "747773",
+        "en": "747773"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 4
+    },
+    {
+      "id": "statuario-matte-soft",
+      "name": "Statuario",
+      "swatch": "/media/florim/i-marmi/746604-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "747772",
+        "en": "747772"
+      },
+      "group": {
+        "el": "Matte Soft",
+        "en": "Matte Soft"
+      },
+      "image": 5
+    },
+    {
+      "id": "toile-cr-me-glossy",
+      "name": "Étoile Crème",
+      "swatch": "/media/florim/i-marmi/761751-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "761827",
+        "en": "761827"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 6
+    },
+    {
+      "id": "toile-cr-me-matte",
+      "name": "Étoile Crème",
+      "swatch": "/media/florim/i-marmi/761751-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "761821",
+        "en": "761821"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 7
+    },
+    {
+      "id": "toile-illusion-glossy",
+      "name": "Étoile Illusion",
+      "swatch": "/media/florim/i-marmi/761754-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "761830",
+        "en": "761830"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 8
+    },
+    {
+      "id": "toile-illusion-matte",
+      "name": "Étoile Illusion",
+      "swatch": "/media/florim/i-marmi/761754-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "761824",
+        "en": "761824"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 9
+    },
+    {
+      "id": "toile-symphonie-glossy",
+      "name": "Étoile Symphonie",
+      "swatch": "/media/florim/i-marmi/761753-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "761829",
+        "en": "761829"
+      },
+      "group": {
+        "el": "Γυαλιστερή",
+        "en": "Glossy"
+      },
+      "image": 10
+    },
+    {
+      "id": "toile-symphonie-matte",
+      "name": "Étoile Symphonie",
+      "swatch": "/media/florim/i-marmi/761753-01.webp",
+      "status": "documented",
+      "note": {
+        "el": "761823",
+        "en": "761823"
+      },
+      "group": {
+        "el": "Ματ",
+        "en": "Matte"
+      },
+      "image": 11
+    }
+  ],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "30x30"
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/florim/florim-i-marmi-mosaico-magnum-7-5x7-5/750869.webp",
+      "width": 1600,
+      "height": 1598,
+      "alt": {
+        "el": "Mosaico magnum 7,5x7,5 Calacatta Gold Glossy, ψηφιδωτό",
+        "en": "Mosaico magnum 7,5x7,5 Calacatta Gold Glossy, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-i-marmi-mosaico-magnum-7-5x7-5/753302.webp",
+      "width": 1600,
+      "height": 1598,
+      "alt": {
+        "el": "Mosaico magnum 7,5x7,5 Calacatta Gold Matte, ψηφιδωτό",
+        "en": "Mosaico magnum 7,5x7,5 Calacatta Gold Matte, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-i-marmi-mosaico-magnum-7-5x7-5/756366.webp",
+      "width": 1503,
+      "height": 1499,
+      "alt": {
+        "el": "Mosaico magnum 7,5x7,5 Charming Amber Glossy, ψηφιδωτό",
+        "en": "Mosaico magnum 7,5x7,5 Charming Amber Glossy, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-i-marmi-mosaico-magnum-7-5x7-5/756360.webp",
+      "width": 1503,
+      "height": 1499,
+      "alt": {
+        "el": "Mosaico magnum 7,5x7,5 Charming Amber Matte, ψηφιδωτό",
+        "en": "Mosaico magnum 7,5x7,5 Charming Amber Matte, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-i-marmi-mosaico-magnum-7-5x7-5/747773.webp",
+      "width": 1600,
+      "height": 1598,
+      "alt": {
+        "el": "Mosaico magnum 7,5x7,5 Statuario Glossy, ψηφιδωτό",
+        "en": "Mosaico magnum 7,5x7,5 Statuario Glossy, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-i-marmi-mosaico-magnum-7-5x7-5/747772.webp",
+      "width": 1600,
+      "height": 1598,
+      "alt": {
+        "el": "Mosaico magnum 7,5x7,5 Statuario Matte Soft, ψηφιδωτό",
+        "en": "Mosaico magnum 7,5x7,5 Statuario Matte Soft, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-i-marmi-mosaico-magnum-7-5x7-5/761821.webp",
+      "width": 1506,
+      "height": 1502,
+      "alt": {
+        "el": "Mosaico magnum 7,5x7,5 Étoile Crème Glossy, ψηφιδωτό",
+        "en": "Mosaico magnum 7,5x7,5 Étoile Crème Glossy, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-i-marmi-mosaico-magnum-7-5x7-5/761821.webp",
+      "width": 1506,
+      "height": 1502,
+      "alt": {
+        "el": "Mosaico magnum 7,5x7,5 Étoile Crème Matte, ψηφιδωτό",
+        "en": "Mosaico magnum 7,5x7,5 Étoile Crème Matte, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-i-marmi-mosaico-magnum-7-5x7-5/761830.webp",
+      "width": 1506,
+      "height": 1502,
+      "alt": {
+        "el": "Mosaico magnum 7,5x7,5 Étoile Illusion Glossy, ψηφιδωτό",
+        "en": "Mosaico magnum 7,5x7,5 Étoile Illusion Glossy, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-i-marmi-mosaico-magnum-7-5x7-5/761824.webp",
+      "width": 1506,
+      "height": 1502,
+      "alt": {
+        "el": "Mosaico magnum 7,5x7,5 Étoile Illusion Matte, ψηφιδωτό",
+        "en": "Mosaico magnum 7,5x7,5 Étoile Illusion Matte, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-i-marmi-mosaico-magnum-7-5x7-5/761829.webp",
+      "width": 1506,
+      "height": 1502,
+      "alt": {
+        "el": "Mosaico magnum 7,5x7,5 Étoile Symphonie Glossy, ψηφιδωτό",
+        "en": "Mosaico magnum 7,5x7,5 Étoile Symphonie Glossy, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    },
+    {
+      "src": "/media/florim/florim-i-marmi-mosaico-magnum-7-5x7-5/761823.webp",
+      "width": 1506,
+      "height": 1502,
+      "alt": {
+        "el": "Mosaico magnum 7,5x7,5 Étoile Symphonie Matte, ψηφιδωτό",
+        "en": "Mosaico magnum 7,5x7,5 Étoile Symphonie Matte, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/florim/florim-i-marmi-mosaico-magnum-7-5x7-5/750869.webp",
+      "width": 1600,
+      "height": 1598,
+      "alt": {
+        "el": "Mosaico magnum 7,5x7,5 Calacatta Gold Glossy, ψηφιδωτό",
+        "en": "Mosaico magnum 7,5x7,5 Calacatta Gold Glossy, mosaic"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's statement of 2026-11-20 (round 17 review, D-02 and I-01): every maker has given permission to publish its photographs and logos."
+    }
+  },
+  "imageMode": "isolated"
+}
