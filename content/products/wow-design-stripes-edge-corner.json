@@ -1,0 +1,81 @@
+{
+  "id": "wow-design-stripes-edge-corner",
+  "slug": "wow-design-stripes-edge-corner",
+  "status": "review",
+  "sources": [
+    {
+      "label": "WOW, website",
+      "file": null,
+      "url": "https://www.wowdesigneu.com/collection/stripes/",
+      "retrieved": "2026-12-06"
+    }
+  ],
+  "unknown": [
+    "The maker prints no description of this product, so it has no summary line (S-03).",
+    "The card prints «All colours»; the catalogue's price code table prints «EDGE CORNER BLACK & WHITE» (WS5, PDF page 21), as it prints «LISO XL BLACK & WHITE» (W08) for the Liso XL tiles that the cards print in Ice white and Graphite: which colours the piece is made in is not shown.",
+    "Its thickness is not shown: the drawing «Edge Corner» (PDF page 20) prints «8x8 mm / 0.31x0.31 in» only.",
+    "The source prints no Greek: the Greek of this record's type, description, labels and values translates the printed English (data/site.json) and awaits the owner's review."
+  ],
+  "name": "Edge Corner",
+  "brand": "wow-design",
+  "collection": "wow-design-stripes",
+  "category": "tiles",
+  "type": {
+    "el": "Γωνιακό τελείωμα",
+    "en": "Edge Corner"
+  },
+  "summary": null,
+  "formats": [],
+  "formatLegend": [],
+  "finishes": [],
+  "keyFacts": [
+    {
+      "label": {
+        "el": "Φινίρισμα",
+        "en": "Finish"
+      },
+      "value": "MATT"
+    },
+    {
+      "label": {
+        "el": "Μέγεθος",
+        "en": "Size"
+      },
+      "value": "0.8x0.8 cm / 0.3\"x0.3\""
+    }
+  ],
+  "downloads": [],
+  "enquiry": {
+    "types": [
+      "samples",
+      "info"
+    ]
+  },
+  "gallery": [
+    {
+      "src": "/media/wow-design/wow-design-stripes-edge-corner/stripescorner.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Γωνιακό τελείωμα Stripes: ένας μικρός λευκός κύβος με στρογγυλεμένες ακμές, σε λευκό φόντο",
+        "en": "A Stripes Edge Corner: a small white cube with rounded edges, on a white ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  ],
+  "media": {
+    "card": {
+      "src": "/media/wow-design/wow-design-stripes-edge-corner/stripescorner.webp",
+      "width": 900,
+      "height": 900,
+      "alt": {
+        "el": "Γωνιακό τελείωμα Stripes: ένας μικρός λευκός κύβος με στρογγυλεμένες ακμές, σε λευκό φόντο",
+        "en": "A Stripes Edge Corner: a small white cube with rounded edges, on a white ground"
+      },
+      "rights": "cleared",
+      "rightsSource": "The owner's confirmation of 2026-12-06 (asked «Publish WOW's photos?», he answered «Yes, publish them»: WOW has given permission to publish its photographs and logo, as his other makers have): his statement of 2026-11-20, that every maker has given permission to publish its photographs and logos, covers WOW Design."
+    }
+  },
+  "imageMode": "isolated"
+}
